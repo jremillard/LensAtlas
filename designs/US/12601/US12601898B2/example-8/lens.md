@@ -1,9 +1,9 @@
-# Telephoto lens, 12 elements, 145.51 mm, f/8.27
+# Camera lens, 12 elements, 145.51 mm, f/8.27
 
 - lens: US12601898B2/example-8
 - source: US12601898B2
 - example: Example 8, TABLE-US-00024 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 12
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 145.51
 - f_number: 8.27
-- half_field_deg: 1.99
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
-has 12 elements and 2 aspheric surfaces. The focal length is 145.51 mm at f/8.27, with a half field
-of 1.99 degrees.
+A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
+12 elements and 2 aspheric surfaces. The focal length is 145.51 mm at f/8.27.
 
 ## Conventions
 
@@ -34,7 +33,7 @@ of 1.99 degrees.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.9947 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -88,7 +87,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 145.51 | mm | 0.582 | printed | TABLE-US-00024 or the text next to it |
-| ih | image height of the chief ray, magnitude | 1.9947 deg | 27.35 | mm | 0.547 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,5 +97,3 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 5.08019). The
-  patent means something else, or the number was misread.

@@ -1,9 +1,9 @@
-# Telephoto lens, 15 elements, 10 mm, f/2.48
+# Camera lens, 15 elements, 10 mm, f/2.48
 
 - lens: US9995917B2/example-6
 - source: US9995917B2
 - example: Example 6, TABLE-US-00011 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 15
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 2.48
-- half_field_deg: 0.34
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
+A camera lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 15 elements with spherical surfaces only. The focal length is 10 mm at
-f/2.48, with a half field of 0.34 degrees.
+f/2.48.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/2.48, with a half field of 0.34 degrees.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 0.34 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

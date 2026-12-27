@@ -15,6 +15,17 @@ POSITIONS = [  # d4, d9, d12, d14, d23, d27
     (0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
 ]
 
+ASPHERES = {  # K, then A3 to A16
+    1: (
+        -0.53673, 0.0, 3.0573e-01, 5.093e-01, -1.70481e00, 1.22061e00, 2.49676e00, -6.89944e00, 5.02017e00,
+        5.0587e00, -1.14835e01, 4.99802e00, 4.12709e00, -4.7236e00, 1.31406e00,
+    ),
+    2: (
+        171.33557, 0.0, 2.9874e-01, 5.2741e-01, -1.69981e00, -5.2628e-01, 1.41323e01, -3.68391e01, 3.38722e01,
+        1.99925e01, -5.8689e01, 7.87608e00, 6.36347e01, -5.911e01, 1.68383e01,
+    ),
+}  # fmt: skip
+
 
 def rows(d4, d9, d12, d14, d23, d27):
     """(radius, thickness, (index, Abbe number) or None) for surfaces 1 to 27."""
@@ -57,13 +68,18 @@ def build(table):
     lens = Optic("US9122045B2/example-4")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {"surface_type": "odd_asphere", "conic": conic}
+            extra["coefficients"] = [0.0, 0.0, *terms]  # starts with r^1
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
             material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
             is_stop=i == 1,
-            conic=-0.53673 if i == 2 else 0.0,
+            **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
     lens.set_aperture("EPD", 0.1)  # only paraxial focal lengths

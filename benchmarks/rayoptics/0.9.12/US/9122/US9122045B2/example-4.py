@@ -2,7 +2,7 @@
 
 import json
 
-from rayoptics.elem.profiles import Conic
+from rayoptics.elem.profiles import RadialPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
@@ -12,6 +12,17 @@ POSITIONS = {  # focal length, d4, d9, d12, d14, d23, d27
     2: (1.37, 0.579, 0.544, 0.396, 0.591, 0.397, -0.009346),
     3: (1.7, 0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
 }
+
+ASPHERES = {  # K, then A3 to A16
+    1: (
+        -0.53673, 0.0, 3.0573e-01, 5.093e-01, -1.70481e00, 1.22061e00, 2.49676e00, -6.89944e00, 5.02017e00,
+        5.0587e00, -1.14835e01, 4.99802e00, 4.12709e00, -4.7236e00, 1.31406e00,
+    ),
+    2: (
+        171.33557, 0.0, 2.9874e-01, 5.2741e-01, -1.69981e00, -5.2628e-01, 1.41323e01, -3.68391e01, 3.38722e01,
+        1.99925e01, -5.8689e01, 7.87608e00, 6.36347e01, -5.911e01, 1.68383e01,
+    ),
+}  # fmt: skip
 
 
 def rows(d4, d9, d12, d14, d23, d27):
@@ -61,8 +72,11 @@ def focal_length(table, epd):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == 1:
             sm.set_stop()
-        if number == 2:
-            sm.ifcs[sm.cur_surface].profile = Conic(r=radius, cc=-0.53673)
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
+                r=radius, cc=conic, coefs=[0.0, 0.0, *terms]  # starts with r^1
+            )
     opm.update_model()
     return opm["analysis_results"]["parax_data"].fod.efl
 

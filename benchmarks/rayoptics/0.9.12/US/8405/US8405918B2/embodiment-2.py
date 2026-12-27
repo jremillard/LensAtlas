@@ -4,14 +4,13 @@ import json
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
-from rayoptics.raytr import trace
 
 D_NM = 587.5618
 
-POSITIONS = {  # focal length, F-number, half field, d4, d10, d12
-    1: (5.15, 3.03, 39.24, 15.331, 4.096, 2.991),
-    2: (10.47, 4.32, 20.49, 5.77, 9.719, 2.383),
-    3: (21.3, 6.83, 10.24, 0.7, 19.557, 2.161),
+POSITIONS = {  # focal length, F-number, d4, d10, d12
+    1: (5.15, 3.03, 15.331, 4.096, 2.991),
+    2: (10.47, 4.32, 5.77, 9.719, 2.383),
+    3: (21.3, 6.83, 0.7, 19.557, 2.161),
 }
 
 
@@ -37,12 +36,12 @@ def rows(d4, d10, d12):
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -60,12 +59,7 @@ def build(table, epd, angle):
 
 
 out = {}
-for position, (f, f_number, angle, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), f / f_number, angle)
+for position, (f, f_number, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), f / f_number)
     out[f"f_{position}"] = lens["analysis_results"]["parax_data"].fod.efl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

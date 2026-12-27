@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.15 to 19.36
 - f_number: 2.99 to 6.42
-- half_field_deg: 39.08 to 11.16
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 6 elements
-and 6 aspheric surfaces. The focal length is 5.15 to 19.36 mm at f/2.99 to 6.42, with a half field
-of 39.08 to 11.16 degrees. The table gives 3 positions.
+and 6 aspheric surfaces. The focal length is 5.15 to 19.36 mm at f/2.99 to 6.42. The table gives 3
+positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ of 39.08 to 11.16 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 5.15 | 2.99 | 39.08 | 14.548 | 4.094 | 2.747 |
-| 2 | 9.78 | 4.11 | 21.76 | 5.797 | 8.954 | 2.51 |
-| 3 | 19.36 | 6.42 | 11.16 | 0.9 | 18.329 | 2.16 |
+| 1 | 5.15 | 2.99 | not given | 14.548 | 4.094 | 2.747 |
+| 2 | 9.78 | 4.11 | not given | 5.797 | 8.954 | 2.51 |
+| 3 | 19.36 | 6.42 | not given | 0.9 | 18.329 | 2.16 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,7 +83,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.15 | mm | 0.0206 | printed | TABLE-US-00001 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 39.08 deg, position 1 | 0 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 9.78 | mm | 0.0391 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 19.36 | mm | 0.0774 | printed | TABLE-US-00001 or the text next to it |
 

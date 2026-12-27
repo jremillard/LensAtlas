@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 7.13
 - half_field_deg: 59.7
@@ -31,11 +31,11 @@ has 5 elements and 2 aspheric surfaces. The focal length is 1 mm at f/7.13, with
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 9.7064 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 59.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,7 +53,7 @@ has 5 elements and 2 aspheric surfaces. The focal length is 1 mm at f/7.13, with
 | 10 | 3.4045 | 0.1132 | air |  |
 | 11 | infinity | 0.3883 | 1.51825 / 64.14 |  |
 | 12 | infinity | 0.0647 | air |  |
-| 13 | infinity | -0.108299 | air | to the image |
+| 13 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,5 +78,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.834815). The
-  patent means something else, or the number was misread.
+- An AI added the object distance and the image distance from the table by hand.

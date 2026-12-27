@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10.77 to 20.39
 - f_number: 2.59 to 2.83
-- half_field_deg: 87.7 to 42.56
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens, image pickup apparatus, and image
 pickup system". It has 20 elements and 2 aspheric surfaces. The focal length is 10.77 to 20.39 mm at
-f/2.59 to 2.83, with a half field of 87.7 to 42.56 degrees. The table gives 2 positions.
+f/2.59 to 2.83. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ f/2.59 to 2.83, with a half field of 87.7 to 42.56 degrees. The table gives 2 po
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d14 | d34 |
 |---|---|---|---|---|---|
-| 1 | 10.77 | 2.59 | 87.7 | 55.3 | 41.59 |
-| 2 | 20.39 | 2.83 | 42.56 | 4.73 | 67.97 |
+| 1 | 10.77 | 2.59 | not given | 55.3 | 41.59 |
+| 2 | 20.39 | 2.83 | not given | 4.73 | 67.97 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,7 +96,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.77 | mm | 0.0431 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 41.59 | mm | 0.166 | printed | TABLE-US-00001 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 87.7 deg, position 1 | 14.82 | mm | 0.296 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 20.39 | mm | 0.0816 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 67.97 | mm | 0.272 | printed | TABLE-US-00001 or the text next to it |
 

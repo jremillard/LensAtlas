@@ -1,9 +1,9 @@
-# Telephoto lens, 5 elements, 6.3 mm, f/2.88
+# Camera lens, 5 elements, 6.3 mm, f/2.88
 
 - lens: US7110188B2/embodiment-5
 - source: US7110188B2
 - example: Embodiment 5, TABLE-US-00005 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 6.3
 - f_number: 2.88
-- half_field_deg: 2
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Konica Minolta Opto, Inc. from the patent "Small imaging lens and imaging
-apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 6.3 mm at f/2.88, with a
-half field of 2 degrees.
+A camera lens by Konica Minolta Opto, Inc. from the patent "Small imaging lens and imaging
+apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 6.3 mm at f/2.88.
 
 ## Conventions
 
@@ -34,7 +33,7 @@ half field of 2 degrees.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 2.0 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

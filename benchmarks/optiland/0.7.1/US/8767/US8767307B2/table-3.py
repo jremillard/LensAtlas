@@ -1,4 +1,4 @@
-"""US8767307B2/embodiment-1: five-element endoscope wide-angle lens. Optiland 0.7.1."""
+"""US8767307B2/table-3: five-element endoscope wide-angle lens. Optiland 0.7.1."""
 
 import json
 
@@ -10,6 +10,7 @@ INF = np.inf
 E = 0.546074
 HALF_FIELD = 66.5
 EPD = 1 / 7.1
+OBJECT_DISTANCE = 10.506
 
 ROWS = [  # radius, thickness, (ne, Ve)
     (INF, 0.0588, None),
@@ -24,20 +25,31 @@ ROWS = [  # radius, thickness, (ne, Ve)
     (1.146, 0.4678, None),
     (INF, 0.4202, (1.51825, 64.14)),
     (INF, 0.07, None),
-    (INF, -0.098499, None),
+    (INF, 0.0, None),
 ]
+
+ASPHERES = {  # K, A4, A6, A8
+    4: (-0.503, 7.1355e-01, -9.1217e-01, 0.0),
+    6: (0.2997, -7.2345e-01, 6.7007e-01, -7.3451e-01),
+    9: (0.2571, 4.72e-03, 2.5175e-03, -3.3216e-03),
+}
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US8767307B2/embodiment-1")
-lens.surfaces.add(index=0, thickness=INF)
+lens = Optic("US8767307B2/table-3")
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    extra = {}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {"surface_type": "even_asphere", "conic": conic}
+        extra["coefficients"] = [0.0, *terms]  # starts with r^2
     lens.surfaces.add(
         index=i, radius=radius, thickness=thickness, is_stop=i == 1,
-        material=AbbeMaterialE(*glass) if glass else "air",
+        material=AbbeMaterialE(*glass) if glass else "air", **extra,
     )
 lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)

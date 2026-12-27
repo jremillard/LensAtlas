@@ -1,9 +1,9 @@
-# Telephoto lens, 11 elements, 0.98 mm, f/4.43
+# Camera lens, 11 elements, 0.98 mm, f/4.43
 
 - lens: US11751754B2/example-4
 - source: US11751754B2
 - example: Example 4, TABLE-US-00004 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.98
 - f_number: 4.43
-- half_field_deg: 6.1
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by OLYMPUS CORPORATION from the patent "Objective optical system, image pickup
+A camera lens by OLYMPUS CORPORATION from the patent "Objective optical system, image pickup
 apparatus, endoscope and endoscope system". It has 11 elements with spherical surfaces only. The
-focal length is 0.98 mm at f/4.43, with a half field of 6.1 degrees.
+focal length is 0.98 mm at f/4.43.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ focal length is 0.98 mm at f/4.43, with a half field of 6.1 degrees.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.1 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,7 +68,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.98 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
-| ih | image height of the chief ray, magnitude | 6.1 deg | 1 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 

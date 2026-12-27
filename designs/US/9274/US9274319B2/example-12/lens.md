@@ -1,9 +1,9 @@
-# Telephoto lens, 5 elements, 3.81 mm, f/2.01
+# Miniature camera lens, 5 elements, 3.81 mm, f/2.01
 
 - lens: US9274319B2/example-12
 - source: US9274319B2
 - example: Example 12, TABLE-US-00023 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.81
 - f_number: 2.01
-- half_field_deg: -0.26
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
+A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
 equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is
-3.81 mm at f/2.01, with a half field of -0.26 degrees.
+3.81 mm at f/2.01.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: -0.262 degrees.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

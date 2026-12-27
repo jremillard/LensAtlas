@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 4.69 mm, f/2.56
+# Camera lens, 7 elements, 4.69 mm, f/2.56
 
 - lens: US7289275B2/example-10
 - source: US7289275B2
 - example: Numerical Example 10, TABLE-US-00003 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.69
 - f_number: 2.56
-- half_field_deg: 0.5
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup
-apparatus having the system". It has 7 elements and 2 aspheric surfaces. The focal length is 4.69 mm
-at f/2.56, with a half field of 0.5 degrees.
+A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
+having the system". It has 7 elements and 2 aspheric surfaces. The focal length is 4.69 mm at
+f/2.56.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ at f/2.56, with a half field of 0.5 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 0.5 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -52,10 +52,6 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", 0.98 / 4.43)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
-lens.fields.add(y=6.1)
 lens.wavelengths.add(D, is_primary=True)
-lens.ray_tracer.set_aiming("robust")
 
-out = {"f": value(lens.paraxial.f2())}
-out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
-print(json.dumps(out))
+print(json.dumps({"f": value(lens.paraxial.f2())}))

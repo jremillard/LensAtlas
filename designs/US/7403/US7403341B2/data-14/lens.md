@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.91 to 17.268
 - f_number: 3.26 to 5.68
-- half_field_deg: 1.63
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and electronic image pickup
 apparatus using the same". It has 4 elements and 3 aspheric surfaces. The focal length is 5.91 to
-17.268 mm at f/3.26 to 5.68, with a half field of 1.63 degrees. The table gives 3 positions.
+17.268 mm at f/3.26 to 5.68. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ apparatus using the same". It has 4 elements and 3 aspheric surfaces. The focal 
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 |
 |---|---|---|---|---|---|
-| 1 | 5.91 | 3.26 | 1.63 | 11.08 | 8.36 |
-| 2 | 11.87 | 4.53 | 1.63 | 3.78 | 13.3 |
-| 3 | 17.268 | 5.68 | 1.63 | 1.51 | 17.8 |
+| 1 | 5.91 | 3.26 | not given | 11.08 | 8.36 |
+| 2 | 11.87 | 4.53 | not given | 3.78 | 13.3 |
+| 3 | 17.268 | 5.68 | not given | 1.51 | 17.8 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,7 +75,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.91 | mm | 0.0236 | printed | TABLE-US-00041 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 1.63 deg, position 1 | 4 | mm | 0.08 | printed | TABLE-US-00041 or the text next to it |
 | f_2 | focal length | position 2 | 11.87 | mm | 0.0475 | printed | TABLE-US-00041 or the text next to it |
 | f_3 | focal length | position 3 | 17.268 | mm | 0.0691 | printed | TABLE-US-00041 or the text next to it |
 

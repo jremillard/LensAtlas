@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.15 to 21.3
 - f_number: 3.03 to 6.83
-- half_field_deg: 39.24 to 10.24
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 6 elements
-and 6 aspheric surfaces. The focal length is 5.15 to 21.3 mm at f/3.03 to 6.83, with a half field of
-39.24 to 10.24 degrees. The table gives 3 positions.
+and 6 aspheric surfaces. The focal length is 5.15 to 21.3 mm at f/3.03 to 6.83. The table gives 3
+positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ and 6 aspheric surfaces. The focal length is 5.15 to 21.3 mm at f/3.03 to 6.83, 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 5.15 | 3.03 | 39.24 | 15.331 | 4.096 | 2.991 |
-| 2 | 10.47 | 4.32 | 20.49 | 5.77 | 9.719 | 2.383 |
-| 3 | 21.3 | 6.83 | 10.24 | 0.7 | 19.557 | 2.161 |
+| 1 | 5.15 | 3.03 | not given | 15.331 | 4.096 | 2.991 |
+| 2 | 10.47 | 4.32 | not given | 5.77 | 9.719 | 2.383 |
+| 3 | 21.3 | 6.83 | not given | 0.7 | 19.557 | 2.161 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,7 +83,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.15 | mm | 0.0206 | printed | TABLE-US-00005 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 39.24 deg, position 1 | 0 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 10.47 | mm | 0.0419 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 21.3 | mm | 0.0852 | printed | TABLE-US-00005 or the text next to it |
 

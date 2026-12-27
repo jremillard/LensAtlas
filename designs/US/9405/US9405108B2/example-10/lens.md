@@ -1,9 +1,9 @@
-# Telephoto lens, 14 elements, 10 mm, f/2.5
+# Camera lens, 14 elements, 10 mm, f/2.5
 
 - lens: US9405108B2/example-10
 - source: US9405108B2
 - example: Example 10, TABLE-US-00020 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 2.5
-- half_field_deg: 2.14
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
+A camera lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 14 elements with spherical surfaces only. The focal length is 10 mm at
-f/2.5, with a half field of 2.14 degrees.
+f/2.5.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/2.5, with a half field of 2.14 degrees.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 2.14 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -88,5 +88,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 36.151). The patent means something else, or the number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 36.151). The
+  patent means something else, or the number was misread.

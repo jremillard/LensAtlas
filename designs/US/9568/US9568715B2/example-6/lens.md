@@ -1,9 +1,9 @@
-# Telephoto lens, 14 elements, 4.04 mm, f/2.91
+# Camera lens, 14 elements, 4.04 mm, f/2.91
 
 - lens: US9568715B2/example-6
 - source: US9568715B2
 - example: Example 6, TABLE-US-00021 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 14
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.04
 - f_number: 2.91
-- half_field_deg: 0.84
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
-14 elements and 10 aspheric surfaces. The focal length is 4.04 mm at f/2.91, with a half field of
-0.84 degrees.
+A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 14
+elements and 10 aspheric surfaces. The focal length is 4.04 mm at f/2.91.
 
 ## Conventions
 
@@ -34,7 +33,7 @@ A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging 
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 0.838 degrees.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

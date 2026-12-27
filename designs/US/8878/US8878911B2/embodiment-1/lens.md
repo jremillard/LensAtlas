@@ -5,7 +5,7 @@
 - example: Numerical Embodiment 1, TABLE-US-00001 in text.md
 - type: zoom lens
 - elements: 23
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
@@ -54,13 +54,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 80.506 | 1.5 | 1.883 / 40.8 | element 1, asphere |
 | 2 | 21.15 | 10.85 | air |  |
 | 3 | -34.304 | 1.2 | 1.816 / 46.6 | element 2 |
-| 4 | 37447.662 | 6.06 | air | asphere |
+| 4 | 37447.662 | 6.06 | air |  |
 | 5 | 57.379 | 3.36 | 1.84666 / 23.8 | element 3 |
 | 6 | 404.429 | 1.5 | air |  |
 | 7 | infinity | 5 | 1.51633 / 64.1 |  |
 | 8 | infinity | 33 | air |  |
 | 9 | 38.183 | 5.2 | 1.60311 / 60.6 | element 4 |
-| 10 | 2632.058 | 3 | air | conic |
+| 10 | 2632.058 | 3 | air | asphere |
 | 11 | infinity | 28 | 1.51633 / 64.1 |  |
 | 12 | infinity | 3 | air |  |
 | 13 | -403.791 | 1 | 1.72047 / 34.7 | element 5 |
@@ -106,8 +106,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 1 | 10.7042 | 5.17206E-06 | -7.92727E-09 | -1.4171E-12 | -7.07556E-15 | 5.64853E-18 |
-| 4 | 0 | 2.28446E-06 | -1.00527E-09 | 8.75699E-13 | -1.56762E-14 | -6.00437E-17 |
-| 10 | 3.2431 | 0 | 0 | 0 | 0 | 0 |
+| 10 | 3.2431 | 2.28446E-06 | -1.00527E-09 | 8.75699E-13 | -1.56762E-14 | -6.00437E-17 |
 
 ## Expected results
 
@@ -133,6 +132,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 5.0106), `bf_5` (calculated 5.00997). The patent means something else, or the number
-  was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 5.0106). The
+  patent means something else, or the number was misread.

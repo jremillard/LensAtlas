@@ -12,6 +12,7 @@ import datetime
 import gzip
 import html
 import json
+import math
 import re
 import textwrap
 from collections import Counter
@@ -95,6 +96,24 @@ def span(values, digits=3):
 
 
 # --- The lens --------------------------------------------------------------------------------
+
+
+def drop_wrong_fields(design):
+    """A half field that does not fit the printed image height at all was read from the wrong place."""
+    for position in design["positions"]:
+        height, half = position["printed"].get("image_height"), position["half_field_deg"]
+        if half and abs(half) < 3 and abs(position["printed"]["focal_length"]) < 12:
+            break  # an image of less than 0.6 mm
+        if height is None or not half:
+            continue
+        expected = abs(position["printed"]["focal_length"]) * math.tan(math.radians(min(abs(half), 85)))
+        if height == 0 or abs(height) > 3 * expected or abs(height) < expected / 8:
+            break
+    else:
+        return
+    for position in design["positions"]:
+        position["half_field_deg"] = None
+        position["printed"].pop("image_height", None)
 
 
 def folder_name(design, taken):
@@ -437,6 +456,7 @@ def convert(path, guid):
     record = json.loads(gzip.open(TEXTS / f"{guid}.gz").read())
     taken, names, skipped = [], [], left_out()
     for design in patent["designs"]:
+        drop_wrong_fields(design)
         name = folder_name(design, taken)
         taken.append(name)
         if f"{folder.relative_to(DESIGNS).as_posix()}/{name}" in skipped:

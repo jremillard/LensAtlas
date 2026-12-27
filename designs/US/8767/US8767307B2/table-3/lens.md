@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 7.1
 - half_field_deg: 66.5
@@ -31,11 +31,11 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10.506 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 66.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,7 +53,7 @@ degrees.
 | 10 | 1.146 | 0.4678 | air |  |
 | 11 | infinity | 0.4202 | 1.51825 / 64.14 |  |
 | 12 | infinity | 0.07 | air |  |
-| 13 | infinity | -0.098499 | air | to the image |
+| 13 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,5 +79,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.899516). The
-  patent means something else, or the number was misread.
+- An AI added the object distance and the image distance from the table by hand.

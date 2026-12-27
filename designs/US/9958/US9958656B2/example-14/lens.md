@@ -1,9 +1,9 @@
-# Telephoto lens, 18 elements, 7.14 mm, f/2.88
+# Camera lens, 18 elements, 7.14 mm, f/2.88
 
 - lens: US9958656B2/example-14
 - source: US9958656B2
 - example: Example 14, TABLE-US-00014 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 7.14
 - f_number: 2.88
-- half_field_deg: 7.35
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using
-the same". It has 18 elements and 5 aspheric surfaces. The focal length is 7.14 mm at f/2.88, with a
-half field of 7.35 degrees.
+A camera lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using the
+same". It has 18 elements and 5 aspheric surfaces. The focal length is 7.14 mm at f/2.88.
 
 ## Conventions
 
@@ -34,7 +33,7 @@ half field of 7.35 degrees.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 7.35 degrees.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +90,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 7.14 | mm | 0.0286 | printed | TABLE-US-00014 or the text next to it |
-| ih | image height of the chief ray, magnitude | 7.35 deg | 10.25 | mm | 0.205 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,5 +100,3 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 0.920968). The patent means something else, or the number was misread.

@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 4.38 mm, f/2.8
+# Camera lens, 7 elements, 4.38 mm, f/2.8
 
 - lens: US12800878B2/embodiment-4
 - source: US12800878B2
 - example: Embodiment 4, TABLE-US-00004 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.38
 - f_number: 2.8
-- half_field_deg: 0.15
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by CANON KABUSHIKI KAISHA from the patent "Optical system and imaging apparatus
-having the same". It has 7 elements and 6 aspheric surfaces. The focal length is 4.38 mm at f/2.8,
-with a half field of 0.15 degrees.
+A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and imaging apparatus having
+the same". It has 7 elements and 6 aspheric surfaces. The focal length is 4.38 mm at f/2.8.
 
 ## Conventions
 
@@ -35,7 +34,7 @@ with a half field of 0.15 degrees.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 0.15 degrees.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

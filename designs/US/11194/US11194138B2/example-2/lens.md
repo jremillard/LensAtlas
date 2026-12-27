@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10.77 to 18
 - f_number: 2.56 to 2.83
-- half_field_deg: 87.01 to 48.57
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens, image pickup apparatus, and image
 pickup system". It has 17 elements and 2 aspheric surfaces. The focal length is 10.77 to 18 mm at
-f/2.56 to 2.83, with a half field of 87.01 to 48.57 degrees. The table gives 2 positions.
+f/2.56 to 2.83. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ f/2.56 to 2.83, with a half field of 87.01 to 48.57 degrees. The table gives 2 p
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d14 | d22 | d30 |
 |---|---|---|---|---|---|---|
-| 1 | 10.77 | 2.56 | 87.01 | 77.78 | 7.25 | 37.99 |
-| 2 | 18 | 2.83 | 48.57 | 20.7 | 11.21 | 54.59 |
+| 1 | 10.77 | 2.56 | not given | 77.78 | 7.25 | 37.99 |
+| 2 | 18 | 2.83 | not given | 20.7 | 11.21 | 54.59 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,7 +92,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.77 | mm | 0.0431 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 37.99 | mm | 0.152 | printed | TABLE-US-00002 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 87.01 deg, position 1 | 14.82 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 18 | mm | 0.072 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 54.59 | mm | 0.218 | printed | TABLE-US-00002 or the text next to it |
 

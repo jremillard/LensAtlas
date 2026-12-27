@@ -3,10 +3,8 @@
 import json
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
-from rayoptics.raytr import trace
 
 D_NM = 587.5618
-HALF_FIELD = 6.1
 EPD = 0.98 / 4.43
 
 ROWS = [  # radius (0 is flat), thickness, glass
@@ -37,7 +35,7 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
@@ -47,8 +45,5 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
         sm.set_stop()
 opm.update_model()
 
-fld = osp["fov"].fields[1]
-fld.aim_info = trace.aim_chief_ray(opm, fld, D_NM)
-ray, _, _ = trace.trace_base(opm, [0.0, 0.0], fld, D_NM)
 fod = opm["analysis_results"]["parax_data"].fod
-print(json.dumps({"f": fod.efl, "ih": abs(float(ray[-1][0][1]))}))
+print(json.dumps({"f": fod.efl}))

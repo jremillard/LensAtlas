@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 24.719 to 43.65
 - f_number: 2.91
-- half_field_deg: 1.38
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and image device". It has 13 elements and
-4 aspheric surfaces. The focal length is 24.719 to 43.65 mm at f/2.91, with a half field of 1.38
-degrees. The table gives 3 positions.
+4 aspheric surfaces. The focal length is 24.719 to 43.65 mm at f/2.91. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +33,14 @@ degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d9 | d15 | d17 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 24.719 | 2.91 | 1.38 | 23.476 | 10.685 | 2.206 | 6.022 | 1 |
-| 2 | 33.901 | 2.91 | 1.38 | 11.524 | 5.546 | 2.063 | 6.164 | 9.013 |
-| 3 | 43.65 | 2.91 | 1.38 | 4.479 | 1.845 | 2.156 | 6.072 | 16.557 |
+| 1 | 24.719 | 2.91 | not given | 23.476 | 10.685 | 2.206 | 6.022 | 1 |
+| 2 | 33.901 | 2.91 | not given | 11.524 | 5.546 | 2.063 | 6.164 | 9.013 |
+| 3 | 43.65 | 2.91 | not given | 4.479 | 1.845 | 2.156 | 6.072 | 16.557 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,7 +90,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.719 | mm | 0.0989 | printed | TABLE-US-00006 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 1.38 deg, position 1 | 21.633 | mm | 0.433 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 33.901 | mm | 0.136 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 43.65 | mm | 0.175 | printed | TABLE-US-00006 or the text next to it |
 
@@ -104,5 +102,3 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 0.594112). The patent means something else, or the number was misread.

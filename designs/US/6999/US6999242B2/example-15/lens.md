@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 1 mm, f/2.77
+# Camera lens, 7 elements, 1 mm, f/2.77
 
 - lens: US6999242B2/example-15
 - source: US6999242B2
 - example: Numerical Example 15, TABLE-US-00046 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.77
-- half_field_deg: 0.17
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus having
-the same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.77, with a
-half field of 0.17 degrees.
+A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus having the
+same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.77.
 
 ## Conventions
 
@@ -34,7 +33,7 @@ half field of 0.17 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 0.173 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
