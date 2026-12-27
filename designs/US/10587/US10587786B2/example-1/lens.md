@@ -1,0 +1,65 @@
+# Camera lens, 2 elements, 5 mm, f/9
+
+- lens: US10587786B2/example-1
+- source: US10587786B2
+- example: Example 1, TABLE-US-00001 in text.md
+- type: camera lens
+- elements: 2
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 5
+- f_number: 9
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by NIKON CORPORATION from the patent "Imaging device, imaging optical system, method
+for manufacturing imaging device, and imaging method". It has 2 elements with spherical surfaces
+only. The focal length is 5 mm at f/9.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0 | air | stop |
+| 2 | 3.3194 | 1.7 | 1.65844 / 50.84 | element 1 |
+| 3 | -2.1131 | 0.5 | 1.7552 / 27.57 | element 2 |
+| 4 | -14.8694 | 2.4 | air |  |
+| 5 | infinity | 1.35277 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 5 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| bf | paraxial focus from the last surface with power |  | 3.75277 | mm | 0.015 | printed | TABLE-US-00001 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

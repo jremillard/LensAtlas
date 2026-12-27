@@ -1,0 +1,93 @@
+# Camera lens, 5 elements, 10.65 mm, f/2.6
+
+- lens: US10545315B2/embodiment-6
+- source: US10545315B2
+- example: Embodiment 6, TABLE-US-00015 in text.md
+- type: camera lens
+- elements: 5
+- surfaces: even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 10.65
+- f_number: 2.6
+- half_field_deg: 15.1
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by LARGAN Precision Co., Ltd. from the patent "Optical imaging lens system, image
+capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length
+is 10.65 mm at f/2.6, with a half field of 15.1 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 15.1 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | -0.762 | air | stop |
+| 2 | 2.815 | 1.444 | 1.545 / 56.1 | element 1, asphere |
+| 3 | -100 | 0.127 | air | asphere |
+| 4 | -11.298 | 0.35 | 1.65 / 21.5 | element 2, asphere |
+| 5 | 5.352 | 0.5 | air | asphere |
+| 6 | infinity | 0.522 | air |  |
+| 7 | 3.596 | 1.147 | 1.661 / 20.3 | element 3, asphere |
+| 8 | 21.072 | 0.305 | air | asphere |
+| 9 | -6.687 | 0.35 | 1.65 / 21.5 | element 4, asphere |
+| 10 | 100 | 1.567 | air | asphere |
+| 11 | -3.784 | 0.369 | 1.544 / 56 | element 5, asphere |
+| 12 | -7.418 | 1.41 | air | asphere |
+| 13 | infinity | 0.21 | 1.517 / 64.2 |  |
+| 14 | infinity | 1.576 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | 0.11423 | -1.6866E-03 | -2.7196E-04 | 3.8999E-05 | -1.1163E-04 | 3.6237E-05 | -4.8056E-06 | 0 |
+| 3 | -99 | 8.0709E-03 | -8.925E-03 | 5.8174E-03 | -2.2895E-03 | 4.1122E-04 | -2.6927E-05 | 0 |
+| 4 | 26.036 | 3.1773E-02 | -1.5896E-02 | 1.0151E-02 | -4.0265E-03 | 7.2383E-04 | -4.38E-05 | 0 |
+| 5 | -8.307 | 2.9646E-02 | -5.1749E-03 | 4.1801E-03 | -1.077E-03 | -2.0363E-04 | 7.2916E-05 | 0 |
+| 7 | 0.088027 | -1.796E-02 | 2.606E-03 | -8.5209E-04 | 1.3589E-03 | -6.0964E-04 | 7.1742E-05 | 0 |
+| 8 | 71.458 | -6.5719E-02 | -5.7726E-04 | 2.0246E-02 | -1.1223E-02 | 2.4997E-03 | -2.0789E-04 | 0 |
+| 9 | -68.802 | 6.0341E-03 | 8.4751E-03 | -2.0185E-02 | 2.0883E-02 | -1.3145E-02 | 4.0944E-03 | -4.826E-04 |
+| 10 | -99 | 1.0802E-01 | -1.439E-03 | -1.96E-02 | 1.1567E-02 | -6.0163E-03 | 2.309E-03 | -3.5758E-04 |
+| 11 | -3.7126 | 2.6427E-02 | -1.3575E-02 | 4.2795E-03 | -1.0931E-03 | 2.3963E-04 | -3.5102E-05 | 3.012E-06 |
+| 12 | -99 | -1.2072E-02 | 5.8496E-03 | -5.454E-03 | 2.1381E-03 | -4.3621E-04 | 3.9671E-05 | -6.3329E-07 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 10.65 | mm | 0.0426 | printed | TABLE-US-00015 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 5.05 | mm | 0.0404 | printed | TABLE-US-00015 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | -5.54 | mm | 0.0443 | printed | TABLE-US-00015 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 6.4 | mm | 0.0512 | printed | TABLE-US-00015 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | -9.62 | mm | 0.077 | printed | TABLE-US-00015 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -14.73 | mm | 0.118 | printed | TABLE-US-00015 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
