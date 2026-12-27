@@ -1,0 +1,69 @@
+# Camera lens, 6 elements, 200 mm
+
+- lens: US12591124B2/example-1
+- source: US12591124B2
+- example: Example 1, TABLE-US-00001 in text.md
+- type: camera lens
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 200
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by NIKON CORPORATION from the patent "Microscope optical system, microscope device,
+and image formation lens". It has 6 elements with spherical surfaces only. The focal length is 200
+mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 170 | air |  |
+| 2 | 143.588 | 8.8 | 1.456 / 91.36 | element 1 |
+| 3 | -94.993 | 4 | 1.5638 / 60.71 | element 2 |
+| 4 | 89.827 | 7.6 | 1.456 / 91.36 | element 3 |
+| 5 | -309.677 | 114.1 | air |  |
+| 6 | 116.697 | 8.5 | 1.6477 / 33.73 | element 4 |
+| 7 | -363.426 | 21 | air |  |
+| 8 | 56.818 | 9.3 | 1.5725 / 57.3 | element 5 |
+| 9 | -208.394 | 15.2 | 1.738 / 32.33 | element 6 |
+| 10 | 33.862 | 67.04 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 200 | mm | 0.8 | printed | TABLE-US-00001 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

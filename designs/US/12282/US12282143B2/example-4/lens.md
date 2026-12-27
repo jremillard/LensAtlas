@@ -1,0 +1,129 @@
+# Zoom lens, 15 elements, 18.531 to 116.743 mm, f/4.12
+
+- lens: US12282143B2/example-4
+- source: US12282143B2
+- example: Example 4, TABLE-US-00010 in text.md
+- type: zoom lens
+- elements: 15
+- surfaces: sphere, odd asphere
+- materials: model glass
+- configurations: 2
+- object: infinity
+- focal_length_mm: 18.531 to 116.743
+- f_number: 4.12
+- half_field_deg: 41.4 to 6.7
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 15
+elements and 6 aspheric surfaces. The focal length is 18.531 to 116.743 mm at f/4.12, with a half
+field of 41.4 to 6.7 degrees. The table gives 2 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 18.531 | 4.12 | 41.4 | 1.106 | 30.332 | 1 | 21.261 |
+| 2 | 116.743 | 4.12 | 6.7 | 30.722 | 0.938 | 12.325 | 9.714 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 77.81886 | 1.65 | 1.92286 / 20.89 | element 1 |
+| 2 | 48.66373 | 8.16 | 1.59283 / 68.63 | element 2 |
+| 3 | 921.75358 | 0.11 | air |  |
+| 4 | 45.17296 | 4.913 | 1.77535 / 50.3 | element 3 |
+| 5 | 132.08469 | d5 | air |  |
+| 6 | 789.67895 | 1.2 | 1.8061 / 40.73 | element 4, asphere |
+| 7 | 12.81187 | 5.804 | air | asphere |
+| 8 | -26.27896 | 0.65 | 1.77535 / 50.3 | element 5 |
+| 9 | 52.45468 | 0.12 | air |  |
+| 10 | 32.17113 | 3.733 | 1.84666 / 23.79 | element 6 |
+| 11 | -32.17113 | 0.624 | air |  |
+| 12 | -21.38492 | 0.919 | 1.88299 / 40.78 | element 7 |
+| 13 | -55.1403 | d13 | air |  |
+| 14 | infinity | 1.2 | air | stop |
+| 15 | 20.45744 | 4.412 | 1.497 / 81.54 | element 8, asphere |
+| 16 | -49.65336 | 1.863 | air | asphere |
+| 17 | 31.26125 | 0.8 | 1.91082 / 35.25 | element 9 |
+| 18 | 14.21582 | 6.419 | 1.53775 / 74.7 | element 10 |
+| 19 | -23.31144 | d19 | air |  |
+| 20 | -82.49242 | 1.955 | 1.902 / 25.26 | element 11 |
+| 21 | -19.87652 | 0.61 | 1.78799 / 47.47 | element 12 |
+| 22 | 25.17085 | d22 | air |  |
+| 23 | -208.13089 | 5.612 | 1.58313 / 59.46 | element 13, asphere |
+| 24 | -16.82414 | 0.389 | air | asphere |
+| 25 | -20.20914 | 1.355 | 2.00069 / 25.43 | element 14 |
+| 26 | -61.28858 | 2.11 | air |  |
+| 27 | 37691.41588 | 4.4 | 1.53172 / 48.85 | element 15 |
+| 28 | -31.78829 | 8 | air |  |
+| 29 | infinity | 2 | 1.51633 / 64.14 |  |
+| 30 | infinity | 17.244 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|
+| 6 | 0 | 7.6365798E-05 | 0 | -2.1155939E-06 | 0 | 4.7360768E-08 | 0 | -7.9557165E-10 |
+| 7 | 0 | 6.56563E-05 | 0 | -8.1894174E-07 | 0 | -8.1175395E-08 | 0 | 5.9365823E-09 |
+| 15 | 0 | 1.5252595E-05 | -3.026471E-05 | 1.6365019E-05 | -4.0352906E-06 | 2.4445876E-07 | 9.0481264E-08 | -1.6990614E-08 |
+| 16 | 0 | 5.7334642E-05 | -1.4230338E-05 | 1.0076699E-05 | -3.9769011E-06 | 8.7530132E-07 | -8.8655275E-08 | -2.963301E-09 |
+| 23 | 0 | 4.6030309E-06 | 0 | -3.1452115E-07 | 0 | 9.9715681E-09 | 0 | -9.1528319E-11 |
+| 24 | 0 | 1.9082135E-05 | 0 | 2.4850649E-07 | 0 | -1.7749577E-08 | 0 | 6.4558404E-10 |
+
+| surface | A11 | A12 | A13 | A14 | A15 | A16 | A18 |
+|---|---|---|---|---|---|---|---|
+| 6 | 0 | 9.3945159E-12 | 0 | -7.4097865E-14 | 0 | 3.6781808E-16 | -1.0328099E-18 |
+| 7 | 0 | -2.0049188E-10 | 0 | 3.9035325E-12 | 0 | -4.4501804E-14 | 2.7553203E-16 |
+| 15 | -2.4546687E-10 | 3.0825472E-10 | -2.3134591E-11 | -7.8885159E-13 | 1.6291941E-13 | -5.4632834E-15 | 0 |
+| 16 | 2.0443086E-09 | -2.8803409E-10 | 2.5839625E-11 | -1.8603928E-12 | 9.7347431E-14 | -2.434305E-15 | 0 |
+| 23 | 0 | -1.5993264E-12 | 0 | 4.808181E-14 | 0 | -4.7819344E-16 | 2.1676321E-18 |
+| 24 | 0 | -1.24339E-11 | 0 | 1.3726712E-13 | 0 | -8.6374141E-16 | 2.863861E-18 |
+
+| surface | A20 |
+|---|---|
+| 6 | 1.246211E-21 |
+| 7 | -7.1506946E-19 |
+| 15 | 0 |
+| 16 | 0 |
+| 23 | -3.7724338E-21 |
+| 24 | -3.8590661E-21 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 18.531 | mm | 0.0741 | printed | TABLE-US-00010 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 26.562 | mm | 0.106 | printed | TABLE-US-00010 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.4 deg, position 1 | 14.9 | mm | 0.298 | printed | TABLE-US-00010 or the text next to it |
+| f_2 | focal length | position 2 | 116.743 | mm | 0.467 | printed | TABLE-US-00010 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 26.562 | mm | 0.106 | printed | TABLE-US-00010 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

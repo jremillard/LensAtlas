@@ -1,0 +1,21 @@
+# Imaging lens
+
+- source: US12366736B2
+- kind: patent
+- country: US
+- number: 12366736
+- inventor: Kenichi Kamada
+- owner: TOKYO VISIONARY OPTICS Co., Ltd.
+- published: 2025-07-22
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12366736)
+
+## Lenses in this file
+
+- [example-6](example-6/lens.md)
+- [example-11](example-11/lens.md)

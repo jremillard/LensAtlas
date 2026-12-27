@@ -1,0 +1,119 @@
+# Miniature camera lens, 8 elements, 8.64 mm, f/2.4
+
+- lens: US12019213B2/embodiment-2
+- source: US12019213B2
+- example: Embodiment 2, TABLE-US-00005 in text.md
+- type: miniature camera lens
+- elements: 8
+- surfaces: even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 8.64
+- f_number: 2.4
+- half_field_deg: 20.5
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
+has 8 elements and 16 aspheric surfaces. The focal length is 8.64 mm at f/2.4, with a half field of
+20.5 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20.5 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | -0.428 | air | stop in the patent, stop |
+| 2 | 2.923 | 1.005 | 1.5444 / 55.82 | 1 in the patent, element 1, asphere |
+| 3 | -10.114 | 0.084 | air | 2 in the patent, asphere |
+| 4 | 83.786 | 0.313 | 1.661 / 20.53 | 3 in the patent, element 2, asphere |
+| 5 | -37.481 | 0.073 | air | 4 in the patent, asphere |
+| 6 | -12.807 | 0.442 | 1.5444 / 55.82 | 5 in the patent, element 3, asphere |
+| 7 | -14.86 | 0.101 | air | 6 in the patent, asphere |
+| 8 | -4.07 | 0.293 | 1.64 / 23.54 | 7 in the patent, element 4, asphere |
+| 9 | 8.665 | 0.115 | air | 8 in the patent, asphere |
+| 10 | 2.295 | 0.802 | 1.5661 / 37.71 | 9 in the patent, element 5, asphere |
+| 11 | 2.158 | 1.43 | air | 10 in the patent, asphere |
+| 12 | -13.052 | 0.395 | 1.5444 / 55.82 | 11 in the patent, element 6, asphere |
+| 13 | -10.569 | 0.373 | air | 12 in the patent, asphere |
+| 14 | -8.699 | 0.878 | 1.661 / 20.53 | 13 in the patent, element 7, asphere |
+| 15 | -5.26 | 0.314 | air | 14 in the patent, asphere |
+| 16 | 4.3 | 0.519 | 1.5346 / 55.69 | 15 in the patent, element 8, asphere |
+| 17 | 2.774 | 0.728 | air | 16 in the patent, asphere |
+| 18 | infinity | 0.21 | 1.5168 / 64.17 | 17 in the patent |
+| 19 | infinity | 0.743 | air | 18 in the patent, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | -0.29379 | -6.5683E-04 | 2.5965E-04 | -6.8891E-04 | 9.2215E-04 | -8.2742E-04 | 4.62E-04 | -1.5205E-04 |
+| 3 | -55.612 | 1.0018E-02 | -1.6412E-02 | 2.0784E-02 | -1.7626E-02 | 1.0774E-02 | -4.4773E-03 | 1.1679E-03 |
+| 4 | -97.412 | 1.9852E-02 | -3.6278E-02 | 4.1898E-02 | -4.0318E-02 | 3.0455E-02 | -1.5929E-02 | 5.1689E-03 |
+| 5 | 56.121 | 2.606E-02 | -5.5557E-02 | 6.4668E-02 | -5.9896E-02 | 4.5103E-02 | -2.419E-02 | 8.1291E-03 |
+| 6 | -99 | 5.7155E-03 | -3.2149E-02 | 4.97E-02 | -4.3467E-02 | 2.5735E-02 | -9.5673E-03 | 1.9011E-03 |
+| 7 | 54.461 | -4.0528E-02 | 2.563E-02 | -9.0591E-03 | 4.6506E-03 | -6.9035E-03 | 8.3104E-03 | -5.151E-03 |
+| 8 | -14.62 | 5.7255E-02 | -3.6647E-02 | 1.2934E-02 | 5.4398E-03 | -1.1814E-02 | 1.0491E-02 | -5.7797E-03 |
+| 9 | 30.312 | 2.4412E-02 | 8.6566E-02 | -1.8945E-01 | 2.6392E-01 | -2.5666E-01 | 1.7286E-01 | -7.6526E-02 |
+| 10 | -12.608 | 2.1716E-02 | 1.9882E-02 | -5.2001E-02 | 7.9603E-02 | -7.9128E-02 | 5.2924E-02 | -2.2895E-02 |
+| 11 | -7.1876 | 6.7133E-02 | -4.4652E-02 | 4.1886E-02 | -3.5719E-02 | 2.4565E-02 | -1.1446E-02 | 3.0736E-03 |
+| 12 | 43.375 | 1.5759E-02 | -2.6777E-02 | 2.863E-02 | -2.1546E-02 | 1.1182E-02 | -3.8917E-03 | 8.6029E-04 |
+| 13 | 7.5827 | 4.773E-02 | -6.859E-02 | 5.7053E-02 | -3.3164E-02 | 1.3361E-02 | -3.6289E-03 | 6.2792E-04 |
+| 14 | -86.862 | 4.2733E-02 | -6.401E-02 | 4.386E-02 | -2.2486E-02 | 8.4452E-03 | -2.281E-03 | 4.1759E-04 |
+| 15 | 1.2025 | 4.7055E-02 | -4.7156E-02 | 2.6699E-02 | -1.0801E-02 | 3.0967E-03 | -6.1883E-04 | 8.1845E-05 |
+| 16 | -10.201 | -3.031E-02 | -4.2465E-03 | 6.4744E-03 | -2.3808E-03 | 4.9257E-04 | -6.2533E-05 | 4.8296E-06 |
+| 17 | -11.793 | -2.6675E-02 | 1.2397E-03 | 1.5048E-03 | -5.9121E-04 | 1.1849E-04 | -1.476E-05 | 1.1779E-06 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 2 | 2.7396E-05 | -2.056E-06 |
+| 3 | -1.6749E-04 | 9.7755E-06 |
+| 4 | -9.2198E-04 | 6.8642E-05 |
+| 5 | -1.5055E-03 | 1.1656E-04 |
+| 6 | -1.2071E-04 | -8.9456E-06 |
+| 7 | 1.5534E-03 | -1.8225E-04 |
+| 8 | 1.7619E-03 | -2.2092E-04 |
+| 9 | 1.9932E-02 | -2.3025E-03 |
+| 10 | 5.7828E-03 | -6.4535E-04 |
+| 11 | -3.2112E-04 | -1.2899E-05 |
+| 12 | -1.0869E-04 | 6.0269E-06 |
+| 13 | -6.2185E-05 | 2.6779E-06 |
+| 14 | -4.5973E-05 | 2.2796E-06 |
+| 15 | -6.3936E-06 | 2.2151E-07 |
+| 16 | -2.0917E-07 | 3.9099E-09 |
+| 17 | -5.5797E-08 | 1.1829E-09 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 8.64 | mm | 0.0346 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 20.5 deg | 3.282 | mm | 0.0656 | printed | TABLE-US-00005 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
