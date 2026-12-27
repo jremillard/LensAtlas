@@ -50,8 +50,7 @@ focal = abs(value(plain.paraxial.f2()))
 pupil_radius = focal / 1.5 / 2
 pupil_z = value(plain.paraxial.EPL())  # from surface 1, at z = 0
 
-radius, turn = np.meshgrid(np.linspace(0, 1, 41), np.linspace(0, 2 * np.pi, 181))
-px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 direction = np.c_[pupil_radius * px, pupil_radius * py, np.full_like(px, pupil_z - OBJECT_Z)]
 direction /= np.linalg.norm(direction, axis=1)[:, None]
 

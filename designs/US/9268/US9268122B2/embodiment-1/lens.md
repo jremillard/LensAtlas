@@ -69,7 +69,7 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length in the XZ plane |  | 94.09 | mm | 0.376 | printed | text |
+| f | focal length | image shift in x of the chief ray of the central field over the change of the tangent of the x field angle, for small angles | 94.09 | mm | 0.376 | printed | text |
 
 ## Printed but not compared
 
@@ -78,4 +78,6 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 ## Notes
 
 - The mirrors share one axis and are used off axis by the field of -10 degrees in y.
+- The patent does not say how the focal length of this off-axis system is defined. The definition here
+  is a choice, and other ones differ by several percent.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

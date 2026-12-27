@@ -53,6 +53,17 @@ objective".
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6711 / 47.3 | 1.6810442 | 1.6711028 | 1.6668618 |
+| 1.54 / 59.6 | 1.5462951 | 1.5400018 | 1.5372383 |
+| 1.6398 / 34.6 | 1.6528764 | 1.6398036 | 1.6343926 |
+| 1.4645 / 65.7 | 1.4693909 | 1.4645014 | 1.4623237 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -60,7 +71,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 100.4448 | mm | 0.1 | zemax | 1998704b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 57.67132 | mm | 0.0577 | zemax | 1998704b.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 16.35723 | mm | 0.164 | zemax | 1998704b.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 16.35723 | mm | 0.164 | zemax | 1998704b.txt |
 
 ## Printed but not compared
 

@@ -81,5 +81,5 @@ main = image_height(30.6, MAIN)
 out["lateral_0p77"] = image_height(30.6, 770.0) - main
 out["lateral_0p79"] = image_height(30.6, 790.0) - main
 for key, angle in (("linearity_10", 10.0), ("linearity_24p5", 24.5)):
-    out[key] = image_height(angle, MAIN) - focal * math.radians(angle)
+    out[key] = image_height(angle, MAIN) - 300.0 * math.radians(angle)  # 300: the printed focal length
 print(json.dumps(out))

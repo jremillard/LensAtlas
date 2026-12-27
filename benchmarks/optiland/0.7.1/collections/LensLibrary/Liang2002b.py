@@ -3,7 +3,7 @@
 import json
 
 import numpy as np
-from optiland.materials import Material
+from optiland.materials import IdealMaterial, Material
 from optiland.optic import Optic
 
 INF = np.inf
@@ -11,7 +11,7 @@ WAVE = 0.64
 HEIGHTS = (0.0, 0.0625, 0.125)
 
 BK7 = Material("N-BK7", "schott")
-PMMA = Material("PMMA")
+PMMA = IdealMaterial(n=1.4897314)  # listed in lens.md
 
 ROWS = [  # radius, thickness, material, conic
     (INF, 0.15, "air", 0.0),
@@ -46,9 +46,10 @@ def value(x):
 y, u = lens.paraxial.trace_generic(1.0, 0.0, -1.0, WAVE)
 marginal_y, marginal_u = lens.paraxial.marginal_ray()
 n_object = value(BK7.n(WAVE))
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 for height in HEIGHTS:
-    rays = lens.trace(0, height / HEIGHTS[-1], WAVE, 40, "hexapolar")
+    rays = lens.trace_generic(0, height / HEIGHTS[-1], px, py, WAVE)
     ok = np.ravel(rays.i) > 0
     largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

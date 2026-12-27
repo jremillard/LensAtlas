@@ -58,12 +58,12 @@ The 3.5 m WIYN telescope on Kitt Peak, a two-mirror Ritchey-Chretien system.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 22004.5 | mm | 88 | printed | WIYN telescope specifications, wiyn.org |
-| fno | focal length over entrance pupil diameter |  | 6.289 |  | 0.0252 | printed | WIYN telescope specifications, wiyn.org |
+| fno | focal length over the 3500 mm diameter of the real primary mirror |  | 6.289 |  | 0.0252 | printed | WIYN telescope specifications, wiyn.org |
 | scale | plate scale |  | 9.372 | arcsec/mm | 0.0375 | printed | WIYN telescope specifications, wiyn.org |
-| bf | back focus, from the last surface with power |  | 2706.81 | mm | 10.8 | printed | WIYN telescope specifications, wiyn.org |
+| bf | distance from the vertex of the primary mirror (surface 4) to the paraxial image |  | 2706.81 | mm | 10.8 | printed | WIYN telescope specifications, wiyn.org |
 | dist | distortion | 0.2 deg | 0.002 | % | 0.0003 | printed | WIYN telescope specifications, wiyn.org |
 | zemax_f | focal length, magnitude, in the image medium |  | 22009.83 | mm | 22 | zemax | WIYN.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 77.10455 | mm | 0.771 | zemax | WIYN.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 77.10455 | mm | 0.771 | zemax | WIYN.txt |
 
 ## Printed but not compared
 
@@ -74,3 +74,5 @@ The 3.5 m WIYN telescope on Kitt Peak, a two-mirror Ritchey-Chretien system.
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/WIYN.zmx` and
   `prescription_files/WIYN.txt`. They were converted by a script.
+- The LensLibrary file has an entrance pupil of 7000 mm, twice the 3.5 m of the real telescope. It is
+  kept, because the Zemax values hold for it. Only `fno` uses the real diameter.

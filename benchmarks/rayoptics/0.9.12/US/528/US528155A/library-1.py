@@ -67,19 +67,21 @@ def aim(target, guess, direction, wavelength):
     raise RuntimeError("ray not aimed")
 
 
+VIGNETTING = {0: (0.0, 0.0), 17.7: (0.0105037, 0.0774976), 26.6: (0.0354889, 0.230734)}  # field: (VDY, VCY)
 largest = 0.0
 for angle in FIELDS:
+    shift_y, cut = VIGNETTING[angle]
     a = math.radians(angle)
     direction = np.array([0.0, math.sin(a), math.cos(a)])
     centre = np.array([0.0, -math.tan(a) * (fod.enp_dist + START)])
     for wavelength in WAVELENGTHS:
-        for t in np.radians(np.linspace(-90, 90, 37)):
+        for edge in (shift_y + 1 - cut, shift_y - 1 + cut):  # top and bottom edge rays
             shift = np.zeros(2)  # from the paraxial guess, carried from ring to ring
             for r in np.linspace(0.0, 1.0, 11):
-                p = np.array([r * math.cos(t), r * math.sin(t)])
+                p = np.array([0.0, r * edge])
                 guess = centre + p * epd / 2
                 ray, xy = aim(p * stop_radius, guess + shift, direction, wavelength)
                 shift = xy - guess
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"f": fod.efl, "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest}))

@@ -31,6 +31,8 @@ A fast lens for cinema projection with a small field, from the patent "Projectio
 - Stop: surface 1.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 5, 8.
+- Vignetting factors as in Zemax (a ray at Py of the pupil goes through VDY + Py (1 - VCY), one at Px
+  through Px (1 - VCX)), used only for `zemax_ih`: at 8 deg VDY -0.167563, VCX 0.00835788, VCY 0.16758.
 - Wavelengths: 0.55 um. The main one is 0.55 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 7, plane.
@@ -49,6 +51,15 @@ A fast lens for cinema projection with a small field, from the patent "Projectio
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.55 um |
+|---|---|
+| 1.511 / 60.6 | 1.5128032 |
+| 1.62 / 36.3 | 1.6236218 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -56,7 +67,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 99.97499 | mm | 0.1 | zemax | 1843519.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 44.43682 | mm | 0.0444 | zemax | 1843519.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 14.000655 | mm | 0.14 | zemax | 1843519.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 14.000655 | mm | 0.14 | zemax | 1843519.txt |
 
 ## Printed but not compared
 

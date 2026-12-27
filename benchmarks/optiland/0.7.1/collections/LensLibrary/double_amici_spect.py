@@ -55,11 +55,12 @@ def value(x):
 lens = build()
 focal = abs(value(lens.paraxial.f2()))
 y, u = lens.paraxial.marginal_ray()
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 biggest = max(math.hypot(*field) for field in FIELDS)
 for x_angle, y_angle in FIELDS:
     for w in WAVES:
-        rays = lens.trace(x_angle / biggest, y_angle / biggest, w, 30, "hexapolar")
+        rays = lens.trace_generic(x_angle / biggest, y_angle / biggest, px, py, w)
         ok = np.ravel(rays.i) > 0
         largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

@@ -31,6 +31,8 @@ A photographic objective by Willy Merte of Zeiss, from the patent "Photographic 
 - Stop: surface 6.
 - F-number 4.5 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 21, 32.5.
+- Vignetting factors as in Zemax (a ray at Py of the pupil goes through VDY + Py (1 - VCY), one at Px
+  through Px (1 - VCX)), used only for `zemax_ih`: at 21 deg VDY 0.0212309, VCX 0.000359571, VCY 0.262125; at 32.5 deg VDY -0.00934266, VCX 0.121666, VCY 0.561997.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 12, plane.
@@ -54,6 +56,17 @@ A photographic objective by Willy Merte of Zeiss, from the patent "Photographic 
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.61087 / 55.8 | 1.6184968 | 1.6108722 | 1.6075537 |
+| 1.54 / 47.4 | 1.5479841 | 1.5400022 | 1.5365963 |
+| 1.561 / 61.1 | 1.5673726 | 1.5610018 | 1.5581945 |
+| 1.56 / 61.1 | 1.5663612 | 1.5600018 | 1.5571995 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -61,7 +74,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 100.246 | mm | 0.1 | zemax | 1792917.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 86.8221 | mm | 0.0868 | zemax | 1792917.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 63.8082 | mm | 0.638 | zemax | 1792917.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 63.8082 | mm | 0.638 | zemax | 1792917.txt |
 
 ## Printed but not compared
 

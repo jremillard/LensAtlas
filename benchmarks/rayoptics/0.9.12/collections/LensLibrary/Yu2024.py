@@ -71,11 +71,10 @@ def distance(angle, px, py, wavelength):
 
 
 largest = max(
-    distance(math.atan(height / f_air), r * math.cos(t), r * math.sin(t), w)
+    distance(math.atan(height / f_air), 0.0, py, w)
     for height in HEIGHTS
     for w in WAVELENGTHS
-    for r in np.linspace(0, 1, 21)
-    for t in np.linspace(0, 2 * math.pi, 73)
+    for py in (1.0, -1.0)  # top and bottom edge rays
 )
 # Sine of the marginal ray on the axis, times the index of the image medium.
 na = image_index * abs(trace_ray(0.0, 0.0, 1.0, WAVELENGTHS[0])[-2][1][1])

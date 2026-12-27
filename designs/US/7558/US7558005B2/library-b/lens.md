@@ -54,6 +54,17 @@ A lens for a mobile phone, with plastic aspheres, from the patent "Compact lens 
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.69008 / 53.2 | 1.6991335 | 1.6900826 | 1.6861673 |
+| 1.632 / 23.4 | 1.6512491 | 1.6320052 | 1.6242517 |
+| 1.53318 / 57 | 1.5396912 | 1.5331819 | 1.5303409 |
+| 1.5168 / 64.2 | 1.5223747 | 1.5168016 | 1.514328 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -0.073251 | 7.73325E-03 | -1.21001E-02 | 3.47984E-02 | -4.66565E-02 |
@@ -77,7 +88,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | dist | distortion | image height 2.85 | -0.22 | % | 0.1 | plot | distortion plot |
 | zemax_f | focal length, magnitude, in the image medium |  | 4.553638 | mm | 0.00455 | zemax | 7558005b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.4675013 | mm | 0.000911 | zemax | 7558005b.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 2.858691 | mm | 0.0286 | zemax | 7558005b.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 2.858691 | mm | 0.0286 | zemax | 7558005b.txt |
 
 ## Printed but not compared
 

@@ -51,9 +51,8 @@ def build(first=1, last=14, stop=5):
 
 
 def largest():
-    """Largest distance from the image center, over a polar grid on the whole pupil."""
-    radius, turn = np.meshgrid(np.linspace(0, 1, 101), np.linspace(0, 2 * np.pi, 361))
-    px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+    """Largest distance from the image center of the top and bottom edge rays."""
+    px, py = np.zeros(2), np.array([1.0, -1.0])
     out = 0.0
     for angle in FIELDS:
         rays = lens.trace_generic(0, angle / FIELDS[-1], px, py, WAVE)

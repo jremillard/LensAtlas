@@ -39,12 +39,12 @@ def value(x):
 
 focal = abs(value(lens.paraxial.f2()))
 y, u = lens.paraxial.marginal_ray()
-# Distance from the secondary (last surface with power) to the paraxial focus.
-# The plane surface 4 is in air, so it adds its distance unchanged.
-back_focus = ROWS[2][1] - value(y[-2]) / value(u[-2])
+# Distance from the vertex of the primary mirror (surface 4) to the paraxial focus.
+back_focus = -value(y[-2]) / value(u[-2])
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 for angle in ANGLES:
-    rays = lens.trace(0, angle / ANGLES[-1], WAVE, 30, "hexapolar")
+    rays = lens.trace_generic(0, angle / ANGLES[-1], px, py, WAVE)
     ok = np.ravel(rays.i) > 0
     largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

@@ -51,7 +51,7 @@ A two-mirror X-ray telescope after D. R. Shafer, 1980.
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 125 | mm | 0.125 | zemax | Shafer1980.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 150 | mm | 0.15 | zemax | Shafer1980.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 0.6930485 | mm | 0.00693 | zemax | Shafer1980.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 0.6930485 | mm | 0.00693 | zemax | Shafer1980.txt |
 
 ## Printed but not compared
 

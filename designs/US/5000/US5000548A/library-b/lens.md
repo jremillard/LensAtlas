@@ -63,7 +63,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | zemax_f | focal length, magnitude, in the image medium |  | 17.79015 | mm | 0.0178 | zemax | 5000548b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -7.91062 | mm | 0.00791 | zemax | 5000548b.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 10.01506 |  | 0.02 | zemax | 5000548b.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 4.141784 | mm | 0.0414 | zemax | 5000548b.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 4.141784 | mm | 0.0414 | zemax | 5000548b.txt |
 
 ## Printed but not compared
 

@@ -54,8 +54,7 @@ coordinate_break(-119.9414012, 4.5)
 lens.surfaces.add(index=4, **place())
 
 # rays from the object point to points that fill the stop on the first mirror
-radius, turn = np.meshgrid(np.linspace(0, STOP, 41), np.linspace(0, 2 * np.pi, 181))
-x, y = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+x, y = np.zeros(2), np.array([STOP, -STOP])  # top and bottom edge
 sag = np.ravel(lens.surfaces[1].geometry.sag(x, y))
 points = first[0] + np.c_[x, y, sag] @ first[1].T
 direction = points - [0.0, 0.0, OBJECT_Z]

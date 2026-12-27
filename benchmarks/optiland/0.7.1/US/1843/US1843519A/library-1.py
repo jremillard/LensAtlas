@@ -40,12 +40,15 @@ lens.wavelengths.add(WAVE, is_primary=True)
 lens.ray_tracer.set_aiming("robust")
 
 
+VIGNETTING = {0: (0.0, 0.0), 5: (0.0, 0.0), 8: (-0.167563, 0.16758)}  # field: (VDY, VCY)
+
+
 def largest():
-    """Largest distance from the image center, over a polar grid on the whole pupil."""
-    radius, turn = np.meshgrid(np.linspace(0, 1, 101), np.linspace(0, 2 * np.pi, 361))
-    px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+    """Largest distance from the image center of the top and bottom edge rays."""
     out = 0.0
     for angle in FIELDS:
+        shift, cut = VIGNETTING[angle]
+        px, py = np.zeros(2), np.array([shift + 1 - cut, shift - 1 + cut])
         rays = lens.trace_generic(0, angle / FIELDS[-1], px, py, WAVE)
         out = max(out, np.nanmax(np.hypot(np.ravel(rays.x), np.ravel(rays.y))))
     return float(out)

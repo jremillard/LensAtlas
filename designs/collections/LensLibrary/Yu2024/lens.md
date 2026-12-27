@@ -73,7 +73,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | f_air | focal length in air |  | 20 | mm | 0.2 | printed | Yu et al., Nature Methods 2024 |
 | na | NA |  | 0.5 |  | 0.051 | printed | Yu et al., Nature Methods 2024 |
 | zemax_f | focal length, magnitude, in the image medium |  | 26.70212 | mm | 0.0267 | zemax | Yu2024.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 2.8868535 | mm | 0.0289 | zemax | Yu2024.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 2.8868535 | mm | 0.0289 | zemax | Yu2024.txt |
 
 ## Printed but not compared
 

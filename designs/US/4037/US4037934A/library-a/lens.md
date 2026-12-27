@@ -59,18 +59,25 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
 |---|---|---|---|
 | N-BK7 | 1.5223763 | 1.5168 | 1.5143223 |
+| 1.487 / 84.5 | 1.4909333 | 1.4870012 | 1.4851722 |
+| 1.618 / 63.4 | 1.6247543 | 1.6180019 | 1.6150105 |
+| 1.4339 / 95.2 | 1.4369864 | 1.4339009 | 1.4324304 |
+| 1.74 / 28.3 | 1.7585727 | 1.7400051 | 1.732435 |
+| 1.774 / 49.4 | 1.7849651 | 1.7740031 | 1.7693034 |
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary. Use these numbers if the package has no such glass.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.01 | printed | text |
-| fii_fi | fII/fI |  | 17.6 |  | 0.176 | printed | embodiment 1 |
+| fii_fi | fII/fI, focal length of the rear group (surfaces 1-5) over that of the front group (surfaces 6-12, towards the object of the microscope) |  | 17.6 |  | 0.176 | printed | embodiment 1 |
 | zemax_f | focal length, magnitude, in the image medium |  | 1.001136 | mm | 0.001 | zemax | 4037934a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -0.005920824 | mm | 0.0002 | zemax | 4037934a.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 0.1815775 | mm | 0.00182 | zemax | 4037934a.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 0.1815775 | mm | 0.00182 | zemax | 4037934a.txt |
 
 ## Printed but not compared
 

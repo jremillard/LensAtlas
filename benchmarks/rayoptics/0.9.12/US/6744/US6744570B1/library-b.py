@@ -96,14 +96,13 @@ largest = 0.0
 for angle in FIELDS:
     direction, centre = field(math.radians(angle))
     for wavelength in WAVELENGTHS:
-        for r in np.linspace(0.0, 1.0, 21):
-            for t in np.radians(np.linspace(-90, 90, 37)):
-                start = np.array([r * math.cos(t) * epd / 2, centre + r * math.sin(t) * epd / 2, 0.0])
-                try:
-                    ray = trace.trace(lens, start, direction, wavelength)[0]
-                except TraceError:  # total reflection or a missed surface: no light
-                    continue
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+        for py in (1.0, -1.0):  # top and bottom edge rays
+            start = np.array([0.0, centre + py * epd / 2, 0.0])
+            try:
+                ray = trace.trace(lens, start, direction, wavelength)[0]
+            except TraceError:  # total reflection or a missed surface: no light
+                continue
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 guess = math.atan(IMAGE_HEIGHT / focal)
 angle = brentq(lambda a: chief_height(a) - IMAGE_HEIGHT, 0.9 * guess, 1.05 * guess)

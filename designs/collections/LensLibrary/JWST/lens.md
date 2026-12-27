@@ -61,7 +61,7 @@ A model of the James Webb Space Telescope with three curved mirrors.
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 116387.8 | mm | 116 | zemax | JWST.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -5120.192 | mm | 23.3 | zemax | JWST.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 115.1829 | mm | 1.15 | zemax | JWST.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 115.1829 | mm | 1.15 | zemax | JWST.txt |
 
 ## Printed but not compared
 

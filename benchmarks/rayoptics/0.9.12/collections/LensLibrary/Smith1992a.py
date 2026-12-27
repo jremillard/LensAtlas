@@ -92,7 +92,7 @@ for wavelength in WAVELENGTHS:
         previous = aim(float(angle), np.zeros(2), previous, wavelength)
         chiefs[float(angle)] = previous
     for angle in ANGLES:
-        for t in np.linspace(0, 2 * math.pi, 73):
+        for t in (math.pi / 2, -math.pi / 2):  # top and bottom edge rays
             uv = chiefs[angle]
             for r in np.linspace(0.1, 1.0, 10):
                 target = r * stop_radius * np.array([math.cos(t), math.sin(t)])
@@ -101,6 +101,6 @@ for wavelength in WAVELENGTHS:
                     continue
                 uv = found
                 point = shoot(angle, uv, wavelength)[-1][0]
-                largest = max(largest, math.hypot(point[0], point[1]))
+            largest = max(largest, math.hypot(point[0], point[1]))
 
 print(json.dumps({"zemax_f": float(abs(focal)), "zemax_bf": float(data.bfl), "zemax_ih": float(largest)}))

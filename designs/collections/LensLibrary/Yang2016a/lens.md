@@ -59,6 +59,19 @@ A fisheye lens for 35 mm cameras with a field of 180 degrees.
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6968 / 55.4 | 1.705565 | 1.6968025 | 1.6929924 |
+| 1.51112 / 60.4 | 1.5169962 | 1.5111217 | 1.5085373 |
+| 1.5168 / 64.2 | 1.5223747 | 1.5168016 | 1.514328 |
+| 1.64769 / 33.8 | 1.6612485 | 1.6476937 | 1.6420939 |
+| 1.497 / 81.6 | 1.5011655 | 1.4970012 | 1.4950772 |
+| 1.80518 / 25.4 | 1.8277413 | 1.8051861 | 1.7960544 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -69,7 +82,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | lateral | largest lateral color |  | 10.3 | um | 0.3 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
 | zemax_f | focal length, magnitude, in the image medium |  | 15.9877 | mm | 0.016 | zemax | Yang2016a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 38.25245 | mm | 0.0383 | zemax | Yang2016a.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 21.96205 | mm | 0.22 | zemax | Yang2016a.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 21.96205 | mm | 0.22 | zemax | Yang2016a.txt |
 
 ## Printed but not compared
 

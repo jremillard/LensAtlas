@@ -58,9 +58,9 @@ The 10 m Keck telescope with its F/13.66 secondary mirror.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 149583 | mm | 598 | printed | Keck Observatory Technical Note 163 |
-| bf | back focus, from the last surface with power |  | 2500 | mm | 10 | printed | Keck Observatory Technical Note 163 |
+| bf | distance from the vertex of the primary mirror (surface 4) to the paraxial image |  | 2500 | mm | 10 | printed | Keck Observatory Technical Note 163 |
 | zemax_f | focal length, magnitude, in the image medium |  | 149583 | mm | 150 | zemax | Keck_f13.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 52.241 | mm | 0.522 | zemax | Keck_f13.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 52.241 | mm | 0.522 | zemax | Keck_f13.txt |
 
 ## Printed but not compared
 

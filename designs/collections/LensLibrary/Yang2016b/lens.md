@@ -70,6 +70,22 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6779 / 55.2 | 1.6864594 | 1.6779024 | 1.6741835 |
+| 1.618 / 63.4 | 1.6247543 | 1.6180019 | 1.6150105 |
+| 1.78472 / 25.7 | 1.8064468 | 1.7847259 | 1.7759256 |
+| 1.5168 / 64.2 | 1.5223747 | 1.5168016 | 1.514328 |
+| 1.50847 / 61.2 | 1.514236 | 1.5084717 | 1.505931 |
+| 1.49782 / 67 | 1.5029552 | 1.4978215 | 1.495528 |
+| 1.883 / 40.8 | 1.8982381 | 1.8830042 | 1.8766048 |
+| 1.60342 / 38 | 1.6146226 | 1.6034231 | 1.5987497 |
+| 1.80518 / 25.4 | 1.8277413 | 1.8051861 | 1.7960544 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 2 | -0.245355 | -1.74172E-06 | 6.94079E-09 | -6.54051E-11 | 2.04548E-13 | -3.48448E-16 |

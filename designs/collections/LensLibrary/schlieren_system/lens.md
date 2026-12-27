@@ -61,7 +61,7 @@ A schlieren imaging system with two concave mirrors.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 1.810459 | mm | 0.0181 | zemax | schlieren_system.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 1.810459 | mm | 0.0181 | zemax | schlieren_system.txt |
 
 ## Printed but not compared
 

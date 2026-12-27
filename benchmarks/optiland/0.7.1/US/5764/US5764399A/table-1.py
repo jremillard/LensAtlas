@@ -9,6 +9,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTHS = (0.77, 0.78, 0.79)
+F_THETA = 300.0  # printed focal length
 HALF_FIELD = 30.6
 
 
@@ -68,7 +69,7 @@ out = {
     "f": focal,
     "lateral_0p77": height(HALF_FIELD, 0.77) - height(HALF_FIELD),
     "lateral_0p79": height(HALF_FIELD, 0.79) - height(HALF_FIELD),
-    "linearity_10": height(10.0) - focal * math.radians(10.0),
-    "linearity_24p5": height(24.5) - focal * math.radians(24.5),
+    "linearity_10": height(10.0) - F_THETA * math.radians(10.0),
+    "linearity_24p5": height(24.5) - F_THETA * math.radians(24.5),
 }
 print(json.dumps(out))

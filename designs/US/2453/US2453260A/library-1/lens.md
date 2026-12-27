@@ -49,6 +49,15 @@ A three-element objective by Pestrecov, from the patent "Three element objective
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.617 / 55 | 1.6248199 | 1.6170022 | 1.6136062 |
+| 1.649 / 33.8 | 1.6625859 | 1.6490037 | 1.6433926 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -56,7 +65,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 100.0044 | mm | 0.1 | zemax | 2453260.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 79.33565 | mm | 0.0793 | zemax | 2453260.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 25.130225 | mm | 0.251 | zemax | 2453260.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 25.130225 | mm | 0.251 | zemax | 2453260.txt |
 
 ## Printed but not compared
 

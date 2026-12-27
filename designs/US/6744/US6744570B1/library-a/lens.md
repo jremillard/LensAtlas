@@ -67,10 +67,10 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_f1 | f/f1 |  | 0.98 |  | 0.0098 | printed | table 5 |
-| f_fr | f/fR |  | -0.2 |  | 0.051 | printed | table 5 |
+| f_f1 | f/f1, f1 the first lens (surfaces 1-2) |  | 0.98 |  | 0.0098 | printed | table 5 |
+| f_fr | f/fR, fR all lenses behind the stop |  | -0.2 |  | 0.051 | printed | table 5 |
 | t4_f | thickness of the fourth lens over focal length (T4/f) |  | 0.11 |  | 0.0051 | printed | table 5 |
-| f1_f3 | f1/f3 |  | 0.34 |  | 0.0051 | printed | table 5 |
+| f1_f3 | f1/f3, magnitude, f3 the third lens |  | 0.34 |  | 0.0051 | printed | table 5 |
 | dist | distortion | image height 4.4 | -2.5 | % | 0.1 | plot | distortion plot |
 
 ## Printed but not compared

@@ -32,6 +32,8 @@ around the stop, from the patent "TEXT NOT AVAILABLE".
 - Stop: surface 5.
 - F-number 8 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 17.7, 26.6.
+- Vignetting factors as in Zemax (a ray at Py of the pupil goes through VDY + Py (1 - VCY), one at Px
+  through Px (1 - VCX)), used only for `zemax_ih`: at 17.7 deg VDY 0.0105037, VCX 0, VCY 0.0774976; at 26.6 deg VDY 0.0354889, VCX 0.00065524, VCY 0.230734.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 10, plane.
@@ -53,6 +55,16 @@ around the stop, from the patent "TEXT NOT AVAILABLE".
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6131 / 56.3 | 1.620684 | 1.6131022 | 1.6097985 |
+| 1.568 / 56 | 1.5750653 | 1.568002 | 1.5649265 |
+| 1.515 / 54.7 | 1.5215643 | 1.5150019 | 1.5121531 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -60,7 +72,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 240 | mm | 0.96 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 239.8934 | mm | 0.24 | zemax | 0528155.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 222.9158 | mm | 0.223 | zemax | 0528155.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 120.993 | mm | 1.21 | zemax | 0528155.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 120.993 | mm | 1.21 | zemax | 0528155.txt |
 
 ## Printed but not compared
 

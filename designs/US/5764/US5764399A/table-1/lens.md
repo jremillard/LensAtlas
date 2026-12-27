@@ -70,8 +70,8 @@ Refractive index at each wavelength, from the OHARA glasses that have the printe
 | f | focal length |  | 300 | mm | 1.2 | printed | text |
 | lateral_0p77 | lateral color | 0.77 um, 30.6 deg, relative to 0.78 um | -0.012 | mm | 0.003 | plot | figure 2B, read from the plot |
 | lateral_0p79 | lateral color | 0.79 um, 30.6 deg, relative to 0.78 um | 0.011 | mm | 0.003 | plot | figure 2B, read from the plot |
-| linearity_10 | image height minus a constant times the scan angle | 0.78 um, 10 deg | -0.05 | mm | 0.02 | plot | figure 2A, read from the plot |
-| linearity_24p5 | image height minus a constant times the scan angle | 0.78 um, 24.5 deg | 0.04 | mm | 0.02 | plot | figure 2A, read from the plot |
+| linearity_10 | image height minus 300 mm times the scan angle in radians | 0.78 um, 10 deg | -0.05 | mm | 0.02 | plot | figure 2A, read from the plot |
+| linearity_24p5 | image height minus 300 mm times the scan angle in radians | 0.78 um, 24.5 deg | 0.04 | mm | 0.02 | plot | figure 2A, read from the plot |
 
 ## Printed but not compared
 
@@ -82,4 +82,6 @@ Refractive index at each wavelength, from the OHARA glasses that have the printe
 - The polygon mirror is surface 3, a flat dummy surface. The light goes straight on, without the
   fold, and the scan angle is the field angle. This is right along the scan line (y), but across it
   (x) only on the axis.
+- The patent does not define its linearity error. The usual definition is used: the deviation from the
+  focal length times the scan angle, with the printed focal length of 300.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

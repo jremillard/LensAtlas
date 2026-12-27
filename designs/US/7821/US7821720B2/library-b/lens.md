@@ -32,6 +32,8 @@ with large entrance pupil diameter and high numerical aperture".
 - Stop: surface 4.
 - Entrance pupil diameter 0.7.
 - Fields, field angle in deg, in y: 0, 25, 50, 85.
+- Vignetting factors as in Zemax (a ray at Py of the pupil goes through VDY + Py (1 - VCY), one at Px
+  through Px (1 - VCX)), used only for `zemax_ih`: at 25 deg VDY -0.00737256, VCX 2.86131e-06, VCY 0.00737264; at 50 deg VDY -0.207492, VCX 0.0162437, VCY 0.207513; at 85 deg VDY -0.402433, VCX 0.0754136, VCY 0.402473.
 - Wavelengths: 0.55 um. The main one is 0.55 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 14, plane.
@@ -57,6 +59,19 @@ with large entrance pupil diameter and high numerical aperture".
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.55 um |
+|---|---|
+| 1.53 / 89.4 | 1.5312803 |
+| 1.62 / 41 | 1.6232119 |
+| 1.542 / 76.7 | 1.5435195 |
+| 1.729 / 37.3 | 1.7331458 |
+| 1.755 / 20.1 | 1.7629203 |
+| 1.458 / 50 | 1.4599516 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -66,7 +81,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f_5_13 | focal length of surfaces 5-13 in air |  | 1.6 | mm | 0.051 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 0.9539849 | mm | 0.000954 | zemax | 7821720b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.07092363 | mm | 0.000191 | zemax | 7821720b.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 1.018353 | mm | 0.0102 | zemax | 7821720b.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 1.018353 | mm | 0.0102 | zemax | 7821720b.txt |
 
 ## Printed but not compared
 

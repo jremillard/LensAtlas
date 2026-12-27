@@ -59,13 +59,23 @@ A microscope objective, from the patent "Microscope objective".
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.52 / 64 | 1.5256275 | 1.5200016 | 1.5175057 |
+| 1.74 / 28 | 1.7587756 | 1.7400051 | 1.7323579 |
+| 1.62 / 64 | 1.6267097 | 1.6200019 | 1.6170261 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 2.597133 | mm | 0.0026 | zemax | 2050024.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 2.119378 |  | 0.00424 | zemax | 2050024.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 0.4566104 | mm | 0.00457 | zemax | 2050024.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 0.4566104 | mm | 0.00457 | zemax | 2050024.txt |
 
 ## Printed but not compared
 

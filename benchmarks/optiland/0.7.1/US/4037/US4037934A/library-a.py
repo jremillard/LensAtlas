@@ -3,13 +3,22 @@
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial, Material
+from optiland import backend as be
+from optiland.materials import BaseMaterial, Material
 from optiland.optic import Optic
 
 INF = np.inf
 WAVES = (0.4861327, 0.5875618, 0.6562725)
 FIELDS = (0, 0.037, 0.0556)  # real image heights
 BK7 = Material("N-BK7", "schott")
+
+INDICES = {  # listed at the three wavelengths, by index and Abbe number
+    (1.487, 84.5): (1.4909333, 1.4870012, 1.4851722),
+    (1.618, 63.4): (1.6247543, 1.6180019, 1.6150105),
+    (1.4339, 95.2): (1.4369864, 1.4339009, 1.4324304),
+    (1.74, 28.3): (1.7585727, 1.7400051, 1.732435),
+    (1.774, 49.4): (1.7849651, 1.7740031, 1.7693034),
+}
 
 ROWS = [  # radius, thickness, (index, Abbe number) or material
     (-7.543, 0.764, (1.487, 84.5)),  # stop
@@ -29,6 +38,20 @@ ROWS = [  # radius, thickness, (index, Abbe number) or material
 ]
 
 
+class Listed(BaseMaterial):
+    """The indices listed in lens.md at the three wavelengths."""
+
+    def __init__(self, *indices):
+        super().__init__()
+        self.indices = indices
+
+    def _calculate_n(self, wavelength, **kwargs):
+        return be.array(np.interp(be.to_numpy(wavelength), WAVES, self.indices))
+
+    def _calculate_k(self, wavelength, **kwargs):
+        return be.array(np.zeros_like(be.to_numpy(wavelength)))
+
+
 def value(x):
     return float(np.ravel(x)[0])
 
@@ -36,7 +59,7 @@ def value(x):
 def material(glass):
     if glass is None:
         return "air"
-    return AbbeMaterial(*glass, model="buchdahl") if isinstance(glass, tuple) else glass
+    return Listed(*INDICES[glass]) if isinstance(glass, tuple) else glass
 
 
 def build(rows):
@@ -58,9 +81,8 @@ def build(rows):
 
 
 def largest():
-    """Largest distance from the image center, over a polar grid on the whole pupil."""
-    radius, turn = np.meshgrid(np.linspace(0, 1, 101), np.linspace(0, 2 * np.pi, 361))
-    px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+    """Largest distance from the image center of the top and bottom edge rays."""
+    px, py = np.zeros(2), np.array([1.0, -1.0])
     out = 0.0
     for height in FIELDS:
         for wave in WAVES:

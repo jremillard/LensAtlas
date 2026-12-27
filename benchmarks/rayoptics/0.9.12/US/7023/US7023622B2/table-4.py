@@ -81,10 +81,9 @@ def spot_um(height, count=101):
 
 def largest_distance():
     points = [
-        image_point(h, r * math.cos(t), r * math.sin(t))
+        image_point(h, 0.0, py)
         for h in (0.0, 0.06, 0.12)
-        for r in np.linspace(0, 1, 41)
-        for t in np.linspace(0, 2 * math.pi, 181)
+        for py in (1.0, -1.0)  # top and bottom edge rays
     ]
     return float(max(np.hypot(*p) for p in points if p is not None))
 

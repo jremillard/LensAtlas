@@ -59,6 +59,18 @@ The common objective of a stereo microscope, with the object in its focal plane,
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.62286 / 60.08 | 1.6300606 | 1.6228621 | 1.6196975 |
+| 1.51045 / 60.98 | 1.5162602 | 1.5104517 | 1.5078928 |
+| 1.75844 / 52.1 | 1.7686084 | 1.7584429 | 1.7540569 |
+| 1.53019 / 67.58 | 1.5356099 | 1.5301916 | 1.5277677 |
+| 1.48794 / 80.07 | 1.4921123 | 1.4879412 | 1.4860208 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -67,7 +79,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | wd | working distance |  | 61 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 79.9999 | mm | 0.08 | zemax | 7643216c.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 61.02749 | mm | 0.061 | zemax | 7643216c.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 14.199395 | mm | 0.142 | zemax | 7643216c.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 14.199395 | mm | 0.142 | zemax | 7643216c.txt |
 
 ## Printed but not compared
 

@@ -107,8 +107,11 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | material | 0.55 um |
 |---|---|
 | WATER | 1.3343209 |
+| 1.56049116 / 0 | 1.5604912 |
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary. Use these numbers if the package has no such glass.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
 
 ## Expected results
 
@@ -117,7 +120,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | zemax_f | focal length, magnitude, in the image medium |  | 5198.311 | mm | 5.2 | zemax | 7301707-spherical.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 1301.226 | mm | 1.3 | zemax | 7301707-spherical.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 0.2500006 |  | 0.0005 | zemax | 7301707-spherical.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 8.471115 | mm | 0.0847 | zemax | 7301707-spherical.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 8.471115 | mm | 0.0847 | zemax | 7301707-spherical.txt |
 
 ## Printed but not compared
 

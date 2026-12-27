@@ -4,6 +4,7 @@ import json
 import math
 
 import numpy as np
+from opticalglass.opticalmedium import ConstantIndex
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 
@@ -14,20 +15,20 @@ STOP = 5
 START = 1.0  # object plane in front of the first vertex for the traced rays
 BACK = 6.0  # rays start this far in front of the paraxial entrance pupil
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+ROWS = [  # radius (0 is flat), thickness, medium with the index listed at 0.55 um
     (24.0, 0.25, ()),
-    (23.24, 0.42, (1.562, 71.2)),
+    (23.24, 0.42, (ConstantIndex(1.5636941, "1.562/71.2"),)),
     (0.80385, 0.703, ()),
-    (0.0, 1.44, (1.755, 20.1)),
+    (0.0, 1.44, (ConstantIndex(1.7629203, "1.755/20.1"),)),
     (0.0, 0.1, ()),
-    (-4.83861, 0.807, (1.62, 41.0)),
+    (-4.83861, 0.807, (ConstantIndex(1.6232119, "1.62/41.0"),)),
     (-1.81488, 0.1, ()),
-    (4.91982, 1.098, (1.559, 70.2)),
+    (4.91982, 1.098, (ConstantIndex(1.5607084, "1.559/70.2"),)),
     (-3.63847, 0.098, ()),
-    (2.6188, 1.2, (1.62, 41.0)),
-    (-1.94907, 0.433, (1.755, 20.1)),
+    (2.6188, 1.2, (ConstantIndex(1.6232119, "1.62/41.0"),)),
+    (-1.94907, 0.433, (ConstantIndex(1.7629203, "1.755/20.1"),)),
     (0.0, 0.1, ()),
-    (0.0, 1.5, (1.458, 50.0)),
+    (0.0, 1.5, (ConstantIndex(1.4599516, "1.458/50.0"),)),
     (0.0, 0.087, ()),
 ]
 
@@ -95,7 +96,7 @@ for angle in range(1, 86):
 
 largest = 0.0
 for angle in FIELDS:
-    for t in np.radians(np.linspace(-90, 90, 37)):
+    for t in (math.pi / 2, -math.pi / 2):  # top and bottom edge rays
         xu = chiefs[int(angle)]
         slope = np.zeros(2)  # change of the ray per step of the pupil radius
         for i, r in enumerate(np.linspace(0.0, 1.0, 21)):
@@ -104,7 +105,7 @@ for angle in FIELDS:
             if i:
                 slope = new - xu
             xu = new
-            largest = max(largest, math.hypot(*ray[-1][0][:2]))
+        largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"f": fod.efl, "f_2_5": group(2, 5), "f_6_14": group(6, 14),
                   "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest}))

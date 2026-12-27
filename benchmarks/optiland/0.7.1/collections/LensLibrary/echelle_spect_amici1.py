@@ -71,8 +71,7 @@ surface(-150, surface_type="paraxial", f=150.0)  # 20
 surface(0)  # 21: image
 
 # collimated beam of 10 mm diameter on axis
-radius, turn = np.meshgrid(np.linspace(0, 5, 41), np.linspace(0, 2 * np.pi, 181))
-x, y = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+x, y = np.zeros(2), np.array([5.0, -5.0])  # top and bottom edge rays
 
 largest = 0.0
 for w in WAVES:

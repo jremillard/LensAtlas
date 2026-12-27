@@ -55,6 +55,17 @@ A lens for a mobile phone, with plastic aspheres, from the patent "Taking lens s
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.48749 / 70.44 | 1.4922613 | 1.4874914 | 1.4853434 |
+| 1.53048 / 55.72 | 1.537113 | 1.5304819 | 1.5275964 |
+| 1.5834 / 30.23 | 1.597089 | 1.5834037 | 1.5777983 |
+| 1.5168 / 64.2 | 1.5223747 | 1.5168016 | 1.514328 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -0.46097 | 1.6932E-03 | -1.1741E-04 | 5.7949E-05 | -7.1896E-05 |
@@ -69,14 +80,14 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_f1 | f/f1 |  | 1.12 |  | 0.0112 | printed | table 5 |
-| f_fr | f/fR |  | -0.48 |  | 0.0051 | printed | table 5 |
+| f_f1 | f/f1, f1 the first lens (surfaces 1-2) |  | 1.12 |  | 0.0112 | printed | table 5 |
+| f_fr | f/fR, fR all lenses behind the stop |  | -0.48 |  | 0.0051 | printed | table 5 |
 | t4_f | thickness of the fourth lens over focal length (T4/f) |  | 0.13 |  | 0.0051 | printed | table 5 |
-| f1_f3 | f1/f3 |  | 0.24 |  | 0.0051 | printed | table 5 |
+| f1_f3 | f1/f3, magnitude, f3 the third lens |  | 0.24 |  | 0.0051 | printed | table 5 |
 | dist | distortion | image height 4.4 | -2.5 | % | 0.1 | plot | distortion plot |
 | zemax_f | focal length, magnitude, in the image medium |  | 7.218049 | mm | 0.00722 | zemax | 6744570b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.5396699 | mm | 0.00144 | zemax | 6744570b.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 4.034757 | mm | 0.0403 | zemax | 6744570b.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 4.034757 | mm | 0.0403 | zemax | 6744570b.txt |
 
 ## Printed but not compared
 

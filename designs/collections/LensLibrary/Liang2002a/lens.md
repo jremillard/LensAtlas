@@ -63,15 +63,18 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | SF10 | 1.7021716 |
 | LAK10 | 1.7031108 |
 | 1.333044031 / 55.79432151 | 1.3262178 |
+| 1.333044031 / 55.79432151 | 1.3262178 |
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary. Use these numbers if the package has no such glass.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_mag | paraxial magnification, magnitude |  | 0.2965333 |  | 0.000593 | zemax | Liang2002a.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 0.16056605 | mm | 0.00161 | zemax | Liang2002a.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 0.16056605 | mm | 0.00161 | zemax | Liang2002a.txt |
 
 ## Printed but not compared
 

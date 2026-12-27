@@ -37,10 +37,11 @@ def value(x):
 
 
 y, u = lens.paraxial.marginal_ray()
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 for angle in ANGLES:
     # Only the annulus between the hole and the rim of the pupil gets through.
-    rays = lens.trace(0, angle / ANGLES[-1], WAVE, 200, "hexapolar")
+    rays = lens.trace_generic(0, angle / ANGLES[-1], px, py, WAVE)
     ok = np.ravel(rays.i) > 0
     largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

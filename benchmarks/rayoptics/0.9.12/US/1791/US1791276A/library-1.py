@@ -54,10 +54,9 @@ for angle in FIELDS:
     direction = np.array([0.0, math.sin(a), math.cos(a)])
     centre = -math.tan(a) * (fod.enp_dist + START)
     for wavelength in WAVELENGTHS:
-        for r in np.linspace(0.0, 1.0, 21):
-            for t in np.radians(np.linspace(-90, 90, 37)):
-                start = np.array([r * math.cos(t) * EPD / 2, centre + r * math.sin(t) * EPD / 2, 0.0])
-                ray, _, _ = trace.trace(lens, start, direction, wavelength)
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+        for py in (1.0, -1.0):  # top and bottom edge rays
+            start = np.array([0.0, centre + py * EPD / 2, 0.0])
+            ray, _, _ = trace.trace(lens, start, direction, wavelength)
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"f": fod.efl, "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest}))

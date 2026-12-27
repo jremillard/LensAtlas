@@ -60,13 +60,27 @@ A fisheye lens after K. Miyamoto, 1964, with a field of 180 degrees.
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.5875618 um |
+|---|---|
+| 1.5168 / 64.2 | 1.5168016 |
+| 1.4883 / 70.4 | 1.4883014 |
+| 1.7865 / 26 | 1.7865058 |
+| 1.5174 / 59 | 1.5174017 |
+| 1.7445 / 45 | 1.7445032 |
+| 1.7023 / 41 | 1.7023034 |
+| 1.6686 / 41.9 | 1.6686031 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 7.999497 | mm | 0.008 | zemax | Miyamoto1964.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 12.07646 | mm | 0.0121 | zemax | Miyamoto1964.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 12.59873 | mm | 0.126 | zemax | Miyamoto1964.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 12.59873 | mm | 0.126 | zemax | Miyamoto1964.txt |
 
 ## Printed but not compared
 

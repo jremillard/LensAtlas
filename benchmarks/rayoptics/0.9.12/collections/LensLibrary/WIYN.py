@@ -65,11 +65,10 @@ def distance(angle, px, py, wavelength):
 
 
 largest = max(
-    distance(angle, r * math.cos(t), r * math.sin(t), w)
+    distance(angle, 0.0, py, w)
     for angle in ANGLES
     for w in WAVELENGTHS
-    for r in np.linspace(0, 1, 41)
-    for t in np.linspace(0, 2 * math.pi, 73)
+    for py in (1.0, -1.0)  # top and bottom edge rays
 )
 focal = abs(data.efl)
 # Chief ray through the vertex of the stop (inside the hole, so without apertures).
@@ -77,10 +76,9 @@ chief = trace_ray(0.2, 0.0, 0.0, WAVELENGTHS[0], check=False)
 height = math.hypot(chief[-1][0][0], chief[-1][0][1])
 print(json.dumps({
     "f": float(focal),
-    "fno": float(focal / EPD),
+    "fno": float(focal / 3500.0),
     "scale": float(math.degrees(1 / focal) * 3600),
-    # The last surface with power is the secondary; the plane after it is a dummy.
-    "bf": float(ROWS[-2][1] + data.bfl),
+    "bf": float(data.bfl),  # from surface 4, at the vertex of the primary mirror
     "dist": float(100 * (height / (focal * math.tan(math.radians(0.2))) - 1)),
     "zemax_f": float(focal),
     "zemax_ih": float(largest),

@@ -28,9 +28,9 @@ lens.surfaces.add(  # 6: detector
 )
 
 # cone of half angle asin(NA) about the z axis, filled evenly in the tangent
-radius, turn = np.meshgrid(np.linspace(0, 1, 41), np.linspace(0, 2 * np.pi, 181))
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 slope = math.tan(math.asin(NA))
-u, v = slope * (radius * np.cos(turn)).ravel(), slope * (radius * np.sin(turn)).ravel()
+u, v = slope * px, slope * py
 n = 1 / np.sqrt(1 + u**2 + v**2)
 
 largest = 0.0

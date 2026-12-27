@@ -32,6 +32,8 @@ A five-lens objective by Albrecht Tronnier, of the Heliar and Ultron period, fro
 - Stop: surface 6.
 - F-number 3.5 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 17.7, 26.6.
+- Vignetting factors as in Zemax (a ray at Py of the pupil goes through VDY + Py (1 - VCY), one at Px
+  through Px (1 - VCX)), used only for `zemax_ih`: at 17.7 deg VDY 0.0569482, VCX 0.000727726, VCY 0.0569544; at 26.6 deg VDY 0.150454, VCX 0.010563, VCY 0.228827.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 10, plane.
@@ -53,6 +55,18 @@ A five-lens objective by Albrecht Tronnier, of the Heliar and Ultron period, fro
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6511 / 58.6 | 1.6588253 | 1.6511022 | 1.6477188 |
+| 1.60266 / 38.4 | 1.6137289 | 1.6026631 | 1.598041 |
+| 1.64282 / 47.9 | 1.6522218 | 1.6428226 | 1.6388072 |
+| 1.58241 / 40.6 | 1.5925117 | 1.5824128 | 1.5781725 |
+| 1.69347 / 53.5 | 1.7025151 | 1.6934726 | 1.6895582 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -60,7 +74,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 100.019 | mm | 0.1 | zemax | 2645156.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 82.04568 | mm | 0.082 | zemax | 2645156.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 49.41731 | mm | 0.494 | zemax | 2645156.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 49.41731 | mm | 0.494 | zemax | 2645156.txt |
 
 ## Printed but not compared
 

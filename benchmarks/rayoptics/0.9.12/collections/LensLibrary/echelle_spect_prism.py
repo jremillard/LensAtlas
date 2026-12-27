@@ -84,9 +84,8 @@ def distance(px, py, wavelength):
 
 
 largest = max(
-    distance(r * math.cos(t), r * math.sin(t), w)
+    distance(0.0, py, w)
     for w in WAVELENGTHS
-    for r in np.linspace(0, 1, 41)
-    for t in np.linspace(0, 2 * math.pi, 145)
+    for py in (1.0, -1.0)  # top and bottom edge rays
 )
 print(json.dumps({"zemax_h": float(largest)}))

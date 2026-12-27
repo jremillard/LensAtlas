@@ -84,7 +84,7 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 90 | mm | 1 | printed | text |
+| f | focal length | image shift in x of the chief ray of the central field over the change of the tangent of the x field angle, for small angles | 90 | mm | 1 | printed | text |
 
 ## Printed but not compared
 
@@ -93,4 +93,6 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 ## Notes
 
 - The patent only says "about 90 mm".
+- The patent does not say how the focal length of this off-axis system is defined. The definition here
+  is a choice, and other ones differ by several percent.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

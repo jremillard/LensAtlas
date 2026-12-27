@@ -61,7 +61,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 52.03654 | mm | 0.052 | zemax | Smith1998a.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 21.789865 | mm | 0.218 | zemax | Smith1998a.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 21.789865 | mm | 0.218 | zemax | Smith1998a.txt |
 
 ## Printed but not compared
 

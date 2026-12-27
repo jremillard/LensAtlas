@@ -67,18 +67,22 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | KZFS4 | 1.6231993 | 1.6133999 | 1.609196 |
 | BK10 | 1.5029566 | 1.497821 | 1.4955214 |
 | SK14 | 1.6100283 | 1.6031104 | 1.6000755 |
+| 1.654 / 39.6 | 1.665638 | 1.6540032 | 1.6491296 |
+| 1.617 / 62.8 | 1.6238107 | 1.617002 | 1.6139898 |
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary. Use these numbers if the package has no such glass.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f56_surfaces_1_7 | f56 (surfaces 1-7) |  | -7.36 |  | 0.0736 | printed | embodiment 2, scaled by 1.6 |
-| f3n_surfaces_11_12 | f3n (surfaces 11-12) |  | -4.32 |  | 0.0432 | printed | embodiment 2, scaled by 1.6 |
+| f3n_surfaces_11_12 | f3n, focal length in air of the element between surfaces 11 and 12 |  | -4.32 |  | 0.0432 | printed | embodiment 2, scaled by 1.6 |
 | zemax_f | focal length, magnitude, in the image medium |  | 1.621788 | mm | 0.00162 | zemax | 4505553.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.5834573 | mm | 0.000583 | zemax | 4505553.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 0.1285687 | mm | 0.00129 | zemax | 4505553.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 0.1285687 | mm | 0.00129 | zemax | 4505553.txt |
 
 ## Printed but not compared
 

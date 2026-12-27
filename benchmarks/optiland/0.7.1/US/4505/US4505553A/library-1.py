@@ -4,7 +4,7 @@ import json
 
 import numpy as np
 from optiland import backend as be
-from optiland.materials import AbbeMaterial, BaseMaterial
+from optiland.materials import BaseMaterial
 from optiland.optic import Optic
 
 INF = np.inf
@@ -33,8 +33,8 @@ CAF2 = Listed(1.4370251, 1.4338493, 1.432458)
 KZFS4 = Listed(1.6231993, 1.6133999, 1.609196)
 BK10 = Listed(1.5029566, 1.497821, 1.4955214)
 SK14 = Listed(1.6100283, 1.6031104, 1.6000755)
-F1 = AbbeMaterial(1.654, 39.6, model="buchdahl")
-F2 = AbbeMaterial(1.617, 62.8, model="buchdahl")
+F1 = Listed(1.665638, 1.6540032, 1.6491296)  # 1.654 / 39.6
+F2 = Listed(1.6238107, 1.617002, 1.6139898)  # 1.617 / 62.8
 
 ROWS = [  # radius, thickness, material
     (-3.779824, 0.77392, NBFD5),
@@ -80,9 +80,8 @@ def build(rows, stop):
 
 
 def largest():
-    """Largest distance from the image center, over a polar grid on the whole pupil."""
-    radius, turn = np.meshgrid(np.linspace(0, 1, 101), np.linspace(0, 2 * np.pi, 361))
-    px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+    """Largest distance from the image center of the top and bottom edge rays."""
+    px, py = np.zeros(2), np.array([1.0, -1.0])
     out = 0.0
     for height in FIELDS:
         for wave in WAVES:

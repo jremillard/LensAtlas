@@ -75,13 +75,13 @@ for angle in FIELDS:
     direction = np.array([0.0, math.sin(a), math.cos(a)])
     centre = np.array([0.0, -math.tan(a) * (fod.enp_dist + START)])
     for wavelength in WAVELENGTHS:
-        for t in np.radians(np.linspace(-90, 90, 37)):
+        for t in (math.pi / 2, -math.pi / 2):  # top and bottom edge rays
             shift = np.zeros(2)  # from the paraxial guess, carried from ring to ring
             for r in np.linspace(0.0, 1.0, 11):
                 p = np.array([r * math.cos(t), r * math.sin(t)])
                 guess = centre + p * epd / 2
                 ray, xy = aim(p * stop_radius, guess + shift, direction, wavelength)
                 shift = xy - guess
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"f": fod.efl, "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest}))

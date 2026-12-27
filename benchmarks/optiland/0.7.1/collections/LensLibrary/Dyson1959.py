@@ -35,9 +35,10 @@ focal = abs(value(build(1.0).paraxial.f2()))
 lens = build(focal / 0.5)
 _, u = lens.paraxial.marginal_ray()
 
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 for height in FIELDS:
-    rays = lens.trace(0, height / FIELDS[-1], WAVE, 40, "hexapolar")
+    rays = lens.trace_generic(0, height / FIELDS[-1], px, py, WAVE)
     ok = np.ravel(rays.i) > 0
     largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

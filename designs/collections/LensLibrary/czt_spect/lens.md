@@ -71,7 +71,7 @@ A Czerny-Turner spectrometer: two concave mirrors and a flat grating with 600 li
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 14.038545 | mm | 0.14 | zemax | czt_spect.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 14.038545 | mm | 0.14 | zemax | czt_spect.txt |
 
 ## Printed but not compared
 

@@ -29,6 +29,8 @@ CAF2 = (create_glass("CAF2", "misc"),)
 KZFS4 = listed("KZFS4", 1.6231993, 1.6133999, 1.609196)
 BK10 = listed("BK10", 1.5029566, 1.497821, 1.4955214)
 SK14 = listed("SK14", 1.6100283, 1.6031104, 1.6000755)
+F1 = listed("1.654/39.6", 1.665638, 1.6540032, 1.6491296)
+F2 = listed("1.617/62.8", 1.6238107, 1.617002, 1.6139898)
 
 ROWS = [  # radius, thickness, medium
     (-3.779824, 0.77392, NBFD5),
@@ -41,8 +43,8 @@ ROWS = [  # radius, thickness, medium
     (14.01296, 2.33216, CAF2),
     (-14.010512, 0.09408, ()),
     (7.573968, 3.82608, CAF2),
-    (-8.03616, 1.4344, (1.654, 39.6)),
-    (4.722416, 3.44832, (1.617, 62.8)),
+    (-8.03616, 1.4344, F1),
+    (4.722416, 3.44832, F2),
     (-12.27936, 0.09408, ()),
     (4.167667821, 1.84112, BK10),
     (7.232624, 0.07344, ()),
@@ -108,11 +110,10 @@ for height in HEIGHTS:
         angle = brentq(lambda a: chief_height(a) - height, 0.5 * guess, 1.5 * guess)
     direction, centre = field(angle)
     for wavelength in WAVELENGTHS:
-        for r in np.linspace(0.0, 1.0, 21):
-            for t in np.radians(np.linspace(-90, 90, 37)):
-                start = centre + r * np.array([math.cos(t), math.sin(t)]) * epd / 2
-                ray = trace.trace(lens, np.array([*start, 0.0]), direction, wavelength)[0]
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+        for py in (1.0, -1.0):  # top and bottom edge rays
+            start = centre + np.array([0.0, py]) * epd / 2
+            ray = trace.trace(lens, np.array([*start, 0.0]), direction, wavelength)[0]
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"f56_surfaces_1_7": focal_length(ROWS[0:7]),
                   "f3n_surfaces_11_12": focal_length([ROWS[10], (*ROWS[11][:2], ())]),

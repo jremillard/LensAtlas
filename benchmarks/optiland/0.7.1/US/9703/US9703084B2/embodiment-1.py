@@ -1,8 +1,8 @@
 """US9703084B2/embodiment-1: two freeform mirrors and a tilted flat stop mirror. Optiland 0.7.1.
 
 The coordinate breaks are turned into global vertex positions. The paraxial tools of Optiland
-cannot follow the off-axis beam, so the focal length comes from two parallel rays in XZ beside
-the chief ray of the central field.
+cannot follow the off-axis beam, so the focal length comes from a chief ray that is tilted a
+little in x.
 """
 
 import json
@@ -59,11 +59,12 @@ lens.wavelengths.add(WAVE, is_primary=True)
 M, N = math.sin(math.radians(FIELD_Y)), math.cos(math.radians(FIELD_Y))
 
 
-def trace(x, y):
-    """Parallel rays of the central field through (x, y) on the plane z = -200."""
+def trace(x, y, tan_x=0.0):
+    """Rays through (x, y) on the plane z = -200, the central field turned by tan_x in x."""
     x, y = np.atleast_1d(x).astype(float), np.atleast_1d(y).astype(float)
     one = np.ones_like(x)
-    rays = RealRays(x, y, -200.0 * one, 0 * one, M * one, N * one, one, WAVE * one)
+    k = 1 / math.sqrt(1 + (tan_x * N) ** 2)
+    rays = RealRays(x, y, -200.0 * one, tan_x * N * k * one, M * k * one, N * k * one, one, WAVE * one)
     lens.surfaces.trace(rays)
     return rays
 
@@ -77,7 +78,14 @@ def stop_height(y):
 start = -200.0 * M / N
 chief = newton(stop_height, start, tol=1e-10)
 
-H = 0.01
-rays = trace([H, -H], [chief, chief])
-direction = np.c_[array(rays.L), array(rays.M), array(rays.N)]
-print(json.dumps({"f": 2 * H / float(np.linalg.norm(direction[0] - direction[1]))}))
+TAN_X = 1e-4
+
+
+def stop_x(x):
+    trace(x, chief, TAN_X)
+    return float(array(lens.surfaces.x)[2])
+
+
+# The system is symmetric in x: one tilted chief ray is enough, y at the stop stays 0 to first order.
+rays = trace(newton(stop_x, -200.0 * TAN_X, tol=1e-12), chief, TAN_X)
+print(json.dumps({"f": abs(float(array(rays.x)[0])) / TAN_X}))

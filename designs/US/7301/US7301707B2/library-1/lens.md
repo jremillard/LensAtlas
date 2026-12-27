@@ -34,7 +34,8 @@ optical system and method".
 - Numerical aperture at the object 0.275.
 - Fields, object height in mm, in y: 0, 37.5, 53.
 - Wavelengths: 0.193 um. The main one is 0.193 um.
-- Rays are aimed at the stop, so its paraxial size is filled for every field.
+- The aperture is that of the real edge ray: from the axial object point, sine 0.275. Its height at
+  surface 55 is the stop radius (about 121.0), and rays of the other fields are aimed at that stop.
 - Image: surface 64, plane.
 
 ## Prescription
@@ -125,76 +126,76 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| h_1 | half diameter of the light at surface 1 |  | 64.526 | mm | 0.645 | printed | table 1 |
-| h_2 | half diameter of the light at surface 2 |  | 66.329 | mm | 0.663 | printed | table 1 |
-| h_3 | half diameter of the light at surface 3 |  | 67.83 | mm | 0.678 | printed | table 1 |
-| h_4 | half diameter of the light at surface 4 |  | 68.736 | mm | 0.687 | printed | table 1 |
-| h_5 | half diameter of the light at surface 5 |  | 69.283 | mm | 0.693 | printed | table 1 |
-| h_6 | half diameter of the light at surface 6 |  | 67.71 | mm | 0.677 | printed | table 1 |
-| h_7 | half diameter of the light at surface 7 |  | 67.126 | mm | 0.671 | printed | table 1 |
-| h_8 | half diameter of the light at surface 8 |  | 67.6 | mm | 0.676 | printed | table 1 |
-| h_9 | half diameter of the light at surface 9 |  | 67.888 | mm | 0.679 | printed | table 1 |
-| h_10 | half diameter of the light at surface 10 |  | 92.155 | mm | 0.922 | printed | table 1 |
-| h_11 | half diameter of the light at surface 11 |  | 107.213 | mm | 1.07 | printed | table 1 |
-| h_12 | half diameter of the light at surface 12 |  | 109.107 | mm | 1.09 | printed | table 1 |
-| h_13 | half diameter of the light at surface 13 |  | 107.966 | mm | 1.08 | printed | table 1 |
-| h_14 | half diameter of the light at surface 14 |  | 106.562 | mm | 1.07 | printed | table 1 |
-| h_15 | half diameter of the light at surface 15 |  | 94.431 | mm | 0.944 | printed | table 1 |
-| h_16 | half diameter of the light at surface 16 |  | 90.332 | mm | 0.903 | printed | table 1 |
-| h_17 | half diameter of the light at surface 17 |  | 70.645 | mm | 0.706 | printed | table 1 |
-| h_18 | half diameter of the light at surface 18 |  | 58.33 | mm | 0.583 | printed | table 1 |
-| h_19 | half diameter of the light at surface 19 |  | 57.08 | mm | 0.571 | printed | table 1 |
-| h_20 | half diameter of the light at surface 20 |  | 41.561 | mm | 0.416 | printed | table 1 |
-| h_21 | half diameter of the light at surface 21 |  | 37.972 | mm | 0.38 | printed | table 1 |
-| h_22 | half diameter of the light at surface 22 |  | 47.513 | mm | 0.475 | printed | table 1 |
-| h_23 | half diameter of the light at surface 23 |  | 75.077 | mm | 0.751 | printed | table 1 |
-| h_24 | half diameter of the light at surface 24 |  | 81.492 | mm | 0.815 | printed | table 1 |
-| h_25 | half diameter of the light at surface 25 |  | 96.198 | mm | 0.962 | printed | table 1 |
-| h_26 | half diameter of the light at surface 26 |  | 96.695 | mm | 0.967 | printed | table 1 |
-| h_27 | half diameter of the light at surface 27 |  | 96.779 | mm | 0.968 | printed | table 1 |
-| h_28 | half diameter of the light at surface 28 |  | 96.697 | mm | 0.967 | printed | table 1 |
-| h_29 | half diameter of the light at surface 29 |  | 83.764 | mm | 0.838 | printed | table 1 |
-| h_30 | half diameter of the light at surface 30 |  | 79.423 | mm | 0.794 | printed | table 1 |
-| h_31 | half diameter of the light at surface 31 |  | 69.651 | mm | 0.697 | printed | table 1 |
-| h_32 | half diameter of the light at surface 32 |  | 58.175 | mm | 0.582 | printed | table 1 |
-| h_33 | half diameter of the light at surface 33 |  | 57.812 | mm | 0.578 | printed | table 1 |
-| h_34 | half diameter of the light at surface 34 |  | 59.976 | mm | 0.6 | printed | table 1 |
-| h_35 | half diameter of the light at surface 35 |  | 60.862 | mm | 0.609 | printed | table 1 |
-| h_36 | half diameter of the light at surface 36 |  | 71.166 | mm | 0.712 | printed | table 1 |
-| h_37 | half diameter of the light at surface 37 |  | 78.835 | mm | 0.788 | printed | table 1 |
-| h_38 | half diameter of the light at surface 38 |  | 80.968 | mm | 0.81 | printed | table 1 |
-| h_39 | half diameter of the light at surface 39 |  | 84.978 | mm | 0.85 | printed | table 1 |
-| h_40 | half diameter of the light at surface 40 |  | 83.945 | mm | 0.839 | printed | table 1 |
-| h_41 | half diameter of the light at surface 41 |  | 78.566 | mm | 0.786 | printed | table 1 |
-| h_42 | half diameter of the light at surface 42 |  | 74.975 | mm | 0.75 | printed | table 1 |
-| h_43 | half diameter of the light at surface 43 |  | 57.406 | mm | 0.574 | printed | table 1 |
-| h_44 | half diameter of the light at surface 44 |  | 52.054 | mm | 0.521 | printed | table 1 |
-| h_45 | half diameter of the light at surface 45 |  | 51.298 | mm | 0.513 | printed | table 1 |
-| h_46 | half diameter of the light at surface 46 |  | 49.401 | mm | 0.494 | printed | table 1 |
-| h_47 | half diameter of the light at surface 47 |  | 49.766 | mm | 0.498 | printed | table 1 |
-| h_48 | half diameter of the light at surface 48 |  | 78.032 | mm | 0.78 | printed | table 1 |
-| h_49 | half diameter of the light at surface 49 |  | 79.473 | mm | 0.795 | printed | table 1 |
-| h_50 | half diameter of the light at surface 50 |  | 85.792 | mm | 0.858 | printed | table 1 |
-| h_51 | half diameter of the light at surface 51 |  | 107.073 | mm | 1.07 | printed | table 1 |
-| h_52 | half diameter of the light at surface 52 |  | 110.79 | mm | 1.11 | printed | table 1 |
-| h_53 | half diameter of the light at surface 53 |  | 121.294 | mm | 1.21 | printed | table 1 |
-| h_54 | half diameter of the light at surface 54 |  | 122.565 | mm | 1.23 | printed | table 1 |
-| h_55 | half diameter of the light at surface 55 |  | 120.985 | mm | 1.21 | printed | table 1 |
-| h_56 | half diameter of the light at surface 56 |  | 121.957 | mm | 1.22 | printed | table 1 |
-| h_57 | half diameter of the light at surface 57 |  | 121.709 | mm | 1.22 | printed | table 1 |
-| h_58 | half diameter of the light at surface 58 |  | 113.484 | mm | 1.13 | printed | table 1 |
-| h_59 | half diameter of the light at surface 59 |  | 110.285 | mm | 1.1 | printed | table 1 |
-| h_60 | half diameter of the light at surface 60 |  | 91.465 | mm | 0.915 | printed | table 1 |
-| h_61 | half diameter of the light at surface 61 |  | 85.108 | mm | 0.851 | printed | table 1 |
-| h_62 | half diameter of the light at surface 62 |  | 70.31 | mm | 0.703 | printed | table 1 |
-| h_63 | half diameter of the light at surface 63 |  | 15.666 | mm | 0.157 | printed | table 1 |
-| h_64 | half diameter of the light at surface 64 |  | 13.25 | mm | 0.133 | printed | table 1 |
+| h_1 | largest height at surface 1 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 64.526 | mm | 0.645 | printed | table 1 |
+| h_2 | largest height at surface 2 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 66.329 | mm | 0.663 | printed | table 1 |
+| h_3 | largest height at surface 3 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 67.83 | mm | 0.678 | printed | table 1 |
+| h_4 | largest height at surface 4 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 68.736 | mm | 0.687 | printed | table 1 |
+| h_5 | largest height at surface 5 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 69.283 | mm | 0.693 | printed | table 1 |
+| h_6 | largest height at surface 6 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 67.71 | mm | 0.677 | printed | table 1 |
+| h_7 | largest height at surface 7 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 67.126 | mm | 0.671 | printed | table 1 |
+| h_8 | largest height at surface 8 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 67.6 | mm | 0.676 | printed | table 1 |
+| h_9 | largest height at surface 9 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 67.888 | mm | 0.679 | printed | table 1 |
+| h_10 | largest height at surface 10 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 92.155 | mm | 0.922 | printed | table 1 |
+| h_11 | largest height at surface 11 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 107.213 | mm | 1.07 | printed | table 1 |
+| h_12 | largest height at surface 12 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 109.107 | mm | 1.09 | printed | table 1 |
+| h_13 | largest height at surface 13 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 107.966 | mm | 1.08 | printed | table 1 |
+| h_14 | largest height at surface 14 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 106.562 | mm | 1.07 | printed | table 1 |
+| h_15 | largest height at surface 15 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 94.431 | mm | 0.944 | printed | table 1 |
+| h_16 | largest height at surface 16 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 90.332 | mm | 0.903 | printed | table 1 |
+| h_17 | largest height at surface 17 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 70.645 | mm | 0.706 | printed | table 1 |
+| h_18 | largest height at surface 18 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 58.33 | mm | 0.583 | printed | table 1 |
+| h_19 | largest height at surface 19 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 57.08 | mm | 0.571 | printed | table 1 |
+| h_20 | largest height at surface 20 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 41.561 | mm | 0.416 | printed | table 1 |
+| h_21 | largest height at surface 21 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 37.972 | mm | 0.38 | printed | table 1 |
+| h_22 | largest height at surface 22 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 47.513 | mm | 0.475 | printed | table 1 |
+| h_23 | largest height at surface 23 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 75.077 | mm | 0.751 | printed | table 1 |
+| h_24 | largest height at surface 24 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 81.492 | mm | 0.815 | printed | table 1 |
+| h_25 | largest height at surface 25 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 96.198 | mm | 0.962 | printed | table 1 |
+| h_26 | largest height at surface 26 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 96.695 | mm | 0.967 | printed | table 1 |
+| h_27 | largest height at surface 27 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 96.779 | mm | 0.968 | printed | table 1 |
+| h_28 | largest height at surface 28 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 96.697 | mm | 0.967 | printed | table 1 |
+| h_29 | largest height at surface 29 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 83.764 | mm | 0.838 | printed | table 1 |
+| h_30 | largest height at surface 30 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 79.423 | mm | 0.794 | printed | table 1 |
+| h_31 | largest height at surface 31 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 69.651 | mm | 0.697 | printed | table 1 |
+| h_32 | largest height at surface 32 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 58.175 | mm | 0.582 | printed | table 1 |
+| h_33 | largest height at surface 33 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 57.812 | mm | 0.578 | printed | table 1 |
+| h_34 | largest height at surface 34 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 59.976 | mm | 0.6 | printed | table 1 |
+| h_35 | largest height at surface 35 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 60.862 | mm | 0.609 | printed | table 1 |
+| h_36 | largest height at surface 36 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 71.166 | mm | 0.712 | printed | table 1 |
+| h_37 | largest height at surface 37 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 78.835 | mm | 0.788 | printed | table 1 |
+| h_38 | largest height at surface 38 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 80.968 | mm | 0.81 | printed | table 1 |
+| h_39 | largest height at surface 39 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 84.978 | mm | 0.85 | printed | table 1 |
+| h_40 | largest height at surface 40 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 83.945 | mm | 0.839 | printed | table 1 |
+| h_41 | largest height at surface 41 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 78.566 | mm | 0.786 | printed | table 1 |
+| h_42 | largest height at surface 42 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 74.975 | mm | 0.75 | printed | table 1 |
+| h_43 | largest height at surface 43 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 57.406 | mm | 0.574 | printed | table 1 |
+| h_44 | largest height at surface 44 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 52.054 | mm | 0.521 | printed | table 1 |
+| h_45 | largest height at surface 45 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 51.298 | mm | 0.513 | printed | table 1 |
+| h_46 | largest height at surface 46 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 49.401 | mm | 0.494 | printed | table 1 |
+| h_47 | largest height at surface 47 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 49.766 | mm | 0.498 | printed | table 1 |
+| h_48 | largest height at surface 48 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 78.032 | mm | 0.78 | printed | table 1 |
+| h_49 | largest height at surface 49 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 79.473 | mm | 0.795 | printed | table 1 |
+| h_50 | largest height at surface 50 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 85.792 | mm | 0.858 | printed | table 1 |
+| h_51 | largest height at surface 51 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 107.073 | mm | 1.07 | printed | table 1 |
+| h_52 | largest height at surface 52 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 110.79 | mm | 1.11 | printed | table 1 |
+| h_53 | largest height at surface 53 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 121.294 | mm | 1.21 | printed | table 1 |
+| h_54 | largest height at surface 54 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 122.565 | mm | 1.23 | printed | table 1 |
+| h_55 | largest height at surface 55 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 120.985 | mm | 1.21 | printed | table 1 |
+| h_56 | largest height at surface 56 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 121.957 | mm | 1.22 | printed | table 1 |
+| h_57 | largest height at surface 57 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 121.709 | mm | 1.22 | printed | table 1 |
+| h_58 | largest height at surface 58 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 113.484 | mm | 1.13 | printed | table 1 |
+| h_59 | largest height at surface 59 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 110.285 | mm | 1.1 | printed | table 1 |
+| h_60 | largest height at surface 60 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 91.465 | mm | 0.915 | printed | table 1 |
+| h_61 | largest height at surface 61 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 85.108 | mm | 0.851 | printed | table 1 |
+| h_62 | largest height at surface 62 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 70.31 | mm | 0.703 | printed | table 1 |
+| h_63 | largest height at surface 63 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 15.666 | mm | 0.157 | printed | table 1 |
+| h_64 | largest height at surface 64 | chief ray and rays at the top, bottom and side edge of the stop, all fields | 13.25 | mm | 0.133 | printed | table 1 |
 | na_at_the_object | NA at the object |  | 0.275 |  | 0.00275 | printed | first embodiment |
 | na_at_the_image | NA at the image |  | 1.1 |  | 0.051 | printed | first embodiment |
 | magnification | magnification |  | 0.25 |  | 0.0051 | printed | first embodiment |
 | sa | longitudinal spherical aberration of the intermediate image |  | 13 | mm | 0.5 | printed | first embodiment |
 | magnification_to_intermediate_image | magnification to intermediate image |  | -1.032 |  | 0.0103 | printed | first embodiment |
-| na_at_intermediate_image | NA at intermediate image |  | 0.267 |  | 0.00267 | printed | first embodiment |
+| na_at_intermediate_image | NA at intermediate image | paraxial: NA at the object over the magnification to the intermediate image | 0.267 |  | 0.00267 | printed | first embodiment |
 
 ## Printed but not compared
 
@@ -205,6 +206,8 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/7301707.zmx` and
   `prescription_files/7301707.txt`. They were converted by a script.
+- The heights of table 1 are those of four rays per field: the chief ray and the rays at the top, the
+  bottom and the side of the stop. All 63 fit then. Over the full beam, nine of them are 2 to 8% larger.
 - **Corrected** after the patent: the wavelength is 193 nm, the water has index 1.4368 and thickness
   1.99981835, the NA is 0.275 at the object and the stop is surface 55. The Zemax report of the
   library has the values before the correction, so it is not used here.

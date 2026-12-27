@@ -51,6 +51,16 @@ A fast lens for cinema projection with a small field, from the patent "Projectio
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.55 um |
+|---|---|
+| 1.52628 / 59.6 | 1.5281676 |
+| 1.61644 / 36.6 | 1.6200119 |
+| 1.51385 / 64 | 1.5155689 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -58,7 +68,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 101.3721 | mm | 0.101 | zemax | 2076190.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 5.483243 | mm | 0.0203 | zemax | 2076190.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 16.289365 | mm | 0.163 | zemax | 2076190.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 16.289365 | mm | 0.163 | zemax | 2076190.txt |
 
 ## Printed but not compared
 

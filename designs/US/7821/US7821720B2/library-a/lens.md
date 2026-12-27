@@ -58,6 +58,18 @@ with large entrance pupil diameter and high numerical aperture".
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.55 um |
+|---|---|
+| 1.562 / 71.2 | 1.5636941 |
+| 1.755 / 20.1 | 1.7629203 |
+| 1.62 / 41 | 1.6232119 |
+| 1.559 / 70.2 | 1.5607084 |
+| 1.458 / 50 | 1.4599516 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -67,7 +79,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f_6_14 | focal length of surfaces 6-14 in air |  | 1.776 | mm | 0.0142 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 0.9559985 | mm | 0.000956 | zemax | 7821720a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.04851534 | mm | 0.000191 | zemax | 7821720a.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 1.0637405 | mm | 0.0106 | zemax | 7821720a.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 1.0637405 | mm | 0.0106 | zemax | 7821720a.txt |
 
 ## Printed but not compared
 

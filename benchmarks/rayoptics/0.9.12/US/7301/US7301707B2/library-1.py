@@ -102,9 +102,6 @@ opm.update_model()
 parax = opm["analysis_results"]["parax_data"]
 fod, ax = parax.fod, parax.ax_ray
 slope = math.tan(math.asin(NA))
-# Paraxial marginal ray of the given aperture, at the stop.
-stop_radius = abs(OBJECT * slope * ax[STOP][0] / ax[1][0])
-
 
 def shoot(height, t, wavelength=WAVELENGTH):
     """Ray from the object point with slopes t."""
@@ -125,6 +122,8 @@ def aim(height, target, guess):
     raise RuntimeError("ray not aimed")
 
 
+# The stop has the height of the real edge ray of the axial point.
+stop_radius = abs(shoot(0.0, np.array([0.0, slope]))[STOP][0][1])
 largest = np.zeros(len(ROWS) + 2)  # by surface number
 chief = np.zeros(2)
 previous_height = 0.0
@@ -132,7 +131,7 @@ for height in FIELDS:
     for h in np.linspace(previous_height, height, 11):
         _, chief = aim(h, np.zeros(2), chief)
     previous_height = height
-    for angle in np.radians(np.linspace(-90, 90, 37)):
+    for angle in (0.0, math.pi / 2, -math.pi / 2):  # side, top and bottom of the stop
         t, step = chief, np.zeros(2)
         for i, r in enumerate(np.linspace(0.0, 1.0, 21)):
             p = np.array([r * math.cos(angle), r * math.sin(angle)])
@@ -140,6 +139,8 @@ for height in FIELDS:
             if i:
                 step = new - t
             t = new
+            if r not in (0.0, 1.0):  # only the chief ray and the edge ray count
+                continue
             for number in range(1, len(ROWS) + 2):
                 largest[number] = max(largest[number], math.hypot(*ray[number][0][:2]))
 
@@ -158,6 +159,6 @@ out.update({
     "magnification": fod.m,
     "sa": abs(real_focus - paraxial_focus),
     "magnification_to_intermediate_image": ax[0][1] / (index * ax[space][1]),
-    "na_at_intermediate_image": index * abs(direction[1]),
+    "na_at_intermediate_image": NA / abs(ax[0][1] / (index * ax[space][1])),  # paraxial
 })
 print(json.dumps(out))

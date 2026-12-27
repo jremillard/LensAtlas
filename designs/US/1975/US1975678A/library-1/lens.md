@@ -54,6 +54,20 @@ A fast photographic lens by Ludwig Bertele, of the Sonnar family, from the paten
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
+| material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
+|---|---|---|---|
+| 1.6375 / 56.1 | 1.6454151 | 1.6375023 | 1.634056 |
+| 1.6727 / 47.3 | 1.6826679 | 1.6727028 | 1.6684517 |
+| 1.4675 / 65.7 | 1.4724225 | 1.4675014 | 1.4653096 |
+| 1.689 / 31 | 1.7047568 | 1.6890043 | 1.6825401 |
+| 1.5481 / 45.9 | 1.5564776 | 1.5481023 | 1.5445412 |
+| 1.6578 / 51.2 | 1.6667799 | 1.6578025 | 1.6539374 |
+| 1.5488 / 63 | 1.5548378 | 1.5488017 | 1.5461301 |
+
+Refractive index at each wavelength, from the Zemax report of the LensLibrary.
+
+The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -61,7 +75,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 92.55012 | mm | 0.0926 | zemax | 1975678.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 34.75113 | mm | 0.0348 | zemax | 1975678.txt |
-| zemax_ih | largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture |  | 36.416055 | mm | 0.364 | zemax | 1975678.txt |
+| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 36.416055 | mm | 0.364 | zemax | 1975678.txt |
 
 ## Printed but not compared
 

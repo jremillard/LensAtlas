@@ -70,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| zemax_h | largest distance of any ray from the center of surface 9, all fields and wavelengths, full aperture |  | 28.860865 | mm | 0.289 | zemax | echelle_spect_startpoint_prescription.txt |
+| zemax_h | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of surface 9, all fields and wavelengths |  | 28.860865 | mm | 0.289 | zemax | echelle_spect_startpoint_prescription.txt |
 
 ## Printed but not compared
 

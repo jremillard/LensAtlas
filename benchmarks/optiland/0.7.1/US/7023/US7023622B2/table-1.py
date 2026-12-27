@@ -77,9 +77,8 @@ def spot(height):
 
 
 def largest():
-    """Largest distance from the image center, over a polar grid on the whole pupil."""
-    radius, turn = np.meshgrid(np.linspace(0, 1, 101), np.linspace(0, 2 * np.pi, 361))
-    px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+    """Largest distance from the image center of the top and bottom edge rays."""
+    px, py = np.zeros(2), np.array([1.0, -1.0])
     out = 0.0
     for height in (0, 0.06, TOP):
         rays = lens.trace_generic(0, height / TOP, px, py, WAVE)

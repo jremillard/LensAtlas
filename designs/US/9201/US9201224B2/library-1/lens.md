@@ -78,8 +78,8 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 19.7 | mm | 0.0788 | printed | text |
 | f_3 | focal length | position 3 | 25.6 | mm | 0.102 | printed | text |
-| f1_f2_1 | F1/F2 | position 1 | 1.12 |  | 0.0112 | printed | table 4 |
-| f2_f21_1 | F2/f21 | position 1 | 1.29 |  | 0.0129 | printed | table 4 |
+| f1_f2_1 | F1/F2, magnitude, F1 the first group (surfaces 1-4), F2 the second (surfaces 5-12) | position 1 | 1.12 |  | 0.0112 | printed | table 4 |
+| f2_f21_1 | F2/f21, f21 the front part of the second group (surfaces 5-8) | position 1 | 1.29 |  | 0.0129 | printed | table 4 |
 | dist_1 | distortion | position 1, image height 11.2 | -1.4 | % | 0.1 | plot | distortion plot |
 | dist_2 | distortion | position 2, image height 11.2 | -0.75 | % | 0.1 | plot | distortion plot |
 | dist_3 | distortion | position 3, image height 11.2 | -0.3 | % | 0.1 | plot | distortion plot |

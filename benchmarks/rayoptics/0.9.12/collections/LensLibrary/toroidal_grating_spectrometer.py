@@ -47,6 +47,9 @@ sm.ifcs[2].profile = YToroid(r=-400.0, rR=-389.9765716)
 sm.ifcs[2].phase_element = DiffractionGrating(grating_lpmm=400.0, order=1, interact_mode="reflect")
 sm.update_model()  # the element model cannot represent these interfaces
 
+# The object lies at the center of curvature. Rays that hit the grating at exactly normal incidence
+# fail in the package by rounding (square root of -1e-16), so the point is moved by 1e-4 mm.
+OBJECT_POINT = np.array([1e-4, 0.0, 0.0])
 slope = math.tan(math.asin(NA))
 
 
@@ -54,16 +57,15 @@ def distance(px, py, wavelength):
     direction = np.array([px * slope, py * slope, 1.0])
     direction /= np.linalg.norm(direction)
     try:
-        ray, _, _ = trace.trace(sm, np.zeros(3), direction, wavelength)
+        ray, _, _ = trace.trace(sm, OBJECT_POINT, direction, wavelength)
     except TraceError:
         return 0.0
     return math.hypot(ray[-1][0][0], ray[-1][0][1])
 
 
 largest = max(
-    distance(r * math.cos(t), r * math.sin(t), w)
+    distance(0.0, py, w)
     for w in WAVELENGTHS
-    for r in np.linspace(0, 1, 41)
-    for t in np.linspace(0, 2 * math.pi, 145)
+    for py in (1.0, -1.0)  # top and bottom edge rays
 )
 print(json.dumps({"zemax_ih": float(largest)}))

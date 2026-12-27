@@ -59,8 +59,8 @@ surface(100, surface_type="paraxial", f=100.0)  # 13
 surface(0)  # image
 
 # rays from the object point that fill the stop of radius 10
-radius, turn = np.meshgrid(np.linspace(0, 1, 41), np.linspace(0, 2 * np.pi, 181))
-x, y = 10 * (radius * np.cos(turn)).ravel(), 10 * (radius * np.sin(turn)).ravel()
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
+x, y = 10 * px, 10 * py
 direction = np.c_[x, y, np.full_like(x, -OBJECT_Z)]
 direction /= np.linalg.norm(direction, axis=1)[:, None]
 

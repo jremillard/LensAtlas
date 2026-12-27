@@ -52,9 +52,8 @@ def landing(height, px, py):
 
 
 largest = max(
-    landing(h, r * math.cos(t), r * math.sin(t))
+    landing(h, 0.0, py)
     for h in (0.0, 2.0, 4.0)
-    for r in np.linspace(0, 1, 41)
-    for t in np.linspace(0, 2 * math.pi, 145)
+    for py in (1.0, -1.0)  # top and bottom edge rays
 )
 print(json.dumps({"zemax_mag": float(abs(data.m)), "zemax_ih": float(largest)}))

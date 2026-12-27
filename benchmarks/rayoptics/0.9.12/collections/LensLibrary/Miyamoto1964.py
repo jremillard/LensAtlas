@@ -94,7 +94,7 @@ for angle in np.arange(0.0, 90.5, 2.0):  # follow the chief ray out to the edge
 
 largest = 0.0
 for angle in ANGLES:
-    for t in np.linspace(0, 2 * math.pi, 73):
+    for t in (math.pi / 2, -math.pi / 2):  # top and bottom edge rays
         uv = chiefs[angle]
         for r in np.linspace(0.1, 1.0, 10):
             found = aim(angle, r * stop_radius * np.array([math.cos(t), math.sin(t)]), uv)
@@ -102,6 +102,6 @@ for angle in ANGLES:
                 continue
             uv = found
             point = shoot(angle, uv)[-1][0]
-            largest = max(largest, math.hypot(point[0], point[1]))
+        largest = max(largest, math.hypot(point[0], point[1]))
 
 print(json.dumps({"zemax_f": float(abs(data.efl)), "zemax_bf": float(data.bfl), "zemax_ih": float(largest)}))

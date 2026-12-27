@@ -98,7 +98,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| zemax_h | largest distance of any ray from the center of surface 21, all fields and wavelengths, full aperture |  | 45.992255 | mm | 0.46 | zemax | echelle_spect_amici1_prescription.txt |
+| zemax_h | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of surface 21, all fields and wavelengths |  | 45.992255 | mm | 0.46 | zemax | echelle_spect_amici1_prescription.txt |
 
 ## Printed but not compared
 

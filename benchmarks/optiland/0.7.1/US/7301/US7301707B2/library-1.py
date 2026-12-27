@@ -121,9 +121,8 @@ for height in FIELDS:
 lens.wavelengths.add(WAVE, is_primary=True)
 lens.ray_tracer.set_aiming("robust")
 
-# Half diameter of the light: the largest ray height at each surface, over the pupil.
-radius, turn = np.meshgrid(np.linspace(0, 1, 51), np.linspace(0, 2 * np.pi, 361))
-px, py = (radius * np.cos(turn)).ravel(), (radius * np.sin(turn)).ravel()
+# Largest height at each surface of the chief ray and the rays at the edge of the stop.
+px, py = np.array([0.0, 0.0, 0.0, 1.0]), np.array([0.0, 1.0, -1.0, 0.0])
 half = np.zeros(len(ROWS) + 2)
 for height in FIELDS:
     lens.trace_generic(0, height / FIELDS[-1], px, py, WAVE)
@@ -149,5 +148,5 @@ out["magnification"] = abs(value(lens.paraxial.magnification()))
 out["sa"] = abs(float(real_focus - paraxial_focus))
 # Lateral magnification of an image in air: object slope over image slope.
 out["magnification_to_intermediate_image"] = float(u[0] / u[s])
-out["na_at_intermediate_image"] = abs(float(M[s]))
+out["na_at_intermediate_image"] = NA / abs(float(u[0] / u[s]))  # paraxial
 print(json.dumps(out))

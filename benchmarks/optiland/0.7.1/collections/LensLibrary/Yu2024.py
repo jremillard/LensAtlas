@@ -58,10 +58,11 @@ def value(x):
 focal = abs(value(lens.paraxial.f2()))
 n_image = value(SEAWATER.n(WAVES[0]))
 edge = lens.trace_generic(0, 0, 0, 1, WAVES[0])
+px, py = np.zeros(2), np.array([1.0, -1.0])  # top and bottom edge rays
 largest = 0.0
 for height in HEIGHTS:
     for w in WAVES:
-        rays = lens.trace(0, height / 3.0, w, 30, "hexapolar")
+        rays = lens.trace_generic(0, height / 3.0, px, py, w)
         ok = np.ravel(rays.i) > 0
         largest = max(largest, np.nanmax(np.hypot(rays.x, rays.y)[ok]))
 

@@ -57,12 +57,11 @@ largest = 0.0
 for height in FIELDS:
     start = np.array([0.0, height, 0.0])
     for wavelength in WAVELENGTHS:
-        for r in np.linspace(0.0, 1.0, 21):
-            for t in np.radians(np.linspace(-90, 90, 37)):
-                aim = np.array([r * math.cos(t) * pupil_radius, r * math.sin(t) * pupil_radius, distance])
-                direction = (aim - start) / np.linalg.norm(aim - start)
-                ray = trace.trace(lens, start, direction, wavelength)[0]
-                largest = max(largest, math.hypot(*ray[-1][0][:2]))
+        for py in (1.0, -1.0):  # top and bottom edge rays
+            aim = np.array([0.0, py * pupil_radius, distance])
+            direction = (aim - start) / np.linalg.norm(aim - start)
+            ray = trace.trace(lens, start, direction, wavelength)[0]
+            largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
 print(json.dumps({"bf": fod.img_dist, "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl,
                   "zemax_mag": abs(fod.m), "zemax_ih": largest}))
