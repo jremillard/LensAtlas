@@ -1,0 +1,91 @@
+# Miniature camera lens, 6 elements, 6.913 mm, f/2.4
+
+- lens: US9291798B2/example-10
+- source: US9291798B2
+- example: Example 10, TABLE-US-00010 in text.md
+- type: miniature camera lens
+- elements: 6
+- surfaces: even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 6.913
+- f_number: 2.4
+- half_field_deg: 41.4
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 6 elements and
+12 aspheric surfaces. The focal length is 6.913 mm at f/2.4, with a half field of 41.4 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.4 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | -0.15 | air | stop |
+| 2 | 5 | 1.092 | 1.5438 / 55.57 | element 1, asphere |
+| 3 | -12.801 | 0.288 | air | asphere |
+| 4 | 33.017 | 0.45 | 1.6355 / 23.91 | element 2, asphere |
+| 5 | 5.658 | 0.491 | air | asphere |
+| 6 | 7.463 | 0.976 | 1.5346 / 56.16 | element 3, asphere |
+| 7 | 12.272 | 0.551 | air | asphere |
+| 8 | -4.977 | 1.342 | 1.5346 / 56.16 | element 4, asphere |
+| 9 | -1.81 | 0.045 | air | asphere |
+| 10 | -197.213 | 0.8 | 1.6142 / 25.58 | element 5, asphere |
+| 11 | 7.294 | 0.451 | air | asphere |
+| 12 | 5.257 | 1.15 | 1.5346 / 56.16 | element 6, asphere |
+| 13 | 2.2 | 1 | air | asphere |
+| 14 | infinity | 0.3 | 1.564 / 51.3 |  |
+| 15 | infinity | 0.809 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | 0 | -4.597E-03 | -1.478E-03 | 1.482E-05 | -1.2E-04 | 0 | 0 | 0 |
+| 3 | 0 | -5.555E-03 | -2.588E-03 | -3.202E-04 | 7.228E-05 | 0 | 0 | 0 |
+| 4 | 0 | 5.888E-06 | -9.844E-05 | -1.061E-03 | 2.393E-04 | 0 | 0 | 0 |
+| 5 | 0 | -4.801E-03 | 3.145E-03 | -1.06E-03 | 1.384E-04 | 0 | 0 | 0 |
+| 6 | 0 | -1.949E-02 | 2.205E-03 | -3.529E-04 | 5.625E-05 | 0 | 0 | 0 |
+| 7 | 0 | -1.047E-02 | -2.179E-04 | 8.678E-05 | -8.72E-06 | 0 | 0 | 0 |
+| 8 | 0 | -7.814E-03 | 2.935E-03 | -2.505E-04 | 8.593E-06 | 0 | 0 | 0 |
+| 9 | -2.653 | -1.277E-02 | 1.553E-03 | -4.834E-05 | -7.511E-08 | 1.099E-06 | -1.634E-08 | 0 |
+| 10 | 0 | 1.231E-02 | -2.235E-03 | 1.591E-04 | -9.556E-06 | 2.849E-07 | 0 | 0 |
+| 11 | 0 | 1.336E-03 | -7.505E-04 | 3.66E-05 | -1.218E-06 | 5.111E-08 | -1.095E-09 | 0 |
+| 12 | 0 | -1.52E-02 | 8.498E-04 | -6.573E-05 | 4.344E-06 | -1.365E-07 | 1.428E-09 | 2.3E-12 |
+| 13 | -4.743 | -8.717E-03 | 7.948E-04 | -7.23E-05 | 4.07E-06 | -1.197E-07 | 1.422E-09 | 0 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 6.913 | mm | 0.0277 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.4 deg | 5.992 | mm | 0.12 | printed | TABLE-US-00010 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

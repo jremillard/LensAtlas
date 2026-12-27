@@ -1,0 +1,104 @@
+# Zoom lens, 9 elements, 10.3 to 29.1 mm, f/3.56
+
+- lens: US9939621B2/example-2
+- source: US9939621B2
+- example: Example 2, TABLE-US-00002 in text.md
+- type: zoom lens
+- elements: 9
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 10.3 to 29.1
+- f_number: 3.56
+- half_field_deg: 3.04
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
+manufacturing the zoom lens". It has 9 elements and 7 aspheric surfaces. The focal length is 10.3 to
+29.1 mm at f/3.56, with a half field of 3.04 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 10.3 | 3.56 | 3.042 | 18.251 | 1.6 | 5.176 | 13.304046 |
+| 2 | 18.72 | 3.56 | 3.042 | 7.166 | 6.619 | 7.408 | 13.307484 |
+| 3 | 29.1 | 3.56 | 3.042 | 2.405 | 12.046 | 10.576 | 13.315595 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 78.484 | 0.8 | 1.603 / 65.44 | element 1 |
+| 2 | 9.64 | 3.089 | air |  |
+| 3 | 240.283 | 1 | 1.623 / 58.163 | element 2, asphere |
+| 4 | 14.94 | 0.286 | air | asphere |
+| 5 | 11.133 | 2.3 | 2.001 / 25.455 | element 3 |
+| 6 | 15.568 | d6 | air |  |
+| 7 | 17.287 | 2.475 | 1.619 / 63.854 | element 4, asphere |
+| 8 | -11.064 | 0.8 | 1.648 / 33.723 | element 5 |
+| 9 | -29.967 | 1.5 | air |  |
+| 10 | infinity | 3.054 | air | stop |
+| 11 | 41.552 | 2.92 | 1.498 / 82.57 | element 6 |
+| 12 | -7.477 | 0.8 | 1.583 / 46.422 | element 7 |
+| 13 | -18.335 | d13 | air |  |
+| 14 | 63.143 | 0.8 | 1.623 / 58.163 | element 8, asphere |
+| 15 | 11.5 | d15 | air | asphere |
+| 16 | -29.401 | 2.9 | 1.583 / 59.46 | element 9, asphere |
+| 17 | -11.497 | d17 | air | asphere, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | 4.841E-06 | 3.023E-06 | -1.926E-08 | 0 |
+| 4 | 0 | -3.973E-06 | 3.373E-06 | -2.35E-09 | -2.653E-10 |
+| 7 | 0 | -7.145E-05 | -2.026E-07 | 1.193E-08 | 1.831E-10 |
+| 14 | 0 | 5.024E-04 | -1.733E-05 | 4.606E-07 | -1.011E-08 |
+| 15 | 0 | 7.291E-04 | -1.452E-05 | 1.487E-07 | 0 |
+| 16 | 0 | 1.438E-04 | 1.228E-06 | -4.055E-08 | 1.768E-10 |
+| 17 | 0 | 1.467E-04 | 1.368E-06 | -2.735E-08 | 5.125E-11 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 13.299 | mm | 0.0532 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 3.042 deg, position 1 | 8.19 | mm | 0.164 | printed | TABLE-US-00002 or the text next to it |
+| f_2 | focal length | position 2 | 18.72 | mm | 0.0749 | printed | TABLE-US-00002 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 13.299 | mm | 0.0532 | printed | TABLE-US-00002 or the text next to it |
+| f_3 | focal length | position 3 | 29.1 | mm | 0.116 | printed | TABLE-US-00002 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 13.299 | mm | 0.0532 | printed | TABLE-US-00002 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
+- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
+  (calculated 0.547221). The patent means something else, or the number was misread.

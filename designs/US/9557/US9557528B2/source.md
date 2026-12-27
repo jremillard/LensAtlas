@@ -1,0 +1,22 @@
+# Image pickup lens and image pickup device
+
+- source: US9557528B2
+- kind: patent
+- country: US
+- number: 9557528
+- inventor: Eigo Sano
+- owner: Konica Minolta, Inc.
+- published: 2017-01-31
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9557528)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)
+- [example-2](example-2/lens.md)
+- [example-4](example-4/lens.md)

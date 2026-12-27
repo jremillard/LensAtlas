@@ -1,0 +1,25 @@
+# Projection lens system having magnification changing function and projector
+
+- source: US9678412B2
+- kind: patent
+- country: US
+- number: 9678412
+- inventor: Yusuke Imai and others
+- owner: Konica Minolta, Inc.
+- published: 2017-06-13
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9678412)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)
+- [example-4](example-4/lens.md)
+- [example-5](example-5/lens.md)
+- [example-6](example-6/lens.md)
+- [example-7](example-7/lens.md)
+- [example-8](example-8/lens.md)

@@ -1,0 +1,89 @@
+# Miniature camera lens, 5 elements, 2.9 mm
+
+- lens: US9703077B2/embodiment-3
+- source: US9703077B2
+- example: Embodiment 3, TABLE-US-00007 in text.md
+- type: miniature camera lens
+- elements: 5
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 2.9
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
+image capturing system". It has 5 elements and 7 aspheric surfaces. The focal length is 2.9 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
+
+## System
+
+- Object at infinity.
+- Stop: surface 5.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -461.325 | 1.168874 | 1.622769 / 63.4774 | element 1 |
+| 2 | 4.73832 | 11.7509 | air |  |
+| 3 | 6.48606 | 1.392589 | 1.565 / 58 | element 2, asphere |
+| 4 | -7.32845 | 0 | air | asphere |
+| 5 | infinity | 2.862129 | air | stop |
+| 6 | -7.36883 | 1.229507 | 1.644774 / 21.6279 | element 3, asphere |
+| 7 | 5.02923 | 0.274878 | air | asphere |
+| 8 | 8.73381 | 3.467115 | 1.552112 / 57.7131 | element 4, asphere |
+| 9 | -2.98445 | 0.05 | air | asphere |
+| 10 | 22.51061 | 1.191578 | 1.565 / 58 | element 5, asphere |
+| 11 | 93.14021 | 0.5 | air |  |
+| 12 | infinity | 0.7 | 1.517 / 64.13 |  |
+| 13 | infinity | 2.615702 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -0.860523 | -8.56365E-04 | 6.95466E-06 | 1.92675E-07 | -3.99809E-08 |
+| 4 | -2.978028 | 1.10979E-03 | -4.75809E-06 | 1.1131E-06 | -9.16243E-07 |
+| 6 | -13.511312 | -2.76312E-03 | 4.99809E-04 | -9.45992E-05 | 8.93289E-06 |
+| 7 | 0.437916 | -1.36797E-02 | 1.77065E-04 | 2.49097E-04 | -3.63432E-05 |
+| 8 | -1.22425 | -1.32437E-02 | 5.77848E-04 | 3.3831E-05 | -4.12721E-06 |
+| 9 | -2.105682 | -7.34351E-04 | -6.7579E-04 | 9.35561E-05 | -4.62981E-06 |
+| 10 | -1.666697 | 3.51652E-03 | -1.12313E-04 | 1.27819E-05 | -7.18537E-07 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 2.89959 | mm | 0.0116 | printed | TABLE-US-00007 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | -7.5239 | mm | 0.0602 | printed | TABLE-US-00007 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | 6.31991 | mm | 0.0506 | printed | TABLE-US-00007 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | -4.46251 | mm | 0.0357 | printed | TABLE-US-00007 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | 4.50274 | mm | 0.036 | printed | TABLE-US-00007 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | 52.222 | mm | 0.418 | printed | TABLE-US-00007 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

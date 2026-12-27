@@ -1,0 +1,23 @@
+# Zoom lens system, interchangeable lens apparatus and camera system
+
+- source: US9398201B2
+- kind: patent
+- country: US
+- number: 9398201
+- inventor: Takuya Imaoka
+- owner: PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD.
+- published: 2016-07-19
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9398201)
+
+## Lenses in this file
+
+- [embodiment-5](embodiment-5/lens.md)
+- [embodiment-6](embodiment-6/lens.md)
+- [embodiment-7](embodiment-7/lens.md)
+- [embodiment-8](embodiment-8/lens.md)

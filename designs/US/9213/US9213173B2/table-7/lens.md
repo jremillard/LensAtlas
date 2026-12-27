@@ -1,0 +1,95 @@
+# Zoom lens, 13 elements, 82.4 to 156 mm, f/4.6
+
+- lens: US9213173B2/table-7
+- source: US9213173B2
+- example: Table 7, TABLE-US-00007 in text.md
+- type: zoom lens
+- elements: 13
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 82.4 to 156
+- f_number: 4.6
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by RICOH IMAGING COMPANY, LTD. from the patent "Zoom lens system". It has 13 elements
+with spherical surfaces only. The focal length is 82.4 to 156 mm at f/4.6. The table gives 3
+positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d23 |
+|---|---|---|---|---|---|---|---|
+| 1 | 82.4 | 4.6 | not given | 75.38 | 5 | 34.42 | 86.968644 |
+| 2 | 105 | 4.6 | not given | 43.63 | 10.69 | 28.72 | 92.671561 |
+| 3 | 156 | 4.6 | not given | 7.41 | 22.97 | 16.45 | 104.932065 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 72.454 | 2.5 | 1.6968 / 55.5 | element 1 |
+| 2 | 42.058 | 10.67 | air |  |
+| 3 | -547.949 | 2.5 | 1.60311 / 60.7 | element 2 |
+| 4 | 124.689 | 1.13 | air |  |
+| 5 | 54.858 | 5.88 | 1.80518 / 25.4 | element 3 |
+| 6 | 79.855 | d6 | air |  |
+| 7 | 220.609 | 7.13 | 1.8044 / 39.6 | element 4 |
+| 8 | -46.37 | 2 | 1.80518 / 25.5 | element 5 |
+| 9 | -245.85 | 0.1 | air |  |
+| 10 | 59.262 | 4.5 | 1.744 / 44.9 | element 6 |
+| 11 | 246.738 | 3.93 | air |  |
+| 12 | 114.143 | 2 | 1.54072 / 47.2 | element 7 |
+| 13 | 21.44 | 11.3 | 1.497 / 81.6 | element 8 |
+| 14 | 99.781 | d14 | air |  |
+| 15 | infinity | 2.4 | air | stop |
+| 16 | -73.502 | 3.92 | 1.85026 / 32.3 | element 9 |
+| 17 | -34.368 | 2 | 1.62299 / 58.2 | element 10 |
+| 18 | 70.209 | d18 | air |  |
+| 19 | -153.438 | 4.7 | 1.497 / 81.6 | element 11 |
+| 20 | -52.229 | 0.1 | air |  |
+| 21 | 79.355 | 7.5 | 1.48749 / 70.2 | element 12 |
+| 22 | -50.297 | 2 | 1.816 / 46.6 | element 13 |
+| 23 | -230.428 | d23 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 82.4 | mm | 0.33 | printed | TABLE-US-00007 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 86.98 | mm | 0.348 | printed | TABLE-US-00007 or the text next to it |
+| f_2 | focal length | position 2 | 105 | mm | 0.42 | printed | TABLE-US-00007 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 92.67 | mm | 0.371 | printed | TABLE-US-00007 or the text next to it |
+| f_3 | focal length | position 3 | 156 | mm | 0.624 | printed | TABLE-US-00007 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 104.95 | mm | 0.42 | printed | TABLE-US-00007 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

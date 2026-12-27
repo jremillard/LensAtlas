@@ -1,0 +1,101 @@
+# Zoom lens, 15 elements, 15.3 to 45 mm, f/2.9
+
+- lens: US9696530B2/table-1
+- source: US9696530B2
+- example: Table 1, TABLE-US-00001 in text.md
+- type: zoom lens
+- elements: 15
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 15.3 to 45
+- f_number: 2.9
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by RICOH IMAGING COMPANY, LTD. from the patent "Zoom lens system". It has 15 elements
+with spherical surfaces only. The focal length is 15.3 to 45 mm at f/2.9. The table gives 3
+positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d14 | d18 | d29 |
+|---|---|---|---|---|---|---|---|
+| 1 | 15.3 | 2.9 | not given | 1.4 | 14.214 | 3.694 | 1.11087 |
+| 2 | 28 | 2.8 | not given | 8.361 | 8.215 | 2.731 | 1.111403 |
+| 3 | 45 | 2.9 | not given | 11.12 | 0.786 | 7.401 | 1.111725 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 46.48 | 1 | 1.80691 / 42.2 | element 1 |
+| 2 | 18.884 | 3.317 | 1.48749 / 70.2 | element 2 |
+| 3 | 48.011 | 0.2 | air |  |
+| 4 | 23.834 | 3.752 | 1.497 / 81.6 | element 3 |
+| 5 | -231.525 | 4 | air |  |
+| 6 | 24.55 | 2.587 | 1.497 / 81.6 | element 4 |
+| 7 | 708.256 | d7 | air |  |
+| 8 | -49.075 | 0.8 | 1.804 / 44.9 | element 5 |
+| 9 | 11.341 | 1.712 | air |  |
+| 10 | -23.633 | 0.8 | 1.48749 / 70.2 | element 6 |
+| 11 | 12.098 | 1.561 | 1.84666 / 23.8 | element 7 |
+| 12 | 74.468 | 0.582 | air |  |
+| 13 | -70.915 | 0.75 | 1.72916 / 54.7 | element 8 |
+| 14 | -128.66 | d14 | air |  |
+| 15 | infinity | 1 | air | stop |
+| 16 | 36.685 | 2.511 | 1.65005 / 51.3 | element 9 |
+| 17 | -10.1 | 0.75 | 1.80518 / 25.4 | element 10 |
+| 18 | -23.483 | d18 | air |  |
+| 19 | 29.337 | 1.216 | 1.7725 / 49.6 | element 11 |
+| 20 | 87.33 | 0.25 | air |  |
+| 21 | 7.965 | 2.85 | 1.497 / 81.6 | element 12 |
+| 22 | -728.652 | 0.75 | 1.65844 / 50.9 | element 13 |
+| 23 | 9.409 | 6.196 | air |  |
+| 24 | 28.374 | 1.85 | 1.60562 / 43.7 | element 14 |
+| 25 | -11.812 | 1.091 | air |  |
+| 26 | -7.633 | 0.8 | 1.801 / 35 | element 15 |
+| 27 | -27.98 | 8.2 | air |  |
+| 28 | infinity | 1.05 | 1.51633 / 64.1 |  |
+| 29 | infinity | d29 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 15.3 | mm | 0.0612 | printed | TABLE-US-00001 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.11 | mm | 0.00765 | printed | TABLE-US-00001 or the text next to it |
+| f_2 | focal length | position 2 | 28 | mm | 0.112 | printed | TABLE-US-00001 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.11 | mm | 0.014 | printed | TABLE-US-00001 or the text next to it |
+| f_3 | focal length | position 3 | 45 | mm | 0.18 | printed | TABLE-US-00001 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.11 | mm | 0.0225 | printed | TABLE-US-00001 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
