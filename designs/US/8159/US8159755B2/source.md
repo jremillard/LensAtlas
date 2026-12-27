@@ -1,0 +1,21 @@
+# Zoom lens and image pickup apparatus using the same
+
+- source: US8159755B2
+- kind: patent
+- country: US
+- number: 8159755
+- inventor: Masahiro Katakura
+- owner: Olympus Imaging Corp.
+- published: 2012-04-17
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8159755)
+
+## Lenses in this file
+
+- [example-4](example-4/lens.md)
+- [example-5](example-5/lens.md)

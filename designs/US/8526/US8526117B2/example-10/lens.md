@@ -1,0 +1,108 @@
+# Zoom lens, 14 elements, 5.01 to 100.05 mm, f/1.85 to 3.5
+
+- lens: US8526117B2/example-10
+- source: US8526117B2
+- example: Numerical Example 10, TABLE-US-00010 in text.md
+- type: zoom lens
+- elements: 14
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 5.01 to 100.05
+- f_number: 1.85 to 3.5
+- half_field_deg: 34.72 to 1.99
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus equipped
+with zoom lens". It has 14 elements and 3 aspheric surfaces. The focal length is 5.01 to 100.05 mm
+at f/1.85 to 3.5, with a half field of 34.72 to 1.99 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d20 | d23 | d26 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 5.01 | 1.85 | 34.72 | 1.11 | 31.34 | 29.66 | 3.55 | 4.2 | 7.3 |
+| 2 | 28.03 | 3.07 | 7.06 | 22.49 | 9.96 | 15.55 | 17.66 | 4.76 | 1.92 |
+| 3 | 100.05 | 3.5 | 1.99 | 30 | 2.45 | 2.5 | 30.71 | 7.19 | 3.4 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 81.746 | 1.3 | 1.99449 / 25.9 | element 1 |
+| 2 | 39.938 | 6.88 | 1.72201 / 54.9 | element 2 |
+| 3 | 666.31 | 0.15 | air |  |
+| 4 | 37.594 | 5.7 | 1.72849 / 54.7 | element 3 |
+| 5 | 122.752 | d5 | air |  |
+| 6 | 109.949 | 0.9 | 1.81209 / 40.2 | element 4 |
+| 7 | 11.262 | 4.13 | air |  |
+| 8 | -571.7 | 4 | 1.68226 / 56.4 | element 5 |
+| 9 | 32.224 | 3.01 | air |  |
+| 10 | -20.124 | 0.43 | 1.70971 / 55.4 | element 6 |
+| 11 | 130.05 | 0.15 | air |  |
+| 12 | 46 | 2.43 | 1.94595 / 18 | element 7 |
+| 13 | -66.407 | d13 | air |  |
+| 14 | infinity | d14 | air | stop |
+| 15 | 16.616 | 4.13 | 1.48749 / 70.4 | element 8, asphere |
+| 16 | -81.195 | 8.36 | air | asphere |
+| 17 | 20.867 | 0.8 | 1.82118 / 24.8 | element 9 |
+| 18 | 11.026 | 1 | air |  |
+| 19 | 12.283 | 5.51 | 1.48749 / 70.4 | element 10 |
+| 20 | -58.839 | d20 | air |  |
+| 21 | -58.485 | 0.87 | 1.84666 / 23.8 | element 11 |
+| 22 | -31.732 | 1 | 1.58313 / 59.4 | element 12 |
+| 23 | 13.983 | d23 | air | asphere |
+| 24 | 18.347 | 4.31 | 1.6968 / 55.5 | element 13 |
+| 25 | -12.215 | 0.8 | 1.84666 / 23.8 | element 14 |
+| 26 | -21.949 | d26 | air |  |
+| 27 | infinity | 1.94 | 1.51633 / 64.1 |  |
+| 28 | infinity | 1.99 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 15 | 0.0648279 | -1.28952E-05 | 6.60944E-09 | -7.46413E-11 |
+| 16 | 0 | 2.32717E-05 | 2.26643E-08 | 0 |
+| 23 | 0 | 4.65118E-05 | 3.72789E-08 | 0 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 5.01 | mm | 0.02 | printed | TABLE-US-00010 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.99 | mm | 0.00796 | printed | TABLE-US-00010 or the text next to it |
+| f_2 | focal length | position 2 | 28.03 | mm | 0.112 | printed | TABLE-US-00010 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.99 | mm | 0.014 | printed | TABLE-US-00010 or the text next to it |
+| f_3 | focal length | position 3 | 100.05 | mm | 0.4 | printed | TABLE-US-00010 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.99 | mm | 0.05 | printed | TABLE-US-00010 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

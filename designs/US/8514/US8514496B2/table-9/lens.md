@@ -1,0 +1,105 @@
+# Zoom lens, 14 elements, 18.6 to 131.33 mm, f/3.6 to 5.78
+
+- lens: US8514496B2/table-9
+- source: US8514496B2
+- example: Table 9, TABLE-US-00009 in text.md
+- type: zoom lens
+- elements: 14
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 18.6 to 131.33
+- f_number: 3.6 to 5.78
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Pentax Ricoh Imaging Company, Ltd. from the patent "High zoom-ratio zoom lens
+system". It has 14 elements and 2 aspheric surfaces. The focal length is 18.6 to 131.33 mm at f/3.6
+to 5.78. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d14 | d21 | d26 |
+|---|---|---|---|---|---|---|---|
+| 1 | 18.6 | 3.6 | not given | 2.372 | 19 | 7.454 | 37.374446 |
+| 2 | 70.11 | 5.16 | not given | 32.527 | 6.648 | 2.491 | 60.519224 |
+| 3 | 131.33 | 5.78 | not given | 43.211 | 1.94 | 2 | 69.72787 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 135.134 | 1.8 | 1.84666 / 23.8 | element 1 |
+| 2 | 60.679 | 7.825 | 1.5168 / 64.2 | element 2 |
+| 3 | -424.986 | 0.173 | air |  |
+| 4 | 49.779 | 5.037 | 1.7725 / 49.6 | element 3 |
+| 5 | 145.81 | d5 | air |  |
+| 6 | 731.924 | 0.2 | 1.52972 / 42.7 | element 4, asphere |
+| 7 | 154.345 | 1.25 | 1.83481 / 42.7 | element 5 |
+| 8 | 12.411 | 5.501 | air |  |
+| 9 | -37.96 | 1.226 | 1.83481 / 42.7 | element 6 |
+| 10 | 49 | 0.5 | air |  |
+| 11 | 29.3 | 3.681 | 1.84666 / 23.8 | element 7 |
+| 12 | -29.3 | 0.692 | air |  |
+| 13 | -19.578 | 1.25 | 1.7725 / 49.6 | element 8 |
+| 14 | -114.254 | d14 | air |  |
+| 15 | infinity | 0.7 | air | stop |
+| 16 | 57.277 | 2.29 | 1.48749 / 70.4 | element 9 |
+| 17 | -57.277 | 0.5 | air |  |
+| 18 | 25.498 | 3.367 | 1.48749 / 70.4 | element 10 |
+| 19 | -104.456 | 0.549 | air |  |
+| 20 | -39.128 | 1.3 | 1.70154 / 41.2 | element 11 |
+| 21 | 258.781 | d21 | air |  |
+| 22 | 19.875 | 5.396 | 1.497 / 81.6 | element 12 |
+| 23 | -43.551 | 2.009 | air |  |
+| 24 | -143.308 | 1.5 | 1.8044 / 39.6 | element 13 |
+| 25 | 15.843 | 5 | 1.58913 / 61.2 | element 14 |
+| 26 | -139.484 | d26 | air | asphere, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 6 | 0 | 3.139E-05 | -1.027E-07 | 3.042E-10 |
+| 26 | 0 | 5.093E-05 | 1.846E-07 | 5.705E-10 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 18.6 | mm | 0.0744 | printed | TABLE-US-00009 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.372 | mm | 0.149 | printed | TABLE-US-00009 or the text next to it |
+| f_2 | focal length | position 2 | 70.11 | mm | 0.28 | printed | TABLE-US-00009 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 60.51 | mm | 0.242 | printed | TABLE-US-00009 or the text next to it |
+| f_3 | focal length | position 3 | 131.33 | mm | 0.525 | printed | TABLE-US-00009 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 69.715 | mm | 0.279 | printed | TABLE-US-00009 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

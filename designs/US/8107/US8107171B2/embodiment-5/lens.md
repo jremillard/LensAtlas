@@ -1,0 +1,105 @@
+# Zoom lens, 12 elements, 5 to 68.25 mm, f/2.81 to 6.09
+
+- lens: US8107171B2/embodiment-5
+- source: US8107171B2
+- example: Numerical Embodiment 5, TABLE-US-00005 in text.md
+- type: zoom lens
+- elements: 12
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 5 to 68.25
+- f_number: 2.81 to 6.09
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
+including the same". It has 12 elements and 3 aspheric surfaces. The focal length is 5 to 68.25 mm
+at f/2.81 to 6.09. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d20 | d23 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5 | 2.81 | not given | 0.77 | 15.75 | 0.9 | 0.97 | 8.66 |
+| 2 | 19.47 | 4.43 | not given | 10.33 | 3.45 | 3.05 | 3.81 | 16.16 |
+| 3 | 68.25 | 6.09 | not given | 23.12 | 0.67 | 5.01 | 22.48 | 8.85 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 46.098 | 0.9 | 1.84666 / 23.9 | element 1 |
+| 2 | 28.596 | 2.5 | 1.497 / 81.5 | element 2 |
+| 3 | 863.149 | 0.2 | air |  |
+| 4 | 29.894 | 1.95 | 1.6968 / 55.5 | element 3 |
+| 5 | 179.501 | d5 | air |  |
+| 6 | 657.168 | 1 | 1.85135 / 40.1 | element 4 |
+| 7 | 5.851 | 2.49 | air | asphere |
+| 8 | -24.233 | 0.6 | 1.804 / 46.6 | element 5 |
+| 9 | 18.877 | 0.2 | air |  |
+| 10 | 10.867 | 1.4 | 1.94595 / 18 | element 6 |
+| 11 | 47.319 | d11 | air |  |
+| 12 | 8.081 | 1.4 | 1.58313 / 59.4 | element 7, asphere |
+| 13 | -64.258 | 0.92 | air | asphere |
+| 14 | infinity | 1.48 | air | stop |
+| 15 | 14.608 | 0.6 | 1.94595 / 18 | element 8 |
+| 16 | 7.956 | 0.47 | air |  |
+| 17 | 32.856 | 1.45 | 1.60311 / 60.6 | element 9 |
+| 18 | -10.086 | d18 | air |  |
+| 19 | -25.588 | 0.5 | 1.5924 / 68.3 | element 10 |
+| 20 | 33.781 | d20 | air |  |
+| 21 | 17.34 | 2 | 1.6968 / 55.5 | element 11 |
+| 22 | -56.56 | 0.6 | 1.76182 / 26.5 | element 12 |
+| 23 | -385.476 | d23 | air |  |
+| 24 | infinity | 0.8 | 1.51633 / 64.1 |  |
+| 25 | infinity | 0.4 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 7 | -1.05658 | 7.06913E-04 | 2.3977E-05 | -8.48244E-07 | 4.56287E-08 |
+| 12 | -2.03441 | 1.3342E-04 | -6.93158E-06 | 2.29951E-06 | -1.67742E-07 |
+| 13 | 107.246 | 1.3584E-04 | -4.17686E-06 | 2.16787E-06 | -1.60151E-07 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 9.58 | mm | 0.0383 | printed | TABLE-US-00005 or the text next to it |
+| f_2 | focal length | position 2 | 19.47 | mm | 0.0779 | printed | TABLE-US-00005 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 17.09 | mm | 0.0684 | printed | TABLE-US-00005 or the text next to it |
+| f_3 | focal length | position 3 | 68.25 | mm | 0.273 | printed | TABLE-US-00005 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 9.77 | mm | 0.0391 | printed | TABLE-US-00005 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

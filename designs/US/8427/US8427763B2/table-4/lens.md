@@ -1,0 +1,82 @@
+# Camera lens, 9 elements, 32 mm
+
+- lens: US8427763B2/table-4
+- source: US8427763B2
+- example: Table 4, TABLE-US-00004 in text.md
+- type: camera lens
+- elements: 9
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 32
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Nikon Corporation from the patent "Lens system, optical device with lens system,
+and method of manufacturing lens system". It has 9 elements with spherical surfaces only. The focal
+length is 32 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 9.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 37 | 3.53 | 1.5924 / 68.36 | element 1 |
+| 2 | 234.8452 | 0.1 | air |  |
+| 3 | 24.4487 | 3.93 | 1.5924 / 68.36 | element 2 |
+| 4 | 79.8238 | 0.1 | air |  |
+| 5 | 19.5757 | 5.63 | 1.816 / 46.62 | element 3 |
+| 6 | 19.2626 | 1.57 | air |  |
+| 7 | 48.1037 | 0.8 | 1.6727 / 32.1 | element 4 |
+| 8 | 10.9088 | 4.05 | air |  |
+| 9 | infinity | 4.23 | air | stop |
+| 10 | -12.2741 | 0.8 | 1.6989 / 30.13 | element 5 |
+| 11 | 59.2157 | 5.08 | 1.883 / 40.76 | element 6 |
+| 12 | -19.1818 | 0.1 | air |  |
+| 13 | -122.251 | 2.09 | 1.755 / 52.32 | element 7 |
+| 14 | -42.578 | 0.1 | air |  |
+| 15 | 38.5205 | 4.67 | 1.883 / 40.76 | element 8 |
+| 16 | -25.0706 | 4.03 | 1.7618 / 26.52 | element 9 |
+| 17 | -223.277 | 7.59 | air |  |
+| 18 | infinity | 1 | 1.5168 / 64.1 |  |
+| 19 | infinity | 1.5 | air |  |
+| 20 | infinity | 1.87 | 1.5168 / 64.1 |  |
+| 21 | infinity | 0.4 | air |  |
+| 22 | infinity | 0.7 | 1.5168 / 64.1 |  |
+| 23 | infinity | 0.5 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 32 | mm | 0.128 | printed | TABLE-US-00004 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

@@ -1,0 +1,72 @@
+# Camera lens, 6 elements, 16.34 mm
+
+- lens: US8223245B2/example-2
+- source: US8223245B2
+- example: Example 2, TABLE-US-00003 in text.md
+- type: camera lens
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 16.34
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Fujifilm Corporation from the patent "Imaging lens and image pickup apparatus". It
+has 6 elements with spherical surfaces only. The focal length is 16.34 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 8.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 20.522 | 2 | 1.834 / 37.2 | element 1 |
+| 2 | 12.967 | 4.5 | air |  |
+| 3 | 17.188 | 3.8 | 1.788 / 41.4 | element 2 |
+| 4 | -115.139 | 0.2 | air |  |
+| 5 | 8.45 | 4.01 | 1.883 / 40.8 | element 3 |
+| 6 | 15.983 | 0.8 | air |  |
+| 7 | 25.492 | 1.5 | 1.92286 / 18.9 | element 4 |
+| 8 | 4.907 | 1 | air | stop |
+| 9 | infinity | 0.35 | air |  |
+| 10 | 21.074 | 1.26 | 1.92286 / 18.9 | element 5 |
+| 11 | 13.212 | 2 | air |  |
+| 12 | 11.854 | 2.51 | 1.883 / 40.8 | element 6 |
+| 13 | -20.201 | 6.120066 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 16.34 | mm | 0.0654 | printed | TABLE-US-00003 or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 6.13 | mm | 0.0245 | printed | TABLE-US-00003 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

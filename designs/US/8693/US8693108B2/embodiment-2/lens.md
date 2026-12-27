@@ -1,0 +1,92 @@
+# Miniature camera lens, 5 elements, 2.92 mm, f/2.08
+
+- lens: US8693108B2/embodiment-2
+- source: US8693108B2
+- example: Embodiment 2, TABLE-US-00003 in text.md
+- type: miniature camera lens
+- elements: 5
+- surfaces: even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 2.92
+- f_number: 2.08
+- half_field_deg: 37.4
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by Largan Precision Co., Ltd. from the patent "Image capturing lens system".
+It has 5 elements and 10 aspheric surfaces. The focal length is 2.92 mm at f/2.08, with a half field
+of 37.4 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.4 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | -0.136 | air | stop |
+| 2 | 1.471 | 0.484 | 1.544 / 55.9 | element 1, asphere |
+| 3 | 35.356 | 0.285 | air | asphere |
+| 4 | -1.425 | 0.23 | 1.64 / 23.3 | element 2, asphere |
+| 5 | -4.624 | 0.071 | air | asphere |
+| 6 | 2.655 | 0.321 | 1.544 / 55.9 | element 3, asphere |
+| 7 | -9.444 | 0.3 | air | asphere |
+| 8 | -1.133 | 0.45 | 1.544 / 55.9 | element 4, asphere |
+| 9 | -0.634 | 0.05 | air | asphere |
+| 10 | 1.796 | 0.342 | 1.535 / 56.3 | element 5, asphere |
+| 11 | 0.609 | 0.5 | air | asphere |
+| 12 | infinity | 0.21 | 1.517 / 64.2 |  |
+| 13 | infinity | 0.642 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 2 | -1.4795 | 1.3954E-02 | 2.2496E-01 | -1.527E+00 | 3.6974E+00 | -4.6201E+00 | 1.3267E+00 |
+| 3 | -1 | -1.1108E-01 | -3.404E-01 | 5.3692E-01 | -1.7508E+00 | 2.1962E+00 | -1.1185E+00 |
+| 4 | -1.0367 | 2.2347E-02 | -3.1267E-01 | 2.9925E-01 | 9.7336E-02 | 7.3122E-01 | -7.7139E-01 |
+| 5 | 11.107 | -1.2983E-01 | 4.8557E-01 | -5.6711E-01 | -3.1607E-01 | 1.7481E+00 | -1.2315E+00 |
+| 6 | -37.237 | -1.9839E-01 | 4.8043E-01 | -1.8548E+00 | 4.4602E+00 | -7.1276E+00 | 4.1872E+00 |
+| 7 | -19.907 | -1.2848E-01 | -3.6178E-01 | 1.2863E+00 | -1.8517E+00 | 8.8016E-01 | 6.6497E-02 |
+| 8 | -1.055 | -4.7791E-03 | -3.9352E-01 | 5.1041E-01 | 9.5223E-01 | -1.4846E+00 | 5.2086E-01 |
+| 9 | -3.8373 | -3.801E-01 | 5.6431E-01 | -9.592E-01 | 1.3929E+00 | -9.0378E-01 | 2.0452E-01 |
+| 10 | -13.665 | -1.5953E-01 | -1.6503E-02 | 9.1567E-02 | -8.5623E-02 | 3.2391E-02 | -4.3934E-03 |
+| 11 | -5.0963 | -1.8372E-01 | 1.2977E-01 | -8.3267E-02 | 3.2467E-02 | -7.1878E-03 | 6.6487E-04 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 2.92 | mm | 0.0117 | printed | TABLE-US-00003 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 2.81 | mm | 0.0225 | printed | TABLE-US-00003 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | -3.31 | mm | 0.0265 | printed | TABLE-US-00003 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 3.84 | mm | 0.0307 | printed | TABLE-US-00003 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | 2.01 | mm | 0.0161 | printed | TABLE-US-00003 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -1.92 | mm | 0.0154 | printed | TABLE-US-00003 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

@@ -1,0 +1,25 @@
+# Objective optical system
+
+- source: US8767307B2
+- kind: patent
+- country: US
+- number: 8767307
+- inventor: Minoru Nakamura and others
+- owner: Olympus Medical Systems Corp.
+- published: 2014-07-01
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8767307)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [table-6](table-6/lens.md)
+- [table-7](table-7/lens.md)
+- [table-8](table-8/lens.md)
+- [table-9](table-9/lens.md)
+- [table-10](table-10/lens.md)
