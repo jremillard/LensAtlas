@@ -11,9 +11,15 @@ The two goals:
 2. **A test of open source optics packages.** Real lenses with published results show where a
    package is right and where it is not. Results are kept for every package and version.
 
-This is a first test run with ten lenses, chosen to be as different as possible.
+There are more than 13,000 lenses from more than 3,000 US patents.
+[catalog/designs.csv](catalog/designs.csv) lists all of them with their main data, so start there to
+find a lens by type, focal length, F-number, field or owner.
 
-## Lenses
+The first ten were chosen to be as different as possible, and were read by an AI together with the
+plots in the source. Most of the others were read by a program and checked by calculation, which
+their header says (`reading: program`).
+
+## The first ten lenses
 
 | lens | source | what it tests |
 |---|---|---|
@@ -27,8 +33,6 @@ This is a first test run with ten lenses, chosen to be as different as possible.
 | [Three-element infrared lens](designs/US/5251/US5251063A/table-1/lens.md) | US 5,251,063, 1993 | Strehl ratio and MTF |
 | [Anamorphic cinema projection lens](designs/US/6310/US6310731B1/table-1/lens.md) | US 6,310,731, 2001 | cylinders |
 | [Phone lens with a curved image](designs/papers/2023/10.3390_mi15010064/table-1/lens.md) | Micromachines 15, 64, 2023 | exact ray angles, curved image |
-
-[catalog/designs.csv](catalog/designs.csv) lists them with their main data.
 
 ## Results
 
@@ -46,11 +50,22 @@ pages give the reason for each.
 - `designs/`: the lenses. [FORMAT.md](FORMAT.md) describes the files.
 - `benchmarks/`: a model of each lens for each package version, with its results.
   [INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to add a package or a version.
-- `tools/`: a format checker, which also writes the catalog.
+- `tools/`: a format checker, which also writes the catalog, a check of the focal lengths, and the
+  program that wrote the lens files of the patents that were read by program.
 
 ```
 python tools/check_format.py
+python tools/check_first_order.py
 python benchmarks/run.py optiland 0.7.1
+```
+
+The patent texts make the repository large. To get only the lens files, use a sparse checkout:
+
+```
+git clone --filter=blob:none --no-checkout https://github.com/jremillard/lensatlas
+cd lensatlas
+git sparse-checkout set --no-cone '/*' '!text.md' '!figures/'
+git checkout
 ```
 
 The lens files and models are written by an AI assistant from the sources, and not yet reviewed by

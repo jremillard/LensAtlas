@@ -13,6 +13,7 @@
 - numerical_aperture: 0.5
 - object_field_mm: 104 x 8
 - wavelength_um: 0.0135
+- reading: AI
 
 ## Description
 

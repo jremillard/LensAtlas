@@ -10,7 +10,7 @@ from atlas import ROOT, expected, header, lens_files, lens_id, section, tables
 
 LENS_KEYS = [
     "lens", "source", "example", "type", "elements", "surfaces", "materials", "configurations",
-    "object", "wavelength_um",
+    "object", "wavelength_um", "reading",
 ]  # fmt: skip
 OPTIONAL_KEYS = [
     "focal_length_mm", "f_number", "half_field_deg", "magnification", "numerical_aperture",
@@ -33,6 +33,8 @@ def check_lens(path):
             yield f"header has no {key}"
     for key in head.keys() - set(LENS_KEYS) - set(OPTIONAL_KEYS):
         yield f"unknown header key {key}"
+    if head.get("reading") not in ("program", "AI", "person"):
+        yield f"reading is {head.get('reading')}"
     folder = "/".join(lens_id(path).split("/")[-2:])
     if head.get("lens") != folder:
         yield f"lens is {head.get('lens')}, the folder is {folder}"

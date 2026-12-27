@@ -13,6 +13,7 @@
 - f_number: 2.7
 - half_field_deg: 32
 - wavelength_um: 0.5876
+- reading: AI
 
 ## Description
 

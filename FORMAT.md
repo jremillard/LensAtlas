@@ -32,8 +32,8 @@ designs/papers/2023/10.3390_mi15010064/
 ## source.md
 
 A title, then a list of `- key: value` lines. Needed: `source`, `kind` (patent or paper), `published`,
-`language`, `text`, `rights`. Patents also have `country`, `number`, `inventor`, `owner` and
-`filed`. Links, figures and a list of the lenses follow.
+`language`, `text`, `rights`. Patents also have `country`, `number`, `inventor`, `owner` and, if
+known, `filed`. Links, figures and a list of the lenses follow.
 
 ## lens.md
 
@@ -53,6 +53,13 @@ A title, then a list of `- key: value` lines.
 | configurations | number of zoom or focus positions |
 | object | infinity or finite |
 | wavelength_um | wavelengths |
+| reading | who took the numbers from the source: `program`, `AI` or `person` |
+
+Most lenses have `reading: program`. `tools/import_patents.py` wrote those files from patent tables
+that a program had read. It accepts a table only if the printed focal length and at least one other
+printed number follow from it. No person or AI read these files one by one. Their descriptions are
+made from the data, plots are not used, and the PDF is linked but has no hash.
+`python tools/check_first_order.py` recalculates their focal lengths from the tables.
 
 If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 `numerical_aperture`, `object_field_mm`.
@@ -95,3 +102,6 @@ The tolerance is set before any package is run:
 
 A tolerance is never changed because a package misses it. If a first run shows that the source was
 misread, the definition can be corrected, but the notes must say so.
+
+A printed value stays in the table even if it seems to be wrong. The notes then name it as doubtful
+and say why.
