@@ -1,10 +1,11 @@
-"""Writes source.md, text.md and lens.md from patents that were read by program.
+"""Writes source.md, text.md, lens.md and catalog/examined.csv from patents read by program.
 
     python tools/import_patents.py <LensLibrary checkout> <folder with patent texts>
 
 The lens tables come from ``benchmarks/bulk`` on the branch ``optiland-files`` of
 https://github.com/jremillard/LensLibrary, which has the program that reads them. The texts are the
-gzipped records of the US patent office's full-text search. A lens.md that exists is left alone.
+gzipped records of the US patent office's full-text search. A lens.md that exists is left alone, and so
+are lenses that catalog/same_lenses.csv leaves out because another source has them.
 """
 
 import argparse
@@ -14,13 +15,14 @@ import html
 import json
 import re
 import textwrap
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from decimal import Decimal
 from functools import partial
 from pathlib import Path
 
-from atlas import DESIGNS
+import examined
+from atlas import DESIGNS, ROOT
 
 LINES = {"d": (0.5876, 587.6), "e": (0.5461, 546.1)}
 UNSURE = 1e6  # an object distance beyond this many mm is written as infinity
@@ -421,15 +423,24 @@ def rounded(thickness):
     return round(thickness, 6)
 
 
+def left_out():
+    """Lenses that another source has, with the lens that stands for them."""
+    with open(ROOT / "catalog" / "same_lenses.csv", encoding="utf-8") as file:
+        return {r["lens"]: r["same_as"] for r in csv.DictReader(file) if r["action"] == "left out"}
+
+
 def convert(path, guid, differences, texts):
     patent = json.loads(path.read_text(encoding="utf-8"))
     _, number, kind_code = guid.split("-")
     source = f"US{number}{kind_code}"
     folder = DESIGNS / "US" / number[:-3] / source
     record = json.loads(gzip.open(texts / f"{guid}.gz").read())
-    names = []
+    taken, names, skipped = [], [], left_out()
     for design in patent["designs"]:
-        name = folder_name(design, names)
+        name = folder_name(design, taken)
+        taken.append(name)
+        if f"{folder.relative_to(DESIGNS).as_posix()}/{name}" in skipped:
+            continue
         names.append(name)
         target = folder / name / "lens.md"
         if target.exists():
@@ -439,6 +450,8 @@ def convert(path, guid, differences, texts):
             design["surfaces"][-1]["thickness"] = rounded(design["surfaces"][-1]["thickness"])
         found = differences.get(design["design"], {})
         target.write_text(lens_text(source, name, patent, design, found), encoding="utf-8")
+    if not names:
+        return 0
     about = folder / "source.md"
     if not about.exists():
         about.write_text(source_text(source, number, record, names), encoding="utf-8")
@@ -448,6 +461,85 @@ def convert(path, guid, differences, texts):
         missing = [n for n in names if f"]({n}/lens.md)" not in text]
         about.write_text(text + "".join(f"- [{n}]({n}/lens.md)\n" for n in missing), encoding="utf-8")
     return len(names)
+
+
+# --- The list of examined patents ------------------------------------------------------------
+
+REASONS = {
+    "focal length": "the table does not give the printed focal length",
+    "zoom focal length": "the table does not give the printed focal length at every zoom position",
+    "element focal lengths": "most printed focal lengths of the elements do not follow",
+    "image plane": "the light does not focus at the printed image plane",
+    "axis spot": "real rays do not focus on the axis",
+    "axis spot in Optiland": "real rays do not focus on the axis",
+    "field spots": "real rays do not focus in the field",
+    "no second value": "only the focal length is printed, nothing else to compare",
+    "no aperture to test aspheres": "no F-number, so the aspheres can't be tested",
+    "no printed focal length": "no printed focal length found",
+    "thickness": "a distance could not be read",
+    "zoomvars": "the distances of the zoom positions could not be read",
+}
+
+
+def table_reasons(text):
+    """``2x axis spot; image plane | 1x same lens as US 7158315 design 1`` in plain words."""
+    count, same = Counter(), Counter()
+    for part in filter(None, text.split(" | ")):
+        number, reason = part.split("x ", 1)
+        other = re.match(r"same lens as US (\w+)", reason)
+        if other:
+            same[f"US{other.group(1)}"] += int(number)
+        else:
+            count[" and ".join(REASONS.get(r, r) for r in reason.split("; "))] += int(number)
+    parts = [f"{n} the same as in {other}" for other, n in same.most_common()]
+    return "; ".join(parts + [f"{n}: {reason}" for reason, n in count.most_common()])
+
+
+def examined_row(row, texts):
+    """One line of catalog/examined.csv from one of the library's patents_searched.csv."""
+    _, number, kind_code = row["guid"].split("-")
+    source = f"US{number}{kind_code}"
+    folder = DESIGNS / "US" / number[:-3] / source
+    lenses = len(list(folder.glob("*/lens.md")))
+    reason = table_reasons(row["reasons"])
+    others = int(row["rejected"]) + int(row["unread"])
+    again = "no"
+    if row["result"] == "no lens table":
+        verdict = "unread"
+        record = json.loads(gzip.open(texts / f"{row['guid']}.gz").read())
+        words = " ".join(clean(record.get(key)) for key in ("briefHtml", "descriptionHtml"))
+        if len(re.findall(r"\d*\.\d{2,}", words)) < 30:
+            reason = "the text has hardly any numbers, so a lens table can only be in the PDF"
+            again = "look at the PDF"
+        else:
+            reason = "the text has numbers, but the program found no lens table in it"
+            again = "read by AI or person"
+    elif lenses:
+        verdict = "used"
+        again = "only the other tables, by AI or person" if others else "no"
+    elif row["result"] in ("kept", "duplicate"):
+        verdict = "duplicate"
+        again = "only the other tables, by AI or person" if others else "no"
+    else:
+        verdict = "rejected" if row["result"] == "rejected" else "unread"
+        again = "read by AI or person, the program may have misread it"
+    skipped = [(a, b) for a, b in left_out().items() if f"/{source}/" in a]
+    more = [f"{a.split('/')[-1]} is the same as {'/'.join(b.split('/')[2:])}" for a, b in skipped]
+    if reason and row["result"] != "no lens table":
+        more.append(f"other lens tables: {reason}" if lenses else f"lens tables: {reason}")
+    return {
+        "source": source,
+        "published": row["date"],
+        "owner": row["assignee"],
+        "title": row["title"],
+        "verdict": verdict,
+        "lenses": lenses,
+        "reason": "; ".join(more) if row["result"] != "no lens table" else reason,
+        "look_again": again,
+        "special_features": row["special_features"],
+        "read_by": "program",
+        "examined": "2026-12-27",
+    }
 
 
 def design_number(name, count):
@@ -468,7 +560,8 @@ def main():
     args = parser.parse_args()
     bulk = args.library / "benchmarks" / "bulk"
     with open(bulk / "patents_searched.csv", encoding="utf-8") as file:
-        guids = {row["patent"]: row["guid"] for row in csv.DictReader(file)}
+        searched = list(csv.DictReader(file))
+    guids = {row["patent"]: row["guid"] for row in searched}
     differences = defaultdict(lambda: defaultdict(dict))
     with open(bulk / "mismatches.csv", encoding="utf-8") as file:
         for row in csv.DictReader(file):
@@ -485,6 +578,10 @@ def main():
         jobs.append((path, guids[patent], found))
     with ProcessPoolExecutor() as pool:
         print(sum(pool.map(partial(convert, texts=args.texts), *zip(*jobs), chunksize=20)), "lenses")
+        rows = list(pool.map(partial(examined_row, texts=args.texts), searched, chunksize=100))
+    by_hand = [r for r in examined.load() if r["read_by"] != "program"] if examined.LIST.exists() else []
+    known = {examined.key(r["source"]) for r in by_hand}
+    examined.save(by_hand + [r for r in rows if examined.key(r["source"]) not in known])
 
 
 if __name__ == "__main__":
