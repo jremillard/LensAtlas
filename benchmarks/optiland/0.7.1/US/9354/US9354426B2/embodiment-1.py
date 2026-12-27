@@ -1,6 +1,6 @@
 """US9354426B2/embodiment-1: miniature camera lens, 6 elements, 3.33 mm, f/2.35. Optiland 0.7.1.
 
-Written by a program from lens.md, not by hand.
+Written by a program from lens.md. The spot sizes, image heights and working F-number were added by hand.
 """
 
 import json
@@ -11,8 +11,10 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+SPOT_WAVELENGTHS = [0.486133, 0.587562, 0.656273]  # um
 STOP = 1
 EPD = 3.33 / 2.35
+ZEMAX_EPD = 1.41636  # of the model in the video
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.118, None),  # 1: stop
@@ -90,4 +92,28 @@ for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]
     out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+
+# The Buchdahl curve of AbbeMaterial gives the indices that lens.md lists for the spot sizes.
+# Real rays: the chief ray, and 6 rings of 6, 12, ... 36 rays
+rings = [(i / 6, 2 * np.pi * k / (6 * i)) for i in range(1, 7) for k in range(6 * i)]
+px = np.array([0.0] + [r * np.sin(a) for r, a in rings])
+py = np.array([0.0] + [r * np.cos(a) for r, a in rings])
+lens = build(ROWS, ZEMAX_EPD)
+lens.fields.add(y=39.4)
+for w in (SPOT_WAVELENGTHS[0], SPOT_WAVELENGTHS[2]):
+    lens.wavelengths.add(w)
+edge = lens.trace_generic(0.0, 0.0, 0.0, 1.0, WAVELENGTH)
+out["working_f_number"] = 1 / (2 * abs(value(edge.M)))
+for angle in (0, 28, 39.4):
+    chief = lens.trace_generic(0.0, angle / 39.4, 0.0, 0.0, SPOT_WAVELENGTHS[1])
+    height = value(chief.y)
+    if angle:
+        out[f"image_height_{angle}"] = abs(height)
+    distances = []
+    for w in SPOT_WAVELENGTHS:
+        rays = lens.trace_generic(0.0, angle / 39.4, px, py, w)
+        distances.append(np.hypot(np.asarray(rays.x), np.asarray(rays.y) - height))
+    distances = np.concatenate(distances) * 1000  # um
+    out[f"spot_rms_{angle}"] = float(np.sqrt(np.mean(distances**2)))
+    out[f"spot_max_{angle}"] = float(np.max(distances))
 print(json.dumps(out))
