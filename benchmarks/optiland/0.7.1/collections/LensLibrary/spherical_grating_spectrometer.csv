@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,19.000295,0.19,zemax,19.0003,1.64e-06,pass

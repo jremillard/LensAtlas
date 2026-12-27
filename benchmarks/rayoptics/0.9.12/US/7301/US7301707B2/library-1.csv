@@ -1,0 +1,71 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+h_1,half diameter of the light at surface 1,,mm,64.526,0.645,printed,63.537,-0.989,fail
+h_2,half diameter of the light at surface 2,,mm,66.329,0.663,printed,65.1916,-1.14,fail
+h_3,half diameter of the light at surface 3,,mm,67.83,0.678,printed,66.4865,-1.34,fail
+h_4,half diameter of the light at surface 4,,mm,68.736,0.687,printed,67.3651,-1.37,fail
+h_5,half diameter of the light at surface 5,,mm,69.283,0.693,printed,67.6615,-1.62,fail
+h_6,half diameter of the light at surface 6,,mm,67.71,0.677,printed,65.9757,-1.73,fail
+h_7,half diameter of the light at surface 7,,mm,67.126,0.671,printed,65.2093,-1.92,fail
+h_8,half diameter of the light at surface 8,,mm,67.6,0.676,printed,65.4558,-2.14,fail
+h_9,half diameter of the light at surface 9,,mm,67.888,0.679,printed,66.2462,-1.64,fail
+h_10,half diameter of the light at surface 10,,mm,92.155,0.922,printed,89.2996,-2.86,fail
+h_11,half diameter of the light at surface 11,,mm,107.213,1.07,printed,102.055,-5.16,fail
+h_12,half diameter of the light at surface 12,,mm,109.107,1.09,printed,104.322,-4.78,fail
+h_13,half diameter of the light at surface 13,,mm,107.966,1.08,printed,103.006,-4.96,fail
+h_14,half diameter of the light at surface 14,,mm,106.562,1.07,printed,101.328,-5.23,fail
+h_15,half diameter of the light at surface 15,,mm,94.431,0.944,printed,89.9263,-4.5,fail
+h_16,half diameter of the light at surface 16,,mm,90.332,0.903,printed,84.5777,-5.75,fail
+h_17,half diameter of the light at surface 17,,mm,70.645,0.706,printed,67.4539,-3.19,fail
+h_18,half diameter of the light at surface 18,,mm,58.33,0.583,printed,54.5193,-3.81,fail
+h_19,half diameter of the light at surface 19,,mm,57.08,0.571,printed,51.1517,-5.93,fail
+h_20,half diameter of the light at surface 20,,mm,41.561,0.416,printed,37.4236,-4.14,fail
+h_21,half diameter of the light at surface 21,,mm,37.972,0.38,printed,36.2436,-1.73,fail
+h_22,half diameter of the light at surface 22,,mm,47.513,0.475,printed,45.6378,-1.88,fail
+h_23,half diameter of the light at surface 23,,mm,75.077,0.751,printed,74.8602,-0.217,pass
+h_24,half diameter of the light at surface 24,,mm,81.492,0.815,printed,81.6538,0.162,pass
+h_25,half diameter of the light at surface 25,,mm,96.198,0.962,printed,103.475,7.28,fail
+h_26,half diameter of the light at surface 26,,mm,96.695,0.967,printed,103.573,6.88,fail
+h_27,half diameter of the light at surface 27,,mm,96.779,0.968,printed,103.228,6.45,fail
+h_28,half diameter of the light at surface 28,,mm,96.697,0.967,printed,102.884,6.19,fail
+h_29,half diameter of the light at surface 29,,mm,83.764,0.838,printed,85.7315,1.97,fail
+h_30,half diameter of the light at surface 30,,mm,79.423,0.794,printed,81.6719,2.25,fail
+h_31,half diameter of the light at surface 31,,mm,69.651,0.697,printed,71.0509,1.4,fail
+h_32,half diameter of the light at surface 32,,mm,58.175,0.582,printed,58.5915,0.417,pass
+h_33,half diameter of the light at surface 33,,mm,57.812,0.578,printed,58.2579,0.446,pass
+h_34,half diameter of the light at surface 34,,mm,59.976,0.6,printed,60.0543,0.0783,pass
+h_35,half diameter of the light at surface 35,,mm,60.862,0.609,printed,60.8868,0.0248,pass
+h_36,half diameter of the light at surface 36,,mm,71.166,0.712,printed,71.1958,0.0298,pass
+h_37,half diameter of the light at surface 37,,mm,78.835,0.788,printed,79.2532,0.418,pass
+h_38,half diameter of the light at surface 38,,mm,80.968,0.81,printed,81.4752,0.507,pass
+h_39,half diameter of the light at surface 39,,mm,84.978,0.85,printed,86.9274,1.95,fail
+h_40,half diameter of the light at surface 40,,mm,83.945,0.839,printed,86.2024,2.26,fail
+h_41,half diameter of the light at surface 41,,mm,78.566,0.786,printed,77.2843,-1.28,fail
+h_42,half diameter of the light at surface 42,,mm,74.975,0.75,printed,73.2964,-1.68,fail
+h_43,half diameter of the light at surface 43,,mm,57.406,0.574,printed,55.3958,-2.01,fail
+h_44,half diameter of the light at surface 44,,mm,52.054,0.521,printed,50.0584,-2,fail
+h_45,half diameter of the light at surface 45,,mm,51.298,0.513,printed,48.3608,-2.94,fail
+h_46,half diameter of the light at surface 46,,mm,49.401,0.494,printed,45.9529,-3.45,fail
+h_47,half diameter of the light at surface 47,,mm,49.766,0.498,printed,47.189,-2.58,fail
+h_48,half diameter of the light at surface 48,,mm,78.032,0.78,printed,69.5078,-8.52,fail
+h_49,half diameter of the light at surface 49,,mm,79.473,0.795,printed,72.6054,-6.87,fail
+h_50,half diameter of the light at surface 50,,mm,85.792,0.858,printed,80.349,-5.44,fail
+h_51,half diameter of the light at surface 51,,mm,107.073,1.07,printed,95.1542,-11.9,fail
+h_52,half diameter of the light at surface 52,,mm,110.79,1.11,printed,100.369,-10.4,fail
+h_53,half diameter of the light at surface 53,,mm,121.294,1.21,printed,106.824,-14.5,fail
+h_54,half diameter of the light at surface 54,,mm,122.565,1.23,printed,108.475,-14.1,fail
+h_55,half diameter of the light at surface 55,,mm,120.985,1.21,printed,106.451,-14.5,fail
+h_56,half diameter of the light at surface 56,,mm,121.957,1.22,printed,106.835,-15.1,fail
+h_57,half diameter of the light at surface 57,,mm,121.709,1.22,printed,106.542,-15.2,fail
+h_58,half diameter of the light at surface 58,,mm,113.484,1.13,printed,101.355,-12.1,fail
+h_59,half diameter of the light at surface 59,,mm,110.285,1.1,printed,96.557,-13.7,fail
+h_60,half diameter of the light at surface 60,,mm,91.465,0.915,printed,83.7862,-7.68,fail
+h_61,half diameter of the light at surface 61,,mm,85.108,0.851,printed,75.5694,-9.54,fail
+h_62,half diameter of the light at surface 62,,mm,70.31,0.703,printed,64.9636,-5.35,fail
+h_63,half diameter of the light at surface 63,,mm,15.666,0.157,printed,15.1798,-0.486,fail
+h_64,half diameter of the light at surface 64,,mm,13.25,0.133,printed,13.2502,0.000214,pass
+na_at_the_object,NA at the object,,,0.275,0.00275,printed,0.250279,-0.0247,fail
+na_at_the_image,NA at the image,,,1.1,0.051,printed,1.00111,-0.0989,fail
+magnification,magnification,,,0.25,0.0051,printed,0.250001,5.84e-07,pass
+sa,longitudinal spherical aberration of the intermediate image,,mm,13,0.5,printed,11.452,-1.55,fail
+magnification_to_intermediate_image,magnification to intermediate image,,,-1.032,0.0103,printed,-1.03179,0.000207,pass
+na_at_intermediate_image,NA at intermediate image,,,0.267,0.00267,printed,0.289363,0.0224,fail

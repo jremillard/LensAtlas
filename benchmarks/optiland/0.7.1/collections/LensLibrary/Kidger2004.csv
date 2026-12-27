@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+zemax_f,"focal length, magnitude, in the image medium",,mm,4.518818,0.00452,zemax,4.51882,4.37e-07,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,3.805042,0.00381,zemax,3.80504,-4.61e-07,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,0.15947185,0.00159,zemax,0.159638,0.000166,pass

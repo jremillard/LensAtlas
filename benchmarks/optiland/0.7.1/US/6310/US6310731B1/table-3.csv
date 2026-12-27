@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_y,focal length in the YZ plane,,mm,99.1,0.396,printed,98.628,-0.472,fail
+f_x,focal length in the XZ plane,,mm,48.3,0.193,printed,48.0721,-0.228,fail
+anamorphic_factor,anamorphic factor,,,2.052,0.00821,printed,2.05167,-0.000332,pass

@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,image distance at the d line,,mm,170,0.68,printed,170.41,0.41,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,16.32088,0.0163,zemax,16.3209,6.16e-08,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,6.822254,0.00682,zemax,6.82225,1.48e-07,pass
+zemax_mag,"paraxial magnification, magnitude",,,10.0232,0.02,zemax,10.0232,-7.59e-07,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,5.03917,0.0504,zemax,5.13203,0.0929,fail

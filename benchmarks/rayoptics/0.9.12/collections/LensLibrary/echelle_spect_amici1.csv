@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+zemax_h,"largest distance of any ray from the center of surface 21, all fields and wavelengths, full aperture",,mm,45.992255,0.46,zemax,51.2189,5.23,fail

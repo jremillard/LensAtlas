@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,22004.5,88,printed,22009.8,5.33,pass
+fno,focal length over entrance pupil diameter,,,6.289,0.0252,printed,3.14426,-3.14,fail
+scale,plate scale,,arcsec/mm,9.372,0.0375,printed,9.37148,-0.000516,pass
+bf,"back focus, from the last surface with power",,mm,2706.81,10.8,printed,6911.38,4.2e+03,fail
+dist,distortion,0.2 deg,%,0.002,0.0003,printed,0.00198116,-1.88e-05,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,22009.83,22,zemax,22009.8,0.00333,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,77.10455,0.771,zemax,77.1045,-2.36e-05,pass

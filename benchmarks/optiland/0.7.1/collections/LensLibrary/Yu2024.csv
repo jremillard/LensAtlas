@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_air,focal length in air,,mm,20,0.2,printed,20.0031,0.00308,pass
+na,NA,,,0.5,0.051,printed,0.499527,-0.000473,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,26.70212,0.0267,zemax,26.7021,-2.07e-06,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,2.8868535,0.0289,zemax,2.95367,0.0668,fail

@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.01,printed,1.00542,0.00542,pass
+f_1_6,focal length of surfaces 1-6 in air,,mm,-1.6,0.051,printed,-1.59782,0.00218,pass
+wd,working distance,,mm,14.81,0.0592,printed,14.8077,-0.00228,pass
+dist,distortion,image height 0.075,%,-0.5,0.1,plot,-0.513482,-0.0135,pass

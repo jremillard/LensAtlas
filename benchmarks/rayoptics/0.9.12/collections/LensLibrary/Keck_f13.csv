@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,149583,598,printed,149583,0.0288,pass
+bf,"back focus, from the last surface with power",,mm,2500,10,printed,17895,1.54e+04,fail
+zemax_f,"focal length, magnitude, in the image medium",,mm,149583,150,zemax,149583,0.0288,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,52.241,0.522,zemax,52.241,-2.22e-05,pass

@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,9.1,0.051,printed,9.13711,0.0371,pass
+bf_1,"back focus, from the last surface with power",position 1,mm,38,0.38,printed,38.104,0.104,pass
+f_2,focal length,position 2,mm,12.5,0.051,printed,12.5294,0.0294,pass
+bf_2,"back focus, from the last surface with power",position 2,mm,45.602,0.182,printed,45.7558,0.154,pass
+f_3,focal length,position 3,mm,16.2,0.0648,printed,16.1719,-0.0281,pass
+bf_3,"back focus, from the last surface with power",position 3,mm,53.762,0.215,printed,53.972,0.21,pass
+zemax_f,"focal length, magnitude, in the image medium",position 1,mm,9.137104,0.00914,zemax,9.13711,6.38e-06,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",position 1,mm,38.10399,0.0381,zemax,38.104,2.31e-05,pass

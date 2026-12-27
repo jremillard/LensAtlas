@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,4.55,0.0182,printed,4.5542,0.0042,pass
+f_1_2,focal length of surfaces 1-2 in air,,mm,2.82,0.0226,printed,2.83115,0.0111,pass
+f_3_4,focal length of surfaces 3-4 in air,,mm,-5.67,0.0454,printed,-5.72866,-0.0587,fail
+f_5_6,focal length of surfaces 5-6 in air,,mm,8.09,0.0647,printed,8.12354,0.0335,pass
+f_7_8,focal length of surfaces 7-8 in air,,mm,-6.14,0.0491,printed,-6.16947,-0.0295,pass
+dist,distortion,image height 2.85,%,-0.5,0.1,plot,-0.468147,0.0319,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,4.55419,0.00455,zemax,4.5542,1.01e-05,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.456784,0.000911,zemax,0.456792,7.98e-06,pass
+zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,2.8560295,0.0286,zemax,2.86591,0.00988,pass
