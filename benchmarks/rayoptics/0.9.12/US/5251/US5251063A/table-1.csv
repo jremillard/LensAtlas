@@ -1,0 +1,16 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,4.3 um,mm,91.196,0.01,printed,91.1958,-0.000218,pass
+fno,focal length over pupil diameter,4.3 um,,1.783,0.001,printed,1.78279,-0.000215,pass
+strehl_43_0,Strehl ratio,"4.3 um, 0 deg",,0.985,0.015,printed,0.986248,0.00125,pass
+strehl_34_0,Strehl ratio,"3.4 um, 0 deg",,0.988,0.015,printed,0.987279,-0.000721,pass
+strehl_52_0,Strehl ratio,"5.2 um, 0 deg",,0.991,0.015,printed,0.991669,0.000669,pass
+strehl_43_70,Strehl ratio,"4.3 um, 1.98 deg",,0.995,0.015,printed,0.995011,1.09e-05,pass
+strehl_34_70,Strehl ratio,"3.4 um, 1.98 deg",,0.956,0.015,printed,0.955252,-0.000748,pass
+strehl_52_70,Strehl ratio,"5.2 um, 1.98 deg",,0.996,0.015,printed,0.996763,0.000763,pass
+strehl_43_100,Strehl ratio,"4.3 um, 2.828 deg",,0.991,0.015,printed,0.990865,-0.000135,pass
+strehl_34_100,Strehl ratio,"3.4 um, 2.828 deg",,0.917,0.015,printed,0.915349,-0.00165,pass
+strehl_52_100,Strehl ratio,"5.2 um, 2.828 deg",,0.993,0.015,printed,0.992943,-5.7e-05,pass
+mtf20,polychromatic diffraction MTF,"20 cycles/mm, 0 deg",,0.79,0.02,plot,0.800656,0.0107,pass
+mtf50,polychromatic diffraction MTF,"50 cycles/mm, 0 deg",,0.5,0.02,plot,0.517892,0.0179,pass
+mtf80,polychromatic diffraction MTF,"80 cycles/mm, 0 deg",,0.26,0.02,plot,0.270778,0.0108,pass
+mtf100,polychromatic diffraction MTF,"100 cycles/mm, 0 deg",,0.13,0.02,plot,0.13819,0.00819,pass

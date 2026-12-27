@@ -1,0 +1,18 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_wide,focal length,wide,mm,5.15,0.0206,printed,5.15116,0.00116,pass
+f_middle,focal length,middle,mm,13.89,0.0556,printed,13.8987,0.0087,pass
+f_tele,focal length,tele,mm,38.8,0.1552,printed,38.795,-0.00505,pass
+f_zoom4,focal length,zoom4,mm,7.29,0.0292,printed,7.28474,-0.00526,pass
+f_zoom5,focal length,zoom5,mm,30.65,0.1226,printed,30.6442,-0.00584,pass
+bf_wide,back focus in air,wide,mm,4.54,0.0182,printed,4.55033,0.0103,pass
+bf_middle,back focus in air,middle,mm,7.03,0.0281,printed,7.04055,0.0105,pass
+bf_tele,back focus in air,tele,mm,4.08,0.0163,printed,4.09108,0.0111,pass
+bf_zoom4,back focus in air,zoom4,mm,5.75,0.023,printed,5.75857,0.00857,pass
+bf_zoom5,back focus in air,zoom5,mm,4.16,0.0166,printed,4.16878,0.00878,pass
+f_unit1,focal length of unit 1,,mm,23.09,0.185,printed,23.094,0.00398,pass
+f_unit2,focal length of unit 2,,mm,-5.94,0.048,printed,-5.94458,-0.00458,pass
+f_unit3,focal length of unit 3,,mm,9.68,0.077,printed,9.6867,0.0067,pass
+f_unit4,focal length of unit 4,,mm,19.73,0.158,printed,19.7335,0.00349,pass
+dist_wide,distortion against f tan(angle),"wide, at image height 3.33",%,-15.7,0.7,plot,-15.8005,-0.101,pass
+dist_middle,distortion against f tan(angle),"middle, at image height 3.84",%,-2.0,0.2,plot,-2.0691,-0.0691,pass
+dist_tele,distortion against f tan(angle),"tele, at image height 3.88",%,2.15,0.2,plot,2.16793,0.0179,pass

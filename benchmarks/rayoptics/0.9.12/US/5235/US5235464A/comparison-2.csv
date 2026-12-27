@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,d,mm,50.0,0.2,printed,,,unsupported
+ih,"image height of the chief ray, magnitude","23.4 deg, d",mm,21.6,0.22,printed,,,unsupported
+focus_F,paraxial focus from the d focus,F,mm,-2.16,0.1,plot,,,unsupported
+focus_C,paraxial focus from the d focus,C,mm,0.98,0.1,plot,,,unsupported
+edge_F,focus of the marginal ray from the d paraxial focus,"F, edge of the pupil",mm,-3.0,0.15,plot,,,unsupported
+edge_C,focus of the marginal ray from the d paraxial focus,"C, edge of the pupil",mm,1.49,0.15,plot,,,unsupported
+edge_d,focus of the marginal ray from the d paraxial focus,"d, edge of the pupil",mm,0.0,0.1,plot,,,unsupported

@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+ih,"paraxial image height, f tan(angle), magnitude","11.13 deg, 4 um",mm,8.86,0.035,printed,8.85286,-0.00714,pass
+dist100,distortion against f tan(angle),"11.13 deg, 4 um",%,-2.5,0.2,plot,-2.34232,0.158,pass
+dist75,distortion against f tan(angle),"0.75 of the image height, 4 um",%,-1.44,0.15,plot,-1.33089,0.109,pass
+dist50,distortion against f tan(angle),"0.5 of the image height, 4 um",%,-0.65,0.1,plot,-0.592814,0.0572,pass
+fc_x,sagittal focus from the image plane,"11.13 deg, 4 um",mm,-0.055,0.02,plot,-0.0382036,0.0168,pass
+fc_y,tangential focus from the image plane,"11.13 deg, 4 um",mm,0.175,0.03,plot,0.189952,0.015,pass
+focus3,paraxial focus from the image plane,3 um,mm,-0.063,0.015,plot,-0.0459517,0.017,fail
+focus4,paraxial focus from the image plane,4 um,mm,-0.013,0.015,plot,-0.00401811,0.00898,pass
+focus5,paraxial focus from the image plane,5 um,mm,-0.105,0.015,plot,-0.0966896,0.00831,pass

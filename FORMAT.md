@@ -1,0 +1,97 @@
+# Format of the design files
+
+Everything about a lens is in one text file, `lens.md`, written in English for people and for AI
+assistants. It has to be complete: someone who has only this file must be able to build the lens in
+any optics package and check it. `python tools/check_format.py` checks the parts that a script can
+check and rewrites `catalog/designs.csv`.
+
+## Folders
+
+```
+designs/US/9128/US9128273B2/        a source: here a US patent
+    source.md                       where it comes from, dates, links, rights
+    text.md                         its text, if the license allows a copy
+    figures/                        the drawings and plots that matter, if allowed
+    example-1/                      one lens of this source
+        lens.md
+        curves/                     curves read from plots, as CSV
+designs/papers/2023/10.3390_mi15010064/
+```
+
+- Patents: country code, then the number without its last three digits, then the full publication
+  number with country and kind code. Other countries work the same way: `designs/JP/…`,
+  `designs/CN/…`, `designs/EP/…`.
+- Papers: the year, then the DOI with `/` replaced by `_`.
+- Lens folders are named after the source: `example-1`, `embodiment-2`, `table-3`.
+- A source in another language keeps its original text in `text.md`. The `lens.md` is always in
+  English.
+- PDFs are never stored, only their address and hash. Text and figures are stored only if they are
+  free to copy, such as patents and CC BY papers. For anything else, `source.md` has the link, and
+  `lens.md` has the numbers.
+
+## source.md
+
+A title, then a list of `- key: value` lines. Needed: `source`, `kind` (patent or paper), `published`,
+`language`, `text`, `rights`. Patents also have `country`, `number`, `inventor`, `owner` and
+`filed`. Links, figures and a list of the lenses follow.
+
+## lens.md
+
+### Header
+
+A title, then a list of `- key: value` lines.
+
+| key | meaning |
+|---|---|
+| lens | source folder and lens folder |
+| source | the same as in source.md |
+| example | which example, table and figure of the source |
+| type | what kind of lens it is |
+| elements | number of lenses and mirrors |
+| surfaces | kinds of surfaces: sphere, even asphere, cylinder, diffractive, mirror and so on |
+| materials | model glass, catalog glass, gradient index and so on |
+| configurations | number of zoom or focus positions |
+| object | infinity or finite |
+| wavelength_um | wavelengths |
+
+If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
+`numerical_aperture`, `object_field_mm`.
+
+### Sections, in this order
+
+1. **Description**: what the lens is, in plain words, and what makes it a good test.
+2. **Conventions**: units, signs, the formula of every special surface.
+3. **System**: object, stop, aperture, field, wavelengths, image plane. If the source leaves
+   something out, this says so and says what to use instead.
+4. **Prescription**: tables. The first has surface, radius, thickness, material and remarks.
+   "Thickness" is the distance to the next surface.
+5. **Expected results**: see below.
+6. **Printed but not compared**: other numbers and plots of the source, and why they are not used.
+7. **Notes**: doubts and mistakes in the source, and choices that were made. Optional.
+
+### Expected results
+
+One table with every number that a simulation should reproduce.
+
+| column | meaning |
+|---|---|
+| id | short name, used by the models |
+| quantity | what it is, exact enough to calculate it |
+| conditions | field, wavelength, zoom position |
+| value, unit, tolerance | the value of the source and the largest difference that counts as a match |
+| evidence | `printed` for a number in the text or a table, `plot` for a value read from a curve |
+| where | where the source has it |
+
+The tolerance is set before any package is run:
+
+| quantity | tolerance |
+|---|---|
+| focal length and back focus of the system | 0.4%, or half of the last printed digit if that is more |
+| focal length of a single element or group | 0.8% |
+| image height | 2% |
+| Strehl ratio | 0.015 |
+| values from plots | what the plot can be read to, stated for each |
+| other | what the printed digits allow |
+
+A tolerance is never changed because a package misses it. If a first run shows that the source was
+misread, the definition can be corrected, but the notes must say so.

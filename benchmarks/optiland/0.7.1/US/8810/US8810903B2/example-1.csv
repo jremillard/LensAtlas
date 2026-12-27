@@ -1,0 +1,17 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+mag,"magnification, magnitude",object y 103 to 105,,0.125,0.0005,printed,0.125,1.85e-07,pass
+shift,"distance of the image from the object axis, along y","x 0, y 104",mm,0.42,0.01,printed,0.425734,0.00573,pass
+angle0,angle of the principal ray at the object,"x 0, y 104",deg,5.9,0.05,printed,5.91077,0.0108,pass
+inc1,incidence of the principal ray on M1,"x 0, y 104",deg,16.01,0.01,printed,16.0097,-0.000309,pass
+inc2,incidence of the principal ray on M2,"x 0, y 104",deg,7.14,0.01,printed,7.14178,0.00178,pass
+inc3,incidence of the principal ray on M3,"x 0, y 104",deg,13.13,0.01,printed,13.1291,-0.000949,pass
+inc4,incidence of the principal ray on M4,"x 0, y 104",deg,7.21,0.01,printed,7.20882,-0.00118,pass
+inc5,incidence of the principal ray on M5,"x 0, y 104",deg,0.00,0.01,printed,5.54953e-06,5.55e-06,pass
+inc6,incidence of the principal ray on M6,"x 0, y 104",deg,0.00,0.01,printed,0.000164719,0.000165,pass
+max1,largest incidence on M1,"x 0, y 104, whole pupil",deg,22.55,0.1,printed,22.6542,0.104,fail
+max2,largest incidence on M2,"x 0, y 104, whole pupil",deg,9.62,0.1,printed,9.66039,0.0404,pass
+max3,largest incidence on M3,"x 0, y 104, whole pupil",deg,13.90,0.1,printed,13.5256,-0.374,fail
+max4,largest incidence on M4,"x 0, y 104, whole pupil",deg,10.16,0.1,printed,10.0911,-0.0689,pass
+max5,largest incidence on M5,"x 0, y 104, whole pupil",deg,16.23,0.1,printed,16.2535,0.0235,pass
+max6,largest incidence on M6,"x 0, y 104, whole pupil",deg,4.37,0.1,printed,4.4279,0.0579,pass
+rms,"rms wavefront error, tilt and focus removed","x 0, y 104",waves,0.02,0.005,printed,0.650475,0.63,fail

@@ -1,0 +1,29 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.984,0.008,printed,1.98436,0.000362,pass
+ih,"paraxial image height, f tan(angle), magnitude",32 deg,mm,1.2397,0.012,printed,1.23997,0.000267,pass
+edge,largest distance of a rim or chief ray from the axis at the image surface,32 deg,mm,1.12747,0.01,printed,1.12775,0.000283,pass
+k1,power of element 1 in air,,1/mm,0.566,0.0045,printed,0.566001,1.34e-06,pass
+k2,power of element 2 in air,,1/mm,-0.12483,0.001,printed,-0.124986,-0.000156,pass
+k3,power of element 3 in air,,1/mm,-0.12596,0.001,printed,-0.125959,7.57e-07,pass
+k12,power of elements 1 and 2 together,,1/mm,0.51154,0.0041,printed,0.511457,-8.31e-05,pass
+delta,second principal plane from the last vertex,,mm,-1.48405,0.008,printed,-1.48416,-0.000113,pass
+inc5,"incidence of the chief ray on the curved image, magnitude",5 deg,deg,5.24354,0.1,printed,5.46309,0.22,fail
+inc10,"incidence of the chief ray on the curved image, magnitude",10 deg,deg,9.79328,0.1,printed,10.2214,0.428,fail
+inc15,"incidence of the chief ray on the curved image, magnitude",15 deg,deg,13.71356,0.1,printed,14.3156,0.602,fail
+inc20,"incidence of the chief ray on the curved image, magnitude",20 deg,deg,16.20176,0.1,printed,16.9018,0.7,fail
+inc25,"incidence of the chief ray on the curved image, magnitude",25 deg,deg,15.6627,0.1,printed,16.4824,0.82,fail
+inc32,"incidence of the chief ray on the curved image, magnitude",32 deg,deg,8.54314,0.1,printed,9.26616,0.723,fail
+nax0,sine of half the angle between the X rim rays,0 deg,,0.18469,0.001,printed,0.184615,-7.48e-05,pass
+nax5,sine of half the angle between the X rim rays,5 deg,,0.1863,0.001,printed,0.18617,-0.00013,pass
+nax10,sine of half the angle between the X rim rays,10 deg,,0.18702,0.001,printed,0.186907,-0.000113,pass
+nax15,sine of half the angle between the X rim rays,15 deg,,0.18461,0.001,printed,0.184502,-0.000108,pass
+nax20,sine of half the angle between the X rim rays,20 deg,,0.18099,0.001,printed,0.180808,-0.000182,pass
+nax25,sine of half the angle between the X rim rays,25 deg,,0.1774,0.001,printed,0.17723,-0.00017,pass
+nax32,sine of half the angle between the X rim rays,32 deg,,0.17266,0.001,printed,0.172806,0.000146,pass
+nay0,sine of half the angle between the Y rim rays,0 deg,,0.18467,0.001,printed,0.184615,-5.48e-05,pass
+nay5,sine of half the angle between the Y rim rays,5 deg,,0.18894,0.001,printed,0.188757,-0.000183,pass
+nay10,sine of half the angle between the Y rim rays,10 deg,,0.1908,0.001,printed,0.191013,0.000213,pass
+nay15,sine of half the angle between the Y rim rays,15 deg,,0.1833,0.001,printed,0.18387,0.00057,pass
+nay20,sine of half the angle between the Y rim rays,20 deg,,0.17599,0.001,printed,0.176548,0.000558,pass
+nay25,sine of half the angle between the Y rim rays,25 deg,,0.16322,0.001,printed,0.164162,0.000942,pass
+nay32,sine of half the angle between the Y rim rays,32 deg,,0.1408,0.001,printed,0.142317,0.00152,fail

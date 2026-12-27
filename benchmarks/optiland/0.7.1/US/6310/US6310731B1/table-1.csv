@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_y,"focal length, vertical (YZ)",,mm,60.6,0.24,printed,60.5546,-0.0454,pass
+f_x,"focal length, horizontal (XZ)",,mm,31.5,0.13,printed,31.4876,-0.0124,pass
+ratio,anamorphic factor,,,1.923,0.006,printed,1.92312,0.000123,pass
+bf_y,"paraxial focus from the last surface, vertical",,mm,43.3,0.2,printed,43.3545,0.0545,pass
+bf_x,"paraxial focus from the last surface, horizontal",,mm,43.3,0.2,printed,43.3304,0.0304,pass
