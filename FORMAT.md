@@ -16,6 +16,7 @@ designs/US/9128/US9128273B2/        a source: here a US patent
         lens.md
         curves/                     curves read from plots, as CSV
 designs/papers/2023/10.3390_mi15010064/
+designs/collections/LensLibrary/        designs that are only known through a collection
 ```
 
 - Patents: country code, then the number without its last three digits, then the full publication
@@ -53,13 +54,19 @@ A title, then a list of `- key: value` lines.
 | configurations | number of zoom or focus positions |
 | object | infinity or finite |
 | wavelength_um | wavelengths |
-| reading | who took the numbers from the source: `program`, `AI` or `person` |
+| reading | who took the numbers from the source: `program`, `AI` or `person`. `LensLibrary` means a Zemax file of that library |
 
 Most lenses have `reading: program`. `tools/import_patents.py` wrote those files from patent tables
 that a program had read. It accepts a table only if the printed focal length and at least one other
 printed number follow from it. No person or AI read these files one by one. Their descriptions are
 made from the data, plots are not used, and the PDF is linked but has no hash.
 `python tools/check_first_order.py` recalculates their focal lengths from the tables.
+
+The type of a lens that a program read follows from its numbers: `infrared lens`, `zoom lens` (focal
+length changes by more than 2%), `wide-angle lens` (half field of 45 degrees or more), `telephoto lens`
+(half field below 12 degrees), `miniature camera lens` (focal length below 10 mm and at least half of the
+surfaces aspheric) and `camera lens` for the rest. `tools/update_readme.py` groups the types for the
+README, so use a type from its list if one fits.
 
 If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 `numerical_aperture`, `object_field_mm`.
@@ -86,7 +93,7 @@ One table with every number that a simulation should reproduce.
 | quantity | what it is, exact enough to calculate it |
 | conditions | field, wavelength, zoom position |
 | value, unit, tolerance | the value of the source and the largest difference that counts as a match |
-| evidence | `printed` for a number in the text or a table, `plot` for a value read from a curve |
+| evidence | `printed` for a number in the text or a table, `plot` for a value read from a curve, `zemax` for a value from a Zemax report of the LensLibrary |
 | where | where the source has it |
 
 The tolerance is set before any package is run:
@@ -98,6 +105,7 @@ The tolerance is set before any package is run:
 | image height | 2% |
 | Strehl ratio | 0.015 |
 | values from plots | what the plot can be read to, stated for each |
+| values from Zemax reports | 0.1% for paraxial values, 1% for ray heights |
 | other | what the printed digits allow |
 
 A tolerance is never changed because a package misses it. If a first run shows that the source was

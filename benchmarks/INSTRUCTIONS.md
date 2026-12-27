@@ -8,7 +8,7 @@ These are the instructions for whoever writes the models, usually an AI assistan
 benchmarks/<package>/<version>/
     RUN.md                              how to install and run this version
     SUMMARY.md                          totals and misses, written by run.py
-    MISMATCHES.md                       why values miss, written by the author of the models
+    causes.csv                          why values miss, written by the author of the models
     US/9128/US9128273B2/example-1.py    the model of one lens
     US/9128/US9128273B2/example-1.csv   its results, written by run.py
 ```
@@ -54,18 +54,19 @@ version than the one in the path. The status of a value is
 
 Check it twice before blaming anyone. First compare every number in the model with the `lens.md` and
 the source. Then calculate the value in a second way: with another package or with an independent
-program. Write the result into `MISMATCHES.md` under one of these causes:
+program. Write one line per value into `causes.csv` (lens, id, cause, reason) with one of these causes:
 
 - **source**: a mistake in it, too few digits, or something it does not say
 - **package**: the package is wrong
 - **unknown**: not found
 
-A model error is fixed and does not appear there.
+A model error is fixed and does not appear there. Then run `run.py` again, which copies the causes
+into `SUMMARY.md`, and `python tools/update_readme.py` for the numbers in the README.
 
 ## A new version of a package
 
 Copy the folder of the last version and rename it. Run it, then change only what the new version
-needs. Update `RUN.md` and `MISMATCHES.md`. The old folder stays as it is.
+needs. Update `RUN.md` and `causes.csv`. The old folder stays as it is.
 
 ## A new package
 

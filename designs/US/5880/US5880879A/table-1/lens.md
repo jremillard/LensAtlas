@@ -3,7 +3,7 @@
 - lens: US5880879A/table-1
 - source: US5880879A
 - example: Table I (FIG. 1)
-- type: infrared objective
+- type: infrared lens
 - elements: 3
 - surfaces: sphere, even asphere, diffractive
 - materials: germanium, silicon

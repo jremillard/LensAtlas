@@ -3,7 +3,7 @@
 - lens: US9678314B2/embodiment-1
 - source: US9678314B2
 - example: Embodiment 1
-- type: phone lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass

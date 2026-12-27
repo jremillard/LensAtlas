@@ -3,7 +3,7 @@
 - lens: US9128273B2/example-1
 - source: US9128273B2
 - example: Numerical Example 1
-- type: camera zoom
+- type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass

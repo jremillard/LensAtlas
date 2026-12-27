@@ -3,7 +3,7 @@
 - lens: 10.3390_mi15010064/table-1
 - source: 10.3390/mi15010064
 - example: Table 1 and Table 2
-- type: phone lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere, curved image
 - materials: N-FK51A, SF4, P-SF8

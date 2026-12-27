@@ -3,7 +3,7 @@
 - lens: US5251063A/table-1
 - source: US5251063A
 - example: Table 1 (FIG. 1)
-- type: infrared objective
+- type: infrared lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: silicon, germanium

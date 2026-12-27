@@ -28,7 +28,9 @@ def key(source):
     text = re.sub(r"^(https?://)?(dx\.)?doi\.org/", "", source.strip())
     if text.startswith("10."):
         return text.lower().replace("/", "_")
-    text = re.sub(r"[\s,.-]", "", text.upper())
+    text = re.sub(r"[\s,.:-]", "", text.upper())
+    if re.fullmatch(r"\d{9}", text) and "." in source:
+        text = "ARXIV" + text
     if text.isdigit():
         text = "US" + text
     if re.fullmatch(r"US0*\d+[A-Z]\d?|USRE\d+[A-Z]\d?", text):

@@ -2,10 +2,19 @@
 
 ## LensLibrary
 
-This project grew out of [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen (MIT
-license, Copyright (c) 2021 Nathan Hagen), a collection of lens designs as Zemax files. The first ten
-lenses here were written anew from their sources, and no file was copied. Anything that is copied
-from LensLibrary later has to be named here, with this copyright line.
+This project grew out of [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen, a
+collection of lens designs as Zemax files, published under the MIT license:
+
+> Copyright (c) 2021 Nathan Hagen
+
+These lens files are made from its Zemax files and Zemax reports, some with corrections that each file
+names. All of them have `reading: LensLibrary` in their header:
+
+- everything in `designs/collections/LensLibrary/`
+- the folders below `designs/US/` whose names start with `library-`
+- `table-1` and `table-4` to `table-7` of `designs/US/7023/US7023622B2/`
+
+All other lens files were written from their sources.
 
 ## What the MIT license covers
 

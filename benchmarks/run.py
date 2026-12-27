@@ -29,6 +29,12 @@ FIELDS = [
 ]  # fmt: skip
 STATUSES = ["pass", "fail", "unsupported", "error"]
 TIME_LIMIT = 600
+EVIDENCE = [
+    ("printed", "printed"),
+    ("read from plots", "plot"),
+    ("from Zemax reports", "zemax"),
+    ("all", None),
+]
 
 
 def run_model(model):
@@ -73,8 +79,6 @@ def compare(rows, values, message):
 def run_lens(folder, path):
     name = lens_id(path)
     model = folder / f"{name}.py"
-    if not model.exists():
-        return name, None, "no model"
     values, message = run_model(model)
     rows = list(compare(expected(path.read_text(encoding="utf-8")), values, message))
     with open(model.with_suffix(".csv"), "w", newline="", encoding="utf-8") as file:
@@ -100,25 +104,33 @@ def summary(folder, package, version):
     text = [
         f"# {package} {version}: results",
         "",
-        "Written by `benchmarks/run.py`. The reasons for the misses are in "
-        "[MISMATCHES.md](MISMATCHES.md).",
+        "Written by `benchmarks/run.py`. The causes and reasons of the misses come from "
+        "[causes.csv](causes.csv).",
         "",
         "| values | pass | fail | unsupported | error |",
         "|---|---|---|---|---|",
     ]
-    for label, evidence in (("printed", "printed"), ("read from plots", "plot"), ("all", None)):
+    for label, evidence in EVIDENCE:
         text.append(f"| {label} | " + " | ".join(str(count(every, s, evidence)) for s in STATUSES) + " |")
     text += ["", "| lens | pass | fail | unsupported | error | misses |", "|---|---|---|---|---|---|"]
     for name, rows in results.items():
         misses = ", ".join(f"`{r['id']}`" for r in rows if r["status"] == "fail")
         counts = " | ".join(str(count(rows, s)) for s in STATUSES)
         text.append(f"| [{name}]({name}.csv) | {counts} | {misses} |")
-    text += ["", "## Misses", "", "| lens | id | expected | tolerance | result |", "|---|---|---|---|---|"]
+    causes = {}
+    if (folder / "causes.csv").exists():
+        with open(folder / "causes.csv", encoding="utf-8") as lines:
+            causes = {(r["lens"], r["id"]): (r["cause"], r["reason"]) for r in csv.DictReader(lines)}
+    text += ["", "## Misses", "", "| lens | id | expected | tolerance | result | cause | reason |"]
+    text.append("|---|---|---|---|---|---|---|")
     for name, rows in results.items():
         for r in rows:
             if r["status"] == "fail":
                 value = f"{r['expected']} {r['unit']}".strip()
-                text.append(f"| {name} | `{r['id']}` | {value} | {r['tolerance']} | {r['result']} |")
+                cause, reason = causes.get((name, r["id"]), ("not looked at", ""))
+                text.append(
+                    f"| {name} | `{r['id']}` | {value} | {r['tolerance']} | {r['result']} | {cause} | {reason} |"
+                )
     (folder / "SUMMARY.md").write_text("\n".join(text) + "\n", encoding="utf-8")
 
 
@@ -134,10 +146,12 @@ def main():
     if installed != args.version:
         sys.exit(f"{args.package} {installed} is installed, not {args.version}")
     folder = HERE / args.package / args.version
-    paths = [p for p in lens_files() if args.lens in lens_id(p)]
+    paths = [p for p in lens_files() if args.lens in lens_id(p) and (folder / f"{lens_id(p)}.py").exists()]
+    if not paths:
+        sys.exit("no model found")
     with ThreadPoolExecutor(args.jobs) as pool:
         for name, rows, message in pool.map(lambda p: run_lens(folder, p), paths):
-            counts = ", ".join(f"{count(rows, s)} {s}" for s in STATUSES if count(rows, s)) if rows else ""
+            counts = ", ".join(f"{count(rows, s)} {s}" for s in STATUSES if count(rows, s))
             print(f"{name}: {counts} {message}".rstrip())
     summary(folder, args.package, args.version)
 

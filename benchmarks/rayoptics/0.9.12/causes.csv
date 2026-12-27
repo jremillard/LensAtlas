@@ -1,0 +1,13 @@
+lens,id,cause,reason
+US/4286/US4286844A/table-1,petzval,source,Three-digit radii. The rounding moves this value by about 1.2 either way.
+US/4286/US4286844A/table-1,astig45,source,"The eye relief is only given as ""approximately 1.4F"", and the value depends strongly on it."
+US/4342/US4342503A/table-1,image,source,The printed back focus is too long by the thickness of the front element.
+US/4342/US4342503A/table-1,d80_axis,source,The patent does not say for which image plane or wavelength weights its 24 arc seconds hold.
+US/5880/US5880879A/table-1,focus3,source,"Misses by 0.002 mm. The patent does not give the indices, so published ones are used."
+papers/2023/10.3390_mi15010064/table-1,inc5,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc10,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc15,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc20,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc25,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,nay32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.

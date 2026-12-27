@@ -27,3 +27,4 @@ They are pages of the PDF, cropped, turned upright and made smaller, in `figures
 ## Lenses in this file
 
 - [table-1](table-1/lens.md)
+- [table-3](table-3/lens.md)

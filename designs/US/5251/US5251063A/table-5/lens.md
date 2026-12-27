@@ -1,0 +1,86 @@
+# Infrared lens, 3 elements, 100 mm, f/1.511
+
+- lens: US5251063A/table-5
+- source: US5251063A
+- example: table 5 of the patent
+- type: infrared lens
+- elements: 3
+- surfaces: sphere, conic
+- materials: infrared materials
+- configurations: 1
+- object: infinity
+- focal_length_mm: 100
+- f_number: 1.511
+- half_field_deg: 5
+- wavelength_um: 9, 8, 12
+- reading: AI
+
+## Description
+
+A fast three-element lens for 8 to 12 um with the stop behind it, from the patent "Large-aperture
+three-lens objective with aspherical-surfaces".
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface along z.
+- Conic and asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and
+  r is the distance from the axis. K = 0 is a sphere.
+
+## System
+
+- Object at infinity.
+- Stop: surface 6.
+- Entrance pupil diameter 66.16614.
+- Fields, field angle in deg, in y: 0, 3.5, 5.
+- Wavelengths: 9, 8, 12 um. The main one is 9 um.
+- Image: surface 7, plane.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 66.70624 | 7.47378 | GERMANIUM | conic |
+| 2 | 68.69355 | 15 | air |  |
+| 3 | -2421.54311 | 5.63812 | ZNS_BROAD | conic |
+| 4 | -4863.26768 | 52.44758 | air |  |
+| 5 | 101.51108 | 6.55595 | GERMANIUM | conic |
+| 6 | 137.03175 | 54.38703 | air | stop |
+| 7 | infinity |  |  | image |
+
+| surface | K |
+|---|---|
+| 1 | -0.06888 |
+| 3 | -489.14951 |
+| 5 | -0.78014 |
+
+| material | 9 um | 8 um | 12 um |
+|---|---|---|---|
+| GERMANIUM | 4.0042 | 4.0056 | 4.0019 |
+| ZNS_BROAD | 2.2123 | 2.2228 | 2.17 |
+
+Refractive index at each wavelength, as printed in the patent.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 100 | mm | 0.51 | printed | table 5A |
+| fno | focal length over entrance pupil diameter |  | 1.511 |  | 0.00604 | printed | table 5A |
+| strehl_9_0 | Strehl ratio | 9 um, 0 deg | 0.958 |  | 0.015 | printed | table 5A |
+| strehl_8_0 | Strehl ratio | 8 um, 0 deg | 0.998 |  | 0.015 | printed | table 5A |
+| strehl_12_0 | Strehl ratio | 12 um, 0 deg | 0.998 |  | 0.015 | printed | table 5A |
+| strehl_9_3p5 | Strehl ratio | 9 um, 3.5 deg | 0.966 |  | 0.015 | printed | table 5A |
+| strehl_8_3p5 | Strehl ratio | 8 um, 3.5 deg | 0.936 |  | 0.015 | printed | table 5A |
+| strehl_12_3p5 | Strehl ratio | 12 um, 3.5 deg | 0.982 |  | 0.015 | printed | table 5A |
+| strehl_9_5 | Strehl ratio | 9 um, 5 deg | 0.857 |  | 0.015 | printed | table 5A |
+| strehl_8_5 | Strehl ratio | 8 um, 5 deg | 0.669 |  | 0.015 | printed | table 5A |
+| strehl_12_5 | Strehl ratio | 12 um, 5 deg | 0.862 |  | 0.015 | printed | table 5A |
+
+## Printed but not compared
+
+- Other numbers and plots: see the source.
+
+## Notes
+
+- The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

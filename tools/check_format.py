@@ -33,7 +33,7 @@ def check_lens(path):
             yield f"header has no {key}"
     for key in head.keys() - set(LENS_KEYS) - set(OPTIONAL_KEYS):
         yield f"unknown header key {key}"
-    if head.get("reading") not in ("program", "AI", "person"):
+    if head.get("reading") not in ("program", "AI", "person", "LensLibrary"):
         yield f"reading is {head.get('reading')}"
     folder = "/".join(lens_id(path).split("/")[-2:])
     if head.get("lens") != folder:
@@ -63,7 +63,7 @@ def check_lens(path):
                 raise ValueError
         except ValueError:
             yield f"{row['id']}: value or tolerance is not a number"
-        if row["evidence"] not in ("printed", "plot"):
+        if row["evidence"] not in ("printed", "plot", "zemax"):
             yield f"{row['id']}: evidence is {row['evidence']}"
 
     source = path.parents[1] / "source.md"
