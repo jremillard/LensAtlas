@@ -1,29 +1,29 @@
-"""Writes source.md, text.md, lens.md and catalog/examined.csv from patents read by program.
+"""Writes the lenses that tools/patent_reader found into designs/ and catalog/examined.csv.
 
-    python tools/import_patents.py <LensLibrary checkout> <folder with patent texts>
+    python tools/import_patents.py
 
-The lens tables come from ``benchmarks/bulk`` on the branch ``optiland-files`` of
-https://github.com/jremillard/LensLibrary, which has the program that reads them. The texts are the
-gzipped records of the US patent office's full-text search. A lens.md that exists is left alone, and so
-are lenses that catalog/same_lenses.csv leaves out because another source has them.
+Takes ``downloads/reading`` and ``downloads/patent_text``. A lens.md that exists is left alone, and
+so are lenses that catalog/same_lenses.csv leaves out because another source has them.
 """
 
 import argparse
 import csv
+import datetime
 import gzip
 import html
 import json
 import re
 import textwrap
-from collections import Counter, defaultdict
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from decimal import Decimal
-from functools import partial
 from pathlib import Path
 
 import examined
 from atlas import DESIGNS, ROOT
 
+TEXTS = ROOT / "downloads" / "patent_text"
+READING = ROOT / "downloads" / "reading"
 LINES = {"d": (0.5876, 587.6), "e": (0.5461, 546.1)}
 UNSURE = 1e6  # an object distance beyond this many mm is written as infinity
 
@@ -208,7 +208,7 @@ def bullets(items):
     return "\n".join(wrap(f"- {item}", indent="  ") for item in items)
 
 
-def lens_text(source, folder, patent, design, differences):
+def lens_text(source, folder, patent, design):
     surfaces, positions = design["surfaces"], design["positions"]
     many = len(positions) > 1
     fronts = element_fronts(surfaces)
@@ -346,9 +346,9 @@ def lens_text(source, folder, patent, design, differences):
     expected, doubts = [], []
     for row, quantity, position in expected_rows(design, where):
         expected.append(row)
-        found = differences.get((position, quantity))
-        if found:
-            doubts.append(f"`{row[0]}` ({found})")
+        found = positions[position - 1].get("calculated", {}).get(quantity)
+        if found is not None and abs(abs(found) - abs(float(row[3]))) > float(row[5]):
+            doubts.append(f"`{row[0]}` (calculated {found:.6g})")
 
     notes = [
         "The tables were read by a program and not by a person. A lens was only taken if the printed focal "
@@ -362,7 +362,7 @@ def lens_text(source, folder, patent, design, differences):
         )
     if doubts:
         notes.append(
-            "**Doubtful values:** two independent ray tracers agree with each other but not with these: "
+            "**Doubtful values:** a ray tracer gives other values than these: "
             + ", ".join(doubts)
             + ". The patent means something else, or the number was misread."
         )
@@ -429,12 +429,12 @@ def left_out():
         return {r["lens"]: r["same_as"] for r in csv.DictReader(file) if r["action"] == "left out"}
 
 
-def convert(path, guid, differences, texts):
+def convert(path, guid):
     patent = json.loads(path.read_text(encoding="utf-8"))
     _, number, kind_code = guid.split("-")
     source = f"US{number}{kind_code}"
     folder = DESIGNS / "US" / number[:-3] / source
-    record = json.loads(gzip.open(texts / f"{guid}.gz").read())
+    record = json.loads(gzip.open(TEXTS / f"{guid}.gz").read())
     taken, names, skipped = [], [], left_out()
     for design in patent["designs"]:
         name = folder_name(design, taken)
@@ -448,8 +448,7 @@ def convert(path, guid, differences, texts):
         target.parent.mkdir(parents=True, exist_ok=True)
         if design["image_distance"] != "printed":  # calculated, so more digits say nothing
             design["surfaces"][-1]["thickness"] = rounded(design["surfaces"][-1]["thickness"])
-        found = differences.get(design["design"], {})
-        target.write_text(lens_text(source, name, patent, design, found), encoding="utf-8")
+        target.write_text(lens_text(source, name, patent, design), encoding="utf-8")
     if not names:
         return 0
     about = folder / "source.md"
@@ -495,8 +494,8 @@ def table_reasons(text):
     return "; ".join(parts + [f"{n}: {reason}" for reason, n in count.most_common()])
 
 
-def examined_row(row, texts):
-    """One line of catalog/examined.csv from one of the library's patents_searched.csv."""
+def examined_row(row):
+    """One line of catalog/examined.csv from one of the reader's patents_searched.csv."""
     _, number, kind_code = row["guid"].split("-")
     source = f"US{number}{kind_code}"
     folder = DESIGNS / "US" / number[:-3] / source
@@ -506,7 +505,7 @@ def examined_row(row, texts):
     again = "no"
     if row["result"] == "no lens table":
         verdict = "unread"
-        record = json.loads(gzip.open(texts / f"{row['guid']}.gz").read())
+        record = json.loads(gzip.open(TEXTS / f"{row['guid']}.gz").read())
         words = " ".join(clean(record.get(key)) for key in ("briefHtml", "descriptionHtml"))
         if len(re.findall(r"\d*\.\d{2,}", words)) < 30:
             reason = "the text has hardly any numbers, so a lens table can only be in the PDF"
@@ -538,50 +537,27 @@ def examined_row(row, texts):
         "look_again": again,
         "special_features": row["special_features"],
         "read_by": "program",
-        "examined": "2026-12-27",
+        "examined": datetime.date.today().isoformat(),
     }
 
 
-def design_number(name, count):
-    """The number of a lens in its patent from the library's name, such as 10007087b."""
-    letters = re.search(r"[a-z]*$", name).group()
-    if count == 1 or not letters:
-        return 1
-    number = 0
-    for letter in letters:
-        number = 26 * number + ord(letter) - 96
-    return number
-
-
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    parser.add_argument("library", type=Path)
-    parser.add_argument("texts", type=Path)
-    args = parser.parse_args()
-    bulk = args.library / "benchmarks" / "bulk"
-    with open(bulk / "patents_searched.csv", encoding="utf-8") as file:
+    argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawTextHelpFormatter
+    ).parse_args()
+    with open(READING / "patents_searched.csv", encoding="utf-8") as file:
         searched = list(csv.DictReader(file))
     guids = {row["patent"]: row["guid"] for row in searched}
-    differences = defaultdict(lambda: defaultdict(dict))
-    with open(bulk / "mismatches.csv", encoding="utf-8") as file:
-        for row in csv.DictReader(file):
-            if row["cause"].startswith("The independent ray tracer gives the same"):
-                patent = re.match(r"(RE)?\d+", row["design"]).group()
-                place = int(row["position"]), row["quantity"]
-                differences[patent][row["design"]][place] = f"calculated {row['optiland']}"
-    paths = sorted((bulk / "designs").glob("*.json"))
-    jobs = []
-    for path in paths:
-        patent = path.stem[2:]
-        number = len(json.loads(path.read_text(encoding="utf-8"))["designs"])
-        found = {design_number(k, number): dict(v) for k, v in differences[patent].items()}
-        jobs.append((path, guids[patent], found))
+    paths = sorted(READING.glob("US*.json"))
     with ProcessPoolExecutor() as pool:
-        print(sum(pool.map(partial(convert, texts=args.texts), *zip(*jobs), chunksize=20)), "lenses")
-        rows = list(pool.map(partial(examined_row, texts=args.texts), searched, chunksize=100))
-    by_hand = [r for r in examined.load() if r["read_by"] != "program"] if examined.LIST.exists() else []
-    known = {examined.key(r["source"]) for r in by_hand}
-    examined.save(by_hand + [r for r in rows if examined.key(r["source"]) not in known])
+        lenses = pool.map(convert, paths, [guids[p.stem[2:]] for p in paths], chunksize=20)
+        print(sum(lenses), "lenses")
+        rows = list(pool.map(examined_row, searched, chunksize=100))
+    new = {examined.key(row["source"]) for row in rows}
+    old = examined.load()
+    by_hand = {examined.key(r["source"]) for r in old if r["read_by"] != "program"}
+    rows = [r for r in rows if examined.key(r["source"]) not in by_hand]
+    examined.save([r for r in old if examined.key(r["source"]) not in new - by_hand] + rows)
 
 
 if __name__ == "__main__":
