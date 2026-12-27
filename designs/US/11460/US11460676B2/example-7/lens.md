@@ -1,0 +1,88 @@
+# Wide-angle lens, 8 elements, 1.174 mm, f/4.32
+
+- lens: US11460676B2/example-7
+- source: US11460676B2
+- example: Example 7, TABLE-US-00007 in text.md
+- type: wide-angle lens
+- elements: 8
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 1.174
+- f_number: 4.32
+- half_field_deg: 70.5
+- wavelength_um: 0.5461
+- reading: program
+
+## Description
+
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Objective optical system and endoscope".
+It has 8 elements and one aspheric surface. The focal length is 1.174 mm at f/4.32, with a half
+field of 70.5 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the e line (546.1 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70.5 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.4 | 1.88815 / 40.76 | element 1 |
+| 2 | 1.8159 | 0.7286 | air |  |
+| 3 | infinity | 0.3 | 1.523 / 65.12 |  |
+| 4 | infinity | 0.2296 | air |  |
+| 5 | -4.0271 | 0.32 | 1.88815 / 40.76 | element 2 |
+| 6 | 1.465 | 0.871 | 1.85504 / 23.78 | element 3 |
+| 7 | -10.1555 | 0.40945 | air |  |
+| 8 | 2.0287 | 0.9794 | 1.48915 / 70.23 | element 4 |
+| 9 | 2.6203 | 1.76814 | air |  |
+| 10 | infinity | 0.03 | air | stop |
+| 11 | 5.4027 | 0.52 | 1.68084 / 54.89 | element 5 |
+| 12 | -1.1831 | 1 | 1.79196 / 47.37 | element 6 |
+| 13 | -13.0433 | 0.5564 | air |  |
+| 14 | -43.7129 | 0.9 | 1.68084 / 54.89 | element 7, asphere |
+| 15 | -1.4349 | 0.35 | 1.85504 / 23.78 | element 8 |
+| 16 | -2.2096 | 0.11 | air |  |
+| 17 | infinity | 0.2 | 1.54617 / 69.87 |  |
+| 18 | infinity | 0.16 | 1.3786 / 106.18 |  |
+| 19 | infinity | 0.22 | air |  |
+| 20 | infinity | 7.041 | 1.64129 / 55.38 |  |
+| 21 | infinity | 0.3194 | 1.507 / 63.26 |  |
+| 22 | infinity | -0.070886 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 14 | 237.0218 | -1.49E-02 | 1.4311E-03 | -6.0966E-04 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.174 | mm | 0.006 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 70.5 deg | 1.141 | mm | 0.0228 | printed | TABLE-US-00007 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

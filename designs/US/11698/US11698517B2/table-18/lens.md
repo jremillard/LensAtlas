@@ -1,0 +1,127 @@
+# Zoom lens, 22 elements, 154.5 to 242.46 mm, f/5.3 to 7.9
+
+- lens: US11698517B2/table-18
+- source: US11698517B2
+- example: Table 18, TABLE-US-00018 in text.md
+- type: zoom lens
+- elements: 22
+- surfaces: sphere
+- materials: model glass
+- configurations: 6
+- object: infinity
+- focal_length_mm: 154.5 to 242.46
+- f_number: 5.3 to 7.9
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by RICOH COMPANY, LTD. from the patent "Zoom lens, lens barrel, and imaging apparatus".
+It has 22 elements with spherical surfaces only. The focal length is 154.5 to 242.46 mm at f/5.3 to
+7.9. The table gives 6 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 29.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d19 | d29 | d34 | d39 | d41 | d43 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 154.5 | 5.3 | not given | 33.864 | 32.302 | 30.133 | 18.026 | 18.328 | 48.535 | 0.982428 |
+| 2 | 250 | 5.4 | not given | 99.903 | 33.109 | 21.957 | 8.984 | 27.37 | 55.904 | 0.981234 |
+| 3 | 582 | 6.5 | not given | 142.276 | 3.5 | 24.487 | 1.998 | 34.356 | 82.982 | 0.964531 |
+| 4 | 132.05 | 5.4 | not given | 33.864 | 32.302 | 30.133 | 23.35 | 13.004 | 48.535 | -13.564852 |
+| 5 | 185.45 | 5.8 | not given | 99.903 | 33.109 | 21.957 | 18.465 | 17.889 | 55.904 | -28.151033 |
+| 6 | 242.46 | 7.9 | not given | 142.276 | 3.5 | 24.487 | 33.883 | 2.471 | 82.982 | -77.012592 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 220.319 | 3 | 1.834 / 37.3 | element 1 |
+| 2 | 127.262 | 0.2 | air |  |
+| 3 | 126.5 | 9.8 | 1.497 / 81.6 | element 2 |
+| 4 | 774.194 | 0.15 | air |  |
+| 5 | 166.193 | 9.3 | 1.437 / 95.1 | element 3 |
+| 6 | -1868.579 | d6 | air |  |
+| 7 | 291.576 | 3.78 | 1.74 / 28.3 | element 4 |
+| 8 | -494.359 | 19 | air |  |
+| 9 | -173.577 | 1 | 1.804 / 46.5 | element 5 |
+| 10 | 60.827 | 2 | air |  |
+| 11 | 55.256 | 3 | 1.86966 / 20 | element 6 |
+| 12 | 98.474 | 6.092 | air |  |
+| 13 | 95.553 | 4.5 | 1.6993 / 51.1 | element 7 |
+| 14 | -107.486 | 1.808 | air |  |
+| 15 | -167.295 | 1.5 | 1.8061 / 40.9 | element 8 |
+| 16 | 70.631 | 5 | air |  |
+| 17 | -47.183 | 1.5 | 1.744 / 44.8 | element 9 |
+| 18 | 94.272 | 4 | 1.65412 / 39.7 | element 10 |
+| 19 | -103.915 | d19 | air |  |
+| 20 | 661.049 | 3.873 | 1.7725 / 49.6 | element 11 |
+| 21 | -66.823 | 0.15 | air |  |
+| 22 | 64.592 | 5.004 | 1.497 / 81.6 | element 12 |
+| 23 | -52.657 | 1 | 1.91082 / 35.2 | element 13 |
+| 24 | 101.219 | 0.15 | air |  |
+| 25 | 37.47 | 4.206 | 1.673 / 38.3 | element 14 |
+| 26 | 110.715 | 2.455 | air |  |
+| 27 | 35.363 | 1 | 1.83481 / 42.7 | element 15 |
+| 28 | 28.918 | 5.761 | air |  |
+| 29 | infinity | d29 | air | stop |
+| 30 | 208.171 | 4.15 | 1.6134 / 44.3 | element 16 |
+| 31 | -34.586 | 1 | 2.001 / 29.1 | element 17 |
+| 32 | -63.459 | 0.15 | air |  |
+| 33 | 106.953 | 2.57 | 1.90043 / 37.4 | element 18 |
+| 34 | 392.438 | d34 | air |  |
+| 35 | 90.49 | 1 | 1.90366 / 31.3 | element 19 |
+| 36 | 34.131 | 4.982 | air |  |
+| 37 | -285.596 | 1 | 1.497 / 81.6 | element 20 |
+| 38 | 35.81 | 4.059 | 1.7888 / 28.4 | element 21 |
+| 39 | 410.899 | d39 | air |  |
+| 40 | -127.507 | 1.5 | 1.48749 / 70.2 | element 22 |
+| 41 | 1090.662 | d41 | air |  |
+| 42 | infinity | 1.5 | 1.51633 / 64.1 |  |
+| 43 | infinity | d43 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 154.5 | mm | 0.618 | printed | TABLE-US-00018 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 50.52 | mm | 0.202 | printed | TABLE-US-00018 or the text next to it |
+| f_2 | focal length | position 2 | 250 | mm | 1 | printed | TABLE-US-00018 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 57.89 | mm | 0.232 | printed | TABLE-US-00018 or the text next to it |
+| f_3 | focal length | position 3 | 582 | mm | 2.33 | printed | TABLE-US-00018 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 84.97 | mm | 0.34 | printed | TABLE-US-00018 or the text next to it |
+| f_4 | focal length | position 4 | 132.05 | mm | 0.528 | printed | TABLE-US-00018 or the text next to it |
+| bf_4 | paraxial focus from the last surface with power | position 4 | 50.52 | mm | 0.202 | printed | TABLE-US-00018 or the text next to it |
+| f_5 | focal length | position 5 | 185.45 | mm | 0.742 | printed | TABLE-US-00018 or the text next to it |
+| bf_5 | paraxial focus from the last surface with power | position 5 | 57.89 | mm | 0.232 | printed | TABLE-US-00018 or the text next to it |
+| f_6 | focal length | position 6 | 242.46 | mm | 0.97 | printed | TABLE-US-00018 or the text next to it |
+| bf_6 | paraxial focus from the last surface with power | position 6 | 84.97 | mm | 0.34 | printed | TABLE-US-00018 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
+- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_4`
+  (calculated 36.4701), `bf_5` (calculated 29.253), `bf_6` (calculated 7.46941). The patent means
+  something else, or the number was misread.

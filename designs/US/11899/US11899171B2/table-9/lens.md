@@ -1,0 +1,81 @@
+# Camera lens, 7 elements, 3.346 mm
+
+- lens: US11899171B2/table-9
+- source: US11899171B2
+- example: Table 9, TABLE-US-00009 in text.md
+- type: camera lens
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 3.346
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 7
+elements with spherical surfaces only. The focal length is 3.346 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 5.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -5.223 | 0.433 | 1.546 / 56.095 | element 1 |
+| 2 | -2.885 | 0.041 | air |  |
+| 3 | 1.752 | 0.238 | 1.619 / 25.96 | element 2 |
+| 4 | 1.505 | 0.349 | air |  |
+| 5 | 15.354 | 0.919 | 1.546 / 56.095 | element 3, stop |
+| 6 | -2.227 | 0.262 | air |  |
+| 7 | -2.98 | 0.253 | 1.678 / 19.246 | element 4 |
+| 8 | -7.004 | 0.341 | air |  |
+| 9 | -1.663 | 0.363 | 1.57 / 37.357 | element 5 |
+| 10 | -3.91 | 0.03 | air |  |
+| 11 | 1.291 | 0.576 | 1.546 / 56.095 | element 6 |
+| 12 | -22.198 | 0.438 | air |  |
+| 13 | 1.536 | 0.23 | 1.546 / 56.095 | element 7 |
+| 14 | 0.798 | 0.345 | air |  |
+| 15 | infinity | 0.21 | 1.518 / 64.197 |  |
+| 16 | infinity | 0.656 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 3.346 | mm | 0.0134 | printed | TABLE-US-00009 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 11.083 | mm | 0.0887 | printed | TABLE-US-00009 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | -27.401 | mm | 0.219 | printed | TABLE-US-00009 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 3.63 | mm | 0.029 | printed | TABLE-US-00009 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | -7.853 | mm | 0.0628 | printed | TABLE-US-00009 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -5.39 | mm | 0.0431 | printed | TABLE-US-00009 or the text next to it |
+| f_element6 | focal length of element 6 in air |  | 2.254 | mm | 0.018 | printed | TABLE-US-00009 or the text next to it |
+| f_element7 | focal length of element 7 in air |  | -3.42 | mm | 0.0274 | printed | TABLE-US-00009 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
