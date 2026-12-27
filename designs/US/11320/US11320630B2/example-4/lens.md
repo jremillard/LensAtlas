@@ -74,3 +74,5 @@ The focal length is 3.948 mm at f/8.31, with a half field of 66 degrees.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 4.36064). The
+  patent means something else, or the number was misread.

@@ -5,7 +5,7 @@
 - example: Example 4, TABLE-US-00010 in text.md
 - type: zoom lens
 - elements: 14
-- surfaces: sphere, conic
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by FUJIFILM CORPORATION from the patent "Projection zoom lens and projection type
-display device". It has 14 elements with spherical surfaces only. The focal length is 1 to 1.7 mm.
-The table gives 3 positions.
+display device". It has 14 elements and 2 aspheric surfaces. The focal length is 1 to 1.7 mm. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -49,8 +49,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -3.404 | 0.178 | 1.491 / 57.58 | element 1 |
-| 2 | -13.512 | 0.623 | air | conic |
+| 1 | -3.404 | 0.178 | 1.491 / 57.58 | element 1, asphere |
+| 2 | -13.512 | 0.623 | air | asphere |
 | 3 | -2.203 | 0.066 | 1.618 / 63.33 | element 2 |
 | 4 | 2.067 | d4 | air |  |
 | 5 | 8.858 | 0.182 | 1.804 / 46.57 | element 3 |
@@ -79,9 +79,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K |
-|---|---|
-| 2 | -0.53673 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -0.53673 | 3.0573E-01 | 5.093E-01 | -1.70481E+00 | 1.22061E+00 | 2.49676E+00 | -6.89944E+00 | 5.02017E+00 |
+| 2 | 171.33557 | 2.9874E-01 | 5.2741E-01 | -1.69981E+00 | -5.2628E-01 | 1.41323E+01 | -3.68391E+01 | 3.38722E+01 |
+
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 1 | 5.0587E+00 | -1.14835E+01 | 4.99802E+00 | 4.12709E+00 | -4.7236E+00 | 1.31406E+00 |
+| 2 | 1.99925E+01 | -5.8689E+01 | 7.87608E+00 | 6.36347E+01 | -5.911E+01 | 1.68383E+01 |
 
 ## Expected results
 

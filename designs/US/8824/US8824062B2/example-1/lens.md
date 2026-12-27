@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: zoom lens
 - elements: 20
-- surfaces: sphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 20
-elements with spherical surfaces only. The focal length is 8.03 to 138.9 mm at f/1.85 to 2.63, with
-a half field of 36.45 to 2.23 degrees. The table gives 3 positions.
+elements and 3 aspheric surfaces. The focal length is 8.03 to 138.9 mm at f/1.85 to 2.63, with a
+half field of 36.45 to 2.23 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -48,13 +50,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -141.9228 | 1.778 | 1.755199 / 27.5 | element 1 |
-| 2 | 219.9475 | 10.671 | air |  |
+| 2 | 219.9475 | 10.671 | air | asphere |
 | 3 | 309.8431 | 10.815 | 1.433871 / 95.2 | element 2 |
 | 4 | -99.6433 | 6.423 | air |  |
 | 5 | 168.5436 | 7.496 | 1.496999 / 81.5 | element 3 |
 | 6 | -199.969 | 0.12 | air |  |
-| 7 | 44.8246 | 9.699 | 1.59522 / 67.7 | element 4 |
-| 8 | 226.8464 | d8 | air |  |
+| 7 | 44.8246 | 9.699 | 1.59522 / 67.7 | element 4, asphere |
+| 8 | 226.8464 | d8 | air | asphere |
 | 9 | 45.0656 | 0.8 | 2.001003 / 29.1 | element 5 |
 | 10 | 13.2163 | 5.542 | air |  |
 | 11 | -65.1412 | 0.8 | 1.882997 / 40.8 | element 6 |
@@ -88,6 +90,24 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 39 | infinity | 10.393 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | -2.3663064 | 3.7617092E-06 | -2.7766876E-07 | -6.8586438E-09 | 1.553613E-10 | 3.7829969E-12 | 7.5169781E-14 | 6.9304268E-16 |
+| 7 | -0.4494816 | 1.2736705E-05 | -1.2671016E-07 | -3.4706183E-09 | -1.3542558E-10 | -5.5179026E-12 | -7.1264055E-14 | -2.2536623E-15 |
+| 8 | -0.5014067 | 1.3382205E-05 | -2.4334792E-07 | -7.2927792E-09 | -3.0729075E-10 | -4.0083228E-12 | -6.8317457E-14 | -5.3642835E-16 |
+
+| surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|---|
+| 2 | -2.6492972E-17 | -1.6506476E-18 | -4.8674379E-20 | -7.9449044E-22 | 2.6575477E-23 | 2.2563584E-24 | 6.1446541E-26 |
+| 7 | -5.9214144E-17 | -1.2552772E-18 | -2.434315E-20 | -2.6263612E-22 | 6.6078256E-24 | 7.496841E-25 | 4.3655771E-26 |
+| 8 | 2.5094028E-17 | 1.5645198E-18 | 6.0706596E-20 | 1.9196184E-21 | 5.5853771E-23 | 1.6249674E-24 | 5.6403987E-26 |
+
+| surface | A17 | A18 | A19 | A20 |
+|---|---|---|---|---|
+| 2 | -4.0918665E-28 | -1.7250485E-28 | 3.4274273E-30 | -9.5240375E-33 |
+| 7 | 2.1802818E-27 | 9.9201698E-29 | 4.0605448E-30 | -1.8027295E-31 |
+| 8 | -2.3061948E-27 | -6.571969E-29 | -9.8596355E-31 | 4.2134425E-32 |
 
 ## Expected results
 

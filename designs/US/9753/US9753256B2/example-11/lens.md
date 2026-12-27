@@ -5,7 +5,7 @@
 - example: Example 11, TABLE-US-00011 in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,16 @@
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has 6
-elements with spherical surfaces only. The focal length is 9.87 mm.
+elements and 2 aspheric surfaces. The focal length is 9.87 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -42,8 +45,8 @@ elements with spherical surfaces only. The focal length is 9.87 mm.
 | 2 | 5.5988 | 1.50007 | air |  |
 | 3 | -5000.1 | 2.25042 | 1.618 / 63.3 | element 2 |
 | 4 | -13.036 | 0.10001 | air |  |
-| 5 | 5.4663 | 2.50046 | 1.8061 / 40.9 | element 3 |
-| 6 | 15.2528 | 0.70092 | air |  |
+| 5 | 5.4663 | 2.50046 | 1.8061 / 40.9 | element 3, asphere |
+| 6 | 15.2528 | 0.70092 | air | asphere |
 | 7 | infinity | 0.29998 | air | stop |
 | 8 | -68.2671 | 0.70019 | 1.9229 / 18.9 | element 4 |
 | 9 | 5.3069 | 0.80022 | air |  |
@@ -55,6 +58,11 @@ elements with spherical surfaces only. The focal length is 9.87 mm.
 | 15 | infinity | 0.23314 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 |
+|---|---|---|---|---|---|---|---|
+| 5 | -1 | -7.331349E-04 | 1.9417616E-03 | -1.021513E-03 | 4.998467E-04 | -1.2703749E-04 | 1.4913582E-05 |
+| 6 | -1 | -1.7675754E-03 | 3.2721791E-03 | -3.3779271E-03 | 1.7785016E-03 | -4.8776398E-04 | 5.7019364E-05 |
 
 ## Expected results
 

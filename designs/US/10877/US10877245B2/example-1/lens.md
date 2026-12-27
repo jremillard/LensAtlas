@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 4 elements with spherical surfaces only. The focal length is 10.689 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 10.689 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -38,18 +40,29 @@ has 4 elements with spherical surfaces only. The focal length is 10.689 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 3.254501135 | 1.134841384 | 1.5441 / 56.11 | element 1 |
-| 2 | -152.590894 | 0.030001661 | air |  |
-| 3 | 4.820975086 | 0.900080445 | 1.6349 / 23.97 | element 2 |
-| 4 | 2.048937542 | 0.960625226 | air |  |
-| 5 | -2.46741293 | 0.817889534 | 1.6144 / 25.95 | element 3 |
-| 6 | -3.11220229 | 0.030892447 | air |  |
-| 7 | 3.323254281 | 0.700000126 | 1.5441 / 56.11 | element 4 |
-| 8 | 5.614984106 | 0.967508944 | air |  |
+| 1 | 3.254501135 | 1.134841384 | 1.5441 / 56.11 | element 1, asphere |
+| 2 | -152.590894 | 0.030001661 | air | asphere |
+| 3 | 4.820975086 | 0.900080445 | 1.6349 / 23.97 | element 2, asphere |
+| 4 | 2.048937542 | 0.960625226 | air | asphere |
+| 5 | -2.46741293 | 0.817889534 | 1.6144 / 25.95 | element 3, asphere |
+| 6 | -3.11220229 | 0.030892447 | air | asphere |
+| 7 | 3.323254281 | 0.700000126 | 1.5441 / 56.11 | element 4, asphere |
+| 8 | 5.614984106 | 0.967508944 | air | asphere |
 | 9 | infinity | 0.11 | 1.5167 / 64.17 |  |
 | 10 | infinity | 5.72105725 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 1.12247811 | -2.93087621E-03 | -6.03090776E-04 | -9.43451358E-05 | 0 | 0 |
+| 2 | 0 | 3.08885231E-03 | -1.55177834E-03 | 1.35090893E-03 | 0 | 0 |
+| 3 | 0 | -9.71881812E-03 | -7.75346961E-04 | 1.46983797E-03 | 0 | 0 |
+| 4 | 0 | -1.67492903E-02 | 1.12149397E-03 | -2.38906969E-04 | 0 | 0 |
+| 5 | 0 | 4.27481176E-02 | -1.87912212E-02 | 9.0278655E-03 | -1.54167364E-03 | 7.24405414E-07 |
+| 6 | 0 | 4.14217107E-03 | -2.67943122E-03 | 2.3875287E-03 | -5.79265734E-04 | 2.64231849E-06 |
+| 7 | 0 | -3.44593845E-02 | 6.49482597E-03 | -5.91158915E-04 | 2.84559575E-05 | -5.93158735E-05 |
+| 8 | 0 | -1.23689361E-02 | -6.92154503E-04 | 7.76013714E-04 | -5.04688822E-05 | -5.27842068E-05 |
 
 ## Expected results
 

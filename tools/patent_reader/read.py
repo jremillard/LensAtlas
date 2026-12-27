@@ -106,7 +106,7 @@ def read(guid: str) -> list[tuple]:
 
 
 def read_all(guids: list[str]) -> list[tuple]:
-    names = "tables printed raytrace check patent_text".split()
+    names = "tables aspheres printed raytrace check patent_text".split()
     code = b"".join(Path(__file__).with_name(f"{n}.py").read_bytes() for n in names)
     cache = WORK / hashlib.md5(code).hexdigest()
     cache.mkdir(parents=True, exist_ok=True)

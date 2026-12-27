@@ -18,7 +18,7 @@
 ## Description
 
 An infrared lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Lens
-system, interchangeable lens device, and camera system". It has 4 elements and 2 aspheric surfaces.
+system, interchangeable lens device, and camera system". It has 4 elements and 3 aspheric surfaces.
 The focal length is 3.355 mm at f/7.36.
 
 ## Conventions
@@ -46,17 +46,18 @@ The focal length is 3.355 mm at f/7.36.
 | 3 | -12.326 | 3 | 2.585 / 5.51 | element 2 |
 | 4 | -11.5 | 4.4 | air |  |
 | 5 | infinity | 1.7 | air | stop |
-| 6 | 9.952 | 1.8 | 2.585 / 5.36 | element 3 |
+| 6 | 9.952 | 1.8 | 2.585 / 5.36 | element 3, asphere |
 | 7 | 15.611 | 3.89 | air |  |
-| 8 | 10.699 | 1.91 | 2.585 / 5.31 | element 4, asphere |
-| 9 | 38.812 | 3.47 | air |  |
+| 8 | 10.699 | 1.91 | 2.585 / 5.31 | element 4 |
+| 9 | 38.812 | 3.47 | air | asphere |
 | 10 | infinity | 1 | 4.0031 / 4.33 |  |
 | 11 | infinity | 0.85 | air | to the image |
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | 0 | 4.68593E-04 | -3.8E-05 | 4E-06 | -1.47073E-07 | 6E+00 |
-| 8 | 0 | 0 | 0 | 0 | 0 | -5.15391E-11 |
+| 2 | 0 | 4.87138E-04 | -4.8E-05 | 3E-06 | -7.84573E-08 | 0 |
+| 6 | 0 | -6.1E-05 | 3E-06 | -1.85874E-07 | 5.28598E-09 | -5.15391E-11 |
+| 9 | 0 | 4.68593E-04 | -3.8E-05 | 4E-06 | -1.47073E-07 | 2.33941E-09 |
 
 ## Expected results
 

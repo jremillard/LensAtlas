@@ -74,3 +74,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated 615.57),
+  `f_element4` (calculated -8.55808), `f_element5` (calculated -5.93491). The patent means something
+  else, or the number was misread.

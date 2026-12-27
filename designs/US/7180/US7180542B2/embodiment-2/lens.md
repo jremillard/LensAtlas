@@ -5,7 +5,7 @@
 - example: Embodiment 2, TABLE-US-00007 in text.md
 - type: zoom lens
 - elements: 12
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging lens device and digital camera having the
-imaging lens device". It has 12 elements with spherical surfaces only. The focal length is 5 to 15
-mm at f/3.4 to 3.24. The table gives 2 positions.
+imaging lens device". It has 12 elements and 5 aspheric surfaces. The focal length is 5 to 15 mm at
+f/3.4 to 3.24. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -54,8 +56,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -26.543 | 0.1 | air |  |
 | 7 | 16.974 | 2.515 | 1.58913 / 61.11 | element 3 |
 | 8 | 151.53 | d8 | air |  |
-| 9 | -38.77 | 0.8 | 1.522 / 52.2 | element 4 |
-| 10 | 6.55 | 2.062 | air |  |
+| 9 | -38.77 | 0.8 | 1.522 / 52.2 | element 4, asphere |
+| 10 | 6.55 | 2.062 | air | asphere |
 | 11 | -4.749 | 0.75 | 1.7545 / 51.57 | element 5 |
 | 12 | 73.988 | 1.71 | 1.84666 / 23.82 | element 6 |
 | 13 | -11.055 | d13 | air |  |
@@ -65,18 +67,26 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | 12.712 | 2.956 | 1.48749 / 70.44 | element 8 |
 | 18 | -8.644 | 0.85 | 1.84666 / 23.82 | element 9 |
 | 19 | -45.947 | d19 | air |  |
-| 20 | 7.626 | 0.95 | 1.84506 / 23.66 | element 10 |
+| 20 | 7.626 | 0.95 | 1.84506 / 23.66 | element 10, asphere |
 | 21 | 5.238 | 1 | air |  |
 | 22 | 6.734 | 2.366 | 1.58267 / 46.43 | element 11 |
 | 23 | 185.136 | d23 | air |  |
-| 24 | -23 | 2 | 1.5251 / 56.38 | element 12 |
-| 25 | -16.473 | 0.45 | air |  |
+| 24 | -23 | 2 | 1.5251 / 56.38 | element 12, asphere |
+| 25 | -16.473 | 0.45 | air | asphere |
 | 26 | infinity | 1.3 | 1.5168 / 64.2 |  |
 | 27 | infinity | 0.6 | air |  |
 | 28 | infinity | 0.7 | 1.5168 / 64.2 |  |
 | 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 9 | 0 | 1.864068E-03 | -4.1315515E-05 | 1.5957856E-06 |
+| 10 | 0 | 1.5462609E-03 | -1.0995458E-05 | 5.4077447E-06 |
+| 20 | 0 | 9.1946129E-05 | 2.318329E-06 | 2.3697079E-07 |
+| 24 | 0 | -8.4583166E-04 | 7.564255E-05 | -7.6037481E-06 |
+| 25 | 0 | -3.059535E-04 | 5.5919456E-05 | -6.7864381E-06 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Embodiment 3, TABLE-US-00013 in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging lens device and digital camera having the
-imaging lens device". It has 11 elements with spherical surfaces only. The focal length is 5 to 15
-mm at f/3.4 to 3.24. The table gives 2 positions.
+imaging lens device". It has 11 elements and 3 aspheric surfaces. The focal length is 5 to 15 mm at
+f/3.4 to 3.24. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -54,8 +56,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -25.25 | 0.1 | air |  |
 | 7 | 18.784 | 2.4 | 1.58913 / 61.11 | element 3 |
 | 8 | 164.159 | d8 | air |  |
-| 9 | -28.564 | 0.8 | 1.522 / 52.2 | element 4 |
-| 10 | 7.627 | 2.166 | air |  |
+| 9 | -28.564 | 0.8 | 1.522 / 52.2 | element 4, asphere |
+| 10 | 7.627 | 2.166 | air | asphere |
 | 11 | -4.799 | 0.75 | 1.7545 / 51.57 | element 5 |
 | 12 | -335.53 | 1.71 | 1.84666 / 23.82 | element 6 |
 | 13 | -10.446 | d13 | air |  |
@@ -65,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | 11.27 | 2.841 | 1.48749 / 70.44 | element 8 |
 | 18 | -9.12 | 0.85 | 1.84666 / 23.82 | element 9 |
 | 19 | 55.732 | d19 | air |  |
-| 20 | 8.963 | 0.95 | 1.84506 / 23.66 | element 10 |
+| 20 | 8.963 | 0.95 | 1.84506 / 23.66 | element 10, asphere |
 | 21 | 6.451 | 0.943 | air |  |
 | 22 | 8.132 | 3.188 | 1.54072 / 47.2 | element 11 |
 | 23 | -16.953 | d23 | air |  |
@@ -75,6 +77,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 27 | infinity | d27 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 9 | 0 | 2.0471287E-03 | -5.2314206E-05 | 1.8678759E-06 |
+| 10 | 0 | 1.6370282E-03 | -7.7909254E-06 | 3.2476408E-06 |
+| 20 | 0 | -1.0543001E-04 | 2.8497046E-06 | -1.7276234E-09 |
 
 ## Expected results
 

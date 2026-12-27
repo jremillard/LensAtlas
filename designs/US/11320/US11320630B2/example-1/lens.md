@@ -18,7 +18,7 @@
 ## Description
 
 An infrared lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Lens
-system, interchangeable lens device, and camera system". It has 3 elements and 3 aspheric surfaces.
+system, interchangeable lens device, and camera system". It has 3 elements and 5 aspheric surfaces.
 The focal length is 3.365 mm at f/8.14.
 
 ## Conventions
@@ -28,7 +28,6 @@ The focal length is 3.365 mm at f/8.14.
 - Materials are the refractive index at 10 um (assumed, the table does not give one).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -44,8 +43,8 @@ The focal length is 3.365 mm at f/8.14.
 |---|---|---|---|---|
 | 1 | 20.05 | 3 | 2.585 / 9.48 | element 1 |
 | 2 | 7.19 | 5.27 | air | asphere |
-| 3 | -16.06 | 3.4 | 2.585 / 4.04 | element 2 |
-| 4 | -14.04 | 2.88 | air |  |
+| 3 | -16.06 | 3.4 | 2.585 / 4.04 | element 2, asphere |
+| 4 | -14.04 | 2.88 | air | asphere |
 | 5 | infinity | 0.39 | air | stop |
 | 6 | 31.4 | 6.08 | 2.585 / 4.67 | element 3, asphere |
 | 7 | -12.6 | 5.5 | air | asphere |
@@ -54,9 +53,11 @@ The focal length is 3.365 mm at f/8.14.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | 0 | -2.63056E-04 | 1.4E-05 | -1E-06 | 4.79774E-08 | -5.28028E-28 |
-| 6 | -1 | -2.92952E-04 | 1E-06 | 0 | 0 | 0 |
-| 7 | -1 | 9.4E-05 | -3E-06 | 6.96572E-08 | -7.50489E-10 | 0 |
+| 2 | 0 | 2.87634E-04 | -1.7E-05 | 1E-06 | -2.35619E-08 | -5.28028E-28 |
+| 3 | 4.95893 | -7.12178E-04 | -1E-05 | -2.223E-07 | 2.66781E-08 | 0 |
+| 4 | 0 | -2.63056E-04 | 1.4E-05 | -1E-06 | 4.79774E-08 | 0 |
+| 6 | 0 | -2.92952E-04 | 1E-06 | 0 | 0 | 0 |
+| 7 | 0 | 9.4E-05 | -3E-06 | 6.96572E-08 | -7.50489E-10 | 0 |
 
 ## Expected results
 

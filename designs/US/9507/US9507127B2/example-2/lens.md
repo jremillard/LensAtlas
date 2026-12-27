@@ -5,7 +5,7 @@
 - example: Example 2, TABLE-US-00002 in text.md
 - type: camera lens
 - elements: 7
-- surfaces: sphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has 7
-elements with spherical surfaces only. The focal length is 4.89 mm.
+elements and 3 aspheric surfaces. The focal length is 4.89 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -40,15 +42,15 @@ elements with spherical surfaces only. The focal length is 4.89 mm.
 |---|---|---|---|---|
 | 1 | 22.9171 | 0.8999 | 1.8348 / 42.7 | element 1 |
 | 2 | 3.7817 | 2.0863 | air |  |
-| 3 | 402.1602 | 2.7 | 1.6889 / 31.1 | element 2 |
+| 3 | 402.1602 | 2.7 | 1.6889 / 31.1 | element 2, asphere |
 | 4 | -7.3284 | 0.2497 | air |  |
 | 5 | 29.8443 | 3.4499 | 1.618 / 63.3 | element 3 |
 | 6 | -6.5019 | 0.2 | air |  |
 | 7 | infinity | 0.7499 | air | stop |
 | 8 | -8.6828 | 0.7999 | 1.8052 / 25.4 | element 4 |
 | 9 | 9.3477 | 0.6 | air |  |
-| 10 | -89.1771 | 2.8653 | 1.6935 / 53.2 | element 5 |
-| 11 | -6.6544 | 0.1072 | air |  |
+| 10 | -89.1771 | 2.8653 | 1.6935 / 53.2 | element 5, asphere |
+| 11 | -6.6544 | 0.1072 | air | asphere |
 | 12 | 7.5575 | 3.5 | 1.618 / 63.3 | element 6 |
 | 13 | -7.2865 | 1.0315 | air |  |
 | 14 | -5.1335 | 0.8502 | 1.7847 / 26.3 | element 7 |
@@ -57,6 +59,18 @@ elements with spherical surfaces only. The focal length is 4.89 mm.
 | 17 | infinity | 3.07701 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 3 | 0 | 2.306634E-03 | -2.779659E-03 | 1.1546321E-03 | -5.92389E-04 | 7.4730944E-05 | 1.0249124E-04 | -4.8055549E-05 |
+| 10 | 0 | -9.4583077E-05 | 7.1009942E-04 | -4.1812964E-04 | -6.5397848E-04 | 6.1447509E-04 | -1.9617303E-04 | 5.8341263E-06 |
+| 11 | 0 | 5.5794377E-03 | -9.5264121E-03 | 6.5158329E-03 | -1.1461634E-03 | -7.1763112E-04 | 2.4245511E-04 | 6.5090033E-05 |
+
+| surface | A10 | A11 |
+|---|---|---|
+| 3 | 6.3602745E-06 | 0 |
+| 10 | 3.9869439E-06 | -1.9528722E-07 |
+| 11 | -3.9128704E-05 | 4.799481E-06 |
 
 ## Expected results
 

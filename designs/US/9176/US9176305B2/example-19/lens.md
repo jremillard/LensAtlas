@@ -5,7 +5,7 @@
 - example: Example 19, TABLE-US-00019 in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by FUJIFILM CORPORATION from the patent "Imaging lens and imaging apparatus". It has 6
-elements with spherical surfaces only. The focal length is 4.21 mm.
+elements and 4 aspheric surfaces. The focal length is 4.21 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -42,19 +44,26 @@ elements with spherical surfaces only. The focal length is 4.21 mm.
 | 2 | 3.3964 | 1.5 | air |  |
 | 3 | 9.4875 | 2.5 | 1.755 / 52.3 | element 2 |
 | 4 | -19.1241 | 0.95 | air |  |
-| 5 | 33.9076 | 0.8 | 1.61396 / 25.5 | element 3 |
-| 6 | 4.813 | 0.25 | air |  |
+| 5 | 33.9076 | 0.8 | 1.61396 / 25.5 | element 3, asphere |
+| 6 | 4.813 | 0.25 | air | asphere |
 | 7 | infinity | 0.25 | air | stop |
 | 8 | 76.0495 | 2.9 | 1.58313 / 59.4 | element 4 |
 | 9 | -4.2338 | 0.15 | air |  |
-| 10 | 4.4704 | 3 | 1.53389 / 56 | element 5 |
-| 11 | -6.5586 | 1 | air |  |
+| 10 | 4.4704 | 3 | 1.53389 / 56 | element 5, asphere |
+| 11 | -6.5586 | 1 | air | asphere |
 | 12 | -4.5889 | 0.7 | 1.92286 / 18.9 | element 6 |
 | 13 | -35 | 1.5 | air |  |
 | 14 | infinity | 0.4 | 1.5168 / 64.2 |  |
 | 15 | infinity | 1.078 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 |
+|---|---|---|---|---|---|---|---|
+| 5 | -1 | 3.1393128E-02 | -8.6960673E-02 | 9.1434536E-02 | -5.9009652E-02 | 1.9953415E-02 | -2.7353426E-03 |
+| 6 | -1 | 6.519193E-03 | -1.9952509E-02 | 5.2779971E-03 | 2.185822E-03 | -1.8920639E-03 | 4.1913551E-04 |
+| 10 | -1 | -1.3732364E-03 | 2.8895238E-03 | -1.3324877E-03 | 6.8770942E-04 | -1.6582422E-04 | 2.0886941E-05 |
+| 11 | -1 | 8.3254704E-03 | -8.4463389E-03 | 4.9965045E-03 | -1.6934405E-03 | 3.4607803E-04 | -2.8861121E-05 |
 
 ## Expected results
 

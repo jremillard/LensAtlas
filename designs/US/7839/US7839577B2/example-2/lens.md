@@ -5,7 +5,7 @@
 - example: Example 2, TABLE-US-00005 in text.md
 - type: zoom lens
 - elements: 16
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -19,14 +19,17 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom optical system, optical instrument
 incorporating the zoom optical system, and method of manufacturing the zoom optical system". It has
-16 elements with spherical surfaces only. The focal length is 18.4 to 102 mm, with a half field of
-13.2 to 7.6 degrees. The table gives 3 positions.
+16 elements and one aspheric surface. The focal length is 18.4 to 102 mm, with a half field of 13.2
+to 7.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -53,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 3 | -10706.077 | 0.1 | air |  |
 | 4 | 59.5915 | 4.4 | 1.696797 | element 3 |
 | 5 | 197.1533 | d5 | air |  |
-| 6 | 208.8051 | 0.2 | 1.55389 | element 4 |
+| 6 | 208.8051 | 0.2 | 1.55389 | element 4, asphere |
 | 7 | 138.7145 | 1.2 | 1.834807 | element 5 |
 | 8 | 14.0334 | 5.968 | air |  |
 | 9 | -103.8829 | 1 | 1.834807 | element 6 |
@@ -78,6 +81,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | -61.6347 | d28 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0.8664 | 9.451E-06 | -2.9267E-08 | 6.5596E-11 | -7.6576E-14 |
 
 ## Expected results
 

@@ -472,6 +472,7 @@ REASONS = {
     "axis spot": "real rays do not focus on the axis",
     "axis spot in Optiland": "real rays do not focus on the axis",
     "field spots": "real rays do not focus in the field",
+    "aspheric terms not found": "the terms of surfaces marked as aspheric could not be read",
     "no second value": "only the focal length is printed, nothing else to compare",
     "no aperture to test aspheres": "no F-number, so the aspheres can't be tested",
     "no printed focal length": "no printed focal length found",

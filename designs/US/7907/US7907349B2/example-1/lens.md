@@ -106,6 +106,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.748), `bf_2` (calculated 1.74092), `bf_3` (calculated 1.72766). The patent means
-  something else, or the number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.748), `bf_2`
+  (calculated 1.74092), `bf_3` (calculated 1.72766). The patent means something else, or the number
+  was misread.

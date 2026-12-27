@@ -5,7 +5,7 @@
 - example: Numerical Example 3, TABLE-US-00003 in text.md
 - type: zoom lens
 - elements: 13
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus having
-the same". It has 13 elements with spherical surfaces only. The focal length is 48.85 to 77 mm at
-f/2.5, with a half field of 27.93 degrees. The table gives 3 positions.
+the same". It has 13 elements and 2 aspheric surfaces. The focal length is 48.85 to 77 mm at f/2.5,
+with a half field of 27.93 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -55,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 36.013 | 6.32 | air |  |
 | 7 | 50.072 | 4.5 | 1.60562 / 43.7 | element 4 |
 | 8 | 129.707 | d8 | air |  |
-| 9 | 83.077 | 4.4 | 1.64 / 60.1 | element 5 |
+| 9 | 83.077 | 4.4 | 1.64 / 60.1 | element 5, asphere |
 | 10 | -128.042 | 7 | air | stop |
 | 11 | infinity | d11 | air |  |
 | 12 | -253.928 | 7.3 | 1.7725 / 49.6 | element 6 |
@@ -63,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -104.388 | d14 | air |  |
 | 15 | 94.595 | 5.45 | 1.834 / 37.2 | element 8 |
 | 16 | -138.906 | 1.69 | air |  |
-| 17 | -64.95 | 1.8 | 1.62004 / 36.3 | element 9 |
+| 17 | -64.95 | 1.8 | 1.62004 / 36.3 | element 9, asphere |
 | 18 | 53.965 | d18 | air |  |
 | 19 | -57.656 | 3 | 1.84666 / 23.8 | element 10 |
 | 20 | 102.653 | 11.3 | 1.48749 / 70.2 | element 11 |
@@ -76,6 +78,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 27 | infinity | d27 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 9 | -0.603718 | 2.23798E-07 | -1.1333E-09 | 3.04999E-12 |
+| 17 | 0.00193656 | 1.30289E-07 | -1.61419E-09 | 5.48305E-12 |
 
 ## Expected results
 

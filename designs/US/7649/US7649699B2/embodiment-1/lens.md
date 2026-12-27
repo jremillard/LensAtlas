@@ -5,7 +5,7 @@
 - example: Numerical Embodiment 1, TABLE-US-00001 in text.md
 - type: camera lens
 - elements: 20
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Cemented lens and optical system having the
-same". It has 20 elements with spherical surfaces only. The focal length is 293.99 mm at f/4.14.
+same". It has 20 elements and one aspheric surface. The focal length is 293.99 mm at f/4.14.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -40,7 +42,7 @@ same". It has 20 elements with spherical surfaces only. The focal length is 293.
 |---|---|---|---|---|
 | 1 | 160.972 | 8.58 | 1.4887 / 70.2 | element 1 |
 | 2 | -222.609 | 0.6 | 1.6356 / 22.7 | element 2 |
-| 3 | -187.606 | 0.1 | 1.5648 / 20 | element 3 |
+| 3 | -187.606 | 0.1 | 1.5648 / 20 | element 3, asphere |
 | 4 | -207.717 | 0.6 | 1.6356 / 22.7 | element 4 |
 | 5 | -178.648 | 0.1 | 1.5648 / 20 | element 5 |
 | 6 | -189.59 | 0.15 | air |  |
@@ -73,6 +75,10 @@ same". It has 20 elements with spherical surfaces only. The focal length is 293.
 | 33 | -61.207 | 83.95 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 3 | -0.42536 | 7.8768E-09 | 2.2046E-12 |
 
 ## Expected results
 

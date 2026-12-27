@@ -5,7 +5,7 @@
 - example: Numerical Example 2, TABLE-US-00002 in text.md
 - type: zoom lens
 - elements: 14
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus having
-the same". It has 14 elements with spherical surfaces only. The focal length is 18.55 to 28.72 mm at
+the same". It has 14 elements and 2 aspheric surfaces. The focal length is 18.55 to 28.72 mm at
 f/1.85. The table gives 3 positions.
 
 ## Conventions
@@ -26,6 +26,8 @@ f/1.85. The table gives 3 positions.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -53,8 +55,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 28.366 | 7.26 | air |  |
 | 5 | -260.952 | 1.8 | 1.65844 / 50.9 | element 3 |
 | 6 | 81.83 | 2.32 | air |  |
-| 7 | 1364.532 | 3.6 | 1.52996 / 55.8 | element 4 |
-| 8 | 487.85 | d8 | air |  |
+| 7 | 1364.532 | 3.6 | 1.52996 / 55.8 | element 4, asphere |
+| 8 | 487.85 | d8 | air | asphere |
 | 9 | 427.062 | 5.95 | 1.54814 / 45.8 | element 5 |
 | 10 | -42.601 | 0 | air |  |
 | 11 | infinity | 0.16 | air |  |
@@ -82,6 +84,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 33 | infinity | d33 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 7 | 4924.37 | 1.9938E-05 | -4.45209E-08 | 9.43125E-11 | -1.77451E-13 | 0 |
+| 8 | 0 | 1.2188E-05 | -3.59094E-08 | 3.9158E-11 | -6.24508E-14 | -7.73723E-17 |
 
 ## Expected results
 

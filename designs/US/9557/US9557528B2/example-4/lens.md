@@ -5,7 +5,7 @@
 - example: Example 4, TABLE-US-00010 in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Konica Minolta, Inc. from the patent "Image pickup lens and image pickup
-device". It has 5 elements and 9 aspheric surfaces. The focal length is 6.34 mm.
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm.
 
 ## Conventions
 
@@ -41,7 +41,7 @@ device". It has 5 elements and 9 aspheric surfaces. The focal length is 6.34 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 0 | air |  |
-| 2 | 4.823 | 1.02 | 1.5447 / 56.2 | element 1 |
+| 2 | 4.823 | 1.02 | 1.5447 / 56.2 | element 1, asphere |
 | 3 | 22.519 | 0.1 | air | asphere |
 | 4 | 26.718 | 0.5 | 1.6347 / 23.9 | element 2, asphere |
 | 5 | 7.373 | 0.1 | air | asphere |
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
+| 2 | -0.98021 | -1.355E-03 | -2.1549E-04 | -1.1299E-05 | 1.5262E-07 | 1.664E-08 |
 | 3 | -47.977 | -1.0976E-03 | 1.0689E-04 | -5.6468E-07 | -1.5273E-06 | 2.4576E-08 |
 | 4 | 25.389 | 2.9782E-04 | -2.0468E-04 | -1.9191E-07 | 4.278E-06 | -1.3211E-07 |
 | 5 | 2.0238 | 1.055E-04 | -1.7248E-04 | 3.4116E-05 | -1.0149E-05 | 1.3595E-06 |

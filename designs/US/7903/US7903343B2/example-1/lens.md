@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere
+- surfaces: sphere, conic
 - materials: model glass
 - configurations: 2
 - object: infinity
@@ -26,6 +26,8 @@ table gives 2 positions.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -52,14 +54,19 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 48.5 | 1.5 | 1.80518 / 25.3 | element 3 |
 | 5 | 25 | 10 | 1.62041 / 60.1 | element 4 |
 | 6 | -80 | 0.3 | air |  |
-| 7 | 50 | 4.7 | 1.6935 / 53.4 | element 5 |
-| 8 | -91.413 | d8 | air |  |
+| 7 | 50 | 4.7 | 1.6935 / 53.4 | element 5, conic |
+| 8 | -91.413 | d8 | air | conic |
 | 9 | infinity | d9 | air | stop |
 | 10 | -31 | 4.4 | 1.79504 / 28.6 | element 6 |
 | 11 | -15 | 1.2 | 1.62374 / 47.1 | element 7 |
 | 12 | 31 | d12 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 7 | -7 |
+| 8 | -7 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Example 2, TABLE-US-00003 in text.md
 - type: zoom lens
 - elements: 8
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,15 +18,16 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Image-formation lens,system and imaging system
-using the same". It has 8 elements with spherical surfaces only. The focal length is 39.316 to
-144.834 mm at f/6.08 to 13.35, with a half field of 28.18 to 8.31 degrees. The table gives 3
-positions.
+using the same". It has 8 elements and 4 aspheric surfaces. The focal length is 39.316 to 144.834 mm
+at f/6.08 to 13.35, with a half field of 28.18 to 8.31 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -57,16 +58,23 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -15.558 | 0.9 | air |  |
 | 8 | infinity | 3.56 | air | stop |
 | 9 | infinity | 3.45 | air |  |
-| 10 | -81.815 | 1.71 | 1.52542 / 55.78 | element 5 |
-| 11 | -48.532 | 2.37 | air |  |
+| 10 | -81.815 | 1.71 | 1.52542 / 55.78 | element 5, asphere |
+| 11 | -48.532 | 2.37 | air | asphere |
 | 12 | 27.445 | 3.85 | 1.48749 / 70.23 | element 6 |
 | 13 | -21.433 | d13 | air |  |
-| 14 | -11.632 | 2.19 | 1.52542 / 55.78 | element 7 |
-| 15 | -12.926 | 0.65 | air |  |
+| 14 | -11.632 | 2.19 | 1.52542 / 55.78 | element 7, asphere |
+| 15 | -12.926 | 0.65 | air | asphere |
 | 16 | -12.196 | 1.5 | 1.7725 / 49.6 | element 8 |
 | 17 | 381.564 | d17 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | 0 | 2.7411E-04 | 1.39568E-06 | 4.03763E-08 | -2.23921E-09 |
+| 11 | 0 | 2.62578E-04 | -1.36142E-08 | 8.34257E-08 | -1.93909E-09 |
+| 14 | 0 | 3.50621E-04 | -5.63426E-06 | 5.37895E-08 | -1.0554E-10 |
+| 15 | 0 | 2.02303E-04 | -4.5568E-06 | 2.86169E-08 | -1.31936E-11 |
 
 ## Expected results
 

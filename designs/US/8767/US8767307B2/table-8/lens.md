@@ -5,7 +5,7 @@
 - example: Table 8, TABLE-US-00008 in text.md
 - type: wide-angle lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A wide-angle lens by Olympus Medical Systems Corp. from the patent "Objective optical system". It
-has 5 elements with spherical surfaces only. The focal length is 1 mm at f/7.1, with a half field of
-62.6 degrees.
+has 5 elements and 3 aspheric surfaces. The focal length is 1 mm at f/7.1, with a half field of 62.6
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the e line (546.1 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -41,19 +43,25 @@ has 5 elements with spherical surfaces only. The focal length is 1 mm at f/7.1, 
 |---|---|---|---|---|
 | 1 | infinity | 0.0486 | air | stop |
 | 2 | -0.5113 | 0.3505 | 1.53336 / 56 | element 1 |
-| 3 | -0.4118 | 0.0182 | air |  |
+| 3 | -0.4118 | 0.0182 | air | asphere |
 | 4 | -6.4926 | 0.4172 | 1.53336 / 56 | element 2 |
-| 5 | 9.6467 | 0.0182 | air |  |
+| 5 | 9.6467 | 0.0182 | air | asphere |
 | 6 | 1.455 | 0.1215 | 1.93429 / 18.9 | element 3 |
 | 7 | 1.0228 | 0.9176 | 1.73234 / 54.68 | element 4 |
 | 8 | -3.4882 | 0.0182 | air |  |
-| 9 | 2.9102 | 0.2005 | 1.53336 / 56 | element 5 |
+| 9 | 2.9102 | 0.2005 | 1.53336 / 56 | element 5, asphere |
 | 10 | 1.8246 | 0.1994 | air |  |
 | 11 | infinity | 0.3645 | 1.51825 / 64.14 |  |
 | 12 | infinity | 0.0607 | air |  |
 | 13 | infinity | -0.114293 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | -0.7823 | 3.2237E-01 | 7.0227E+00 | 0 |
+| 5 | -18.6012 | -7.9835E-01 | 8.6197E-01 | -1.131E+00 |
+| 9 | -0.5374 | 8.0527E-02 | 1.3508E-01 | -6.2436E-01 |
 
 ## Expected results
 
@@ -71,5 +79,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 0.745594). The patent means something else, or the number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.780651). The
+  patent means something else, or the number was misread.

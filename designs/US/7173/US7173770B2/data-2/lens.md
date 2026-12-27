@@ -5,7 +5,7 @@
 - example: Numerical Data 2, TABLE-US-00003 in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and imaging apparatus using the same".
-It has 6 elements with spherical surfaces only. The focal length is 28.94 to 115.8 mm at f/6 to
-13.4. The table gives 3 positions.
+It has 6 elements and 3 aspheric surfaces. The focal length is 28.94 to 115.8 mm at f/6 to 13.4. The
+table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -56,12 +58,18 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -104.115 | 0.2 | air |  |
 | 8 | 42.619 | 3 | 1.51742 / 52.43 | element 4 |
 | 9 | -17.557 | 0.2 | air |  |
-| 10 | 127.054 | 3.35 | 1.58313 / 59.46 | element 5 |
-| 11 | -12.398 | d11 | air |  |
-| 12 | -13.042 | 1.5 | 1.7432 / 49.34 | element 6 |
+| 10 | 127.054 | 3.35 | 1.58313 / 59.46 | element 5, asphere |
+| 11 | -12.398 | d11 | air | asphere |
+| 12 | -13.042 | 1.5 | 1.7432 / 49.34 | element 6, asphere |
 | 13 | 177.614 | d13 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | 0 | -2.2952E-05 | 4.9641E-07 | 3.3577E-08 | 9.34E-11 |
+| 11 | 0 | 8.96E-05 | 1.7434E-05 | -2.0088E-08 | 9.1843E-10 |
+| 12 | 0 | 7.8974E-05 | 3.6755E-07 | -2.2277E-09 | 1.9965E-11 |
 
 ## Expected results
 

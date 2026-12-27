@@ -5,7 +5,7 @@
 - example: Table 1, TABLE-US-00001 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Imaging lens, optical apparatus equipped
-therewith, and method for manufacturing imaging lens". It has 5 elements with spherical surfaces
-only. The focal length is 36.2 mm at f/2.95, with a half field of 31.34 degrees.
+therewith, and method for manufacturing imaging lens". It has 5 elements and 2 aspheric surfaces.
+The focal length is 36.2 mm at f/2.95, with a half field of 31.34 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -39,8 +42,8 @@ only. The focal length is 36.2 mm at f/2.95, with a half field of 31.34 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 24.2544 | 2.2 | 1.6779 / 54.89 | element 1 |
-| 2 | 11.6621 | 1.35 | air |  |
+| 1 | 24.2544 | 2.2 | 1.6779 / 54.89 | element 1, conic |
+| 2 | 11.6621 | 1.35 | air | asphere |
 | 3 | 16.4363 | 2.45 | 1.883 / 40.76 | element 2 |
 | 4 | 46.2388 | 0.6 | air |  |
 | 5 | infinity | 2.6 | air |  |
@@ -50,11 +53,17 @@ only. The focal length is 36.2 mm at f/2.95, with a half field of 31.34 degrees.
 | 9 | -24.2875 | 5 | 1.755 / 52.32 | element 4 |
 | 10 | -13.2442 | 0.2 | air |  |
 | 11 | 87.6191 | 4.55 | 1.59319 / 67.87 | element 5 |
-| 12 | -46.9312 | 36.4934 | air |  |
+| 12 | -46.9312 | 36.4934 | air | asphere |
 | 13 | infinity | 2 | 1.5168 / 64.1 |  |
 | 14 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0.6856 | 0 | 0 | 0 | 0 |
+| 2 | 0.6736 | -6.8586E-05 | -9.4226E-07 | 7.6823E-09 | -2.6651E-10 |
+| 12 | 6.9227 | 2.0738E-05 | 1.914E-09 | 2.2006E-10 | -2.5793E-13 |
 
 ## Expected results
 
@@ -73,5 +82,3 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 20.3449). The patent means something else, or the number was misread.

@@ -50,6 +50,8 @@ def judge(r, D):
                 ev.append("axis spot")
     elif D["asph"]:
         no.append("no aperture to test aspheres")
+    if D.get("terms_missing"):
+        no.append("aspheric terms not found")
     if not ev:
         no.append("no second value")
     return ("rejected" if no else "accepted"), ev, no

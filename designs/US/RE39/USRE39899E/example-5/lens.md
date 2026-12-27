@@ -5,7 +5,7 @@
 - example: Example 5, TABLE-US-00009 in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,14 +17,16 @@
 
 ## Description
 
-A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements with
-spherical surfaces only. The focal length is 3.538 to 10.193 mm. The table gives 3 positions.
+A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements and 3
+aspheric surfaces. The focal length is 3.538 to 10.193 mm. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -54,17 +56,23 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 3.607 | 1.9 | air |  |
 | 7 | -67.501 | 0.51 | 1.48749 / 70.23 | element 4 |
 | 8 | 6.854 | 1.49 | 1.7225 / 29.2 | element 5 |
-| 9 | 47.648 | d9 | air |  |
+| 9 | 47.648 | d9 | air | asphere |
 | 10 | infinity | d10 | air | stop |
-| 11 | 5.926 | 1.93 | 1.6691 / 55.4 | element 6 |
+| 11 | 5.926 | 1.93 | 1.6691 / 55.4 | element 6, asphere |
 | 12 | -19.572 | 0.09 | air |  |
 | 13 | 4.844 | 1.64 | 1.6779 / 55.34 | element 7 |
 | 14 | 51.623 | 0.45 | 1.84666 / 23.78 | element 8 |
 | 15 | 3.195 | d15 | air |  |
-| 16 | 6.105 | 1.82 | 1.6691 / 55.4 | element 9 |
+| 16 | 6.105 | 1.82 | 1.6691 / 55.4 | element 9, asphere |
 | 17 | -24.73 | d17 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 9 | 0 | -9.99655E-04 | 3.8611E-05 | -1.20035E-05 | 6.80269E-07 |
+| 11 | -0.218 | -6.82101E-04 | -1.21088E-05 | 3.20658E-06 | 2.47777E-07 |
+| 16 | 0 | -9.45299E-04 | 2.832288E-05 | -2.5004E-07 | 0 |
 
 ## Expected results
 

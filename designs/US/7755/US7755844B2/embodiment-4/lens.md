@@ -5,7 +5,7 @@
 - example: Embodiment 4, TABLE-US-00013 in text.md
 - type: zoom lens
 - elements: 16
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
 - object: infinity
@@ -19,14 +19,17 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus equipped with the
 zoom lens and method for forming an image of an object and varying a focal length". It has 16
-elements with spherical surfaces only. The focal length is 10.51 to 107.09 mm, with a half field of
-10.51 to 5.25 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 10.51 to 107.09 mm, with a half field of 10.51
+to 5.25 degrees. The table gives 4 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -55,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 51.328 | 3 | 1.6485 / 53.03 | element 3 |
 | 5 | 266.1629 | d5 | air |  |
 | 6 | 400 | 1 | 1.80139 / 45.45 | element 4 |
-| 7 | 11.9226 | 3.41 | air |  |
+| 7 | 11.9226 | 3.41 | air | asphere |
 | 8 | -38.0034 | 0.85 | 1.7725 / 49.6 | element 5 |
 | 9 | 20.9591 | 0.1 | air |  |
 | 10 | 20.417 | 3.13 | 1.8081 / 22.76 | element 6 |
@@ -69,9 +72,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | -16.6265 | 0.8 | 1.883 / 40.76 | element 10 |
 | 19 | 83.0049 | 1.75 | air |  |
 | 20 | -9.3778 | 0.92 | 1.80139 / 45.45 | element 11 |
-| 21 | -12.5377 | d21 | air |  |
+| 21 | -12.5377 | d21 | air | asphere |
 | 22 | 27.2733 | 2.7 | 1.618 / 63.33 | element 12 |
-| 23 | -18.2166 | 0.5 | air |  |
+| 23 | -18.2166 | 0.5 | air | asphere |
 | 24 | 18.6734 | 3.09 | 1.603 / 65.44 | element 13 |
 | 25 | -18.8139 | 1.13 | 1.7725 / 49.6 | element 14 |
 | 26 | 13.0861 | d26 | air |  |
@@ -87,6 +90,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 36 | infinity | d36 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 7 | 0.3659 | -5.0025E-05 | -5.374E-07 | 1.1498E-09 | -6.4741E-11 |
+| 21 | -0.5228 | -1.0474E-04 | -1.2084E-06 | 6.644E-09 | -1.569E-10 |
+| 23 | 0.6429 | 1.397E-04 | 3.5688E-07 | -5.8207E-09 | 4.5546E-11 |
 
 ## Expected results
 

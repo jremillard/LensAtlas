@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
-display device". It has 8 elements and one aspheric surface. The focal length is 1 to 1.5 mm. The
+display device". It has 8 elements and 2 aspheric surfaces. The focal length is 1 to 1.5 mm. The
 table gives 3 positions.
 
 ## Conventions
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -2.312 | 0.213 | 1.491 / 57.58 | element 1 |
+| 1 | -2.312 | 0.213 | 1.491 / 57.58 | element 1, asphere |
 | 2 | -3.458 | 0.362 | air | asphere |
 | 3 | -7.513 | 0.073 | 1.4875 / 70.23 | element 2 |
 | 4 | 1.173 | d4 | air |  |
@@ -72,11 +72,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 2.06332 | 3.54561E-01 | 6.86894E-02 | -3.01529E-01 | 1.5646E-01 | -1.76066E-01 | 2.62163E-01 | -1.63045E-01 |
+| 1 | 2.06332 | 3.54561E-01 | 6.86894E-02 | -3.01529E-01 | 1.5646E-01 | -1.76066E-01 | 2.62163E-01 | -1.63045E-01 |
+| 2 | 9.15026 | 2E+00 | -6.70658E-02 | 4.5777E-01 | -2.21829E+00 | 4.87527E+00 | -5.98302E+00 | 3.20363E+00 |
 
 | surface | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|
-| 2 | 2.27693E-01 | -3.68179E-01 | 2.757E-01 | -7.82331E-02 | -1.00532E-02 | 8.84619E-03 |
+| 1 | 2.27693E-01 | -3.68179E-01 | 2.757E-01 | -7.82331E-02 | -1.00532E-02 | 8.84619E-03 |
+| 2 | 5.95662E-01 | -6.12832E-01 | -1.67411E+00 | 2.49287E+00 | -1.5417E+00 | 4.1166E-01 |
 
 ## Expected results
 

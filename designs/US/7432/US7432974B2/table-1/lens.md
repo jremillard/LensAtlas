@@ -5,7 +5,7 @@
 - example: Table 1, TABLE-US-00001 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A camera lens by Olympus Corporation from the patent "Image pickup device and image pickup optical
-system". It has 5 elements with spherical surfaces only. The focal length is 5.55 mm at f/2.88, with
-a half field of 32.2 degrees.
+system". It has 5 elements and one aspheric surface. The focal length is 5.55 mm at f/2.88, with a
+half field of 32.2 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -47,7 +50,7 @@ a half field of 32.2 degrees.
 | 6 | -8.2879 | 0.8 | 1.84666 / 23.78 | element 3 |
 | 7 | 10.5 | 3.79 | 1.72916 / 54.68 | element 4 |
 | 8 | -5.2842 | 0.15 | air |  |
-| 9 | 9.8776 | 3.37 | 1.56384 / 60.67 | element 5 |
+| 9 | 9.8776 | 3.37 | 1.56384 / 60.67 | element 5, asphere |
 | 10 | -13.3796 | 2.71 | air |  |
 | 11 | infinity | 2.32 | 1.51633 / 64.14 |  |
 | 12 | infinity | 1.6 | air |  |
@@ -56,6 +59,10 @@ a half field of 32.2 degrees.
 | 15 | infinity | 0.000238 | 1.89419 | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 9 | -1 | -3.693E-04 | 7.0898E-07 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Table 7, TABLE-US-00007 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Image capturing lens, optical apparatus having
-same, and method for manufacturing image-capturing lens". It has 5 elements with spherical surfaces
-only. The focal length is 23.65 mm at f/2.92, with a half field of 31.25 degrees.
+same, and method for manufacturing image-capturing lens". It has 5 elements and 2 aspheric surfaces.
+The focal length is 23.65 mm at f/2.92, with a half field of 31.25 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -40,7 +43,7 @@ only. The focal length is 23.65 mm at f/2.92, with a half field of 31.25 degrees
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 23.2362 | 2.16 | 1.6779 / 54.89 | element 1 |
-| 2 | 8.9464 | 1 | air |  |
+| 2 | 8.9464 | 1 | air | asphere |
 | 3 | 12.5597 | 3.23 | 1.883 / 40.76 | element 2 |
 | 4 | 47.0545 | 0.41 | air |  |
 | 5 | infinity | 2.9 | air |  |
@@ -50,7 +53,7 @@ only. The focal length is 23.65 mm at f/2.92, with a half field of 31.25 degrees
 | 9 | -25.1262 | 4.77 | 1.755 / 52.32 | element 4 |
 | 10 | -11.1163 | 0.33 | air |  |
 | 11 | 38.1602 | 4.88 | 1.59201 / 67.02 | element 5 |
-| 12 | -34.3949 | 12.8065 | air |  |
+| 12 | -34.3949 | 12.8065 | air | asphere |
 | 13 | infinity | 0.83 | 1.51633 / 64.14 |  |
 | 14 | infinity | 7.63 | air |  |
 | 15 | infinity | 3.1 | 1.51633 / 64.14 |  |
@@ -59,6 +62,11 @@ only. The focal length is 23.65 mm at f/2.92, with a half field of 31.25 degrees
 | 18 | infinity | 0.89 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0.7327 | -2.0039E-04 | -3.5129E-06 | 2.5209E-08 | -2.8849E-09 |
+| 12 | -20 | -3.1738E-05 | 3.5586E-07 | -1.6131E-09 | 3.2862E-12 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Example 1-3, TABLE-US-00003 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Imaging lens, optical apparatus and method for
-forming image using this imaging lens". It has 5 elements with spherical surfaces only. The focal
-length is 14.26 mm at f/2.91, with a half field of 31.06 degrees.
+forming image using this imaging lens". It has 5 elements and 2 aspheric surfaces. The focal length
+is 14.26 mm at f/2.91, with a half field of 31.06 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -40,7 +43,7 @@ length is 14.26 mm at f/2.91, with a half field of 31.06 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 12.6464 | 0.9 | 1.6691 / 55.42 | element 1 |
-| 2 | 5.7001 | 0.75 | air |  |
+| 2 | 5.7001 | 0.75 | air | asphere |
 | 3 | 7.7231 | 1.67 | 1.883 / 40.76 | element 2 |
 | 4 | 24.6238 | 0.2 | air |  |
 | 5 | infinity | 1.4 | air |  |
@@ -50,7 +53,7 @@ length is 14.26 mm at f/2.91, with a half field of 31.06 degrees.
 | 9 | -18.595 | 3 | 1.804 / 46.57 | element 4 |
 | 10 | -7.0355 | 0.2 | air |  |
 | 11 | 26.758 | 3.12 | 1.61881 / 63.85 | element 5 |
-| 12 | -18.8179 | 9.9683 | air |  |
+| 12 | -18.8179 | 9.9683 | air | asphere |
 | 13 | infinity | 1 | 1.51633 / 64.14 |  |
 | 14 | infinity | 1.5 | air |  |
 | 15 | infinity | 1.87 | 1.51633 / 64.14 |  |
@@ -59,6 +62,11 @@ length is 14.26 mm at f/2.91, with a half field of 31.06 degrees.
 | 18 | infinity | 0.511553 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0.7002 | -7.4793E-04 | -3.1424E-05 | 2.0843E-07 | -1.301E-07 |
+| 12 | -8.0961 | -3.0038E-05 | 1.0404E-06 | -1.2568E-09 | -4.703E-11 |
 
 ## Expected results
 

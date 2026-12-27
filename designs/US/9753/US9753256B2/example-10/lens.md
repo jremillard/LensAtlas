@@ -5,7 +5,7 @@
 - example: Example 10, TABLE-US-00010 in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has 6
-elements with spherical surfaces only. The focal length is 10.23 mm.
+elements and 2 aspheric surfaces. The focal length is 10.23 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -40,8 +42,8 @@ elements with spherical surfaces only. The focal length is 10.23 mm.
 |---|---|---|---|---|
 | 1 | 13.5 | 1.30006 | 1.5891 / 61.1 | element 1 |
 | 2 | 5.6904 | 1.70676 | air |  |
-| 3 | 9.4726 | 2.50004 | 1.5154 / 60.8 | element 2 |
-| 4 | -19.2557 | 0.20001 | air |  |
+| 3 | 9.4726 | 2.50004 | 1.5154 / 60.8 | element 2, asphere |
+| 4 | -19.2557 | 0.20001 | air | asphere |
 | 5 | 6.2584 | 2.64972 | 1.883 / 40.8 | element 3 |
 | 6 | 15.1671 | 0.62167 | air |  |
 | 7 | infinity | 0.30029 | air | stop |
@@ -53,6 +55,16 @@ elements with spherical surfaces only. The focal length is 10.23 mm.
 | 13 | -208.1164 | 5.40622 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 3 | -0.7376609 | -1.7902978E-03 | 1.7131125E-03 | -5.9608603E-04 | -3.0012262E-04 | 4.6972344E-04 | -2.2700314E-04 | 4.9658469E-05 |
+| 4 | -2.6077879 | -5.9373974E-04 | -2.6101005E-05 | -9.0765188E-04 | 1.0880323E-03 | -6.2474546E-04 | 1.771281E-04 | -2.4032274E-05 |
+
+| surface | A10 |
+|---|---|
+| 3 | -4.2290159E-06 |
+| 4 | 1.123569E-06 |
 
 ## Expected results
 

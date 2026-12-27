@@ -5,7 +5,7 @@
 - example: Example 9, TABLE-US-00017 in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,14 +17,16 @@
 
 ## Description
 
-A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements with
-spherical surfaces only. The focal length is 3.281 to 9.5 mm. The table gives 3 positions.
+A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements and 2
+aspheric surfaces. The focal length is 3.281 to 9.5 mm. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -55,15 +57,20 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 4.721 | 2.5 | 1.84666 / 23.78 | element 5 |
 | 8 | 36.357 | d8 | air |  |
 | 9 | infinity | d9 | air | stop |
-| 10 | 6.997 | 2.32 | 1.58913 / 61.3 | element 6 |
+| 10 | 6.997 | 2.32 | 1.58913 / 61.3 | element 6, asphere |
 | 11 | -13.157 | 0.1 | air |  |
 | 12 | 5.948 | 2.5 | 1.7725 / 49.6 | element 7 |
 | 13 | -9.882 | 0.45 | 1.80518 / 25.42 | element 8 |
 | 14 | 3.525 | d14 | air |  |
-| 15 | 6.328 | 2.5 | 1.58913 / 61.3 | element 9 |
+| 15 | 6.328 | 2.5 | 1.58913 / 61.3 | element 9, asphere |
 | 16 | -18.262 | d16 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | 0 | -6.74025E-04 | -3.39527E-05 | 6.1749E-06 | -3.69154E-07 |
+| 15 | 0 | -1.22978E-03 | 2.57259E-04 | -5.94053E-05 | 5.10256E-05 |
 
 ## Expected results
 

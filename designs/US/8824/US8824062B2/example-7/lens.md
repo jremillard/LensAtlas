@@ -5,7 +5,7 @@
 - example: Example 7, TABLE-US-00019 in text.md
 - type: zoom lens
 - elements: 20
-- surfaces: sphere
+- surfaces: sphere, odd asphere, conic
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 20
-elements with spherical surfaces only. The focal length is 8 to 138.32 mm at f/1.85 to 2.5, with a
-half field of 36.37 to 2.23 degrees. The table gives 3 positions.
+elements and 5 aspheric surfaces. The focal length is 8 to 138.32 mm at f/1.85 to 2.5, with a half
+field of 36.37 to 2.23 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,12 +49,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 184.9122 | 1.85 | 1.84666 / 23.8 | element 1 |
-| 2 | 75.0028 | 22.791 | air |  |
-| 3 | 69.7945 | 18.761 | 1.433871 / 95.2 | element 2 |
-| 4 | -119.2499 | 0.12 | air |  |
-| 5 | 39.1352 | 9.043 | 1.592399 / 68.3 | element 3 |
-| 6 | 129.5047 | d6 | air |  |
+| 1 | 184.9122 | 1.85 | 1.84666 / 23.8 | element 1, asphere |
+| 2 | 75.0028 | 22.791 | air | asphere |
+| 3 | 69.7945 | 18.761 | 1.433871 / 95.2 | element 2, asphere |
+| 4 | -119.2499 | 0.12 | air | asphere |
+| 5 | 39.1352 | 9.043 | 1.592399 / 68.3 | element 3, asphere |
+| 6 | 129.5047 | d6 | air | conic |
 | 7 | 66.864 | 0.8 | 2.0033 / 28.3 | element 4 |
 | 8 | 12.1474 | 4.732 | air |  |
 | 9 | -44.2172 | 0.8 | 1.882997 / 40.8 | element 5 |
@@ -88,6 +90,33 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 39 | infinity | 10.401 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -79.8852818 | -6.6737511E-08 | 1.0117327E-06 | 1.9668075E-08 | -2.560323E-09 | 1.408194E-10 | -1.4745833E-11 | 7.4998759E-13 |
+| 2 | -0.3741013 | 1.7750154E-06 | -2.1630705E-06 | 3.0269531E-07 | -2.999419E-08 | 1.8106408E-09 | -6.4431289E-11 | 1.5700083E-12 |
+| 3 | -0.3630456 | -7.5836675E-09 | 4.1289996E-07 | 3.8745573E-08 | -7.445644E-10 | -2.3245557E-12 | -4.5141424E-14 | 5.0798505E-15 |
+| 4 | 1.4320142 | -1.2402284E-08 | -4.9359419E-07 | -1.3985007E-08 | 1.1870378E-10 | -1.5397197E-11 | 4.1130911E-13 | -2.4058682E-14 |
+| 5 | -0.3893225 | -1.2413609E-10 | 1.3576906E-10 | -3.8343432E-11 | 1.0345579E-11 | -7.1918129E-13 | 6.8426222E-14 | 1.0600871E-15 |
+| 6 | 1.4452641 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+| surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|---|
+| 1 | -1.1763097E-14 | -3.5604795E-16 | 1.6544608E-17 | -1.9909847E-19 | 6.3037815E-21 | -4.9259044E-22 | 1.3924105E-23 |
+| 2 | -6.6327808E-14 | 2.9642614E-15 | -4.2195386E-17 | -4.4832045E-19 | -2.538197E-20 | 1.1033476E-21 | 3.6506311E-23 |
+| 3 | -1.8973964E-17 | -5.0618843E-18 | -4.0679853E-21 | 7.0459746E-21 | -1.7133415E-22 | 4.7372063E-24 | -2.0868413E-25 |
+| 4 | 3.0001719E-15 | -1.3918333E-16 | -4.2629599E-19 | 1.8590187E-19 | -2.5395836E-21 | -1.9212559E-23 | -3.9839276E-24 |
+| 5 | -2.2488897E-17 | 5.3790836E-18 | 8.4807004E-20 | -3.1562442E-21 | -1.7736287E-22 | 1.8043809E-24 | -1.0641911E-25 |
+| 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+| surface | A17 | A18 | A19 | A20 |
+|---|---|---|---|---|
+| 1 | -1.0125057E-25 | -2.2831451E-27 | 4.817012E-29 | -2.6335232E-31 |
+| 2 | -1.3514532E-24 | -1.4390093E-26 | 8.5943045E-28 | -7.7590913E-30 |
+| 3 | 2.2214256E-27 | 1.0557862E-28 | -2.9958137E-30 | 2.230349E-32 |
+| 4 | 8.5220042E-26 | 6.0612494E-27 | -2.3104242E-28 | 2.2507518E-30 |
+| 5 | 5.8002033E-27 | -1.6902941E-29 | -1.3096898E-30 | 6.7628776E-33 |
+| 6 | 0 | 0 | 0 | 0 |
 
 ## Expected results
 

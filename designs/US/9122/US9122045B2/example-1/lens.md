@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: zoom lens
 - elements: 15
-- surfaces: sphere, conic
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by FUJIFILM CORPORATION from the patent "Projection zoom lens and projection type
-display device". It has 15 elements with spherical surfaces only. The focal length is 1 to 1.7 mm.
-The table gives 3 positions.
+display device". It has 15 elements and 2 aspheric surfaces. The focal length is 1 to 1.7 mm. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -28,7 +28,6 @@ The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -50,8 +49,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -2.73 | 0.175 | 1.491 / 57.58 | element 1 |
-| 2 | -2.589 | 0.054 | air | conic |
+| 1 | -2.73 | 0.175 | 1.491 / 57.58 | element 1, asphere |
+| 2 | -2.589 | 0.054 | air | asphere |
 | 3 | 2.505 | 0.1 | 1.6204 / 60.29 | element 2 |
 | 4 | 1.172 | 0.526 | air |  |
 | 5 | -1.915 | 0.066 | 1.497 / 81.61 | element 3 |
@@ -82,9 +81,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K |
-|---|---|
-| 2 | -2.46131 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -1.46131 | 3.087E-02 | 8.0117E-01 | -2.09194E+00 | 2.5139E+00 | -1.35907E+00 | -1.2616E-01 | 6.4962E-01 |
+| 2 | -68.22073 | -4.7466E-01 | 7.0697E-01 | 2.1811E+00 | -8.45358E+00 | 1.13335E+01 | -5.17836E+00 | -2.57573E+00 |
+
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 1 | -4.8845E-01 | 1.8541E-01 | 2.9208E-01 | -5.8248E-01 | 3.7593E-01 | -8.409E-02 |
+| 2 | 2.42572E+00 | 3.9755E-01 | 1.91557E+00 | -4.74575E+00 | 3.20931E+00 | -7.3215E-01 |
 
 ## Expected results
 

@@ -10,6 +10,7 @@ import time
 import warnings
 
 import numpy as np
+import aspheres
 import printed as pub
 from patent_text import text
 from raytrace import Lens
@@ -200,6 +201,16 @@ def designs(g):
             if q[1] > 2 and not any(a.get(l, {}).get(q[1]) for l in q[0])
         ]
         D["asph"] = a
+        whole = t[D["pos"] : out[i + 1]["pos"] if i + 1 < len(out) else D["pos"] + 12000][:12000]
+        first, rest = aspheres.split(D["tabs"][0])
+        ints = {n for n in labs if isinstance(n, int)}
+        need = aspheres.marked(first, ints)
+        D["need"], D["whole"] = need, whole
+        if need - set(a) or need and set(a) - need or not aspheres.terms(a):
+            rest += " " + whole[len(D["tabs"][0]) :]
+            b, short = aspheres.read(rest + " " + aspheres.of_example(D["tabs"][0], t[D["pos"] :]), ints)
+            if len(aspheres.terms(b) & (need or ints)) >= max(len(aspheres.terms(a) & (need or ints)), 1):
+                D["second"] = b, short
         NA = [
             x
             for j, x in enumerate(D["tabs"])
@@ -411,7 +422,29 @@ def tol(p, s=None):
 BUD = [120.0]  # seconds left for the search of blank cells in this patent
 
 
+def missing(D):
+    """Are there surfaces marked as aspheric without terms, or terms that nobody could read?"""
+    if D.get("need"):
+        return bool(D["need"] - set(D["asph"]))
+    return not D["asph"] and len(re.findall(r"[1-9]\d*[Ee][-−+]\d|10\.sup\.-", D["whole"])) > 3
+
+
 def check(D):
+    """Tries both readings of the aspheric terms, if there are two, and keeps the sharper one."""
+    r = check_asph(D)
+    if "second" in D:
+        E = dict(D)
+        E["asph"], E["short"] = D["second"]
+        q = check_asph(E)
+        axis = lambda x: next((s for s in x.get("sp") or [9] if s == s), 9)
+        if q["ok"] and (missing(D) or not r["ok"] or axis(q) < axis(r)):
+            D.update(E)
+            r = q
+    D["terms_missing"] = missing(D)
+    return r
+
+
+def check_asph(D):
     S = D.get("short")
     if not S or len(S) > 24:
         return check0(D)

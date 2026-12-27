@@ -5,7 +5,7 @@
 - example: Embodiment 7, TABLE-US-00025 in text.md
 - type: zoom lens
 - elements: 15
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
 - object: infinity
@@ -19,14 +19,17 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus equipped with the
 zoom lens and method for forming an image of an object and varying a focal length". It has 15
-elements with spherical surfaces only. The focal length is 9.05 to 42.62 mm, with a half field of
-18.1 to 9.05 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 9.05 to 42.62 mm, with a half field of 18.1 to
+9.05 degrees. The table gives 4 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -53,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 29.0069 | 5.5 | 1.48749 / 70.23 | element 2 |
 | 3 | 489.4798 | d3 | air |  |
 | 4 | 89.0331 | 1 | 1.80139 / 45.45 | element 3 |
-| 5 | 9.6169 | 4.5 | air |  |
+| 5 | 9.6169 | 4.5 | air | asphere |
 | 6 | -67.8578 | 0.85 | 1.7725 / 49.6 | element 4 |
 | 7 | 18.0501 | 0.16 | air |  |
 | 8 | 17.4015 | 3.26 | 1.8081 / 22.76 | element 5 |
@@ -67,9 +70,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | -11.1665 | 0.8 | 1.883 / 40.76 | element 9 |
 | 17 | -92.2409 | 1.75 | air |  |
 | 18 | -8.9137 | 0.94 | 1.80139 / 45.45 | element 10 |
-| 19 | -11.8427 | d19 | air |  |
+| 19 | -11.8427 | d19 | air | asphere |
 | 20 | 39.0489 | 2.55 | 1.61881 / 63.85 | element 11 |
-| 21 | -14.9553 | 0.5 | air |  |
+| 21 | -14.9553 | 0.5 | air | asphere |
 | 22 | 15.4273 | 3.12 | 1.603 / 65.44 | element 12 |
 | 23 | -20.0198 | 0.83 | 1.7725 / 49.6 | element 13 |
 | 24 | 12.7347 | d24 | air |  |
@@ -85,6 +88,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 34 | infinity | d34 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | -1.232 | 1.0761E-04 | 1.7701E-07 | -8.8827E-10 | 2.5485E-11 |
+| 19 | -0.9063 | -1.7276E-04 | -1.3855E-06 | -5.9996E-10 | -1.0375E-10 |
+| 21 | 1.4717 | 1.9998E-04 | 7.3189E-07 | -7.8792E-10 | 6.2713E-11 |
 
 ## Expected results
 
@@ -108,6 +117,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 0.482234), `bf_3` (calculated 0.481511). The patent means something else, or the
-  number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 0.482234),
+  `bf_3` (calculated 0.481511). The patent means something else, or the number was misread.

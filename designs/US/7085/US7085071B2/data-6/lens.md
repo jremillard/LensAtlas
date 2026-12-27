@@ -5,7 +5,7 @@
 - example: Numerical Data 6, TABLE-US-00006 in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,15 +17,16 @@
 
 ## Description
 
-A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 9 elements with spherical
-surfaces only. The focal length is 5.004 to 14.598 mm at f/2.84 to 3.64. The table gives 3
-positions.
+A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 9 elements and 6 aspheric
+surfaces. The focal length is 5.004 to 14.598 mm at f/2.84 to 3.64. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,21 +48,21 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -14.4447 | 12.5 | 1.58423 / 30.49 | element 1 |
+| 1 | -14.4447 | 12.5 | 1.58423 / 30.49 | element 1, asphere |
 | 2 | infinity | 0.15 | air |  |
-| 3 | 8.0527 | 3 | 1.58313 / 59.38 | element 2 |
+| 3 | 8.0527 | 3 | 1.58313 / 59.38 | element 2, asphere |
 | 4 | -126.7237 | d4 | air |  |
-| 5 | -21.501 | 0.9 | 1.58313 / 59.38 | element 3 |
-| 6 | 4.2823 | 1.2981 | air |  |
+| 5 | -21.501 | 0.9 | 1.58313 / 59.38 | element 3, asphere |
+| 6 | 4.2823 | 1.2981 | air | asphere |
 | 7 | 6.2089 | 1.1 | 1.84666 / 23.78 | element 4 |
 | 8 | 7.351 | d8 | air |  |
 | 9 | infinity | 0.9 | air | stop |
 | 10 | 12.4056 | 1 | 1.6968 / 55.53 | element 5 |
 | 11 | 44.232 | d11 | air |  |
-| 12 | 125.2942 | 2.2991 | 1.7432 / 49.34 | element 6 |
+| 12 | 125.2942 | 2.2991 | 1.7432 / 49.34 | element 6, asphere |
 | 13 | -6.2522 | 0.7 | 1.84666 / 23.78 | element 7 |
 | 14 | -12.5341 | d14 | air |  |
-| 15 | 7.1355 | 2.3 | 1.58313 / 59.38 | element 8 |
+| 15 | 7.1355 | 2.3 | 1.58313 / 59.38 | element 8, asphere |
 | 16 | infinity | 0.7 | 1.84666 / 23.78 | element 9 |
 | 17 | 17.7188 | d17 | air |  |
 | 18 | infinity | 1.05 | 1.54771 / 62.84 |  |
@@ -70,6 +71,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 21 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 2.98E-04 | -1.8009E-06 | 6.3574E-09 |
+| 3 | 0 | -3.1272E-04 | -1.8231E-06 | -3.2028E-08 |
+| 5 | 0 | 1.1475E-03 | -2.2166E-05 | 2.6509E-07 |
+| 6 | 0 | 6.0242E-04 | 1.2705E-05 | -6.3903E-07 |
+| 12 | 0 | 1.3506E-04 | -1.0082E-05 | 2.6974E-07 |
+| 15 | 0 | -3.7663E-04 | 8.2582E-06 | -2.8872E-07 |
 
 ## Expected results
 
