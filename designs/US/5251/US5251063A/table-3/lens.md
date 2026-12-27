@@ -32,6 +32,7 @@ three-lens objective with aspherical-surfaces".
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter 83.33334.
+- The light fills the paraxial entrance pupil. Rays are not aimed at the stop.
 - Fields, field angle in deg, in y: 0, 3.5, 5.
 - Wavelengths: 9, 8, 12 um. The main one is 9 um.
 - Image: surface 8, plane.
@@ -84,4 +85,6 @@ Refractive index at each wavelength, as printed in the patent.
 
 ## Notes
 
+- The patent does not say how the beam is limited off the axis. If the stop is filled exactly instead,
+  the off-axis Strehl ratios at 9 and 8 um become 0.04 to 0.07 higher than printed.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

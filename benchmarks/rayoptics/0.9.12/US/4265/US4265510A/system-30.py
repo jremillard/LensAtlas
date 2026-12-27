@@ -62,8 +62,18 @@ for i, row in enumerate(ROWS):
         sm.set_stop()
 opm.update_model()
 
-# The paraxial data leave out the decenters and tilts: the parent system on its axis.
-focal = abs(opm["analysis_results"]["parax_data"].fod.efl)
+TAN_X = 1e-4
+
+
+def chief_x(tan_x):
+    """Image position in x of the ray through the center of the stop, y field -2.5 deg."""
+    d = np.array([tan_x, math.tan(math.radians(-2.5)), 1.0])
+    start = -START * d
+    start[2] = 0.0
+    return trace.trace(sm, start, d / np.linalg.norm(d), WVL)[0][-1][0][0]
+
+
+focal = abs(chief_x(TAN_X) - chief_x(-TAN_X)) / (2 * TAN_X)
 
 
 def spot_diameter(field, count=41):

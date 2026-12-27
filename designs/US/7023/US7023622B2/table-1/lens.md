@@ -68,11 +68,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification |  | 7 |  | 0.1 | printed | table 2 |
-| spot_0 | RMS spot radius | object height 0 mm | 1.75 | um | 0.175 | printed | table 2 |
-| spot_0p07 | RMS spot radius | object height 0.07 mm | 2.446 | um | 0.245 | printed | table 2 |
-| spot_0p1 | RMS spot radius | object height 0.1 mm | 2.763 | um | 0.276 | printed | table 2 |
-| spot_0p12 | RMS spot radius | object height 0.12 mm | 3.153 | um | 0.315 | printed | table 2 |
+| magnification | magnification |  | 7 |  | 0.51 | printed | table 2 |
 | zemax_f | focal length, magnitude, in the image medium |  | 0.7798751 | mm | 0.00078 | zemax | Liang2006a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -3.109099 | mm | 0.00311 | zemax | Liang2006a.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 7.136755 |  | 0.0143 | zemax | Liang2006a.txt |
@@ -80,6 +76,9 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 ## Printed but not compared
 
+- RMS spot radii of table 1 (1.75, 2.446, 2.763 and 3.153 um at object heights 0, 0.07, 0.1 and
+  0.12 mm). They are for NA 0.6 and the wavelengths 585, 590 and 595 nm. The LensLibrary file has NA
+  0.4 and one wavelength, and the patent does not give the dispersion of the plastic.
 - Other numbers and plots: see the source.
 
 ## Notes

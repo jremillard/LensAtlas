@@ -68,14 +68,6 @@ def image_point(height, px, py):
     return ray[-1][0][:2]
 
 
-def spot_um(height, count=101):
-    """RMS radius about the centroid, rays on a square grid in the pupil."""
-    grid = np.linspace(-1, 1, count)
-    points = [image_point(height, x, y) for x in grid for y in grid if math.hypot(x, y) <= 1]
-    points = np.array([p for p in points if p is not None])
-    return float(1000 * np.sqrt(np.mean(np.sum((points - points.mean(axis=0)) ** 2, axis=1))))
-
-
 def largest_distance():
     points = [
         image_point(h, 0.0, py)
@@ -87,8 +79,6 @@ def largest_distance():
 
 far = build(1e10)["analysis_results"]["parax_data"].fod
 out = {"magnification": abs(float(fod.m))}
-for key, height in (("0", 0.0), ("0p07", 0.07), ("0p1", 0.1), ("0p12", 0.12)):
-    out[f"spot_{key}"] = spot_um(height)
 out["zemax_f"] = abs(float(far.efl))
 out["zemax_bf"] = float(far.bfl)
 out["zemax_mag"] = abs(float(fod.m))

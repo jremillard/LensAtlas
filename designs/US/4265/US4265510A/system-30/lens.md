@@ -89,7 +89,7 @@ from the patent "Three mirror anastigmatic optical system".
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.51 | printed | system data |
+| f | focal length | image shift in x of the chief ray of the field (0, -2.5) over the change of the tangent of the x field angle, for small angles | 100 | mm | 0.51 | printed | system data |
 | d80 | diameter with 80% of the rays, largest over the field, divided by the focal length |  | 100 | urad | 50 | printed | text |
 
 ## Printed but not compared
@@ -101,4 +101,6 @@ from the patent "Three mirror anastigmatic optical system".
 - The patent has a focal length of 1. All lengths here are 100 times larger.
 - The patent says "50 to 100 microradian" quality without defining it, so the spot size is a weak
   test.
+- The patent does not define the focal length of the tilted system. With this definition it is 100.0;
+  the three mirrors without tilts and decenters would have 97.3.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

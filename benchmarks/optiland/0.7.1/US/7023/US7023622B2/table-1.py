@@ -68,14 +68,6 @@ lens = build(0.15)
 lens.ray_tracer.set_aiming("robust")
 
 
-def spot(height):
-    """RMS radius about the centroid in um, rays on a square grid over the pupil."""
-    rays = lens.trace(0, height / TOP, WAVE, 101, "uniform")
-    ok = array(rays.i) > 0
-    x, y = array(rays.x)[ok], array(rays.y)[ok]
-    return 1000 * np.sqrt(np.mean((x - x.mean()) ** 2 + (y - y.mean()) ** 2))
-
-
 def largest():
     """Largest distance from the image center of the top and bottom edge rays."""
     px, py = np.zeros(2), np.array([1.0, -1.0])
@@ -90,8 +82,6 @@ far = build(INF)
 y, u = far.paraxial.marginal_ray()
 magnification = abs(value(lens.paraxial.magnification()))
 out = {"magnification": magnification}
-for label, height in (("0", 0), ("0p07", 0.07), ("0p1", 0.1), ("0p12", TOP)):
-    out[f"spot_{label}"] = spot(height)
 out["zemax_f"] = abs(value(far.paraxial.f2()))
 out["zemax_bf"] = -value(y[-2]) / value(u[-2])
 out["zemax_mag"] = magnification

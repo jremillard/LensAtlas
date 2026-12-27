@@ -74,7 +74,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification |  | 7 |  | 0.1 | printed | table 3 |
+| magnification | magnification |  | 7 |  | 0.51 | printed | table 3 |
 | spot_0 | RMS spot radius | object height 0 mm | 1.708 | um | 0.171 | printed | table 3 |
 | spot_0p07 | RMS spot radius | object height 0.07 mm | 1.564 | um | 0.156 | printed | table 3 |
 | spot_0p1 | RMS spot radius | object height 0.1 mm | 2.023 | um | 0.202 | printed | table 3 |

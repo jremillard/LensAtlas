@@ -48,7 +48,6 @@ for angle in FIELDS.values():
     lens.fields.add(y=angle)
 for w in WAVELENGTHS:
     lens.wavelengths.add(w, is_primary=w == WAVELENGTHS[0])
-lens.ray_tracer.set_aiming("robust")  # the stop is behind the lens
 
 
 def strehl(angle, wavelength):

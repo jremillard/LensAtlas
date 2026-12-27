@@ -42,20 +42,22 @@ lens.fields.set_type("angle")
 lens.fields.add(y=0)
 lens.wavelengths.add(WAVE, is_primary=True)
 
-# Focal length: paraxial, of the coaxial system without the tilts and decenters.
-parent = Optic("parent")
-parent.surfaces.add(index=0, thickness=INF)
-parent.surfaces.add(index=1, thickness=80.19, is_stop=True)
-for i, ((radius, conic, *_), thickness) in enumerate(zip(MIRRORS, (-49.222, 58.603, -46.703)), start=2):
-    parent.surfaces.add(
-        index=i, radius=radius, conic=conic, thickness=thickness, material="mirror"
+TAN_X = 1e-4
+
+
+def chief_x(tan_x):
+    """Image position in x of the ray through the center of the stop, y field -2.5 deg."""
+    tan_y = math.tan(math.radians(-2.5))
+    norm = math.sqrt(1 + tan_x**2 + tan_y**2)
+    start = -10.0
+    rays = RealRays(
+        start * tan_x, start * tan_y, start, tan_x / norm, tan_y / norm, 1 / norm, 1.0, WAVE
     )
-parent.surfaces.add(index=5)
-parent.set_aperture("EPD", EPD)
-parent.fields.set_type("angle")
-parent.fields.add(y=0)
-parent.wavelengths.add(WAVE, is_primary=True)
-focal = abs(float(np.ravel(parent.paraxial.f2())[0]))
+    lens.surfaces.trace(rays)
+    return float(array(rays.x)[0])
+
+
+focal = abs(chief_x(TAN_X) - chief_x(-TAN_X)) / (2 * TAN_X)
 
 # Square grid over the round pupil.
 step = np.linspace(-1, 1, 81)

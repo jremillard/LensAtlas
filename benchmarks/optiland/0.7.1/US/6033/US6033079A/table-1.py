@@ -41,6 +41,7 @@ for i, (radius, thickness, conic, *terms) in enumerate(ROWS, start=1):
         conic=conic,
         surface_type="even_asphere",
         coefficients=[0.0, 0.0, *terms],  # starts with r^2
+        tol=1e-12,  # the default of 1e-6 mm gives path errors of 0.04 waves at 13.4 nm
         material="mirror",
         is_stop=i == 2,
     )
