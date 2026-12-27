@@ -1,0 +1,20 @@
+# Optical lens system for taking image
+
+- source: US7738186B2
+- kind: patent
+- country: US
+- number: 7738186
+- inventor: Chun Shan Chen and others
+- owner: Largan Precision Co., Ltd.
+- published: 2010-06-15
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7738186)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)

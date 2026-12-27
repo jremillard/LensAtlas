@@ -1,0 +1,108 @@
+# Zoom lens, 16 elements, 16.48 to 48.5 mm
+
+- lens: US7301711B2/table-11
+- source: US7301711B2
+- example: Table 11, TABLE-US-00011 in text.md
+- type: zoom lens
+- elements: 16
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 16.48 to 48.5
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by PENTAX Corporation from the patent "Fast zoom lens system". It has 16 elements and 4
+aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d15 | d21 | d28 |
+|---|---|---|---|---|---|---|---|
+| 1 | 16.48 | not given | not given | 3.1 | 20.76 | 5.39 | 39.002704 |
+| 2 | 28 | not given | not given | 17.89 | 10.31 | 2.8 | 51.004254 |
+| 3 | 48.5 | not given | not given | 36.27 | 3.9 | 1.27 | 65.080874 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 228.853 | 2.4 | 1.84666 / 23.8 | element 1 |
+| 2 | 90.908 | 6.36 | 1.713 / 53.9 | element 2 |
+| 3 | 868.199 | 0.2 | air |  |
+| 4 | 66.977 | 4.95 | 1.7725 / 49.6 | element 3 |
+| 5 | 143.503 | d5 | air |  |
+| 6 | 69.698 | 0.1 | 1.52972 / 42.7 | element 4, asphere |
+| 7 | 50.745 | 1.45 | 1.83481 / 42.7 | element 5 |
+| 8 | 13.792 | 6.68 | air |  |
+| 9 | -48.189 | 1.2 | 1.83481 / 42.7 | element 6 |
+| 10 | 44.128 | 0.34 | air |  |
+| 11 | 29.394 | 6.7 | 1.64769 / 33.8 | element 7 |
+| 12 | -39.787 | 1.14 | air |  |
+| 13 | -22.186 | 1.2 | 1.804 / 46.6 | element 8 |
+| 14 | 50.962 | 3.51 | 1.84666 / 23.8 | element 9 |
+| 15 | -50.962 | d15 | air |  |
+| 16 | 55.754 | 3.71 | 1.497 / 81.6 | element 10 |
+| 17 | -122.733 | 0.2 | air |  |
+| 18 | 34.402 | 6.4 | 1.58636 / 60.9 | element 11 |
+| 19 | -67.745 | 4.82 | air | asphere |
+| 20 | -22.339 | 1.25 | 1.834 / 37.2 | element 12 |
+| 21 | 719.208 | d21 | air |  |
+| 22 | 35.999 | 8.16 | 1.497 / 81.6 | element 13 |
+| 23 | -35.999 | 0.62 | air |  |
+| 24 | 1796.044 | 1.2 | 1.80518 / 25.4 | element 14 |
+| 25 | 62.947 | 4.67 | 1.48749 / 70.2 | element 15 |
+| 26 | -62.947 | 0.3 | air |  |
+| 27 | -500 | 4.77 | 1.58636 / 60.9 | element 16, asphere |
+| 28 | -65.096 | d28 | air | asphere, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 6 | 0 | 1.7834E-05 | -2.4983E-08 | 8.4108E-11 |
+| 19 | 0 | -6.7065E-06 | -2.73E-08 | 0 |
+| 27 | 0 | -2.0218E-05 | -2.73E-08 | 1.0251E-10 |
+| 28 | 0 | -1.691E-07 | -4.1153E-09 | 1.4111E-10 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 16.48 | mm | 0.0659 | printed | TABLE-US-00011 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 39 | mm | 0.156 | printed | TABLE-US-00011 or the text next to it |
+| f_2 | focal length | position 2 | 28 | mm | 0.112 | printed | TABLE-US-00011 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 50.99 | mm | 0.204 | printed | TABLE-US-00011 or the text next to it |
+| f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | TABLE-US-00011 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 65.07 | mm | 0.26 | printed | TABLE-US-00011 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

@@ -1,0 +1,84 @@
+# Miniature camera lens, 4 elements, 4.72 mm
+
+- lens: US7215492B2/example-7
+- source: US7215492B2
+- example: Example 7, TABLE-US-00019 in text.md
+- type: miniature camera lens
+- elements: 4
+- surfaces: even asphere, conic
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 4.72
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus, and mobile terminal provided with image pickup apparatus". It has 4 elements and 6
+aspheric surfaces. The focal length is 4.72 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 1.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.1 | air | stop in the patent, stop |
+| 2 | 2.752 | 0.71 | 1.6935 / 53.2 | 1 in the patent, element 1, asphere |
+| 3 | 22.735 | 0.35 | air | 2 in the patent, asphere |
+| 4 | -11.479 | 0.6 | 1.583 / 30 | 3 in the patent, element 2, asphere |
+| 5 | 2.824 | 0.27 | air | 4 in the patent, conic |
+| 6 | 9.304 | 1.31 | 1.5318 / 56 | 5 in the patent, element 3, conic |
+| 7 | -2.623 | 0.74 | air | 6 in the patent, asphere |
+| 8 | 2.323 | 0.93 | 1.583 / 30 | 7 in the patent, element 4, asphere |
+| 9 | 1.474 | 1 | air | 8 in the patent, asphere |
+| 10 | infinity | 0.5 | 1.51633 / 64.1 | 9 in the patent |
+| 11 | infinity | 0.192909 | air | 10 in the patent, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 2 | 3.3816 | -1.4458E-02 | -1.0763E-03 | -5.1909E-03 | 0 | 0 |
+| 3 | 50 | -6.9258E-03 | 3.4087E-03 | 0 | 0 | 0 |
+| 4 | -26.69 | -9.2511E-02 | 2.2094E-02 | -8.6029E-03 | 0 | 0 |
+| 5 | -11.525 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 24.225 | 0 | 0 | 0 | 0 | 0 |
+| 7 | -0.83746 | -3.8641E-02 | 1.9575E-02 | -4.4289E-03 | 4.6856E-04 | 8.3522E-05 |
+| 8 | -3.4968 | -8.9869E-02 | 2.033E-02 | -1.9985E-03 | -8.8233E-05 | 2.3698E-05 |
+| 9 | -3.6266 | -4.8529E-02 | 1.0475E-02 | -1.4475E-03 | 9.9754E-05 | -2.601E-06 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 4.72 | mm | 0.0189 | printed | TABLE-US-00019 or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 0.2 | mm | 0.051 | printed | TABLE-US-00019 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

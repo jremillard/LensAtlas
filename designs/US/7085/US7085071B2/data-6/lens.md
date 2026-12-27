@@ -1,0 +1,90 @@
+# Zoom lens, 9 elements, 5.004 to 14.598 mm, f/2.84 to 3.64
+
+- lens: US7085071B2/data-6
+- source: US7085071B2
+- example: Numerical Data 6, TABLE-US-00006 in text.md
+- type: zoom lens
+- elements: 9
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 5.004 to 14.598
+- f_number: 2.84 to 3.64
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 9 elements with spherical
+surfaces only. The focal length is 5.004 to 14.598 mm at f/2.84 to 3.64. The table gives 3
+positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d8 | d11 | d14 | d17 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5.00359 | 2.8371 | not given | 0.89636 | 6.96426 | 7.10397 | 1.19908 | 4.50865 |
+| 2 | 8.70107 | 2.9921 | not given | 4.65046 | 3.20337 | 5.09174 | 3.51609 | 4.20999 |
+| 3 | 14.59781 | 3.6383 | not given | 6.86473 | 0.99606 | 0.99909 | 10.31281 | 1.49972 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -14.4447 | 12.5 | 1.58423 / 30.49 | element 1 |
+| 2 | infinity | 0.15 | air |  |
+| 3 | 8.0527 | 3 | 1.58313 / 59.38 | element 2 |
+| 4 | -126.7237 | d4 | air |  |
+| 5 | -21.501 | 0.9 | 1.58313 / 59.38 | element 3 |
+| 6 | 4.2823 | 1.2981 | air |  |
+| 7 | 6.2089 | 1.1 | 1.84666 / 23.78 | element 4 |
+| 8 | 7.351 | d8 | air |  |
+| 9 | infinity | 0.9 | air | stop |
+| 10 | 12.4056 | 1 | 1.6968 / 55.53 | element 5 |
+| 11 | 44.232 | d11 | air |  |
+| 12 | 125.2942 | 2.2991 | 1.7432 / 49.34 | element 6 |
+| 13 | -6.2522 | 0.7 | 1.84666 / 23.78 | element 7 |
+| 14 | -12.5341 | d14 | air |  |
+| 15 | 7.1355 | 2.3 | 1.58313 / 59.38 | element 8 |
+| 16 | infinity | 0.7 | 1.84666 / 23.78 | element 9 |
+| 17 | 17.7188 | d17 | air |  |
+| 18 | infinity | 1.05 | 1.54771 / 62.84 |  |
+| 19 | infinity | 0.8 | air |  |
+| 20 | infinity | 0.8 | 1.51633 / 64.14 |  |
+| 21 | infinity | 1 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 5.00359 | mm | 0.02 | printed | TABLE-US-00006 or the text next to it |
+| f_2 | focal length | position 2 | 8.70107 | mm | 0.0348 | printed | TABLE-US-00006 or the text next to it |
+| f_3 | focal length | position 3 | 14.59781 | mm | 0.0584 | printed | TABLE-US-00006 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

@@ -1,0 +1,101 @@
+# Zoom lens, 11 elements, 4.78 to 44.91 mm
+
+- lens: US7656589B2/table-2
+- source: US7656589B2
+- example: Table 2, TABLE-US-00002 in text.md
+- type: zoom lens
+- elements: 11
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 4.78 to 44.91
+- f_number: not given
+- half_field_deg: 13.51 to 4.5
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
+It has 11 elements and 4 aspheric surfaces. The focal length is 4.78 to 44.91 mm, with a half field
+of 13.51 to 4.5 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 11.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d11 | d17 | d19 | d23 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 4.78 | not given | not given | 0.6 | 15.243 | 4.753 | 2.9 | 0.918644 |
+| 2 | 14.72 | not given | 13.51 | 10.17 | 5.67 | 7.992 | 5.976 | 0.931882 |
+| 3 | 44.91 | not given | 4.5 | 20.532 | 1.27 | 12.659 | 2.315 | 0.953545 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 44.582 | 0.8 | 1.84666 / 23.8 | element 1 |
+| 2 | 26.691 | 3.3 | 1.497 / 81.6 | element 2 |
+| 3 | -177.214 | 0.15 | air |  |
+| 4 | 21.361 | 2.3 | 1.72916 / 54.7 | element 3 |
+| 5 | 48.646 | d5 | air |  |
+| 6 | 119.993 | 1 | 1.8047 / 41 | element 4, asphere |
+| 7 | 4.711 | 3.12 | air | asphere |
+| 8 | -11.479 | 0.6 | 1.6968 / 55.5 | element 5 |
+| 9 | 49.045 | 0.2 | air |  |
+| 10 | 16.407 | 1.43 | 1.92286 / 20.9 | element 6 |
+| 11 | -47.289 | d11 | air | stop |
+| 12 | infinity | 0.3 | air |  |
+| 13 | 4.589 | 1.889 | 1.48749 / 70.4 | element 7 |
+| 14 | -114.811 | 1.375 | air |  |
+| 15 | 10.54 | 1.535 | 1.80359 / 40.8 | element 8, asphere |
+| 16 | -26.909 | 0.6 | 1.84666 / 23.8 | element 9 |
+| 17 | 6.154 | d17 | air |  |
+| 18 | 11.669 | 1.25 | 1.6516 / 58.4 | element 10 |
+| 19 | 34.478 | d19 | air |  |
+| 20 | 133.01 | 0.95 | 1.51443 / 63.3 | element 11, asphere |
+| 21 | -28.868 | 0.6 | air |  |
+| 22 | infinity | 0.78 | 1.5168 / 64.2 |  |
+| 23 | infinity | d23 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 1.28E-04 | -2.22E-06 | -4.62E-08 | 1.16E-09 |
+| 7 | 0 | -2.44E-04 | -1.16E-05 | 1.43E-06 | -1.42E-07 |
+| 15 | 0 | -1.69E-03 | -4.94E-05 | -1.27E-05 | 7.18E-07 |
+| 20 | 0 | -3.63E-04 | 3.94E-05 | -2.4E-06 | 6.86E-08 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 4.78 | mm | 0.0191 | printed | TABLE-US-00002 or the text next to it |
+| f_2 | focal length | position 2 | 14.72 | mm | 0.0589 | printed | TABLE-US-00002 or the text next to it |
+| f_3 | focal length | position 3 | 44.91 | mm | 0.18 | printed | TABLE-US-00002 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.

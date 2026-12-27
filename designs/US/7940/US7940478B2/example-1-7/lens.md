@@ -1,0 +1,80 @@
+# Camera lens, 5 elements, 14.26 mm, f/2.83
+
+- lens: US7940478B2/example-1-7
+- source: US7940478B2
+- example: Example 1-7, TABLE-US-00007 in text.md
+- type: camera lens
+- elements: 5
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 14.26
+- f_number: 2.83
+- half_field_deg: 31.04
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Nikon Corporation from the patent "Imaging lens, optical apparatus and method for
+forming image using this imaging lens". It has 5 elements with spherical surfaces only. The focal
+length is 14.26 mm at f/2.83, with a half field of 31.04 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 6.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31.035 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 14.0147 | 0.9 | 1.6779 / 54.89 | element 1 |
+| 2 | 5.4694 | 0.9 | air |  |
+| 3 | 7.6437 | 1.75 | 1.883 / 40.76 | element 2 |
+| 4 | 30.8895 | 0.25 | air |  |
+| 5 | infinity | 1.6 | air |  |
+| 6 | infinity | 2.0676 | air | stop |
+| 7 | infinity | 1.25 | air |  |
+| 8 | -5.1623 | 0.95 | 1.8081 / 22.76 | element 3 |
+| 9 | -14.4718 | 2.75 | 1.755 / 52.32 | element 4 |
+| 10 | -6.7218 | 0.2 | air |  |
+| 11 | 26.5149 | 2.85 | 1.59201 / 67.02 | element 5 |
+| 12 | -18.8905 | 10.5324 | air |  |
+| 13 | infinity | 1 | 1.51633 / 64.14 |  |
+| 14 | infinity | 1.5 | air |  |
+| 15 | infinity | 1.87 | 1.51633 / 64.14 |  |
+| 16 | infinity | 0.4 | air |  |
+| 17 | infinity | 0.7 | 1.51633 / 64.14 |  |
+| 18 | infinity | 0.544916 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 14.26 | mm | 0.057 | printed | TABLE-US-00007 or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 0.5145 | mm | 0.00713 | printed | TABLE-US-00007 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
+- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
+  (calculated 0.544916). The patent means something else, or the number was misread.

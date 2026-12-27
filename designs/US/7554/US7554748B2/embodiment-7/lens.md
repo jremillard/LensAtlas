@@ -1,0 +1,91 @@
+# Zoom lens, 4 elements, 4.5 to 6.75 mm, f/3 to 3.8
+
+- lens: US7554748B2/embodiment-7
+- source: US7554748B2
+- example: Embodiment 7, TABLE-US-00020 in text.md
+- type: zoom lens
+- elements: 4
+- surfaces: even asphere
+- materials: model glass
+- configurations: 2
+- object: infinity
+- focal_length_mm: 4.5 to 6.75
+- f_number: 3 to 3.8
+- half_field_deg: 32 to 22.5
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Tsinghua University from the patent "Zoom lens system". It has 4 elements and 8
+aspheric surfaces. The focal length is 4.5 to 6.75 mm at f/3 to 3.8, with a half field of 32 to 22.5
+degrees. The table gives 2 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d9 |
+|---|---|---|---|---|---|
+| 1 | 4.5 | 3 | 32 | 6.22 | 4.8 |
+| 2 | 6.75 | 3.8 | 22.5 | 2.41 | 6.15 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -18011.02 | 0.4 | 1.65844 / 50.88 | element 1, asphere |
+| 2 | 3.408 | 1.04 | air | asphere |
+| 3 | 4.473 | 0.823 | 1.65446 / 33.65 | element 2, asphere |
+| 4 | 8.756 | d4 | air | asphere |
+| 5 | infinity | 0.5 | air | stop |
+| 6 | 2.329 | 1.38 | 1.60738 / 56.65 | element 3, asphere |
+| 7 | -8.277 | 0.36 | air | asphere |
+| 8 | -3.342 | 0.65 | 1.80518 / 25.39 | element 4, asphere |
+| 9 | -22.767 | d9 | air | asphere |
+| 10 | infinity | 0.4 | 1.52308 / 58.57 |  |
+| 11 | infinity | 1 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 4.19933E-03 | -2.49558E-04 | 6.71258E-06 | -8.10186E-08 |
+| 2 | 0 | 1.61539E-03 | 4.29429E-04 | -4.58978E-05 | 4.97554E-07 |
+| 3 | 0 | -3.53969E-03 | -1.16457E-05 | 8.40477E-06 | -7.75956E-06 |
+| 4 | 0 | -3.06872E-03 | 9.66119E-05 | -7.04784E-05 | -2.85672E-08 |
+| 6 | 0 | -4.24336E-03 | 7.89428E-05 | -2.75614E-04 | -3.7707E-05 |
+| 7 | 0 | -1.74456E-03 | 2.61533E-03 | -7.06689E-04 | 4.28416E-05 |
+| 8 | 0 | 4.82285E-02 | -5.06084E-03 | 4.1562E-04 | -9.34468E-05 |
+| 9 | 0 | 5.70729E-02 | 4.22784E-04 | 1.35352E-03 | 1.28561E-04 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 4.5 | mm | 0.051 | printed | TABLE-US-00020 or the text next to it |
+| f_2 | focal length | position 2 | 6.75 | mm | 0.027 | printed | TABLE-US-00020 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. A lens was only taken if the printed focal
+  length follows from the table at every position, at least one other printed number agrees, and
+  real rays focus at the image plane.
