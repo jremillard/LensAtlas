@@ -1,0 +1,100 @@
+"""US12372745B2/embodiment-7: wide-angle lens, 5 elements, 1.683 mm, f/2. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 3
+EPD = 1.683 / 2
+HALF_FIELD = 57.0
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (-5.769, 0.3, (1.826, 54.14)),  # 1
+    (4.39, 0.222, None),
+    (INF, -0.033, None),  # 3: stop
+    (3.408, 0.811, (1.544, 56.114)),
+    (-0.887, 0.119, None),  # 5
+    (2.171, 0.24, (1.64, 23.53)),
+    (1.092, 0.275, None),
+    (-2.133, 0.785, (1.544, 56.114)),
+    (-0.705, 0.1, None),
+    (0.992, 0.3, (1.636, 23.785)),  # 10
+    (0.543, 0.408, None),
+    (INF, 0.212, (1.517, 64.167)),
+    (INF, 0.383, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, ... A20
+    1: (6.5709, 5.821e-01, -9.856e-01, 2.1518e+00, -5.8552e+00, 1.5485e+01, -3.3147e+01, 4.8735e+01, -4.1432e+01, 1.5086e+01),
+    2: (60.291, 8.9799e-01, 3.0305e-01, -2.7213e+01, 3.8132e+02, -3.0793e+03, 1.5533e+04, -4.8324e+04, 8.5153e+04, -6.514e+04),
+    4: (16.295, 2.1972e-01, -9.0711e-01, -1.3551e+01, 4.1645e+02, -5.3906e+03, 3.8338e+04, -1.5556e+05, 3.3859e+05, -3.0774e+05),
+    5: (-1.9388, -6.9293e-01, 4.566e+00, -3.8636e+01, 2.3374e+02, -9.622e+02, 2.5503e+03, -4.1467e+03, 3.7637e+03, -1.4662e+03),
+    6: (-99.0, -5.2944e-02, -4.3544e+00, 4.0222e+01, -2.3313e+02, 8.7618e+02, -2.1266e+03, 3.195e+03, -2.6847e+03, 9.596e+02),
+    7: (-8.2954, -1.6759e-01, -3.328e-01, 6.1703e+00, -3.3971e+01, 1.0467e+02, -1.9585e+02, 2.1974e+02, -1.3533e+02, 3.4937e+01),
+    8: (-30.172, 4.8474e-03, 1.7627e-01, -1.8605e+00, 1.397e+01, -5.1121e+01, 1.0577e+02, -1.2669e+02, 8.2089e+01, -2.2324e+01),
+    9: (-1.3399, 2.4358e-01, -7.9806e-01, 4.661e-01, 4.7011e+00, -1.8191e+01, 3.2642e+01, -3.2701e+01, 1.775e+01, -4.067e+00),
+    10: (-5.7211, -1.126e-01, -1.5632e+00, 4.9647e+00, -7.7393e+00, 6.0947e+00, -1.6586e+00, -8.0352e-01, 6.5611e-01, -1.2504e-01),
+    11: (-1.6808, -1.2541e+00, 2.3725e+00, -3.0873e+00, 2.6953e+00, -1.5844e+00, 6.2079e-01, -1.5586e-01, 2.2699e-02, -1.4565e-03),
+}  # fmt: skip
+
+ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8, 5: 10}  # number: front surface
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd, angle=0.0, first=1, stop=STOP):
+    """Surfaces of the lens from number `first` on."""
+    lens = Optic("US12372745B2/embodiment-7")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        number = first + i - 1  # in the lens
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == stop,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.fields.add(y=angle)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
+out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
+for number, front in ELEMENTS.items():
+    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
+    pair = [ROWS[front - 1], (radius, thickness, None)]
+    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+print(json.dumps(out))

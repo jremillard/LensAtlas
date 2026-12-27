@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,5.8,0.051,printed,5.80247,0.00247,pass
+bf_1,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 1,mm,3.03,0.0121,printed,3.0311,0.0011,pass
+ih_1,"image height of the chief ray, magnitude","38.3 deg, position 1",mm,3.84,0.0768,printed,3.84067,0.000673,pass
+f_2,focal length,position 2,mm,11.5,0.051,printed,11.5072,0.00724,pass
+bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,7.13,0.0285,printed,7.14049,0.0105,pass
+f_3,focal length,position 3,mm,22.2,0.0888,printed,22.2481,0.0481,pass
+bf_3,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 3,mm,15.3,0.0612,printed,15.3473,0.0473,pass

@@ -1,0 +1,73 @@
+"""US9995925B2/embodiment-3: lens with several focus positions, 3 elements, 32.8 mm, f/9.37.
+RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 1
+
+POSITIONS = {  # focal length, F-number, d1
+    1: (32.8, 9.37, 10.0),
+    2: (32.8, 9.37, 20.0),
+    3: (32.8, 9.37, 26.0),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
+    6: (0.0, -1.3002e-05, 4.98066e-08, -1.48622e-10, 2.193e-13, -1.24019e-16),
+}  # fmt: skip
+
+
+def rows(d1):
+    """Surfaces 1 to 7: radius (0 is flat), thickness, (index, Abbe number)."""
+    return [
+        (0.0, d1, None),  # 1: stop
+        (66.875, 12.71, (1.883, 40.8)),
+        (-44.74, 1.86, None),
+        (-35.0, 4.0, (1.92286, 18.9)),
+        (-80.575, 0.15, None),  # 5
+        (113.807, 11.99, (1.59522, 67.7)),
+        (-50.0, 21.72, None),
+    ]
+
+
+def build(table, epd):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
+
+
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = first_order(lens).efl
+    out[f"bf_{position}"] = first_order(lens).bfl
+print(json.dumps(out))

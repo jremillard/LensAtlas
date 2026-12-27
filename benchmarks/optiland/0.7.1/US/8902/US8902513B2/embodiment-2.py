@@ -1,0 +1,72 @@
+"""US8902513B2/embodiment-2: miniature camera lens, 3 elements, 1.435 mm, f/2.41. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 1
+EPD = 1.435 / 2.41
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (INF, -0.1175, None),  # 1: stop
+    (0.44, 0.25, (1.5438, 55.57)),
+    (1.002, 0.25, None),
+    (-0.535, 0.18, (1.5438, 55.57)),
+    (-0.572, 0.02, None),  # 5
+    (2.137, 0.25, (1.5438, 55.57)),
+    (1.202, 0.06, None),
+    (INF, 0.21, (1.5168, 64.2)),
+    (INF, 0.1, None),
+    (INF, 0.4, (1.5168, 64.2)),  # 10
+    (INF, 0.038, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
+    2: (-1.082, 1.54e+00, 1.846e+01, -1.391e+02, 1.077e+03, 0.0, 0.0),
+    3: (2.009, 1.331e+00, -1.325e+01, 3.885e+02, -2.456e+03, 0.0, 0.0),
+    4: (2.564, 3.955e+00, -1.783e+02, 4.741e+03, -6.095e+04, 3.195e+05, 0.0),
+    5: (-1.204, -7.731e-01, -5.933e-01, -6.216e+01, 1.307e+03, -4.9e+03, 3.1e+01),
+    6: (3.211, -3.294e+00, 1.085e+01, -1.761e+01, 2.563e+01, -4.094e+01, 3.26e+01),
+    7: (0.02336, -2.42e+00, 4.969e+00, -1.177e+01, 2.157e+01, -3.313e+01, 2.739e+01),
+}  # fmt: skip
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+lens = Optic("US8902513B2/embodiment-2")
+lens.surfaces.add(index=0, thickness=INF)
+for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    extra = {}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],  # starts with r^2
+        }
+    lens.surfaces.add(
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        is_stop=i == STOP,
+        **extra,
+    )
+lens.surfaces.add(index=len(ROWS) + 1)
+lens.set_aperture("EPD", EPD)
+lens.fields.set_type("angle")
+lens.fields.add(y=0)
+lens.wavelengths.add(WAVELENGTH, is_primary=True)
+
+
+out = {"f": value(lens.paraxial.f2())}
+print(json.dumps(out))

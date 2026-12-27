@@ -1,0 +1,12 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,8.807,0.0352,printed,8.83574,0.0287,pass
+f_element1,focal length of element 1 in air,,mm,-153.713,1.23,printed,-153.716,-0.00309,pass
+f_element2,focal length of element 2 in air,,mm,46.985,0.376,printed,47.2251,0.24,pass
+f_element3,focal length of element 3 in air,,mm,7.393,0.0591,printed,7.42518,0.0322,pass
+f_element4,focal length of element 4 in air,,mm,-17,0.136,printed,-17.2256,-0.226,fail
+f_element5,focal length of element 5 in air,,mm,28.303,0.226,printed,28.4284,0.125,pass
+f_element6,focal length of element 6 in air,,mm,-42.931,0.343,printed,-43.4435,-0.512,fail
+f_element7,focal length of element 7 in air,,mm,-18.772,0.15,printed,-18.8556,-0.0836,pass
+f_element8,focal length of element 8 in air,,mm,11.003,0.088,printed,11.0985,0.0955,fail
+f_element9,focal length of element 9 in air,,mm,-9.817,0.0785,printed,-9.85405,-0.037,pass
+bf,paraxial focus from the last surface with power,,mm,1.62,0.00648,printed,1.63554,0.0155,fail

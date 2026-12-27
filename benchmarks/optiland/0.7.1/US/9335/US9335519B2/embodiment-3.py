@@ -1,0 +1,93 @@
+"""US9335519B2/embodiment-3: miniature camera lens, 6 elements, 3.41 mm. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 1
+EPD = 3.41 / 4  # the F-number is not given, and no result depends on it
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (INF, -0.05912, None),  # 1: stop
+    (2.03774, 0.504114, (1.524, 47.8)),
+    (-53.2299, 0.050798, None),
+    (6.50028, 0.3, (1.575, 47.8)),
+    (4.0503, 0.47039, None),  # 5
+    (-1.72763, 0.3, (1.64, 23.3)),
+    (-61.6424, 0.067145, None),
+    (5.34394, 0.865222, (1.514, 56.8)),
+    (-4.28118, 0.243233, None),
+    (-12.1187, 1.19908, (1.565, 58)),  # 10
+    (-0.89933, 0.050112, None),
+    (2.07544, 0.47314, (1.534, 41.7)),
+    (0.63011, 0.7, None),
+    (INF, 0.2, (1.517, 64.2)),
+    (INF, 0.532978, None),  # 15
+]
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
+    2: (1.936588, 5.90895e-03, 1.69244e-02, -6.12407e-02, 2.97713e-02, 9.78906e-02, -1.34469e-01),
+    3: (19.33356, 5.35827e-02, -8.64894e-02, -1.22063e-02, -1.58699e-02, 1.24832e-01, -6.20907e-02),
+    4: (48.592119, -8.9844e-02, -9.91406e-02, -4.88843e-02, -4.04138e-03, 1.59812e-01, -7.2276e-02),
+    5: (-43.590693, -7.26602e-02, -1.09722e-01, -2.23991e-02, 1.08221e-02, 3.05786e-02, -3.8937e-02),
+    6: (0.716691, -5.71111e-02, -6.64288e-02, -9.24151e-02, -8.325e-02, -6.32016e-02, -1.87632e-02),
+    7: (-50.0, -1.48507e-02, 5.3703e-03, -7.60089e-03, -2.61979e-03, -6.42978e-03, 2.98043e-03),
+    8: (10.711384, -7.32757e-02, -1.32611e-02, -9.14617e-04, 1.55205e-04, 1.75863e-03, -3.97897e-03),
+    9: (-4.804501, -5.87424e-02, -1.14501e-02, 1.19484e-03, -7.57506e-04, 6.95375e-04, -2.73595e-04),
+    10: (40.437904, -4.87186e-02, -1.59637e-03, 1.05361e-02, -6.56392e-04, -6.07307e-04, 8.94984e-05),
+    11: (-3.109042, -6.06828e-02, 9.63587e-03, 9.57497e-04, -3.12971e-04, 2.72536e-04, -5.00824e-05),
+    12: (-30.301182, -3.35131e-02, 6.27372e-03, 5.44723e-04, -1.09827e-03, 3.13537e-04, -3.13632e-05),
+    13: (-3.660591, -4.46215e-02, 1.08334e-02, -2.82853e-03, 2.44451e-04, 1.3023e-05, -2.75434e-06),
+}  # fmt: skip
+
+ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}  # number: front surface
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd, first=1, stop=STOP):
+    """Surfaces of the lens from number `first` on."""
+    lens = Optic("US9335519B2/embodiment-3")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        number = first + i - 1  # in the lens
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == stop,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+lens = build(ROWS, EPD)
+out = {"f": value(lens.paraxial.f2())}
+for number, front in ELEMENTS.items():
+    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
+    pair = [ROWS[front - 1], (radius, thickness, None)]
+    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+print(json.dumps(out))

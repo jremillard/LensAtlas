@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,5.62,0.0225,printed,5.61757,-0.00243,pass
+bf,"paraxial focus from the last surface with power, plane plates counted as thickness / index",,mm,9.49,0.038,printed,9.48609,-0.00391,pass

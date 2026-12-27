@@ -1,0 +1,81 @@
+"""US12436364B2/embodiment-2: telephoto lens, 4 elements, 16.32 mm, f/2.58. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 1
+EPD = 16.32 / 2.58
+
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (0.0, -0.261, None),  # 1: stop
+    (15.0695, 1.388, (1.517, 64.2)),
+    (-20.6539, 0.065, None),
+    (3.9716, 1.169, (1.544, 56)),
+    (7.0671, 0.09, None),  # 5
+    (5.5093, 0.685, (1.587, 28.3)),
+    (2.4269, 1.194, None),
+    (10.3443, 0.476, (1.544, 56)),
+    (24.6416, 0.59, None),
+    (0.0, 0.352, None),  # 10
+    (0.0, 12.912, (1.516, 64.1)),
+    (0.0, 0.51, None),
+    (0.0, 0.21, (1.516, 64.1)),
+    (0.0, 0.435, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, ... A22
+    2: (6.67259, 1.793497e-04, -1.506447e-04, -4.060574e-08, 6.850996e-07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    3: (14.6129, -1.421548e-03, -1.502244e-05, 3.460925e-06, 6.260452e-07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    4: (-2.71459, 2.928751e-03, 1.997482e-04, -5.224863e-05, 2.286471e-05, -6.556491e-06, 6.198951e-07, -1.879197e-08, 0.0, 0.0, 0.0),
+    5: (-1.35641, 2.922826e-02, -2.426321e-02, 1.474054e-02, -5.742734e-03, 1.489864e-03, -2.735211e-04, 3.552207e-05, -3.070094e-06, 1.552949e-07, -3.407528e-09),
+    6: (-1.58278, 2.790666e-02, -3.205676e-02, 1.777836e-02, -6.393555e-03, 1.443132e-03, -1.805665e-04, 6.601817e-06, 1.236821e-06, -1.684395e-07, 6.489548e-09),
+    7: (0.0, 5.641509e-04, -1.819255e-02, 7.485294e-03, -2.503778e-03, 5.249888e-04, -9.816645e-06, -2.114512e-05, 4.229622e-06, -2.721602e-07, 0.0),
+    8: (0.0, 2.183794e-02, -5.72406e-03, 2.551878e-04, 3.420866e-04, -4.456056e-04, 2.261572e-04, -5.514973e-05, 6.70884e-06, -3.340838e-07, 0.0),
+    9: (0.0, 1.77539e-02, -2.899173e-03, -3.426986e-04, 4.70418e-04, -4.451055e-04, 2.189879e-04, -5.491709e-05, 6.979302e-06, -3.640456e-07, 0.0),
+}  # fmt: skip
+
+ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
+
+
+def build(table, epd, first=1):
+    """Surfaces of the lens from number `first` on."""
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(table, start=first):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
+
+
+lens = build(ROWS, EPD)
+out = {"f": first_order(lens).efl}
+for number, front in ELEMENTS.items():
+    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
+    pair = [ROWS[front - 1], (radius, thickness, None)]
+    out[f"f_element{number}"] = first_order(build(pair, 0.1, first=front)).efl
+print(json.dumps(out))

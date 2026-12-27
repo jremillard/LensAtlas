@@ -1,0 +1,83 @@
+"""US9201219B2/table-82: camera lens, 10 elements, 89.46 mm, f/2.88. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 9
+EPD = 89.46 / 2.88
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (1990.687, 2.1, (1.72916, 54.7)),  # 1
+    (40.648, 12.41, None),
+    (58.457, 6.86, (1.8045, 39.6)),
+    (-340.254, 3.03, None),
+    (72.046, 10.0, (1.497, 81.6)),  # 5
+    (-97.152, 6.01, None),
+    (-79.731, 2.0, (1.6398, 34.6)),
+    (190.437, 5.09, None),
+    (INF, 6.19, None),  # 9: stop
+    (-41.845, 2.0, (1.7552, 27.5)),  # 10
+    (INF, 7.12, (1.497, 81.6)),
+    (-39.128, 0.74, None),
+    (267.35, 5.34, (1.80101, 40.9)),
+    (-74.918, 5.5, None),
+    (-247.967, 2.0, (1.744, 44.9)),  # 15
+    (53.884, 3.85, None),
+    (67.09, 6.61, (1.8045, 39.6)),
+    (-74.942, 7.78, None),
+    (-66.282, 1.5, (1.60342, 38)),
+    (256.52, 68.268393, None),  # 20
+]
+
+ASPHERES = {  # surface: K, A4, A6
+    14: (0.0, 1.13e-06, 6.034e-10),
+}  # fmt: skip
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+lens = Optic("US9201219B2/table-82")
+lens.surfaces.add(index=0, thickness=INF)
+for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    extra = {}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],  # starts with r^2
+        }
+    lens.surfaces.add(
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        is_stop=i == STOP,
+        **extra,
+    )
+lens.surfaces.add(index=len(ROWS) + 1)
+lens.set_aperture("EPD", EPD)
+lens.fields.set_type("angle")
+lens.fields.add(y=0)
+lens.wavelengths.add(WAVELENGTH, is_primary=True)
+
+
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {"f": value(lens.paraxial.f2())}
+out["bf"] = paraxial_focus(lens)
+print(json.dumps(out))

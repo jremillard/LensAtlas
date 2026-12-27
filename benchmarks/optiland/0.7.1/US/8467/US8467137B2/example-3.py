@@ -1,0 +1,77 @@
+"""US8467137B2/example-3: miniature camera lens, 5 elements, 3.758 mm, f/2.54. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 1  # not given in the patent
+EPD = 3.758 / 2.54
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (1.694, 0.605, (1.535, 56.2)),  # 1: stop
+    (-5.188, 0.025, None),
+    (11.629, 0.29, (1.614, 25.6)),
+    (1.857, 0.38, None),
+    (8.068, 0.49, (1.535, 56.2)),  # 5
+    (7.62, 0.28, None),
+    (-7.166, 0.7, (1.535, 56.2)),
+    (-0.908, 0.17, None),
+    (-6.939, 0.49, (1.535, 56.2)),
+    (1.049, 0.43, None),  # 10
+    (INF, 0.3, (1.517, 64.2)),
+    (INF, 0.501, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
+    1: (-1.549, 2.383e-02, 4.477e-03, -6.883e-02, 0.0, 0.0),
+    2: (0.0, 1.06e-01, -2.933e-01, 1.094e-01, 0.0, 0.0),
+    3: (0.0, 4.334e-02, -8.738e-02, -1.232e-01, 1.59e-01, 0.0),
+    4: (-0.5326, -7.034e-02, 2.554e-01, -3.344e-01, 2.352e-01, -5.973e-02),
+    5: (-18.75, -1.148e-01, -3.624e-03, 1.284e-01, -8.943e-02, 2.052e-02),
+    6: (0.0, -7.732e-02, -1.08e-01, 1.003e-01, -5.631e-02, 1.15e-02),
+    7: (0.0, 3.435e-02, -7.87e-02, -7.35e-02, 8.048e-02, -3.213e-02),
+    8: (-4.072, -1.299e-01, 1.6e-01, -1.711e-01, 8.84e-02, -1.531e-02),
+    9: (0.0, -1.504e-01, 5.571e-02, -5.591e-03, 0.0, 0.0),
+    10: (-7.576, -1.208e-01, 6.192e-02, -2.288e-02, 4.966e-03, -5.853e-04),
+}  # fmt: skip
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+lens = Optic("US8467137B2/example-3")
+lens.surfaces.add(index=0, thickness=INF)
+for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    extra = {}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],  # starts with r^2
+        }
+    lens.surfaces.add(
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        is_stop=i == STOP,
+        **extra,
+    )
+lens.surfaces.add(index=len(ROWS) + 1)
+lens.set_aperture("EPD", EPD)
+lens.fields.set_type("angle")
+lens.fields.add(y=0)
+lens.wavelengths.add(WAVELENGTH, is_primary=True)
+
+
+out = {"f": value(lens.paraxial.f2())}
+print(json.dumps(out))

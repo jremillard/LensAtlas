@@ -12,7 +12,8 @@ rayoptics-0.9.12/bin/python benchmarks/run.py rayoptics 0.9.12
 It takes a few minutes. On a Linux machine without a desktop, the import needs the system
 libraries `libegl1` and `libgl1`.
 
-The models were written by Claude (Anthropic) from the `lens.md` files.
+The models of the core set were written by hand by Claude (Anthropic) from the `lens.md` files, the
+others by a program, see [INSTRUCTIONS.md](../../INSTRUCTIONS.md).
 
 ## Notes on the models
 
@@ -23,8 +24,18 @@ The models were written by Claude (Anthropic) from the `lens.md` files.
 - Diffractive surface: `DiffractiveElement` with `radial_phase_fct`. Its coefficients are path
   lengths, as in the patent.
 - Not supported: gradient index and XY polynomial surfaces.
-- `ThinLens` is a holographic element for one pair of points, not an ideal lens.
-- `fod.enp_dist` is wrong when the object is in glass.
+- `ThinLens` is a holographic element for one pair of points, not an ideal lens. Lenses that need an
+  ideal lens are not supported.
+- `fod.enp_dist` is too small by the cube of the index when the object is in glass.
+- A grating on a curved surface has its lines equally spaced along the surface instead of along the
+  chord. The two spectrometers with spherical and toroidal gratings miss Zemax by 0.5% for that
+  reason, which is within the tolerance.
 - Gratings fail at exactly normal incidence, so those rays start 0.0001 mm off the axis.
 - Steep aspheres: the search for the crossing of ray and surface can end at a wrong crossing.
   `causes.csv` names the lenses.
+- The r^2 term of an asphere counts for real rays, but not for the focal length and other paraxial values.
+- `RadialPolynomial` adds nothing to the third-order aberrations.
+- `aim_chief_ray` can fail without an error. The models check that the ray meets the center of the
+  stop. Where it does not, they use `is_wide_angle=True`, also for lenses below 60 degrees half field.
+- The image of some lenses lies in glass. There `fod.efl` is the focal length times the index, so the
+  models divide by it.

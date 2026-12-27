@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,51.61,0.206,printed,51.6061,-0.00386,pass
+bf,paraxial focus from the last surface of the table,,mm,38.4874,0.154,printed,38.4874,2.9e-05,pass
+ih,"image height of the chief ray, magnitude",23.07 deg,mm,21.6,0.432,printed,21.6017,0.00169,pass

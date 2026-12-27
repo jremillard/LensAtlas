@@ -1,0 +1,80 @@
+"""US7362511B2/example-1: zoom lens, 12 elements, 160 to 400 mm, f/10. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 1  # not given in the patent
+
+POSITIONS = {  # focal length, F-number, d9, d14, d19
+    1: (160.0, 10.0, 7.93665, 26.99758, 23.06375),
+    2: (250.0, 10.0, 32.04363, 19.05768, 6.89668),
+    3: (400.0, 10.0, 47.6262, 5.9635, 4.40828),
+}
+
+
+def rows(d9, d14, d19):
+    """Surfaces 1 to 23: radius, thickness, index."""
+    return [
+        (150.0, 1.0, None),  # 1: stop
+        (144.041, 5.0, 1.56907),
+        (-75.914, 2.0, 1.749501),
+        (-160.021, 4.0, None),
+        (INF, 20.0, 1.568829),  # 5
+        (INF, 34.0, None),
+        (36.778, 4.0, 1.733997),
+        (79.903, 3.0, 1.670029),
+        (29.228, d9, None),
+        (-77.868, 4.0, 1.84666),  # 10
+        (-21.196, 1.6, 1.772499),
+        (92.003, 1.6, None),
+        (-43.784, 1.6, 1.772499),
+        (-681.87, d14, None),
+        (-539.34, 5.5, 1.49782),  # 15
+        (-44.695, 0.5, None),
+        (227.139, 6.5, 1.49782),
+        (-44.475, 3.0, 1.79504),
+        (-101.826, d19, None),
+        (80.772, 5.5, 1.49782),  # 20
+        (-416.004, 30.0, None),
+        (-200.049, 3.0, 1.5168),
+        (-738.15, 107.8959, None),
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd):
+    lens = Optic("US7362511B2/example-1")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(glass) if glass else "air",
+            is_stop=i == STOP,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
+print(json.dumps(out))

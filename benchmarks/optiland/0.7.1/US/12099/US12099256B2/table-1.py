@@ -1,0 +1,96 @@
+"""US12099256B2/table-1: miniature camera lens, 7 elements, 3.565 mm, f/1.98. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 1  # not given in the patent
+EPD = 3.565 / 1.98
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (1.881, 0.432, (1.539, 52.86)),  # 1: stop
+    (6.727, 0.147, None),
+    (-22.902, 0.352, (1.535, 55.79)),
+    (-4.125, 0.124, None),
+    (-4.423, 0.22, (1.659, 21.22)),  # 5
+    (-9.227, 0.17, None),
+    (-17.297, 0.352, (1.671, 20.39)),
+    (19.183, 0.212, None),
+    (-5.003, 0.75, (1.578, 34.3)),
+    (-1.246, 0.095, None),  # 10
+    (-5.855, 0.306, (1.671, 20.39)),
+    (9.896, 0.348, None),
+    (1.215, 0.408, (1.563, 39.24)),
+    (0.804, 0.506, None),
+    (INF, 0.234, (1.517, 64.167)),  # 15
+    (INF, 0.386, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, ... A20
+    1: (-0.54635, -1.0873e-03, -7.2443e-02, 8.2285e-01, -5.0089e+00, 1.6575e+01, -3.2371e+01, 3.7028e+01, -2.2985e+01, 5.9809e+00),
+    2: (21.177, -2.6947e-02, -2.5124e-01, 1.9177e+00, -9.5428e+00, 2.8894e+01, -5.427e+01, 6.1446e+01, -3.8285e+01, 1.008e+01),
+    3: (99.0, -4.3175e-02, -3.3378e-02, 1.1413e-01, -1.9767e-01, 1.7213e-01, -1.5959e-02, -1.3668e-02, 0.0, 0.0),
+    4: (3.8413, -5.5636e-02, -1.7834e-02, 1.1703e-01, -3.35e-01, 5.3756e-01, -4.5899e-01, 1.566e-01, 0.0, 0.0),
+    5: (0.67267, -1.546e-02, 2.7862e-01, -2.2147e+00, 9.9082e+00, -2.7255e+01, 4.7116e+01, -4.9938e+01, 2.9623e+01, -7.5178e+00),
+    6: (-2.954, 1.1055e-02, -6.9698e-02, 3.5719e-01, -1.4683e+00, 3.8535e+00, -5.9581e+00, 5.2251e+00, -2.3906e+00, 4.4046e-01),
+    7: (99.0, -1.3355e-01, -2.1894e-02, -2.4512e-01, 1.4509e+00, -4.8166e+00, 9.3781e+00, -1.0482e+01, 6.2011e+00, -1.5008e+00),
+    8: (-72.615, -1.0099e-01, -1.6942e-02, 3.641e-01, -1.0168e+00, 1.4948e+00, -1.3117e+00, 6.8851e-01, -2.008e-01, 2.5506e-02),
+    9: (8.9781, -1.1043e-01, -6.9817e-02, 9.6642e-01, -2.1536e+00, 2.6075e+00, -1.9606e+00, 9.176e-01, -2.4743e-01, 2.9682e-02),
+    10: (-2.8204, -1.3372e-01, 2.5462e-01, -4.3073e-01, 5.5136e-01, -5.0263e-01, 3.0465e-01, -1.1405e-01, 2.3526e-02, -2.0138e-03),
+    11: (-99.0, 1.905e-01, -8.9014e-02, -6.3446e-02, 9.9996e-02, -6.3673e-02, 2.3915e-02, -5.4132e-03, 6.7975e-04, -3.6269e-05),
+    12: (13.007, 1.9848e-01, -1.8922e-01, 9.1394e-02, -2.9585e-02, 6.3377e-03, -8.2164e-04, 5.2914e-05, -4.8057e-07, -7.9295e-08),
+    13: (-7.6415, -2.2474e-02, -1.1306e-01, 1.0154e-01, -4.8364e-02, 1.4261e-02, -2.6125e-03, 2.8784e-04, -1.7448e-05, 4.471e-07),
+    14: (-3.562, -6.5706e-02, -8.1754e-03, 2.0629e-02, -1.1205e-02, 3.2745e-03, -5.6374e-04, 5.6834e-05, -3.0959e-06, 7.0228e-08),
+}  # fmt: skip
+
+ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 7, 5: 9, 6: 11, 7: 13}  # number: front surface
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd, first=1, stop=STOP):
+    """Surfaces of the lens from number `first` on."""
+    lens = Optic("US12099256B2/table-1")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        number = first + i - 1  # in the lens
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == stop,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+lens = build(ROWS, EPD)
+out = {"f": value(lens.paraxial.f2())}
+for number, front in ELEMENTS.items():
+    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
+    pair = [ROWS[front - 1], (radius, thickness, None)]
+    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+print(json.dumps(out))

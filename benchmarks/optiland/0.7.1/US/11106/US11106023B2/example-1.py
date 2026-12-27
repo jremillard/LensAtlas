@@ -1,0 +1,122 @@
+"""US11106023B2/example-1: zoom lens, 14 elements, 24.72 to 67.91 mm, f/4. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 10
+
+POSITIONS = {  # focal length, F-number, half field, d3, d9, d18, d22, d26, d28
+    1: (24.72, 4.0, 43.3, 1.6, 23.69, 4.579, 8.245, 13.858, 0.1),
+    2: (46.31, 4.0, None, 17.195, 8.562, 8.446, 4.378, 26.785, 0.101),
+    3: (67.91, 4.0, None, 31.254, 2.895, 10.823, 2.0, 34.444, 0.101),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    5: (-1.0, 2.11342e-05, 4.21453e-08, -3.77216e-11, 4.44697e-13),
+    11: (0.0, -5.01541e-06, 1.10914e-09, 4.72876e-11, -3.5528e-13),
+    22: (0.0, 1.52181e-05, -2.0973e-08, -1.77284e-11, -1.36838e-13),
+    24: (0.0, 0.0, 3.56902e-08, -3.36788e-11, 3.80333e-13),
+}  # fmt: skip
+
+
+def rows(d3, d9, d18, d22, d26, d28):
+    """Surfaces 1 to 28: radius, thickness, (index, Abbe number)."""
+    return [
+        (73.0, 2.15, (1.84666, 23.8)),  # 1
+        (47.49515, 8.6, (1.755, 52.3)),
+        (417.0433, d3, None),
+        (400.0, 1.8, (1.74353, 49.5)),
+        (17.04241, 8.087, None),  # 5
+        (-181.13172, 1.35, (1.755, 52.3)),
+        (49.98466, 2.108, None),
+        (37.80684, 3.693, (2.00069, 25.5)),
+        (235.22758, d9, None),
+        (INF, 1.5, None),  # 10: stop
+        (25.88353, 4.048, (1.55332, 71.7)),
+        (-254.63176, 0.8, None),
+        (52.19394, 1.0, (1.83481, 42.7)),
+        (26.38369, 3.546, (1.618, 63.3)),
+        (-150.0, 3.743, None),  # 15
+        (-33.68615, 1.0, (1.816, 46.6)),
+        (17.28639, 6.494, (1.59319, 67.9)),
+        (-23.04098, d18, None),
+        (-22.45485, 1.0, (1.801, 34.9)),
+        (-41.05177, 0.103, None),  # 20
+        (59.92172, 6.115, (1.59201, 67)),
+        (-26.25646, d22, None),
+        (-40.60645, 3.489, (1.58913, 61.2)),
+        (-24.0, 5.786, None),
+        (-24.36536, 1.5, (1.618, 63.3)),  # 25
+        (107.45414, d26, None),
+        (INF, 1.6, (1.5168, 64.1)),
+        (INF, d28, None),
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd, angle):
+    lens = Optic("US11106023B2/example-1")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.fields.add(y=angle)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+out = {}
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number, angle or 0.0)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
+    # From surface 26, the last one with power.
+    out[f"bf_{position}"] = paraxial_focus(lens) + (
+        sum(thickness for _, thickness, _ in table[25:-1])
+    )
+    if angle:
+        out[f"ih_{position}"] = chief_ray_height(lens)
+print(json.dumps(out))

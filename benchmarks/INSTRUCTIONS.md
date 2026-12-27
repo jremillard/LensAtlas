@@ -7,7 +7,8 @@ These are the instructions for whoever writes the models, usually an AI assistan
 ```
 benchmarks/<package>/<version>/
     RUN.md                              how to install and run this version
-    SUMMARY.md                          totals and misses, written by run.py
+    SUMMARY.md                          totals and faults of the package, written by run.py
+    misses.csv                          every value that misses, with its cause, written by run.py
     causes.csv                          why values miss, written by the author of the models
     US/9128/US9128273B2/example-1.py    the model of one lens
     US/9128/US9128273B2/example-1.csv   its results, written by run.py
@@ -18,13 +19,19 @@ own complete set of files, so old results stay valid and can be repeated.
 
 ## Which lenses
 
-Not all of the more than 13,000 lenses need a model. The core set is the lenses that have a model in
-`benchmarks/optiland/0.7.1/`: 197 lenses, picked to cover every use, surface type and era in the
-collection. Do the same set for a new package or version, so that the results can be compared. To
-list it:
+Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12.
+
+- The **core set** of 197 lenses has models written by hand by an AI: at least one lens of every
+  use, surface type and era. Start a new package or version with these.
+- The other models were written by a throwaway program from the `lens.md` files. They say so at the
+  top. The program was tested on the core lenses first: it gave the same results as the models
+  written by hand. All of these lenses are of the same simple kind: centered, with spherical, conic
+  or aspheric surfaces. For anything else write the model by hand.
+
+To list the core set:
 
 ```
-cd benchmarks/optiland/0.7.1 && find . -name '*.py' | sort
+grep -rL "Written by a program" --include='*.py' benchmarks/optiland/0.7.1
 ```
 
 ## Writing a model
@@ -32,7 +39,8 @@ cd benchmarks/optiland/0.7.1 && find . -name '*.py' | sort
 1. Read the `lens.md`, all of it. Use only what it says. If something is missing, fix the `lens.md`
    from the source first.
 2. Write one Python file by hand that builds the lens the way a careful user of the package would.
-   Do not generate models with a converter: a mistake in it would be in every lens.
+   Never put a converter into the repository or let models share code: each model has to be
+   readable and correct on its own.
 3. Use the functions of the package for as much as possible, because they are what is tested. If
    the package cannot calculate a quantity, do it in the file from the rays of the package, and say
    so in a comment.

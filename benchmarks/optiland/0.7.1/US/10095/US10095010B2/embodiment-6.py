@@ -1,0 +1,119 @@
+"""US10095010B2/embodiment-6: zoom lens, 18 elements, 8.4 to 126 mm, f/2.8 to 4. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 16
+
+POSITIONS = {  # focal length, F-number, d7, d13, d15, d18, d25, d28
+    1: (8.4, 2.8, 0.61, 1.54, 39.32, 12.91, 1.9, 12.7),
+    2: (45.6, 3.64, 26.92, 1.03, 13.52, 0.93, 10.26, 16.33),
+    3: (126.0, 4.0, 38.2, 2.18, 1.1, 0.43, 12.48, 14.61),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8
+    10: (588791.0, 1.02511e-04, -1.45501e-06, 7.96028e-09),
+    11: (11.7893, 6.36708e-05, -1.67337e-06, 8.7788e-09),
+    19: (-1.50523, 3.08137e-05, 2.01178e-08, 1.64397e-10),
+    20: (-241.758, 1.01897e-05, 3.99992e-08, -1.48204e-10),
+}  # fmt: skip
+
+
+def rows(d7, d13, d15, d18, d25, d28):
+    """Surfaces 1 to 36: radius, thickness, (index, Abbe number)."""
+    return [
+        (112.928, 1.62, (2.0033, 28.3)),  # 1
+        (51.708, 9.43, (1.497, 81.5)),
+        (-1538.589, 0.17, None),
+        (56.271, 4.84, (1.497, 81.5)),
+        (204.533, 0.17, None),  # 5
+        (55.495, 3.81, (1.76385, 48.5)),
+        (229.615, d7, None),
+        (1072.212, 0.8, (1.883, 40.8)),
+        (12.839, 3.49, None),
+        (8802.672, 1.2, (1.59522, 67.7)),  # 10
+        (39.328, 3.17, None),
+        (-16.089, 0.6, (1.59522, 67.7)),
+        (-298.012, d13, None),
+        (125.068, 1.59, (1.92286, 18.9)),
+        (-68.622, d15, None),  # 15
+        (INF, 1.0, None),  # 16: stop
+        (200.0, 2.0, (1.7725, 49.6)),
+        (-200.0, d18, None),
+        (17.029, 4.72, (1.58313, 59.4)),
+        (-132.441, 4.23, None),  # 20
+        (124.99, 0.63, (1.834, 37.2)),
+        (12.756, 5.55, (1.437, 95.1)),
+        (-31.824, 0.57, None),
+        (29.028, 2.0, (1.618, 63.3)),
+        (-285.945, d25, None),  # 25
+        (-1421.717, 1.82, (1.84666, 23.9)),
+        (-31.217, 0.82, (1.7859, 44.2)),
+        (16.605, d28, None),
+        (98.806, 0.7, (2.00069, 25.5)),
+        (22.514, 3.51, (1.48749, 70.2)),  # 30
+        (-69.07, 0.17, None),
+        (20.267, 4.48, (1.48749, 70.2)),
+        (-43.325, 3.96, None),
+        (INF, 1.8, (1.51633, 64.1)),
+        (INF, 7.17, None),  # 35
+        (INF, 0.06, None),
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd):
+    lens = Optic("US10095010B2/embodiment-6")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
+    # From surface 33, the last one with power, with the plates as thickness / index.
+    out[f"bf_{position}"] = paraxial_focus(lens) + (
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[32:-1])
+    )
+print(json.dumps(out))

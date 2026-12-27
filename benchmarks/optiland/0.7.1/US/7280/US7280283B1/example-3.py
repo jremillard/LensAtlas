@@ -1,0 +1,75 @@
+"""US7280283B1/example-3: camera lens, 6 elements, 1 mm, f/8.93. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 14.5912
+STOP = 7
+EPD = 1 / 8.93
+HALF_FIELD = 36.3925
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (INF, 0.2918, (1.7682, 71.79)),  # 1
+    (INF, 0.2084, None),
+    (2.7707, 0.2084, (1.883, 40.76)),
+    (0.7158, 0.1751, None),
+    (INF, 0.0125, None),  # 5
+    (INF, 2.2929, (1.883, 40.76)),
+    (INF, 0.0125, None),  # 7: stop
+    (INF, 0.3669, (1.788, 47.37)),
+    (-1.3111, 0.2918, None),
+    (1.477, 0.542, (1.883, 40.76)),  # 10
+    (-2.5901, 0.2501, (1.74077, 27.79)),
+    (0.8288, 0.1876, None),
+    (INF, 0.2501, (1.518, 74.6)),
+    (INF, 0.0417, None),
+    (3.2188, 0.2084, (1.84666, 23.78)),  # 15
+    (1.2428, 0.6253, (1.51633, 64.14)),
+    (-1.4479, 0.1876, None),
+    (INF, 0.4211, (1.51633, 64.14)),
+    (INF, 0.4169, (1.6135, 50.2)),
+    (INF, -0.051195, None),  # 20
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+lens = Optic("US7280283B1/example-3")
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
+for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    lens.surfaces.add(
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        is_stop=i == STOP,
+    )
+lens.surfaces.add(index=len(ROWS) + 1)
+lens.set_aperture("EPD", EPD)
+lens.fields.set_type("angle")
+lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
+lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
+print(json.dumps(out))

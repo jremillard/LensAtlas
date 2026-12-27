@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,6.775,0.0271,printed,6.78248,0.00748,pass
+f_element1,focal length of element 1 in air,,mm,5.889,0.0471,printed,5.9091,0.0201,pass
+f_element2,focal length of element 2 in air,,mm,-14.071,0.113,printed,-14.1992,-0.128,fail
+f_element3,focal length of element 3 in air,,mm,-64.305,0.514,printed,-64.8913,-0.586,fail
+f_element4,focal length of element 4 in air,,mm,20.721,0.166,printed,20.7871,0.0661,pass
+f_element5,focal length of element 5 in air,,mm,-21.135,0.169,printed,-21.2387,-0.104,pass
+f_element6,focal length of element 6 in air,,mm,7.493,0.0599,printed,7.51616,0.0232,pass
+f_element7,focal length of element 7 in air,,mm,-5.504,0.044,printed,-5.52197,-0.018,pass
+ih,"image height of the chief ray, magnitude",40.945 deg,mm,6.016,0.12,printed,5.84117,-0.175,fail

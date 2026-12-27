@@ -1,0 +1,64 @@
+"""US8730590B1/embodiment-5: infrared lens, 4 elements, 1.85 mm, f/1.8. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 10000.0  # nm
+STOP = 3
+EPD = 1.85 / 1.8
+
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (1.283, 0.543, 1.544),  # 1
+    (3.421, 0.137, None),
+    (0.0, 0.121, None),  # 3: stop
+    (-3.387, 0.375, 1.544),
+    (-1.878, 0.197, None),  # 5
+    (-0.77, 0.435, 1.544),
+    (-0.739, 0.03, None),
+    (0.759, 0.387, 1.544),
+    (0.68, 0.5, None),
+    (0.0, 0.2, 1.517),  # 10
+    (0.0, 0.217, None),
+]
+
+ASPHERES = {  # surface: K, A4, A6, ... A16
+    1: (-5.0234, 3.429e-01, -1.0413e-01, -7.4084e-02, 8.5154e-01, -7.502e-01, 0.0, 0.0),
+    2: (-67.6, 3.4152e-01, -7.4287e-01, 2.9089e+00, -1.0357e+01, 1.1999e+01, 0.0, 0.0),
+    4: (-1.0, -4.0741e-01, 7.8106e-01, -1.5564e+01, 8.6938e+01, -2.3578e+02, 0.0, 0.0),
+    5: (2.6639, -2.1095e-02, -2.1451e+00, 6.2579e+00, -8.1263e+00, -2.7365e+00, 0.0, 0.0),
+    6: (-10.211, -1.3561e+00, 2.4494e+00, -1.5126e+01, 3.9498e+01, -2.8194e+01, 0.0, 0.0),
+    7: (-0.25145, -1.5788e-01, -5.3703e-02, 1.5635e+00, -5.3046e+00, 7.1559e+00, 0.0, 0.0),
+    8: (-7.1175, 3.8403e-01, -3.1356e+00, 8.3962e+00, -1.2305e+01, 1.0317e+01, -4.6479e+00, 8.6823e-01),
+    9: (-1.3137, -7.5928e-01, 3.398e-01, 7.312e-01, -1.4883e+00, 1.1655e+00, -4.3931e-01, 6.5238e-02),
+}  # fmt: skip
+
+opm = OpticalModel()
+opm.radius_mode = True
+sm, osp = opm["seq_model"], opm["optical_spec"]
+osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+sm.do_apertures = False
+sm.gaps[0].thi = 1e10
+for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
+    if number == STOP:
+        sm.set_stop()
+    if number in ASPHERES:
+        conic, *terms = ASPHERES[number]
+        sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+            r=radius,
+            cc=conic,
+            coefs=[0.0, *terms],  # starts with r^2
+        )
+opm.update_model()
+
+
+lens = opm
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+print(json.dumps(out))

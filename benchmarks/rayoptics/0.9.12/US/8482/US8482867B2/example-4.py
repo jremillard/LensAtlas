@@ -1,0 +1,58 @@
+"""US8482867B2/example-4: camera lens, 8 elements, 46.81 mm, f/1.84. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 6
+EPD = 46.81 / 1.84
+
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (71.959, 2.27, (1.816, 46.62)),  # 1
+    (-2188.347, 0.1, None),
+    (44.474, 4.55, (1.59282, 68.63)),
+    (-56.489, 1.0, (1.80518, 25.42)),
+    (278.334, 1.65, None),  # 5
+    (0.0, 1.38, None),  # 6: stop
+    (14.646, 2.19, (1.90366, 31.32)),
+    (16.586, 2.18, None),
+    (40.144, 0.99, (1.816, 46.62)),
+    (15.23, 21.38, None),  # 10
+    (91.406, 2.27, (1.7725, 49.6)),
+    (-62.593, 0.2, None),
+    (24.43, 4.297, (1.59282, 68.63)),
+    (-70.331, 3.18, None),
+    (-47.825, 1.0, (1.5927, 35.31)),  # 15
+    (20.749, 8.99, None),
+    (0.0, 0.65, (1.51633, 64.14)),
+    (0.0, 0.85, None),
+    (0.0, 0.82, (1.54424, 70.86)),
+    (0.0, 0.76, (1.513, 61.08)),  # 20
+    (0.0, 1.08, (1.54424, 70.86)),
+    (0.0, 0.45, None),
+    (0.0, 0.8, (1.507, 63.38)),
+    (0.0, 0.75, None),
+]
+
+opm = OpticalModel()
+opm.radius_mode = True
+sm, osp = opm["seq_model"], opm["optical_spec"]
+osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+sm.do_apertures = False
+sm.gaps[0].thi = 1e10
+for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    sm.add_surface([radius, thickness, *(glass or ())])
+    if number == STOP:
+        sm.set_stop()
+opm.update_model()
+
+
+lens = opm
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+print(json.dumps(out))

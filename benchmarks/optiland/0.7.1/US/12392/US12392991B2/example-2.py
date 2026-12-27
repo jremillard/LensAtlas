@@ -1,0 +1,82 @@
+"""US12392991B2/example-2: camera lens, 15 elements, 101.78 mm, f/1.85. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 9
+EPD = 101.78 / 1.85
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (60.657, 7.33, (1.84666, 23.8)),  # 1
+    (409.336, 0.2, None),
+    (40.298, 9.91, (1.497, 81.5)),
+    (779.127, 2.2, (1.7552, 27.5)),
+    (31.274, 3.03, None),  # 5
+    (40.78, 8.97, (1.497, 81.5)),
+    (-103.5, 1.6, (1.85478, 24.8)),
+    (-806.192, 2.0, None),
+    (INF, 2.0, None),  # 9: stop
+    (-591.831, 1.53, (1.60311, 60.6)),  # 10
+    (37.539, 13.55, None),
+    (69.246, 1.3, (1.84666, 23.9)),
+    (30.666, 5.47, (1.804, 46.5)),
+    (6151.241, 2.0, None),
+    (186.758, 4.22, (1.8081, 22.8)),  # 15
+    (-45.46, 1.2, (1.68893, 31.1)),
+    (43.17, 2.73, None),
+    (-148.577, 1.3, (1.56732, 42.8)),
+    (82.711, 2.36, None),
+    (35.376, 9.14, (1.60311, 60.6)),  # 20
+    (-69.076, 11.6, None),
+    (-42.878, 1.55, (1.62004, 36.3)),
+    (97.308, 0.2, None),
+    (58.76, 6.5, (1.84666, 23.8)),
+    (-79.431, 6.16, None),  # 25
+    (-27.942, 2.0, (1.66672, 48.3)),
+    (-58.434, 12.0, None),
+    (INF, 1.5, (1.51633, 64.1)),
+    (INF, 0.4, None),
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+lens = Optic("US12392991B2/example-2")
+lens.surfaces.add(index=0, thickness=INF)
+for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    lens.surfaces.add(
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        is_stop=i == STOP,
+    )
+lens.surfaces.add(index=len(ROWS) + 1)
+lens.set_aperture("EPD", EPD)
+lens.fields.set_type("angle")
+lens.fields.add(y=0)
+lens.wavelengths.add(WAVELENGTH, is_primary=True)
+
+
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {"f": value(lens.paraxial.f2())}
+# From surface 27, the last one with power, with the plates as thickness / index.
+out["bf"] = paraxial_focus(lens) + (
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[26:-1])
+)
+print(json.dumps(out))

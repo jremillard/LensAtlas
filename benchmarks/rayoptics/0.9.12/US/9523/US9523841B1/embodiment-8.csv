@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,5.25,0.021,printed,5.24243,-0.00757,pass
+f_element1,focal length of element 1 in air,,mm,18.1,0.145,printed,18.0874,-0.0126,pass
+f_element2,focal length of element 2 in air,,mm,3.98,0.0318,printed,3.97817,-0.00183,pass
+f_element3,focal length of element 3 in air,,mm,-5.85,0.0468,printed,-5.84594,0.00406,pass
+f_element4,focal length of element 4 in air,,mm,-127.1,1.02,printed,-127.025,0.0746,pass
+f_element5,focal length of element 5 in air,,mm,-16.51,0.132,printed,-16.5069,0.00307,pass
+f_element6,focal length of element 6 in air,,mm,3.95,0.0316,printed,3.94687,-0.00313,pass
+f_element7,focal length of element 7 in air,,mm,-21.32,0.171,printed,-21.3046,0.0154,pass
+f_element8,focal length of element 8 in air,,mm,-4.34,0.0347,printed,-4.33976,0.000241,pass

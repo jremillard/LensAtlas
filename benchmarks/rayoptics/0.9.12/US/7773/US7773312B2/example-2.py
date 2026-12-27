@@ -1,0 +1,82 @@
+"""US7773312B2/example-2: zoom lens, 7 elements, 4.3 to 18 mm, f/2.63 to 5.95. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 5
+
+POSITIONS = {  # focal length, F-number, d4, d11, d13
+    1: (4.3, 2.63, 12.34, 2.16, 5.1),
+    2: (10.74, 4.2, 3.32, 11.62, 3.7),
+    3: (18.0, 5.95, 0.83, 20.89, 2.5),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    1: (-1.71894, -1.33587e-04, 5.2719e-06, -8.73981e-08, 1.83065e-10),
+    2: (-1.78837, 1.54244e-03, -2.9567e-05, 2.38979e-06, -6.77117e-08),
+    6: (-0.509847, -1.02684e-04, 2.12167e-06, 0.0, 0.0),
+}  # fmt: skip
+
+
+def rows(d4, d11, d13):
+    """Surfaces 1 to 15: radius (0 is flat), thickness, (index, Abbe number)."""
+    return [
+        (28.181, 1.5, (1.883, 40.8)),  # 1
+        (4.41, 2.16, None),
+        (7.925, 1.7, (1.94595, 18)),
+        (12.422, d4, None),
+        (0.0, -0.53, None),  # 5: stop
+        (4.542, 2.06, (1.8061, 40.9)),
+        (99.999, 0.6, (1.69895, 30.1)),
+        (4.065, 0.6, None),
+        (14.868, 0.6, (1.76182, 26.5)),
+        (4.879, 2.0, (1.63854, 55.4)),  # 10
+        (-9.583, d11, None),
+        (35.415, 1.4, (1.63854, 55.4)),
+        (-41.083, d13, None),
+        (0.0, 0.8, (1.51633, 64.1)),
+        (0.0, 0.4, None),  # 15
+    ]
+
+
+def build(table, epd):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
+
+
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = first_order(lens).efl
+    out[f"bf_{position}"] = first_order(lens).bfl
+print(json.dumps(out))

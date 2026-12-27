@@ -100,22 +100,22 @@ prints, and they are compared.
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 197 | 1005 | 934 | 71 | 0 | 21 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 197 | 1005 | 921 | 58 | 26 | 11 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 13567 | 63363 | 60052 | 3311 | 0 | 275 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 13567 | 63363 | 60180 | 3154 | 29 | 124 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
-| spheres only | 155 of 164 | 155 of 164 |
-| aspheres | 735 of 789 | 746 of 789 |
-| several zoom or focus positions | 266 of 269 | 266 of 269 |
-| a field of 90 degrees or more | 165 of 177 | 167 of 177 |
+| spheres only | 5214 of 5563 | 5213 of 5563 |
+| aspheres | 54794 of 57748 | 54947 of 57748 |
+| several zoom or focus positions | 22292 of 23327 | 22306 of 23327 |
+| a field of 90 degrees or more | 9399 of 9711 | 9410 of 9711 |
 | cylinders or toroids | 12 of 14 | 12 of 14 |
-| diffractive surfaces or gratings | 14 of 15 | 11 of 15 |
+| diffractive surfaces or gratings | 14 of 15 | 11 of 13 |
 | gradient index | 5 of 7 | not supported |
-| mirrors | 67 of 77 | 49 of 58 |
-| tilted or decentered parts | 27 of 29 | 9 of 12 |
+| mirrors | 67 of 77 | 49 of 56 |
+| tilted or decentered parts | 27 of 29 | 9 of 9 |
 | freeform surfaces | 15 of 19 | not supported |
 
 <!-- end of results -->

@@ -1,0 +1,48 @@
+"""US10101575B2/example-11: wide-angle lens, 6 elements, 0.44 mm, f/2.98. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 5
+EPD = 0.44 / 2.98
+
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (0.0, 0.2, (1.883, 40.76)),  # 1
+    (0.561, 0.76, None),
+    (0.0, 0.4, (1.95906, 17.47)),
+    (-2.691, 0.05, None),
+    (0.0, 0.17, None),  # 5: stop
+    (0.0, 0.2, (1.883, 40.76)),
+    (1.02, 0.7, (1.6968, 55.53)),
+    (-1.135, 0.03, None),
+    (1.269, 0.9, (1.72916, 54.68)),
+    (-0.949, 0.28, (1.95906, 17.47)),  # 10
+    (-22.869, 0.21, None),
+    (0.0, 0.3, (1.51633, 64.14)),
+    (0.0, 0.42, (1.5051, 63.26)),
+    (0.0, -0.019084, None),
+]
+
+opm = OpticalModel()
+opm.radius_mode = True
+sm, osp = opm["seq_model"], opm["optical_spec"]
+osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+sm.do_apertures = False
+sm.gaps[0].thi = 1e10
+for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    sm.add_surface([radius, thickness, *(glass or ())])
+    if number == STOP:
+        sm.set_stop()
+opm.update_model()
+
+
+lens = opm
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+print(json.dumps(out))

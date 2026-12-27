@@ -11,7 +11,8 @@ optiland-0.7.1/bin/python benchmarks/run.py optiland 0.7.1
 
 It takes a few minutes.
 
-The models were written by Claude (Anthropic) from the `lens.md` files.
+The models of the core set were written by hand by Claude (Anthropic) from the `lens.md` files, the
+others by a program, see [INSTRUCTIONS.md](../../INSTRUCTIONS.md).
 
 ## Notes on the models
 
@@ -26,3 +27,6 @@ The models were written by Claude (Anthropic) from the `lens.md` files.
   it, and `causes.csv` names the lenses.
 - The crossing is found to 1e-6 mm by default. That is too coarse at 13 nm, so the EUV model of
   US 6,033,079 sets `tol=1e-12`.
+- The Seidel sums ignore the r^4 term of an `odd_asphere`. The models don't use them.
+- Robust ray aiming can end at another ray through the center of the stop, or at none. `causes.csv` names
+  the lenses.

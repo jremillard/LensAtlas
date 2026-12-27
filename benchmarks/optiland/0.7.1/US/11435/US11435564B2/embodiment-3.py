@@ -1,0 +1,122 @@
+"""US11435564B2/embodiment-3: zoom lens, 24 elements, 20.6 to 35 mm, f/2.9. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 28
+
+POSITIONS = {  # focal length, F-number, d16, d24, d27, d30
+    1: (20.6, 2.9, 1.0, 16.38, 0.52, 12.32),
+    2: (27.0, 2.9, 12.53, 4.53, 4.84, 8.33),
+    3: (35.0, 2.9, 21.93, 2.0, 1.3, 5.0),
+}
+
+ASPHERES = {  # surface: K, A4, A6, ... A16
+    1: (0.0, 3.92142e-06, -1.42944e-09, 1.03765e-12, -4.26574e-16, 2.95516e-19, -9.69561e-23, 1.48551e-26),
+    8: (0.0, 9.39991e-07, -1.37546e-09, -1.78506e-12, 3.11513e-15, -3.24608e-18, 0.0, 0.0),
+    29: (0.0, -4.58249e-06, -1.68643e-09, 6.24194e-13, 0.0, 0.0, 0.0, 0.0),
+}  # fmt: skip
+
+
+def rows(d16, d24, d27, d30):
+    """Surfaces 1 to 43: radius, thickness, (index, Abbe number)."""
+    return [
+        (114.337, 2.4, (1.76385, 48.5)),  # 1
+        (26.688, 18.47, None),
+        (-85.846, 1.65, (1.76385, 48.5)),
+        (37.734, 4.09, None),
+        (54.557, 8.67, (1.85478, 24.8)),  # 5
+        (-365.99, 1.5, None),
+        (418.901, 7.75, (1.53775, 74.7)),
+        (-81.706, 4.06, None),
+        (-2459.081, 1.5, (1.8, 29.8)),
+        (34.772, 11.56, (1.497, 81.5)),  # 10
+        (-186.863, 0.27, None),
+        (52.482, 2.0, (1.834, 37.2)),
+        (30.253, 9.7, (1.58913, 61.1)),
+        (121.982, 0.2, None),
+        (83.784, 9.35, (1.76385, 48.5)),  # 15
+        (-66.086, d16, None),
+        (124.244, 1.1, (1.83481, 42.7)),
+        (24.292, 4.63, None),
+        (-71.221, 1.0, (1.497, 81.5)),
+        (71.659, 0.2, None),  # 20
+        (38.178, 3.63, (2.001, 29.1)),
+        (-291.866, 2.69, None),
+        (-49.564, 1.0, (1.76385, 48.5)),
+        (181.291, d24, None),
+        (-427.91, 1.0, (1.8919, 37.1)),  # 25
+        (185.647, 1.41, (1.7552, 27.5)),
+        (3156.972, d27, None),
+        (INF, 1.0, None),  # 28: stop
+        (43.34, 4.96, (1.76385, 48.5)),
+        (5154.56, d30, None),  # 30
+        (90.473, 5.3, (1.76385, 48.5)),
+        (-68.543, 4.36, None),
+        (46.966, 5.51, (1.51742, 52.4)),
+        (-54.746, 1.2, (2.00069, 25.5)),
+        (30.251, 3.75, None),  # 35
+        (25.649, 8.56, (1.59522, 67.7)),
+        (-46.29, 0.54, None),
+        (-121.617, 1.2, (2.00069, 25.5)),
+        (21.562, 7.81, (1.92286, 18.9)),
+        (-95.265, 3.58, None),  # 40
+        (-45.578, 7.1, (1.497, 81.5)),
+        (-15.623, 1.1, (2.0033, 28.3)),
+        (-41.472, 30.08, None),
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, epd):
+    lens = Optic("US11435564B2/embodiment-3")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
+    out[f"bf_{position}"] = paraxial_focus(lens)
+print(json.dumps(out))
