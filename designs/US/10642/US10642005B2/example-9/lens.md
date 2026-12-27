@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.8
 - half_field_deg: 41.38
@@ -31,7 +31,7 @@ f/2.8, with a half field of 41.38 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 14.05 from surface 1.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.375 degrees.

@@ -8,7 +8,7 @@
 - surfaces: odd asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2
 - half_field_deg: not given
@@ -31,11 +31,11 @@ display apparatus". It has 4 elements and 7 aspheric surfaces. The focal length 
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 103.282 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -52,7 +52,7 @@ display apparatus". It has 4 elements and 7 aspheric surfaces. The focal length 
 | 9 | 1.4352 | 0.4066 | 1.53114 / 55.4 | element 4, asphere |
 | 10 | infinity | 0.0407 | air |  |
 | 11 | infinity | 0.1423 | 1.52308 / 58.6 |  |
-| 12 | infinity | 0.013745 | air | to the image |
+| 12 | infinity | 0.023426 | air | to the image |
 
 Materials are index / Abbe number.
 

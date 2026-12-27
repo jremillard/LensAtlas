@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 6.25
 - half_field_deg: not given
@@ -30,11 +30,11 @@ has 5 elements and one aspheric surface. The focal length is 1 mm at f/6.25.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 8 from surface 1.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ has 5 elements and one aspheric surface. The focal length is 1 mm at f/6.25.
 | 8 | -1.3601 | 0.34 | 1.93429 / 18.9 | element 5 |
 | 9 | -7.0908 | 1.2114 | air |  |
 | 10 | infinity | 1.0011 | 1.51825 / 64.14 |  |
-| 11 | infinity | -0.113029 | air | to the image |
+| 11 | infinity | 0.005022 | air | to the image |
 
 Materials are index / Abbe number.
 

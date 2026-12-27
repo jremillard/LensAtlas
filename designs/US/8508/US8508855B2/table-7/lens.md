@@ -8,7 +8,7 @@
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.2
 - half_field_deg: not given
@@ -31,11 +31,11 @@ f/2.2.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 71.968 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -56,7 +56,7 @@ f/2.2.
 | 13 | 1.176 | 0.18 | 1.8061 / 40.9 | element 6 |
 | 14 | infinity | 0.062 | air |  |
 | 15 | infinity | 0.108 | 1.5163 / 64.1 |  |
-| 16 | infinity | -0.009885 | air | to the image |
+| 16 | infinity | 0.004043 | air | to the image |
 
 Materials are index / Abbe number.
 
