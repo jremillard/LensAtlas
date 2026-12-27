@@ -1,6 +1,6 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f56_surfaces_1_7,f56 (surfaces 1-7),,,-7.36,0.0736,printed,-7.41159,-0.0516,pass
-f3n_surfaces_11_12,f3n (surfaces 11-12),,,-4.32,0.0432,printed,-4.35455,-0.0346,pass
-zemax_f,"focal length, magnitude, in the image medium",,mm,1.621788,0.00162,zemax,1.62179,-8.05e-07,pass
-zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.5834573,0.000583,zemax,0.583451,-6.78e-06,pass
-zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,0.1285687,0.00129,zemax,0.128482,-8.64e-05,pass
+f3n_surfaces_11_12,"f3n, focal length in air of the element between surfaces 11 and 12",,,-4.32,0.0432,printed,-4.35453,-0.0345,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,1.621788,0.00162,zemax,1.62179,3.86e-07,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.5834573,0.000583,zemax,0.583457,-4.83e-07,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,0.1285687,0.00129,zemax,0.128569,-8.82e-08,pass

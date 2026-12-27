@@ -127,18 +127,21 @@ at_center = incidence()[:, 0]
 
 heights = [value(launch(0, y, *principal(0, y)).y) for y in (FIELD_Y - 1, FIELD_Y + 1)]
 
+def cone(x, y):
+    """Direction cosines for points (x, y) of a round cone about the principal ray, 1 is its rim."""
+    qx, qy = OBJECT_NA * x, OBJECT_NA * y
+    return qx, chief * np.sqrt(1 - qx**2 - qy**2) + qy * math.sqrt(1 - chief**2)
+
+
 radius, turn = np.meshgrid(np.linspace(0.05, 1, 20), np.linspace(0, 2 * np.pi, 361))
-launch(
-    0, FIELD_Y,
-    OBJECT_NA * radius * np.cos(turn), chief + OBJECT_NA * radius * np.sin(turn),
-)  # fmt: skip
+launch(0, FIELD_Y, *cone(radius * np.cos(turn), radius * np.sin(turn)))
 largest = incidence().max(axis=1)
 
 # Wavefront: path to the foot of the perpendicular from a common image point to each ray.
 step = np.arange(-20, 21) / 20
 u, v = (t.ravel() for t in np.meshgrid(step, step))
 inside = np.hypot(u, v) <= 1
-rays = launch(0, FIELD_Y, OBJECT_NA * u[inside], chief + OBJECT_NA * v[inside])
+rays = launch(0, FIELD_Y, *cone(u[inside], v[inside]))
 points = np.c_[array(rays.x), array(rays.y), array(rays.z)]
 directions = np.c_[array(rays.L), array(rays.M), array(rays.N)]
 path = array(rays.opd)

@@ -2,5 +2,5 @@ id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f,focal length,,mm,300,1.2,printed,299.548,-0.452,pass
 lateral_0p77,lateral color,"0.77 um, 30.6 deg, relative to 0.78 um",mm,-0.012,0.003,plot,-0.0107176,0.00128,pass
 lateral_0p79,lateral color,"0.79 um, 30.6 deg, relative to 0.78 um",mm,0.011,0.003,plot,0.0108741,-0.000126,pass
-linearity_10,image height minus a constant times the scan angle,"0.78 um, 10 deg",mm,-0.05,0.02,plot,0.0288695,0.0789,fail
-linearity_24p5,image height minus a constant times the scan angle,"0.78 um, 24.5 deg",mm,0.04,0.02,plot,0.229376,0.189,fail
+linearity_10,image height minus 300 mm times the scan angle in radians,"0.78 um, 10 deg",mm,-0.05,0.02,plot,-0.0500486,-4.86e-05,pass
+linearity_24p5,image height minus 300 mm times the scan angle in radians,"0.78 um, 24.5 deg",mm,0.04,0.02,plot,0.0360266,-0.00397,pass

@@ -1,6 +1,6 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-length_ratio,length from surface 36 to the image over the focal length,,,0.36,0.005,printed,0.356973,-0.00303,pass
+length_ratio,"length from surface 36 to the image at the printed back focus, over the focal length",,,0.36,0.005,printed,0.356973,-0.00303,pass
 image,distance of the image behind surface 44,"best focus on the axis, see System",units,0.0059,0.01,printed,-0.117431,-0.123,fail
 d80_axis,diameter with 80% of the rays over the focal length,0 deg,arcsec,24,3,printed,19.4211,-4.58,fail
 d80_field,"diameter with 80% of the rays over the focal length, largest","0, 0.75 and 1.5 deg",arcsec,40,7,printed,35.3278,-4.67,pass
-distortion,distortion against f tan(angle),1.5 deg,%,0.08,0.02,printed,0.0900434,0.01,pass
+distortion,"distortion, image height of a small angle scaled by the tangent as reference, at the best focus",1.5 deg,%,0.08,0.02,printed,0.0900434,0.01,pass

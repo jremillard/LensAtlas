@@ -102,9 +102,10 @@ for angle in FIELDS:
 guess = math.atan(IMAGE_HEIGHT / fod.efl)
 angle = brentq(lambda a: chief_height(a) - IMAGE_HEIGHT, 0.9 * guess, 1.05 * guess)
 
+scale = chief_height(1e-3) / math.tan(1e-3)  # height of a small angle, in the image plane
 print(json.dumps({
     "f": fod.efl, "f_1_2": focal_length(1, 2), "f_3_4": focal_length(3, 4),
     "f_5_6": focal_length(5, 6), "f_7_8": focal_length(7, 8),
-    "dist": 100 * (IMAGE_HEIGHT / (fod.efl * math.tan(angle)) - 1),
+    "dist": 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1),
     "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest,
 }))

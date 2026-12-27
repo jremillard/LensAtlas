@@ -81,11 +81,11 @@ The path of the light, which follows from this:
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| length_ratio | length from surface 36 to the image over the focal length |  | 0.36 |  | 0.005 | printed | description of FIG. 7 |
+| length_ratio | length from surface 36 to the image at the printed back focus, over the focal length |  | 0.36 |  | 0.005 | printed | description of FIG. 7 |
 | image | distance of the image behind surface 44 | best focus on the axis, see System | 0.0059 | units | 0.01 | printed | Table I, back focus |
 | d80_axis | diameter with 80% of the rays over the focal length | 0 deg | 24 | arcsec | 3 | printed | text, "80% of the energy" |
 | d80_field | diameter with 80% of the rays over the focal length, largest | 0, 0.75 and 1.5 deg | 40 | arcsec | 7 | printed | text, "over the entire field" |
-| distortion | distortion against f tan(angle) | 1.5 deg | 0.08 | % | 0.02 | printed | text |
+| distortion | distortion, image height of a small angle scaled by the tangent as reference, at the best focus | 1.5 deg | 0.08 | % | 0.02 | printed | text |
 
 ## Printed but not compared
 

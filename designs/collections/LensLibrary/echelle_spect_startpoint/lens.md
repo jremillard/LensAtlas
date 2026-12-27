@@ -40,13 +40,6 @@ An echelle spectrometer with ideal lenses.
 - Wavelengths: 0.45, 0.55, 0.65 um. The main one is 0.55 um.
 - Image: surface 9, plane.
 
-| position | entrance pupil diameter | half field (deg) |
-|---|---|---|
-| 1 | 10 | 0 |
-| 2 | 10 | 0 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
-
 ## Prescription
 
 | surface | type | radius | thickness | material | semi-diameter | remarks |

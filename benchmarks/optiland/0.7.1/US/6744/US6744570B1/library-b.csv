@@ -1,9 +1,9 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-f_f1,f/f1,,,1.12,0.0112,printed,1.11755,-0.00245,pass
-f_fr,f/fR,,,-0.48,0.0051,printed,-0.477821,0.00218,pass
+f_f1,"f/f1, f1 the first lens (surfaces 1-2)",,,1.12,0.0112,printed,1.11755,-0.00245,pass
+f_fr,"f/fR, fR all lenses behind the stop",,,-0.48,0.0051,printed,-0.477821,0.00218,pass
 t4_f,thickness of the fourth lens over focal length (T4/f),,,0.13,0.0051,printed,0.128705,-0.0013,pass
-f1_f3,f1/f3,,,0.24,0.0051,printed,0.218514,-0.0215,fail
+f1_f3,"f1/f3, magnitude, f3 the third lens",,,0.24,0.0051,printed,0.218514,-0.0215,fail
 dist,distortion,image height 4.4,%,-2.5,0.1,plot,-3.05169,-0.552,fail
 zemax_f,"focal length, magnitude, in the image medium",,mm,7.218049,0.00722,zemax,7.21807,2.01e-05,pass
 zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.5396699,0.00144,zemax,0.539683,1.33e-05,pass
-zemax_ih,"largest distance of any ray from the center of the image surface, all fields and wavelengths, full aperture",,mm,4.034757,0.0403,zemax,4.03494,0.00018,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,4.034757,0.0403,zemax,4.03494,0.00018,pass

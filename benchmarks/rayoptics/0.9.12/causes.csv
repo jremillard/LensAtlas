@@ -1,13 +1,59 @@
 lens,id,cause,reason
-US/4286/US4286844A/table-1,petzval,source,Three-digit radii. The rounding moves this value by about 1.2 either way.
+US/10782/US10782511B2/example-10,ih,source,The table gives 0.2086 at 45 degrees in both packages and in a separate ray trace.
+US/10809/US10809499B2/example-7,ih,source,The table gives 7.022 at 34 degrees in both packages and in a separate ray trace. The printed 7.99 may be the size of the sensor.
+US/11016/US11016271B2/example-6,ih,source,"By the table, the chief ray is totally reflected at surface 14 beyond 33 degrees, also in a separate ray trace. At 33 degrees it is already at 3.8, farther out than the 3.25 printed for 38.4 degrees."
+US/11237/US11237367B2/embodiment-3,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 6.101, which matches the patent. Optiland fails in the same way."
+US/11378/US11378781B2/embodiment-2,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 4.531, which matches the patent. Optiland fails in the same way."
+US/11402/US11402615B2/table-13,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 4.609, which matches the patent. Optiland fails in the same way."
+US/11644/US11644645B2/embodiment-4,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 1.837, which matches the patent. Optiland fails in the same way."
+US/11803/US11803033B2/embodiment-2,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 2.943, which matches the patent. Optiland fails in the same way."
+US/11846/US11846756B2/embodiment-5,f_element2,source,The indices are printed with two decimals only. That rounding moves the focal length by as much as the miss.
+US/11846/US11846756B2/embodiment-5,f_element5,source,The indices are printed with two decimals only. That rounding moves the focal length by as much as the miss.
+US/11846/US11846756B2/embodiment-5,f_element6,source,The indices are printed with two decimals only. That rounding moves the focal length by as much as the miss.
+US/12061/US12061319B2/embodiment-1,ih,source,"By the table, the chief ray no longer meets surface 16 in the normal way beyond 41.3 of the 42 degrees, also in a separate ray trace. It is at 5.3 there. The 11.6 of RayOptics belongs to a wrong crossing."
+US/12099/US12099169B2/embodiment-3,ih,source,"A separate ray trace gives 3.242, so the printed 3.5 does not follow from the table. The package gets a wrong crossing of an aspheric surface and returns no number at all."
+US/12105/US12105256B2/embodiment-2,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 7.916, which matches the patent. Optiland fails in the same way."
+US/12287/US12287459B2/embodiment-3,f_element2,source,The rounding of the printed index and thickness moves the focal length of this thin meniscus by more than the miss.
+US/12287/US12287459B2/embodiment-3,f_element5,source,The rounding of the printed index and thickness moves the focal length of this thin meniscus by more than the miss.
+US/12372/US12372745B2/embodiment-6,ih,source,"The table gives 3.009 at 40 degrees, also in a separate ray trace."
+US/12379/US12379577B2/example-5,ih,package,"The chief ray gets the wrong crossing of a steep aspheric surface, so the result is not a number. A separate ray trace that follows the ray from the axis outwards gives 7.957, which matches the patent. Optiland fails in the same way."
+US/12656/US12656581B2/embodiment-6,f_element5,source,The lens maker formula with the printed row gives -3.064 +- 0.014. The printed value does not follow from the row.
+US/2117/US2117252A/library-a,f,source,The table gives 100.59 in both packages and in the Zemax report.
 US/4286/US4286844A/table-1,astig45,source,"The eye relief is only given as ""approximately 1.4F"", and the value depends strongly on it."
-US/4342/US4342503A/table-1,image,source,The printed back focus is too long by the thickness of the front element.
+US/4286/US4286844A/table-1,petzval,source,Three-digit radii. The rounding moves this value by about 1.2 either way.
 US/4342/US4342503A/table-1,d80_axis,source,The patent does not say for which image plane or wavelength weights its 24 arc seconds hold.
+US/4342/US4342503A/table-1,image,source,The printed back focus is too long by the thickness of the front element.
 US/5880/US5880879A/table-1,focus3,source,"Misses by 0.002 mm. The patent does not give the indices, so published ones are used."
-papers/2023/10.3390_mi15010064/table-1,inc5,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+US/6033/US6033079A/table-1,wfe_118,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
+US/6033/US6033079A/table-1,wfe_120,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
+US/6033/US6033079A/table-1,wfe_122,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
+US/6033/US6033079A/table-1,wfe_124,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
+US/6310/US6310731B1/table-3,f_x,source,"Both focal lengths come out 0.5% lower than printed, in both packages, while their ratio matches. The indices are printed with three decimals."
+US/6310/US6310731B1/table-3,f_y,source,"Both focal lengths come out 0.5% lower than printed, in both packages, while their ratio matches. The indices are printed with three decimals."
+US/6744/US6744570B1/library-b,dist,unknown,"Both packages give -3.05. The image height of 4.4 lies outside the field of 30 degrees, so the scale of the plot may have been misread."
+US/6744/US6744570B1/library-b,f1_f3,source,"The lens maker formula gives 6.459 / 29.56 = 0.2185 with the rows of the table, as both packages do."
+US/7023/US7023622B2/table-4,magnification,source,"The printed table gives a magnification of 6.467, in both packages and in the Zemax report. At that image plane the light is out of focus, so the spots are larger than printed."
+US/7023/US7023622B2/table-4,spot_0,source,"The printed table gives a magnification of 6.467, in both packages and in the Zemax report. At that image plane the light is out of focus, so the spots are larger than printed."
+US/7023/US7023622B2/table-4,spot_0p07,source,"The printed table gives a magnification of 6.467, in both packages and in the Zemax report. At that image plane the light is out of focus, so the spots are larger than printed."
+US/7023/US7023622B2/table-4,spot_0p1,source,"The printed table gives a magnification of 6.467, in both packages and in the Zemax report. At that image plane the light is out of focus, so the spots are larger than printed."
+US/7023/US7023622B2/table-4,spot_0p12,source,"The printed table gives a magnification of 6.467, in both packages and in the Zemax report. At that image plane the light is out of focus, so the spots are larger than printed."
+US/7558/US7558005B2/library-a,f_3_4,source,The lens maker formula with the printed row gives -5.729 +- 0.012. The printed value does not follow from the row.
+US/7643/US7643216B2/library-a,f,source,The table gives 50.685 and 34.01 in both packages and in the Zemax report.
+US/7643/US7643216B2/library-a,wd,source,The table gives 50.685 and 34.01 in both packages and in the Zemax report.
+US/7821/US7821720B2/library-a,f_6_14,source,"The table gives 1.574 in both packages, while the focal length of the whole lens matches."
+US/8625/US8625207B2/data-4,bf,source,"The table gives 1.363 in both packages. The printed image distance behind the lens, plate counted in air, is 1.370, so 1.34 does not fit the table either."
+US/895/US895045A/library-a,f,source,The table gives 101.11 in both packages.
+US/8964/US8964304B2/example-6,ih_1,source,"By the table, no ray at 37.76 degrees reaches the center of the stop, also in a separate ray trace."
+US/9201/US9201224B2/library-1,f_1,source,"The table gives values about 1% larger than printed, in both packages. The ratios of the group focal lengths match."
+US/9201/US9201224B2/library-1,f_3,source,"The table gives values about 1% larger than printed, in both packages. The ratios of the group focal lengths match."
+collections/LensLibrary/Montero-Orille2011,zemax_ih,package,"The object lies in glass. The first-order analysis then puts the entrance pupil at -4421, but it is at -15861 (Zemax and Optiland), so the wrong rays are traced."
+collections/LensLibrary/dblamici_prism_spect1,zemax_ih,package,"RayOptics has no ideal lens. Its ThinLens is a holographic element that is only perfect for one pair of points. With an ideal lens put in by hand it gives 3.8404, the value of Zemax."
+collections/LensLibrary/echelle_spect_amici1,zemax_h,package,"RayOptics has no ideal lens. Its ThinLens is a holographic element that is only perfect for one pair of points. With an ideal lens put in by hand it gives 45.992, the value of Zemax."
+collections/LensLibrary/echelle_spect_prism,zemax_h,package,"RayOptics has no ideal lens. Its ThinLens is a holographic element that is only perfect for one pair of points. With an ideal lens put in by hand it gives 30.912, the value of Zemax."
 papers/2023/10.3390_mi15010064/table-1,inc10,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,inc15,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,inc20,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,inc25,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,inc32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+papers/2023/10.3390_mi15010064/table-1,inc5,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,nay32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.

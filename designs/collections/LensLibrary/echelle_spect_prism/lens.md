@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: grating, ideal lens, mirror, tilted and decentered
 - materials: catalog glass, mirror
-- configurations: 3
+- configurations: 1
 - object: infinity
 - half_field_deg: 0
 - wavelength_um: 0.45, 0.55, 0.65
@@ -39,14 +39,6 @@ An echelle spectrometer with a cross-dispersing prism and ideal lenses.
 - Fields, field angle in deg, in y: 0.
 - Wavelengths: 0.45, 0.55, 0.65 um. The main one is 0.55 um.
 - Image: surface 15, plane.
-
-| position | entrance pupil diameter | half field (deg) |
-|---|---|---|
-| 1 | 10 | 0 |
-| 2 | 10 | 0 |
-| 3 | 10 | 0 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 

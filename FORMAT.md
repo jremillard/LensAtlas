@@ -108,6 +108,14 @@ The tolerance is set before any package is run:
 | values from Zemax reports | 0.1% for paraxial values, 1% for ray heights |
 | other | what the printed digits allow |
 
+Unless the row or the notes say otherwise:
+
+- Distortion compares the height of the chief ray with that of a very small field angle, scaled by the
+  tangent of the angle (or by the object height), in the same image plane.
+- Distances such as the back focus are geometric: plates between lens and image count with their thickness.
+- RMS spot sizes and energy circles are about the centroid of the rays. Rays fill the pupil evenly.
+- Strehl ratio and wavefront error are for the given image plane, with piston and tilt removed.
+
 A tolerance is never changed because a package misses it. If a first run shows that the source was
 misread, the definition can be corrected, but the notes must say so.
 

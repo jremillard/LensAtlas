@@ -9,7 +9,7 @@ optiland-0.7.1/bin/pip install optiland==0.7.1
 optiland-0.7.1/bin/python benchmarks/run.py optiland 0.7.1
 ```
 
-It takes about 10 seconds.
+It takes a few minutes.
 
 The models were written by Claude (Anthropic) from the `lens.md` files.
 
@@ -21,3 +21,8 @@ The models were written by Claude (Anthropic) from the `lens.md` files.
   step of 0.1 mm is used.
 - Freeform mirrors: Optiland cannot aim rays through them, so the model sets up the rays.
 - Cylinders in XZ: the paraxial functions only cover YZ, so real rays close to the axis are used.
+- Steep aspheres: the search for the crossing of ray and surface can end at a wrong crossing. The
+  chief ray is then lost, or lands at a wrong height without a warning. The models do nothing against
+  it, and `causes.csv` names the lenses.
+- The crossing is found to 1e-6 mm by default. That is too coarse at 13 nm, so the EUV model of
+  US 6,033,079 sets `tol=1e-12`.

@@ -41,8 +41,8 @@ mirror and then through a hole in the fifth. The system is 1.5 m long.
 - Object plane at z = 0. Magnification 1/8, image-side NA 0.5, so the object-side NA is 0.0625.
 - Object field: 104 x 8 mm (image field 13 x 1 mm), centered at x = 0, y = 104. The patent does
   not print the 104. It is the point from which the printed ray angles are met.
-- Stop: on mirror 3, a circle about its vertex. Its size is not printed. Use the cone with sine
-  0.0625 about the ray through the vertex of mirror 3.
+- Stop: on mirror 3, a circle about its vertex. Its size is not printed. Use the round cone with half
+  angle asin(0.0625) about the ray through the vertex of mirror 3.
 - The holes and the shadow they cast are ignored.
 - Wavelength 13.5 nm.
 

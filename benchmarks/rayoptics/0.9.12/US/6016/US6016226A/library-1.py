@@ -85,6 +85,7 @@ def chief(angle):
 
 guess = math.atan(IMAGE_HEIGHT / fod.efl)
 angle = brentq(lambda a: chief(a) - IMAGE_HEIGHT, 0.5 * guess, 1.3 * guess)
-distortion = 100 * (IMAGE_HEIGHT / (abs(fod.efl) * math.tan(angle)) - 1)
+scale = chief(1e-3) / math.tan(1e-3)  # height of a small angle, in the image plane
+distortion = 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1)
 
 print(json.dumps({"f": fod.efl, "f_1_6": front, "wd": fod.bfl, "dist": distortion}))

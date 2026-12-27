@@ -16,6 +16,17 @@ benchmarks/<package>/<version>/
 The path of a model is the path of its lens below `designs/`. Every version of a package has its
 own complete set of files, so old results stay valid and can be repeated.
 
+## Which lenses
+
+Not all of the more than 13,000 lenses need a model. The core set is the lenses that have a model in
+`benchmarks/optiland/0.7.1/`: 197 lenses, picked to cover every use, surface type and era in the
+collection. Do the same set for a new package or version, so that the results can be compared. To
+list it:
+
+```
+cd benchmarks/optiland/0.7.1 && find . -name '*.py' | sort
+```
+
 ## Writing a model
 
 1. Read the `lens.md`, all of it. Use only what it says. If something is missing, fix the `lens.md`
