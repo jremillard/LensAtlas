@@ -35,6 +35,11 @@ Either `response.csv`, or the `layers` of `coating.json` with the material table
 - `response.csv` has a row for every side, wavelength and angle. `front` is light from the incident medium,
   `back` light from the substrate. Only the coated surface counts, not the back of a plate. At total
   reflection the transmitted light is 0, and so is its phase.
+- **Phases in a ray tracer:** the phases count from the first layer to the last. A ray tracer usually follows the
+  ray through the air right up to the glass, so it would count the space of the layers twice. Subtract
+  360 degrees x (total thickness of the layers) x cos(angle in air) / wavelength from the transmission phases, and twice
+  that from the reflection phases on the air side. Otherwise the wavefront of a coated lens is wrong. The
+  powers are not affected.
 - `expected_results` are the values that the source prints or plots. A program can test itself with them.
 
 This reads a coating with nothing but Python's standard library:
