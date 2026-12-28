@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 50.8
 - f_number: 5.6
-- half_field_deg: 80 promised, 45 pass
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -92,10 +92,10 @@ SK16 and F2 are Schott glasses. Index / Abbe number are the ones printed in the 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length | close to the axis | 2 | inch | 0.02 | printed | the drawn numbers are for F = 2, see the notes |
-| y5.1 | image height of the chief ray, without sign | field (0, 5.1) | 0.1074 | inch | 0.025 | doubtful | table in FIG. 4: 0.3 of the largest image height, which is half of 0.358 F |
-| y12.2 | image height of the chief ray, without sign | field (0, 12.2) | 0.1790 | inch | 0.025 | doubtful | table in FIG. 4: 0.5 of the largest image height, which is half of 0.358 F |
-| y23.5 | image height of the chief ray, without sign | field (0, 23.5) | 0.2506 | inch | 0.025 | doubtful | table in FIG. 4: 0.7 of the largest image height, which is half of 0.358 F |
-| y34.3 | image height of the chief ray, without sign | field (0, 34.3) | 0.2864 | inch | 0.025 | doubtful | table in FIG. 4: 0.8 of the largest image height, which is half of 0.358 F |
+| y5.1 | image height of the chief ray, without sign | field (0, 5.1) | 0.1074 | inch | 0.025 | printed | table in FIG. 4: 0.3 of the largest image height, which is half of 0.358 F |
+| y12.2 | image height of the chief ray, without sign | field (0, 12.2) | 0.1790 | inch | 0.025 | printed | table in FIG. 4: 0.5 of the largest image height, which is half of 0.358 F |
+| y23.5 | image height of the chief ray, without sign | field (0, 23.5) | 0.2506 | inch | 0.025 | printed | table in FIG. 4: 0.7 of the largest image height, which is half of 0.358 F |
+| y34.3 | image height of the chief ray, without sign | field (0, 34.3) | 0.2864 | inch | 0.025 | printed | table in FIG. 4: 0.8 of the largest image height, which is half of 0.358 F |
 
 ## Printed but not compared
 
@@ -123,3 +123,4 @@ SK16 and F2 are Schott glasses. Index / Abbe number are the ones printed in the 
   than the table in FIG. 4 says. The reason is not known.
 - The patent says that the stop is in the second group, but not where. Surface R8 is used here. The
   distance to the image is not printed. It was worked out for the sharpest picture.
+- So the expected values `y5.1`, `y12.2`, `y23.5` and `y34.3` are doubtful.

@@ -106,13 +106,20 @@ keep all printed digits.
   normalization radius the surface is not defined.
 - **XY polynomials and Zernike terms**: one row for each term and one column for each surface: `term`, `surface 13`,
   `surface 14`. The first rows are `K` and, if there is one, `r_norm`. The terms are `x^2 y^1` or, for Zernike, `Z5`.
-  Zernike tables also have a row `order` with `noll` or `fringe`, because the numbering differs. An empty cell means that
+  Zernike tables also have a row `order` with `noll`, `fringe` or `codev` (the numbering of the program Code V), because the numbering differs. An empty cell means that
   the surface does not have the term.
 - A surface can be in the table of the aspheres and in the one for XY terms. Then both are added, and K is only in the
   first.
 - **Mirrors, tilts and freeform surfaces**: the first table has a column `type` after `surface` and a last row for the
   image. Tilts and shifts are rows of the type `coordinate break` and have a table of their own. If the light passes a
   face more than once, the face has a row for each pass.
+
+- **Toroids**: the radius cell says both radii, `y: -12.5, x: infinity`. Aspheric terms in y are in the table of the
+  aspheres. The Conventions say about which axis the curve is turned.
+- **Off-axis conics**: the table of XY terms starts with the rows `a`, `b` and `t (deg)` instead of `K`.
+- **Superconics and splines**: a table of their own with one column for each surface. The Conventions give the formula.
+- **Zoom positions of folded lenses**: the table of the positions can also have columns for the place, the shift or the
+  tilt of a surface, for the diameter of the stop, and for values of the whole lens such as `focal length`.
 
 ### Expected results
 

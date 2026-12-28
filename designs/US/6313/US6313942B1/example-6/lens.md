@@ -192,9 +192,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 2.4 | mm | 0.12 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 2.4 | mm | 0.12 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 2.4 | mm | 0.12 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 2.4 | mm | 0.12 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 2.4 | mm | 0.12 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 2.4 | mm | 0.12 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
 
 ## Printed but not compared
 
@@ -215,3 +215,5 @@ Materials are index / Abbe number.
   one or two numbers in the table must be wrong. They could not be found.
 - Surface 50: x^0 y^4 is printed with a minus sign in this patent and without one in US5999311A. The
   picture is better without, so it has none here.
+- The expected values `x1`, `x2` and `x3` are doubtful, because of the misprints that were not
+  found.

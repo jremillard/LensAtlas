@@ -3,7 +3,7 @@
 - lens: US10877359B2/green
 - source: US10877359B2
 - example: fourth embodiment, green light source (tables 4, 6, 8 and 10)
-- type: laser scanning projector
+- type: laser scanning lens
 - elements: 6
 - surfaces: sphere, even asphere, freeform XY polynomial, mirror, tilted
 - materials: model glass

@@ -3,7 +3,7 @@
 - lens: US9933710B2/example
 - source: US9933710B2
 - example: tables 1 to 3
-- type: lithography lens
+- type: lithography, mirrors
 - elements: 6
 - surfaces: freeform XY polynomial, mirror, tilted and decentered
 - materials: mirrors

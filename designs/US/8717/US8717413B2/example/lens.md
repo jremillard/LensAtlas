@@ -3,7 +3,7 @@
 - lens: US8717413B2/example
 - source: US8717413B2
 - example: tables 1 and 2
-- type: endoscope camera, wide-angle
+- type: endoscope objective
 - elements: 7
 - surfaces: sphere, conic, superconic, toroid, mirror, tilted
 - materials: model glass

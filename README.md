@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **15,101 lenses** from 3,932 sources.
+There are **15,170 lenses** from 3,956 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,65 +26,66 @@ There are **15,101 lenses** from 3,932 sources.
 | &emsp;6 elements | 1,358 | 0 | 1,358 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 727 | 0 | 727 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 448 | 0 | 448 | 8 to 11 | 3.4 to 10 |
-| **Zoom lenses for cameras** | 4,326 | 638 | 3,688 | 3 to 37 | 0.47 to 2,945 |
-| &emsp;up to 3x | 1,582 | 325 | 1,257 | 3 to 32 | 0.47 to 775 |
+| **Zoom lenses for cameras** | 4,342 | 638 | 3,704 | 3 to 37 | 0.47 to 2,945 |
+| &emsp;up to 3x | 1,595 | 325 | 1,270 | 3 to 32 | 0.47 to 775 |
 | &emsp;3x to 6x | 1,262 | 194 | 1,068 | 5 to 30 | 0.99 to 776 |
 | &emsp;6x to 12x | 662 | 2 | 660 | 5 to 34 | 1 to 968 |
-| &emsp;over 12x | 820 | 117 | 703 | 7 to 37 | 1 to 2,945 |
+| &emsp;over 12x | 823 | 117 | 706 | 7 to 37 | 1 to 2,945 |
 | **Camera lenses, normal field** | 2,203 | 870 | 1,333 | 2 to 45 | 0.19 to 1,219 |
 | &emsp;F-number not given | 181 | 61 | 120 | 2 to 17 | 0.5 to 125 |
 | &emsp;f/2 or faster | 936 | 370 | 566 | 2 to 32 | 0.95 to 300 |
 | &emsp;f/2 to f/4 | 927 | 322 | 605 | 2 to 37 | 0.19 to 392 |
 | &emsp;slower than f/4 | 159 | 117 | 42 | 2 to 45 | 1 to 1,219 |
-| **Wide-angle and fisheye** | 2,297 | 200 | 2,097 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,316 | 47 | 1,269 | 2 to 30 | 0.19 to 194 |
+| **Wide-angle and fisheye** | 2,298 | 200 | 2,098 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field 90 to 120 degrees | 1,317 | 47 | 1,270 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 981 | 153 | 828 | 2 to 23 | 0.23 to 103 |
-| **Telephoto and other narrow fields** | 495 | 304 | 191 | 2 to 27 | 1 to 1,180 |
+| **Telephoto and other narrow fields** | 501 | 304 | 197 | 2 to 27 | 1 to 1,180 |
 | &emsp;F-number not given | 2 | 2 | 0 | 6 to 7 | 100 |
-| &emsp;f/2 or faster | 49 | 44 | 5 | 5 to 17 | 1 to 295 |
-| &emsp;f/2 to f/4 | 287 | 139 | 148 | 3 to 26 | 1 to 588 |
+| &emsp;f/2 or faster | 50 | 44 | 6 | 3 to 17 | 1 to 295 |
+| &emsp;f/2 to f/4 | 292 | 139 | 153 | 3 to 26 | 1 to 588 |
 | &emsp;slower than f/4 | 157 | 119 | 38 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 201 | 10 | 191 | 2 to 14 | 0.43 to 190 |
-| **Microscopes and stereo microscopes** | 701 | 652 | 49 | 2 to 28 | 0.37 to 1,320 |
+| **Microscopes and stereo microscopes** | 704 | 652 | 52 | 2 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 77 | 70 | 7 | 3 to 18 | 0.84 to 190 |
 | &emsp;objectives, NA 0.2 to 0.5 | 96 | 81 | 15 | 3 to 15 | 0.78 to 57 |
 | &emsp;objectives, NA 0.5 to 0.8 | 91 | 81 | 10 | 2 to 24 | 0.37 to 20 |
 | &emsp;objectives, NA 0.8 to 1 | 100 | 94 | 6 | 4 to 21 | 0.38 to 20 |
-| &emsp;objectives, NA 1 or more (immersion) | 113 | 107 | 6 | 4 to 27 | 1 to 17 |
+| &emsp;objectives, NA 1 or more (immersion) | 116 | 107 | 9 | 4 to 27 | 1 to 17 |
 | &emsp;objectives, NA not given | 46 | 46 | 0 | 5 to 22 | 1 to 100 |
 | &emsp;stereo microscope objectives | 34 | 34 | 0 | 4 to 12 | 30 to 300 |
 | &emsp;tube lenses | 43 | 43 | 0 | 2 to 8 | 100 to 360 |
 | &emsp;whole microscopes, objective with tube lens | 8 | 8 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 40 | 40 | 0 | 3 to 16 | 14 to 90 |
 | &emsp;zoom lenses and zoom objectives | 53 | 48 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 5 | 4 | 1 | 3 to 8 | 0.96 to 1.5 |
-| **Telescopes** | 7 | 1 | 6 | 2 to 3 | 10 to 149,583 |
+| **Endoscopes** | 6 | 4 | 2 | 3 to 8 | 0.96 to 1.5 |
+| **Telescopes** | 9 | 1 | 8 | 2 to 4 | 10 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 24 | 13 | 11 | 2 to 17 | 1 to 525 |
-| **Lithography** | 5 | 1 | 4 | 6 to 31 | 5,198 |
+| **Projection, with anamorphic** | 53 | 13 | 40 | 2 to 29 | 1 to 525 |
+| **Lithography** | 6 | 1 | 5 | 6 to 31 | 5,198 |
 | **Spectrometers** | 13 | 13 | 0 | 1 to 7 | 160 |
-| **Eyepieces** | 72 | 55 | 17 | 3 to 11 | 1 to 100 |
-| **Laser scanning** | 2 | 2 | 0 | 5 | 300 to 330 |
+| **Eyepieces and headset displays** | 81 | 55 | 26 | 1 to 11 | 1 to 100 |
+| **Laser scanning** | 3 | 2 | 1 | 5 to 6 | 300 to 330 |
 | **Other** | 3 | 3 | 0 | 1 to 2 | 20 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 11,108 |
+| even aspheres | 11,143 |
 | odd aspheres | 1,179 |
-| conics | 125 |
+| conics | 135 |
 | Forbes polynomials | 26 |
-| freeform polynomials | 90 |
-| cylinders and toroids | 5 |
+| freeform polynomials | 157 |
+| cylinders and toroids | 16 |
 | diffractive surfaces or gratings | 32 |
+| splines and superconics | 2 |
 | gradient index | 2 |
-| mirrors | 44 |
-| tilted or decentered parts | 16 |
-| several zoom or focus positions | 4,413 |
-| object at a finite distance | 583 |
+| mirrors | 100 |
+| tilted or decentered parts | 73 |
+| several zoom or focus positions | 4,444 |
+| object at a finite distance | 610 |
 | infrared, beyond 2 um | 12 |
-| extreme ultraviolet | 3 |
+| extreme ultraviolet | 4 |
 
-How they were read: 14,463 by a program from patent tables, 77 from the LensLibrary, 561 by an AI from the source.
+How they were read: 14,463 by a program from patent tables, 77 from the LensLibrary, 630 by an AI from the source.
 
 <!-- end of lenses -->
 
@@ -111,7 +112,7 @@ Ten lenses to look at first, each of a different kind:
 
 ## Results
 
-Every lens has a model in each package, except the newest 115 with freeform and Forbes surfaces. The model calculates
+Every lens has a model in each package, except the newest 184 with freeform, Forbes and other rare surfaces. The model calculates
 the numbers that the source prints, and they are compared.
 
 <!-- results -->

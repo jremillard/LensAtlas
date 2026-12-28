@@ -35,13 +35,20 @@ WORDS = {
     "toroidal grating": "grating",
     "cylinder": "cylinder or toroid",
     "toroid or cylinder": "cylinder or toroid",
+    "toroid": "cylinder or toroid",
+    "toroid with asphere": "cylinder or toroid",
+    "asphere": None,
+    "off-axis conic with XY polynomial": "off-axis conic",
+    "cubic spline": "cubic spline",
+    "superconic": "superconic",
+    "tilted": None, "decentered": None,
 }  # fmt: skip
 
 # From the most to the least unusual. A lens counts in the first group that one of its forms is in.
 GROUPS = [
-    ("freeform", ["XY polynomial", "Zernike"]),
+    ("freeform", ["XY polynomial", "Zernike", "off-axis conic"]),
     ("Forbes Q", ["Forbes Qcon"]),
-    ("other", ["cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
+    ("other", ["cubic spline", "superconic", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
     ("odd asphere", ["odd asphere"]),
     ("even asphere", ["even asphere"]),
     ("conic only", ["conic"]),
@@ -56,6 +63,9 @@ FORMS = [
     ("Forbes Qcon", "Forbes Qcon"),
     ("XY polynomial", "XY polynomial"),
     ("Zernike", "Zernike polynomials"),
+    ("off-axis conic", "Off-axis conic, with its origin at the used part"),
+    ("cubic spline", "Cubic spline, given point by point"),
+    ("superconic", "Superconic"),
     ("cylinder or toroid", "Cylinder or toroid"),
     ("diffractive", "Diffractive surface"),
     ("grating", "Grating"),
@@ -92,7 +102,7 @@ def term(name):
         return "XY polynomial", sum(int(g) for g in match.groups() if g)
     if match := re.fullmatch(r"Z(\d+)", name):
         return "Zernike", None
-    if re.fullmatch(r"r_norm|order|surface|term|.* (decenter|rotation) \(.*\)", name):
+    if re.fullmatch(r"r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
         return None
     raise ValueError(f"unknown term {name!r}")
 

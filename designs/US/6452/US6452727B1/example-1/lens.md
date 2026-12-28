@@ -3,7 +3,7 @@
 - lens: US6452727B1/example-1
 - source: US6452727B1
 - example: numerical example 1
-- type: projection lens, zoom
+- type: zoom projection lens
 - elements: 10
 - surfaces: sphere, even asphere, freeform Zernike
 - materials: model glass

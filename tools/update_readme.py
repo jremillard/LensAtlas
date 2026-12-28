@@ -97,7 +97,7 @@ USES = [
      ["projection lens", "zoom projection lens", "anamorphic projection lens"], None),
     ("Lithography", ["lithography, mirrors", "lithography, lenses"], None),
     ("Spectrometers", ["spectrometer"], None),
-    ("Eyepieces", ["eyepiece"], None),
+    ("Eyepieces and headset displays", ["eyepiece", "headset eyepiece"], None),
     ("Laser scanning", ["laser scanning lens"], None),
 ]  # fmt: skip
 
@@ -111,7 +111,7 @@ def span(values):
 
 
 def lens_row(name, lenses):
-    aspheric = sum(any(w in x["surfaces"] for w in ("asphere", "conic", "freeform", "Forbes")) for x in lenses)
+    aspheric = sum(any(w in x["surfaces"] for w in ("asphere", "conic", "freeform", "Forbes", "spline")) for x in lenses)
     elements = [int(x["elements"]) for x in lenses]
     focal = [v for x in lenses for v in numbers(x["focal_length_mm"])]
     cells = [
@@ -153,9 +153,10 @@ def lens_tables(lenses):
         ("odd aspheres", "surfaces", "odd asphere"),
         ("conics", "surfaces", "conic"),
         ("Forbes polynomials", "surfaces", "Forbes"),
-        ("freeform polynomials", "surfaces", "freeform"),
-        ("cylinders and toroids", "surfaces", "cylinder"),
+        ("freeform polynomials", "surfaces", "freeform|off-axis conic"),
+        ("cylinders and toroids", "surfaces", "cylinder|toroid(?!al)"),
         ("diffractive surfaces or gratings", "surfaces", "diffractive|grating"),
+        ("splines and superconics", "surfaces", "spline|superconic"),
         ("gradient index", "materials", "gradient"),
         ("mirrors", "surfaces", "mirror"),
         ("tilted or decentered parts", "surfaces", "tilted"),

@@ -213,9 +213,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 2.4 | mm | 0.1 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 2.4 | mm | 0.1 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 2.4 | mm | 0.1 | doubtful | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
 
 ## Printed but not compared
 
@@ -243,3 +243,5 @@ Materials are index / Abbe number.
 - Signs: this patent prints four coefficients of surfaces 51, 54 and 57 without a minus sign, but
   the other two patents of the family have it. It is used here: x^0 y^4 of 51, x^0 y^2 and x^2 y^1
   of 54, x^2 y^1 of 57.
+- The expected values `x1`, `x2` and `x3` are doubtful, because of the misprints that were not
+  found.

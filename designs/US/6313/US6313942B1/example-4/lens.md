@@ -209,7 +209,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | x1 | half width of the picture, x of the chief ray | position 1, field (27.3, 0) | 1.88 | mm | 0.1 | printed | image size 3.76 x 2.82 mm and angles in the head of the table |
 | x2 | half width of the picture, x of the chief ray | position 2, field (19, 0) | 1.88 | mm | 0.1 | printed | image size 3.76 x 2.82 mm and angles in the head of the table |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.8, 0) | 1.88 | mm | 0.1 | doubtful | image size 3.76 x 2.82 mm and angles in the head of the table |
+| x3 | half width of the picture, x of the chief ray | position 3, field (9.8, 0) | 1.88 | mm | 0.1 | printed | image size 3.76 x 2.82 mm and angles in the head of the table |
 
 ## Printed but not compared
 
@@ -229,3 +229,5 @@ Materials are index / Abbe number.
 - Surface 51: this patent prints the index 1.49471, a misprint for 1.49171 as in the rest of the
   block and in the other patents of the family.
 - At the telephoto end the picture comes out 12 % too wide, but sharp. The reason is not known.
+- The expected value `x3` is doubtful: the printed angle and the image size do not fit together in
+  position 3.

@@ -3,7 +3,7 @@
 - lens: US11846772B2/example-5
 - source: US11846772B2
 - example: example 5, tables 7 to 9 of the text
-- type: mirror objective
+- type: telescope, mirrors
 - elements: 3
 - surfaces: freeform XY polynomial, mirror, tilted and decentered
 - materials: mirrors

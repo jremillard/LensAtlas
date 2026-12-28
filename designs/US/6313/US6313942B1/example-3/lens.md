@@ -207,9 +207,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
-| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
+| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
 
 ## Printed but not compared
 
@@ -229,3 +229,5 @@ Materials are index / Abbe number.
 - Surface 30: C21 is printed 1.12824e-02, without a minus sign, and is used with one. With the
   printed sign the picture is blurred by 0.13 to 0.24 mm. A free fit gives -1.12809e-02. No other
   single number can make the picture sharp.
+- The expected values `x1`, `x2` and `x3` are doubtful, because the table of this example gives no
+  image size. That of example 4 is used, whose angles are the same or nearly the same.

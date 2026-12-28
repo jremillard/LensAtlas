@@ -102,7 +102,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length in the y-z plane, from the image shift between two field angles close to the axis | fields (0, 0.5) and (0, -0.5), center of the pupil | 15.01 | mm | 0.1 | doubtful | from the last two lines of table 9 |
+| f | focal length in the y-z plane, from the image shift between two field angles close to the axis | fields (0, 0.5) and (0, -0.5), center of the pupil | 15.01 | mm | 0.1 | printed | from the last two lines of table 9 |
 
 ## Printed but not compared
 
@@ -129,3 +129,4 @@ Materials are index / Abbe number.
   value the upper field is blurred up to 0.13 mm at the edge of the pupil, but FIG. 11 is flat
   there. With -2.03 deg it is sharp, with 0 it is better than as printed. It is kept as printed. The
   focal length comes out as 15.65 mm instead of 15.01, so something else in this table is wrong too.
+- So the expected value `f` is doubtful.

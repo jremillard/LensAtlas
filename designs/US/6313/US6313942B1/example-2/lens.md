@@ -213,9 +213,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (27.3, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
-| x2 | half width of the picture, x of the chief ray | position 2, field (19, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.8, 0) | 1.88 | mm | 0.1 | doubtful | the table of this example gives no image size; that of example 4 is used |
+| x1 | half width of the picture, x of the chief ray | position 1, field (27.3, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x2 | half width of the picture, x of the chief ray | position 2, field (19, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x3 | half width of the picture, x of the chief ray | position 3, field (9.8, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
 
 ## Printed but not compared
 
@@ -235,3 +235,5 @@ Materials are index / Abbe number.
 - The later patents of the family print two more numbers of surface 53 and others a little
   differently in their text versions. The numbers here are those of this patent, except C03 of
   surface 53, whose text says e-94 for e-04.
+- The expected values `x1`, `x2` and `x3` are doubtful, because the table of this example gives no
+  image size. That of example 4 is used, whose angles are the same or nearly the same.

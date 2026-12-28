@@ -128,7 +128,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length in the y-z plane, from the image shift between two field angles close to the axis | fields (0, 0.5) and (0, -0.5), center of the pupil | 14.61 | mm | 0.1 | doubtful | from the last two lines of table 15 |
+| f | focal length in the y-z plane, from the image shift between two field angles close to the axis | fields (0, 0.5) and (0, -0.5), center of the pupil | 14.61 | mm | 0.1 | printed | from the last two lines of table 15 |
 
 ## Printed but not compared
 
@@ -162,3 +162,4 @@ Materials are index / Abbe number.
   it is a distance. With 0.65 instead of 1 after S12, or 2.0 instead of 2.5 after S11, the picture
   is sharp and the focal length is 14.6 as printed, instead of 14.38. The page does not tell which
   one it is, so the numbers are kept as printed.
+- So the expected value `f` is doubtful.
