@@ -34,7 +34,7 @@ elements and 2 aspheric surfaces. The focal length is 22 mm at f/3.
 - Stop: surface 22, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -54,7 +54,7 @@ elements and 2 aspheric surfaces. The focal length is 22 mm at f/3.
 | 12 | 97.742 | 3.871 | air |  |
 | 13 | -515.815 | 2.17 | 1.762001 / 40.100947 | element 7 |
 | 14 | 86.505 | 0.7 | air |  |
-| 15 | 44.15 | 3.56 | 1.846658 / 23.885544 | element 8 |
+| 15 | 44.464 | 3.56 | 1.846658 / 23.885544 | element 8 |
 | 16 | 56.665 | 2 | 1.806098 / 40.948508 | element 9 |
 | 17 | 38.814 | 1.38 | air |  |
 | 18 | 47.058 | 3.799 | 1.805177 / 25.435012 | element 10 |
@@ -74,17 +74,17 @@ elements and 2 aspheric surfaces. The focal length is 22 mm at f/3.
 | 32 | 84.356 | 9.972 | 1.603001 / 65.479908 | element 17 |
 | 33 | -87.065 | 0.1 | air |  |
 | 34 | 88.905 | 2.55 | 1.521 / 52.6 | element 18 |
-| 35 | 57.81 | 14.288 | 1.43875 / 94.960437 | element 19 |
+| 35 | 56.43 | 14.288 | 1.43875 / 94.960437 | element 19 |
 | 36 | -114.09 | 0.1 | air |  |
 | 37 | 84.019 | 6.824 | 1.720002 / 46.035166 | element 20 |
 | 38 | 391.268 | 27.592 | air |  |
 | 39 | infinity | 0.6 | air |  |
-| 40 | infinity | 2.527 | 1.784718 / 25.712726 | element 21 |
+| 40 | 1395.656 | 2.527 | 1.784718 / 25.712726 | element 21 |
 | 41 | -105.898 | 0.1 | air |  |
 | 42 | -220.862 | 1.8 | 1.901355 / 31.550244 | element 22 |
 | 43 | 72.073 | 0.911 | air | asphere |
 | 44 | 128.877 | 3.169 | 1.720002 / 46.035166 | element 23 |
-| 45 | -118.373 | 52.1155 | air | to the image |
+| 45 | -118.373 | 53.3 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 22 | mm | 0.088 | printed | the lens table of Table 1 |
+| bf | paraxial focus from the last surface of the table |  | 53.3 | mm | 0.213 | printed | the lens table of Table 1 |
 
 ## Printed but not compared
 
@@ -121,8 +122,9 @@ Materials are index / Abbe number.
   surface 35: 57.81 here, 56.43 there; radius of surface 15: 44.15 here, 44.464 there.
 - The text prints the radius of surface 45 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 22.1126). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 21.4406), `bf`
+  (calculated 50.9534). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d1 = 5, 218.818; d2 = 23.534, 38.506; d3 = 3.8, 222.116; d5 = 15.592, 51.336; d6 =
   0.1, 77.033; d7 = 7.697, 43.19; d10 = 5.181, 129.546; d11 = 2.2, 318.127; d12 = 3.871, 97.742; d13

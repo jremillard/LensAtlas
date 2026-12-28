@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 4.5 to 12.5 mm
+# Zoom lens, 8 elements, 4.5 to 12.5 mm, f/2.8 to 5.5
 
 - lens: US8218244B2/embodiment-2
 - source: US8218244B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.5 to 12.5
-- f_number: not given
+- f_number: 2.8 to 5.5
 - half_field_deg: 33.7 to 13.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by A-Optronics Technology Inc. from the patent "Miniature zoom lens". It has 8 elements
-and 8 aspheric surfaces. The focal length is 4.5 to 12.5 mm, with a half field of 33.7 to 13.5
-degrees. The table gives 3 positions.
+and 8 aspheric surfaces. The focal length is 4.5 to 12.5 mm at f/2.8 to 5.5, with a half field of
+33.7 to 13.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 4.5 | not given | 33.7 | 9.08 | 1.24 | 5.3029 |
-| 2 | 7.7 | not given | 21.2 | 4.91 | 8.49 | 2.0403 |
-| 3 | 12.5 | not given | 13.5 | 0.45 | 13.4 | 1.3301 |
+| 1 | 4.5 | 2.8 | 33.7 | 9.08 | 1.24 | 5.3029 |
+| 2 | 7.7 | 4.1 | 21.2 | 4.91 | 8.49 | 2.0403 |
+| 3 | 12.5 | 5.5 | 13.5 | 0.45 | 13.4 | 1.3301 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

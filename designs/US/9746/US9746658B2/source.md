@@ -24,4 +24,3 @@
 - [objective-18](objective-18/lens.md)
 - [objective-19](objective-19/lens.md)
 - [objective-20](objective-20/lens.md)
-- [example-1](example-1/lens.md)

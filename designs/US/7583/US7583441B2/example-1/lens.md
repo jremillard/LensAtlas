@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 57.634
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Photographic lens system and image pickup
-apparatus". It has 13 elements and 2 aspheric surfaces. The focal length is 57.634 mm at f/2.8.
+apparatus". It has 13 elements and 2 aspheric surfaces. The focal length is 57.634 mm at f/2.8, with
+a half field of 12 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ apparatus". It has 13 elements and 2 aspheric surfaces. The focal length is 57.6
 - Stop: in the space behind surface 12. The lens table prints only the whole space. The Zemax file has the
   stop 9.237 behind surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 12 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

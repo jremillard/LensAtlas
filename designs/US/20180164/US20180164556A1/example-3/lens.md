@@ -1,4 +1,4 @@
-# Zoom lens, 17 elements, 11.29 to 17.62 mm
+# Zoom lens, 17 elements, 11.29 to 17.62 mm, f/2.8
 
 - lens: US20180164556A1/example-3
 - source: US20180164556A1
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 11.29 to 17.62
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 52.6 to 38.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens from the patent "ZOOMING OPTICAL SYSTEM". It has 17 elements and 3 aspheric surfaces.
-The focal length is 11.29 to 17.62 mm. The table gives 3 positions.
+The focal length is 11.29 to 17.62 mm at f/2.8, with a half field of 52.6 to 38.6 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ The focal length is 11.29 to 17.62 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 18, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d12 | d17 | d21 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 11.29 | not given | not given | 14.885 | 3.792 | 6.037 | 36.7179 |
-| 2 | 14.03 | not given | not given | 7.647 | 6.807 | 3.691 | 40.8518 |
-| 3 | 17.62 | not given | not given | 1.664 | 9.087 | 0.989 | 47.3763 |
+| 1 | 11.29 | 2.8 | 52.6 | 14.885 | 3.792 | 6.037 | 36.7179 |
+| 2 | 14.03 | 2.8 | 45.4 | 7.647 | 6.807 | 3.691 | 40.8518 |
+| 3 | 17.62 | 2.8 | 38.6 | 1.664 | 9.087 | 0.989 | 47.3763 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

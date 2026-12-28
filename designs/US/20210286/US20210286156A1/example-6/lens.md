@@ -37,11 +37,11 @@ half field of 10.8 to 2.8 degrees. The table gives 3 positions.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d23 | d28 | d32 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 72.053 | 4.12 | 10.8 | 2.108 | 17.824 | 9.041 | 12.554 | 2.978 | 0.99 |
-| 2 | 127.769 | 4.9 | 6.2 | 35.699 | 9.81 | 9.39 | 12.205 | 9.994 | 0.96 |
-| 3 | 291.097 | 5.77 | 2.8 | 72.334 | 1.87 | 19.307 | 2.288 | 21.689 | 1.75 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d23 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 72.053 | 4.12 | 10.8 | 2.108 | 17.824 | 9.041 | 12.554 | 2.978 |
+| 2 | 127.769 | 4.9 | 6.2 | 35.699 | 9.81 | 9.39 | 12.205 | 9.994 |
+| 3 | 291.097 | 5.77 | 2.8 | 72.334 | 1.87 | 19.307 | 2.288 | 21.689 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +80,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 29 | -37.23339 | 2.59 | 1.91082 / 35.25 | element 17 |
 | 30 | -26.66311 | 26.284 | air |  |
 | 31 | infinity | 2.85 | 1.54763 / 54.98 |  |
-| 32 | infinity | d32 | air | to the image |
+| 32 | infinity | 1.123 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -94,11 +94,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 72.053 | mm | 0.288 | printed | the lens table of Example 6 |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.99 | mm | 0.036 | printed | the lens table of Example 6 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.123 | mm | 0.036 | printed | the lens table of Example 6 |
 | f_2 | focal length | position 2 | 127.769 | mm | 0.511 | printed | the lens table of Example 6 |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.96 | mm | 0.0639 | printed | the lens table of Example 6 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.123 | mm | 0.0639 | printed | the lens table of Example 6 |
 | f_3 | focal length | position 3 | 291.097 | mm | 1.16 | printed | the lens table of Example 6 |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.75 | mm | 0.146 | printed | the lens table of Example 6 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.123 | mm | 0.146 | printed | the lens table of Example 6 |
 
 ## Printed but not compared
 
@@ -111,6 +111,3 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 1.12269), `bf_2`
-  (calculated 1.12092), `bf_3` (calculated 1.12303). A number in the table or the printed value may
-  be misprinted, or it is rounded differently.

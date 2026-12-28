@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 16.48 to 48.5 mm
+# Zoom lens, 9 elements, 16.48 to 48.5 mm, f/3.61 to 5.77
 
 - lens: US20150316753A9/embodiment-1
 - source: US20150316753A9
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.61 to 5.77
+- half_field_deg: 46 to 16.19
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by SONY CORPORATION from the patent "ZOOM LENS AND IMAGING APPARATUS". It has 9 elements
-and 6 aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3 positions.
+and 6 aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.61 to 5.77, with a half field
+of 46 to 16.19 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ and 6 aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3
 
 - Object at infinity.
 - Stop: surface 7, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16.48 | not given | not given | 23.043 | 3.325 | 3.775 | 13.9412 |
-| 2 | 28.2 | not given | not given | 10.23 | 4.565 | 5.594 | 20.8582 |
-| 3 | 48.5 | not given | not given | 0.8 | 9.669 | 6.41 | 26.6689 |
+| 1 | 16.48 | 3.61 | 46 | 23.043 | 3.325 | 3.775 | 13.817 |
+| 2 | 28.2 | 4.77 | 27.66 | 10.23 | 4.565 | 5.594 | 20.784 |
+| 3 | 48.5 | 5.77 | 16.19 | 0.8 | 9.669 | 6.41 | 26.837 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,10 +72,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -0.083257779 | -1.2058E-05 | -3.9503E-07 | 3.1552E-09 | -2.6164E-11 |
+| 2 | -0.083258 | -1.2058E-05 | -3.9503E-07 | 3.1552E-09 | -2.6164E-11 |
 | 5 | 0 | -6.3285E-06 | -5.1744E-07 | 1.0598E-08 | -2.0601E-10 |
 | 6 | 0 | 2.3738E-06 | -2.1246E-07 | 6.8489E-10 | -7.7144E-11 |
-| 16 | -0.8909625 | 6.1843E-05 | -2.7882E-07 | -1.0586E-09 | 1.0602E-11 |
+| 16 | -0.890962 | 6.1843E-05 | -2.7882E-07 | -1.0586E-09 | 1.0602E-11 |
 | 17 | 0 | -8.8132E-05 | 7.6707E-07 | -8.7771E-09 | 7.0405E-11 |
 | 18 | 0 | -9E-05 | 6.3117E-07 | -8.4535E-09 | 6.5005E-11 |
 
@@ -83,8 +84,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 16.48 | mm | 0.0659 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 13.817 | mm | 0.0553 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 28.2 | mm | 0.113 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 20.784 | mm | 0.0831 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 26.837 | mm | 0.107 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -98,3 +102,6 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 13.9412), `bf_3`
+  (calculated 26.6689). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

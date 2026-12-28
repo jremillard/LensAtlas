@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 1 to 13.813 mm
+# Zoom lens, 15 elements, 1 to 13.813 mm, f/1.85 to 2.62
 
 - lens: US7609460B2/embodiment-1
 - source: US7609460B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 13.813
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.85 to 2.62
+- half_field_deg: 32.2 to 2.22
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 15
-elements and 4 aspheric surfaces. The focal length is 1 to 13.813 mm. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 1 to 13.813 mm at f/1.85 to 2.62, with a half
+field of 32.2 to 2.22 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ elements and 4 aspheric surfaces. The focal length is 1 to 13.813 mm. The table 
 
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d17 | d32 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 0.263 | 6.132 | 1.668 | 0.333 | 0.245 |
-| 2 | 3.757 | not given | not given | 3.845 | 2.55 | 0.762 | 1.239 | 0.245 |
-| 3 | 13.813 | not given | not given | 5.96 | 0.436 | 0.99 | 1.01 | 0.245 |
+| 1 | 1 | 1.853 | 32.195 | 0.263 | 6.132 | 1.668 | 0.333 | 0.245 |
+| 2 | 3.757 | 2.357 | 8.189 | 3.845 | 2.55 | 0.762 | 1.239 | 0.245 |
+| 3 | 13.813 | 2.615 | 2.2215 | 5.96 | 0.436 | 0.99 | 1.01 | 0.245 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -37,13 +37,13 @@ positions.
   stop 13.17 behind surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d14 | d19 | d21 | d27 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4.94 | 3.99 | 40.88 | 0.5 | 19.47 | 9.68 | 1.11 | 0.3331 |
-| 2 | 14.32 | 6.39 | 15.36 | 5.92 | 8.95 | 12.49 | 3.41 | 0.3189 |
-| 3 | 47.75 | 6.8 | 4.74 | 12.9 | 1.7 | 5.33 | 10.83 | 0.393 |
+| position | focal length | F-number | half field (deg) | d8 | d14 | d19 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.94 | 3.99 | 40.88 | 0.5 | 19.47 | 9.68 | 1.11 |
+| 2 | 14.32 | 6.39 | 15.36 | 5.92 | 8.95 | 12.49 | 3.41 |
+| 3 | 47.75 | 6.8 | 4.74 | 12.9 | 1.7 | 5.33 | 10.83 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | infinity | 0.3 | 1.51633 / 64.14 |  |
 | 25 | infinity | 0.4 | air |  |
 | 26 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 27 | infinity | d27 | air | to the image |
+| 27 | infinity | 0.37 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,8 +98,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.94 | mm | 0.0198 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.37 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 14.32 | mm | 0.0573 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.37 | mm | 0.00716 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 47.75 | mm | 0.191 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.37 | mm | 0.0239 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -112,3 +115,8 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.333108), `bf_2`
+  (calculated 0.318857). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.
+- The patent has the stop as a surface of its own in the space behind surface 14: 13.17, 7.75 and
+  0.78 behind surface 14 at the three positions. Use these places.

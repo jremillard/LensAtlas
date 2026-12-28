@@ -1,25 +1,25 @@
-# Camera lens, 8 elements, 11.04 mm, f/3.17
+# Zoom lens, 8 elements, 11.04 mm, f/5.9
 
 - lens: US7443599B2/example-1
 - source: US7443599B2
 - example: Example 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 11.04
-- f_number: 3.17
+- f_number: 5.9
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Opto, Inc. from the patent "Magnification varying optical system and
+A zoom lens by Konica Minolta Opto, Inc. from the patent "Magnification varying optical system and
 image taking apparatus". It has 8 elements and 7 aspheric surfaces. The focal length is 11.04 mm at
-f/3.17.
+f/5.9.
 
 ## Conventions
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   `US07443599-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

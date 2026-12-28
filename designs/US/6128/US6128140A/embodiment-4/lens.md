@@ -1,24 +1,25 @@
-# Camera lens, 14 elements, 45.02 mm, f/3.7
+# Zoom lens, 14 elements, 45.02 mm, f/4.5
 
 - lens: US6128140A/embodiment-4
 - source: US6128140A
 - example: Embodiment 4 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 45.02
-- f_number: 3.7
-- half_field_deg: not given
+- f_number: 4.5
+- half_field_deg: 25.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 14
-elements and 2 aspheric surfaces. The focal length is 45.02 mm at f/3.7.
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 14
+elements and 2 aspheric surfaces. The focal length is 45.02 mm at f/4.5, with a half field of 25.1
+degrees.
 
 ## Conventions
 
@@ -33,8 +34,8 @@ elements and 2 aspheric surfaces. The focal length is 45.02 mm at f/3.7.
 - Object at infinity.
 - Stop: surface 16, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 25.1 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -65,7 +66,7 @@ elements and 2 aspheric surfaces. The focal length is 45.02 mm at f/3.7.
 | 23 | 42.227 | 5 | 1.60311 / 60.7 | element 13 |
 | 24 | -24.14 | 0.1 | air |  |
 | 25 | -376.147 | 2 | 1.75041 / 45.4 | element 14, asphere |
-| 26 | 35 | 56.4388 | air | to the image |
+| 26 | 35 | 55.08 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 45.02 | mm | 0.18 | printed | the lens table of Embodiment 4 |
+| bf | paraxial focus from the last surface of the table |  | 55.08 | mm | 0.22 | printed | the lens table of Embodiment 4 |
 
 ## Printed but not compared
 
@@ -93,3 +95,7 @@ Materials are index / Abbe number.
   this file are the printed ones. The printed focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 45.128. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 56.4388). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 7.1 to 13.7 mm
+# Zoom lens, 18 elements, 7.1 to 13.7 mm, f/4
 
 - lens: US7280284B2/example-3
 - source: US7280284B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.1 to 13.7
-- f_number: not given
+- f_number: 4
 - half_field_deg: 57.35 to 39.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 18 elements and 4 aspheric
-surfaces. The focal length is 7.1 to 13.7 mm, with a half field of 57.35 to 39.1 degrees. The table
-gives 3 positions.
+surfaces. The focal length is 7.1 to 13.7 mm at f/4, with a half field of 57.35 to 39.1 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ gives 3 positions.
 - Object at infinity.
 - Stop: in the space behind surface 18. The lens table prints only the whole space. The Zemax file has the
   stop 16.7 behind surface 18.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d18 | d30 |
 |---|---|---|---|---|---|
-| 1 | 7.1 | not given | 57.35 | 19.9 | 33.6 |
-| 2 | 9.6 | not given | 48.95 | 10.2 | 40.4 |
-| 3 | 13.7 | not given | 39.1 | 1.7 | 51.8 |
+| 1 | 7.1 | 4 | 57.35 | 19.9 | 33.6 |
+| 2 | 9.6 | 4 | 48.95 | 10.2 | 40.4 |
+| 3 | 13.7 | 4 | 39.1 | 1.7 | 51.8 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -113,3 +113,5 @@ Materials are index / Abbe number.
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- The patent has the stop as a surface of its own in the space behind surface 18: 16.7, 8.6 and 1.1
+  behind surface 18 at the three positions. Use these places.

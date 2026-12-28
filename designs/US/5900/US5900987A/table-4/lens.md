@@ -1,4 +1,4 @@
-# Projection lens, 10 elements, 41.138 mm
+# Projection lens, 10 elements, 41.138 mm, f/2.8
 
 - lens: US5900987A/table-4
 - source: US5900987A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 41.138
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 16.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by U.S. Precision Lens Inc from the patent "Zoom projection lenses for use with
-pixelized panels". It has 10 elements and 6 aspheric surfaces. The focal length is 41.138 mm.
+pixelized panels". It has 10 elements and 6 aspheric surfaces. The focal length is 41.138 mm at
+f/2.8, with a half field of 16.3 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ pixelized panels". It has 10 elements and 6 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 8, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 16.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +63,7 @@ pixelized panels". It has 10 elements and 6 aspheric surfaces. The focal length 
 | 20 | infinity | 102.5 | 1.516798 / 64.198258 |  |
 | 21 | infinity | 1 | air |  |
 | 22 | infinity | 3 | 1.508471 / 61.266087 |  |
-| 23 | infinity | 9.96847 | air | to the image |
+| 23 | infinity | 9.973 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 41.1379 | mm | 0.165 | printed | the lens table of Table 4 |
-| bf | paraxial focus from the last surface of the table |  | 9.96847 | mm | 0.0399 | printed | the lens table of Table 4 |
+| bf | paraxial focus from the last surface of the table |  | 9.973 | mm | 0.0399 | printed | the lens table of Table 4 |
 
 ## Printed but not compared
 

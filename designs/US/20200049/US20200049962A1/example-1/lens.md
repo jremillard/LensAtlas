@@ -1,4 +1,4 @@
-# Zoom lens, 20 elements, 81.6 to 392 mm
+# Zoom lens, 20 elements, 81.6 to 392 mm, f/4.56 to 5.85
 
 - lens: US20200049962A1/example-1
 - source: US20200049962A1
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 81.6 to 392
-- f_number: not given
+- f_number: 4.56 to 5.85
 - half_field_deg: 14.8 to 3.1
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,8 @@
 
 A zoom lens from the patent "ZOOMING OPTICAL SYSTEM, OPTICAL APPARATUS, AND MANUFACTURING METHOD FOR
 THE ZOOMING OPTICAL SYSTEM". It has 20 elements with spherical surfaces only. The focal length is
-81.6 to 392 mm, with a half field of 14.8 to 3.1 degrees. The table gives 3 positions.
+81.6 to 392 mm at f/4.56 to 5.85, with a half field of 14.8 to 3.1 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -31,15 +32,15 @@ THE ZOOMING OPTICAL SYSTEM". It has 20 elements with spherical surfaces only. Th
 
 - Object at infinity.
 - Stop: surface 22, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d21 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 81.6 | not given | 14.8 | 8.225 | 27.059 | 5.388 | 26.684 | 52.7972 |
-| 2 | 200 | not given | 6.05 | 45.191 | 15.341 | 17.106 | 11.153 | 68.3268 |
-| 3 | 392 | not given | 3.1 | 64.292 | 3.056 | 29.391 | 2.382 | 77.0988 |
+| 1 | 81.6 | 4.56 | 14.8 | 8.225 | 27.059 | 5.388 | 26.684 | 52.7972 |
+| 2 | 200 | 5.38 | 6.05 | 45.191 | 15.341 | 17.106 | 11.153 | 68.3268 |
+| 3 | 392 | 5.85 | 3.1 | 64.292 | 3.056 | 29.391 | 2.382 | 77.0988 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

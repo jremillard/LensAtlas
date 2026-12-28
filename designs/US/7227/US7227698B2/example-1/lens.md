@@ -1,25 +1,25 @@
-# Camera lens, 17 elements, 37.74 mm, f/3.31
+# Zoom lens, 17 elements, 37.74 mm, f/5.2
 
 - lens: US7227698B2/example-1
 - source: US7227698B2
 - example: Example 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 17
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 37.74
-- f_number: 3.31
+- f_number: 5.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Optical unit, and image taking
+A zoom lens by Konica Minolta Photo Imaging, Inc. from the patent "Optical unit, and image taking
 apparatus provided therewith". It has 17 elements and 4 aspheric surfaces. The focal length is 37.74
-mm at f/3.31.
+mm at f/5.2.
 
 ## Conventions
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: radius of surface 31: 18.29 here, 19.29 there.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

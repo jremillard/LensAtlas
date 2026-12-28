@@ -73,9 +73,9 @@ one aspheric surface. The focal length is 391.93 mm at f/4.12, with a half field
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | -2.72 | -6.524983E-09 | -6.404411E-13 | 6.251491E-17 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -2.717293 | -6.524983E-09 | -6.404411E-13 | 6.251491E-17 | 1.220879E-19 |
 
 ## Expected results
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24.8 to 67.85
 - f_number: 2.92
-- half_field_deg: 21.25 to 8.6
+- half_field_deg: 42.5 to 17.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens from the patent "VARIABLE MAGNIFICATION OPTICAL SYSTEM, OPTICAL APPARATUS, AND METHOD
 FOR MANUFACTURING VARIABLE MAGNIFICATION OPTICAL SYSTEM". It has 21 elements and 4 aspheric
-surfaces. The focal length is 24.8 to 67.85 mm at f/2.92, with a half field of 21.25 to 8.6 degrees.
+surfaces. The focal length is 24.8 to 67.85 mm at f/2.92, with a half field of 42.5 to 17.2 degrees.
 The table gives 3 positions.
 
 ## Conventions
@@ -41,9 +41,9 @@ The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d7 | d18 | d20 | d30 | d39 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 24.8 | 2.92 | 21.25 | 48.945 | 1.802 | 2.088 | 17.692 | 41.035 |
-| 2 | 50.01 | 2.92 | 11.35 | 10.93 | 17.931 | 4.668 | 7.68 | 48.522 |
-| 3 | 67.85 | 2.92 | 8.6 | 1.902 | 29.439 | 3.62 | 1.492 | 55.686 |
+| 1 | 24.8 | 2.92 | 42.5 | 48.945 | 1.802 | 2.088 | 17.692 | 41.035 |
+| 2 | 50.01 | 2.92 | 22.7 | 10.93 | 17.931 | 4.668 | 7.68 | 48.522 |
+| 3 | 67.85 | 2.92 | 17.2 | 1.902 | 29.439 | 3.62 | 1.492 | 55.686 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

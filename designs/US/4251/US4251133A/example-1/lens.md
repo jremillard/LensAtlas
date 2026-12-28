@@ -32,7 +32,7 @@ elements with spherical surfaces only. The focal length is 1 mm at f/4.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ elements with spherical surfaces only. The focal length is 1 mm at f/4.
 | 8 | 0.0795 | 0.0507 | air |  |
 | 9 | 0.346 | 0.0075 | 1.7552 / 27.5 | element 5, stop |
 | 10 | infinity | 0.0061 | 1.713 / 53.9 | element 6 |
-| 11 | 0.1777 | 0.3783 | air | to the image |
+| 11 | 0.1777 | 0.3829 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.3829 | mm | 0.006 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -70,3 +71,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 0.98777. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
+- The patent has the stop 0.0473 behind surface 8.

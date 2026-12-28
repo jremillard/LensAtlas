@@ -1,4 +1,4 @@
-# Projection lens, 16 elements, 1 to 1.46 mm
+# Projection lens, 16 elements, 1 to 1.46 mm, f/2.8
 
 - lens: US7605985B2/example-1
 - source: US7605985B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 1.46
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A projection lens by Fujinon Corporartion from the patent "Projection zoom lens and projection type
-display device". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.46 mm.
-The table gives 3 positions.
+display device". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.46 mm
+at f/2.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: in the space behind surface 20. The lens table prints only the whole space. The Zemax file has the
   stop 1.15 behind surface 20.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d18 | d20 | d30 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.062 | -0.0001 |
-| 2 | 1.255 | not given | not given | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 0.4944 | -0.0001 |
-| 3 | 1.46 | not given | not given | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 0.9099 | -0 |
+| 1 | 1 | 2.8 | not given | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.062 | -0.0001 |
+| 2 | 1.255 | 2.8 | not given | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 0.4944 | -0.0001 |
+| 3 | 1.46 | 2.8 | not given | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 0.9099 | -0 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,4 +104,6 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- The patent has the stop as a surface of its own in the space behind surface 20: 0.1450, 1.1497 and
+  1.8602 behind surface 20 at the three positions. Use these places.
 - The Zemax file is 16 times as large as the lens in the patent.

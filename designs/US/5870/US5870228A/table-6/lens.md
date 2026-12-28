@@ -1,4 +1,4 @@
-# Projection lens, 6 elements, 16.699 mm
+# Projection lens, 6 elements, 16.699 mm, f/3
 
 - lens: US5870228A/table-6
 - source: US5870228A
@@ -8,9 +8,9 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 16.699
-- f_number: not given
+- f_number: 3
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A projection lens by U.S. Precision Lens Inc. from the patent "Projection lenses having larger back
 focal length to focal length ratios". It has 6 elements and 3 aspheric surfaces. The focal length is
-16.699 mm.
+16.699 mm at f/3.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ focal length to focal length ratios". It has 6 elements and 3 aspheric surfaces.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1616.6 from surface 1.
 - Stop: surface 6, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

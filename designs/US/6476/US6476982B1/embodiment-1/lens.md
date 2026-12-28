@@ -35,7 +35,7 @@ degrees.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.695 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -49,7 +49,7 @@ degrees.
 | 6 | 4.599 | 1.24 | 1.49241 / 57.93 | element 4, asphere |
 | 7 | 3.336 | 0.69 | air | asphere |
 | 8 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 9 | infinity | 1.014 | air | to the image |
+| 9 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,6 +65,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.7 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -76,3 +77,5 @@ Materials are index / Abbe number.
   `US06476982-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent has two planes in front of surface 1: the aperture stop 0.66 in front of it, and
+  another one 0.46 in front. Use the first as the stop.

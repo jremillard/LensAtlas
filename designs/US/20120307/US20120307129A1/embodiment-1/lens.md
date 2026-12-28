@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 16.48 to 48.5 mm
+# Zoom lens, 18 elements, 16.48 to 48.5 mm, f/2.89
 
 - lens: US20120307129A1/embodiment-1
 - source: US20120307129A1
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.89
+- half_field_deg: 42.75 to 16.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "ZOOM LENS AND IMAGING APPARATUS". It has 18
-elements and 2 aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/2.89, with a half field
+of 42.75 to 16.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ elements and 2 aspheric surfaces. The focal length is 16.48 to 48.5 mm. The tabl
 
 - Object at infinity.
 - Stop: surface 16, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d15 | d22 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16.48 | not given | not given | 2.43 | 13.35 | 7.54 | 37.3394 |
-| 2 | 28.28 | not given | not given | 14.09 | 6.08 | 3.11 | 47.9614 |
-| 3 | 48.5 | not given | not given | 25.76 | 1.1 | 1 | 59.8391 |
+| 1 | 16.48 | 2.89 | 42.75 | 2.43 | 13.35 | 7.54 | 37.34 |
+| 2 | 28.28 | 2.89 | 27.15 | 14.09 | 6.08 | 3.11 | 47.98 |
+| 3 | 48.5 | 2.89 | 16.5 | 25.76 | 1.1 | 1 | 59.87 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,18 +84,21 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 6 | 4.4 | 2.35559E-05 | -6.0351E-08 | 3.97207E-10 | -1.64571E-12 |
-| 27 | 0 | 3.58853E-05 | 1.32515E-08 | 1.07342E-10 | -1.35072E-13 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 6 | 4.4 | 2.35559E-05 | -6.0351E-08 | 3.97207E-10 | -1.64571E-12 | 0 |
+| 27 | 0 | 3.58853E-05 | 1.32515E-08 | 1.07342E-10 | -1.35072E-13 | 3.67325E-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 16.48 | mm | 0.0659 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.34 | mm | 0.149 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 28.28 | mm | 0.113 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 47.98 | mm | 0.192 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 59.87 | mm | 0.239 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -108,3 +112,5 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- The term E is printed once, for surface 6 or 27. It is given to surface 27, because at surface 6
+  it would bend the rim by several centimeters.

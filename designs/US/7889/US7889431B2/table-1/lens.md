@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 1.55
 - f_number: 2.5
-- half_field_deg: not given
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A projection lens by Fujinon Corporation from the patent "Projection zoom lens and projection-type
 display apparatus". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.55
-mm at f/2.5. The table gives 3 positions.
+mm at f/2.5, with a half field of 28 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,12 +32,12 @@ mm at f/2.5. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 24, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d15 | d21 | d23 | d36 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.5 | not given | 1.1881 | 1.9621 | 0.7264 | 1.1611 | 0.0752 | -0.0002 |
+| 1 | 1 | 2.5 | 28 | 1.1881 | 1.9621 | 0.7264 | 1.1611 | 0.0752 | -0.0002 |
 | 2 | 1.301 | 2.5 | not given | 0.9041 | 1.8072 | 0.2638 | 0.827 | 1.3107 | -0.0001 |
 | 3 | 1.55 | 2.5 | not given | 0.6675 | 1.7481 | 0.3094 | 0.1576 | 2.2303 | -0.0002 |
 

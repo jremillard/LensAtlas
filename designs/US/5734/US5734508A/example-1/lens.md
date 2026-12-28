@@ -36,13 +36,13 @@ half field of 42.1 to 10.15 degrees. The table gives 3 positions.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d15 | d21 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 24.7 | 2.6 | 42.1 | 1.967 | 14.0919 | 5.7066 | 39.3411 |
-| 2 | 50 | not given | not given | 17.5864 | 6.7887 | 2.2679 | 56.9436 |
-| 3 | 116.5 | 5.9 | 10.15 | 36.3302 | 0.9512 | 0.7991 | 76.0928 |
+| 1 | 24.7 | 2.6 | 42.1 | 1.967 | 14.0919 | 5.7066 | 39.3381 |
+| 2 | 50 | not given | not given | 17.5864 | 6.7887 | 2.2679 | 56.9369 |
+| 3 | 116.5 | 5.9 | 10.15 | 36.3302 | 0.9512 | 0.7991 | 76.0792 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,8 +91,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.7 | mm | 0.0988 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 39.3381 | mm | 0.157 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 56.9369 | mm | 0.228 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 116.5 | mm | 0.466 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 76.0792 | mm | 0.304 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 

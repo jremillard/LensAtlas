@@ -35,7 +35,7 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 4.33 mm at f/2, 
 - Stop: surface 5, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 26.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -55,7 +55,7 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 4.33 mm at f/2, 
 | 12 | infinity | 9 | 1.57 / 56.13 |  |
 | 13 | infinity | 1 | air |  |
 | 14 | infinity | 1.05 | 1.52 / 58.57 |  |
-| 15 | infinity | 1.9718 | air | to the image |
+| 15 | infinity | 1.91 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.33 | mm | 0.0173 | printed | the lens table of Table 1 |
+| bf | paraxial focus from the last surface of the table |  | 1.91 | mm | 0.00764 | printed | the lens table of Table 1 |
 
 ## Printed but not compared
 
@@ -90,5 +91,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 4.3851. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 4.38506). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 4.38506), `bf`
+  (calculated 1.97177). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

@@ -34,12 +34,12 @@ gives 2 positions.
   stop 1.945 behind surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 | d20 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.5 | not given | 41.311 | 2.945 | 19.92 | 39.2865 |
-| 2 | 83.3 | 4 | not given | 0.835 | 20.744 | 2.12 | 57.0881 |
+| 1 | 28.8 | 3.5 | not given | 41.311 | 2.945 | 19.92 | 39.287 |
+| 2 | 83.3 | 4 | not given | 0.835 | 20.744 | 2.12 | 57.087 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +81,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 39.287 | mm | 0.157 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 83.3 | mm | 0.333 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 57.087 | mm | 0.228 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 

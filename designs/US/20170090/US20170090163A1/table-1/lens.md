@@ -1,4 +1,4 @@
-# Zoom lens, 23 elements, 51.52 to 135.96 mm
+# Zoom lens, 23 elements, 51.52 to 135.96 mm, f/2.88
 
 - lens: US20170090163A1/table-1
 - source: US20170090163A1
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 51.52 to 135.96
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.88
+- half_field_deg: 15.3 to 5.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "REAR CONVERTOR LENS AND IMAGING APPARATUS". It
-has 23 elements with spherical surfaces only. The focal length is 51.52 to 135.96 mm. The table
-gives 3 positions.
+has 23 elements with spherical surfaces only. The focal length is 51.52 to 135.96 mm at f/2.88, with
+a half field of 15.3 to 5.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,15 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 21, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d15 | d20 | d42 |
-|---|---|---|---|---|---|---|---|
-| 1 | 51.52 | not given | not given | 1.39 | 14.3 | 27.99 | 1.0529 |
-| 2 | 83.69 | not given | not given | 19.54 | 9.95 | 14.19 | 1.0507 |
-| 3 | 135.96 | not given | not given | 31.16 | 2.69 | 9.82 | 1.0659 |
+| position | focal length | F-number | half field (deg) | d7 | d15 | d20 |
+|---|---|---|---|---|---|---|
+| 1 | 51.52 | 2.88 | 15.3 | 1.39 | 14.3 | 27.99 |
+| 2 | 83.69 | 2.89 | 9.4 | 19.54 | 9.95 | 14.19 |
+| 3 | 135.96 | 2.88 | 5.8 | 31.16 | 2.69 | 9.82 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +88,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 39 | -27.4751 | 1.26 | 1.91082 / 35.25 | element 23 |
 | 40 | -40.9228 | 26.4281 | air |  |
 | 41 | infinity | 2.85 | 1.5168 / 64.2 |  |
-| 42 | infinity | d42 | air | to the image |
+| 42 | infinity | 1.1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -97,8 +97,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 51.52 | mm | 0.206 | printed | the lens table of Table 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.1 | mm | 0.051 | printed | the lens table of Table 1 |
 | f_2 | focal length | position 2 | 83.69 | mm | 0.335 | printed | the lens table of Table 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.1 | mm | 0.051 | printed | the lens table of Table 1 |
 | f_3 | focal length | position 3 | 135.96 | mm | 0.544 | printed | the lens table of Table 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.1 | mm | 0.068 | printed | the lens table of Table 1 |
 
 ## Printed but not compared
 

@@ -85,4 +85,6 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- The patent prints both parts of the space behind surface 12: 17.38925 to the stop and 16.18097
+  from there. Use that place.
 - The site has the same lens a second time: `US08031409-1.zmx`.

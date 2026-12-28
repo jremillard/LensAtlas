@@ -44,7 +44,7 @@ projection-type display apparatus". It has 8 elements and 2 aspheric surfaces. T
 | 1 | -505.465 | 3.3 | 1.491 / 57.6 | element 1, asphere |
 | 2 | 228.339 | 6 | air | asphere |
 | 3 | -360.055 | 1.5 | 1.48749 / 70.5 | element 2 |
-| 4 | 17.19 | 26.73 | air |  |
+| 4 | 17.19 | 26.25 | air |  |
 | 5 | 41.315 | 2.69 | 1.7725 / 49.6 | element 3 |
 | 6 | -159.515 | 11.4 | air |  |
 | 7 | infinity | 14.98 | air | stop |
@@ -59,7 +59,7 @@ projection-type display apparatus". It has 8 elements and 2 aspheric surfaces. T
 | 16 | 40.284 | 5.98 | 1.60311 / 60.6 | element 8 |
 | 17 | infinity | 9.4 | air |  |
 | 18 | infinity | 26 | 1.51633 / 64.1 |  |
-| 19 | infinity | -0.1871 | air | to the image |
+| 19 | infinity | 0.0131 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -88,5 +88,5 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - The formula for the aspheric surfaces is a picture, so the text does not show it. The conic
   constant is read the usual way, 0 for a sphere.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 19.1564). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

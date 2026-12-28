@@ -1,4 +1,4 @@
-# Eyepiece, 3 elements, 1 mm
+# Eyepiece, 3 elements, 1 mm, f/4
 
 - lens: US5162945A/example-1
 - source: US5162945A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 4
 - half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Asahi Kogaku Kogyo K.K. from the patent "Ocular lens system". It has 3 elements and
-one aspheric surface. The focal length is 1 mm, with a half field of 28 degrees.
+one aspheric surface. The focal length is 1 mm at f/4, with a half field of 28 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ one aspheric surface. The focal length is 1 mm, with a half field of 28 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

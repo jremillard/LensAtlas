@@ -36,13 +36,13 @@ half field of 38.28 to 8.65 degrees. The table gives 3 positions.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d14 | d17 | d20 | d28 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4.79 | 3.78 | 38.28 | 0.458 | 12.634 | 5.828 | 0.532 | 0.5704 |
-| 2 | 10.87 | not given | not given | 8.149 | 4.953 | 3.443 | 2.811 | 0.561 |
-| 3 | 22.71 | 4.52 | 8.65 | 12.874 | 0.5 | 1 | 5.065 | 0.6491 |
+| position | focal length | F-number | half field (deg) | d7 | d14 | d17 | d20 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.79 | 3.78 | 38.28 | 0.458 | 12.634 | 5.828 | 0.532 |
+| 2 | 10.87 | not given | not given | 8.149 | 4.953 | 3.443 | 2.811 |
+| 3 | 22.71 | 4.52 | 8.65 | 12.874 | 0.5 | 1 | 5.065 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 25 | infinity | 0.3 | 1.523 / 58.6 |  |
 | 26 | infinity | 2.35 | air |  |
 | 27 | infinity | 0.5 | 1.55671 / 58.56 |  |
-| 28 | infinity | d28 | air | to the image |
+| 28 | infinity | 0.6 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,8 +96,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.79 | mm | 0.0192 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 10.87 | mm | 0.0435 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 22.71 | mm | 0.0908 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 

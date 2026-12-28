@@ -35,13 +35,13 @@ half field of 31.8 to 10.7 degrees. The table gives 3 positions.
 - Stop: surface 8, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d13 | d15 | d21 |
-|---|---|---|---|---|---|---|---|
-| 1 | 6.454 | 3.22 | 31.8 | 13.61 | 3 | 2.73 | 0.5966 |
-| 2 | 10.602 | 4.4 | 19.15 | 8.07 | 3.09 | 8.18 | 0.5816 |
-| 3 | 18.62 | 6.03 | 10.7 | 2 | 9.8 | 7.53 | 0.562 |
+| position | focal length | F-number | half field (deg) | d7 | d13 | d15 |
+|---|---|---|---|---|---|---|
+| 1 | 6.454 | 3.22 | 31.8 | 13.61 | 3 | 2.73 |
+| 2 | 10.602 | 4.4 | 19.15 | 8.07 | 3.09 | 8.18 |
+| 3 | 18.62 | 6.03 | 10.7 | 2 | 9.8 | 7.53 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | infinity | 0.88 | 1.54771 / 62.84 |  |
 | 19 | infinity | 0.89 | air |  |
 | 20 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 21 | infinity | d21 | air | to the image |
+| 21 | infinity | 0.62 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -86,8 +86,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.454 | mm | 0.0258 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.62 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 10.602 | mm | 0.0424 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.62 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 18.62 | mm | 0.0745 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.62 | mm | 0.00931 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -99,3 +102,6 @@ Materials are index / Abbe number.
   `US07339744-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.596587), `bf_2`
+  (calculated 0.581613), `bf_3` (calculated 0.561992). A number in the table or the printed value
+  may be misprinted, or it is rounded differently.

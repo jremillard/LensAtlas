@@ -1,4 +1,4 @@
-# Microscope objective, 5 elements, 9.98 mm
+# Microscope objective, 5 elements, 10.06 mm
 
 - lens: US5889618A/table-2
 - source: US5889618A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 9.98
+- focal_length_mm: 10.06
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A microscope objective by Nikon Corporation from the patent "Object lens for microscope". It has 5
-elements with spherical surfaces only. The focal length is 9.98 mm.
+elements with spherical surfaces only. The focal length is 10.06 mm.
 
 ## Conventions
 
@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.98 | mm | 0.0399 | printed | the lens table of Table 2 |
+| f | focal length |  | 10.06 | mm | 0.0402 | printed | the lens table of Table 2 |
 
 ## Printed but not compared
 
@@ -69,3 +69,5 @@ Materials are index / Abbe number.
   focal length follows from them.
 - The text prints the radius of surface 1 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 10.0025). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

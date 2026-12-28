@@ -36,13 +36,13 @@ f/3.8 to 6.63, with a half field of 40.95 to 16.93 degrees. The table gives 3 po
 - Stop: surface 7, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d2 | d6 | d13 | d17 |
-|---|---|---|---|---|---|---|---|
-| 1 | 4.1 | 3.8 | 40.945 | 2.995 | 2.872 | 0.3 | 0.4778 |
-| 2 | 7.17 | 5.13 | 26.155 | 3.027 | 0.697 | 2.444 | 0.4993 |
-| 3 | 11.27 | 6.63 | 16.93 | 0.989 | 0.3 | 4.878 | 0.5025 |
+| position | focal length | F-number | half field (deg) | d2 | d6 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 4.1 | 3.8 | 40.945 | 2.995 | 2.872 | 0.3 |
+| 2 | 7.17 | 5.13 | 26.155 | 3.027 | 0.697 | 2.444 |
+| 3 | 11.27 | 6.63 | 16.93 | 0.989 | 0.3 | 4.878 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -66,7 +66,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -25.763 | 0.7 | 1.6355 / 23.89 | element 7, asphere |
 | 15 | -11.132 | 0.2 | air | asphere |
 | 16 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 17 | infinity | d17 | air | to the image |
+| 17 | infinity | 0.498 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -89,8 +89,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.1 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.498 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 7.17 | mm | 0.0287 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.498 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 11.27 | mm | 0.0451 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.498 | mm | 0.006 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -103,3 +106,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The conic number of surface 2 is printed as 0.7704; the Zemax file has another sign or value.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.477781). A
+  number in the table or the printed value may be misprinted, or it is rounded differently.

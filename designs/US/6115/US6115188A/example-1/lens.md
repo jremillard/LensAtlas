@@ -46,7 +46,7 @@ f/2.9, with a half field of 4.2 degrees.
 | 5 | -311.697 | 4 | 1.785896 / 44.2 | element 3 |
 | 6 | 127.604 | 0.15 | air |  |
 | 7 | 79.467 | 13.88 | 1.43387 / 95.1 | element 4 |
-| 8 | -483.755 | 0 | air |  |
+| 8 | -483.755 | 0.17 | air |  |
 | 9 | 51.083 | 5.9 | 1.48749 / 70.2 | element 5 |
 | 10 | 40.134 | 26.71 | air |  |
 | 11 | 1686.885 | 4.61 | 1.805181 / 25.4 | element 6 |
@@ -67,7 +67,7 @@ f/2.9, with a half field of 4.2 degrees.
 | 26 | 81.751 | 5.5 | 1.696797 / 55.5 | element 15 |
 | 27 | infinity | 8 | air |  |
 | 28 | infinity | 2 | 1.51633 / 64.1 |  |
-| 29 | infinity | 60.1199 | air | to the image |
+| 29 | infinity | 59.3221 | air | to the image |
 
 Materials are index / Abbe number.
 

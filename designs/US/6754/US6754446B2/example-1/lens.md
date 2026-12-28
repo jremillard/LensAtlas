@@ -1,24 +1,24 @@
-# Camera lens, 10 elements, 32.6 mm, f/2.89
+# Zoom lens, 10 elements, 32.6 mm, f/3.6
 
 - lens: US6754446B2/example-1
 - source: US6754446B2
 - example: Example 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 32.6
-- f_number: 2.89
+- f_number: 3.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Minolta Co., Ltd. from the patent "Imaging device and digital camera using the
-imaging device". It has 10 elements and 4 aspheric surfaces. The focal length is 32.6 mm at f/2.89.
+A zoom lens by Minolta Co., Ltd. from the patent "Imaging device and digital camera using the
+imaging device". It has 10 elements and 4 aspheric surfaces. The focal length is 32.6 mm at f/3.6.
 
 ## Conventions
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - The text prints the radius of surface 11 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.
