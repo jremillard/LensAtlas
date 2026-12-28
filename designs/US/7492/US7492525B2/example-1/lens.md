@@ -1,25 +1,25 @@
-# Camera lens, 17 elements, 38.111 mm, f/2.61
+# Zoom lens, 17 elements, 38.111 mm, f/3.97
 
 - lens: US7492525B2/example-1
 - source: US7492525B2
 - example: Example 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 17
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 38.111
-- f_number: 2.61
-- half_field_deg: not given
+- f_number: 3.97
+- half_field_deg: 5.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera apparatus and portable
+A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera apparatus and portable
 information terminal apparatus". It has 17 elements and 5 aspheric surfaces. The focal length is
-38.111 mm at f/2.61.
+38.111 mm at f/3.97, with a half field of 5.25 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ information terminal apparatus". It has 17 elements and 5 aspheric surfaces. The
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 5.247 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

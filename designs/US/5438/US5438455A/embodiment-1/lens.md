@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 392 mm, f/2.88
+# Camera lens, 10 elements, 392.007 mm, f/2.88
 
 - lens: US5438455A/embodiment-1
 - source: US5438455A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 392
+- focal_length_mm: 392.007
 - f_number: 2.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Internal focus telephoto lens for an auto focus
-camera". It has 10 elements with spherical surfaces only. The focal length is 392 mm at f/2.88.
+camera". It has 10 elements with spherical surfaces only. The focal length is 392.007 mm at f/2.88.
 
 ## Conventions
 
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 392 | mm | 1.57 | printed | the lens table of Embodiment 1 |
+| f | focal length |  | 392.0066 | mm | 1.57 | printed | the lens table of Embodiment 1 |
 | bf | paraxial focus from the last surface of the table |  | 104.5069 | mm | 0.418 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
   `US05438455-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d9 = 8.2485, 26.0802; d14 = 23.0326, 5.2009.

@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 28.621 mm, f/1.41
+# Camera lens, 11 elements, 28.6 mm, f/1.41
 
 - lens: US5315441A/embodiment-1
 - source: US5315441A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 28.621
+- focal_length_mm: 28.6
 - f_number: 1.41
 - half_field_deg: 37.69
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Inverse telephoto large aperture wide angle
-lens". It has 11 elements and one aspheric surface. The focal length is 28.621 mm at f/1.41, with a
+lens". It has 11 elements and one aspheric surface. The focal length is 28.6 mm at f/1.41, with a
 half field of 37.69 degrees.
 
 ## Conventions
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 28.6208 | mm | 0.114 | printed | the lens table of Embodiment 1 |
+| f | focal length |  | 28.6 | mm | 0.114 | printed | the lens table of Embodiment 1 |
 | bf | paraxial focus from the last surface of the table |  | 38.1031 | mm | 0.152 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared

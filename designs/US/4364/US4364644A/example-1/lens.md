@@ -5,7 +5,7 @@
 - example: Example 1 in text.md
 - type: camera lens
 - elements: 8
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Gauss type large aperture photographic
-objective". It has 8 elements with spherical surfaces only. The focal length is 100 mm at f/1.2,
-with a half field of 23 degrees.
+objective". It has 8 elements and one aspheric surface. The focal length is 100 mm at f/1.2, with a
+half field of 23 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -42,7 +44,7 @@ with a half field of 23 degrees.
 |---|---|---|---|---|
 | 1 | 108.673 | 8.682 | 1.804 / 46.6 | element 1 |
 | 2 | 416.217 | 0.291 | air |  |
-| 3 | 78.3267 | 22.87 | 1.744 / 44.7 | element 2 |
+| 3 | 78.3267 | 22.87 | 1.744 / 44.7 | element 2, asphere |
 | 4 | 384.362 | 3.992 | 1.63636 / 35.4 | element 3 |
 | 5 | 41.6885 | 30.851 | air |  |
 | 6 | -37.8277 | 2.326 | 1.80518 / 25.4 | element 4 |
@@ -56,6 +58,10 @@ with a half field of 23 degrees.
 | 14 | -1221.648 | 71.2713 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | -1.172337E-07 | 6.303928E-11 | -6.621355E-14 | 2.08995E-17 |
 
 ## Expected results
 

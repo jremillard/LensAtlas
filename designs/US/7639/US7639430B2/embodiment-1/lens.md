@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 16.48 to 33.95 mm, f/7.46
+# Zoom lens, 16 elements, 16.48 to 33.95 mm, f/2.9
 
 - lens: US7639430B2/embodiment-1
 - source: US7639430B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 16.48 to 33.95
-- f_number: 7.46
+- f_number: 2.9
 - half_field_deg: 52.7 to 32.5
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
 the same". It has 16 elements and 3 aspheric surfaces. The focal length is 16.48 to 33.95 mm at
-f/7.46, with a half field of 52.7 to 32.5 degrees. The table gives 3 positions.
+f/2.9, with a half field of 52.7 to 32.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ f/7.46, with a half field of 52.7 to 32.5 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d22 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16.48 | 7.463068 | 52.7 | 24.19 | 0.8 | 11.03 | 39.7908 |
-| 2 | 25.6 | 7.463068 | not given | 8.31 | 7.19 | 4.63 | 49.9044 |
-| 3 | 33.95 | 7.463068 | 32.5 | 1.82 | 11.63 | 0.2 | 60.023 |
+| 1 | 16.48 | 2.9 | 52.7 | 24.19 | 0.8 | 11.03 | 39.7908 |
+| 2 | 25.6 | 2.9 | not given | 8.31 | 7.19 | 4.63 | 49.9044 |
+| 3 | 33.95 | 2.9 | 32.5 | 1.82 | 11.63 | 0.2 | 60.023 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

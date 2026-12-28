@@ -79,3 +79,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d2 = 43.0605, 24.2389, 5.4172; d15 = 4.4407, 23.2623, 42.084.

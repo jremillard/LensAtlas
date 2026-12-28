@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 6.3
-- half_field_deg: 3
+- half_field_deg: 3.08
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Olympus Optical Company Limited from the patent "TELEPHOTO LENS SYSTEM HAVING
 SMALL OVERALL LENGTH". It has 5 elements with spherical surfaces only. The focal length is 1 mm at
-f/6.3, with a half field of 3 degrees.
+f/6.3, with a half field of 3.08 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ f/6.3, with a half field of 3 degrees.
 - Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
   stop 0.2435 behind surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Half field: 3.0833 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

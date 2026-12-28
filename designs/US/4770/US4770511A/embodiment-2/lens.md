@@ -90,3 +90,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d5 = 1.266, 35.76, 11.26; d13 = 20.067, 1.686, 12.036; d19 = 17.344, 1.231, 7.881.

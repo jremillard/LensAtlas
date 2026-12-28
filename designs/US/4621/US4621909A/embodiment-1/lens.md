@@ -74,3 +74,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The text of the patent gives the stop as 7.0 in front of surface 7, that is 8.195 behind surface
   6. Use that place.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d6 = 15.195, 16.776; d11 = 0.916, 3.083.

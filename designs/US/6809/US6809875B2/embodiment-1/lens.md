@@ -5,7 +5,7 @@
 - example: Embodiment 1 in text.md
 - type: eyepiece
 - elements: 3
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -17,14 +17,16 @@
 
 ## Description
 
-An eyepiece by Olympus Corporation from the patent "Eyepiece optical system". It has 3 elements with
-spherical surfaces only. The focal length is 13.33 mm.
+An eyepiece by Olympus Corporation from the patent "Eyepiece optical system". It has 3 elements and
+3 aspheric surfaces. The focal length is 13.33 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -38,14 +40,20 @@ spherical surfaces only. The focal length is 13.33 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -8.5423 | 2.1536 | 1.58874 / 30.49 | element 1 |
+| 1 | -8.5423 | 2.1536 | 1.58874 / 30.49 | element 1, asphere |
 | 2 | -13.4846 | 0.5259 | air |  |
 | 3 | 38.485 | 3.4437 | 1.49445 / 57.66 | element 2 |
 | 4 | -7.545 | 1.5645 | air |  |
-| 5 | 203.3223 | 18.5223 | 1.49445 / 57.66 | element 3 |
-| 6 | -13.2403 | 2.1664 | air | to the image |
+| 5 | 203.3223 | 18.5223 | 1.49445 / 57.66 | element 3, asphere |
+| 6 | -13.2403 | 2.1664 | air | asphere, to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | -4.3146E-03 | 0 | 0 | 0 |
+| 5 | 0 | 1.3675E-04 | -8.6996E-06 | 0 | 0 |
+| 6 | 0 | 2.7486E-05 | 1.9162E-06 | -1.1915E-07 | 1.9133E-09 |
 
 ## Expected results
 

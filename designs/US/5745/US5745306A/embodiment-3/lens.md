@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 490 mm, f/4.08
+# Camera lens, 10 elements, 588 mm, f/4.08
 
 - lens: US5745306A/embodiment-3
 - source: US5745306A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 490
+- focal_length_mm: 588
 - f_number: 4.08
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Internal focusing telephoto lens". It has 10
-elements with spherical surfaces only. The focal length is 490 mm at f/4.08.
+elements with spherical surfaces only. The focal length is 588 mm at f/4.08.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements with spherical surfaces only. The focal length is 490 mm at f/4.08.
 - Stop: surface 20, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,19 +48,19 @@ elements with spherical surfaces only. The focal length is 490 mm at f/4.08.
 | 8 | 388.465 | 154.5 | air |  |
 | 9 | 104.65 | 5.5 | 1.804109 / 46.54 | element 4 |
 | 10 | 68.001 | 14.9 | 1.49782 / 82.52 | element 5 |
-| 11 | 7079 | 44.2811 | air |  |
+| 11 | 7079 | 33.4177 | air |  |
 | 12 | 524.96 | 2.8 | 1.787971 / 47.47 | element 6 |
 | 13 | 93.816 | 3.4 | air |  |
 | 14 | -284.159 | 5.7 | 1.805182 / 25.41 | element 7 |
 | 15 | -64.019 | 2.8 | 1.64 / 60.03 | element 8 |
-| 16 | 86.558 | 5.7105 | air |  |
+| 16 | 86.558 | 16.5738 | air |  |
 | 17 | 112.205 | 7 | 1.518601 / 69.98 | element 9 |
 | 18 | -83.713 | 3.5 | 1.80384 / 33.89 | element 10 |
 | 19 | -160.774 | 2.7 | air |  |
 | 20 | infinity | 36.5 | air | stop |
 | 21 | infinity | 2 | air |  |
 | 22 | infinity | 2 | 1.5168 / 64.1 |  |
-| 23 | infinity | 62.6719 | air | to the image |
+| 23 | infinity | 115.6862 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,7 +68,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 490 | mm | 1.96 | printed | the lens table of Embodiment 3 |
+| f | focal length |  | 588 | mm | 2.35 | printed | the lens table of Embodiment 3 |
+| bf | paraxial focus from the last surface of the table |  | 115.6862 | mm | 0.463 | printed | the lens table of Embodiment 3 |
 
 ## Printed but not compared
 
@@ -80,3 +81,5 @@ Materials are index / Abbe number.
   `US05745306-3.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d11 = 33.4177, 44.2811; d16 = 16.5738, 5.7105.

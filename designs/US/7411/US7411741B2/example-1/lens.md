@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 5.06 to 17.4 mm
+# Zoom lens, 10 elements, 5.06 to 17.4 mm, f/3.57 to 5.1
 
 - lens: US7411741B2/example-1
 - source: US7411741B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.06 to 17.4
-- f_number: not given
+- f_number: 3.57 to 5.1
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system including reflective surface
 which reflects optical path and image pickup apparatus including the system". It has 10 elements and
-7 aspheric surfaces. The focal length is 5.06 to 17.4 mm. The table gives 3 positions.
+7 aspheric surfaces. The focal length is 5.06 to 17.4 mm at f/3.57 to 5.1. The table gives 3
+positions.
 
 ## Conventions
 
@@ -33,15 +34,15 @@ which reflects optical path and image pickup apparatus including the system". It
 
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d12 | d19 | d25 |
+| position | focal length | F-number | half field (deg) | d6 | d11 | d12 | d19 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.06 | not given | not given | 0.5 | 5.96 | 8.05 | 3 | 0.4044 |
-| 2 | 9.39 | not given | not given | 3.94 | 2.51 | 5.47 | 5.26 | 0.737 |
-| 3 | 17.4 | not given | not given | 6.36 | 0.1 | 1.9 | 9.15 | 0.4197 |
+| 1 | 5.06 | 3.57 | not given | 0.5 | 5.96 | 8.05 | 3 | 3.5 |
+| 2 | 9.39 | 4.48 | not given | 3.94 | 2.51 | 5.47 | 5.26 | 3.82 |
+| 3 | 17.4 | 5.1 | not given | 6.36 | 0.1 | 1.9 | 9.15 | 3.5 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,11 +70,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | -17.807 | 0.82 | 1.92286 / 20.88 | element 9 |
 | 19 | 4.864 | d19 | air |  |
 | 20 | 9.403 | 2 | 1.497 / 81.54 | element 10, asphere |
-| 21 | -87.995 | 3.5 | air | asphere |
+| 21 | -87.995 | d21 | air | asphere |
 | 22 | infinity | 0.5 | 1.54771 / 62.84 |  |
 | 23 | infinity | 0.5 | air |  |
 | 24 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 25 | infinity | d25 | air | to the image |
+| 25 | infinity | 0.39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,8 +93,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.06 | mm | 0.0202 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.39 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 9.39 | mm | 0.0376 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.39 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 17.4 | mm | 0.0696 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.39 | mm | 0.0087 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -105,3 +109,6 @@ Materials are index / Abbe number.
   `US07411741-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.404368), `bf_2`
+  (calculated 0.417021), `bf_3` (calculated 0.419684). A number in the table or the printed value
+  may be misprinted, or it is rounded differently.

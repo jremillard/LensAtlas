@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 2.8
 - half_field_deg: 38
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
@@ -76,4 +76,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- The patent prints index and Abbe number at the e line.
 - The Zemax file is 28 times as large as the lens in the patent.

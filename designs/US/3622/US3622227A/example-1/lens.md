@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.8
-- half_field_deg: 40
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens from the patent "RETROFOCUS-TYPE WIDE-ANGLE CAMERA LENS". It has 9 elements with
-spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 40 degrees.
+spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 42 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of
 - Stop: in the space behind surface 9. The lens table prints only the whole space. The Zemax file has the
   stop 0.04167 behind surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.0 degrees.
+- Half field: 42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -48,7 +48,7 @@ spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of
 | 7 | 1.0521 | 0.1667 | 1.62004 / 36.3 | element 4 |
 | 8 | -0.7742 | 0.125 | 1.51823 / 59 | element 5 |
 | 9 | -1.4542 | 0.1042 | air |  |
-| 10 | -3.5417 | 0.2208 | 1.7847 / 11 | element 6 |
+| 10 | -3.5417 | 0.2208 | 1.7847 | element 6 |
 | 11 | 1.35 | 0.0979 | air |  |
 | 12 | -5 | 0.0417 | 1.7847 / 26.1 | element 7 |
 | 13 | 1.1729 | 0.225 | 1.62041 / 60.3 | element 8 |

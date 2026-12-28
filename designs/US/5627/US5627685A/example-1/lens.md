@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 295.4 mm
+# Camera lens, 11 elements, 295.4 mm, f/2.91
 
 - lens: US5627685A/example-1
 - source: US5627685A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 295.4
-- f_number: not given
+- f_number: 2.91
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Telephoto lens system". It has 11
-elements with spherical surfaces only. The focal length is 295.4 mm.
+elements with spherical surfaces only. The focal length is 295.4 mm at f/2.91.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 295.4 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -76,3 +76,4 @@ Materials are index / Abbe number.
   `US05627685-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent ends the table with a plane stop 3.1279 behind surface 19.

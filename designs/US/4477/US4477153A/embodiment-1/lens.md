@@ -1,15 +1,15 @@
-# Camera lens, 11 elements, 20.5 mm
+# Zoom lens, 11 elements, 20.5 to 34.5 mm
 
 - lens: US4477153A/embodiment-1
 - source: US4477153A
 - example: Embodiment 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 20.5
+- focal_length_mm: 20.5 to 34.5
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Ultrawide angle zoom objective". It has 11
-elements and one aspheric surface. The focal length is 20.5 mm.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Ultrawide angle zoom objective". It has 11
+elements and one aspheric surface. The focal length is 20.5 to 34.5 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,6 +37,14 @@ elements and one aspheric surface. The focal length is 20.5 mm.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
+| position | focal length | F-number | half field (deg) | d8 | d22 |
+|---|---|---|---|---|---|
+| 1 | 20.5 | not given | not given | 25.31 | 36.4188 |
+| 2 | 27 | not given | not given | 11.19 | 43.3142 |
+| 3 | 34.5 | not given | not given | 1.51 | 51.2696 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
@@ -48,7 +56,7 @@ elements and one aspheric surface. The focal length is 20.5 mm.
 | 5 | -81.11 | 1.94 | 1.7725 / 49.6 | element 3 |
 | 6 | 33.06 | 5.9 | air |  |
 | 7 | 41.42 | 3.55 | 1.80518 / 25.4 | element 4 |
-| 8 | 234.15 | 25.31 | air |  |
+| 8 | 234.15 | d8 | air |  |
 | 9 | 44.81 | 5.85 | 1.7725 / 49.6 | element 5 |
 | 10 | -398.69 | 2 | air |  |
 | 11 | 56.82 | 5.85 | 1.8061 / 40.9 | element 6 |
@@ -62,7 +70,7 @@ elements and one aspheric surface. The focal length is 20.5 mm.
 | 19 | -314.71 | 2.81 | 1.497 / 81.6 | element 10 |
 | 20 | -26.03 | 0.1 | air |  |
 | 21 | 187.39 | 2.85 | 1.48749 / 70.1 | element 11 |
-| 22 | -47.9 | 36.4188 | air | to the image |
+| 22 | -47.9 | d22 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,7 +82,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 20.5 | mm | 0.082 | printed | the lens table of Embodiment 1 |
+| f_1 | focal length | position 1 | 20.5 | mm | 0.082 | printed | the lens table of Embodiment 1 |
+| f_2 | focal length | position 2 | 27 | mm | 0.108 | printed | the lens table of Embodiment 1 |
+| f_3 | focal length | position 3 | 34.5 | mm | 0.138 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 

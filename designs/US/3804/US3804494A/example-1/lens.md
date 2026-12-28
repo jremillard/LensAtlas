@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 5
-- half_field_deg: 6
+- half_field_deg: 6.08
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Olympus Optical Company Limited from the patent "TELEPHOTO LENS SYSTEMS HAVING
 SMALL TELEPHOTO RATIO". It has 6 elements with spherical surfaces only. The focal length is 100 mm
-at f/5, with a half field of 6 degrees.
+at f/5, with a half field of 6.08 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ at f/5, with a half field of 6 degrees.
 - Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
   stop 9.315 behind surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.0 degrees.
+- Half field: 6.0833 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

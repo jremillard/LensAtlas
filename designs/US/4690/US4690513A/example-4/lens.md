@@ -1,4 +1,4 @@
-# Camera lens, 16 elements, 36 mm, f/3.5
+# Camera lens, 16 elements, 36.3 mm, f/3.5
 
 - lens: US4690513A/example-4
 - source: US4690513A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 36
+- focal_length_mm: 36.3
 - f_number: 3.5
 - half_field_deg: 31
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Wide angle high range zoom lens". It has 16
-elements and one aspheric surface. The focal length is 36 mm at f/3.5, with a half field of 31
+elements and one aspheric surface. The focal length is 36.3 mm at f/3.5, with a half field of 31
 degrees.
 
 ## Conventions
@@ -32,10 +32,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 13. The lens table prints only the whole space. The Zemax file has the
-  stop 22 behind surface 13.
+- Stop: surface 26.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 31.0 degrees.
+- Half field: 31 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,7 +66,7 @@ degrees.
 | 23 | 24.14 | 3.5 | 1.58267 / 46.4 | element 13 |
 | 24 | -70.61 | 1 | 1.84666 / 23.9 | element 14 |
 | 25 | -91.52 | 0.28 | air | asphere |
-| 26 | infinity | 3.97 | air |  |
+| 26 | infinity | 3.97 | air | stop |
 | 27 | -31.42 | 1.2 | 1.762 / 40.1 | element 15 |
 | 28 | -660.35 | 4.5 | 1.48749 / 70.1 | element 16 |
 | 29 | -24.34 | 42.1249 | air | to the image |
@@ -82,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 36 | mm | 0.144 | printed | the lens table of Example 4 |
+| f | focal length |  | 36.3 | mm | 0.145 | printed | the lens table of Example 4 |
 
 ## Printed but not compared
 
@@ -95,3 +94,7 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 36.02). A number in
+  the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

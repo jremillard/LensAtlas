@@ -86,4 +86,6 @@ Materials are index / Abbe number.
   `US08411369-2.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d8 = 4.75, 5.61538, 7.22576; d13 = 1, 10.95186, 21.03119.
 - The site has the same lens a second time: `US08411369-2.ZMX`.

@@ -12,7 +12,7 @@
 - focal_length_mm: 100
 - f_number: not given
 - half_field_deg: 17.19
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ half field of 17.19 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
@@ -71,3 +71,5 @@ Materials are index / Abbe number.
   `US06366412-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent prints the index at the e line and the Abbe number at the d line. The text says f = 101
+  mm in one place and 100 mm in another.

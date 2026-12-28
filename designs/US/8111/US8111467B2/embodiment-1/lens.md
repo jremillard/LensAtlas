@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 4.62 to 13.46 mm, f/3.47 to 4.66
+# Zoom lens, 8 elements, 4.65 to 13.52 mm, f/3.47 to 4.66
 
 - lens: US8111467B2/embodiment-1
 - source: US8111467B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.62 to 13.46
+- focal_length_mm: 4.65 to 13.52
 - f_number: 3.47 to 4.66
 - half_field_deg: 35.64 to 12.42
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 8 elements
-and 6 aspheric surfaces. The focal length is 4.62 to 13.46 mm at f/3.47 to 4.66, with a half field
+and 6 aspheric surfaces. The focal length is 4.65 to 13.52 mm at f/3.47 to 4.66, with a half field
 of 35.64 to 12.42 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -39,9 +39,9 @@ of 35.64 to 12.42 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.62 | 3.47 | 35.64 | 0.35 | 3.871 | 5.086 | 6.483 |
-| 2 | 7.78 | 3.97 | 21.12 | 2.236 | 1.985 | 3.033 | 8.536 |
-| 3 | 13.46 | 4.66 | 12.42 | 3.87 | 0.35 | 1.021 | 10.548 |
+| 1 | 4.65 | 3.47 | 35.64 | 0.35 | 3.871 | 5.086 | 6.483 |
+| 2 | 7.81 | 3.97 | 21.12 | 2.236 | 1.985 | 3.033 | 8.536 |
+| 3 | 13.52 | 4.66 | 12.42 | 3.87 | 0.35 | 1.021 | 10.548 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,11 +85,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 4.62 | mm | 0.0185 | printed | the lens table of Embodiment 1 |
+| f_1 | focal length | position 1 | 4.65 | mm | 0.0186 | printed | the lens table of Embodiment 1 |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
-| f_2 | focal length | position 2 | 7.78 | mm | 0.0311 | printed | the lens table of Embodiment 1 |
+| f_2 | focal length | position 2 | 7.81 | mm | 0.0312 | printed | the lens table of Embodiment 1 |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
-| f_3 | focal length | position 3 | 13.46 | mm | 0.0538 | printed | the lens table of Embodiment 1 |
+| f_3 | focal length | position 3 | 13.52 | mm | 0.0541 | printed | the lens table of Embodiment 1 |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
@@ -103,6 +103,6 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 17: 1.94595 here, 1.92286 there.
-- **Doubtful values:** the table gives other values than these: `bf_2` (calculated 0.841618), `bf_3`
-  (calculated 0.817737). A number in the table or the printed value may be misprinted, or it is
-  rounded differently.
+- **Doubtful values:** the table gives other values than these: `bf_2` (calculated 0.841618), `f_3`
+  (calculated 13.432), `bf_3` (calculated 0.817737). A number in the table or the printed value may
+  be misprinted, or it is rounded differently.

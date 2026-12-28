@@ -1,4 +1,4 @@
-# Eyepiece, 4 elements, 21.66 mm
+# Eyepiece, 4 elements, 21.81 mm, f/3.63
 
 - lens: US5986816A/embodiment-1
 - source: US5986816A
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 21.66
-- f_number: not given
+- focal_length_mm: 21.81
+- f_number: 3.63
 - half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 An eyepiece by Mitsubishi Denki Kabushiki Kaisha from the patent "Eyepiece optical system and
-eyepiece image display device". It has 4 elements and 6 aspheric surfaces. The focal length is 21.66
-mm, with a half field of 28 degrees.
+eyepiece image display device". It has 4 elements and 6 aspheric surfaces. The focal length is 21.81
+mm at f/3.63, with a half field of 28 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ mm, with a half field of 28 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 21.66 | mm | 0.0866 | printed | the lens table of Embodiment 1 |
+| f | focal length |  | 21.81 | mm | 0.0872 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -77,3 +77,6 @@ Materials are index / Abbe number.
   `US05986816-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 21.6532). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- The patent also lists the eye point, a stop 10.5 in front of surface 1 with a diameter of 6 mm.

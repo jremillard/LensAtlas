@@ -95,3 +95,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The last thickness is the sum of two printed spaces, 31.791 to a diaphragm and 42 from there.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d11 = 71, 88.93; d16 = 24.66, 6.73.

@@ -89,3 +89,6 @@ Materials are index / Abbe number.
   `US08493664-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d6 = 2.50446, 6.29642, 13.4; d11 = 10.38771, 6.59575, 0.1; d12 = 21.88818, 11.54539,
+  1.64821; d17 = 3.51915, 13.86323, 23.75911.
