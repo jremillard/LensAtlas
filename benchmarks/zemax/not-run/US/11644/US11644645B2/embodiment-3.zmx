@@ -1,0 +1,329 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Wide-angle lens, 4 elements, 1.429 mm, f/2.2
+NOTE 0 US11644645B2, Embodiment 3, TABLE-US-00009
+NOTE 0 Lens data from LensAtlas, designs/US/11644/US11644645B2/embodiment-3/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 0.6495454545454545 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 3 3 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 40.18 57.4 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.4861327 1
+WAVM 2 0.5875618 1
+WAVM 3 0.6562725 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 2
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM stop in the patent
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ -0.968
+  DIAM 0.324773 0 0 0 1 ""
+SURF 2
+  COMM 1 in the patent, element 1
+  TYPE XOSPHERE
+  CURV -1.1314777098891153E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 0.41408 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.13888 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.9279 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 3.5145 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -6.4819 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 7.2107 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -4.848 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 1.8148 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -0.29005 0 0 1 0 0 ""
+  DISZ 0.403
+  GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
+  CONI 44.977
+  DIAM 1.18255 0 0 0 1 ""
+SURF 3
+  COMM 2 in the patent
+  TYPE XOSPHERE
+  CURV 2.4894199651481203E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 0.6 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.81925 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -7.0663 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 9.0283 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 97.309 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -507.78 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 1087.4 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -1117.9 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 447.91 0 0 1 0 0 ""
+  DISZ 0.664
+  CONI 17.651
+  DIAM 0.756391 0 0 0 1 ""
+SURF 4
+  COMM 3 in the patent, element 2
+  TYPE XOSPHERE
+  CURV -9.2584019998148318E-02 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.59616 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 5.1958 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -140.84 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 1661.2 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -10384 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 24710 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 49075 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -379310 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 585220 0 0 1 0 0 ""
+  DISZ 0.51
+  GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
+  CONI 93.149
+  DIAM 0.419313 0 0 0 1 ""
+SURF 5
+  COMM 4 in the patent
+  TYPE XOSPHERE
+  CURV -8.3759108803082336E-02 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -1.1651 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -2.2039 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 55.324 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -564.76 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 3296.7 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -11869 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 25852 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -31209 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 15972 0 0 1 0 0 ""
+  DISZ 0.102
+  CONI -239.41
+  DIAM 0.670246 0 0 0 1 ""
+SURF 6
+  COMM 5 in the patent, element 3
+  TYPE XOSPHERE
+  CURV 8.1234768480909825E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.24566 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.4126 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.2015 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -6.587 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 26.909 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -54.341 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 63.242 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -39.27 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 9.9555 0 0 1 0 0 ""
+  DISZ 0.915
+  GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
+  CONI -6.5256
+  DIAM 0.999739 0 0 0 1 ""
+SURF 7
+  COMM 6 in the patent
+  TYPE XOSPHERE
+  CURV -1.3774104683195594E+00 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 1.19 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -5.0444 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 17.113 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -44.094 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 77.994 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -92.523 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 70.949 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -31.892 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 6.3976 0 0 1 0 0 ""
+  DISZ 0.183
+  CONI -1.8564
+  DIAM 1.0191 0 0 0 1 ""
+SURF 8
+  COMM 7 in the patent, element 4
+  TYPE XOSPHERE
+  CURV 1.5581177937052040E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 0.52193 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -4.7314 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 12.792 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -19.994 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 11.315 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 13.496 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -26.586 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 16.488 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -3.6798 0 0 1 0 0 ""
+  DISZ 0.283
+  GLAS ___BLANK 1 0 1.67 19.39 0 0 0 0 0 0
+  CONI 33.343
+  DIAM 0.979253 0 0 0 1 ""
+SURF 9
+  COMM 8 in the patent
+  TYPE XOSPHERE
+  CURV 1.2453300124533000E+00 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.79908 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.39634 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.55918 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -1.6419 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 1.9237 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -1.2585 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 0.47459 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -0.096312 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 0.0081393 0 0 1 0 0 ""
+  DISZ 0.322
+  CONI -1.1202
+  DIAM 1.2868 0 0 0 1 ""
+SURF 10
+  COMM 9 in the patent
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.21
+  GLAS ___BLANK 1 0 1.5168 64.17 0 0 0 0 0 0
+  DIAM 1.43636 0 0 0 1 ""
+SURF 11
+  COMM 10 in the patent
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.437
+  DIAM 1.52063 0 0 0 1 ""
+SURF 12
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 1.81977 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

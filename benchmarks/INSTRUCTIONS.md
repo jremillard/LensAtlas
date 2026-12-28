@@ -17,6 +17,10 @@ benchmarks/<package>/<version>/
 The path of a model is the path of its lens below `designs/`. Every version of a package has its
 own complete set of files, so old results stay valid and can be repeated.
 
+`benchmarks/zemax/not-run/` has files but no results, because nobody has run them in Zemax yet. Its
+[RUN.md](zemax/not-run/RUN.md) says how. The `lens.md` files and their sources are what counts, never the
+files of a package.
+
 ## Which lenses
 
 Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12.

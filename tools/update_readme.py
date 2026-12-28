@@ -182,7 +182,8 @@ def lens_tables(lenses):
 def versions():
     for package in sorted(p for p in BENCHMARKS.iterdir() if p.is_dir() and p.name != "__pycache__"):
         for version in sorted(p for p in package.iterdir() if p.is_dir()):
-            yield package.name, version
+            if (version / "SUMMARY.md").exists():  # a package that was not run yet has none
+                yield package.name, version
 
 
 def results(folder, lenses):

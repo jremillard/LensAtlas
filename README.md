@@ -146,7 +146,8 @@ indices. Others have too few digits or mistakes in their tables. The page of eac
   check of every lens.
 - [ADDING.md](ADDING.md): how to add a lens, by hand or many by program.
 - `benchmarks/`: a model of each lens for each package version, with its results.
-  [INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to add a package or a version.
+  [INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to add a package or a version. There are also
+  [Zemax files](benchmarks/zemax/not-run/RUN.md) of all lenses, made from `designs/` and not run yet.
 - `tools/`: checks, the search for duplicates, and the programs that find and read patents.
 
 ```
