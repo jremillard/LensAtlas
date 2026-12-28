@@ -14937,6 +14937,7 @@ US/8134/US8134787B2/embodiment-1,corrected,conic constant,"Conics printed with m
 US/8144/US8144401B2/table-1,ok,,wide position matches; last space 26 is to a cover glass of unstated thickness
 US/8159/US8159756B2/embodiment-1,corrected,conic constant; F-number; half field,Conic K=-0.78071 belongs to surface 8 (with its A4..A10); surface 7 is a sphere. Table 3 prints Fno and half angle.
 US/8164/US8164678B2/embodiment-1,corrected,spaces; stop; conic constant,"Table 1 prints the last space (filter to image) as 0.551; our file says not printed and uses 0.5601. Aperture stop is printed: thickness -0.035 to lens 1, so it lies 0.035 behind our surface 1 vertex (our file says not given). Surface 4 k printed -7.64345E-02 (ours rounded to -0.076435). All coefficients match: surface 2 A5 printed -2.79850E-02, surface 6 A10 printed -3.12314E-02."
+US/8169/US8169528B2/embodiment-1,corrected,spaces,"Table 1 prints 0.495 after the IR filter (ours 0.4926; the note that no image distance is printed is wrong). It also marks an aperture stop (ours 'not given'): a separate plane listed before lens 1 with thickness -0.126, so it lies 0.126 mm behind the vertex of our surface 1. All radii, other thicknesses, indices, Abbe numbers, conics (usual K), asphere terms, F-number 2.85 and half field 33.1 match."
 US/8179/US8179617B2/example-1,corrected,spaces; conic constant,At infinite object distance d14 = 5.98; our 5.57 is the value for distance 850. K of surface 4 is printed -0.604712 (ours rounded).
 US/8203/US8203795B2/table-1,ok,,
 US/8203/US8203795B2/table-10,ok,,
