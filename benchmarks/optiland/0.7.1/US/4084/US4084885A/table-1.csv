@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,5,0.51,printed,5.01396,0.014,pass
+bf,paraxial focus from the last surface of the table,,mm,0,0.51,printed,0.00310351,0.0031,pass
+fg1,focal length of the lens group of surfaces 13 to 14,,mm,8.387,0.0671,printed,8.38703,3.47e-05,pass
+fg2,focal length of the lens group of surfaces 10 to 12,,mm,18.394,0.147,printed,18.3948,0.000796,pass
+fg3,focal length of the lens group of surfaces 7 to 9,,mm,32.884,0.263,printed,32.8845,0.00051,pass
+fg4,focal length of the lens group of surfaces 4 to 6,,mm,83.622,0.669,printed,83.6222,0.000184,pass
+fg5,focal length of the lens group of surfaces 1 to 3,,mm,-71.481,0.572,printed,-71.4817,-0.000678,pass

@@ -1,0 +1,74 @@
+# Zoom system
+
+Text of US6853494B2 as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Abstract
+
+The invention concerns a zoom system, having various materials (glass types) and variable air spaces, for example for a surgical (stereo)microscope, constructed from four symmetrically arranged lens groups (2 through 5), each two lens groups (2, 5; 3, 4) being arranged identically and in mirror-image fashion with respect to one another. As a result of the special selection of glass types having anomalous partial dispersion, and the specific design features, a high zoom factor is achieved with a short overall length, as well as good correction of the secondary spectrum, astigmatism, and field curvature.
+
+## Background and drawings
+
+(1) CROSS REFERENCE TO RELATED APPLICATIONS
+(2) This application claims priority of the German patent application 102 49 702.8 filed Oct. 25, 2002 which is incorporated by reference herein.
+(3) FIELD OF THE INVENTION
+(4) The invention concerns a zoom system, for example for a surgical microscope.
+(5) BACKGROUND OF THE INVENTION
+(6) Zoom systems, i.e. variable magnification systems, are used today in almost every surgical microscope. One important representative thereof is the M690 (Leica brochure: Ophthalmologie [Ophthalmology] M1-602-0de-1.94-SCH, January 1994 printing).
+(7) The zoom system in this known microscope comprises an even number of optical elements. It has a four-element configuration and is constructed symmetrically. Each two lens groups are identical, and the groups are arranged in mirror-image fashion with respect to each other. The two outer lens groups are arranged immovably, the two inner groups movably. The two outer lens groups have positive refractive power, the two inner ones negative refractive power. Both focusing and a change in magnification are possible therewith.
+(8) The inventor has recognized that the systems existing today are capable of being improved in terms of chromatic aberrations, in particular those of the secondary system, and with regard to curvature of field and astigmatism. It is likewise desirable to keep the overall length short without having to sacrifice a high zoom factor.
+(9) SUMMARY OF THE INVENTION
+(10) Proceeding from this recognition, it is thus the object of the invention to improve the previously occurring chromatic aberrations, especially those of the second spectrum, in the context of apochromaticity; and to eliminate the disadvantages listed above and keep the overall length of the zoom short.
+(11) This object is achieved by the use of materials (glass types) having special optical properties as well as particular design features, such as the geometry of the boundary surfaces and of the air spaces. A zoom system of the present invention comprises a first lens group having lenses (11) and (12), a second lens group having lenses (13) and (14), a third lens group having lenses (15) and (16), and a fourth lens group having lenses (17) and (18) arranged in sequence and aligned along an optical axis, the first and fourth lens groups being mirror images of one another, the second and third lens groups being mirror images of one another, a first air gap between the first and second lens groups, a second air gap between the second and third lens groups, and a third air gap between the third and fourth lens groups, each of the second and third lens groups being movable along the optical axis thereby enabling variation of the first, second, and third air gaps, wherein the lenses (11 through 18) and air gaps have the following geometric and optical properties:
+(12)                                                                             Thickness or air gap d.sub.1 (mm) [air gaps Boundary              given at first limit, surface or   Radius   intermediate position, Medium      r.sub.1 (mm)  and second limit]   n.sub.d   .nu..sub.d S1             29.48 Lens 11                       2.0           1.72342   37.95 S2             18.62 Lens 12                       3.5           1.49700   81.63 S3           -176.25 Air Gap 1             31.65 . . . 23.18 . . . 2.00 S4           -123.57 Lens 13                       2.0           1.57956   53.87 S5             12.93 Lens 14                       3.0           1.76182   26.52 S6             19.69 Air Gap 2             14.70 . . . 2.64 . . . 15.35 S7            -19.69 Lens 15                       3.0           1.76182   26.52 S8            -12.93 Lens 16                       2.0           1.57956   53.87 S9            123.57 Air Gap 3             2.65 . . . 23.18 . . . 31.65 S10           176.25 Lens 17                       3.5           1.49700   81.63 S11           -18.62 Lens 18                       2.0           1.72342   37.95 S12           -29.48
+(13) The present invention also covers a microscope, preferably a stereomicroscope, incorporating the zoom system. The microscope includes an eyepiece, wherein the field curvature of the zoom system is preferably adapted to the field curvature of the eyepiece.
+
+## Description
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+The drawings schematically depict a zoom system according to the present invention for a surgical microscope, wherein:
+FIG. 1 is a schematic diagram of a zoom system formed in accordance with an embodiment of the present invention, wherein movable lens groups of the zoom system are shown at a first limit position;
+FIG. 2 is a schematic diagram of the zoom system shown in FIG. 1, wherein the movable lens groups are shown at an intermediate position giving 1:1 magnification, and an optical axis and light beam are also shown;
+FIG. 3 is a schematic diagram of the zoom system shown in FIG. 1, wherein movable lens groups of the zoom system are shown at a second limit position; and
+FIG. 4 is a schematic representation of a stereomicroscope incorporating the zoom system shown in FIG. 1.
+(1) DETAILED DESCRIPTION OF THE INVENTION
+(2) Reference is made to FIGS. 1-3. Light beam 6 (shown in FIG. 2 only) proceeding from a viewed specimen (not depicted) is directed, at a first lens group 2 which comprises two lenses 11 and 12 and has positive refractive power, onto a lens group 3 that comprises two lenses 13 and 14 and has negative refractive power. From lens group 3, light beam 6 is conveyed onto a lens group 4 that comprises two lenses 15 and 16, and further directed onto a lens group 5 that comprises two lenses 17 and 18. Lens groups 2, 3, 4, and 5 are embodied as cemented elements each having two individual lenses. Lens groups 2 and 5 on the one hand, and 3 and 4 on the other hand, are respectively identical to one another and arranged in mirror-image fashion. Lens groups 2 and 5 are arranged immovably; lens groups 3 and 4 are mounted movably. The axial displaceability of lens groups 3 and 4 along an optical axis 1 of the zoom system makes possible focusing onto the specimen and modification of the focal length.
+(3) Optical glass can be characterized by n.sub.d, .nu..sub.d, P.sub.g,F and P.sub.C,t, where n.sub.d designates the refractive index, ##EQU1##
+(4) the Abbe number, ##EQU2##
+(5) the relative partial dispersion for wavelengths g and F, and ##EQU3##
+(6) the relative partial dispersion for wavelengths C and t. For most glasses ("standard glasses"), the following linear equations ("standard straight lines") are approximately valid:
+(7) P.sub.n g,F =0.6438-0.001628.multidot..nu..sub.d,
+(8) P.sub.n C,t =0.5450+0.004743.multidot..nu..sub.d.
+(9) The glasses used in this invention do not obey this linear equation. The deviations of the relative partial dispersions from the standard straight lines are
+(10) .vertline.P.sub.g,F -P.sub.n g,F.vertline.&gt;0.001
+(11) and/or
+(12) .vertline.P.sub.C,t -P.sub.n C,t.vertline.&gt;0.002
+(13) The glasses used are listed in Table 1.
+(14)  TABLE 1  Material n.sub.d v.sub.d Delta P.sub.g,F Delta P.sub.C,t  A 1.72342 37.95 0.0035 0.0023  B 1.49700 81.63 0.0319 -0.1133  C 1.57956 53.87 -0.0012 -0.0053  D 1.76182 26.52 0.0150 0.0046
+(15) FIG. 4 depicts a two-channel stereomicroscope 20 comprising an eyepiece 22 and a zoom system 24 configured as described above. As a result of the special choice of materials, and the geometries of the boundary surfaces (S1 through S12) and air or gas spaces (air gaps) (AG1 through AG3) described in Table 2 below, chromatic aberrations (especially those of the secondary spectrum) are reduced, and an improvement in the context of apochromaticity, as well as a reduction in astigmatism and flatness, are achieved. The field curvature of the new zoom system 24 according to the present invention thus corresponds approximately to the field curvature of the eyepiece 22.
+(16) TABLE 2  Boundary Thickness or  surface or Radius air space  Medium r.sub.i (mm) d.sub.i (mm) Material n.sub.d .nu..sub.d  S1 29.48  Lens 11 2.0 A 1.72342 37.95  S2 18.62  Lens 12 3.5 B 1.49700 81.63  S3 -176.25  Air Gap 1 31.65 . . . 23.18 . . . 2.00 Air  S4 -123.57  Lens 13 2.0 C 1.57956 53.87  S5 12.93  Lens 14 3.0 D 1.76182 26.52  S6 19.69  Air Gap 2 14.70 . . . 2.64 . . . 15.35 Air  S7 -19.69  Lens 15 3.0 D 1.76182 26.52  S8 -12.93  Lens 16 2.0 C 1.57956 53.87  S9 123.57  Air Gap 3 2.65 . . . 23.18 . . . 31.65 Air  S10 176.25  Lens 17 3.5 B 1.49700 81.63  S11 -18.62  Lens 18 2.0 A 1.72342 37.95  S12 -29.48
+(17) In contrast to conventional systems, the design features and special selection of the glass types for the lenses of the zoom system according to the present invention result in a short overall length of 70 mm, despite the very high zoom factor of 6X. Selection of adjacent glass types and correspondingly corrected air spaces makes possible, with fundamentally the same configuration, zoom factors between 5X and 8X with overall lengths between approximately 60 mm and approximately 100 mm.
+(18) The symmetrical arrangement of each two identical lens groups makes possible, as is known per se, a small number of different lens groups and individual lenses. This is true in particular for a stereomicroscope, in which the number of lens groups is doubled because two optical channels are used parallel to one another.
+(19) The zoom system described above can be utilized both in a stereomicroscope having one main objective and two partial beam paths, and in single-channel or stereoscopic single-channel microscope systems. The lens diameter of the zoom system can preferably correspond to the lens diameter of the main objective.
+(20) Parts List 1 Optical axis of zoom system 2 Lens group 1 3 Lens group 2 4 Lens group 3 5 Lens group 4 6 Light beam 11 Lens (material A) 12 Lens (material B) 13 Lens (material C) 14 Lens (material D) 15 Lens (material D) 16 Lens (material C) 17 Lens (material B) 18 Lens (material A) 20 Microsope 22 Eyepiece 23 Zoom system
+
+## Claims
+
+1. A zoom system for a microscope, the zoom system comprising a first lens group having lenses (11) and (12), a second lens group having lenses (13) and (14), a third lens group having lenses (15) and (16), and a fourth lens group having lenses (17) and (18) arranged in sequence and aligned along an optical axis, the first and fourth lens groups being mirror images of one another, the second and third lens groups being mirror images of one another, a first air gap between the first and second lens groups, a second air gap between the second and third lens groups, and a third air gap between the third and fourth lens groups, each of the second and third lens groups being movable along the optical axis thereby enabling variation of the first, second, and third air gaps, wherein the lenses (11 through 18) and air gaps have the following geometric and optical properties:
+
+                                                                            Thickness or air gap d.sub.1 (mm) [air gaps Boundary              given at first limit, surface or   Radius   intermediate position, Medium      r.sub.1 (mm)  and second limit]   n.sub.d   .nu..sub.d S1             29.48 Lens 11                       2.0           1.72342   37.95 S2             18.62 Lens 12                       3.5           1.49700   81.63 S3           -176.25 Air Gap 1             31.65 . . . 23.18 . . . 2.00 S4           -123.57 Lens 13                       2.0           1.57956   53.87 S5             12.93 Lens 14                       3.0           1.76182   26.52 S6             19.69 Air Gap 2             14.70 . . . 2.64 . . . 15.35 S7            -19.69 Lens 15                       3.0           1.76182   26.52 S8            -12.93 Lens 16                       2.0           1.57956   53.87 S9            123.57 Air Gap 3             2.65 . . . 23.18 . . . 31.65 S10           176.25 Lens 17                       3.5           1.49700   81.63 S11           -18.62 Lens 18                       2.0           1.72342   37.95 S12          -29.48.
+2. The zoom system as defined in claim 1, wherein the lenses are formed of optical materials having deviations of the relative partial dispersions from the standard straight lines described by
+.vertline.P.sub.g,F -P.sub.n g,F.vertline.&gt;0.001
+and
+.vertline.P.sub.C,t -P.sub.n C,t.vertline.&gt;0.002.
+3. The zoom system as defined in claim 2, wherein lenses (11) and (18) are formed of a material (A), lenses (12) and (17) are formed of a material (B), lenses (13) and (16) are formed of a material (C), and lenses (14) and (15) are formed of a material (D), wherein materials (A), (B), (C), and (D) are described by the following table:
+
+                                                                            Delta P.sub.g,F  Delta P.sub.C,t (deviations of the (deviations of the relative partial relative partial Material  n.sub.d   v.sub.d   dispersions)     dispersions) A      1.72342   37.95         0.0035           0.0023 B      1.49700   81.63         0.0319          -0.1133 C      1.57956   53.87        -0.0012          -0.0053 D      1.76182   26.52         0.0150        0.0046.
+4. The zoom system as defined in claim 1, wherein the lenses are fabricated of materials chosen for a correction of the secondary spectrum.
+5. The zoom system as defined in claim 1, wherein the lenses are fabricated of materials chosen for a correction of astigmatism.
+6. The zoom system as defined in claim 1, wherein the lenses are fabricated of materials chosen for a correction of field curvature.
+7. A microscope having a zoom system as defined in claim 1 and an eyepiece.
+8. The microscope as defined in claim 7, wherein the field curvature of the zoom system is adapted to the field curvature of the eyepiece.
+9. The microscope as defined in claim 8, wherein the microscope is a stereomicroscope.
+10. The microscope as defined in claim 9, wherein the stereomicroscope is a two-channel stereomicroscope.

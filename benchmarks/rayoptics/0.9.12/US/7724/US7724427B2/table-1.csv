@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,angular magnification: diameter of the entering beam divided by that of the leaving beam,position 1,,4,0.051,printed,3.9379,-0.0621,fail
+m_2,angular magnification: diameter of the entering beam divided by that of the leaving beam,position 2,,1,0.051,printed,0.985086,-0.0149,pass
+m_3,angular magnification: diameter of the entering beam divided by that of the leaving beam,position 3,,0.32,0.0051,printed,0.316338,-0.00366,pass

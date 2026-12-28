@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,"magnification, absolute value, object at the given distance",,,1,0.005,printed,0.999716,-0.000284,pass
+image,distance from the last surface of the table to the paraxial image,,mm,77.136,0.309,printed,77.2091,0.0731,pass
+fg1,focal length of the lens group of surfaces 1 to 3,,mm,100,0.8,printed,100.025,0.025,pass
+fg2,focal length of the lens group of surfaces 4 to 9,,mm,100,0.8,printed,99.9963,-0.00366,pass

@@ -1,0 +1,85 @@
+# Microscope objective, 10 elements, 9 mm, NA 0.8
+
+- lens: US10948704B2/embodiment-2
+- source: US10948704B2
+- example: Embodiment 2
+- type: microscope objective
+- elements: 10
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 9
+- numerical_aperture: 0.8
+- wavelength_um: 0.5461
+- reading: program
+
+## Description
+
+A microscope objective by OLYMPUS CORPORATION from the patent "Objective for a confocal microscope".
+It has 10 elements with spherical surfaces only. The focal length is 9 mm, the numerical aperture on
+the side of the specimen 0.8. The printed magnification is 20.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the e line (546.1 nm), the Abbe number as printed.
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign. The remarks have the surface numbers of the patent.
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 14.4.
+- Field: not read here.
+- Specimen: at the last surface, where the paraxial focus is.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 11.4968 | 3.049 | 1.74341 / 32.26 | element 1, patent surface 18 |
+| 2 | 20.9997 | 0.731 | air | patent surface 17 |
+| 3 | 10.7265 | 2.646 | 1.74435 / 52.64 | element 2, patent surface 16 |
+| 4 | 6.3912 | 5 | air | patent surface 15 |
+| 5 | -8.2723 | 1.5 | 1.64132 / 42.41 | element 3, patent surface 14 |
+| 6 | 18.5 | 4.943 | 1.43986 / 94.66 | element 4, patent surface 13 |
+| 7 | -10.8229 | 0.497 | air | patent surface 12 |
+| 8 | 15.1109 | 5.289 | 1.43986 / 94.66 | element 5, patent surface 11 |
+| 9 | -12.5928 | 1.5 | 1.64132 / 42.41 | element 6, patent surface 10 |
+| 10 | 13.3079 | 7.051 | 1.43986 / 94.66 | element 7, patent surface 9 |
+| 11 | -18.2379 | 2.218 | air | patent surface 8 |
+| 12 | 18.1688 | 3.701 | 1.43986 / 94.66 | element 8, patent surface 7 |
+| 13 | -30.0778 | 0.296 | air | patent surface 6 |
+| 14 | 7.3726 | 3.921 | 1.43986 / 94.66 | element 9, patent surface 5 |
+| 15 | 8.3753 | 0.278 | air | patent surface 4 |
+| 16 | 5.5638 | 5.316 | 1.77621 / 49.6 | element 10, patent surface 3 |
+| 17 | 4.0367 | 1.22 | air | patent surface 2 |
+| 18 | infinity | 0.17 | 1.52626 / 54.41 | patent surface 1 |
+| 19 | infinity | 0 | air | patent surface 0, to the specimen |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 9 | mm | 0.036 | printed | table or the text next to it |
+| fg1 | focal length of lens group 1 of the patent, surfaces 5 to 17 |  | 5.805 | mm | 0.0464 | printed | text or table, f1 or fG1 |
+| fg2 | focal length of lens group 2 of the patent, surfaces 1 to 4 |  | 109.708 | mm | 0.878 | printed | text or table, f2 or fG2 |
+
+## Printed but not compared
+
+- Magnification 20: not a property of the lens alone, because it depends on the tube length or tube
+  lens, or on the cover glass and the immersion.
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program. The lens was only taken if the printed focal length follows from
+  it, within 0.6 %.
+- A separate ray trace of the table at numerical aperture 0.8 gives an RMS wavefront error of 0.012
+  waves on the axis, at the best focus. This is a check of the reading, not a printed value.

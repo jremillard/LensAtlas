@@ -1,0 +1,31 @@
+# Ten power microscope objective
+
+Text of US3876291A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Abstract
+
+A three component microscope objective having a numerical aperture of substantially 0.25 and a magnification of substantially 10X is provided by a three element system. The microscope objective provides correction for the usual chromatic image aberrations as well as spherical aberration, coma, and astigmatism while having a substantially flat image field.
+
+## Description
+
+THE DRAWING
+The drawing is an optical diagram of a microscope objective according to the present invention.
+(1) THE INVENTION
+(2) This invention relates to improvements in a microscope objective, and in particular to a microscope objective with a numerical aperture of substantially 0.25 and a magnification of substantially 10X. It is the object of this invention to provide such a microscope objective which is well corrected for the usual chromatic image aberrations as well as spherical aberration, coma, and astigmatism, while having a substantially flat image field when used with a telescope objective as described in U.S. Pat. No. 3,355,234 and a typical 10X eyepiece.
+(3) FIG. 1 is an optical diagram of the preferred form of the present invention wherein the numeral X designates the objective in general, and numerals I, II, and III designate the three optically aligned components of said objective. The foremost component, component I, is a concavo-convex positive lens followed by a double convex positive lens, component II. Rearmost is a double convex positive doublet, component III.
+(4) The lens parameters are as follows: The successive radii are designated R1-R7, where a minus sign indicates radii on centers of curvature lying on the object side of their vertices. The axial thicknesses of successive lenses are designated T1-T4. The axial spaces from the object plane O are designated S1-S3. The refractive indices of the glasses in successive lens element are designated ND1-ND4, and the Abbe Numbers of the successive glasses are designated .gamma.1 - .gamma.4. The index of refraction and Abbe Numbers are absolute values.
+(5) __________________________________________________________________________  Refractive  Abbe  Radius Thickness  Space Index Number  R T S ND .gamma.  __________________________________________________________________________  S.sub.1 =.3384F  R.sub.1 = - .4275F  I T.sub.1 =.2738F  ND.sub.1 =1.78833  .gamma..sub.1 =50.47  R.sub.2 = - .5552F  S.sub.2 =.2149F  R.sub.3 = 2.7523F  II T.sub.2 =.1643F  ND.sub.2 =1.78833  .gamma..sub.2 =50.47  R.sub.4 = -2.0071F  S.sub.3 =.5911F  R.sub.5 = 2.9644F  T.sub.3 =.1095F  ND.sub.3 =1.78446  .gamma..sub.3 =25.75  III R.sub.6 = 0.7934F  T.sub.4 =.1916F  ND.sub.4 =1.51673  .gamma..sub.4 =64.11  R.sub.7 = -1.5729F  __________________________________________________________________________
+(6) A preferred embodiment of the invention having a focal length F equal to 18.264 is set forth in the following table.
+(7) __________________________________________________________________________  Refractive  Abbe  Radius Thickness  Space Index Number  R T S ND .gamma.  __________________________________________________________________________  S.sub.1 =6.180  R.sub.1 = - 7.807  T.sub.1 =5.000  ND.sub.1 =1.78833  .gamma..sub.1 =50.47  R.sub.2 = -10.140  S.sub.2 =3.925  R.sub.3 = 50.269  T.sub.2 =3.000  ND.sub.2 =1.78833  .gamma..sub.2 =50.47  R.sub.4 = -36.657  S.sub.3 =10.796  R.sub.5 = 54.142  T.sub.3 =2.000  ND.sub.3 =1.78446  .gamma..sub.3 =25.75  R.sub.6 = 14.490  T.sub.4 =3.500  ND.sub.4 =1.51673  .gamma..sub.4 =67.11  R.sub.7 = -28.72  __________________________________________________________________________
+(8) It will be apparent that the foregoing is variable depending on the value of F. Other forms are thus possible and changes may be made in the values of the constructional data based on the relationships with the above charts, without departing from the spirit of this invention.
+
+## Claims
+
+1. A three component microscope objective comprising a concavo-convex positive lens as the first element, a double convex positive lens as the second component and a double convex positive doublet as the third component, wherein the parameters of radii (R), lens thicknesses (T), axial spaces along lens elements and objective plane (S), refractive indices (ND), and abbe numbers (.gamma.), are determined by the following relationship
+                             Refractive Abbe Radius     Thickness Space   Index    Number R            T        S      ND       .gamma. ______________________________________ S.sub.1 =.3384F R.sub.1 = - .4275F I    T.sub.1 =.2738F ND.sub.1 =1.78833 .gamma..sub.1 =50.47 R.sub.2 = - .5552F S.sub.2 =.2149F R.sub.3 = 2.7523F T.sub.2 =.1643F ND.sub.2 =1.78833 .gamma..sub.2 =50.47 II R.sub.4 = -2.0071F S.sub.3 =.5911F R.sub.5 = 2.9644F T.sub.3 =.1095F ND.sub.3 =1.78446 .gamma..sub.3 =25.75 III  R.sub.6 = 0.7934F T.sub.4 =.1916F ND.sub.4 =1.51673 .gamma..sub.4 =64.11 R.sub.7 = -1.5729 ______________________________________
+Wherein scalar values are given in millimeters.
+2. The microscope objective of claim 1 wherein the parameters of radii (R), lens thicknesses (T), axial spaces along lens elements and object plane (S), refractive indices (ND), and Abbe Numbers (.gamma.), being determined by the following relationship
+                             Refractive Abbe Radius  Thickness Space      Index    Number R       T         S          ND       .gamma. ______________________________________ S.sub.1 = 6.180 R.sub.1 = - 7.807 T.sub.1 =5.000       ND.sub.1 =1.78833 .gamma..sub.1 =50.47 R.sub.2 = -10.140 S.sub.2 = 3.925 R.sub.3 = 50.269 T.sub.2 =3.000       ND.sub.2 =1.78833 .gamma..sub.2 =50.47 R.sub.4 = -36.657 S.sub.3 =10.796 R.sub.5 = 54.142 T.sub.3 =2.000       ND.sub.3 =1.78446 .gamma..sub.3 =25.75 R.sub.6 = 14.490 T.sub.4 =3.500       ND.sub.4 =1.51673 .gamma..sub.4 =67.11 R.sub.7 = -28.792 ______________________________________
+wherein scalar values are given in millimeters.

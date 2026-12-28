@@ -57,6 +57,28 @@ def field_group(lens):
     return "full field 90 to 120 degrees" if field <= 60 else "full field over 120 degrees"
 
 
+MICROSCOPE = {
+    "stereo microscope objective": "stereo microscope objectives",
+    "microscope tube lens": "tube lenses",
+    "microscope zoom lens": "zoom lenses and zoom objectives",
+    "microscope zoom objective": "zoom lenses and zoom objectives",
+    "microscope system": "whole microscopes, objective with tube lens",
+}
+
+
+def microscope_group(lens):
+    """Objectives by numerical aperture, everything else by what it is."""
+    if lens["type"] not in ("microscope objective", "miniature microscope objective"):
+        return MICROSCOPE.get(lens["type"], "relay, scan and condenser lenses")
+    aperture = max(numbers(lens["numerical_aperture"]), default=0)
+    if not aperture:
+        return "objectives, NA not given"
+    if aperture >= 1:
+        return "objectives, NA 1 or more (immersion)"
+    limits = ((0.2, "below 0.2"), (0.5, "0.2 to 0.5"), (0.8, "0.5 to 0.8"), (1, "0.8 to 1"))
+    return "objectives, NA " + next(name for limit, name in limits if aperture < limit)
+
+
 # Types in the header of lens.md, how the README calls them, and how large groups are divided.
 USES = [
     ("Phone and other miniature cameras", ["miniature camera lens"], element_group),
@@ -66,7 +88,8 @@ USES = [
     ("Telephoto and other narrow fields", ["telephoto lens"], speed_group),
     ("Infrared", ["infrared lens"], None),
     ("Microscopes and stereo microscopes",
-     ["microscope objective", "stereo microscope objective", "miniature microscope objective"], None),
+     ["microscope objective", "miniature microscope objective", "microscope relay lens",
+      "microscope scan lens", "microscope condenser", *MICROSCOPE], microscope_group),
     ("Endoscopes", ["endoscope objective"], None),
     ("Telescopes", ["telescope, mirrors", "telescope, mirrors and lenses"], None),
     ("Freeform off-axis cameras", ["off-axis camera, mirrors"], None),
@@ -118,7 +141,9 @@ def lens_tables(lenses):
             parts = {}
             for x in group:
                 parts.setdefault(divide(x), []).append(x)
-            order = {"up to 3x": 0, "3x to 6x": 1, "6x to 12x": 2, "over 12x": 3, "slower than f/4": "f/5"}
+            order = {"up to 3x": 0, "3x to 6x": 1, "6x to 12x": 2, "over 12x": 3, "slower than f/4": "f/5",
+                     "objectives, NA below 0.2": "a", "objectives, NA 1 or more (immersion)": "objectives, NA 0.9",
+                     "relay, scan and condenser lenses": "z"}  # fmt: skip
             for part in sorted(parts, key=lambda p: str(order.get(p, p))):
                 lines.append(lens_row(f"&emsp;{part}", parts[part]))
     if left:

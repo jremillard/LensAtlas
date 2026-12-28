@@ -1,0 +1,68 @@
+# Microscope relay lens, 4 elements, 24.994 mm
+
+- lens: US6496308B2/embodiment-2
+- source: US6496308B2
+- example: Embodiment 2
+- type: microscope relay lens
+- elements: 4
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 24.994
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A microscope relay lens by Olympus Optical Co., Ltd. from the patent "Relay optical system". It has
+4 elements with spherical surfaces only. The focal length is 24.994 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- The surfaces are in the order of the patent.
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
+- Field: not read here.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 7.1015 | air |  |
+| 2 | -19.467 | 3 | 1.84666 / 23.78 | element 1 |
+| 3 | 19.467 | 11.4 | 1.58913 / 61.14 | element 2 |
+| 4 | -24.763 | 1 | air |  |
+| 5 | 68.589 | 6 | 1.48749 / 70.23 | element 3 |
+| 6 | -36.368 | 1 | air |  |
+| 7 | 36.368 | 6 | 1.48749 / 70.23 | element 4 |
+| 8 | -68.589 | 35.587 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 24.994 | mm | 0.1 | printed | table or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 35.587 | mm | 0.142 | printed | printed distance to the image |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The lens takes the intermediate image of the microscope and makes parallel light of it or forms it
+  again. The last distance goes to the exit pupil in the patent. It is also the paraxial focus for
+  parallel light from the other side, which is how the lens is traced here.
+- The table was read by a program. The lens was only taken if the printed focal length follows from
+  it, within 0.6 %.

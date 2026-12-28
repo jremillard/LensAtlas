@@ -1,0 +1,70 @@
+# Stereo microscope objective, 6 elements, 100 mm
+
+- lens: US4640586A/embodiment-4
+- source: US4640586A
+- example: Embodiment 4
+- type: stereo microscope objective
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 100
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A stereo microscope objective by Olympus Optical Co., Ltd. from the patent "Objective for a
+binocular stereomicroscope". It has 6 elements with spherical surfaces only. The focal length is 100
+mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign. The remarks have the surface numbers of the patent.
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
+- Field: not read here.
+- Specimen at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 65.334 | 5.8 | 1.48749 / 70.1 | element 1, patent surface 10 |
+| 2 | infinity | 7.5 | air | patent surface 9 |
+| 3 | -34.613 | 4 | 1.6765 / 37.5 | element 2, patent surface 8 |
+| 4 | -68.687 | 5.4 | 1.70154 / 41.2 | element 3, patent surface 7 |
+| 5 | -38.671 | 0.2 | air | patent surface 6 |
+| 6 | 174.187 | 5.5 | 1.497 / 81.6 | element 4, patent surface 5 |
+| 7 | -111.014 | 4 | 1.6445 / 40.8 | element 5, patent surface 4 |
+| 8 | 51.7 | 1.4 | air | patent surface 3 |
+| 9 | 66.704 | 8.2 | 1.63854 / 55.4 | element 6, patent surface 2 |
+| 10 | -136.314 | 89.026 | air | patent surface 1, to the specimen |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 100 | mm | 0.4 | printed | line after the table: f = 100 |
+| bf | paraxial focus from the last surface of the table |  | 89.026 | mm | 0.356 | printed | printed distance to the object plane |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program. The lens was only taken if the printed focal length follows from
+  it, within 0.6 %.

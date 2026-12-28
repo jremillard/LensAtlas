@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,24.188,0.0968,printed,24.2291,0.0411,pass
+fg1,focal length of the lens group of surfaces 1 to 3,,mm,-35.794,0.286,printed,-35.8473,-0.0533,pass
+fg2,focal length of the lens group of surfaces 4 to 11,,mm,26.949,0.216,printed,27.0091,0.0601,pass
+fg3,focal length of the lens group of surfaces 4 to 6,,mm,81.474,0.652,printed,82.0309,0.557,pass
+fg4,focal length of the lens group of surfaces 7 to 9,,mm,121.079,0.969,printed,116.091,-4.99,fail
+fg5,focal length of the lens group of surfaces 10 to 11,,mm,51.385,0.411,printed,52.2535,0.869,fail

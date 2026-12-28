@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_1,distance from the last surface of the table to the paraxial image,position 1,mm,44.957,0.18,printed,44.9868,0.0298,pass
+image_2,distance from the last surface of the table to the paraxial image,position 2,mm,68.219,0.273,printed,68.3285,0.11,pass
+image_3,distance from the last surface of the table to the paraxial image,position 3,mm,83.136,0.333,printed,83.2902,0.154,pass
+image_4,distance from the last surface of the table to the paraxial image,position 4,mm,92.766,0.371,printed,92.9391,0.173,pass
+image_5,distance from the last surface of the table to the paraxial image,position 5,mm,100.447,0.402,printed,100.633,0.186,pass
+image_6,distance from the last surface of the table to the paraxial image,position 6,mm,107.135,0.429,printed,107.338,0.203,pass
+image_7,distance from the last surface of the table to the paraxial image,position 7,mm,113.191,0.453,printed,113.412,0.221,pass
+image_8,distance from the last surface of the table to the paraxial image,position 8,mm,118.793,0.475,printed,119.034,0.241,pass
+image_9,distance from the last surface of the table to the paraxial image,position 9,mm,124.044,0.496,printed,124.304,0.26,pass

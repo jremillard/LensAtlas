@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,angular magnification: diameter of the entering beam divided by that of the leaving beam,position 1,,5.66,0.0226,printed,5.62339,-0.0366,fail
+m_2,angular magnification: diameter of the entering beam divided by that of the leaving beam,position 2,,0.35,0.0051,printed,0.350742,0.000742,pass
+fg1,focal length of the lens group of surfaces 1 to 5,,mm,73.06,0.584,printed,73.0629,0.00292,pass

@@ -1,0 +1,37 @@
+# Microscope objective
+
+Text of US4418988A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Abstract
+
+A four-component microscope objective has a numerical aperture of 0.66. When used with a telescope objective as described in U.S. Pat. No. 3,355,234, the objective provides a magnification of 40X and is well corrected for the usual chromatic image aberrations, spherical aberration, coma and astigmatism.
+
+## Background and drawings
+
+(1) BACKGROUND OF THE INVENTION
+(2) This invention relates to microscope objectives and more particularly to microscope objectives having a numerical aperture of substantially 0.66 and a magnification of 40X, when used with a telescope objective as described in U.S. Pat. No. 3,355,234.
+(3) Microscope objectives according to this invention are well corrected for the usual chromatic image aberrations, spherical aberration, coma and astigmatism when used with a telescope objective and have a substantially flat image field.
+(4) U.S. Pat. No. 3,437,398 issued Apr. 1969 and describes an objective shown in FIG. 6 which has four components. While the first two elements are singlets, the other two are both doublets and the power, when used with a telescope objective is 20X.
+(5) U.S. Pat. No. 3,515,463 issued June 1970 and describes a four-component having doublets as the last two components. The first lens is a concavo-convex singlet, the second and third are biconvex being a singlet and doublet, respectively. The last component is a convex-concavo doublet to provide a power of 45X.
+(6) U.S. Pat. No. 3,623,792 issued November 1971 and describes a three-component objective having a magnification of 40X and a numerical aperture of 0.65. All three components are doublets with the second and third components being biconvex.
+(7) U.S. Pat. No. 3,902,791 issued September 1975 and describes a four-component microscope objective having a magnification of 40X, when used with a telescope objective, and a numerical aperture of 0.66. All four components are concavo-convex with the third and fourth being doublets. The objective does not have a hemispherical first element and requires an air space of about 8 mm. between the third and fourth components.
+
+## Description
+
+(1) DESCRIPTION OF THE DRAWING AND INVENTION
+(2) The drawing is an optical diagram of an embodiment of the present invention.
+(3) Referring to the drawing, objective XX is shown in a view transverse to its optical axis relative to object plane O and illustrates the lens components aligned along the optical axis. The first component I of objective XX is a concavo-hemispherical positive singlet followed by second lens component II, which is a concavo-convex positive singlet. A third lens component III is also a concavo-convex positive singlet and is followed by a fourth lens component IV, which is a concavo-convex positive doublet having a biconvex second element.
+(4) The parameters of objectives according to the present invention are set forth in Table I, wherein successive axial spaces are identified as S.sub.0 to S.sub.3 and axial thicknesses of successive lens elements are identified as T.sub.1 to T.sub.5. The radii of successive lens surfaces are designated R.sub.1 to R.sub.9 with the minus sign (-) being applied to the radius of a surface whose center of curvature lies on the object side of its vertex. The refractive indices and Abbe numbers of the successive lenses are absolute values designated ND.sub.1 to ND.sub.5 and V.sub.1 to V.sub.5 successively.
+(5)  TABLE I  __________________________________________________________________________  Refractive Abbe  Radius Thickness  Spacing  Index No  Lens  (R) (T) (S) (ND) (.nu.)  __________________________________________________________________________  S.sub.0 = 0.105f  R.sub.1 = -0.473f  I T.sub.1 = 0.493f  1.78 &lt; ND.sub.1 &lt; 1.79  50 &lt; .nu..sub.1 &lt; 51  R.sub.2 = -0.595f  S.sub.1 = 0.012f  R.sub.3 = -1.782f  II T.sub.2 = 0.329f  1.78 &lt; ND.sub.2 &lt; 1.79  50 &lt; .nu..sub.2 &lt; 51  R.sub.4 = -0.897f  S.sub.2 = 0.627f  R.sub.5 = -2.199f  III T.sub.3 = 0.329f  1.615 &lt; ND.sub.3 &lt; 1.625  60 &lt; .nu..sub.3 &lt; 61  R.sub.6 = -1.239f  S.sub.3 = 0.014f  R.sub.7 = -21.960f  T.sub.4 = 0.219f  1.75 &lt; ND.sub.4 &lt; 1.76  31 &lt; .nu..sub.4 &lt; 32  IV R.sub.8 = 1.385f  T.sub.5 = 0.697f  1.49 &lt; ND.sub.5 &lt; 1.50  81 &lt; .nu..sub.5 &lt; 82  R.sub.9 = -1.797f  __________________________________________________________________________
+(6) wherein f is 3.5 to 5.5 mm.
+(7) One example of a species according to the present invention, where f=4.56 mm. is given in the following table.
+(8)  TABLE II  __________________________________________________________________________  Refractive  Abbe  Radius Thickness  Spacing  Index No  Lens  (R) (T) (S) (ND) (.nu.)  __________________________________________________________________________  S.sub.1 = 0.48  R.sub.1 = -2.157  I T.sub.1 = 2.25  ND.sub.1 = 1.786  .nu..sub.1 = 50  R.sub.2 = -2.715  S.sub.2 = 0.053  R.sub.3 = -8.127  II T.sub.2 = 1.50  ND.sub.2 = 1.786  .nu..sub.2 = 50  R.sub.4 = -4.090  S.sub.3 = 2.86  R.sub.5 = -10.030  III T.sub.3 = 1.50  ND.sub.3 = 1.620  .nu..sub.3 = 60.3  R.sub.6 = -5.650  S.sub.4 = 0.062  R.sub.7 = -100.16  T.sub.4 = 1.00  ND.sub.4 = 1.757  .nu..sub.4 = 31.8  IV R.sub.8 = 6.319  T.sub.5 = 3.175  ND.sub.5 = 1.497  .nu..sub.5 = 81.3  R.sub.9 = -8.194  __________________________________________________________________________
+
+## Claims
+
+1. A microscope objective having an NA of 0.66 consisting essentially of a concavo-hemispherical positive singlet I, a concavo-convex positive singlet II, a concavo-convex positive singlet III and a concavo-convex positive doublet IV wherein the parameters of the respective axial spacings (S.sub.0 -S.sub.3) in mm, radii (R.sub.1 -R.sub.9), in mm, with a minus sign (-) indicating a center of curvature on the object side of the lens, thickness (T.sub.1 -T.sub.5) in mm, indices of refraction (ND.sub.1 -ND.sub.5) and Abbe numbers (.upsilon..sub.1 -.upsilon..sub.5) are determined by the following table:
+______________________________________ Thick-  Spac- Refractive Abbe Radius   ness    ing   Index     No Lens (R)      (T)     (S)   (ND)      (.nu.) ______________________________________ S.sub.0 = 0.105f R.sub.1 = -0.473f I             T.sub.1 =     1.78 &lt; ND.sub.1 &lt; 50 &lt; .nu..sub.1 &lt; 51 0.493f        1.79 R.sub.2 = -0.595f S.sub.1 = 0.012f R.sub.3 = -1.782f II            T.sub.2 =     1.78 &lt; ND.sub.2 &lt; 50 &lt; .nu..sub.2 &lt; 51 0.329f        1.79 R.sub.4 = -0.897f S.sub.2 = 0.627f R.sub.5 = -2.199f III           T.sub.3 =     1.615 &lt; ND.sub.3 &lt; 60 &lt; .nu..sub. 3 &lt; 61 0.329f        1.65 R.sub.6 = -1.239f S.sub.3 = 0.014f R.sub.7 = -21.960f T.sub.4 =     1.75 &lt; ND.sub.4 &lt; 31 &lt; .nu..sub.4 &lt; 32 0.219f        1.76 IV   R.sub.8 = 1.385f T.sub.5 =     1.49 &lt; ND.sub.5 &lt; 81 &lt; .nu..sub.5 &lt; 82 0.697f        1.50 R.sub.9 = -1.797f ______________________________________
+wherein f is 3.5 to 5.5 mm.
+2. The objective of claim 1 wherein f is 4.56 mm, ND.sub.1 and ND.sub.2 are 1.786, ND.sub.3 is 1.620, ND.sub.4 is 1.757, ND.sub.5 is 1.497, .nu..sub.1 and .nu..sub.2 are 50.0 .nu..sub.3 is 60.3, .nu..sub.4 is 31.8 and .nu..sub.5 is 81.3.
