@@ -25,6 +25,7 @@ of curvature and c = 1/R.
 | Zernike | conic + sum of C Z(r / r_norm, angle) | `Z5` …, `r_norm`, `order` |
 | gradient index | the shape is one of the others, and in the glass n(r) = N0 + N1 r² + N2 r⁴ + N3 r⁶ | `gradient`, `N0`, `N1` … |
 | toroid | a curve y(z) turned around an axis beside it, so two radii | `radius` with two numbers |
+| biconic | (x²/Rx + y²/Ry) / (1 + sqrt(1 − (1+Kx)(x/Rx)² − (1+Ky)(y/Ry)²)), plus XY terms | `radius` with two values, `K`, `x^2 y^1` … |
 | anamorphic asphere | two radii and two conic constants in one root, plus AR ((1−AP) x² + (1+AP) y²)² + … | `radius` with two numbers, `Kx`, `Ky`, `AR`, `AP` … |
 | off-axis conic | a conic seen from a point beside its axis, plus XY terms | `a`, `b`, `t (deg)`, `x^2 y^1` … |
 | superconic | A z² − 2 B z + C = 0, with A, B and C from powers of x² + y² + z² | `k`, `U1`, `V1`, `U2` … |
