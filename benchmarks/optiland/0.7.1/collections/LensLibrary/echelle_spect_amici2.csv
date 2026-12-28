@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+zemax_h,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of surface 21, all fields and wavelengths",,mm,46.589315,0.466,zemax,46.5893,4.99e-07,pass

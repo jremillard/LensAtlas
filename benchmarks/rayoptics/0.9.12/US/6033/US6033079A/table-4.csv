@@ -1,0 +1,26 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,0.25,0.0051,printed,0.249998,-2.2e-06,pass
+wfe_116,rms wavefront error,116 mm object height,waves,0.014,0.004,printed,0.0106817,-0.00332,pass
+wfe_118,rms wavefront error,118 mm object height,waves,0.008,0.004,printed,0.0115384,0.00354,pass
+wfe_120,rms wavefront error,120 mm object height,waves,0.015,0.004,printed,0.0185591,0.00356,pass
+wfe_122,rms wavefront error,122 mm object height,waves,0.008,0.004,printed,0.0117671,0.00377,pass
+wfe_124,rms wavefront error,124 mm object height,waves,0.013,0.004,printed,0.011473,-0.00153,pass
+wfe_composite,"rms wavefront error, composite",,waves,0.012,0.004,printed,0.0131284,0.00113,pass
+dist_116p0,chief ray distortion,116.0 mm object height,nm,0.27,0.08,printed,0.260765,-0.00924,pass
+dist_116p8,chief ray distortion,116.8 mm object height,nm,0.23,0.08,printed,0.223187,-0.00681,pass
+dist_117p6,chief ray distortion,117.6 mm object height,nm,0.18,0.08,printed,0.170825,-0.00918,pass
+dist_118p4,chief ray distortion,118.4 mm object height,nm,0.11,0.08,printed,0.110807,0.000807,pass
+dist_119p2,chief ray distortion,119.2 mm object height,nm,0.05,0.08,printed,0.050992,0.000992,pass
+dist_120p0,chief ray distortion,120.0 mm object height,nm,0,0.08,printed,0,0,pass
+dist_120p8,chief ray distortion,120.8 mm object height,nm,-0.03,0.08,printed,-0.0327493,-0.00275,pass
+dist_121p6,chief ray distortion,121.6 mm object height,nm,-0.04,0.08,printed,-0.0369989,0.003,pass
+dist_122p4,chief ray distortion,122.4 mm object height,nm,-0.01,0.08,printed,-0.0016156,0.00838,pass
+dist_123p2,chief ray distortion,123.2 mm object height,nm,0.08,0.08,printed,0.0854504,0.00545,pass
+dist_124p0,chief ray distortion,124.0 mm object height,nm,0.23,0.08,printed,0.237206,0.00721,pass
+inc_0,chief ray incidence,"120 mm object height, at the mask",deg,4.3,0.15,printed,4.32092,0.0209,pass
+inc_1,chief ray incidence,"120 mm object height, surface 1",deg,7.9,0.15,printed,7.91299,0.013,pass
+inc_2,chief ray incidence,"120 mm object height, surface 2",deg,11.5,0.15,printed,11.5051,0.00506,pass
+inc_3,chief ray incidence,"120 mm object height, surface 3",deg,14.7,0.15,printed,14.7498,0.0498,pass
+inc_4,chief ray incidence,"120 mm object height, surface 4",deg,3.2,0.15,printed,3.15748,-0.0425,pass
+inc_5,chief ray incidence,"120 mm object height, surface 5",deg,9.2,0.15,printed,9.15879,-0.0412,pass
+inc_6,chief ray incidence,"120 mm object height, surface 6",deg,3.3,0.15,printed,3.31896,0.019,pass

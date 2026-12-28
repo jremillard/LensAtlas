@@ -1,4 +1,4 @@
-"""US12736792B2/embodiment-2: telephoto lens, 9 elements, 21.015 mm, f/2.627. RayOptics 0.9.12.
+"""US12736792B2/embodiment-2: microscope objective, 9 elements, 21.015 mm, f/2.627. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

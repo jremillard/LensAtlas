@@ -1,4 +1,4 @@
-"""US7362511B2/example-4: zoom lens, 13 elements, 120 to 360 mm, f/7.5 to 22.5. Optiland 0.7.1.
+"""US7362511B2/example-4: microscope zoom lens, 13 elements, 120 to 360 mm, f/7.5 to 22.5. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

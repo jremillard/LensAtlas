@@ -59,13 +59,20 @@ A title, then a list of `- key: value` lines.
 | wavelength_um | wavelengths |
 | reading | who took the numbers from the source: `program`, `AI` or `person`. `LensLibrary` means a Zemax file of that library |
 
-Most lenses have `reading: program`. `tools/import_patents.py` wrote those files from patent tables
-that a program had read. It accepts a table only if the printed focal length and at least one other
-printed number follow from it. No person or AI read these files one by one. Their descriptions are
-made from the data, plots are not used, and the PDF is linked but has no hash.
+Most lenses have `reading: program`. `tools/import_patents.py` read them from patent tables. It accepts
+a table only if the printed focal length and at least one other printed number follow from it.
+Afterwards a second AI compared every lens with the text of its patent and corrected about half of the files, most
+often the field, the F-number, the stop, missing aspheric terms or the image height. So a new run of the import program
+does not give the present files. No person has read them. Their descriptions are made from the data,
+plots are not used, and the PDF is linked but has no hash.
 `python tools/check_first_order.py` recalculates their focal lengths from the tables.
 
-The type of a lens that a program read follows from its numbers: `infrared lens`, `zoom lens` (focal
+`catalog/checked.csv` lists every lens with the result of the second check: `ok`, `corrected` (with what was
+wrong) or `unclear` (the source contradicts itself or could not be compared), and a remark.
+Add a line for every new lens, after someone other than the author of the file has compared it with the source.
+
+The type of a lens that a program read follows from its numbers: `infrared lens` (indices given
+for a wavelength above 0.78 um), `zoom lens` (focal
 length changes by more than 2%), `wide-angle lens` (half field of 45 degrees or more), `telephoto lens`
 (half field below 12 degrees), `miniature camera lens` (focal length below 10 mm and at least half of the
 surfaces aspheric) and `camera lens` for the rest. `tools/update_readme.py` groups the types for the
@@ -81,7 +88,9 @@ If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 3. **System**: object, stop, aperture, field, wavelengths, image plane. If the source leaves
    something out, this says so and says what to use instead.
 4. **Prescription**: tables. The first has surface, radius, thickness, material and remarks.
-   "Thickness" is the distance to the next surface.
+   "Thickness" is the distance to the next surface. If the object distance or a space changes, the
+   System section has a table with one row per position. A curved image surface is given in the System
+   section too.
 5. **Expected results**: see below.
 6. **Printed but not compared**: other numbers and plots of the source, and why they are not used.
 7. **Notes**: doubts and mistakes in the source, and choices that were made. Optional.
@@ -103,7 +112,7 @@ The tolerance is set before any package is run:
 
 | quantity | tolerance |
 |---|---|
-| focal length and back focus of the system | 0.4%, or half of the last printed digit if that is more |
+| focal length and back focus of the system | 0.4%, or half of the last printed digit if that is more (zeros at the end do not count as printed digits) |
 | focal length of a single element or group | 0.8% |
 | image height | 2% |
 | Strehl ratio | 0.015 |
@@ -115,6 +124,10 @@ Unless the row or the notes say otherwise:
 
 - Distortion compares the height of the chief ray with that of a very small field angle, scaled by the
   tangent of the angle (or by the object height), in the same image plane.
+- The half field is the angle of the chief ray in object space, also for a close object. Packages often
+  place a close object point with the paraxial entrance pupil, and then the real chief ray has another angle.
+- Materials are the index at the d line and the Abbe number, unless the Conventions name another line
+  or wavelength.
 - Distances such as the back focus are geometric: plates between lens and image count with their thickness.
 - RMS spot sizes and energy circles are about the centroid of the rays. Rays fill the pupil evenly.
 - Strehl ratio and wavefront error are for the given image plane, with piston and tilt removed.

@@ -72,3 +72,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.65 gives an RMS wavefront error of 0.039
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- **Doubtful value** `f` (calculated 0.994437): the printed radii and thicknesses have few digits.

@@ -46,7 +46,7 @@ touches the first surface.
 |---|---|---|---|---|---|
 | minus1 | -1 | 2.89086 | 0.67841 | 24.6935 | 30.17 |
 | plus1 | +1 | 2.5179 | 1.05138 | 24.0164 | 30.6 |
-| minus3 | -3 | 3.29902 | 0.30326 | 25.3922 | 29.76 |
+| minus3 | -3 | 3.26602 | 0.30326 | 25.3922 | 29.76 |
 
 ## Prescription
 
@@ -108,3 +108,5 @@ Materials are index / Abbe number.
 - Stephen Remillard goes through this patent in the video "Electronic Viewfinder Eyepiece Design: A
   Patent Study", https://www.youtube.com/watch?v=fstWuFFg4k8. It shows results for example 7 only,
   so no value here is from it.
+- The patent prints d6 = 3.29902 at -3 dioptres. It is read as 3.26602: only then is d6 + d8 the same at
+  all three positions, and the printed focal length and angle follow in every digit.

@@ -1,7 +1,7 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-f_1,focal length,position 1,mm,10,0.051,printed,,,error
-f_2,focal length,position 2,mm,13,0.052,printed,,,error
-f_3,focal length,position 3,mm,9.96,0.0398,printed,,,error
-f_4,focal length,position 4,mm,12.95,0.0518,printed,,,error
-f_5,focal length,position 5,mm,9.9,0.051,printed,,,error
-f_6,focal length,position 6,mm,12.88,0.0515,printed,,,error
+f_1,focal length,position 1,mm,10,0.051,printed,10.0013,0.00131,pass
+f_2,focal length,position 2,mm,13,0.052,printed,13.0017,0.0017,pass
+f_3,focal length,position 3,mm,9.96,0.0398,printed,9.95834,-0.00166,pass
+f_4,focal length,position 4,mm,12.95,0.0518,printed,12.9518,0.00176,pass
+f_5,focal length,position 5,mm,9.9,0.051,printed,9.89662,-0.00338,pass
+f_6,focal length,position 6,mm,12.88,0.0515,printed,12.8808,0.000776,pass

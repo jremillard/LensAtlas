@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.51,printed,96.9599,-3.04,fail
+zemax_f,"focal length, magnitude, in the image medium",with radius 60.61502424 for surface 1 and thickness 34.75113055 for surface 11,mm,92.55012,0.0926,zemax,92.5501,-1.91e-07,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",with radius 60.61502424 for surface 1 and thickness 34.75113055 for surface 11,mm,34.75113,0.0348,zemax,34.7511,-5.75e-06,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",with radius 60.61502424 for surface 1 and thickness 34.75113055 for surface 11,mm,36.416055,0.364,zemax,36.4161,1.63e-06,pass

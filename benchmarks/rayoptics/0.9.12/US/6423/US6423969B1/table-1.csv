@@ -1,3 +1,6 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-f,focal length,,mm,190.5,0.762,printed,190.273,-0.227,pass
+f,"focal length, rounded",,mm,190.5,0.762,printed,190.273,-0.227,pass
+f_table,focal length,10 um,mm,190.274,0.761,printed,190.273,-0.00102,pass
+bf,"paraxial back focus, from surface 15",10 um,mm,63.5,0.254,printed,63.5283,0.0283,pass
+ih,"paraxial image height, f tan(angle)",2.8 deg,mm,9.3015,0.186,printed,9.3059,0.0044,pass
 fno,focal length over entrance pupil diameter,,,2,0.008,printed,1.99762,-0.00238,pass

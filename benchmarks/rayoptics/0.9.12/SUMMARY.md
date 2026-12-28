@@ -4,30 +4,25 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 
 | values | pass | fail | unsupported | error |
 |---|---|---|---|---|
-| printed | 65344 | 5715 | 21 | 185 |
-| read from plots | 27 | 2 | 5 | 0 |
-| from Zemax reports | 86 | 1 | 3 | 0 |
-| all | 65457 | 5718 | 29 | 185 |
+| printed | 66873 | 5740 | 23 | 0 |
+| read from plots | 30 | 4 | 5 | 0 |
+| from Zemax reports | 239 | 7 | 10 | 0 |
+| all | 67142 | 5751 | 38 | 0 |
 
-13566 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
+14264 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
 
 | cause of the miss | values | lenses |
 |---|---|---|
-| source | 38 | 23 |
-| package | 124 | 124 |
+| source | 66 | 41 |
+| package | 156 | 137 |
 | unknown | 8 | 2 |
-| not looked at | 5733 | 3312 |
+| not looked at | 5521 | 3222 |
 
 ## Misses caused by the package
 
 | lens | id | expected | tolerance | result | reason |
 |---|---|---|---|---|---|
-| [US/10018/US10018827B2/example-5](US/10018/US10018827B2/example-5.py) | `ih` | 1 mm | 0.051 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 0.9867, which matches the patent. |
 | [US/10634/US10634875B2/example-6](US/10634/US10634875B2/example-6.py) | `ih` | 3.74 mm | 0.0748 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.75, which matches the patent. |
-| [US/10642/US10642005B2/example-10](US/10642/US10642005B2/example-10.py) | `ih` | 1.12 mm | 0.0224 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 1.119, which matches the patent. |
-| [US/10642/US10642005B2/example-12](US/10642/US10642005B2/example-12.py) | `ih` | 1.13 mm | 0.0226 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 1.133, which matches the patent. |
-| [US/10642/US10642005B2/example-13](US/10642/US10642005B2/example-13.py) | `ih` | 1.11 mm | 0.0222 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 1.118, which matches the patent. |
-| [US/10642/US10642005B2/example-14](US/10642/US10642005B2/example-14.py) | `ih` | 1.14 mm | 0.0228 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 1.137, which matches the patent. |
 | [US/10663/US10663695B2/example-11](US/10663/US10663695B2/example-11.py) | `ih` | 2.9 mm | 0.058 | 3.52686 | The chief ray gets a wrong crossing of surface 10 and lands at a wrong height without a warning. A separate ray trace that follows the ray from the axis outwards gives 2.887, which matches the patent. |
 | [US/10663/US10663695B2/example-2](US/10663/US10663695B2/example-2.py) | `ih` | 3.24 mm | 0.0648 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.251, which matches the patent. |
 | [US/10663/US10663695B2/example-3](US/10663/US10663695B2/example-3.py) | `ih` | 3.24 mm | 0.0648 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.261, which matches the patent. |
@@ -122,6 +117,10 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 | [US/12392/US12392998B2/example-8](US/12392/US12392998B2/example-8.py) | `ih` | 0.28 mm | 0.006 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 0.28, which matches the patent. |
 | [US/12411/US12411316B2/embodiment-2](US/12411/US12411316B2/embodiment-2.py) | `ih` | 4 mm | 0.08 | nan | The chief ray gets a wrong crossing of surface 12, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.992, which matches the patent. |
 | [US/12782/US12782691B2/embodiment-1](US/12782/US12782691B2/embodiment-1.py) | `ih` | 2.3 mm | 0.051 | 2.88922 | The chief ray gets a wrong crossing of surface 12 and lands at a wrong height without a warning. A separate ray trace that follows the ray from the axis outwards gives 2.29, which matches the patent. |
+| [US/7848/US7848027B2/example-1](US/7848/US7848027B2/example-1.py) | `bf` | 12.1 mm | 0.051 | 12.1538 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/7848/US7848027B2/example-2](US/7848/US7848027B2/example-2.py) | `bf` | 16.2 mm | 0.0648 | 16.4091 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/7848/US7848027B2/example-3](US/7848/US7848027B2/example-3.py) | `f` | 2 mm | 0.008 | 1.98829 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/7848/US7848027B2/example-3](US/7848/US7848027B2/example-3.py) | `bf` | 5.62 mm | 0.0225 | 5.64817 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
 | [US/7859/US7859765B2/example-10](US/7859/US7859765B2/example-10.py) | `ih_1` | 3.6 mm | 0.072 | 4.85897 | The aiming ends at another ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.601, which matches the patent. |
 | [US/7859/US7859765B2/example-11](US/7859/US7859765B2/example-11.py) | `ih_1` | 3.6 mm | 0.072 | 4.76428 | The aiming ends at another ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.601, which matches the patent. |
 | [US/7859/US7859765B2/example-12](US/7859/US7859765B2/example-12.py) | `ih_1` | 3.6 mm | 0.072 | 4.72424 | The aiming ends at another ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.599, which matches the patent. |
@@ -137,12 +136,45 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 | [US/8587/US8587876B2/example-6](US/8587/US8587876B2/example-6.py) | `ih_1` | 3.94 mm | 0.0788 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.945, which matches the patent. |
 | [US/8587/US8587876B2/example-7](US/8587/US8587876B2/example-7.py) | `ih_1` | 4.04 mm | 0.0808 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 4.032, which matches the patent. |
 | [US/8587/US8587876B2/example-8](US/8587/US8587876B2/example-8.py) | `ih_1` | 4.04 mm | 0.0808 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 4.03, which matches the patent. |
-| [US/8767/US8767307B2/table-4](US/8767/US8767307B2/table-4.py) | `ih` | 0.908 mm | 0.0182 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 0.9083, which matches the patent. |
-| [US/8767/US8767307B2/table-7](US/8767/US8767307B2/table-7.py) | `ih` | 0.949 mm | 0.019 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 0.9492, which matches the patent. |
+| [US/9030/US9030750B2/example-6](US/9030/US9030750B2/example-6.py) | `f` | 10 mm | 0.04 | 10.134 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9030/US9030750B2/example-6](US/9030/US9030750B2/example-6.py) | `bf` | 4.68 mm | 0.0187 | 4.85098 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9030/US9030750B2/example-7](US/9030/US9030750B2/example-7.py) | `f` | 10 mm | 0.04 | 10.1404 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9030/US9030750B2/example-7](US/9030/US9030750B2/example-7.py) | `bf` | 4.68 mm | 0.0187 | 4.84711 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9030/US9030750B2/table-3](US/9030/US9030750B2/table-3.py) | `bf` | 0.17 mm | 0.0051 | 0.191373 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-10](US/9134/US9134520B2/example-10.py) | `bf` | 0.17 mm | 0.0051 | 0.241197 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-10](US/9134/US9134520B2/example-10.py) | `fg2` | -2083.794 mm | 16.7 | -1227.98 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-11](US/9134/US9134520B2/example-11.py) | `f` | 9.962 mm | 0.0398 | 10.0505 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-11](US/9134/US9134520B2/example-11.py) | `bf` | 5.561 mm | 0.0222 | 5.71358 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-11](US/9134/US9134520B2/example-11.py) | `fg2` | 116.019 mm | 0.928 | 123.308 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-12](US/9134/US9134520B2/example-12.py) | `f` | 20.015 mm | 0.0801 | 20.5023 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-12](US/9134/US9134520B2/example-12.py) | `bf` | 11.6 mm | 0.051 | 12.0965 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-12](US/9134/US9134520B2/example-12.py) | `fg2` | 1200.063 mm | 9.6 | 0 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-2](US/9134/US9134520B2/example-2.py) | `f` | 3.967 mm | 0.0159 | 3.98559 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-2](US/9134/US9134520B2/example-2.py) | `fg2` | -306.768 mm | 2.45 | -260.684 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-6](US/9134/US9134520B2/example-6.py) | `f` | 10.076 mm | 0.0403 | 10.1696 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-6](US/9134/US9134520B2/example-6.py) | `bf` | 25.95 mm | 0.104 | 26.3127 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-6](US/9134/US9134520B2/example-6.py) | `fg2` | 52.842 mm | 0.423 | 54.4208 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-7](US/9134/US9134520B2/example-7.py) | `bf` | 17.83 mm | 0.0713 | 17.9525 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-7](US/9134/US9134520B2/example-7.py) | `fg2` | 51.432 mm | 0.411 | 52.6882 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-8](US/9134/US9134520B2/example-8.py) | `bf` | 8.824 mm | 0.0353 | 8.91009 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-8](US/9134/US9134520B2/example-8.py) | `fg2` | 117.192 mm | 0.938 | 129.267 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-9](US/9134/US9134520B2/example-9.py) | `f` | 4.014 mm | 0.0161 | 4.04176 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-9](US/9134/US9134520B2/example-9.py) | `bf` | 17.83 mm | 0.0713 | 18.1648 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9134/US9134520B2/example-9](US/9134/US9134520B2/example-9.py) | `fg2` | 74.682 mm | 0.597 | 83.0621 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
 | [US/9244/US9244255B2/table-1](US/9244/US9244255B2/table-1.py) | `f` | 3.64 mm | 0.0146 | 3.55997 | The focal length of RayOptics leaves out the r^2 terms of the aspheres. With them the table gives the printed value. |
 | [US/9291/US9291798B2/example-1](US/9291/US9291798B2/example-1.py) | `ih` | 7.902 mm | 0.158 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 7.934, which matches the patent. |
 | [US/9291/US9291798B2/example-11](US/9291/US9291798B2/example-11.py) | `ih` | 5.992 mm | 0.12 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 5.98, which matches the patent. |
 | [US/9304/US9304298B2/example-1](US/9304/US9304298B2/example-1.py) | `ih_1` | 3.25 mm | 0.065 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.253, which matches the patent. |
 | [US/9304/US9304298B2/example-2](US/9304/US9304298B2/example-2.py) | `ih_1` | 3.25 mm | 0.065 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.254, which matches the patent. |
+| [US/9341/US9341832B2/example-3](US/9341/US9341832B2/example-3.py) | `bf` | 2.95 mm | 0.0118 | 2.98661 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9341/US9341832B2/example-3](US/9341/US9341832B2/example-3.py) | `fg2` | 33 mm | 0.264 | 34.1223 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9341/US9341832B2/table-3](US/9341/US9341832B2/table-3.py) | `bf` | 3.38 mm | 0.0135 | 3.44893 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9341/US9341832B2/table-3](US/9341/US9341832B2/table-3.py) | `fg2` | 114.2 mm | 0.914 | 130.014 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-3](US/9366/US9366850B2/example-3.py) | `bf` | 20.5 mm | 0.082 | 20.6115 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-4](US/9366/US9366850B2/example-4.py) | `bf` | 12.18 mm | 0.0487 | 12.2287 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-5](US/9366/US9366850B2/example-5.py) | `f` | 2 mm | 0.008 | 1.99085 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-5](US/9366/US9366850B2/example-5.py) | `bf` | 12.18 mm | 0.0487 | 12.3012 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-6](US/9366/US9366850B2/example-6.py) | `f` | 10 mm | 0.04 | 10.1224 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
+| [US/9366/US9366850B2/example-6](US/9366/US9366850B2/example-6.py) | `bf` | 30.66 mm | 0.123 | 31.1805 | RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value. |
 | [US/9939/US9939610B2/embodiment-3](US/9939/US9939610B2/embodiment-3.py) | `ih` | 2.2042 mm | 0.0441 | nan | The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 2.204, which matches the patent. |
 | [collections/LensLibrary/Montero-Orille2011](collections/LensLibrary/Montero-Orille2011.py) | `zemax_ih` | 12.993855 mm | 0.13 | 15.1806 | Two faults. The object lies in glass, and the first-order analysis puts the entrance pupil at -4421 instead of -15861, too small by the cube of the index. And a grating on a curved surface has its lines equally spaced along the surface, not along the chord. With both corrected by hand the model gives 12.9940, Zemax 12.9939. |

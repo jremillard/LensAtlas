@@ -4,8 +4,8 @@
 - kind: patent
 - country: US
 - number: 2117252
-- inventor: WILLIAM LEE HORACE
-- owner: none named
+- inventor: Horace William Lee
+- owner: Kapella Limited
 - published: 1938-05-10
 - language: English
 - text: text.md, read by machine with many errors

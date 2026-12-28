@@ -1,5 +1,5 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_air,focal length in air,,mm,20,0.2,printed,20.0031,0.00308,pass
-na,NA,,,0.5,0.051,printed,0.499527,-0.000473,pass
+na,numerical aperture at the image: index of the water times the sine of the marginal ray,"0.8 um, axis",,0.5,0.051,printed,0.499527,-0.000473,pass
 zemax_f,"focal length, magnitude, in the image medium",,mm,26.70212,0.0267,zemax,26.7021,-2.07e-06,pass
 zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,2.8868535,0.0289,zemax,2.88697,0.000117,pass

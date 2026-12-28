@@ -1,9 +1,9 @@
-# Zoom lens, 12 elements, 160 to 400 mm, f/10 to 25
+# Microscope zoom lens, 12 elements, 160 to 400 mm, f/10 to 25
 
 - lens: US7362511B2/example-1
 - source: US7362511B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: zoom lens
+- type: microscope zoom lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Zoom lens system for microscope and microscope
-using the same". It has 12 elements with spherical surfaces only. The focal length is 160 to 400 mm
-at f/10 to 25. The table gives 3 positions.
+A microscope zoom lens by Nikon Corporation from the patent "Zoom lens system for microscope and
+microscope using the same". It has 12 elements with spherical surfaces only. The focal length is 160
+to 400 mm at f/10 to 25. The table gives 3 positions.
 
 ## Conventions
 

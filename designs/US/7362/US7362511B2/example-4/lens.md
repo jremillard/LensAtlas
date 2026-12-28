@@ -1,9 +1,9 @@
-# Zoom lens, 13 elements, 120 to 360 mm, f/7.5 to 22.5
+# Microscope zoom lens, 13 elements, 120 to 360 mm, f/7.5 to 22.5
 
 - lens: US7362511B2/example-4
 - source: US7362511B2
 - example: Example 4, TABLE-US-00004 in text.md
-- type: zoom lens
+- type: microscope zoom lens
 - elements: 13
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Zoom lens system for microscope and microscope
-using the same". It has 13 elements with spherical surfaces only. The focal length is 120 to 360 mm
-at f/7.5 to 22.5. The table gives 3 positions.
+A microscope zoom lens by Nikon Corporation from the patent "Zoom lens system for microscope and
+microscope using the same". It has 13 elements with spherical surfaces only. The focal length is 120
+to 360 mm at f/7.5 to 22.5. The table gives 3 positions.
 
 ## Conventions
 

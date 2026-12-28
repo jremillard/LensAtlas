@@ -115,6 +115,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
-- **Doubtful value** `f_element5` (calculated -3.06433): the focal lengths are given for the
-  reference wavelength 555 nm, the indices for the d line; this explains the 1 % on the
-  high-dispersion element.
+- **Doubtful value** `f_element5` (calculated -3.06433): the printed value fits an index
+  at about 555 nm (calculated -3.036), while the table gives the index at the d line. The text does
+  not state the wavelength.

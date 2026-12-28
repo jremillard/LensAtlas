@@ -1,4 +1,4 @@
-"""US12174359B2/table-4: camera lens, 2 elements, 195 mm. Optiland 0.7.1.
+"""US12174359B2/table-4: microscope tube lens, 2 elements, 195 mm. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

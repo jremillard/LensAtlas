@@ -33,7 +33,7 @@ of 37.75 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: 1.81 is printed, but use F/4, see the notes. No expected value depends on it.
 - Half field: 37.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -135,4 +135,4 @@ Materials are index / Abbe number.
 - The printed F-number is 1.81, but the aspheric coefficients, printed to 5 digits up to the 30th
   order, lose all accuracy beyond about 1.6 mm from the axis, so the full aperture and the outermost
   field cannot be traced; a smaller aperture is used. The patent prints K=-4.484 for both S13 and
-  S14 and the same A30 for S1 and S2; kept as printed.
+  S14; kept as printed.

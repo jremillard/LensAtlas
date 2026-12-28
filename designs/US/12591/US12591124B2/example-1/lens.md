@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 200 mm, f/5.714
+# Microscope tube lens, 6 elements, 200 mm, f/5.714
 
 - lens: US12591124B2/example-1
 - source: US12591124B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: microscope tube lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by NIKON CORPORATION from the patent "Microscope optical system, microscope device,
-and image formation lens". It has 6 elements with spherical surfaces only. The focal length is 200
-mm at f/5.71.
+A microscope tube lens by NIKON CORPORATION from the patent "Microscope optical system, microscope
+device, and image formation lens". It has 6 elements with spherical surfaces only. The focal length
+is 200 mm at f/5.71.
 
 ## Conventions
 

@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,7.277,0.0291,printed,7.27175,-0.00525,pass
+f_f1,"f/f1, f1 the first lens (surfaces 1-2)",,,0.98,0.0098,printed,0.983404,0.0034,pass
+f_fr,"f/fR, fR all lenses behind the stop",,,-0.2,0.051,printed,-0.202222,-0.00222,pass
+t4_f,thickness of the fourth lens over focal length (T4/f),,,0.11,0.0051,printed,0.114553,0.00455,pass
+f_f3,"f/f3, magnitude, f3 the third lens",,,0.34,0.0051,printed,0.337225,-0.00277,pass
+dist,distortion,image height 4.4,%,-2.5,0.1,plot,-2.61619,-0.116,fail

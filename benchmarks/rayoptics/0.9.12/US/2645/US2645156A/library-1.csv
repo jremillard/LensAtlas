@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.51,printed,100.02,0.02,pass
+bf,"paraxial back focus, object at infinity",d line,mm,82.03,0.328,printed,82.0467,0.0167,pass
+f12,focal length of the front member alone (surfaces 1 to 3),d line,mm,48.3,0.386,printed,48.283,-0.017,pass
+f3,focal length of the middle lens alone (surfaces 4 and 5),d line,mm,-32.4,0.259,printed,-32.4061,-0.00606,pass
+f45,focal length of the rear member alone (surfaces 7 to 9),d line,mm,61.2,0.49,printed,61.1879,-0.0121,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,100.019,0.1,zemax,100.02,0.000977,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,82.04568,0.082,zemax,82.0467,0.00103,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,49.41731,0.494,zemax,49.4489,0.0315,pass

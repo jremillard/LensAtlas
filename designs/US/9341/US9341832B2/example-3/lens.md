@@ -100,3 +100,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- **Doubtful value** `f` (calculated 1.33543): the printed radii and thicknesses have few digits.

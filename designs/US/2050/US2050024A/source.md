@@ -5,7 +5,7 @@
 - country: US
 - number: 2050024
 - inventor: AUGUST SONNEFELD
-- owner: none named
+- owner: the firm of Carl Zeiss, Jena
 - published: 1936-08-04
 - language: English
 - text: none, the patent office has only pictures of the pages

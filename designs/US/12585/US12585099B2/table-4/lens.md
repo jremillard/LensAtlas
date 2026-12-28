@@ -1,9 +1,9 @@
-# Telephoto lens, 12 elements, 4.739 mm, f/1.075
+# Microscope objective, 12 elements, 4.739 mm, f/1.075
 
 - lens: US12585099B2/table-4
 - source: US12585099B2
 - example: Table 4, TABLE-US-00004 in text.md
-- type: telephoto lens
+- type: microscope objective
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A telephoto lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Microscope objective lens". It
-has 12 elements with spherical surfaces only. The focal length is 4.739 mm at f/1.07, with a half
-field of 3.69 degrees.
+A microscope objective by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Microscope objective
+lens". It has 12 elements with spherical surfaces only. The focal length is 4.739 mm at f/1.07, with
+a half field of 3.69 degrees.
 
 ## Conventions
 

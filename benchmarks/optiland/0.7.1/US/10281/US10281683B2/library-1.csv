@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,4.51,0.018,printed,4.70719,0.197,fail
+f_f1,f/f1,,,0.77,0.0077,printed,0.770314,0.000314,pass
+f_f3,f/f3,,,0.67,0.0067,printed,0.665728,-0.00427,pass
+dist,distortion,image height 4.0,%,-0.8,0.1,plot,nan,nan,fail

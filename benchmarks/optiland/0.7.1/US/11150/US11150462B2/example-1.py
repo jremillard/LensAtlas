@@ -66,12 +66,11 @@ out = {}
 for number, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     lens = build(rows(*spaces), focal / f_number, angle, distance)
     out[f"f_{number}"] = value(lens.paraxial.f2())
-    if number == 1:
-        # The chief ray leaves the object at the half field angle. Optiland places the point of a
-        # near object with the paraxial entrance pupil, and the real chief ray from there has
-        # another angle. So the ray is traced with the object at infinity: at this angle only one
-        # ray meets the center of the stop.
-        lens = build(rows(*spaces), focal / f_number, angle, INF)
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, E).y))
+    # The chief ray leaves the object at the half field angle. Optiland places the point of a
+    # near object with the paraxial entrance pupil, and the real chief ray from there has
+    # another angle. So the ray is traced with the object at infinity: at this angle only one
+    # ray meets the center of the stop.
+    lens = build(rows(*spaces), focal / f_number, angle, INF)
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{number}"] = abs(value(lens.trace_generic(0, 1, 0, 0, E).y))
 print(json.dumps(out))

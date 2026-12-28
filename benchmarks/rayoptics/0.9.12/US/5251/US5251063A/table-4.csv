@@ -1,0 +1,12 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100.000,0.4,printed,100,-4.57e-05,pass
+fno,focal length over entrance pupil diameter,,,1.5,0.006,printed,1.5,-5.36e-07,pass
+strehl_9_0,Strehl ratio,"9 um, 0 deg",,0.957,0.015,printed,0.957782,0.000782,pass
+strehl_8_0,Strehl ratio,"8 um, 0 deg",,0.997,0.015,printed,0.99731,0.00031,pass
+strehl_12_0,Strehl ratio,"12 um, 0 deg",,0.997,0.015,printed,0.997392,0.000392,pass
+strehl_9_3p5,Strehl ratio,"9 um, 3.5 deg",,0.948,0.015,printed,0.949983,0.00198,pass
+strehl_8_3p5,Strehl ratio,"8 um, 3.5 deg",,0.959,0.015,printed,0.960295,0.00129,pass
+strehl_12_3p5,Strehl ratio,"12 um, 3.5 deg",,0.984,0.015,printed,0.984923,0.000923,pass
+strehl_9_5,Strehl ratio,"9 um, 5 deg",,0.928,0.015,printed,0.93059,0.00259,pass
+strehl_8_5,Strehl ratio,"8 um, 5 deg",,0.772,0.015,printed,0.777029,0.00503,pass
+strehl_12_5,Strehl ratio,"12 um, 5 deg",,0.922,0.015,printed,0.924163,0.00216,pass

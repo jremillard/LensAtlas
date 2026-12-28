@@ -11,11 +11,13 @@ US/10222/US10222594B2/embodiment-1,US/10215/US10215972B2/data-2,,left out
 US/10241/US10241303B2/embodiment-1,US/9726/US9726857B2/embodiment-1,,left out
 US/10295/US10295801B2/example-1,US/10274/US10274709B2/example-1,,left out
 US/10295/US10295802B2/example-2,US/10295/US10295802B2/example-5,air spaces differ,kept
+US/10302/US10302907B2/example-3,US/10295/US10295799B2/example-3,,left out
 US/10324/US10324278B2/example-10,US/10082/US10082650B2/example-2,aspheric terms differ,left out
 US/10324/US10324278B2/example-11,US/10082/US10082650B2/example-3,aspheric terms differ,left out
 US/10324/US10324278B2/example-6,US/10101/US10101641B2/example-6,aspheric terms differ,left out
 US/10324/US10324278B2/example-9,US/10101/US10101641B2/example-1,aspheric terms differ,left out
 US/10386/US10386605B2/embodiment-1,US/10386/US10386605B2/embodiment-3,stop or plane plates differ,kept
+US/10416/US10416421B2/data-2,US/11131/US11131829B2/example-3,,left out
 US/10429/US10429609B2/embodiment-1,US/10228/US10228534B2/example-1,,left out
 US/10429/US10429609B2/embodiment-4,US/10228/US10228534B2/example-13,,left out
 US/10429/US10429609B2/embodiment-5,US/10228/US10228534B2/example-14,,left out
@@ -56,6 +58,8 @@ US/12019/US12019210B2/embodiment-7,US/10031/US10031317B2/embodiment-7,,left out
 US/12181/US12181731B2/table-3,US/12372/US12372743B2/table-3,,left out
 US/12287/US12287457B2/example-2,US/11841/US11841486B2/example-18,,left out
 US/12287/US12287457B2/example-9,US/11841/US11841486B2/example-19,,left out
+US/12422/US12422646B2/table-2,US/11422/US11422339B2/table-2,,left out
+US/12422/US12422646B2/table-3,US/11422/US11422339B2/table-3,,left out
 US/12541/US12541088B2/table-13,US/12541/US12541088B2/table-15,plane plates or image distance differ,kept
 US/12541/US12541088B2/table-17,US/12541/US12541088B2/table-19,size differ,kept
 US/12541/US12541088B2/table-17,US/12541/US12541088B2/table-3,size differ,kept
@@ -76,6 +80,10 @@ US/7643/US7643219B2/example-3,US/7817/US7817347B2/example-2,air spaces differ,ke
 US/7643/US7643224B2/example-2,US/7724/US7724448B2/example-2,air spaces differ,kept
 US/7643/US7643224B2/example-3,US/7724/US7724448B2/example-3,air spaces differ,kept
 US/7643/US7643228B2/embodiment-11,US/7643/US7643228B2/embodiment-4,stop or plane plates differ,kept
+US/7643/US7643228B2/embodiment-18,US/7649/US7649699B2/embodiment-5,the stop is printed at another surface,left out
+US/7782/US7782539B2/table-a-glycerine,US/7782/US7782539B2/table-a-oil,one objective with three immersion liquids: three air spaces and the liquid differ,kept
+US/7782/US7782539B2/table-a-glycerine,US/7782/US7782539B2/table-a-water,one objective with three immersion liquids: three air spaces and the liquid differ,kept
+US/7782/US7782539B2/table-a-oil,US/7782/US7782539B2/table-a-water,one objective with three immersion liquids: three air spaces and the liquid differ,kept
 US/7817/US7817347B2/example-7,US/7800/US7800833B2/example-7,,left out
 US/7978/US7978420B2/embodiment-2,US/7957/US7957070B2/embodiment-6,,left out
 US/8054/US8054562B2/example-10,US/8054/US8054562B2/example-6,stop or plane plates differ,kept
@@ -150,6 +158,3 @@ US/9904/US9904040B2/example-1,US/9904/US9904040B2/example-6,stop or plane plates
 US/9958/US9958656B2/example-14,US/9958/US9958656B2/example-15,plane plates or image distance differ,kept
 US/9958/US9958656B2/example-23,US/9958/US9958656B2/example-24,air spaces differ,kept
 US/9964/US9964744B2/example-1,US/9465/US9465204B2/example-2,,left out
-US/7782/US7782539B2/table-a-glycerine,US/7782/US7782539B2/table-a-oil,one objective with three immersion liquids: three air spaces and the liquid differ,kept
-US/7782/US7782539B2/table-a-glycerine,US/7782/US7782539B2/table-a-water,one objective with three immersion liquids: three air spaces and the liquid differ,kept
-US/7782/US7782539B2/table-a-oil,US/7782/US7782539B2/table-a-water,one objective with three immersion liquids: three air spaces and the liquid differ,kept

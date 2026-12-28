@@ -1,4 +1,4 @@
-"""US7362511B2/example-3: zoom lens, 12 elements, 160 to 400 mm, f/10 to 25. RayOptics 0.9.12.
+"""US7362511B2/example-3: microscope zoom lens, 12 elements, 160 to 400 mm, f/10 to 25. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

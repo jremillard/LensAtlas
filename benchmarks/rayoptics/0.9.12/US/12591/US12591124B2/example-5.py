@@ -1,4 +1,4 @@
-"""US12591124B2/example-5: camera lens, 7 elements, 200 mm, f/5.714. RayOptics 0.9.12.
+"""US12591124B2/example-5: microscope tube lens, 7 elements, 200 mm, f/5.714. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,7.223,0.0289,printed,7.2222,-0.000803,pass
+f_f1,"f/f1, f1 the first lens (surfaces 1-2)",,,0.92,0.0092,printed,0.920658,0.000658,pass
+f_fr,"f/fR, fR all lenses behind the stop",,,-0.12,0.0051,printed,-0.115077,0.00492,pass
+t4_f,thickness of the fourth lens over focal length (T4/f),,,0.17,0.0051,printed,0.175016,0.00502,pass
+f_f3,"f/f3, magnitude, f3 the third lens",,,0.29,0.0051,printed,0.285131,-0.00487,pass
+dist,distortion,image height 4.4,%,-2.96,0.1,plot,-2.97374,-0.0137,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,7.222177,0.00722,zemax,7.2222,1.99e-05,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.5571649,0.00144,zemax,0.557177,1.21e-05,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,4.0370565,0.0404,zemax,4.03565,-0.0014,pass

@@ -60,7 +60,11 @@ surfaces that are rare here are worth the most. The README has the counts.
    [US9128273B2/example-1](designs/US/9128/US9128273B2/example-1/lens.md).
 4. Add the lens to the list at the end of `source.md`.
 5. Add or update the line in `catalog/examined.csv`.
-6. Run the checks below.
+6. Let someone else, or an AI that has not seen your work, compare the file with the source, and add the result
+   to `catalog/checked.csv`: `ok`, `corrected` or `unclear`. Do this for lenses that a program read as well.
+   The mistakes found so far were mostly the stop, field, F-number and image height, aspheric terms that
+   stand on a second line or under blank cells of a table, a conic constant given as 1 + K, and object distances.
+7. Run the checks below.
 
 ## 4. Many patents, by program
 
@@ -114,5 +118,5 @@ The one that focuses more sharply is right.
 
 ## 6. Results of the packages
 
-A new lens can have models for the packages, but does not need them.
+All present lenses have models for Optiland 0.7.1 and RayOptics 0.9.12. A new lens does not need them.
 [benchmarks/INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to write and run them.

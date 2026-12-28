@@ -1,4 +1,4 @@
-"""US12174359B2/table-4: camera lens, 2 elements, 195 mm. RayOptics 0.9.12.
+"""US12174359B2/table-4: microscope tube lens, 2 elements, 195 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

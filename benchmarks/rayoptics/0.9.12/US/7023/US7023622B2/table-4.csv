@@ -1,5 +1,5 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-magnification,magnification,,,7,0.51,printed,6.46713,-0.533,fail
+magnification,"magnification, magnitude","chief ray of a small object height, at the given image plane",,7,0.51,printed,6.9738,-0.0262,pass
 spot_0,RMS spot radius,object height 0 mm,um,1.708,0.171,printed,7.33133,5.62,fail
 spot_0p07,RMS spot radius,object height 0.07 mm,um,1.564,0.156,printed,8.38758,6.82,fail
 spot_0p1,RMS spot radius,object height 0.1 mm,um,2.023,0.202,printed,8.48268,6.46,fail

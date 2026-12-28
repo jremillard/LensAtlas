@@ -1,9 +1,9 @@
-# Camera lens, 2 elements, 195 mm
+# Microscope tube lens, 2 elements, 195 mm
 
 - lens: US12174359B2/table-4
 - source: US12174359B2
 - example: Table 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: microscope tube lens
 - elements: 2
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Carl Zeiss CMP GmbH from the patent "Apochromatic microscope objective and
+A microscope tube lens by Carl Zeiss CMP GmbH from the patent "Apochromatic microscope objective and
 microscope". It has 2 elements with spherical surfaces only. The focal length is 195 mm.
 
 ## Conventions

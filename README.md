@@ -76,8 +76,9 @@ How they were read: 13,506 by a program from patent tables, 77 from the LensLibr
 <!-- end of lenses -->
 
 [catalog/designs.csv](catalog/designs.csv) lists every lens with its main data. Start there to find one
-by type, focal length, F-number, field or owner. Most lenses were read by a program and checked by
-calculation, not by a person. The header of each file says so.
+by type, focal length, F-number, field or owner. Most lenses were read by a program, as the header
+of each file says. A second AI then compared every lens with its source and corrected half of
+them. [catalog/checked.csv](catalog/checked.csv) has the result for each one.
 
 Ten lenses to look at first, each of a different kind:
 [wide-angle eyepiece](designs/US/4286/US4286844A/table-1/lens.md),
@@ -93,7 +94,7 @@ Ten lenses to look at first, each of a different kind:
 
 ## Results
 
-A part of the lenses has a model in each package. The model calculates the numbers that the source
+Every lens has a model in each package. The model calculates the numbers that the source
 prints, and they are compared.
 
 <!-- results -->
@@ -127,7 +128,8 @@ or mistakes in the source. The page of each package names every miss and its cau
 
 - `designs/`: the lenses. [FORMAT.md](FORMAT.md) describes the files.
 - `catalog/`: the list of lenses, the list of all patents and papers that were examined, with the
-  reason if one can't be used, and the lenses that several sources share.
+  reason if one can't be used, the lenses that several sources share, and the result of the second
+  check of every lens.
 - [ADDING.md](ADDING.md): how to add a lens, by hand or many by program.
 - `benchmarks/`: a model of each lens for each package version, with its results.
   [INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to add a package or a version.

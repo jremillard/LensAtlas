@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 - The fifth and sixth lenses are a cemented doublet; the printed 0.001 space between them is closed,
   because as an air gap it totally reflects the field rays. The image row prints a further -0.003
   after the 2.453 space.
-- **Doubtful value** `f_element2` (calculated -24.8535): stated reference wavelength is 555 nm while
-  the listed indices (1.946/17.94) are used as d-line values; printed -24.636 is not met.
-- **Doubtful value** `f_element5` (calculated -8.07341): same reason; printed -7.997 is not met.
+- **Doubtful value** `f_element2` (calculated -24.8535): the patent states the reference
+  wavelength 555 nm, but the indices are those of the d line. With the printed Abbe numbers the
+  indices at 555 nm give all seven printed focal lengths of the elements within 0.005 mm.
+- **Doubtful value** `f_element5` (calculated -8.07341): same reason.

@@ -1,4 +1,4 @@
-"""US12585099B2/table-3: telephoto lens, 12 elements, 6.57 mm, f/1.119. RayOptics 0.9.12.
+"""US12585099B2/table-3: microscope objective, 12 elements, 6.57 mm, f/1.119. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

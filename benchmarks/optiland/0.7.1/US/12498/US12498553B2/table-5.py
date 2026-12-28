@@ -1,4 +1,4 @@
-"""US12498553B2/table-5: camera lens, 4 elements, 200 mm. Optiland 0.7.1.
+"""US12498553B2/table-5: microscope tube lens, 4 elements, 200 mm. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

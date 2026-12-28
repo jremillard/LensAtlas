@@ -59,12 +59,11 @@ out = {}
 for position, (f, f_number, angle, distance, *spaces) in POSITIONS.items():
     lens = build(rows(*spaces), f / f_number, angle, distance)
     out[f"f_{position}"] = lens["analysis_results"]["parax_data"].fod.efl
-    if position == 1:
-        # find_real_enp traces the chief ray that leaves the object at the half field angle.
-        # trace_base would start at a point of the near object that belongs to the paraxial entrance
-        # pupil: another angle.
-        fld = lens["optical_spec"]["fov"].fields[1]
-        _, result = find_real_enp(lens, lens["seq_model"].stop_surface, fld, E_NM)
-        ray = result.pkg.ray
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    # find_real_enp traces the chief ray that leaves the object at the half field angle.
+    # trace_base would start at a point of the near object that belongs to the paraxial entrance
+    # pupil: another angle.
+    fld = lens["optical_spec"]["fov"].fields[1]
+    _, result = find_real_enp(lens, lens["seq_model"].stop_surface, fld, E_NM)
+    ray = result.pkg.ray
+    out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

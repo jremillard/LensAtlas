@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 200 mm
+# Microscope tube lens, 4 elements, 200 mm
 
 - lens: US12498553B2/table-5
 - source: US12498553B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: microscope tube lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by NIKON CORPORATION from the patent "Microscope objective lens, microscope optical
-system, and microscope device". It has 4 elements with spherical surfaces only. The focal length is
-200 mm.
+A microscope tube lens by NIKON CORPORATION from the patent "Microscope objective lens, microscope
+optical system, and microscope device". It has 4 elements with spherical surfaces only. The focal
+length is 200 mm.
 
 ## Conventions
 

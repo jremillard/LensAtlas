@@ -101,3 +101,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful value** `ih` (calculated 4.84593): the printed height is that without distortion.
+- **Doubtful value** `f_element7` (calculated -10.0128): the patent prints it without the minus sign,
+  which the other embodiments have.

@@ -4,7 +4,8 @@
 
 It only covers centered lenses with radius, index and thickness, which are those that a program
 read. It finds mistakes in the lens files: a table that was written wrongly does not give the
-printed focal length. Exits with 1 if a focal length of a whole lens does not follow.
+printed focal length. Values that the notes name as doubtful are only counted. Exits with 1 if any other
+value does not follow.
 """
 
 import math
@@ -38,8 +39,12 @@ def focal_length(surfaces):
 
 
 def back_focus_shift(surfaces, quantity):
-    """From the last surface with power to the last surface of the table."""
-    last = max(i for i, s in enumerate(surfaces) if math.isfinite(s[0]))
+    """From the surface where the source starts to count to the last surface of the table."""
+    named = re.search(r"from surface (\d+)", quantity)
+    if named:
+        last = int(named.group(1)) - 1
+    else:
+        last = max(i for i, s in enumerate(surfaces) if math.isfinite(s[0]))
     if quantity == "paraxial focus from the last surface of the table":
         return 0.0
     in_air = "thickness / index" in quantity
@@ -60,7 +65,9 @@ def check(path):
 
         return [
             (
-                1 / (1 / number(row["radius"]) + 2 * row["A2"]) if "A2" in row else number(row["radius"]),
+                1 / (1 / number(row["radius"]) + 2 * row["A2"])
+                if "A2" in row
+                else number(row["radius"]),
                 space(row["thickness"]),
                 1.0 if row["material"] == "air" else float(row["material"].split(" / ")[0]),
             )
@@ -87,24 +94,30 @@ def check(path):
         elif row["quantity"] == "focal length":
             value = focal_length(lens)
         elif row["quantity"].startswith("paraxial focus"):
-            height, angle, _ = trace(lens)
-            value = -height / angle + back_focus_shift(lens, row["quantity"])
+            height, angle, index = trace(lens)
+            in_air = "thickness / index" in row["quantity"]
+            value = -height / angle / (index if in_air else 1.0)
+            value += back_focus_shift(lens, row["quantity"])
         else:
             continue
         good = abs(value - float(row["value"])) <= float(row["tolerance"])
+        doubtful = f"`{row['id']}`" in section(text, "Notes")
         kind = re.sub(r"\d.*|_.*", "", row["id"]) if not element else "element"
-        results.append((lens_id(path), row["id"], kind, float(row["value"]), value, good))
+        results.append((lens_id(path), row["id"], kind, float(row["value"]), value, good, doubtful))
     return results
 
 
 def main():
     with ProcessPoolExecutor() as pool:
         results = [r for part in pool.map(check, lens_files(), chunksize=100) for r in part]
-    counts = Counter((kind, good) for *_, kind, _, _, good in results)
+    counts = Counter((r[2], r[5] or ("doubtful" if r[6] else "wrong")) for r in results)
     for kind in sorted({kind for kind, _ in counts}):
-        print(f"{kind}: {counts[kind, True]} follow from the table, {counts[kind, False]} do not")
-    wrong = [r for r in results if r[2] == "f" and not r[5]]
-    for name, key, _, printed, value, _ in wrong:
+        print(
+            f"{kind}: {counts[kind, True]} follow from the table, {counts[kind, 'doubtful']} do not and "
+            f"are named in the notes, {counts[kind, 'wrong']} others do not"
+        )
+    wrong = [r for r in results if not r[5] and not r[6]]
+    for name, key, _, printed, value, *_ in wrong:
         print(f"{name} {key}: printed {printed:g}, calculated {value:g}")
     return bool(wrong)
 

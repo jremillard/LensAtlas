@@ -1,4 +1,4 @@
-"""US12736792B2/embodiment-1: telephoto lens, 9 elements, 20.014 mm, f/1.588. Optiland 0.7.1.
+"""US12736792B2/embodiment-1: microscope objective, 9 elements, 20.014 mm, f/1.588. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

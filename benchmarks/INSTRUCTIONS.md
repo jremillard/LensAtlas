@@ -21,8 +21,9 @@ own complete set of files, so old results stay valid and can be repeated.
 
 Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12.
 
-- The **core set** of 197 lenses has models written by hand by an AI: at least one lens of every
-  use, surface type and era. Start a new package or version with these.
+- The **core set** of 250 lenses has models written by hand by an AI: at least one lens of every
+  use, surface type and era, and all lenses with special surfaces or tilted parts. Start a new
+  package or version with these.
 - The other models were written by a throwaway program from the `lens.md` files. They say so at the
   top. The program was tested on the core lenses first: it gave the same results as the models
   written by hand. All of these lenses are of the same simple kind: centered, with spherical, conic
@@ -48,6 +49,12 @@ grep -rL "Written by a program" --include='*.py' benchmarks/optiland/0.7.1
 5. If the package cannot represent the lens, the file prints `UNSUPPORTED: ` and the reason, and
    nothing else.
 6. Each file stands alone. It does not import from other models.
+7. The printed half field is the angle of the chief ray. If the object is close, check that the package
+   starts the chief ray at this angle. Optiland and RayOptics place the object point with the
+   paraxial entrance pupil, so their real chief ray has another angle. The models here trace that
+   ray with the object at infinity: it is the same ray.
+8. Look at the height of the chief ray at the stop. Both packages can end at a ray that misses its
+   center, or at a second ray that also goes through it, without a warning.
 
 ## No tuning
 

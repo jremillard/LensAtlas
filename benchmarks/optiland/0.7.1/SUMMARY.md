@@ -4,19 +4,19 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 
 | values | pass | fail | unsupported | error |
 |---|---|---|---|---|
-| printed | 65019 | 6061 | 0 | 185 |
-| read from plots | 31 | 3 | 0 | 0 |
-| from Zemax reports | 90 | 0 | 0 | 0 |
-| all | 65140 | 6064 | 0 | 185 |
+| printed | 66536 | 6100 | 0 | 0 |
+| read from plots | 34 | 5 | 0 | 0 |
+| from Zemax reports | 252 | 4 | 0 | 0 |
+| all | 66822 | 6109 | 0 | 0 |
 
-13566 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
+14264 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
 
 | cause of the miss | values | lenses |
 |---|---|---|
-| source | 41 | 25 |
-| package | 275 | 273 |
+| source | 69 | 43 |
+| package | 278 | 274 |
 | unknown | 8 | 2 |
-| not looked at | 5925 | 3481 |
+| not looked at | 5754 | 3428 |
 
 ## Misses caused by the package
 
@@ -272,6 +272,9 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 | [US/9291/US9291798B2/example-6](US/9291/US9291798B2/example-6.py) | `ih` | 5.992 mm | 0.12 | nan | The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 5.999, which matches the patent. |
 | [US/9291/US9291798B2/example-7](US/9291/US9291798B2/example-7.py) | `ih` | 2.934 mm | 0.0587 | nan | The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 2.932, which matches the patent. |
 | [US/9304/US9304298B2/example-1](US/9304/US9304298B2/example-1.py) | `ih_1` | 3.25 mm | 0.065 | 4.61471 | The aiming ends at another ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.253, which matches the patent. |
+| [US/9354/US9354426B2/embodiment-1](US/9354/US9354426B2/embodiment-1.py) | `image_height_39.4` | 2.801 mm | 0.028 | nan | The chief ray gets a wrong crossing of surface 13 and is lost. A separate ray trace that takes the first crossing gives 2.8007, which matches Zemax in the video. |
+| [US/9354/US9354426B2/embodiment-1](US/9354/US9354426B2/embodiment-1.py) | `spot_rms_39.4` | 12.106 um | 0.121 | nan | The chief ray gets a wrong crossing of surface 13 and is lost. A separate ray trace that takes the first crossing gives 12.12, which matches Zemax in the video. |
+| [US/9354/US9354426B2/embodiment-1](US/9354/US9354426B2/embodiment-1.py) | `spot_max_39.4` | 45.023 um | 0.45 | nan | The chief ray gets a wrong crossing of surface 13 and is lost. A separate ray trace that takes the first crossing gives 45.03, which matches Zemax in the video. |
 | [US/9417/US9417432B2/example-2](US/9417/US9417432B2/example-2.py) | `ih` | 3.936 mm | 0.0787 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.918, which matches the patent. |
 | [US/9494/US9494773B2/embodiment-1](US/9494/US9494773B2/embodiment-1.py) | `ih` | 2.791 mm | 0.0558 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 2.783, which matches the patent. |
 | [US/9494/US9494773B2/embodiment-3](US/9494/US9494773B2/embodiment-3.py) | `ih` | 2.791 mm | 0.0558 | nan | The chief ray gets a wrong crossing of surface 11, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 2.788, which matches the patent. |

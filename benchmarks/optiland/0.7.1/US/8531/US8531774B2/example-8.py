@@ -15,7 +15,7 @@ STOP = 13
 POSITIONS = {  # d6, d8
     "minus1": (2.89086, 0.67841),
     "plus1": (2.5179, 1.05138),
-    "minus3": (3.29902, 0.30326),
+    "minus3": (3.26602, 0.30326),
 }
 
 ASPHERES = {  # surface: K, A4, A6 and so on

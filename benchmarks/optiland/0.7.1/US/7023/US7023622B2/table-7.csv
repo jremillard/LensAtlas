@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,"magnification, magnitude","chief ray of a small object height, at the given image plane",,7,0.51,printed,6.98173,-0.0183,pass
+zemax_f,"focal length, magnitude, in the image medium",,mm,0.3772184,0.0005,zemax,0.377218,1.41e-09,pass
+zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,-1.158863,0.00116,zemax,-1.15886,3.04e-08,pass
+zemax_mag,"paraxial magnification, magnitude",,,6.41191,0.0128,zemax,6.4119,-5.19e-06,pass
+zemax_ih,"largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths",,mm,0.773361,0.00773,zemax,0.773362,7.25e-07,pass

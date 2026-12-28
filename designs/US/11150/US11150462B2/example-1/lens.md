@@ -73,6 +73,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 1.044 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 68.4 deg, position 1 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 1.063 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 64.0 deg, position 2 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 

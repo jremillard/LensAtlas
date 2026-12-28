@@ -1,9 +1,9 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
-f,focal length,,mm,4.55,0.0182,printed,4.5542,0.0042,pass
-f_1_2,focal length of surfaces 1-2 in air,,mm,2.82,0.0226,printed,2.83115,0.0111,pass
-f_3_4,focal length of surfaces 3-4 in air,,mm,-5.67,0.0454,printed,-5.72866,-0.0587,fail
-f_5_6,focal length of surfaces 5-6 in air,,mm,8.09,0.0647,printed,8.12354,0.0335,pass
-f_7_8,focal length of surfaces 7-8 in air,,mm,-6.14,0.0491,printed,-6.16947,-0.0295,pass
+f,focal length,at 0.546074 um,mm,4.55,0.0182,printed,4.54383,-0.00617,pass
+f_1_2,focal length of surfaces 1-2 in air,at 0.546074 um,mm,2.82,0.0226,printed,2.81804,-0.00196,pass
+f_3_4,focal length of surfaces 3-4 in air,at 0.546074 um,mm,-5.67,0.0454,printed,-5.66814,0.00186,pass
+f_5_6,focal length of surfaces 5-6 in air,at 0.546074 um,mm,8.09,0.0647,printed,8.08578,-0.00422,pass
+f_7_8,focal length of surfaces 7-8 in air,at 0.546074 um,mm,-6.14,0.0491,printed,-6.14429,-0.00429,pass
 dist,distortion,image height 2.85,%,-0.5,0.1,plot,-0.468176,0.0318,pass
 zemax_f,"focal length, magnitude, in the image medium",,mm,4.55419,0.00455,zemax,4.5542,1.01e-05,pass
 zemax_bf,"paraxial image distance from the last surface before the image, object at infinity",,mm,0.456784,0.000911,zemax,0.456792,7.98e-06,pass

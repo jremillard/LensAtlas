@@ -1,4 +1,4 @@
-"""US12585099B2/table-2: telephoto lens, 12 elements, 6.008 mm, f/2.009. Optiland 0.7.1.
+"""US12585099B2/table-2: microscope objective, 12 elements, 6.008 mm, f/2.009. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
