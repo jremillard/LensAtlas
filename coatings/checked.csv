@@ -1,0 +1,11 @@
+coating,result,corrected,remark
+US/10133/US10133068B2/table-1-invention,ok,,"the printed average of 91.8% contradicts the patent's own Figure 3, which averages about 95%"
+US/6538/US6538824B1/ir-cut-27-layers,corrected,notes,two layers have thicknesses that differ slightly in nm and quarter waves; Figure 19 was added after this check and read once
+US/8693/US8693089B2/table-1,corrected,notes,the patent does print the formula for Nd
+US/8817/US8817371B1/table-2-pbs1,corrected,materials,the patent does name the materials
+US/9726/US9726869B2/table-4-glass-1.62,ok,,the legend of Figure 14 says 1.84 where Table 4 says 1.85
+US/9726/US9726869B2/table-5-glass-1.52,ok,,
+US/9726/US9726869B2/table-6-glass-1.52,corrected,two readings of Figure 18 at 60 degrees,they were taken from a label line; one was removed
+calculated/aluminum/bare,ok,,no printed value to compare
+papers/2022/10.3390_nano12071054/silver-130nm,corrected,notes,what Table 2 of the paper prints
+papers/2023/10.3390_mi15010064/mgf2-single-layer,corrected,notes,index of SF4

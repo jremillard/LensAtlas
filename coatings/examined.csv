@@ -1,0 +1,31 @@
+source,owner,title,verdict,coatings,reason,read_by,examined
+US9726869B2,Nikon,Variable magnification optical system,used,3,"two porous sets and one conventional set with index, thickness and curves up to 60 degrees; the columns for glass 1.46, 1.74 and 1.85 are left",AI,2026-12-28
+US6538824B1,Olympus,Electronic image pickup equipment,used,1,27-layer infrared cut; the same table is in many Olympus patents,AI,2026-12-28
+US8817371B1,not stated,Polarizing beam splitters,used,1,PBS1; PBS2 and PBS3 also give their printed averages and could be added,AI,2026-12-28
+US8693089B2,Daishinku,IR cut filter,used,1,working example 1,AI,2026-12-28
+US10133068B2,Murakami,Cold mirror for head-up display apparatus,used,1,the invention column; the conventional column does not give its printed curve,AI,2026-12-28
+10.3390/mi15010064,,Optical Simulation Design of a Short Lens Length,used,1,"magnesium fluoride with printed reflections, CC BY 4.0",AI,2026-12-28
+10.3390/nano12071054,,Highly Reflective Silver-Enhanced Coating,used,1,"silver mirror with all layers, CC BY 4.0",AI,2026-12-28
+refractiveindex.info,,database of material data,used,1,"aluminum mirror and all materials, CC0",AI,2026-12-28
+US5993898A,,,for later,0,"calculates right, but for deep ultraviolet; for later",AI,2026-12-28
+US10146137B2,Carl Zeiss SMT,,for later,0,"calculates right, but for 193 nm; for later",AI,2026-12-28
+US5667880A,,,for later,0,plastic and screen coatings with index; for later,AI,2026-12-28
+US4856019A,,,for later,0,mirror for an ultraviolet laser; for later,AI,2026-12-28
+US6863397B2,Konica,,for later,0,"10 layers on plastic, not compared with its printed values; for later",AI,2026-12-28
+US7684113B2,,,for later,0,not compared with its printed values; for later,AI,2026-12-28
+US7715302B2,,,for later,0,not compared with its printed values; for later,AI,2026-12-28
+US5661602A,,,rejected,0,"only ranges of thickness, no single recipe",AI,2026-12-28
+US11796936B2,,,rejected,0,no printed reflection,AI,2026-12-28
+US11990487B2,,,rejected,0,car mirror,AI,2026-12-28
+US7156533B2,,,rejected,0,car mirror,AI,2026-12-28
+US7887201B2,,,rejected,0,car mirror,AI,2026-12-28
+US12578510B2,,,rejected,0,cover glass or sensor window,AI,2026-12-28
+US12422604B2,,,rejected,0,cover glass or sensor window,AI,2026-12-28
+10.1038/s41598-025-33607-1,,paper,rejected,0,prints no reflection values,AI,2026-12-28
+Carl Zeiss,Carl Zeiss,public web pages,rejected,0,terms: no copying without written permission; nothing was copied and nobody was contacted,AI,2026-12-28
+Newport,Newport,public web pages,rejected,0,terms forbid reuse; nothing was copied and nobody was contacted,AI,2026-12-28
+Semrock,Semrock,public web pages,rejected,0,terms forbid reuse; nothing was copied and nobody was contacted,AI,2026-12-28
+Edmund Optics,Edmund Optics,public web pages,rejected,0,"copyright notice, no permission to reuse found; nothing was copied and nobody was contacted",AI,2026-12-28
+Thorlabs,Thorlabs,public web pages,rejected,0,"copyright notice, no permission to reuse found; the page could not be read fully; nothing was copied and nobody was contacted",AI,2026-12-28
+Layertec,Layertec,public web pages,rejected,0,"copyright notice, no permission to reuse found; nothing was copied and nobody was contacted",AI,2026-12-28
+UCO Lick Observatory,UCO Lick Observatory,public web pages,rejected,0,no terms and no data on the page; nothing was copied and nobody was contacted,AI,2026-12-28

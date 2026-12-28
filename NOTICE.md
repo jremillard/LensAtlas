@@ -43,6 +43,13 @@ The files are published [under the MIT license](https://www.lens-designs.com/not
 > IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
 > THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+## Coatings
+
+The material data in `coatings/materials/` come from [refractiveindex.info](https://refractiveindex.info) by
+Mikhail N. Polyanskiy, published [under CC0](https://creativecommons.org/publicdomain/zero/1.0/). Two coatings are from
+papers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); each `source.md` names the authors.
+Only the numbers of the layers and the printed values were taken over.
+
 ## What the MIT license covers
 
 It covers the `lens.md` and `source.md` files, the curves read from plots, the models, the results
@@ -51,6 +58,7 @@ and the tools.
 It does not cover the source material:
 
 - `text.md` and `figures/` below `designs/US/` are taken from published United States patents.
+- `text.md` below `coatings/US/` is taken from published United States patents.
 - `designs/papers/2023/10.3390_mi15010064/text.md` is by Wen-Shing Sun, Chuen-Lin Tien, Yi-Hong Liu,
   Guan-Er Huang, Ying-Shun Hsu and Yi-Lun Su, licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
