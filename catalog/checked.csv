@@ -14442,9 +14442,45 @@ US/2724/US2724992A/example-1,ok,,"table 1 matches; 1:2.8; text gives only a gene
 US/2724/US2724994A/example-2,ok,,
 US/2730/US2730015A/example-1,ok,,"table matches; 1:4.7, field 85 deg"
 US/2730/US2730017A/example-1,ok,,"table 1 matches; 1:4.5, p0' 37.203; no field stated"
+US/2731/US2731884A/table-1,ok,,
+US/2732/US2732762A/example-1,ok,,Printed n 1.69467 confirmed; surface 4 = b1+b2 = 7.4.
+US/2733/US2733636A/example-1,ok,,
+US/2736/US2736234A/table-1,ok,,
+US/2744/US2744447A/example-2,ok,,
+US/2760/US2760406A/example-1,ok,,
+US/2764/US2764062A/example-1,ok,,
+US/2771/US2771006A/example-1,ok,,
+US/2771/US2771817A/example-1,ok,,
+US/2772/US2772601A/example-2,ok,,"Table head prints a back focus that reads 9.1 mm (apparently a digit lost in print); our 96.6645 is the computed paraxial focus, so left as is."
+US/2774/US2774280A/example-1,ok,,
+US/2777/US2777363A/example-1,ok,,
 US/2779/US2779239A/example-1,corrected,half field,text gives including angle 72 degrees
+US/2784/US2784643A/example-1,ok,,l2 printed 0.23992 (condition l2+d3>0.24 agrees).
+US/2785/US2785602A/example-1,ok,,
+US/2792/US2792749A/example-1,ok,,
+US/2793/US2793565A/embodiment-1,ok,,
+US/2799/US2799207A/embodiment-1,ok,,
+US/2799/US2799207A/embodiment-3,ok,,
+US/2807/US2807983A/example-2,ok,,
+US/2810/US2810322A/example-1,ok,,
+US/2818/US2818776A/example-1,ok,,n of lens C printed 1.668.
+US/2818/US2818777A/table-1,ok,,
+US/2824/US2824492A/example-3,ok,,
+US/2824/US2824493A/table-b,ok,,
+US/2824/US2824494A/table-a,ok,,
+US/2824/US2824495A/example-1,ok,,
+US/2826/US2826116A/example-1,ok,,
+US/2827/US2827835A/example-1,ok,,"index of surface 9 is printed 1.8037, as in our file"
+US/2828/US2828671A/example-1,ok,,"thickness of surface 7 is printed 25.2, as in our file"
+US/2833/US2833181A/example-1,ok,,only a general angle of view (about 25 to 30 degrees) in the text
 US/2838/US2838978A/example-1,ok,,
+US/2845/US2845845A/example-1,corrected,notes,"Table numbers, F/5.55 and back focus match. The text prints the stop position: diaphragm 0.94 mm from lens 6 (the lens that starts at surface 7), i.e. 0.94 in front of surface 7 = 0.96 behind surface 6; our file says only the whole space is printed and uses the Zemax value 1. Also the index is printed as n_D at 589.3 nm, not at the d line (587.6 nm) as our Conventions say."
+US/2849/US2849918A/example-1,ok,,"radius 1 printed 0.724739 and index 1.47069, as in our file (confirmed by the claim 12 table)"
+US/2850/US2850945A/example-1,ok,,
+US/2854/US2854889A/example-1,corrected,half field,table numbers and F/2.8 match. The text (page 2 of the PDF) speaks of an image field of about 45 degrees for the invention at 1:2.8. Also the Example 1 table is on page 2 of the PDF; page 3 has the same numbers in claim 3.
 US/2854/US2854890A/example-1,ok,,
+US/2861/US2861500A/example-1,ok,,"the introduction speaks of a total field angle of about 25 degrees as a requirement for such objectives, not as data of the example"
+US/2862/US2862418A/example-1,corrected,notes,"Numbers, f/3.5, 20 degree coverage and back focus 1.027 match. The file calls it a telephoto lens (title and type); the patent claims a reversed telephoto type (negative front member)."
 US/2896/US2896506A/example-1,ok,,
 US/2995/US2995980A/example-1,corrected,radius; spaces,"Page prints r1 twice: 44.65 in the description table, 44.05 in the claim table. 44.05 gives f=100.12 (44.65 gives 101.88), so use 44.05. Update the notes on Zemax difference and doubtful f. New last thickness is the calculated paraxial focus."
 US/3038/US3038380A/example-1,ok,,

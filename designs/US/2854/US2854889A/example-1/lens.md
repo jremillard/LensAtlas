@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 22.5
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Three-membered photographic objective". It has 4 elements with
-spherical surfaces only. The focal length is 1 mm at f/2.8.
+spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 22.5 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 1 mm at f/2.8.
 - Stop: in the space behind surface 3. The lens table prints only the whole space. The Zemax file has the
   stop 0.05675 behind surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 22.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
