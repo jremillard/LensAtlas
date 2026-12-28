@@ -4,16 +4,16 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 
 | values | pass | fail | unsupported | error |
 |---|---|---|---|---|
-| printed | 68221 | 5803 | 23 | 0 |
+| printed | 68196 | 5796 | 23 | 0 |
 | read from plots | 30 | 4 | 5 | 0 |
 | from Zemax reports | 239 | 7 | 10 | 0 |
-| all | 68490 | 5814 | 38 | 0 |
+| all | 68465 | 5807 | 38 | 0 |
 
-14990 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
+14986 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
 
 | cause of the miss | values | lenses |
 |---|---|---|
-| source | 5385 | 3075 |
+| source | 5378 | 3071 |
 | package | 403 | 381 |
 | unknown | 26 | 20 |
 | not looked at | 0 | 0 |

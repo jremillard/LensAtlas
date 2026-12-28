@@ -4,17 +4,17 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 
 | values | pass | fail | unsupported | error |
 |---|---|---|---|---|
-| printed | 67817 | 6230 | 0 | 0 |
+| printed | 67793 | 6222 | 0 | 0 |
 | read from plots | 34 | 5 | 0 | 0 |
 | from Zemax reports | 252 | 4 | 0 | 0 |
-| all | 68103 | 6239 | 0 | 0 |
+| all | 68079 | 6231 | 0 | 0 |
 
-14990 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
+14986 lenses have a model. Every miss is in [misses.csv](misses.csv), and the values of a lens are in the CSV file next to its model.
 
 | cause of the miss | values | lenses |
 |---|---|---|
-| source | 5387 | 3072 |
-| package | 813 | 809 |
+| source | 5380 | 3068 |
+| package | 812 | 808 |
 | unknown | 39 | 33 |
 | not looked at | 0 | 0 |
 
@@ -612,7 +612,6 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 | [US/12117/US12117670B2/example-4](US/12117/US12117670B2/example-4.py) | `ih` | 4.7 mm | 0.094 | nan | The chief ray gets a wrong crossing of surface 18, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 4.691, which matches the patent. |
 | [US/12124/US12124005B2/example-5](US/12124/US12124005B2/example-5.py) | `ih` | 2.3 mm | 0.051 | nan | The chief ray gets a wrong crossing of surface 9, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 2.286, which matches the patent. |
 | [US/12124/US12124005B2/example-6](US/12124/US12124005B2/example-6.py) | `ih` | 2.3 mm | 0.051 | nan | The chief ray gets a wrong crossing of surface 9, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 2.306, which matches the patent. |
-| [US/12130/US12130411B2/embodiment-1](US/12130/US12130411B2/embodiment-1.py) | `ih` | 4 mm | 0.08 | nan | The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 4.039, which matches the patent. |
 | [US/12130/US12130412B2/table-13](US/12130/US12130412B2/table-13.py) | `ih` | 3.384 mm | 0.0677 | nan | The chief ray gets a wrong crossing of surface 7, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.348, which matches the patent. |
 | [US/12158/US12158562B2/example-7](US/12158/US12158562B2/example-7.py) | `ih` | 6.13 mm | 0.123 | nan | The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 6.111, which matches the patent. |
 | [US/12158/US12158562B2/example-8](US/12158/US12158562B2/example-8.py) | `ih` | 6.13 mm | 0.123 | nan | The chief ray gets a wrong crossing of surface 15, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 6.131, which matches the patent. |

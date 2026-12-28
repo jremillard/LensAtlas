@@ -118,5 +118,6 @@ The one that focuses more sharply is right.
 
 ## 6. Results of the packages
 
-All present lenses have models for Optiland 0.7.1 and RayOptics 0.9.12. A new lens does not need them.
+The lenses have models for Optiland 0.7.1 and RayOptics 0.9.12, except those with XY and Forbes surfaces that were
+added last. A new lens does not need them.
 [benchmarks/INSTRUCTIONS.md](benchmarks/INSTRUCTIONS.md) says how to write and run them.

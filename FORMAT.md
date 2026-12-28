@@ -90,10 +90,29 @@ If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 4. **Prescription**: tables. The first has surface, radius, thickness, material and remarks.
    "Thickness" is the distance to the next surface. If the object distance or a space changes, the
    System section has a table with one row per position. A curved image surface is given in the System
-   section too.
+   section too. Special surfaces have tables of their own, see below.
 5. **Expected results**: see below.
 6. **Printed but not compared**: other numbers and plots of the source, and why they are not used.
 7. **Notes**: doubts and mistakes in the source, and choices that were made. Optional.
+
+### Tables of special surfaces
+
+The Conventions of the file give the formula. All these terms are added to the conic with `radius` and `K`. Coefficients
+keep all printed digits.
+
+- **Aspheres**: one row for each surface, with the columns `surface`, `K`, `A4`, `A6` and so on.
+- **Forbes Qcon**: one row for each surface, with `surface`, `K`, `r_norm`, `Q0`, `Q1` and so on. `r_norm` is the
+  normalization radius. Q0 belongs to the 4th order, Q1 to the 6th: many patents name them that way. Without a printed
+  normalization radius the surface is not defined.
+- **XY polynomials and Zernike terms**: one row for each term and one column for each surface: `term`, `surface 13`,
+  `surface 14`. The first rows are `K` and, if there is one, `r_norm`. The terms are `x^2 y^1` or, for Zernike, `Z5`.
+  Zernike tables also have a row `order` with `noll` or `fringe`, because the numbering differs. An empty cell means that
+  the surface does not have the term.
+- A surface can be in the table of the aspheres and in the one for XY terms. Then both are added, and K is only in the
+  first.
+- **Mirrors, tilts and freeform surfaces**: the first table has a column `type` after `surface` and a last row for the
+  image. Tilts and shifts are rows of the type `coordinate break` and have a table of their own. If the light passes a
+  face more than once, the face has a row for each pass.
 
 ### Expected results
 

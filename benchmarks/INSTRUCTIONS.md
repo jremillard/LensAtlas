@@ -24,7 +24,7 @@ files of a package.
 
 ## Which lenses
 
-Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12.
+Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12, except the newest ones with XY and Forbes surfaces.
 
 - The **core set** of 250 lenses has models written by hand by an AI: at least one lens of every
   use, surface type and era, and all lenses with special surfaces or tilted parts. Start a new

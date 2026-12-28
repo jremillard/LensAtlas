@@ -1876,9 +1876,6 @@ US/11714/US11714261B2/table-1,f_element4,source,Same as fe3 (element of index 1.
 US/11714/US11714262B2/embodiment-1,ih,source,A misprint seems to remain in the coefficients of surface 3 or 6; the full-field chief ray fails (printed IH 2.93). A separate ray trace loses the ray as well.
 US/11719/US11719913B2/example-4,f_element5,source,"Printed −69.99 disagrees with the printed radii, thickness and index, which give −71.07. A separate calculation gives -71.071 as well."
 US/11733/US11733480B2/embodiment-2,ih,package,"The chief ray gets a wrong crossing of surface 10 and lands at a wrong height without a warning. A separate ray trace that follows the ray from the axis outwards gives 3.213, which matches the patent."
-US/11733/US11733482B2/embodiment-5,f_element2,source,"Printed -8.404, radii, thickness and index 1.68 give -8.505. A separate calculation gives -8.50547 as well."
-US/11733/US11733482B2/embodiment-5,f_element4,source,"Printed -47.617, radii and index give -48.02. A separate calculation gives -48.0218 as well."
-US/11733/US11733482B2/embodiment-5,ih,source,"Printed half diagonal 4.0; the chief ray at 41.035° lands at 3.72. A separate ray trace gives 3.715. The chief ray gets a wrong crossing of surface 13, or none, and is lost."
 US/11733/US11733491B2/embodiment-1,ih,package,"The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.157, which matches the patent."
 US/11733/US11733491B2/embodiment-3,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 3.281. The chief ray gets a wrong crossing of surface 13, or none, and is lost."
 US/11733/US11733492B2/embodiment-1,f_element4,source,All four embodiments print f4 about 0.9% short of what index 1.6700 gives. A separate calculation gives -10.6204 as well.
@@ -2557,10 +2554,6 @@ US/12124/US12124109B2/embodiment-3,f_element3,source,"Element focal lengths are 
 US/12124/US12124109B2/embodiment-3,f_element5,source,Computed at 546 nm (gives about -30.25 to -30.3). A separate calculation gives -30.6053 as well.
 US/12124/US12124109B2/embodiment-3,f_element8,source,Computed at 546 nm (gives about -1.748). A separate calculation gives -1.76641 as well.
 US/12124/US12124109B2/embodiment-3,ih,source,IH 2.940 is the common image height of all embodiments (TTL/IH condition); the real chief ray at 50.4 deg gives 2.77. A separate ray trace gives 2.767 as well.
-US/12130/US12130411B2/embodiment-1,f_element2,source,Printed -8.404 against -8.51 from the table; consistent with element focal lengths computed at a green wavelength (about 550 nm) rather than with the printed d-line indices. A separate calculation gives -8.50983 as well.
-US/12130/US12130411B2/embodiment-1,f_element4,source,Printed -47.617 against -48.114 from the table; consistent with element focal lengths computed at a green wavelength (about 550 nm) rather than with the printed d-line indices. A separate calculation gives -48.1139 as well.
-US/12130/US12130411B2/embodiment-1,ih,package,"The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 4.039, which matches the patent."
-US/12130/US12130411B2/embodiment-3,f_element2,source,Printed -27.22 against -27.533 from the table; consistent with element focal lengths computed at a green wavelength (about 550 nm) rather than with the printed d-line indices. A separate calculation gives -27.533 as well.
 US/12130/US12130412B2/table-13,ih,package,"The chief ray gets a wrong crossing of surface 7, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.348, which matches the patent."
 US/12130/US12130412B2/table-5,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 3.175. The chief ray gets a wrong crossing of surface 2, or none, and is lost."
 US/12130/US12130412B2/table-9,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 3.315. The chief ray gets a wrong crossing of surface 7, or none, and is lost."
@@ -2719,7 +2712,6 @@ US/12321/US12321037B2/embodiment-4,f_element3,source,Printed 6.52 vs 6.597 from 
 US/12321/US12321037B2/embodiment-4,f_element5,source,Printed -7.562 vs -7.629 from the printed table. A separate calculation gives -7.62883 as well.
 US/12321/US12321037B2/embodiment-5,f_element3,source,Printed 6.643 vs 6.719 from the printed table. A separate calculation gives 6.71927 as well.
 US/12321/US12321037B2/embodiment-5,f_element5,source,Printed -7.372 vs -7.432 from the printed table. A separate calculation gives -7.43229 as well.
-US/12321/US12321040B2/example-1,ih,source,"Printed 4.000; the chief ray at 40 deg cannot be traced to the image (at 20 and 30 deg it lands at 1.74 and 2.82, in line with this height). A separate ray trace loses the ray as well."
 US/12332/US12332410B2/embodiment-1,ih,package,"The chief ray gets a wrong crossing of surface 12, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 8.26, which matches the patent."
 US/12332/US12332410B2/embodiment-10,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 9.828. The chief ray gets a wrong crossing of surface 14, or none, and is lost."
 US/12332/US12332410B2/embodiment-2,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 7.807. The chief ray gets a wrong crossing of surface 13, or none, and is lost."

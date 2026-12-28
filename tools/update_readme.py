@@ -111,7 +111,7 @@ def span(values):
 
 
 def lens_row(name, lenses):
-    aspheric = sum(any(w in x["surfaces"] for w in ("asphere", "conic", "freeform")) for x in lenses)
+    aspheric = sum(any(w in x["surfaces"] for w in ("asphere", "conic", "freeform", "Forbes")) for x in lenses)
     elements = [int(x["elements"]) for x in lenses]
     focal = [v for x in lenses for v in numbers(x["focal_length_mm"])]
     cells = [
@@ -152,6 +152,7 @@ def lens_tables(lenses):
         ("even aspheres", "surfaces", "even asphere"),
         ("odd aspheres", "surfaces", "odd asphere"),
         ("conics", "surfaces", "conic"),
+        ("Forbes polynomials", "surfaces", "Forbes"),
         ("freeform polynomials", "surfaces", "freeform"),
         ("cylinders and toroids", "surfaces", "cylinder"),
         ("diffractive surfaces or gratings", "surfaces", "diffractive|grating"),

@@ -1,11 +1,11 @@
-# Miniature camera lens, 6 elements, 4.662 mm, f/1.61
+# Miniature camera lens with freeform surfaces, 6 elements, 4.662 mm, f/1.61
 
 - lens: US12321040B2/example-1
 - source: US12321040B2
-- example: Example 1, TABLE-US-00001 in text.md
+- example: Example 1, tables 1, 2, 3
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: freeform XY polynomial, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -13,13 +13,15 @@
 - f_number: 1.61
 - half_field_deg: 40
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.662 mm at f/1.61, with a
-half field of 40 degrees.
+A miniature camera lens by Samsung Electro-Mechanics Co., Ltd., from the patent "Optical imaging
+system". It has 6 elements with 2 freeform surfaces (XY polynomials up to order 10) and 10 even
+aspheres. The focal length is 4.662 mm at f/1.61, with a half field of 40 degrees toward the corner
+of the image. The free form corrects the distortion of the rectangular image, so x, y and the
+diagonal are different.
 
 ## Conventions
 
@@ -28,95 +30,114 @@ half field of 40 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of C x^m y^n, with r² = x² + y².
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40 degrees.
-- Image plane at the printed distance, the last thickness.
+- Entrance pupil diameter 2.8957.
+- Fields, field angle in deg as (x, y): (0, 0), (33.8727, 26.7234).
+- Wavelengths: 0.5876 um. The main one is 0.5876 um.
+- Image: surface 15, plane.
 
 ## Prescription
 
-| surface | radius | thickness | material | remarks |
-|---|---|---|---|---|
-| 1 | 1.923 | 0.808 | 1.546 / 55.99 | element 1, asphere |
-| 2 | 7.344 | 0.084 | air | asphere |
-| 3 | 4.798 | 0.23 | 1.677 / 19.238 | element 2, stop, asphere |
-| 4 | 3.01 | 0.544 | air | asphere |
-| 5 | 98.881 | 0.366 | 1.546 / 55.99 | element 3, asphere |
-| 6 | -50.756 | 0.302 | air | asphere |
-| 7 | 11.518 | 0.335 | 1.677 / 19.238 | element 4, asphere |
-| 8 | 6.545 | 0.42 | air | asphere |
-| 9 | 7.192 | 0.763 | 1.546 / 55.99 | element 5, asphere |
-| 10 | -1.614 | 0.47 | air | asphere |
-| 11 | -1.603 | 0.3 | 1.546 / 55.99 | element 6, asphere |
-| 12 | 4.762 | 0.177 | air | asphere |
-| 13 | infinity | 0.21 | 1.518 / 64.166 |  |
-| 14 | infinity | 0.69 | air | to the image |
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | even asphere | 1.923 | 0.808 | 1.546 / 55.99 | S1 in the patent, element 1 |
+| 2 | even asphere | 7.344 | 0.084 | air | S2 in the patent |
+| 3 | even asphere | 4.798 | 0.23 | 1.677 / 19.238 | S3 in the patent, element 2, stop |
+| 4 | even asphere | 3.01 | 0.544 | air | S4 in the patent |
+| 5 | even asphere | 98.881 | 0.366 | 1.546 / 55.99 | S5 in the patent, element 3 |
+| 6 | even asphere | -50.756 | 0.302 | air | S6 in the patent |
+| 7 | even asphere | 11.518 | 0.335 | 1.677 / 19.238 | S7 in the patent, element 4 |
+| 8 | even asphere | 6.545 | 0.42 | air | S8 in the patent |
+| 9 | even asphere | 7.192 | 0.763 | 1.546 / 55.99 | S9 in the patent, element 5 |
+| 10 | even asphere | -1.614 | 0.47 | air | S10 in the patent |
+| 11 | XY polynomial | -1.603 | 0.3 | 1.546 / 55.99 | S11 in the patent, element 6 |
+| 12 | XY polynomial | 4.762 | 0.177 | air | S12 in the patent |
+| 13 | sphere | infinity | 0.21 | 1.518 / 64.166 | S13 in the patent |
+| 14 | sphere | infinity | 0.69 | air | S14 in the patent, to the image |
+| 15 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -0.02463 | 1.052E-02 | -3.91E-02 | 1.076E-01 | -1.6927E-01 | 1.6509E-01 | -1.0036E-01 | 3.674E-02 |
-| 2 | -18.82319 | -5.804E-02 | 8.979E-02 | -8.341E-02 | 2.806E-02 | 3.861E-02 | -6.076E-02 | 3.741E-02 |
-| 3 | -24.29553 | -7.712E-02 | 1.4502E-01 | -1.8688E-01 | 2.0428E-01 | -1.6091E-01 | 8.006E-02 | -2.048E-02 |
-| 4 | -2.54715 | -2.662E-02 | 7.48E-03 | 2.9164E-01 | -9.6008E-01 | 1.72741E+00 | -1.88878E+00 | 1.25002E+00 |
-| 5 | -50.42694 | -6.706E-02 | 6.705E-02 | -2.1308E-01 | 2.6468E-01 | -1.003E-01 | -1.7839E-01 | 2.5761E-01 |
-| 6 | 99 | -7.657E-02 | -6.556E-02 | 4.1641E-01 | -1.14173E+00 | 1.69747E+00 | -1.52045E+00 | 8.1553E-01 |
-| 7 | 57.69477 | -2.0344E-01 | 2.0314E-01 | -2.9352E-01 | 3.608E-01 | -3.5705E-01 | 2.4054E-01 | -9.984E-02 |
-| 8 | -11.80172 | -1.9136E-01 | 1.3606E-01 | -6.897E-02 | -9.39E-03 | 4.078E-02 | -3.056E-02 | 1.221E-02 |
-| 9 | -96.73568 | -4.917E-02 | -1.796E-02 | 4.202E-02 | -3.452E-02 | 1.634E-02 | -4.94E-03 | 9.4E-04 |
-| 10 | -6.33624 | -9.923E-02 | 6.664E-02 | -4.371E-02 | 2.499E-02 | -1E-02 | 2.53E-03 | -3.8E-04 |
-| 11 | -5.247311983 | -4.5677685E-02 | 1.0520166E-02 | -7.60797E-04 | 1.7093E-05 | 0 | 0 | 0 |
-| 12 | -0.633607968 | -3.669225E-02 | 4.884637E-03 | -5.02259E-04 | 1.9739E-05 | 0 | 0 | 0 |
+| 1 | -0.02463 | 0.01052 | -0.03910 | 0.10760 | -0.16927 | 0.16509 | -0.10036 | 0.03674 |
+| 2 | -18.82319 | -0.05804 | 0.08979 | -0.08341 | 0.02806 | 0.03861 | -0.06076 | 0.03741 |
+| 3 | -24.29553 | -0.07712 | 0.14502 | -0.18688 | 0.20428 | -0.16091 | 0.08006 | -0.02048 |
+| 4 | -2.54715 | -0.02662 | 0.00748 | 0.29164 | -0.96008 | 1.72741 | -1.88878 | 1.25002 |
+| 5 | -50.42694 | -0.06706 | 0.06705 | -0.21308 | 0.26468 | -0.10030 | -0.17839 | 0.25761 |
+| 6 | 99 | -0.07657 | -0.06556 | 0.41641 | -1.14173 | 1.69747 | -1.52045 | 0.81553 |
+| 7 | 57.69477 | -0.20344 | 0.20314 | -0.29352 | 0.36080 | -0.35705 | 0.24054 | -0.09984 |
+| 8 | -11.80172 | -0.19136 | 0.13606 | -0.06897 | -0.00939 | 0.04078 | -0.03056 | 0.01221 |
+| 9 | -96.73568 | -0.04917 | -0.01796 | 0.04202 | -0.03452 | 0.01634 | -0.00494 | 0.00094 |
+| 10 | -6.33624 | -0.09923 | 0.06664 | -0.04371 | 0.02499 | -0.01000 | 0.00253 | -0.00038 |
 
 | surface | A18 | A20 |
 |---|---|---|
-| 1 | -7.34E-03 | 6E-04 |
-| 2 | -1.122E-02 | 1.34E-03 |
-| 3 | 1.22E-03 | 3.3E-04 |
-| 4 | -4.6007E-01 | 7.263E-02 |
-| 5 | -1.3238E-01 | 2.484E-02 |
-| 6 | -2.4069E-01 | 2.998E-02 |
-| 7 | 2.358E-02 | -2.52E-03 |
-| 8 | -2.59E-03 | 2.3E-04 |
-| 9 | -1E-04 | 0 |
-| 10 | 3E-05 | 0 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
+| 1 | -0.00734 | 0.00060 |
+| 2 | -0.01122 | 0.00134 |
+| 3 | 0.00122 | 0.00033 |
+| 4 | -0.46007 | 0.07263 |
+| 5 | -0.13238 | 0.02484 |
+| 6 | -0.24069 | 0.02998 |
+| 7 | 0.02358 | -0.00252 |
+| 8 | -0.00259 | 0.00023 |
+| 9 | -0.00010 | 0 |
+| 10 | 0.00003 | 0 |
+
+| term | surface 11 | surface 12 |
+|---|---|---|
+| K | -5.247311983 | -0.633607968 |
+| x^4 y^0 | -0.046419321 | -0.037912874 |
+| x^2 y^2 | -0.092505758 | -0.075584121 |
+| x^0 y^4 | -0.045677685 | -0.036692250 |
+| x^6 y^0 | 0.010762109 | 0.005201984 |
+| x^4 y^2 | 0.033147991 | 0.015867212 |
+| x^2 y^4 | 0.032647984 | 0.015809116 |
+| x^0 y^6 | 0.010520166 | 0.004884637 |
+| x^8 y^0 | -0.000824043 | -0.000542624 |
+| x^6 y^2 | -0.003535020 | -0.002126024 |
+| x^4 y^4 | -0.005317549 | -0.003288797 |
+| x^2 y^6 | -0.003342676 | -0.002092199 |
+| x^0 y^8 | -0.000760797 | -0.000502259 |
+| x^10 y^0 | 0.000021441 | 0.000019136 |
+| x^8 y^2 | 0.000105278 | 0.000083851 |
+| x^6 y^4 | 0.000256833 | 0.000181843 |
+| x^4 y^6 | 0.000206103 | 0.000180055 |
+| x^2 y^8 | 0.000104012 | 0.000081805 |
+| x^0 y^10 | 0.000017093 | 0.000019739 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.662 | mm | 0.0186 | printed | TABLE-US-00001 or the text next to it |
-| f_element1 | focal length of element 1 in air |  | 4.534 | mm | 0.0363 | printed | TABLE-US-00001 or the text next to it |
-| f_element2 | focal length of element 2 in air |  | -12.589 | mm | 0.101 | printed | TABLE-US-00001 or the text next to it |
-| f_element3 | focal length of element 3 in air |  | 61.506 | mm | 0.492 | printed | TABLE-US-00001 or the text next to it |
-| f_element4 | focal length of element 4 in air |  | -23.02 | mm | 0.184 | printed | TABLE-US-00001 or the text next to it |
-| f_element5 | focal length of element 5 in air |  | 2.492 | mm | 0.0199 | printed | TABLE-US-00001 or the text next to it |
-| f_element6 | focal length of element 6 in air |  | -2.161 | mm | 0.0173 | printed | TABLE-US-00001 or the text next to it |
-| ih | image height of the chief ray, magnitude | 40 deg | 4 | mm | 0.08 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 4.662 | mm | 0.0186 | printed | tables and text next to them |
+| f_element1 | focal length of element 1 in air |  | 4.534 | mm | 0.0363 | printed | tables and text next to them |
+| f_element2 | focal length of element 2 in air |  | -12.589 | mm | 0.101 | printed | tables and text next to them |
+| f_element3 | focal length of element 3 in air |  | 61.506 | mm | 0.492 | printed | tables and text next to them |
+| f_element4 | focal length of element 4 in air |  | -23.02 | mm | 0.184 | printed | tables and text next to them |
+| f_element5 | focal length of element 5 in air |  | 2.492 | mm | 0.0199 | printed | tables and text next to them |
+| f_element6 | focal length of element 6 in air |  | -2.161 | mm | 0.0173 | printed | tables and text next to them |
+| ih_d | image height of the chief ray, magnitude | field (33.8727, 26.7234) deg | 4 | mm | 0.08 | printed | tables and text next to them |
 
 ## Printed but not compared
 
+- Total length 5.7 mm from the first lens to the image. It is the sum of the thicknesses, which
+  gives 5.699.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The tables were read by a program and not by a person. A lens was only taken if the printed focal
-  length follows from the table at every position, at least one other printed number agrees, and
-  real rays focus at the image plane.
-- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
-  image height, conic constants, distance to the image, aspheric terms.
-- Surfaces 11 and 12 are freeform (XY polynomial, TABLE 3). Only their section along Y is
-  represented (K and the Y^4 to Y^10 terms as A4 to A10); the X and cross terms differ by a few
-  percent and are left out. The printed coefficients are rounded, so rays near F/1.61 and the full
-  field are not reliable.
-- **Doubtful value** `ih` (no ray gets through): printed 4.000; the chief ray at 40 deg cannot be
-  traced to the image (at 20 and 30 deg it lands at 1.74 and 2.82, in line with this height).
-- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
-  printed with few digits, and rounding alone can cause this.
+- The numbers were read from the patent's text by an AI, with a script for the long tables. An
+  independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
+  heights.
+- The XY coefficients are printed with 5 decimals (on some surfaces 4). This rounding is as large as
+  the high terms themselves, so rays near the rim and the sharpness are not reliable.
+- **Doubtful value** `ih_d`: with the printed numbers the chief ray cannot be traced to the full
+  field; it is lost at 82% of it. The coefficients are printed with only 5 decimals, and rounding of
+  that size is enough to move or lose the rays at the edge.
+- A second AI has not compared this file yet.
