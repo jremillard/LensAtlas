@@ -4,7 +4,7 @@
 - source: US8451546B2
 - example: example 5
 - type: miniature camera lens
-- elements: 5
+- elements: 4
 - surfaces: even asphere, diffractive
 - materials: model glass
 - configurations: 1
@@ -85,7 +85,8 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- Total length with the plate counted as air: 5.6 mm. Largest image height: 2.835 mm.
+- Total length, the sum of all distances with the full thickness of the plate: 5.6 mm. Largest image
+  height: 2.835 mm.
 
 ## Notes
 

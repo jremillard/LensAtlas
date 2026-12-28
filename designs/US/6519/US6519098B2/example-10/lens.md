@@ -34,7 +34,7 @@ patent "Objective lens system".
 - Object at a distance of 11.8 from surface 1.
 - Stop: surface 3.
 - Numerical aperture at the object 0.0115.
-- Fields, object height in mm as (x, y): (0, 0), (0, 7.77), (0, 10.88), (0, 15.54).
+- Fields, object height in mm as (x, y): (0, 0), (0, 9.77), (0, 13.68), (0, 19.54).
 - Wavelengths: 0.58756, 0.65627, 0.48613 um. The main one is 0.58756 um.
 - Image: surface 6, plane.
 
@@ -46,7 +46,7 @@ patent "Objective lens system".
 | 2 | sphere | 1.9633 | 1.1006 | air |  |
 | 3 | sphere | infinity | 0.7310 | air | stop |
 | 4 | sphere | 7.6592 | 2.0532 | gradient 2 |  |
-| 4 | sphere | -1.8838 | 2.1196 | air |  |
+| 5 | sphere | -1.8838 | 2.1196 | air |  |
 | 6 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number. For `gradient` see the next table.
@@ -65,19 +65,19 @@ Materials are index / Abbe number. For `gradient` see the next table.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.01 | mm | 0.005 | printed | head of the table |
+| h | image height | object height 19.54 | -0.97 | mm | 0.019 | printed | head of the table |
 
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- Image height: 0.97 mm.
 - The numbers 1/V10, 1/V00 and so on behind the table. See [text.md](../text.md).
 
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots are 0.0007 mm RMS on the axis and 0.011 mm or less over the field.
+  tracer. The spots are 0.0007 mm RMS on the axis and 0.017 mm or less over the field.
 - The patent does not print the distance to the image. The last thickness is the calculated paraxial
   focus.
-- The object height 15.54 is calculated from the printed field angle of 115.2 deg. The image is then
-  0.89 mm high. Printed is 0.97, so the patent may count the angle differently, and this value is
-  not compared.
+- The object height 19.54 is calculated: from it, the ray at half of the printed 115.2 deg goes
+  through the middle of the stop.
+- The patent numbers the last lens surface r4 a second time. Here it is surface 5.

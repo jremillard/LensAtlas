@@ -4,7 +4,7 @@
 - source: US11119298B2
 - example: example 4
 - type: infrared lens
-- elements: 3
+- elements: 2
 - surfaces: even asphere, diffractive
 - materials: silicon, chalcogenide glass
 - configurations: 1
@@ -56,7 +56,7 @@ from the patent "Infrared imaging lens system".
 | 7 | sphere | infinity | 0.50 | air | cover glass |
 | 8 | sphere | infinity |  |  | image |
 
-Materials are index / Abbe number.
+The material column gives the name and the index at 10 um.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 9 | mm | 0.5 | printed | table 25 |
+| f1 | focal length of the first lens | surfaces 1 and 2 | 12.06 | mm | 0.048 | printed | table 25 |
 | bf | paraxial focus from surface 7 |  | 0.50 | mm | 0.15 | printed | table 10, last distance |
 
 ## Printed but not compared
@@ -90,3 +91,5 @@ Materials are index / Abbe number.
 - The sign of the diffractive terms was tested. With the other sign the spot on the axis is 0.11 mm.
 - The printed angle of view is the horizontal one. The corner is calculated from it for a sensor of
   4:3.
+- The spot on the axis is for most of the pupil. The rays at its very rim go astray: with them it is
+  0.004 mm.

@@ -21,8 +21,8 @@ There are **15,237 lenses** from 3,966 sources.
 |---|---:|---:|---:|---|---|
 | **Phone and other miniature cameras** | 4,748 | 0 | 4,748 | 2 to 11 | 0.56 to 10 |
 | &emsp;1 to 3 elements | 239 | 0 | 239 | 2 to 3 | 0.56 to 8.2 |
-| &emsp;4 elements | 564 | 0 | 564 | 4 | 1 to 9.9 |
-| &emsp;5 elements | 1,412 | 0 | 1,412 | 5 | 1 to 10 |
+| &emsp;4 elements | 569 | 0 | 569 | 4 | 1 to 9.9 |
+| &emsp;5 elements | 1,407 | 0 | 1,407 | 5 | 1 to 10 |
 | &emsp;6 elements | 1,358 | 0 | 1,358 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 727 | 0 | 727 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 448 | 0 | 448 | 8 to 11 | 3.4 to 10 |
@@ -31,13 +31,13 @@ There are **15,237 lenses** from 3,966 sources.
 | &emsp;3x to 6x | 1,262 | 194 | 1,068 | 5 to 30 | 0.99 to 776 |
 | &emsp;6x to 12x | 662 | 2 | 660 | 5 to 34 | 1 to 968 |
 | &emsp;over 12x | 823 | 117 | 706 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 2,207 | 870 | 1,337 | 2 to 45 | 0.19 to 1,219 |
+| **Camera lenses, normal field** | 2,208 | 870 | 1,338 | 2 to 45 | 0.19 to 1,219 |
 | &emsp;F-number not given | 181 | 61 | 120 | 2 to 17 | 0.5 to 125 |
 | &emsp;f/2 or faster | 936 | 370 | 566 | 2 to 32 | 0.95 to 300 |
-| &emsp;f/2 to f/4 | 931 | 322 | 609 | 2 to 37 | 0.19 to 392 |
+| &emsp;f/2 to f/4 | 932 | 322 | 610 | 2 to 37 | 0.19 to 392 |
 | &emsp;slower than f/4 | 159 | 117 | 42 | 2 to 45 | 1 to 1,219 |
-| **Wide-angle and fisheye** | 2,302 | 200 | 2,102 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,321 | 47 | 1,274 | 2 to 30 | 0.19 to 194 |
+| **Wide-angle and fisheye** | 2,301 | 200 | 2,101 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field 90 to 120 degrees | 1,320 | 47 | 1,273 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 981 | 153 | 828 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 502 | 305 | 197 | 2 to 27 | 1 to 1,180 |
 | &emsp;F-number not given | 2 | 2 | 0 | 6 to 7 | 100 |

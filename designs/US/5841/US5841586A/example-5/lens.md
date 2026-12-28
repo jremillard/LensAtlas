@@ -17,7 +17,7 @@
 
 ## Description
 
-A front lens far from the stop, a gradient-index lens right behind it and a cover glass. By Olympus,
+A front lens close to the stop, a gradient-index lens right behind it and a cover glass. By Olympus,
 from the patent "Optical system", which uses lenses whose index changes with the distance from the
 axis against color errors.
 
@@ -35,7 +35,7 @@ axis against color errors.
 - Object at a distance of 9 from surface 1.
 - Stop: surface 3.
 - Numerical aperture at the object 0.00924.
-- Fields, object height in mm as (x, y): (0, 0), (0, 9.55), (0, 13.6).
+- Fields, object height in mm as (x, y): (0, 0), (0, 9.926), (0, 14.18).
 - Wavelengths: 0.58756, 0.65627, 0.48613, 0.43584 um. The main one is 0.58756 um.
 - Image: surface 8, plane.
 
@@ -77,8 +77,11 @@ Materials are index / Abbe number. For `gradient` see the next table.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots are 0.0013 mm RMS on the axis and 0.0029 mm at 0.7 of the field, and 0.0037 mm
-  at its edge. The picture is 1.04 mm wide. Two misprints are corrected here. The second distance is
+  tracer. The spots are 0.0013 mm RMS on the axis and 0.0030 mm at 0.7 of the field, and 0.0038 mm
+  at its edge. The picture is 1.06 mm wide. Two misprints are corrected here. The second distance is
   printed as 9.3792. With 0.3792 the focal length comes out as printed, 0.59. The last distance is
   printed as 0.0075. The focus comes out 0.0074 in front of the last surface, so the minus sign is
   missing.
+- The object heights are calculated: from the largest one, the ray at half of the printed field
+  angle goes through the middle of the stop. The numerical aperture is calculated from the printed
+  F-number.

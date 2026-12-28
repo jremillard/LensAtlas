@@ -34,4 +34,4 @@
 - [example-15](example-15/lens.md)
 - [example-18](example-18/lens.md)
 
-Embodiments 16 and 17 are left out: they print no stop, and their focal lengths come out as 0.83 and 0.93 instead of 0.87 and 0.84. The embodiments behind number 18 are the same as in [US5841586A](../../5841/US5841586A/source.md).
+Embodiments 16 and 17 are left out: their focal lengths come out as 0.83 and 0.93 instead of the printed 0.87 and 0.84. In both, the stop is 1 mm behind the front of the second lens. The embodiments behind number 18 are the same as in [US5841586A](../../5841/US5841586A/source.md).

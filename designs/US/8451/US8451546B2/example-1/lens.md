@@ -4,7 +4,7 @@
 - source: US8451546B2
 - example: example 1
 - type: miniature camera lens
-- elements: 5
+- elements: 4
 - surfaces: even asphere, diffractive
 - materials: model glass
 - configurations: 1
@@ -85,7 +85,8 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- Total length with the plate counted as air: 4.675 mm. Largest image height: 2.835 mm.
+- Total length, the sum of all distances with the full thickness of the plate: 4.675 mm. Largest
+  image height: 2.835 mm.
 
 ## Notes
 
@@ -94,3 +95,6 @@ Materials are index / Abbe number.
   printed image height.
 - The sign of the diffractive terms was tested. With the printed sign the focus moves by less than
   0.015 mm between blue, green and red. With the other one nothing is sharp.
+- The largest field angle, 33.2 deg, gives a height of 2.80 mm. The printed 2.835 mm needs about
+  33.5 deg. The large K of surface 6 is printed so. Its conic ends 1.486 mm from the axis, so a few
+  rays at the rim of the pupil miss it at the edge of the field (0.6 % at 33.2 deg).

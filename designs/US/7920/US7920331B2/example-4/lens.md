@@ -34,7 +34,7 @@ Minolta, from the patent "Anamorphic converter and image projection system".
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: not given. Use surface 6. The magnifications are those of the ray through its middle.
 - Entrance pupil diameter: not given. Use 10. No expected value depends on it.
 - Fields, field angle in deg as (x, y): (0, 0), (8, 0), (16, 0), (22.9, 0), (0, 5), (0, 10).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
   deg in x.
 - The patent prints the space that changes as a range, "from ... to ...", for focusing on screens at
   different distances. The two positions are its two ends.
+- The field angles are not printed. They are chosen for the test. The magnification changes a little
+  with the place where the ray crosses, because the converter is not perfectly afocal.

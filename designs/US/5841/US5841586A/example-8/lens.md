@@ -35,7 +35,7 @@ color errors.
 - Object at a distance of 9 from surface 1.
 - Stop: surface 4.
 - Numerical aperture at the object 0.00809.
-- Fields, object height in mm as (x, y): (0, 0), (0, 9.52), (0, 13.6).
+- Fields, object height in mm as (x, y): (0, 0), (0, 9.933), (0, 14.19).
 - Wavelengths: 0.58756, 0.65627, 0.48613, 0.43584 um. The main one is 0.58756 um.
 - Image: surface 9, plane.
 
@@ -78,5 +78,8 @@ Materials are index / Abbe number. For `gradient` see the next table.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots are 0.0011 mm RMS on the axis and 0.0074 mm at 0.7 of the field, and 0.0110 mm
-  at its edge. The picture is 1.12 mm wide.
+  tracer. The spots are 0.0011 mm RMS on the axis and 0.0077 mm at 0.7 of the field, and 0.0108 mm
+  at its edge. The picture is 1.14 mm wide.
+- The object heights are calculated: from the largest one, the ray at half of the printed field
+  angle goes through the middle of the stop. The numerical aperture is calculated from the printed
+  F-number.

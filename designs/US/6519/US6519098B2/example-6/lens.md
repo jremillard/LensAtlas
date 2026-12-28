@@ -34,7 +34,7 @@ patent "Objective lens system".
 - Object at a distance of 14 from surface 1.
 - Stop: surface 3.
 - Numerical aperture at the object 0.01.
-- Fields, object height in mm as (x, y): (0, 0), (0, 5.36), (0, 7.51), (0, 10.72).
+- Fields, object height in mm as (x, y): (0, 0), (0, 7.93), (0, 11.10), (0, 15.86).
 - Wavelengths: 0.58756, 0.65627, 0.48613 um. The main one is 0.58756 um.
 - Image: surface 6, plane.
 
@@ -62,19 +62,18 @@ Materials are index / Abbe number. For `gradient` see the next table.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.37 | mm | 0.0055 | printed | head of the table |
+| h | image height | object height 15.86 | -0.85 | mm | 0.017 | printed | head of the table |
 
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- Image height: 0.85 mm.
 - The numbers 1/V10, 1/V00 and so on behind the table. See [text.md](../text.md).
 
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots are 0.0032 mm RMS on the axis and 0.011 mm or less over the field.
+  tracer. The spots are 0.0032 mm RMS on the axis and 0.013 mm or less over the field.
 - The patent does not print the distance to the image. The last thickness is the calculated paraxial
   focus.
-- The object height 10.72 is calculated from the printed field angle of 93.3 deg. The image is then
-  0.73 mm high. Printed is 0.85, so the patent may count the angle differently, and this value is
-  not compared.
+- The object height 15.86 is calculated: from it, the ray at half of the printed 93.3 deg goes
+  through the middle of the stop.

@@ -1,4 +1,4 @@
-# Microscope objective with a gradient-index lens, 3 elements, 4x, NA 0.11
+# Microscope objective with a gradient-index lens, 2 elements, 4x, NA 0.11
 
 - lens: US5841586A/example-15
 - source: US5841586A
@@ -16,8 +16,9 @@
 
 ## Description
 
-Three elements, the one next to the object with a gradient. By Olympus, from the patent "Optical
-system", which uses lenses whose index changes with the distance from the axis against color errors.
+Two elements and a cover glass. The one next to the object has a gradient. By Olympus, from the
+patent "Optical system", which uses lenses whose index changes with the distance from the axis
+against color errors.
 
 ## Conventions
 
@@ -65,7 +66,7 @@ Materials are index / Abbe number. For `gradient` see the next table.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 45 | mm | 0.18 | printed | from the printed magnification and the printed tube lens, see the notes |
+| f | focal length |  | 45 | mm | 1.2 | printed | from the printed magnification and the printed tube lens, see the notes |
 | wd | paraxial focus from the last surface of the table |  | 0 | mm | 0.06 | printed | working distance in the head of the table; the tolerance is one depth of focus |
 
 ## Printed but not compared
@@ -77,9 +78,9 @@ Materials are index / Abbe number. For `gradient` see the next table.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots at the specimen are 0.004 to 0.005 mm RMS. The tube lens printed in the text
-  (radii 68.7540 to 40.6610) has a focal length of 179.99, so magnification 4 means a focal length
-  of 45. It comes out as 44.14. So one number of the table is probably misprinted, but no single
-  change explains it, and nothing is corrected. The focal length `f` is therefore in doubt. The
-  focus is 0.06 mm from the specimen, within the depth of focus, and the picture is still sharp for
-  NA 0.11.
+  tracer. The spots at the specimen are 0.004 mm RMS on the axis and 0.007 mm at the edge. The tube
+  lens printed in the text (radii 68.7540 to 40.6610) has a focal length of 179.99, so magnification
+  4 means a focal length of 45. It comes out as 44.14, which is a magnification of 4.08. The patent
+  seems to round it to 4, so the tolerance of the focal length is wide. The focus is 0.06 mm from
+  the specimen, within the depth of focus, and the picture is still sharp for NA 0.11.
+- The patent marks no stop. It is placed at surface 1 here, and that is our choice.

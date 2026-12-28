@@ -42,7 +42,7 @@ sensing apparatus".
 - The number above is for y. In x it is 0.726.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, 40), (0, 60), (0, 86), (20, 0), (40,
   0), (50, 0).
-- Wavelengths: 0.58756, 0.65627, 0.43584 um. The main one is 0.58756 um.
+- Wavelengths: 0.58756, 0.65628, 0.43584 um. The main one is 0.58756 um.
 - Image: surface 22, plane.
 
 ## Prescription
@@ -109,5 +109,6 @@ Materials are index / Abbe number.
   3.44 mm in y and 4.47 mm in x. A round stop can not give both. The spots above are for a round
   stop of 3.44 mm.
 - The radii are printed twice, in y with one more digit in the first table. That one is used.
-- The patent does not say how wide the picture is, only that it is more than 180 degrees in y. Rays
-  up to 86 deg were tested.
+- Rays up to 86 deg were tested. The patent goes to 100.2 deg in y.
+- The plots of the patent (FIG. 11 to 16) are for 33.73, 63.53, 86.84 and 100.2 deg in y and 13.61,
+  26.67, 38.81 and 43.38 deg in x. The fields above are round numbers chosen for the test.

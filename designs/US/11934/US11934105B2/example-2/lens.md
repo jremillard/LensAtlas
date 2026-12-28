@@ -73,3 +73,4 @@ Forbes Qbfs polynomials.
   tracer. All rays up to NA 0.4 meet within 0.004 mm of the axis at the printed distance, and the
   magnification is -5.000. With the other sign of the terms they miss by 2.8 mm. The rest is due to
   the coefficients, which are printed with three digits.
+- The patent also prints the entrance pupil: 543.6 mm from the reticle and about 88 mm wide.

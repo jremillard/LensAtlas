@@ -162,3 +162,6 @@ Materials are index / Abbe number.
 - The middle of the picture lies 0.09 to 0.18 mm beside the axis of the last lens, on a picture 36
   mm wide. In the embodiments 6 and 8 it lies there to 0.004 mm. So one of the numbers is probably
   slightly wrong. It could not be found.
+- The term x^0 y^6 of surface 21 is printed as -4.46303e-03, in the text and on the page. It is
+  taken as -4.46303e-08 here. With the printed number the spot on the axis is 5.8 mm, with the
+  changed one 0.009 mm.

@@ -3,7 +3,7 @@
 - lens: US5841586A/example-19
 - source: US5841586A
 - example: embodiment 19
-- type: wide-angle lens
+- type: camera lens
 - elements: 3
 - surfaces: sphere, even asphere, diffractive
 - materials: model glass
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- The numbers 1/V1, v_eFC and so on behind the gradient tables, which rate the color correction. See
+- The numbers 1/V1, v_eFC and so on behind the table, which rate the color correction. See
   [text.md](../text.md).
 
 ## Notes

@@ -44,7 +44,7 @@ sensing apparatus".
 - Entrance pupil diameter 0.304.
 - The number above is for y. In x it is 0.726.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, 40), (0, 60), (20, 0), (40, 0).
-- Wavelengths: 0.58756, 0.65627, 0.43584 um. The main one is 0.58756 um.
+- Wavelengths: 0.58756, 0.65628, 0.43584 um. The main one is 0.58756 um.
 - Image: surface 22, plane.
 
 ## Prescription
@@ -114,5 +114,9 @@ Materials are index / Abbe number.
 - AR of surface 5 is printed as 1.399E-02, in the text and on the page. It is taken as 1.399E-03
   here. The other two examples have 1.892E-03 and 1.192E-03 there, and with the printed number no
   light gets through beyond 32 deg in y. With the changed one the picture is sharp up to 60 deg.
-  Beyond about 70 deg light is lost even so, so another number may be wrong, perhaps the sign of A6
-  of surface 6.
+  Beyond about 70 deg light is lost even so, so another number may be wrong. The sign of A8 of
+  surface 6 (printed -4.897E-04) is the best candidate: with plus, all rays at 87.40 deg in y get
+  through, and the spot at 43.42 deg in x falls from 0.076 to 0.013 mm. That is no proof, so it
+  stays as printed.
+- The plots of the patent (FIG. 11 to 16) are for 33.25, 63.40, 87.40 and 99.27 deg in y and 13.64,
+  26.74, 38.88 and 43.42 deg in x. The fields above are round numbers chosen for the test.

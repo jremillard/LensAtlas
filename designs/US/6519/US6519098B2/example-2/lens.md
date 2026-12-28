@@ -67,7 +67,6 @@ Materials are index / Abbe number. For `gradient` see the next table.
 ## Printed but not compared
 
 - Plots of the aberrations: see the PDF.
-- Image height: 0.85 mm.
 - The numbers 1/V10, 1/V00 and so on behind the table. See [text.md](../text.md).
 
 ## Notes
@@ -76,4 +75,5 @@ Materials are index / Abbe number. For `gradient` see the next table.
   tracer. The spots are 0.0026 mm RMS on the axis and 0.002 mm or less over the field.
 - The patent does not print the distance to the image. The last thickness is the calculated paraxial
   focus.
-- The object height 16.12 is calculated from the printed field angle of 96.4 deg.
+- The object height 16.12 is calculated: from it, the ray at half of the printed 96.4 deg goes
+  through the middle of the stop.

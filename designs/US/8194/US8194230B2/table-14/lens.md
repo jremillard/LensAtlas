@@ -34,8 +34,8 @@ shifted and tilted. The light turns inwards at the third mirror, unlike in the f
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
 - Each mirror is shifted in y and then turned about x on its own. The next vertex follows along the
-  common axis. The patent prints the turn with the other sign: its "X-rotation" -10.857 is a tilt
-  about x of +10.857 here, and so on.
+  common axis. The patent prints the turn with the other sign: its "X-rotation" -8.868 is a tilt
+  about x of +8.868 here, and so on.
 
 ## System
 
@@ -145,7 +145,8 @@ shifted and tilted. The light turns inwards at the third mirror, unlike in the f
   tracer. Between the object heights y = 35 and 50 mm the rays of the full cone meet within 2 um
   (rms), and the path is 4761.3 to 4763.1 mm long. NA at the image is 0.400, the magnification
   0.250. The patent promises an error of the wavefront of 0.04 wavelengths, so the picture should be
-  sharper: the reason was not found. In the text of the patent office, Y8 of mirror 6 has two minus
-  signs. On the printed page it is -1.703637E-21, as here.
+  sharper. The printed tilts are rounded to 0.001 deg, and that is enough to explain it: a turn of
+  mirror 3 by 0.0006 deg brings the spot down to 0.1 um. In the text of the patent office, Y8 of
+  mirror 6 has two minus signs. On the printed page it is -1.703637E-21, as here.
 - The sign of the turn and the place of the field were found by tracing. With the printed sign of
   the turn there is no picture.

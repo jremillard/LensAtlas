@@ -6,7 +6,7 @@
 - type: gradient-index lens
 - elements: 1
 - surfaces: sphere
-- materials: gradient index, model glass
+- materials: gradient index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 200

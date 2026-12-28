@@ -18,9 +18,9 @@
 ## Description
 
 A magnifier that shows a tiny display to the eye, with two plastic lenses. A diffractive pattern on
-the front of the second lens corrects the color error. The display lies behind a polarizer plate, a
-gap for a beam splitter and a plate. By Eastman Kodak, from the patent "Optical magnifier suitable
-for use with a microdisplay device".
+the front of the second lens corrects the color error. The display lies behind a thin plate, the
+polarizing beam splitter, an air gap and a cover plate. By Eastman Kodak, from the patent "Optical
+magnifier suitable for use with a microdisplay device".
 
 ## Conventions
 
@@ -89,8 +89,10 @@ Materials are index / Abbe number.
   tracer. The focal length comes out as 12.92 mm. The spots for a pupil of 3 mm are 0.0003 mm RMS on
   the axis and 0.009 mm at the edge.
 - The sign of the diffractive terms was tested: with it, the picture has the same size to 0.5 um at
-  0.51 and 0.61 um.
-- The equations of the asphere and of the phase are printed as pictures. They are read in the usual
-  way, and the sharp picture confirms it.
+  0.51 and 0.61 um. At 0.56 um it differs from them by up to 2.6 um.
+- The equations of the asphere and of the phase are pictures in the text. On the page they can be
+  read, and they are the ones given here.
 - The curvature of surface 2 is printed as 0.4044146, but the radius below it as 24.7271. That is
   1/0.04044146, so a zero is missing. The radius is used.
+- The patent also prints a clear aperture of 10.20 mm for its surface 1, and that 25 to 35 % of the
+  light is lost in the corner. Without that aperture some rays of the corner miss the lens.

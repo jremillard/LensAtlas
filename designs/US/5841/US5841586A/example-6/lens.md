@@ -46,7 +46,7 @@ with the distance from the axis against color errors.
 | 1 | sphere | 10.2360 | 21.3300 | 1.62004 / 36.26 |  |
 | 2 | sphere | infinity | 3.2080 | gradient 1 |  |
 | 3 | sphere | infinity | 1.6240 | air | stop, placed by us |
-| 4 | sphere | infinity | 3.2080 | gradient 2 |  |
+| 4 | sphere | infinity | 3.2080 | gradient 1 |  |
 | 5 | sphere | infinity | 21.3300 | 1.62004 / 36.26 |  |
 | 6 | sphere | -10.2360 | 4.8999 | air |  |
 | 7 | sphere | infinity |  |  | image |
@@ -78,4 +78,4 @@ Materials are index / Abbe number. For `gradient` see the next table.
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. The spots are 0.0021 mm RMS on the axis and 0.0057 mm at 0.7 of the field, and 0.0096 mm
   at its edge. The picture is 1.96 mm wide. The patent marks no stop. Here it is in the middle, at
-  the second plate.
+  the back of the first plate. Both plates have the same gradient.

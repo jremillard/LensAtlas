@@ -79,9 +79,10 @@ Materials are index / Abbe number. For `gradient` see the next table.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The spots at the specimen are 0.0002 to 0.0003 mm RMS over the whole field, much smaller
-  than the wavelength. The text says that the light leaves the objective parallel. The tube lens
-  printed in the text (radii 68.7540 to 40.6610) has a focal length of 179.99, and 180 / 40 is a
-  focal length of 4.5, which the table does not print. The cover glass of 0.17 mm is not in the
+  tracer. The spots at the specimen are 0.0002 mm RMS on the axis and 0.0004 mm at 3.5 deg, much
+  smaller than the wavelength. The text says that the light leaves the objective parallel. The tube
+  lens printed in the text (radii 68.7540 to 40.6610) has a focal length of 179.99, and 180 / 40 is
+  a focal length of 4.5, which the table does not print. The cover glass of 0.17 mm is not in the
   table either. It is taken from embodiment 15. With it the front focus lies at the working distance
   to 0.0001 mm.
+- The patent marks no stop. It is placed at surface 1 here, and that is our choice.

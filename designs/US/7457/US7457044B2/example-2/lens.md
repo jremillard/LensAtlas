@@ -44,8 +44,8 @@ sensing apparatus".
 - Entrance pupil diameter 0.289.
 - The number above is for y. In x it is 0.589.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, 40), (0, 60), (0, 86), (20, 0), (40,
-  0), (60, 0).
-- Wavelengths: 0.58756, 0.65627, 0.43584 um. The main one is 0.58756 um.
+  0).
+- Wavelengths: 0.58756, 0.65628, 0.43584 um. The main one is 0.58756 um.
 - Image: surface 22, plane.
 
 ## Prescription
@@ -107,8 +107,10 @@ Materials are index / Abbe number.
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. The focal lengths come out as 0.810 in y and 1.653 in x. The spots are 0.015 mm RMS on the
   axis, 0.026 at 20 deg, 0.050 at 40 deg, 0.085 at 60 deg, 0.144 at 86 deg in y, and 0.016 at 20
-  deg, 0.020 at 40 deg, 0.048 at 60 deg in x.
+  deg, 0.020 at 40 deg in x.
 - The patent prints an F-number for each direction, 2.8 in y and 2.8 in x. On the stop that gives
   3.54 mm in y and 3.66 mm in x. A round stop can not give both. The spots above are for a round
   stop of 3.54 mm.
 - The radii are printed twice, in y with one more digit in the first table. That one is used.
+- The plots of the patent (FIG. 11 to 16) are for 34.41, 63.93, 86.84 and 99.02 deg in y and 13.70,
+  26.72, 38.74 and 43.24 deg in x. The fields above are round numbers chosen for the test.

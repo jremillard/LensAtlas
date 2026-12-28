@@ -77,11 +77,11 @@ Zernike polynomials.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The rays meet 1455 to 1456 mm behind the primary mirror, printed is 1459.3, because the
-  coefficients are printed with three digits only. So this lens tests the surface formula, not the
-  sharpness.
-- Table 2 prints one K, -7.71, without saying for which mirror. With it on the primary mirror the
-  picture is sharp and the magnification is -4.99. On the secondary, or on both, there is no
-  picture.
-- The patent also gives Z1. It moves the whole surface along the axis, by 3.76 mm for the secondary
-  mirror, and belongs to the shape.
+  tracer. The rays meet 1463 to 1465 mm behind the primary mirror (1454 to 1456 mm if the longer
+  semiapertures above are the normalization radii), printed is 1459.3, because the coefficients are
+  printed with three digits only. So this lens tests the surface formula, not the sharpness.
+- Table 2 prints one K, -7.71. In the text its column is lost, on the page it stands under the
+  primary mirror. With it there the picture is sharp and the magnification is -4.99. On the
+  secondary, or on both, there is no picture.
+- The patent also gives Z1. It belongs to the shape: with the other terms it brings the middle of
+  the surface back to 0.
