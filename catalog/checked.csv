@@ -2056,7 +2056,7 @@ US/10754/US10754125B2/example-2,ok,,
 US/10754/US10754125B2/example-3,corrected,image height,
 US/10754/US10754125B2/example-4,ok,,
 US/10754/US10754125B2/example-7,ok,,
-US/10754/US10754127B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/10754/US10754127B2/table-1,corrected,wavelength,"The column is headed nd, so the indices are at the d line, not the e line."
 US/10754/US10754131B2/embodiment-3,corrected,image height; aspheric terms,"Coefficient D (A8) is dropped on all four aspheres and E, F are shifted down: table prints D = -3.62223e-11, E = 4.21963e-14, F = 4.48442e-17 (surface 3), but the file has A8 = E, A10 = F, no A12."
 US/10754/US10754169B2/embodiment-1,corrected,image height,
 US/10754/US10754169B2/embodiment-2,corrected,image height,
@@ -4467,7 +4467,7 @@ US/11808/US11808922B2/embodiment-2,corrected,half field; image height,Text print
 US/11808/US11808922B2/embodiment-3,corrected,half field; image height,Text prints 'FOV along a diagonal direction is 116.90°' (full angle); lens file has no field.
 US/11808/US11808922B2/embodiment-4,corrected,half field; image height,Text prints 'FOV along a diagonal direction is 116.9°' (full angle); lens file has no field.
 US/11808/US11808923B2/example-7,ok,,
-US/11808/US11808930B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/11808/US11808930B2/table-1,ok,,
 US/11815/US11815661B2/embodiment-1,corrected,image height,
 US/11815/US11815661B2/embodiment-3,corrected,image height,
 US/11815/US11815661B2/embodiment-5,corrected,image height,
@@ -6354,8 +6354,8 @@ US/12704/US12704702B2/embodiment-4,ok,,
 US/12704/US12704702B2/embodiment-6,ok,,
 US/12704/US12704702B2/embodiment-7,ok,,
 US/12704/US12704702B2/embodiment-8,ok,,
-US/12704/US12704705B2/example-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/12704/US12704705B2/example-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/12704/US12704705B2/example-1,ok,,
+US/12704/US12704705B2/example-2,ok,,
 US/12710/US12710621B2/embodiment-1,ok,,
 US/12710/US12710621B2/embodiment-2,ok,,
 US/12710/US12710621B2/embodiment-3,ok,,
@@ -6692,8 +6692,8 @@ US/12817/US12817152B2/example-6,ok,,
 US/12817/US12817152B2/example-7,ok,,
 US/12817/US12817152B2/example-8,ok,,
 US/12817/US12817152B2/example-9,ok,,
-US/12817/US12817153B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/12817/US12817153B2/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/12817/US12817153B2/table-1,corrected,focal length,The printed focal length of -2.0 mm was missing from the expected results.
+US/12817/US12817153B2/table-3,corrected,focal length,The printed focal length of -4.0 mm was missing from the expected results.
 US/12831/US12831097B2/embodiment-10,ok,,
 US/12831/US12831097B2/embodiment-11,ok,,
 US/12831/US12831097B2/embodiment-12,ok,,
@@ -6739,19 +6739,19 @@ US/2076/US2076190A/library-1,corrected,focal lengths of three components and bac
 US/2117/US2117252A/library-a,ok,,source.md has the inventor as WILLIAM LEE HORACE and no owner. The patent has Horace William Lee and Kapella Limited (not changed).
 US/2453/US2453260A/library-1,ok,,
 US/2645/US2645156A/library-1,corrected,"radius 3; added bf, f12, f3, f45","Radius 3 is 580.308, the library has 580.38. Four printed values were missing."
-US/3572/US3572902A/table,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3583/US3583789A/table-10,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3583/US3583789A/table-8,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3592/US3592530A/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3592/US3592530A/table-6,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3592/US3592530A/table-9,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3598/US3598474A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3659/US3659925A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3679/US3679286A/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/3572/US3572902A/table,ok,,
+US/3583/US3583789A/table-10,ok,,
+US/3583/US3583789A/table-8,corrected,notes,"R4 is printed as -0.339 D and used as -0.399 D, which the file did not say. The unit is D = 80 mm."
+US/3592/US3592530A/table-3,ok,,
+US/3592/US3592530A/table-6,ok,,
+US/3592/US3592530A/table-9,ok,,
+US/3598/US3598474A/table-2,corrected,notes,"The patent prints no index for the immersion oil. The value is assumed, which the file did not say."
+US/3659/US3659925A/table-2,ok,,
+US/3679/US3679286A/table-4,ok,,
 US/3700/US3700311A/lens-1,corrected,see remark,"Abbe numbers missing for surfaces 1, 2, 4, 6, 7 (elements 1-5); patent prints 25.75 (ps 21-22, n 1.78446), 50.47 (n 1.78833), 34.59 (n 1.72029), 39.19 (n 1.66983), 94.92 (n 1.43381). Radii, thicknesses and indices agree."
-US/3746/US3746428A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3788/US3788732A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3807/US3807835A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/3746/US3746428A/table-2,ok,,
+US/3788/US3788732A/table-2,corrected,remarks,"The last thickness ends at the focal plane, not at the field stop."
+US/3807/US3807835A/table-2,ok,,
 US/3822/US3822931A/lens-1,ok,,
 US/3868/US3868175A/lens-1,ok,,
 US/3876/US3876291A/lens-1,ok,,"Matches the numeric table. Patent misprint: nu4 is 67.11 in the numeric table (ours) but 64.11 in the general formula table (BK7-type glass 1.51673 fits 64.11). Also the patent prints S1 = 6.180 (object distance), ours uses a calculated 6.11663"
@@ -6769,10 +6769,10 @@ US/3942/US3942876A/table-3,ok,,"All numbers agree with Table III. Calculated f 1
 US/3942/US3942876A/table-4,ok,,"All patent numbers agree with Table IV and claims 6 and 13. The table gives f 183.36, bf 67.39, corrector -249.38 (printed 200, 77.5, -240.4), as the notes already say. The zemax values are not in text.md and were not compared with the video; an own calculation from the table gives all of them within tolerance (f_video 173.930, epd_video 63.263, all listed Seidel values and sums, wavefront PV 13.346 and RMS 3.888)."
 US/3975/US3975087A/table-iv,ok,,
 US/3982/US3982821A/table-ii,ok,,"prescription agrees. Ours says aperture not given with the table (F/8) and lists no NA or magnification, but the patent states NA 0.25 and about 10X for its objectives (abstract and field of invention), not next to Table II"
-US/3989/US3989317A/example-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3989/US3989317A/example-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3989/US3989317A/example-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/3989/US3989317A/example-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/3989/US3989317A/example-1,ok,,
+US/3989/US3989317A/example-2,ok,,
+US/3989/US3989317A/example-3,ok,,
+US/3989/US3989317A/example-4,ok,,
 US/4027/US4027951A/example-i,corrected,see remark,"last thickness (ps 1 to specimen, row 10): ours 4, patent prints WD = 5.5 for Example I (also LD 48.0 minus lens length 42.5 = 5.5); 4 is Example II value"
 US/4027/US4027951A/example-ii,ok,,
 US/4027/US4027951A/example-iii,corrected,see remark,"last thickness (ps 1 to specimen, row 15): ours 2.1, patent prints WD = 2.0 for Example III (also LD 48.9 minus lens length 46.9 = 2.0); 2.1 is Example IV value"
@@ -6785,9 +6785,9 @@ US/4045/US4045126A/table-ii,corrected,see remark,"Says aperture not given: paten
 US/4054/US4054369A/table-ii,corrected,see remark,"Abbe numbers omitted though printed (ps order I..V: 47.14, 50.86, 50.86, 26.07, 56.09); last thickness 4.8088 calculated, patent prints S1=4.940 (space from object plane); focal length 18.275 marked printed with B is the focal length, but patent only gives B as a scale factor and never calls it focal length"
 US/4059/US4059342A/example-1,ok,,
 US/4059/US4059342A/example-2,ok,,
-US/4084/US4084885A/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/4084/US4084885A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/4084/US4084885A/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/4084/US4084885A/table-1,ok,,
+US/4084/US4084885A/table-2,ok,,
+US/4084/US4084885A/table-3,ok,,
 US/4101/US4101201A/lens-1,ok,,
 US/4146/US4146304A/embodiment-1,ok,,
 US/4146/US4146304A/embodiment-2,ok,,
@@ -6817,8 +6817,8 @@ US/4184/US4184747A/embodiment-6,ok,,
 US/4184/US4184747A/embodiment-7,ok,,
 US/4184/US4184747A/embodiment-8,ok,,
 US/4184/US4184747A/embodiment-9,ok,,
-US/4204/US4204748A/example-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/4204/US4204748A/example-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/4204/US4204748A/example-1,ok,,
+US/4204/US4204748A/example-2,ok,,
 US/4208/US4208099A/embodiment-1,corrected,see remark,Group numbering: fg1 = 1.504 (our surfaces 4-13) and fg2 = -150.418 (surfaces 1-3) follow patent order; in our order fg1 should be -150.418 (surfaces 1-3) and fg2 1.504
 US/4208/US4208099A/embodiment-2,ok,,
 US/4208/US4208099A/embodiment-3,ok,,
@@ -6866,7 +6866,7 @@ US/4322/US4322136A/example-4,ok,,
 US/4322/US4322136A/example-5,ok,,
 US/4326/US4326779A/table-ii,ok,,
 US/4342/US4342503A/table-1,ok,,
-US/4353/US4353624A/example,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/4353/US4353624A/example,corrected,quantity of m,"0.998 is the magnification of the image, not the angular magnification."
 US/4379/US4379623A/table-ii,ok,,
 US/4383/US4383739A/table-ii,ok,,"numerical aperture 0.80 (abstract and text, embodiment with F = 2.90) omitted; ours says aperture not given with the table and draws at F/8. Table values agree (patent S0 = 0.42, ours paraxial focus 0.35838)"
 US/4403/US4403835A/embodiment-1,ok,,
@@ -6883,7 +6883,7 @@ US/4505/US4505553A/embodiment-2,ok,,
 US/4505/US4505553A/embodiment-3,ok,,
 US/4505/US4505553A/embodiment-4,ok,,
 US/4505/US4505553A/library-1,corrected,note on the radii,"The numbers agree with the Zemax file, but three of its radii are wrong: the radii of the patent give the printed f and f1. They were kept because the zemax_ values belong to them."
-US/4518/US4518231A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/4518/US4518231A/table-2,ok,,
 US/4521/US4521083A/embodiment-1,ok,,
 US/4537/US4537472A/embodiment-1,ok,,
 US/4537/US4537472A/embodiment-2,ok,,
@@ -6906,31 +6906,31 @@ US/4640/US4640586A/embodiment-3,ok,,
 US/4640/US4640586A/embodiment-4,ok,,
 US/4640/US4640586A/embodiment-5,ok,,
 US/4666/US4666256A/embodiment-2,ok,,"printed working distance d0 (1.1023 / 0.9386 / 0.8559 at positions 1-3) is omitted and the last space is a calculated 1.10895 mm of air; text prints the cover glass index 1.49108, vd 57.57 for this embodiment; ours has object at infinity although the table gives Bf=45.4613 and magnification 50 (looks like a finite-conjugate design)"
-US/4863/US4863253A/nominal-100x,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/4863/US4863253A/nominal-100x,ok,,
 US/5000/US5000548A/library-a,corrected,added printed focal length f; how rays are aimed,"No wrong numbers. The Zemax file has ray aiming off, which was not said."
 US/5000/US5000548A/library-b,corrected,added printed focal length f; how rays are aimed,"No wrong numbers. The Zemax file has ray aiming off, and the entrance pupil lies in front of the object."
-US/5121/US5121255A/example-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5121/US5121255A/example-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5121/US5121255A/example-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5121/US5121255A/example-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5121/US5121255A/example-1,ok,,
+US/5121/US5121255A/example-2,corrected,notes,"R6 is printed as +10.060 and used as -10.060, which the file did not say."
+US/5121/US5121255A/example-3,ok,,
+US/5121/US5121255A/example-4,ok,,
 US/5132/US5132845A/embodiment-2,ok,,
 US/5132/US5132845A/embodiment-3,ok,,
 US/5132/US5132845A/embodiment-4,ok,,
 US/5132/US5132845A/lens-1,ok,,
-US/5144/US5144475A/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5144/US5144475A/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5144/US5144475A/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5144/US5144475A/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5144/US5144475A/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-10,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-6,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-7,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-8,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5159/US5159492A/table-9,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5144/US5144475A/table-1,ok,,
+US/5144/US5144475A/table-2,ok,,
+US/5144/US5144475A/table-3,ok,,
+US/5144/US5144475A/table-4,ok,,
+US/5144/US5144475A/table-5,ok,,
+US/5159/US5159492A/table-1,ok,,
+US/5159/US5159492A/table-10,ok,,
+US/5159/US5159492A/table-3,ok,,
+US/5159/US5159492A/table-4,ok,,
+US/5159/US5159492A/table-5,ok,,
+US/5159/US5159492A/table-6,ok,,
+US/5159/US5159492A/table-7,ok,,
+US/5159/US5159492A/table-8,ok,,
+US/5159/US5159492A/table-9,ok,,
 US/5191/US5191473A/example-1,ok,,
 US/5191/US5191473A/example-2,ok,,
 US/5191/US5191473A/example-3,ok,,
@@ -6946,8 +6946,8 @@ US/5216/US5216545A/embodiment-8,ok,,
 US/5216/US5216545A/embodiment-9,ok,,
 US/5235/US5235464A/comparison-1,corrected,tolerance of the focal length,"The patent prints 20.0, so the tolerance is 0.4% and not 0.51 mm."
 US/5235/US5235464A/comparison-2,ok,,
-US/5235/US5235465A/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5235/US5235465A/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5235/US5235465A/table-1,ok,,
+US/5235/US5235465A/table-3,ok,,
 US/5251/US5251063A/table-1,ok,,
 US/5251/US5251063A/table-3,corrected,tolerance of the focal length,"The patent prints 100.000, so the tolerance is 0.4% and not 0.51 mm."
 US/5251/US5251063A/table-4,corrected,tolerance of the focal length; how the beam is limited,"The patent prints 100.000, so the tolerance is 0.4% and not 0.51 mm. Added that rays are not aimed at the stop, as in table 3; with exact aiming the Strehl ratio at 8 um, 5 deg is 0.04 higher and misses."
@@ -7002,10 +7002,10 @@ US/5708/US5708531A/lens-1,ok,,
 US/5708/US5708531A/lens-2,ok,,
 US/5729/US5729382A/embodiment-15,corrected,see remark,"Lens type wrong: patent calls these numerical data eyepiece optical systems of a stereoscopic microscope, not an objective (title says Stereo microscope objective)"
 US/5729/US5729382A/embodiment-17,corrected,see remark,"Lens type wrong: patent calls these numerical data eyepiece optical systems of a stereoscopic microscope, not an objective (title says Stereo microscope objective)"
-US/5729/US5729385A/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/5729/US5729385A/embodiment-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5729/US5729385A/embodiment-1,ok,,
+US/5729/US5729385A/embodiment-2,ok,,
 US/5729/US5729391A/embodiment-2,ok,,
-US/5731/US5731910A/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5731/US5731910A/table-1,ok,,
 US/5739/US5739957A/embodiment-1,corrected,see remark,"row16 (ps1 to specimen, 0.14) is air, which cannot carry NA 1.4; patent prints no medium but an immersion oil is required (with oil n~1.516 and a 0.17 cover glass the paraxial focus matches WD 0.14); the printed-but-not-compared remark about focus 0.20765 results from this"
 US/5739/US5739957A/embodiment-2,corrected,see remark,"row16 (ps1 to specimen, 0.13) is air, which cannot carry NA 1.35; needs immersion oil (with oil and 0.17 cover glass the paraxial focus matches WD 0.13); the remark about focus 0.19822 results from this"
 US/5739/US5739957A/embodiment-4,corrected,see remark,"row16 thickness (ps1 to cover glass) ours 0.17, patent working distance 0.85 (paraxial focus with the 0.17 cover glass gives 0.85 air gap)"
@@ -7037,7 +7037,7 @@ US/5852/US5852515A/library-c,corrected,Abbe number of the last lens,"The patent 
 US/5861/US5861996A/table-i,corrected,see remark,"surface 19 (patent surface 1 to cover glass) air thickness: ours 0.17, patent d0 = 0.85 (paraxial focus 1.2075 in the file's remark is also not at the printed distance); cover glass index: patent prints nd 1.522, vd 58.8, ours 1.523/58.7 and note says index not printed"
 US/5861/US5861996A/table-ii,corrected,see remark,"cover glass missing: patent prints t = 0.17, nd 1.522, vd 58.8 after d0 = 0.85; ours ends on air 0.85 as the specimen (surface 16)"
 US/5880/US5880879A/table-1,ok,,"The field angles of FIG. 5 could not be checked, because that figure is not in the repository."
-US/5886/US5886827A/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/5886/US5886827A/embodiment-1,corrected,notes,The patent prints no index for the immersion oil. The file called the assumed value printed.
 US/5920/US5920432A/embodiment-2,corrected,see remark,"Working distance: patent W.D.=1.427 mm, but our last spaces are air 0.17 (surface 15) + cover glass 0.17 (surface 16). Surface 15 should be 1.427: paraxial focus of the table without glass is 1.539 from surface 15, which equals 1.427 + 0.17/1.523. The statements Specimen at the printed distance and sharp at the printed working distance are false. Lens rows 1-14 match"
 US/5920/US5920432A/table-5,ok,,
 US/5940/US5940220A/embodiment-1,ok,,
@@ -7060,18 +7060,18 @@ US/6226/US6226119B1/table-1,corrected,see remark,"Printed but not compared gives
 US/6226/US6226119B1/table-4,corrected,see remark,"Printed but not compared gives working distance 2.2793, which is Table 5 (water); Table 4 prints WD = 2.5129"
 US/6310/US6310731B1/table-1,ok,,
 US/6310/US6310731B1/table-3,corrected,remark on the field,The patent prints no field; the notes now say that the field angles are a choice.
-US/6320/US6320702B1/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6320/US6320702B1/embodiment-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6320/US6320702B1/embodiment-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6330/US6330115B1/claim-7,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6330/US6330115B1/claim-8,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/6320/US6320702B1/embodiment-1,ok,,
+US/6320/US6320702B1/embodiment-2,ok,,
+US/6320/US6320702B1/embodiment-3,ok,,
+US/6330/US6330115B1/claim-7,ok,,
+US/6330/US6330115B1/claim-8,ok,,
 US/6335/US6335833B1/embodiment-1,ok,,
 US/6335/US6335833B1/embodiment-2,ok,,
 US/6335/US6335833B1/embodiment-5,ok,,
 US/6335/US6335833B1/embodiment-6,ok,,
 US/6335/US6335833B1/embodiment-7,ok,,
-US/6392/US6392814B1/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6392/US6392814B1/embodiment-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/6392/US6392814B1/embodiment-1,corrected,notes,The note said that the indices are calculated. The patent prints them for 248 nm.
+US/6392/US6392814B1/embodiment-2,corrected,notes,The note said that the indices are calculated. The patent prints them for 248 nm.
 US/6423/US6423969B1/table-1,corrected,"wavelengths 9 and 11 um; half field 2.8 deg; added f_table, bf, ih","The indices are for 10, 9 and 11 um, not 10, 8 and 12. The half field in the table is 2.8 deg."
 US/6496/US6496308B2/embodiment-10,corrected,see remark,"All prescription values and f match. But the file calls the last thickness (surface 9 in the patent) the distance to the image ('Image plane', bf 'printed distance to the image', 'to the image'); the patent says INF at surface 9 is the exit pupil EXP (distance d_EXP), not an image; surface 1 is the intermediate image (the object), while the file says object at infinity"
 US/6496/US6496308B2/embodiment-11,corrected,see remark,"All prescription values and f match. But the file calls the last thickness (surface 9 in the patent) the distance to the image ('Image plane', bf 'printed distance to the image', 'to the image'); the patent says INF at surface 9 is the exit pupil EXP (distance d_EXP), not an image; surface 1 is the intermediate image (the object), while the file says object at infinity"
@@ -7120,27 +7120,27 @@ US/6744/US6744570B1/library-c,corrected,printed focal length added; f1_f3 became
 US/6747/US6747804B2/numerical-example-1,corrected,see remark,"patent prints N.A. 1.45 for Numerical Example 1 (heading: 100x, N.A. 1.45, W.D. 0.15), ours has no NA and says 'Aperture: not given with the table' (magnification 100 and W.D. 0.15 also not listed). Also fg1/fg3 are numbered in patent order, not our order (fg1 should be -87.065, fg3 6.701); values and surface ranges themselves agree"
 US/6747/US6747804B2/numerical-example-2,corrected,see remark,"patent prints N.A. 1.4 for Numerical Example 2 (100x, W.D. 0.15), ours has no NA and says 'Aperture: not given with the table'. Prescription agrees"
 US/6747/US6747804B2/numerical-example-3,corrected,see remark,"patent prints N.A. 1.4 for Numerical Example 3 (100x, W.D. 0.15), ours has no NA and says 'Aperture: not given with the table'. Prescription agrees"
-US/6801/US6801358B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6801/US6801358B2/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6801/US6801358B2/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6801/US6801358B2/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6816/US6816321B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6816/US6816321B2/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6816/US6816321B2/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6816/US6816321B2/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6822/US6822805B2/data-6,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6842/US6842298B1/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6842/US6842298B1/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6842/US6842298B1/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/6801/US6801358B2/table-1,ok,,
+US/6801/US6801358B2/table-2,ok,,
+US/6801/US6801358B2/table-4,ok,,
+US/6801/US6801358B2/table-5,ok,,
+US/6816/US6816321B2/table-1,ok,,
+US/6816/US6816321B2/table-2,ok,,
+US/6816/US6816321B2/table-3,ok,,
+US/6816/US6816321B2/table-4,corrected,focal length of the first group,73.62 was a copying mistake. The patent prints 73.48.
+US/6822/US6822805B2/data-1,ok,,
+US/6822/US6822805B2/data-2,ok,,
+US/6822/US6822805B2/data-3,ok,,
+US/6822/US6822805B2/data-4,ok,,
+US/6822/US6822805B2/data-5,ok,,
+US/6822/US6822805B2/data-6,ok,,
+US/6842/US6842298B1/table-1,ok,,
+US/6842/US6842298B1/table-2,ok,,
+US/6842/US6842298B1/table-3,ok,,
 US/6853/US6853484B2/embodiment-12,ok,,
 US/6853/US6853484B2/embodiment-7,ok,,
-US/6853/US6853494B2/table,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/6882/US6882481B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/6853/US6853494B2/table,ok,,
+US/6882/US6882481B2/table-1,corrected,notes,The Abbe numbers come from the glass catalogs and the index of the oil is assumed. The file called them printed.
 US/6985/US6985304B2/embodiment-3,ok,,
 US/6985/US6985304B2/table-1,ok,,
 US/6987/US6987623B2/example-2,corrected,half field; image height; Abbe numbers,"Field 'not given', but 2A = 178° at every position (Y printed). The lens data columns are 'r d ν n' and the Abbe numbers were dropped (e.g. surface 1: ν 46.58, n 1.804)."
@@ -7168,27 +7168,27 @@ US/7006/US7006302B2/example-6,corrected,image height,
 US/7006/US7006302B2/example-7,corrected,image height,
 US/7006/US7006302B2/example-8,corrected,image height,
 US/7006/US7006302B2/example-9,corrected,image height,
-US/7019/US7019910B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-6,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7019/US7019910B2/table-7,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7019/US7019910B2/table-1,ok,,
+US/7019/US7019910B2/table-2,ok,,
+US/7019/US7019910B2/table-3,ok,,
+US/7019/US7019910B2/table-4,ok,,
+US/7019/US7019910B2/table-5,ok,,
+US/7019/US7019910B2/table-6,ok,,
+US/7019/US7019910B2/table-7,ok,,
 US/7023/US7023622B2/table-1,corrected,meaning and place of the printed magnification,"The printed magnification 7 was compared with the paraxial image, and its place in the patent was wrong. It is now compared at the given image plane (7.08 and 6.98)."
 US/7023/US7023622B2/table-4,corrected,meaning and place of the printed magnification,"The printed magnification 7 was compared with the paraxial image, and its place in the patent was wrong. It is now compared at the given image plane (7.08 and 6.98)."
 US/7023/US7023622B2/table-5,ok,,The Zemax field of 0.16 mm is larger than the 0.11 mm of the patent; noted.
 US/7023/US7023622B2/table-6,corrected,thickness of surface 9 (last digit),"1.417645 in the patent, 1.41765 in the Zemax file. No effect on the results."
 US/7023/US7023622B2/table-7,corrected,printed magnification added,The patent prints a magnification of about 7 for this lens.
-US/7050/US7050223B1/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-6,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-7,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-8,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7050/US7050223B1/table-9,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7050/US7050223B1/table-1,ok,,
+US/7050/US7050223B1/table-2,ok,,
+US/7050/US7050223B1/table-3,ok,,
+US/7050/US7050223B1/table-4,ok,,
+US/7050/US7050223B1/table-5,ok,,
+US/7050/US7050223B1/table-6,ok,,
+US/7050/US7050223B1/table-7,ok,,
+US/7050/US7050223B1/table-8,ok,,
+US/7050/US7050223B1/table-9,ok,,
 US/7054/US7054072B2/table-1,corrected,half field,"Lens has no field, but the table prints 2ω = 64.3, 40.1, 24.8 deg for the three positions."
 US/7054/US7054072B2/table-3,corrected,half field,"Lens has no field, but the table prints 2ω = 64.5, 40.2, 24.9 deg for the three positions."
 US/7054/US7054072B2/table-5,corrected,half field,"Lens has no field, but the table prints 2ω = 66.22, 40.82, 25.62 deg for the three positions."
@@ -7223,10 +7223,10 @@ US/7126/US7126762B2/example-1,corrected,half field; F-number; stop,"Table 2 prin
 US/7126/US7126762B2/example-2,corrected,half field; F-number; stop,"Table 5 prints F 2.88, 3.83, 6.06 and 2ω for all positions (lens file: F not given, wide field missing). The diaphragm is its own row, surface 9, not the variable space before it."
 US/7126/US7126762B2/example-3,corrected,half field; F-number; stop,"Table 8 prints F 2.88, 3.46, 4.63 and 2ω for all positions (lens file: F not given, wide field missing). The diaphragm is its own row, surface 9, not the variable space before it."
 US/7126/US7126762B2/example-4,corrected,half field; F-number; stop,"Table 11 prints F 2.9, 3.45, 5.06 and 2ω for all positions (lens file: F not given, wide field missing). The diaphragm is its own row, surface 10, not the variable space before it."
-US/7133/US7133212B2/claim-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7136/US7136229B2/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7136/US7136229B2/embodiment-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7136/US7136229B2/embodiment-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7133/US7133212B2/claim-4,ok,,
+US/7136/US7136229B2/embodiment-1,ok,,
+US/7136/US7136229B2/embodiment-2,ok,,
+US/7136/US7136229B2/embodiment-3,ok,,
 US/7136/US7136231B2/example-1,corrected,Abbe numbers,"Lens data columns are 'r d ν n' and all Abbe numbers were dropped (e.g. surface 1: ν 28.56, n 1.79504)."
 US/7136/US7136231B2/example-8,corrected,Abbe numbers,"Lens data columns are 'r d ν n' and all Abbe numbers were dropped (e.g. surface 1: ν 23.78, n 1.84666)."
 US/7158/US7158310B2/embodiment-1,corrected,see remark,"last air space (surface 13, patent surface 1 to cover glass): ours 0.17, patent WD 13.327; paraxial focus is 13.44 mm behind patent surface 1, so the specimen is misplaced; 'Specimen at the printed distance' and the cover-glass note are false"
@@ -7349,7 +7349,7 @@ US/7280/US7280283B1/example-3,corrected,distance to the image,The table prints d
 US/7280/US7280283B1/example-5,ok,,
 US/7280/US7280283B1/example-6,corrected,distance to the image,The table prints d22 = 0.0000 before the image plane; the lens says the distance is not printed and uses a negative paraxial focus.
 US/7280/US7280283B1/example-9,ok,,
-US/7289/US7289271B2/fig-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7289/US7289271B2/fig-1,ok,,
 US/7289/US7289275B2/example-10,corrected,positions; radii; conic constants; thicknesses; aspheric terms,"The stored prescription (R1 = 28.388) is that of 'Numerical examples 14'. 'Numerical examples 10' prints R1 = 28.278, Fno = 2.56 to 5.97, 2ω = 65.5 to 15.9; its radii, spaces and aspheres are put in (instead of relabelling, as the first checker did)."
 US/7295/US7295381B2/example-1,corrected,positions; thicknesses,"The telephoto position was missing: the patent prints f to 21.51, Fno 5.97, with D4, D12 and D14."
 US/7295/US7295381B2/example-3,corrected,positions; thicknesses,"The telephoto position was missing: the patent prints f to 21.34, Fno 5.96, with D4, D12 and D14."
@@ -7386,7 +7386,7 @@ US/7319/US7319563B2/example-1,corrected,half field; F-number; stop,"The 'Diaphra
 US/7319/US7319563B2/example-2,corrected,half field; F-number; stop,"The 'Diaphragm' row is surface 5 (flat), not 4. The data table prints F 2.87 3.56 5.14 and 2ω 63.09 40.54 23.21; F and the wide-angle field were not read."
 US/7319/US7319563B2/example-3,corrected,half field; F-number; stop,"The 'Diaphragm' row is surface 5 (flat), not 4. The data table prints F 2.89 3.57 5.11 and 2ω 63.17 38.15 23.10; F and the wide-angle field were not read."
 US/7319/US7319563B2/example-4,corrected,half field; F-number; stop,"The 'Diaphragm' row is surface 5 (flat), not 4. The data table prints F 2.89 3.58 5.13 and 2ω 63.60 39.46 23.00; F and the wide-angle field were not read."
-US/7324/US7324274B2/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7324/US7324274B2/table-2,ok,,
 US/7324/US7324293B2/table-1,corrected,half field; F-number; number of surfaces,"The table head prints F = 1:3.3 and W (half angle) = 35.2; diaphragm S is 2.79 behind surface No. 8, so a stop surface is inserted there."
 US/7324/US7324293B2/table-2,corrected,half field; F-number; number of surfaces,"The table head prints F = 1:3.3 and W (half angle) = 35.2; diaphragm S is 2.59 behind surface No. 8, so a stop surface is inserted there."
 US/7324/US7324293B2/table-3,corrected,half field; F-number; number of surfaces,"The table head prints F = 1:3.3 and W (half angle) = 35.3; diaphragm S is 1.55 behind surface No. 8, so a stop surface is inserted there."
@@ -7535,8 +7535,8 @@ US/7554/US7554748B2/embodiment-9,corrected,positions; thicknesses,"TABLE 28 prin
 US/7558/US7558005B2/library-a,corrected,number of elements; f-number; wavelength of the printed focal lengths,"The filter was counted as a lens, and the f-number was calculated from the library aperture instead of the printed 2.94. The printed focal lengths fit the table at 546.07 nm, not at the d line, so their condition was changed after a first run showed it."
 US/7558/US7558005B2/library-b,corrected,number of elements; f-number; wavelength of the printed focal lengths,"The filter was counted as a lens, and the f-number was calculated from the library aperture instead of the printed 2.94. The printed focal lengths fit the table at 546.07 nm, not at the d line, so their condition was changed after a first run showed it."
 US/7558/US7558005B2/library-c,corrected,number of elements; f-number; wavelength of the printed focal lengths; half field in the header,"The filter was counted as a lens, and the f-number was calculated from the library aperture instead of the printed 2.94. The printed focal lengths fit the table at 546.07 nm, not at the d line, so their condition was changed after a first run showed it. The printed half field is 32.1, not 32.2."
-US/7561/US7561339B2/embodiment-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7561/US7561339B2/embodiment-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7561/US7561339B2/embodiment-1,ok,,
+US/7561/US7561339B2/embodiment-2,ok,,
 US/7564/US7564635B1/embodiment-1,corrected,aspheric terms,"TABLE 2 row 'A12 =' starts after three tabs: -8.56322 belongs to surface 4 (it has only 4 values for surfaces 4-7), but the lens puts it on surface 3 and gives surface 4 A12 = 0."
 US/7564/US7564635B1/embodiment-2,ok,,
 US/7567/US7567389B2/example-1,corrected,half field; image height,Various-data table prints half angle of view 38.638 / 18.454 / 8.797 deg but the lens says field not given.
@@ -7617,14 +7617,14 @@ US/7643/US7643228B2/embodiment-3,ok,,
 US/7643/US7643228B2/embodiment-4,ok,,
 US/7643/US7643228B2/embodiment-6,ok,,
 US/7646/US7646418B2/embodiment-2,corrected,half field; stop,"Table 6 prints 2ω 76.6, 40.6, 22.4 (file: not given). The label 'APERTURE STOP' precedes row '21 .infin. VARIABLE' (surface 21, after d20=2.500), not surface 20."
-US/7646/US7646533B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-10,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-11,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-12,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7646/US7646533B2/table-9,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7646/US7646533B2/table-1,ok,,
+US/7646/US7646533B2/table-10,ok,,
+US/7646/US7646533B2/table-11,ok,,
+US/7646/US7646533B2/table-12,ok,,
+US/7646/US7646533B2/table-3,ok,,
+US/7646/US7646533B2/table-4,ok,,
+US/7646/US7646533B2/table-5,ok,,
+US/7646/US7646533B2/table-9,ok,,
 US/7646/US7646542B2/embodiment-1,corrected,see remark,"Focal length given as printed 17.95 mm (title, header, expected f), but Table 1 of Embodiment 1 prints f = 18 mm; 17.95 is printed only for Table 2"
 US/7646/US7646542B2/table-2,ok,,
 US/7646/US7646547B2/example-10,ok,,
@@ -7685,7 +7685,7 @@ US/7706/US7706087B2/example-3,ok,,
 US/7706/US7706087B2/example-4,ok,,
 US/7706/US7706087B2/table-1,corrected,conic constants,"Formula is [1-κ(y²/r²)]^1/2, so the printed K = 1.0000 on surface 13 is a sphere; the file stores K=1 instead of 0."
 US/7715/US7715112B2/example-7,corrected,half field; aspheric terms,"The header prints 2ω = 72.6~4.24 deg for f=1~19.87; the 'Angle of view 37.7 5.07 2.10' row is identical to Numerical Example 6's and does not fit this example. R15 prints 'D = 2.00566e-04 E = -3.48028e-04' (A8, A10): D was missing and E stood as A8."
-US/7724/US7724427B2/table-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7724/US7724427B2/table-1,corrected,zoom distance a4,The printed distance a4 behind the last surface was missing.
 US/7724/US7724448B2/example-1,ok,,
 US/7724/US7724448B2/example-2,ok,,
 US/7724/US7724448B2/example-3,ok,,
@@ -7732,9 +7732,9 @@ US/7773/US7773312B2/example-4,corrected,half field; image height,"'Field: not gi
 US/7777/US7777974B2/example-2,corrected,image height,
 US/7777/US7777974B2/example-3,corrected,image height,
 US/7777/US7777974B2/table-1,corrected,image height,
-US/7782/US7782539B2/table-a-glycerine,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7782/US7782539B2/table-a-oil,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/7782/US7782539B2/table-a-water,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/7782/US7782539B2/table-a-glycerine,corrected,elements; notes,"The glycerine was counted as an element. Its index is assumed, which the file did not say."
+US/7782/US7782539B2/table-a-oil,corrected,notes,"The patent prints no index for the immersion liquid. The value is assumed, which the file did not say."
+US/7782/US7782539B2/table-a-water,corrected,notes,"The patent prints no index for the immersion liquid. The value is assumed, which the file did not say."
 US/7787/US7787196B2/example-1,ok,,
 US/7787/US7787196B2/example-10,corrected,focal lengths of the elements,"f.sub.1..f.sub.4 are lens-group focal lengths; G4 is the cemented pair (surfaces 8-10), so f4=-14.7 is not element 4 (-12.03)."
 US/7787/US7787196B2/example-11,ok,,
@@ -11544,9 +11544,9 @@ US/9235/US9235037B2/example-1,corrected,half field; image height,Zoom data print
 US/9235/US9235037B2/example-2,corrected,half field; image height,Zoom data prints '2ω(Angle of field) 91.4 53.2 30.8' but the lens file has no half field.
 US/9235/US9235037B2/example-4,corrected,half field; image height,Zoom data prints '2ω (Angle of field) 91.0 44.3 21.3' but the lens file has no half field.
 US/9235/US9235037B2/example-6,corrected,half field; image height,Zoom data prints '2ω (Angle of field) 91.9 51.3 30.0' but the lens file has no half field.
-US/9235/US9235038B1/table-2,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/9235/US9235038B1/table-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/9235/US9235038B1/table-4,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/9235/US9235038B1/table-2,ok,,
+US/9235/US9235038B1/table-3,corrected,type,"Table 3 is the tube lens together with the 2x telescope, not the tube lens alone."
+US/9235/US9235038B1/table-4,ok,,
 US/9235/US9235200B2/example-2,ok,,
 US/9235/US9235200B2/example-3,ok,,
 US/9235/US9235200B2/example-4,ok,,
@@ -12272,8 +12272,8 @@ US/9429/US9429737B2/embodiment-8,ok,,
 US/9429/US9429737B2/embodiment-9,ok,,
 US/9429/US9429739B2/embodiment-2,corrected,half field; conic constants; stop,"The formula has [1-(k+1)c^2h^2], so the printed k is the usual conic constant, but 1 was subtracted. Table 3 prints 'Field of View = 165°' and puts the second stop ST22 on S27 and the first stop ST21 on S28 (surfaces 7 and 8); the first stop, the one all claims require, is taken as the aperture stop."
 US/9429/US9429739B2/embodiment-3,corrected,half field; stop,"Table 5 prints 'Field of View = 150°' and puts 'The First Stop ST31' on S37 and the second stop ST32 on S38 (surfaces 7 and 8), but the stop was put on surface 1."
-US/9429/US9429740B2/fig-1,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/9429/US9429740B2/fig-13,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/9429/US9429740B2/fig-1,ok,,
+US/9429/US9429740B2/fig-13,ok,,
 US/9429/US9429741B2/embodiment-1,corrected,half field; F-number; aspheric terms; stop,"The D coefficient was dropped and E, F, G moved down to A10-A14 (printed D=1.09E-13 on r3, 1.03E-13 on r4). r9 is the auxiliary diaphragm AP; the aperture diaphragm ST is r14. Printed: F 2.8, angle of view (half field angle) 31.0."
 US/9429/US9429767B2/table-1,corrected,half field; image height,"Field is printed in Table 2 (LENS-SYSTEM DATA): W (half angle) [36.95, 19.03, 8.91], Y [2.54, 2.98, 3.08]; lens has none."
 US/9429/US9429767B2/table-11,corrected,half field; image height,"Field is printed in Table 12 (LENS-SYSTEM DATA): W (half angle) [37.36, 19.07, 8.92], Y [2.54, 2.97, 3.08]; lens has none."
@@ -13444,8 +13444,8 @@ US/9766/US9766430B2/example-4,ok,,
 US/9766/US9766430B2/example-5,ok,,
 US/9766/US9766432B2/embodiment-2,corrected,half field; F-number,"TABLE 3 heading prints f/HEP = 2.2; HAF = 40.555 deg, but the lens file has neither F-number nor field."
 US/9766/US9766433B2/embodiment-9,ok,,
-US/9766/US9766443B2/fig-3,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
-US/9766/US9766443B2/fig-5,ok,,read by an AI and then compared with the patent by a second one; what it corrected was not listed
+US/9766/US9766443B2/fig-3,ok,,
+US/9766/US9766443B2/fig-5,ok,,
 US/9772/US9772473B2/embodiment-2,ok,,
 US/9772/US9772475B2/example-1,corrected,image height,
 US/9772/US9772475B2/example-2,corrected,image height,
