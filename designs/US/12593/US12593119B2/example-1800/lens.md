@@ -112,24 +112,23 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
+- The axis is still blurred by about 12 µm at the best focus, against about 100 µm with the printed
+  sign, so another misprint may remain.
 - **Misprints corrected**: surface 14 (S14 in the patent), Q0 (order 4): 4.573E+00 is printed,
-  -4.573E+00 is used. With the printed numbers the light does not focus; with these it does.
+  -4.573E+00 is used. With the printed sign the axis is much less sharp.
+- **Doubtful values** `f_element1` (calculated -52), `f_element4` (calculated -102.4), `f_element7`
+  (calculated 9.474): the focal lengths of this patent do not belong to the d line, although the
+  table gives indices without naming another line. With the indices at 0.555 µm, estimated from the
+  Abbe numbers, all of these agree.
 - **Doubtful value** `f`: printed 8.78, calculated 8.923. The indices are printed with two decimals,
   which is enough to explain it.
-- **Doubtful value** `f_element1`: printed -51.54, calculated -52. The indices are printed with two
-  decimals, which is enough to explain it.
 - **Doubtful value** `f_element2`: printed -243.32, calculated -237.3. The indices are printed with
   two decimals, which is enough to explain it.
 - **Doubtful value** `f_element3`: printed 6.51, calculated 6.585. The indices are printed with two
   decimals, which is enough to explain it.
-- **Doubtful value** `f_element4`: printed -101.54, calculated -102.4. The indices are printed with
-  two decimals, which is enough to explain it.
-- **Doubtful value** `f_element7`: printed 9.37, calculated 9.474. The indices are printed with two
-  decimals, which is enough to explain it.
 - **Doubtful value** `f_element8`: printed -6.71, calculated -6.794. The indices are printed with
   two decimals, which is enough to explain it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

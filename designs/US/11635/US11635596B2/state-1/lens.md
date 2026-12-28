@@ -110,7 +110,8 @@ Materials are index / Abbe number.
 - The entrance pupil diameter is taken from the clear radius (D/2) of the first surface that limits
   the beam. The patent prints no field angle. The half field here belongs to the printed clear
   radius of the image, 1.878 mm.
-- With the printed coefficients the axis is blurred by about 27 µm at full aperture, and by 1 µm at
-  1 mm. A changed sign or exponent of one coefficient in the front group would cure it, but more
-  than one candidate does, so nothing was changed.
-- A second AI has not compared this file yet.
+- With the printed coefficients the axis is blurred by about 130 µm at full aperture in the given
+  image plane, and by 27 µm at the best focus, which is 2.8 mm behind it. A changed sign or exponent
+  of one coefficient in the front group would cure it, but more than one candidate does, so nothing
+  was changed.
+- A second AI compared the numbers with the source and found no mistake.

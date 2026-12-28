@@ -173,9 +173,13 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- The patent says that the d line is green light of 550 nm. The Abbe numbers are for the usual d
+  line, 587.6 nm, which is used here.
+- Table 6 repeats four values of embodiment 1 (table 3): x^6 y^8 and x^4 y^10 of R13 and R14. They
+  are probably misprints, but the right ones are not known, so the printed ones were kept.
 - **Doubtful value** `f_element2` (calculated 7.797): the focal lengths of this patent do not belong
-  to the d line, although the table gives d-line indices. With the indices at 0.555 µm, estimated
-  from the Abbe numbers, all of these agree.
+  to the d line, although the table gives indices without naming another line. With the indices at
+  0.555 µm, estimated from the Abbe numbers, all of these agree.
 - **Doubtful value** `ih_d`: with the printed numbers the chief ray cannot be traced to the full
-  field; it is lost at 79% of it. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+  field; it is lost at 79% of it. The four repeated values named above may be the cause.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

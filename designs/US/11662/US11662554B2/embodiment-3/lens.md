@@ -189,7 +189,11 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- The patent contradicts itself: the entrance pupil of 0.664 mm and the focal length of 1.291 mm
+  give f/1.94, but f/2.00 is printed. The printed pupil is used.
 - **Doubtful values** `f_element2` (calculated 4.107), `f_element4` (calculated -2.768): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- A second AI compared the numbers with the source. They agree, but the patent leaves a question
+  open, see above.

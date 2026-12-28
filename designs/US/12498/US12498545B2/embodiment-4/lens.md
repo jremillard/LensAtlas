@@ -1,4 +1,4 @@
-# Miniature camera lens with Forbes surfaces, 6 elements, 2.707 mm, f/2.01
+# Miniature camera lens with Forbes surfaces, 6 elements, 2.706 mm, f/1.9
 
 - lens: US12498545B2/embodiment-4
 - source: US12498545B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.707
-- f_number: 2.01
-- half_field_deg: 42.946
+- focal_length_mm: 2.706
+- f_number: 1.9
+- half_field_deg: 42.962
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A miniature camera lens by SEKONIX CO., LTD., from the patent "Small lens system". It has 6 elements
-with 12 surfaces with Forbes Qcon polynomials up to order 30. The focal length is 2.707 mm at
-f/2.01, with a half field of 42.946 degrees.
+with 12 surfaces with Forbes Qcon polynomials up to order 30. The focal length is 2.706 mm at f/1.9,
+with a half field of 42.962 degrees.
 
 ## Conventions
 
@@ -34,8 +34,8 @@ f/2.01, with a half field of 42.946 degrees.
 
 - Object at infinity.
 - Stop: surface 2.
-- Entrance pupil diameter: 1.35.
-- Half field: 42.9465 degrees.
+- Entrance pupil diameter: 1.4213.
+- Half field: 42.9618 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,13 +44,13 @@ f/2.01, with a half field of 42.946 degrees.
 |---|---|---|---|---|
 | 1 | 2.1555 | 0.1598 | 1.535 / 56 | S2 in the patent, element 1, Forbes Qcon |
 | 2 | 2.0997 | 0.05 | air | S3 in the patent, stop, Forbes Qcon |
-| 3 | 1.3069 | 0.3895 | 1.544 / 56 | S4 in the patent, element 2, Forbes Qcon |
+| 3 | 1.3069 | 0.3895 | 1.5441 / 56 | S4 in the patent, element 2, Forbes Qcon |
 | 4 | -9.0425 | 0.0763 | air | S5 in the patent, Forbes Qcon |
 | 5 | -3.8328 | 0.1 | 1.68 / 18.5 | S6 in the patent, element 3, Forbes Qcon |
 | 6 | infinity | 0.3084 | air | S7 in the patent, Forbes Qcon |
 | 7 | 1.6475 | 0.1059 | 1.67 / 19.4 | S8 in the patent, element 4, Forbes Qcon |
 | 8 | 1.8441 | 0.4125 | air | S9 in the patent, Forbes Qcon |
-| 9 | 10.9167 | 0.4886 | 1.544 / 56 | S10 in the patent, element 5, Forbes Qcon |
+| 9 | 10.9167 | 0.4886 | 1.5441 / 56 | S10 in the patent, element 5, Forbes Qcon |
 | 10 | -0.6254 | 0.0588 | air | S11 in the patent, Forbes Qcon |
 | 11 | -3.7977 | 0.14 | 1.535 / 56 | S12 in the patent, element 6, Forbes Qcon |
 | 12 | 0.515 | 0.1404 | air | S13 in the patent, Forbes Qcon |
@@ -92,7 +92,11 @@ Materials are index / Abbe number.
 - The patent prints neither focal length nor field angle for the lens. The half field here is
   calculated from the printed half height of the image, 2.52 mm, so that height is not among the
   expected values.
-- The entrance pupil diameter is taken from the printed semi-aperture of the stop surface.
+- At this angle the real chief ray, with its distortion, lands at about 2.55 mm; 2.52 mm belongs to
+  about 42.1 degrees.
+- The patent prints no F-number. The entrance pupil diameter is calculated from the printed
+  semi-aperture of the stop surface.
 - **Misprints corrected**: surface 12 (S13 in the patent), Q1 (order 6): 3.37107E-07 is printed,
   3.37107E-01 is used. With the printed numbers the light does not focus; with these it does.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: the index of
+  the glass 1.5441, which had been cut to 1.544, and the entrance pupil.

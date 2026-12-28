@@ -180,12 +180,14 @@ Materials are index / Abbe number.
   is used; surface 11 (R10 in the patent), x^4 y^12: 7.6552E-04 is printed, -7.6552E-04 is used;
   surface 11 (R10 in the patent), x^14 y^6: 1.2190E-05 is printed, -1.2190E-05 is used; surface 10
   (R9 in the patent), K: 2.7898E+00 is printed, -2.7898E+00 is used; surface 11 (R10 in the patent),
-  K: 5.8961E+00 is printed, -5.8961E+00 is used. With the printed numbers the light does not focus;
-  with these it does.
+  K: 5.8961E+00 is printed, -5.8961E+00 is used. The axis hardly changes, but with the printed K the
+  light off the axis is totally reflected at surface 11, and the signs of the four XY terms follow
+  from their neighbors.
 - The stop lies 0.247 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated -9.551), `f_element4` (calculated 19.3), `f_element5`
   (calculated -6.362): the focal lengths of this patent do not belong to the d line, although the
-  table gives d-line indices. With the indices at 0.5461 µm, estimated from the Abbe numbers, all of
-  these agree.
-- A second AI has not compared this file yet.
+  table gives indices without naming another line. With the indices at 0.5461 µm, estimated from the
+  Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source. What it found is corrected here: the polynomial
+  order in the description, or notes.

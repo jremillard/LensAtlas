@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd., from the patent "Camera optical lens".
-It has 5 elements with 2 freeform surfaces (XY polynomials up to order 20) and 8 even aspheres. The
+It has 5 elements with 2 freeform surfaces (XY polynomials up to order 16) and 8 even aspheres. The
 focal length is 8.85 mm at f/2.23, with a half field of 14.57 degrees toward the corner of the
 image. The free form corrects the distortion of the rectangular image, so x, y and the diagonal are
 different.
@@ -158,9 +158,17 @@ Materials are index / Abbe number.
 - The stop lies 0.921 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated -4.334), `f_element3` (calculated 4.755): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- **Doubtful value** `ih_y`: printed 1.32, calculated 1.381. No misprint was found that explains it.
-- **Doubtful value** `ih_x`: printed 1.76, calculated 1.84. No misprint was found that explains it.
-- **Doubtful value** `ih_d`: printed 2.2, calculated 2.3. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- **Doubtful value** `ih_y`: printed 1.32, calculated 1.381. The printed field angles belong to an
+  image of 4.60 x 3.68 x 2.76 mm. The printed heights are those of embodiment 3, so they were
+  probably copied.
+- **Doubtful value** `ih_x`: printed 1.76, calculated 1.84. The printed field angles belong to an
+  image of 4.60 x 3.68 x 2.76 mm. The printed heights are those of embodiment 3, so they were
+  probably copied.
+- **Doubtful value** `ih_d`: printed 2.2, calculated 2.3. The printed field angles belong to an
+  image of 4.60 x 3.68 x 2.76 mm. The printed heights are those of embodiment 3, so they were
+  probably copied.
+- A second AI compared the numbers with the source. What it found is corrected here: the polynomial
+  order in the description and a note.

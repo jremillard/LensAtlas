@@ -157,10 +157,12 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- The patent says that the d line is green light of 550 nm. The Abbe numbers are for the usual d
+  line, 587.6 nm, which is used here.
 - The table puts the stop at 0.000 from surface 2. The rays only reach the printed image heights if
   the stop is where it is given here, between lenses 3 and 4.
 - **Doubtful value** `f_element7` (calculated -2.196): the focal lengths of this patent do not
-  belong to the d line, although the table gives d-line indices. With the indices at 0.555 µm,
-  estimated from the Abbe numbers, all of these agree.
+  belong to the d line, although the table gives indices without naming another line. With the
+  indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
 - **Doubtful value** `ih_y`: printed 2.4, calculated 2.45. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

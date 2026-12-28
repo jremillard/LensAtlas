@@ -98,8 +98,9 @@ Materials are index / Abbe number.
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
 - The table calls the coefficients Qcon and prints no normalization radius. Read as Forbes terms
-  they blur the axis by more than 0.4 mm; read as plain even powers of r the light comes together
-  within 1 µm. So they are A4 to A20 here.
+  they blur the axis by more than 0.4 mm; read as plain even powers of r the light of embodiments 1
+  and 3 comes together within 1 µm. So they are A4 to A20 here.
+- The filter is only named, D263T. Its index 1.5231 and Abbe number 55 are not from the patent.
 - **Misprints corrected**: surface 2 (S3 in the patent), A18: 4.59256E-10 is printed, -4.59256E-10
   is used. With the printed numbers the light does not focus; with these it does.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source and found no mistake.

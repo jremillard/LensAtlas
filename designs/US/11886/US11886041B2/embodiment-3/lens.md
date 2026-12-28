@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by CHANGZHOU RAYTECH OPTRONICS CO., LTD., from the patent "Camera optical lens".
-It has 8 elements with 2 freeform surfaces (XY polynomials up to order 20) and 14 even aspheres. The
+It has 8 elements with 2 freeform surfaces (XY polynomials up to order 14) and 14 even aspheres. The
 focal length is 1.8 mm at f/1.8, with a half field of 60 degrees toward the corner of the image. The
 free form corrects the distortion of the rectangular image, so x, y and the diagonal are different.
 
@@ -169,6 +169,7 @@ Materials are index / Abbe number.
 - The stop lies 0.073 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated 7.625), `f_element5` (calculated -5.553): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- A second AI compared the numbers with the source and found no mistake.

@@ -185,6 +185,6 @@ Materials are index / Abbe number.
   its thickness is negative.
 - **Doubtful values** `f` (calculated 4.149), `f_element2` (calculated -33.69), `f_element4`
   (calculated -24.11): the focal lengths of this patent do not belong to the d line, although the
-  table gives d-line indices. With the indices at 0.5461 µm, estimated from the Abbe numbers, all of
-  these agree.
-- A second AI has not compared this file yet.
+  table gives indices without naming another line. With the indices at 0.5461 µm, estimated from the
+  Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source and found no mistake.

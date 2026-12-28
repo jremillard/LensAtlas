@@ -189,9 +189,11 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- Two numbers are damaged in the patent office's text: A12 of R9 was read as -4.4044E+00 and x^14
+  y^6 of R14 as 3.3401E-06.
 - The stop lies 0.086 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful value** `f_element4` (calculated -3.71): the focal lengths of this patent do not belong
-  to the d line, although the table gives d-line indices. With the indices at 0.555 µm, estimated
-  from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  to the d line, although the table gives indices without naming another line. With the indices at
+  0.555 µm, estimated from the Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source and found no mistake.

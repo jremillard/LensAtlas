@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd., from the patent "Camera optical lens".
-It has 5 elements with 2 freeform surfaces (XY polynomials up to order 20) and 8 even aspheres. The
+It has 5 elements with 2 freeform surfaces (XY polynomials up to order 18) and 8 even aspheres. The
 focal length is 8.85 mm at f/2.23, with a half field of 13.715 degrees toward the corner of the
 image. The free form corrects the distortion of the rectangular image, so x, y and the diagonal are
 different.
@@ -145,6 +145,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.85 | mm | 0.0354 | printed | tables and text next to them |
+| f_element1 | focal length of element 1 in air |  | 3.457 | mm | 0.0277 | printed | tables and text next to them |
 | f_element2 | focal length of element 2 in air |  | -4.385 | mm | 0.0351 | printed | tables and text next to them |
 | f_element3 | focal length of element 3 in air |  | 6.763 | mm | 0.0541 | printed | tables and text next to them |
 | f_element4 | focal length of element 4 in air |  | -4.247 | mm | 0.034 | printed | tables and text next to them |
@@ -167,6 +168,8 @@ Materials are index / Abbe number.
 - The stop lies 0.907 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated -4.423), `f_element3` (calculated 6.822): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- A second AI compared the numbers with the source. What it found is corrected here: the missing
+  focal length of element 1.

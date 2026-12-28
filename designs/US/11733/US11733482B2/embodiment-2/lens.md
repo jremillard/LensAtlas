@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd., from the patent "Camera optical lens".
-It has 6 elements with 2 freeform surfaces (XY polynomials up to order 20) and 10 even aspheres. The
+It has 6 elements with 2 freeform surfaces (XY polynomials up to order 14) and 10 even aspheres. The
 focal length is 4.238 mm at f/1.85, with a half field of 42.78 degrees toward the corner of the
 image. The free form corrects the distortion of the rectangular image, so x, y and the diagonal are
 different.
@@ -153,7 +153,8 @@ Materials are index / Abbe number.
   heights.
 - **Doubtful values** `f` (calculated 4.256), `f_element2` (calculated -21.41), `f_element4`
   (calculated -38.89): the focal lengths of this patent do not belong to the d line, although the
-  table gives d-line indices. With the indices at 0.5461 µm, estimated from the Abbe numbers, all of
-  these agree.
+  table gives indices without naming another line. With the indices at 0.5461 µm, estimated from the
+  Abbe numbers, all of these agree.
 - **Doubtful value** `ih_d`: printed 4, calculated 4.085. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: the polynomial
+  order in the description.

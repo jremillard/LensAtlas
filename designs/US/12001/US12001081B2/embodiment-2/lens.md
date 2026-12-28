@@ -190,18 +190,15 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- The patent prints no entrance pupil. It is the focal length divided by the F-number.
 - Surface S14: the coefficient of x^4 y^16 repeats that of x^6 y^14 (1.0769E-08). Its neighbors
   suggest a value near 4.1E-09. The printed value was kept.
-- **Doubtful value** `f_element1`: printed -54.385, calculated -55.03. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element3`: printed -61.3, calculated -61.98. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element4`: printed -8.08, calculated -8.382. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element5`: printed 3.88, calculated 3.927. The rounding of the printed radii
-  and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element6`: printed -10.991, calculated -11.38. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
+- **Doubtful values** `f_element1` (calculated -55.03), `f_element3` (calculated -61.98),
+  `f_element4` (calculated -8.382), `f_element5` (calculated 3.927), `f_element6` (calculated
+  -11.38): the focal lengths of this patent do not belong to the d line, although the table gives
+  indices without naming another line. With the indices at 0.486 µm, estimated from the Abbe
+  numbers, all of these agree.
 - **Doubtful value** `ih_d`: with the printed numbers the chief ray cannot be traced to the full
   field; it is lost at 86% of it. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: the note about
+  the focal lengths.

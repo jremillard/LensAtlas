@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Corephotonics Ltd., from the patent "Slim pop-out wide camera lenses". It has 7
-elements with 14 surfaces with Forbes Qcon polynomials up to order 22. The focal length is 12.1 mm
+elements with 14 surfaces with Forbes Qcon polynomials up to order 20. The focal length is 12.1 mm
 at f/2, with a half field of 41.2 degrees. It is a phone camera that pops out: when it is off, the
 space before the last lens group or the image collapses. The table here is the working state.
 
@@ -106,18 +106,21 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
+- The coefficient table prints nothing from A4 on for surfaces 14 and 15. These terms are taken as
+  0, but they may be missing.
 - **Misprint corrected** at surface 10 (S10 in the patent): the radius is printed without its minus
   sign here. US12834013B2 of the same family has the minus, and only with it the focal lengths
   follow.
+- **Doubtful values** `f_element2` (calculated -32.75), `f_element7` (calculated -9.469): the focal
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
 - **Doubtful value** `f_element1`: printed 11.62, calculated 11.76. The indices are printed with two
   decimals, which is enough to explain it.
-- **Doubtful value** `f_element2`: printed -32.44, calculated -32.75. The indices are printed with
-  two decimals, which is enough to explain it.
-- **Doubtful value** `f_element7`: printed -9.37, calculated -9.469. The indices are printed with
-  two decimals, which is enough to explain it.
-- **Doubtful value** `ih`: printed 10.75, calculated 10.41. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- **Doubtful value** `ih`: printed 10.75, calculated 10.41. The missing terms named above may be the
+  cause.
+- A second AI compared the numbers with the source. They agree, but the patent leaves a question
+  open, see above.

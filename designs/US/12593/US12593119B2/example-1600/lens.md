@@ -100,19 +100,19 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
+- **Doubtful value** `f_element2` (calculated -10.77): the focal lengths of this patent do not
+  belong to the d line, although the table gives indices without naming another line. With the
+  indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
 - **Doubtful value** `f`: printed 9.37, calculated 9.496. The indices are printed with two decimals,
   which is enough to explain it.
 - **Doubtful value** `f_element1`: printed 7.02, calculated 7.111. The indices are printed with two
   decimals, which is enough to explain it.
-- **Doubtful value** `f_element2`: printed -10.67, calculated -10.77. The indices are printed with
-  two decimals, which is enough to explain it.
 - **Doubtful value** `f_element5`: printed 7.45, calculated 7.537. The indices are printed with two
   decimals, which is enough to explain it.
 - **Doubtful value** `f_element6`: printed -5.56, calculated -5.631. The indices are printed with
   two decimals, which is enough to explain it.
 - **Doubtful value** `ih`: printed 8, calculated 7.609. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

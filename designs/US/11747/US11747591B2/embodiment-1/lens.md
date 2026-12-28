@@ -181,7 +181,7 @@ Materials are index / Abbe number.
 - The stop lies 0.286 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful value** `f_element2` (calculated -7.653): the focal lengths of this patent do not
-  belong to the d line, although the table gives d-line indices. With the indices at 0.5461 µm,
-  estimated from the Abbe numbers, all of these agree.
+  belong to the d line, although the table gives indices without naming another line. With the
+  indices at 0.5461 µm, estimated from the Abbe numbers, all of these agree.
 - **Doubtful value** `ih_d`: printed 3.47, calculated 3.33. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source and found no mistake.

@@ -92,8 +92,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Total length 13.8 mm from the first lens to the image. It is the sum of the thicknesses, which
-  gives 13.677.
+- Total length: table 1 prints 13.80 mm, but the thicknesses add up to 13.677 mm. The patent
+  contradicts itself here.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -101,10 +101,9 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
 - **Doubtful value** `f`: printed 12.2, calculated 12.65. The indices are printed with two decimals,
   which is enough to explain it.
 - **Doubtful value** `f_element1`: printed 10.35, calculated 10.48. The indices are printed with two
@@ -115,4 +114,4 @@ Materials are index / Abbe number.
   decimals, which is enough to explain it.
 - **Doubtful value** `f_element6`: printed -14.45, calculated -14.63. The indices are printed with
   two decimals, which is enough to explain it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

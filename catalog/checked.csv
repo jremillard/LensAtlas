@@ -4286,7 +4286,6 @@ US/11733/US11733480B2/embodiment-2,corrected,half field; image height,"Text: ima
 US/11733/US11733481B2/embodiment-2,ok,,
 US/11733/US11733481B2/embodiment-3,ok,,
 US/11733/US11733481B2/table-1,ok,,
-US/11733/US11733482B2/embodiment-5,corrected,half field; image height; conic constants; aspheric terms,"R11 and R12 (surfaces 12, 13) are free-form with large printed terms (Table 15: k −11.256/−6.5449, X⁰Y⁴ −5.94E−02/−3.89E−02) but were stored as spheres. Text: 'FOV along a diagonal direction is 82.07°', diagonal image height 8.000 mm."
 US/11733/US11733491B2/embodiment-1,corrected,half field; image height,"Text: image height 3.20 mm, FOV along a diagonal direction 100.20°; file says field not given."
 US/11733/US11733491B2/embodiment-2,corrected,half field; image height,"Text: image height 3.20 mm, FOV along a diagonal direction 100.400 (i.e. 100.40°); file says field not given."
 US/11733/US11733491B2/embodiment-3,corrected,half field; image height,"Text: image height 3.20 mm, FOV along a diagonal direction 100.40°; file says field not given."
@@ -5133,8 +5132,6 @@ US/12124/US12124005B2/example-6,ok,,
 US/12124/US12124005B2/example-7,ok,,
 US/12124/US12124005B2/example-8,ok,,
 US/12124/US12124109B2/embodiment-3,ok,,
-US/12130/US12130411B2/embodiment-1,corrected,half field; image height; conic constants; aspheric terms,"Both surfaces of L6 (R11, R12) are free-form surfaces given in Table 3 and are stored as plain spheres. The X^nY^0 terms and k give their x-z section; the other terms agree with a rotationally symmetric surface to about 1%. The text prints diagonal FOV 85.51° and IH 8.000 mm."
-US/12130/US12130411B2/embodiment-3,corrected,half field; image height; conic constants; aspheric terms,"Both surfaces of L6 (R11, R12) are free-form surfaces given in Table 9 and are stored as plain spheres. The X^nY^0 terms and k give their x-z section; the other terms agree with a rotationally symmetric surface to about 1%. The text prints diagonal FOV 82.93° and IH 7.810 mm."
 US/12130/US12130412B2/table-1,corrected,half field; image height,"The text of this embodiment prints 'The image height of 1.0H is 3.384 mm. The FOV is 84.00°' (diagonal, full angle), but the lens says the field is not given."
 US/12130/US12130412B2/table-13,corrected,half field; image height,"The text of this embodiment prints 'The image height of 1.0H is 3.384 mm. The FOV is 83.80°' (diagonal, full angle), but the lens says the field is not given."
 US/12130/US12130412B2/table-5,corrected,half field; image height,"The text of this embodiment prints 'The image height of 1.0H is 3.384 mm. The FOV is 83.80°' (diagonal, full angle), but the lens says the field is not given."
@@ -5460,7 +5457,6 @@ US/12321/US12321037B2/embodiment-1,corrected,half field,Patent says (1/2)FOV = 9
 US/12321/US12321037B2/embodiment-3,corrected,half field,Patent says (1/2)FOV = 92.5 deg is already the half angle; the lens file has 46.25.
 US/12321/US12321037B2/embodiment-4,corrected,half field,Patent says (1/2)FOV = 92.5 deg is already the half angle; the lens file has 46.25.
 US/12321/US12321037B2/embodiment-5,corrected,half field,Patent says (1/2)FOV = 92.5 deg is already the half angle; the lens file has 46.25.
-US/12321/US12321040B2/example-1,corrected,half field; F-number; image height; conic constants; distance to the image; aspheric terms,"S11 and S12 are freeform (TABLE 3: XY polynomial, K -5.247311983 and -0.633607968) but were plain spheres. TABLE 19 prints f number 1.610, FOV 80 and IMGHT 4.000; the row 'S15 Imaging Plane 0.020' was left out (TTL 5.700 includes it)."
 US/12326/US12326542B2/embodiment-1,ok,,
 US/12326/US12326542B2/embodiment-2,ok,,
 US/12326/US12326546B2/example-1,ok,,
@@ -14989,3 +14985,118 @@ US/9323/US9323036B2/example-2,corrected,name of the example; object distance,"Al
 US/9405/US9405094B2/example-1,corrected,spaces,"Surface 36 is missing: a plane flare-cut diaphragm in air after surface 35, with thickness BF = 42.00 to the image. Ours merges it into surface 35 (73.7956; printed 31.791 + 42.00)."
 US/9488/US9488818B2/table-1,ok,,All rows match (e-line); no F-number or field printed.
 US/9746/US9746658B2/example-1,corrected,object distance; focal length,"Surface 1 is the printed object surface (cover glass), not object at infinity. Last value -23.576 is printed (distance to exit pupil), not an unprinted focus. Text prints f = 9 mm (ours says 9.1 printed; table gives 9.11). NA 0.85."
+US/11635/US11635596B2/state-1,ok,,"All numbers agree. Note on blur (27 um at full aperture, 1 um at 1 mm) holds only at best focus, 2.84 mm behind the given image plane; in the given plane it is 130 um rms (2.9 um for a 1 mm pupil). The note should say so."
+US/11635/US11635596B2/state-2,ok,,All numbers agree
+US/12306/US12306384B2/embodiment-1,corrected,"index of surfaces 1, 3, 11, 13, 15","Printed 544100.5600 = 1.5441, file 1.544. All coefficients agree with my own reading of the page images."
+US/12306/US12306384B2/embodiment-2,corrected,"index of surfaces 1, 3, 13, 15","Printed 544100.5600 = 1.5441, file 1.544. All coefficients agree with my own reading of the page images."
+US/12306/US12306384B2/embodiment-3,corrected,"index of surfaces 1, 3, 15","Printed 544100.5600 = 1.5441, file 1.544. All coefficients agree with my own reading of the page images."
+US/12306/US12306384B2/embodiment-4,corrected,"index of surfaces 1, 3, 11, 13, 15","Printed 544100.5600 = 1.5441, file 1.544. All coefficients agree with my own reading of the page images."
+US/12306/US12306384B2/embodiment-5,corrected,"index of surfaces 1, 3, 11, 13, 15","Printed 544100.5600 = 1.5441, file 1.544. All coefficients agree with my own reading of the page images."
+US/12332/US12332453B2/table-1,corrected,note on last column of table 1,"All numbers agree. Note says the column names what happens at the surface of the NEXT row; wrong. Printed: S2 Reflect, S3 Refract, S4 Reflect, S5 Reflect, S4-2 Refract, S3-2 Reflect, S4-3 Refract, S5-2 Reflect, S6 Refract, S7 Reflect. Own-row reading fits S3, S5, S4-2, S3-2, S4-3, S6 and fails for S2, S4, S5-2, S7; the column is simply inconsistent."
+US/12498/US12498545B2/embodiment-1,corrected,"index of surfaces 3 and 9 (S4, S10); entrance pupil and its note; field note","Index: printed 544100.5600 = 1.5441, file 1.544. Pupil: printed stop semi-aperture 0.6915 = diameter 1.3830, file 1.35 though its note says it is taken from the printed stop semi-aperture. Half field 42.942 is atan(2.52/f) without distortion: real chief ray there lands at 2.571 mm, 2.52 mm is reached at about 42.3 deg. Coefficients, radii, distances and named misprints agree."
+US/12498/US12498545B2/embodiment-2,corrected,"index of surfaces 3 and 9 (S4, S10); entrance pupil and its note; field note","Index: printed 544100.5600 = 1.5441, file 1.544. Pupil: printed stop semi-aperture 0.6914 = diameter 1.3828, file 1.35 though its note says it is taken from the printed stop semi-aperture. Half field 42.854 is atan(2.52/f) without distortion: real chief ray there lands at 2.572 mm, 2.52 mm is reached at about 42.05 deg. Coefficients, radii, distances and named misprints agree."
+US/12498/US12498545B2/embodiment-3,corrected,"index of surfaces 3 and 9 (S4, S10); entrance pupil and its note; field note","Index: printed 544100.5600 = 1.5441, file 1.544. Pupil: printed stop semi-aperture 0.7094 = diameter 1.4188, file 1.35 though its note says it is taken from the printed stop semi-aperture. Half field 42.497 is atan(2.52/f) without distortion: real chief ray there lands at 2.551 mm, 2.52 mm is reached at about 42.0 deg. Coefficients, radii, distances and named misprints agree. Also: S4 radius printed 1.6720 in table 5 but 1.57195 in table 6; the file rightly uses 1.672 but does not note the contradiction."
+US/12498/US12498545B2/embodiment-4,corrected,"index of surfaces 3 and 9 (S4, S10); entrance pupil and its note; field note","Index: printed 544100.5600 = 1.5441, file 1.544. Pupil: printed stop semi-aperture 0.6923 = diameter 1.3846, file 1.35 though its note says it is taken from the printed stop semi-aperture. Half field 42.946 is atan(2.52/f) without distortion: real chief ray there lands at 2.568 mm, 2.52 mm is reached at about 42.3 deg. Coefficients, radii, distances and named misprints agree."
+US/12498/US12498545B2/embodiment-5,corrected,"index of surfaces 3 and 9 (S4, S10); entrance pupil and its note; field note","Index: printed 544100.5600 = 1.5441, file 1.544. Pupil: printed stop semi-aperture 0.6917 = diameter 1.3834, file 1.35 though its note says it is taken from the printed stop semi-aperture. Half field 42.415 is atan(2.52/f) without distortion: real chief ray there lands at 2.544 mm, 2.52 mm is reached at about 42.0 deg. Coefficients, radii, distances and named misprints agree. Also: axis still 10.9 um rms (6.4 best focus), so another misprint may remain."
+US/12593/US12593119B2/example-1000,unclear,,Table 21 prints no values from A4 on for surfaces 14 and 15 (blank in the page image and in two sibling patents); file has 0 for Q4-Q6 without a note. Whether they are zero or missing cannot be decided. All printed numbers agree.
+US/12593/US12593119B2/example-1100,unclear,,"Table 24 prints no values from A4 on for surfaces 14 and 15 (blank in the page image and in two sibling patents); file has 0 for Q4-Q6 without a note. Whether they are zero or missing cannot be decided. All printed numbers agree. Image height printed 10.75, calculated 10.51: the missing rows are a possible cause, the note says none was found."
+US/12593/US12593119B2/example-1200,unclear,,"Table 27 prints no values from A4 on for surfaces 14 and 15 (blank in the page image and in two sibling patents); file has 0 for Q4-Q8 without a note. Whether they are zero or missing cannot be decided. All printed numbers agree. Image height printed 10.75, calculated 10.41: the missing rows are a possible cause, the note says none was found. S10 radius printed 11.659, file -11.659: right and noted."
+US/12593/US12593119B2/example-1300,ok,,"All numbers agree. Remark: table 29 calls the surfaces EVAS (even asphere), table 30 gives NR and A0-A3; the file rightly uses Qcon (axis 2.9 um) but does not mention it."
+US/12593/US12593119B2/example-1400,ok,,All numbers agree.
+US/12593/US12593119B2/example-1500,ok,,All numbers agree.
+US/12593/US12593119B2/example-1600,corrected,note on source of the collapsing space,Note says the space comes from table 1; it is the BFL 2.333 of table 38. All numbers agree.
+US/12593/US12593119B2/example-1800,corrected,note on source of the collapsing space and note on focus,"Note says the space comes from table 1; it is the BFL 1.981 of table 42. All numbers agree. Note also says the lens focuses with the corrected sign (S14 Q0 printed +4.573, file -4.573): it is still 13.2 um rms at best focus (96.8 as printed)."
+US/12593/US12593119B2/example-400,ok,,All numbers agree.
+US/12593/US12593119B2/example-500,ok,,All numbers agree.
+US/12593/US12593119B2/example-600,ok,,All numbers agree.
+US/12593/US12593119B2/example-700,ok,,All numbers agree. Remark: 8.2 um rms at best focus.
+US/12593/US12593119B2/example-800,ok,,All numbers agree. Remark: 6.7 um rms at best focus.
+US/12593/US12593119B2/example-900,corrected,note on total length,"Table 1 prints TTL 13.80, the thicknesses add up to 13.677 (0.123 less). Note says 13.80 is the sum of the thicknesses, which gives 13.677; it should name the contradiction."
+US/12619/US12619054B2/embodiment-1,ok,,All numbers agree. Filter printed only as D263T; the file's 1.5231 / 55 is its own addition and is not noted.
+US/12619/US12619054B2/embodiment-2,corrected,note on focus,"Numbers and named misprints agree (S3 A4 is printed +3.07773E-03). Note says light comes together within 1 um; with the file values it is 12.4 um rms in the image plane (8.8 at best focus), below 3 um only up to 0.8 of the pupil, rim ray -44 um. Another misprint may remain, not decidable. Filter printed only as D263T; the file's 1.5231 / 55 is its own addition and is not noted."
+US/12619/US12619054B2/embodiment-3,ok,,All numbers agree. Filter printed only as D263T; the file's 1.5231 / 55 is its own addition and is not noted.
+US/11662/US11662554B2/embodiment-1,ok,,
+US/11662/US11662554B2/embodiment-2,ok,,
+US/11662/US11662554B2/embodiment-3,unclear,,"all numbers are as printed, but the source contradicts itself: entrance pupil 0.664 with f 1.291 is f/1.94, FNO 2.00 is printed (0.6455 would fit); no note says so"
+US/11662/US11662554B2/embodiment-4,ok,,
+US/11693/US11693210B2/embodiment-1,ok,,
+US/11693/US11693210B2/embodiment-2,ok,,
+US/11693/US11693210B2/embodiment-3,ok,,
+US/11693/US11693210B2/embodiment-4,corrected,polynomial order in the Description; note on the image heights,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 16; the patent prints zeros above it; the source contradicts itself: IH 4.400 (x 3.520, y 2.640) and FOV 29.14 (23.49, 17.73) do not fit; the chief rays give 2.300, 1.840, 1.380, exactly those of a 4.600 (3.680, 2.760) image, so the printed heights may be copied from embodiment 3; the note says no misprint explains it"
+US/11698/US11698511B2/embodiment-1,ok,,
+US/11698/US11698511B2/embodiment-2,ok,,"Table 6 prints x^10y^0 for x^10y^6 (one column), as noted"
+US/11698/US11698511B2/embodiment-3,ok,,
+US/11698/US11698511B2/embodiment-4,ok,,
+US/11733/US11733482B2/embodiment-1,corrected,polynomial order in the Description,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 12; the patent prints zeros above it"
+US/11733/US11733482B2/embodiment-2,corrected,polynomial order in the Description,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 14; the patent prints zeros above it"
+US/11733/US11733482B2/embodiment-3,ok,,
+US/11733/US11733482B2/embodiment-4,ok,,
+US/11733/US11733482B2/embodiment-5,corrected,polynomial order in the Description; note on ih_d,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 16; the patent prints zeros above it; the diagonal FOV 82.07 is the same as in embodiment 4 and too small for the printed x and y FOV (73.48, 58.18), which give about 85.9; there the diagonal image height is 4.045 (printed 4.0, tolerance 0.08); the note says no misprint explains it"
+US/11747/US11747591B2/embodiment-1,ok,,"x^8y^6 of R3 is printed -1.8400E+03, -2.8400E+03 used as noted; confirmed by x^6y^8 = -2.8399E+03 and by tracing"
+US/11747/US11747591B2/embodiment-2,corrected,reason in the note on the misprints,"all six printed signs are as the note says, but on the axis the light also focuses with them (rms 1.1 um, 0.5 um in the file); the printed K 2.7898 and 5.8961 give total reflection at surface 11 off axis; the four XY signs follow from the neighbouring terms"
+US/11747/US11747591B2/embodiment-3,corrected,polynomial order in the Description,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 14; the patent prints zeros above it"
+US/11747/US11747591B2/embodiment-4,corrected,polynomial order in the Description,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 14; the patent prints zeros above it"
+US/11747/US11747592B2/embodiment-1,ok,,"the text prints Y^m Y^n instead of X^m Y^n in some headings of the XY table; read correctly, not in the notes"
+US/11747/US11747592B2/embodiment-2,ok,,"the text prints Y^m Y^n instead of X^m Y^n in some headings of the XY table; read correctly, not in the notes"
+US/11747/US11747592B2/embodiment-3,ok,,"the text prints Y^m Y^n instead of X^m Y^n in some headings of the XY table; read correctly, not in the notes"
+US/11747/US11747592B2/embodiment-4,corrected,polynomial order in the Description,"the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 16; the patent prints zeros above it; the text prints Y^m Y^n instead of X^m Y^n in some headings of the XY table; read correctly, not in the notes"
+US/11803/US11803031B2/embodiment-1,corrected,focal length of element 1 missing,"Table 13 prints f1 (spelled ""fl"" in the text) = 2.931, the file has no row f_element1"
+US/11803/US11803031B2/embodiment-2,corrected,focal length of element 1 missing,"Table 13 prints f1 (spelled ""fl"" in the text) = 2.944, the file has no row f_element1"
+US/11803/US11803031B2/embodiment-3,corrected,focal length of element 1 missing; polynomial order in the Description,"Table 13 prints f1 (spelled ""fl"" in the text) = 3.468, the file has no row f_element1; the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 18; the patent prints zeros above it"
+US/11803/US11803031B2/embodiment-4,corrected,focal length of element 1 missing; polynomial order in the Description,"Table 13 prints f1 (spelled ""fl"" in the text) = 3.457, the file has no row f_element1; the Description says ""XY polynomials up to order 20"", the highest non-zero XY term printed (and in the file) has order 18; the patent prints zeros above it"
+US/11835/US11835685B2/embodiment-1,ok,,
+US/11835/US11835685B2/embodiment-2,ok,,
+US/11835/US11835685B2/embodiment-3,ok,,"the text prints Y^18 Y^0 for X^18 Y^0; read correctly, not in the notes"
+US/11835/US11835685B2/embodiment-4,ok,,
+US/11835/US11835791B2/embodiment-1,ok,,
+US/11835/US11835791B2/embodiment-2,ok,,
+US/11835/US11835791B2/embodiment-3,ok,,
+US/11914/US11914223B2/embodiment-2,corrected,changed XY coefficients not named in the notes,"Table 6 prints for x^4y^12, x^2y^14, x^0y^16, x^18y^0, x^16y^2, x^14y^4, x^12y^6, x^10y^8: R15 5.1680E-02, 6.4625E-03, -6.3527E-04, -5.7157E-03, -2.2866E-02, -5.3349E-02, -8.0035E-02, 5.1680E-02; R16 -1.1905E-03, -1.5076E-04, 8.423E-06, 7.5775E-05, 3.0314E-04, 7.0764E-04, 1.0610E-03, -1.1905E-03. The file has them one column further right, and for x^4y^12 1.8092E-01 and -4.1714E-03, which the patent prints only for x^12y^4. The change is plausible (binomial ratios) but the notes do not say it; the shifted row labels they name are only in Table 5"
+US/11886/US11886041B2/embodiment-1,ok,,
+US/11886/US11886041B2/embodiment-2,ok,,
+US/11886/US11886041B2/embodiment-3,ok,,
+US/11886/US11886041B2/embodiment-4,ok,,
+US/11886/US11886041B2/embodiment-5,ok,,
+US/11886/US11886041B2/embodiment-6,ok,,
+US/11947/US11947188B2/embodiment-1,ok,,
+US/11947/US11947188B2/embodiment-2,ok,,
+US/11947/US11947188B2/embodiment-3,ok,,
+US/11947/US11947188B2/embodiment-4,ok,,
+US/11947/US11947188B2/embodiment-5,ok,,
+US/11966/US11966017B2/embodiment-1,ok,,
+US/11966/US11966017B2/embodiment-2,ok,,"Damaged text read as R9 A12 -4.4044E+00 (""-4 4044E+00"") and R14 x^14 y^6 3.3401E-06 (""3.340 IE-06""); plausible, not checked with the page image, and not mentioned in the notes."
+US/11966/US11966017B2/embodiment-3,ok,,
+US/11966/US11966017B2/embodiment-4,ok,,
+US/11966/US11966017B2/embodiment-5,ok,,
+US/11966/US11966017B2/embodiment-6,ok,,
+US/12001/US12001080B2/embodiment-1,ok,,
+US/12001/US12001080B2/embodiment-2,ok,,
+US/12001/US12001080B2/embodiment-3,ok,,"x^4 y^4 of R1 is 1.2319E-01 on the page image, as the note says."
+US/12001/US12001080B2/embodiment-4,ok,,
+US/12001/US12001081B2/embodiment-1,corrected,notes: wrong reason for the element focal lengths,"Note blames rounding or misprints; all printed element focal lengths agree within 0.2% with the indices at 0.486 um (F line, from the Abbe numbers), as in the other patents at 0.555 um. The system focal length agrees at the d line. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12001/US12001081B2/embodiment-2,corrected,notes: wrong reason for the element focal lengths,"Note blames rounding or misprints; all printed element focal lengths agree within 0.2% with the indices at 0.486 um (F line, from the Abbe numbers), as in the other patents at 0.555 um. The system focal length agrees at the d line. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so. The repeated x^4 y^16 1.0769E-08 is really printed."
+US/12001/US12001081B2/embodiment-3,corrected,notes: wrong reason for the element focal lengths,"Note blames rounding or misprints; all printed element focal lengths agree within 0.2% with the indices at 0.486 um (F line, from the Abbe numbers), as in the other patents at 0.555 um. The system focal length agrees at the d line. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12055/US12055790B2/embodiment-1,ok,,
+US/12055/US12055790B2/embodiment-2,ok,,
+US/12055/US12055790B2/embodiment-3,ok,,
+US/12055/US12055790B2/embodiment-4,ok,,
+US/12105/US12105257B2/embodiment-1,ok,,
+US/12105/US12105257B2/embodiment-2,ok,,
+US/12105/US12105257B2/embodiment-3,ok,,
+US/12130/US12130411B2/embodiment-1,ok,,
+US/12130/US12130411B2/embodiment-2,ok,,
+US/12130/US12130411B2/embodiment-3,ok,,"Both changed signs are printed as the note says. They matter only toward the corner of the field, not on the axis."
+US/12130/US12130411B2/embodiment-4,ok,,
+US/12321/US12321040B2/example-1,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 5. Last thickness: printed S14 0.670 and S15 (imaging plane) 0.020, file S14 0.69 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12321/US12321040B2/example-2,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 5. Last thickness: printed S14 0.623 and S15 (imaging plane) 0.017, file S14 0.64 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12321/US12321040B2/example-3,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 5. Last thickness: printed S14 0.683 and S15 (imaging plane) 0.007, file S14 0.69 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12321/US12321040B2/example-4,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 5. Last thickness: printed S14 0.670 and S15 (imaging plane) 0.020, file S14 0.69 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12321/US12321040B2/example-5,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 5. Last thickness: printed S14 0.780 and S15 (imaging plane) 0.010, file S14 0.79 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12321/US12321040B2/example-6,corrected,"notes: wrong reason, unmentioned change of the last thickness","Note says the XY coefficients have 5 decimals (on some surfaces 4); printed: XY coefficients with 9 decimals, only the even aspheres have 4. Last thickness: printed S14 0.780 and S15 (imaging plane) 0.010, file S14 0.79 = their sum, without a note. The sum is plausible: the paraxial focus lies about the S15 distance in front of the image plane. Entrance pupil (f/F-number) and the 4:3 shape of the field are assumptions the file does not call so."
+US/12339/US12339520B2/embodiment-1,corrected,wavelength statement of the patent missing,"Paragraph 58 of the patent says that the d line is green light with a wavelength of 550 nm; file: 587.6 nm, without a mention. This fits the note that the focal lengths agree at 0.555 um. Stop: the patent calls S1, S2 and S3 first, second and third aperture; the file uses S2, and with S1 the rays are indeed lost."
+US/12339/US12339520B2/embodiment-2,corrected,wavelength statement of the patent missing; note overlooks four misprints,"Paragraph 58 of the patent says that the d line is green light with a wavelength of 550 nm; file: 587.6 nm, without a mention. This fits the note that the focal lengths agree at 0.555 um. Note says no misprint was found for ih_d, but Table 6 repeats Table 3 (embodiment 1) in four places: R13 x^6 y^8 6.7909E-03, x^4 y^10 4.0744E-03, R14 x^6 y^8 -6.5955E-06, x^4 y^10 -3.9496E-06. The nearly equal embodiment 4 has 2.4082E-03, 1.2695E-04, -8.9716E-05, -2.8355E-06. With such values the corner chief ray is lost at 90% of the field instead of 78%."
+US/12339/US12339520B2/embodiment-3,corrected,wavelength statement of the patent missing,"Paragraph 58 of the patent says that the d line is green light with a wavelength of 550 nm; file: 587.6 nm, without a mention. This fits the note that the focal lengths agree at 0.555 um. Stop: the patent calls S1, S2 and S3 first, second and third aperture; the file uses S2, and with S1 the rays are indeed lost."
+US/12339/US12339520B2/embodiment-4,corrected,wavelength statement of the patent missing; wrong reason for the changed sign,"Paragraph 58 of the patent says that the d line is green light with a wavelength of 550 nm; file: 587.6 nm, without a mention. This fits the note that the focal lengths agree at 0.555 um. R11 A16: printed 2.1699E-04, file -2.1699E-04, as the note says. But the light focuses equally well with both signs (axis 7.2 um RMS); the reasons for the change are the image height in y (1.98 mm with the printed sign, 2.37 mm with the other, 2.4 printed) and embodiment 2, which has -1.7332E-04. R1 A10 -1.1580E-04 may have a wrong sign too (embodiment 2: 1.1754E-04); it changes nothing visible."
+US/12411/US12411315B2/embodiment-1,ok,,
+US/12411/US12411315B2/embodiment-2,ok,,
+US/12411/US12411315B2/embodiment-3,ok,,

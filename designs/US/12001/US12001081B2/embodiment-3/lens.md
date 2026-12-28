@@ -190,18 +190,11 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- **Doubtful value** `f_element1`: printed -20.589, calculated -20.84. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element2`: printed 4.336, calculated 4.386. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element3`: printed 540.032, calculated 549.5. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element4`: printed -13.946, calculated -14.47. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element5`: printed 6.462, calculated 6.541. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element6`: printed 17.429, calculated 18.16. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- **Doubtful value** `f_element7`: printed -6.839, calculated -6.96. The rounding of the printed
-  radii and indices, or a misprint in the list of focal lengths, may explain it.
-- A second AI has not compared this file yet.
+- The patent prints no entrance pupil. It is the focal length divided by the F-number.
+- **Doubtful values** `f_element1` (calculated -20.84), `f_element2` (calculated 4.386),
+  `f_element3` (calculated 549.5), `f_element4` (calculated -14.47), `f_element5` (calculated
+  6.541), `f_element6` (calculated 18.16), `f_element7` (calculated -6.96): the focal lengths of
+  this patent do not belong to the d line, although the table gives indices without naming another
+  line. With the indices at 0.486 µm, estimated from the Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source. What it found is corrected here: the note about
+  the focal lengths.

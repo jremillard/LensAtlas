@@ -94,4 +94,4 @@ Materials are index / Abbe number.
 - The entrance pupil diameter is taken from the clear radius (D/2) of the first surface that limits
   the beam. The patent prints no field angle. The half field here belongs to the printed clear
   radius of the image, 1.878 mm.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source and found no mistake.

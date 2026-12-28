@@ -192,4 +192,4 @@ Materials are index / Abbe number.
 - The stop lies 0.097 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful value** `ih_d`: printed 3, calculated 3.143. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source and found no mistake.

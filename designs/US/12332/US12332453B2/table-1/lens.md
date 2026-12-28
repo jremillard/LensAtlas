@@ -94,9 +94,11 @@ Materials are index / Abbe number.
   the axis and within 10 µm up to 40 degrees. With an object at infinity or on the other side it is
   60 to 120 times worse on the axis.
 - Table 1 gives the object distance as -1000, without explaining the sign.
-- The last column of table 1 names what happens at the surface of the next row, not of its own.
+- The last column of table 1 (refract or reflect) contradicts the path of the light at several
+  surfaces. The path follows from the distances and the names S4-2, S3-2, S4-3 and S5-2, and it is
+  sharp.
 - The patent gives a pupil of about 3 to 4 mm and prints no focal length. 15.6 mm is the calculated
   shift of the image over the tangent of a small field angle.
 - The conic constants are not printed. They are taken as 0.
 - The printed distances of table 1 are rounded to three decimals, the radii are those of table 2.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: a note.

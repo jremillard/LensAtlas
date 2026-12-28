@@ -111,22 +111,21 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
+- **Doubtful values** `f_element3` (calculated -12.47), `f_element5` (calculated -16.68): the focal
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
 - **Doubtful value** `f`: printed 13.2, calculated 13.29. The indices are printed with two decimals,
   which is enough to explain it.
 - **Doubtful value** `f_element1`: printed 15.04, calculated 15.22. The indices are printed with two
   decimals, which is enough to explain it.
-- **Doubtful value** `f_element3`: printed -12.31, calculated -12.47. The indices are printed with
-  two decimals, which is enough to explain it.
-- **Doubtful value** `f_element5`: printed -16.54, calculated -16.68. The indices are printed with
-  two decimals, which is enough to explain it.
 - **Doubtful value** `f_element6`: printed 11.33, calculated 11.47. The indices are printed with two
   decimals, which is enough to explain it.
 - **Doubtful value** `f_element7`: printed 199.96, calculated 203.7. The indices are printed with
   two decimals, which is enough to explain it.
 - **Doubtful value** `f_element8`: printed -12.85, calculated -13.01. The indices are printed with
   two decimals, which is enough to explain it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source and found no mistake.

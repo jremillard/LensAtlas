@@ -190,6 +190,7 @@ Materials are index / Abbe number.
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
 - **Doubtful values** `f_element2` (calculated 10.56), `f_element4` (calculated -3.689): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- A second AI compared the numbers with the source and found no mistake.

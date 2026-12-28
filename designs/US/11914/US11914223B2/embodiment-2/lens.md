@@ -197,12 +197,17 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The row labels of the coefficient tables are shifted in the patent. The rows were assigned so that
-  they follow the order of the surfaces; only then the light focuses.
+- In table 5 the row labels R7 to R16 stand for R5 to R14.
+- In table 6 a block of values stands one column too far to the left, from x^4 y^12 to x^12 y^6: the
+  printed value under x^4 y^12 belongs to x^2 y^14, that one to x^0 y^16 and so on. The neighboring
+  terms only fit in this order, and only then the light focuses. The true value of x^4 y^12 is lost.
+  It was taken from x^12 y^4, which has nearly the same value in such round surfaces.
 - The stop lies 0.056 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated 11.94), `f_element5` (calculated -5.254): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
 - **Doubtful value** `ih_d`: printed 3, calculated 3.142. No misprint was found that explains it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: the note about
+  the shifted columns.

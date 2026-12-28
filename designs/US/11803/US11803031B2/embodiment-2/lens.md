@@ -156,6 +156,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.8 | mm | 0.051 | printed | tables and text next to them |
+| f_element1 | focal length of element 1 in air |  | 2.944 | mm | 0.0236 | printed | tables and text next to them |
 | f_element2 | focal length of element 2 in air |  | -3.032 | mm | 0.0243 | printed | tables and text next to them |
 | f_element3 | focal length of element 3 in air |  | 6.762 | mm | 0.0541 | printed | tables and text next to them |
 | f_element4 | focal length of element 4 in air |  | -18.256 | mm | 0.146 | printed | tables and text next to them |
@@ -178,6 +179,8 @@ Materials are index / Abbe number.
 - The stop lies 0.434 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful values** `f_element2` (calculated -3.066), `f_element3` (calculated 6.839): the focal
-  lengths of this patent do not belong to the d line, although the table gives d-line indices. With
-  the indices at 0.555 µm, estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
+- A second AI compared the numbers with the source. What it found is corrected here: the missing
+  focal length of element 1.

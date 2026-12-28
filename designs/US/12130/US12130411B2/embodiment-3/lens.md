@@ -183,13 +183,14 @@ Materials are index / Abbe number.
   heights.
 - **Misprints corrected**: surface 12 (R11 in the patent), x^4 y^8: 1.2180E-02 is printed,
   -1.2180E-02 is used; surface 13 (R12 in the patent), x^8 y^12: 4.7531E-06 is printed, -4.7531E-06
-  is used. With the printed numbers the light does not focus; with these it does.
+  is used. The signs follow from the neighboring terms, and only with them the light meets the
+  corner of the image.
 - The patent's text labels some columns of the XY table with wrong powers (x^6 y^1 where x^6 y^14
   belongs). The columns follow the regular order of the powers, so the terms were taken in that
   order.
 - The stop lies 0.343 mm behind the vertex of the surface after it, inside its curve. That is why
   its thickness is negative.
 - **Doubtful value** `f_element2` (calculated -27.53): the focal lengths of this patent do not
-  belong to the d line, although the table gives d-line indices. With the indices at 0.5461 µm,
-  estimated from the Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  belong to the d line, although the table gives indices without naming another line. With the
+  indices at 0.5461 µm, estimated from the Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source and found no mistake.

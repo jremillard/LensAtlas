@@ -135,11 +135,15 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The XY coefficients are printed with 5 decimals (on some surfaces 4). This rounding is as large as
-  the high terms themselves, so rays near the rim and the sharpness are not reliable.
+- The terms of the even aspheres are printed with 5 decimals (4 in example 6). This rounding is as
+  large as the high terms themselves, so rays near the rim and the sharpness are not reliable.
+- The last thickness is the sum of two printed ones: the filter to the image, and the small value in
+  the row of the imaging plane, a shift of focus.
+- The patent prints no entrance pupil. It is the focal length divided by the F-number. It gives one
+  field angle, taken here as the diagonal of a 4:3 image.
 - The column between X^6 Y^4 and X^2 Y^8 is labeled X^6 Y^6 in the patent. It was taken as X^4 Y^6,
   which would be missing otherwise.
 - **Doubtful value** `ih_d`: with the printed numbers the chief ray cannot be traced to the full
   field; it is lost at 76% of it. The coefficients are printed with only 5 decimals, and rounding of
   that size is enough to move or lose the rays at the edge.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. What it found is corrected here: two notes.

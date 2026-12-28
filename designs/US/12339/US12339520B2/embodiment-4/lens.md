@@ -173,9 +173,12 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
+- The patent says that the d line is green light of 550 nm. The Abbe numbers are for the usual d
+  line, 587.6 nm, which is used here.
 - **Misprints corrected**: surface 14 (R11 in the patent), A16: 2.1699E-04 is printed, -2.1699E-04
-  is used. With the printed numbers the light does not focus; with these it does.
+  is used. The axis does not change, but the image height in y is 1.98 mm with the printed sign and
+  2.37 mm with this one; the patent says 2.4. Embodiment 2, a similar lens, has the minus as well.
 - **Doubtful value** `f` (calculated 2.261): the focal lengths of this patent do not belong to the d
-  line, although the table gives d-line indices. With the indices at 0.555 µm, estimated from the
-  Abbe numbers, all of these agree.
-- A second AI has not compared this file yet.
+  line, although the table gives indices without naming another line. With the indices at 0.555 µm,
+  estimated from the Abbe numbers, all of these agree.
+- A second AI compared the numbers with the source. What it found is corrected here: notes.

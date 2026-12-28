@@ -106,16 +106,18 @@ Materials are index / Abbe number.
 - The numbers were read from the patent's text by an AI, with a script for the long tables. An
   independent ray tracer was then used to test them: focal lengths, sharpness on the axis and image
   heights.
-- The focal length and most focal lengths of the elements are 0.3 to 4.6% off, always in the same
-  way: the indices are printed with only two decimals. The axis is sharp if the image plane is moved
-  to the best focus.
-- The space that collapses when the camera is off is that of the working state, from table 1.
+- The focal length is up to 4.6% off, because the indices are printed with only two decimals. The
+  axis is sharp if the image plane is moved to the best focus, by up to 0.33 mm.
+- The space that collapses when the camera is off is that of the working state.
+- The coefficient table prints nothing from A4 on for surfaces 14 and 15. These terms are taken as
+  0, but they may be missing.
+- **Doubtful values** `f_element1` (calculated 13.89), `f_element6` (calculated 10.95): the focal
+  lengths of this patent do not belong to the d line, although the table gives indices without
+  naming another line. With the indices at 0.555 µm, estimated from the Abbe numbers, all of these
+  agree.
 - **Doubtful value** `f`: printed 13.1, calculated 13.33. The indices are printed with two decimals,
   which is enough to explain it.
-- **Doubtful value** `f_element1`: printed 13.77, calculated 13.89. The indices are printed with two
-  decimals, which is enough to explain it.
-- **Doubtful value** `f_element6`: printed 10.85, calculated 10.95. The indices are printed with two
-  decimals, which is enough to explain it.
 - **Doubtful value** `f_element7`: printed -13.69, calculated -13.86. The indices are printed with
   two decimals, which is enough to explain it.
-- A second AI has not compared this file yet.
+- A second AI compared the numbers with the source. They agree, but the patent leaves a question
+  open, see above.
