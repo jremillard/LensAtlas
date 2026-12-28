@@ -35,7 +35,7 @@ of 33.1 degrees.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ of 33.1 degrees.
 | 7 | 1.45255 | 0.657 | 1.53 / 55.8 | element 4, asphere |
 | 8 | 1.18979 | 0.4 | air | asphere |
 | 9 | infinity | 0.3 | 1.517 / 64.2 |  |
-| 10 | infinity | 0.4926 | air | to the image |
+| 10 | infinity | 0.495 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.46 | mm | 0.0138 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.495 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -84,3 +85,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 3.4447). A number in
   the table or the printed value may be misprinted, or it is rounded differently.
+- The table has the stop 0.126 behind the vertex of surface 1 (printed as a space of -0.126 in front
+  of lens 1).

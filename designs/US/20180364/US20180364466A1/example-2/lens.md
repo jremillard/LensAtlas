@@ -80,3 +80,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 3.59959). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- The patent prints the indices for the h line (404.7 nm) only. The indices here are those of the
+  glasses at the d line, not printed ones. The patent prints a working distance of 5.593, the same
+  as the last thickness here.

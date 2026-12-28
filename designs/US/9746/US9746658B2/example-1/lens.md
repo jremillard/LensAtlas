@@ -1,4 +1,4 @@
-# Microscope objective, 20 elements, 9.1 mm
+# Microscope objective, 20 elements, 9 mm
 
 - lens: US9746658B2/example-1
 - source: US9746658B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 9.1
+- focal_length_mm: 9
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A microscope objective by OLYMPUS CORPORATION from the patent "Objective for microscope". It has 20
-elements with spherical surfaces only. The focal length is 9.1 mm.
+elements with spherical surfaces only. The focal length is 9 mm.
 
 ## Conventions
 
@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.1 | mm | 0.051 | printed | the lens table of Example 1 |
+| f | focal length |  | 9 | mm | 0.051 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
   `US09746658-1.zmx` from the page [microscopes](https://www.lens-designs.com/microscopes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 9.11446). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

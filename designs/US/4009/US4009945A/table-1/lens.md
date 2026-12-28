@@ -12,7 +12,7 @@
 - focal_length_mm: 3.107
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ surfaces only. The focal length is 3.107 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 - Light comes from the side of the image and is focused on the specimen, as usual for microscope
   objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
   all radii have the other sign: surface 1 here is surface 15 of the patent.
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
   (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
+- The patent prints a working distance of 0.3337, the same as the last thickness here.

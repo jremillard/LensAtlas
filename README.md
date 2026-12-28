@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **14,991 lenses** from 3,908 sources.
+There are **14,990 lenses** from 3,908 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -45,13 +45,13 @@ There are **14,991 lenses** from 3,908 sources.
 | &emsp;f/2 to f/4 | 283 | 139 | 144 | 3 to 26 | 1 to 588 |
 | &emsp;slower than f/4 | 156 | 119 | 37 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 201 | 10 | 191 | 2 to 14 | 0.43 to 190 |
-| **Microscopes and stereo microscopes** | 702 | 653 | 49 | 2 to 28 | 0.37 to 1,320 |
+| **Microscopes and stereo microscopes** | 701 | 652 | 49 | 2 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 77 | 70 | 7 | 3 to 18 | 0.84 to 190 |
 | &emsp;objectives, NA 0.2 to 0.5 | 96 | 81 | 15 | 3 to 15 | 0.78 to 57 |
 | &emsp;objectives, NA 0.5 to 0.8 | 91 | 81 | 10 | 2 to 24 | 0.37 to 20 |
 | &emsp;objectives, NA 0.8 to 1 | 100 | 94 | 6 | 4 to 21 | 0.38 to 20 |
 | &emsp;objectives, NA 1 or more (immersion) | 113 | 107 | 6 | 4 to 27 | 1 to 17 |
-| &emsp;objectives, NA not given | 47 | 47 | 0 | 5 to 22 | 1 to 100 |
+| &emsp;objectives, NA not given | 46 | 46 | 0 | 5 to 22 | 1 to 100 |
 | &emsp;stereo microscope objectives | 34 | 34 | 0 | 4 to 12 | 30 to 300 |
 | &emsp;tube lenses | 43 | 43 | 0 | 2 to 8 | 100 to 360 |
 | &emsp;whole microscopes, objective with tube lens | 8 | 8 | 0 | 9 to 28 | 1.6 to 7.3 |
@@ -83,7 +83,7 @@ There are **14,991 lenses** from 3,908 sources.
 | infrared, beyond 2 um | 12 |
 | extreme ultraviolet | 3 |
 
-How they were read: 14,468 by a program from patent tables, 77 from the LensLibrary, 446 by an AI from the source.
+How they were read: 14,467 by a program from patent tables, 77 from the LensLibrary, 446 by an AI from the source.
 
 <!-- end of lenses -->
 
