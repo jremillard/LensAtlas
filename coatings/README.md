@@ -16,7 +16,9 @@ polarization, with the phase. This is for simulating lenses, mirrors, splitters 
 | [27 layers](US/6538/US6538824B1/ir-cut-27-layers/coating.md) | infrared-cut filter | cuts off at about 667 nm | curve, 2 printed limits | 12 of 13 |
 | [40 layers](US/8693/US8693089B2/table-1/coating.md) | infrared-cut filter | cuts off at 678 nm | 6 printed values | 6 of 6 |
 
-[coatings.csv](coatings.csv) is the same list for programs. [FORMAT.md](FORMAT.md) describes the files,
+Each coating is a `coating.json` with a [strict schema](schema/coating-1.schema.json) and a table
+`response.csv`, so that any program can read them. [FORMAT.md](FORMAT.md) describes the files,
+[coatings.csv](coatings.csv) is the list for programs,
 [examined.csv](examined.csv) lists what was looked at and why it was left out,
 [checked.csv](checked.csv) the second check of every file.
 

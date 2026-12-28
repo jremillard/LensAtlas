@@ -1,0 +1,249 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/materials-1.schema.json",
+  "schema_version": "1.0",
+  "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/material.table.json",
+  "materials": {
+    "Ag": {
+      "file": "Ag.csv",
+      "description": "silver film, protected and annealed",
+      "reference": "Jiang, Pillai and Green, Sci. Rep. 6, 30605 (2016)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Ag/nk/Jiang.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    },
+    "Al": {
+      "file": "Al.csv",
+      "description": "evaporated aluminum",
+      "reference": "Rakić, Appl. Opt. 34, 4755 (1995)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Al/nk/Rakic.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    },
+    "Al2O3": {
+      "file": "Al2O3.csv",
+      "description": "aluminum oxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Al2O3/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    },
+    "Al2O3-1.65-at-550": {
+      "file": "Al2O3-1.65-at-550.csv",
+      "description": "aluminum oxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Al2O3/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 0.9963,
+        "index": 1.65,
+        "at_nm": 550
+      }
+    },
+    "Al2O3-1.654-at-780": {
+      "file": "Al2O3-1.654-at-780.csv",
+      "description": "aluminum oxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Al2O3/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0047,
+        "index": 1.654,
+        "at_nm": 780
+      }
+    },
+    "MgF2-1.38-at-587.6": {
+      "file": "MgF2-1.38-at-587.6.csv",
+      "description": "magnesium fluoride crystal, ordinary ray",
+      "reference": "Dodge, Appl. Opt. 23, 1980 (1984)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/MgF2/nk/Dodge-o.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0016,
+        "index": 1.38,
+        "at_nm": 587.56
+      }
+    },
+    "MgF2-1.39-at-550": {
+      "file": "MgF2-1.39-at-550.csv",
+      "description": "magnesium fluoride crystal, ordinary ray",
+      "reference": "Dodge, Appl. Opt. 23, 1980 (1984)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/MgF2/nk/Dodge-o.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0083,
+        "index": 1.39,
+        "at_nm": 550
+      }
+    },
+    "MgF2-SiO2-1.26-at-550": {
+      "file": "MgF2-SiO2-1.26-at-550.csv",
+      "description": "magnesium fluoride crystal, ordinary ray, scaled down for the porous layer",
+      "reference": "Dodge, Appl. Opt. 23, 1980 (1984)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/MgF2/nk/Dodge-o.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 0.914,
+        "index": 1.26,
+        "at_nm": 550
+      }
+    },
+    "SiO2": {
+      "file": "SiO2.csv",
+      "description": "fused silica",
+      "reference": "Malitson, J. Opt. Soc. Am. 55, 1205 (1965)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Malitson.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    },
+    "SiO2-1.454-at-780": {
+      "file": "SiO2-1.454-at-780.csv",
+      "description": "fused silica",
+      "reference": "Malitson, J. Opt. Soc. Am. 55, 1205 (1965)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Malitson.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0002,
+        "index": 1.454,
+        "at_nm": 780
+      }
+    },
+    "SiO2-1.46-at-688": {
+      "file": "SiO2-1.46-at-688.csv",
+      "description": "fused silica",
+      "reference": "Malitson, J. Opt. Soc. Am. 55, 1205 (1965)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Malitson.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.003,
+        "index": 1.46,
+        "at_nm": 688
+      }
+    },
+    "TiO2": {
+      "file": "TiO2.csv",
+      "description": "titanium dioxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/TiO2/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    },
+    "TiO2-2.30-at-688": {
+      "file": "TiO2-2.30-at-688.csv",
+      "description": "titanium dioxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/TiO2/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0061,
+        "index": 2.3,
+        "at_nm": 688
+      }
+    },
+    "TiO2-2.316-at-780": {
+      "file": "TiO2-2.316-at-780.csv",
+      "description": "titanium dioxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/TiO2/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 1.0227,
+        "index": 2.316,
+        "at_nm": 780
+      }
+    },
+    "TiO2-2.443-at-380": {
+      "file": "TiO2-2.443-at-380.csv",
+      "description": "titanium dioxide film, evaporated",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/TiO2/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 0.9225,
+        "index": 2.443,
+        "at_nm": 380
+      }
+    },
+    "ZrO2-TiO2-2.12-at-550": {
+      "file": "ZrO2-TiO2-2.12-at-550.csv",
+      "description": "titanium dioxide film, evaporated, scaled down for the mixture",
+      "reference": "Franta and others, Proc. SPIE 9628, 96281U (2015)",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/TiO2/nk/Franta.yml",
+      "license": "CC0",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      },
+      "scaling": {
+        "factor": 0.9035,
+        "index": 2.12,
+        "at_nm": 550
+      }
+    },
+    "N-BK7": {
+      "file": "N-BK7.csv",
+      "description": "crown glass",
+      "reference": "dispersion constants in the public Schott data sheet",
+      "url": "https://www.schott.com/",
+      "license": "calculated from published constants",
+      "wavelength_nm": {
+        "min": 350,
+        "max": 1200
+      }
+    }
+  }
+}

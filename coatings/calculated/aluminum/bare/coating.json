@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "aluminum/bare",
+  "title": "Bare aluminum mirror",
+  "description": "The standard telescope mirror: an evaporated aluminum film without a protective layer.",
+  "type": "metal-mirror",
+  "source": {
+    "document": "refractiveindex.info",
+    "example": "100 nm of aluminum",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "material": "N-BK7"
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "Al",
+      "material": "Al",
+      "thickness_nm": 100,
+      "printed": "not from a source"
+    }
+  ],
+  "materials": {
+    "Al": "../../../materials/Al.csv",
+    "N-BK7": "../../../materials/N-BK7.csv"
+  },
+  "material_notes": "The measured index of evaporated aluminum. The thickness of 100 nm is a choice; anything from about 60 nm up is opaque and gives the same reflection.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 400,
+      "max": 1000,
+      "step": 10
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 80,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [],
+  "confidence": {
+    "level": "medium",
+    "reason": "No source with a printed reflection was compared, so nothing here is checked beyond the material data. Old mirrors reflect less, and protected aluminum has another curve."
+  },
+  "notes": [],
+  "read_by": "AI"
+}

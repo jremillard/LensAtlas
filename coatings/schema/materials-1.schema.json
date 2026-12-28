@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/materials-1.schema.json",
+  "title": "LensAtlas coating materials, version 1",
+  "description": "Where each table in coatings/materials comes from.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "table_schema",
+    "materials"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/materials-1.schema.json"
+    },
+    "schema_version": {
+      "description": "Version of this schema.",
+      "type": "string",
+      "pattern": "^1\\.[0-9]+$"
+    },
+    "table_schema": {
+      "const": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/material.table.json"
+    },
+    "materials": {
+      "description": "By name, as used in the coating files.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file",
+          "description",
+          "reference",
+          "url",
+          "license",
+          "wavelength_nm"
+        ],
+        "properties": {
+          "file": {
+            "description": "The table, beside this file.",
+            "type": "string",
+            "pattern": "^[^/]+\\.csv$"
+          },
+          "description": {
+            "description": "What was measured.",
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "description": "Who measured it.",
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "description": "The data used.",
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "license": {
+            "description": "Terms of the data.",
+            "type": "string",
+            "minLength": 1
+          },
+          "wavelength_nm": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "min",
+              "max"
+            ],
+            "properties": {
+              "min": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "max": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          },
+          "scaling": {
+            "description": "Only if the index was fitted to a printed one.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "factor",
+              "index",
+              "at_nm"
+            ],
+            "properties": {
+              "factor": {
+                "description": "The measured n was multiplied by this. k was not changed.",
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "index": {
+                "description": "n after scaling, as a source prints it.",
+                "type": "number",
+                "minimum": 1
+              },
+              "at_nm": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

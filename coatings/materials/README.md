@@ -1,6 +1,7 @@
 # Materials
 
 Index `n` and absorption `k` by wavelength in nm, 350 to 1200 nm in steps of 5 nm. Interpolate linearly.
+[materials.json](materials.json) has the facts below for programs.
 A name such as `TiO2-2.30-at-688` means: the measured index, multiplied by a constant so that it is 2.30 at
 688 nm, the value a source prints. The absorption is not changed.
 

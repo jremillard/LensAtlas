@@ -1,0 +1,437 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "US6538824B1/ir-cut-27-layers",
+  "title": "Infrared-cut coating, 27 layers",
+  "description": "Lets visible light through and reflects the near infrared, to which camera sensors respond. It sits on the plate in front of the sensor. The same coating is printed in many Olympus zoom lens patents.",
+  "type": "infrared-cut-filter",
+  "source": {
+    "document": "US6538824B1",
+    "example": "table of the 27-layer near-infrared cut coating",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "material": "N-BK7"
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 87.19,
+      "printed_index": 1.454,
+      "printed": "layer 27: 87.19 nm, 0.65"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 99.34,
+      "printed_index": 2.316,
+      "printed": "layer 26: 99.34 nm, 1.18"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 160.97,
+      "printed_index": 1.454,
+      "printed": "layer 25: 160.97 nm, 1.20"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 95.13,
+      "printed_index": 2.316,
+      "printed": "layer 24: 95.13 nm, 1.13"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 154.26,
+      "printed_index": 1.454,
+      "printed": "layer 23: 154.26 nm, 1.15"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 22: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 160.97,
+      "printed_index": 1.454,
+      "printed": "layer 21: 160.97 nm, 1.20"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 20: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 147.55,
+      "printed_index": 1.454,
+      "printed": "layer 19: 147.55 nm, 1.05"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 96.82,
+      "printed_index": 2.316,
+      "printed": "layer 18: 96.82 nm, 1.15"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 167.67,
+      "printed_index": 1.454,
+      "printed": "layer 17: 167.67 nm, 1.25"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 101.03,
+      "printed_index": 2.316,
+      "printed": "layer 16: 101.03 nm, 1.21"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 178.41,
+      "printed_index": 1.454,
+      "printed": "layer 15: 178.41 nm, 1.33"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 14: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 13: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 12: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 11: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 10: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 9: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 8: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 7: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 6: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 5: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 4: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.454-at-780",
+      "thickness_nm": 134.14,
+      "printed_index": 1.454,
+      "printed": "layer 3: 134.14 nm, 1.00"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.316-at-780",
+      "thickness_nm": 84.19,
+      "printed_index": 2.316,
+      "printed": "layer 2: 84.19 nm, 1.00"
+    },
+    {
+      "substance": "Al2O3",
+      "material": "Al2O3-1.654-at-780",
+      "thickness_nm": 58.96,
+      "printed_index": 1.654,
+      "printed": "layer 1: 58.96 nm, 0.50"
+    }
+  ],
+  "materials": {
+    "Al2O3-1.654-at-780": "../../../../materials/Al2O3-1.654-at-780.csv",
+    "N-BK7": "../../../../materials/N-BK7.csv",
+    "SiO2-1.454-at-780": "../../../../materials/SiO2-1.454-at-780.csv",
+    "TiO2-2.316-at-780": "../../../../materials/TiO2-2.316-at-780.csv"
+  },
+  "material_notes": "The patent prints thicknesses in nm and as parts of a quarter wave at 780 nm. The two together give the index: 1.654, 2.316 and 1.454. The change with color comes from measured films, scaled to those values. The plate is not named; N-BK7 is assumed, which matters little.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 400,
+      "max": 1000,
+      "step": 5
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 60,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [
+    {
+      "id": "T_600nm",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 600,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_least",
+      "value": 80,
+      "unit": "percent",
+      "tolerance": 0,
+      "evidence": "printed",
+      "where": "text above the table"
+    },
+    {
+      "id": "T_700nm",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 700,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_most",
+      "value": 10,
+      "unit": "percent",
+      "tolerance": 0,
+      "evidence": "printed",
+      "where": "text above the table"
+    },
+    {
+      "id": "T_440nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 440,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 99.5,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_467nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 467,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 91,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_500nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 500,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 99.5,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_552nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 552,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 88,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_583nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 583,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 100,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_623nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 623,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 84.5,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_643nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 643,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 99.5,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_665nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 665,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 49,
+      "unit": "percent",
+      "tolerance": 10,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_720nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 720,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 1.5,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_754nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 754,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 8,
+      "unit": "percent",
+      "tolerance": 4,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    },
+    {
+      "id": "T_800nm_plot",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 800,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 0,
+      "unit": "percent",
+      "tolerance": 1,
+      "evidence": "plot",
+      "where": "Fig. 19"
+    }
+  ],
+  "confidence": {
+    "level": "high",
+    "reason": "The curve in Figure 19 is followed with all its dips, and the edge falls within about 3 nm of the printed one. That shift is why the reading at the last peak, 643 nm, misses."
+  },
+  "notes": [
+    "For two layers the two printed thicknesses differ a little: layer 16 (101.03 nm is 1.20 quarter waves, printed 1.21) and layer 19 (147.55 nm is 1.10, printed 1.05). The thickness in nm is used. Real plates reflect a further 4% or so on their other side."
+  ],
+  "read_by": "AI"
+}

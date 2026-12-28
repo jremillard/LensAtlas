@@ -1,0 +1,439 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "US8693089B2/table-1",
+  "title": "Infrared-cut coating, 40 layers",
+  "description": "Lets visible light through and reflects the near infrared, for camera sensors. The edge at 680 nm is steep, and it moves toward the blue when the light comes in at an angle.",
+  "type": "infrared-cut-filter",
+  "source": {
+    "document": "US8693089B2",
+    "example": "Table 1, working example 1",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "material": "N-BK7"
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 81.99,
+      "printed_index": 1.46,
+      "printed": "layer 40: Nd 0.696"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 101.11,
+      "printed_index": 2.3,
+      "printed": "layer 39: Nd 1.352"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 167.76,
+      "printed_index": 1.46,
+      "printed": "layer 38: Nd 1.424"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 104.4,
+      "printed_index": 2.3,
+      "printed": "layer 37: Nd 1.396"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 172.94,
+      "printed_index": 1.46,
+      "printed": "layer 36: Nd 1.468"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 106.49,
+      "printed_index": 2.3,
+      "printed": "layer 35: Nd 1.424"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 172.24,
+      "printed_index": 1.46,
+      "printed": "layer 34: Nd 1.462"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 106.34,
+      "printed_index": 2.3,
+      "printed": "layer 33: Nd 1.422"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 175.3,
+      "printed_index": 1.46,
+      "printed": "layer 32: Nd 1.488"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 108.14,
+      "printed_index": 2.3,
+      "printed": "layer 31: Nd 1.446"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 173.41,
+      "printed_index": 1.46,
+      "printed": "layer 30: Nd 1.472"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 106.49,
+      "printed_index": 2.3,
+      "printed": "layer 29: Nd 1.424"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 175.77,
+      "printed_index": 1.46,
+      "printed": "layer 28: Nd 1.492"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 109.41,
+      "printed_index": 2.3,
+      "printed": "layer 27: Nd 1.463"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 173.77,
+      "printed_index": 1.46,
+      "printed": "layer 26: Nd 1.475"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 106.34,
+      "printed_index": 2.3,
+      "printed": "layer 25: Nd 1.422"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 175.06,
+      "printed_index": 1.46,
+      "printed": "layer 24: Nd 1.486"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 107.46,
+      "printed_index": 2.3,
+      "printed": "layer 23: Nd 1.437"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 167.52,
+      "printed_index": 1.46,
+      "printed": "layer 22: Nd 1.422"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 95.35,
+      "printed_index": 2.3,
+      "printed": "layer 21: Nd 1.275"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 145.38,
+      "printed_index": 1.46,
+      "printed": "layer 20: Nd 1.234"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 85.4,
+      "printed_index": 2.3,
+      "printed": "layer 19: Nd 1.142"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 141.96,
+      "printed_index": 1.46,
+      "printed": "layer 18: Nd 1.205"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 82.49,
+      "printed_index": 2.3,
+      "printed": "layer 17: Nd 1.103"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 139.84,
+      "printed_index": 1.46,
+      "printed": "layer 16: Nd 1.187"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 81.96,
+      "printed_index": 2.3,
+      "printed": "layer 15: Nd 1.096"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 138.9,
+      "printed_index": 1.46,
+      "printed": "layer 14: Nd 1.179"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 81.81,
+      "printed_index": 2.3,
+      "printed": "layer 13: Nd 1.094"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 138.54,
+      "printed_index": 1.46,
+      "printed": "layer 12: Nd 1.176"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 81.44,
+      "printed_index": 2.3,
+      "printed": "layer 11: Nd 1.089"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 138.19,
+      "printed_index": 1.46,
+      "printed": "layer 10: Nd 1.173"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 81.81,
+      "printed_index": 2.3,
+      "printed": "layer 9: Nd 1.094"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 139.01,
+      "printed_index": 1.46,
+      "printed": "layer 8: Nd 1.180"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 83.38,
+      "printed_index": 2.3,
+      "printed": "layer 7: Nd 1.115"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 141.02,
+      "printed_index": 1.46,
+      "printed": "layer 6: Nd 1.197"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 86.15,
+      "printed_index": 2.3,
+      "printed": "layer 5: Nd 1.152"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 150.68,
+      "printed_index": 1.46,
+      "printed": "layer 4: Nd 1.279"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 96.92,
+      "printed_index": 2.3,
+      "printed": "layer 3: Nd 1.296"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2-1.46-at-688",
+      "thickness_nm": 32.28,
+      "printed_index": 1.46,
+      "printed": "layer 2: Nd 0.274"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.30-at-688",
+      "thickness_nm": 9.12,
+      "printed_index": 2.3,
+      "printed": "layer 1: Nd 0.122"
+    }
+  ],
+  "materials": {
+    "N-BK7": "../../../../materials/N-BK7.csv",
+    "SiO2-1.46-at-688": "../../../../materials/SiO2-1.46-at-688.csv",
+    "TiO2-2.30-at-688": "../../../../materials/TiO2-2.30-at-688.csv"
+  },
+  "material_notes": "The patent prints 2.30 and 1.46. They are taken at its design wavelength, 688 nm. The change with color comes from measured films, scaled to those values. The plate has \"1.5\"; N-BK7 is used.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 380,
+      "max": 1000,
+      "step": 5
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 60,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [
+    {
+      "id": "T_min_450_650",
+      "quantity": "transmittance",
+      "statistic": "minimum",
+      "wavelength_nm": {
+        "min": 450,
+        "max": 650
+      },
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_least",
+      "value": 80,
+      "unit": "percent",
+      "tolerance": 0,
+      "evidence": "printed",
+      "where": "description of the reflector"
+    },
+    {
+      "id": "T_average_450_650",
+      "quantity": "transmittance",
+      "statistic": "average",
+      "wavelength_nm": {
+        "min": 450,
+        "max": 650
+      },
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_least",
+      "value": 90,
+      "unit": "percent",
+      "tolerance": 0,
+      "evidence": "printed",
+      "where": "description of the reflector"
+    },
+    {
+      "id": "T_700nm_limit",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 700,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_most",
+      "value": 15,
+      "unit": "percent",
+      "tolerance": 0,
+      "evidence": "printed",
+      "where": "description of the reflector"
+    },
+    {
+      "id": "T_average_395_670",
+      "quantity": "transmittance",
+      "statistic": "average",
+      "wavelength_nm": {
+        "min": 395,
+        "max": 670
+      },
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 100,
+      "unit": "percent",
+      "tolerance": 3,
+      "evidence": "printed",
+      "where": "working example 1, \"approximately 100%\""
+    },
+    {
+      "id": "T_680nm",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 680,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 50,
+      "unit": "percent",
+      "tolerance": 15,
+      "evidence": "printed",
+      "where": "working example 1, 50% at \"approximately 680 nm\""
+    },
+    {
+      "id": "T_700nm",
+      "quantity": "transmittance",
+      "statistic": "at",
+      "wavelength_nm": 700,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 4,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "printed",
+      "where": "working example 1, \"approximately 4%\""
+    }
+  ],
+  "confidence": {
+    "level": "high",
+    "reason": "The edge falls within 2 nm of the printed place. The transmission changes by about 6 percentage points per nm there, hence the wide tolerance at 680 nm."
+  },
+  "notes": [
+    "The optical thickness Nd in Table 1 is in quarter waves at 688 nm: 1.0 is 74.8 nm of titanium dioxide. The patent gives the formula Nd = 4 x index x thickness / 688 nm.",
+    "In the product the coating is glued to an absorbing blue glass, which is not part of this file."
+  ],
+  "read_by": "AI"
+}

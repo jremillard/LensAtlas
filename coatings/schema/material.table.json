@@ -1,0 +1,42 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "material",
+  "title": "Refractive index of a material",
+  "description": "UTF-8, comma-separated, decimal point. Lines that start with # are comments. Sorted by wavelength. Interpolate linearly.",
+  "fields": [
+    {
+      "name": "nm",
+      "type": "number",
+      "description": "Wavelength in vacuum",
+      "unit": "nm",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "n",
+      "type": "number",
+      "description": "Refractive index",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "k",
+      "type": "number",
+      "description": "Absorption, positive if light is lost",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    }
+  ],
+  "primaryKey": [
+    "nm"
+  ],
+  "missingValues": []
+}

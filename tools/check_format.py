@@ -1,11 +1,14 @@
-"""Checks that every source and lens follows FORMAT.md and rewrites catalog/designs.csv.
+"""Checks that every source, lens and coating follows its format and rewrites catalog/designs.csv.
 
     python tools/check_format.py
+
+Needs jsonschema, for the coatings.
 """
 
 import csv
 import sys
 
+import coating_format
 from atlas import ROOT, expected, header, lens_files, lens_id, section, tables
 
 LENS_KEYS = [
@@ -104,7 +107,9 @@ def main():
     print("\n".join(problems) or f"{len(lens_files())} lenses, no problems")
     if not problems:
         catalog()
-    return bool(problems)
+    coatings = coating_format.all_problems()
+    print("\n".join(coatings) or f"{len(coating_format.coating_files())} coatings, no problems")
+    return bool(problems or coatings)
 
 
 if __name__ == "__main__":

@@ -1,11 +1,11 @@
-path,source,example,type,layers,in_front,behind,range_nm,angles_deg,step_nm,confidence,reading,printed_values,matching
-US/10133/US10133068B2/table-1-invention,US10133068B2,"Table 1, present invention","mirror, dielectric",28,1,N-BK7,400 to 1000,0 to 60,5,medium,AI,19,18
-US/6538/US6538824B1/ir-cut-27-layers,US6538824B1,table of the 27-layer near-infrared cut coating,infrared-cut filter,27,1,N-BK7,400 to 1000,0 to 60,5,high,AI,13,12
-US/8693/US8693089B2/table-1,US8693089B2,"Table 1, working example 1",infrared-cut filter,40,1,N-BK7,400 to 1000,0 to 60,5,high,AI,6,6
-US/8817/US8817371B1/table-2-pbs1,US8817371B1,"Table 2, PBS1","beam splitter, polarizing",60,1.52,1.52,400 to 700,40 to 70,5,medium,AI,2,2
-US/9726/US9726869B2/table-4-glass-1.62,US9726869B2,"Table 4, first column","anti-reflection, multilayer",7,1,1.62,400 to 800,0 to 80,10,high,AI,9,8
-US/9726/US9726869B2/table-5-glass-1.52,US9726869B2,"Table 5, second column","anti-reflection, multilayer",5,1,N-BK7,400 to 800,0 to 80,10,high,AI,38,36
-US/9726/US9726869B2/table-6-glass-1.52,US9726869B2,Table 6,"anti-reflection, multilayer",7,1,N-BK7,400 to 800,0 to 80,10,high,AI,34,32
-calculated/aluminum/bare,refractiveindex.info,100 nm of aluminum,"mirror, metal",1,1,N-BK7,400 to 1000,0 to 80,10,medium,AI,0,0
-papers/2022/10.3390_nano12071054/silver-130nm,10.3390/nano12071054,130 nm of silver,"mirror, metal",8,1,N-BK7,400 to 1000,0 to 80,10,medium,AI,2,2
-papers/2023/10.3390_mi15010064/mgf2-single-layer,10.3390/mi15010064,single-layer coating of the lens,"anti-reflection, single layer",1,1,1.48656,400 to 1000,0 to 80,10,high,AI,3,3
+path,title,type,layers,source,confidence,printed_values,matching
+US/10133/US10133068B2/table-1-invention,"Dielectric mirror for visible light (cold mirror), 28 layers",dielectric-mirror,28,US10133068B2,medium,19,18
+US/6538/US6538824B1/ir-cut-27-layers,"Infrared-cut coating, 27 layers",infrared-cut-filter,27,US6538824B1,high,13,12
+US/8693/US8693089B2/table-1,"Infrared-cut coating, 40 layers",infrared-cut-filter,40,US8693089B2,high,6,6
+US/8817/US8817371B1/table-2-pbs1,"Polarizing beam splitter cube, 60 layers",polarizing-beam-splitter,60,US8817371B1,medium,2,2
+US/9726/US9726869B2/table-4-glass-1.62,"Wide-band anti-reflection coating, 7 layers, for glass of index 1.62",anti-reflection,7,US9726869B2,high,9,8
+US/9726/US9726869B2/table-5-glass-1.52,"Wide-band anti-reflection coating, 5 layers, for glass of index 1.52",anti-reflection,5,US9726869B2,high,38,36
+US/9726/US9726869B2/table-6-glass-1.52,"Conventional anti-reflection coating, 7 layers, for glass of index 1.52",anti-reflection,7,US9726869B2,high,34,32
+calculated/aluminum/bare,Bare aluminum mirror,metal-mirror,1,refractiveindex.info,medium,0,0
+papers/2022/10.3390_nano12071054/silver-130nm,Protected silver mirror with raised reflection,metal-mirror,8,10.3390/nano12071054,medium,2,2
+papers/2023/10.3390_mi15010064/mgf2-single-layer,Single layer of magnesium fluoride,anti-reflection,1,10.3390/mi15010064,high,3,3

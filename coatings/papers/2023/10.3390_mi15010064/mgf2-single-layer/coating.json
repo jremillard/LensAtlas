@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "10.3390_mi15010064/mgf2-single-layer",
+  "title": "Single layer of magnesium fluoride",
+  "description": "The classic lens coating: one layer, a quarter wave thick. It takes the reflection of ordinary glass from 4% to about 1.5% and does better on glass with a high index. A good default for older lenses.",
+  "type": "anti-reflection",
+  "source": {
+    "document": "10.3390/mi15010064",
+    "example": "single-layer coating of the lens",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "index": 1.48656
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "MgF2",
+      "material": "MgF2-1.38-at-587.6",
+      "thickness_nm": 106.44,
+      "printed_index": 1.38,
+      "printed": "quarter wave at 587.56 nm, index 1.38"
+    }
+  ],
+  "materials": {
+    "MgF2-1.38-at-587.6": "../../../../materials/MgF2-1.38-at-587.6.csv"
+  },
+  "material_notes": "The paper gives 1.38. The change with color comes from the measured crystal, scaled to that value at 587.56 nm. The response is for N-FK51A glass with the fixed index 1.48656. For another glass, calculate it from the layer.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 400,
+      "max": 1000,
+      "step": 10
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 80,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [
+    {
+      "id": "R_N-FK51A",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 587.56,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 1.518,
+      "unit": "percent",
+      "tolerance": 0.001,
+      "evidence": "printed",
+      "where": "Table 6"
+    },
+    {
+      "id": "R_SF4",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 587.56,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "substrate": {
+        "index": 1.7552
+      },
+      "comparison": "equal",
+      "value": 0.166,
+      "unit": "percent",
+      "tolerance": 0.001,
+      "evidence": "printed",
+      "where": "Table 6"
+    },
+    {
+      "id": "R_P-SF8",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 587.56,
+      "angle_deg": 0,
+      "polarization": "mean",
+      "substrate": {
+        "index": 1.68893
+      },
+      "comparison": "equal",
+      "value": 0.36,
+      "unit": "percent",
+      "tolerance": 0.001,
+      "evidence": "printed",
+      "where": "Table 6"
+    }
+  ],
+  "confidence": {
+    "level": "high",
+    "reason": "The three printed reflections come out exactly. They are calculated values in the paper too, not measurements."
+  },
+  "notes": [
+    "For SF4 the index 1.7552 is used. The lens table of the paper prints 1.7562, which would give 0.164%."
+  ],
+  "read_by": "AI"
+}

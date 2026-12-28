@@ -1,0 +1,504 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "US10133068B2/table-1-invention",
+  "title": "Dielectric mirror for visible light (cold mirror), 28 layers",
+  "description": "Reflects visible light and lets the infrared through. Made for head-up displays, where the light from the screen is polarized, so the patent controls the phase between the two polarizations and prints it as a curve.",
+  "type": "dielectric-mirror",
+  "source": {
+    "document": "US10133068B2",
+    "example": "Table 1, present invention",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "material": "N-BK7"
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 270.74,
+      "printed": "layer 28: 270.74 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 21.32,
+      "printed": "layer 27: 21.32 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 213.34,
+      "printed": "layer 26: 213.34 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 24.91,
+      "printed": "layer 25: 24.91 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 116.53,
+      "printed": "layer 24: 116.53 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 24.03,
+      "printed": "layer 23: 24.03 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 24.03,
+      "printed": "layer 22: 24.03 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 55.99,
+      "printed": "layer 21: 55.99 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 56.35,
+      "printed": "layer 20: 56.35 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 104.79,
+      "printed": "layer 19: 104.79 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 84.79,
+      "printed": "layer 18: 84.79 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 50.39,
+      "printed": "layer 17: 50.39 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 165.96,
+      "printed": "layer 16: 165.96 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 43.74,
+      "printed": "layer 15: 43.74 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 111.72,
+      "printed": "layer 14: 111.72 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 65.28,
+      "printed": "layer 13: 65.28 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 98.26,
+      "printed": "layer 12: 98.26 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 50.13,
+      "printed": "layer 11: 50.13 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 98.25,
+      "printed": "layer 10: 98.25 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 40.92,
+      "printed": "layer 9: 40.92 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 85.91,
+      "printed": "layer 8: 85.91 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 51.05,
+      "printed": "layer 7: 51.05 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 87.39,
+      "printed": "layer 6: 87.39 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 51.27,
+      "printed": "layer 5: 51.27 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 81.11,
+      "printed": "layer 4: 81.11 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 33.33,
+      "printed": "layer 3: 33.33 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 73.14,
+      "printed": "layer 2: 73.14 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2",
+      "thickness_nm": 19.2,
+      "printed": "layer 1: 19.20 nm"
+    }
+  ],
+  "materials": {
+    "N-BK7": "../../../../materials/N-BK7.csv",
+    "SiO2": "../../../../materials/SiO2.csv",
+    "TiO2": "../../../../materials/TiO2.csv"
+  },
+  "material_notes": "The patent names titanium dioxide, silicon dioxide and glass but prints no index. The measured evaporated titanium dioxide film and fused silica are used as they are, and N-BK7 for the glass.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 400,
+      "max": 1000,
+      "step": 5
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 60,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [
+    {
+      "id": "R_average_visible",
+      "quantity": "reflectance",
+      "statistic": "average",
+      "wavelength_nm": {
+        "min": 420,
+        "max": 680
+      },
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 91.8,
+      "unit": "percent",
+      "tolerance": 1,
+      "evidence": "printed",
+      "where": "description of Fig. 3"
+    },
+    {
+      "id": "R_30deg_490nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 490,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 95.9,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_540nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 540,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 94.8,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_560nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 560,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 94.4,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_580nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 580,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 95.5,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_610nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 610,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 95.3,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_630nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 630,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 95.5,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_645nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 645,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 94.9,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_660nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 660,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 92.5,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "R_30deg_670nm",
+      "quantity": "reflectance",
+      "statistic": "at",
+      "wavelength_nm": 670,
+      "angle_deg": 30,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 88.6,
+      "unit": "percent",
+      "tolerance": 2,
+      "evidence": "plot",
+      "where": "Fig. 3"
+    },
+    {
+      "id": "phase_30deg_480nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 480,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 166,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_500nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 500,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 173,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_510nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 510,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 164.6,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_520nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 520,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 165.7,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_550nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 550,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 172.6,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_565nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 565,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 165.3,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_590nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 590,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 170,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_650nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 650,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 188,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    },
+    {
+      "id": "phase_30deg_675nm",
+      "quantity": "phase_difference",
+      "statistic": "at",
+      "wavelength_nm": 675,
+      "angle_deg": 30,
+      "polarization": "s_minus_p",
+      "comparison": "equal",
+      "value": 200,
+      "unit": "degree",
+      "tolerance": 5,
+      "evidence": "plot",
+      "where": "Fig. 4"
+    }
+  ],
+  "confidence": {
+    "level": "medium",
+    "reason": "Reflection and phase follow the printed curves, though the index had to be assumed. Titanium dioxide differs from maker to maker: other published films move the reflection between 83 and 97%."
+  },
+  "notes": [
+    "The printed average of 91.8% is doubtful. The curve in the patent's own Figure 3 lies near 95% almost everywhere, and so does the calculation.",
+    "The infrared readings of Figure 3 are left out: they seem to include about 4% from the back of the glass.",
+    "The \"conventional product\" in Table 1 does not give its printed curve and is not entered."
+  ],
+  "read_by": "AI"
+}

@@ -1,17 +1,18 @@
 # Single layer of magnesium fluoride
 
+<!-- Written by tools/coating_format.py from coating.json. Change that file, not this one. -->
+
 - coating: 10.3390_mi15010064/mgf2-single-layer
-- source: 10.3390/mi15010064
-- example: single-layer coating of the lens
-- type: anti-reflection, single layer
+- source: 10.3390/mi15010064, single-layer coating of the lens
+- type: anti-reflection
 - layers: 1
-- in_front: 1
-- behind: 1.48656
-- range_nm: 400 to 1000
-- angles_deg: 0 to 80
-- step_nm: 10
+- light comes from: air
+- substrate: 1.48656
+- response: 400 to 1000 nm in steps of 10 nm, 0 to 80 degrees in steps of 10, both sides
 - confidence: high
-- reading: AI
+- read by: AI
+
+Data: [coating.json](coating.json), [response.csv](response.csv)
 
 ## Description
 
@@ -20,11 +21,11 @@ to about 1.5% and does better on glass with a high index. A good default for old
 
 ## Layers
 
-From the air to the glass.
+From the side the light comes from to the substrate.
 
-| layer | material | index | thickness_nm | printed |
+| layer | substance | material or index | thickness (nm) | printed in the source |
 |---|---|---|---|---|
-| 1 | MgF2-1.38-at-587.6 | 1.38 | 106.44 | quarter wave at 587.56 nm, index 1.38 |
+| 1 | MgF2 | MgF2-1.38-at-587.6 | 106.44 | quarter wave at 587.56 nm, index 1.38 |
 
 ## Materials
 
@@ -34,11 +35,11 @@ layer.
 
 ## Expected results
 
-| id | quantity | over | nm | degrees | light | behind | match | value | unit | tolerance | evidence | where |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R_N-FK51A | R | at | 587.56 | 0 | mean |  | equal | 1.518 | % | 0.001 | printed | Table 6 |
-| R_SF4 | R | at | 587.56 | 0 | mean | 1.7552 | equal | 0.166 | % | 0.001 | printed | Table 6 |
-| R_P-SF8 | R | at | 587.56 | 0 | mean | 1.68893 | equal | 0.36 | % | 0.001 | printed | Table 6 |
+| id | quantity | over | nm | degrees | light | other substrate | source says | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|---|---|---|
+| R_N-FK51A | reflectance | at | 587.56 | 0 | mean |  | equal 1.518 % | 0.001 | printed | Table 6 |
+| R_SF4 | reflectance | at | 587.56 | 0 | mean | 1.7552 | equal 0.166 % | 0.001 | printed | Table 6 |
+| R_P-SF8 | reflectance | at | 587.56 | 0 | mean | 1.68893 | equal 0.36 % | 0.001 | printed | Table 6 |
 
 ## Confidence
 

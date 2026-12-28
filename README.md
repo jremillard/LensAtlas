@@ -153,7 +153,7 @@ indices. Others have too few digits or mistakes in their tables. The page of eac
 - `tools/`: checks, the search for duplicates, and the programs that find and read patents.
 
 ```
-python tools/check_format.py            # format of all files, writes catalog/designs.csv
+python tools/check_format.py            # format of all files, writes catalog/designs.csv (needs jsonschema)
 python tools/examined.py US9128273      # was this patent looked at before?
 python tools/coatings.py                # calculates the coatings, compares them with their sources
 python benchmarks/run.py optiland 0.7.1

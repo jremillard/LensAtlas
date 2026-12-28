@@ -1,6 +1,5 @@
-# Calculated from the layers in coating.md by tools/coatings.py. R and T are parts of the power,
-# rs, rp, ts, tp phases in degrees. front is the side of layer 1. Angles count in the material
-# on the side the light comes from.
+# Calculated from coating.json by tools/coatings.py. The columns are described in
+# coatings/schema/response.table.json
 side,nm,degrees,Rs,Rp,Ts,Tp,rs,rp,ts,tp
 front,400,0,0.159883,0.159883,0.808399,0.808399,-20.52,159.48,-103.71,-103.71
 front,400,10,0.167246,0.163300,0.799065,0.803304,-72.10,106.25,-130.46,-131.28

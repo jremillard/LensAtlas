@@ -4,7 +4,7 @@
     python tools/coatings.py --write         # also writes every response.csv again
     python tools/coatings.py US8817371B1     # only the coatings with this in their path
 
-Needs numpy. coatings/FORMAT.md describes the files.
+Needs numpy and jsonschema. The format itself is checked by tools/coating_format.py.
 """
 
 import argparse
@@ -13,32 +13,23 @@ import functools
 import sys
 
 import numpy as np
-from atlas import ROOT, expected, header, section, tables
+from coating_format import COATINGS, coating_files, coating_path, grid, load, read_table
 
-COATINGS = ROOT / "coatings"
-HEADER = ["coating", "source", "example", "type", "layers", "in_front", "behind", "range_nm", "angles_deg"]
-HEADER += ["step_nm", "confidence", "reading"]
-SECTIONS = ["Description", "Layers", "Materials", "Expected results", "Confidence", "Notes"]
-LAYER_COLUMNS = ["layer", "material", "index", "thickness_nm", "printed"]
-RESULT_COLUMNS = ["id", "quantity", "over", "nm", "degrees", "light", "behind", "match", "value", "unit", "tolerance"]
-RESULT_COLUMNS += ["evidence", "where"]
+COLUMNS = ["side", "nm", "degrees", "Rs", "Rp", "Ts", "Tp", "rs", "rp", "ts", "tp"]
 
 
 @functools.cache
-def table(name):
-    with open(COATINGS / "materials" / f"{name}.csv", encoding="utf-8") as file:
-        rows = csv.DictReader(line for line in file if not line.startswith("#"))
-        return np.array([[float(row[key]) for key in ("nm", "n", "k")] for row in rows]).T
+def table(path):
+    return np.array([[float(row[key]) for key in ("nm", "n", "k")] for row in read_table(path)]).T
 
 
-def index(material, nm):
-    """n + ik at the wavelengths. A material is a file in coatings/materials, or a plain number."""
-    try:
-        return np.full(len(nm), complex(float(material)))
-    except ValueError:
-        known, n, k = table(material)
+def index(entry, nm):
+    """n + ik at the wavelengths, of a layer, incident medium or substrate."""
+    if "index" in entry:
+        return np.full(len(nm), complex(entry["index"], entry.get("extinction", 0)))
+    known, n, k = table(COATINGS / "materials" / f"{entry['material']}.csv")
     if nm.min() < known[0] - 1e-6 or nm.max() > known[-1] + 1e-6:
-        raise ValueError(f"{material} is known from {known[0]} to {known[-1]} nm only")
+        raise ValueError(f"{entry['material']} is known from {known[0]} to {known[-1]} nm only")
     return np.interp(nm, known, n) + 1j * np.interp(nm, known, k)
 
 
@@ -70,93 +61,79 @@ def response(front, layers, behind, nm, degrees):
 
 
 class Coating:
-    def __init__(self, path):
-        self.path = path
-        self.name = path.parent.relative_to(COATINGS).as_posix()
-        self.text = path.read_text(encoding="utf-8")
-        self.head = header(self.text)
-        self.layers = [(row["material"], float(row["thickness_nm"])) for row in self.layer_rows()]
+    def __init__(self, file):
+        self.file = file
+        self.name = coating_path(file)
+        self.data = load(file)
 
-    def layer_rows(self):
-        return tables(section(self.text, "Layers"))[0]
-
-    def response(self, nm, degrees, back=False, behind=""):
+    def response(self, nm, degrees, back=False, substrate=None):
         nm = np.atleast_1d(np.asarray(nm, float))
-        stack = [(index(material, nm), thickness) for material, thickness in self.layers]
-        front, behind = index(self.head["in_front"], nm), index(behind or self.head["behind"], nm)
+        stack = [(index(layer, nm), layer["thickness_nm"]) for layer in self.data["layers"]]
+        front, behind = index(self.data["incident_medium"], nm), index(substrate or self.data["substrate"], nm)
         if back:
             front, behind, stack = behind, front, stack[::-1]
         return response(front, stack, behind, nm, degrees)
 
     def calculate(self, row):
-        """The value of a row of the expected results."""
-        low, _, high = row["nm"].partition("-")
-        nm = np.arange(float(low), float(high or low) + 0.5, 1.0)
-        low, _, high = row["degrees"].partition("-")
-        angles = np.linspace(float(low), float(high), 17) if high else [float(low)]
+        """The value of a row of the expected results, in percent or degrees."""
+        nm, angles = row["wavelength_nm"], row["angle_deg"]
+        nm = np.arange(nm["min"], nm["max"] + 0.5) if isinstance(nm, dict) else [nm]
+        angles = np.linspace(angles["min"], angles["max"], 17) if isinstance(angles, dict) else [angles]
         values = []
         for angle in angles:
-            r, t = self.response(nm, angle, behind=row["behind"])
-            if row["quantity"] == "phase":  # of s minus that of p
+            r, t = self.response(nm, angle, substrate=row.get("substrate"))
+            if row["quantity"] == "phase_difference":
                 values.append(np.degrees(np.angle(r[0] / r[1])) % 360)
                 continue
-            power = [abs(x) ** 2 * 100 for x in (r if row["quantity"] == "R" else t)]
-            values.append({"s": power[0], "p": power[1], "mean": (power[0] + power[1]) / 2}[row["light"]])
-        return {"at": np.mean, "average": np.mean, "maximum": np.max, "minimum": np.min}[row["over"]](values)
+            power = [abs(x) ** 2 * 100 for x in (r if row["quantity"] == "reflectance" else t)]
+            values.append({"s": power[0], "p": power[1], "mean": (power[0] + power[1]) / 2}[row["polarization"]])
+        summary = {"at": np.mean, "average": np.mean, "maximum": np.max, "minimum": np.min}
+        return summary[row["statistic"]](values)
 
     def compare(self):
-        for row in expected(self.text):
-            found, value, tolerance = self.calculate(row), float(row["value"]), float(row["tolerance"])
+        for row in self.data["expected_results"]:
+            found, value, tolerance = self.calculate(row), row["value"], row["tolerance"]
             good = {
                 "equal": abs(found - value) <= tolerance,
-                "at most": found <= value + tolerance,
-                "at least": found >= value - tolerance,
-            }[row["match"]]
+                "at_most": found <= value + tolerance,
+                "at_least": found >= value - tolerance,
+            }[row["comparison"]]
             yield row, found, good
 
-    def problems(self):
-        if list(self.head) != HEADER:
-            yield f"header keys are {list(self.head)}"
-        if self.head["coating"] != "/".join(self.name.split("/")[-2:]):
-            yield "the coating name is not the folder"
-        titles = [part.partition("\n")[0].strip() for part in self.text.split("\n## ")[1:]]
-        if [s for s in SECTIONS if s in titles or s != "Notes"] != titles:
-            yield f"sections are {titles}"
-        rows = self.layer_rows()
-        if list(rows[0]) != LAYER_COLUMNS:
-            yield f"layer columns are {list(rows[0])}"
-        if len(rows) != int(self.head["layers"]) or [int(r["layer"]) for r in rows] != list(range(1, len(rows) + 1)):
-            yield "the layers are not counted right"
-        for row in expected(self.text):
-            if list(row) != RESULT_COLUMNS:
-                yield f"result columns are {list(row)}"
-        if not (self.path.parents[1] / "source.md").exists():
-            yield "no source.md"
+    def response_rows(self):
+        nm = grid(self.data["response"]["wavelength_nm"])
+        angles = grid(self.data["response"]["angle_deg"])
+        for side in ("front", "back"):
+            blocks = [self.response(nm, angle, side == "back") for angle in angles]
+            for i, wave in enumerate(nm):
+                for angle, (r, t) in zip(angles, blocks):
+                    amplitudes = [r[0][i], r[1][i], t[0][i], t[1][i]]
+                    powers = [f"{abs(x) ** 2:.6f}" for x in amplitudes]
+                    phases = [f"{np.degrees(np.angle(x)):.2f}" if abs(x) > 1e-9 else "0" for x in amplitudes]
+                    yield [side, f"{wave:g}", f"{angle:g}", *powers, *phases]
 
     def write_response(self):
-        low, high = map(float, self.head["range_nm"].split(" to "))
-        nm = np.arange(low, high + 1e-6, float(self.head["step_nm"]))
-        first, last = map(float, self.head["angles_deg"].split(" to "))
-        with open(self.path.parent / "response.csv", "w", encoding="utf-8", newline="") as file:
-            file.write(
-                "# Calculated from the layers in coating.md by tools/coatings.py. R and T are parts of the power,\n"
-            )
-            file.write(
-                "# rs, rp, ts, tp phases in degrees. front is the side of layer 1. Angles count in the material\n"
-            )
-            file.write("# on the side the light comes from.\n")
+        with open(self.file.parent / "response.csv", "w", encoding="utf-8", newline="") as file:
+            file.write("# Calculated from coating.json by tools/coatings.py. The columns are described in\n")
+            file.write("# coatings/schema/response.table.json\n")
             writer = csv.writer(file, lineterminator="\n")
-            writer.writerow(["side", "nm", "degrees", "Rs", "Rp", "Ts", "Tp", "rs", "rp", "ts", "tp"])
-            for side in ("front", "back"):
-                blocks = {}
-                for angle in np.arange(first, last + 1e-6, 5 if last - first < 30 else 10):
-                    blocks[angle] = self.response(nm, angle, side == "back")
-                for i, wave in enumerate(nm):
-                    for angle, (r, t) in blocks.items():
-                        amplitudes = [r[0][i], r[1][i], t[0][i], t[1][i]]
-                        powers = [f"{abs(x) ** 2:.6f}" for x in amplitudes]
-                        phases = [f"{np.degrees(np.angle(x)):.2f}" if abs(x) > 1e-9 else "0" for x in amplitudes]
-                        writer.writerow([side, f"{wave:g}", f"{angle:g}", *powers, *phases])
+            writer.writerow(COLUMNS)
+            writer.writerows(self.response_rows())
+
+    def response_is_current(self):
+        """Compares the powers. A phase that is nearly free, where there is hardly any light, may differ."""
+        written = read_table(self.file.parent / "response.csv")
+        fresh = [dict(zip(COLUMNS, row)) for row in self.response_rows()]
+        return (
+            len(written) == len(fresh)
+            and all(abs(float(a[key]) - float(b[key])) < 2e-6 for a, b in zip(written, fresh) for key in COLUMNS[1:7])
+            and all(
+                abs((float(a[low]) - float(b[low]) + 180) % 360 - 180) < 0.05
+                for a, b in zip(written, fresh)
+                for high, low in zip(COLUMNS[3:7], COLUMNS[7:])
+                if float(b[high]) > 1e-5
+            )
+        )
 
 
 def main():
@@ -165,28 +142,30 @@ def main():
     parser.add_argument("--write", action="store_true", help="write response.csv")
     options = parser.parse_args()
     bad, catalog = False, []
-    for path in sorted(COATINGS.rglob("coating.md")):
-        coating = Coating(path)
+    for file in coating_files():
+        coating = Coating(file)
         if options.only not in coating.name:
             continue
-        problems = list(coating.problems())
         rows = list(coating.compare())
         matches = sum(good for _, _, good in rows)
         print(f"{coating.name}: {matches} of {len(rows)} values match")
         for row, found, good in rows:
-            mark = "  " if good else "X "
-            limit = "" if row["match"] == "equal" else row["match"] + " "
-            print(f"  {mark}{row['id']}: {limit}{row['value']} {row['unit']}, calculated {found:.3f}")
-        for problem in problems:
-            bad = True
-            print("  PROBLEM:", problem)
+            limit = "" if row["comparison"] == "equal" else row["comparison"].replace("_", " ") + " "
+            print(f"  {'  ' if good else 'X '}{row['id']}: {limit}{row['value']} {row['unit']}, calculated {found:.3f}")
         if options.write:
             coating.write_response()
-        catalog.append([coating.name, *(coating.head[key] for key in HEADER[1:]), len(rows), matches])
+        elif not coating.response_is_current():
+            bad = True
+            print("  PROBLEM: response.csv does not follow from the layers. Run with --write")
+        data = coating.data
+        catalog.append([
+            coating.name, data["title"], data["type"], len(data["layers"]), data["source"]["document"],
+            data["confidence"]["level"], len(rows), matches,
+        ])  # fmt: skip
     if not options.only and not bad:
         with open(COATINGS / "coatings.csv", "w", encoding="utf-8", newline="") as file:
             writer = csv.writer(file, lineterminator="\n")
-            writer.writerow(["path", *HEADER[1:], "printed_values", "matching"])
+            writer.writerow(["path", "title", "type", "layers", "source", "confidence", "printed_values", "matching"])
             writer.writerows(catalog)
     return bad
 
