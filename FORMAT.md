@@ -36,6 +36,9 @@ A title, then a list of `- key: value` lines. Needed: `source`, `kind` (patent o
 `language`, `text`, `rights`. Patents also have `country`, `number`, `inventor`, `owner` and, if
 known, `filed`. Links, figures and a list of the lenses follow.
 
+If values come from a video, a section Video has its link, title, channel and upload date, the program and
+version it shows, the time of every value and the day it was read. The video itself is not copied.
+
 ## lens.md
 
 ### Header

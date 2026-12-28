@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,position infinity,mm,135,0.54,printed,134.983,-0.0171,pass
+bf,paraxial back focus from the last surface,position infinity,mm,40.485,0.162,printed,40.4892,0.00425,pass
+f_corrector,focal length of the last element in air,,mm,327,2.62,printed,328.386,1.39,pass

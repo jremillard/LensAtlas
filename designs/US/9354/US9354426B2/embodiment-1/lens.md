@@ -114,7 +114,8 @@ Materials are index / Abbe number.
 
 - The values with evidence `zemax` are not from the patent. Stephen Remillard entered this lens in
   Zemax OpticStudio and shows the results in the video "Smartphone Camera Lens Design: A Patent Study",
-  https://www.youtube.com/watch?v=1aCXMBP8_3I. An AI read them from the screen at the time given. The video uses
+  https://www.youtube.com/watch?v=1aCXMBP8_3I. An AI read them from the screen at the time given;
+  [source.md](../source.md) has the channel and the dates. The video uses
   the later patent US 11,561,375 of the same family, whose first embodiment has the same table. Only
   results for the index and Abbe number of the patent are used, not those for other plastics or
   after his optimization.

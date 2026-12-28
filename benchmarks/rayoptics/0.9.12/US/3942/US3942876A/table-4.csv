@@ -1,0 +1,72 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,position infinity,mm,200,0.8,printed,183.364,-16.6,fail
+bf,paraxial back focus from the last surface,position infinity,mm,77.5,0.31,printed,67.389,-10.1,fail
+f_corrector,focal length of the last element in air,,mm,-240.4,1.92,printed,-249.375,-8.98,fail
+f_video,focal length,position video,mm,173.93,0.174,zemax,173.93,0.000475,pass
+epd_video,diameter of the paraxial entrance pupil,position video,mm,63.263,0.0633,zemax,63.263,2.46e-06,pass
+S1_1,Seidel coefficient S1 of surface 1,position video,mm,1.245083,0.00125,zemax,1.24508,-4.54e-06,pass
+S2_1,Seidel coefficient S2 of surface 1,position video,mm,-0.063220,6.32e-05,zemax,-0.0632197,2.66e-07,pass
+S3_1,Seidel coefficient S3 of surface 1,position video,mm,0.003210,5e-06,zemax,0.00321003,2.65e-08,pass
+S4_1,Seidel coefficient S4 of surface 1,position video,mm,0.071176,7.12e-05,zemax,0.0711762,1.53e-07,pass
+S5_1,Seidel coefficient S5 of surface 1,position video,mm,-0.003777,5e-06,zemax,-0.00377701,-1.06e-08,pass
+S1_2,Seidel coefficient S1 of surface 2,position video,mm,0.384678,0.000385,zemax,0.384672,-5.51e-06,pass
+S2_2,Seidel coefficient S2 of surface 2,position video,mm,-0.244176,0.000244,zemax,-0.244173,2.91e-06,pass
+S3_2,Seidel coefficient S3 of surface 2,position video,mm,0.154992,0.000155,zemax,0.15499,-1.72e-06,pass
+S4_2,Seidel coefficient S4 of surface 2,position video,mm,-0.001128,5e-06,zemax,-0.00112794,5.84e-08,pass
+S5_2,Seidel coefficient S5 of surface 2,position video,mm,-0.097666,9.77e-05,zemax,-0.097665,9.96e-07,pass
+S1_3,Seidel coefficient S1 of surface 3,position video,mm,-0.047088,4.71e-05,zemax,-0.0470875,5.1e-07,pass
+S2_3,Seidel coefficient S2 of surface 3,position video,mm,-0.023723,2.37e-05,zemax,-0.0237231,-1e-07,pass
+S3_3,Seidel coefficient S3 of surface 3,position video,mm,-0.011952,1.2e-05,zemax,-0.0119519,8.88e-08,pass
+S4_3,Seidel coefficient S4 of surface 3,position video,mm,0.060934,6.09e-05,zemax,0.060934,3.17e-08,pass
+S5_3,Seidel coefficient S5 of surface 3,position video,mm,0.024678,2.47e-05,zemax,0.0246776,-3.68e-07,pass
+S1_4,Seidel coefficient S1 of surface 4,position video,mm,1.248365,0.00125,zemax,1.24835,-1.81e-05,pass
+S2_4,Seidel coefficient S2 of surface 4,position video,mm,-0.615183,0.000615,zemax,-0.615175,7.75e-06,pass
+S3_4,Seidel coefficient S3 of surface 4,position video,mm,0.303157,0.000303,zemax,0.303153,-3.61e-06,pass
+S4_4,Seidel coefficient S4 of surface 4,position video,mm,-0.008881,8.88e-06,zemax,-0.00888094,6.03e-08,pass
+S5_4,Seidel coefficient S5 of surface 4,position video,mm,-0.145016,0.000145,zemax,-0.145015,9.15e-07,pass
+S1_5,Seidel coefficient S1 of surface 5,position video,mm,-2.656383,0.00266,zemax,-2.65635,3.35e-05,pass
+S2_5,Seidel coefficient S2 of surface 5,position video,mm,1.092021,0.00109,zemax,1.09201,-1.3e-05,pass
+S3_5,Seidel coefficient S3 of surface 5,position video,mm,-0.448922,0.000449,zemax,-0.448917,4.58e-06,pass
+S4_5,Seidel coefficient S4 of surface 5,position video,mm,-0.019528,1.95e-05,zemax,-0.0195281,-1.39e-07,pass
+S5_5,Seidel coefficient S5 of surface 5,position video,mm,0.192577,0.000193,zemax,0.192575,-2.07e-06,pass
+S1_6,Seidel coefficient S1 of surface 6,position video,mm,0.018028,1.8e-05,zemax,0.0180275,-4.91e-07,pass
+S2_6,Seidel coefficient S2 of surface 6,position video,mm,0.016111,1.61e-05,zemax,0.0161114,4.17e-07,pass
+S3_6,Seidel coefficient S3 of surface 6,position video,mm,0.014399,1.44e-05,zemax,0.014399,-1.93e-08,pass
+S4_6,Seidel coefficient S4 of surface 6,position video,mm,-0.077683,7.77e-05,zemax,-0.0776827,2.7e-07,pass
+S5_6,Seidel coefficient S5 of surface 6,position video,mm,-0.056558,5.66e-05,zemax,-0.0565575,4.99e-07,pass
+S1_8,Seidel coefficient S1 of surface 8,position video,mm,-0.057714,5.77e-05,zemax,-0.0577142,-1.85e-07,pass
+S2_8,Seidel coefficient S2 of surface 8,position video,mm,0.059317,5.93e-05,zemax,0.059317,4.24e-08,pass
+S3_8,Seidel coefficient S3 of surface 8,position video,mm,-0.060965,6.1e-05,zemax,-0.0609644,5.85e-07,pass
+S4_8,Seidel coefficient S4 of surface 8,position video,mm,-0.003176,5e-06,zemax,-0.00317572,2.78e-07,pass
+S5_8,Seidel coefficient S5 of surface 8,position video,mm,0.065922,6.59e-05,zemax,0.0659215,-5.42e-07,pass
+S1_9,Seidel coefficient S1 of surface 9,position video,mm,2.288465,0.00229,zemax,2.28844,-2.39e-05,pass
+S2_9,Seidel coefficient S2 of surface 9,position video,mm,-0.264989,0.000265,zemax,-0.264987,1.84e-06,pass
+S3_9,Seidel coefficient S3 of surface 9,position video,mm,0.030684,3.07e-05,zemax,0.0306839,-1.46e-07,pass
+S4_9,Seidel coefficient S4 of surface 9,position video,mm,0.090976,9.1e-05,zemax,0.0909754,-5.76e-07,pass
+S5_9,Seidel coefficient S5 of surface 9,position video,mm,-0.014087,1.41e-05,zemax,-0.0140874,-3.83e-07,pass
+S1_10,Seidel coefficient S1 of surface 10,position video,mm,-2.444317,0.00244,zemax,-2.4443,2.07e-05,pass
+S2_10,Seidel coefficient S2 of surface 10,position video,mm,0.108585,0.000109,zemax,0.108585,2.96e-07,pass
+S3_10,Seidel coefficient S3 of surface 10,position video,mm,-0.004824,5e-06,zemax,-0.00482379,2.12e-07,pass
+S5_10,Seidel coefficient S5 of surface 10,position video,mm,0.005622,5.62e-06,zemax,0.00562185,-1.54e-07,pass
+S1_11,Seidel coefficient S1 of surface 11,position video,mm,0.151183,0.000151,zemax,0.151182,-1.35e-06,pass
+S2_11,Seidel coefficient S2 of surface 11,position video,mm,-0.089698,8.97e-05,zemax,-0.0896979,1.42e-07,pass
+S3_11,Seidel coefficient S3 of surface 11,position video,mm,0.053219,5.32e-05,zemax,0.0532188,-2.02e-07,pass
+S4_11,Seidel coefficient S4 of surface 11,position video,mm,0.029397,2.94e-05,zemax,0.0293968,-2.19e-07,pass
+S5_11,Seidel coefficient S5 of surface 11,position video,mm,-0.049017,4.9e-05,zemax,-0.0490168,2.02e-07,pass
+S1_12,Seidel coefficient S1 of surface 12,position video,mm,-0.001966,5e-06,zemax,-0.00196635,-3.5e-07,pass
+S2_12,Seidel coefficient S2 of surface 12,position video,mm,0.011812,1.18e-05,zemax,0.0118115,-4.53e-07,pass
+S3_12,Seidel coefficient S3 of surface 12,position video,mm,-0.070950,7.1e-05,zemax,-0.0709501,-5.69e-08,pass
+S4_12,Seidel coefficient S4 of surface 12,position video,mm,0.056872,5.69e-05,zemax,0.0568714,-5.73e-07,pass
+S5_12,Seidel coefficient S5 of surface 12,position video,mm,0.084568,8.46e-05,zemax,0.0845681,5.64e-08,pass
+S1_13,Seidel coefficient S1 of surface 13,position video,mm,0.001536,5e-06,zemax,0.00153606,5.75e-08,pass
+S2_13,Seidel coefficient S2 of surface 13,position video,mm,0.009569,9.57e-06,zemax,0.00956879,-2.1e-07,pass
+S3_13,Seidel coefficient S3 of surface 13,position video,mm,0.059609,5.96e-05,zemax,0.0596083,-7.22e-07,pass
+S4_13,Seidel coefficient S4 of surface 13,position video,mm,-0.086073,8.61e-05,zemax,-0.0860724,5.59e-07,pass
+S5_13,Seidel coefficient S5 of surface 13,position video,mm,-0.164857,0.000165,zemax,-0.164857,-1.29e-07,pass
+S1_sum,sum of S1 over all surfaces,position video,mm,0.129870,0.00013,zemax,0.12987,2.75e-07,pass
+S2_sum,sum of S2 over all surfaces,position video,mm,-0.003575,5e-06,zemax,-0.00357405,9.53e-07,pass
+S3_sum,sum of S3 over all surfaces,position video,mm,0.021656,2.17e-05,zemax,0.021656,1.57e-08,pass
+S4_sum,sum of S4 over all surfaces,position video,mm,-0.008840,8.84e-06,zemax,-0.0088402,-2e-07,pass
+S5_sum,sum of S5 over all surfaces,position video,mm,-0.157612,0.000158,zemax,-0.157612,6.77e-09,pass
+wavefront_pv,"largest minus smallest wavefront error, full pupil","position video, axis, 0.5876 um",waves,13.3444,0.133,zemax,13.3468,0.00243,pass
+wavefront_rms,"RMS wavefront error, piston removed","position video, axis, 0.5876 um",waves,3.8939,0.0389,zemax,3.87929,-0.0146,pass
