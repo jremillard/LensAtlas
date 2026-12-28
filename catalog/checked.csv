@@ -14389,6 +14389,23 @@ US/2499/US2499264A/table-b,ok,,
 US/2502/US2502508A/example-1,ok,,
 US/2518/US2518719A/example-1,corrected,distance to the image; half field,"table matches; it prints BF=90.25, our file says not printed and uses 89.4526; text states angular field +-40 deg or more for the objective (half field)"
 US/2528/US2528212A/example-1,ok,,
+US/2532/US2532751A/example-1,ok,,table matches; R1 and R2 partly broken in print but consistent with 0.578 and 1.896
+US/2532/US2532752A/example-1,ok,,
+US/2536/US2536508A/example-1,ok,,"table, f/1.4, back focus 69 match; only a general field angle of more than 30 deg is mentioned"
+US/2541/US2541484A/example-1,ok,,"matches Example 1, BF 10.0"
+US/2548/US2548569A/example-1,ok,,"matches Example 1, f/1.9, half field 20, BF 109.0"
+US/2562/US2562012A/example-1,ok,,"table matches (surface 4 index is printed 1.7410); field only as a general range, image angle 45-50 deg, so not filled in"
+US/2574/US2574995A/example-1,ok,,"matches Example 1, f/2.0, BF 63.7; thickness 6 printed 10.51, index 8 printed 1.804"
+US/2600/US2600207A/example-3,ok,,"table matches Example III, semi-angle 20; R7 printed +.2860, -0.286 as noted is consistent; text puts diaphragm at mid-point of space S2 (0.0694 behind surface 6)"
+US/2600/US2600208A/example-1,ok,,"table, f/2.6, semi-angle 10, back focus .566 all match"
+US/2600/US2600610A/example-1,ok,,"matches Table I, f/1.44, field of view 45 deg"
+US/2601/US2601367A/example-1,ok,,table and f/2.6 match; no field or back focus printed
+US/2601/US2601369A/example-1,ok,,"table, f/2.67, semi-angle 26 match"
+US/2601/US2601592A/example-1,ok,,"table, f/4.0, semi-angle 35 match; text puts diaphragm about midway between R6 and R7"
+US/2601/US2601593A/example-1,ok,,"matches Example I, f/4, semi-angle 36"
+US/2601/US2601594A/example-1,ok,,"table, f/4.0, semi-angle 25 match; text puts diaphragm about midway between R6 and R7"
+US/2601/US2601805A/example-1,ok,,"table, f/1.4, field angle 29, back focus 54.71 match"
+US/2604/US2604013A/example-1,corrected,distance to the image; half field,"text prints image plane 6.6 mm behind R13 when focused at magnification 1/16 (finite object, distance not printed), not infinity focus 0.4345; field of view up to about +/-7 deg is a general statement (page 2, + partly broken in print). Table numbers match"
 US/2645/US2645973A/embodiment-1,corrected,half field,text gives an including field of 30 degrees
 US/2645/US2645974A/example-1,corrected,half field,text gives including field 75 degrees
 US/2645/US2645975A/example-1,corrected,half field,text gives including angle 64 degrees; d1 is printed 0.0735
@@ -14425,6 +14442,7 @@ US/3615/US3615126A/embodiment-1,corrected,stop; half field; distance to the imag
 US/3622/US3622227A/example-1,corrected,half field; Abbe numbers,"2 omega is printed as 84 degrees. The patent prints no Abbe number for surface 10; our 11 is not from the patent (the Zemax file has 26.1, as for the other 1.7847 glass)."
 US/3731/US3731989A/example-1,ok,,
 US/3736/US3736049A/example-1,corrected,distance to the image; spaces,"Page 5 prints B.F.=136.1 under the table; our file says none is printed and uses the calculated 133.432. The table itself matches but gives f=99.32 and focus 133.43, so the patent has a misprint somewhere; note this."
+US/3737/US3737214A/example-1,corrected,notes,"surface 11 (plate) has Abbe 12 in our file; patent prints only n=1.51823 and '(Filter)' there, no Abbe number. Use the value for 'not printed' or the glass of same index (element 9, 1.51823/59.0). All other values, f/2.8, half field 110, B.f. 37.657 match"
 US/3738/US3738736A/example-3,ok,,
 US/3740/US3740120A/table-3,corrected,notes,"Numbers match, but the table heads index and Abbe number as n_e and nu_e (e line, 546.1 nm); our file says they are at the d line."
 US/3741/US3741630A/embodiment-1,ok,,Table 1 of the description prints nu4 57.3 (ours); the claim prints 57.8. No F-number; the text speaks of a 180 degree field for this fish-eye lens in general.

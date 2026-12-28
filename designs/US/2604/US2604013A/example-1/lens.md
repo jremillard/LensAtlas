@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 0.75
-- half_field_deg: not given
+- half_field_deg: 7
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Ultrahigh-aperture five component objectives". It has 7 elements with
-spherical surfaces only. The focal length is 100 mm at f/0.75.
+spherical surfaces only. The focal length is 100 mm at f/0.75, with a half field of 7 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ spherical surfaces only. The focal length is 100 mm at f/0.75.
 - Object at infinity.
 - Stop: surface 6, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 7 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ spherical surfaces only. The focal length is 100 mm at f/0.75.
 | 10 | 42.61 | 15.22 | 1.697 / 56.2 | element 6 |
 | 11 | 177 | 21.07 | air |  |
 | 12 | -46.97 | 3.54 | 1.523 / 58.6 | element 7 |
-| 13 | infinity | 0.4345 | air | to the image |
+| 13 | infinity | 6.6 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 6.6 | mm | 0.051 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -74,3 +75,7 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.611 here, 1.61272 there; index of
   surface 3: 1.611 here, 1.61272 there; thickness of surface 4: 30.32 here, 46.7593 there; index of
   surface 8: 1.611 here, 1.61272 there; thickness of surface 9: 32.07 here, 13.3032 there.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.43447). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- The patent prints an image distance of 6.6 only for a close object at magnification 1/16, without
+  its distance.

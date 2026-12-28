@@ -49,7 +49,7 @@ with spherical surfaces only. The focal length is 6.3 mm at f/2.8, with a half f
 | 8 | 22.625 | 0.6 | air |  |
 | 9 | 23.9 | 12.6 | 1.72825 / 28.3 | element 5 |
 | 10 | 78.988 | 25 | air |  |
-| 11 | infinity | 1.8 | 1.51823 / 12 |  |
+| 11 | infinity | 1.8 | 1.51823 / 59 |  |
 | 12 | infinity | 2.8 | air |  |
 | 13 | 278.333 | 3 | 1.64831 / 33.8 | element 6 |
 | 14 | -185.42 | 0.1 | air |  |
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: thickness of surface 3: 3.8 here, 3 there.
 - The text prints the radius of surface 18 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
+- The patent prints no Abbe number for the filter at surface 11. It has the same index as the glass
+  with 59.0, so 59.0 is used.
