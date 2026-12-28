@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 28.85 mm, f/4.5
+# Zoom lens, 11 elements, 28.85 mm, f/4.5
 
 - lens: US3771853A/embodiment-3
 - source: US3771853A
 - example: Embodiment 3, page 11 of the PDF
-- type: camera lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.85
 - f_number: 4.5
-- half_field_deg: not given
+- half_field_deg: 37
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
-A camera lens by Nippon Kogaku K.K. from the patent "FOUR COMPONENT ZOOM LENS". It has 11 elements
-with spherical surfaces only. The focal length is 28.85 mm at f/4.5.
+A zoom lens by Nippon Kogaku K.K. from the patent "FOUR COMPONENT ZOOM LENS". It has 11 elements
+with spherical surfaces only. The focal length is 28.85 mm at f/4.5, with a half field of 37
+degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ with spherical surfaces only. The focal length is 28.85 mm at f/4.5.
 - Stop: in the space behind surface 10. The lens table prints only the whole space. The Zemax file has the
   stop 4 behind surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

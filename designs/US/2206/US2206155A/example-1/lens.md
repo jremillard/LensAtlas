@@ -25,6 +25,9 @@ surfaces only. The focal length is 5.04 mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 12 of the patent.
 
 ## System
 
@@ -32,24 +35,25 @@ surfaces only. The focal length is 5.04 mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -1.86 | 1.5 | 1.5264 / 60.1 | element 1 |
-| 2 | -2.11 | 0.05 | air |  |
-| 3 | -17.6 | 1.1 | 1.5163 / 64 | element 2 |
-| 4 | -4 | 0.2 | air |  |
-| 5 | 695 | 1.05 | 1.7174 / 29.5 | element 3 |
-| 6 | 16.3 | 1.8 | 1.4645 / 65.7 | element 4 |
-| 7 | -7.2 | 10.9 | air |  |
-| 8 | -40 | 1 | 1.6477 / 33.9 | element 5 |
-| 9 | 5.9 | 3 | 1.516 / 56.8 | element 6 |
-| 10 | -9.7 | 0.7 | air |  |
-| 11 | 5.4 | 3.6 | 1.5163 / 64 | element 7 |
-| 12 | 4.3 | -10.0874 | air | to the image |
+| 1 | -4.3 | 3.6 | 1.5163 / 64 | element 1 |
+| 2 | -5.4 | 0.7 | air |  |
+| 3 | 9.7 | 3 | 1.516 / 56.8 | element 2 |
+| 4 | -5.9 | 1 | 1.6477 / 33.9 | element 3 |
+| 5 | 40 | 10.9 | air |  |
+| 6 | 7.2 | 1.8 | 1.4645 / 65.7 | element 4 |
+| 7 | -16.3 | 1.05 | 1.7174 / 29.5 | element 5 |
+| 8 | -695 | 0.2 | air |  |
+| 9 | 4 | 1.1 | 1.5163 / 64 | element 6 |
+| 10 | 17.6 | 0.05 | air |  |
+| 11 | 2.11 | 1.5 | 1.5264 / 60.1 | element 7 |
+| 12 | 1.86 | 1.3823 | air | to the image |
 
 Materials are index / Abbe number.
 

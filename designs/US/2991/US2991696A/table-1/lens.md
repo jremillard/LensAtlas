@@ -39,13 +39,13 @@ surfaces only. The focal length is 1 mm at f/1.4.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 0.1 | 1.744 / 44.9 | element 1 |
+| 1 | 1.04 | 0.1 | 1.744 / 44.9 | element 1 |
 | 2 | 11.028 | 0.002 | air |  |
 | 3 | 0.52034 | 0.24 | 1.63854 / 55.48 | element 2 |
 | 4 | -1.34239 | 0.08 | 1.76182 / 26.52 | element 3 |
 | 5 | 0.3684 | 0.38 | air |  |
 | 6 | 0.89876 | 0.1 | 1.744 / 44.9 | element 4 |
-| 7 | -1.70742 | 0.3399 | air | to the image |
+| 7 | -1.70742 | 0.3676 | air | to the image |
 
 Materials are index / Abbe number.
 

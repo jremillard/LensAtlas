@@ -30,7 +30,7 @@ half field of 30 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 9, as in the Zemax file.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -44,10 +44,10 @@ half field of 30 degrees.
 | 3 | -3.304 | 0.037 | air |  |
 | 4 | 5.97 | 0.489 | 1.74 / 28.2 | element 3 |
 | 5 | -4.617 | 0.208 | 1.5111 / 60.5 | element 4 |
-| 6 | 0.92 | 3.213 | air |  |
+| 6 | 0.92 | 3.213 | air | stop |
 | 7 | 100.5 | 0.146 | 1.6727 / 32.2 | element 5 |
 | 8 | 3.388 | 0.553 | 1.5687 / 63.1 | element 6 |
-| 9 | -2.411 | 0.005 | air | stop |
+| 9 | -2.411 | 0.005 | air |  |
 | 10 | 4.044 | 0.393 | 1.6779 / 55.5 | element 7 |
 | 11 | -8.571 | 0.005 | air |  |
 | 12 | 2.763 | 0.53 | 1.6031 / 60.7 | element 8 |

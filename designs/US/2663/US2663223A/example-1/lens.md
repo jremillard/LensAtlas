@@ -1,9 +1,9 @@
-# Camera lens, 10 elements, 230 mm, f/6.3
+# Zoom lens, 10 elements, 230 mm, f/6.3
 
 - lens: US2663223A/example-1
 - source: US2663223A
 - example: Example 1 (the only one), page 6 of the PDF
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens from the patent "Variable magnification optical system". It has 10 elements with
+A zoom lens from the patent "Variable magnification optical system". It has 10 elements with
 spherical surfaces only. The focal length is 230 mm at f/6.3.
 
 ## Conventions
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 14: 1.7 here, 1.7 there.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 227.97). A number in
   the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

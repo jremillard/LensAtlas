@@ -25,6 +25,9 @@ elements with spherical surfaces only. The focal length is 10.06 mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 9 of the patent.
 
 ## System
 
@@ -32,21 +35,22 @@ elements with spherical surfaces only. The focal length is 10.06 mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -9.0018 | 5.45 | 1.75 / 52.3 | element 1 |
-| 2 | -6.5101 | 0.3 | air |  |
-| 3 | -71.922 | 2.85 | 1.86 / 23 | element 2 |
-| 4 | 17.9332 | 4 | 1.5 / 82.5 | element 3 |
-| 5 | -9.7082 | 14.5 | air |  |
-| 6 | 30.758 | 2.8 | 1.52 / 70 | element 4 |
-| 7 | -30.758 | 10.8 | air |  |
-| 8 | 23.4773 | 1.5 | 1.52 / 58.9 | element 5 |
-| 9 | 12.0001 | -10.796 | air | to the image |
+| 1 | -12.0001 | 1.5 | 1.52 / 58.9 | element 1 |
+| 2 | -23.4773 | 10.8 | air |  |
+| 3 | 30.758 | 2.8 | 1.52 / 70 | element 2 |
+| 4 | -30.758 | 14.5 | air |  |
+| 5 | 9.7082 | 4 | 1.5 / 82.5 | element 3 |
+| 6 | -17.9332 | 2.85 | 1.86 / 23 | element 4 |
+| 7 | 71.922 | 0.3 | air |  |
+| 8 | 6.5101 | 5.45 | 1.75 / 52.3 | element 5 |
+| 9 | 9.0018 | 2.6688 | air | to the image |
 
 Materials are index / Abbe number.
 

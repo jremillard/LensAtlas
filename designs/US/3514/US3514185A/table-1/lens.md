@@ -25,6 +25,9 @@ elements with spherical surfaces only. The focal length is 8.142 mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 16 of the patent.
 
 ## System
 
@@ -32,28 +35,29 @@ elements with spherical surfaces only. The focal length is 8.142 mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -46.9514 | 1.15 | 1.44628 / 67.2 | element 1 |
-| 2 | 11.0132 | 2.17 | 1.43386 / 94.9 | element 2 |
-| 3 | -8.6654 | 0.69 | air |  |
-| 4 | 464.2827 | 3.5 | 1.713 / 53.9 | element 3 |
-| 5 | -13.5484 | 0.64 | air |  |
-| 6 | 25.7478 | 2.76 | 1.79668 / 45.3 | element 4 |
-| 7 | -10.4 | 1.29 | 1.80518 / 25.5 | element 5 |
-| 8 | -21.8695 | 0.05 | air |  |
-| 9 | 10.65 | 1.99 | 1.713 / 53.9 | element 6 |
-| 10 | 86.5722 | 0.41 | air |  |
-| 11 | -35.9346 | 2.42 | 1.80518 / 25.5 | element 7 |
-| 12 | 8.9307 | 2.9 | air |  |
-| 13 | -8.1872 | 1.3 | 1.7495 / 35 | element 8 |
-| 14 | 12.2654 | 1.47 | air |  |
-| 15 | 33.6828 | 2.89 | 1.79631 / 40.9 | element 9 |
-| 16 | -11.4213 | -9.632 | air | to the image |
+| 1 | 11.4213 | 2.89 | 1.79631 / 40.9 | element 1 |
+| 2 | -33.6828 | 1.47 | air |  |
+| 3 | -12.2654 | 1.3 | 1.7495 / 35 | element 2 |
+| 4 | 8.1872 | 2.9 | air |  |
+| 5 | -8.9307 | 2.42 | 1.80518 / 25.5 | element 3 |
+| 6 | 35.9346 | 0.41 | air |  |
+| 7 | -86.5722 | 1.99 | 1.713 / 53.9 | element 4 |
+| 8 | -10.65 | 0.05 | air |  |
+| 9 | 21.8695 | 1.29 | 1.80518 / 25.5 | element 5 |
+| 10 | 10.4 | 2.76 | 1.79668 / 45.3 | element 6 |
+| 11 | -25.7478 | 0.64 | air |  |
+| 12 | 13.5484 | 3.5 | 1.713 / 53.9 | element 7 |
+| 13 | -464.2827 | 0.69 | air |  |
+| 14 | 8.6654 | 2.17 | 1.43386 / 94.9 | element 8 |
+| 15 | -11.0132 | 1.15 | 1.44628 / 67.2 | element 9 |
+| 16 | 46.9514 | 4.6078 | air | to the image |
 
 Materials are index / Abbe number.
 

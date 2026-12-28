@@ -1,9 +1,9 @@
-# Camera lens, 15 elements, 80 mm, f/4.5
+# Zoom lens, 15 elements, 80 mm, f/4.5
 
 - lens: US3615125A/example-1
 - source: US3615125A
 - example: Example 1, page 4 of the PDF
-- type: camera lens
+- type: zoom lens
 - elements: 15
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 80
 - f_number: 4.5
-- half_field_deg: not given
+- half_field_deg: 15.11
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
-A camera lens from the patent "COMPACT TELEPHOTO TYPE ZOOM LENS". It has 15 elements with spherical
-surfaces only. The focal length is 80 mm at f/4.5.
+A zoom lens from the patent "COMPACT TELEPHOTO TYPE ZOOM LENS". It has 15 elements with spherical
+surfaces only. The focal length is 80 mm at f/4.5, with a half field of 15.11 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ surfaces only. The focal length is 80 mm at f/4.5.
 - Stop: in the space behind surface 18. The lens table prints only the whole space. The Zemax file has the
   stop 3 behind surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 15.11 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

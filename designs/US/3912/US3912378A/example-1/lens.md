@@ -26,6 +26,9 @@ mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 15 of the patent.
 
 ## System
 
@@ -33,27 +36,28 @@ mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.82 | 1.52542 / 64.55 | element 1 |
-| 2 | -0.785 | 0.025 | air |  |
-| 3 | -2.249 | 0.98 | 1.43389 / 95.2 | element 2 |
-| 4 | -1.415 | 0.13 | air |  |
-| 5 | -180.954 | 0.51 | 1.58904 / 53.33 | element 3 |
-| 6 | 4.75 | 2.57 | 1.43389 / 95.2 | element 4 |
-| 7 | -3.2 | 0.32 | air |  |
-| 8 | 59.153 | 0.5 | 1.6134 / 43.84 | element 5 |
-| 9 | 4.68 | 2.75 | 1.43389 / 95.2 | element 6 |
-| 10 | -3.518 | 0.5 | 1.6134 / 45.84 | element 7 |
-| 11 | -6.645 | 0.62 | air |  |
-| 12 | 6.435 | 2.29 | 1.57957 / 53.75 | element 8 |
-| 13 | -7.852 | 0.98 | 1.45609 / 58.4 | element 9 |
-| 14 | 7.328 | 1.47 | 1.56444 / 43.78 | element 10 |
-| 15 | 4.239 | -5.9333 | air | to the image |
+| 1 | -4.239 | 1.47 | 1.56444 / 43.78 | element 1 |
+| 2 | -7.328 | 0.98 | 1.45609 / 58.4 | element 2 |
+| 3 | 7.852 | 2.29 | 1.57957 / 53.75 | element 3 |
+| 4 | -6.435 | 0.62 | air |  |
+| 5 | 6.645 | 0.5 | 1.6134 / 45.84 | element 4 |
+| 6 | 3.518 | 2.75 | 1.43389 / 95.2 | element 5 |
+| 7 | -4.68 | 0.5 | 1.6134 / 43.84 | element 6 |
+| 8 | -59.153 | 0.32 | air |  |
+| 9 | 3.2 | 2.57 | 1.43389 / 95.2 | element 7 |
+| 10 | -4.75 | 0.51 | 1.58904 / 53.33 | element 8 |
+| 11 | 180.954 | 0.13 | air |  |
+| 12 | 1.415 | 0.98 | 1.43389 / 95.2 | element 9 |
+| 13 | 2.249 | 0.025 | air |  |
+| 14 | 0.785 | 0.82 | 1.52542 / 64.55 | element 10 |
+| 15 | infinity | 0.1732 | air | to the image |
 
 Materials are index / Abbe number.
 

@@ -25,6 +25,9 @@ lens". It has 16 elements with spherical surfaces only. The focal length is 3.33
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 24 of the patent.
 
 ## System
 
@@ -32,36 +35,37 @@ lens". It has 16 elements with spherical surfaces only. The focal length is 3.33
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -10 | 0.63 | 1.4585 / 67.8 | element 1 |
-| 2 | -1.051 | 2.82 | 1.83481 / 42.7 | element 2 |
-| 3 | -2.921 | 0.1 | air |  |
-| 4 | -12.431 | 2.75 | 1.5924 / 68.3 | element 3 |
-| 5 | -6.681 | 0.15 | air |  |
-| 6 | -63.897 | 1 | 1.51742 / 52.4 | element 4 |
-| 7 | 13.457 | 8.85 | 1.49782 / 82.5 | element 5 |
-| 8 | -11.96 | 0.2 | air |  |
-| 9 | -636.078 | 1 | 1.816 / 46.6 | element 6 |
-| 10 | 17.16 | 9.05 | 1.43385 / 95.2 | element 7 |
-| 11 | -13.417 | 0.2 | air |  |
-| 12 | 17.111 | 1.2 | 1.755 / 52.3 | element 8 |
-| 13 | 11.17 | 6.9 | 1.43385 / 95.2 | element 9 |
-| 14 | -26.536 | 0.6 | air |  |
-| 15 | 27.985 | 1.1 | 1.816 / 46.6 | element 10 |
-| 16 | 20.792 | 4.5 | 1.43385 / 95.2 | element 11 |
-| 17 | -13.585 | 1 | 1.816 / 46.6 | element 12 |
-| 18 | 46.225 | 0.2 | air |  |
-| 19 | 7.409 | 5.9 | 1.49782 / 82.5 | element 13 |
-| 20 | -28.987 | 4.6 | 1.64 / 60.1 | element 14 |
-| 21 | 3.708 | 2.9 | air |  |
-| 22 | -4.496 | 4.4 | 1.603 / 65.4 | element 15 |
-| 23 | 36.446 | 3.7 | 1.57501 / 41.5 | element 16 |
-| 24 | -7.761 | -25.3412 | air | to the image |
+| 1 | 7.761 | 3.7 | 1.57501 / 41.5 | element 1 |
+| 2 | -36.446 | 4.4 | 1.603 / 65.4 | element 2 |
+| 3 | 4.496 | 2.9 | air |  |
+| 4 | -3.708 | 4.6 | 1.64 / 60.1 | element 3 |
+| 5 | 28.987 | 5.9 | 1.49782 / 82.5 | element 4 |
+| 6 | -7.409 | 0.2 | air |  |
+| 7 | -46.225 | 1 | 1.816 / 46.6 | element 5 |
+| 8 | 13.585 | 4.5 | 1.43385 / 95.2 | element 6 |
+| 9 | -20.792 | 1.1 | 1.816 / 46.6 | element 7 |
+| 10 | -27.985 | 0.6 | air |  |
+| 11 | 26.536 | 6.9 | 1.43385 / 95.2 | element 8 |
+| 12 | -11.17 | 1.2 | 1.755 / 52.3 | element 9 |
+| 13 | -17.111 | 0.2 | air |  |
+| 14 | 13.417 | 9.05 | 1.43385 / 95.2 | element 10 |
+| 15 | -17.16 | 1 | 1.816 / 46.6 | element 11 |
+| 16 | 636.078 | 0.2 | air |  |
+| 17 | 11.96 | 8.85 | 1.49782 / 82.5 | element 12 |
+| 18 | -13.457 | 1 | 1.51742 / 52.4 | element 13 |
+| 19 | 63.897 | 0.15 | air |  |
+| 20 | 6.681 | 2.75 | 1.5924 / 68.3 | element 14 |
+| 21 | 12.431 | 0.1 | air |  |
+| 22 | 2.921 | 2.82 | 1.83481 / 42.7 | element 15 |
+| 23 | 1.051 | 0.63 | 1.4585 / 67.8 | element 16 |
+| 24 | 10 | 0.3026 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,7 +88,5 @@ Materials are index / Abbe number.
   focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 3.3663. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
-- The Zemax file differs from the patent: index of surface 9: 1.816 here, 1.85025 there; index of
-  surface 15: 1.816 here, 1.85025 there; index of surface 17: 1.816 here, 1.85025 there.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 3.36626). A number
   in the table or the printed value may be misprinted, or it is rounded differently.

@@ -40,7 +40,7 @@ only. The focal length is 100 mm at f/2.5, with a half field of 17.5 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 45.62 | 8.26 | 1.517 / 64.5 | element 1 |
-| 2 | -272.37 | 0.047 | air |  |
+| 2 | -272.37 | 0.47 | air |  |
 | 3 | 29.86 | 7.32 | 1.541 / 59.9 | element 2 |
 | 4 | 37.94 | 6.22 | air |  |
 | 5 | -239.42 | 1.85 | 1.649 / 33.8 | element 3 |
@@ -69,5 +69,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 2: 0.047 here, 0.469995 there.
-- **Doubtful values:** the table gives other values than these: `bf` (calculated 61.3402). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- The page prints .047 for the space behind surface 2. Its own formula (.004F to .005F) and the
+  printed back focus 60.61 need 0.47, so 0.47 is used here.

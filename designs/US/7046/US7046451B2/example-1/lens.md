@@ -25,6 +25,9 @@ It has 15 elements with spherical surfaces only. The focal length is 3.33 mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 23 of the patent.
 
 ## System
 
@@ -32,35 +35,36 @@ It has 15 elements with spherical surfaces only. The focal length is 3.33 mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.75 | 1.51823 / 58.9 | element 1 |
-| 2 | -2.243 | 3.85 | 2.0033 / 28.3 | element 2 |
-| 3 | -3.827 | 0.1 | air |  |
-| 4 | -23.274 | 5 | 1.5924 / 68.3 | element 3 |
-| 5 | -8.761 | 0.15 | air |  |
-| 6 | -38.045 | 1 | 1.62004 / 36.3 | element 4 |
-| 7 | 16.326 | 11 | 1.56907 / 71.3 | element 5 |
-| 8 | -15.9 | 0.15 | air |  |
-| 9 | 331.735 | 1 | 1.72047 / 34.7 | element 6 |
-| 10 | 17 | 10.4 | 1.43385 / 95.2 | element 7 |
-| 11 | -17.778 | 0.15 | air |  |
-| 12 | 34.108 | 1 | 1.65412 / 39.7 | element 8 |
-| 13 | 16.2 | 5.6 | 1.43385 / 95.2 | element 9 |
-| 14 | -103.612 | 0.89 | air |  |
-| 15 | 17 | 4.1 | 1.43385 / 95.2 | element 10 |
-| 16 | -129.879 | 1 | 1.65412 / 39.7 | element 11 |
-| 17 | 21.365 | 0.15 | air |  |
-| 18 | 9.002 | 6.1 | 1.603 / 65.4 | element 12 |
-| 19 | -48.082 | 2.65 | 1.804 / 46.6 | element 13 |
-| 20 | 5.9 | 4.45 | air |  |
-| 21 | -6.584 | 1 | 1.7725 / 49.6 | element 14 |
-| 22 | 20.8 | 3.4 | 1.84666 / 23.8 | element 15 |
-| 23 | -11.342 | -17.4257 | air | to the image |
+| 1 | 11.342 | 3.4 | 1.84666 / 23.8 | element 1 |
+| 2 | -20.8 | 1 | 1.7725 / 49.6 | element 2 |
+| 3 | 6.584 | 4.45 | air |  |
+| 4 | -5.9 | 2.65 | 1.804 / 46.6 | element 3 |
+| 5 | 48.082 | 6.1 | 1.603 / 65.4 | element 4 |
+| 6 | -9.002 | 0.15 | air |  |
+| 7 | -21.365 | 1 | 1.65412 / 39.7 | element 5 |
+| 8 | 129.879 | 4.1 | 1.43385 / 95.2 | element 6 |
+| 9 | -17 | 0.89 | air |  |
+| 10 | 103.612 | 5.6 | 1.43385 / 95.2 | element 7 |
+| 11 | -16.2 | 1 | 1.65412 / 39.7 | element 8 |
+| 12 | -34.108 | 0.15 | air |  |
+| 13 | 17.778 | 10.4 | 1.43385 / 95.2 | element 9 |
+| 14 | -17 | 1 | 1.72047 / 34.7 | element 10 |
+| 15 | -331.735 | 0.15 | air |  |
+| 16 | 15.9 | 11 | 1.56907 / 71.3 | element 11 |
+| 17 | -16.326 | 1 | 1.62004 / 36.3 | element 12 |
+| 18 | 38.045 | 0.15 | air |  |
+| 19 | 8.761 | 5 | 1.5924 / 68.3 | element 13 |
+| 20 | 23.274 | 0.1 | air |  |
+| 21 | 3.827 | 3.85 | 2.0033 / 28.3 | element 14 |
+| 22 | 2.243 | 0.75 | 1.51823 / 58.9 | element 15 |
+| 23 | infinity | 0.1996 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -81,4 +85,3 @@ Materials are index / Abbe number.
   [microscopes](https://www.lens-designs.com/microscopes) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
-- The Zemax file differs from the patent: thickness of surface 14: 0.89 here, 1.0352 there.

@@ -25,45 +25,48 @@ system". It has 16 elements with spherical surfaces only. The focal length is 4.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign: surface 1 here is surface 25 of the patent.
 
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 10. The lens table prints only the whole space. The Zemax file has the
-  stop 2.919 behind surface 10.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
+  distance, because of the cover glass, the immersion or an image at a finite distance.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.65 | 1.52 / 58.9 | element 1 |
-| 2 | -1.0508 | 3.35 | 1.77 / 50.22 | element 2 |
-| 3 | -3.5214 | 0.1 | air |  |
-| 4 | -9.9147 | 3.35 | 1.5 / 82.52 | element 3 |
-| 5 | -6.1507 | 0.1 | air |  |
-| 6 | -47.078 | 3.4 | 1.5 / 82.52 | element 4 |
-| 7 | -12.0508 | 0.1 | air |  |
-| 8 | -30.77 | 1.1 | 1.55 / 45.87 | element 5 |
-| 9 | 22.1996 | 7.3 | 1.43 / 95.25 | element 6 |
-| 10 | -13.3198 | 0.1 | air |  |
-| 11 | 68.852 | 1.3 | 1.61 / 44.41 | element 7 |
-| 12 | 15.0998 | 7.05 | 1.43 / 92.25 | element 8 |
-| 13 | -20.3123 | 0.05 | air |  |
-| 14 | 17.3355 | 1.85 | 1.71 / 53.93 | element 9 |
-| 15 | 9.5626 | 6.45 | 1.43 / 95.25 | element 10 |
-| 16 | -43.693 | 1.1 | 1.5 / 56.41 | element 11 |
-| 17 | 25.286 | 0.1 | air |  |
-| 18 | 9.5077 | 4.85 | 1.5 / 82.52 | element 12 |
-| 19 | 1999.5 | 7.1 | 1.53 / 51.35 | element 13 |
-| 20 | 5.2034 | 3.05 | air |  |
-| 21 | -5.4879 | 6.1 | 1.77 / 50.22 | element 14 |
-| 22 | -128.035 | 3.75 | 1.55 / 45.87 | element 15 |
-| 23 | -12.0994 | 0.1 | air |  |
-| 24 | -20.7999 | 1.7 | 1.58 / 40.76 | element 16 |
-| 25 | -12.0994 | -37.4092 | air | to the image |
+| 1 | 12.0994 | 1.7 | 1.58 / 40.76 | element 1 |
+| 2 | 20.7999 | 0.1 | air |  |
+| 3 | 12.0994 | 3.75 | 1.55 / 45.87 | element 2 |
+| 4 | 128.035 | 6.1 | 1.77 / 50.22 | element 3 |
+| 5 | 5.4879 | 3.05 | air |  |
+| 6 | -5.2034 | 7.1 | 1.53 / 51.35 | element 4 |
+| 7 | -1999.5 | 4.85 | 1.5 / 82.52 | element 5 |
+| 8 | -9.5077 | 0.1 | air |  |
+| 9 | -25.286 | 1.1 | 1.5 / 56.41 | element 6 |
+| 10 | 43.693 | 6.45 | 1.43 / 95.25 | element 7 |
+| 11 | -9.5626 | 1.85 | 1.71 / 53.93 | element 8 |
+| 12 | -17.3355 | 0.05 | air |  |
+| 13 | 20.3123 | 7.05 | 1.43 / 92.25 | element 9 |
+| 14 | -15.0998 | 1.3 | 1.61 / 44.41 | element 10 |
+| 15 | -68.852 | 0.1 | air |  |
+| 16 | 13.3198 | 7.3 | 1.43 / 95.25 | element 11 |
+| 17 | -22.1996 | 1.1 | 1.55 / 45.87 | element 12 |
+| 18 | 30.77 | 0.1 | air |  |
+| 19 | 12.0508 | 3.4 | 1.5 / 82.52 | element 13 |
+| 20 | 47.078 | 0.1 | air |  |
+| 21 | 6.1507 | 3.35 | 1.5 / 82.52 | element 14 |
+| 22 | 9.9147 | 0.1 | air |  |
+| 23 | 3.5214 | 3.35 | 1.77 / 50.22 | element 15 |
+| 24 | 1.0508 | 0.65 | 1.52 / 58.9 | element 16 |
+| 25 | infinity | 0.2814 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,9 +87,3 @@ Materials are index / Abbe number.
   [microscopes](https://www.lens-designs.com/microscopes) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
-- The Zemax file differs from the patent: index of surface 1: 1.52 here, 1.51823 there; index of
-  surface 4: 1.5 here, 1.49782 there; index of surface 6: 1.5 here, 1.49782 there; index of surface
-  8: 1.55 here, 1.54814 or 1.54814 there; index of surface 9: 1.43 here, 1.43385 there; index of
-  surface 11: 1.61 here, 1.61266 there; index of surface 12: 1.43 here, 1.43385 there; index of
-  surface 14: 1.71 here, 1.713 there; index of surface 15: 1.43 here, 1.43385 there; index of
-  surface 18: 1.5 here, 1.49782 there; index of surface 22: 1.55 here, 1.54814 or 1.54814 there.

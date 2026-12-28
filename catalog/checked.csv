@@ -14267,6 +14267,15 @@ US/0583/US0583336A/example-2,ok,,
 US/10048/US10048474B2/example-1,corrected,focal length; F-number; half field; spaces; distance to the image,"Program read the focusing table wrongly: 21.92 is group focal length f2, and 50.22/2.319/11.66/0.05 are not spaces. At infinity: f=60.72, FNO 2.856, 2w=20.78, D8=2.00, D14=15.05, D19=4.65, D21=6.43, BF 19.40. Stop (patent surface 14) is missing: our surface 13 should be 13.11 to a stop surface, then 15.05 to our surface 14 (13:28.16 is the sum; stop 13.11 behind surface 13)."
 US/10168/US10168507B2/example-4,corrected,distance to the image,Minor: the table prints 1.10 behind the plate (surface 19); ours says not printed and uses 1.1021. All else agrees.
 US/10191/US10191254B2/example-10,ok,,Checked against the full tables 29 and 30 as well.
+US/1159/US1159233A/example-2,ok,,
+US/1159/US1159233A/example-3,ok,,
+US/1159/US1159233A/example-4,ok,,
+US/1478/US1478704A/example-2,ok,,"r8 printed +687.3, ours -687.3: documented, fits drawing and f=100. Text only says generally the field may reach about 70 deg (not per example)."
+US/1479/US1479229A/example-1,ok,,"r3, r6 printed +2550, ours negative: documented, needed for f=100."
+US/1479/US1479229A/example-3,ok,,
+US/1479/US1479229A/example-4,ok,,"r3, r6 printed +16858.9, ours negative: documented, fits f=100."
+US/1759/US1759529A/example-1,ok,,"Radius signs opposite to print: documented, needed for f."
+US/1759/US1759529A/example-2,ok,,
 US/1786/US1786916A/example-1,ok,,
 US/20010006/US20010006433A1/embodiment-1,ok,,"zoom, only one position (wide f=103); F/4.8 and 11.8 deg belong to it."
 US/20030223/US20030223122A1/embodiment-4,ok,,"zoom, only one position (wide f=77.25); F/4.6 and 16 deg belong to it."
@@ -14318,6 +14327,7 @@ US/20180095/US20180095255A1/embodiment-2,ok,,
 US/20180095/US20180095255A1/embodiment-5,ok,,
 US/20180164/US20180164556A1/example-3,corrected,F-number; half field,Table 10 prints FNO and W (half angle).
 US/20180284/US20180284478A1/example-1,ok,,
+US/20180364/US20180364466A1/example-2,corrected,index; object distance,"Printed index column is nh (h line, 404.7 nm), not nd: e.g. S-FPL51 1.50721 has nd 1.497. Index fix values are catalog/Zemax d-line values, not printed. Surface 1 faces the specimen at the printed D0=5.593 and the image is at infinity, so object at infinity and last thickness -6.3349 are wrong."
 US/2019/US2019985A/example-1,ok,,Table is in inches for a focal length of one inch; our file labels it mm.
 US/20190086/US20190086648A1/embodiment-2,ok,,
 US/20190312/US20190312999A1/example-1,ok,,
@@ -14350,11 +14360,15 @@ US/2186/US2186621A/example-2,ok,,
 US/2186/US2186622A/example-1,corrected,half field,"Text says lenses of this type suit 1:2.8 and picture angles of +-30 deg (stated for the type, not in the table)."
 US/2187/US2187780A/example-1,corrected,F-number; half field,"Values are a general statement before the tables (errors corrected at 1:1.4 up to picture angle 2 sigma about 20 deg), not in the Figure 1 table."
 US/2194/US2194413A/example-1,ok,,
+US/2206/US2206155A/example-1,ok,,"Numbers match. But table is NOT turned around (light enters object side, last thickness -10.09 is a virtual focus); NA 0.65 is printed; file note about r4 sign is false (printed -4.0, same as ours)."
+US/2206/US2206195A/example-2,ok,,
+US/2217/US2217281A/example-1,ok,,
 US/2250/US2250337A/example-3,ok,,All rows and F/1.4 match; no field printed.
 US/2252/US2252681A/example-1,ok,,All rows and f/1.9 match; no field printed.
 US/2252/US2252682A/example-2,corrected,name of the example,"Table is 'Fig. 1 (second table)', the second of three tables (first: R1 70.2; third: Fig. 2). Numbers and f/1.5 match. Text only gives the aim 'covering over 22 degrees from the axis' (a lower bound, not put in fix)."
 US/2254/US2254511A/example-1,ok,,All rows and 1:1.4 match (1.4450 is printed); no field given for the invention.
 US/2259/US2259004A/example-1,ok,,Table for Figs. 1 and 2; all rows and f/1.5 match. Text only gives the aim 'more than 20 degrees' from the axis (lower bound).
+US/2267/US2267832A/example-1,ok,,
 US/2270/US2270234A/example-1,ok,,All rows and F/2.5 match (1.995 is printed); no field printed.
 US/2288/US2288502A/example-1,ok,,All rows and F/3.5 match; no field number printed.
 US/2297/US2297452A/example-1,corrected,distance to the image,"Rows and 1:1.3 match. The patent prints the paraxial back distance: s'k = 34.875 at h=0, D line (diagram values table), so the note that it is not printed is wrong."
@@ -14395,6 +14409,9 @@ US/2532/US2532752A/example-1,ok,,
 US/2536/US2536508A/example-1,ok,,"table, f/1.4, back focus 69 match; only a general field angle of more than 30 deg is mentioned"
 US/2541/US2541484A/example-1,ok,,"matches Example 1, BF 10.0"
 US/2548/US2548569A/example-1,ok,,"matches Example 1, f/1.9, half field 20, BF 109.0"
+US/2549/US2549158A/example-1,ok,,
+US/2549/US2549158A/example-3,ok,,
+US/2549/US2549158A/example-4,ok,,
 US/2562/US2562012A/example-1,ok,,"table matches (surface 4 index is printed 1.7410); field only as a general range, image angle 45-50 deg, so not filled in"
 US/2574/US2574995A/example-1,ok,,"matches Example 1, f/2.0, BF 63.7; thickness 6 printed 10.51, index 8 printed 1.804"
 US/2600/US2600207A/example-3,ok,,"table matches Example III, semi-angle 20; R7 printed +.2860, -0.286 as noted is consistent; text puts diaphragm at mid-point of space S2 (0.0694 behind surface 6)"
@@ -14413,6 +14430,8 @@ US/2622/US2622480A/example-1,ok,,"table, f/2.8, +-31 deg match; text/figure put 
 US/2623/US2623434A/example-1,ok,,"table matches; stop 3.43 behind surface 5 (B1), 3.43+2.06=5.49; F/2.7, 60 deg"
 US/2627/US2627204A/example-2,ok,,"table II matches; 1:2.0, field 55 deg, stop b1 0.09393 behind 6, p0' 0.6972"
 US/2627/US2627205A/example-1,corrected,name of the example,"Numbers, f/2.3, half field 25 match. But the patent says (col. 4) the indices are for the blue F line 486.1 nm, not the d line as our file states: the index wavelength must be F (Abbe numbers printed as given). Also the patent has only one unnumbered 'Numerical example' (shown in Fig. 3); it is not 'Example 3'."
+US/2637/US2637245A/example-1,ok,,Claim table prints e1 = 20.30; example table 20.03 (ours) fits f and s'.
+US/2637/US2637245A/example-3,ok,,
 US/2641/US2641966A/example-1,ok,,"table matches; 1:1.8, field 55 deg"
 US/2645/US2645157A/example-1,ok,,"table matches; F:3, 28 deg half angle, back focus 84.3"
 US/2645/US2645973A/embodiment-1,corrected,half field,text gives an including field of 30 degrees
@@ -14420,6 +14439,7 @@ US/2645/US2645974A/example-1,corrected,half field,text gives including field 75 
 US/2645/US2645975A/example-1,corrected,half field,text gives including angle 64 degrees; d1 is printed 0.0735
 US/2646/US2646721A/example-1,ok,,"all radii, thicknesses, n, V match the printed table (d line); 1:1.5; no field stated"
 US/2662/US2662447A/example-1,ok,,"table matches; 1:1.5, p0' 66.602, stop b1 11.45 behind our surface 9; no field stated"
+US/2663/US2663223A/example-1,corrected,spaces; F-number,"Zoom lens given as one position. Patent table (object at infinity) has 11 positions; the three with printed focal length are 510, 230 (ours), 100 mm (relative magnification 2.27, 1.00, 0.44). All other numbers match."
 US/2670/US2670659A/example-2,corrected,half field,table II matches; col. 3-4 text on Example II: 'the image field of which amounts to 85 deg' (full angle)
 US/2671/US2671380A/example-1,ok,,table matches (R13 printed -3.7296); f/3.5; S6 0.6060 is back focus; no field stated for this lens
 US/2673/US2673491A/example-1,corrected,half field,table matches; col. 2 says the Fig. 2 objective (the example) at 1:2 covers a field of 60 deg
@@ -14473,6 +14493,7 @@ US/2824/US2824495A/example-1,ok,,
 US/2826/US2826116A/example-1,ok,,
 US/2827/US2827835A/example-1,ok,,"index of surface 9 is printed 1.8037, as in our file"
 US/2828/US2828671A/example-1,ok,,"thickness of surface 7 is printed 25.2, as in our file"
+US/2829/US2829560A/example-1,ok,,
 US/2833/US2833181A/example-1,ok,,only a general angle of view (about 25 to 30 degrees) in the text
 US/2838/US2838978A/example-1,ok,,
 US/2845/US2845845A/example-1,corrected,notes,"Table numbers, F/5.55 and back focus match. The text prints the stop position: diaphragm 0.94 mm from lens 6 (the lens that starts at surface 7), i.e. 0.94 in front of surface 7 = 0.96 behind surface 6; our file says only the whole space is printed and uses the Zemax value 1. Also the index is printed as n_D at 589.3 nm, not at the d line (587.6 nm) as our Conventions say."
@@ -14495,18 +14516,35 @@ US/2959/US2959100A/example-1,ok,,"Table I, 1:3.5, half field 37.5 and s'=125.842
 US/2959/US2959100A/example-2,ok,,"Table II matches; l4=11.3 is printed. Claim table prints n1=1.51821 and v5=30.1, the description table (used) 1.51812 and 30.0."
 US/2959/US2959102A/example-1,ok,,"Table, F/2, half field 25, stop 0.1474 before R6 and back focal distance 0.7017 match."
 US/2967/US2967459A/example-1,ok,,"Table, 1:3.5, half field 32 and rear intercept 0.86490 match."
+US/2968/US2968221A/example-1,ok,,
+US/2983/US2983192A/example-1,corrected,notes,"Text prints the stop position: .137 (printed as .137 over R6) in front of surface 6, i.e. 0.1384 behind surface 5 (gap 0.2754); file has 0.1354 from the Zemax file and says only the whole space is printed."
+US/2991/US2991696A/table-1,corrected,radius,"r1 printed +1.04000, not 1. Paraxial last thickness must be recomputed (about 0.3676, f about 0.990)."
 US/2995/US2995980A/example-1,corrected,radius; spaces,"Page prints r1 twice: 44.65 in the description table, 44.05 in the claim table. 44.05 gives f=100.12 (44.65 gives 101.88), so use 44.05. Update the notes on Zemax difference and doubtful f. New last thickness is the calculated paraxial focus."
+US/3005/US3005379A/table-a,ok,,
+US/3006/US3006249A/example-1,ok,,
+US/3012/US3012476A/example-1,ok,,
+US/3018/US3018688A/example-1,corrected,spaces,"Patent misprint, not a reading error: page does print S1=.047, but its own inequality .004F<S1<.005F and printed B.F. 60.61 require 0.47 (0.047 gives bf 61.34, 0.47 gives 60.614). Keep a note that .047 is printed."
+US/3023/US3023671A/example-2,ok,,
+US/3029/US3029698A/example-1,ok,,
+US/3030/US3030860A/example-1,ok,,
+US/3033/US3033081A/example-1,ok,,
 US/3038/US3038380A/example-1,ok,,
+US/3043/US3043193A/example-1,ok,,
+US/3045/US3045547A/example-1,corrected,stop,"Table marks d6 (3.213, between surfaces 6 and 7) as 'diaphragm space', so the stop is in the space behind surface 6, not at surface 9. All numbers match."
 US/3108/US3108152A/table-2,ok,,Patent prints a1 as 0.5000; our 0.05 is right (gives f=1.001 and the printed bf 0.4812). The file note saying all numbers are the printed ones should mention this misprint.
+US/3126/US3126786A/table-1,ok,,
 US/3376/US3376091A/table-1,corrected,distance to the image; spaces,Text on page 3 prints back focal length s'=68.46 for Table I; our file has the calculated 67.8273 and says no distance is printed. Calculated focus differs from printed by 0.63.
 US/3410/US3410632A/table-2,ok,,"Table matches. Text prints back focal length 113.4, but the printed table gives f=100.00 and focus 130.35, so 113.4 looks misprinted; keep 130.35 and mention it in the notes."
+US/3451/US3451745A/example-1,ok,,
 US/3467/US3467462A/example-1,corrected,half field,"table, 1:4 and back focus 40.16 match; R9 sign note correct (claim 2 prints -0.1800F); Fig. 3 for this lens goes to field angle w=8 deg"
 US/3490/US3490825A/example-1,ok,,
 US/3502/US3502393A/table-1,corrected,half field,"Figures 2b, 2c (page 1) print a half field of 4.1 degrees."
 US/3502/US3502394A/table-1,ok,,
 US/3506/US3506336A/table-1,corrected,F-number; half field,Figure 2 (page 1) prints 1:2.0 and a field up to 32 degrees.
+US/3506/US3506337A/table-1,corrected,F-number; half field; stop; spaces; distance to the image,"Zoom F=85 to 205, not one configuration: 2 positions. Stop is in the space behind surface 17 (between 9th and 10th lens, text), not behind 11. d13 prints as 0.10~7.41 but 7.41 is the mid-zoom maximum: paraxially 0.10 at F=205 gives f=205.19, bf 111.74 (7.41 would give 181.3). F/4.5 and half fields from FIGS. 2a/2c. back_focus values are calculated, not printed."
 US/3506/US3506339A/table-1,corrected,F-number; half field,"Text prints 1:35, a misprint: figure 2 (page 1) prints 1:3.5. Astigmatism plot goes to 37.15 degrees."
 US/3507/US3507558A/example-1,ok,,
+US/3514/US3514185A/table-1,corrected,object distance; distance to the image,"Finite-conjugate objective, not object at infinity: table prints d0=5.0149 before surface 1 and d16=153.2026 after surface 16 (paraxially image at 153.20). Our last thickness -9.632 is a virtual focus. If turned around instead: object at 153.2026, image at 5.0149. Numbers match Table 1 (claim 2 prints R13=-8.1972, Table 1 -8.1872). NA 0.4, 20x."
 US/3524/US3524697A/embodiment-1,ok,,
 US/3524/US3524697A/embodiment-2,ok,,
 US/3536/US3536379A/example-1,ok,,
@@ -14516,8 +14554,11 @@ US/3560/US3560079A/example-1,corrected,half field,text gives angular field +-23 
 US/3576/US3576360A/embodiment-1,ok,,
 US/3584/US3584935A/example-1,corrected,F-number; half field; spaces,"It is a zoom with 3 positions, f = 35.992, 50.991, 100.000 (table under the lens table, page 9); our file has only the first. Half fields are printed in figures 3 and 4. Calculated back focus is 48.482 at all three."
 US/3589/US3589798A/embodiment-2,ok,,"matches, f/2.8, 2w=180, back focus 2.27; d20 is .28 in the description but .285 in the claim table, which fits the printed sum"
+US/3615/US3615125A/example-1,corrected,F-number; half field; spaces; distance to the image,"Zoom f=80~200.3, not one configuration: 2 positions. Half fields from FIGS. 3-5."
 US/3615/US3615126A/embodiment-1,corrected,stop; half field; distance to the image; spaces,"Text and figure put a rear stop behind surface 7 (text: stop 0.058 behind the last surface). Table header prints back focal length fB=0.7658 (calculated from the table: 0.790, f=1.008). Figure 4 field goes to 30 degrees."
 US/3622/US3622227A/example-1,corrected,half field; Abbe numbers,"2 omega is printed as 84 degrees. The patent prints no Abbe number for surface 10; our 11 is not from the patent (the Zemax file has 26.1, as for the other 1.7847 glass)."
+US/3659/US3659923A/example-1,corrected,notes,"Table is in the wrong direction: ours runs from the specimen side with the object at infinity (last thickness -10.859, virtual). The oil-immersion, infinity-corrected objective must be turned around: radii reversed with signs changed (-8.616, 5.45, plano, ... 2.155, plano), spaces and glasses reversed. S1=0.31 (immersion oil gap before patent surface 1, index not printed) is missing; it is then the image distance (paraxial 0.204 in air, 0.309 with n=1.515). Numbers match; N.A. 1.25, 100x."
+US/3659/US3659924A/example-1,corrected,notes,"Table is in the wrong direction: ours runs from the specimen side with the object at infinity (last thickness -12.6726, virtual). Turn around (radii reversed with signs changed: -4.566, plano, -7.3, 21.853, ... 1.239, plano; spaces and glasses reversed). S1=0.318 (immersion oil gap before patent surface 1, index not printed) is missing; it is then the image distance (paraxial 0.211 in air, 0.319 with n=1.515). Numbers match; N.A. 1.25, 100x."
 US/3731/US3731989A/example-1,ok,,
 US/3736/US3736049A/example-1,corrected,distance to the image; spaces,"Page 5 prints B.F.=136.1 under the table; our file says none is printed and uses the calculated 133.432. The table itself matches but gives f=99.32 and focus 133.43, so the patent has a misprint somewhere; note this."
 US/3737/US3737214A/example-1,corrected,notes,"surface 11 (plate) has Abbe 12 in our file; patent prints only n=1.51823 and '(Filter)' there, no Abbe number. Use the value for 'not printed' or the glass of same index (element 9, 1.51823/59.0). All other values, f/2.8, half field 110, B.f. 37.657 match"
@@ -14527,8 +14568,10 @@ US/3741/US3741630A/embodiment-1,ok,,Table 1 of the description prints nu4 57.3 (
 US/3743/US3743384A/example-1,corrected,spaces; F-number,"This is a zoom, f = 360 to 1200 mm at F/11, with variable spaces d7, d15 and d21. Our file has only the 360 mm position as a fixed lens."
 US/3748/US3748022A/example-1,corrected,distance to the image,"table, 1:2, 2w=64 match; page prints back focus=1.1066, our file says not printed and uses 1.0844; D10=0.1345 is the close-up value (magnification .118)"
 US/3749/US3749478A/example-2,ok,,Only a general aperture ratio 'of the order of 2.8' in the description.
+US/3771/US3771853A/embodiment-3,corrected,F-number; half field; spaces; distance to the image,"Zoom f=28.85 to 44.19, not one configuration: 2 positions. Back focus printed on page 12; half fields from FIGS. 13-14."
 US/3774/US3774991A/example-3,corrected,Abbe numbers,All Abbe numbers are printed but missing in our file.
 US/3804/US3804494A/example-1,corrected,half field,2 omega is 12 degrees 10 minutes.
+US/3806/US3806231A/example-1,corrected,object distance,"d_0=3.9 is the printed object (working) distance of this 40x objective; ours has the object at infinity, so the last thickness -13.0935 is wrong too."
 US/3817/US3817603A/table-1,ok,,
 US/3819/US3819253A/example-1,ok,,
 US/3827/US3827781A/example-1,ok,,Description gives a picture angle only 'on the order of 4 degrees'.
@@ -14543,12 +14586,14 @@ US/3874/US3874771A/example-5,ok,,
 US/3884/US3884556A/embodiment-3,ok,,Only a general field range of 84 to 92 degrees for the invention.
 US/3884/US3884556A/embodiment-4,ok,,Only a general field range of 84 to 92 degrees for the invention.
 US/3884/US3884557A/embodiment-1,ok,,
+US/3912/US3912378A/example-1,corrected,notes,"Table is in the wrong direction: ours runs from the specimen side with the object at infinity (last thickness -5.9333, virtual). Turn around (radii reversed with signs changed: -4.239, -7.328, ... 0.785, plano; spaces and glasses reversed). Missing front side: n1=1.51502 oil, WD 0.106 plus cover glass 0.17 before surface 1 (paraxial image there 0.262 in n=1.515, 0.173 in air). Numbers match; NA 1.35, 100x. Computed f 1.761 vs printed 1.753."
 US/3936/US3936153A/table-1,ok,,
 US/3938/US3938883A/example-1,ok,,
 US/3973/US3973832A/embodiment-2,ok,,
 US/3994/US3994576A/example-1-b,corrected,Abbe numbers,"The table prints no Abbe number for surface 9 (nor any element); the 24 looks like the paragraph number (24) before Example 2. Same lens as example-1, with a zero air space between surfaces 8 and 9."
 US/3994/US3994576A/example-1,corrected,Abbe numbers,The table prints no Abbe number for surface 8; the 24 looks like the paragraph number (24) before Example 2.
 US/3997/US3997247A/example-11,ok,,"Table, f/5.6, half field 31.5 and back focus 0.35027 match Example 11."
+US/4009/US4009945A/table-1,corrected,object distance,"l_o=0.3337 is the printed object distance (ours: infinity; last thickness -29.9068 wrong too). Printed n_e and v_e are e-line (546.1 nm) values, but the file labels index and Abbe number as d line."
 US/4013/US4013349A/example-1,ok,,
 US/4029/US4029397A/embodiment-2,ok,,Description misprints d13 as 5.49 and r15 without minus; the claim table gives 15.49 and -75.30 as in our file.
 US/4045/US4045128A/table-1,ok,,
@@ -14614,6 +14659,7 @@ US/4487/US4487485A/example-1,ok,,
 US/4493/US4493536A/embodiment-1,corrected,distance to the image,back focus L.B. = 127.68 is printed; file uses paraxial 127.6978 and says none is printed
 US/4497/US4497546A/embodiment-1,corrected,half field,"26.5 is the printed field number (a field diameter in mm), not an angle in degrees; the excerpt prints no field angle, so half field should be 'not given'"
 US/4497/US4497547A/embodiment-1,corrected,Abbe numbers,"all Abbe numbers missing from our table though printed; zoom, file holds the 51.35 mm position"
+US/4501/US4501474A/embodiment-1,corrected,F-number,"Our f/1 comes from the printed 'F = 1', which is a focal length (objective plus imaging lens taken as 1), not an F-number. The patent prints NA = 0.07, about F/7.14 (Zemax file: 7.5). The focal length 1.114 marked 'printed' is not in the patent (the table traces to 1.112). The Zemax file uses the surfaces in reverse order (r13 first), so check the orientation."
 US/4514/US4514051A/reference-lens-ml2,corrected,name of the example,"this is Table 4, 'Second Reference Lens (ML 2)', not Embodiment 2 (also the 'where' of f and bf); numbers match, r10 sign differs from print as noted"
 US/4514/US4514052A/embodiment-1,ok,,
 US/4523/US4523814A/example-5,corrected,focal length,"focal lengths of the positions are wrong: the Example 5 table prints F = 28.820, 50.020, 103.075, 132.448 (file has 28.799, 50, 103, 132, also in title and expected f_1..f_4). Other numbers match"
@@ -14626,6 +14672,7 @@ US/4621/US4621909A/embodiment-1,corrected,notes,"the text prints the stop positi
 US/4621/US4621909A/embodiment-3,corrected,distance to the image,"Printed Bf at infinity 38.049 (ours 38.0518 computed). Text puts stop S 8.7 ahead of r7, i.e. 8.9 behind surface 6 (our file says Zemax 9.9)."
 US/4647/US4647161A/embodiment-1,ok,,
 US/4660/US4660940A/example-3,ok,,
+US/4666/US4666256A/embodiment-1,corrected,spaces,"Surface 2 air space is printed 0.0758, not 0.00758. d7/d11 in file are those for the thin cover 0.2653f; the standard cover 0.4548f (the one in the lens table, d0=1.3859) has 1.8570/1.1370. Also orientation: table is not turned around (surface 1 is the specimen side) yet the object is put at infinity before it, giving a virtual image at -5.12; it should be reversed (light from image side) or have the specimen as finite object. N.A. 0.7, magnification 61 printed."
 US/4666/US4666260A/example-1,corrected,F-number,text prints F No. 1:4; file has 1.34 (also in title)
 US/4666/US4666260A/example-2,corrected,F-number; half field,text prints F No. 1:4 and half angle 6.2; file has 2.07 and 3.1 (also in title)
 US/4673/US4673258A/embodiment-1,corrected,F-number,"F-number 4.5 is printed; zoom 102.5-195, file holds the 102.5 mm position"
@@ -14899,6 +14946,7 @@ US/8238/US8238036B2/embodiment-1,corrected,spaces,"Space after surface 32 is var
 US/8238/US8238044B2/example-2,ok,,infinity position matches; no field printed
 US/8254/US8254035B2/embodiment-1,corrected,spaces,Last distance 0.600 is printed; ours uses paraxial focus and says none is printed.
 US/8320/US8320053B2/embodiment-1,corrected,F-number,"our spaces are the tele position (f=127.61), where Fno is 3.95; 1.69 is the wide value"
+US/8350/US8350904B2/embodiment-5,corrected,object distance,"Surface 1 is the printed 'object surface' (cover glass on the specimen): infinity-corrected objective, object at finite distance and image at infinity, not object at infinity (total 85.06 from object). Object-side NA 0.9 printed."
 US/8351/US8351129B2/example-1,corrected,half field; spaces,"2 omega is printed (83.72, 31.94, 12.28). Last space 0.34 is printed; BF in air is 1.67, 1.67, 1.64."
 US/8369/US8369022B2/example-1,ok,,Printed last space 0.500 agrees with our computed focus within rounding.
 US/8373/US8373933B2/embodiment-2,corrected,aspheric terms,"Surface 8 prints B, C, E, F (A4, A6, A10, A12); ours shifted E and F down to A8 and A10. No D is printed here (a later embodiment with the same coefficients has D = 3.61352e-11, so D may have been dropped in the patent)."
@@ -14937,5 +14985,7 @@ US/8970/US8970966B2/example-3,ok,,
 US/8988/US8988786B2/embodiment-1,ok,,
 US/9001/US9001440B2/embodiment-1,ok,,
 US/9229/US9229215B2/table-1,ok,,
+US/9323/US9323036B2/example-2,corrected,name of the example; object distance,"All rows are those of Example 2 (first column, 23 C), not Example 1 (which starts r = -2.8121, -2.2317, ...). Also microscope objective: first surface is the cover glass on the specimen, so the object is there, not at infinity (NA 1.7, magnification -100)."
 US/9405/US9405094B2/example-1,corrected,spaces,"Surface 36 is missing: a plane flare-cut diaphragm in air after surface 35, with thickness BF = 42.00 to the image. Ours merges it into surface 35 (73.7956; printed 31.791 + 42.00)."
 US/9488/US9488818B2/table-1,ok,,All rows match (e-line); no F-number or field printed.
+US/9746/US9746658B2/example-1,corrected,object distance,"Surface 1 is the printed object surface (cover glass), not object at infinity. Last value -23.576 is printed (distance to exit pupil), not an unprinted focus. Text prints f = 9 mm (ours says 9.1 printed; table gives 9.11). NA 0.85."
