@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification of the image: diameter of the leaving beam divided by that of the entering beam,,,0.998,0.00399,printed,0.999981,0.00198,pass
+fg1,focal length of the lens group of surfaces 1 to 3,,mm,-31.6,0.253,printed,-31.5894,0.0106,pass
+fg2,focal length of the lens group of surfaces 4 to 8,,mm,22.2,0.178,printed,22.1829,-0.0171,pass
+fg3,focal length of the lens group of surfaces 9 to 10,,mm,-24.6,0.197,printed,-24.6192,-0.0192,pass

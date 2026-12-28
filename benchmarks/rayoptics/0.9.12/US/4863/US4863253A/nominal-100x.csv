@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,distance from the last surface of the table to the paraxial image,,mm,21.782,0.0871,printed,21.7752,-0.00678,pass

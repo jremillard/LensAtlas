@@ -1,0 +1,93 @@
+# Microscope zoom lens, 14 elements, 1 to 15 mm
+
+- lens: US6320702B1/embodiment-1
+- source: US6320702B1
+- example: Embodiment 1
+- type: microscope zoom lens
+- elements: 14
+- surfaces: sphere
+- materials: model glass
+- configurations: 2
+- object: infinity
+- focal_length_mm: 1 to 15
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A microscope zoom lens by Nikon Corporation from the patent "Afocal zoom lens, and microscope having
+the lens". It has 14 elements with spherical surfaces only. The focal length is 1 to 15 mm. The
+table gives 2 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- The surfaces are in the order of the patent.
+- The patent prints this lens scaled to a focal length of 1. The unit is called mm here.
+
+## System
+
+- Object at infinity.
+- Stop: not read here. Use surface 1. No expected value depends on it.
+- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
+- Field: not read here.
+- Image plane: the last thickness is calculated, the paraxial focus at position 1.
+
+| position | focal length | d1 | d2 | d3 |
+|---|---|---|---|---|
+| 1 | 1 | 0.03784 | 1.46377 | 0.03141 |
+| 2 | 15 | 0.70045 | 0.07871 | 0.75386 |
+
+The other spaces are the same at every position.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 2.0446 | 0.0317 | 1.75692 / 31.62 | element 1 |
+| 2 | 0.8647 | 0.0433 | 1.49782 / 82.52 | element 2 |
+| 3 | -4.4054 | 0.0033 | air |  |
+| 4 | 0.7334 | 0.0417 | 1.49782 / 82.52 | element 3 |
+| 5 | 4.499 | d1 | air |  |
+| 6 | 0.5963 | 0.0417 | 1.84666 / 23.82 | element 4 |
+| 7 | -0.6547 | 0.0167 | 1.67 / 57.36 | element 5 |
+| 8 | 0.2896 | 0.0333 | air |  |
+| 9 | -0.4185 | 0.0233 | 1.90265 / 35.72 | element 6 |
+| 10 | 2.3083 | d2 | air |  |
+| 11 | 2.7586 | 0.0333 | 1.60311 / 60.68 | element 7 |
+| 12 | -1.2341 | 0.0033 | air |  |
+| 13 | 0.8722 | 0.025 | 1.7552 / 27.51 | element 8 |
+| 14 | 0.3979 | 0.05 | 1.5924 / 68.33 | element 9 |
+| 15 | -1.6659 | d3 | air |  |
+| 16 | -0.7883 | 0.025 | 1.7495 / 35.29 | element 10 |
+| 17 | 18.8294 | 0.05 | air |  |
+| 18 | 7.6728 | 0.0417 | 1.84666 / 23.82 | element 11 |
+| 19 | -0.4489 | 0.025 | 1.62004 / 36.26 | element 12 |
+| 20 | 0.8832 | 1 | air |  |
+| 21 | 3.1703 | 0.0333 | 1.7552 / 27.61 | element 13 |
+| 22 | 1.7016 | 0.05 | 1.593189 / 67.87 | element 14 |
+| 23 | -3.7548 | 3.30337 | air | to the paraxial focus |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 1 | mm | 0.51 | printed | "Whole factors" at the top of the table |
+| f_2 | focal length | position 2 | 15 | mm | 0.51 | printed | "Whole factors" at the top of the table |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The zoom is afocal. The printed focal lengths, 1 and 15, are those with the imaging lens of table
+  4, so that lens is added here (surfaces 21 to 23), 1 unit behind the zoom. The patent does not
+  give this distance. The focal length does not depend on it.
+- The table was read by an AI from the text of the patent office, because the program could not read
+  it. The printed values were calculated from it with a separate paraxial program. A second AI then
+  compared this file with the patent.

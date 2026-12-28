@@ -1,0 +1,71 @@
+# Microscope objective, 4 elements, 1 mm, NA 0.4
+
+- lens: US3989317A/example-1
+- source: US3989317A
+- example: Example 1
+- type: microscope objective
+- elements: 4
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 1
+- numerical_aperture: 0.4
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A microscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system". It has
+4 elements with spherical surfaces only. The focal length is 1 mm, the numerical aperture on the
+side of the specimen 0.4. The printed magnification is 24.92.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Light comes from the side of the image and is focused on the specimen, as usual for microscope
+  objectives. The patent lists the surfaces from the specimen, so the order is turned round here and
+  all radii have the other sign. The remarks have the surface numbers of the patent's order, counted
+  from 1.
+- The patent prints this lens scaled to a focal length of 1. The unit is called mm here.
+
+## System
+
+- Object at infinity.
+- Stop: not read here. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 0.79806.
+- Field: not read here.
+- Image plane: the last thickness is calculated, the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 4.512 | 0.4897 | 1.51633 / 64.1 | element 1, patent surface 7 |
+| 2 | -0.8774 | 0.1074 | 1.74077 / 27.8 | element 2, patent surface 6 |
+| 3 | -2.0655 | 0.5483 | air | patent surface 5 |
+| 4 | 1.7969 | 0.3195 | 1.51633 / 64.1 | element 3, patent surface 4 |
+| 5 | infinity | 0.2623 | air | patent surface 3 |
+| 6 | 0.6053 | 0.6376 | 1.51633 / 64.1 | element 4, patent surface 2 |
+| 7 | infinity | 0.21228 | air | patent surface 1, to the paraxial focus |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1 | mm | 0.051 | printed | table or the text next to it |
+
+## Printed but not compared
+
+- Magnification 24.92: not a property of the lens alone, because it depends on the tube length or
+  tube lens.
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by an AI from the page images of the PDF. The printed values were calculated
+  from it with a separate paraxial program. A second AI then compared this file with the patent.
