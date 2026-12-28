@@ -41,8 +41,7 @@ shifted and tilted. The light turns inwards at the third mirror, unlike in the f
 
 - Object at a distance of 793.452 from surface 1.
 - Numerical aperture at the object 0.1.
-- Fields, object height in mm as (x, y): (0, 40). The patent does not print where the field lies:
-  see Notes.
+- Fields, object height in mm as (x, y): (0, 40).
 - The middle of the light cone at the object is tilted: its slope angle in y is about -7 deg.
 - Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
@@ -148,5 +147,5 @@ shifted and tilted. The light turns inwards at the third mirror, unlike in the f
   sharper. The printed tilts are rounded to 0.001 deg, and that is enough to explain it: a turn of
   mirror 3 by 0.0006 deg brings the spot down to 0.1 um. In the text of the patent office, Y8 of
   mirror 6 has two minus signs. On the printed page it is -1.703637E-21, as here.
-- The sign of the turn and the place of the field were found by tracing. With the printed sign of
-  the turn there is no picture.
+- The patent does not print where the field lies. Its place and the sign of the turn were found by
+  tracing. With the printed sign of the turn there is no picture.

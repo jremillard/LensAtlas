@@ -41,8 +41,7 @@ shifted and tilted. The picture is sharp to a tenth of a micrometer, which tests
 
 - Object at a distance of 719.154 from surface 1.
 - Numerical aperture at the object 0.1.
-- Fields, object height in mm as (x, y): (0, 110). The patent does not print where the field lies:
-  see Notes.
+- Fields, object height in mm as (x, y): (0, 110).
 - The middle of the light cone at the object is tilted: its slope angle in y is about -6.9 deg.
 - Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
@@ -144,5 +143,5 @@ shifted and tilted. The picture is sharp to a tenth of a micrometer, which tests
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. At the object height y = 110 mm all rays of the full cone meet within 0.14 um (rms), at y
   = 71.687 mm. The path is 3931.0 mm long, NA at the image is 0.400, and the magnification 0.250.
-- The sign of the turn and the place of the field were found by tracing. With the printed sign of
-  the turn there is no picture.
+- The patent does not print where the field lies. Its place and the sign of the turn were found by
+  tracing. With the printed sign of the turn there is no picture.
