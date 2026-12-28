@@ -1,0 +1,51 @@
+"""US3126786A/table-1: projection lens, 2 elements, 352.81 mm, f/4.1. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import AbbeMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5876  # um
+STOP = 3
+EPD = 352.81 / 4.1
+
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (106, 6.0, (1.523, 58.6)),  # 1
+    (153.5, 57.15, None),
+    (INF, 57.14, None),  # 3: stop
+    (-153.5, 6.0, (1.523, 58.6)),
+    (-106, 283.315, None),  # 5
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build():
+    lens = Optic("US3126786A/table-1")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+        )
+    lens.surfaces.add(index=len(ROWS) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+lens = build()
+out = {"f": value(lens.paraxial.f2())}
+print(json.dumps(out))

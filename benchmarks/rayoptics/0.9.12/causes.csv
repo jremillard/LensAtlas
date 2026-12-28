@@ -3105,17 +3105,76 @@ US/12838/US12838425B2/example-1,ih,source,The printed height is that without dis
 US/12838/US12838425B2/example-2,ih,source,The printed height is that without distortion. A separate ray trace gives 16.95 as well.
 US/12838/US12838425B2/example-3,ih,source,The printed height is that without distortion. A separate ray trace gives 16.88 as well.
 US/12838/US12838425B2/example-4,ih,source,The printed height is that without distortion. A separate ray trace gives 20.9 as well.
+US/1478/US1478704A/example-2,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.12 mm), so a number may be misprinted. A separate calculation gives 100.5 as well."
+US/1759/US1759529A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.14 mm. A separate calculation gives 6.6646 as well."
+US/1759/US1759529A/example-2,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.11 mm. A separate calculation gives 15.681 as well."
 US/1975/US1975678A/library-1,f,source,"With the printed table the focal length is 96.96, not 100. An independent paraxial trace gives the same."
+US/20120056/US20120056976A1/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.028 mm away from it, more than the rounding of the table explains (at most 0.011 mm). A separate calculation gives 0.48823 as well."
+US/20130057/US20130057972A1/embodiment-3,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.035 mm. A separate calculation gives 0.5306 as well."
+US/20150316/US20150316753A9/embodiment-1,bf_1,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.12 mm away from it, more than the rounding of the table explains (at most 0.025 mm). A separate calculation gives 13.941 as well."
+US/20150316/US20150316753A9/embodiment-1,bf_3,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.17 mm away from it, more than the rounding of the table explains (at most 0.079 mm). A separate calculation gives 26.669 as well."
+US/20180364/US20180364466A1/example-2,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.00074 mm), so a number may be misprinted. A separate calculation gives 3.5996 as well."
 US/2076/US2076190A/library-1,bf,source,Both packages and a separate calculation from the printed table agree. They give 5.532.
 US/2076/US2076190A/library-1,f,source,"Both packages and a separate calculation from the printed table agree. They give 101.44. A fourth radius of about 34.4 instead of 34.75 would bring f, f_4_6 and bf close to the printed values."
 US/2076/US2076190A/library-1,f_4_6,source,Both packages and a separate calculation from the printed table agree. They give 90.08.
 US/2117/US2117252A/library-a,f,source,The table gives 100.59 in both packages and in the Zemax report.
+US/2158/US2158202A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.085 mm), so a number may be misprinted. A separate calculation gives 100.53 as well."
+US/2158/US2158202A/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.34 mm away from it, more than the rounding of the table explains (at most 0.1 mm). A separate calculation gives 27.312 as well."
+US/2186/US2186622A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.22 mm), so a number may be misprinted. A separate calculation gives 98.884 as well."
+US/2187/US2187780A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.037 mm), so a number may be misprinted. A separate calculation gives 99.115 as well."
+US/2206/US2206155A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.052 mm. A separate calculation gives 5.0795 as well."
+US/2252/US2252682A/example-2,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 1 mm. A separate calculation gives 100.41 as well."
+US/2336/US2336207A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.86 mm. A separate calculation gives 100.68 as well."
+US/2336/US2336207A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.2 mm. A separate calculation gives 49.101 as well."
+US/2336/US2336300A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.6 mm. A separate calculation gives 100.41 as well."
+US/2336/US2336300A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2 mm. A separate calculation gives 73.783 as well."
+US/2338/US2338614A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.2 mm. A separate calculation gives 100.98 as well."
+US/2338/US2338614A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.4 mm. A separate calculation gives 90.222 as well."
+US/2343/US2343629A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.3 mm. A separate calculation gives 100.56 as well."
+US/2343/US2343629A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.7 mm. A separate calculation gives 81.772 as well."
+US/2346/US2346062A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.39 mm), so a number may be misprinted. A separate calculation gives 101.58 as well."
+US/2380/US2380207A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.6 mm. A separate calculation gives 53.655 as well."
+US/2382/US2382669A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.2 mm. A separate calculation gives 33.335 as well."
+US/2416/US2416443A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.68 mm. A separate calculation gives 99.594 as well."
+US/2430/US2430548A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.4 mm. A separate calculation gives 99.33 as well."
+US/2430/US2430548A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.3 mm. A separate calculation gives 78.403 as well."
+US/2441/US2441093A/example-2,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 5.1 mm. A separate calculation gives 100.65 as well."
+US/2441/US2441093A/example-2,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.9 mm. A separate calculation gives 38.698 as well."
+US/2443/US2443156A/table-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.83 mm. A separate calculation gives 73.387 as well."
+US/2466/US2466424A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.8 mm. A separate calculation gives 76.233 as well."
+US/2466/US2466424A/example-2,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2 mm. A separate calculation gives 74.932 as well."
+US/2475/US2475938A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.3 mm. A separate calculation gives 100.67 as well."
+US/2475/US2475938A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.5 mm. A separate calculation gives 89.593 as well."
+US/2518/US2518719A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 4 mm. A separate calculation gives 99.326 as well."
+US/2518/US2518719A/example-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 4.4 mm. A separate calculation gives 89.453 as well."
+US/2604/US2604013A/example-1,bf,source,"The printed distance is for a close object at magnification 1/16, which moves the image by about f/16 = 6.2 mm. The value here is for an object at infinity. A separate calculation gives 0.43447 as well."
+US/2641/US2641966A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.5 mm. A separate calculation gives 100.44 as well."
+US/2645/US2645157A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.97 mm), so a number may be misprinted. A separate calculation gives 98.715 as well."
+US/2663/US2663223A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.1 mm. A separate calculation gives 227.97 as well."
+US/2696/US2696758A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.1 mm), so a number may be misprinted. A separate calculation gives 101.01 as well."
+US/2696/US2696758A/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.71 mm away from it, more than the rounding of the table explains (at most 0.17 mm). A separate calculation gives 134.37 as well."
+US/2732/US2732762A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.19 mm), so a number may be misprinted. A separate calculation gives 100.64 as well."
+US/2760/US2760406A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.11 mm), so a number may be misprinted. A separate calculation gives 100.89 as well."
+US/2772/US2772601A/example-2,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.078 mm), so a number may be misprinted. A separate calculation gives 100.54 as well."
+US/2777/US2777363A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0067 mm), so a number may be misprinted. A separate calculation gives 100.74 as well."
+US/2792/US2792749A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.41 mm), so a number may be misprinted. A separate calculation gives 94.481 as well."
+US/2968/US2968221A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 2.3 mm. A separate calculation gives 100.76 as well."
+US/3006/US3006249A/example-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 1.5 mm. A separate calculation gives 101.43 as well."
+US/3376/US3376091A/table-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.63 mm away from it, more than the rounding of the table explains (at most 0.23 mm). A separate calculation gives 67.827 as well."
+US/3545/US3545845A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.63 mm), so a number may be misprinted. A separate calculation gives 98.565 as well."
+US/3615/US3615126A/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.024 mm away from it, more than the rounding of the table explains (at most 0.0047 mm). A separate calculation gives 0.7903 as well."
+US/3736/US3736049A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0085 mm), so a number may be misprinted. A separate calculation gives 99.316 as well."
+US/3736/US3736049A/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 2.7 mm away from it, more than the rounding of the table explains (at most 0.016 mm). A separate calculation gives 133.43 as well."
+US/3748/US3748022A/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.022 mm away from it, more than the rounding of the table explains (at most 0.00083 mm). A separate calculation gives 1.0844 as well."
+US/3806/US3806231A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.034 mm), so a number may be misprinted. A separate calculation gives 5.5144 as well."
 US/3893/US3893752A/lens-1,f,source,"The table itself gives this value, 0.48% from the printed one. The patent rounds the focal length."
+US/3912/US3912378A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0025 mm), so a number may be misprinted. A separate calculation gives 1.7612 as well."
 US/3942/US3942876A/table-1,bf,source,"The table gives 92.58, also in a separate calculation. The indices have only three decimals."
 US/3942/US3942876A/table-1,f,source,"The table gives 298.54, also in a separate calculation. The indices have only three decimals and the patent rounds to 300."
 US/3942/US3942876A/table-4,bf,source,"The table gives 67.39, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
 US/3942/US3942876A/table-4,f,source,"The table gives 183.36, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
 US/3942/US3942876A/table-4,f_corrector,source,"The table gives -249.4, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
+US/4029/US4029397A/embodiment-2,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.072 mm), so a number may be misprinted. A separate calculation gives 100.87 as well."
 US/4279/US4279476A/embodiment-1,f,source,"The table itself gives this value, 0.56% from the printed one. The patent rounds the focal length."
 US/4279/US4279477A/embodiment-7,f,source,"The table itself gives this value, 0.55% from the printed one. The patent rounds the focal length."
 US/4286/US4286844A/table-1,astig45,source,"The eye relief is only given as ""approximately 1.4F"", and the value depends strongly on it."
@@ -3123,13 +3182,33 @@ US/4286/US4286844A/table-1,petzval,source,Three-digit radii. The rounding moves 
 US/4286/US4286844A/table-2,astig_45,source,"The eye relief is only given as approximately 1.4F, and the value depends strongly on it: 2.82 at 14 mm, 0.86 at 12 mm. Both packages agree."
 US/4342/US4342503A/table-1,d80_axis,source,The patent does not say for which image plane or wavelength weights its 24 arc seconds hold.
 US/4342/US4342503A/table-1,image,source,The printed back focus is too long by the thickness of the front element.
+US/4380/US4380374A/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 11 mm away from it, more than the rounding of the table explains (at most 4 mm). A separate calculation gives 274.11 as well."
+US/4412/US4412726A/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.017 mm away from it, more than the rounding of the table explains (at most 0.001 mm). A separate calculation gives 2.3073 as well."
+US/4690/US4690513A/example-4,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.18 mm), so a number may be misprinted. A separate calculation gives 36.02 as well."
+US/4699/US4699475A/embodiment-7,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.95 mm. A separate calculation gives 52.602 as well."
+US/4720/US4720183A/table-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.00047 mm), so a number may be misprinted. A separate calculation gives 15.938 as well."
+US/5610/US5610769A/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 1.7 mm away from it, more than the rounding of the table explains (at most 0.35 mm). A separate calculation gives 205.51 as well."
+US/5726/US5726808A/embodiment-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.19 mm. A separate calculation gives 18.226 as well."
+US/5870/US5870228A/table-6,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.096 mm away from it, more than the rounding of the table explains (at most 0.0005 mm). A separate calculation gives 1.1168 as well."
 US/5880/US5880879A/table-1,focus3,source,"Misses by 0.002 mm. The patent does not give the indices, so published ones are used."
+US/5889/US5889618A/table-2,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.18 mm. A separate calculation gives 10.002 as well."
+US/5900/US5900987A/table-2,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.32 mm away from it, more than the rounding of the table explains (at most 0.0074 mm). A separate calculation gives 9.6836 as well."
+US/5900/US5900987A/table-4,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.066 mm away from it, more than the rounding of the table explains (at most 0.0013 mm). A separate calculation gives 10.039 as well."
+US/5920/US5920436A/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.066 mm), so a number may be misprinted. A separate calculation gives 24.112 as well."
+US/5986/US5986816A/embodiment-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0097 mm), so a number may be misprinted. A separate calculation gives 21.653 as well."
 US/6033/US6033079A/table-1,wfe_118,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
 US/6033/US6033079A/table-1,wfe_120,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
 US/6033/US6033079A/table-1,wfe_122,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
 US/6033/US6033079A/table-1,wfe_124,source,"Both packages and a separate ray trace with extended precision give the same values, up to 0.006 waves (0.08 nm) from the printed ones. The rounding of the printed table is enough for that: with other digits that round to the same table, all of them match."
+US/6104/US6104543A/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.11 mm away from it, more than the rounding of the table explains (at most 0.015 mm). A separate calculation gives -2.8999 as well."
+US/6115/US6115188A/example-22,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.49 mm away from it, more than the rounding of the table explains (at most 0.48 mm). A separate calculation gives 103.29 as well."
+US/6115/US6115188A/example-24,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.67 mm away from it, more than the rounding of the table explains (at most 0.47 mm). A separate calculation gives 70.95 as well."
+US/6122/US6122111A/table-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.004 mm), so a number may be misprinted. A separate calculation gives 21.441 as well."
+US/6122/US6122111A/table-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 2.3 mm away from it, more than the rounding of the table explains (at most 0.013 mm). A separate calculation gives 50.953 as well."
+US/6128/US6128140A/embodiment-4,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 1.4 mm away from it, more than the rounding of the table explains (at most 0.24 mm). A separate calculation gives 56.439 as well."
 US/6310/US6310731B1/table-3,f_x,source,"Both focal lengths come out 0.5% lower than printed, in both packages, while their ratio matches. The indices are printed with three decimals."
 US/6310/US6310731B1/table-3,f_y,source,"Both focal lengths come out 0.5% lower than printed, in both packages, while their ratio matches. The indices are printed with three decimals."
+US/6327/US6327098B1/embodiment-5,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0064 mm), so a number may be misprinted. A separate calculation gives 20.703 as well."
 US/6744/US6744570B1/library-a,dist,source,"Both packages give -2.62 and miss by 0.016. A separate ray tracer agrees. The curve is steep at its end, where it is read, and the patent does not give the image distance."
 US/6744/US6744570B1/library-b,dist,unknown,Both packages and a separate ray tracer give -3.05. The value read from figure 6C is confirmed. The curve is steep there: -2.5 % is reached at an image height of 4.5 instead of 4.4.
 US/6816/US6816321B2/table-1,m_1,source,"The table itself gives 5.6234, 0.65% from the printed value. A separate paraxial calculation gives the same. The patent rounds its magnifications."
@@ -3147,11 +3226,14 @@ US/7023/US7023622B2/table-5,zemax_f,package,The first-order analysis of RayOptic
 US/7023/US7023622B2/table-5,zemax_ih,package,"The entrance pupil is wrong: r^2 terms left out, and too small by the cube of the index because the object lies in glass. With the pupil of Zemax the model gives 0.98447."
 US/7023/US7023622B2/table-5,zemax_mag,package,The first-order analysis of RayOptics leaves out the r^2 terms of the aspheres. Optiland and Zemax agree with each other.
 US/7023/US7023622B2/table-7,zemax_ih,package,"The object lies in glass, and RayOptics puts the entrance pupil at 4.878 instead of 16.981, too small by the cube of the index. With the right pupil the model gives 0.77336."
+US/7023/US7023628B1/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.058 mm away from it, more than the rounding of the table explains (at most 0.044 mm). A separate calculation gives 0.6084 as well."
 US/7054/US7054072B2/table-3,bf_3,source,Printed 14.225 is d11 + plate/n + last space; paraxial focus of the printed data is 14.148. A separate calculation gives 14.1484 as well.
 US/7054/US7054072B2/table-5,bf_1,source,Printed 7.253 is d11 + plate/n + last space; paraxial focus is 7.282. A separate calculation gives 7.28205 as well.
 US/7136/US7136229B2/embodiment-1,f,source,"The table itself gives 78.807, 0.78% from the printed value. A separate paraxial calculation gives the same. The printed distance to the specimen agrees with the table."
 US/7136/US7136229B2/embodiment-3,f,source,"The table itself gives 78.852, 0.83% from the printed value. A separate paraxial calculation gives the same. The printed distance to the specimen agrees with the table."
+US/7154/US7154681B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.021 mm away from it, more than the rounding of the table explains (at most 0.0019 mm). A separate calculation gives 0.40692 as well."
 US/7173/US7173770B2/data-3,ih_1,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 19.96 as well."
+US/7215/US7215477B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.53 mm away from it, more than the rounding of the table explains (at most 0.00045 mm). A separate calculation gives 8.9053 as well."
 US/7274/US7274518B1/embodiment-1,f_element2,source,Patent rounds indices to three decimals; f2 about 1% off. A separate calculation gives -4.90896 as well.
 US/7274/US7274518B1/embodiment-1,f_element3,source,"Patent rounds indices to three decimals; f3 about 1% off (1.530 printed, 1.535 likely). A separate calculation gives 8.6825 as well."
 US/7274/US7274518B1/embodiment-1,f_element4,source,"Patent rounds indices to three decimals; very weak element, f4=100.01 is sensitive (calc 103.4). A separate calculation gives 103.386 as well."
@@ -3159,6 +3241,12 @@ US/7277/US7277235B2/example-4,bf_2,source,Table 4 repeats Example 3's Bf 64.70; 
 US/7277/US7277235B2/example-4,bf_3,source,Table 4 repeats Example 3's Bf 77.50; paraxial focus is 72.35. A separate calculation gives 72.3484 as well.
 US/7277/US7277235B2/table-1,bf_2,source,Printed Bf 61.00 disagrees with the printed spacings (paraxial 63.06). A separate calculation gives 63.056 as well.
 US/7277/US7277235B2/table-1,bf_3,source,Printed Bf 72.34 disagrees with the printed spacings (paraxial 73.11). A separate calculation gives 73.108 as well.
+US/7339/US7339744B2/embodiment-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.1 mm. A separate calculation gives 0.59659 as well."
+US/7339/US7339744B2/embodiment-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.17 mm. A separate calculation gives 0.58161 as well."
+US/7339/US7339744B2/embodiment-1,bf_3,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.3 mm. A separate calculation gives 0.56199 as well."
+US/7411/US7411741B2/example-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.1 mm. A separate calculation gives 0.40437 as well."
+US/7411/US7411741B2/example-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.14 mm. A separate calculation gives 0.41702 as well."
+US/7411/US7411741B2/example-1,bf_3,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.22 mm. A separate calculation gives 0.41968 as well."
 US/7432/US7432974B2/table-1,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 3.39 as well."
 US/7432/US7432974B2/table-3,ih,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 3.424 as well."
 US/7460/US7460312B2/table-1,bf_1,source,Printed fB is a constant 0.59; the paraxial focus of the printed data is 0.576. A separate calculation gives 0.575767 as well.
@@ -3168,8 +3256,16 @@ US/7460/US7460312B2/table-4,bf_1,source,Printed fB is a constant 0.59; the parax
 US/7460/US7460312B2/table-4,bf_3,source,Printed fB is a constant 0.59; the paraxial focus of the printed data is 0.564. A separate calculation gives 0.564133 as well.
 US/7460/US7460312B2/table-7,bf_2,source,Printed fB is a constant 0.59; the paraxial focus of the printed data is 0.580. A separate calculation gives 0.579795 as well.
 US/7460/US7460312B2/table-7,bf_3,source,Printed fB is a constant 0.59; the paraxial focus of the printed data is 0.563. A separate calculation gives 0.56309 as well.
+US/7466/US7466495B2/embodiment-1,bf_1,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.061 mm away from it, more than the rounding of the table explains (at most 0.013 mm). A separate calculation gives 0.53879 as well."
+US/7466/US7466495B2/embodiment-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.098 mm away from it, more than the rounding of the table explains (at most 0.02 mm). A separate calculation gives 0.69809 as well."
+US/7466/US7466495B2/embodiment-1,bf_3,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.13 mm away from it, more than the rounding of the table explains (at most 0.039 mm). A separate calculation gives 0.73086 as well."
+US/7492/US7492526B2/example-1,bf_1,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.029 mm away from it, more than the rounding of the table explains (at most 0.0015 mm). A separate calculation gives 2.8936 as well."
+US/7492/US7492526B2/example-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.029 mm away from it, more than the rounding of the table explains (at most 0.0036 mm). A separate calculation gives 2.8938 as well."
+US/7529/US7529035B2/example-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.03 mm. A separate calculation gives 0.48936 as well."
+US/7529/US7529035B2/example-1,bf_3,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.054 mm. A separate calculation gives 0.4842 as well."
 US/7551/US7551367B2/table-1,ih,source,The printed height is that without distortion. A separate ray trace gives 21.16 as well.
 US/7561/US7561339B2/embodiment-2,f,source,"The table itself gives 80, 20.00% from the printed value. A separate paraxial calculation gives the same. The printed distance to the specimen agrees with the table, so the 100 mm seem to be a misprint for 80."
+US/7589/US7589907B2/example-1,bf_1,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.02 mm away from it, more than the rounding of the table explains (at most 0.018 mm). A separate calculation gives 0.47778 as well."
 US/7589/US7589908B2/example-1,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.53 as well.
 US/7589/US7589908B2/example-2,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.575 as well.
 US/7589/US7589908B2/example-3,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.564 as well.
@@ -3208,16 +3304,20 @@ US/7623/US7623306B2/example-2,bf_5,source,"Two-decimal spacings of the zoom data
 US/7623/US7623306B2/example-2,f_4,source,The telephoto-side focal length of the rounded spacings differs from the printed one by about 0.5% (total length adds up). A separate calculation gives 27.5841 as well.
 US/7623/US7623306B2/example-3,f_4,source,The telephoto-side focal length of the rounded spacings differs from the printed one by about 0.5% (total length adds up). A separate calculation gives 28.5127 as well.
 US/7623/US7623306B2/example-3,f_5,source,The telephoto-side focal length of the rounded spacings differs from the printed one by about 0.5% (total length adds up). A separate calculation gives 48.4676 as well.
+US/7626/US7626765B2/embodiment-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.017 mm. A separate calculation gives 0.97318 as well."
 US/7630/US7630141B2/example-2,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.449 as well.
 US/7630/US7630141B2/example-2,ih_3,source,The printed height is that without distortion. A separate ray trace gives 3.674 as well.
 US/7630/US7630141B2/example-4,ih_1,source,The printed height is that without distortion. A separate ray trace gives 5.291 as well.
 US/7630/US7630141B2/example-4,ih_2,source,The printed height is that without distortion. A separate ray trace gives 5.711 as well.
 US/7630/US7630141B2/example-4,ih_3,source,The printed height is that without distortion. A separate ray trace gives 5.648 as well.
+US/7633/US7633690B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.0088 mm away from it, more than the rounding of the table explains (at most 0.0059 mm). A separate calculation gives 0.31879 as well."
+US/7636/US7636205B2/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0097 mm), so a number may be misprinted. A separate calculation gives 3.6032 as well."
 US/7643/US7643216B2/library-a,f,source,The table gives 50.685 and 34.01 in both packages and in the Zemax report.
 US/7643/US7643216B2/library-a,wd,source,The table gives 50.685 and 34.01 in both packages and in the Zemax report.
 US/7643/US7643216B2/library-b,zemax_ih,source,"At 12 deg no ray reaches the lower edge of the stop (lowest point -24.8, stop radius 26.41), so the Zemax value 23.70 belongs to no edge ray. The upper edge ray gives 21.0 in both packages and in an independent program."
 US/7643/US7643216B2/library-d,f,source,"The table gives 67.25 in both packages and in the Zemax report, not the printed 65.59."
 US/7643/US7643224B2/example-2,bf_4,source,Printed BF is the sum of the printed spacings (plates t/n); paraxial focus differs slightly. A separate calculation gives 5.03535 as well.
+US/7643/US7643225B1/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.013 mm away from it, more than the rounding of the table explains (at most 0.01 mm). A separate calculation gives 0.3994 as well."
 US/7646/US7646547B2/example-10,bf_3,source,Printed BF is the sum of the printed spacings (plates t/n); paraxial focus differs slightly. A separate calculation gives 2.65152 as well.
 US/7646/US7646547B2/example-11,bf_2,source,Printed BF 4.12 does not equal the sum of its spacings (4.16); paraxial focus 4.100 agrees with the printed total length. A separate calculation gives 4.09969 as well.
 US/7646/US7646547B2/example-11,bf_3,source,Printed BF is the sum of the printed spacings (plates t/n); paraxial focus differs slightly. A separate calculation gives 2.64787 as well.
@@ -3241,6 +3341,11 @@ US/7656/US7656590B2/example-4,bf_2,source,Printed BF equals the table spaces wit
 US/7656/US7656590B2/example-4,bf_3,source,Printed BF equals the table spaces with plates as thickness/index; the paraxial focus of the rounded data is shorter. A separate calculation gives 4.45707 as well.
 US/7656/US7656590B2/example-4,bf_4,source,Printed BF equals the table spaces with plates as thickness/index; the paraxial focus of the rounded data is shorter. A separate calculation gives 3.82948 as well.
 US/7656/US7656590B2/example-4,bf_5,source,Printed BF equals the table spaces with plates as thickness/index; the paraxial focus of the rounded data is shorter. A separate calculation gives 3.60755 as well.
+US/7672/US7672063B2/embodiment-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.023 mm away from it, more than the rounding of the table explains (at most 0.01 mm). A separate calculation gives 0.47742 as well."
+US/7672/US7672063B2/embodiment-1,bf_3,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.058 mm away from it, more than the rounding of the table explains (at most 0.022 mm). A separate calculation gives 0.4419 as well."
+US/7672/US7672063B2/embodiment-1,bf_4,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.075 mm away from it, more than the rounding of the table explains (at most 0.028 mm). A separate calculation gives 0.42481 as well."
+US/7679/US7679832B1/table-1,f,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.18 mm. A separate calculation gives 4.3851 as well."
+US/7679/US7679832B1/table-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.5 mm. A separate calculation gives 1.9718 as well."
 US/7692/US7692872B2/example-1,bf_4,source,Printed BF equals the table spaces with plates in air (total lens length adds up); the paraxial focus of the rounded data differs slightly. A separate calculation gives 5.05448 as well.
 US/7692/US7692872B2/example-1,bf_5,source,Printed BF equals the table spaces with plates in air (total lens length adds up); the paraxial focus of the rounded data differs slightly. A separate calculation gives 4.77247 as well.
 US/7692/US7692872B2/example-11,bf_2,source,Printed BF equals the table spaces with plates in air (total lens length adds up); the paraxial focus of the rounded data differs slightly. A separate calculation gives 5.14012 as well.
@@ -3272,6 +3377,7 @@ US/7715/US7715112B2/example-7,bf_3,source,Paraxial data give 1.072 at tele again
 US/7715/US7715112B2/example-7,ih_1,source,The printed height is that without distortion. A separate ray trace gives 0.7003 as well.
 US/7724/US7724427B2/table-1,m_1,source,"The table itself gives 3.9379, 1.55% from the printed value. A separate paraxial calculation gives the same. The magnification of 4 is a nominal value."
 US/7724/US7724448B2/example-2,bf_3,source,"Printed BF 4.99 disagrees with the table spaces (d15=3.57 gives 5.03, matching the paraxial focus 5.035). A separate calculation gives 5.03535 as well."
+US/7755/US7755843B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.088 mm away from it, more than the rounding of the table explains (at most 0.0061 mm). A separate calculation gives 9.2268 as well."
 US/7755/US7755844B2/embodiment-1,bf_3,source,Printed Bf 0.5; the paraxial focus of the rounded data is 0.554. A separate calculation gives 0.554348 as well.
 US/7755/US7755844B2/embodiment-1,bf_4,source,Printed Bf 0.5; the paraxial focus of the rounded data is 0.567. A separate calculation gives 0.567345 as well.
 US/7755/US7755844B2/embodiment-6,bf_2,source,Printed Bf 0.5; the paraxial focus of the rounded data is 0.488. A separate calculation gives 0.487656 as well.
@@ -3346,6 +3452,8 @@ US/7848/US7848027B2/example-1,bf,package,RayOptics leaves the r^2 term of the as
 US/7848/US7848027B2/example-2,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
 US/7848/US7848027B2/example-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
 US/7848/US7848027B2/example-3,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/7855/US7855840B2/table-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.016 mm away from it, more than the rounding of the table explains (at most 0.0077 mm). A separate calculation gives 3.3662 as well."
+US/7855/US7855841B2/embodiment-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.027 mm. A separate calculation gives 2.4042 as well."
 US/7859/US7859765B2/example-10,ih_1,unknown,"Two rays at this angle pass the center of the stop, and the package takes the other one. A separate ray trace that follows the ray from the axis outwards gives 3.601, which matches the patent."
 US/7859/US7859765B2/example-11,ih_1,unknown,"Two rays at this angle pass the center of the stop, and the package takes the other one. A separate ray trace that follows the ray from the axis outwards gives 3.601, which matches the patent."
 US/7859/US7859765B2/example-12,ih_1,unknown,"Two rays at this angle pass the center of the stop, and the package takes the other one. A separate ray trace that follows the ray from the axis outwards gives 3.599, which matches the patent."
@@ -3390,7 +3498,9 @@ US/7885/US7885013B2/example-7,bf_4,source,Printed BF differs from the paraxial f
 US/7885/US7885013B2/example-7,bf_5,source,Printed BF differs from the paraxial focus of the printed spaces by up to 0.07 mm (it equals the sum of the image-side spaces). A separate calculation gives 4.66645 as well.
 US/7885/US7885013B2/example-8,bf_5,source,Printed FB 5.64 against 5.67 from the printed spaces and paraxial focus; patent's own numbers. A separate calculation gives 5.67966 as well.
 US/7885/US7885013B2/example-9,bf_5,source,Printed BF differs from the paraxial focus of the printed spaces by up to 0.07 mm (it equals the sum of the image-side spaces). A separate calculation gives 4.64346 as well.
+US/7889/US7889433B2/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.019 mm), so a number may be misprinted. A separate calculation gives 3.3663 as well."
 US/7889/US7889439B2/table-4,bf_1,source,Printed Bf 0.4999 against paraxial 0.485 from the printed radii and spaces (all three positions about 0.015-0.02 short). A separate calculation gives 0.484692 as well.
+US/7898/US7898744B2/example-7,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 1.6 mm away from it, more than the rounding of the table explains (at most 0.0091 mm). A separate calculation gives 38.57 as well."
 US/7903/US7903343B2/example-1,ih_2,source,Printed IH 5.7 is about f tan(w); the traced real chief ray gives about 5.3 because of the eyepiece's distortion. A separate ray trace gives 5.34 as well.
 US/7903/US7903343B2/example-2,ih_2,source,Printed IH 5.7 is about f tan(w); the traced real chief ray gives about 5.3 because of the eyepiece's distortion. A separate ray trace gives 5.415 as well.
 US/7903/US7903343B2/example-3,ih_2,source,Printed IH 5.7 is about f tan(w); the traced real chief ray gives about 5.3 because of the eyepiece's distortion. A separate ray trace gives 5.273 as well.
@@ -3410,6 +3520,7 @@ US/7907/US7907355B2/embodiment-2,ih_1,source,The printed height is that without 
 US/7907/US7907355B2/embodiment-2,ih_2,source,The printed height is that without distortion. A separate ray trace gives 5.703 as well.
 US/7907/US7907355B2/embodiment-4,ih_1,source,The printed height is that without distortion. A separate ray trace gives 5.283 as well.
 US/7907/US7907355B2/embodiment-4,ih_2,source,The printed height is that without distortion. A separate ray trace gives 5.723 as well.
+US/7920/US7920327B2/table-2,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0015 mm), so a number may be misprinted. A separate calculation gives 5.4696 as well."
 US/7940/US7940473B2/example-1,bf_1,source,"The printed value counts the plates as thickness / index, those of the other two positions count them with their thickness. A separate calculation gives 12.6718 as well."
 US/7940/US7940473B2/example-1,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.879 as well.
 US/7940/US7940473B2/example-2,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.865 as well.
@@ -3429,6 +3540,8 @@ US/7961/US7961405B2/example-2,ih_1,source,The printed height is that without dis
 US/7961/US7961405B2/example-2,ih_2,source,The printed height is that without distortion. A separate ray trace gives 3.791 as well.
 US/7961/US7961405B2/example-3,bf_3,source,Printed BF 0.40 against paraxial 0.343 from the rounded tele spacings. A separate calculation gives 0.343468 as well.
 US/7961/US7961405B2/example-3,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.488 as well.
+US/7961/US7961406B2/embodiment-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0078 mm), so a number may be misprinted. A separate calculation gives 3.1816 as well."
+US/7961/US7961406B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.011 mm away from it, more than the rounding of the table explains (at most 0.0091 mm). A separate calculation gives 0.19775 as well."
 US/7965/US7965455B2/example-10,f_element2,source,Printed f2=-9.469 vs -9.566 at the d-line indices; it matches an e-line index (about 1.639). A separate calculation gives -9.56557 as well.
 US/7965/US7965455B2/example-3,f_element2,source,"Printed f2=-13.963 vs -14.181 at the d-line indices; it matches an e-line index (about 1.659), so the patent's focal lengths seem computed at another wavelength. A separate calculation gives -14.1809 as well."
 US/7969/US7969661B2/example-1,bf_2,source,Printed BF 16.13 is the fixed sum of the image-side spaces; paraxial focus of the rounded table differs by under 0.1 mm. A separate calculation gives 16.2055 as well.
@@ -3436,6 +3549,7 @@ US/7969/US7969661B2/example-2,bf_1,source,Printed BF 16.13 is the fixed sum of t
 US/7969/US7969661B2/example-2,bf_2,source,Printed BF 16.13 is the fixed sum of the image-side spaces; paraxial focus of the rounded table differs by under 0.1 mm. A separate calculation gives 16.2036 as well.
 US/7969/US7969661B2/example-3,bf_1,source,Printed BF 16.13 is the fixed sum of the image-side spaces; paraxial focus of the rounded table differs by under 0.1 mm. A separate calculation gives 16.202 as well.
 US/7969/US7969661B2/example-3,bf_2,source,Printed BF 16.13 is the fixed sum of the image-side spaces; paraxial focus of the rounded table differs by under 0.1 mm. A separate calculation gives 16.2104 as well.
+US/7969/US7969664B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.02 mm away from it, more than the rounding of the table explains (at most 0.014 mm). A separate calculation gives 0.84494 as well."
 US/7974/US7974017B2/example-2,bf_3,source,Printed bf 2.81 against paraxial 2.797; rounding of the printed table. A separate calculation gives 2.79691 as well.
 US/7974/US7974017B2/example-2,ih_1,unknown,"Two rays at this angle pass the center of the stop, and the package takes the other one. A separate ray trace that follows the ray from the axis outwards gives 3.841, which matches the patent."
 US/7974/US7974017B2/example-3,ih_1,unknown,"Two rays at this angle pass the center of the stop, and the package takes the other one. A separate ray trace that follows the ray from the axis outwards gives 3.842, which matches the patent."
@@ -3457,6 +3571,7 @@ US/7982/US7982967B2/example-6,ih_4,source,The printed height is that without dis
 US/7982/US7982967B2/example-7,bf_5,source,Printed BF 3.43 is the fixed sum of the rear spaces; paraxial focus 3.450 from the rounded table. A separate calculation gives 3.44982 as well.
 US/7982/US7982967B2/example-7,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.044 as well.
 US/7982/US7982967B2/example-7,ih_4,source,The printed height is that without distortion. A separate ray trace gives 3.567 as well.
+US/8000/US8000031B1/embodiment-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.016 mm), so a number may be misprinted. A separate calculation gives 5.2441 as well."
 US/8000/US8000035B2/example-2,ih,source,The printed height is that without distortion. A separate ray trace gives 21.12 as well.
 US/8000/US8000035B2/example-3,ih,source,The printed height is that without distortion. A separate ray trace gives 21.13 as well.
 US/8000/US8000035B2/table-1,ih,source,The printed height is that without distortion. A separate ray trace gives 21.15 as well.
@@ -3476,6 +3591,8 @@ US/8004/US8004772B2/table-68,ih_1,source,Printed image height (constant for all 
 US/8004/US8004772B2/table-71,ih_1,source,Printed image height (constant for all positions) is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle through the real distortion (positions 2 and 3 do match). A separate ray trace gives 3.709 as well.
 US/8004/US8004772B2/table-8,ih_1,source,Printed image height (constant for all positions) is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle through the real distortion (positions 2 and 3 do match). A separate ray trace gives 3.878 as well.
 US/8004/US8004772B2/table-81,ih_1,source,Printed image height (constant for all positions) is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle through the real distortion (positions 2 and 3 do match). A separate ray trace loses the ray as well.
+US/8014/US8014080B1/embodiment-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.014 mm), so a number may be misprinted. A separate calculation gives 4.5121 as well."
+US/8014/US8014080B1/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.017 mm away from it, more than the rounding of the table explains (at most 0.015 mm). A separate calculation gives 0.7689 as well."
 US/8018/US8018659B2/example-14,bf_2,source,Patent repeats one BF (the last thickness) for all positions; the middle-position spaces put the paraxial focus at 0.471. A separate calculation gives 0.471485 as well.
 US/8018/US8018659B2/example-15,ih_1,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 4.081 as well."
 US/8018/US8018659B2/example-2,bf_2,source,Patent repeats one BF (the last thickness) for all positions; the middle-position spaces put the paraxial focus at 0.528. A separate calculation gives 0.528412 as well.
@@ -3505,6 +3622,7 @@ US/8049/US8049969B2/example-4,ih_1,source,Image height 3.84 is reached only with
 US/8054/US8054562B2/example-12,bf,source,"The patent defines Bf as air-equivalent; the table gives 4.22 (the program's geometric reading 4.36), printed 4.3. A separate calculation gives 4.35804 as well."
 US/8054/US8054562B2/example-8,bf,source,"The patent defines Bf as air-equivalent; the table gives 4.22 (the program's geometric reading 4.36), printed 4.3. A separate calculation gives 4.35804 as well."
 US/8054/US8054562B2/example-9,bf,source,Printed Bf 3.2 against 3.13 air-equivalent from the printed spaces. A separate calculation gives 3.13471 as well.
+US/8068/US8068290B1/embodiment-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.0083 mm. A separate calculation gives 0.19376 as well."
 US/8081/US8081253B2/example-2,ih_1,source,"Real trace with the printed half angles gives image height 3.85 at all positions, against the printed IH 3.6. A separate ray trace gives 3.853 as well."
 US/8081/US8081253B2/example-3,ih_1,source,"With A14 the real trace gives 3.60 at all three positions, against the printed IH 3.85. A separate ray trace gives 3.602 as well."
 US/8081/US8081253B2/example-7,ih_1,source,"Real trace with the printed half angles gives image height 3.85 at all positions, against the printed IH 3.6. A separate ray trace gives 3.85 as well."
@@ -3540,7 +3658,12 @@ US/8102/US8102605B2/example-2,ih_1,source,The printed height is that without dis
 US/8102/US8102605B2/example-2,ih_2,source,The printed height is that without distortion. A separate ray trace gives 4.513 as well.
 US/8102/US8102605B2/example-4,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.251 as well.
 US/8102/US8102605B2/example-4,ih_2,source,The printed height is that without distortion. A separate ray trace gives 3.496 as well.
+US/8102/US8102607B2/example-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.017 mm away from it, more than the rounding of the table explains (at most 0.012 mm). A separate calculation gives 0.77814 as well."
 US/8107/US8107171B2/embodiment-1,bf_1,source,Printed BF 6.85 is inconsistent with d23=5.52 and the total length 48.61; it should be 6.95. A separate calculation gives 6.95109 as well.
+US/8111/US8111467B2/embodiment-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.058 mm away from it, more than the rounding of the table explains (at most 0.027 mm). A separate calculation gives 0.84162 as well."
+US/8111/US8111467B2/embodiment-1,f_3,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.038 mm), so a number may be misprinted. A separate calculation gives 13.432 as well."
+US/8111/US8111467B2/embodiment-1,bf_3,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.082 mm away from it, more than the rounding of the table explains (at most 0.044 mm). A separate calculation gives 0.81774 as well."
+US/8116/US8116013B2/embodiment-2,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.0067 mm away from it, more than the rounding of the table explains (at most 0.0036 mm). A separate calculation gives 0.98173 as well."
 US/8125/US8125561B2/example-1,bf_2,source,The patent prints one BF (0.80336) for all zoom positions; the table gives 0.790 at this one. A separate calculation gives 0.790187 as well.
 US/8125/US8125561B2/example-2,bf_2,source,One BF (0.79241) printed for all positions; the table gives 0.800 here. A separate calculation gives 0.800047 as well.
 US/8125/US8125561B2/example-3,bf_2,source,One BF (0.79556) printed for all positions; the table gives 0.789. A separate calculation gives 0.789074 as well.
@@ -3587,6 +3710,8 @@ US/8159/US8159755B2/example-5,bf_2,source,One BF (1.63) printed for all position
 US/8159/US8159755B2/example-5,bf_3,source,One BF (1.63) printed for all positions; the table gives 1.613. A separate calculation gives 1.61345 as well.
 US/8159/US8159758B2/embodiment-2,bf_3,source,Printed BF 5.34 is d17 + plate/n + last space; the paraxial focus of the rounded table is at 5.362. A separate calculation gives 5.36231 as well.
 US/8159/US8159758B2/embodiment-3,bf_3,source,Printed BF 5.82 is the table sum (d17 + plate/n + 1.34); the paraxial focus of the rounded table is at 5.879. A separate calculation gives 5.87889 as well.
+US/8164/US8164678B2/embodiment-1,bf,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.015 mm. A separate calculation gives 0.56005 as well."
+US/8169/US8169528B2/embodiment-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.012 mm), so a number may be misprinted. A separate calculation gives 3.4447 as well."
 US/8169/US8169711B2/embodiment-1,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.045 as well.
 US/8169/US8169711B2/embodiment-1,ih_4,source,The printed height is that without distortion. A separate ray trace gives 3.579 as well.
 US/8169/US8169711B2/embodiment-2,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.109 as well.
@@ -3751,6 +3876,8 @@ US/8228/US8228616B2/embodiment-5,ih_4,source,The printed height is that without 
 US/8228/US8228616B2/embodiment-5,ih_6,source,The printed height is that without distortion. A separate ray trace gives 3.156 as well.
 US/8228/US8228616B2/embodiment-7,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.867 as well.
 US/8228/US8228616B2/embodiment-8,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.866 as well.
+US/8238/US8238036B2/embodiment-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.061 mm. A separate calculation gives 0.58126 as well."
+US/8238/US8238036B2/embodiment-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.075 mm. A separate calculation gives 0.59149 as well."
 US/8243/US8243183B2/example-1,bf_3,source,Printed BF is a nominal value (rounded d spaces); paraxial focus differs by a few hundredths. A separate calculation gives 3.71454 as well.
 US/8243/US8243183B2/example-10,bf_2,source,Printed BF is a nominal value (rounded d spaces); paraxial focus differs by a few hundredths. A separate calculation gives 3.66196 as well.
 US/8243/US8243183B2/example-10,bf_3,source,Printed BF is a nominal value (rounded d spaces); paraxial focus differs by a few hundredths. A separate calculation gives 3.79097 as well.
@@ -3781,6 +3908,7 @@ US/8248/US8248704B2/embodiment-1,ih_1,source,The printed height is that without 
 US/8253/US8253843B2/embodiment-1,f_element2,source,Element focal length does not follow from the printed radii and 3-decimal index (weak or sensitive element); -9.20 against printed -9.1. A separate calculation gives -9.1995 as well.
 US/8253/US8253843B2/embodiment-1,f_element3,source,Element focal length does not follow from the printed radii and 3-decimal index (weak or sensitive element); 51.87 against 51.41. A separate calculation gives 51.8695 as well.
 US/8253/US8253843B2/embodiment-1,f_element4,source,Element focal length does not follow from the printed radii and 3-decimal index (weak or sensitive element); -134.6 against -137.87. A separate calculation gives -134.598 as well.
+US/8254/US8254035B2/embodiment-1,f_3,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.04 mm), so a number may be misprinted. A separate calculation gives 22.814 as well."
 US/8264/US8264779B2/example-1,bf_2,source,Printed BF is the same rounded value at every position; paraxial focus at the middle position differs by about 0.01. A separate calculation gives 2.09854 as well.
 US/8264/US8264779B2/example-3,bf_2,source,Printed BF is the same rounded value at every position; paraxial focus at the middle position differs by about 0.01. A separate calculation gives 2.00062 as well.
 US/8264/US8264779B2/example-5,ih_1,source,The printed height is that without distortion. A separate ray trace gives 4.939 as well.
@@ -3824,6 +3952,10 @@ US/8351/US8351128B2/example-4,bf_3,source,Paraxial focus of the printed spaces i
 US/8351/US8351128B2/example-4,ih_1,source,The printed height is that without distortion. A separate ray trace gives 2.946 as well.
 US/8351/US8351128B2/example-4,ih_2,source,The printed height is that without distortion. A separate ray trace gives 3.773 as well.
 US/8351/US8351128B2/example-4,ih_4,source,The printed height is that without distortion. A separate ray trace gives 3.657 as well.
+US/8351/US8351129B2/example-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.15 mm. A separate calculation gives 0.2976 as well."
+US/8351/US8351129B2/example-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.24 mm. A separate calculation gives 0.25606 as well."
+US/8351/US8351129B2/example-1,f_3,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.44 mm. A separate calculation gives 35.109 as well."
+US/8351/US8351129B2/example-1,bf_3,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.48 mm. A separate calculation gives 0.18323 as well."
 US/8351/US8351130B2/embodiment-1,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.095 as well.
 US/8351/US8351130B2/embodiment-1,ih_4,source,The printed height is that without distortion. A separate ray trace gives 3.594 as well.
 US/8351/US8351130B2/embodiment-2,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.066 as well.
@@ -3877,6 +4009,9 @@ US/8416/US8416508B2/table-11,ih_1,source,"The printed height may be that of the 
 US/8421/US8421904B2/example-4,bf_3,source,Printed back focus 0.50 is the fixed last space; the rounded table focuses at 0.41 at tele. A separate calculation gives 0.412757 as well.
 US/8421/US8421904B2/example-4,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.504 as well.
 US/8421/US8421904B2/example-5,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.51 as well.
+US/8427/US8427757B2/example-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.13 mm. A separate calculation gives 0.32343 as well."
+US/8427/US8427757B2/example-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.41 mm away from it, more than the rounding of the table explains (at most 0.16 mm). A separate calculation gives 0.78379 as well."
+US/8427/US8427757B2/example-1,bf_3,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.13 mm away from it, more than the rounding of the table explains (at most 0.082 mm). A separate calculation gives 0.24137 as well."
 US/8432/US8432464B2/example-1,bf_1,source,Printed BF 1.72/1.73 is the table's fixed spacing in air; the paraxial focus of the printed rounded table differs by up to 0.08. A separate calculation gives 1.70427 as well.
 US/8432/US8432464B2/example-1,bf_2,source,Printed BF 1.72/1.73 is the table's fixed spacing in air; the paraxial focus of the printed rounded table differs by up to 0.08. A separate calculation gives 1.73187 as well.
 US/8432/US8432464B2/example-1,bf_3,source,Printed BF 1.72/1.73 is the table's fixed spacing in air; the paraxial focus of the printed rounded table differs by up to 0.08. A separate calculation gives 1.79581 as well.
@@ -4010,6 +4145,8 @@ US/8514/US8514497B2/example-6,ih_2,source,The printed height is that without dis
 US/8520/US8520321B2/example-3,f_element2,source,"Table 11 f2 matches an index of 1.62 for lens 2, while the prescription prints 1.614, which gives -3.000. A separate calculation gives -2.99987 as well."
 US/8520/US8520321B2/example-4,f_element2,source,"Table 11 f2 matches an index of 1.62 for lens 2, while the prescription prints 1.614, which gives -3.282. A separate calculation gives -3.28179 as well."
 US/8520/US8520321B2/example-5,f_element2,source,"Table 11 f2 matches an index of 1.62 for lens 2, while the prescription prints 1.614, which gives -4.011. A separate calculation gives -4.01126 as well."
+US/8526/US8526116B2/example-1,bf_1,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.11 mm. A separate calculation gives 0.33311 as well."
+US/8526/US8526116B2/example-1,bf_2,source,"The numbers of the table are rounded, and that alone can move this value by up to 0.26 mm. A separate calculation gives 0.31886 as well."
 US/8526/US8526117B2/example-1,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.313 as well.
 US/8526/US8526117B2/example-10,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.296 as well.
 US/8526/US8526117B2/example-3,ih_1,source,The printed height is that without distortion. A separate ray trace gives 3.312 as well.
@@ -4352,6 +4489,7 @@ US/8867/US8867143B2/example-4,ih_3,source,The printed height is that without dis
 US/8867/US8867143B2/example-5,ih_1,source,The printed height is that without distortion. A separate ray trace gives 20.56 as well.
 US/8867/US8867143B2/example-5,ih_2,source,The printed height is that without distortion. A separate ray trace gives 22.1 as well.
 US/8867/US8867143B2/example-5,ih_3,source,The printed height is that without distortion. A separate ray trace gives 22.39 as well.
+US/8867/US8867144B2/embodiment-1,bf_2,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.25 mm away from it, more than the rounding of the table explains (at most 0.021 mm). A separate calculation gives 56.753 as well."
 US/8873/US8873158B2/embodiment-1,bf_3,source,BF is d14 + 0.8/1.51633 + d16 as printed; the paraxial focus of the rounded data differs slightly. A separate calculation gives 3.90794 as well.
 US/8873/US8873158B2/embodiment-2,bf_2,source,BF is d14 + 0.8/1.51633 + d16 as printed; the paraxial focus of the rounded data differs slightly. A separate calculation gives 3.99289 as well.
 US/8873/US8873158B2/embodiment-2,bf_3,source,BF is d14 + 0.8/1.51633 + d16 as printed; the paraxial focus of the rounded data differs slightly. A separate calculation gives 3.80274 as well.
@@ -5257,6 +5395,7 @@ US/9746/US9746645B1/embodiment-4,f_element2,source,"Element of n=1.642 gives a f
 US/9746/US9746645B1/embodiment-6,f_element2,source,"Element of n=1.642 gives a focal length about 0.9% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives -28.6157 as well."
 US/9746/US9746645B1/embodiment-7,f_element3,source,"Element of n=1.642 gives a focal length about 0.9% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives -11.202 as well."
 US/9746/US9746645B1/embodiment-8,f_element3,source,"Element of n=1.642 gives a focal length about 0.9% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives -10.2445 as well."
+US/9746/US9746658B2/example-1,f,source,"The printed focal length does not follow from the printed table. The difference is larger than the rounding of the table explains (at most 0.0019 mm), so a number may be misprinted. A separate calculation gives 9.1145 as well."
 US/9753/US9753259B2/embodiment-2,f_element3,source,"Element of n=1.65 or 2.00 gives a focal length about 0.6-2% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives 16.4947 as well."
 US/9753/US9753259B2/embodiment-2,f_element5,source,"Element of n=1.65 or 2.00 gives a focal length about 0.6-2% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives -22.6778 as well."
 US/9753/US9753259B2/embodiment-3,f_element3,source,"Element of n=1.65 or 2.00 gives a focal length about 0.6-2% longer than printed, consistently; the printed value fits an index at 555 nm, not the listed one. A separate calculation gives -61.3991 as well."

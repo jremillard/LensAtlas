@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,18.4671,0.0739,printed,18.4669,-0.000242,pass
+bf_1,paraxial focus from the last surface of the table,position 1,mm,18.3076,0.0732,printed,18.3072,-0.000443,pass
+f_2,focal length,position 2,mm,69.9995,0.28,printed,69.998,-0.00148,pass
+bf_2,paraxial focus from the last surface of the table,position 2,mm,40.0562,0.16,printed,40.0549,-0.00133,pass
+f_3,focal length,position 3,mm,193.7966,0.775,printed,193.79,-0.00686,pass
+bf_3,paraxial focus from the last surface of the table,position 3,mm,53.5093,0.214,printed,53.5059,-0.00339,pass

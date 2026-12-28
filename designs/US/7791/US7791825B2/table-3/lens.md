@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100.00023 | mm | 0.4 | printed | the lens table of Table 3 |
-| bf | paraxial focus from the last surface of the table |  | 126.90085 | mm | 0.508 | printed | the lens table of Table 3 |
+| bf | paraxial image from the last surface of the table | object 277.72586 in front of surface 1 | 126.90085 | mm | 0.508 | printed | the lens table of Table 3 |
 
 ## Printed but not compared
 
@@ -73,5 +73,3 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The
   printed focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `bf` (calculated 76.9244). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.

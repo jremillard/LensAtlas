@@ -1,0 +1,70 @@
+"""US8238044B2/example-2: camera lens, 15 elements, 169.987 mm, f/2.5. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 17
+EPD = 169.987 / 2.5
+
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (211.2162, 10.5, (1.6779, 55.4)),  # 1
+    (-384.5087, 0.9043, None),
+    (74.2569, 14.0, (1.49782, 82.52)),
+    (1721.783, 1.8085, None),
+    (-789.7207, 3.1649, (1.7495, 35.04)),  # 5
+    (257.0044, 11.818, None),
+    (201.545, 5.0, (1.456, 91.2)),
+    (-760.5152, 0.1, None),
+    (60.3722, 3.1649, (1.70154, 41.17)),
+    (31.6491, 10.0, (1.49782, 82.52)),  # 10
+    (89.1239, 4.00001, None),
+    (-649.9643, 2.5319, (1.603001, 65.44)),
+    (53.1965, 5.0, None),
+    (-125.0621, 2.4415, (1.588245, 62.06)),
+    (33.658, 4.0, (1.805181, 25.43)),  # 15
+    (55.7399, 46.5661, None),
+    (0.0, 8.19997, None),  # 17: stop
+    (69.9907, 7.5, (1.618, 63.37)),
+    (-104.2598, 0.4521, None),
+    (211.9953, 6.5106, (1.456, 91.2)),  # 20
+    (-60.8154, 1.6277, (1.84666, 23.78)),
+    (-195.3139, 34.7003, None),
+    (-66.8968, 1.8085, (1.7495, 35.04)),
+    (55, 2.8101, None),
+    (262.6091, 3.8, (1.755199, 27.51)),  # 25
+    (-543.4102, 0.0904, None),
+    (66.7147, 5.5, (1.805181, 25.43)),
+    (-135.4887, 43.9357, None),
+]
+
+
+def build():
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
+
+
+lens = build()
+out = {"f": first_order(lens).efl}
+out["bf"] = first_order(lens).bfl
+print(json.dumps(out))

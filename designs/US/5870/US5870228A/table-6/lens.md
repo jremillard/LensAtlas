@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 16.6986 | mm | 0.0668 | printed | the lens table of Table 6 |
-| bf | paraxial focus from the last surface of the table |  | 1.02121 | mm | 0.00835 | printed | the lens table of Table 6 |
+| bf | paraxial image from the last surface of the table | object 1616.6 in front of surface 1 | 1.02121 | mm | 0.00835 | printed | the lens table of Table 6 |
 
 ## Printed but not compared
 
@@ -85,5 +85,5 @@ Materials are index / Abbe number.
   FD8, surface 7 FC5, surface 8 SF6, surface 10 FC5, surface 12 BK7, surface 13 ZK7. The indices and
   Abbe numbers of named glasses are those of the maker's catalog at the d line, from the glass files
   of ZemaxGlass, not from the patent.
-- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.949717). A number
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 1.11676). A number
   in the table or the printed value may be misprinted, or it is rounded differently.

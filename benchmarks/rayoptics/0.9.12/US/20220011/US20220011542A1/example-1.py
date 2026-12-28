@@ -1,0 +1,85 @@
+"""US20220011542A1/example-1: camera lens, 15 elements, 17.9 mm, f/1.44. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import RadialPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 12
+EPD = 17.9 / 1.44
+
+ASPHERES = {  # surface: conic constant, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, A13, A14, A15, A16
+    1: (2.851074, 0.0, 8.2101298e-05, -9.5739997e-06, 5.9588626e-07, -3.0455959e-08, -1.9480492e-09, 4.086445e-10, -1.4919699e-11, -1.825772e-13, -2.7147724e-14, 3.4618551e-15, -2.7227826e-18, -6.6705344e-18, 1.4994304e-19),
+    2: (-5.329675, 0.0, 0.00031069943, -1.0193003e-05, -9.9029127e-07, 7.4165898e-09, 5.8171636e-09, 1.7037688e-10, -1.6321215e-11, -1.4903567e-12, -2.874621e-13, 5.1753338e-14, -2.5285882e-15, 4.0808858e-17, -8.7993111e-21),
+    7: (-4.00259, 0.0, -5.978984e-05, 4.0272162e-07, -1.2393722e-06, 3.9428093e-07, -3.5102283e-08, -2.4364513e-09, 3.7344047e-10, 3.9820245e-11, -6.3260902e-12, -2.00734e-13, 7.3073525e-14, -4.4848603e-15, 9.4036412e-17),
+    21: (-6.000003, 0.0, -1.5689881e-05, -6.5802732e-06, -6.92551e-07, 1.4479909e-08, 1.4122715e-08, -3.4964926e-10, -7.5590845e-11, 6.1173246e-12, -9.6603698e-13, 7.7251258e-14, 1.1107596e-15, -3.0214962e-16, 7.8465436e-18),
+    22: (-2.421111, 0.0, 3.006597e-05, -1.9431301e-05, 3.3138973e-06, -4.3716353e-07, 2.8105186e-08, 1.7441042e-09, -1.5417488e-10, -2.3068826e-11, 1.2815061e-12, 2.3110962e-13, -2.7371328e-14, 1.2010839e-15, -2.1499728e-17),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (42.5066, 2.26, (1.58313, 59.46)),  # 1
+    (14.3565, 11.0287, None),
+    (-100.1648, 1.02, (1.58313, 59.46)),
+    (18.6299, 7.05, (1.8919, 37.13)),
+    (-75.498, 0.97, (1.48749, 70.42)),  # 5
+    (42.5062, 4.8671, None),
+    (-20.6733, 3.28, (1.58313, 59.46)),
+    (-13.9817, 1.66, (2.00069, 25.43)),
+    (-31.4975, 0.3, None),
+    (89.0372, 4.11, (1.95375, 32.32)),  # 10
+    (-38.477, 3.139, None),
+    (0.0, 6.58, None),  # 12: stop
+    (28.6629, 8.18, (1.59282, 68.62)),
+    (-19.7999, 0.91, (1.85451, 25.15)),
+    (0.0, 0.4007, None),  # 15
+    (0.0, 5.85, (1.7725, 49.61)),
+    (-15.454, 1.09, (1.85451, 25.15)),
+    (-209.9846, 0.1389, None),
+    (45.3596, 4.16, (2.00272, 19.32)),
+    (-45.3596, 0.4, None),  # 20
+    (16.1711, 1.3856, (1.8061, 40.73)),
+    (11.0173, 6.72, None),
+    (363.2443, 2.28, (1.603, 65.46)),
+    (-62.1067, 0.92, (1.84667, 23.79)),
+    (0.0, 8.4141, None),  # 25
+    (0.0, 2.85, (1.5168, 64.2)),
+    (0.0, 1.1, None),
+]
+
+
+def build():
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, 0.0, *terms],  # starts with r^1
+            )
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
+
+
+lens = build()
+out = {"f": first_order(lens).efl}
+out["bf"] = first_order(lens).bfl
+print(json.dumps(out))

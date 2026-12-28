@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 16.9 | mm | 0.0676 | printed | the lens table of Table 1 |
-| bf | paraxial focus from the last surface of the table |  | 3.35 | mm | 0.0134 | printed | the lens table of Table 1 |
+| bf | paraxial image from the last surface of the table | object 1800 in front of surface 1 | 3.35 | mm | 0.0134 | printed | the lens table of Table 1 |
 
 ## Printed but not compared
 
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 16: 6.876 here, 6.879 there.
-- **Doubtful values:** the table gives other values than these: `bf` (calculated 3.21068). A number
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 3.36623). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
 - The patent also prints the spaces of the other zoom positions: d4 = 19.453, 18.723, 18.707; d6 =
   10.479, 6.212, 1.5; d9 = 13.425, 13.906, 14.171; d13 = 1, 5.516, 9.979; d17 = 0, 0.00000206533,

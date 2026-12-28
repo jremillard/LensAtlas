@@ -107,25 +107,24 @@ Ten lenses to look at first, each of a different kind:
 
 ## Results
 
-Every lens has a model in each package, except the ones found with the help of
-[lens-designs.com](https://www.lens-designs.com/), which have none yet. The model calculates the numbers that the source
-prints, and they are compared.
+Every lens has a model in each package. The model calculates the numbers that the source prints, and they are
+compared.
 
 <!-- results -->
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14264 | 72931 | 66831 | 6100 | 0 | 813 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14264 | 72931 | 67218 | 5675 | 38 | 403 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14990 | 74342 | 68103 | 6239 | 0 | 813 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14990 | 74342 | 68490 | 5814 | 38 | 403 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
-| spheres only | 7398 of 7928 | 7396 of 7928 |
-| aspheres | 59356 of 64917 | 59777 of 64917 |
-| several zoom or focus positions | 26743 of 29704 | 26757 of 29704 |
-| a field of 90 degrees or more | 14669 of 16002 | 14700 of 16002 |
+| spheres only | 8173 of 8774 | 8171 of 8774 |
+| aspheres | 59853 of 65482 | 60274 of 65482 |
+| several zoom or focus positions | 27200 of 30196 | 27214 of 30196 |
+| a field of 90 degrees or more | 14770 of 16112 | 14801 of 16112 |
 | cylinders or toroids | 13 of 15 | 13 of 15 |
 | diffractive surfaces or gratings | 93 of 95 | 49 of 91 |
 | gradient index | 6 of 8 | not supported |
