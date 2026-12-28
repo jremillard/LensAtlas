@@ -122,8 +122,9 @@ keep all printed digits.
 
 - **Anamorphic aspheres**: the radius cell says both radii like for a toroid. One row for each surface with `Kx`, `Ky`,
   `AR`, `BR`, `CR`, `DR` for the size of the terms and `AP`, `BP`, `CP`, `DP` for how much they differ in x and y.
-- **Biconics**: the radius cell says both radii like for a toroid. XY terms are in the table of the XY terms. The
-  Conventions give the formula.
+- **Biconics**: the radius cell says both radii like for a toroid. XY terms are in the table of the XY terms. If the two
+  directions have conic constants of their own, the rows `Kx` and `Ky` take the place of `K`. The Conventions give the
+  formula.
 - **Toroids**: the radius cell says both radii, `y: -12.5, x: infinity`. Aspheric terms in y are in the table of the
   aspheres. The Conventions say about which axis the curve is turned.
 - **Off-axis conics**: the table of XY terms starts with the rows `a`, `b` and `t (deg)` instead of `K`.
