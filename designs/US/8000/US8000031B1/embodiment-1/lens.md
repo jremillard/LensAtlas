@@ -32,7 +32,7 @@ half field of 34 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ half field of 34 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.44302 | 0.855 | 1.487 / 70.2 | element 1, asphere |
+| 1 | 2.44302 | 0.855 | 1.487 / 70.2 | element 1, stop, asphere |
 | 2 | -13.1461 | 0.059 | air | asphere |
 | 3 | 3.6011 | 0.35 | 1.65 / 21.4 | element 2, asphere |
 | 4 | 2.24307 | 1.32 | air | asphere |
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   surface 9: 1.544 here, 1.53373 there.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 5.24405). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- The table has the stop 0.038 behind the vertex of surface 1 (printed as a space of -0.038 in front
+  of lens 1).

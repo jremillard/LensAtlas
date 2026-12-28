@@ -46,9 +46,7 @@ elements with spherical surfaces only. The focal length is 3.58 mm at f/2.4, wit
 | 5 | -3.071 | 1.82 | 1.83481 / 42.7 | element 3 |
 | 6 | -3.001 | 0.15 | air |  |
 | 7 | 4.81 | 1.92 | 1.83481 / 42.7 | element 4 |
-| 8 | 12.774 | 2.01 | air |  |
-| 9 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 10 | infinity | 0.1258 | air | to the image |
+| 8 | 12.774 | 2.4654 | air | to the image |
 
 Materials are index / Abbe number.
 

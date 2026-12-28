@@ -14547,6 +14547,7 @@ US/3938/US3938883A/example-1,ok,,
 US/3973/US3973832A/embodiment-2,ok,,
 US/3994/US3994576A/example-1-b,corrected,Abbe numbers,"The table prints no Abbe number for surface 9 (nor any element); the 24 looks like the paragraph number (24) before Example 2. Same lens as example-1, with a zero air space between surfaces 8 and 9."
 US/3994/US3994576A/example-1,corrected,Abbe numbers,The table prints no Abbe number for surface 8; the 24 looks like the paragraph number (24) before Example 2.
+US/3997/US3997247A/example-11,ok,,"Table, f/5.6, half field 31.5 and back focus 0.35027 match Example 11."
 US/4013/US4013349A/example-1,ok,,
 US/4029/US4029397A/embodiment-2,ok,,Description misprints d13 as 5.49 and r15 without minus; the claim table gives 15.49 and -75.30 as in our file.
 US/4045/US4045128A/table-1,ok,,
@@ -14592,6 +14593,7 @@ US/4380/US4380374A/example-1,corrected,spaces; distance to the image; focal leng
 US/4390/US4390250A/embodiment-1,ok,,
 US/4392/US4392724A/embodiment-1,ok,,d6 and d11 ranges are focusing (object distance infinity to 254.99); infinity values used.
 US/4396/US4396255A/embodiment-1,corrected,distance to the image,f_B = 0.918 is printed; ours says not printed and uses 0.9163.
+US/4396/US4396256A/embodiment-1,ok,,"Table, f/1.4, half field 14.25 and back focus 0.5015 match Embodiment 1 (claim 4 on the page, same as description)."
 US/4412/US4412725A/example-1,corrected,stop,Claim says rear stop: a diaphragm is behind the overall system (behind surface 16); distance not printed. Ours puts the stop at surface 1.
 US/4412/US4412726A/embodiment-1,corrected,distance to the image,"Table 1 (Embodiment 1) prints back focal distance 2.324; ours uses 2.294, which is Embodiment 2's. Paraxial from the printed numbers is 2.307 with f = 0.995."
 US/4426/US4426137A/example-1,ok,,
@@ -14735,6 +14737,7 @@ US/5900/US5900987A/table-4,corrected,F-number; half field; distance to the image
 US/5909/US5909319A/embodiment-3,corrected,Abbe numbers,Abbe numbers missing or replaced by surface numbers.
 US/5917/US5917663A/embodiment-2,ok,,
 US/5920/US5920436A/example-1,ok,,
+US/5982/US5982559A/example-1,ok,,"All 25 rows match; no F-number or field printed. Stop note (2.919 behind surface 10, although that air space is 0.1) comes from the Zemax file only."
 US/5986/US5986816A/embodiment-1,corrected,F-number; focal length,"Stop surface missing at start: patent surface 1 is flat, thickness 10.5, AST (stop), before r=-45.04546; EDP 6 mm. Printed f = 21.81, not 21.66 (our table traces to 21.65). Half field 28 = 56/2 is fine."
 US/6008/US6008949A/example-1,corrected,Abbe numbers,Printed as '53 8'.
 US/6011/US6011655A/embodiment-1,corrected,conic constant; aspheric terms,"Asphere is on surface 2 (marked *, 'Second surface'), not 3; K = 0.10000 x 10 = 1.0, not 0.1. Recompute last thickness."
@@ -14770,6 +14773,7 @@ US/6384/US6384975B1/example-1,ok,,
 US/6384/US6384987B1/embodiment-5,corrected,half field,Printed w = 32.2 deg.
 US/6476/US6476982B1/embodiment-1,corrected,distance to the image,"Table starts with S1 (aperture stop, d 0.20) and S2 (d 0.46), both missing: stop is 0.66 ahead of our surface 1. b_f = 2.02 (reduced) is printed, giving about 1.000 behind the plate, not 1.014."
 US/6476/US6476983B2/example-1,ok,,
+US/6519/US6519092B2/embodiment-1,ok,,"All rows match; surface 22 printed +4.801, our -4.801 fits the described concave surface and is noted in the file."
 US/6529/US6529335B2/example-1,corrected,conic constant,"Printed formula uses 1-k c^2 y^2, so k=0.00 means usual K=-1 (small effect at this radius)."
 US/6560/US6560042B2/embodiment-2,corrected,stop,"Diaphragm is our surface 12, not 13."
 US/6560/US6560042B2/embodiment-3,ok,,
@@ -14786,6 +14790,8 @@ US/6930/US6930839B2/example-2,ok,,
 US/6940/US6940655B2/example-1,corrected,F-number; Abbe numbers; spaces; distance to the image,FNO 4.1 printed; Abbe numbers missing or replaced by next surface number; wide-end BF at infinity is 37.99664 (38.02654 is the close-focus position 7).
 US/6962/US6962447B2/embodiment-1,ok,,"Positions are diopter adjustment (+1, 0, -3). Patent's first surface (flat, d1 = 2.50) is left out; 23.00 after the last surface runs to the pupil."
 US/7023/US7023628B1/embodiment-1,corrected,spaces; distance to the image,Surface 2 thickness printed 1.98 (ours 2); last space to image is printed 0.55.
+US/7046/US7046451B2/example-1,ok,,All rows match. d_H 0.89 is the 23 C correction-ring value; patent also gives 1.00 (30 C) and 1.13 (37 C).
+US/7046/US7046451B2/example-2,ok,,All rows match. d_H 1.14 is the 23 C correction-ring value; patent also gives 1.00 (30 C) and 0.83 (37 C).
 US/7054/US7054076B2/table-3,ok,,
 US/7057/US7057831B2/embodiment-1,corrected,aspheric terms; conic constant,"Term E (A10) is missing (printed '1.220879E- -19', read as E-19). k is printed -2.717293, file has it rounded to -2.72."
 US/7068/US7068429B1/embodiment-1,corrected,conic constant; radius,"Surface 16: printed 1.0034934 is 1+K like the others, but was not reduced by 1. Surface 21 is printed -1077530.8, file has infinity."
@@ -14831,11 +14837,13 @@ US/7542/US7542219B2/embodiment-1,ok,,
 US/7554/US7554753B2/embodiment-1,ok,,
 US/7583/US7583441B2/example-1,corrected,half field,"Full patent (not in excerpt) gives angle of view 24 deg, F about 2.8, for examples 1 and 2."
 US/7583/US7583450B2/example-4,corrected,spaces; distance to the image,Last space d28 = 1.0586 is printed.
+US/7586/US7586693B2/embodiment-1,ok,,"Table, FNO 2.86, half field 3.15 and stop match; D21 is printed 5.0250, as in our file."
 US/7589/US7589907B2/example-1,corrected,spaces,BF 0.498 is printed (matches lens length 15.9); ours uses paraxial focus values.
 US/7605/US7605985B2/example-1,corrected,F-number,"Fno 2.80 printed, constant. Stop is printed as its own surface between our 20 and 21 with variable spaces: before stop (D20) 0.1450/1.1497/1.8602, after stop (D21) 0.9170/0.6119/0.2877. Ours puts it a fixed 1.15 behind surface 20 (right only for middle) and says only the whole space is printed."
 US/7609/US7609460B2/embodiment-1,corrected,F-number; half field,Table 3 prints Fno and 2w.
 US/7626/US7626765B2/embodiment-1,corrected,spaces; distance to the image,"d25 = 0.990 is printed. Zoom presented as one position: f 9.18 / 15.55, Fno 4.13 / 4.70, half field 20.82 / 12.65, d6 3.506 / 6.172, d11 3.167 / 0.500, d17 2.919 / 4.817, d19 2.818 / 0.920 are missing. Text prints two values for surface 5 A6 (1.565750e-5 ours, repeated block 1.720570e-5). Sign flip of r16 is noted in our file."
 US/7633/US7633690B2/embodiment-1,corrected,spaces; distance to the image,Last space to image is printed 0.310.
+US/7636/US7636205B2/example-1,ok,,"Table, stop (0.36+0.22), f/2.4 and 2w 99.7 (half 49.85) match; no back focus printed."
 US/7639/US7639430B2/embodiment-1,corrected,F-number,"7.463068 is the 12th-order coefficient of surface 1, not an F-number; printed FNo 1:2.9."
 US/7643/US7643225B1/embodiment-1,corrected,stop,"Patent gives the stop: 'Aperture, thickness -0.079' before lens 1, i.e. the stop plane lies 0.079 behind the vertex of our surface 1 (toward the image). Our file says stop not given."
 US/7656/US7656591B2/example-1,ok,,
@@ -14864,6 +14872,7 @@ US/7961/US7961406B2/embodiment-1,ok,,
 US/7969/US7969658B2/example-1,corrected,focal length,"Focal length 24.951549 is Example 2's 'angle of field' value. Example 1 prints focal lengths 24.521073 / 24.174984 / 24.915539; with our D1 11.36153, D2 0.7139 the paraxial value is 24.915539. Patent also has a virtual stop (eyepoint) 10.63 behind the last plate surface, absent from our table."
 US/7990/US7990621B2/example-1,corrected,F-number; half field,text: projection lenses of examples 1 to 3 have F number 2.20 and 2w=69.6 deg; spaces are the 242.7x position
 US/7995/US7995283B2/embodiment-3,corrected,half field,Half field angle is printed.
+US/8000/US8000031B1/embodiment-1,corrected,stop,"Stop is printed (our file says 'not given'): Ape. Stop row with thickness -0.038 before lens 1, i.e. the stop plane is 0.038 behind the vertex of our surface 1. Table, all aspheres, conics, f/2.8 and half field 34.0 match."
 US/8031/US8031409B2/table-1,corrected,notes,"Stop is printed: our surface 12 space splits as d12=17.38925 (to stop) + d13=16.18097 (stop to surface 13) at infinity. Ours puts stop 2.104 behind surface 12, which is the close-up (-1.0x) value, and says only the whole space is printed."
 US/8040/US8040614B2/embodiment-1,corrected,F-number,"Table 3 Fno is 1.850, 2.797, 3.499; ours has 2.797 at the tele position and none in the middle."
 US/8049/US8049968B2/embodiment-5,corrected,F-number,Middle F-number is printed.
@@ -14922,3 +14931,4 @@ US/8988/US8988786B2/embodiment-1,ok,,
 US/9001/US9001440B2/embodiment-1,ok,,
 US/9229/US9229215B2/table-1,ok,,
 US/9405/US9405094B2/example-1,corrected,spaces,"Surface 36 is missing: a plane flare-cut diaphragm in air after surface 35, with thickness BF = 42.00 to the image. Ours merges it into surface 35 (73.7956; printed 31.791 + 42.00)."
+US/9488/US9488818B2/table-1,ok,,All rows match (e-line); no F-number or field printed.
