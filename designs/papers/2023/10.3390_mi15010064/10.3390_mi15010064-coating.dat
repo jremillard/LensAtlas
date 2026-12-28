@@ -1,0 +1,10 @@
+! Coatings of 10.3390_mi15010064, as the source specifies them. The outermost layer comes first.
+! Thickness: 1 at the end = micrometers, 0 = waves of the primary wavelength in the layer.
+! The source prints each index at one wavelength only, so the index is the same for every wavelength.
+
+MATE MGF2_138
+0.58756 1.38 0
+
+COAT MGF2_QW
+MGF2_138 0.25 0
+

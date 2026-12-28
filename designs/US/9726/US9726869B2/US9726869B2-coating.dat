@@ -1,0 +1,29 @@
+! Coatings of US9726869B2, as the source specifies them. The outermost layer comes first.
+! Thickness: 1 at the end = micrometers, 0 = waves of the primary wavelength in the layer.
+! The source prints each index at one wavelength only, so the index is the same for every wavelength.
+
+MATE AL2O3_165
+0.55 1.65 0
+
+MATE MGF2SIO2_126
+0.55 1.26 0
+
+MATE ZRO2TIO2_212
+0.55 2.12 0
+
+COAT AR_152
+MGF2SIO2_126 0.117421 1
+ZRO2TIO2_212 0.0111557 1
+AL2O3_165 0.0723333 1
+ZRO2TIO2_212 0.0171226 1
+AL2O3_165 0.0966667 1
+
+COAT AR_185
+MGF2SIO2_126 0.117421 1
+ZRO2TIO2_212 0.0153066 1
+AL2O3_165 0.054 1
+ZRO2TIO2_212 0.0409906 1
+AL2O3_165 0.0266667 1
+ZRO2TIO2_212 0.0272406 1
+AL2O3_165 0.01 1
+
