@@ -14324,6 +14324,17 @@ US/20210026/US20210026133A1/example-4,ok,,
 US/20210286/US20210286156A1/example-6,corrected,spaces,"Last space after the plate is printed as 1.123 and is not variable; Table 17 has no DD[32], so 0.99/0.96/1.75 are not printed (expected bf values too)."
 US/20210294/US20210294073A1/example-1,ok,,
 US/20220011/US20220011542A1/example-1,ok,,
+US/2124/US2124356A/example-1,ok,,index of surface 1 is printed 1.6369
+US/2645/US2645973A/embodiment-1,corrected,half field,text gives an including field of 30 degrees
+US/2645/US2645974A/example-1,corrected,half field,text gives including field 75 degrees
+US/2645/US2645975A/example-1,corrected,half field,text gives including angle 64 degrees; d1 is printed 0.0735
+US/2720/US2720140A/example-3,corrected,half field,text gives image angle +-14 degrees for Example III; radius 6 is printed 3.50314
+US/2721/US2721499A/example-2,corrected,half field,page 2: all three examples have image angle about 90 degrees
+US/2721/US2721499A/example-3,ok,,
+US/2724/US2724994A/example-2,ok,,
+US/2779/US2779239A/example-1,corrected,half field,text gives including angle 72 degrees
+US/3552/US3552833A/example-1,corrected,half field; spaces,"field +-18 deg. d3: description table prints 0.0339, claim table prints 0.0331; only 0.0331 gives the printed sum of d+a = 0.5871"
+US/3560/US3560079A/example-1,corrected,half field,text gives angular field +-23 degrees for Example 1
 US/3622/US3622227A/example-1,corrected,half field; Abbe numbers,"2 omega is printed as 84 degrees. The patent prints no Abbe number for surface 10; our 11 is not from the patent (the Zemax file has 26.1, as for the other 1.7847 glass)."
 US/3738/US3738736A/example-3,ok,,
 US/3740/US3740120A/table-3,corrected,notes,"Numbers match, but the table heads index and Abbe number as n_e and nu_e (e line, 546.1 nm); our file says they are at the d line."
