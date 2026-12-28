@@ -16,7 +16,7 @@ STOP = 7
 EPD = 1 / 3.02
 HALF_FIELD = 80.502
 
-ROWS = [  # radius, thickness, (index, Abbe number) at the e line
+ROWS = [  # radius, thickness, (index at the e line, Abbe number)
     (INF, 0.5721, (1.88815, 40.76)),  # 1
     (1.556, 2.2046, None),
     (-4.0014, 1.5332, (1.97189, 17.47)),

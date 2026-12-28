@@ -28,7 +28,7 @@ ASPHERES = {  # surface: K, A4, A6, A8
 
 
 def rows(d4, d10):
-    """Surfaces 1 to 12: radius, thickness, (index, Abbe number) at the e line."""
+    """Surfaces 1 to 12: radius, thickness, (index at the e line, Abbe number)."""
     return [
         (INF, 1.26, (1.51055, 56.3)),  # 1
         (4.514, 4.33, None),

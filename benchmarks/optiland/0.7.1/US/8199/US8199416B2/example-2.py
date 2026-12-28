@@ -14,7 +14,7 @@ WAVELENGTH = 0.546074  # um
 STOP = 3
 EPD = 2.37 / 2.71
 
-ROWS = [  # radius, thickness, (index, Abbe number) at the e line
+ROWS = [  # radius, thickness, (index at the e line, Abbe number)
     (-3.237, 2.738, (1.8881, 40.8)),  # 1
     (-3.846, 1.785, None),
     (INF, 0.152, None),  # 3: stop

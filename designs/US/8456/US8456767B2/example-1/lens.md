@@ -25,7 +25,7 @@ table gives 2 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 

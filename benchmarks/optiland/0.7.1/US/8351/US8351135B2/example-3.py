@@ -15,7 +15,7 @@ OBJECT_DISTANCE = 170.1
 STOP = 3
 EPD = 2.551 / 2.72
 
-ROWS = [  # radius, thickness, (index, Abbe number) at the e line
+ROWS = [  # radius, thickness, (index at the e line, Abbe number)
     (-3.076, 1.297, (1.8081, 46.6)),  # 1
     (-3.108, 1.279, None),
     (INF, 0.6, None),  # 3: stop

@@ -20,7 +20,7 @@ POSITIONS = {  # focal length, F-number, half field, object distance, d2, d4
 
 
 def rows(d2, d4):
-    """Surfaces 1 to 14: radius, thickness, (index, Abbe number) at the e line."""
+    """Surfaces 1 to 14: radius, thickness, (index at the e line, Abbe number)."""
     return [
         (INF, 0.16, (1.88815, 40.78)),  # 1
         (0.6283, d2, None),

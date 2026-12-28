@@ -25,7 +25,7 @@ f/2.99 to 3.07, with a half field of 68.4 to 64 degrees. The table gives 2 posit
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 

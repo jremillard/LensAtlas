@@ -14,7 +14,7 @@ WAVELENGTH = 0.546074  # um
 STOP = 7
 EPD = 100 / 4  # the F-number is not given, and no result depends on it
 
-ROWS = [  # radius, thickness, (index, Abbe number) at the e line
+ROWS = [  # radius, thickness, (index at the e line, Abbe number)
     (33.25, 5.67, (1.7608, 47.8)),  # 1
     (128.53, 0.73, None),
     (42.84, 6.04, (1.4985, 81.5)),
