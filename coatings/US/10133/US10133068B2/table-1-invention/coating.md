@@ -1,0 +1,98 @@
+# Dielectric mirror for visible light (cold mirror), 28 layers
+
+- coating: US10133068B2/table-1-invention
+- source: US10133068B2
+- example: Table 1, present invention
+- type: mirror, dielectric
+- layers: 28
+- in_front: 1
+- behind: N-BK7
+- range_nm: 400 to 1000
+- angles_deg: 0 to 60
+- step_nm: 5
+- confidence: medium
+- reading: AI
+
+## Description
+
+Reflects visible light and lets the infrared through. Made for head-up displays, where the light from the
+screen is polarized, so the patent controls the phase between the two polarizations and prints it as a
+curve.
+
+## Layers
+
+From the air to the glass.
+
+| layer | material | index | thickness_nm | printed |
+|---|---|---|---|---|
+| 1 | SiO2 |  | 270.74 | layer 28: 270.74 nm |
+| 2 | TiO2 |  | 21.32 | layer 27: 21.32 nm |
+| 3 | SiO2 |  | 213.34 | layer 26: 213.34 nm |
+| 4 | TiO2 |  | 24.91 | layer 25: 24.91 nm |
+| 5 | SiO2 |  | 116.53 | layer 24: 116.53 nm |
+| 6 | TiO2 |  | 24.03 | layer 23: 24.03 nm |
+| 7 | SiO2 |  | 24.03 | layer 22: 24.03 nm |
+| 8 | TiO2 |  | 55.99 | layer 21: 55.99 nm |
+| 9 | SiO2 |  | 56.35 | layer 20: 56.35 nm |
+| 10 | TiO2 |  | 104.79 | layer 19: 104.79 nm |
+| 11 | SiO2 |  | 84.79 | layer 18: 84.79 nm |
+| 12 | TiO2 |  | 50.39 | layer 17: 50.39 nm |
+| 13 | SiO2 |  | 165.96 | layer 16: 165.96 nm |
+| 14 | TiO2 |  | 43.74 | layer 15: 43.74 nm |
+| 15 | SiO2 |  | 111.72 | layer 14: 111.72 nm |
+| 16 | TiO2 |  | 65.28 | layer 13: 65.28 nm |
+| 17 | SiO2 |  | 98.26 | layer 12: 98.26 nm |
+| 18 | TiO2 |  | 50.13 | layer 11: 50.13 nm |
+| 19 | SiO2 |  | 98.25 | layer 10: 98.25 nm |
+| 20 | TiO2 |  | 40.92 | layer 9: 40.92 nm |
+| 21 | SiO2 |  | 85.91 | layer 8: 85.91 nm |
+| 22 | TiO2 |  | 51.05 | layer 7: 51.05 nm |
+| 23 | SiO2 |  | 87.39 | layer 6: 87.39 nm |
+| 24 | TiO2 |  | 51.27 | layer 5: 51.27 nm |
+| 25 | SiO2 |  | 81.11 | layer 4: 81.11 nm |
+| 26 | TiO2 |  | 33.33 | layer 3: 33.33 nm |
+| 27 | SiO2 |  | 73.14 | layer 2: 73.14 nm |
+| 28 | TiO2 |  | 19.2 | layer 1: 19.20 nm |
+
+## Materials
+
+The patent names titanium dioxide, silicon dioxide and glass but prints no index. The measured evaporated
+titanium dioxide film and fused silica are used as they are, and N-BK7 for the glass.
+
+## Expected results
+
+| id | quantity | over | nm | degrees | light | behind | match | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| R_average_visible | R | average | 420-680 | 30 | mean |  | equal | 91.8 | % | 1 | printed | description of Fig. 3 |
+| R_30deg_490nm | R | at | 490 | 30 | mean |  | equal | 95.9 | % | 2 | plot | Fig. 3 |
+| R_30deg_540nm | R | at | 540 | 30 | mean |  | equal | 94.8 | % | 2 | plot | Fig. 3 |
+| R_30deg_560nm | R | at | 560 | 30 | mean |  | equal | 94.4 | % | 2 | plot | Fig. 3 |
+| R_30deg_580nm | R | at | 580 | 30 | mean |  | equal | 95.5 | % | 2 | plot | Fig. 3 |
+| R_30deg_610nm | R | at | 610 | 30 | mean |  | equal | 95.3 | % | 2 | plot | Fig. 3 |
+| R_30deg_630nm | R | at | 630 | 30 | mean |  | equal | 95.5 | % | 2 | plot | Fig. 3 |
+| R_30deg_645nm | R | at | 645 | 30 | mean |  | equal | 94.9 | % | 2 | plot | Fig. 3 |
+| R_30deg_660nm | R | at | 660 | 30 | mean |  | equal | 92.5 | % | 2 | plot | Fig. 3 |
+| R_30deg_670nm | R | at | 670 | 30 | mean |  | equal | 88.6 | % | 2 | plot | Fig. 3 |
+| phase_30deg_480nm | phase | at | 480 | 30 | s-p |  | equal | 166 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_500nm | phase | at | 500 | 30 | s-p |  | equal | 173 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_510nm | phase | at | 510 | 30 | s-p |  | equal | 164.6 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_520nm | phase | at | 520 | 30 | s-p |  | equal | 165.7 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_550nm | phase | at | 550 | 30 | s-p |  | equal | 172.6 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_565nm | phase | at | 565 | 30 | s-p |  | equal | 165.3 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_590nm | phase | at | 590 | 30 | s-p |  | equal | 170 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_650nm | phase | at | 650 | 30 | s-p |  | equal | 188 | deg | 5 | plot | Fig. 4 |
+| phase_30deg_675nm | phase | at | 675 | 30 | s-p |  | equal | 200 | deg | 5 | plot | Fig. 4 |
+
+## Confidence
+
+Medium. Reflection and phase follow the printed curves, though the index had to be assumed. Titanium dioxide
+differs from maker to maker: other published films move the reflection between 83 and 97%.
+
+## Notes
+
+The printed average of 91.8% is doubtful. The curve in the patent's own Figure 3 lies near 95% almost
+everywhere, and so does the calculation.
+
+The infrared readings of Figure 3 are left out: they seem to include about 4% from the back of the glass.
+
+The "conventional product" in Table 1 does not give its printed curve and is not entered.

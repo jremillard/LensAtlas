@@ -141,6 +141,8 @@ indices. Others have too few digits or mistakes in their tables. The page of eac
 ## How it is organized
 
 - `designs/`: the lenses. [FORMAT.md](FORMAT.md) describes the files.
+- `coatings/`: what ten common coatings do to light, calculated from their layers.
+  [README](coatings/README.md) says what they are good for.
 - `catalog/`: the list of lenses, the list of all patents and papers that were examined, with the
   reason if one can't be used, the lenses that several sources share, and the result of the second
   check of every lens.
@@ -152,6 +154,7 @@ indices. Others have too few digits or mistakes in their tables. The page of eac
 ```
 python tools/check_format.py            # format of all files, writes catalog/designs.csv
 python tools/examined.py US9128273      # was this patent looked at before?
+python tools/coatings.py                # calculates the coatings, compares them with their sources
 python benchmarks/run.py optiland 0.7.1
 python tools/update_readme.py           # the numbers on this page
 ```
