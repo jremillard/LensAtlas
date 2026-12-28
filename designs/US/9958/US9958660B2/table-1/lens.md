@@ -1,0 +1,96 @@
+# Microscope relay lens, 14 elements
+
+- lens: US9958660B2/table-1
+- source: US9958660B2
+- example: Table 1
+- type: microscope relay lens
+- elements: 14
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: finite
+- magnification: 0.333333 to 1.5873
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A microscope relay lens by OLYMPUS CORPORATION from the patent "Imaging apparatus including variable
+power relay optical system". It has 14 elements with spherical surfaces only. The magnification from
+the object to the image goes from 0.63 to 3. It takes the image of another lens and forms it again,
+larger or smaller. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Light goes from the image to the object here. The patent lists the surfaces from the object, so
+  the order is turned round here and all radii have the other sign. The remarks have the surface
+  numbers of the patent.
+
+## System
+
+- Object distance: see the table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
+  drawings.
+- Field: not read here.
+- Image plane: the last thickness is calculated, the paraxial image at position 1.
+
+| position | magnification | object distance | d12 | d17 | d19 |
+|---|---|---|---|---|---|
+| 1 | 1.5873 | 75.381 | 3.415 | 10.173 | 36.44 |
+| 2 | 1 | 83.068 | 14.801 | 8.351 | 19.189 |
+| 3 | 0.333333 | 66.348 | 42.985 | 1.337 | 14.739 |
+
+The spaces d change between the positions. Their numbers are those of the patent.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 138.615 | 3 | 1.755 / 52.32 | element 1, patent surface 25 |
+| 2 | 36.813 | 9 | 1.497 / 81.54 | element 2, patent surface 24 |
+| 3 | -39.276 | 1 | air | patent surface 23 |
+| 4 | 42.085 | 7 | 1.497 / 81.54 | element 3, patent surface 22 |
+| 5 | -146.561 | 3 | 1.8081 / 22.76 | element 4, patent surface 21 |
+| 6 | 227.079 | d19 | air | patent surface 20 |
+| 7 | 20.465 | 3.5 | 1.59522 / 67.74 | element 5, patent surface 19 |
+| 8 | 59.914 | d17 | air | patent surface 18 |
+| 9 | 92.068 | 4 | 1.8 / 29.84 | element 6, patent surface 17 |
+| 10 | -16.442 | 1.5 | 1.43875 / 94.93 | element 7, patent surface 16 |
+| 11 | 19.569 | 2.027 | air | patent surface 15 |
+| 12 | -12.838 | 1 | 1.74951 / 35.33 | element 8, patent surface 14 |
+| 13 | 22.204 | d12 | air | patent surface 13 |
+| 14 | 56.514 | 2 | 1.8 / 29.84 | element 9, patent surface 12 |
+| 15 | 18.473 | 4.5 | 1.497 / 81.54 | element 10, patent surface 11 |
+| 16 | -34.5 | 0.4 | air | patent surface 10 |
+| 17 | 25.864 | 3.5 | 1.59522 / 67.74 | element 11, patent surface 9 |
+| 18 | -63.954 | 32.131 | air | patent surface 8 |
+| 19 | infinity | 25 | air | patent surface 7 |
+| 20 | -25.036 | 2.7 | 1.7725 / 49.6 | element 12, patent surface 6 |
+| 21 | -179.693 | 6 | 1.497 / 81.54 | element 13, patent surface 5 |
+| 22 | -29.929 | 1 | air | patent surface 4 |
+| 23 | -155.399 | 4 | 1.48749 / 70.23 | element 14, patent surface 3 |
+| 24 | -34.16 | -55.239 | air | patent surface 2 |
+| 25 | infinity | -0.0167 | air | patent surface 1, to the paraxial image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| m_1 | magnification, absolute value, object at the given distance | position 1 | 1.5873 |  | 0.0126 | printed | printed magnification 0.63 from the object to the image, here the other way round |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 1 |  | 0.005 | printed | printed magnification 1 from the object to the image, here the other way round |
+| m_3 | magnification, absolute value, object at the given distance | position 3 | 0.333333 |  | 0.00167 | printed | printed magnification 3 from the object to the image, here the other way round |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program. The lens was only taken if the printed magnification follows from
+  it, within 0.6 %.

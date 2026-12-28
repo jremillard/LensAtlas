@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,9,0.036,printed,9.00084,0.000835,pass
+fg1,"focal length of lens group 1 of the patent, surfaces 5 to 17",,mm,5.95,0.0476,printed,5.95373,0.00373,pass
+fg2,"focal length of lens group 2 of the patent, surfaces 1 to 4",,mm,114.85,0.919,printed,114.846,-0.00366,pass

@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,3,0.012,printed,2.99925,-0.000754,pass
+bf,paraxial focus from the last surface of the table,,mm,0.17,0.0051,printed,0.169931,-6.87e-05,pass
+fg1,"focal length of lens group 1 of the patent, surfaces 19 to 20",,mm,3.92,0.0314,printed,3.92456,0.00456,pass
+fg2,"focal length of lens group 2 of the patent, surfaces 17 to 18",,mm,15.7,0.126,printed,15.7038,0.00384,pass
+fg3,"focal length of lens group 3 of the patent, surfaces 7 to 16",,mm,15.15,0.121,printed,15.1477,-0.0023,pass
+fg4,"focal length of lens group 4 of the patent, surfaces 4 to 6",,mm,-27.7,0.222,printed,-27.6957,0.00427,pass
+fg5,"focal length of lens group 5 of the patent, surfaces 1 to 3",,mm,-63.69,0.51,printed,-63.6942,-0.00417,pass

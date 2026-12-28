@@ -324,3 +324,7 @@ papers/2023/10.3390_mi15010064/table-1,inc25,unknown,"The angles in Table 4 of t
 papers/2023/10.3390_mi15010064/table-1,inc32,unknown,"The angles in Table 4 of the paper do not follow from its Table 1. RayOptics gives the same values as Optiland, and the 21 other values of the paper match. See the notes in its `lens.md`."
 papers/2023/10.3390_mi15010064/table-1,inc5,unknown,"The angles in Table 4 of the paper do not follow from its Table 1. RayOptics gives the same values as Optiland, and the 21 other values of the paper match. See the notes in its `lens.md`."
 papers/2023/10.3390_mi15010064/table-1,nay32,unknown,"The angles in Table 4 of the paper do not follow from its Table 1. RayOptics gives the same values as Optiland, and the 21 other values of the paper match. See the notes in its `lens.md`."
+US/3893/US3893752A/lens-1,f,source,"The table itself gives this value, 0.48% from the printed one. The patent rounds the focal length."
+US/4279/US4279476A/embodiment-1,f,source,"The table itself gives this value, 0.56% from the printed one. The patent rounds the focal length."
+US/4279/US4279477A/embodiment-7,f,source,"The table itself gives this value, 0.55% from the printed one. The patent rounds the focal length."
+US/9341/US9341832B2/example-3,f,source,"The table itself gives this value, 0.41% from the printed one. The patent rounds the focal length."

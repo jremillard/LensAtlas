@@ -1,0 +1,69 @@
+# Microscope tube lens, 6 elements, 180 mm
+
+- lens: US9069182B2/embodiment-9
+- source: US9069182B2
+- example: Embodiment 9
+- type: microscope tube lens
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 180
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A microscope tube lens by OLYMPUS CORPORATION from the patent "Tube lens, imaging optical system and
+microscope". It has 6 elements with spherical surfaces only. The focal length is 180 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- The surfaces are in the order of the patent.
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
+- Field: not read here.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 162 | air |  |
+| 2 | 51.881 | 10.4 | 1.497 / 81.54 | element 1 |
+| 3 | -187.924 | 1 | air |  |
+| 4 | 41.824 | 9.3 | 1.497 / 81.54 | element 2 |
+| 5 | 291.175 | 10 | 1.788 / 47.37 | element 3 |
+| 6 | 33.509 | 16.745 | air |  |
+| 7 | -30.061 | 9.5 | 1.53172 / 48.84 | element 4 |
+| 8 | -64.037 | 47.629 | air |  |
+| 9 | 60.347 | 8 | 1.8061 / 40.92 | element 5 |
+| 10 | 144.524 | 4.082 | air |  |
+| 11 | -94.659 | 5.5 | 1.62004 / 36.26 | element 6 |
+| 12 | -226.77 | 42.844 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 180 | mm | 0.72 | printed | table or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 42.844 | mm | 0.171 | printed | printed distance to the image |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program. The lens was only taken if the printed focal length follows from
+  it, within 0.6 %.

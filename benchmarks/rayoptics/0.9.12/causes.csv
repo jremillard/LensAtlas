@@ -170,3 +170,46 @@ papers/2023/10.3390_mi15010064/table-1,inc25,unknown,The angles in Table 4 of th
 papers/2023/10.3390_mi15010064/table-1,inc32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,inc5,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
 papers/2023/10.3390_mi15010064/table-1,nay32,unknown,The angles in Table 4 of the paper do not follow from its Table 1. See the notes in its `lens.md`.
+US/3893/US3893752A/lens-1,f,source,"The table itself gives this value, 0.48% from the printed one. The patent rounds the focal length."
+US/4279/US4279476A/embodiment-1,f,source,"The table itself gives this value, 0.56% from the printed one. The patent rounds the focal length."
+US/4279/US4279477A/embodiment-7,f,source,"The table itself gives this value, 0.55% from the printed one. The patent rounds the focal length."
+US/7848/US7848027B2/example-1,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/7848/US7848027B2/example-2,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/7848/US7848027B2/example-3,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/7848/US7848027B2/example-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9030/US9030750B2/table-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9030/US9030750B2/example-6,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9030/US9030750B2/example-6,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9030/US9030750B2/example-7,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9030/US9030750B2/example-7,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-2,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-2,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-6,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-6,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-6,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-7,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-7,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-8,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-8,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-9,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-9,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-9,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-10,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-10,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-11,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-11,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-11,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-12,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-12,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9134/US9134520B2/example-12,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9341/US9341832B2/table-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9341/US9341832B2/table-3,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9341/US9341832B2/example-3,f,source,"The table itself gives this value, 0.41% from the printed one. The patent rounds the focal length. RayOptics also leaves out the r^2 term of the asphere."
+US/9341/US9341832B2/example-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9341/US9341832B2/example-3,fg2,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-3,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-4,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-5,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-5,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-6,f,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.
+US/9366/US9366850B2/example-6,bf,package,RayOptics leaves the r^2 term of the asphere out of its paraxial values. With it the table gives the printed value.

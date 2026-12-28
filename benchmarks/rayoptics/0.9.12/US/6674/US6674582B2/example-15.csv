@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,"magnification, absolute value, object at the given distance",position 1,,0.1,0.0005,printed,0.0999695,-3.05e-05,pass
+m_2,"magnification, absolute value, object at the given distance",position 2,,0.05,0.00025,printed,0.0499855,-1.45e-05,pass
+m_3,"magnification, absolute value, object at the given distance",position 3,,0.025,0.000125,printed,0.0249957,-4.29e-06,pass

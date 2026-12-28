@@ -1,0 +1,30 @@
+# Microscope objective
+
+Text of US3879111A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Abstract
+
+A microscope objective comprising eight lenses arranged in five components successively, the first component being a negative meniscus lens with a forwardly concave front face, the second component being a positive meniscus lens with a forwardly concave front face, the third component being a biconvex doublet, the fourth component being a positive meniscus doublet with a forwardly concave front face, and the fifth component being a negative meniscus doublet with a forwardly convex front face.
+
+## Background and drawings
+
+(1) This invention relates to microscope objectives and more particularly to a dry achromatic objective for metallurgical microscopes and having flatness of the field of view in images. Achromatic objectives heretofore proposed have had field apertures FA on the order of at most 20.
+(2) An object of the invention is to provide a dry achromatic objective for metallurgical microscopes and designed to operate with a large field aperture, upwards of 30, with flatness of the field of view in such wide images and with substantial suppression of various aberrations.
+
+## Description
+
+The invention now will be described in greater detail with reference to the accompanying drawings, wherein:
+FIG. 1 is a cross-sectional view showing the construction of a microscope objective according to the invention; and
+FIGS. 2A to 2E diagrammatically illustrate various aberration curves as related to the microscope objective shown in FIG. 1.
+(1) In FIG. 1 is shown the construction of the microscope objective according to the invention comprising eight lenses arranged in five components successively, the first component being a negative meniscus lens with a forwardly concave front face, the second component being a positive meniscus lens with a forwardly concave front face, the third component being a biconvex doublet, the fourth component being a positive meniscus doublet with a forwardly concave front face, and the fifth component being a negative meniscus doublet with a forwardly convex front face. The microscope objective shown in FIG. 1 is constructed according to the constructional data given herebelow: f=5.066 NA=0.65 .beta.=40X d.sub.0 = 0.717 r.sub.1 = -2.166 d.sub.1 = 3.92 n.sub.1 = 1.77370 .nu..sub.1 = 49.4 r.sub.2 = -3.77 d.sub.2 = 0.25 r.sub.3 = -28.341 d.sub.3 = 1.68 n.sub.2 =1.48656 .nu..sub. 2 = 84.5 r.sub.4 = -6.864 d.sub.4 = 0.28 r.sub.5 = 56.4 d.sub.5 = 0.88 n.sub.3 =1.57501 .nu..sub.3 =41.5 r.sub.6 = 9.205 d.sub.6 = 4.33 n.sub.4 =1.48656 .nu..sub.4 =84.5 r.sub.7 = -8.871 d.sub.7 =0.56 r.sub.8 = -121.77 d.sub.8 = 0.88 n.sub.5 =1.80440 .nu..sub.5 =39.6 r.sub.9 = 8.806 d.sub.9 = 4.57 n.sub.6 =1.48656 .nu..sub.6 =84.5 r.sub.10 = -11.865 d.sub.10 =14.54 r.sub.11 = 8.3 d.sub.11 = 2.29 n.sub.7 =1.72000 .nu..sub.7 =50.3 r.sub.12 = -27.195 d.sub.12 = 0.78 n.sub.8 =1.62012 .nu..sub.8 =49.6 r.sub.13 = 5.803
+(2) Wherein r.sub.1 to r.sub.13 inclusive designate the radii of curvature of successive lenses, d.sub.0 to d.sub.12 inclusive designate the lens thicknesses and air spaces between the lenses, n.sub.1 to n.sub.8 inclusive designate the refractive indexes and .nu..sub.1 to .nu..sub.8 inclusive designate the Abbe numbers of the lenses numbering from the front to the rear of the objective.
+(3) In FIG. 2A is graphically represented the spherical aberration related to the objective shown in FIG. 1. In FIG. 2B is graphically represented the sine condition OSC'. In FIG. 2C is graphically represented the astigmatisms, the saggital astigmatism being designated by s and meridional astigmatism being designated by m. In FIG. 2D is graphically represented the distortion. In FIG. 2E is graphically represented the comas.
+(4) As seen from the aberration curves shown in FIGS. 2A to 2E, the microscope objective according to the invention is capable of sufficiently attaining flatness of the field of view in microscope images over the entire field aperture of 30. In addition, the invention makes it possible to extremely suppress the coma while retaining the high degree of resolving power over the entire field.
+
+## Claims
+
+1. A microscope objective comprising eight lenses arranged in five components successively, the first component being a negative meniscus lens with a forwardly concave front face, the second component being a positive meniscus lens with a forwardly concave front face, the third component being a biconvex doublet, the fourth component being a positive meniscus doublet with a forwardly concave front face, and the fifth component being a negative meniscus doublet with a forwardly convex front face, and constructed according to the constructional data given herebelow:
+f=5.066  NA=0.65  .beta.=40X d.sub.0 = 0.717 r.sub.1 = -2.166 d.sub.1 = 3.92 n.sub.1 =1.77370 .nu..sub.1 =49.4 r.sub.2 = -3.77 d.sub.2 = 0.25 r.sub.3 = -28.341 d.sub.3 = 1.68 n.sub.2 =1.48656 .nu..sub.2 =84.5 r.sub.4 = -6.864 d.sub.4 = 0.28 r.sub.5 = 56.4 d.sub.5 = 0.88 n.sub.3 =1.57501 .nu..sub.3 =41.5 r.sub.6 = 9.205 d.sub.6 = 4.33 n.sub.4 =1.48656 .nu..sub.4 =84.5 r.sub.7 = -8.871 d.sub.7 = 0.56 r.sub.8 = -121.77 d.sub.8 = 0.88 n.sub.5 =1.80440 .nu..sub.5 =39.6 r.sub.9 = 8.806 d.sub.9 = 4.57 n.sub.6 =1.48656 .nu..sub.6 =84.5 r.sub.10 = -11.865 d.sub.10 =14.54 r.sub.11 = 8.3 d.sub.11 = 2.29 n.sub.7 =1.72000 .nu..sub.7 =50.3 r.sub.12 = -27.195 d.sub.12 = 0.78 n.sub.8 =1.62012 .nu..sub.8 =49.6 r.sub.13 = 5.803
+wherein r.sub.1 to r.sub.13 inclusive designate the radii of curvature of successive lenses, d.sub.0 to d.sub.12 inclusive designate the lens thicknesses and air spaces between the lenses, n.sub.1 to n.sub.8 inclusive designate the refractive indexes and .nu..sub.1 to .nu..sub.8 inclusive designate the Abbe numbers of the lenses numbering from the front to the rear of the objective.
