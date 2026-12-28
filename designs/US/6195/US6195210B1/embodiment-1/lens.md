@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 39.188 to 73.621 mm
+# Zoom lens, 5 elements, 39.188 to 73.621 mm, f/4.66 to 8.75
 
 - lens: US6195210B1/embodiment-1
 - source: US6195210B1
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.188 to 73.621
-- f_number: not given
+- f_number: 4.66 to 8.75
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Image pickup lens system and camera
 equipped with the same". It has 5 elements and 2 aspheric surfaces. The focal length is 39.188 to
-73.621 mm. The table gives 3 positions.
+73.621 mm at f/4.66 to 8.75. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ equipped with the same". It has 5 elements and 2 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 6, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
-| 1 | 39.188 | not given | not given | 10.5 | 10.1828 |
-| 2 | 56.886 | not given | not given | 4.68 | 27.8457 |
-| 3 | 73.621 | not given | not given | 1.75 | 44.5585 |
+| 1 | 39.188 | 4.66 | not given | 10.49 | 10.2037 |
+| 2 | 56.886 | 6.76 | not given | 4.68 | 27.8457 |
+| 3 | 73.621 | 8.75 | not given | 1.75 | 44.5585 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,6 +82,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US06195210-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US06195210-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

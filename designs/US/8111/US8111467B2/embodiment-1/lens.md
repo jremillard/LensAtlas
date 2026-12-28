@@ -1,25 +1,25 @@
-# Camera lens, 8 elements, 4.616 mm, f/3.47
+# Zoom lens, 8 elements, 4.62 to 13.46 mm, f/3.47 to 4.66
 
 - lens: US8111467B2/embodiment-1
 - source: US8111467B2
 - example: Embodiment 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.616
-- f_number: 3.47
-- half_field_deg: 35.64
+- focal_length_mm: 4.62 to 13.46
+- f_number: 3.47 to 4.66
+- half_field_deg: 35.64 to 12.42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 8
-elements and 6 aspheric surfaces. The focal length is 4.616 mm at f/3.47, with a half field of 35.64
-degrees.
+A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 8 elements
+and 6 aspheric surfaces. The focal length is 4.62 to 13.46 mm at f/3.47 to 4.66, with a half field
+of 35.64 to 12.42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ degrees.
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.64 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.62 | 3.47 | 35.64 | 0.35 | 3.871 | 5.086 | 6.483 |
+| 2 | 7.78 | 3.97 | 21.12 | 2.236 | 1.985 | 3.033 | 8.536 |
+| 3 | 13.46 | 4.66 | 12.42 | 3.87 | 0.35 | 1.021 | 10.548 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,21 +54,21 @@ degrees.
 | 3 | infinity | 5.9 | 1.7589 / 43.93 |  |
 | 4 | infinity | 0.2 | air |  |
 | 5 | 8.528 | 1.594 | 1.77377 / 47.17 | element 2, asphere |
-| 6 | -15.074 | 0.3 | air | asphere |
+| 6 | -15.074 | d6 | air | asphere |
 | 7 | 25.8 | 0.38 | 1.83481 / 42.72 | element 3 |
 | 8 | 4.616 | 0.779 | air |  |
 | 9 | -5.502 | 0.33 | 1.7725 / 49.62 | element 4 |
 | 10 | 9.595 | 0.754 | 1.94595 / 17.98 | element 5 |
-| 11 | -65.051 | 3.871 | air |  |
+| 11 | -65.051 | d11 | air |  |
 | 12 | 6.541 | 1.078 | 1.4971 / 81.56 | element 6, asphere |
 | 13 | -17.855 | 0.674 | air | asphere |
-| 14 | infinity | 5.086 | air | stop |
+| 14 | infinity | d14 | air | stop |
 | 15 | 4.137 | 1.525 | 1.4971 / 81.56 | element 7, asphere |
 | 16 | -12.618 | 0.48 | air | asphere |
 | 17 | 5.146 | 0.4 | 1.94595 / 17.98 | element 8 |
-| 18 | 3.166 | 6.483 | air |  |
+| 18 | 3.166 | d18 | air |  |
 | 19 | infinity | 0.8 | 1.5168 / 64.2 |  |
-| 20 | infinity | 0.9102 | air | to the image |
+| 20 | infinity | 0.9 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -77,7 +85,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.616 | mm | 0.0185 | printed | the lens table of Embodiment 1 |
+| f_1 | focal length | position 1 | 4.62 | mm | 0.0185 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| f_2 | focal length | position 2 | 7.78 | mm | 0.0311 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| f_3 | focal length | position 3 | 13.46 | mm | 0.0538 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.9 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -86,7 +99,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08111467-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08111467-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 17: 1.94595 here, 1.92286 there.
+- **Doubtful values:** the table gives other values than these: `bf_2` (calculated 0.841618), `bf_3`
+  (calculated 0.817737). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

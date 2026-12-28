@@ -43,24 +43,24 @@ surface. The focal length is 40 mm at f/2.8, with a half field of 19.6 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 38.64 | 1.2 | 1.62041 | element 1 |
+| 1 | 38.64 | 1.2 | 1.62041 / 60.29 | element 1 |
 | 2 | 14.6115 | 4.088 | air |  |
-| 3 | 67.4515 | 2.559 | 1.7552 | element 2 |
+| 3 | 67.4515 | 2.559 | 1.7552 / 27.51 | element 2 |
 | 4 | -68.1015 | 7.094 | air |  |
-| 5 | 29.5588 | 4.303 | 1.6228 | element 3 |
+| 5 | 29.5588 | 4.303 | 1.6228 / 57.03 | element 3 |
 | 6 | -24.8308 | 0.174 | air |  |
-| 7 | -48.5997 | 1.2 | 1.64769 | element 4 |
+| 7 | -48.5997 | 1.2 | 1.64769 / 33.8 | element 4 |
 | 8 | 22.1617 | 4.75 | air |  |
-| 9 | -13.943 | 1.2 | 1.64769 / 11 | element 5 |
-| 10 | 36.8604 | 4.373 | 1.7 / 12 | element 6 |
+| 9 | -13.943 | 1.2 | 1.64769 / 33.8 | element 5 |
+| 10 | 36.8604 | 4.373 | 1.7 / 48.08 | element 6 |
 | 11 | -22.4714 | 0.1 | air |  |
-| 12 | 81.7598 | 3.741 | 1.62041 / 14 | element 7 |
+| 12 | 81.7598 | 3.741 | 1.62041 / 60.29 | element 7 |
 | 13 | -22.1829 | 1 | air | asphere |
-| 14 | -86.3137 | 1.2 | 1.58887 / 16 | element 8 |
+| 14 | -86.3137 | 1.2 | 1.58887 / 61.15 | element 8 |
 | 15 | 26.6709 | 1.973 | air |  |
-| 16 | -92.6459 | 1.2 | 1.59551 / 18 | element 9 |
+| 16 | -92.6459 | 1.2 | 1.59551 / 39.22 | element 9 |
 | 17 | 71.2964 | 0.1 | air |  |
-| 18 | 43.7866 | 4.727 | 1.744 / 20 | element 10 |
+| 18 | 43.7866 | 4.727 | 1.744 / 44.79 | element 10 |
 | 19 | -42.6411 | 42.1 | air | to the image |
 
 Materials are index / Abbe number.
@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08411369-2.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08411369-2.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The site has the same lens a second time: `US08411369-2.ZMX`.

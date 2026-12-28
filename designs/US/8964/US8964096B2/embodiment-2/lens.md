@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 51.5 mm
+# Camera lens, 8 elements, 51.5 mm, f/1.44
 
 - lens: US8964096B2/embodiment-2
 - source: US8964096B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 51.5
-- f_number: not given
+- f_number: 1.44
 - half_field_deg: 23.32
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Sony Corporation from the patent "Imaging lens and imaging device". It has 8
-elements and 2 aspheric surfaces. The focal length is 51.5 mm, with a half field of 23.32 degrees.
+elements and 2 aspheric surfaces. The focal length is 51.5 mm at f/1.44, with a half field of 23.32
+degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ elements and 2 aspheric surfaces. The focal length is 51.5 mm, with a half field
 
 - Object at infinity.
 - Stop: surface 7, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.32 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -77,6 +78,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08964096-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08964096-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

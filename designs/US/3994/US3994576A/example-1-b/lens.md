@@ -47,7 +47,7 @@ has 5 elements with spherical surfaces only. The focal length is 1 mm at f/2.9, 
 | 6 | 0.25217 | 0.10163 | air | stop |
 | 7 | 2.50017 | 0.028999 | 1.638 | element 4 |
 | 8 | 0.32 | 0 | air |  |
-| 9 | 0.32 | 0.115965 | 1.744 / 24 | element 5 |
+| 9 | 0.32 | 0.115965 | 1.744 | element 5 |
 | 10 | -1.135 | 0.6341 | air | to the image |
 
 Materials are index / Abbe number.
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US03994576-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US03994576-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 45 times as large as the lens in the patent.

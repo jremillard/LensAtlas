@@ -32,7 +32,7 @@ half field of 35.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 13, as in the Zemax file.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -52,8 +52,8 @@ half field of 35.3 degrees.
 | 9 | -41.702 | 1.7 | 1.51742 / 52.4 | element 5 |
 | 10 | 17.768 | 9.2 | 1.804 / 46.6 | element 6 |
 | 11 | -73.924 | 0.7 | air |  |
-| 12 | infinity | 5.79 | air |  |
-| 13 | -23.632 | 1.69 | 1.84666 / 23.8 | element 7, stop |
+| 12 | infinity | 5.79 | air | stop |
+| 13 | -23.632 | 1.69 | 1.84666 / 23.8 | element 7 |
 | 14 | 29.795 | 5.06 | 1.7275 / 40.3 | element 8 |
 | 15 | -54.008 | 0.1 | air | asphere |
 | 16 | 523.668 | 4.1 | 1.7725 / 49.6 | element 9 |
@@ -78,6 +78,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US06560042-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US06560042-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 36
 - f_number: 4.1
-- half_field_deg: 32.2
+- half_field_deg: 32.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens". It has 7 elements
-with spherical surfaces only. The focal length is 36 mm at f/4.1, with a half field of 32.2 degrees.
+with spherical surfaces only. The focal length is 36 mm at f/4.1, with a half field of 32.25
+degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ with spherical surfaces only. The focal length is 36 mm at f/4.1, with a half fi
 - Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
   stop 40.34 behind surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 32.2 degrees.
+- Half field: 32.25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,7 +70,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004792215_Example03P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004792215_Example03P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

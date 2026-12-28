@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04235519-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04235519-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 14: 1.80518 here, 1.72828 there.

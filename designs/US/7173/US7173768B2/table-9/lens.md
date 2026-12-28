@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 24.48 mm, f/3.83
+# Camera lens, 9 elements, 24.48 mm, f/4.22
 
 - lens: US7173768B2/table-9
 - source: US7173768B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 24.48
-- f_number: 3.83
-- half_field_deg: not given
+- f_number: 4.22
+- half_field_deg: 8.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Eastman Kodak Company from the patent "Zoom lens and image pickup apparatus". It
-has 9 elements and 5 aspheric surfaces. The focal length is 24.48 mm at f/3.83.
+has 9 elements and 5 aspheric surfaces. The focal length is 24.48 mm at f/4.22, with a half field of
+8.25 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 9 elements and 5 aspheric surfaces. The focal length is 24.48 mm at f/3.83.
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 8.25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -85,6 +86,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07173768-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07173768-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

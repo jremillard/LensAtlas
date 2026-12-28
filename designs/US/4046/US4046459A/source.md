@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [table-3](table-3/lens.md)
+- [table-2](table-2/lens.md)

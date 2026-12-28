@@ -33,7 +33,7 @@ f/4.12, with a half field of 2.1 degrees.
 - Stop: surface 16, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -69,7 +69,7 @@ f/4.12, with a half field of 2.1 degrees.
 | 28 | -194.536 | 1.9 | 1.846658 / 23.9 | element 15 |
 | 29 | 218.38 | 12 | air |  |
 | 30 | infinity | 2 | 1.51633 / 64.4 |  |
-| 31 | infinity | 103.2867 | air | to the image |
+| 31 | infinity | 103.78 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 585.2 | mm | 2.34 | printed | the lens table of Example 22 |
+| bf | paraxial focus from the last surface of the table |  | 103.78 | mm | 0.415 | printed | the lens table of Example 22 |
 
 ## Printed but not compared
 
@@ -86,8 +87,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006115188_Example22P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006115188_Example22P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 103.287). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
 - The site has the same lens a second time: `US06115188-22.ZMX`.

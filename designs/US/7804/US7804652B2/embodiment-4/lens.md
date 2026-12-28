@@ -1,9 +1,9 @@
-# Camera lens, 19 elements, 17.5 mm, f/4.1
+# Zoom lens, 19 elements, 17.5 mm, f/4.1
 
 - lens: US7804652B2/embodiment-4
 - source: US7804652B2
 - example: Embodiment 4 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 19
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Hoya Corporation from the patent "Zoom lens system". It has 19 elements and 2
+A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 19 elements and 2
 aspheric surfaces. The focal length is 17.5 mm at f/4.1, with a half field of 40.3 degrees.
 
 ## Conventions
@@ -94,7 +94,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007804652_Example04P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007804652_Example04P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

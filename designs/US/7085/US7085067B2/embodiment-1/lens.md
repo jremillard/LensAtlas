@@ -1,9 +1,9 @@
-# Miniature camera lens, 3 elements, 3.2 mm, f/2.8
+# Zoom lens, 3 elements, 3.2 mm, f/2.8
 
 - lens: US7085067B2/embodiment-1
 - source: US7085067B2
 - example: Embodiment 1 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A miniature camera lens by PENTAX Corporation from the patent "Zoom lens system". It has 3 elements
-and 5 aspheric surfaces. The focal length is 3.2 mm at f/2.8, with a half field of 37.9 degrees.
+A zoom lens by PENTAX Corporation from the patent "Zoom lens system". It has 3 elements and 5
+aspheric surfaces. The focal length is 3.2 mm at f/2.8, with a half field of 37.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ and 5 aspheric surfaces. The focal length is 3.2 mm at f/2.8, with a half field 
 - Stop: surface 3, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.9 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,8 +46,8 @@ and 5 aspheric surfaces. The focal length is 3.2 mm at f/2.8, with a half field 
 | 4 | -8.39 | 1.2 | air | asphere |
 | 5 | 28.031 | 1 | 1.49176 / 57.4 | element 3, asphere |
 | 6 | -23.146 | 2.05 | air | asphere |
-| 7 | infinity | 0.7 | 1.51633 / 64.1 |  |
-| 8 | infinity | 0.0629 | air | to the image |
+| 7 | infinity | 0.8 | 1.51633 / 64.1 |  |
+| 8 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,6 +72,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07085067-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07085067-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.
+- The patent prints a back focus of 2.05 in front of the plate, which puts the image right behind
+  the plate.

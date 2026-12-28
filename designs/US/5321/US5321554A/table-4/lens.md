@@ -37,7 +37,7 @@ A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide 
   stop 12.17 behind surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 55.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -62,7 +62,7 @@ A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide 
 | 17 | 127.565 | 34.21 | 1.5168 / 64.1 | element 11 |
 | 18 | -136.158 | 1.315 | air |  |
 | 19 | 589.798 | 29.605 | 1.5168 / 64.1 | element 12 |
-| 20 | -220.87 | 248.4443 | air | to the image |
+| 20 | -220.87 | 248.442 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,6 +75,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Table 4 |
+| bf | paraxial focus from the last surface of the table |  | 248.442 | mm | 0.994 | printed | the lens table of Table 4 |
 
 ## Printed but not compared
 
@@ -83,7 +84,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US05321554-4.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US05321554-4.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 0.152 times as large as the lens in the patent.

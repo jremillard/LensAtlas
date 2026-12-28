@@ -33,7 +33,7 @@ system". It has 7 elements with spherical surfaces only. The focal length is 1 m
   stop 0.1845 behind surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ system". It has 7 elements with spherical surfaces only. The focal length is 1 m
 | 10 | -1.0617 | 0.089 | 1.8061 / 40.9 | element 6 |
 | 11 | -0.4676 | 0.0023 | air |  |
 | 12 | 1.8784 | 0.057 | 1.6935 / 50.8 | element 7 |
-| 13 | -2.2973 | 0.7432 | air | to the image |
+| 13 | -2.2973 | 0.743 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.743 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -68,8 +69,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004094588_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004094588_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 50 times as large as the lens in the patent.

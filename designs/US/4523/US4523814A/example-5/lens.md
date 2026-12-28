@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 28.799 to 132 mm
+# Zoom lens, 18 elements, 28.82 to 132.448 mm
 
 - lens: US4523814A/example-5
 - source: US4523814A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 4
 - object: infinity
-- focal_length_mm: 28.799 to 132
+- focal_length_mm: 28.82 to 132.448
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens". It has 18 elements
-with spherical surfaces only. The focal length is 28.799 to 132 mm. The table gives 4 positions.
+with spherical surfaces only. The focal length is 28.82 to 132.448 mm. The table gives 4 positions.
 
 ## Conventions
 
@@ -37,10 +37,10 @@ with spherical surfaces only. The focal length is 28.799 to 132 mm. The table gi
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.799 | not given | not given | 1.187 | 18.624 | 17.831 | 37.7453 |
-| 2 | 50 | not given | not given | 13.367 | 11.032 | 9.59 | 52.1469 |
-| 3 | 103 | not given | not given | 35.417 | 5.3 | 2.63 | 63.6905 |
-| 4 | 132 | not given | not given | 44.753 | 3.207 | 0.781 | 59.9858 |
+| 1 | 28.82 | not given | not given | 1.187 | 18.624 | 17.831 | 37.7453 |
+| 2 | 50.02 | not given | not given | 13.367 | 11.032 | 9.59 | 52.1469 |
+| 3 | 103.075 | not given | not given | 35.417 | 5.3 | 2.63 | 63.6905 |
+| 4 | 132.448 | not given | not given | 44.753 | 3.207 | 0.781 | 59.9858 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,10 +88,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.799 | mm | 0.115 | printed | the lens table of Example 5 |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | the lens table of Example 5 |
-| f_3 | focal length | position 3 | 103 | mm | 0.412 | printed | the lens table of Example 5 |
-| f_4 | focal length | position 4 | 132 | mm | 0.528 | printed | the lens table of Example 5 |
+| f_1 | focal length | position 1 | 28.82 | mm | 0.115 | printed | the lens table of Example 5 |
+| f_2 | focal length | position 2 | 50.02 | mm | 0.2 | printed | the lens table of Example 5 |
+| f_3 | focal length | position 3 | 103.075 | mm | 0.412 | printed | the lens table of Example 5 |
+| f_4 | focal length | position 4 | 132.448 | mm | 0.53 | printed | the lens table of Example 5 |
 
 ## Printed but not compared
 
@@ -100,7 +100,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004523814_Example05P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004523814_Example05P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

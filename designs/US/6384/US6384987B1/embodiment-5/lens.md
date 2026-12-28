@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 35
 - f_number: 2.1
-- half_field_deg: 32
+- half_field_deg: 32.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle lens system". It
-has 6 elements and one aspheric surface. The focal length is 35 mm at f/2.1, with a half field of 32
-degrees.
+has 6 elements and one aspheric surface. The focal length is 35 mm at f/2.1, with a half field of
+32.2 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 6, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 32.0 degrees.
+- Half field: 32.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006384987_Example05P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006384987_Example05P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

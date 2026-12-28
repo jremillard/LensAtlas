@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 11.64 mm, f/2.68
+# Zoom lens, 8 elements, 11.64 mm, f/2.68
 
 - lens: US7855841B2/embodiment-1
 - source: US7855841B2
 - example: Embodiment 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Tamron Co., Ltd. from the patent "Reflex, magnifying optical system". It has 8
+A zoom lens by Tamron Co., Ltd. from the patent "Reflex, magnifying optical system". It has 8
 elements and 6 aspheric surfaces. The focal length is 11.64 mm at f/2.68, with a half field of 14
 degrees.
 
@@ -35,7 +35,7 @@ degrees.
 - Stop: surface 11, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,7 +56,7 @@ degrees.
 | 13 | -15.052 | 0.4 | 1.5312 / 56 | element 7, asphere |
 | 14 | 3.6637 | 4.87607 | air | asphere |
 | 15 | -31.729 | 1.6 | 1.5312 / 56 | element 8, asphere |
-| 16 | -4.337 | 2.4042 | air | asphere, to the image |
+| 16 | -4.337 | 2.38 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 11.64 | mm | 0.0466 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 2.38 | mm | 0.00952 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -82,6 +83,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07855841-2.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07855841-2.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 2.40417). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

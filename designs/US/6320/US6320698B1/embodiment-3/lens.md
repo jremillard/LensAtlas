@@ -47,32 +47,32 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 149.4295 | 3 | 1.80458 | element 1 |
+| 1 | 149.4295 | 3 | 1.80458 / 25.5 | element 1 |
 | 2 | 398.3922 | 0.2 | air |  |
-| 3 | 214.5071 | 2.1 | 1.67025 | element 2 |
+| 3 | 214.5071 | 2.1 | 1.67025 / 57.53 | element 2 |
 | 4 | 39.0567 | 7.7 | air |  |
-| 5 | -720.3689 | 2 | 1.67025 | element 3 |
+| 5 | -720.3689 | 2 | 1.67025 / 57.53 | element 3 |
 | 6 | 42.9937 | 3.1 | air |  |
-| 7 | 42.4532 | 3.5 | 1.86074 | element 4 |
+| 7 | 42.4532 | 3.5 | 1.86074 / 23.01 | element 4 |
 | 8 | 65.3028 | d8 | air |  |
-| 9 | 44.0854 | 1.4 | 1.86074 | element 5 |
-| 10 | 27.129 | 9 | 1.48749 / 11 | element 6 |
-| 11 | -70.466 | 1.4 | 1.80458 / 12 | element 7 |
+| 9 | 44.0854 | 1.4 | 1.86074 / 23.01 | element 5 |
+| 10 | 27.129 | 9 | 1.48749 / 70.41 | element 6 |
+| 11 | -70.466 | 1.4 | 1.80458 / 25.5 | element 7 |
 | 12 | -113.6333 | 0.1 | air |  |
-| 13 | 56.671 | 5.8 | 1.48749 / 14 | element 8 |
+| 13 | 56.671 | 5.8 | 1.48749 / 70.41 | element 8 |
 | 14 | -77.8313 | 0.1 | air |  |
-| 15 | 34.8137 | 3.6 | 1.51835 / 16 | element 9 |
+| 15 | 34.8137 | 3.6 | 1.51835 / 60.23 | element 9 |
 | 16 | 71.4894 | d16 | air |  |
-| 17 | -60.8388 | 2.4 | 1.86074 / 18 | element 10 |
-| 18 | -32.421 | 1.1 | 1.5186 / 19 | element 11 |
+| 17 | -60.8388 | 2.4 | 1.86074 / 23.01 | element 10 |
+| 18 | -32.421 | 1.1 | 1.5186 / 69.98 | element 11 |
 | 19 | 680.4752 | 1.3 | air |  |
-| 20 | -111.6932 | 1.4 | 1.5186 / 21 | element 12 |
+| 20 | -111.6932 | 1.4 | 1.5186 / 69.98 | element 12 |
 | 21 | 40.4027 | d21 | air |  |
-| 22 | -64.1884 | 5 | 1.58913 / 23 | element 13 |
+| 22 | -64.1884 | 5 | 1.58913 / 61.09 | element 13 |
 | 23 | -29.0449 | 0.1 | air |  |
-| 24 | 56.9417 | 5 | 1.62041 / 25 | element 14 |
+| 24 | 56.9417 | 5 | 1.62041 / 60.14 | element 14 |
 | 25 | -64.3742 | 2.3 | air |  |
-| 26 | -32.8044 | 1.4 | 1.80458 / 27 | element 15 |
+| 26 | -32.8044 | 1.4 | 1.80458 / 25.5 | element 15 |
 | 27 | -142.6489 | d27 | air | to the image |
 
 Materials are index / Abbe number.
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006320698_Example03P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006320698_Example03P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

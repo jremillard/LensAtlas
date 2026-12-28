@@ -34,7 +34,7 @@ aspheric surface. The focal length is 294 mm at f/2.88, with a half field of 4.1
 - Stop: surface 24, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.15 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,7 +52,7 @@ aspheric surface. The focal length is 294 mm at f/2.88, with a half field of 4.1
 | 10 | -303.004 | 4 | 1.8061 / 33.3 | element 6 |
 | 11 | 303.004 | 0.2 | air |  |
 | 12 | 102.623 | 7.114 | 1.84666 / 23.8 | element 7 |
-| 13 | 406 | 21.677 | air |  |
+| 13 | 406.606 | 21.677 | air |  |
 | 14 | infinity | 12.652 | air |  |
 | 15 | 345.746 | 2 | 1.84666 / 23.8 | element 8 |
 | 16 | 66.823 | 29.779 | air |  |
@@ -77,7 +77,7 @@ aspheric surface. The focal length is 294 mm at f/2.88, with a half field of 4.1
 | 35 | infinity | 2.2 | 1.5168 / 64.2 |  |
 | 36 | infinity | 1 | air |  |
 | 37 | infinity | 1 | 1.5168 / 64.2 |  |
-| 38 | infinity | 1.1329 | air | to the image |
+| 38 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,6 +92,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 294 | mm | 1.18 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.147 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -100,6 +101,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08699151-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08699151-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

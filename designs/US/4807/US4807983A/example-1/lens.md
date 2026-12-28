@@ -50,11 +50,11 @@ The focal length is 51 mm at f/2.55, with a half field of 23 degrees.
 | 9 | -139.71 | 3.5 | 1.713 / 53.8 | element 5 |
 | 10 | -19.65 | 0.15 | air |  |
 | 11 | 330.52 | 2.98 | 1.7725 / 49.6 | element 6 |
-| 12 | -39.86 | 0.9 | air |  |
+| 12 | -39.86 | 0.88 | air |  |
 | 13 | 47.67 | 1.6 | 1.51633 / 64.1 | element 7 |
-| 14 | 32.3 | 4.2 | air |  |
+| 14 | 32.3 | 4.15 | air |  |
 | 15 | 325.73 | 1.8 | 1.48749 / 70.2 | element 8 |
-| 16 | -768.13 | 38.3957 | air | to the image |
+| 16 | -768.13 | 38.4629 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -71,6 +71,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04807983-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04807983-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

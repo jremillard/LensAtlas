@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 24.4 mm, f/3.59
+# Camera lens, 8 elements, 24.4 mm, f/3.6
 
 - lens: US8107174B2/example-2
 - source: US8107174B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 24.4
-- f_number: 3.59
+- f_number: 3.6
 - half_field_deg: 42.44
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Wide-angle lens, imaging apparatus, and method
 for manufacturing wide-angle lens". It has 8 elements with spherical surfaces only. The focal length
-is 24.4 mm at f/3.59, with a half field of 42.44 degrees.
+is 24.4 mm at f/3.6, with a half field of 42.44 degrees.
 
 ## Conventions
 

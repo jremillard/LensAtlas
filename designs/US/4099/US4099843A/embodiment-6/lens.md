@@ -34,7 +34,7 @@ length is 100 mm at f/1.2.
   stop 16.54 behind surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,7 +52,7 @@ length is 100 mm at f/1.2.
 | 10 | -163.417 | 10.95 | 1.7725 / 49.6 | element 6 |
 | 11 | -57.517 | 0.19 | air |  |
 | 12 | 174.05 | 5.82 | 1.79952 / 42.24 | element 7 |
-| 13 | -435.498 | 74.6207 | air | to the image |
+| 13 | -435.498 | 74.62 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Embodiment 6 |
+| bf | paraxial focus from the last surface of the table |  | 74.62 | mm | 0.298 | printed | the lens table of Embodiment 6 |
 
 ## Printed but not compared
 
@@ -69,8 +70,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004099843_Example06P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004099843_Example06P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 0.5 times as large as the lens in the patent.

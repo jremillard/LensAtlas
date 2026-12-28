@@ -38,22 +38,22 @@ surfaces only. The focal length is 10 mm at f/2.8, with a half field of 90.15 de
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 70 | 1.5 | 1.60311 | element 1 |
+| 1 | 70 | 1.5 | 1.60311 / 60.68 | element 1 |
 | 2 | 14.9 | 13.6 | air |  |
-| 3 | 36.5 | 1 | 1.7725 | element 2 |
+| 3 | 36.5 | 1 | 1.7725 / 49.61 | element 2 |
 | 4 | 15.3 | 16.9 | air |  |
-| 5 | -956.3 | 1 | 1.755 | element 3 |
-| 6 | 10.25 | 3.6 | 1.68893 | element 4 |
+| 5 | -956.3 | 1 | 1.755 / 52.32 | element 3 |
+| 6 | 10.25 | 3.6 | 1.68893 / 31.07 | element 4 |
 | 7 | -66.6 | 0.85 | air |  |
 | 8 | infinity | 8.2 | air | stop |
-| 9 | infinity | 1 | 1.51633 |  |
+| 9 | infinity | 1 | 1.51633 / 64.14 |  |
 | 10 | infinity | 3.98 | air |  |
-| 11 | 78.5 | 2.43 | 1.456 / 12 | element 5 |
+| 11 | 78.5 | 2.43 | 1.456 / 90.3 | element 5 |
 | 12 | -32.6 | 1 | air |  |
-| 13 | -232.9 | 1 | 1.84666 / 14 | element 6 |
-| 14 | 27.2 | 4 | 1.48749 / 15 | element 7 |
+| 13 | -232.9 | 1 | 1.84666 / 23.78 | element 6 |
+| 14 | 27.2 | 4 | 1.48749 / 70.24 | element 7 |
 | 15 | -29.9 | 0.1 | air |  |
-| 16 | 41.2 | 3.78 | 1.48749 / 17 | element 8 |
+| 16 | 41.2 | 3.78 | 1.48749 / 70.24 | element 8 |
 | 17 | -45.873 | 38 | air | to the image |
 
 Materials are index / Abbe number.
@@ -72,6 +72,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US06844991-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US06844991-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

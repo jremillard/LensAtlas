@@ -32,14 +32,14 @@ surfaces only. The focal length is 1.68 mm at f/2, with a half field of 90 degre
 - Stop: surface 7, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 90.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 9.99 | 1 | 1.91 / 35.47 | element 1 |
-| 2 | 4.15 | 2 | air |  |
+| 2 | 4.15 | 1.98 | air |  |
 | 3 | 17.42 | 0.8 | 1.816 / 46.61 | element 2 |
 | 4 | 3.07 | 5.32 | air |  |
 | 5 | 6.26 | 1.14 | 1.917 / 21.51 | element 3 |
@@ -51,7 +51,7 @@ surfaces only. The focal length is 1.68 mm at f/2, with a half field of 90 degre
 | 11 | 45.11 | 1.03 | 1.64 / 60.15 | element 6 |
 | 12 | -10.04 | 3.5 | air |  |
 | 13 | infinity | 0.4 | 1.516 / 64.17 |  |
-| 14 | infinity | 0.6076 | air | to the image |
+| 14 | infinity | 0.55 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.68 | mm | 0.00672 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.55 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -68,6 +69,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07023628-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07023628-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.608404). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

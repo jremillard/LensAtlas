@@ -35,7 +35,7 @@ It has 4 elements and 4 aspheric surfaces. The focal length is 8 mm at f/2.8, wi
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ It has 4 elements and 4 aspheric surfaces. The focal length is 8 mm at f/2.8, wi
 | 8 | infinity | 0.55 | 1.5168 / 64.2 |  |
 | 9 | infinity | 0.385585 | air |  |
 | 10 | infinity | 0.55 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.4069 | air | to the image |
+| 11 | infinity | 0.385585 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,6 +67,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.385585 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -75,6 +76,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07154681-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07154681-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.406916). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- The patent also lists a plane stop 0.699894 in front of surface 1. Use that place for the stop.

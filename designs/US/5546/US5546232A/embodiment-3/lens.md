@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 36.03 mm, f/3.9
+# Camera lens, 7 elements, 35.96 mm, f/3.9
 
 - lens: US5546232A/embodiment-3
 - source: US5546232A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 36.03
+- focal_length_mm: 35.96
 - f_number: 3.9
 - half_field_deg: 32.1
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Two-group zoom lens". It has 7
-elements with spherical surfaces only. The focal length is 36.03 mm at f/3.9, with a half field of
+elements with spherical surfaces only. The focal length is 35.96 mm at f/3.9, with a half field of
 32.1 degrees.
 
 ## Conventions
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 36.03 | mm | 0.144 | printed | the lens table of Embodiment 3 |
+| f | focal length |  | 35.96 | mm | 0.144 | printed | the lens table of Embodiment 3 |
 
 ## Printed but not compared
 
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005546232_Example03P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005546232_Example03P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

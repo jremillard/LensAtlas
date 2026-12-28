@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 49.97 mm, f/2.8
+# Camera lens, 8 elements, 50.01 mm, f/2.8
 
 - lens: US4923292A/example-2
 - source: US4923292A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 49.97
+- focal_length_mm: 50.01
 - f_number: 2.8
 - half_field_deg: 23.4
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 8
-elements with spherical surfaces only. The focal length is 49.97 mm at f/2.8, with a half field of
+elements with spherical surfaces only. The focal length is 50.01 mm at f/2.8, with a half field of
 23.4 degrees.
 
 ## Conventions
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 49.97 | mm | 0.2 | printed | the lens table of Example 2 |
+| f | focal length |  | 50.01 | mm | 0.2 | printed | the lens table of Example 2 |
 
 ## Printed but not compared
 
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004923292_Example02P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004923292_Example02P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

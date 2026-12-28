@@ -1,4 +1,4 @@
-# Telephoto lens, 13 elements, 135 mm, f/3.9
+# Telephoto lens, 13 elements, 135 mm, f/4.7
 
 - lens: US4871241A/example-1
 - source: US4871241A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 135
-- f_number: 3.9
-- half_field_deg: 8.55
+- f_number: 4.7
+- half_field_deg: 8.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Compact zoom lens system".
-It has 13 elements with spherical surfaces only. The focal length is 135 mm at f/3.9, with a half
-field of 8.55 degrees.
+It has 13 elements with spherical surfaces only. The focal length is 135 mm at f/4.7, with a half
+field of 8.9 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ field of 8.55 degrees.
 - Stop: in the space behind surface 17. The lens table prints only the whole space. The Zemax file has the
   stop 2.35 behind surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 8.55 degrees.
+- Half field: 8.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004871241_Example01P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004871241_Example01P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

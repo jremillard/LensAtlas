@@ -34,7 +34,7 @@ An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Eyepiece opt
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 25.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Eyepiece opt
 | 4 | 8.291 | 3 | 1.49176 / 57.4 | element 3, asphere |
 | 5 | 9.687 | 9.62 | air |  |
 | 6 | 9.793 | 3.2 | 1.49176 / 57.4 | element 4, asphere |
-| 7 | 7.272 | -2.8999 | air | to the image |
+| 7 | 7.272 | -3.01 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10.68 | mm | 0.0427 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | -3.01 | mm | 0.012 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -71,3 +72,5 @@ Materials are index / Abbe number.
   `US06104543-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated -2.89987). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

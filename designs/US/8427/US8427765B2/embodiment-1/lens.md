@@ -35,7 +35,7 @@ A camera lens by Samsung Electronics Co., Ltd. from the patent "Large caliber st
 - Stop: surface 5, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.33 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ A camera lens by Samsung Electronics Co., Ltd. from the patent "Large caliber st
 | 8 | -37.47 | 3.62 | 1.8042 / 46.5 | element 4 |
 | 9 | -11.763 | 0.12 | air |  |
 | 10 | 206.3 | 3.5 | 1.883 / 40.8 | element 5 |
-| 11 | -26.52 | 21.3487 | air | to the image |
+| 11 | -26.52 | 21.35 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,6 +64,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 30.76 | mm | 0.123 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 21.35 | mm | 0.0854 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -72,6 +73,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08427765-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08427765-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

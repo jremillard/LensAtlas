@@ -34,13 +34,13 @@ surfaces. The focal length is 12.33 to 58.81 mm at f/2.88 to 4.08. The table giv
 - Stop: surface 14, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d26 | d28 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 12.33 | 2.88 | not given | 0.84223 | 24.08524 | 8.09555 | 29.58052 | 1.0588 |
-| 2 | 26.62 | 3.5 | not given | 20.86435 | 9.77242 | 3.06658 | 43.73719 | 1.0612 |
-| 3 | 58.81 | 4.08 | not given | 43.41045 | 2.15164 | 0.8 | 60.80026 | 1.0627 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d26 |
+|---|---|---|---|---|---|---|---|
+| 1 | 12.33 | 2.88 | not given | 0.84223 | 24.08524 | 8.09555 | 29.58052 |
+| 2 | 26.62 | 3.5 | not given | 20.86435 | 9.77242 | 3.06658 | 43.73719 |
+| 3 | 58.81 | 4.08 | not given | 43.41045 | 2.15164 | 0.8 | 60.80026 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,7 +75,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 25 | 19.4304 | 11.2743 | 1.497 / 81.54 | element 15 |
 | 26 | -27.2992 | d26 | air |  |
 | 27 | infinity | 4.6 | 1.51633 / 64.14 |  |
-| 28 | infinity | d28 | air | to the image |
+| 28 | infinity | 1.0586 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,8 +92,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.33 | mm | 0.0493 | printed | the lens table of Example 4 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.0586 | mm | 0.00617 | printed | the lens table of Example 4 |
 | f_2 | focal length | position 2 | 26.62 | mm | 0.106 | printed | the lens table of Example 4 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.0586 | mm | 0.0133 | printed | the lens table of Example 4 |
 | f_3 | focal length | position 3 | 58.81 | mm | 0.235 | printed | the lens table of Example 4 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.0586 | mm | 0.0294 | printed | the lens table of Example 4 |
 
 ## Printed but not compared
 
@@ -102,7 +105,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007583450_Example04P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007583450_Example04P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

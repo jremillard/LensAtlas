@@ -1,9 +1,9 @@
-# Camera lens, 18 elements, 51.5 mm, f/2.9
+# Zoom lens, 18 elements, 51.5 mm, f/2.9
 
 - lens: US7289274B1/embodiment-5
 - source: US7289274B1
 - example: Embodiment 5 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 18
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by PENTAX Corporation from the patent "Telescopic zoom lens system". It has 18
-elements with spherical surfaces only. The focal length is 51.5 mm at f/2.9, with a half field of
-16.8 degrees.
+A zoom lens by PENTAX Corporation from the patent "Telescopic zoom lens system". It has 18 elements
+with spherical surfaces only. The focal length is 51.5 mm at f/2.9, with a half field of 16.8
+degrees.
 
 ## Conventions
 
@@ -89,7 +89,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007289274_Example05P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007289274_Example05P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

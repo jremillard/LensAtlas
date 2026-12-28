@@ -1,9 +1,9 @@
-# Camera lens, 10 elements, 29 mm, f/4
+# Zoom lens, 10 elements, 29 mm, f/4
 
 - lens: US5786942A/embodiment-1
 - source: US5786942A
 - example: Embodiment 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens and aspherical
-lens". It has 10 elements and one aspheric surface. The focal length is 29 mm at f/4, with a half
-field of 38.3 degrees.
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens and aspherical lens".
+It has 10 elements and one aspheric surface. The focal length is 29 mm at f/4, with a half field of
+38.3 degrees.
 
 ## Conventions
 
@@ -80,9 +80,11 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005786942_Example01P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
-- The patent also prints the spaces for close focus. Only infinity, the first column, is used here:
-  d5 = 32.7, 8.1, 2; d11 = 1.13, 9.32, 14.19; d14 = 15.39, 7.19, 2.32.
+  `US005786942_Example01P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.
+- The patent also prints the spaces of the other zoom positions: d5 = 32.7, 8.1, 2; d11 = 1.13,
+  9.32, 14.19; d14 = 15.39, 7.19, 2.32.

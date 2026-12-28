@@ -33,7 +33,7 @@ with spherical surfaces only. The focal length is 100 mm at f/2, with a half fie
   stop 8.73 behind surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 9.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ with spherical surfaces only. The focal length is 100 mm at f/2, with a half fie
 | 7 | -34.815 | 1.19 | 1.71736 / 29.5 | element 5 |
 | 8 | 22.797 | 25.11 | air |  |
 | 9 | 63.661 | 8.89 | 1.71736 / 29.5 | element 6 |
-| 10 | 624.694 | 29.2152 | air | to the image |
+| 10 | 624.694 | 29.22 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 5 |
+| bf | paraxial focus from the last surface of the table |  | 29.22 | mm | 0.117 | printed | the lens table of Example 5 |
 
 ## Printed but not compared
 
@@ -65,8 +66,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004062630_Example05_Tale30.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004062630_Example05_Tale30.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 1.35 times as large as the lens in the patent.

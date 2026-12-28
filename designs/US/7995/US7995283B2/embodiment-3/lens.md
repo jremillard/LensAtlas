@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 20 to 24
 - f_number: 4.03 to 4.39
-- half_field_deg: not given
+- half_field_deg: 47.3 to 42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A projection lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus
 including zoom lens". It has 14 elements and 2 aspheric surfaces. The focal length is 20 to 24 mm at
-f/4.03 to 4.39. The table gives 3 positions.
+f/4.03 to 4.39, with a half field of 47.3 to 42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/4.03 to 4.39. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d21 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 20 | 4.03 | not given | 9.9 | 7.17 | 1.82 | 52.82 |
-| 2 | 22 | 4.21 | not given | 7.01 | 6.12 | 2.18 | 56.39 |
-| 3 | 24 | 4.39 | not given | 4.86 | 4.66 | 2.62 | 59.56 |
+| 1 | 20 | 4.03 | 47.3 | 9.9 | 7.17 | 1.82 | 52.82 |
+| 2 | 22 | 4.21 | 44.5 | 7.01 | 6.12 | 2.18 | 56.39 |
+| 3 | 24 | 4.39 | 42 | 4.86 | 4.66 | 2.62 | 59.56 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

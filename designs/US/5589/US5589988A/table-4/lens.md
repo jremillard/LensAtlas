@@ -36,7 +36,7 @@ The focal length is 28.6 mm at f/1.4, with a half field of 37.9 degrees.
 - Stop: surface 11, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.9 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ The focal length is 28.6 mm at f/1.4, with a half field of 37.9 degrees.
 | 15 | -7898.92 | 4.5 | 1.77279 / 49.44 | element 9, asphere |
 | 16 | -36.533 | 0.2 | air |  |
 | 17 | -108.899 | 4.5 | 1.7481 / 52.06 | element 10 |
-| 18 | -41.522 | 38.0065 | air | to the image |
+| 18 | -41.522 | 38 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 28.6 | mm | 0.114 | printed | the lens table of Table 4 |
+| bf | paraxial focus from the last surface of the table |  | 38 | mm | 0.152 | printed | the lens table of Table 4 |
 
 ## Printed but not compared
 
@@ -80,6 +81,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US05589988-4.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US05589988-4.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

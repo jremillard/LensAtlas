@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 66.922 to 194.051 mm
+# Zoom lens, 14 elements, 66.923 to 194.149 mm
 
 - lens: US4568150A/embodiment-4
 - source: US4568150A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 66.922 to 194.051
+- focal_length_mm: 66.923 to 194.149
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 14 elements with
-spherical surfaces only. The focal length is 66.922 to 194.051 mm. The table gives 3 positions.
+spherical surfaces only. The focal length is 66.923 to 194.149 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -36,9 +36,9 @@ spherical surfaces only. The focal length is 66.922 to 194.051 mm. The table giv
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d15 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 66.922 | not given | not given | 2.128 | 36.355 | 10.982 | 43.6564 |
-| 2 | 113.933 | not given | not given | 24.404 | 23.26 | 1.8 | 43.6575 |
-| 3 | 194.051 | not given | not given | 37.471 | 0.976 | 11.017 | 43.6581 |
+| 1 | 66.923 | not given | not given | 2.128 | 36.355 | 10.982 | 43.6564 |
+| 2 | 113.941 | not given | not given | 24.404 | 23.26 | 1.8 | 43.6575 |
+| 3 | 194.149 | not given | not given | 37.471 | 0.976 | 11.017 | 43.6581 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,9 +79,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 66.922 | mm | 0.268 | printed | the lens table of Embodiment 4 |
-| f_2 | focal length | position 2 | 113.933 | mm | 0.456 | printed | the lens table of Embodiment 4 |
-| f_3 | focal length | position 3 | 194.051 | mm | 0.776 | printed | the lens table of Embodiment 4 |
+| f_1 | focal length | position 1 | 66.923 | mm | 0.268 | printed | the lens table of Embodiment 4 |
+| f_2 | focal length | position 2 | 113.941 | mm | 0.456 | printed | the lens table of Embodiment 4 |
+| f_3 | focal length | position 3 | 194.149 | mm | 0.777 | printed | the lens table of Embodiment 4 |
 
 ## Printed but not compared
 
@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004568150_Example04P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004568150_Example04P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

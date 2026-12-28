@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.53 to 18.22 mm
+# Zoom lens, 8 elements, 6.53 to 18.22 mm, f/3.58 to 5.6
 
 - lens: US7466495B2/embodiment-1
 - source: US7466495B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.53 to 18.22
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.58 to 5.6
+- half_field_deg: 30.03 to 10.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Image pickup apparatus and zoom lens". It has 8
-elements and 6 aspheric surfaces. The focal length is 6.53 to 18.22 mm. The table gives 3 positions.
+elements and 6 aspheric surfaces. The focal length is 6.53 to 18.22 mm at f/3.58 to 5.6, with a half
+field of 30.03 to 10.84 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ elements and 6 aspheric surfaces. The focal length is 6.53 to 18.22 mm. The tabl
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d11 | d14 | d16 | d22 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 6.53 | not given | not given | 0.5 | 4.878 | 9.837 | 3.073 | 0.5388 |
-| 2 | 10.91 | not given | not given | 3.408 | 1.976 | 6.533 | 6.371 | 0.6981 |
-| 3 | 18.22 | not given | not given | 4.729 | 0.635 | 2.297 | 10.627 | 0.7309 |
+| position | focal length | F-number | half field (deg) | d7 | d11 | d14 | d16 |
+|---|---|---|---|---|---|---|---|
+| 1 | 6.53 | 3.58 | 30.03 | 0.5 | 4.878 | 9.837 | 3.073 |
+| 2 | 10.91 | 4.24 | 18.02 | 3.408 | 1.976 | 6.533 | 6.371 |
+| 3 | 18.22 | 5.6 | 10.84 | 4.729 | 0.635 | 2.297 | 10.627 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | 13.522 | 1.5 | 1.5247 / 56.24 | element 8 |
 | 20 | -45.934 | 9.879 | air |  |
 | 21 | infinity | 0.8 | 1.5168 / 64.2 |  |
-| 22 | infinity | d22 | air | to the image |
+| 22 | infinity | 0.6 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -87,8 +88,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.53 | mm | 0.0261 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 10.91 | mm | 0.0436 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 18.22 | mm | 0.0729 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.6 | mm | 0.051 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -97,6 +101,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07466495-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07466495-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.538785), `bf_2`
+  (calculated 0.698088), `bf_3` (calculated 0.730859). A number in the table or the printed value
+  may be misprinted, or it is rounded differently.

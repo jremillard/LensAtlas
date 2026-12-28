@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
-- half_field_deg: 20.3
+- half_field_deg: 20.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Soft-focus lens system". It
 has 4 elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field
-of 20.3 degrees.
+of 20.4 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 20.3 degrees.
 - Stop: in the space behind surface 3. The lens table prints only the whole space. The Zemax file has the
   stop 7.858 behind surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.3 degrees.
+- Half field: 20.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,8 +63,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004948236_Example03P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004948236_Example03P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 1.2 times as large as the lens in the patent.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.36
 - f_number: 3.6
-- half_field_deg: not given
+- half_field_deg: 86.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by PENTAX Corporation from the patent "Fisheye lens system and a fisheye zoom lens
-system". It has 10 elements with spherical surfaces only. The focal length is 10.36 mm at f/3.6.
+system". It has 10 elements with spherical surfaces only. The focal length is 10.36 mm at f/3.6,
+with a half field of 86.2 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ system". It has 10 elements with spherical surfaces only. The focal length is 10
 - Stop: in the space behind surface 11. The lens table prints only the whole space. The Zemax file has the
   stop 1.5 behind surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 86.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,9 +75,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007317581_Example09P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007317581_Example09P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
 - The text prints the radius of surface 15 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.

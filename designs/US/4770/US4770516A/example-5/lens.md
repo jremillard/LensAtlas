@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 100.46 mm, f/2.8
+# Camera lens, 9 elements, 100.12 mm, f/2.8
 
 - lens: US4770516A/example-5
 - source: US4770516A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 100.46
+- focal_length_mm: 100.12
 - f_number: 2.8
 - half_field_deg: 12.25
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telephoto lens system capable
-of closeup shooting". It has 9 elements with spherical surfaces only. The focal length is 100.46 mm
+of closeup shooting". It has 9 elements with spherical surfaces only. The focal length is 100.12 mm
 at f/2.8, with a half field of 12.25 degrees.
 
 ## Conventions
@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100.46 | mm | 0.402 | printed | the lens table of Example 5 |
+| f | focal length |  | 100.12 | mm | 0.4 | printed | the lens table of Example 5 |
 
 ## Printed but not compared
 
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004770516_Example05P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004770516_Example05P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

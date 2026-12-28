@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 59.98 mm, f/2.9
+# Camera lens, 10 elements, 59.98 mm
 
 - lens: US9001440B2/embodiment-1
 - source: US9001440B2
@@ -10,16 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 59.98
-- f_number: 2.9
-- half_field_deg: 20
+- f_number: not given
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Macro lens system". It has 10
-elements and 2 aspheric surfaces. The focal length is 59.98 mm at f/2.9, with a half field of 20
-degrees.
+elements and 2 aspheric surfaces. The focal length is 59.98 mm.
 
 ## Conventions
 
@@ -33,8 +32,8 @@ degrees.
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.0 degrees.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,7 +74,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 59.98 | mm | 0.24 | printed | the lens table of Embodiment 1 |
 | bf | paraxial focus from the last surface of the table |  | 37.11 | mm | 0.148 | printed | the lens table of Embodiment 1 |
-| ih | image height of the chief ray, magnitude | 20.0 deg | 21.64 | mm | 0.433 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -84,8 +82,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US09001440-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
-- The patent also prints the spaces for close focus. Only infinity, the first column, is used here:
-  d14 = 2, 13.276.
+  `US09001440-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

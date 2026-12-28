@@ -30,7 +30,7 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -62,7 +62,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -100.246 | 2.56 | 1.80518 / 25.4 | element 7 |
 | 14 | 15.6 | 4.19 | air |  |
 | 15 | 68 | 2.54 | 1.8061 / 40.9 | element 8 |
-| 16 | -29.3 | d16 | air | to the image |
+| 16 | -29.3 | d16 | air | stop, to the image |
 
 Materials are index / Abbe number.
 
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004412725_Example01P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004412725_Example01P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

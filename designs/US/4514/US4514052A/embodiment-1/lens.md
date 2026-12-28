@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 100 mm
+# Camera lens, 7 elements, 100 mm, f/1.2
 
 - lens: US4514052A/embodiment-1
 - source: US4514052A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 1.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "High speed objective lens system
-with an aspheric surface". It has 7 elements and one aspheric surface. The focal length is 100 mm.
+with an aspheric surface". It has 7 elements and one aspheric surface. The focal length is 100 mm at
+f/1.2.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ with an aspheric surface". It has 7 elements and one aspheric surface. The focal
 - Object at infinity.
 - Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
   stop 16 behind surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -73,6 +74,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04514052-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04514052-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

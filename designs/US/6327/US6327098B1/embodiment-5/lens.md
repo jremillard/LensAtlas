@@ -1,9 +1,9 @@
-# Wide-angle lens, 11 elements, 20.6 mm, f/4
+# Zoom lens, 11 elements, 20.6 mm, f/4
 
 - lens: US6327098B1/embodiment-5
 - source: US6327098B1
 - example: Embodiment 5 in text.md
-- type: wide-angle lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A wide-angle lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle zoom lens
-system". It has 11 elements and 2 aspheric surfaces. The focal length is 20.6 mm at f/4, with a half
-field of 47.8 degrees.
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle zoom lens system". It
+has 11 elements and 2 aspheric surfaces. The focal length is 20.6 mm at f/4, with a half field of
+47.8 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ field of 47.8 degrees.
 - Stop: surface 11, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.8 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -60,7 +60,7 @@ field of 47.8 degrees.
 | 17 | 46.238 | 2.08 | 1.84666 / 23.8 | element 10 |
 | 18 | 21.5 | 1.73 | air |  |
 | 19 | -139 | 3 | 1.58913 / 61.2 | element 11 |
-| 20 | -22.003 | 37.0426 | air | asphere, to the image |
+| 20 | -22.003 | 36.91 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 20.6 | mm | 0.0824 | printed | the lens table of Embodiment 5 |
+| bf | paraxial focus from the last surface of the table |  | 36.91 | mm | 0.148 | printed | the lens table of Embodiment 5 |
 
 ## Printed but not compared
 
@@ -82,9 +83,11 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006327098_Example05P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006327098_Example05P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 20.7031). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

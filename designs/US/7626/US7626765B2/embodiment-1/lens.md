@@ -1,9 +1,9 @@
-# Camera lens, 10 elements, 5.45 mm, f/3.59
+# Zoom lens, 10 elements, 5.45 mm, f/3.59
 
 - lens: US7626765B2/embodiment-1
 - source: US7626765B2
 - example: Embodiment 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Tamron Co., Ltd. from the patent "Bent zoom lens". It has 10 elements and 7
-aspheric surfaces. The focal length is 5.45 mm at f/3.59, with a half field of 34.67 degrees.
+A zoom lens by Tamron Co., Ltd. from the patent "Bent zoom lens". It has 10 elements and 7 aspheric
+surfaces. The focal length is 5.45 mm at f/3.59, with a half field of 34.67 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ aspheric surfaces. The focal length is 5.45 mm at f/3.59, with a half field of 3
 - Stop: surface 14, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.67 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -64,7 +64,7 @@ aspheric surfaces. The focal length is 5.45 mm at f/3.59, with a half field of 3
 | 22 | infinity | 1 | 1.51872 / 64 |  |
 | 23 | infinity | 1.12 | air |  |
 | 24 | infinity | 0.5 | 1.51872 / 64 |  |
-| 25 | infinity | 0.9732 | air | to the image |
+| 25 | infinity | 0.99 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,6 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.45 | mm | 0.0218 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.99 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -91,8 +92,12 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07626765-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07626765-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The text prints the radius of surface 16 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.973178). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

@@ -33,7 +33,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.
   stop 1.092 behind surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.
 | 9 | -17.946 | 0.92 | 1.744 / 44.7 | element 5 |
 | 10 | 29.599 | 1.51 | air |  |
 | 11 | 35.016 | 1.82 | 1.64769 / 33.8 | element 6 |
-| 12 | -35.016 | 32.5152 | air | to the image |
+| 12 | -35.016 | 32.5 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 32.5 | mm | 0.13 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -67,8 +68,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004550987_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004550987_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 1.95 times as large as the lens in the patent.

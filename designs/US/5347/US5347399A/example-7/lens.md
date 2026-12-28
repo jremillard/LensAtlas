@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 103 to 290 mm, f/4.6 to 5.7
+# Zoom lens, 12 elements, 103.01 to 290 mm, f/4.6 to 5.7
 
 - lens: US5347399A/example-7
 - source: US5347399A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 103 to 290
+- focal_length_mm: 103.01 to 290
 - f_number: 4.6 to 5.7
 - half_field_deg: 11.9 to 4.2
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 12
-elements with spherical surfaces only. The focal length is 103 to 290 mm at f/4.6 to 5.7, with a
+elements with spherical surfaces only. The focal length is 103.01 to 290 mm at f/4.6 to 5.7, with a
 half field of 11.9 to 4.2 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -38,9 +38,9 @@ half field of 11.9 to 4.2 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d22 |
 |---|---|---|---|---|---|---|
-| 1 | 103 | 4.6 | 11.9 | 2.3 | 42.45 | 46.97 |
-| 2 | 180 | 4.9 | 6.7 | 18.09 | 22.11 | 51.52 |
-| 3 | 290 | 5.7 | 4.2 | 24.1 | 1.5 | 66.13 |
+| 1 | 103.01 | 4.6 | 11.9 | 2.3 | 42.45 | 47 |
+| 2 | 180 | 4.9 | 6.7 | 18.09 | 22.11 | 51.56 |
+| 3 | 290 | 5.7 | 4.2 | 24.1 | 1.5 | 66.15 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,12 +77,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 103 | mm | 0.412 | printed | the lens table of Example 7 |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 46.97 | mm | 0.188 | printed | the lens table of Example 7 |
+| f_1 | focal length | position 1 | 103.01 | mm | 0.412 | printed | the lens table of Example 7 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 47 | mm | 0.188 | printed | the lens table of Example 7 |
 | f_2 | focal length | position 2 | 180 | mm | 0.72 | printed | the lens table of Example 7 |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.52 | mm | 0.206 | printed | the lens table of Example 7 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.56 | mm | 0.206 | printed | the lens table of Example 7 |
 | f_3 | focal length | position 3 | 290 | mm | 1.16 | printed | the lens table of Example 7 |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 66.13 | mm | 0.265 | printed | the lens table of Example 7 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 66.15 | mm | 0.265 | printed | the lens table of Example 7 |
 
 ## Printed but not compared
 
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005347399_Example07P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005347399_Example07P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

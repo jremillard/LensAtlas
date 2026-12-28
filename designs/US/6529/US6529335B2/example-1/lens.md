@@ -27,6 +27,7 @@ microscope". It has 4 elements and one aspheric surface. The focal length is 14 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -51,7 +52,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A10 |
 |---|---|---|---|---|
-| 1 | 0 | -1.67E-04 | 1.63E-06 | -3.82E-11 |
+| 1 | -1 | -1.67E-04 | 1.63E-06 | -3.82E-11 |
 
 ## Expected results
 

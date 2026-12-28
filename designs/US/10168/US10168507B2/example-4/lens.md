@@ -35,7 +35,7 @@ degrees.
 - Stop: surface 7, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 16.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ degrees.
 | 16 | 24.218 | 5.97 | 1.72916 / 54.7 | element 9 |
 | 17 | -44.857 | 20.28 | air |  |
 | 18 | infinity | 2.85 | 1.51742 / 52.4 |  |
-| 19 | infinity | 1.1021 | air | to the image |
+| 19 | infinity | 1.1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,6 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 48.52 | mm | 0.194 | printed | the lens table of Example 4 |
+| bf | paraxial focus from the last surface of the table |  | 1.1 | mm | 0.051 | printed | the lens table of Example 4 |
 
 ## Printed but not compared
 
@@ -91,9 +92,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US010168507_Example04P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
-- The patent also prints the spaces for close focus. Only infinity, the first column, is used here:
-  d12 = 1.8, 3.55; d14 = 9.73, 8.02.
+  `US010168507_Example04P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d12 = 1.8, 3.51; d14 = 9.73, 8.02.

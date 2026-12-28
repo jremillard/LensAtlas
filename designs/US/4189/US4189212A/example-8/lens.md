@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 25.5 mm, f/4
+# Zoom lens, 11 elements, 25.5 mm, f/4
 
 - lens: US4189212A/example-8
 - source: US4189212A
 - example: Example 8 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,8 @@
 
 ## Description
 
-A camera lens by Nippon Kogaku K.K. from the patent "Wide angle zoom lens system". It has 11
-elements with spherical surfaces only. The focal length is 25.5 mm at f/4, with a half field of 40.3
-degrees.
+A zoom lens by Nippon Kogaku K.K. from the patent "Wide angle zoom lens system". It has 11 elements
+with spherical surfaces only. The focal length is 25.5 mm at f/4, with a half field of 40.3 degrees.
 
 ## Conventions
 
@@ -78,9 +77,11 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004189212_Example08_Tale46.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004189212_Example08_Tale46.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
 - The text prints the radius of surface 11 with the other sign. With the sign used here, which is
   that of the Zemax file, the printed focal length follows.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

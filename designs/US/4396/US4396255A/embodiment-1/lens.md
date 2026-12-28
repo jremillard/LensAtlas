@@ -33,7 +33,7 @@ has 6 elements with spherical surfaces only. The focal length is 1 mm.
   stop 0.116 behind surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ has 6 elements with spherical surfaces only. The focal length is 1 mm.
 | 9 | -1.446 | 0.116 | 1.726 / 53.56 | element 5 |
 | 10 | -0.387 | 0.002 | air |  |
 | 11 | 4.976 | 0.097 | 1.757 / 47.87 | element 6 |
-| 12 | -0.826 | 0.9163 | air | to the image |
+| 12 | -0.826 | 0.918 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.918 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -67,7 +68,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04396255-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04396255-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 40 times as large as the lens in the patent.

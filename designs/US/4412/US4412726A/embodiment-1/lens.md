@@ -56,7 +56,7 @@ degrees.
 | 14 | -1.1513 | 0.0063 | air |  |
 | 15 | 3.2583 | 0.2919 | 1.48749 / 70.15 | element 8 |
 | 16 | -0.8827 | 0.0913 | 1.80518 / 25.43 | element 9 |
-| 17 | -1.7116 | 2.294 | air | to the image |
+| 17 | -1.7116 | 2.324 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Embodiment 1 |
-| bf | paraxial focus from the last surface of the table |  | 2.294 | mm | 0.00918 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 2.324 | mm | 0.0093 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -74,8 +74,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04412726-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04412726-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 2.30733). A number
   in the table or the printed value may be misprinted, or it is rounded differently.

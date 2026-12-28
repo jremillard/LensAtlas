@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 24.401 mm, f/3.6
+# Camera lens, 7 elements, 24.401 mm, f/3.62
 
 - lens: US8107174B2/example-4
 - source: US8107174B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 24.401
-- f_number: 3.6
+- f_number: 3.62
 - half_field_deg: 42.31
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Wide-angle lens, imaging apparatus, and method
 for manufacturing wide-angle lens". It has 7 elements and one aspheric surface. The focal length is
-24.401 mm at f/3.6, with a half field of 42.31 degrees.
+24.401 mm at f/3.62, with a half field of 42.31 degrees.
 
 ## Conventions
 
@@ -78,6 +78,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08107174-4.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08107174-4.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 1 mm, f/2
+# Camera lens, 7 elements, 1 mm
 
 - lens: US3973832A/embodiment-2
 - source: US3973832A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 2
+- f_number: not given
 - half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Retro-focus type wide angle lens
-system". It has 7 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a
-half field of 38 degrees.
+system". It has 7 elements with spherical surfaces only. The focal length is 1 mm, with a half field
+of 38 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ half field of 38 degrees.
 - Object at infinity.
 - Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
   stop 0.05656 behind surface 6.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 38.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -71,8 +71,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US003973832_Example02P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US003973832_Example02P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 28 times as large as the lens in the patent.

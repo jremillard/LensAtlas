@@ -31,15 +31,14 @@ surfaces only. The focal length is 70.723 to 388.139 mm at f/4.05 to 5.87, with 
 
 - Object at infinity.
 - Stop: surface 17, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d17 | d20 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 70.7231 | 4.05 | 16.924 | 2.5 | 51.3031 | 18.8055 | 1.4049 | 18.9608 | 62.011 |
-| 2 | 167.0889 | not given | 7.234 | 49.123 | 21.4622 | 10.7526 | 7.7484 | 15.5224 | 93.889 |
+| 2 | 167.0889 | 5.32 | 7.234 | 49.123 | 21.4622 | 10.7526 | 7.7484 | 15.5224 | 93.889 |
 | 3 | 388.1393 | 5.87 | 3.128 | 100.5475 | 2 | 0.9318 | 12.6161 | 4.1107 | 119.825 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -100,7 +99,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US008049968_Example05P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US008049968_Example05P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

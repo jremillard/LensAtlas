@@ -41,8 +41,8 @@ one aspheric surface. The focal length is 15.06 mm, with a half field of 24 degr
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 21.25 | 5.92 | 1.49175 / 57.4 | element 1 |
-| 2 | -11.117 | 0.91 | air |  |
-| 3 | -10.503 | 1.5 | 1.58547 / 29.9 | element 2, asphere |
+| 2 | -11.117 | 0.91 | air | asphere |
+| 3 | -10.503 | 1.5 | 1.58547 / 29.9 | element 2 |
 | 4 | 26.766 | 0.4 | air |  |
 | 5 | 29.109 | 6.1 | 1.49176 / 57.4 | element 3 |
 | 6 | -15.25 | 0.5 | air |  |
@@ -53,7 +53,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 |
 |---|---|---|
-| 3 | 0.1 | 2.6581E-05 |
+| 2 | 1 | 2.6581E-05 |
 
 ## Expected results
 

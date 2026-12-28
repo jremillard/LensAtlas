@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 7.4 to 21.3 mm, f/2.8 to 4
+# Zoom lens, 9 elements, 7.4 to 21.3 mm, f/2.8 to 4.7
 
 - lens: US6870688B2/example-1
 - source: US6870688B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.4 to 21.3
-- f_number: 2.8 to 4
+- f_number: 2.8 to 4.7
 - half_field_deg: 38.7 to 15.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 9 elements and 3
-aspheric surfaces. The focal length is 7.4 to 21.3 mm at f/2.8 to 4, with a half field of 38.7 to
+aspheric surfaces. The focal length is 7.4 to 21.3 mm at f/2.8 to 4.7, with a half field of 38.7 to
 15.1 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -42,7 +42,7 @@ aspheric surfaces. The focal length is 7.4 to 21.3 mm at f/2.8 to 4, with a half
 |---|---|---|---|---|---|---|
 | 1 | 7.4 | 2.8 | 38.7 | 25.0716 | 6.7504 | 1.0272 |
 | 2 | 12.5 | 3.5 | 24.9 | 11.2706 | 12.5982 | 1.0273 |
-| 3 | 21.3 | 4 | 15.1 | 3 | 22.6956 | 1.0196 |
+| 3 | 21.3 | 4.7 | 15.1 | 3 | 22.6956 | 1.0196 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,6 +98,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US06870688-1.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US06870688-1.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

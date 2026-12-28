@@ -14263,3 +14263,227 @@ collections/LensLibrary/schlieren_system,ok,,
 collections/LensLibrary/spherical_grating_spectrometer,ok,,
 collections/LensLibrary/toroidal_grating_spectrometer,ok,,
 papers/2023/10.3390_mi15010064/table-1,ok,,
+US/10168/US10168507B2/example-4,corrected,distance to the image,Minor: the table prints 1.10 behind the plate (surface 19); ours says not printed and uses 1.1021. All else agrees.
+US/3874/US3874771A/example-5,ok,,
+US/3936/US3936153A/table-1,ok,,
+US/3973/US3973832A/embodiment-2,ok,,
+US/3994/US3994576A/example-1-b,corrected,Abbe numbers,"The table prints no Abbe number for surface 9 (nor any element); the 24 looks like the paragraph number (24) before Example 2. Same lens as example-1, with a zero air space between surfaces 8 and 9."
+US/3994/US3994576A/example-1,corrected,Abbe numbers,The table prints no Abbe number for surface 8; the 24 looks like the paragraph number (24) before Example 2.
+US/4045/US4045128A/table-1,ok,,
+US/4046/US4046459A/table-2,corrected,half field,Table 3 prints omega = 38 deg; ours has 37.
+US/4062/US4062630A/example-5,corrected,distance to the image,Minor: back focus B.f. 29.22 is printed in the summary table; ours says not printed and uses 29.2152.
+US/4074/US4074931A/example-1,corrected,spaces,"Zoom F = 36 to 68.5: d6 is printed as 45.989 - 0.782, ours has only the 36 position. Needs two positions (f 36 and 68.5); the paraxial image distance then is 44.845 and 66.241."
+US/4094/US4094588A/embodiment-1,corrected,distance to the image,Minor: f_B = 0.7430 is printed; ours says not printed and uses 0.7432.
+US/4099/US4099842A/example-2,corrected,name of the example; F-number,"The numbers are those of Example 2, not Example 1 (half field 35 is also Example 2's). F/3.75 printed; eye relief 84.5, Bf 26.0 is from the other side."
+US/4099/US4099843A/embodiment-6,corrected,distance to the image,Minor: f_B = 74.62 is printed; ours says not printed and uses 74.6207.
+US/4099/US4099850A/example-5,ok,,
+US/4154/US4154508A/embodiment-2,corrected,half field,"2w is printed as 8 deg 10' (OCR shows 10^f), so half field is 4.083. The table is the standard (master) lens used in Embodiment 2, not the rear converter."
+US/4154/US4154509A/example-1,corrected,distance to the image,Minor: Backfocus = 91.90 is printed; ours says not printed and uses 91.9092.
+US/4176/US4176913A/example-2,ok,,d6 and d11 ranges are focusing; infinity values used.
+US/4182/US4182550A/embodiment-1,ok,,
+US/4189/US4189212A/example-8,corrected,spaces; distance to the image; F-number; half field,"Zoom f = 25.50, 35.15, 48.805; ours has only the wide position. d8 and back focus change. Only the maximum field 80.6 is printed."
+US/4210/US4210388A/example-1,ok,,Text puts a flare stop in the d8 space (surfaces 8-9); it is not the aperture stop.
+US/4234/US4234242A/example-3,ok,,
+US/4235/US4235519A/example-1,ok,,
+US/4241/US4241983A/example-1,corrected,Abbe numbers,"Surface 5 Abbe number is missing; text prints '8.16' (FK01, evidently 81.6). Also the printed total length 83.21 implies 46.19 behind surface 11 against paraxial 45.73 (Example 2 shows a similar gap, so likely the patent's own)."
+US/4266/US4266860A/embodiment-2,corrected,spaces; distance to the image; F-number; half field,Zoom f = 36 to 68.8; ours has only the 36 position. F-number 3.5 is printed. The angles labelled 2w (31 to 17.4) are in fact half angles.
+US/4277/US4277149A/embodiment-7,ok,,
+US/4293/US4293197A/example-1,ok,,
+US/4303/US4303312A/example-1,corrected,spaces; F-number,"Zoom (70 to 210 mm); ours has only the 72.15 position. d5, d11, d14 vary. Focal lengths of positions 2 and 3 are cut off in the excerpt (table of variable spaces)."
+US/4303/US4303314A/embodiment-1,ok,,
+US/4303/US4303314A/embodiment-3,ok,,
+US/4338/US4338001A/embodiment-2,ok,,
+US/4390/US4390250A/embodiment-1,ok,,
+US/4392/US4392724A/embodiment-1,ok,,d6 and d11 ranges are focusing (object distance infinity to 254.99); infinity values used.
+US/4396/US4396255A/embodiment-1,corrected,distance to the image,f_B = 0.918 is printed; ours says not printed and uses 0.9163.
+US/4412/US4412725A/example-1,corrected,stop,Claim says rear stop: a diaphragm is behind the overall system (behind surface 16); distance not printed. Ours puts the stop at surface 1.
+US/4412/US4412726A/embodiment-1,corrected,distance to the image,"Table 1 (Embodiment 1) prints back focal distance 2.324; ours uses 2.294, which is Embodiment 2's. Paraxial from the printed numbers is 2.307 with f = 0.995."
+US/4426/US4426137A/example-1,ok,,
+US/4435/US4435049A/embodiment-5,ok,,
+US/4443/US4443070A/embodiment-1,ok,,r7 sign differs from print; noted in file
+US/4447/US4447137A/example-1,ok,,
+US/4447/US4447137A/example-2,ok,,
+US/4448/US4448497A/embodiment-1,ok,,
+US/4468/US4468097A/embodiment-2,corrected,name of the example; spaces,"the table is Table 2 (second embodiment); d11 and d14 were taken from Table 1. Close-focus note also quotes Table 1: Table 2 has d14 = 25.318, 3.280, 9.334 and d11 = 50.425, 25.6435, 0.8618"
+US/4477/US4477153A/embodiment-1,ok,,zoom 20.5-34.5; file holds the 20.5 mm position
+US/4483/US4483597A/embodiment-1,ok,,
+US/4487/US4487485A/example-1,ok,,
+US/4493/US4493536A/embodiment-1,corrected,distance to the image,back focus L.B. = 127.68 is printed; file uses paraxial 127.6978 and says none is printed
+US/4497/US4497546A/embodiment-1,corrected,half field,"26.5 is the printed field number (a field diameter in mm), not an angle in degrees; the excerpt prints no field angle, so half field should be 'not given'"
+US/4497/US4497547A/embodiment-1,corrected,Abbe numbers,"all Abbe numbers missing from our table though printed; zoom, file holds the 51.35 mm position"
+US/4514/US4514051A/reference-lens-ml2,corrected,name of the example,"this is Table 4, 'Second Reference Lens (ML 2)', not Embodiment 2 (also the 'where' of f and bf); numbers match, r10 sign differs from print as noted"
+US/4514/US4514052A/embodiment-1,ok,,
+US/4523/US4523814A/example-5,corrected,focal length,"focal lengths of the positions are wrong: the Example 5 table prints F = 28.820, 50.020, 103.075, 132.448 (file has 28.799, 50, 103, 132, also in title and expected f_1..f_4). Other numbers match"
+US/4545/US4545654A/example-5,ok,,printed overall length 92.506 implies back distance 29.944 vs file's paraxial 30.177; all table numbers match the text
+US/4550/US4550987A/example-1,corrected,distance to the image,back focus f_B = 32.50 is printed; file uses paraxial 32.5152 and says none is printed
+US/4553/US4553823A/embodiment-1,ok,,
+US/4556/US4556295A/example-1,ok,,
+US/4568/US4568150A/embodiment-4,corrected,focal length,"focal lengths are Embodiment 3's: Embodiment 4 prints f = 66.923, 113.941, 194.149 (file has 66.922, 113.933, 194.051, also in title and expected f_1..f_3). Other numbers match"
+US/4621/US4621909A/embodiment-1,corrected,notes,"the text prints the stop position: stop S 7.0 ahead of surface 7, i.e. 8.195 behind surface 6 (d6 = 15.195); file says only the whole space is printed and uses 8.0 behind surface 6"
+US/4647/US4647161A/embodiment-1,ok,,
+US/4666/US4666260A/example-1,corrected,F-number,text prints F No. 1:4; file has 1.34 (also in title)
+US/4666/US4666260A/example-2,corrected,F-number; half field,text prints F No. 1:4 and half angle 6.2; file has 2.07 and 3.1 (also in title)
+US/4673/US4673258A/embodiment-1,corrected,F-number,"F-number 4.5 is printed; zoom 102.5-195, file holds the 102.5 mm position"
+US/4690/US4690517A/embodiment-1,ok,,
+US/4699/US4699475A/embodiment-7,corrected,notes,"text prints d9 = 1.0, file has 3.5 without saying so. Keep 3.5 (likely misprint: 1.0 gives negative edge thickness, and paraxial f is 37.39 with 1.0 vs 36.33 with 3.5, printed 36.2) but add a note; the 'all numbers are the printed ones' note is not true for d9"
+US/4708/US4708445A/embodiment-6,ok,,
+US/4709/US4709998A/embodiment-1,ok,,
+US/4720/US4720183A/table-2,ok,,"printed length 17 = 18.0903 is the eye relief, not a back focus"
+US/4732/US4732459A/embodiment-4,ok,,
+US/4764/US4764000A/embodiment-8,ok,,
+US/4770/US4770509A/embodiment-4,ok,,
+US/4770/US4770511A/embodiment-2,ok,,zoom 35-200; file holds the 36.16 mm position
+US/4770/US4770516A/example-5,corrected,focal length,"focal length: Example 5 prints f = 100.12, file has 100.46 (title, focal_length_mm, expected f). Other numbers match"
+US/4786/US4786152A/embodiment-2,corrected,name of the example,"the data are Table 2 (Embodiment 2), not Embodiment 1; numbers match Table 2"
+US/4792/US4792215A/example-3,corrected,half field,Example 3 prints 2w = 64.5 at wide end; 32.2 is Example 2's 64.4/2
+US/4793/US4793698A/example-1,ok,,
+US/4807/US4807983A/example-1,corrected,spaces,infinity values of D12 and D14 are 0.88 and 4.15 (file has 0.9 and 4.2); the paraxial last thickness then needs recomputing
+US/4848/US4848883A/example-4,ok,,
+US/4852/US4852984A/example-1,corrected,half field,"2ω = 28.8° printed, so half field 14.4, not 13.25."
+US/4852/US4852984A/example-10,ok,,
+US/4871/US4871241A/example-1,corrected,F-number; half field,At f=135 the table prints F/4.7 and ω=8.9°; 3.9 belongs to f=72.3.
+US/4904/US4904070A/example-1,ok,,
+US/4908/US4908639A/embodiment-2,ok,,
+US/4923/US4923292A/example-1,ok,,
+US/4923/US4923292A/example-2,corrected,focal length,"Printed focal length of Example 2 is 50.01, not 49.97 (that is Example 1's). Correct focal_length_mm and the expected f. Prescription matches."
+US/4934/US4934797A/example-1,ok,,
+US/4948/US4948236A/example-3,corrected,half field,"Example 3 prints ω=20.4°, not 20.3."
+US/4986/US4986643A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers. Also the text puts stop S 5.2 in front of surface 7 (24.403 behind surface 6 at infinity); our file uses the Zemax 21.92 and says only the whole space is printed."
+US/4986/US4986643A/embodiment-5,corrected,Abbe numbers; spaces; distance to the image,"Table columns are r, d, ν, n: Abbe numbers missing or are row numbers. Embodiment 5 prints Bf 43.966; 43.929 is the neighbouring embodiment's (expected bf also)."
+US/5000/US5000550A/example-1,corrected,F-number; spaces,"FNO 1:2.8 is printed. D19 at f=34 is 1.020, not 0.94; recompute the last space d28 at position 3. Middle half field is not printed."
+US/5059/US5059004A/embodiment-1,ok,,
+US/5061/US5061053A/example-1,ok,,
+US/5227/US5227918A/embodiment-1,ok,,
+US/5257/US5257137A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5264/US5264965A/embodiment-4,corrected,F-number,"Table 8 prints FNo 4.1, 4.9, 5.8; our file has 4.9 at the tele end and nothing in the middle."
+US/5267/US5267086A/example-1,ok,,
+US/5315/US5315441A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5321/US5321554A/table-4,ok,,"Table header prints 2θ=100°, the prose 110° (θ=55°); ours follows the prose."
+US/5347/US5347399A/example-7,corrected,spaces; distance to the image,"Table 14 prints fB 47.00, 51.56, 66.15; 46.97, 51.52, 66.13 are Example 8's (Table 16). Expected bf values too."
+US/5402/US5402268A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5434/US5434713A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5438/US5438455A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5485/US5485314A/embodiment-4,corrected,F-number; half field; Abbe numbers,"F/3.4-5.8 and 2ω=76.6-30.8 are printed (ends only). Table has a surface 14 (radius 0 = flat, the fixed stop S) that ours lacks: d13 = 0, 8, 16 and d14 = 42.8194, 50.9667, 63.9884 (image distance); our d13 merges the two. Abbe numbers (column before n) missing or row numbers."
+US/5490/US5490014A/embodiment-1,corrected,spaces; distance to the image; Abbe numbers,"Our d11=18.7714 and d16=10.003 are the close-focus column; infinity is 5.9982 and 22.7762. Flat surface 22 is missing: d21=11.00, then surface 22 (plane, probably the stationary stop A the text names), then Bf 67.9864. Abbe numbers missing or row numbers."
+US/5546/US5546232A/embodiment-3,corrected,focal length,"Table 3 prints f = 35.96 at the wide end, not 36.03: correct focal_length_mm and expected f. Prescription, F-number and field match."
+US/5557/US5557473A/embodiment-3,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5568/US5568323A/embodiment-5,ok,,"K=-0.1 is the printed K and the patent formula has (1+K), so the value is right; the file's sentence 'patent prints 1+K' is not."
+US/5572/US5572276A/embodiment-5,ok,,
+US/5589/US5589988A/table-4,ok,,
+US/5612/US5612823A/embodiment-1,corrected,name of the example; F-number,"Our rows are Table 1 (first embodiment, FNO=5.0, ω=27.5), not Table 4. Table 4 (not in the excerpt, read in the patent text) starts r1=-13.844, d1=4.828. Check for a duplicate embodiment-1; expected-results reference must change too."
+US/5638/US5638213A/embodiment-1,ok,,
+US/5640/US5640277A/embodiment-1,corrected,Abbe numbers,"Table columns are r, d, ν, n: Abbe numbers are missing or are row numbers."
+US/5659/US5659422A/embodiment-1,corrected,spaces; Abbe numbers,"No d10 is printed (table ends at r10; eye relief 10.7), so '10' is not a printed distance: use the paraxial focus (about 9.96 from the printed indices) and drop the 'printed' bf expectation. Abbe numbers (ν column before n) missing. Also rows are numbered from the image side and the patent traces from the eye point, so light in our file enters from the opposite end; consider reversing."
+US/5663/US5663834A/embodiment-1,ok,,
+US/5684/US5684635A/example-1,ok,,
+US/5710/US5710669A/example-11,corrected,F-number; spaces,"Zoom focal lengths were taken from Example 10: Example 11 prints 17.50, 27.54, 34.10 (not 27.45, 34.08). d18 at tele is -0.13, not 0.13. Printed Fno 2.9; recompute last thickness (d27 + image) afterwards."
+US/5717/US5717527A/embodiment-5,corrected,F-number; half field; Abbe numbers,Abbe numbers missing or replaced by surface numbers.
+US/5724/US5724193A/embodiment-1,corrected,half field,"46 deg is the tele value; W=85-62-46 are half angles (fisheye-type zoom). The table is a zoom with 3 positions, only wide is in our file: f 16.79/20.64/27.00, F 3.6/3.9/4.5, W 85/62/46, d7 17.38/10.88/4.20, back focus 40.13/45.42/54.16."
+US/5737/US5737129A/embodiment-1,corrected,Abbe numbers,Abbe numbers missing or replaced by surface numbers.
+US/5745/US5745306A/embodiment-1,corrected,Abbe numbers; distance to the image,Abbe numbers missing or replaced by surface numbers. Back focus is printed: surface 25 (10.0) plus Bf 74.1335.
+US/5751/US5751495A/table-1,ok,,
+US/5757/US5757555A/embodiment-1,corrected,Abbe numbers; distance to the image,Abbe numbers missing or replaced by surface numbers. Back focus is printed: 3.0 plus Bf 110.37196.
+US/5774/US5774270A/embodiment-1,corrected,name of the example,Data are Table 1 = example embodiment 1; '1-4' is a range phrase in the text.
+US/5786/US5786942A/embodiment-1,corrected,notes,"This is a zoom, not a fixed lens with close focus: the spaces in our note are zoom positions. f 29/52/68, F 4/4/4, half field 38.3/22.1/17.4, d5 32.7/8.1/2.0, d after stop (ours 11) 1.13/9.32/14.19, d14 (ours) 15.39/7.19/2.32, back focus 36.69. Wide-position data are correct."
+US/5805/US5805359A/example-1,ok,,
+US/5812/US5812324A/embodiment-1,ok,,
+US/5815/US5815317A/table-1,ok,,
+US/5877/US5877900A/table-1,ok,,
+US/5899/US5899585A/example-1,ok,,
+US/5909/US5909319A/embodiment-3,corrected,Abbe numbers,Abbe numbers missing or replaced by surface numbers.
+US/6008/US6008949A/example-1,corrected,Abbe numbers,Printed as '53 8'.
+US/6011/US6011655A/embodiment-1,corrected,conic constant; aspheric terms,"Asphere is on surface 2 (marked *, 'Second surface'), not 3; K = 0.10000 x 10 = 1.0, not 0.1. Recompute last thickness."
+US/6052/US6052235A/embodiment-6,ok,,"Zoom (82.43/135/309.99); only the wide position is in our file, and it matches."
+US/6078/US6078435A/embodiment-2,corrected,F-number; half field; distance to the image,"Our f=55 is the middle zoom position: F/4.7 and W=21.6 (half angle). Ours took the wide F/3.4 and halved the wide W=38.1. Zoom 29/55/77.2, only middle is in the file."
+US/6104/US6104542A/embodiment-1,ok,,
+US/6104/US6104543A/embodiment-1,corrected,distance to the image,Back focus is printed (f_b = -3.01); ours is -2.8999.
+US/6115/US6115188A/example-10,ok,,
+US/6115/US6115188A/example-15,ok,,
+US/6115/US6115188A/example-22,corrected,distance to the image,"Surface 32 (flat) is missing: D31=64.77, D32=39.01, so the printed distance after our surface 31 is 103.78, not 103.2867."
+US/6115/US6115188A/example-24,corrected,distance to the image,"Surface 32 (flat) is missing: D31=31.34, D32=38.94, so the printed distance after our surface 31 is 70.28, not 70.9504."
+US/6115/US6115188A/example-7,ok,,
+US/6154/US6154324A/embodiment-1,ok,,
+US/6166/US6166861A/table-1,ok,,
+US/6195/US6195210B1/embodiment-1,corrected,F-number; spaces,Wide d6 is 10.49 (10.5 is Embodiment 2). Recompute last thickness.
+US/6317/US6317275B1/embodiment-1,ok,,
+US/6320/US6320698B1/embodiment-3,corrected,Abbe numbers,Abbe numbers missing or replaced by surface numbers.
+US/6327/US6327098B1/embodiment-5,corrected,distance to the image,"Printed wide back focus 36.91; ours 37.0426. Zoom 20.60-34.01; only wide position in our file, and its table values match."
+US/6339/US6339508B1/embodiment-1,ok,,
+US/6359/US6359739B1/embodiment-5,ok,,
+US/6384/US6384987B1/embodiment-5,corrected,half field,Printed w = 32.2 deg.
+US/6476/US6476983B2/example-1,ok,,
+US/6529/US6529335B2/example-1,corrected,conic constant,"Printed formula uses 1-k c^2 y^2, so k=0.00 means usual K=-1 (small effect at this radius)."
+US/6560/US6560042B2/embodiment-2,corrected,stop,"Diaphragm is our surface 12, not 13."
+US/6560/US6560042B2/embodiment-3,ok,,
+US/6580/US6580568B2/embodiment-1,ok,,
+US/6844/US6844991B2/example-1,corrected,Abbe numbers,Abbe numbers missing or replaced by next surface number.
+US/6870/US6870688B2/example-1,corrected,F-number,Printed FNO 2.8 / 3.5 / 4.7; ours has 3.5 at the tele end and none in the middle.
+US/6894/US6894847B2/embodiment-1,ok,,
+US/6917/US6917479B2/embodiment-1,corrected,radius,"First lens radius is printed 4.50400, ours 4.5. Also missing the printed first surface (flat, thickness 0.15) in front of our surface 1."
+US/6940/US6940655B2/example-1,corrected,F-number; Abbe numbers; spaces; distance to the image,FNO 4.1 printed; Abbe numbers missing or replaced by next surface number; wide-end BF at infinity is 37.99664 (38.02654 is the close-focus position 7).
+US/7023/US7023628B1/embodiment-1,corrected,spaces; distance to the image,Surface 2 thickness printed 1.98 (ours 2); last space to image is printed 0.55.
+US/7054/US7054076B2/table-3,ok,,
+US/7085/US7085067B2/embodiment-1,corrected,spaces; distance to the image,"Plate is 0.80 thick (ours 0.7). f_BW=2.05+0.8/1.51633 puts the image right behind the plate. It is a two-position zoom: tele f 6.00, F/3.8, half field 19.0, d2 0.70, d4 4.84, d6 0.52 are missing."
+US/7085/US7085070B2/embodiment-1,ok,,
+US/7154/US7154681B2/embodiment-1,corrected,spaces; distance to the image,"Missing the printed stop S1 (flat, thickness 0.699894) in front of surface 1; the stop is that plane, not surface 1. Last thickness is printed 0.385585 (ours 0.4069)."
+US/7158/US7158320B2/embodiment-3,ok,,
+US/7164/US7164544B2/example-1,corrected,conic constant; aspheric terms,A10 term missing and conic rounded (printed -1.440392E+01).
+US/7173/US7173768B2/table-9,corrected,F-number; half field,Our spaces are the long end (f 24.48): Fno there is 4.22 (3.83 is the short end) and 2w=16.5. Other zoom positions are not included.
+US/7173/US7173776B2/embodiment-1,ok,,
+US/7227/US7227706B2/example-1,corrected,F-number; spaces; distance to the image,"Fno printed 3.675; last space printed 0.800. Zoom presented as one position: M f 12.9, Fno 4.344, d8 5.963, d17 10.312, d19 7.169, d23 2.077; T f 18.3825, Fno 5.2, d8 1.000, d17 15.276, d19 7.527, d23 1.719 are missing."
+US/7239/US7239455B2/example-1,ok,,
+US/7289/US7289274B1/embodiment-5,corrected,notes,"Zoom presented as a fixed lens; wide data correct. Missing f 85 / 131: F 2.9, half field 10.1 / 6.6, d9 19.73 / 29.44, d16 11.78 / 1.50, d21 3.01 / 3.58, fB 39.70."
+US/7317/US7317581B2/embodiment-9,corrected,half field,"Half field W=86.2 printed. Zoom presented as one position: f 12.00 / 16.50, F 3.8 / 4.6, W 71.0 / 49.9, d9 9.32 / 1.96, fB 43.26 / 53.19 are missing. Sign flip of R15 agrees with the printed f and fB."
+US/7359/US7359125B2/example-1,corrected,F-number; Abbe numbers,FNO 2.88 printed; Abbe numbers missing or replaced by next surface number.
+US/7466/US7466495B2/embodiment-1,corrected,F-number; half field; spaces; distance to the image,Fno and half angle printed in Table 2; last space printed 0.600 at every position.
+US/7471/US7471462B2/embodiment-2,corrected,notes,"Zoom presented as a fixed lens; wide data correct. Missing f 160.8 (d5 42.37555, d10 11.1426) and f 241.3 (d5 47.94835, d10 1.265538), Fno up to 5.88."
+US/7492/US7492524B2/example-1,corrected,Abbe numbers,Abbe numbers missing or replaced by next surface number.
+US/7508/US7508592B2/example-2,corrected,F-number; spaces; Abbe numbers,Middle d14 printed 19.10 (ours 18.9); FNO 2.91 printed; Abbe numbers missing or replaced by next surface number.
+US/7515/US7515352B2/example-1,corrected,F-number; spaces; distance to the image; Abbe numbers,"D4 (surface 28) is a zoom space, ours fixed it and moved the change into the last space; printed Bf 0.70. D2 wide/tele differ from print. Middle F 4.68, tele 4.55. Abbe numbers missing or wrong."
+US/7529/US7529035B2/example-1,corrected,half field; spaces; distance to the image,2w 61.85/35.28/22.9 and BF 0.498/0.497/0.497 are printed.
+US/7542/US7542219B2/embodiment-1,ok,,
+US/7583/US7583450B2/example-4,corrected,spaces; distance to the image,Last space d28 = 1.0586 is printed.
+US/7626/US7626765B2/embodiment-1,corrected,spaces; distance to the image,"d25 = 0.990 is printed. Zoom presented as one position: f 9.18 / 15.55, Fno 4.13 / 4.70, half field 20.82 / 12.65, d6 3.506 / 6.172, d11 3.167 / 0.500, d17 2.919 / 4.817, d19 2.818 / 0.920 are missing. Text prints two values for surface 5 A6 (1.565750e-5 ours, repeated block 1.720570e-5). Sign flip of r16 is noted in our file."
+US/7633/US7633690B2/embodiment-1,corrected,spaces; distance to the image,Last space to image is printed 0.310.
+US/7656/US7656591B2/example-1,ok,,
+US/7715/US7715116B2/embodiment-7,corrected,focal length,Focal length is printed f = 291.00; our file says 292.2 (header and expected value). Everything else matches.
+US/7715/US7715118B2/embodiment-1,ok,,
+US/7804/US7804652B2/embodiment-4,corrected,notes,"Zoom presented as a fixed lens; wide data correct. Missing f 35.00 / 67.89: F 4.1, half field 21.8 / 11.6, d5 18.13 / 33.70, d17 6.68 / 1.00, d22 11.73 / 16.34, d25 5.62 / 1.00, fB 49.45 / 64.38."
+US/7855/US7855841B2/embodiment-1,corrected,spaces; distance to the image,"d16 = 2.38 is printed. Our spaces are the tele end only; wide / intermediate (d7 6.325716 / 3.4174, d12 2.526259 / 3.010011, d14 1.419317 / 3.843989) are missing."
+US/7889/US7889441B2/example-1,corrected,spaces; distance to the image,Last space to image is printed 1.0789.
+US/7924/US7924507B2/embodiment-1,corrected,Abbe numbers; spaces; distance to the image,"Abbe numbers missing; last space printed 77.9799 (for the D1 9.7 column, diopter -1.563, so not an infinity focus). Surface 1 of the patent, the flat eyepoint EP (16.6 to the first lens in this column), is missing in front."
+US/7933/US7933072B2/example-1,ok,,
+US/7944/US7944625B2/example-3,corrected,spaces; distance to the image,Numerical Example 3 prints last space / BF 38.48; 38.47 is example 2's value.
+US/7969/US7969658B2/example-1,corrected,focal length,"Focal length 24.951549 is Example 2's 'angle of field' value. Example 1 prints focal lengths 24.521073 / 24.174984 / 24.915539; with our D1 11.36153, D2 0.7139 the paraxial value is 24.915539. Patent also has a virtual stop (eyepoint) 10.63 behind the last plate surface, absent from our table."
+US/7995/US7995283B2/embodiment-3,corrected,half field,Half field angle is printed.
+US/8040/US8040614B2/embodiment-1,corrected,F-number,"Table 3 Fno is 1.850, 2.797, 3.499; ours has 2.797 at the tele position and none in the middle."
+US/8049/US8049968B2/embodiment-5,corrected,F-number,Middle F-number is printed.
+US/8107/US8107174B2/example-2,corrected,F-number,FNO is printed.
+US/8107/US8107174B2/example-4,corrected,F-number,FNO is printed.
+US/8238/US8238036B2/embodiment-1,corrected,spaces,"Space after surface 32 is variable (D32); ours holds the tele value fixed, which gives a negative last space. Printed last space is 0.54."
+US/8351/US8351129B2/example-1,corrected,half field; spaces,"2 omega is printed (83.72, 31.94, 12.28). Last space 0.34 is printed; BF in air is 1.67, 1.67, 1.64."
+US/8369/US8369022B2/example-1,ok,,Printed last space 0.500 agrees with our computed focus within rounding.
+US/8411/US8411369B2/example-2,corrected,Abbe numbers,"Abbe numbers are missing for surfaces 1-7 and wrong (11, 12, 14...) from surface 9 on."
+US/8416/US8416506B2/example-6,corrected,F-number; Abbe numbers,"Abbe numbers are missing or wrong (11, 12, 14...). FNO 2.89 at all three positions."
+US/8416/US8416512B2/example-1,corrected,spaces,d6 at infinity (POS1) is 4.817; ours 3.994 is the POS2 close-focus value.
+US/8416/US8416512B2/example-3,ok,,
+US/8427/US8427757B2/example-1,corrected,half field; spaces,2 omega is printed. d16 at tele is -0.002 (ours +0.002). Last space 0.37 is printed.
+US/8427/US8427762B2/example-1,ok,,
+US/8427/US8427762B2/example-6,ok,,
+US/8427/US8427765B2/embodiment-1,ok,,Printed last space 21.35 agrees with our 21.3487.
+US/8503/US8503089B2/example-1,ok,,
+US/8670/US8670193B2/example-1,ok,,Printed last space 42.30 agrees with our 42.2906.
+US/8681/US8681435B2/embodiment-1,ok,,
+US/8699/US8699151B2/embodiment-1,corrected,radius; spaces,r13 is printed as '406. 606' = 406.606 (ours 406). Last space d38 = 1.000 is printed (ours 1.1329).
+US/8773/US8773783B2/example-2,ok,,
+US/8773/US8773783B2/example-3,ok,,
+US/8773/US8773783B2/example-4,ok,,
+US/8867/US8867144B2/embodiment-1,ok,,
+US/8964/US8964096B2/embodiment-2,corrected,F-number,Table 6 prints Fno 1.44.
+US/8970/US8970966B2/example-1,ok,,
+US/8970/US8970966B2/example-2,ok,,
+US/8970/US8970966B2/example-3,ok,,
+US/8988/US8988786B2/embodiment-1,ok,,
+US/9001/US9001440B2/embodiment-1,ok,,
+US/9229/US9229215B2/table-1,ok,,
+US/9405/US9405094B2/example-1,corrected,spaces,"Surface 36 is missing: a plane flare-cut diaphragm in air after surface 35, with thickness BF = 42.00 to the image. Ours merges it into surface 35 (73.7956; printed 31.791 + 42.00)."

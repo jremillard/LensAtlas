@@ -1,4 +1,4 @@
-# Eyepiece, 3 elements, 24.952 mm
+# Eyepiece, 3 elements, 24.916 mm
 
 - lens: US7969658B2/example-1
 - source: US7969658B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 24.952
+- focal_length_mm: 24.916
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 An eyepiece by Olympus Imaging Corp. from the patent "Eyepiece optical system and electronic view
 finder incorporating the same". It has 3 elements and 4 aspheric surfaces. The focal length is
-24.952 mm.
+24.916 mm.
 
 ## Conventions
 
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 24.951549 | mm | 0.0998 | printed | the lens table of Example 1 |
+| f | focal length |  | 24.915539 | mm | 0.0997 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -77,5 +77,7 @@ Materials are index / Abbe number.
   `US07969658-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
-- The patent also prints the spaces for close focus. Only infinity, the first column, is used here:
-  d4 = 9.8474, 11.36153, 8.47821.
+- The patent also has an eye point 10.63 behind the last surface. Its focal lengths for Example 1
+  are 24.521, 24.175 and 24.916, depending on the setting.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d4 = 9.8474, 11.36153, 8.47821.

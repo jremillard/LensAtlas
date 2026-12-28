@@ -40,26 +40,26 @@ mm at f/4, with a half field of 6.17 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 197.971 | 2.5 | 1.80384 | element 1 |
-| 2 | 85.604 | 7 | 1.49782 | element 2 |
+| 1 | 197.971 | 2.5 | 1.80384 / 33.9 | element 1 |
+| 2 | 85.604 | 7 | 1.49782 / 82.6 | element 2 |
 | 3 | -206.085 | 0.3 | air |  |
-| 4 | 71.626 | 6 | 1.49782 | element 3 |
+| 4 | 71.626 | 6 | 1.49782 / 82.6 | element 3 |
 | 5 | 432.817 | 6.64 | air |  |
-| 6 | 79.137 | 2.5 | 1.79631 | element 4 |
-| 7 | 39.959 | 8.8 | 1.60311 | element 5 |
+| 6 | 79.137 | 2.5 | 1.79631 / 40.9 | element 4 |
+| 7 | 39.959 | 8.8 | 1.60311 / 60.7 | element 5 |
 | 8 | 484.258 | 5.14 | air |  |
-| 9 | 196.475 | 2 | 1.6228 | element 6 |
-| 10 | 31.414 | 5 | 1.80384 / 11 | element 7 |
+| 9 | 196.475 | 2 | 1.6228 / 57 | element 6 |
+| 10 | 31.414 | 5 | 1.80384 / 33.9 | element 7 |
 | 11 | 62.33 | 3.7 | air |  |
-| 12 | -105.523 | 4 | 1.80518 / 13 | element 8 |
-| 13 | -59.02 | 2 | 1.62041 / 14 | element 9 |
+| 12 | -105.523 | 4 | 1.80518 / 25.4 | element 8 |
+| 13 | -59.02 | 2 | 1.62041 / 60.1 | element 9 |
 | 14 | 49.151 | 45.12 | air |  |
-| 15 | 1213.454 | 2 | 1.68893 / 16 | element 10 |
-| 16 | 69.615 | 6 | 1.62041 / 17 | element 11 |
+| 15 | 1213.454 | 2 | 1.68893 / 31.1 | element 10 |
+| 16 | 69.615 | 6 | 1.62041 / 60.1 | element 11 |
 | 17 | -59.143 | 46.5 | air |  |
-| 18 | -72.715 | 2.5 | 1.77279 / 19 | element 12 |
+| 18 | -72.715 | 2.5 | 1.77279 / 49.4 | element 12 |
 | 19 | -436.246 | 0.4 | air |  |
-| 20 | 86.92 | 6 | 1.54814 / 21 | element 13 |
+| 20 | 86.92 | 6 | 1.54814 / 45.9 | element 13 |
 | 21 | 815.561 | 58.9638 | air | to the image |
 
 Materials are index / Abbe number.
@@ -78,6 +78,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US05402268-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US05402268-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

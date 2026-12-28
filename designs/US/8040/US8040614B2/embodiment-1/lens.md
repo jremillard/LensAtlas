@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 1 to 8.744 mm, f/1.85 to 3.49
+# Zoom lens, 15 elements, 1 to 8.744 mm, f/1.85 to 3.5
 
 - lens: US8040614B2/embodiment-1
 - source: US8040614B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 8.744
-- f_number: 1.85 to 3.49
+- f_number: 1.85 to 3.5
 - half_field_deg: 38.04 to 4.39
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup device". It has 15
-elements and 11 aspheric surfaces. The focal length is 1 to 8.744 mm at f/1.85 to 3.49, with a half
+elements and 11 aspheric surfaces. The focal length is 1 to 8.744 mm at f/1.85 to 3.5, with a half
 field of 38.04 to 4.39 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -41,7 +41,7 @@ field of 38.04 to 4.39 degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 38.044 | 0.158 | 4.273 | 1.418 | 0.28 | 0.6843 |
 | 2 | 2.958 | 2.797 | 13.097 | 2.397 | 2.034 | 0.596 | 1.101 | 0.6868 |
-| 3 | 8.744 | 3.49 | 4.392 | 4.117 | 0.315 | 1.352 | 0.345 | 0.6853 |
+| 3 | 8.744 | 3.499 | 4.392 | 4.117 | 0.315 | 1.352 | 0.345 | 0.6853 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,6 +110,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08040614-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08040614-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

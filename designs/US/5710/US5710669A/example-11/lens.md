@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 17.5 to 34.08 mm
+# Zoom lens, 15 elements, 17.5 to 34.1 mm, f/2.9
 
 - lens: US5710669A/example-11
 - source: US5710669A
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 17.5 to 34.08
-- f_number: not given
+- focal_length_mm: 17.5 to 34.1
+- f_number: 2.9
 - half_field_deg: 51.05 to 32.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle zoom lens". It has 15 elements and
-2 aspheric surfaces. The focal length is 17.5 to 34.08 mm, with a half field of 51.05 to 32.4
-degrees. The table gives 3 positions.
+2 aspheric surfaces. The focal length is 17.5 to 34.1 mm at f/2.9, with a half field of 51.05 to
+32.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d18 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 17.5 | not given | 51.05 | 19.15 | 0.8 | 7.83 | 40.048 |
-| 2 | 27.45 | not given | not given | 5.23 | 5.96 | 2.66 | 50.7633 |
-| 3 | 34.08 | not given | 32.4 | 1.12 | 8.75 | 0.13 | 57.865 |
+| 1 | 17.5 | 2.9 | 51.05 | 19.15 | 0.8 | 7.83 | 40.048 |
+| 2 | 27.54 | 2.9 | not given | 5.23 | 5.96 | 2.66 | 50.7633 |
+| 3 | 34.1 | 2.9 | 32.4 | 1.12 | 8.75 | -0.13 | 58.056 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,8 +89,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 17.5 | mm | 0.07 | printed | the lens table of Example 11 |
-| f_2 | focal length | position 2 | 27.45 | mm | 0.11 | printed | the lens table of Example 11 |
-| f_3 | focal length | position 3 | 34.08 | mm | 0.136 | printed | the lens table of Example 11 |
+| f_2 | focal length | position 2 | 27.54 | mm | 0.11 | printed | the lens table of Example 11 |
+| f_3 | focal length | position 3 | 34.1 | mm | 0.136 | printed | the lens table of Example 11 |
 
 ## Printed but not compared
 
@@ -99,9 +99,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005710669_Example11P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `f_3` (calculated 33.9075). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+  `US005710669_Example11P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

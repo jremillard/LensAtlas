@@ -47,7 +47,7 @@ f/1.45, with a half field of 41.8 degrees.
 | 3 | 32.895 | 1.5 | 1.7725 / 49.36 | element 2 |
 | 4 | 23 | 20 | air | asphere |
 | 5 | 51.669 | 4.591 | 1.84666 / 23.78 | element 3 |
-| 6 | -677.204 | 3.994 | air |  |
+| 6 | -677.204 | 4.817 | air |  |
 | 7 | 250 | 1.25 | 1.497 / 81.61 | element 4 |
 | 8 | 32.503 | 4.396 | air |  |
 | 9 | 30.409 | 8.367 | 1.741 / 52.6 | element 5 |
@@ -85,6 +85,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08416512-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08416512-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

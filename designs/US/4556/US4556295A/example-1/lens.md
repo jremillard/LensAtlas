@@ -1,4 +1,4 @@
-# Telephoto lens, 10 elements, 195 mm, f/4
+# Telephoto lens, 10 elements, 195 mm, f/4.1
 
 - lens: US4556295A/example-1
 - source: US4556295A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 195
-- f_number: 4
+- f_number: 4.1
 - half_field_deg: 6.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A telephoto lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Ultracompact telephoto
-lens". It has 10 elements with spherical surfaces only. The focal length is 195 mm at f/4, with a
+lens". It has 10 elements with spherical surfaces only. The focal length is 195 mm at f/4.1, with a
 half field of 6.2 degrees.
 
 ## Conventions
@@ -73,6 +73,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04556295-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04556295-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5 to 13.74
 - f_number: 3.55 to 6.98
-- half_field_deg: not given
+- half_field_deg: 30.93 to 11.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens system and image pickup device".
-It has 8 elements and 9 aspheric surfaces. The focal length is 5 to 13.74 mm at f/3.55 to 6.98. The
-table gives 3 positions.
+It has 8 elements and 9 aspheric surfaces. The focal length is 5 to 13.74 mm at f/3.55 to 6.98, with
+a half field of 30.93 to 11.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d16 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5 | 3.55 | not given | 1.025 | 5.313 | 0.715 | 0.4935 |
-| 2 | 8.74 | 5.14 | not given | 2.462 | 1.599 | 2.992 | 0.4894 |
-| 3 | 13.74 | 6.98 | not given | 1.025 | 0.4 | 5.627 | 0.4842 |
+| 1 | 5 | 3.55 | 30.925 | 1.025 | 5.313 | 0.715 | 0.498 |
+| 2 | 8.74 | 5.14 | 17.64 | 2.462 | 1.599 | 2.992 | 0.497 |
+| 3 | 13.74 | 6.98 | 11.45 | 1.025 | 0.4 | 5.627 | 0.497 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,8 +89,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.498 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 8.74 | mm | 0.035 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.497 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 13.74 | mm | 0.055 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.497 | mm | 0.00687 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -99,6 +102,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07529035-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07529035-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_2` (calculated 0.489356), `bf_3`
+  (calculated 0.484201). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

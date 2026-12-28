@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 102.5 mm
+# Camera lens, 8 elements, 102.5 mm, f/4.5
 
 - lens: US4673258A/embodiment-1
 - source: US4673258A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 102.5
-- f_number: not given
+- f_number: 4.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Ultra compact zoom lens system".
-It has 8 elements with spherical surfaces only. The focal length is 102.5 mm.
+It has 8 elements with spherical surfaces only. The focal length is 102.5 mm at f/4.5.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ It has 8 elements with spherical surfaces only. The focal length is 102.5 mm.
 - Object at infinity.
 - Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
   stop 36.47 behind surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004673258_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004673258_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

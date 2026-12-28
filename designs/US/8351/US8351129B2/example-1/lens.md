@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.04 to 34.95
 - f_number: 4.12 to 6.4
-- half_field_deg: not given
+- half_field_deg: 41.86 to 6.14
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and electronic imaging apparatus
 incorporating the same". It has 12 elements and 6 aspheric surfaces. The focal length is 5.04 to
-34.95 mm at f/4.12 to 6.4. The table gives 3 positions.
+34.95 mm at f/4.12 to 6.4, with a half field of 41.86 to 6.14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ incorporating the same". It has 12 elements and 6 aspheric surfaces. The focal l
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d21 | d23 | d27 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 5.04 | 4.12 | not given | 0.32 | 7.69 | 6.4 | 3.79 | 3.2 | 0.2976 |
-| 2 | 13.18 | 5.18 | not given | 4.47 | 3.54 | 2.88 | 8.42 | 2.1 | 0.2561 |
-| 3 | 34.95 | 6.4 | not given | 7.71 | 0.3 | 0.5 | 8.96 | 3.95 | 0.1832 |
+| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d21 | d23 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5.04 | 4.12 | 41.86 | 0.32 | 7.69 | 6.4 | 3.79 | 3.2 |
+| 2 | 13.18 | 5.18 | 15.97 | 4.47 | 3.54 | 2.88 | 8.42 | 2.1 |
+| 3 | 34.95 | 6.4 | 6.14 | 7.71 | 0.3 | 0.5 | 8.96 | 3.95 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,7 +75,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | 12.178 | 2.75 | 1.52542 / 55.78 | element 12 |
 | 25 | -7.338 | 0.3 | air | asphere |
 | 26 | infinity | 1.55 | 1.51633 / 64.14 |  |
-| 27 | infinity | d27 | air | to the image |
+| 27 | infinity | 0.34 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -93,8 +93,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.04 | mm | 0.0202 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.34 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 13.18 | mm | 0.0527 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.34 | mm | 0.00659 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 34.95 | mm | 0.14 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.34 | mm | 0.0175 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -103,8 +106,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08351129-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `f_3` (calculated 35.1087). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+  `US08351129-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.297598), `bf_2`
+  (calculated 0.256061), `f_3` (calculated 35.1087), `bf_3` (calculated 0.183227). A number in the
+  table or the printed value may be misprinted, or it is rounded differently.

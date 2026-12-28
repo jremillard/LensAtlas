@@ -1,9 +1,9 @@
-# Camera lens, 12 elements, 6.45 mm, f/3.67
+# Zoom lens, 12 elements, 6.45 mm, f/3.67
 
 - lens: US7227706B2/example-1
 - source: US7227706B2
 - example: Example 1 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-taking lens apparatus".
-It has 12 elements and 5 aspheric surfaces. The focal length is 6.45 mm at f/3.67.
+A zoom lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-taking lens apparatus". It
+has 12 elements and 5 aspheric surfaces. The focal length is 6.45 mm at f/3.67.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ It has 12 elements and 5 aspheric surfaces. The focal length is 6.45 mm at f/3.6
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -66,7 +66,7 @@ It has 12 elements and 5 aspheric surfaces. The focal length is 6.45 mm at f/3.6
 | 24 | infinity | 0.5 | 1.54426 / 69.6 |  |
 | 25 | infinity | 0.5 | air |  |
 | 26 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 27 | infinity | 0.8003 | air | to the image |
+| 27 | infinity | 0.8 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,6 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.45 | mm | 0.0258 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.8 | mm | 0.051 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -91,6 +92,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07227706-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07227706-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

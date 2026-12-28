@@ -1,4 +1,4 @@
-# Telephoto lens, 10 elements, 200 mm, f/1
+# Telephoto lens, 10 elements, 200 mm, f/4
 
 - lens: US4666260A/example-2
 - source: US4666260A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 200
-- f_number: 1
-- half_field_deg: 3.1
+- f_number: 4
+- half_field_deg: 6.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telephoto macro lens
-system". It has 10 elements with spherical surfaces only. The focal length is 200 mm at f/1, with a
-half field of 3.1 degrees.
+system". It has 10 elements with spherical surfaces only. The focal length is 200 mm at f/4, with a
+half field of 6.2 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ half field of 3.1 degrees.
 - Object at infinity.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.1 degrees.
+- Half field: 6.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -74,6 +74,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US04666260-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US04666260-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 300
 - f_number: 4.5
-- half_field_deg: 4
+- half_field_deg: 4.08
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Nippon Kogaku K. K. from the patent "Rear conversion lens". It has 6 elements
-with spherical surfaces only. The focal length is 300 mm at f/4.5, with a half field of 4 degrees.
+with spherical surfaces only. The focal length is 300 mm at f/4.5, with a half field of 4.08
+degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ with spherical surfaces only. The focal length is 300 mm at f/4.5, with a half f
 - Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
   stop 69.3 behind surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.0 degrees.
+- Half field: 4.083 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,8 +66,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004154508_Example02MLP.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004154508_Example02MLP.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The site has the same lens a second time: `US004154508_Example02P.zmx`.

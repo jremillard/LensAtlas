@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 15.695
 - f_number: not given
-- half_field_deg: 42.5
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An eyepiece by Optical Systems Design, Inc. from the patent "Extreme wide angle eyepiece with
-minimal aberrations". It has 8 elements with spherical surfaces only. The focal length is 15.695 mm,
-with a half field of 42.5 degrees.
+minimal aberrations". It has 8 elements with spherical surfaces only. The focal length is 15.695 mm.
 
 ## Conventions
 
@@ -32,7 +31,7 @@ with a half field of 42.5 degrees.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 42.5 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.79
 - f_number: 3.6
-- half_field_deg: 46
+- half_field_deg: 85
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Super wide angle zoom
 lens". It has 9 elements with spherical surfaces only. The focal length is 16.79 mm at f/3.6, with a
-half field of 46 degrees.
+half field of 85 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ half field of 46 degrees.
 - Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
   stop 16.68 behind surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 46.0 degrees.
+- Half field: 85 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005724193_Example01P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005724193_Example01P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

@@ -39,24 +39,24 @@ camera". It has 10 elements with spherical surfaces only. The focal length is 39
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 198.753 | 19.7 | 1.49782 | element 1 |
+| 1 | 198.753 | 19.7 | 1.49782 / 82.6 | element 1 |
 | 2 | -543.38 | 0.1 | air |  |
-| 3 | 165.419 | 16.7 | 1.49782 | element 2 |
+| 3 | 165.419 | 16.7 | 1.49782 / 82.6 | element 2 |
 | 4 | -2363.7 | 3.3 | air |  |
-| 5 | -810.41 | 6.5 | 1.7495 | element 3 |
+| 5 | -810.41 | 6.5 | 1.7495 / 35.2 | element 3 |
 | 6 | 369.129 | 71.3 | air |  |
-| 7 | 155.231 | 4.5 | 1.6968 | element 4 |
-| 8 | 61.012 | 17.5 | 1.59319 | element 5 |
+| 7 | 155.231 | 4.5 | 1.6968 / 55.6 | element 4 |
+| 8 | 61.012 | 17.5 | 1.59319 / 67.9 | element 5 |
 | 9 | 286.104 | 8.2485 | air |  |
-| 10 | -308.425 | 4.5 | 1.5168 / 11 | element 6 |
+| 10 | -308.425 | 4.5 | 1.5168 / 64.1 | element 6 |
 | 11 | 121.973 | 19.8 | air |  |
-| 12 | -283.082 | 7 | 1.84666 / 13 | element 7 |
-| 13 | -84.3 | 4 | 1.53172 / 14 | element 8 |
+| 12 | -283.082 | 7 | 1.84666 / 23.8 | element 7 |
+| 13 | -84.3 | 4 | 1.53172 / 49.1 | element 8 |
 | 14 | 97.213 | 23.0326 | air |  |
-| 15 | 138.856 | 10.2 | 1.49782 / 16 | element 9 |
-| 16 | -80.085 | 5 | 1.68893 / 17 | element 10 |
+| 15 | 138.856 | 10.2 | 1.49782 / 82.6 | element 9 |
+| 16 | -80.085 | 5 | 1.68893 / 31.1 | element 10 |
 | 17 | -130.842 | 46.34 | air |  |
-| 18 | infinity | 2 | 1.5168 / 19 |  |
+| 18 | infinity | 2 | 1.5168 / 64.1 |  |
 | 19 | infinity | 104.5069 | air | to the image |
 
 Materials are index / Abbe number.
@@ -75,6 +75,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US05438455-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US05438455-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

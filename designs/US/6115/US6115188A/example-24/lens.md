@@ -33,7 +33,7 @@ f/4.1, with a half field of 2.5 degrees.
 - Stop: surface 16, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -69,7 +69,7 @@ f/4.1, with a half field of 2.5 degrees.
 | 28 | -62.574 | 1.8 | 1.72 / 43.7 | element 15 |
 | 29 | -235.693 | 30 | air |  |
 | 30 | infinity | 2.2 | 1.51633 / 64.1 |  |
-| 31 | infinity | 70.9504 | air | to the image |
+| 31 | infinity | 70.28 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 490.56 | mm | 1.96 | printed | the lens table of Example 24 |
+| bf | paraxial focus from the last surface of the table |  | 70.28 | mm | 0.281 | printed | the lens table of Example 24 |
 
 ## Printed but not compared
 
@@ -86,7 +87,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006115188_Example24P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006115188_Example24P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 70.9504). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 12.3 to 23.3 mm
+# Zoom lens, 12 elements, 12.3 to 23.3 mm, f/4.1
 
 - lens: US6940655B2/example-1
 - source: US6940655B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.3 to 23.3
-- f_number: not given
+- f_number: 4.1
 - half_field_deg: 51.2 to 32.45
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Super wide-angle zoom lens system". It has 12
-elements and 5 aspheric surfaces. The focal length is 12.3 to 23.3 mm, with a half field of 51.2 to
-32.45 degrees. The table gives 3 positions.
+elements and 5 aspheric surfaces. The focal length is 12.3 to 23.3 mm at f/4.1, with a half field of
+51.2 to 32.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ elements and 5 aspheric surfaces. The focal length is 12.3 to 23.3 mm, with a ha
 
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
 |---|---|---|---|---|---|
-| 1 | 12.3 | not given | 51.2 | 25.95663 | 38.02654 |
-| 2 | 18 | not given | not given | 9.88203 | 48.43207 |
-| 3 | 23.3 | not given | 32.45 | 1.99178 | 58.13521 |
+| 1 | 12.3 | 4.1 | 51.2 | 25.95663 | 37.99664 |
+| 2 | 18 | 4.1 | not given | 9.88203 | 48.43207 |
+| 3 | 23.3 | 4.1 | 32.45 | 1.99178 | 58.13521 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,25 +50,25 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 78.0922 | 2 | 1.744429 | element 1, asphere |
+| 1 | 78.0922 | 2 | 1.744429 / 49.55 | element 1, asphere |
 | 2 | 19.6266 | 16.65 | air | asphere |
-| 3 | 242.6225 | 5 | 1.58144 | element 2 |
-| 4 | -65.8923 | 1.5 | 1.7725 | element 3 |
-| 5 | 16.1 | 0.1 | 1.55389 | element 4 |
+| 3 | 242.6225 | 5 | 1.58144 / 40.75 | element 2 |
+| 4 | -65.8923 | 1.5 | 1.7725 / 49.61 | element 3 |
+| 5 | 16.1 | 0.1 | 1.55389 / 38.09 | element 4 |
 | 6 | 16.226 | 4.8 | air | asphere |
-| 7 | 23.3293 | 4 | 1.7552 | element 5 |
+| 7 | 23.3293 | 4 | 1.7552 / 27.51 | element 5 |
 | 8 | 93.0176 | d8 | air |  |
-| 9 | 30.6806 | 0.9 | 1.741 | element 6 |
-| 10 | 16.8907 | 3 | 1.54814 / 11 | element 7 |
+| 9 | 30.6806 | 0.9 | 1.741 / 52.67 | element 6 |
+| 10 | 16.8907 | 3 | 1.54814 / 45.79 | element 7 |
 | 11 | -82.9562 | 3.43377 | air |  |
 | 12 | infinity | 1 | air | stop |
-| 13 | -4845.7452 | 9 | 1.49782 / 14 | element 8 |
-| 14 | -11.9598 | 1.35 | 1.804 / 15 | element 9 |
+| 13 | -4845.7452 | 9 | 1.49782 / 82.52 | element 8 |
+| 14 | -11.9598 | 1.35 | 1.804 / 46.58 | element 9 |
 | 15 | -24.9515 | 6.95 | air |  |
-| 16 | 774.8986 | 0.9 | 1.8044 / 17 | element 10 |
-| 17 | 20.0882 | 6.5 | 1.49782 / 18 | element 11 |
+| 16 | 774.8986 | 0.9 | 1.8044 / 39.59 | element 10 |
+| 17 | 20.0882 | 6.5 | 1.49782 / 82.52 | element 11 |
 | 18 | -15.3138 | 1 | air |  |
-| 19 | -19.8294 | 2 | 1.60602 / 20 | element 12, asphere |
+| 19 | -19.8294 | 2 | 1.60602 / 57.44 | element 12, asphere |
 | 20 | -23.8261 | d20 | air | asphere, to the image |
 
 Materials are index / Abbe number.
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.3 | mm | 0.051 | printed | the lens table of Example 1 |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.02654 | mm | 0.152 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.99664 | mm | 0.152 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 18 | mm | 0.072 | printed | the lens table of Example 1 |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 48.43207 | mm | 0.194 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 23.3 | mm | 0.0932 | printed | the lens table of Example 1 |
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US006940655_Example01_Tale68.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US006940655_Example01_Tale68.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

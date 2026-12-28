@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 24.78 to 67.7 mm
+# Zoom lens, 16 elements, 24.78 to 67.7 mm, f/2.91
 
 - lens: US7508592B2/example-2
 - source: US7508592B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 24.78 to 67.7
-- f_number: not given
+- f_number: 2.91
 - half_field_deg: 41.1 to 17.7
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 16 elements and 3
-aspheric surfaces. The focal length is 24.78 to 67.7 mm, with a half field of 41.1 to 17.7 degrees.
-The table gives 3 positions.
+aspheric surfaces. The focal length is 24.78 to 67.7 mm at f/2.91, with a half field of 41.1 to 17.7
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d20 | d25 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 24.78 | not given | 41.1 | 47.46 | 1.35 | 16.24 | 1.4 | 41.8794 |
-| 2 | 51.92 | not given | not given | 9.09 | 18.9 | 6.48 | 14.23 | 42.1362 |
-| 3 | 67.7 | not given | 17.7 | 1.87 | 26.58 | 1.6 | 23.79 | 41.9064 |
+| 1 | 24.78 | 2.91 | 41.1 | 47.46 | 1.35 | 16.24 | 1.4 | 41.8794 |
+| 2 | 51.92 | 2.91 | not given | 9.09 | 19.1 | 6.48 | 14.23 | 41.8381 |
+| 3 | 67.7 | 2.91 | 17.7 | 1.87 | 26.58 | 1.6 | 23.79 | 41.9064 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,33 +50,33 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 125.62 | 3.2 | 1.744429 | element 1 |
+| 1 | 125.62 | 3.2 | 1.744429 / 49.52 | element 1 |
 | 2 | 26.88 | 14.95 | air | asphere |
-| 3 | -140 | 2.2 | 1.618 | element 2 |
+| 3 | -140 | 2.2 | 1.618 / 63.33 | element 2 |
 | 4 | 164.53 | 0.2 | air |  |
-| 5 | 53.97 | 4 | 1.84666 | element 3 |
+| 5 | 53.97 | 4 | 1.84666 / 23.78 | element 3 |
 | 6 | 75.6 | d6 | air |  |
-| 7 | 59.74 | 0.1 | 1.55389 | element 4, asphere |
-| 8 | 62.41 | 5 | 1.772499 | element 5 |
+| 7 | 59.74 | 0.1 | 1.55389 / 38.09 | element 4, asphere |
+| 8 | 62.41 | 5 | 1.772499 / 49.6 | element 5 |
 | 9 | -762.32 | 6 | air |  |
-| 10 | 113.72 | 1.5 | 1.761821 / 11 | element 6 |
-| 11 | 30.03 | 8.3 | 1.49782 / 12 | element 7 |
+| 10 | 113.72 | 1.5 | 1.761821 / 26.52 | element 6 |
+| 11 | 30.03 | 8.3 | 1.49782 / 82.56 | element 7 |
 | 12 | -315.2 | 7.35 | air |  |
-| 13 | 60.55 | 4.84 | 1.882997 / 14 | element 8 |
+| 13 | 60.55 | 4.84 | 1.882997 / 40.76 | element 8 |
 | 14 | -474.6 | d14 | air |  |
 | 15 | infinity | 1.65 | air | stop |
-| 16 | -1292.82 | 3.05 | 1.84666 / 17 | element 9 |
-| 17 | -36.86 | 1.15 | 1.729157 / 18 | element 10 |
+| 16 | -1292.82 | 3.05 | 1.84666 / 23.78 | element 9 |
+| 17 | -36.86 | 1.15 | 1.729157 / 54.68 | element 10 |
 | 18 | 54.86 | 3.3 | air |  |
-| 19 | -39.1 | 1.15 | 1.729157 / 20 | element 11 |
+| 19 | -39.1 | 1.15 | 1.729157 / 54.68 | element 11 |
 | 20 | -139.4 | d20 | air |  |
-| 21 | 285.08 | 1.2 | 1.805181 / 22 | element 12 |
-| 22 | 46.73 | 7.11 | 1.49782 / 23 | element 13 |
+| 21 | 285.08 | 1.2 | 1.805181 / 25.42 | element 12 |
+| 22 | 46.73 | 7.11 | 1.49782 / 82.56 | element 13 |
 | 23 | -32.76 | 0.2 | air |  |
-| 24 | 508.57 | 2.8 | 1.51633 / 25 | element 14 |
+| 24 | 508.57 | 2.8 | 1.51633 / 64.14 | element 14 |
 | 25 | -127.81 | d25 | air | asphere |
-| 26 | 39.24 | 5.05 | 1.49782 / 27 | element 15 |
-| 27 | 599.11 | 1.4 | 1.805181 / 28 | element 16 |
+| 26 | 39.24 | 5.05 | 1.49782 / 82.56 | element 15 |
+| 27 | 599.11 | 1.4 | 1.805181 / 25.42 | element 16 |
 | 28 | 74.82 | d28 | air | to the image |
 
 Materials are index / Abbe number.
@@ -102,7 +102,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007508592_Example02P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007508592_Example02P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

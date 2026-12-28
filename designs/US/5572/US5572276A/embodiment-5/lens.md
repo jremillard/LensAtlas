@@ -47,7 +47,7 @@ with a half field of 15.2 degrees.
 | 5 | 90.458 | 10.27 | 1.497 / 81.6 | element 3 |
 | 6 | -800 | 0.2 | air |  |
 | 7 | 93.5 | 8.38 | 1.497 / 81.6 | element 4 |
-| 8 | 1751.974 | 2.82 | air |  |
+| 8 | 1751.974 | 2.8 | air |  |
 | 9 | 1123.68 | 1.8 | 1.60311 / 60.7 | element 5 |
 | 10 | 43.3 | 6.78 | air |  |
 | 11 | -83.29 | 1.8 | 1.6968 / 55.5 | element 6 |
@@ -68,7 +68,7 @@ with a half field of 15.2 degrees.
 | 26 | 53.554 | 2 | 1.83481 / 42.7 | element 15 |
 | 27 | 23.86 | 28.9 | air |  |
 | 28 | 48 | 5.4 | 1.48749 / 70.2 | element 16 |
-| 29 | 737.998 | 48.6139 | air | to the image |
+| 29 | 737.998 | 48.6256 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005572276_Example05P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005572276_Example05P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

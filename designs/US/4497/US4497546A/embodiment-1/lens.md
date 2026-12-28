@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 25
 - f_number: not given
-- half_field_deg: 26.5
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An eyepiece by Olympus Optical Co., Ltd. from the patent "Wide-field eyepiece". It has 6 elements
-with spherical surfaces only. The focal length is 25 mm, with a half field of 26.5 degrees.
+with spherical surfaces only. The focal length is 25 mm.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ with spherical surfaces only. The focal length is 25 mm, with a half field of 26
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 26.5 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

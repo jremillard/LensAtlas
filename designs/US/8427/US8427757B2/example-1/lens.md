@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.1 to 48.99
 - f_number: 3.78 to 6.47
-- half_field_deg: not given
+- half_field_deg: 40.92 to 4.26
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Image pickup apparatus". It has 13 elements
-and 7 aspheric surfaces. The focal length is 5.1 to 48.99 mm at f/3.78 to 6.47. The table gives 3
-positions.
+and 7 aspheric surfaces. The focal length is 5.1 to 48.99 mm at f/3.78 to 6.47, with a half field of
+40.92 to 4.26 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 16, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 | d29 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 5.1 | 3.78 | not given | 0.74 | 16.65 | 5.09 | 0.41 | 0.3234 |
-| 2 | 15.33 | 4.03 | not given | 10.54 | 6.85 | 1.68 | 3.82 | 0.7838 |
-| 3 | 48.99 | 6.47 | not given | 17.23 | 0.16 | 0.002 | 5.498 | 0.2403 |
+| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 5.1 | 3.78 | 40.925 | 0.74 | 16.65 | 5.09 | 0.41 |
+| 2 | 15.33 | 4.03 | 13.395 | 10.54 | 6.85 | 1.68 | 3.82 |
+| 3 | 48.99 | 6.47 | 4.26 | 17.23 | 0.16 | -0.002 | 5.498 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | infinity | 0.5 | 1.5488 / 67 |  |
 | 27 | infinity | 0.5 | air |  |
 | 28 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 29 | infinity | d29 | air | to the image |
+| 29 | infinity | 0.37 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,8 +96,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.1 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.37 | mm | 0.006 | printed | the lens table of Example 1 |
 | f_2 | focal length | position 2 | 15.33 | mm | 0.0613 | printed | the lens table of Example 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.37 | mm | 0.00766 | printed | the lens table of Example 1 |
 | f_3 | focal length | position 3 | 48.99 | mm | 0.196 | printed | the lens table of Example 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.37 | mm | 0.0245 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -106,6 +109,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08427757-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08427757-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.323434), `bf_2`
+  (calculated 0.783787), `bf_3` (calculated 0.241372). A number in the table or the printed value
+  may be misprinted, or it is rounded differently.

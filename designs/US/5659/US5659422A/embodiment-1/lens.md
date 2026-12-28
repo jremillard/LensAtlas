@@ -38,16 +38,16 @@ surfaces only. The focal length is 10 mm, with a half field of 27 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -18.65 | 0.8 | 1.62 | element 1 |
+| 1 | -18.65 | 0.8 | 1.62 / 60.14 | element 1 |
 | 2 | 74.16 | 0.85 | air |  |
-| 3 | -50.67 | 0.8 | 1.755 | element 2 |
-| 4 | 17.4 | 5.07 | 1.713 | element 3 |
+| 3 | -50.67 | 0.8 | 1.755 / 27.61 | element 2 |
+| 4 | 17.4 | 5.07 | 1.713 / 53.93 | element 3 |
 | 5 | -12.75 | 0.11 | air |  |
-| 6 | 40.03 | 3.47 | 1.713 | element 4 |
-| 7 | -12.87 | 0.8 | 1.805 | element 5 |
+| 6 | 40.03 | 3.47 | 1.713 / 53.93 | element 4 |
+| 7 | -12.87 | 0.8 | 1.805 / 25.5 | element 5 |
 | 8 | -42.89 | 0.11 | air |  |
-| 9 | 11.78 | 2.67 | 1.62 | element 6 |
-| 10 | 77.39 | 10 | air | to the image |
+| 9 | 11.78 | 2.67 | 1.62 / 60.14 | element 6 |
+| 10 | 77.39 | 9.9586 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10 | mm | 0.051 | printed | the lens table of Embodiment 1 |
-| bf | paraxial focus from the last surface of the table |  | 10 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 9.9586 | mm | 0.0398 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 

@@ -64,7 +64,7 @@ f/1.45, with a half field of 41.4 degrees.
 | 21 | 103.587 | 8.2 | 1.618 / 63.4 | element 12 |
 | 22 | -28.2 | 0.2 | air |  |
 | 23 | -116.641 | 6 | 1.851 / 40.4 | element 13, asphere |
-| 24 | -33.79 | 38.47 | air | to the image |
+| 24 | -33.79 | 38.48 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 24.54 | mm | 0.0982 | printed | the lens table of Example 3 |
-| bf | paraxial focus from the last surface of the table |  | 38.47 | mm | 0.154 | printed | the lens table of Example 3 |
+| bf | paraxial focus from the last surface of the table |  | 38.48 | mm | 0.154 | printed | the lens table of Example 3 |
 
 ## Printed but not compared
 
@@ -87,6 +87,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US07944625-3.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US07944625-3.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.

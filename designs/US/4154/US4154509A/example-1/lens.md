@@ -34,7 +34,7 @@ f/2.8, with a half field of 28 degrees.
   stop 3.215 behind surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ f/2.8, with a half field of 28 degrees.
 | 6 | 425.49 | 7.22 | 1.816 / 46.8 | element 4 |
 | 7 | -50.69 | 0.24 | air |  |
 | 8 | -212.57 | 4.33 | 1.804 / 46.6 | element 5 |
-| 9 | -68.86 | 91.9092 | air | to the image |
+| 9 | -68.86 | 91.9 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 91.9 | mm | 0.368 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -65,8 +66,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004154509_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004154509_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 0.4 times as large as the lens in the patent.

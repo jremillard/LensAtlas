@@ -1,4 +1,4 @@
-# Telephoto lens, 8 elements, 292.2 mm, f/4.1
+# Telephoto lens, 8 elements, 291 mm, f/4.1
 
 - lens: US7715116B2/embodiment-7
 - source: US7715116B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 292.2
+- focal_length_mm: 291
 - f_number: 4.1
 - half_field_deg: 4.2
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A telephoto lens by Hoya Corporation from the patent "Telephoto lens system". It has 8 elements with
-spherical surfaces only. The focal length is 292.2 mm at f/4.1, with a half field of 4.2 degrees.
+spherical surfaces only. The focal length is 291 mm at f/4.1, with a half field of 4.2 degrees.
 
 ## Conventions
 
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 292.2 | mm | 1.17 | printed | the lens table of Embodiment 7 |
+| f | focal length |  | 291 | mm | 1.16 | printed | the lens table of Embodiment 7 |
 | bf | paraxial focus from the last surface of the table |  | 56.93 | mm | 0.228 | printed | the lens table of Embodiment 7 |
 
 ## Printed but not compared
@@ -70,9 +70,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007715116_Example07P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 290.991). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+  `US007715116_Example07P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

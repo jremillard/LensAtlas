@@ -40,27 +40,27 @@ A telephoto lens by Nikon Corporation from the patent "Long focal length macrole
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 238.742 | 2.5 | 1.80454 | element 1 |
-| 2 | 85.61 | 7 | 1.49782 | element 2 |
+| 1 | 238.742 | 2.5 | 1.80454 / 39.6 | element 1 |
+| 2 | 85.61 | 7 | 1.49782 / 82.6 | element 2 |
 | 3 | -198 | 0.3 | air |  |
-| 4 | 72.2 | 6 | 1.49782 | element 3 |
+| 4 | 72.2 | 6 | 1.49782 / 82.6 | element 3 |
 | 5 | 326.39 | 6.5 | air |  |
-| 6 | 79 | 3.1 | 1.79631 | element 4 |
-| 7 | 39.7 | 8.8 | 1.603 | element 5 |
+| 6 | 79 | 3.1 | 1.79631 / 40.9 | element 4 |
+| 7 | 39.7 | 8.8 | 1.603 / 65.5 | element 5 |
 | 8 | 5606.865 | 6.7335 | air |  |
-| 9 | 252.272 | 2 | 1.62041 | element 6 |
-| 10 | 31.635 | 5 | 1.80411 / 11 | element 7 |
+| 9 | 252.272 | 2 | 1.62041 / 60.3 | element 6 |
+| 10 | 31.635 | 5 | 1.80411 / 46.4 | element 7 |
 | 11 | 65.971 | 3.802 | air |  |
-| 12 | -126 | 1.5 | 1.80411 / 13 | element 8 |
-| 13 | 166 | 4.4 | 1.79504 / 14 | element 9 |
-| 14 | -66 | 1.7 | 1.64 / 15 | element 10 |
+| 12 | -126 | 1.5 | 1.80411 / 46.4 | element 8 |
+| 13 | 166 | 4.4 | 1.79504 / 28.6 | element 9 |
+| 14 | -66 | 1.7 | 1.64 / 60 | element 10 |
 | 15 | 49.358 | 44.9932 | air |  |
-| 16 | 1040.563 | 2 | 1.68893 / 17 | element 11 |
-| 17 | 66.1 | 6 | 1.62041 / 18 | element 12 |
+| 16 | 1040.563 | 2 | 1.68893 / 31.2 | element 11 |
+| 17 | 66.1 | 6 | 1.62041 / 60.3 | element 12 |
 | 18 | -60.023 | 46.5 | air |  |
-| 19 | -67.7 | 2.5 | 1.76684 / 20 | element 13 |
+| 19 | -67.7 | 2.5 | 1.76684 / 46.8 | element 13 |
 | 20 | 6038.104 | 0.4 | air |  |
-| 21 | 114.6 | 5 | 1.54814 / 22 | element 14 |
+| 21 | 114.6 | 5 | 1.54814 / 45.9 | element 14 |
 | 22 | -143.936 | 57.3028 | air | to the image |
 
 Materials are index / Abbe number.
@@ -78,8 +78,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US05909319-3.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
-- The patent also prints the spaces for close focus. Only infinity, the first column, is used here:
-  d8 = 6.7335, 16.0972, 39.0336; d11 = 3.802, 13.1656, 3.802; d15 = 44.9932, 26.2658, 12.693.
+  `US05909319-3.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- The patent also prints these spaces for other positions, mostly close focus. Only the first column
+  is used here: d8 = 6.7335, 16.0972, 39.0336; d11 = 3.802, 13.1656, 3.802; d15 = 44.9932, 26.2658,
+  12.693.

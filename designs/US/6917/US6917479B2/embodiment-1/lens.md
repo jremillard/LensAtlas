@@ -40,7 +40,7 @@ and 4 aspheric surfaces. The focal length is 4.5 mm at f/2.82, with a half field
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 4.5 | 1.26 | 1.806 / 46.5 | element 1 |
+| 1 | 4.504 | 1.26 | 1.806 / 46.5 | element 1 |
 | 2 | -8.721 | 0.47 | air |  |
 | 3 | -2.5 | 0.5 | 1.847 / 23.8 | element 2 |
 | 4 | 16.542 | 0.17 | air |  |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US06917479-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US06917479-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
+- The patent also lists a plane surface 0.15 in front of surface 1.

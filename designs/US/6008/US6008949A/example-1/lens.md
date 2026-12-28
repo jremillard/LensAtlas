@@ -47,7 +47,7 @@ spherical surfaces only. The focal length is 25 mm, with a half field of 27.5 de
 | 7 | 35.37 | 4.57 | 1.7725 / 49.6 | element 4 |
 | 8 | 344.79 | 0.2 | air |  |
 | 9 | 19.15 | 1.5 | 1.84666 / 23.8 | element 5 |
-| 10 | 11.1 | 5.4 | 1.713 / 53 | element 6 |
+| 10 | 11.1 | 5.4 | 1.713 / 53.8 | element 6 |
 | 11 | 19.92 | 15.8207 | air | to the image |
 
 Materials are index / Abbe number.

@@ -33,13 +33,13 @@ having the same". It has 17 elements with spherical surfaces only. The focal len
 - Stop: surface 20, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d12 | d20 | d34 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d20 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 51.71 | 4.07 | not given | 1.72 | 21.336 | 13.128 | -18.4267 |
-| 2 | 80 | 4.45 | not given | 24.676 | 16.243 | 13.082 | -13.4205 |
-| 3 | 193.01 | 5.8 | not given | 50 | 3 | 16.71 | 0.6068 |
+| 1 | 51.71 | 4.07 | not given | 1.72 | 21.336 | 13.128 | 17.637 |
+| 2 | 80 | 4.45 | not given | 24.676 | 16.243 | 13.082 | 22.633 |
+| 3 | 193.01 | 5.8 | not given | 50 | 3 | 16.71 | 36.645 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,9 +78,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 29 | -14.921 | 1.2 | 1.618 / 63.4 | element 16 |
 | 30 | -29.934 | 0.1 | air |  |
 | 31 | 157.282 | 2.65 | 1.834 / 37.3 | element 17 |
-| 32 | -58.375 | 36.645 | air |  |
+| 32 | -58.375 | d32 | air |  |
 | 33 | infinity | 2.8 | 1.5168 / 64.2 |  |
-| 34 | infinity | d34 | air | to the image |
+| 34 | infinity | 0.54 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -89,8 +89,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 51.71 | mm | 0.207 | printed | the lens table of Embodiment 1 |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.54 | mm | 0.0259 | printed | the lens table of Embodiment 1 |
 | f_2 | focal length | position 2 | 80 | mm | 0.32 | printed | the lens table of Embodiment 1 |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.54 | mm | 0.04 | printed | the lens table of Embodiment 1 |
 | f_3 | focal length | position 3 | 193.01 | mm | 0.772 | printed | the lens table of Embodiment 1 |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.54 | mm | 0.0965 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -99,7 +102,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US08238036-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com
-  by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the
-  printed ones. The printed focal length follows from them.
+  `US08238036-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
+  file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: radius of surface 6: 219.98 here, 218.98 there.
+- **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.581259), `bf_2`
+  (calculated 0.591493). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 29.02 to 101.6 mm, f/4.1 to 5
+# Zoom lens, 13 elements, 29.02 to 101.6 mm, f/4.1 to 5.8
 
 - lens: US5264965A/embodiment-4
 - source: US5264965A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 29.02 to 101.6
-- f_number: 4.1 to 5
+- f_number: 4.1 to 5.8
 - half_field_deg: 38 to 11.9
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens". It has 13 elements
-with spherical surfaces only. The focal length is 29.02 to 101.6 mm at f/4.1 to 5, with a half field
-of 38 to 11.9 degrees. The table gives 3 positions.
+with spherical surfaces only. The focal length is 29.02 to 101.6 mm at f/4.1 to 5.8, with a half
+field of 38 to 11.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ of 38 to 11.9 degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 29.02 | 4.1 | 38 | 42.9 | 2.42 | 15.09 | 40.22 |
 | 2 | 57 | 4.9 | 20.7 | 14.11 | 9.18 | 8.33 | 53.04 |
-| 3 | 101.6 | 5 | 11.9 | 2.9 | 15.11 | 2.4 | 76.73 |
+| 3 | 101.6 | 5.8 | 11.9 | 2.9 | 15.11 | 2.4 | 76.73 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005264965_Example04P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005264965_Example04P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.

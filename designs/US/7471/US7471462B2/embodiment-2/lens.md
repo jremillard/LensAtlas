@@ -1,9 +1,9 @@
-# Camera lens, 12 elements, 56.9 mm, f/4.16
+# Zoom lens, 12 elements, 56.9 mm, f/4.16
 
 - lens: US7471462B2/embodiment-2
 - source: US7471462B2
 - example: Embodiment 2 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
 the same". It has 12 elements with spherical surfaces only. The focal length is 56.9 mm at f/4.16.
 
 ## Conventions
@@ -77,7 +77,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US007471462_Example02P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US007471462_Example02P.zmx` from the page
+  [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
+  downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
+  this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.

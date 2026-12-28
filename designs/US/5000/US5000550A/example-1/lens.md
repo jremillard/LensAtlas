@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 20.6 to 34 mm
+# Zoom lens, 15 elements, 20.6 to 34 mm, f/2.8
 
 - lens: US5000550A/example-1
 - source: US5000550A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 20.6 to 34
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 46.5 to 32.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle type zoom lens having inner-focus
-lens". It has 15 elements and one aspheric surface. The focal length is 20.6 to 34 mm, with a half
-field of 46.5 to 32.5 degrees. The table gives 3 positions.
+lens". It has 15 elements and one aspheric surface. The focal length is 20.6 to 34 mm at f/2.8, with
+a half field of 46.5 to 32.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ field of 46.5 to 32.5 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 20.6 | not given | 46.5 | 17.415 | 2.307 | 5.9 | 39.2801 |
-| 2 | 27.2 | not given | not given | 7.016 | 4.747 | 3.46 | 44.4325 |
-| 3 | 34 | not given | 32.5 | 1.012 | 7.187 | 0.94 | 49.5996 |
+| 1 | 20.6 | 2.8 | 46.5 | 17.415 | 2.307 | 5.9 | 39.2801 |
+| 2 | 27.2 | 2.8 | not given | 7.016 | 4.747 | 3.46 | 44.4325 |
+| 3 | 34 | 2.8 | 32.5 | 1.012 | 7.187 | 1.02 | 49.5852 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US005000550_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US005000550_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.

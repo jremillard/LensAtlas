@@ -1,4 +1,4 @@
-# Telephoto lens, 8 elements, 100 mm, f/2
+# Telephoto lens, 8 elements, 100 mm, f/2.8
 
 - lens: US4793698A/example-1
 - source: US4793698A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 2
+- f_number: 2.8
 - half_field_deg: 9.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A telephoto lens by Asahi Kogaku Kabushiki Kaisha from the patent "Telephoto lens system". It has 8
-elements with spherical surfaces only. The focal length is 100 mm at f/2, with a half field of 9.4
+elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of 9.4
 degrees.
 
 ## Conventions
@@ -71,8 +71,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - A program found the lens in the text of the patent with the help of the Zemax file
-  `US004793698_Example01P.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
-  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
-  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
-  focal length follows from them.
+  `US004793698_Example01P.zmx` from the page
+  [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
+  Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
+  numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 1.31 times as large as the lens in the patent.

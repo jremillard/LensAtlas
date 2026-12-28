@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [embodiment-2-b](embodiment-2-b/lens.md)
+- [reference-lens-ml2](reference-lens-ml2/lens.md)
