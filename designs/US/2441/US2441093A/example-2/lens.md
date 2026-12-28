@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 6.3
-- half_field_deg: not given
+- half_field_deg: 10
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Telephoto lens". It has 5 elements with spherical surfaces only. The
-focal length is 100 mm at f/6.3.
+focal length is 100 mm at f/6.3, with a half field of 10 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ focal length is 100 mm at f/6.3.
 - Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
   stop 6.75 behind surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 10 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -47,7 +47,7 @@ focal length is 100 mm at f/6.3.
 | 6 | -11.2 | 0.98 | 1.755 / 47.2 | element 4 |
 | 7 | -64.9 | 0.05 | air |  |
 | 8 | 190.9 | 2.46 | 1.575 / 41.4 | element 5 |
-| 9 | -17.6 | 38.6982 | air | to the image |
+| 9 | -17.6 | 38.28 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,6 +56,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 2 |
+| bf | paraxial focus from the last surface of the table |  | 38.28 | mm | 0.153 | printed | the lens table of Example 2 |
 
 ## Printed but not compared
 
@@ -72,5 +73,6 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file differs from the patent: index of surface 2: 1.617 here, 1.62045 there; radius of
   surface 8: 190.9 here, 180.799 there.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 100.647). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 100.647), `bf`
+  (calculated 38.6982). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

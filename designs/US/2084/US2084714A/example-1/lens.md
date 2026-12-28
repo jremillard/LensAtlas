@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 1 mm at f/3.5, with a half field of
 ## System
 
 - Object at infinity.
-- Stop: surface 3, as in the Zemax file.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ spherical surfaces only. The focal length is 1 mm at f/3.5, with a half field of
 |---|---|---|---|---|
 | 1 | 0.3242 | 0.0599 | 1.6202 / 60 | element 1 |
 | 2 | -5.798 | 0.0655 | air |  |
-| 3 | -0.585 | 0.0288 | 1.5785 / 42.3 | element 2, stop |
-| 4 | 0.2761 | 0.0655 | air |  |
+| 3 | -0.585 | 0.0288 | 1.5785 / 42.3 | element 2 |
+| 4 | 0.2761 | 0.0655 | air | stop |
 | 5 | -5.798 | 0.0215 | 1.5315 / 49.1 | element 3 |
 | 6 | 0.2618 | 0.0879 | 1.6202 / 60 | element 4 |
 | 7 | -0.4236 | 0.8197 | air | to the image |
@@ -68,3 +68,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.6202 here, 1.717 there; index of
   surface 3: 1.5785 here, 1.72825 there; index of surface 5: 1.5315 here, 1.66446 there; index of
   surface 6: 1.6202 here, 1.717 there.
+- The diaphragm is in the space behind surface 4. The patent does not print where.

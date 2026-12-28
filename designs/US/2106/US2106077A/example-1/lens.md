@@ -12,7 +12,7 @@
 - focal_length_mm: 100
 - f_number: 1.9
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.4861
 - reading: AI
 
 ## Description
@@ -24,7 +24,7 @@ The focal length is 100 mm at f/1.9.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the F line (486.1 nm).
 
 ## System
 
@@ -74,3 +74,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 1: 1.62812 here, 1.62041 there; index of
   surface 3: 1.6178 here, 1.61272 there; index of surface 9: 1.63108 here, 1.62296 there.
+- The patent prints the indices for the blue F line only.

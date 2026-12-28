@@ -33,7 +33,7 @@ only. The focal length is 100 mm at f/1.3.
   stop 6.82 behind surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ only. The focal length is 100 mm at f/1.3.
 | 7 | infinity | 5.92 | 1.6073 / 49.2 | element 5 |
 | 8 | 28.6 | 12.82 | air |  |
 | 9 | 47.34 | 13.32 | 1.6074 / 56.7 | element 6 |
-| 10 | -108.5 | 34.8788 | air | to the image |
+| 10 | -108.5 | 34.875 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 34.875 | mm | 0.14 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 

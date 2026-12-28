@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 100 mm
+# Camera lens, 4 elements, 100 mm, f/1.4
 
 - lens: US2187780A/example-1
 - source: US2187780A
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 10
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Lens system". It has 4 elements with spherical surfaces only. The
-focal length is 100 mm.
+focal length is 100 mm at f/1.4, with a half field of 10 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ focal length is 100 mm.
 
 - Object at infinity.
 - Stop: surface 4, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 10 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

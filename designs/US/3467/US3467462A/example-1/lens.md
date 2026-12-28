@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 8
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "LENS SYSTEM OF LOW CHROMATIC ABERRATION". It has 5 elements with
-spherical surfaces only. The focal length is 100 mm at f/4.
+spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 8 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 100 mm at f/4.
 - Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
   stop 1 behind surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

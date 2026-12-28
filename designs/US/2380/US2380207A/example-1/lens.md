@@ -32,7 +32,7 @@ The focal length is 100 mm at f/5.6.
 - Stop: 9 behind surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -45,7 +45,7 @@ The focal length is 100 mm at f/5.6.
 | 5 | -73.4 | 1.5 | 1.755 / 47.2 | element 4 |
 | 6 | -30.8 | 0.05 | air |  |
 | 7 | 508 | 1.2 | 1.755 / 47.2 | element 5 |
-| 8 | -79.8 | 53.6552 | air | to the image |
+| 8 | -79.8 | 53.2 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -54,6 +54,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 53.2 | mm | 0.213 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -67,3 +68,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 4: 1.5 here, 1.5 there.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 53.6552). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 6.3
-- half_field_deg: not given
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Wide-angle camera objective". It has 4 elements with spherical
-surfaces only. The focal length is 100 mm at f/6.3.
+surfaces only. The focal length is 100 mm at f/6.3, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ surfaces only. The focal length is 100 mm at f/6.3.
 - Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
   stop 5 behind surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 40 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ surfaces only. The focal length is 100 mm at f/6.3.
 | 5 | -18.5 | 1.99 | 1.649 / 33.8 | element 3 |
 | 6 | -33.7 | 0.8 | air |  |
 | 7 | -69.3 | 6.36 | 1.611 / 58.8 | element 4 |
-| 8 | -21.7 | 89.4526 | air | to the image |
+| 8 | -21.7 | 90.25 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -55,6 +55,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 90.25 | mm | 0.361 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -70,5 +71,6 @@ Materials are index / Abbe number.
 - The printed focal length does not follow from the printed table, which gives 99.326. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file differs from the patent: index of surface 7: 1.611 here, 1.61272 there.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 99.3257). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 99.3257), `bf`
+  (calculated 89.4526). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

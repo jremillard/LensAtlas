@@ -29,8 +29,7 @@ focal length is 100 mm at f/3, with a half field of 23 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 3.65 behind surface 5.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -45,7 +44,7 @@ focal length is 100 mm at f/3, with a half field of 23 degrees.
 | 4 | -125.5 | 1.69 | 1.591 / 31 | element 3 |
 | 5 | 39.76 | 3.75 | air |  |
 | 6 | -183.4 | 1.69 | 1.591 / 31 | element 4 |
-| 7 | 28.41 | 6.5 | air |  |
+| 7 | 28.41 | 6.5 | air | stop |
 | 8 | 74.52 | 6.4 | 1.591 / 31 | element 5 |
 | 9 | -67.57 | 59.61 | air | to the image |
 
@@ -73,3 +72,5 @@ Materials are index / Abbe number.
   surface 3: 1.506 here, 1.50137 there.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 99.5936). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- The text puts the diaphragm in the space behind surface 7, the Zemax file behind surface 5. The
+  patent decides.

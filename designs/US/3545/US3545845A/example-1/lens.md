@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 41.5
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "COMPACT WIDE ANGLE OBJECTIVE LENS SYSTEM WITH LONG BACK FOCAL
-LENGTH". It has 9 elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
+LENGTH". It has 9 elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a
+half field of 41.5 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ LENGTH". It has 9 elements with spherical surfaces only. The focal length is 100
 - Object at infinity.
 - Stop: 4 behind surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

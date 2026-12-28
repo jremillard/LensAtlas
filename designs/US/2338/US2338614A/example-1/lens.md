@@ -33,7 +33,7 @@ length is 100 mm at f/4.5.
   stop 3.2 behind surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ length is 100 mm at f/4.5.
 | 5 | -60.3 | 1.5 | 1.629 / 35.3 | element 3 |
 | 6 | 48 | 1.5 | air |  |
 | 7 | 77.8 | 5.8 | 1.744 / 45.8 | element 4 |
-| 8 | -39.8 | 90.2219 | air | to the image |
+| 8 | -39.8 | 89.2 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -55,6 +55,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 89.2 | mm | 0.357 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -71,5 +72,6 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file differs from the patent: index of surface 3: 1.629 here, 1.60342 or 1.62588 or
   1.62588 there; index of surface 5: 1.629 here, 1.60342 or 1.62588 or 1.62588 there.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 100.978). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 100.978), `bf`
+  (calculated 90.2219). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

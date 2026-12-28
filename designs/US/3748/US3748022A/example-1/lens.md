@@ -34,7 +34,7 @@ only. The focal length is 1 mm at f/2, with a half field of 32 degrees.
   stop 0.05267 behind surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,7 +56,7 @@ only. The focal length is 1 mm at f/2, with a half field of 32 degrees.
 | 14 | 13.96 | 0.1226 | 1.7737 / 49.2 | element 8 |
 | 15 | -0.6989 | 0.0029 | air |  |
 | 16 | 1.97 | 0.0827 | 1.8061 / 40.8 | element 9 |
-| 17 | -3.278 | 1.0844 | air | to the image |
+| 17 | -3.278 | 1.1066 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,6 +65,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 1.1066 | mm | 0.006 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 7: 1.7 here, 1.7 there.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 1.08442). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.

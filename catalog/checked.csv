@@ -14263,9 +14263,11 @@ collections/LensLibrary/schlieren_system,ok,,
 collections/LensLibrary/spherical_grating_spectrometer,ok,,
 collections/LensLibrary/toroidal_grating_spectrometer,ok,,
 papers/2023/10.3390_mi15010064/table-1,ok,,
+US/0583/US0583336A/example-2,ok,,
 US/10048/US10048474B2/example-1,corrected,focal length; F-number; half field; spaces; distance to the image,"Program read the focusing table wrongly: 21.92 is group focal length f2, and 50.22/2.319/11.66/0.05 are not spaces. At infinity: f=60.72, FNO 2.856, 2w=20.78, D8=2.00, D14=15.05, D19=4.65, D21=6.43, BF 19.40. Stop (patent surface 14) is missing: our surface 13 should be 13.11 to a stop surface, then 15.05 to our surface 14 (13:28.16 is the sum; stop 13.11 behind surface 13)."
 US/10168/US10168507B2/example-4,corrected,distance to the image,Minor: the table prints 1.10 behind the plate (surface 19); ours says not printed and uses 1.1021. All else agrees.
 US/10191/US10191254B2/example-10,ok,,Checked against the full tables 29 and 30 as well.
+US/1786/US1786916A/example-1,ok,,
 US/20010006/US20010006433A1/embodiment-1,ok,,"zoom, only one position (wide f=103); F/4.8 and 11.8 deg belong to it."
 US/20030223/US20030223122A1/embodiment-4,ok,,"zoom, only one position (wide f=77.25); F/4.6 and 16 deg belong to it."
 US/20040017/US20040017605A1/embodiment-3,corrected,spaces; focal length,"Spaces after surfaces 8, 13, 17 are the close-focus values; the infinity column is 52.2724, 36.8207, 5.22. Also focal length is printed f=299.9986 (ours 248.8583 is radius r_1; wrong in title, header and expected f). Last thickness (paraxial focus) must be recomputed."
@@ -14284,6 +14286,7 @@ US/20100238/US20100238560A1/example-1,ok,,
 US/20110149/US20110149118A1/embodiment-1,corrected,distance to the image,Printed space behind the plate (S24) is 0.10; ours are computed 0.133-0.139. No F-number or field in excerpt.
 US/20110157/US20110157719A1/embodiment-4,corrected,distance to the image,Printed space behind the plate (surface 33) is 0.53; ours are computed 0.515/0.572/0.579.
 US/20110286/US20110286106A1/embodiment-1,ok,,Middle F-number and field not printed.
+US/2012/US2012822A/example-1,ok,,
 US/20120013/US20120013996A1/embodiment-1,corrected,half field,"IMAGE ANGLE 175 deg printed for all three positions (fisheye, full angle)."
 US/20120056/US20120056976A1/embodiment-1,corrected,distance to the image,Printed D2 behind the last plate is 0.46 (ours 0.4882 computed).
 US/20120057/US20120057246A1/embodiment-6,ok,,"zoom, only one position (wide f=20.59); F/3.54 and 37.1 deg belong to it."
@@ -14314,6 +14317,7 @@ US/20180095/US20180095255A1/embodiment-2,ok,,
 US/20180095/US20180095255A1/embodiment-5,ok,,
 US/20180164/US20180164556A1/example-3,corrected,F-number; half field,Table 10 prints FNO and W (half angle).
 US/20180284/US20180284478A1/example-1,ok,,
+US/2019/US2019985A/example-1,ok,,Table is in inches for a focal length of one inch; our file labels it mm.
 US/20190086/US20190086648A1/embodiment-2,ok,,
 US/20190312/US20190312999A1/example-1,ok,,
 US/20200012/US20200012073A1/embodiment-1,ok,,
@@ -14324,7 +14328,67 @@ US/20210026/US20210026133A1/example-4,ok,,
 US/20210286/US20210286156A1/example-6,corrected,spaces,"Last space after the plate is printed as 1.123 and is not variable; Table 17 has no DD[32], so 0.99/0.96/1.75 are not printed (expected bf values too)."
 US/20210294/US20210294073A1/example-1,ok,,
 US/20220011/US20220011542A1/example-1,ok,,
+US/2029/US2029806A/example-1,ok,,
+US/2084/US2084714A/example-1,corrected,stop,"Table labels the air space 0.0655 behind surface 4 as the diaphragm space; our stop is on surface 3. Stop belongs inside that space, not on surface 3; position within it not printed."
+US/2105/US2105799A/example-1,ok,,
+US/2106/US2106077A/example-1,corrected,notes,"Numbers copied right, but the patent says the indices are nF (blue F line, 486.1 nm), not d line; our file labels them d-line. No d-line indices printed."
+US/2116/US2116264A/example-1,ok,,
+US/2124/US2124301A/example-1,ok,,
 US/2124/US2124356A/example-1,ok,,index of surface 1 is printed 1.6369
+US/2126/US2126126A/table-1,ok,,
+US/2130/US2130760A/example-1,ok,,
+US/2158/US2158202A/example-1,corrected,distance to the image,Back focus S3 = 27.65 mm is printed; our file says not printed and uses 27.3125.
+US/2164/US2164028A/example-1,ok,,
+US/2165/US2165328A/example-1,ok,,
+US/2170/US2170428A/example-1,ok,,
+US/2171/US2171274A/example-1,ok,,
+US/2171/US2171274A/example-2,corrected,notes,"Numbers copied right, but the indices are nC (C line, 656.3 nm; table heading and text), not d line as our file says. No d-line indices printed."
+US/2171/US2171640A/example-1,ok,,
+US/2171/US2171641A/example-1,ok,,
+US/2186/US2186621A/example-2,ok,,
+US/2186/US2186622A/example-1,corrected,half field,"Text says lenses of this type suit 1:2.8 and picture angles of +-30 deg (stated for the type, not in the table)."
+US/2187/US2187780A/example-1,corrected,F-number; half field,"Values are a general statement before the tables (errors corrected at 1:1.4 up to picture angle 2 sigma about 20 deg), not in the Figure 1 table."
+US/2194/US2194413A/example-1,ok,,
+US/2250/US2250337A/example-3,ok,,All rows and F/1.4 match; no field printed.
+US/2252/US2252681A/example-1,ok,,All rows and f/1.9 match; no field printed.
+US/2252/US2252682A/example-2,corrected,name of the example,"Table is 'Fig. 1 (second table)', the second of three tables (first: R1 70.2; third: Fig. 2). Numbers and f/1.5 match. Text only gives the aim 'covering over 22 degrees from the axis' (a lower bound, not put in fix)."
+US/2254/US2254511A/example-1,ok,,All rows and 1:1.4 match (1.4450 is printed); no field given for the invention.
+US/2259/US2259004A/example-1,ok,,Table for Figs. 1 and 2; all rows and f/1.5 match. Text only gives the aim 'more than 20 degrees' from the axis (lower bound).
+US/2270/US2270234A/example-1,ok,,All rows and F/2.5 match (1.995 is printed); no field printed.
+US/2288/US2288502A/example-1,ok,,All rows and F/3.5 match; no field number printed.
+US/2297/US2297452A/example-1,corrected,distance to the image,"Rows and 1:1.3 match. The patent prints the paraxial back distance: s'k = 34.875 at h=0, D line (diagram values table), so the note that it is not printed is wrong."
+US/2298/US2298090A/example-1,ok,,All rows and F/2.5 match; no field printed.
+US/2310/US2310502A/example-1,ok,,"All rows, F/1.4 and semi-field 12 match."
+US/2325/US2325275A/example-1,ok,,"All rows, f/6.3, 90 deg field (half 45) and stop (L3=7.40, L4=8.74) match."
+US/2336/US2336207A/example-1,corrected,distance to the image; half field,"Table prints BF=48.7 mm, so the note that it is not printed is wrong. Text: the f/1.5 lens made is sharp up to about 22 deg from the axis. Rows match."
+US/2336/US2336300A/example-1,ok,,"All rows, F/2.7 and B.F.=73.3 match. Only general field statements (aim 'about 25 or more', 'up to about 27' for the structure), none for the table."
+US/2338/US2338614A/example-1,corrected,distance to the image,"Table prints B.F.=89.2, so the note that it is not printed is wrong. Rows and f/4.5 match; no field printed."
+US/2343/US2343629A/example-1,corrected,distance to the image,"Table prints B.F.=81.2, so the note that it is not printed is wrong. Rows and f/3.5 match (R4 printed 51.8 without sign); no field given for the example."
+US/2346/US2346062A/example-1,ok,,"All rows, f/8 and covering power 21 deg match."
+US/2348/US2348667A/example-1,ok,,All rows and F/2 match; no field printed.
+US/2350/US2350035A/example-1,ok,,All rows and f/1.4 match (t6=14.9 printed); no field printed.
+US/2363/US2363712A/example-1,ok,,All rows and F/2.5 match; no field printed.
+US/2379/US2379392A/example-1,ok,,"All rows, F/1.5 and back focal length .5714 match; no field printed."
+US/2380/US2380207A/example-1,corrected,distance to the image,"Table (and drawing) print BF=53.2, so the note that it is not printed is wrong. Rows, f/5.6 and stop (about 9 behind surface 3) match; no field given."
+US/2382/US2382669A/example-1,corrected,distance to the image,"Table prints B.F.=32.7 mm (the text once says 32.6), so the note that it is not printed is wrong. Rows and f/3.8 match; no field printed."
+US/2391/US2391209A/example-1,ok,,"All rows, F/2.0 and semi-angular field 24 match."
+US/2416/US2416443A/example-1,corrected,stop,"Text: diaphragm between lenses IV and V, i.e. in the space behind surface 7 (drawing agrees), not behind surface 5 as in the Zemax file. Rows, f/3, 46 deg field (half 23) and d9=59.61 match."
+US/2417/US2417736A/example-1,ok,,"table, F/6.3, half field 16 and back focus .8970 match"
+US/2418/US2418001A/example-1,ok,,table matches; only a general field range in the text
+US/2430/US2430548A/example-1,corrected,distance to the image,"table matches; it prints BF=79.0, our file says no distance is printed and uses 78.4035"
+US/2432/US2432387A/example-1,ok,,table and BF 63.0 match; F/1.9 and field +-12 or 15 deg only stated generally
+US/2437/US2437505A/example-1,ok,,"table, F/3.5 and back focus .5253 match"
+US/2441/US2441093A/example-2,corrected,distance to the image; half field,"table matches (R8 printed +190.9) and prints BF=38.28, our file uses 38.6982; text gives field about 10 deg from the axis"
+US/2443/US2443156A/table-1,ok,,"table, f/5.4 and BF 73.7 match"
+US/2452/US2452909A/example-1,ok,,"table, F/6.3 and back focus .547 match"
+US/2466/US2466424A/example-1,ok,,"table, f/4.5 and BF 75.8 match; field +-15 to 25 deg only stated generally"
+US/2466/US2466424A/example-2,ok,,"table, f/2.5 and BF 74.6 match; field +-15 to 25 deg only stated generally"
+US/2475/US2475938A/example-1,corrected,distance to the image,"table matches; it prints B.F.=89, our file says no distance is printed and uses 89.5927"
+US/2487/US2487749A/table-a,corrected,F-number; Abbe numbers,"radii, thicknesses, indices match; heading prints relative aperture F/1.9 and table prints Abbe numbers our file lacks; poor scan, last digits (.3) of Abbe numbers hard to read"
+US/2499/US2499264A/table-b,ok,,
+US/2502/US2502508A/example-1,ok,,
+US/2518/US2518719A/example-1,corrected,distance to the image; half field,"table matches; it prints BF=90.25, our file says not printed and uses 89.4526; text states angular field +-40 deg or more for the objective (half field)"
+US/2528/US2528212A/example-1,ok,,
 US/2645/US2645973A/embodiment-1,corrected,half field,text gives an including field of 30 degrees
 US/2645/US2645974A/example-1,corrected,half field,text gives including field 75 degrees
 US/2645/US2645975A/example-1,corrected,half field,text gives including angle 64 degrees; d1 is printed 0.0735
@@ -14341,6 +14405,7 @@ US/3038/US3038380A/example-1,ok,,
 US/3108/US3108152A/table-2,ok,,Patent prints a1 as 0.5000; our 0.05 is right (gives f=1.001 and the printed bf 0.4812). The file note saying all numbers are the printed ones should mention this misprint.
 US/3376/US3376091A/table-1,corrected,distance to the image; spaces,Text on page 3 prints back focal length s'=68.46 for Table I; our file has the calculated 67.8273 and says no distance is printed. Calculated focus differs from printed by 0.63.
 US/3410/US3410632A/table-2,ok,,"Table matches. Text prints back focal length 113.4, but the printed table gives f=100.00 and focus 130.35, so 113.4 looks misprinted; keep 130.35 and mention it in the notes."
+US/3467/US3467462A/example-1,corrected,half field,"table, 1:4 and back focus 40.16 match; R9 sign note correct (claim 2 prints -0.1800F); Fig. 3 for this lens goes to field angle w=8 deg"
 US/3490/US3490825A/example-1,ok,,
 US/3502/US3502393A/table-1,corrected,half field,"Figures 2b, 2c (page 1) print a half field of 4.1 degrees."
 US/3502/US3502394A/table-1,ok,,
@@ -14350,10 +14415,12 @@ US/3507/US3507558A/example-1,ok,,
 US/3524/US3524697A/embodiment-1,ok,,
 US/3524/US3524697A/embodiment-2,ok,,
 US/3536/US3536379A/example-1,ok,,
+US/3545/US3545845A/example-1,corrected,half field,table (claim prints r1=221.0) and stop match; Fig. 2 curves go to 41.5 deg
 US/3552/US3552833A/example-1,corrected,half field; spaces,"field +-18 deg. d3: description table prints 0.0339, claim table prints 0.0331; only 0.0331 gives the printed sum of d+a = 0.5871"
 US/3560/US3560079A/example-1,corrected,half field,text gives angular field +-23 degrees for Example 1
 US/3576/US3576360A/embodiment-1,ok,,
 US/3584/US3584935A/example-1,corrected,F-number; half field; spaces,"It is a zoom with 3 positions, f = 35.992, 50.991, 100.000 (table under the lens table, page 9); our file has only the first. Half fields are printed in figures 3 and 4. Calculated back focus is 48.482 at all three."
+US/3589/US3589798A/embodiment-2,ok,,"matches, f/2.8, 2w=180, back focus 2.27; d20 is .28 in the description but .285 in the claim table, which fits the printed sum"
 US/3615/US3615126A/embodiment-1,corrected,stop; half field; distance to the image; spaces,"Text and figure put a rear stop behind surface 7 (text: stop 0.058 behind the last surface). Table header prints back focal length fB=0.7658 (calculated from the table: 0.790, f=1.008). Figure 4 field goes to 30 degrees."
 US/3622/US3622227A/example-1,corrected,half field; Abbe numbers,"2 omega is printed as 84 degrees. The patent prints no Abbe number for surface 10; our 11 is not from the patent (the Zemax file has 26.1, as for the other 1.7847 glass)."
 US/3731/US3731989A/example-1,ok,,
@@ -14362,6 +14429,7 @@ US/3738/US3738736A/example-3,ok,,
 US/3740/US3740120A/table-3,corrected,notes,"Numbers match, but the table heads index and Abbe number as n_e and nu_e (e line, 546.1 nm); our file says they are at the d line."
 US/3741/US3741630A/embodiment-1,ok,,Table 1 of the description prints nu4 57.3 (ours); the claim prints 57.8. No F-number; the text speaks of a 180 degree field for this fish-eye lens in general.
 US/3743/US3743384A/example-1,corrected,spaces; F-number,"This is a zoom, f = 360 to 1200 mm at F/11, with variable spaces d7, d15 and d21. Our file has only the 360 mm position as a fixed lens."
+US/3748/US3748022A/example-1,corrected,distance to the image,"table, 1:2, 2w=64 match; page prints back focus=1.1066, our file says not printed and uses 1.0844; D10=0.1345 is the close-up value (magnification .118)"
 US/3749/US3749478A/example-2,ok,,Only a general aperture ratio 'of the order of 2.8' in the description.
 US/3774/US3774991A/example-3,corrected,Abbe numbers,All Abbe numbers are printed but missing in our file.
 US/3804/US3804494A/example-1,corrected,half field,2 omega is 12 degrees 10 minutes.
@@ -14370,6 +14438,7 @@ US/3819/US3819253A/example-1,ok,,
 US/3827/US3827781A/example-1,ok,,Description gives a picture angle only 'on the order of 4 degrees'.
 US/3830/US3830559A/example-1,ok,,
 US/3838/US3838911A/embodiment-1,ok,,
+US/3844/US3844640A/example-1,ok,,"table, 1:2, 2w=64 and fB=1.1338 match"
 US/3848/US3848972A/embodiment-1,ok,,
 US/3862/US3862794A/embodiment-2,ok,,
 US/3864/US3864027A/example-1,corrected,half field,2 omega is 6 degrees 10 minutes.

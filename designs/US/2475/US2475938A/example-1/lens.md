@@ -33,7 +33,7 @@ with spherical surfaces only. The focal length is 100 mm, with a half field of 2
   stop 2.9 behind surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 25 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ with spherical surfaces only. The focal length is 100 mm, with a half field of 2
 | 7 | 72.5 | 4.9 | 1.617 / 55 | element 5 |
 | 8 | -40 | 0.2 | air |  |
 | 9 | -114 | 6.9 | 1.744 / 45.8 | element 6 |
-| 10 | -39 | 89.5927 | air | to the image |
+| 10 | -39 | 89 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 89 | mm | 0.356 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -71,5 +72,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 100.67. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 100.67). A number in
-  the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 100.67), `bf`
+  (calculated 89.5927). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.

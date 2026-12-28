@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 1 mm
+# Camera lens, 5 elements, 1 mm, f/1.9
 
 - lens: US2487749A/table-a
 - source: US2487749A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 1.9
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens from the patent "Four component optical objective". It has 5 elements with spherical
-surfaces only. The focal length is 1 mm.
+surfaces only. The focal length is 1 mm at f/1.9.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ surfaces only. The focal length is 1 mm.
 - Object at infinity.
 - Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
   stop 0.1073 behind surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -39,14 +39,14 @@ surfaces only. The focal length is 1 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 0.5798 | 0.0876 | 1.61 | element 1 |
+| 1 | 0.5798 | 0.0876 | 1.61 / 53.3 | element 1 |
 | 2 | 5.584 | 0 | air |  |
-| 3 | 0.311 | 0.1462 | 1.61 | element 2 |
-| 4 | infinity | 0.0277 | 1.7 | element 3 |
+| 3 | 0.311 | 0.1462 | 1.61 / 53.3 | element 2 |
+| 4 | infinity | 0.0277 | 1.7 / 30.3 | element 3 |
 | 5 | 0.2059 | 0.2075 | air |  |
-| 6 | -0.2664 | 0.1337 | 1.613 | element 4 |
+| 6 | -0.2664 | 0.1337 | 1.613 / 59.3 | element 4 |
 | 7 | -0.3069 | 0 | air |  |
-| 8 | 0.981 | 0.0646 | 1.613 | element 5 |
+| 8 | 0.981 | 0.0646 | 1.613 / 59.3 | element 5 |
 | 9 | -3.327 | 0.5276 | air | to the image |
 
 Materials are index / Abbe number.

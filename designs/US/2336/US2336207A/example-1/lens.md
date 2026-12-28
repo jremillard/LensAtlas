@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 1.5
-- half_field_deg: not given
+- half_field_deg: 22
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "Lens". It has 8 elements with spherical surfaces only. The focal
-length is 100 mm at f/1.5.
+length is 100 mm at f/1.5, with a half field of 22 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ length is 100 mm at f/1.5.
 - Stop: in the space behind surface 9. The lens table prints only the whole space. The Zemax file has the
   stop 2.6 behind surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 22 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ length is 100 mm at f/1.5.
 | 9 | -82.7 | 5.6 | air |  |
 | 10 | 321 | 4 | 1.617 / 38.5 | element 7 |
 | 11 | 55.8 | 12.3 | 1.755 / 47.2 | element 8 |
-| 12 | -127.9 | 49.1006 | air | to the image |
+| 12 | -127.9 | 48.7 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 48.7 | mm | 0.195 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -74,5 +75,6 @@ Materials are index / Abbe number.
 - The printed focal length does not follow from the printed table, which gives 100.68. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file differs from the patent: index of surface 10: 1.617 here, 1.62045 there.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 100.676). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 100.676), `bf`
+  (calculated 49.1006). A number in the table or the printed value may be misprinted, or it is
+  rounded differently.
