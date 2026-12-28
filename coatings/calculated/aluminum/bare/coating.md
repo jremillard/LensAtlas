@@ -1,17 +1,18 @@
 # Bare aluminum mirror
 
+<!-- Written by tools/coating_format.py from coating.json. Change that file, not this one. -->
+
 - coating: aluminum/bare
-- source: refractiveindex.info
-- example: 100 nm of aluminum
-- type: mirror, metal
+- source: refractiveindex.info, 100 nm of aluminum
+- type: metal-mirror
 - layers: 1
-- in_front: 1
-- behind: N-BK7
-- range_nm: 400 to 1000
-- angles_deg: 0 to 80
-- step_nm: 10
+- light comes from: air
+- substrate: N-BK7
+- response: 400 to 1000 nm in steps of 10 nm, 0 to 80 degrees in steps of 10, both sides
 - confidence: medium
-- reading: AI
+- read by: AI
+
+Data: [coating.json](coating.json), [response.csv](response.csv)
 
 ## Description
 
@@ -19,11 +20,11 @@ The standard telescope mirror: an evaporated aluminum film without a protective 
 
 ## Layers
 
-From the air to the glass.
+From the side the light comes from to the substrate.
 
-| layer | material | index | thickness_nm | printed |
+| layer | substance | material or index | thickness (nm) | printed in the source |
 |---|---|---|---|---|
-| 1 | Al |  | 100 | not from a source |
+| 1 | Al | Al | 100 | not from a source |
 
 ## Materials
 
@@ -32,8 +33,7 @@ is opaque and gives the same reflection.
 
 ## Expected results
 
-| id | quantity | over | nm | degrees | light | behind | match | value | unit | tolerance | evidence | where |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+None: the source prints no value to compare with.
 
 ## Confidence
 

@@ -1,0 +1,152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "schema_version": "1.0",
+  "id": "10.3390_nano12071054/silver-130nm",
+  "title": "Protected silver mirror with raised reflection",
+  "description": "A silver mirror on glass. Thin layers above the silver protect it from tarnish and raise its reflection.",
+  "type": "metal-mirror",
+  "source": {
+    "document": "10.3390/nano12071054",
+    "example": "130 nm of silver",
+    "file": "../source.md"
+  },
+  "incident_medium": {
+    "index": 1
+  },
+  "substrate": {
+    "material": "N-BK7"
+  },
+  "layer_order": "incident_medium_to_substrate",
+  "layers": [
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.443-at-380",
+      "thickness_nm": 12.2,
+      "printed_index": 2.443,
+      "printed": "12.2 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 91.2,
+      "printed": "91.2 nm"
+    },
+    {
+      "substance": "TiO2",
+      "material": "TiO2-2.443-at-380",
+      "thickness_nm": 49.5,
+      "printed_index": 2.443,
+      "printed": "49.5 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 54.1,
+      "printed": "54.1 nm"
+    },
+    {
+      "substance": "Al2O3",
+      "material": "Al2O3",
+      "thickness_nm": 5,
+      "printed": "5 nm"
+    },
+    {
+      "substance": "Ag",
+      "material": "Ag",
+      "thickness_nm": 130,
+      "printed": "130 nm"
+    },
+    {
+      "substance": "Al2O3",
+      "material": "Al2O3",
+      "thickness_nm": 20,
+      "printed": "20 nm"
+    },
+    {
+      "substance": "SiO2",
+      "material": "SiO2",
+      "thickness_nm": 46.8,
+      "printed": "46.8 nm"
+    }
+  ],
+  "materials": {
+    "Ag": "../../../../materials/Ag.csv",
+    "Al2O3": "../../../../materials/Al2O3.csv",
+    "N-BK7": "../../../../materials/N-BK7.csv",
+    "SiO2": "../../../../materials/SiO2.csv",
+    "TiO2-2.443-at-380": "../../../../materials/TiO2-2.443-at-380.csv"
+  },
+  "material_notes": "The paper prints 2.443 and 1.468 at 380 nm. The higher one is used for titanium dioxide; the paper seems to swap the two names. Silver is a measured film from another paper. The glass is B270, a crown glass; N-BK7 is used and makes no difference, because no light gets through the silver.",
+  "response": {
+    "file": "response.csv",
+    "table_schema": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json",
+    "origin": "calculated",
+    "wavelength_nm": {
+      "min": 400,
+      "max": 1000,
+      "step": 10
+    },
+    "angle_deg": {
+      "min": 0,
+      "max": 80,
+      "step": 10
+    },
+    "conventions": {
+      "time_dependence": "exp(-i omega t)",
+      "complex_index": "n + i k, with k >= 0 for absorption",
+      "s_direction": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray",
+      "p_direction": "ray direction x s direction, for each ray",
+      "amplitude_scale": "squared magnitude is the part of the power",
+      "phase_reference": "reflection at the first surface met; transmission from the first to the last surface",
+      "index_reference": "air counts as 1; the difference between air and vacuum is ignored",
+      "wavelength": "in vacuum",
+      "material_interpolation": "linear in wavelength for n and k; no values beyond the ends of the table",
+      "angle_medium": "the medium the light comes from"
+    }
+  },
+  "expected_results": [
+    {
+      "id": "R_min_design",
+      "quantity": "reflectance",
+      "statistic": "minimum",
+      "wavelength_nm": {
+        "min": 450,
+        "max": 1000
+      },
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "at_least",
+      "value": 98,
+      "unit": "percent",
+      "tolerance": 0.1,
+      "evidence": "printed",
+      "where": "section 2.2, \"better than 98%\""
+    },
+    {
+      "id": "R_average",
+      "quantity": "reflectance",
+      "statistic": "average",
+      "wavelength_nm": {
+        "min": 400,
+        "max": 1000
+      },
+      "angle_deg": 0,
+      "polarization": "mean",
+      "comparison": "equal",
+      "value": 98,
+      "unit": "percent",
+      "tolerance": 1,
+      "evidence": "printed",
+      "where": "abstract, \"about 98%\""
+    }
+  ],
+  "confidence": {
+    "level": "medium",
+    "reason": "The two printed values are round numbers from a simulation, so they check little. Other published silver data move the average between 98.5 and 99.1%. Aged silver reflects less."
+  },
+  "notes": [
+    "Table 2 of the paper prints 97.43, 97.83 and 97.85% at 500 nm for 86, 130 and 200 nm of silver. Those are values of the bare silver film: a film with the index 0.050 + 2.87i gives 97.43, 97.84 and 97.86%, without the layers above it. The full mirror reflects more.",
+    "The paper also measured samples after a test in sulfur vapor: about 90% on average with 130 nm of silver and 97% with 200 nm. That is damage, not the coating as designed."
+  ],
+  "read_by": "AI"
+}

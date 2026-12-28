@@ -1,0 +1,135 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "response",
+  "title": "What a coating does to light",
+  "description": "UTF-8, comma-separated, decimal point. Lines that start with # are comments. One row for each side, wavelength and angle, sorted in that order; no row is missing.",
+  "fields": [
+    {
+      "name": "side",
+      "type": "string",
+      "description": "front: light from the incident medium. back: light from the substrate.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "front",
+          "back"
+        ]
+      }
+    },
+    {
+      "name": "nm",
+      "type": "number",
+      "description": "Wavelength in vacuum",
+      "unit": "nm",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "degrees",
+      "type": "number",
+      "description": "Angle to the normal, in the medium the light comes from",
+      "unit": "degree",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 90
+      }
+    },
+    {
+      "name": "Rs",
+      "type": "number",
+      "description": "Reflected part of the power, s light",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "name": "Rp",
+      "type": "number",
+      "description": "Reflected part of the power, p light",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "name": "Ts",
+      "type": "number",
+      "description": "Transmitted part of the power, s light",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "name": "Tp",
+      "type": "number",
+      "description": "Transmitted part of the power, p light",
+      "unit": "1",
+      "constraints": {
+        "required": true,
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    {
+      "name": "rs",
+      "type": "number",
+      "description": "Phase of the reflected field, s light. 0 if there is none",
+      "unit": "degree",
+      "constraints": {
+        "required": true,
+        "minimum": -180,
+        "maximum": 180
+      }
+    },
+    {
+      "name": "rp",
+      "type": "number",
+      "description": "Phase of the reflected field, p light. 0 if there is none",
+      "unit": "degree",
+      "constraints": {
+        "required": true,
+        "minimum": -180,
+        "maximum": 180
+      }
+    },
+    {
+      "name": "ts",
+      "type": "number",
+      "description": "Phase of the transmitted field, s light. 0 if there is none",
+      "unit": "degree",
+      "constraints": {
+        "required": true,
+        "minimum": -180,
+        "maximum": 180
+      }
+    },
+    {
+      "name": "tp",
+      "type": "number",
+      "description": "Phase of the transmitted field, p light. 0 if there is none",
+      "unit": "degree",
+      "constraints": {
+        "required": true,
+        "minimum": -180,
+        "maximum": 180
+      }
+    }
+  ],
+  "primaryKey": [
+    "side",
+    "nm",
+    "degrees"
+  ],
+  "missingValues": []
+}

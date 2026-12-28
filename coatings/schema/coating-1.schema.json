@@ -1,0 +1,571 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json",
+  "title": "LensAtlas coating, version 1",
+  "description": "One optical coating: its layers from the incident medium to the substrate, the materials, the calculated response and the printed values it was compared with. Units are in the names: _nm is nanometers, _deg is degrees.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "id",
+    "title",
+    "description",
+    "type",
+    "source",
+    "incident_medium",
+    "substrate",
+    "layers",
+    "layer_order",
+    "materials",
+    "material_notes",
+    "response",
+    "expected_results",
+    "confidence",
+    "notes",
+    "read_by"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/coating-1.schema.json"
+    },
+    "schema_version": {
+      "description": "Version of this schema. The first number changes when old readers would fail.",
+      "type": "string",
+      "pattern": "^1\\.[0-9]+$"
+    },
+    "id": {
+      "description": "The last two folders: source and example.",
+      "type": "string",
+      "pattern": "^[^/\\s]+/[a-z0-9.-]+$"
+    },
+    "title": {
+      "description": "Name for people.",
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "description": "What the coating is and what it is good for.",
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "description": "Kind of coating.",
+      "enum": [
+        "anti-reflection",
+        "metal-mirror",
+        "dielectric-mirror",
+        "polarizing-beam-splitter",
+        "infrared-cut-filter"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "document",
+        "example",
+        "file"
+      ],
+      "properties": {
+        "document": {
+          "description": "Patent number, DOI or name of the source, as in source.md.",
+          "type": "string",
+          "minLength": 1
+        },
+        "example": {
+          "description": "Table or example in the source.",
+          "type": "string",
+          "minLength": 1
+        },
+        "file": {
+          "const": "../source.md"
+        }
+      }
+    },
+    "incident_medium": {
+      "description": "Material on the side of the first layer, usually air.",
+      "$ref": "#/$defs/medium"
+    },
+    "substrate": {
+      "description": "Material behind the last layer, usually glass.",
+      "$ref": "#/$defs/medium"
+    },
+    "layers": {
+      "description": "Every layer once, in order: the first one touches the incident medium, the last one the substrate.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/layer"
+      }
+    },
+    "layer_order": {
+      "const": "incident_medium_to_substrate"
+    },
+    "materials": {
+      "description": "Every material named in this file, with the path of its table. Paths are relative to the folder of this file.",
+      "type": "object",
+      "additionalProperties": {
+        "description": "Path of a table that follows material.table.json.",
+        "type": "string",
+        "pattern": "^(\\.\\./)+materials/[^/]+\\.csv$"
+      }
+    },
+    "material_notes": {
+      "description": "Where the indices come from and what was assumed.",
+      "type": "string",
+      "minLength": 1
+    },
+    "response": {
+      "description": "The table of what the coating does to light, for both sides.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "table_schema",
+        "origin",
+        "wavelength_nm",
+        "angle_deg",
+        "conventions"
+      ],
+      "properties": {
+        "file": {
+          "const": "response.csv"
+        },
+        "table_schema": {
+          "const": "https://raw.githubusercontent.com/jremillard/LensAtlas/main/coatings/schema/response.table.json"
+        },
+        "origin": {
+          "description": "The table is calculated from the layers, it is not a measurement.",
+          "const": "calculated"
+        },
+        "wavelength_nm": {
+          "$ref": "#/$defs/grid"
+        },
+        "angle_deg": {
+          "$ref": "#/$defs/grid"
+        },
+        "conventions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "time_dependence",
+            "complex_index",
+            "s_direction",
+            "p_direction",
+            "amplitude_scale",
+            "phase_reference",
+            "index_reference",
+            "wavelength",
+            "material_interpolation",
+            "angle_medium"
+          ],
+          "properties": {
+            "time_dependence": {
+              "description": "Sign of the phases.",
+              "const": "exp(-i omega t)"
+            },
+            "complex_index": {
+              "description": "Sign of the absorption.",
+              "const": "n + i k, with k >= 0 for absorption"
+            },
+            "s_direction": {
+              "description": "Direction in which the electric field of s light counts as positive.",
+              "const": "perpendicular to the plane of incidence, the same for the incident, reflected and transmitted ray"
+            },
+            "p_direction": {
+              "description": "The same for p light. Straight on, the reflection of p is therefore minus that of s.",
+              "const": "ray direction x s direction, for each ray"
+            },
+            "amplitude_scale": {
+              "description": "How the amplitudes relate to Rs, Rp, Ts and Tp.",
+              "const": "squared magnitude is the part of the power"
+            },
+            "phase_reference": {
+              "description": "Where the phases are measured.",
+              "const": "reflection at the first surface met; transmission from the first to the last surface"
+            },
+            "index_reference": {
+              "description": "What the indices are relative to.",
+              "const": "air counts as 1; the difference between air and vacuum is ignored"
+            },
+            "wavelength": {
+              "description": "Where the wavelengths are measured.",
+              "const": "in vacuum"
+            },
+            "material_interpolation": {
+              "description": "How the material tables are used.",
+              "const": "linear in wavelength for n and k; no values beyond the ends of the table"
+            },
+            "angle_medium": {
+              "description": "In which material the angles are measured.",
+              "const": "the medium the light comes from"
+            }
+          }
+        }
+      }
+    },
+    "expected_results": {
+      "description": "Values printed in the source, or read from its plots, that were compared. Can be empty.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/expected_result"
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "reason"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "reason": {
+          "description": "Why.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "notes": {
+      "description": "Doubts and leftovers, one paragraph each.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "read_by": {
+      "description": "Who wrote this from the source.",
+      "enum": [
+        "AI",
+        "person"
+      ]
+    }
+  },
+  "$defs": {
+    "medium": {
+      "description": "Either a material from the materials of this file, or a fixed index.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "material"
+          ],
+          "properties": {
+            "material": {
+              "description": "Name in materials.",
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "index"
+          ],
+          "properties": {
+            "index": {
+              "description": "Refractive index, the same for all wavelengths.",
+              "type": "number",
+              "minimum": 1
+            },
+            "extinction": {
+              "description": "k of the index, positive for absorption. 0 if left out.",
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      ]
+    },
+    "layer": {
+      "description": "One layer. It has either a material or an index.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "substance",
+        "thickness_nm",
+        "printed"
+      ],
+      "properties": {
+        "substance": {
+          "description": "Chemical formula. A + joins the parts of a mixture.",
+          "type": "string",
+          "minLength": 1
+        },
+        "material": {
+          "description": "Name in materials.",
+          "type": "string",
+          "minLength": 1
+        },
+        "index": {
+          "description": "Refractive index, the same for all wavelengths.",
+          "type": "number",
+          "minimum": 1
+        },
+        "extinction": {
+          "description": "k of the index, positive for absorption. 0 if left out.",
+          "type": "number",
+          "minimum": 0
+        },
+        "thickness_nm": {
+          "description": "Physical thickness, not optical.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "printed_index": {
+          "description": "The index the source prints, if it prints one.",
+          "type": "number",
+          "minimum": 1
+        },
+        "printed": {
+          "description": "What the source prints for this layer.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "material"
+          ]
+        },
+        {
+          "required": [
+            "index"
+          ]
+        }
+      ],
+      "dependentRequired": {
+        "extinction": [
+          "index"
+        ]
+      }
+    },
+    "grid": {
+      "description": "First and last value of the table and the distance between values.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max",
+        "step"
+      ],
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0
+        },
+        "step": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "range_nm": {
+      "description": "Wavelengths from min to max.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "range_deg": {
+      "description": "Angles from min to max.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 90
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 90
+        }
+      }
+    },
+    "expected_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "quantity",
+        "statistic",
+        "wavelength_nm",
+        "angle_deg",
+        "polarization",
+        "comparison",
+        "value",
+        "unit",
+        "tolerance",
+        "evidence",
+        "where"
+      ],
+      "properties": {
+        "id": {
+          "description": "Unique in this file.",
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$"
+        },
+        "quantity": {
+          "enum": [
+            "reflectance",
+            "transmittance",
+            "phase_difference"
+          ]
+        },
+        "statistic": {
+          "description": "at for a single point, otherwise over the ranges.",
+          "enum": [
+            "at",
+            "average",
+            "maximum",
+            "minimum"
+          ]
+        },
+        "wavelength_nm": {
+          "oneOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "$ref": "#/$defs/range_nm"
+            }
+          ]
+        },
+        "angle_deg": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "exclusiveMaximum": 90
+            },
+            {
+              "$ref": "#/$defs/range_deg"
+            }
+          ]
+        },
+        "polarization": {
+          "description": "mean is unpolarized light. s_minus_p is for the phase difference on reflection.",
+          "enum": [
+            "s",
+            "p",
+            "mean",
+            "s_minus_p"
+          ]
+        },
+        "substrate": {
+          "description": "Only if it is not the substrate of the file.",
+          "$ref": "#/$defs/medium"
+        },
+        "comparison": {
+          "enum": [
+            "equal",
+            "at_most",
+            "at_least"
+          ]
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "percent",
+            "degree"
+          ]
+        },
+        "tolerance": {
+          "description": "How far off still counts as a match, in the same unit.",
+          "type": "number",
+          "minimum": 0
+        },
+        "evidence": {
+          "enum": [
+            "printed",
+            "plot"
+          ]
+        },
+        "where": {
+          "description": "Place in the source.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "if": {
+        "properties": {
+          "quantity": {
+            "const": "phase_difference"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "unit": {
+            "const": "degree"
+          },
+          "polarization": {
+            "const": "s_minus_p"
+          },
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "exclusiveMaximum": 360
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "unit": {
+            "const": "percent"
+          },
+          "polarization": {
+            "enum": [
+              "s",
+              "p",
+              "mean"
+            ]
+          },
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          }
+        }
+      }
+    }
+  }
+}

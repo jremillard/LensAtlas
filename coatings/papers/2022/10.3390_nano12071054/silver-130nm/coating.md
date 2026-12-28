@@ -1,17 +1,18 @@
 # Protected silver mirror with raised reflection
 
+<!-- Written by tools/coating_format.py from coating.json. Change that file, not this one. -->
+
 - coating: 10.3390_nano12071054/silver-130nm
-- source: 10.3390/nano12071054
-- example: 130 nm of silver
-- type: mirror, metal
+- source: 10.3390/nano12071054, 130 nm of silver
+- type: metal-mirror
 - layers: 8
-- in_front: 1
-- behind: N-BK7
-- range_nm: 400 to 1000
-- angles_deg: 0 to 80
-- step_nm: 10
+- light comes from: air
+- substrate: N-BK7
+- response: 400 to 1000 nm in steps of 10 nm, 0 to 80 degrees in steps of 10, both sides
 - confidence: medium
-- reading: AI
+- read by: AI
+
+Data: [coating.json](coating.json), [response.csv](response.csv)
 
 ## Description
 
@@ -19,18 +20,18 @@ A silver mirror on glass. Thin layers above the silver protect it from tarnish a
 
 ## Layers
 
-From the air to the glass.
+From the side the light comes from to the substrate.
 
-| layer | material | index | thickness_nm | printed |
+| layer | substance | material or index | thickness (nm) | printed in the source |
 |---|---|---|---|---|
-| 1 | TiO2-2.443-at-380 | 2.443 | 12.2 | 12.2 nm |
-| 2 | SiO2 |  | 91.2 | 91.2 nm |
-| 3 | TiO2-2.443-at-380 | 2.443 | 49.5 | 49.5 nm |
-| 4 | SiO2 |  | 54.1 | 54.1 nm |
-| 5 | Al2O3 |  | 5 | 5 nm |
-| 6 | Ag |  | 130 | 130 nm |
-| 7 | Al2O3 |  | 20 | 20 nm |
-| 8 | SiO2 |  | 46.8 | 46.8 nm |
+| 1 | TiO2 | TiO2-2.443-at-380 | 12.2 | 12.2 nm |
+| 2 | SiO2 | SiO2 | 91.2 | 91.2 nm |
+| 3 | TiO2 | TiO2-2.443-at-380 | 49.5 | 49.5 nm |
+| 4 | SiO2 | SiO2 | 54.1 | 54.1 nm |
+| 5 | Al2O3 | Al2O3 | 5 | 5 nm |
+| 6 | Ag | Ag | 130 | 130 nm |
+| 7 | Al2O3 | Al2O3 | 20 | 20 nm |
+| 8 | SiO2 | SiO2 | 46.8 | 46.8 nm |
 
 ## Materials
 
@@ -40,10 +41,10 @@ used and makes no difference, because no light gets through the silver.
 
 ## Expected results
 
-| id | quantity | over | nm | degrees | light | behind | match | value | unit | tolerance | evidence | where |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R_min_design | R | minimum | 450-1000 | 0 | mean |  | at least | 98 | % | 0.1 | printed | section 2.2, "better than 98%" |
-| R_average | R | average | 400-1000 | 0 | mean |  | equal | 98 | % | 1 | printed | abstract, "about 98%" |
+| id | quantity | over | nm | degrees | light | other substrate | source says | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|---|---|---|
+| R_min_design | reflectance | minimum | 450 to 1000 | 0 | mean |  | at least 98 % | 0.1 | printed | section 2.2, "better than 98%" |
+| R_average | reflectance | average | 400 to 1000 | 0 | mean |  | equal 98 % | 1 | printed | abstract, "about 98%" |
 
 ## Confidence
 
