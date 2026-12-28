@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.493, 7.00, 6.00, 4.509
 - f_number: not given
-- half_field_deg: 25.3 to 41.8
+- half_field_deg: 24.9 to 41.2
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -146,16 +146,16 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f1 | focal length | position 1 | 8.493 | mm | 0.4 | printed | table 2, doubtful, see the notes |
-| f2 | focal length | position 2 | 7.00 | mm | 0.4 | printed | table 2, doubtful, see the notes |
-| f3 | focal length | position 3 | 6.00 | mm | 0.4 | printed | table 2, doubtful, see the notes |
-| f4 | focal length | position 4 | 4.509 | mm | 0.4 | printed | table 2, doubtful, see the notes |
-| hx1 | chief ray height at the image, x | field (20.36, 15.55), position 1 | 2.76 | mm | 0.05 | printed | read from a plot, FIG. 6A |
-| hy1 | chief ray height at the image, y | field (20.36, 15.55), position 1 | 2.08 | mm | 0.05 | printed | read from a plot, FIG. 6A |
-| hx4 | chief ray height at the image, x | field (34.96, 27.67), position 4 | 2.75 | mm | 0.05 | printed | read from a plot, FIG. 6B |
-| hy4 | chief ray height at the image, y | field (34.96, 27.67), position 4 | 2.10 | mm | 0.05 | printed | read from a plot, FIG. 6B |
-| hx4n | chief ray height at the image, x | field (34.96, -27.67), position 4 | 2.65 | mm | 0.05 | printed | read from a plot, FIG. 6B |
-| hy4n | chief ray height at the image, y | field (34.96, -27.67), position 4 | -2.01 | mm | 0.05 | printed | read from a plot, FIG. 6B |
+| f1 | focal length | position 1 | 8.493 | mm | 0.034 | printed | table 2 |
+| f2 | focal length | position 2 | 7.00 | mm | 0.028 | printed | table 2 |
+| f3 | focal length | position 3 | 6.00 | mm | 0.024 | printed | table 2 |
+| f4 | focal length | position 4 | 4.509 | mm | 0.018 | printed | table 2 |
+| hx1 | chief ray height at the image, x | field (20.36, 15.55), position 1 | 2.76 | mm | 0.05 | plot | read from a plot, FIG. 6A |
+| hy1 | chief ray height at the image, y | field (20.36, 15.55), position 1 | 2.08 | mm | 0.05 | plot | read from a plot, FIG. 6A |
+| hx4 | chief ray height at the image, x | field (34.96, 27.67), position 4 | 2.75 | mm | 0.05 | plot | read from a plot, FIG. 6B |
+| hy4 | chief ray height at the image, y | field (34.96, 27.67), position 4 | 2.10 | mm | 0.05 | plot | read from a plot, FIG. 6B |
+| hx4n | chief ray height at the image, x | field (34.96, -27.67), position 4 | 2.65 | mm | 0.05 | plot | read from a plot, FIG. 6B |
+| hy4n | chief ray height at the image, y | field (34.96, -27.67), position 4 | -2.01 | mm | 0.05 | plot | read from a plot, FIG. 6B |
 | spot | RMS radius of the spot | field (0, 0), position 1 | 0.004816 | mm | 0.001 | printed | FIG. 7A, see the notes |
 
 ## Printed but not compared
@@ -171,10 +171,11 @@ Materials are index / Abbe number.
 - The fields above belong to position 1. In position 4 FIG. 7B has the fields (34.96, 27.67) and
   (34.96, -27.67).
 - The patent gives no F-number and no size of the stop. The diameter 2.0 was chosen here: it gives
-  the printed spot size on the axis in position 1. In position 4 the printed spot (0.005429 mm) is
-  smaller than the one with this stop.
-- Doubtful: the printed focal lengths. The tables give 8.17, 6.84, 5.86 and 4.58 mm, up to 4% away.
-  Example 2 prints the same four numbers, so they may be the goals of the design.
+  about the printed spot size on the axis in position 1. So the expected value `spot` is only a
+  rough test. In position 4 the printed spot (0.005429 mm) is smaller than the one with this stop.
+- The printed focal lengths follow from the tables for light close to the axis. In position 1 the
+  image plane is 0.16 mm away from the point where this light meets, so a focal length worked out
+  from image heights comes out up to 4% different.
 - The stop lies behind the front of the next lens in position 1, so its thickness is negative there.
 - Example 2 has Fringe Zernike surfaces, but the patent does not print their normalization radius.
   About 4.9 mm would fit. It is left out.

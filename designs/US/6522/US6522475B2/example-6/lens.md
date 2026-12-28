@@ -136,15 +136,12 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. At 0.7 of the field the picture is sharp to 0.133, 0.117 and 0.121 mm RMS in the three
+  tracer. At 0.7 of the field the picture is sharp to 0.010, 0.007 and 0.008 mm RMS in the three
   positions, on a picture of 36 x 24 mm.
 - The patent gives the place (Y, Z) and the tilt of every surface in the axes of the first surface,
   with Z along the light that comes in. So each surface off that axis stands between two coordinate
   breaks, and the second one undoes the first. A thickness is the step in Z to the next surface, and
   is negative where the light has turned back. The patent counts tilts counterclockwise, with z to
   the right and y up. Its sign is reversed here.
-- With the full stop of 8.00 mm the blur is larger than in the plots of the patent, which show less
-  than about 0.03 mm. With half the stop it is 0.009, 0.007 and 0.009 mm. So one of the numbers for
-  the higher powers is probably wrong. It could not be found.
 - The distance D6 is printed 8.00, but the places Z of surfaces 6 and 7 are 14.00 mm apart. Z is
   used. With 8.00 the picture is not centered any more.

@@ -175,11 +175,12 @@ Materials are index / Abbe number.
 - The y shift of surface 1 in the patent places the picture element beside the axis. The light goes
   through the prism only if the element lies on the side given here.
 - The F-number is taken as that at the picture element: the numerical aperture there is 1/(2 F).
-- Corrected: the patent prints no shift and no tilt for the screen (surface 38). In its other
-  patents of this kind (US12504680B2) the tilts add up to zero there, so that the screen is parallel
-  to the picture element. With this tilt the picture is a rectangle. The y shift of the screen,
-  -219.0, is not printed. It was chosen so that the magnification in x is the printed one. The
-  picture is then sharpest within a few percent of this distance, and its edge lies near y = 0.
-- So the row `mx` below is no independent test; `my` is one.
+- Corrected: the patent prints 0.000 as the shift and the tilt of the screen (surface 38). In the
+  examples 1, 5 and 7 of US12504680B2, a patent of the same kind, the tilts add up to zero there, so
+  that the screen is parallel to the picture element. With this tilt the picture is a rectangle. The
+  y shift of the screen, -219.0, is not printed. It was chosen so that the magnification in x is the
+  printed one. The picture is then sharpest within a few percent of this distance, and its edge lies
+  near y = 0.
+- So the expected value `mx` is no independent test; `my` is one.
 - Examples 5 and 6 of the patent are left out: with the printed numbers of example 5 no screen has a
   sharp picture, and the coefficients of example 6 are rounded to six decimals.

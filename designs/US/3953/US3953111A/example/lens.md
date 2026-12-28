@@ -119,7 +119,7 @@ SK16 and F2 are Schott glasses. Index / Abbe number are the ones printed in the 
 - The text says twice that surface R13 is a spline, but the table and the drawing show that it is
   R12.
 - The patent promises 80 degrees to each side. With these numbers the light passes only up to about
-  45 degrees, where it reaches the rim of the first spline. The image heights are 4 to 10 % larger
+  45 degrees, where it reaches the rim of the first spline. The image heights are 7 to 13 % larger
   than the table in FIG. 4 says. The reason is not known.
 - The patent says that the stop is in the second group, but not where. Surface R8 is used here. The
   distance to the image is not printed. It was worked out for the sharpest picture.

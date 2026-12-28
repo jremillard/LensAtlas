@@ -237,5 +237,5 @@ Materials are index / Abbe number.
 - The equation is printed twice in the patent. Before embodiment 1 the first term of the bracket at
   x² reads "4 a cos t", before embodiment 6 it reads "4 a b cos² t". The second one is right: with a
   = b and t = 0 it gives a sphere with the radius a.
-- The text version of the patent has errors of its own in this table: C40 of surface 13 reads
-  -6.05085e-DS, and C21 of surface 16 is labeled C22.
+- Two misprints in this table: C40 of surface 13 reads -6.05085e-DS and is read as e-05, and C21 of
+  surface 16 is labeled C22.

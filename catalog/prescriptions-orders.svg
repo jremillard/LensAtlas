@@ -23,10 +23,10 @@
 <rect x="540.0" y="96" width="138.5" height="21" fill="#519ced"><title>1995 to 1999, r^12, r^14: 4 of 16</title></rect>
 <text x="688" y="111">16</text>
 <text x="110" y="141" text-anchor="end">2000 to 2004</text>
-<rect x="120.0" y="126" width="272.5" height="21" fill="#b6d5f8"><title>2000 to 2004, up to r^8: 23 of 47</title></rect>
-<rect x="394.0" y="126" width="248.7" height="21" fill="#84b9f3"><title>2000 to 2004, r^10: 21 of 47</title></rect>
-<rect x="644.3" y="126" width="34.2" height="21" fill="#519ced"><title>2000 to 2004, r^12, r^14: 3 of 47</title></rect>
-<text x="688" y="141">47</text>
+<rect x="120.0" y="126" width="278.5" height="21" fill="#b6d5f8"><title>2000 to 2004, up to r^8: 24 of 48</title></rect>
+<rect x="400.0" y="126" width="243.5" height="21" fill="#84b9f3"><title>2000 to 2004, r^10: 21 of 48</title></rect>
+<rect x="645.0" y="126" width="33.5" height="21" fill="#519ced"><title>2000 to 2004, r^12, r^14: 3 of 48</title></rect>
+<text x="688" y="141">48</text>
 <text x="110" y="171" text-anchor="end">2005 to 2009</text>
 <rect x="120.0" y="156" width="103.2" height="21" fill="#b6d5f8"><title>2005 to 2009, up to r^8: 69 of 369</title></rect>
 <rect x="224.7" y="156" width="309.6" height="21" fill="#84b9f3"><title>2005 to 2009, r^10: 205 of 369</title></rect>
@@ -58,11 +58,11 @@
 <rect x="663.0" y="246" width="15.5" height="21" fill="#e76624"><title>2020 to 2024, above r^20: 102 of 3,365</title></rect>
 <text x="688" y="261">3,365</text>
 <text x="110" y="291" text-anchor="end">since 2025</text>
-<rect x="120.0" y="276" width="23.1" height="21" fill="#b6d5f8"><title>since 2025, up to r^8: 60 of 1,365</title></rect>
-<rect x="144.6" y="276" width="84.7" height="21" fill="#84b9f3"><title>since 2025, r^10: 210 of 1,365</title></rect>
-<rect x="230.8" y="276" width="106.0" height="21" fill="#519ced"><title>since 2025, r^12, r^14: 262 of 1,365</title></rect>
-<rect x="338.3" y="276" width="73.6" height="21" fill="#2370cd"><title>since 2025, r^16: 183 of 1,365</title></rect>
-<rect x="413.3" y="276" width="136.3" height="21" fill="#0f4a96"><title>since 2025, r^18, r^20: 336 of 1,365</title></rect>
-<rect x="551.2" y="276" width="127.3" height="21" fill="#e76624"><title>since 2025, above r^20: 314 of 1,365</title></rect>
-<text x="688" y="291">1,365</text>
+<rect x="120.0" y="276" width="23.1" height="21" fill="#b6d5f8"><title>since 2025, up to r^8: 60 of 1,366</title></rect>
+<rect x="144.6" y="276" width="84.6" height="21" fill="#84b9f3"><title>since 2025, r^10: 210 of 1,366</title></rect>
+<rect x="230.7" y="276" width="105.9" height="21" fill="#519ced"><title>since 2025, r^12, r^14: 262 of 1,366</title></rect>
+<rect x="338.1" y="276" width="73.9" height="21" fill="#2370cd"><title>since 2025, r^16: 184 of 1,366</title></rect>
+<rect x="413.5" y="276" width="136.2" height="21" fill="#0f4a96"><title>since 2025, r^18, r^20: 336 of 1,366</title></rect>
+<rect x="551.3" y="276" width="127.2" height="21" fill="#e76624"><title>since 2025, above r^20: 314 of 1,366</title></rect>
+<text x="688" y="291">1,366</text>
 </svg>

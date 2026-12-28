@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.6321, 19.6052, 82.9637
 - f_number: 2.0599, 3.7166, 3.9104
-- half_field_deg: 1.4 to 37.7
+- half_field_deg: 2.5 to 37.6
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,8 +19,7 @@
 
 A zoom lens with a range of 18 times for video cameras by Sony, from the patent "Variable focal
 distance lens system and imaging device". Two thin freeform lenses near the stop, XY polynomials up
-to order 9, slide in opposite directions across the axis and change their power. Three other groups
-move along the axis. The printed focal lengths in x and y test the freeform terms.
+to order 9, slide in opposite directions across the axis and change their power. Four other groups move along the axis. The printed focal lengths in x and y test the freeform terms.
 
 ## Conventions
 
@@ -184,10 +183,10 @@ Materials are index / Abbe number.
 - The second freeform lens is the first one turned by 180 deg about the axis, so each coefficient is
   printed twice, with the sign of the odd powers of y reversed. This shows most misprints.
 - Corrected: the glass behind surface 21 of the patent is 1.91082 / 35.25 (HOYA TAFD35). The patent
-  prints 1.88100 / 40.14. With the printed glass the focal lengths are 2% too short and the picture
-  is blurred by 0.09 mm in every position. A fit of this index alone gives 1.9100, and with the
-  numbers of this glass blue, yellow and red light are sharp as well. A change of a radius nearby
-  also sharpens yellow light, but not blue and red.
+  prints 1.88100 / 40.14. With the printed glass the focal length is 1.8% too short in position 1,
+  and the picture is blurred by about 0.15 mm in every position. A fit of this index alone gives
+  1.9100, and with the numbers of this glass blue, yellow and red light are sharp as well. A change
+  of a radius nearby also sharpens yellow light, but not blue and red.
 - Corrected in the freeform terms, with the other lens as proof: y of surface 15 is 2.1226E-02
   (printed 2.126E-02); x^6 y^3 of surface 14 is 2.2253E-09 (printed 2.22536-09); the second "X2Y2"
   of surface 16 is x^2 y^3; "2Y" of surface 14 is x^2 y.

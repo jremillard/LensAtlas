@@ -4,7 +4,7 @@
 - source: US10877359B2
 - example: fourth embodiment, green light source (tables 4, 6, 8 and 10)
 - type: laser scanning lens
-- elements: 6
+- elements: 9
 - surfaces: sphere, even asphere, freeform XY polynomial, mirror, tilted
 - materials: model glass
 - configurations: 1
@@ -119,9 +119,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| focus | distance from the image surface to the sharpest point of the light, along the light | center, narrow beam | 0 | mm | 15 | printed | read from the plot of the beam width against the place of the screen, FIG. 8 and 9; the laser beam is narrowest at 0 and -2 mm |
-| x | x of the spot | center, mirror not turned | 0 | mm | 0.5 | printed | read from the plot, FIG. 11: one of the spots is at 0 |
-| y | y of the spot | center, mirror not turned | 0 | mm | 0.5 | printed | read from the plot, FIG. 11: one of the spots is at 0 |
+| focus | distance from the image surface to the sharpest point of the light, along the light | center, narrow beam | 0 | mm | 15 | plot | read from the plot of the beam width against the place of the screen, FIG. 8 and 9; the laser beam is narrowest at 0 and -2 mm |
+| x | x of the spot | center, mirror not turned | 0 | mm | 0.5 | plot | read from the plot, FIG. 11: one of the spots is at 0 |
+| y | y of the spot | center, mirror not turned | 0 | mm | 0.5 | plot | read from the plot, FIG. 11: one of the spots is at 0 |
 
 ## Printed but not compared
 
@@ -132,10 +132,12 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The light of the green laser comes to a point about 11 mm behind the projection plane, 410
-  mm away. The narrow laser beam of the plots has its waist at the plane. When the scanning mirror
-  is turned by 5 degrees to each side in both directions, the spots fill a field from about -12.9 to
-  11.6 mm and from -9.5 to 9.5 mm. The plot in FIG. 11 shows -12.8 to 11.4 mm and -9.2 to 9.2 mm.
+  tracer. Narrow light comes to a point about 12 mm behind the projection plane with the printed
+  indices, which are for 587.6 nm, and about 11 mm in front of it with indices for the green laser
+  that follow from the Abbe numbers. The plane is 410 mm away. The narrow laser beam of the plots
+  has its waist at the plane. When the scanning mirror is turned by 5 degrees to each side in both
+  directions, the spots fill a field from about -12.9 to 11.6 mm and from -9.5 to 9.5 mm. The plot
+  in FIG. 11 shows -12.8 to 11.4 mm and -9.2 to 9.2 mm.
 - The patent prints one path for each laser. This file is the green one (tables 4, 6, 8 and 10). The
   red path has the collimator of table 7 and the wavelength 640 nm. Its light source is 0.971 mm in
   front of the collimator, and mirror M1 is 12 mm in front of M3. The blue path has the collimator

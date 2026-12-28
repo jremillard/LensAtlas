@@ -148,3 +148,5 @@ Materials are index / Abbe number.
   this file; its numbers are in [text.md](../text.md) (surface 4).
 - Table 1 gives the display and the field of the first example. They fit this one too.
 - US10416452B2 and US11300790B2 have the same tables.
+- The patent prints a focal length of 15 mm. The numbers give 15.3 mm in y and 17.1 mm in x near the
+  axis. So 15 mm is a round number, and it is not in the table of the expected results.

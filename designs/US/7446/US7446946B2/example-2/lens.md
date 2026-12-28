@@ -112,9 +112,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| p1 | power (1 / focal length), mean of x and y | position 1, center of the pupil | 0.0696 | 1/mm | 0.002 | printed | FIG. 27, read from the plot |
-| p2 | power (1 / focal length), mean of x and y | position 2, center of the pupil | 0.126 | 1/mm | 0.002 | printed | FIG. 27, read from the plot |
-| p3 | power (1 / focal length), mean of x and y | position 3, center of the pupil | 0.3125 | 1/mm | 0.004 | printed | FIG. 27, read from the plot |
+| p1 | power (1 / focal length), mean of x and y | position 1, center of the pupil | 0.0696 | 1/mm | 0.002 | plot | FIG. 27, read from the plot |
+| p2 | power (1 / focal length), mean of x and y | position 2, center of the pupil | 0.126 | 1/mm | 0.002 | plot | FIG. 27, read from the plot |
+| p3 | power (1 / focal length), mean of x and y | position 3, center of the pupil | 0.3125 | 1/mm | 0.004 | plot | FIG. 27, read from the plot |
 
 ## Printed but not compared
 

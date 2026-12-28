@@ -4,7 +4,7 @@
 - source: US11187968B2
 - example: numerical example 3, tables 14 to 19
 - type: projection lens
-- elements: 16
+- elements: 17
 - surfaces: sphere, even asphere, freeform XY polynomial, toroid or cylinder, mirror, tilted and decentered
 - materials: model glass
 - configurations: 3
@@ -180,7 +180,7 @@ Materials are index / Abbe number.
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. With a round stop of the printed diameter the picture is sharp on the screen, and its size
-  agrees with the printed magnification in the first and the last position.
+  agrees with the printed magnification in the last position.
 - The table of the patent gives a shift in y and a tilt for each mirror relative to the surface
   before. A positive angle there turns the axis towards +y, so the signs of the tilts are reversed
   here.
@@ -200,3 +200,5 @@ Materials are index / Abbe number.
 - Corrected: the patent prints the glass 1.69895 / 30.05 at surface 13 (radius 117.875), so the lens
   before it would have no glass. It is moved to surface 12. The focal length of that lens is then
   -151.5; the patent prints -151.46 for L6. As printed, no picture is sharp.
+- The expected value `m1` is doubtful: in position 1 the magnification comes out as 111.2, about 2 %
+  smaller than printed.

@@ -33,13 +33,14 @@ way.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
-- Field (x, y): the tangents of the two angles are the slopes of the light in x and y.
+- Field (x, y): the tangents of the two angles are the slopes of the light in x and y. The long side
+  of the picture is along y.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3, diameter 1.40 in position 1; the table has the others.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, -20), (26, 0).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 26), (0, -26), (20, 0).
 - Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image: surface 84, plane.
 
@@ -49,7 +50,7 @@ way.
 | 2 | 2.00 | -4.84 | 4.67 | -3.52 |
 | 3 | 2.80 | -2.37 | 8.63 | -9.95 |
 
-Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (18, 0), (0, 13.6) and (9.2, 0), (0, 6.9).
+Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (13.6, 0), (0, 18) and (6.9, 0), (0, 9.2).
 
 ## Prescription
 
@@ -213,9 +214,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm and angles in the head of the table |
+| x1 | half height of the picture, x of the chief ray | position 1, field (20, 0) | 1.8 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
+| y1 | half width of the picture, half the distance between the y of the two chief rays | position 1, fields (0, 26) and (0, -26) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
+| x2 | half height of the picture, x of the chief ray | position 2, field (13.6, 0) | 1.8 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
+| y2 | half width of the picture, half the distance between the y of the two chief rays | position 2, fields (0, 18) and (0, -18) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
+| x3 | half height of the picture, x of the chief ray | position 3, field (6.9, 0) | 1.8 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
+| y3 | half width of the picture, half the distance between the y of the two chief rays | position 3, fields (0, 9.2) and (0, -9.2) | 2.4 | mm | 0.1 | printed | image size 4.8 x 3.6 mm in the head of the table |
 
 ## Printed but not compared
 
@@ -225,7 +229,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. At 0.7 of the field the picture is sharp to 0.076, 0.076 and 0.057 mm RMS in the three
+  tracer. At 0.7 of the field the picture is sharp to 0.076, 0.076 and 0.058 mm RMS in the three
   positions, on a picture 4.8 mm wide.
 - The patent gives the place (Y, Z) and the tilt of every surface in the axes of the first surface,
   with Z along the light that comes in. So each surface off that axis stands between two coordinate
@@ -239,9 +243,8 @@ Materials are index / Abbe number.
   picture is blurred by 0.1 to 0.4 mm.
 - With both corrections the blur is still about 0.07 mm, but the plots in the patent show less than
   0.02 mm. So at least one more number must be wrong. It could not be found. All three patents of
-  the family print the same numbers.
+  the family print the same numbers. The picture is also about 5 % smaller than printed, so the
+  expected values `y1`, `y2` and `y3` are doubtful.
 - Signs: this patent prints four coefficients of surfaces 51, 54 and 57 without a minus sign, but
   the other two patents of the family have it. It is used here: x^0 y^4 of 51, x^0 y^2 and x^2 y^1
-  of 54, x^2 y^1 of 57.
-- The expected values `x1`, `x2` and `x3` are doubtful, because of the misprints that were not
-  found.
+  of 54, x^2 y^1 of 57. The certificate of correction at the end of the PDF confirms x^2 y^1 of 54.

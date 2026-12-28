@@ -40,12 +40,12 @@
 <rect x="668.4" y="186" width="10.1" height="21" fill="#ee7fac"><title>1995 to 1999, other: 3 of 145</title></rect>
 <text x="688" y="201">145</text>
 <text x="110" y="231" text-anchor="end">2000 to 2004</text>
-<rect x="120.0" y="216" width="380.3" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 105 of 154</title></rect>
-<rect x="501.8" y="216" width="111.2" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 31 of 154</title></rect>
-<rect x="614.5" y="216" width="2.1" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 1 of 154</title></rect>
-<rect x="618.2" y="216" width="5.8" height="21" fill="#ee7fac"><title>2000 to 2004, other: 2 of 154</title></rect>
-<rect x="625.5" y="216" width="53.0" height="21" fill="#00a888"><title>2000 to 2004, freeform: 15 of 154</title></rect>
-<text x="688" y="231">154</text>
+<rect x="120.0" y="216" width="377.9" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 105 of 155</title></rect>
+<rect x="499.4" y="216" width="110.5" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 31 of 155</title></rect>
+<rect x="611.4" y="216" width="2.1" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 1 of 155</title></rect>
+<rect x="615.0" y="216" width="5.7" height="21" fill="#ee7fac"><title>2000 to 2004, other: 2 of 155</title></rect>
+<rect x="622.2" y="216" width="56.3" height="21" fill="#00a888"><title>2000 to 2004, freeform: 16 of 155</title></rect>
+<text x="688" y="231">155</text>
 <text x="110" y="261" text-anchor="end">2005 to 2009</text>
 <rect x="120.0" y="246" width="177.9" height="21" fill="#9aa0a6"><title>2005 to 2009, spheres only: 174 of 543</title></rect>
 <rect x="299.4" y="246" width="363.6" height="21" fill="#257de0"><title>2005 to 2009, even asphere: 354 of 543</title></rect>
@@ -77,10 +77,10 @@
 <rect x="665.7" y="336" width="12.8" height="21" fill="#00a888"><title>2020 to 2024, freeform: 98 of 3,833</title></rect>
 <text x="688" y="351">3,833</text>
 <text x="110" y="381" text-anchor="end">since 2025</text>
-<rect x="120.0" y="366" width="76.8" height="21" fill="#9aa0a6"><title>since 2025, spheres only: 222 of 1,587</title></rect>
-<rect x="198.3" y="366" width="415.6" height="21" fill="#257de0"><title>since 2025, even asphere: 1,182 of 1,587</title></rect>
-<rect x="615.4" y="366" width="45.1" height="21" fill="#f47230"><title>since 2025, odd asphere: 132 of 1,587</title></rect>
-<rect x="662.0" y="366" width="7.0" height="21" fill="#6a4ce2"><title>since 2025, Forbes Q: 24 of 1,587</title></rect>
-<rect x="670.5" y="366" width="8.0" height="21" fill="#00a888"><title>since 2025, freeform: 27 of 1,587</title></rect>
-<text x="688" y="381">1,587</text>
+<rect x="120.0" y="366" width="76.8" height="21" fill="#9aa0a6"><title>since 2025, spheres only: 222 of 1,588</title></rect>
+<rect x="198.3" y="366" width="415.3" height="21" fill="#257de0"><title>since 2025, even asphere: 1,182 of 1,588</title></rect>
+<rect x="615.1" y="366" width="45.0" height="21" fill="#f47230"><title>since 2025, odd asphere: 132 of 1,588</title></rect>
+<rect x="661.7" y="366" width="7.0" height="21" fill="#6a4ce2"><title>since 2025, Forbes Q: 24 of 1,588</title></rect>
+<rect x="670.1" y="366" width="8.4" height="21" fill="#00a888"><title>since 2025, freeform: 28 of 1,588</title></rect>
+<text x="688" y="381">1,588</text>
 </svg>

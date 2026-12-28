@@ -175,7 +175,5 @@ Materials are index / Abbe number.
 - The F-number is taken as that at the picture element: the numerical aperture there is 1/(2 F).
 - The indices at the d line are used here. The patent also gives those at 550 nm.
 - US12504680B2 has the same lens as its example 7.
-- Example 2 of the patent is left out: with the printed numbers the light does not get through the
-  last surface.
 - The table of the distances names surface 31, but the distance that changes is that behind surface
   30, as in US12504680B2.

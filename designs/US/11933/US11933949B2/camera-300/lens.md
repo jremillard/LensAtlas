@@ -178,7 +178,7 @@ Materials are index / Abbe number.
 
 - Half of the image diagonal (2.52 mm) and half of the field angle (9.4 deg), table 1: they belong
   together only roughly, because the image is distorted.
-- Plots of the ray aberrations: see the PDF.
+- Plots of the sharpness (MTF) against the focus, and of the distortion: see the PDF.
 
 ## Notes
 
@@ -195,3 +195,7 @@ Materials are index / Abbe number.
 - Camera-200 of the patent is left out: the table of its face P2S1 does not list the terms ZP1, ZP3
   and ZP4, which the other cameras have, and the image is blurred by 0.75 mm.
 - US12782695B2 is of the same family and has the same cameras.
+- The drawings show an infrared filter in front of the sensor, but no table gives its numbers. So it
+  is not in this file. Without it the light is sharpest 0.08 mm in front of the image plane, with an
+  RMS blur below 0.001 mm. In the plane the blur is 0.014 mm. A thin plate of glass would move the
+  sharpest point into the plane.

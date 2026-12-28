@@ -21,6 +21,7 @@
 - [example-2](example-2/lens.md)
 - [example-3](example-3/lens.md)
 - [example-6](example-6/lens.md)
+- [example-7](example-7/lens.md)
 - [example-8](example-8/lens.md)
 
-Embodiments 4, 5 and 7 are not here. Their tables hold several misprints that could not be found: the picture stays blurred.
+Embodiments 4 and 5 are not here. Their tables hold several misprints that could not be found: the picture stays blurred.

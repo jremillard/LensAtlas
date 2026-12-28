@@ -5433,6 +5433,7 @@ US/12270/US12270973B2/embodiment-4,2025-04-08,spheres only,sphere,0,,,,
 US/12270/US12270973B2/embodiment-5,2025-04-08,spheres only,sphere,0,,,,
 US/12270/US12270973B2/embodiment-6,2025-04-08,spheres only,sphere,0,,,,
 US/12270/US12270976B2/example-1,2025-04-08,freeform,"conic, even asphere, XY polynomial",9,18,34,2 3 4 5 6 7 8 9 10 12 14 16 18,-21.757
+US/12270/US12270976B2/example-2,2025-04-08,freeform,"conic, even asphere, XY polynomial",7,16,34,2 3 4 5 6 7 8 9 10 12 14 16,1.7682
 US/12270/US12270976B2/example-3,2025-04-08,freeform,"conic, even asphere, XY polynomial",9,18,34,2 3 4 5 6 7 8 9 10 12 14 16 18,-19.862
 US/12270/US12270976B2/example-4,2025-04-08,freeform,"conic, XY polynomial",9,10,34,2 3 4 5 6 7 8 9 10,-0.59097
 US/12271/US12271053B2/embodiment-1,2025-04-08,even asphere,"conic, even asphere",4,16,7,4 6 8 10 12 14 16,-15.6867
@@ -7819,6 +7820,7 @@ US/6522/US6522475B2/example-1,2003-02-18,freeform,"XY polynomial, off-axis conic
 US/6522/US6522475B2/example-2,2003-02-18,freeform,"XY polynomial, off-axis conic",6,4,5,3 4,
 US/6522/US6522475B2/example-3,2003-02-18,freeform,"XY polynomial, off-axis conic",6,4,5,3 4,
 US/6522/US6522475B2/example-6,2003-02-18,freeform,XY polynomial,4,6,14,2 3 4 5 6,
+US/6522/US6522475B2/example-7,2003-02-18,freeform,XY polynomial,4,6,14,2 3 4 5 6,
 US/6522/US6522475B2/example-8,2003-02-18,freeform,XY polynomial,4,6,14,2 3 4 5 6,
 US/6529/US6529335B2/example-1,2003-03-04,even asphere,"conic, even asphere",1,10,3,4 6 10,-1
 US/6560/US6560032B2/embodiment-3,2003-05-06,spheres only,sphere,0,,,,

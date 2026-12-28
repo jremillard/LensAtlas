@@ -124,9 +124,10 @@ Materials are index / Abbe number.
   so 8 mm is used.
 - The patent does not print the focal length, but it prints the powers of the lenses divided by
   glass numbers and by the power of the whole system. With the powers of the lenses from the table
-  this gives 13.14 mm, the same from both lines.
+  this gives 15.01 mm, the same from both lines.
 - The printed tilt of 1.156 deg in the row of S7, the cemented face, is doubtful. With the printed
   value the upper field is blurred up to 0.13 mm at the edge of the pupil, but FIG. 11 is flat
-  there. With -2.03 deg it is sharp, with 0 it is better than as printed. It is kept as printed. The
-  focal length comes out as 15.65 mm instead of 15.01, so something else in this table is wrong too.
+  there. With -2.03 deg, counted as in the patent, it is sharp. With 0 or with the opposite sign it
+  is better than as printed. It is kept as printed. The focal length comes out as 15.65 mm instead
+  of 15.01, so something else in this table is wrong too.
 - So the expected value `f` is doubtful.

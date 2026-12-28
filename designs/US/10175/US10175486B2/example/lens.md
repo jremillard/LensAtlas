@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- half_field_deg: 25.0
+- half_field_deg: 24.7
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -146,7 +146,7 @@ Materials are index / Abbe number.
 
 - Focal length of the first group: 20.6758.
 - The chief rays meet at the eye within a diameter of 4 mm, "even in the worst case". Here it is
-  about 1.1 mm.
+  less than 2 mm.
 - Fans of the blur on the retina in FIG. 5 to 7, scale 0.02 mm, and the grid of the picture in FIG.
   8. See the PDF.
 

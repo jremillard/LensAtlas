@@ -187,3 +187,5 @@ Refractive index at each wavelength, from the patent.
   and -0.32 at 0.3. The patent prints no shifts for this example.
 - The first embodiment (tables 1 and 3 to 5) is not in the LensAtlas. Two of its numbers are copies
   from another table and the true ones are not printed.
+- Table 6 has misprints in the names of glasses: NKZF511, NKZF54, NKZF58 and NLAK8 stand for
+  NKZFS11, NKZFS4, NKZFS8 and NKLAK8 in table 2.

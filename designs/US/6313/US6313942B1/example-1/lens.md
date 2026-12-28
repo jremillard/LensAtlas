@@ -32,13 +32,14 @@ picture. The light makes real pictures inside the lens on its way.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
-- Field (x, y): the tangents of the two angles are the slopes of the light in x and y.
+- Field (x, y): the tangents of the two angles are the slopes of the light in x and y. The long side
+  of the picture is along y.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3, diameter 1.30 in position 1; the table has the others.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 21.2), (0, -21.2), (27.3, 0).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 27.3), (0, -27.3), (21.2, 0).
 - Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image: surface 71, plane.
 
@@ -48,7 +49,7 @@ picture. The light makes real pictures inside the lens on its way.
 | 2 | 1.40 | 2.28 | 2.13 | 4.47 | -2.25 |
 | 3 | 2.00 | 3.67 | 0.74 | 8.73 | -6.51 |
 
-Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (19, 0), (0, 14.5) and (9.8, 0), (0, 7.4).
+Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (14.5, 0), (0, 19) and (7.4, 0), (0, 9.8).
 
 ## Prescription
 
@@ -189,9 +190,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (27.3, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
-| x2 | half width of the picture, x of the chief ray | position 2, field (19, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.8, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x1 | half height of the picture, x of the chief ray | position 1, field (21.2, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y1 | half width of the picture, half the distance between the y of the two chief rays | position 1, fields (0, 27.3) and (0, -27.3) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| x2 | half height of the picture, x of the chief ray | position 2, field (14.5, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y2 | half width of the picture, half the distance between the y of the two chief rays | position 2, fields (0, 19) and (0, -19) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| x3 | half height of the picture, x of the chief ray | position 3, field (7.4, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y3 | half width of the picture, half the distance between the y of the two chief rays | position 3, fields (0, 9.8) and (0, -9.8) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
 
 ## Printed but not compared
 
@@ -201,12 +205,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. At 0.7 of the field the picture is sharp to 0.007, 0.005 and 0.009 mm RMS in the three
+  tracer. At 0.7 of the field the picture is sharp to 0.007, 0.005 and 0.008 mm RMS in the three
   positions, on a picture 3.76 mm wide.
 - The patent gives the place (Y, Z) and the tilt of every surface in the axes of the first surface,
   with Z along the light that comes in. So each surface off that axis stands between two coordinate
   breaks, and the second one undoes the first. A thickness is the step in Z to the next surface, and
   is negative where the light has turned back. The patent counts tilts counterclockwise, with z to
   the right and y up. Its sign is reversed here.
-- The expected values `x1`, `x2` and `x3` are doubtful, because the table of this example gives no
-  image size. That of example 4 is used, whose angles are the same or nearly the same.

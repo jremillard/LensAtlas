@@ -157,5 +157,8 @@ Materials are index / Abbe number.
 - The patent also gives an additional lens that makes the view of the outside straight. It is not in
   this file; its numbers are in [text.md](../text.md) (surface 4).
 - The text also gives 42.98 and 7.0 deg for the top of the pupil in the top field. There the pupil
-  is cut off by 15%, so these belong to a lower point of the pupil, which is not given.
+  is cut off by 15%, so these belong to a lower point of the pupil, which is not given. 42.98 deg
+  fits y = 2.8 mm, but 7.0 deg does not fit the same point.
 - US10416452B2 and US11300790B2 have the same tables.
+- The patent prints a focal length of 15 mm. The numbers give 16.3 mm in y and 16.6 mm in x near the
+  axis. So 15 mm is a round number, and it is not in the table of the expected results.

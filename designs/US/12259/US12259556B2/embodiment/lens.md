@@ -146,8 +146,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| hx | chief ray height at the image, x | field (15.366, 0) | -4.33 | mm | 0.06 | printed | read from a plot, FIG. 4 |
-| hy | chief ray height at the image, y | field (0, 8.787) | -2.4 | mm | 0.06 | printed | read from a plot, FIG. 4 |
+| hx | chief ray height at the image, x | field (15.366, 0) | -4.33 | mm | 0.06 | plot | read from a plot, FIG. 4 |
+| hy | chief ray height at the image, y | field (0, 8.787) | -2.4 | mm | 0.06 | plot | read from a plot, FIG. 4 |
 
 ## Printed but not compared
 
@@ -159,9 +159,9 @@ Materials are index / Abbe number.
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. With all the choices below, the picture is sharp to 0.002 mm for a pupil of 4 mm if the
   virtual picture lies 1000 mm in front of the eye, in every field. For light from infinity, as in
-  this file, the best focus is 0.25 mm further back and the RMS blur is 0.03 mm for a pupil of 8 mm.
-  The patent does not print the distance of the virtual picture, but 1000 mm fits so well that the
-  design was surely made for it.
+  this file, the best focus is 0.25 mm further back and the RMS blur is 0.04 to 0.05 mm for a pupil
+  of 8 mm. The patent does not print the distance of the virtual picture, but 1000 mm fits so well
+  that the design was surely made for it.
 - Table 2 of the patent has its rows shifted: the row K repeats the radii, the row a4 holds the
   conic constants, a6 holds A4, a8 holds A6 and a10 holds A8. They are moved back here. As printed,
   there is no picture.

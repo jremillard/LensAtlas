@@ -138,7 +138,7 @@ Materials are index / Abbe number.
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. All light of the axis and of fields up to 20 degrees in x and y (15 degrees at the
-  telephoto end) comes to a point to about 0.03 mm RMS.
+  telephoto end) comes to a point to about 0.03 mm RMS, and to 0.08 mm at the edge.
 - The focal lengths come out as 48.2 and 74.2 mm, 1 to 2 % longer than printed.
 - The patent gives the curvature c = 1/radius of the aspheres, with four digits. The radius here is
   1/c with all digits, so nothing is lost.
@@ -151,6 +151,7 @@ Materials are index / Abbe number.
 - The axis of the lens makes an angle of 8 degrees with the normal of the screen in this example.
   The center of the panel is 534.5 mm below the normal.
 - The decentering table gives dy and the angle β for four surfaces. The sign of β is taken as
-  positive when the surface turns counterclockwise, seen with z to the right and y up. The angles
-  are small, and the sharpness of the picture does not decide between the two signs.
+  positive when the surface turns counterclockwise, seen with z to the right and y up. With the
+  opposite sign the ray along the axis misses the middle of the panel by 0.5 to 0.7 mm instead of
+  0.05 mm, and the picture is less sharp.
 - One coefficient of r17 is labeled 213 for z13.

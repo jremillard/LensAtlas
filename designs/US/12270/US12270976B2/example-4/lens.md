@@ -155,7 +155,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| w | half of the width of the picture: distance in x on the screen between the chief rays of two object points | object points (0, 1.94) and (3.456, 1.94) | 553 | mm | 17 | printed | table 15: a picture of 50 inches, with the shape of the picture element |
+| w | half of the width of the picture: distance in x on the screen between the chief rays of two object points | object points (0, 1.94) and (3.456, 1.94) | 553.7 | mm | 11 | printed | table 15: a picture of 50 inches, with the shape of the picture element |
 
 ## Printed but not compared
 
@@ -165,8 +165,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The whole picture is sharp on the screen: all spots have an RMS radius below 1 mm on a
-  picture 1.1 m wide. The picture is about 3% larger than 50 inches.
+  tracer. The whole picture is sharp on the screen: with 60 % of the aperture all spots have an RMS
+  radius below 1 mm on a picture 1.1 m wide. With the full aperture the far corner has 6 mm. The
+  picture is about 3% larger than 50 inches.
 - The patent gives the place of every surface in the axes of the first one (table 10). A positive
   angle there turns the axis towards +y, so the signs of the tilts are reversed here. Each face of
   the prisms stands between two coordinate breaks, and the second one undoes the first.
@@ -177,3 +178,7 @@ Materials are index / Abbe number.
 - US12504680B2 has the same lens as its example 8. There the x^4 term of the second face of the
   first prism is 6.0947E-06; here it is 6.0747E-06. The picture is equally sharp with both, so it
   can't tell which one is right.
+- The expected value `w` is doubtful, because of these 3 %.
+- Six kinds of numbers are printed with more digits in US12504680B2 (table 29), and those are used
+  here: the indices 1.65844, 1.78472 and 1.52996 (here 1.6584, 1.7847, 1.5300), the shift -0.9803
+  (-0.980), and the tilts 25.0297 and 30.0004 (25.030, 30.000).

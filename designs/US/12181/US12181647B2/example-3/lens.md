@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.6397, 18.8575, 82.7243
 - f_number: 2.081, 3.883, 4.319
-- half_field_deg: 1.4 to 37.7
+- half_field_deg: 2.5 to 37.6
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,8 +19,7 @@
 
 A zoom lens with a range of 18 times for video cameras by Sony, from the patent "Variable focal
 distance lens system and imaging device". Two thin freeform lenses near the stop, XY polynomials up
-to order 9, slide in opposite directions across the axis and change their power. Three other groups
-move along the axis. The printed focal lengths in x and y test the freeform terms.
+to order 9, slide in opposite directions across the axis and change their power. Four other groups move along the axis. The printed focal lengths in x and y test the freeform terms.
 
 ## Conventions
 

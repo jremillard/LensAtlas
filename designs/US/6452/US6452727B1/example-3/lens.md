@@ -41,7 +41,7 @@ move for zooming. The last lens and the glass block stand still.
 - Object at infinity.
 - Entrance pupil diameter 18.37.
 - Stop: surface 10.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 10), (0, -10), (10, 0), (0, 19.72), (15.63, 0).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 10), (0, -10), (10, 0), (0, 19.73), (15.64, 0).
 - Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image: surface 21, plane.
 

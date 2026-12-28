@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- half_field_deg: 22.8
+- half_field_deg: 22.7
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -150,7 +150,7 @@ Materials are index / Abbe number.
   4 mm from the axis along the surface, so 8 mm is used.
 - The patent does not print the focal length, but it prints the powers of the lenses divided by
   glass numbers and by the power of the whole system. With the powers of the lenses from the table
-  this gives 15.01 mm, the same from both lines.
+  this gives 14.61 mm, the same from both lines.
 - Up to about 12 deg to the side the picture is sharp. At 20 deg, rays through the outer quarter of
   the pupil land up to 2 mm away, while FIG. 12 and 13 are flat. Every coefficient was checked on
   the page. Perhaps the patent leaves out terms of order 7 and 8 of the front face, which it does
@@ -160,6 +160,6 @@ Materials are index / Abbe number.
 - The picture is out of focus by about 0.35 mm, over the whole field. Probably one distance is
   misprinted. The printed powers of the lenses agree with their radii, thicknesses and glasses, so
   it is a distance. With 0.65 instead of 1 after S12, or 2.0 instead of 2.5 after S11, the picture
-  is sharp and the focal length is 14.6 as printed, instead of 14.38. The page does not tell which
+  is sharp and the focal length is 14.6 as printed, instead of 14.4. The page does not tell which
   one it is, so the numbers are kept as printed.
 - So the expected value `f` is doubtful.

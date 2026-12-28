@@ -113,7 +113,7 @@ Materials are index / Abbe number.
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
   tracer. All light of the axis and of fields up to 20 degrees in x and y (15 degrees at the
-  telephoto end) comes to a point to about 0.03 mm RMS.
+  telephoto end) comes to a point to about 0.03 mm RMS, and to 0.08 mm at the edge.
 - The focal lengths come out as 47.7 and 73.5 mm, 1 to 2 % longer than printed.
 - The patent gives the curvature c = 1/radius of the aspheres, with four digits. The radius here is
   1/c with all digits, so nothing is lost.

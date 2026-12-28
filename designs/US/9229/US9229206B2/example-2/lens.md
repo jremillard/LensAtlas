@@ -4,7 +4,7 @@
 - source: US9229206B2
 - example: practical example 2, tables 5 to 9
 - type: projection lens
-- elements: 14
+- elements: 15
 - surfaces: sphere, even asphere, freeform XY polynomial, mirror, tilted and decentered
 - materials: model glass
 - configurations: 2
@@ -158,7 +158,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- The throw ratio, 0.29 in example 1: see [text.md](../text.md).
+- The throw ratio, 0.26 in this example: see [text.md](../text.md).
 
 ## Notes
 

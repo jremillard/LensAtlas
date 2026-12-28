@@ -32,13 +32,14 @@ The light makes real pictures inside the lens on its way.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
-- Field (x, y): the tangents of the two angles are the slopes of the light in x and y.
+- Field (x, y): the tangents of the two angles are the slopes of the light in x and y. The long side
+  of the picture is along y.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3, diameter 1.30 in position 1; the table has the others.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, -20), (26, 0).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 26), (0, -26), (20, 0).
 - Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image: surface 81, plane.
 
@@ -48,7 +49,7 @@ The light makes real pictures inside the lens on its way.
 | 2 | 1.60 | 2.65 | -3.25 | 5.46 | -3.53 |
 | 3 | 2.40 | 0.46 | -1.06 | 9.72 | -7.79 |
 
-Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (18, 0), (0, 13.6) and (9.2, 0), (0, 6.9).
+Position 1 is the wide end, 3 the telephoto end. The spaces d are the steps in Z between two surfaces, worked out from the places Z that the patent prints for each position. Their numbers are those of the rows in the table below. For the other positions use the fields (13.6, 0), (0, 18) and (6.9, 0), (0, 9.2).
 
 ## Prescription
 
@@ -207,9 +208,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half width of the picture, x of the chief ray | position 1, field (26, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
-| x2 | half width of the picture, x of the chief ray | position 2, field (18, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
-| x3 | half width of the picture, x of the chief ray | position 3, field (9.2, 0) | 1.88 | mm | 0.1 | printed | the table of this example gives no image size; that of example 4 is used |
+| x1 | half height of the picture, x of the chief ray | position 1, field (20, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y1 | half width of the picture, half the distance between the y of the two chief rays | position 1, fields (0, 26) and (0, -26) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| x2 | half height of the picture, x of the chief ray | position 2, field (13.6, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y2 | half width of the picture, half the distance between the y of the two chief rays | position 2, fields (0, 18) and (0, -18) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| x3 | half height of the picture, x of the chief ray | position 3, field (6.9, 0) | 1.41 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
+| y3 | half width of the picture, half the distance between the y of the two chief rays | position 3, fields (0, 9.2) and (0, -9.2) | 1.88 | mm | 0.1 | printed | text of the example: image size 3.76 x 2.82 mm |
 
 ## Printed but not compared
 
@@ -219,7 +223,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. At 0.7 of the field the picture is sharp to 0.007, 0.007 and 0.007 mm RMS in the three
+  tracer. At 0.7 of the field the picture is sharp to 0.007, 0.007 and 0.006 mm RMS in the three
   positions, on a picture 3.76 mm wide.
 - The patent gives the place (Y, Z) and the tilt of every surface in the axes of the first surface,
   with Z along the light that comes in. So each surface off that axis stands between two coordinate
@@ -229,5 +233,3 @@ Materials are index / Abbe number.
 - Surface 30: C21 is printed 1.12824e-02, without a minus sign, and is used with one. With the
   printed sign the picture is blurred by 0.13 to 0.24 mm. A free fit gives -1.12809e-02. No other
   single number can make the picture sharp.
-- The expected values `x1`, `x2` and `x3` are doubtful, because the table of this example gives no
-  image size. That of example 4 is used, whose angles are the same or nearly the same.

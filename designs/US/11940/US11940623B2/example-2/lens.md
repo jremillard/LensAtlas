@@ -122,4 +122,4 @@ Materials are index / Abbe number.
   so 8 mm is used.
 - The patent does not print the focal length, but it prints the powers of the lenses divided by
   glass numbers and by the power of the whole system. With the powers of the lenses from the table
-  this gives 13.78 mm, the same from both lines.
+  this gives 13.14 mm, the same from both lines.
