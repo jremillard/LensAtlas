@@ -53,6 +53,6 @@ def first_order(opm):
 # RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 lens = build(distance=OBJECT_DISTANCE)
 out = {"f": first_order(lens).efl / 1.5592}
-# From surface 12, the last one with power, with the plates as thickness / index.
-out["bf"] = first_order(build()).bfl + sum(thickness for _, thickness, _ in ROWS[11:-1])
+# From surface 12, with the plates and the glass before the image as thickness / index.
+out["bf"] = first_order(build()).bfl / 1.5592 + sum(thickness for _, thickness, _ in ROWS[11:-1])
 print(json.dumps(out))

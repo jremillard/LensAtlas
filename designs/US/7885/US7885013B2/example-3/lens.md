@@ -118,5 +118,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful value** `bf_4` (calculated 4.79684): printed BF differs from the paraxial focus of the
-  printed spaces by up to 0.07 mm (printed BF equals the sum of the image-side spaces, lens file
-  matches the table).
+  printed spaces by up to 0.07 mm (it equals the sum of the image-side spaces).

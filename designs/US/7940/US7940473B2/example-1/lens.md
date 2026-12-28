@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.16 | mm | 0.0206 | printed | TABLE-US-00001 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 11.97 | mm | 0.0479 | printed | TABLE-US-00001 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power | position 1 | 11.97 | mm | 0.0479 | printed | TABLE-US-00001 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 30.17 deg, position 1 | 3 | mm | 0.06 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 26.09 | mm | 0.104 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power | position 2 | 16.83 | mm | 0.0673 | printed | TABLE-US-00001 or the text next to it |
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful value** `ih_1` (calculated 2.87923): the printed height is that without distortion.
+- **Doubtful value** `bf_1` (calculated 12.6718): the printed value counts the plates as thickness /
+  index, those of the other two positions count them with their thickness.

@@ -7,4 +7,4 @@ bf_2,paraxial focus from the last surface of the table,position 2,mm,29.39,0.118
 ih_2,"image height of the chief ray, magnitude","40.87 deg, position 2",mm,21.64,0.433,printed,22.1291,0.489,fail
 f_3,focal length,position 3,mm,34,0.136,printed,33.9714,-0.0286,pass
 bf_3,paraxial focus from the last surface of the table,position 3,mm,29.39,0.118,printed,29.3735,-0.0165,pass
-ih_3,"image height of the chief ray, magnitude","32.47 deg, position 3",mm,21.64,0.433,printed,nan,nan,fail
+ih_3,"image height of the chief ray, magnitude","32.47 deg, position 3",mm,21.64,0.433,printed,22.4769,0.837,fail

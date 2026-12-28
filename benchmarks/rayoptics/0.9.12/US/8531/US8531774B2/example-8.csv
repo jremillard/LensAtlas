@@ -1,13 +1,13 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_minus1,focal length of the whole system,position minus1,mm,24.6935,0.0988,printed,24.6934,-5.6e-05,pass
 f_plus1,focal length of the whole system,position plus1,mm,24.0164,0.0961,printed,24.0163,-9.59e-05,pass
-f_minus3,focal length of the whole system,position minus3,mm,25.3922,0.102,printed,25.4072,0.015,pass
+f_minus3,focal length of the whole system,position minus3,mm,25.3922,0.102,printed,25.3921,-5.39e-05,pass
 f_element1,focal length of element 1 in air,,mm,44.5333,0.356,printed,44.5336,0.000283,pass
 f_element2,focal length of element 2 in air,,mm,-14.7557,0.118,printed,-14.7557,-5e-05,pass
 f_element3,focal length of element 3 in air,,mm,12.5001,0.1,printed,12.5001,2.92e-05,pass
 dioptre_minus1,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position minus1,1/m,-1,0.1,printed,-1.00544,-0.00544,pass
 dioptre_plus1,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position plus1,1/m,1,0.1,printed,0.936194,-0.0638,pass
-dioptre_minus3,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position minus3,1/m,-3,0.1,printed,-2.91993,0.0801,pass
+dioptre_minus3,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position minus3,1/m,-3,0.1,printed,-2.95772,0.0423,pass
 angle_minus1,"twice the angle to the axis, at the stop, of the real ray from object height 6.6 through the center of the stop","position minus1, 0.5876 um",degrees,30.17,0.603,printed,30.1741,0.00407,pass
 angle_plus1,"twice the angle to the axis, at the stop, of the real ray from object height 6.6 through the center of the stop","position plus1, 0.5876 um",degrees,30.6,0.612,printed,30.599,-0.00105,pass
-angle_minus3,"twice the angle to the axis, at the stop, of the real ray from object height 6.6 through the center of the stop","position minus3, 0.5876 um",degrees,29.76,0.595,printed,29.7308,-0.0292,pass
+angle_minus3,"twice the angle to the axis, at the stop, of the real ray from object height 6.6 through the center of the stop","position minus3, 0.5876 um",degrees,29.76,0.595,printed,29.7583,-0.00166,pass

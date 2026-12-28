@@ -117,8 +117,8 @@ for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    # From surface 25, the last one with power, with the plates as thickness / index.
-    out[f"bf_{position}"] = paraxial_focus(lens) + (
+    # From surface 25, with the plates and the glass before the image as thickness / index.
+    out[f"bf_{position}"] = paraxial_focus(lens) / 1.51633 + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[24:-1])
     )
     if angle:

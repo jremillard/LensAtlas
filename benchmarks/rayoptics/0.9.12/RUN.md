@@ -1,7 +1,7 @@
 # RayOptics 0.9.12
 
 [github.com/mjhoptics/ray-optics](https://github.com/mjhoptics/ray-optics), version 0.9.12 from PyPI,
-run with Python 3.13 on Linux on 2026-12-27.
+run with Python 3.13 on Linux on 2026-12-28.
 
 ```
 python -m venv rayoptics-0.9.12

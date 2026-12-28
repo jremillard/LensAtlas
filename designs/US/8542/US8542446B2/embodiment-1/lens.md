@@ -113,5 +113,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
-- **Doubtful value** `ih_1` (no ray gets through): half field 22.5359 is half of the printed half
-  angle 45.0718.
+- **Doubtful value** `ih_1` (no ray gets through): the table does not give the printed height at the
+  printed half field.

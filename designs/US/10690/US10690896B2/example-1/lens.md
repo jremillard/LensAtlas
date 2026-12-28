@@ -104,6 +104,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
-- **Doubtful value** `ih_1` (calculated 14.7494): with A8/A10 restored the real chief ray at 40.3
-  deg falls at about 14.75 mm; the printed Y = 14.25 is the nominal image height (same for every
-  zoom example).
+- **Doubtful value** `ih_1` (calculated 14.7494): the real chief ray at 40.3 deg falls at about
+  14.75 mm; the printed Y = 14.25 is the nominal image height (same for every zoom example).

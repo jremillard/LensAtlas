@@ -115,5 +115,4 @@ Materials are index / Abbe number.
 - **Doubtful value** `bf_2` (calculated 2.74601): BF 2.73 vs 2.746 calculated; rounding of the
   two-decimal zoom spaces.
 - **Doubtful value** `bf_3` (calculated 0.907266): tele BF 0.81 vs 0.907 (f 127.48 vs 127.97)
-  because the system is very sensitive to the rounded d5=28.96 (+0.01 mm gives f=127.97, BF 0.83);
-  lens file matches the table.
+  because the system is very sensitive to the rounded d5=28.96 (+0.01 mm gives f=127.97, BF 0.83).

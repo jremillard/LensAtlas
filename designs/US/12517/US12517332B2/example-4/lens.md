@@ -98,5 +98,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
-- **Doubtful value** `bf` (calculated 13.595): table gives 13.595 vs printed BF 13.65; rows of the
-  file match the patent table.
+- **Doubtful value** `bf` (calculated 13.595): table gives 13.595 vs printed BF 13.65.

@@ -100,5 +100,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height, object
   distance.
-- **Doubtful value** `bf` (calculated 0.434768): the file puts the object at infinity (focus 0.43);
-  with the printed d0 = 45000 the table focuses at 0.51, near the printed 0.5.
+- **Doubtful value** `bf` (calculated 0.434768): the printed value is for the object at 45000 mm:
+  there the table focuses at 0.51. The value here is for an object at infinity.

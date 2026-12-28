@@ -117,5 +117,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
-- **Doubtful value** `ih_1` (calculated 16.9681): half field 24.3 stored instead of 31.99.
+- **Doubtful value** `ih_1` (calculated 16.9681): the table does not give the printed height at the
+  printed half field.
 - **Doubtful value** `ih_3` (calculated 22.1902): the printed height is that without distortion.

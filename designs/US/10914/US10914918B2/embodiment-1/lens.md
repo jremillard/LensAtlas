@@ -90,3 +90,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
+- The patent prints the same A4 for surfaces 11 and 12, as in 48 other lenses of this company. One
+  of the two is probably a copying mistake, so rays far from the axis cannot be trusted.

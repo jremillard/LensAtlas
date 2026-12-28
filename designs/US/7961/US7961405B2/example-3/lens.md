@@ -103,4 +103,4 @@ Materials are index / Abbe number.
   height.
 - **Doubtful value** `ih_1` (calculated 2.48753): the printed height is that without distortion.
 - **Doubtful value** `bf_3` (calculated 0.343468): printed BF 0.40 against paraxial 0.343 from the
-  rounded tele spacings; lens file matches the table.
+  rounded tele spacings.

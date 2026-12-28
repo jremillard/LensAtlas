@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
 - **Doubtful value** `ih` (calculated 3.219): the printed height is that without distortion.
+- The patent prints the same A4 for surfaces 11 and 12, as in 48 other lenses of this company. One
+  of the two is probably a copying mistake, so rays far from the axis cannot be trusted.

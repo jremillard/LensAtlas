@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
   image height, conic constants, aspheric terms.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- The patent prints the same A4 for surfaces 11 and 12, as in 48 other lenses of this company. One
+  of the two is probably a copying mistake, so rays far from the axis cannot be trusted.

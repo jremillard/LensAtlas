@@ -117,5 +117,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful values** `bf_2` (calculated 4.75392), `bf_3` (calculated 5.04775), `bf_4` (calculated
   4.71868), `bf_5` (calculated 4.58952): printed BF differs from the paraxial focus of the printed
-  spaces by up to 0.07 mm (printed BF equals the sum of the image-side spaces, lens file matches the
-  table).
+  spaces by up to 0.07 mm (it equals the sum of the image-side spaces).

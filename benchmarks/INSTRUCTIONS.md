@@ -84,7 +84,7 @@ program. Write one line per value into `causes.csv` (lens, id, cause, reason) wi
 
 - **source**: a mistake in it, too few digits, or something it does not say
 - **package**: the package is wrong
-- **unknown**: not found
+- **unknown**: not found, or not clear who is to blame
 
 A model error is fixed and does not appear there. Then run `run.py` again, which copies the causes
 into `SUMMARY.md`, and `python tools/update_readme.py` for the numbers in the README.

@@ -117,7 +117,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
 - **Doubtful value** `bf_1` (calculated 5.87059): printed BF 5.84 is the thickness sum (0.50 +
-  2.2/1.516 + 3.89 = 5.841), as in the file; paraxial focus is 5.87 from the rounded data.
+  2.2/1.516 + 3.89 = 5.841); paraxial focus is 5.87 from the rounded data.
 - **Doubtful values** `ih_1` (calculated 2.79372), `ih_2` (calculated 3.06005), `ih_3` (calculated
   3.10454): the printed height is that without distortion.
 - **Doubtful value** `bf_2` (calculated 5.8811): same, paraxial focus 5.88.

@@ -63,6 +63,6 @@ def paraxial_focus(lens):
 
 lens = build(distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
-# From surface 12, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(build()) + sum(thickness for _, thickness, _ in ROWS[11:-1])
+# From surface 12, with the plates and the glass before the image as thickness / index.
+out["bf"] = paraxial_focus(build()) / 1.5592 + sum(thickness for _, thickness, _ in ROWS[11:-1])
 print(json.dumps(out))

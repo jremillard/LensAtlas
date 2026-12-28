@@ -131,5 +131,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, conic constants.
-- **Doubtful value** `ih_1` (calculated 13.5591): compared at a half field of 17 deg instead of the
-  printed 40.22.
+- **Doubtful value** `ih_1` (calculated 13.5591): the table does not give the printed height at the
+  printed half field.

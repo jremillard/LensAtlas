@@ -103,4 +103,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - **Doubtful values** `bf_1` (calculated 16.1992), `bf_2` (calculated 16.2036): printed BF 16.13 is
   the fixed sum of the image-side spaces; paraxial focus of the rounded table differs by under 0.1
-  mm (lens file matches).
+  mm.

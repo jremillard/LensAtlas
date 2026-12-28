@@ -116,5 +116,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - **Doubtful value** `bf_2` (calculated 4.72025): printed BF 4.74 against 4.720 calculated from the
-  two-decimal zoom spaces (f also 19.808 vs 19.82); rounding of the printed table, lens file matches
-  it.
+  two-decimal zoom spaces (f also 19.808 vs 19.82); rounding of the printed table.

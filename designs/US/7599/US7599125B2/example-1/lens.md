@@ -94,10 +94,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.09 | mm | 0.0204 | printed | TABLE-US-00001 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power | position 1 | 4.34 | mm | 0.0174 | printed | TABLE-US-00001 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 4.34 | mm | 0.0174 | printed | TABLE-US-00001 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 41.52 deg, position 1 | 3.84 | mm | 0.0768 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 9.59 | mm | 0.0384 | printed | TABLE-US-00001 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power | position 2 | 4.33 | mm | 0.0173 | printed | TABLE-US-00001 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.33 | mm | 0.0173 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 17.47 | mm | 0.0699 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 4.08 | mm | 0.0163 | printed | TABLE-US-00001 or the text next to it |
 
@@ -111,6 +111,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
-- **Doubtful values** `bf_1` (calculated 4.29445), `bf_2` (calculated 4.27107), `bf_3` (calculated
+- **Doubtful values** `bf_1` (calculated 3.94725), `bf_2` (calculated 3.92387), `bf_3` (calculated
   4.11827): the BF lines of Examples 1 and 2 are swapped; Example 1's spacings give the values
   printed for Example 2 (3.96, 3.94, 4.15).

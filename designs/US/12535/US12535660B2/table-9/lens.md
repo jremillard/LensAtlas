@@ -123,6 +123,6 @@ Materials are index / Abbe number.
   image height, distance to the image, aspheric terms.
 - The aspheric table names its rows A to H, J, I, M, N, O, P without saying which powers the last
   ones belong to; they are read in the printed order, r^4 to r^30.
-- **Doubtful value** `bf` (calculated 1.0468): printed BFL includes the S18 shift that the file
-  omits (0.565+0.025 after the filter); 1.0468 is the paraxial focus without it.
+- **Doubtful value** `bf` (calculated 1.0468): printed BFL includes the S18 shift (0.565+0.025 after
+  the filter); 1.0468 is the paraxial focus without it.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
