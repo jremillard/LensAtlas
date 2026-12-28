@@ -18,6 +18,18 @@ Written by `benchmarks/run.py`. The causes and reasons of the misses come from [
 | unknown | 26 | 20 |
 | not looked at | 0 | 0 |
 
+## Reported to the authors
+
+| problem | issue |
+|---|---|
+| A ray hits a later crossing of a steep asphere instead of the first one | [ray-optics #241](https://github.com/mjhoptics/ray-optics/issues/241) |
+| A grating on a curved surface has its lines spaced along the surface instead of along the chord | [ray-optics #242](https://github.com/mjhoptics/ray-optics/issues/242) |
+| The entrance pupil distance is too small by the cube of the index when the object is in glass | [ray-optics #243](https://github.com/mjhoptics/ray-optics/issues/243) |
+| A grating fails for some rays at normal incidence | [ray-optics #244](https://github.com/mjhoptics/ray-optics/issues/244) |
+| The focal length and other paraxial values leave out the r^2 term of aspheres | [ray-optics #245](https://github.com/mjhoptics/ray-optics/issues/245) |
+| The third-order aberrations leave out the asphere terms of `RadialPolynomial` | [ray-optics #246](https://github.com/mjhoptics/ray-optics/issues/246) |
+| A glass made from index and Abbe number has the wrong dispersion | [opticalglass #21](https://github.com/mjhoptics/opticalglass/issues/21) |
+
 ## Misses caused by the package
 
 | lens | id | expected | tolerance | result | reason |

@@ -168,6 +168,12 @@ def summary(folder, package, version):
     for cause in ("source", "package", "unknown", "not looked at"):
         rows = [m for m in misses if m["cause"] == cause]
         text.append(f"| {cause} | {len(rows)} | {len({m['lens'] for m in rows})} |")
+    if (folder / "issues.csv").exists():
+        text += ["", "## Reported to the authors", "", "| problem | issue |", "|---|---|"]
+        with open(folder / "issues.csv", encoding="utf-8") as lines:
+            for r in csv.DictReader(lines):
+                project, _, number = r["url"].removeprefix("https://github.com/").split("/")[1:]
+                text.append(f"| {r['problem']} | [{project} #{number}]({r['url']}) |")
     text += ["", "## Misses caused by the package", ""]
     text += ["| lens | id | expected | tolerance | result | reason |", "|---|---|---|---|---|---|"]
     for m in misses:

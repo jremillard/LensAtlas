@@ -10,6 +10,7 @@ benchmarks/<package>/<version>/
     SUMMARY.md                          totals and faults of the package, written by run.py
     misses.csv                          every value that misses, with its cause, written by run.py
     causes.csv                          why values miss, written by the author of the models
+    issues.csv                          faults reported to the authors of the package, if any
     US/9128/US9128273B2/example-1.py    the model of one lens
     US/9128/US9128273B2/example-1.csv   its results, written by run.py
 ```
@@ -86,13 +87,14 @@ program. Write one line per value into `causes.csv` (lens, id, cause, reason) wi
 - **package**: the package is wrong
 - **unknown**: not found, or not clear who is to blame
 
-A model error is fixed and does not appear there. Then run `run.py` again, which copies the causes
-into `SUMMARY.md`, and `python tools/update_readme.py` for the numbers in the README.
+A model error is fixed and does not appear there. When a fault is reported to the authors of the
+package, add the problem and the address of the issue to `issues.csv`. Then run `run.py` again, which
+copies the causes and issues into `SUMMARY.md`, and `python tools/update_readme.py` for the numbers in the README.
 
 ## A new version of a package
 
 Copy the folder of the last version and rename it. Run it, then change only what the new version
-needs. Update `RUN.md` and `causes.csv`. The old folder stays as it is.
+needs. Update `RUN.md`, `causes.csv` and `issues.csv`. The old folder stays as it is.
 
 ## A new package
 
