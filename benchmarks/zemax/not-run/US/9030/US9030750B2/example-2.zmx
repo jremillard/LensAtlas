@@ -1,0 +1,269 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Microscope objective, 13 elements, 2 mm, NA 1.3
+NOTE 0 US9030750B2, Example 2
+NOTE 0 Lens data from LensAtlas, designs/US/9030/US9030750B2/example-2/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Needs the glass catalog US9030750B2.agf, which lies next to this file. Copy it to the
+NOTE 0 glass catalog folder.
+NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 5.2 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT US9030750B2
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 1 3 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.4861327 1
+WAVM 2 0.5875618 1
+WAVM 3 0.6562725 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 2
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM element 1, patent surface 26
+  TYPE STANDARD
+  CURV 1.2147716229348883E-01 0 0 0 0 ""
+  DISZ 3.99
+  GLAS ___BLANK 1 0 1.786 44.2 0 0 0 0 0 0
+  DIAM 2.6 0 0 0 1 ""
+SURF 2
+  COMM element 2, patent surface 25
+  TYPE STANDARD
+  CURV -1.6396937052158656E-02 0 0 0 0 ""
+  DISZ 4.98
+  GLAS ___BLANK 1 0 1.713 53.9 0 0 0 0 0 0
+  DIAM 2.0893 0 0 0 1 ""
+SURF 3
+  COMM patent surface 24
+  TYPE STANDARD
+  CURV 4.3327556325823224E-01 0 0 0 0 ""
+  DISZ 2.86
+  DIAM 1.26717 0 0 0 1 ""
+SURF 4
+  COMM element 3, patent surface 23
+  TYPE STANDARD
+  CURV -3.2883919763235780E-01 0 0 0 0 ""
+  DISZ 7.36
+  GLAS ___BLANK 1 0 1.729 54.7 0 0 0 0 0 0
+  DIAM 1.69443 0 0 0 1 ""
+SURF 5
+  COMM element 4, patent surface 22
+  TYPE STANDARD
+  CURV 1.6299121477352369E-02 0 0 0 0 ""
+  DISZ 4.68
+  GLAS ___BLANK 1 0 1.603 65.4 0 0 0 0 0 0
+  DIAM 4.88511 0 0 0 1 ""
+SURF 6
+  COMM patent surface 21
+  TYPE STANDARD
+  CURV -1.3356484573260319E-01 0 0 0 0 ""
+  DISZ 3.5
+  DIAM 5.70153 0 0 0 1 ""
+SURF 7
+  COMM element 5, patent surface 20
+  TYPE STANDARD
+  CURV -4.3206062674714515E-03 0 0 0 0 ""
+  DISZ 1.5
+  GLAS ___BLANK 1 0 1.624 47 0 0 0 0 0 0
+  DIAM 6.26982 0 0 0 1 ""
+SURF 8
+  COMM element 6, patent surface 19
+  TYPE STANDARD
+  CURV 5.4389209180898512E-02 0 0 0 0 ""
+  DISZ 6.05
+  GLAS ___BLANK 1 0 1.498 82.5 0 0 0 0 0 0
+  DIAM 6.45772 0 0 0 1 ""
+SURF 9
+  COMM element 7, patent surface 18
+  TYPE STANDARD
+  CURV -1.1757789535567312E-01 0 0 0 0 ""
+  DISZ 0.98
+  GLAS ___BLANK 1 0 1.697 55.5 0 0 0 0 0 0
+  DIAM 6.63869 0 0 0 1 ""
+SURF 10
+  COMM patent surface 17
+  TYPE STANDARD
+  CURV -5.0735667174023336E-02 0 0 0 0 ""
+  DISZ 1
+  DIAM 7.25741 0 0 0 1 ""
+SURF 11
+  COMM element 8, patent surface 16
+  TYPE STANDARD
+  CURV 7.4013766560580271E-02 0 0 0 0 ""
+  DISZ 6.72
+  GLAS ___BLANK 1 0 1.498 82.5 0 0 0 0 0 0
+  DIAM 7.77345 0 0 0 1 ""
+SURF 12
+  COMM element 9, patent surface 15
+  TYPE STANDARD
+  CURV -7.9681274900398405E-02 0 0 0 0 ""
+  DISZ 1.03
+  GLAS ___BLANK 1 0 1.613 44.3 0 0 0 0 0 0
+  DIAM 7.49048 0 0 0 1 ""
+SURF 13
+  COMM element 10, patent surface 14
+  TYPE STANDARD
+  CURV 8.7458457232814424E-02 0 0 0 0 ""
+  DISZ 3.62
+  GLAS ___BLANK 1 0 1.498 82.5 0 0 0 0 0 0
+  DIAM 6.97606 0 0 0 1 ""
+SURF 14
+  COMM patent surface 13
+  TYPE STANDARD
+  CURV -1.0463206135624079E-02 0 0 0 0 ""
+  DISZ 0.2
+  DIAM 6.93903 0 0 0 1 ""
+SURF 15
+  COMM patent surface 12
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 1.5
+  GLAS ___BLANK 1 0 1.518 59 0 0 0 0 0 0
+  DIAM 6.8971 0 0 0 1 ""
+SURF 16
+  COMM patent surface 11
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.2
+  GLAS ___BLANK 1 0 1.528 34.7 0 0 0 0 0 0
+  DIAM 6.80572 0 0 0 1 ""
+SURF 17
+  COMM diffractive layer, patent surfac
+  TYPE EVENASPH
+  CURV 0 0 0 0 0 ""
+  PARM 1 4.74734E-08
+  PARM 2 -2.5771E-10
+  PARM 3 1.55521E-13
+  PARM 4 4.49132E-14
+  PARM 5 0
+  PARM 6 0
+  PARM 7 0
+  PARM 8 0
+  DISZ 0
+  GLAS SWEATT 0 0 10001 -3.453 0 0 0 0 0 0
+  DIAM 6.79362 0 0 0 1 ""
+SURF 18
+  COMM patent surface 9
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.2
+  GLAS ___BLANK 1 0 1.557 50.2 0 0 0 0 0 0
+  DIAM 6.79362 0 0 0 1 ""
+SURF 19
+  COMM patent surface 8
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 1.5
+  GLAS ___BLANK 1 0 1.518 59 0 0 0 0 0 0
+  DIAM 6.781 0 0 0 1 ""
+SURF 20
+  COMM patent surface 7
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.15
+  DIAM 6.6839 0 0 0 1 ""
+SURF 21
+  COMM element 11, patent surface 6
+  TYPE STANDARD
+  CURV 8.8778409090909102E-02 0 0 0 0 ""
+  DISZ 2.62
+  GLAS ___BLANK 1 0 1.498 82.5 0 0 0 0 0 0
+  DIAM 6.46791 0 0 0 1 ""
+SURF 22
+  COMM patent surface 5
+  TYPE STANDARD
+  CURV 2.1936559470012724E-02 0 0 0 0 ""
+  DISZ 0.22
+  DIAM 6.18319 0 0 0 1 ""
+SURF 23
+  COMM element 12, patent surface 4
+  TYPE STANDARD
+  CURV 1.7730496453900710E-01 0 0 0 0 ""
+  DISZ 3.46
+  GLAS ___BLANK 1 0 1.603 65.4 0 0 0 0 0 0
+  DIAM 5.08899 0 0 0 1 ""
+SURF 24
+  COMM patent surface 3
+  TYPE STANDARD
+  CURV 1.0772379618657763E-01 0 0 0 0 ""
+  DISZ 0.19
+  DIAM 4.12014 0 0 0 1 ""
+SURF 25
+  COMM element 13, patent surface 2
+  TYPE STANDARD
+  CURV 3.8022813688212931E-01 0 0 0 0 ""
+  DISZ 3.41
+  GLAS ___BLANK 1 0 1.518 59 0 0 0 0 0 0
+  DIAM 2.60011 0 0 0 1 ""
+SURF 26
+  COMM patent surface 1, immersion oil
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.22
+  GLAS ___BLANK 1 0 1.515 41.4 0 0 0 0 0 0
+  DIAM 0.641207 0 0 0 1 ""
+SURF 27
+  COMM cover glass
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.17
+  GLAS ___BLANK 1 0 1.522 0 0 0 0 0 0 0
+  DIAM 0.271796 0 0 0 1 ""
+SURF 28
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.0500519 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

@@ -1,0 +1,29 @@
+! Coatings of US20200049962A1, as the source specifies them. The outermost layer comes first.
+! Thickness: 1 at the end = micrometers, 0 = waves of the primary wavelength in the layer.
+! The source prints each index at one wavelength only, so the index is the same for every wavelength.
+
+MATE AL2O3_165
+0.55 1.65 0
+
+MATE MGF2SIO2_126
+0.55 1.26 0
+
+MATE ZRO2TIO2_212
+0.55 2.12 0
+
+COAT AR_146
+MGF2SIO2_126 0.12004 1
+ZRO2TIO2_212 0.0116745 1
+AL2O3_165 0.0706667 1
+ZRO2TIO2_212 0.0199764 1
+AL2O3_165 0.096 1
+
+COAT AR_162
+MGF2SIO2_126 0.116984 1
+ZRO2TIO2_212 0.0147877 1
+AL2O3_165 0.057 1
+ZRO2TIO2_212 0.0329481 1
+AL2O3_165 0.0406667 1
+ZRO2TIO2_212 0.0153066 1
+AL2O3_165 0.0856667 1
+

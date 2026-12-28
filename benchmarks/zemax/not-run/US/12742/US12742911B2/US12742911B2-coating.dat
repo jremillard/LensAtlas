@@ -1,0 +1,24 @@
+! Coatings of US12742911B2, as the source specifies them. The outermost layer comes first.
+! Thickness: 1 at the end = micrometers, 0 = waves of the primary wavelength in the layer.
+! The source prints each index at one wavelength only, so the index is the same for every wavelength.
+
+MATE LAYER_1386
+0.58756 1.386 0
+
+MATE LAYER_1610
+0.58756 1.61 0
+
+MATE LAYER_2017
+0.58756 2.017 0
+
+COAT AR9
+LAYER_1386 0.143939 1
+LAYER_2017 0.0355478 1
+LAYER_1610 0.0559627 1
+LAYER_2017 0.0575607 1
+LAYER_1610 0.0483851 1
+LAYER_2017 0.0254834 1
+LAYER_1610 0.0149068 1
+LAYER_2017 0.00956867 1
+LAYER_1610 0.131056 1
+
