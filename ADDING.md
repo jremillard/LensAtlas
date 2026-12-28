@@ -103,6 +103,7 @@ python tools/check_format.py          # format, also writes catalog/designs.csv
 python tools/check_first_order.py     # focal lengths of the lenses that a program read
 python tools/find_duplicates.py       # is a lens in the repository twice?
 python tools/update_readme.py         # the numbers in the README
+python tools/update_prescriptions.py  # the numbers in PRESCRIPTIONS.md
 ```
 
 `find_duplicates.py` compares the shape of the lenses and not their names, so it finds the same lens in
