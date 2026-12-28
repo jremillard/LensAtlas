@@ -120,6 +120,8 @@ keep all printed digits.
   image. Tilts and shifts are rows of the type `coordinate break` and have a table of their own. If the light passes a
   face more than once, the face has a row for each pass.
 
+- **Anamorphic aspheres**: the radius cell says both radii like for a toroid. One row for each surface with `Kx`, `Ky`,
+  `AR`, `BR`, `CR`, `DR` for the size of the terms and `AP`, `BP`, `CP`, `DP` for how much they differ in x and y.
 - **Toroids**: the radius cell says both radii, `y: -12.5, x: infinity`. Aspheric terms in y are in the table of the
   aspheres. The Conventions say about which axis the curve is turned.
 - **Off-axis conics**: the table of XY terms starts with the rows `a`, `b` and `t (deg)` instead of `K`.

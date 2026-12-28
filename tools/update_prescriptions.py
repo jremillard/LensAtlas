@@ -36,6 +36,7 @@ WORDS = {
     "cylinder": "cylinder or toroid",
     "toroid or cylinder": "cylinder or toroid",
     "toroid": "cylinder or toroid",
+    "anamorphic asphere": "anamorphic asphere",
     "toroid with asphere": "cylinder or toroid",
     "asphere": None,
     "off-axis conic with XY polynomial": "off-axis conic",
@@ -48,7 +49,7 @@ WORDS = {
 GROUPS = [
     ("freeform", ["XY polynomial", "Zernike", "off-axis conic"]),
     ("Forbes Q", ["Forbes Qcon", "Forbes Qbfs"]),
-    ("other", ["cubic spline", "superconic", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
+    ("other", ["cubic spline", "superconic", "anamorphic asphere", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
     ("odd asphere", ["odd asphere"]),
     ("even asphere", ["even asphere"]),
     ("conic only", ["conic"]),
@@ -67,6 +68,7 @@ FORMS = [
     ("off-axis conic", "Off-axis conic, with its origin at the used part"),
     ("cubic spline", "Cubic spline, given point by point"),
     ("superconic", "Superconic"),
+    ("anamorphic asphere", "Anamorphic asphere, two radii and aspheric terms"),
     ("cylinder or toroid", "Cylinder or toroid"),
     ("diffractive", "Diffractive surface"),
     ("grating", "Grating"),
@@ -105,7 +107,11 @@ def term(name):
         return "XY polynomial", sum(int(g) for g in match.groups() if g)
     if match := re.fullmatch(r"Z(\d+)", name):
         return "Zernike", None
-    if re.fullmatch(r"r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
+    if name in ("Kx", "Ky"):
+        return "conic", 2
+    if name in ("AR", "BR", "CR", "DR"):
+        return "anamorphic asphere", 4 + 2 * "ABCD".index(name[0])
+    if re.fullmatch(r"[A-D]P|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
         return None
     raise ValueError(f"unknown term {name!r}")
 

@@ -49,6 +49,7 @@ Forbes Qbfs polynomials.
 | 1 | Forbes Qbfs | -376.6289814 | -309.85771 | mirror | secondary mirror |
 | 2 | Forbes Qbfs | -315.7135654 | 474 | mirror | primary mirror |
 | 3 | sphere | -473.6304092 |  |  | image, the reticle |
+
 | surface | r_norm | Qbfs0 | Qbfs1 | Qbfs2 | Qbfs3 |
 |---|---|---|---|---|---|
 | 1 | 1.37E+02 | 8.36E-02 | -2.22E-03 | 7.81E-05 | -2.72E-06 |

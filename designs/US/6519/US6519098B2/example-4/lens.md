@@ -1,0 +1,86 @@
+# Endoscope objective with a gradient-index lens, 2 elements, 1.02 mm
+
+- lens: US6519098B2/example-4
+- source: US6519098B2
+- example: embodiment 4
+- type: endoscope objective
+- elements: 2
+- surfaces: sphere, even asphere
+- materials: gradient index, model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 1.02
+- numerical_aperture: 0.012
+- half_field_deg: 49.55
+- wavelength_um: 0.58756, 0.65627, 0.48613
+- reading: AI
+
+## Description
+
+A tiny wide-angle objective for the tip of an endoscope. It sees 99.1 degrees with two lenses,
+because the index of one of them changes with the distance from the axis. By Olympus, from the
+patent "Objective lens system".
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface along z.
+- Index and Abbe number are at the d line (587.6 nm).
+- Gradient index: n(r) = N0 + N1 r² + N2 r⁴ + N3 r⁶ in the material, where r is the distance from
+  the axis in mm. The index does not change along z.
+- Conic and asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and
+  r is the distance from the axis. K = 0 is a sphere.
+
+## System
+
+- Object at a distance of 13 from surface 1.
+- Stop: surface 3.
+- Numerical aperture at the object 0.012.
+- Fields, object height in mm as (x, y): (0, 0), (0, 8.07), (0, 11.29), (0, 16.13).
+- Wavelengths: 0.58756, 0.65627, 0.48613 um. The main one is 0.58756 um.
+- Image: surface 6, plane.
+
+## Prescription
+
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | sphere | infinity | 0.3842 | 1.74100 / 52.65 |  |
+| 2 | even asphere | 1.4937 | 1.0970 | air |  |
+| 3 | sphere | infinity | 0.8723 | air | stop |
+| 4 | sphere | 11.2798 | 1.6154 | gradient 1 |  |
+| 5 | sphere | -1.7612 | 2.1872 | air |  |
+| 6 | sphere | infinity |  |  | image |
+
+Materials are index / Abbe number. For `gradient` see the next table.
+
+| gradient | wavelength (um) | N0 | N1 | N2 | N3 |
+|---|---|---|---|---|---|
+| 1 | 0.58756 | 1.70000 | -0.79349e-1 | 0.34621e-1 | -0.10102e-1 |
+| 1 | 0.65627 | 1.69580 | -0.81730e-1 | 0.35660e-1 | -0.10405e-1 |
+| 1 | 0.48613 | 1.70960 | -0.73795e-1 | 0.32198e-1 | -0.93948e-2 |
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 2 | 0 | -0.30311 | 0.20982 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.02 | mm | 0.005 | printed | head of the table |
+| h | image height | object height 16.13 | -1.0 | mm | 0.02 | printed | head of the table |
+
+## Printed but not compared
+
+- Plots of the aberrations: see the PDF.
+- Image height: 1.0 mm.
+- The numbers 1/V10, 1/V00 and so on behind the table. See [text.md](../text.md).
+
+## Notes
+
+- The numbers were typed in by an AI from the patent's text and tested with an independent ray
+  tracer. The spots are 0.0022 mm RMS on the axis and 0.032 mm or less over the field.
+- The patent does not print the distance to the image. The last thickness is the calculated paraxial
+  focus.
+- The object height 16.13 is calculated from the printed field angle of 99.1 deg.
+- Aspheric coefficients come with P = 1 in the patent, which is a sphere: K = 0.
