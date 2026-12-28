@@ -39,7 +39,7 @@ only. The focal length is 1 mm at f/2.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 0.11615 | 1.713 / 53.89 | element 1 |
+| 1 | 0.99395 | 0.11615 | 1.713 / 53.89 | element 1 |
 | 2 | -3.09812 | 0.0605 | 1.59551 / 39.2 | element 2 |
 | 3 | 3.28173 | 0.00302 | air |  |
 | 4 | 0.3552 | 0.1127 | 1.6727 / 32.23 | element 3 |
@@ -70,5 +70,3 @@ Materials are index / Abbe number.
   `US02920528-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
-- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.809526). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.

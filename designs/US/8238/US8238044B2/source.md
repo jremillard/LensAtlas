@@ -1,0 +1,20 @@
+# Imaging lens, imaging apparatus, and method for manufacturing imaging lens
+
+- source: US8238044B2
+- kind: patent
+- country: US
+- number: 8238044
+- inventor: Mitsuaki Wada
+- owner: Nikon Corporation
+- published: 2012-08-07
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8238044)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)

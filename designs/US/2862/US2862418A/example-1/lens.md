@@ -75,3 +75,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 6: 1.7 here, 1.7 there; index of surface
   5: 1.7 here, 1.7 there.
+- The patent claims a reversed telephoto lens (negative front member).
