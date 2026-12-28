@@ -390,6 +390,9 @@ US/10139/US10139600B2/example-7,2018-11-27,spheres only,sphere,0,,,,
 US/10139/US10139600B2/example-8,2018-11-27,spheres only,sphere,0,,,,
 US/10139/US10139602B2/embodiment-4,2018-11-27,even asphere,"conic, even asphere",10,10,4,4 6 8 10,-31.2085
 US/10139/US10139602B2/embodiment-6,2018-11-27,even asphere,"conic, even asphere",10,10,4,4 6 8 10,50
+US/10139/US10139734B2/figure-2,2018-11-27,freeform,Zernike,6,,46,,
+US/10139/US10139734B2/figure-4,2018-11-27,freeform,"XY polynomial, biconic",6,12,45,3 4 5 6 7 8 9 10 11 12,
+US/10139/US10139734B2/figure-6,2018-11-27,freeform,"XY polynomial, biconic",6,12,45,3 4 5 6 7 8 9 10 11 12,
 US/10146/US10146031B2/example-1,2018-12-04,spheres only,sphere,0,,,,
 US/10146/US10146031B2/example-2,2018-12-04,spheres only,sphere,0,,,,
 US/10146/US10146031B2/example-3,2018-12-04,spheres only,sphere,0,,,,
@@ -1666,6 +1669,10 @@ US/10606/US10606047B2/example-5,2020-03-31,even asphere,"conic, even asphere",5,
 US/10606/US10606047B2/example-6,2020-03-31,even asphere,"conic, even asphere",5,10,4,4 6 8 10,-1
 US/10606/US10606047B2/example-8,2020-03-31,even asphere,"conic, even asphere",5,10,4,4 6 8 10,-1
 US/10606/US10606047B2/example-9,2020-03-31,even asphere,"conic, even asphere",5,10,4,4 6 8 10,-1
+US/10606/US10606048B2/figure-12,2020-03-31,even asphere,"conic, even asphere",3,4,1,4,-9.1238
+US/10606/US10606048B2/figure-14,2020-03-31,even asphere,"conic, even asphere",3,4,1,4,-4.3127
+US/10606/US10606048B2/figure-17,2020-03-31,freeform,"conic, XY polynomial, biconic",3,6,15,1 2 3 4 5 6,-1463.49
+US/10606/US10606048B2/figure-9,2020-03-31,even asphere,"conic, even asphere",3,4,1,4,-18.481
 US/10613/US10613293B2/embodiment-2,2020-04-07,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-636.58
 US/10613/US10613293B2/embodiment-3,2020-04-07,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-156.9
 US/10613/US10613294B2/embodiment-2,2020-04-07,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-1.2853e+22
@@ -9519,6 +9526,7 @@ US/8270/US8270090B2/example-5,2012-09-18,even asphere,even asphere,6,10,4,4 6 8 
 US/8270/US8270090B2/example-6,2012-09-18,even asphere,even asphere,6,10,4,4 6 8 10,
 US/8274/US8274593B2/embodiment-1,2012-09-25,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,-6.90403
 US/8274/US8274593B2/embodiment-3,2012-09-25,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,-129.641
+US/8279/US8279404B2/figure-3,2012-10-02,freeform,"conic, XY polynomial",6,10,34,2 3 4 5 6 7 8 9 10,3.27146
 US/8279/US8279531B2/table-11,2012-10-02,even asphere,"conic, even asphere",7,10,4,4 6 8 10,0.431402
 US/8279/US8279531B2/table-2,2012-10-02,even asphere,"conic, even asphere",6,10,4,4 6 8 10,-0.582917
 US/8279/US8279531B2/table-31,2012-10-02,even asphere,"conic, even asphere",6,10,4,4 6 8 10,-0.370659
@@ -12564,6 +12572,7 @@ US/9239/US9239452B2/example-2,2016-01-19,even asphere,"conic, even asphere",2,18
 US/9239/US9239452B2/example-6,2016-01-19,even asphere,"conic, even asphere",2,18,8,4 6 8 10 12 14 16 18,-0.11511
 US/9239/US9239453B2/example-1,2016-01-19,freeform,XY polynomial,4,10,35,1 2 3 4 5 6 7 8 9 10,
 US/9239/US9239453B2/example-2,2016-01-19,freeform,"conic, XY polynomial",4,10,34,2 3 4 5 6 7 8 9 10,-1
+US/9239/US9239521B2/figure-2,2016-01-19,freeform,"conic, even asphere, XY polynomial",12,12,34,2 3 4 5 6 7 8 9 10 12,-5.32089
 US/9244/US9244251B2/embodiment-1,2016-01-26,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,-3.6548
 US/9244/US9244251B2/embodiment-2,2016-01-26,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,-3.3683
 US/9244/US9244251B2/embodiment-4,2016-01-26,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,-3.9093
@@ -12844,6 +12853,10 @@ US/9304/US9304298B2/example-3,2016-04-05,even asphere,even asphere,10,10,4,4 6 8
 US/9304/US9304298B2/example-4,2016-04-05,even asphere,even asphere,10,10,4,4 6 8 10,
 US/9304/US9304298B2/example-5,2016-04-05,even asphere,even asphere,9,10,4,4 6 8 10,
 US/9304/US9304298B2/example-6,2016-04-05,even asphere,even asphere,9,10,4,4 6 8 10,
+US/9304/US9304408B2/figure-2,2016-04-05,freeform,"conic, XY polynomial, biconic",6,6,15,1 2 3 4 5 6,13.7162
+US/9304/US9304408B2/figure-3,2016-04-05,freeform,"conic, XY polynomial, biconic",6,3,5,1 2 3,58.8219
+US/9304/US9304408B2/figure-4,2016-04-05,freeform,"conic, XY polynomial, biconic",6,6,15,1 2 3 4 5 6,9.13862
+US/9304/US9304408B2/figure-5,2016-04-05,freeform,"conic, XY polynomial",6,10,34,2 3 4 5 6 7 8 9 10,-113.341
 US/9310/US9310587B2/embodiment-1,2016-04-12,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-19.989
 US/9310/US9310587B2/embodiment-2,2016-04-12,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-21.77
 US/9310/US9310587B2/embodiment-3,2016-04-12,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-22.228
