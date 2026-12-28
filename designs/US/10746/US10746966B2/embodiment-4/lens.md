@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 9.081 mm
+# Miniature camera lens, 6 elements, 9.081 mm, f/2.8
 
 - lens: US10746966B2/embodiment-4
 - source: US10746966B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 9.081
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD from the patent "Imaging
-optical system". It has 6 elements and 12 aspheric surfaces. The focal length is 9.081 mm.
+optical system". It has 6 elements and 12 aspheric surfaces. The focal length is 9.081 mm at f/2.8,
+with a half field of 15 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ optical system". It has 6 elements and 12 aspheric surfaces. The focal length is
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +88,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- The printed aspheric formula has 1−K·c²h², but the lens is sharp only with the printed K used as
+  the usual conic constant (K = 0 is a sphere).

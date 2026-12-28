@@ -64,8 +64,13 @@ def build(object_distance):
     return lens
 
 
-lens = build(0.15)
-lens.ray_tracer.set_aiming("robust")
+lens = build(0.15)  # the rays fill the paraxial entrance pupil, as in the Zemax report
+
+
+def magnification_at_image():
+    """Height of the chief ray of a small object height in the given image plane."""
+    small = 1e-3
+    return abs(value(lens.trace_generic(0, small / TOP, 0, 0, WAVE).y)) / small
 
 
 def largest():
@@ -80,10 +85,9 @@ def largest():
 
 far = build(INF)
 y, u = far.paraxial.marginal_ray()
-magnification = abs(value(lens.paraxial.magnification()))
-out = {"magnification": magnification}
+out = {"magnification": magnification_at_image()}
 out["zemax_f"] = abs(value(far.paraxial.f2()))
 out["zemax_bf"] = -value(y[-2]) / value(u[-2])
-out["zemax_mag"] = magnification
+out["zemax_mag"] = abs(value(lens.paraxial.magnification()))
 out["zemax_ih"] = largest()
 print(json.dumps(out))

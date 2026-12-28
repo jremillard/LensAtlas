@@ -33,7 +33,7 @@ imaging system using the same". It has 6 elements with spherical surfaces only. 
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.3925 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -58,7 +58,7 @@ imaging system using the same". It has 6 elements with spherical surfaces only. 
 | 17 | -1.4479 | 0.1876 | air |  |
 | 18 | infinity | 0.4211 | 1.51633 / 64.14 |  |
 | 19 | infinity | 0.4169 | 1.6135 / 50.2 |  |
-| 20 | infinity | -0.051195 | air | to the image |
+| 20 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.

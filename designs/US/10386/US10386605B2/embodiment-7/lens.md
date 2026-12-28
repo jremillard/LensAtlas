@@ -1,26 +1,26 @@
-# Miniature camera lens, 5 elements, 9.99 mm, f/2.8
+# Zoom lens, 5 elements, 9.99 to 9.79 mm, f/2.8
 
 - lens: US10386605B2/embodiment-7
 - source: US10386605B2
 - example: Embodiment 7, TABLE-US-00018 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: finite
-- focal_length_mm: 9.99
+- focal_length_mm: 9.99 to 9.79
 - f_number: 2.8
-- half_field_deg: 14.1
+- half_field_deg: 14.1 to 13.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical photographing
-assembly, image capturing apparatus, and electronic device comprising five-lens system having
-inflection point". It has 5 elements and 10 aspheric surfaces. The focal length is 9.99 mm at f/2.8,
-with a half field of 14.1 degrees.
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Optical photographing assembly, image
+capturing apparatus, and electronic device comprising five-lens system having inflection point". It
+has 5 elements and 10 aspheric surfaces. The focal length is 9.99 to 9.79 mm at f/2.8, with a half
+field of 14.1 to 13.9 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,11 +32,18 @@ with a half field of 14.1 degrees.
 
 ## System
 
-- Object at a distance of 400 from surface 1.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.1 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | d5 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 9.99 | 2.8 | 14.1 | infinity | 0.367 | 0.682 |
+| 2 | 9.79 | 2.8 | 13.9 | 400 | 0.42 | 0.685 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,7 +53,7 @@ with a half field of 14.1 degrees.
 | 2 | infinity | 1.024 | air |  |
 | 3 | infinity | -0.724 | air | stop |
 | 4 | 2.608 | 2.106 | 1.544 / 55.9 | element 1, asphere |
-| 5 | -49.903 | 0.367 | air | asphere |
+| 5 | -49.903 | d5 | air | asphere |
 | 6 | -2.193 | 0.461 | 1.66 / 20.4 | element 2, asphere |
 | 7 | -6.505 | 0.144 | air | asphere |
 | 8 | 8.55 | 0.626 | 1.66 / 20.4 | element 3, asphere |
@@ -58,7 +65,7 @@ with a half field of 14.1 degrees.
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.2 | air |  |
 | 16 | infinity | 5.1 | 1.544 / 55.9 |  |
-| 17 | infinity | 0.682 | air | to the image |
+| 17 | infinity | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,12 +86,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.99 | mm | 0.04 | printed | TABLE-US-00018 or the text next to it |
+| f_1 | focal length | position 1 | 9.99 | mm | 0.04 | printed | TABLE-US-00018 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 4.62 | mm | 0.037 | printed | TABLE-US-00018 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -5.24 | mm | 0.0419 | printed | TABLE-US-00018 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.71 | mm | 0.0537 | printed | TABLE-US-00018 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -6.46 | mm | 0.0517 | printed | TABLE-US-00018 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 66.19 | mm | 0.53 | printed | TABLE-US-00018 or the text next to it |
+| f_2 | focal length | position 2 | 9.79 | mm | 0.0392 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +105,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, distance to the image, object distance.

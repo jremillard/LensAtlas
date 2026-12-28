@@ -7,11 +7,11 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
 - focal_length_mm: 6.3 to 30.56
 - f_number: 2.45 to 6.73
-- half_field_deg: not given
+- half_field_deg: 34.62 to 7.12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Image forming optical system and electronic
 image pickup apparatus using the same". It has 7 elements and 6 aspheric surfaces. The focal length
-is 6.3 to 30.56 mm at f/2.45 to 6.73. The table gives 3 positions.
+is 6.3 to 30.56 mm at f/2.45 to 6.73, with a half field of 34.62 to 7.12 degrees. The table gives 5
+positions.
 
 ## Conventions
 
@@ -34,14 +35,16 @@ is 6.3 to 30.56 mm at f/2.45 to 6.73. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d16 |
-|---|---|---|---|---|---|---|---|
-| 1 | 6.3 | 2.45 | not given | 15.21 | 2.08 | 3.08 | -0.000274 |
-| 2 | 13.67 | 3.84 | not given | 5.66 | 8.83 | 2.13 | -0.000975 |
-| 3 | 30.56 | 6.73 | not given | 0.3 | 20.87 | 1.8 | -0.012337 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 6.3 | 2.45 | 34.62 | 15.21 | 2.08 | 3.08 |
+| 2 | 9.13 | 2.99 | 22.795 | 9.69 | 4.83 | 2.73 |
+| 3 | 13.67 | 3.84 | 15.2 | 5.66 | 8.83 | 2.13 |
+| 4 | 20.41 | 5.02 | 10.375 | 2.57 | 13.78 | 1.84 |
+| 5 | 30.56 | 6.73 | 7.115 | 0.3 | 20.87 | 1.8 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -10 | 0.3 | air |  |
 | 14 | infinity | 0.5 | 1.51633 / 64.14 |  |
 | 15 | infinity | 0.5 | air |  |
-| 16 | infinity | d16 | air | to the image |
+| 16 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -82,8 +85,15 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.3 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
-| f_2 | focal length | position 2 | 13.67 | mm | 0.0547 | printed | TABLE-US-00004 or the text next to it |
-| f_3 | focal length | position 3 | 30.56 | mm | 0.122 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 1.13 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 9.13 | mm | 0.0365 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 1.13 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| f_3 | focal length | position 3 | 13.67 | mm | 0.0547 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 1.13 | mm | 0.00683 | printed | TABLE-US-00004 or the text next to it |
+| f_4 | focal length | position 4 | 20.41 | mm | 0.0816 | printed | TABLE-US-00004 or the text next to it |
+| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 1.13 | mm | 0.0102 | printed | TABLE-US-00004 or the text next to it |
+| f_5 | focal length | position 5 | 30.56 | mm | 0.122 | printed | TABLE-US-00004 or the text next to it |
+| bf_5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 5 | 1.12 | mm | 0.0153 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +104,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, distance to the image.
+- Zoom lens with the five printed positions. The last thickness is the printed 0 in front of the
+  image plane.

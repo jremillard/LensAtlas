@@ -1,4 +1,4 @@
-"""US8699150B1/embodiment-6: miniature camera lens, 5 elements, 1.12 mm, f/3.05. RayOptics 0.9.12.
+"""US8699150B1/embodiment-6: wide-angle lens, 5 elements, 1.12 mm, f/3.05. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

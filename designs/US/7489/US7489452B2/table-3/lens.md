@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 61.5 to 242.83 mm
+# Zoom lens, 16 elements, 61.5 to 242.83 mm, f/4.1
 
 - lens: US7489452B2/table-3
 - source: US7489452B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 61.5 to 242.83
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1
+- half_field_deg: 19.8 to 5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Telephoto zoom lens system". It has 16 elements
-with spherical surfaces only. The focal length is 61.5 to 242.83 mm. The table gives 3 positions.
+with spherical surfaces only. The focal length is 61.5 to 242.83 mm at f/4.1, with a half field of
+19.8 to 5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +30,16 @@ with spherical surfaces only. The focal length is 61.5 to 242.83 mm. The table g
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d20 | d29 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d21 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 61.5 | not given | not given | 12.05 | 31.49 | 10.15 | 66.40706 |
-| 2 | 130.01 | not given | not given | 49.67 | 17.78 | 4.4 | 81.570795 |
-| 3 | 242.83 | not given | not given | 71.8 | 4.08 | 2.5 | 91.462989 |
+| 1 | 61.5 | 4.1 | 19.8 | 12.05 | 30.41 | 10.15 | 66.40706 |
+| 2 | 130.01 | 4.1 | 9.2 | 49.67 | 16.7 | 4.4 | 81.570795 |
+| 3 | 242.83 | 4.1 | 5 | 71.8 | 3 | 2.5 | 91.462989 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,21 +61,22 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | 60.811 | 4 | 1.74 / 28.3 | element 7 |
 | 13 | 250 | 1.8 | 1.816 / 46.6 | element 8 |
 | 14 | 106.956 | d14 | air |  |
-| 15 | 100.799 | 5 | 1.43875 / 95 | element 9 |
-| 16 | -161.034 | 0.1 | air |  |
-| 17 | 70.953 | 4.1 | 1.72916 / 54.7 | element 10 |
-| 18 | -174.961 | 1.9 | air |  |
-| 19 | -62.65 | 2.1 | 1.84666 / 23.8 | element 11 |
-| 20 | -376.756 | d20 | air |  |
-| 21 | 35.816 | 7.34 | 1.618 / 63.4 | element 12 |
-| 22 | -303.628 | 4.28 | air |  |
-| 23 | 238.542 | 5.37 | 1.7432 / 49.3 | element 13 |
-| 24 | 31.339 | 4.06 | air |  |
-| 25 | 335.096 | 3.44 | 1.60311 / 60.7 | element 14 |
-| 26 | -63.603 | 0.3 | air |  |
-| 27 | 42.818 | 11.1 | 1.54814 / 45.8 | element 15 |
-| 28 | -22.593 | 1.5 | 1.804 / 46.6 | element 16 |
-| 29 | 113.475 | d29 | air | to the image |
+| 15 | infinity | 1.08 | air | stop in the patent, stop |
+| 16 | 100.799 | 5 | 1.43875 / 95 | 15 in the patent, element 9 |
+| 17 | -161.034 | 0.1 | air | 16 in the patent |
+| 18 | 70.953 | 4.1 | 1.72916 / 54.7 | 17 in the patent, element 10 |
+| 19 | -174.961 | 1.9 | air | 18 in the patent |
+| 20 | -62.65 | 2.1 | 1.84666 / 23.8 | 19 in the patent, element 11 |
+| 21 | -376.756 | d21 | air | 20 in the patent |
+| 22 | 35.816 | 7.34 | 1.618 / 63.4 | 21 in the patent, element 12 |
+| 23 | -303.628 | 4.28 | air | 22 in the patent |
+| 24 | 238.542 | 5.37 | 1.7432 / 49.3 | 23 in the patent, element 13 |
+| 25 | 31.339 | 4.06 | air | 24 in the patent |
+| 26 | 335.096 | 3.44 | 1.60311 / 60.7 | 25 in the patent, element 14 |
+| 27 | -63.603 | 0.3 | air | 26 in the patent |
+| 28 | 42.818 | 11.1 | 1.54814 / 45.8 | 27 in the patent, element 15 |
+| 29 | -22.593 | 1.5 | 1.804 / 46.6 | 28 in the patent, element 16 |
+| 30 | 113.475 | d30 | air | 29 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -98,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

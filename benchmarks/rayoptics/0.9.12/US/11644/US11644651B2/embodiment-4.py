@@ -1,4 +1,4 @@
-"""US11644651B2/embodiment-4: telephoto lens, 8 elements, 8.5 mm, f/4.33. RayOptics 0.9.12.
+"""US11644651B2/embodiment-4: miniature camera lens, 8 elements, 8.5 mm, f/3.24. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 8
-EPD = 8.5 / 4.33
+EPD = 8.5 / 3.24
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, -0.558, None),  # 1
@@ -24,11 +24,11 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-29.922, 0.32, (1.639, 23.5)),
     (5.331, 0.137, None),  # 10
     (7.891, 0.95, (1.544, 56)),
-    (-13.378, 3.347, None),
+    (-13.378, 3.265, None),
     (-7.765, 0.47, (1.669, 19.5)),
     (-5.661, 0.2, None),
     (-2.755, 0.354, (1.587, 28.3)),  # 15
-    (-9.509, 1.471, None),
+    (-9.509, 1.553, None),
     (15.278, 0.8, (1.669, 19.5)),
     (-9.589, 0.32, None),
     (0.0, 0.21, (1.517, 64.2)),

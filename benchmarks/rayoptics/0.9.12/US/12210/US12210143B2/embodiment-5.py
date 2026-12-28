@@ -1,4 +1,5 @@
-"""US12210143B2/embodiment-5: miniature camera lens, 5 elements, 9.7 mm, f/2.95. RayOptics 0.9.12.
+"""US12210143B2/embodiment-5: zoom lens, 5 elements, 9.7 to 14.49 mm, f/2.95 to 4.23. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,23 +11,11 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 5
-EPD = 9.7 / 2.95
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (12.7693, 1.8, (1.545, 56.1)),  # 1
-    (-211.4165, 0.643, None),
-    (8.9657, 1.0, (1.614, 25.6)),
-    (4.2422, 3.167, None),
-    (0.0, 0.286, None),  # 5: stop
-    (11.9174, 1.849, (1.804, 46.5)),
-    (-11.9174, 4.458, None),
-    (6.4529, 1.5, (1.669, 19.5)),
-    (3.609, 0.176, None),
-    (3.6029, 0.72, (1.534, 56)),  # 10
-    (3.3972, 1.09, None),
-    (0.0, 0.21, (1.517, 64.2)),
-    (0.0, 0.6, None),
-]
+POSITIONS = {  # focal length, F-number, d4, d7, d11
+    1: (9.7, 2.95, 3.167, 4.458, 1.09),
+    2: (14.49, 4.23, 1.075, 0.05, 7.59),
+}
 
 ASPHERES = {  # surface: K, A4, A6, ... A18
     1: (-12.2103, -1.38731e-03, -2.43603e-04, -1.14746e-04, 3.11121e-05, -4.1187e-06, 3.13554e-07, -1.01313e-08, 0.0),
@@ -38,6 +27,26 @@ ASPHERES = {  # surface: K, A4, A6, ... A18
     10: (0.778432, -5.28126e-02, 4.38757e-02, -2.22421e-02, 7.14817e-03, -1.42374e-03, 1.63351e-04, -8.43027e-06, 0.0),
     11: (-6.34345, -3.31361e-03, 1.0149e-02, -9.02586e-03, 4.11129e-03, -1.07841e-03, 1.57944e-04, -9.74716e-06, 0.0),
 }  # fmt: skip
+
+
+def rows(d4, d7, d11):
+    """Surfaces 1 to 13: radius (0 is flat), thickness, (index, Abbe number)."""
+    return [
+        (12.7693, 1.8, (1.545, 56.1)),  # 1
+        (-211.4165, 0.643, None),
+        (8.9657, 1.0, (1.614, 25.6)),
+        (4.2422, d4, None),
+        (0.0, 0.286, None),  # 5: stop
+        (11.9174, 1.849, (1.804, 46.5)),
+        (-11.9174, d7, None),
+        (6.4529, 1.5, (1.669, 19.5)),
+        (3.609, 0.176, None),
+        (3.6029, 0.72, (1.534, 56)),  # 10
+        (3.3972, d11, None),
+        (0.0, 0.21, (1.517, 64.2)),
+        (0.0, 0.6, None),
+    ]
+
 
 ELEMENTS = {1: 1, 2: 3, 3: 6, 4: 8, 5: 10}  # number: front surface
 
@@ -71,10 +80,13 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
-lens = build(ROWS, EPD)
-out = {"f": first_order(lens).efl}
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = first_order(lens).efl
 for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
+    radius, thickness, _ = table[front]  # the rear surface, with air behind it
+    pair = [table[front - 1], (radius, thickness, None)]
     out[f"f_element{number}"] = first_order(build(pair, 0.1, first=front)).efl
 print(json.dumps(out))

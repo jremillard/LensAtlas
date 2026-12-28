@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 43.8
 - f_number: 2
-- half_field_deg: 36.6
+- half_field_deg: 18.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Telephoto lens system". It has 7
-elements with spherical surfaces only. The focal length is 43.8 mm at f/2, with a half field of 36.6
+elements with spherical surfaces only. The focal length is 43.8 mm at f/2, with a half field of 18.3
 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 36.6 degrees.
+- Half field: 18.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

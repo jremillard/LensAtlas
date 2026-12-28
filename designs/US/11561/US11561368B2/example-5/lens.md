@@ -55,7 +55,7 @@ degrees.
 | 12 | -4.824 | 0.054 | air | asphere |
 | 13 | -51.211 | 0.609 | 1.5443 / 55.9 | element 7, asphere |
 | 14 | -803.232 | 0.03 | air | asphere |
-| 15 | 5.75 | 0.624 | 1.6707 / 9.21 | element 8, asphere |
+| 15 | 5.75 | 0.624 | 1.6707 / 19.2 | element 8, asphere |
 | 16 | 6.009 | 0.324 | air | asphere |
 | 17 | 3.282 | 0.84 | 1.5443 / 55.9 | element 9, asphere |
 | 18 | 2.029 | 0.35 | air | asphere |
@@ -109,3 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

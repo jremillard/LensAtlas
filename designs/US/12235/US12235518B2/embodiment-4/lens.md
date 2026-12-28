@@ -1,9 +1,9 @@
-# Wide-angle lens, 10 elements, 9.686 mm, f/1.86
+# Camera lens, 10 elements, 9.686 mm, f/1.86
 
 - lens: US12235518B2/embodiment-4
 - source: US12235518B2
 - example: Embodiment 4, TABLE-US-00007 in text.md
-- type: wide-angle lens
+- type: camera lens
 - elements: 10
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 9.686
 - f_number: 1.86
-- half_field_deg: 54.86
+- half_field_deg: 27.43
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 10
+A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 10
 elements with spherical surfaces only. The focal length is 9.686 mm at f/1.86, with a half field of
-54.86 degrees.
+27.43 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements with spherical surfaces only. The focal length is 9.686 mm at f/1.86, w
 - Object at infinity.
 - Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 54.857 degrees.
+- Half field: 27.4285 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,5 +88,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element6` (calculated -11.4866). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element6` (calculated -11.4866): index rounded (to 1.92 or 1.80), too coarse
+  for the printed element focal length.

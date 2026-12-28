@@ -28,7 +28,6 @@ The focal length is 5.79 mm at f/1.52, with a half field of 54.3 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -68,14 +67,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | 94 | -1.209E-03 | 1.346E-04 | -6.569E-05 | 1.396E-05 | -1.566E-06 | 8.459E-08 | -1.635E-09 |
-| 5 | -42.2203 | -1.274E-03 | 3.623E-04 | -1.388E-04 | 2.756E-05 | -2.858E-06 | 1.382E-07 | -2.046E-09 |
-| 14 | 12.8198 | -4.975E-04 | 3.86E-06 | -6.471E-07 | 2.264E-08 | -4.221E-10 | 0 | 0 |
-| 15 | -0.123722 | 6.548E-04 | -2.161E-04 | 1.724E-05 | -7.494E-07 | 1.601E-08 | -1.139E-10 | 0 |
-| 16 | -0.123722 | 6.548E-04 | -2.161E-04 | 1.724E-05 | -7.494E-07 | 1.601E-08 | -1.139E-10 | 0 |
-| 17 | -91 | -1.412E-03 | 1.948E-06 | 1.995E-07 | 2.038E-08 | -2.019E-09 | 4.14E-11 | 0 |
-| 18 | -46.6731 | -2.367E-03 | -6.037E-05 | 2.496E-07 | 6.202E-08 | 4.543E-10 | -1.255E-11 | -3.683E-13 |
-| 19 | 47.664 | -1.269E-03 | -4.2E-05 | 2.076E-06 | -1.23E-08 | -7.995E-10 | 4.271E-11 | -6.367E-13 |
+| 4 | 95 | -1.209E-03 | 1.346E-04 | -6.569E-05 | 1.396E-05 | -1.566E-06 | 8.459E-08 | -1.635E-09 |
+| 5 | -41.2203 | -1.274E-03 | 3.623E-04 | -1.388E-04 | 2.756E-05 | -2.858E-06 | 1.382E-07 | -2.046E-09 |
+| 14 | 13.8198 | -4.975E-04 | 3.86E-06 | -6.471E-07 | 2.264E-08 | -4.221E-10 | 0 | 0 |
+| 15 | 0.876278 | 6.548E-04 | -2.161E-04 | 1.724E-05 | -7.494E-07 | 1.601E-08 | -1.139E-10 | 0 |
+| 16 | 0.876278 | 6.548E-04 | -2.161E-04 | 1.724E-05 | -7.494E-07 | 1.601E-08 | -1.139E-10 | 0 |
+| 17 | -90 | -1.412E-03 | 1.948E-06 | 1.995E-07 | 2.038E-08 | -2.019E-09 | 4.14E-11 | 0 |
+| 18 | -45.6731 | -2.367E-03 | -6.037E-05 | 2.496E-07 | 6.202E-08 | 4.543E-10 | -1.255E-11 | -3.683E-13 |
+| 19 | 48.664 | -1.269E-03 | -4.2E-05 | 2.076E-06 | -1.23E-08 | -7.995E-10 | 4.271E-11 | -6.367E-13 |
 
 ## Expected results
 
@@ -100,3 +99,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

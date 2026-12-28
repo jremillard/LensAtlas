@@ -59,11 +59,11 @@ field of 29 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 2 | -2.25821 | 2.69487E-01 | -1.72442E-01 | -1.20333E-01 | 4.19943E-02 |
-| 6 | -0.0988795 | -7.77363E-02 | -4.83226E-02 | 7.89854E-03 | 0 |
-| 12 | -2.86549 | -2.1954E-02 | 1.90603E-01 | 7.172E-01 | -5.2966E-02 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 2 | -2.25821 | 2.69487E-01 | -1.72442E-01 | 1.53228E-01 | -1.20333E-01 | 4.19943E-02 |
+| 6 | -0.0988795 | -7.77363E-02 | -4.83226E-02 | -1.6917E-01 | 7.89854E-03 | 0 |
+| 12 | -2.86549 | -2.1954E-02 | 1.90603E-01 | -6.03124E-01 | 7.172E-01 | -5.2966E-02 |
 
 ## Expected results
 
@@ -80,3 +80,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

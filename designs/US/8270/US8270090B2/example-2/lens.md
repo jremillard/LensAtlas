@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 5 | 0 | -7.00709E-05 | -2.05451E-06 | 5.32718E-08 | -1.05841E-09 |
 | 6 | 0 | -1.04156E-04 | -1.34664E-06 | 0 | 0 |
-| 7 | 0 | -3.78501E-05 | -1.99585E-06 | 5.28166E-08 | 0 |
+| 7 | 0 | -3.78501E-05 | -1.99585E-06 | 5.28166E-08 | -9.43976E-10 |
 | 13 | 0 | -1.004E-04 | -2.48065E-05 | 5.44127E-06 | -1.24851E-07 |
 | 14 | 0 | 2.01933E-04 | -2.70624E-05 | 7.50465E-06 | -2.28331E-07 |
 | 16 | 0 | -5.08693E-04 | -2.87324E-05 | 4.03028E-06 | -2.26882E-07 |
@@ -109,6 +109,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 4.95759), `bf_3` (calculated 5.00444). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful values** `bf_2` (calculated 4.95759), `bf_3` (calculated 5.00444): paraxial focus of
+  the printed 2-decimal spaces differs from the printed BF by about 0.03.

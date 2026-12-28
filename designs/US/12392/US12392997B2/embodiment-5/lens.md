@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.72
 - f_number: 2.35
 - half_field_deg: 40.7
@@ -31,7 +31,7 @@ length is 3.72 mm at f/2.35, with a half field of 40.7 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 400 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.7 degrees.
@@ -62,11 +62,11 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | -4.5063 | 1.2343E-01 | -3.5574E-02 | -1.4887E-01 | 5.5035E-01 | -9.6839E-01 | 8.4884E-01 | -2.9575E-01 |
-| 3 | -27.815 | 0 | -1.5097E-01 | 8.6413E-01 | -4.0326E+00 | 1.2887E+01 | -2.5792E+01 | 2.9776E+01 |
-| 4 | -29.778 | 1.7025E-02 | -1.1558E-01 | 2.9603E-01 | -6.5899E-01 | 4.7754E-01 | 1.9889E+00 | -6.9951E+00 |
-| 5 | -50 | 0 | -3.5503E-01 | 5.0015E-01 | -4.9904E-01 | -5.3923E-01 | 4.3659E+00 | -6.5371E+00 |
-| 6 | -50 | 0 | -4.504E-01 | 1.0993E+00 | -2.5839E+00 | 5.5318E+00 | -5.7332E+00 | 2.0932E+00 |
-| 7 | -50 | 1.5768E-02 | -1.3055E-01 | 3.0334E-01 | -1.77E-01 | 8.3462E-02 | -3.5624E-02 | 0 |
+| 3 | -27.815 | 1.7025E-02 | -1.5097E-01 | 8.6413E-01 | -4.0326E+00 | 1.2887E+01 | -2.5792E+01 | 2.9776E+01 |
+| 4 | -29.778 | 1.5768E-02 | -1.1558E-01 | 2.9603E-01 | -6.5899E-01 | 4.7754E-01 | 1.9889E+00 | -6.9951E+00 |
+| 5 | -50 | -1.0198E-01 | -3.5503E-01 | 5.0015E-01 | -4.9904E-01 | -5.3923E-01 | 4.3659E+00 | -6.5371E+00 |
+| 6 | -50 | -2.9724E-02 | -4.504E-01 | 1.0993E+00 | -2.5839E+00 | 5.5318E+00 | -5.7332E+00 | 2.0932E+00 |
+| 7 | -50 | 7.8166E-02 | -1.3055E-01 | 3.0334E-01 | -1.77E-01 | 8.3462E-02 | -3.5624E-02 | 0 |
 | 8 | 50 | -1.1855E-01 | 3.1379E-01 | -1.1106E+00 | 3.1337E+00 | -6.4922E+00 | 9.0173E+00 | -7.9609E+00 |
 | 9 | -40 | -2.3157E-01 | 2.7801E-01 | -3.307E-01 | 3.3921E-01 | -2.6336E-01 | 1.4073E-01 | -4.8976E-02 |
 | 10 | -10.471 | -2.6293E-02 | -1.1601E-01 | 2.6617E-01 | -3.5516E-01 | 2.9292E-01 | -1.5578E-01 | 5.0456E-02 |
@@ -112,3 +112,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms, object
+  distance.

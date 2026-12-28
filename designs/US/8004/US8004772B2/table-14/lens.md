@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.542 to 26.502
 - f_number: 2.89 to 6.1
-- half_field_deg: 43.79 to 10.95
+- half_field_deg: 43.79 to 9.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 8 elements and 6 aspheric surfaces. The focal length is 5.542 to 26.502 mm at f/2.89 to 6.1,
-with a half field of 43.79 to 10.95 degrees. The table gives 3 positions.
+with a half field of 43.79 to 9.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 43.79 to 10.95 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d13 | d15 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.5419 | 2.88513 | 43.7864 | 16.7018 | 2.9482 | 4.6153 | 0.508387 |
-| 2 | 12.5134 | 4.73316 | 21.8932 | 5.2335 | 11.5357 | 3.9206 | 0.464364 |
-| 3 | 26.5024 | 6.09875 | 10.9466 | 0.2434 | 26.7513 | 3.0982 | 0.505788 |
+| 2 | 12.5134 | 4.73316 | 20.3478 | 5.2335 | 11.5357 | 3.9206 | 0.464364 |
+| 3 | 26.5024 | 6.09875 | 9.7989 | 0.2434 | 26.7513 | 3.0982 | 0.505788 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,5 +101,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 4.8908). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih_1` (calculated 4.74045): printed image height (constant for all positions)
+  is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle
+  through the real distortion (positions 2 and 3 do match).

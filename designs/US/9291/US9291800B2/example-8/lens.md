@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 3.04 mm, f/1.44
+# Wide-angle lens, 8 elements, 3.04 mm, f/1.44
 
 - lens: US9291800B2/example-8
 - source: US9291800B2
 - example: Numerical Example 8, TABLE-US-00008 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.04
 - f_number: 1.44
-- half_field_deg: not given
+- half_field_deg: 47.38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup apparatus
-including the same". It has 8 elements and 2 aspheric surfaces. The focal length is 3.04 mm at
-f/1.44.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup
+apparatus including the same". It has 8 elements and 2 aspheric surfaces. The focal length is 3.04
+mm at f/1.44, with a half field of 47.38 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.44.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 47.38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +73,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.04 | mm | 0.0122 | printed | TABLE-US-00008 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.51 | mm | 0.006 | printed | TABLE-US-00008 or the text next to it |
+| ih | image height of the chief ray, magnitude | 47.38 deg | 3 | mm | 0.06 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,3 +84,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

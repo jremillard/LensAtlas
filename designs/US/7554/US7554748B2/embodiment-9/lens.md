@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 4.5 to 6.75 mm, f/3.1 to 3.8
+# Zoom lens, 4 elements, 4.5 to 9 mm, f/3.1 to 4.6
 
 - lens: US7554748B2/embodiment-9
 - source: US7554748B2
@@ -7,19 +7,19 @@
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.5 to 6.75
-- f_number: 3.1 to 3.8
-- half_field_deg: 32 to 22.5
+- focal_length_mm: 4.5 to 9
+- f_number: 3.1 to 4.6
+- half_field_deg: 32 to 17.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Tsinghua University from the patent "Zoom lens system". It has 4 elements and 8
-aspheric surfaces. The focal length is 4.5 to 6.75 mm at f/3.1 to 3.8, with a half field of 32 to
-22.5 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 4.5 to 9 mm at f/3.1 to 4.6, with a half field of 32 to 17.5
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,6 +41,7 @@ aspheric surfaces. The focal length is 4.5 to 6.75 mm at f/3.1 to 3.8, with a ha
 |---|---|---|---|---|---|
 | 1 | 4.5 | 3.1 | 32 | 5.38 | 4.72 |
 | 2 | 6.75 | 3.8 | 22.5 | 2.06 | 6.06 |
+| 3 | 9 | 4.6 | 17.5 | 0.4 | 7.41 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.5 | mm | 0.051 | printed | TABLE-US-00026 or the text next to it |
 | f_2 | focal length | position 2 | 6.75 | mm | 0.027 | printed | TABLE-US-00026 or the text next to it |
+| f_3 | focal length | position 3 | 9 | mm | 0.051 | printed | TABLE-US-00026 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.

@@ -1,4 +1,4 @@
-"""US9541743B2/example-18: telephoto lens, 15 elements, 10 mm, f/2.5. RayOptics 0.9.12.
+"""US9541743B2/example-18: camera lens, 15 elements, 10 mm, f/2.5. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

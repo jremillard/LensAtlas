@@ -1,9 +1,9 @@
-# Telephoto lens, 3 elements, 3.47 mm, f/2.8
+# Miniature camera lens, 3 elements, 3.47 mm, f/2.8
 
 - lens: US8625207B2/data-4
 - source: US8625207B2
 - example: Numerical Value Data 4, TABLE-US-00004 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.47
 - f_number: 2.8
-- half_field_deg: -39
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Olympus Corporation from the patent "Wide angle optical system and image pickup
-apparatus using the same". It has 3 elements and 6 aspheric surfaces. The focal length is 3.47 mm at
-f/2.8, with a half field of -39 degrees.
+A miniature camera lens by Olympus Corporation from the patent "Wide angle optical system and image
+pickup apparatus using the same". It has 3 elements and 6 aspheric surfaces. The focal length is
+3.47 mm at f/2.8, with a half field of 39 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.8, with a half field of -39 degrees.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: -39.0 degrees.
+- Half field: 39.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.47 | mm | 0.0139 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.34 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
-| ih | image height of the chief ray, magnitude | -39.0 deg | 2.8 | mm | 0.056 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.0 deg | 2.8 | mm | 0.056 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +79,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf` (calculated 1.36341): the table gives 0.50 + 0.50/1.51633 + 0.54 = 1.37
+  (paraxial 1.363), not the printed 1.34.

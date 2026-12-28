@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.453 to 39.827
 - f_number: 1.77 to 2.91
-- half_field_deg: 41.98 to 10.5
+- half_field_deg: 41.98 to 10.06
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
 system, imaging device, and camera". It has 14 elements and 8 aspheric surfaces. The focal length is
-8.453 to 39.827 mm at f/1.77 to 2.91, with a half field of 41.98 to 10.5 degrees. The table gives 3
+8.453 to 39.827 mm at f/1.77 to 2.91, with a half field of 41.98 to 10.06 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -41,8 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d2 | d4 | d10 | d15 | d21 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 8.4526 | 1.7681 | 41.9813 | 1.7849 | 15.8797 | 1.5 | 11.7447 | 3.75 | 10.2037 | 1.125724 |
-| 2 | 18.3752 | 2.76559 | 20.99065 | 15.2579 | 6.2766 | 3.2076 | 5.2232 | 13.1667 | 12.4749 | 1.119766 |
-| 3 | 39.8267 | 2.91241 | 10.495325 | 31.4116 | 3 | 3.5305 | 1.0275 | 32.8507 | 13.2947 | 1.107009 |
+| 2 | 18.3752 | 2.76559 | 20.7945 | 15.2579 | 6.2766 | 3.2076 | 5.2232 | 13.1667 | 12.4749 | 1.119766 |
+| 3 | 39.8267 | 2.91241 | 10.0609 | 31.4116 | 3 | 3.5305 | 1.0275 | 32.8507 | 13.2947 | 1.107009 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +68,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | 13.1983 | 4.5 | 1.497 / 81.6 | element 10, asphere |
 | 17 | -18.7329 | 0.075 | air | asphere |
 | 18 | 19.2472 | 3.0535 | 1.76681 / 49.7 | element 11 |
-| 19 | -31.8166 | 0.0075 | 1.56732 / 42.8 | element 12 |
+| 19 | -31.9166 | 0.0075 | 1.56732 / 42.8 | element 12 |
 | 20 | -31.9166 | 0.525 | 1.80582 / 25.6 | element 13 |
 | 21 | 10.3625 | d21 | air |  |
 | 22 | 17.3872 | 4.9385 | 1.51776 / 69.9 | element 14, asphere |
@@ -110,6 +110,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.12572), `bf_2` (calculated 1.11977), `bf_3` (calculated 1.10701). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, radii.
+- Surface 19 radius is printed -31.81660; read as -31.91660, which gives the printed focal lengths
+  and BF.

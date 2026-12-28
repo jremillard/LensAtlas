@@ -61,10 +61,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -1 | 2.4287E-03 | -1.8396E-04 | 6.3597E-06 | -7.6481E-08 | 0 |
-| 2 | -0.70955 | 9.6538E-03 | -6.5465E-04 | 4.8495E-04 | -4.3345E-05 | 0 |
-| 3 | 17.753 | -1.1056E-03 | 4.4586E-04 | -1.8231E-04 | -1.1791E-06 | -1.8707E-11 |
-| 4 | 33.834 | 1.9291E-02 | 7.0915E-04 | -3.2362E-04 | 1.4124E-04 | 4.443E-18 |
+| 1 | -1 | 2.4287E-03 | -1.8396E-04 | 6.3597E-06 | -7.6481E-08 | -1.8707E-11 |
+| 2 | -0.70955 | 9.6538E-03 | -6.5465E-04 | 4.8495E-04 | -4.3345E-05 | 4.443E-18 |
+| 3 | 17.753 | -1.1056E-03 | 4.4586E-04 | -1.8231E-04 | -1.1791E-06 | 0 |
+| 4 | 33.834 | 1.9291E-02 | 7.0915E-04 | -3.2362E-04 | 1.4124E-04 | 0 |
 | 5 | 99 | 1.4446E-02 | 1.4392E-03 | -1.4226E-03 | 4.1314E-04 | 0 |
 | 6 | 0.77081 | -4.9645E-03 | 2.7118E-03 | -1.4375E-03 | 3.6249E-04 | 0 |
 | 8 | 1.344 | -7.3244E-03 | -3.399E-04 | 4.6931E-05 | -2.1612E-05 | 0 |
@@ -94,3 +94,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- The blank cells of the A12 row are lost; −1.8707E−11 is read as surface 1 as in embodiments 1 and
+  2. The column of the second value is uncertain (taken as surface 2); its effect is negligible on
+  any surface.

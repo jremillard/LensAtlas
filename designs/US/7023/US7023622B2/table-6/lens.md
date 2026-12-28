@@ -31,7 +31,8 @@ objective lens".
 ## System
 
 - Object at a distance of 0.15 from surface 1, in a medium BK7.
-- Stop: surface 6.
+- Stop: surface 6. The Zemax report was made without ray aiming: the rays of every field fill the
+  paraxial entrance pupil.
 - Numerical aperture at the object 0.6.
 - Fields, object height in mm, in y: 0, 0.055, 0.11.
 - Wavelengths: 0.55 um. The main one is 0.55 um.
@@ -49,7 +50,7 @@ objective lens".
 | 6 | even asphere | -2.864257 | 1.536427 | POLYSTYR | 0.7311 | stop, asphere |
 | 7 | sphere | -9.683873 | 0.9455018 | air | 0.668 | conic |
 | 8 | even asphere | 1.743356 | 2.240533 | COC | 0.603 | asphere |
-| 9 | sphere | 0.5305556 | 1.41765 | air | 0.408 | conic |
+| 9 | sphere | 0.5305556 | 1.417645 | air | 0.408 | conic |
 | 10 | sphere | infinity |  |  | 0.7054 | image |
 
 | surface | K | A4 | A6 | A8 |
@@ -90,3 +91,5 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/Liang2006d.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The wavelength is that of the Zemax file. The patent prints none for this table.
+- A second AI compared the numbers with the source and corrected: thickness of surface 9 (last digit).

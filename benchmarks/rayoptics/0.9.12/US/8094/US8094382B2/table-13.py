@@ -9,7 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 7
 
 POSITIONS = {  # focal length, F-number, d6, d11, d13, d17
     1: (5.0, 2.7, 15.841, 3.112, 2.883, 0.587068),
@@ -32,13 +32,13 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 def rows(d6, d11, d13, d17):
     """Surfaces 1 to 17: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
-        (68.03, 0.7, (1.6968, 55.5)),  # 1: stop
+        (68.03, 0.7, (1.6968, 55.5)),  # 1
         (10.108, 1.247, None),
         (22.833, 1.0, (1.54358, 55.7)),
         (5.719, 0.853, None),
         (5.926, 2.1, (1.60641, 27.2)),  # 5
         (13.283, d6, None),
-        (4.766, 2.0, (1.883, 40.8)),
+        (4.766, 2.0, (1.883, 40.8)),  # 7: stop
         (-7.426, 0.5, (1.76182, 26.6)),
         (4.79, 0.55, None),
         (4.586, 1.1, (1.54358, 55.7)),  # 10

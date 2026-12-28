@@ -1,4 +1,4 @@
-"""US7362511B2/example-1: zoom lens, 12 elements, 160 to 400 mm, f/10. RayOptics 0.9.12.
+"""US7362511B2/example-1: zoom lens, 12 elements, 160 to 400 mm, f/10 to 25. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,19 +8,19 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 1
 
 POSITIONS = {  # focal length, F-number, d9, d14, d19
     1: (160.0, 10.0, 7.93665, 26.99758, 23.06375),
-    2: (250.0, 10.0, 32.04363, 19.05768, 6.89668),
-    3: (400.0, 10.0, 47.6262, 5.9635, 4.40828),
+    2: (250.0, 15.625, 32.04363, 19.05768, 6.89668),
+    3: (400.0, 25.0, 47.6262, 5.9635, 4.40828),
 }
 
 
 def rows(d9, d14, d19):
     """Surfaces 1 to 23: radius (0 is flat), thickness, index."""
     return [
-        (150.0, 1.0, None),  # 1: stop
+        (0.0, 150.0, None),  # 1: stop
         (144.041, 5.0, 1.56907),
         (-75.914, 2.0, 1.749501),
         (-160.021, 4.0, None),

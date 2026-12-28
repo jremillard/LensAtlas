@@ -1,4 +1,4 @@
-"""US12571987B2/embodiment-2: camera lens, 4 elements, 18.003 mm. Optiland 0.7.1.
+"""US12571987B2/embodiment-2: camera lens, 4 elements, 18.003 mm, f/3.6. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 18.003 / 4  # the F-number is not given, and no result depends on it
+EPD = 18.003 / 3.6
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (5.428, 1.2, (1.537, 55.7)),  # 1: stop
@@ -79,15 +79,8 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

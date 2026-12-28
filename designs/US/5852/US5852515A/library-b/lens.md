@@ -92,3 +92,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/5852515b.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent does not state an entrance pupil, a stop or a field angle. Those here are from the library, and
+  the f-number follows from them. The plots of the patent (FIG. 9) are for a numerical aperture of 0.03 at
+  the object and an object height of 52.4 mm.
+- A second AI compared the numbers with the source and found no mistake.

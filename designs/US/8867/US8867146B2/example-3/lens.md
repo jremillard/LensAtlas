@@ -55,7 +55,7 @@ The focal length is 36.05 mm at f/2.91, with a half field of 31.5 degrees.
 | 11 | 147.415 | 4.5 | 1.59319 / 67.87 | element 5 |
 | 12 | -34.8052 | 37.6932 | air | asphere |
 | 13 | infinity | 2.11 | 1.5168 / 64.11 |  |
-| 14 | infinity | 1 | 2 / 14.111 | to the image |
+| 14 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 36.05 | mm | 0.144 | printed | TABLE-US-00003 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 44.02 | mm | 0.176 | printed | TABLE-US-00003 or the text next to it |
 | ih | image height of the chief ray, magnitude | 31.495 deg | 21.6 | mm | 0.432 | printed | TABLE-US-00003 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 40.08 | mm | 0.16 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,5 +81,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 41.8005). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus, refractive
+  indices, Abbe numbers.

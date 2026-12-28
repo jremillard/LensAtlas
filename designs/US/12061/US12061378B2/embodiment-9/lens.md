@@ -35,7 +35,7 @@ focal length is 7.6 mm at f/1.94, with a half field of 42.5 degrees.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -63,7 +63,7 @@ focal length is 7.6 mm at f/1.94, with a half field of 42.5 degrees.
 | 20 | 5.762 | -1.5 | air | asphere |
 | 21 | infinity | 2 | air |  |
 | 22 | infinity | 0.21 | 1.517 / 64.2 |  |
-| 23 | infinity | 0.371537 | air | to the image |
+| 23 | infinity | 0.386 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -123,6 +123,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | -63.55 | mm | 0.508 | printed | TABLE-US-00024 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | 10.46 | mm | 0.0837 | printed | TABLE-US-00024 or the text next to it |
 | f_element9 | focal length of element 9 in air |  | -6.2 | mm | 0.051 | printed | TABLE-US-00024 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.5 deg | 7.145 | mm | 0.143 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -135,3 +136,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: image height, distance
+  to the image.

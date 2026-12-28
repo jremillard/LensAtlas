@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.76 to 13.6 mm
+# Zoom lens, 12 elements, 4.76 to 13.6 mm, f/3.35 to 4.94
 
 - lens: US7911706B2/example-4
 - source: US7911706B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.76 to 13.6
-- f_number: not given
-- half_field_deg: 19.66 to 9.83
+- f_number: 3.35 to 4.94
+- half_field_deg: 40.06 to 15.04
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 forming an image of an object". It has 12 elements and 4 aspheric surfaces. The focal length is 4.76
-to 13.6 mm, with a half field of 19.66 to 9.83 degrees. The table gives 3 positions.
+to 13.6 mm at f/3.35 to 4.94, with a half field of 40.06 to 15.04 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,15 +35,15 @@ to 13.6 mm, with a half field of 19.66 to 9.83 degrees. The table gives 3 positi
 
 - Object at infinity.
 - Stop: surface 16.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d24 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.76 | not given | not given | 1.2138 | 6.5459 | 5.7301 | 4.8182 | 0.599935 |
-| 2 | 10.895 | not given | 19.65642 | 5.8763 | 1.8835 | 2.2438 | 8.3044 | 0.598219 |
-| 3 | 13.6 | not given | 9.82821 | 6.7098 | 1.05 | 1.1 | 9.4483 | 0.597187 |
+| 1 | 4.76 | 3.35 | 40.06 | 1.2138 | 6.5459 | 5.7301 | 4.8182 | 0.599935 |
+| 2 | 10.895 | 4.42 | 18.64 | 5.8763 | 1.8835 | 2.2438 | 8.3044 | 0.598219 |
+| 3 | 13.6 | 4.94 | 15.04 | 6.7098 | 1.05 | 1.1 | 9.4483 | 0.597187 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,3 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

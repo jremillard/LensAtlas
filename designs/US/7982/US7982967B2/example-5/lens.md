@@ -90,14 +90,19 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.12 | mm | 0.0205 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 8.77 | mm | 0.0351 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 34.24 deg, position 1 | 3.49 | mm | 0.0698 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 12.25 | mm | 0.049 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 16.05 | mm | 0.0642 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.56 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 146.99 | mm | 0.588 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 11.24 | mm | 0.0735 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.51 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00005 or the text next to it |
 | f_4 | focal length | position 4 | 6.46 | mm | 0.0258 | printed | TABLE-US-00005 or the text next to it |
 | bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 9.73 | mm | 0.0389 | printed | TABLE-US-00005 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 30.94 deg, position 4 | 3.88 | mm | 0.0776 | printed | TABLE-US-00005 or the text next to it |
 | f_5 | focal length | position 5 | 26.13 | mm | 0.105 | printed | TABLE-US-00005 or the text next to it |
 | bf_5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 5 | 22.25 | mm | 0.089 | printed | TABLE-US-00005 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 8.43 deg, position 5 | 3.88 | mm | 0.0776 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,3 +113,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `ih_1` (calculated 3.10422), `ih_4` (calculated 3.57096): the printed height
+  is that without distortion.

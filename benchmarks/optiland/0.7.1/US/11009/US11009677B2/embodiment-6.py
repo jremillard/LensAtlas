@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 14
 
-POSITIONS = {  # focal length, F-number, d5, d13, d14, d20, d22
-    1: (5.82, 1.65, 0.6, 30.03, 7.05, 3.2, 2.37),
-    2: (37.58, 3.3, 23.98, 6.65, 2.49, 6.92, 3.21),
-    3: (92.67, 3.71, 29.83, 0.8, 0.6, 2.87, 9.15),
+POSITIONS = {  # focal length, F-number, half field, d5, d13, d14, d20, d22
+    1: (5.82, 1.65, 34.51, 0.6, 30.03, 7.05, 3.2, 2.37),
+    2: (37.58, 3.3, 6.08, 23.98, 6.65, 2.49, 6.92, 3.21),
+    3: (92.67, 3.71, 2.47, 29.83, 0.8, 0.6, 2.87, 9.15),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -63,7 +63,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US11009677B2/embodiment-6")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -87,6 +87,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -97,13 +98,22 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 24, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[23:-1])
     )
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

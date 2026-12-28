@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.4 to 23.3
 - f_number: 2.91
-- half_field_deg: 78.53 to 39.27
+- half_field_deg: 57.56 to 42.22
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Magnification-variable optical system, optical
 apparatus, and method for manufacturing magnification-variable optical system". It has 16 elements
-and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91, with a half field of 78.53
-to 39.27 degrees. The table gives 4 positions.
+and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91, with a half field of 57.56
+to 42.22 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -41,10 +41,10 @@ to 39.27 degrees. The table gives 4 positions.
 
 | position | focal length | F-number | half field (deg) | d8 | d12 | d25 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 14.4 | 2.91 | 78.532 | 19.8415 | 7.6288 | 1.5037 | 19.7474 |
-| 2 | 16 | 2.91 | 78.532 | 14.9293 | 7.195 | 1.6216 | 21.9244 |
-| 3 | 18 | 2.91 | 78.532 | 10.0773 | 6.5331 | 1.7924 | 24.6266 |
-| 4 | 23.3 | 2.91 | 39.266 | 1.6769 | 5.0307 | 1.9194 | 32.2154 |
+| 1 | 14.4 | 2.91 | 57.562 | 19.8415 | 7.6288 | 1.5037 | 19.7474 |
+| 2 | 16 | 2.91 | 54 | 14.9293 | 7.195 | 1.6216 | 21.9244 |
+| 3 | 18 | 2.91 | 50.151 | 10.0773 | 6.5331 | 1.7924 | 24.6266 |
+| 4 | 23.3 | 2.91 | 42.218 | 1.6769 | 5.0307 | 1.9194 | 32.2154 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 25.714 | 11.5301 | air | asphere |
 | 5 | -43.5876 | 1.5 | 1.49782 / 82.57 | element 3 |
 | 6 | 54.1333 | 0.5681 | air |  |
-| 7 | 40.3289 | 6.6 | 1.625844 / 34.24 | element 4 |
+| 7 | 40.3289 | 6.6069 | 1.625844 / 34.24 | element 4 |
 | 8 | -86.6 | d8 | air |  |
 | 9 | infinity | 0 | air |  |
 | 10 | 36.9813 | 1.1 | 1.963 / 24.11 | element 5 |
@@ -99,10 +99,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.4 | mm | 0.0576 | printed | TABLE-US-00033 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 78.532 deg, position 1 | 21.6 | mm | 0.432 | printed | TABLE-US-00033 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 57.562 deg, position 1 | 21.6 | mm | 0.432 | printed | TABLE-US-00033 or the text next to it |
 | f_2 | focal length | position 2 | 16 | mm | 0.064 | printed | TABLE-US-00033 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 54.0 deg, position 2 | 21.6 | mm | 0.432 | printed | TABLE-US-00033 or the text next to it |
 | f_3 | focal length | position 3 | 18 | mm | 0.072 | printed | TABLE-US-00033 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 50.151 deg, position 3 | 21.6 | mm | 0.432 | printed | TABLE-US-00033 or the text next to it |
 | f_4 | focal length | position 4 | 23.3 | mm | 0.0932 | printed | TABLE-US-00033 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 42.218 deg, position 4 | 21.6 | mm | 0.432 | printed | TABLE-US-00033 or the text next to it |
 
 ## Printed but not compared
 
@@ -113,3 +116,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, thicknesses.
+- Surface 7 thickness is printed broken as '6.60 69' and read as 6.6069.

@@ -4,16 +4,19 @@ Written by a program from lens.md, not by hand.
 """
 
 import json
+import math
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
+from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 19
 
-POSITIONS = {  # focal length, F-number, d5, d10, d19, d22, d26, d29
-    1: (203.0, 6.42, 39.49, 43.89, 46.32, 21.38, 26.74, 37.98),
-    2: (390.84, 7.3, 98.84, 32.37, 45.47, 12.89, 23.95, 61.62),
-    3: (776.0, 9.18, 129.47, 3.29, 47.31, 3.01, 26.42, 96.27),
+POSITIONS = {  # focal length, F-number, half field, d5, d10, d19, d22, d26, d29
+    1: (203.0, 6.42, 6.08, 39.49, 43.89, 46.32, 21.38, 26.74, 37.98),
+    2: (390.84, 7.3, 3.17, 98.84, 32.37, 45.47, 12.89, 23.95, 61.62),
+    3: (776.0, 9.18, 1.6, 129.47, 3.29, 47.31, 3.01, 26.42, 96.27),
 }
 
 
@@ -52,12 +55,12 @@ def rows(d5, d10, d19, d22, d26, d29):
     ]
 
 
-def build(table, epd):
+def build(table, epd, angle):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -73,10 +76,24 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
+def chief_ray_height(opm):
+    """Height at the image, not a number if the ray is lost or misses the center of the stop."""
+    fld = opm["optical_spec"]["fov"].fields[1]
+    try:
+        fld.aim_info = trace.aim_chief_ray(opm, fld, WAVELENGTH)
+        ray, _, _ = trace.trace_base(opm, [0.0, 0.0], fld, WAVELENGTH)
+    except TraceError:
+        return math.nan
+    pupil = abs(opm["analysis_results"]["parax_data"].fod.enp_radius)
+    aimed = abs(float(ray[STOP][0][1])) < 1e-3 * pupil
+    return abs(float(ray[-1][0][1])) if aimed else math.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

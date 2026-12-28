@@ -5,10 +5,10 @@
 - example: Embodiment 3, TABLE-US-00006 in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: odd asphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 3.03
 - f_number: 2.65
 - half_field_deg: 36.8
@@ -31,7 +31,7 @@ degrees.
 
 ## System
 
-- Object at a distance of 100 from surface 1.
+- Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.8 degrees.
@@ -55,16 +55,27 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 0.18173 | -5.8036E-03 | 2.1847E-02 | -1.022E-01 | -6.1981E-02 | 6.4363E-01 | 6.0392E-01 | -2.8605E+00 |
-| 3 | 100 | 2.5381E-02 | 2.6858E-02 | -2.3503E-01 | 8.2075E-01 | -4.4193E-01 | -1.1346E-01 | -1.2852E+00 |
-| 4 | -23.391 | -2.5509E-02 | -2.3157E-02 | 4.9293E-02 | 5.0942E-02 | 2.4687E-01 | -8.807E-02 | -5.84E-01 |
-| 5 | 1.5483 | 8.4516E-03 | -4.1096E-03 | -2.1311E-02 | 9.7674E-02 | 7.948E-03 | -6.4252E-03 | -7.6596E-02 |
-| 6 | 100 | 1.6012E-03 | 2.5125E-02 | 5.7102E-02 | -1.5662E-01 | 2.6052E-01 | -1.51E-01 | 2.1984E-02 |
-| 7 | -4.1135 | -1.9311E-01 | 1.3261E-01 | -9.2975E-02 | 4.9956E-02 | 1.9202E-02 | -1.3641E-02 | 3.3764E-03 |
-| 8 | -1 | -1.9397E-01 | -2.9642E-02 | 1.1613E-01 | -9.6448E-02 | 4.7145E-02 | -9.8911E-03 | 3.4815E-04 |
-| 9 | -7.8911 | -1.692E-01 | 9.5521E-02 | -4.5552E-02 | 1.4459E-02 | -3.4865E-03 | 6.9322E-04 | -8.2036E-05 |
+| 2 | 0.18173 | -5.8036E-03 | 1.901E-02 | 2.1847E-02 | 3.008E-02 | -1.022E-01 | 4.2552E-02 | -6.1981E-02 |
+| 3 | 100 | 2.5381E-02 | 3.7905E-02 | 2.6858E-02 | 3.5112E-02 | -2.3503E-01 | 4.978E-02 | 8.2075E-01 |
+| 4 | -23.391 | -2.5509E-02 | 0 | -2.3157E-02 | 0 | 4.9293E-02 | 0 | 5.0942E-02 |
+| 5 | 1.5483 | 8.4516E-03 | 0 | -4.1096E-03 | 0 | -2.1311E-02 | 0 | 9.7674E-02 |
+| 6 | 100 | 1.6012E-03 | 0 | 2.5125E-02 | 0 | 5.7102E-02 | 0 | -1.5662E-01 |
+| 7 | -4.1135 | -1.9311E-01 | 0 | 1.3261E-01 | 0 | -9.2975E-02 | 0 | 4.9956E-02 |
+| 8 | -1 | -1.9397E-01 | 0 | -2.9642E-02 | 0 | 1.1613E-01 | 0 | -9.6448E-02 |
+| 9 | -7.8911 | -1.692E-01 | 0 | 9.5521E-02 | 0 | -4.5552E-02 | 0 | 1.4459E-02 |
+
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 2 | 5.0844E-02 | 6.4363E-01 | 6.0112E-02 | 6.0392E-01 | 1.087E-01 | -2.8605E+00 |
+| 3 | 8.4017E-02 | -4.4193E-01 | 1.3544E-01 | -1.1346E-01 | 1.6629E-01 | -1.2852E+00 |
+| 4 | 0 | 2.4687E-01 | 0 | -8.807E-02 | 0 | -5.84E-01 |
+| 5 | 0 | 7.948E-03 | 0 | -6.4252E-03 | 0 | -7.6596E-02 |
+| 6 | 0 | 2.6052E-01 | 0 | -1.51E-01 | 0 | 2.1984E-02 |
+| 7 | 0 | 1.9202E-02 | 0 | -1.3641E-02 | 0 | 3.3764E-03 |
+| 8 | 0 | 4.7145E-02 | 0 | -9.8911E-03 | 0 | 3.4815E-04 |
+| 9 | 0 | -3.4865E-03 | 0 | 6.9322E-04 | 0 | -8.2036E-05 |
 
 ## Expected results
 
@@ -85,3 +96,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms, object
+  distance.
+- The spaces are those for an object at infinity; for an object at 100 mm the patent gives surface 3
+  thickness 0.174 mm and f = 3.01 mm.

@@ -1,10 +1,10 @@
-# Lithography, lenses, 33 elements, 5198.31 mm
+# Lithography, lenses, 31 elements, 5198.31 mm
 
 - lens: US7301707B2/library-spherical
 - source: US7301707B2
 - example: LensLibrary design 7301707-spherical
 - type: lithography, lenses
-- elements: 33
+- elements: 31
 - surfaces: sphere
 - materials: model glass, catalog glass
 - configurations: 1
@@ -28,7 +28,8 @@ optical system and method".
 ## System
 
 - Object at a distance of 40 from surface 1.
-- Stop: surface 20.
+- Stop: surface 20. The Zemax report was made without ray aiming: the rays of every field fill the
+  paraxial entrance pupil.
 - Entrance pupil diameter 750.
 - Fields, object height in mm, in y: 0, 25, 37.5.
 - Wavelengths: 0.55 um. The main one is 0.55 um.
@@ -118,7 +119,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 5198.311 | mm | 5.2 | zemax | 7301707-spherical.txt |
-| zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 1301.226 | mm | 1.3 | zemax | 7301707-spherical.txt |
+| zemax_bf | paraxial image distance from surface 63 (the image surface), object at infinity |  | 1301.226 | mm | 1.3 | zemax | 7301707-spherical.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 0.2500006 |  | 0.0005 | zemax | 7301707-spherical.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 8.471115 | mm | 0.0847 | zemax | 7301707-spherical.txt |
 
@@ -133,3 +134,5 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7301707-spherical.txt`. They were converted by a script.
 - A variant by the author of the LensLibrary, with spherical surfaces only. The patent does not have
   it.
+- A second AI compared the numbers with the source and corrected: number of elements, and the surface
+  from which the back focus of the Zemax report is measured.

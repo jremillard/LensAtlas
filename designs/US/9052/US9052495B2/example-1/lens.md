@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10.3 to 14.2
 - f_number: 3.5 to 3.88
-- half_field_deg: not given
+- half_field_deg: 52.98 to 43.89
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and optical apparatus including the
 same". It has 15 elements and 6 aspheric surfaces. The focal length is 10.3 to 14.2 mm at f/3.5 to
-3.88. The table gives 5 positions.
+3.88, with a half field of 52.98 to 43.89 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ same". It has 15 elements and 6 aspheric surfaces. The focal length is 10.3 to 1
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d18 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 10.3 | 3.5 | not given | 20.36 | 1 | 6.23 | 35 |
-| 2 | 15.27 | 3.99 | not given | 8.83 | 4.57 | 3.87 | 41.57 |
-| 3 | 21.34 | 4.6 | not given | 2 | 6.45 | 1.64 | 51.36 |
-| 4 | 12.67 | 3.73 | not given | 13.79 | 3 | 5.03 | 37.88 |
-| 5 | 14.2 | 3.88 | not given | 10.65 | 3.99 | 4.33 | 40 |
+| 1 | 10.3 | 3.5 | 52.98 | 20.36 | 1 | 6.23 | 35 |
+| 2 | 15.27 | 3.99 | 41.81 | 8.83 | 4.57 | 3.87 | 41.57 |
+| 3 | 21.34 | 4.6 | 32.62 | 2 | 6.45 | 1.64 | 51.36 |
+| 4 | 12.67 | 3.73 | 47.16 | 13.79 | 3 | 5.03 | 37.88 |
+| 5 | 14.2 | 3.88 | 43.89 | 10.65 | 3.99 | 4.33 | 40 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -116,3 +116,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

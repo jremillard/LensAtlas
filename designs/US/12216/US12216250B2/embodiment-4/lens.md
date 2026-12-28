@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 3.56 mm, f/1.96
+# Wide-angle lens, 7 elements, 3.56 mm, f/1.96
 
 - lens: US12216250B2/embodiment-4
 - source: US12216250B2
 - example: Embodiment 4, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.56
 - f_number: 1.96
-- half_field_deg: not given
+- half_field_deg: 53.46
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.56 mm at f/1.96.
+A wide-angle lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens assembly".
+It has 7 elements and 14 aspheric surfaces. The focal length is 3.56 mm at f/1.96, with a half field
+of 53.46 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.56 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 53.46 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -63 | mm | 0.504 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 2.14 | mm | 0.0171 | printed | TABLE-US-00007 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -2.21 | mm | 0.0177 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 53.46 deg | 4.8 | mm | 0.096 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,6 +118,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -20.0646), `f_element3` (calculated 5.67756), `f_element4` (calculated
-  -7.32161). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `f_element1` (calculated -20.0646), `f_element3` (calculated 5.67756),
+  `f_element4` (calculated -7.32161): index printed to two decimals (1.54/1.67), too coarse for the
+  printed element focal length.

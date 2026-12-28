@@ -57,7 +57,7 @@ mm.
 | 14 | -1.7987 | 0.383 | 1.544884 / 54.87 | element 7, asphere |
 | 15 | 3.0918 | 0.287 | air | asphere |
 | 16 | infinity | 0.145 | 1.51633 / 64.14 |  |
-| 17 | infinity | 0.435 | air | to the image |
+| 17 | infinity | 0.29 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.

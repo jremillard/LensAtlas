@@ -59,18 +59,18 @@ half field of 35 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -1.21071 | -8.5E-04 | -3.68E-03 | -6.7E-04 |
-| 3 | 753.2901 | -6.58E-03 | -4.1E-04 | -2.85E-03 |
-| 4 | -1037.23 | -1.001E-02 | 1.48E-04 | 1.259E-03 |
-| 5 | -0.15723 | -1.2E-04 | -4.5E-04 | 2.14E-04 |
-| 6 | 6.331358 | 3.7E-07 | -4.52E-08 | 5.77E-07 |
-| 7 | 37.21635 | -3.22E-09 | 3.33E-06 | 7.27E-07 |
-| 8 | -0.63993 | 1.2823E-02 | 1.158E-03 | 5.54E-04 |
-| 9 | -0.87743 | 1.8622E-02 | 4.339E-03 | 2.01E-04 |
-| 10 | -33.4635 | -2.305E-02 | 9.74E-04 | 2.94E-04 |
-| 11 | -5.51178 | -1.904E-02 | 2.127E-03 | -2E-04 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -1.21071 | -8.5E-04 | -3.68E-03 | -6.7E-04 | -2.38E-03 |
+| 3 | 753.2901 | -6.58E-03 | -4.1E-04 | -2.85E-03 | -1.1E-03 |
+| 4 | -1037.23 | -1.001E-02 | 1.48E-04 | 1.259E-03 | -3.56E-05 |
+| 5 | -0.15723 | -1.2E-04 | -4.5E-04 | 2.14E-04 | 1.6E-04 |
+| 6 | 6.331358 | 3.7E-07 | -4.52E-08 | 5.77E-07 | 5.18E-07 |
+| 7 | 37.21635 | -3.22E-09 | 3.33E-06 | 7.27E-07 | 3.23E-08 |
+| 8 | -0.63993 | 1.2823E-02 | 1.158E-03 | 5.54E-04 | -2E-04 |
+| 9 | -0.87743 | 1.8622E-02 | 4.339E-03 | 2.01E-04 | 1.13E-04 |
+| 10 | -33.4635 | -2.305E-02 | 9.74E-04 | 2.94E-04 | -8.2E-05 |
+| 11 | -5.51178 | -1.904E-02 | 2.127E-03 | -2E-04 | 4E-06 |
 
 ## Expected results
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

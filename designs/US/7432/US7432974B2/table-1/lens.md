@@ -62,13 +62,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 9 | -1 | -3.693E-04 | 7.0898E-07 |
+| 9 | 0 | -3.693E-04 | 7.0898E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.55 | mm | 0.0222 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 32.2 deg | 3.32 | mm | 0.0664 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +80,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful value** `ih` (calculated 3.3899): the printed height may be that of the image sensor,
+  or a rounded field angle.

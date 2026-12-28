@@ -1,4 +1,4 @@
-"""US11460676B2/example-2: camera lens, 8 elements, 1.101 mm, f/4.25. Optiland 0.7.1.
+"""US11460676B2/example-2: wide-angle lens, 8 elements, 1.101 mm, f/4.25. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,9 +11,10 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.546074  # um
+OBJECT_DISTANCE = 18.0
 STOP = 10
 EPD = 1.101 / 4.25
-HALF_FIELD = 40.25
+HALF_FIELD = 80.5
 
 ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (INF, 0.4, (1.88815, 40.76)),  # 1
@@ -37,7 +38,7 @@ ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (INF, 0.22, None),
     (INF, 5.541, (1.64129, 55.38)),  # 20
     (INF, 0.3179, (1.507, 63.26)),
-    (INF, -0.063156, None),
+    (INF, 0.000147, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -50,7 +51,7 @@ def value(x):
 
 
 lens = Optic("US11460676B2/example-2")
-lens.surfaces.add(index=0, thickness=INF)
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     extra = {}
     if i in ASPHERES:

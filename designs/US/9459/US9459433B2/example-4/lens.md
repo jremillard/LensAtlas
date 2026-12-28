@@ -93,12 +93,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 40.81 | mm | 0.163 | printed | TABLE-US-00004 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from surface 27, plane plates counted as thickness / index | position 1 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 15.43 deg, position 1 | 10.82 | mm | 0.216 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 77.27 | mm | 0.309 | printed | TABLE-US-00004 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from surface 27, plane plates counted as thickness / index | position 2 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 147 | mm | 0.588 | printed | TABLE-US-00004 or the text next to it |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from surface 27, plane plates counted as thickness / index | position 3 | 29.5 | mm | 0.118 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,6 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 30.2902), `bf_2` (calculated 30.2902), `bf_3` (calculated 30.29). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: surface of the back
+  focus.

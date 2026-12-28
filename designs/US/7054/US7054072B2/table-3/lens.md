@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.98 to 13.46
 - f_number: 3.2 to 5.4
-- half_field_deg: not given
+- half_field_deg: 32.25 to 12.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Casio Computer Co., Ltd. from the patent "Zoom lens system". It has 6 elements and 4
-aspheric surfaces. The focal length is 4.98 to 13.46 mm at f/3.2 to 5.4. The table gives 3
-positions.
+aspheric surfaces. The focal length is 4.98 to 13.46 mm at f/3.2 to 5.4, with a half field of 32.25
+to 12.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 |
 |---|---|---|---|---|---|
-| 1 | 4.98 | 3.2 | not given | 9.186 | 6.086 |
-| 2 | 8.23 | 4 | not given | 3.9 | 8.625 |
-| 3 | 13.46 | 5.4 | not given | 0.741 | 12.781 |
+| 1 | 4.98 | 3.2 | 32.25 | 9.186 | 6.086 |
+| 2 | 8.23 | 4 | 20.1 | 3.9 | 8.625 |
+| 3 | 13.46 | 5.4 | 12.45 | 0.741 | 12.781 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,5 +92,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 14.1484). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_3` (calculated 14.1484): printed 14.225 is d11 + plate/n + last space;
+  paraxial focus of the printed data is 14.148.

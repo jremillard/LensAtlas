@@ -1,4 +1,4 @@
-"""US12498542B2/example-16: camera lens, 13 elements, 14.19 mm, f/2.81. Optiland 0.7.1.
+"""US12498542B2/example-16: wide-angle lens, 13 elements, 14.19 mm, f/2.81. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

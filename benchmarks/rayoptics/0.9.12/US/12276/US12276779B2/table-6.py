@@ -1,4 +1,4 @@
-"""US12276779B2/table-6: camera lens, 8 elements, 2.867 mm, f/2. RayOptics 0.9.12.
+"""US12276779B2/table-6: wide-angle lens, 8 elements, 2.867 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

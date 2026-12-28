@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 102.15 mm, f/3.24
+# Telephoto lens, 17 elements, 102.15 mm, f/3.24
 
 - lens: US11703661B2/example-1
 - source: US11703661B2
 - example: Numerical Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 102.15
 - f_number: 3.24
-- half_field_deg: not given
+- half_field_deg: 10.79
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and optical apparatus". It
-has 17 elements with spherical surfaces only. The focal length is 102.15 mm at f/3.24.
+A telephoto lens by CANON KABUSHIKI KAISHA from the patent "Optical system and optical apparatus".
+It has 17 elements with spherical surfaces only. The focal length is 102.15 mm at f/3.24, with a
+half field of 10.79 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ has 17 elements with spherical surfaces only. The focal length is 102.15 mm at f
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 10.79 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 102.15 | mm | 0.409 | printed | TABLE-US-00001 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 4.78 | mm | 0.0511 | printed | TABLE-US-00001 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 14.78 | mm | 0.0591 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,5 +92,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 3.94049). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus.

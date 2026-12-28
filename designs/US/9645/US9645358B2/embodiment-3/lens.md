@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.569 mm
+# Miniature camera lens, 6 elements, 4.569 mm, f/1.8
 
 - lens: US9645358B2/embodiment-3
 - source: US9645358B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.569
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 40.01
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co. Ltd. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.569 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.569 mm at
+f/1.8, with a half field of 40.01 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.013 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,6 +86,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -7.694 | mm | 0.0616 | printed | TABLE-US-00007 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 3.422 | mm | 0.0274 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.469 | mm | 0.0198 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.013 deg | 3.91 | mm | 0.0782 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,5 +97,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -8.32205). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element2` (calculated -8.32205): patent's f2 corresponds to about 555 nm,
+  not the d-line indices (same 0.8-0.9% shift for the flint).

@@ -1,4 +1,4 @@
-"""US11576564B2/example-11: camera lens, 6 elements, 1 mm, f/3.02. Optiland 0.7.1.
+"""US11576564B2/example-11: wide-angle lens, 6 elements, 1 mm, f/3.02. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ WAVELENGTH = 0.546074  # um
 OBJECT_DISTANCE = 23.1735
 STOP = 7
 EPD = 1 / 3.02
-HALF_FIELD = 40.2505
+HALF_FIELD = 80.501
 
 ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (INF, 0.5793, (1.88815, 40.76)),  # 1

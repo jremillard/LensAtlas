@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.63
 - f_number: 1.81
-- half_field_deg: not given
+- half_field_deg: 38.51
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.63 mm at f/1.81.
+7 elements and 14 aspheric surfaces. The focal length is 3.63 mm at f/1.81, with a half field of
+38.51 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.505 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,7 +100,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 5.50436), `f_element2` (calculated -13.1062), `f_element4` (calculated
-  -8.11766), `f_element5` (calculated 54.8549). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated 5.50436): printed 5.560, the table gives 5.504
+  (printed is 1% longer, the same in both embodiments; wavelength does not explain it for this
+  element).
+- **Doubtful value** `f_element2` (calculated -13.1062): printed -12.929 against -13.106, about 1%
+  off; rounded index or another wavelength.
+- **Doubtful value** `f_element4` (calculated -8.11766): printed -8.000 against -8.118, same offset.
+- **Doubtful value** `f_element5` (calculated 54.8549): printed 54.059 against 54.855, weak element,
+  same offset.

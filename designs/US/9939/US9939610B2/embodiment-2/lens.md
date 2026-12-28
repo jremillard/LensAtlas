@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 0.901 mm, f/2.08
+# Wide-angle lens, 5 elements, 0.901 mm, f/2.08
 
 - lens: US9939610B2/embodiment-2
 - source: US9939610B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.901
 - f_number: 2.08
-- half_field_deg: not given
+- half_field_deg: 106
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
-"Single focal length lens system, camera, and automobile". It has 5 elements and 7 aspheric
-surfaces. The focal length is 0.901 mm at f/2.08.
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single
+focal length lens system, camera, and automobile". It has 5 elements and 7 aspheric surfaces. The
+focal length is 0.901 mm at f/2.08, with a half field of 106 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 0.901 mm at f/2.08.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 106 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.8618 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

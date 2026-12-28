@@ -1,4 +1,4 @@
-"""US12838413B2/table-10: camera lens, 7 elements, 5.7 mm, f/1.8. RayOptics 0.9.12.
+"""US12838413B2/table-10: wide-angle lens, 7 elements, 5.7 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -74,8 +74,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD)
 out = {"f": first_order(lens).efl}
-# From surface 14, the last one with power.
-out["bf"] = first_order(lens).bfl + sum(thickness for _, thickness, _ in ROWS[13:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

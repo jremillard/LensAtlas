@@ -1,4 +1,4 @@
-# Telephoto lens, 5 elements, 8.3 mm, f/3.78
+# Telephoto lens, 5 elements, 8.3 mm, f/2.58
 
 - lens: US11630289B2/embodiment-2
 - source: US11630289B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.3
-- f_number: 3.78
-- half_field_deg: 7.6
+- f_number: 2.58
+- half_field_deg: 11.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system, image
 capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length
-is 8.3 mm at f/3.78, with a half field of 7.6 degrees.
+is 8.3 mm at f/2.58, with a half field of 11.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 8.3 mm at f/3.78, with a half field of 7.6 degrees.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 7.6 degrees.
+- Half field: 11.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

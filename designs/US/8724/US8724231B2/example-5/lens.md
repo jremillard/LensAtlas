@@ -91,10 +91,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.41 | mm | 0.0216 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 2.22 | mm | 0.00888 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 32.53 deg, position 1 | 3.45 | mm | 0.069 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 23.69 | mm | 0.0948 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 2.22 | mm | 0.0118 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.29 deg, position 2 | 3.45 | mm | 0.069 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 86.55 | mm | 0.346 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 2.22 | mm | 0.0433 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.28 deg, position 3 | 3.45 | mm | 0.069 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -105,5 +108,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 2.29058). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 3.08164): the printed height is that without distortion.
+- **Doubtful value** `bf_3` (calculated 2.29058): printed BF 2.22 is constant over zoom; the table's
+  paraxial focus is 2.291.

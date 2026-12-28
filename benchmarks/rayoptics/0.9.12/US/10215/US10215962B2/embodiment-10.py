@@ -1,5 +1,4 @@
-"""US10215962B2/embodiment-10: miniature camera lens, 6 elements, 1.22 mm, f/2.33. RayOptics
-0.9.12.
+"""US10215962B2/embodiment-10: wide-angle lens, 6 elements, 1.22 mm, f/2.33. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

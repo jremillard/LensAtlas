@@ -1,4 +1,4 @@
-"""US9989738B2/embodiment-3: camera lens, 7 elements, 3.933 mm. RayOptics 0.9.12.
+"""US9989738B2/embodiment-3: wide-angle lens, 7 elements, 3.933 mm, f/1.2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 7
-EPD = 3.933 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.933 / 1.2
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (40.72542112, 3.248, (1.538, 74.7)),  # 1

@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 18.55 to 28.72 mm, f/1.85
+# Zoom lens, 14 elements, 18.55 to 28.72 mm, f/1.85 to 2.58
 
 - lens: US8068289B2/example-2
 - source: US8068289B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 18.55 to 28.72
-- f_number: 1.85
-- half_field_deg: not given
+- f_number: 1.85 to 2.58
+- half_field_deg: 33.3 to 23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus having
 the same". It has 14 elements and 2 aspheric surfaces. The focal length is 18.55 to 28.72 mm at
-f/1.85. The table gives 3 positions.
+f/1.85 to 2.58, with a half field of 33.3 to 23 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ f/1.85. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d18 | d20 | d25 | d33 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 18.55 | 1.85 | not given | 31.21 | 34.72 | 1.32 | 8.22 | 0.98 | 0.270636 |
-| 2 | 21.89 | 1.85 | not given | 23.36 | 29.47 | 6.49 | 10.63 | 6.5 | 0.271192 |
-| 3 | 28.72 | 1.85 | not given | 13.36 | 21.06 | 18.24 | 8.66 | 15.13 | 0.270851 |
+| 1 | 18.55 | 1.85 | 33.3 | 31.21 | 34.72 | 1.32 | 8.22 | 0.98 | 0.270636 |
+| 2 | 21.89 | 2.12 | 29.1 | 23.36 | 29.47 | 6.49 | 10.63 | 6.5 | 0.271192 |
+| 3 | 28.72 | 2.58 | 23 | 13.36 | 21.06 | 18.24 | 8.66 | 15.13 | 0.270851 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -424.14 | 2.21 | air |  |
 | 14 | -55.409 | 2.2 | 1.65844 / 50.9 | element 7 |
 | 15 | -195.296 | d15 | air |  |
-| 16 | infinity | 0.44 | air |  |
+| 16 | infinity | 0.44 | air | stop |
 | 17 | 91.299 | 2.57 | 1.56384 / 60.7 | element 8 |
 | 18 | -70.556 | d18 | air |  |
 | 19 | 37.311 | 1 | 1.72342 / 38 | element 9 |
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.

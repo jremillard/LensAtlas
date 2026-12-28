@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 5.03
 - half_field_deg: 36.4
@@ -29,11 +29,11 @@ field of 36.4 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 25 from surface 1.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,7 +56,7 @@ field of 36.4 degrees.
 | 15 | -1.641 | 0.4742 | 1.92286 / 20.88 | element 8 |
 | 16 | -7.7416 | 0.4564 | air |  |
 | 17 | infinity | 2.4205 | 1.5592 / 53.92 |  |
-| 18 | infinity | -0.024784 | air | to the image |
+| 18 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,5 +76,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.98401). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- Object 25 in front of the cover glass, the distance stated for the Table 3 data; the image lies on
+  the back face of the last plate (printed distance 0.0000).
+- **Doubtful value** `bf` (calculated 1.98401): the table's radii and spacings give 1.984 against
+  the printed 1.97 (f computes to 1.006 against 1.00).

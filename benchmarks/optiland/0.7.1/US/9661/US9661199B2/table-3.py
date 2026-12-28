@@ -1,4 +1,4 @@
-"""US9661199B2/table-3: miniature camera lens, 3 elements, 4.7 mm. Optiland 0.7.1.
+"""US9661199B2/table-3: miniature camera lens, 3 elements, 4.7 mm, f/2.1. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,8 +11,9 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+IMAGE_RADIUS = -9.55
 STOP = 3  # not given in the patent
-EPD = 4.7 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.7 / 2.1
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (2.41, 0.607, (1.63, 23)),  # 1
@@ -59,7 +60,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         is_stop=i == STOP,
         **extra,
     )
-lens.surfaces.add(index=len(ROWS) + 1)
+lens.surfaces.add(index=len(ROWS) + 1, radius=IMAGE_RADIUS)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)

@@ -95,12 +95,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.82 | mm | 0.0233 | printed | TABLE-US-00010 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1.3001 | mm | 0.006 | printed | TABLE-US-00010 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 32.705 deg, position 1 | 3.52 | mm | 0.0704 | printed | TABLE-US-00010 or the text next to it |
 | f_2 | focal length | position 2 | 16.27 | mm | 0.0651 | printed | TABLE-US-00010 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1.3002 | mm | 0.00813 | printed | TABLE-US-00010 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 12.205 deg, position 2 | 3.52 | mm | 0.0704 | printed | TABLE-US-00010 or the text next to it |
 | f_3 | focal length | position 3 | 30 | mm | 0.12 | printed | TABLE-US-00010 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1.3003 | mm | 0.015 | printed | TABLE-US-00010 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.655 deg, position 3 | 3.52 | mm | 0.0704 | printed | TABLE-US-00010 or the text next to it |
 | f_4 | focal length | position 4 | 44.23 | mm | 0.177 | printed | TABLE-US-00010 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 1.3005 | mm | 0.0221 | printed | TABLE-US-00010 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 4.525 deg, position 4 | 3.52 | mm | 0.0704 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -111,3 +115,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.

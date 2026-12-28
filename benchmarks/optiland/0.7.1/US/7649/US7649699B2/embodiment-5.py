@@ -1,4 +1,4 @@
-"""US7649699B2/embodiment-5: camera lens, 18 elements, 14.35 mm, f/2.89. Optiland 0.7.1.
+"""US7649699B2/embodiment-5: wide-angle lens, 18 elements, 14.35 mm, f/2.89. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 19
 EPD = 14.35 / 2.89
+HALF_FIELD = 56.4
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (54.598, 3.0, (1.78, 50)),  # 1
@@ -44,7 +45,6 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-23.397, 0.2, None),
     (53.779, 4.67, (1.6532, 57.4)),
     (-33.909, 38.48, None),
-    (31.0, -0.014783, None),  # 30
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -79,7 +79,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -88,6 +90,14 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 out["bf"] = paraxial_focus(lens)
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

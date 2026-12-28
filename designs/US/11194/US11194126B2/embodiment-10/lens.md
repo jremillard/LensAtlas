@@ -1,23 +1,23 @@
-# Wide-angle lens, 5 elements, 1.63 mm, f/1.84
+# Infrared lens, 5 elements, 1.63 mm, f/1.84
 
 - lens: US11194126B2/embodiment-10
 - source: US11194126B2
 - example: Embodiment 10, TABLE-US-00036 in text.md
-- type: wide-angle lens
+- type: infrared lens
 - elements: 5
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.63
 - f_number: 1.84
 - half_field_deg: 51.9
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
 elements and 10 aspheric surfaces. The focal length is 1.63 mm at f/1.84, with a half field of 51.9
 degrees.
 
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -91,5 +92,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -47.9508). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element3` (calculated -47.9508): element 3 is a very weak meniscus, and
+  rounding of the 3-decimal radii -0.457/-0.618 alone spans its focal length (printed -52.19,
+  calculated -47.95).

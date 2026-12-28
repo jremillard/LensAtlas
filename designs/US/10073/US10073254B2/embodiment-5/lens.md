@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.41 to 6.46
 - f_number: 3.6 to 4.08
-- half_field_deg: not given
+- half_field_deg: 36.44 to 29.93
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 15 elements and 6 aspheric surfaces. The focal length is 4.41 to 6.46 mm
-at f/3.6 to 4.08. The table gives 5 positions.
+at f/3.6 to 4.08, with a half field of 36.44 to 29.93 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ at f/3.6 to 4.08. The table gives 5 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d21 | d24 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.41 | 3.6 | not given | 0.43 | 29.11 | 1.85 | 1.45 | 7.16 |
-| 2 | 11.26 | 4.77 | not given | 9.05 | 14.64 | 2.56 | 3.85 | 13.69 |
-| 3 | 198.88 | 8.14 | not given | 34.67 | 0.92 | 5.38 | 24.79 | 1.89 |
-| 4 | 87.32 | 5.72 | not given | 31.92 | 2.54 | 5.92 | 8.18 | 17.61 |
-| 5 | 6.46 | 4.08 | not given | 2.81 | 21.43 | 2.16 | 2.25 | 9.5 |
+| 1 | 4.41 | 3.6 | 36.44 | 0.43 | 29.11 | 1.85 | 1.45 | 7.16 |
+| 2 | 11.26 | 4.77 | 18.99 | 9.05 | 14.64 | 2.56 | 3.85 | 13.69 |
+| 3 | 198.88 | 8.14 | 1.12 | 34.67 | 0.92 | 5.38 | 24.79 | 1.89 |
+| 4 | 87.32 | 5.72 | 2.54 | 31.92 | 2.54 | 5.92 | 8.18 | 17.61 |
+| 5 | 6.46 | 4.08 | 29.93 | 2.81 | 21.43 | 2.16 | 2.25 | 9.5 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -119,5 +119,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 2.11101). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_1` (calculated 2.11101): printed BF 2.12 against 2.111 from the rounded
+  table (0.4%); the other four positions agree.

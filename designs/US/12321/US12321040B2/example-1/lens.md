@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 4.662 mm
+# Miniature camera lens, 6 elements, 4.662 mm, f/1.61
 
 - lens: US12321040B2/example-1
 - source: US12321040B2
 - example: Example 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.662
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.61
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 6 elements and 10 aspheric surfaces. The focal length is 4.662 mm.
+system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.662 mm at f/1.61, with a
+half field of 40 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 6 elements and 10 aspheric surfaces. The focal length is 4.662 m
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -50,10 +51,10 @@ system". It has 6 elements and 10 aspheric surfaces. The focal length is 4.662 m
 | 8 | 6.545 | 0.42 | air | asphere |
 | 9 | 7.192 | 0.763 | 1.546 / 55.99 | element 5, asphere |
 | 10 | -1.614 | 0.47 | air | asphere |
-| 11 | -1.603 | 0.3 | 1.546 / 55.99 | element 6 |
-| 12 | 4.762 | 0.177 | air |  |
+| 11 | -1.603 | 0.3 | 1.546 / 55.99 | element 6, asphere |
+| 12 | 4.762 | 0.177 | air | asphere |
 | 13 | infinity | 0.21 | 1.518 / 64.166 |  |
-| 14 | infinity | 0.67 | air | to the image |
+| 14 | infinity | 0.69 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,6 +70,8 @@ Materials are index / Abbe number.
 | 8 | -11.80172 | -1.9136E-01 | 1.3606E-01 | -6.897E-02 | -9.39E-03 | 4.078E-02 | -3.056E-02 | 1.221E-02 |
 | 9 | -96.73568 | -4.917E-02 | -1.796E-02 | 4.202E-02 | -3.452E-02 | 1.634E-02 | -4.94E-03 | 9.4E-04 |
 | 10 | -6.33624 | -9.923E-02 | 6.664E-02 | -4.371E-02 | 2.499E-02 | -1E-02 | 2.53E-03 | -3.8E-04 |
+| 11 | -5.247311983 | -4.5677685E-02 | 1.0520166E-02 | -7.60797E-04 | 1.7093E-05 | 0 | 0 | 0 |
+| 12 | -0.633607968 | -3.669225E-02 | 4.884637E-03 | -5.02259E-04 | 1.9739E-05 | 0 | 0 | 0 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -82,6 +85,8 @@ Materials are index / Abbe number.
 | 8 | -2.59E-03 | 2.3E-04 |
 | 9 | -1E-04 | 0 |
 | 10 | 3E-05 | 0 |
+| 11 | 0 | 0 |
+| 12 | 0 | 0 |
 
 ## Expected results
 
@@ -94,6 +99,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -23.02 | mm | 0.184 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.492 | mm | 0.0199 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.161 | mm | 0.0173 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40 deg | 4 | mm | 0.08 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -104,3 +110,13 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, conic constants, distance to the image, aspheric terms.
+- Surfaces 11 and 12 are freeform (XY polynomial, TABLE 3). Only their section along Y is
+  represented (K and the Y^4 to Y^10 terms as A4 to A10); the X and cross terms differ by a few
+  percent and are left out. The printed coefficients are rounded, so rays near F/1.61 and the full
+  field are not reliable.
+- **Doubtful value** `ih` (no ray gets through): printed 4.000; the chief ray at 40 deg cannot be
+  traced to the image (at 20 and 30 deg it lands at 1.74 and 2.82, in line with this height).
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

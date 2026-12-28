@@ -1,10 +1,10 @@
-# Wide-angle lens, 9 elements, 4.18 mm, f/1.46
+# Wide-angle lens, 8 elements, 4.18 mm, f/1.46
 
 - lens: US12481131B2/embodiment-7
 - source: US12481131B2
 - example: Embodiment 7, TABLE-US-00018 in text.md
 - type: wide-angle lens
-- elements: 9
+- elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Imaging lens system, image
-capturing unit and electronic device". It has 9 elements and 4 aspheric surfaces. The focal length
+capturing unit and electronic device". It has 8 elements and 4 aspheric surfaces. The focal length
 is 4.18 mm at f/1.46, with a half field of 51.7 degrees.
 
 ## Conventions
@@ -49,14 +49,14 @@ is 4.18 mm at f/1.46, with a half field of 51.7 degrees.
 | 6 | -7.33 | -0.435 | air |  |
 | 7 | infinity | 0.808 | air | stop |
 | 8 | 9.44 | 3.254 | 1.697 / 56.2 | element 4 |
-| 9 | -4.96 | 0.005 | 1.55 / 43.9 | element 5 |
-| 10 | -4.96 | 0.6 | 1.717 / 29.5 | element 6 |
+| 9 | -4.96 | 0.005 | 1.55 / 43.9 |  |
+| 10 | -4.96 | 0.6 | 1.717 / 29.5 | element 5 |
 | 11 | 17.76 | 0.1 | air |  |
-| 12 | 6.73 | 2.729 | 1.804 / 46.6 | element 7 |
+| 12 | 6.73 | 2.729 | 1.804 / 46.6 | element 6 |
 | 13 | -66.96 | 1.058 | air |  |
-| 14 | 14.87 | 1.295 | 1.923 / 20.9 | element 8, asphere |
+| 14 | 14.87 | 1.295 | 1.923 / 20.9 | element 7, asphere |
 | 15 | -20.03 | 0.05 | air | asphere |
-| 16 | -51.4 | 0.7 | 1.959 / 17.5 | element 9 |
+| 16 | -51.4 | 0.7 | 1.959 / 17.5 | element 8 |
 | 17 | 9 | 1 | air |  |
 | 18 | infinity | 0.5 | 1.517 / 64.2 |  |
 | 19 | infinity | 1.895 | air | to the image |
@@ -79,10 +79,10 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | 12.44 | mm | 0.0995 | printed | TABLE-US-00018 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | -61.58 | mm | 0.493 | printed | TABLE-US-00018 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 5.14 | mm | 0.0411 | printed | TABLE-US-00018 or the text next to it |
-| f_element6 | focal length of element 6 in air |  | -5.35 | mm | 0.0428 | printed | TABLE-US-00018 or the text next to it |
-| f_element7 | focal length of element 7 in air |  | 7.74 | mm | 0.0619 | printed | TABLE-US-00018 or the text next to it |
-| f_element8 | focal length of element 8 in air |  | 9.42 | mm | 0.0754 | printed | TABLE-US-00018 or the text next to it |
-| f_element9 | focal length of element 9 in air |  | -7.94 | mm | 0.0635 | printed | TABLE-US-00018 or the text next to it |
+| f_element6 | focal length of element 6 in air |  | 7.74 | mm | 0.0619 | printed | TABLE-US-00018 or the text next to it |
+| f_element7 | focal length of element 7 in air |  | 9.42 | mm | 0.0754 | printed | TABLE-US-00018 or the text next to it |
+| f_element8 | focal length of element 8 in air |  | -7.94 | mm | 0.0635 | printed | TABLE-US-00018 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -5.35 | mm | 0.0428 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,5 +93,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -62.2328). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, which surfaces belong to an element.
+- **Doubtful value** `f_element3` (calculated -62.2328): the rounded radii of this weak meniscus
+  give -62.23 against the printed -61.58.

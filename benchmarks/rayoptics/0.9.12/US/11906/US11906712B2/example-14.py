@@ -1,4 +1,4 @@
-"""US11906712B2/example-14: camera lens, 8 elements, 0.323 mm, f/3.68. RayOptics 0.9.12.
+"""US11906712B2/example-14: wide-angle lens, 8 elements, 0.323 mm, f/3.68. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,6 +8,7 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 10.0
 STOP = 12
 EPD = 0.323 / 3.68
 
@@ -41,7 +42,7 @@ osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
 osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:

@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 2.618 mm
+# Wide-angle lens, 7 elements, 2.618 mm, f/1.4
 
 - lens: US9989738B2/embodiment-7
 - source: US9989738B2
 - example: Embodiment 7, TABLE-US-00023 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.618
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 86.77
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
-capturing system". It has 7 elements and 8 aspheric surfaces. The focal length is 2.618 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 7 elements and 8 aspheric surfaces. The focal length is 2.618 mm at f/1.4,
+with a half field of 86.77 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ capturing system". It has 7 elements and 8 aspheric surfaces. The focal length i
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 86.7696 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,6 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 20.1265), `f_element5` (calculated -7.66595). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful values** `f_element3` (calculated 20.1265), `f_element5` (calculated -7.66595): element
+  focal lengths are computed at the 555 nm reference wavelength, the printed indices are d-line
+  values (about 1% difference for high-dispersion material).

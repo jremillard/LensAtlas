@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -19.185 | mm | 0.153 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 3.753 | mm | 0.03 | printed | TABLE-US-00009 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.78 | mm | 0.0222 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.765 deg | 3.465 | mm | 0.0693 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,6 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -6.94927), `f_element4` (calculated -19.3397). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `f_element2` (calculated -6.94927), `f_element4` (calculated -19.3397):
+  printed element focal length of a high-dispersion lens is about 0.9% smaller in magnitude than the
+  table gives at the d line (possibly computed with another index).

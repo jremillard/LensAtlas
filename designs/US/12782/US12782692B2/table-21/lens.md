@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 2.594 mm, f/2.73
+# Wide-angle lens, 6 elements, 2.594 mm, f/2.73
 
 - lens: US12782692B2/table-21
 - source: US12782692B2
 - example: Table 21, TABLE-US-00021 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.594
 - f_number: 2.73
-- half_field_deg: not given
+- half_field_deg: 67.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAG OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens".
-It has 6 elements and 10 aspheric surfaces. The focal length is 2.594 mm at f/2.73.
+A wide-angle lens by AAG OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has
+6 elements and 10 aspheric surfaces. The focal length is 2.594 mm at f/2.73, with a half field of
+67.3 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 2.594 mm at f/2.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 67.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,16 +63,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 11.1971 | 4.9787E-02 | -3.1845E-02 | 9.9541E-03 | -1.8999E-03 | 2.3537E-04 | -1.9054E-05 | 9.7371E-07 |
-| 3 | -1.378179 | 8.4161E-02 | -1.5454E-02 | -8.6956E-02 | 1.0499E-01 | -7.1357E-02 | 3.2277E-02 | -9.1674E-03 |
-| 4 | -24.1875 | 6.6425E-02 | -1.0768E-02 | -4.7803E-02 | 8.9075E-02 | -8.8325E-02 | 5.8248E-02 | -2.5646E-02 |
-| 5 | 4.83671 | 6.5441E-02 | 1.1539E-02 | -7.4223E-02 | 1.4335E-01 | -1.4901E-01 | 1.0176E-01 | -4.6745E-02 |
-| 8 | -30.8016 | 1.4423E-02 | -3.4517E-03 | 1.2096E-04 | 1.0317E-03 | -8.4751E-04 | 3.4573E-04 | -7.9461E-05 |
-| 9 | -4.13767 | -1.0094E-01 | 4.8308E-02 | 4.4868E-03 | -2.0684E-02 | 1.2146E-02 | -3.5902E-03 | 5.9962E-04 |
-| 10 | -4.13767 | -1.0094E-01 | 4.8308E-02 | 4.4868E-03 | -2.0684E-02 | 1.2146E-02 | -3.5902E-03 | 5.9962E-04 |
-| 11 | -89.0311 | -5.7789E-02 | 3.4148E-02 | -1.3456E-02 | 3.8861E-03 | -8.6115E-04 | 1.4594E-04 | -1.7226E-05 |
-| 12 | -9.2355 | 4.9588E-02 | -6.6531E-02 | 4.2162E-02 | -1.7554E-02 | 4.7179E-03 | -7.2317E-04 | 2.3412E-05 |
-| 13 | -6.78626 | 1.313E-03 | -4.7914E-03 | -4.9294E-03 | 8.3461E-03 | -5.6241E-03 | 2.3082E-03 | -6.4172E-04 |
+| 2 | 12.1971 | 4.9787E-02 | -3.1845E-02 | 9.9541E-03 | -1.8999E-03 | 2.3537E-04 | -1.9054E-05 | 9.7371E-07 |
+| 3 | -0.378179 | 8.4161E-02 | -1.5454E-02 | -8.6956E-02 | 1.0499E-01 | -7.1357E-02 | 3.2277E-02 | -9.1674E-03 |
+| 4 | -23.1875 | 6.6425E-02 | -1.0768E-02 | -4.7803E-02 | 8.9075E-02 | -8.8325E-02 | 5.8248E-02 | -2.5646E-02 |
+| 5 | 5.83671 | 6.5441E-02 | 1.1539E-02 | -7.4223E-02 | 1.4335E-01 | -1.4901E-01 | 1.0176E-01 | -4.6745E-02 |
+| 8 | -29.8016 | 1.4423E-02 | -3.4517E-03 | 1.2096E-04 | 1.0317E-03 | -8.4751E-04 | 3.4573E-04 | -7.9461E-05 |
+| 9 | -3.13767 | -1.0094E-01 | 4.8308E-02 | 4.4868E-03 | -2.0684E-02 | 1.2146E-02 | -3.5902E-03 | 5.9962E-04 |
+| 10 | -3.13767 | -1.0094E-01 | 4.8308E-02 | 4.4868E-03 | -2.0684E-02 | 1.2146E-02 | -3.5902E-03 | 5.9962E-04 |
+| 11 | -88.0311 | -5.7789E-02 | 3.4148E-02 | -1.3456E-02 | 3.8861E-03 | -8.6115E-04 | 1.4594E-04 | -1.7226E-05 |
+| 12 | -8.2355 | 4.9588E-02 | -6.6531E-02 | 4.2162E-02 | -1.7554E-02 | 4.7179E-03 | -7.2317E-04 | 2.3412E-05 |
+| 13 | -5.78626 | 1.313E-03 | -4.7914E-03 | -4.9294E-03 | 8.3461E-03 | -5.6241E-03 | 2.3082E-03 | -6.4172E-04 |
 
 | surface | A18 | A20 | A22 | A24 | A26 | A28 | A30 |
 |---|---|---|---|---|---|---|---|
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 3.825 | mm | 0.0306 | printed | TABLE-US-00021 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -3.08 | mm | 0.0246 | printed | TABLE-US-00021 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 5.293 | mm | 0.0423 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 67.3 deg | 3.648 | mm | 0.073 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,6 +109,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -38.8293), `f_element3` (calculated 4.307), `f_element5` (calculated
-  -3.1074). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful values** `f_element2` (calculated -38.8293), `f_element3` (calculated 4.307),
+  `f_element5` (calculated -3.1074): patent's focal lengths of high-dispersion (nd 1.66) elements
+  differ about 0.7-1% from the printed nd (apparently computed at the stated 550 nm).
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

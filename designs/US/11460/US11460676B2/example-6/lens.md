@@ -1,25 +1,25 @@
-# Camera lens, 7 elements, 1.105 mm, f/4
+# Wide-angle lens, 7 elements, 1.105 mm, f/4
 
 - lens: US11460676B2/example-6
 - source: US11460676B2
 - example: Example 6, TABLE-US-00006 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.105
 - f_number: 4
-- half_field_deg: 39.95
+- half_field_deg: 79.9
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Objective optical system and endoscope". It
-has 7 elements and one aspheric surface. The focal length is 1.105 mm at f/4, with a half field of
-39.95 degrees.
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Objective optical system and endoscope".
+It has 7 elements and one aspheric surface. The focal length is 1.105 mm at f/4, with a half field
+of 79.9 degrees.
 
 ## Conventions
 
@@ -31,11 +31,11 @@ has 7 elements and one aspheric surface. The focal length is 1.105 mm at f/4, wi
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 18 from surface 1.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 39.95 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 79.9 degrees.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -61,7 +61,7 @@ has 7 elements and one aspheric surface. The focal length is 1.105 mm at f/4, wi
 | 18 | infinity | 0.22 | air |  |
 | 19 | infinity | 5.541 | 1.64129 / 55.38 |  |
 | 20 | infinity | 0.3171 | 1.507 / 63.26 |  |
-| 21 | infinity | -0.0635 | air | to the image |
+| 21 | infinity | 0.000088 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.105 | mm | 0.006 | printed | TABLE-US-00006 or the text next to it |
-| ih | image height of the chief ray, magnitude | 39.95 deg | 1.141 | mm | 0.0228 | printed | TABLE-US-00006 or the text next to it |
+| ih | image height of the chief ray, magnitude | 79.9 deg | 1.141 | mm | 0.0228 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,5 +86,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 0.720841). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, distance
+  to the image, object distance.

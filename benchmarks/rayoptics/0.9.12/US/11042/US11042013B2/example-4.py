@@ -8,6 +8,7 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 303.0
 STOP = 7
 EPD = 31 / 2.2
 
@@ -33,7 +34,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 6.0, None),
     (0.0, 1.1, (1.51823, 58.9)),  # 20
     (0.0, 3.95, None),
-    (0.0, -2.916937, None),
+    (0.0, 0.049034, None),
 ]
 
 opm = OpticalModel()
@@ -43,7 +44,7 @@ osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
 osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:

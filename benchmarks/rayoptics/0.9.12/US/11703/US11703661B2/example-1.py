@@ -1,4 +1,4 @@
-"""US11703661B2/example-1: camera lens, 17 elements, 102.15 mm, f/3.24. RayOptics 0.9.12.
+"""US11703661B2/example-1: telephoto lens, 17 elements, 102.15 mm, f/3.24. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -65,5 +65,8 @@ opm.update_model()
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl
+# From surface 32, the last one with power, with the plates as thickness / index.
+out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[31:-1])
+)
 print(json.dumps(out))

@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 2.867 mm, f/2
+# Wide-angle lens, 8 elements, 2.867 mm, f/2
 
 - lens: US12276779B2/table-6
 - source: US12276779B2
 - example: Table 6, TABLE-US-00006 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.867
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Wide-angle lens, camera
-module and camera". It has 8 elements and 4 aspheric surfaces. The focal length is 2.867 mm at f/2.
+A wide-angle lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Wide-angle lens,
+camera module and camera". It has 8 elements and 4 aspheric surfaces. The focal length is 2.867 mm
+at f/2, with a half field of 83 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ module and camera". It has 8 elements and 4 aspheric surfaces. The focal length 
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 83 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

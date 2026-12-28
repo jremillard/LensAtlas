@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 2.4 mm, f/2.3
+# Wide-angle lens, 6 elements, 2.4 mm, f/2.3
 
 - lens: US10459195B2/example-4
 - source: US10459195B2
 - example: Example 4, TABLE-US-00010 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.4
 - f_number: 2.3
-- half_field_deg: not given
+- half_field_deg: 56.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD. from the patent
-"Imaging lens and imaging apparatus". It has 6 elements and 8 aspheric surfaces. The focal length is
-2.4 mm at f/2.3.
+A wide-angle lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD. from the patent "Imaging lens
+and imaging apparatus". It has 6 elements and 8 aspheric surfaces. The focal length is 2.4 mm at
+f/2.3, with a half field of 56.2 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ A miniature camera lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD. fro
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 56.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

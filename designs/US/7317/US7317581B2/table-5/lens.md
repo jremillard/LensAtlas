@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 10.54 to 18 mm
+# Zoom lens, 10 elements, 10.54 to 18 mm, f/3.6 to 4.9
 
 - lens: US7317581B2/table-5
 - source: US7317581B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 10.54 to 18
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.6 to 4.9
+- half_field_deg: 84.2 to 45.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by PENTAX Corporation from the patent "Fisheye lens system and a fisheye zoom lens
-system". It has 10 elements with spherical surfaces only. The focal length is 10.54 to 18 mm. The
-table gives 3 positions.
+system". It has 10 elements with spherical surfaces only. The focal length is 10.54 to 18 mm at
+f/3.6 to 4.9, with a half field of 84.2 to 45.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d9 | d18 |
+| position | focal length | F-number | half field (deg) | d9 | d19 |
 |---|---|---|---|---|---|
-| 1 | 10.54 | not given | not given | 18.03 | 37.007617 |
-| 2 | 14 | not given | not given | 10.86 | 44.188717 |
-| 3 | 18 | not given | not given | 5.99 | 52.516821 |
+| 1 | 10.54 | 3.6 | 84.2 | 18.03 | 37.007617 |
+| 2 | 14 | 4.2 | 59.4 | 10.86 | 44.188717 |
+| 3 | 18 | 4.9 | 45.5 | 5.99 | 52.516821 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,14 +57,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | -15 | 1.2 | 1.804 / 46.6 | element 5 |
 | 9 | -149.965 | d9 | air |  |
 | 10 | 62.461 | 2.45 | 1.64769 / 33.8 | element 6 |
-| 11 | -62.461 | 1.4 | air |  |
-| 12 | 22.449 | 4.48 | 1.497 / 81.6 | element 7 |
-| 13 | -16.162 | 6.54 | 1.834 / 37.2 | element 8 |
-| 14 | -42.045 | 1.17 | air |  |
-| 15 | 284.711 | 1.45 | 1.80518 / 25.4 | element 9 |
-| 16 | 21.819 | 1.68 | air |  |
-| 17 | 60.349 | 2.77 | 1.6516 / 58.5 | element 10 |
-| 18 | -24.133 | d18 | air | to the image |
+| 11 | -62.461 | 0.7 | air |  |
+| 12 | infinity | 0.7 | air | stop in the patent, stop |
+| 13 | 22.449 | 4.48 | 1.497 / 81.6 | 12 in the patent, element 7 |
+| 14 | -16.162 | 6.54 | 1.834 / 37.2 | 13 in the patent, element 8 |
+| 15 | -42.045 | 1.17 | air | 14 in the patent |
+| 16 | 284.711 | 1.45 | 1.80518 / 25.4 | 15 in the patent, element 9 |
+| 17 | 21.819 | 1.68 | air | 16 in the patent |
+| 18 | 60.349 | 2.77 | 1.6516 / 58.5 | 17 in the patent, element 10 |
+| 19 | -24.133 | d19 | air | 18 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

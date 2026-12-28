@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.6 to 131.05
 - f_number: 3.6 to 5.75
-- half_field_deg: not given
+- half_field_deg: 38.31 to 6.07
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Pentax Ricoh Imaging Company, Ltd. from the patent "High zoom-ratio zoom lens
 system". It has 14 elements and 2 aspheric surfaces. The focal length is 18.6 to 131.05 mm at f/3.6
-to 5.75. The table gives 3 positions.
+to 5.75, with a half field of 38.31 to 6.07 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ to 5.75. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.6 | 3.6 | not given | 1.73 | 19.195 | 7.251 | 41.059084 |
-| 2 | 70.06 | 5.17 | not given | 33.08 | 5.917 | 2.714 | 66.499665 |
-| 3 | 131.05 | 5.75 | not given | 44.978 | 1.29 | 2 | 75.555694 |
+| 1 | 18.6 | 3.6 | 38.31 | 1.73 | 19.195 | 7.251 | 41.059084 |
+| 2 | 70.06 | 5.17 | 11.17 | 33.08 | 5.917 | 2.714 | 66.499665 |
+| 3 | 131.05 | 5.75 | 6.07 | 44.978 | 1.29 | 2 | 75.555694 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,10 +77,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 6 | -1 | 2.547E-05 | -1.143E-07 | 4.88E-10 |
-| 25 | -1 | 1.857E-05 | 3.422E-08 | 3.102E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 2.547E-05 | -1.143E-07 | 4.88E-10 | -1.036E-12 |
+| 25 | 0 | 1.857E-05 | 3.422E-08 | 3.102E-11 | 0 |
 
 ## Expected results
 
@@ -89,10 +88,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.6 | mm | 0.0744 | printed | TABLE-US-00017 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 41.061 | mm | 0.164 | printed | TABLE-US-00017 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.31 deg, position 1 | 14.24 | mm | 0.285 | printed | TABLE-US-00017 or the text next to it |
 | f_2 | focal length | position 2 | 70.06 | mm | 0.28 | printed | TABLE-US-00017 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 66.507 | mm | 0.266 | printed | TABLE-US-00017 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 11.17 deg, position 2 | 14.24 | mm | 0.285 | printed | TABLE-US-00017 or the text next to it |
 | f_3 | focal length | position 3 | 131.05 | mm | 0.524 | printed | TABLE-US-00017 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 75.566 | mm | 0.302 | printed | TABLE-US-00017 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.07 deg, position 3 | 14.24 | mm | 0.285 | printed | TABLE-US-00017 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +105,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.

@@ -1,31 +1,32 @@
-# Camera lens, 10 elements, 3.67 mm, f/1.5
+# Infrared lens, 10 elements, 3.67 mm, f/1.5
 
 - lens: US10007086B2/embodiment-7
 - source: US10007086B2
 - example: Embodiment 7, TABLE-US-00015 in text.md
-- type: camera lens
+- type: infrared lens
 - elements: 10
 - surfaces: sphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.67
 - f_number: 1.5
 - half_field_deg: 42.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.9
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing optical lens assembly,
-image capturing device and electronic device". It has 10 elements with spherical surfaces only. The
-focal length is 3.67 mm at f/1.5, with a half field of 42.4 degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing optical lens
+assembly, image capturing device and electronic device". It has 10 elements with spherical surfaces
+only. The focal length is 3.67 mm at f/1.5, with a half field of 42.4 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.9 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 
 ## System
 
@@ -84,3 +85,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.

@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 2.558 mm, f/2.9
+# Wide-angle lens, 5 elements, 2.558 mm, f/2.9
 
 - lens: US9939613B2/embodiment-4
 - source: US9939613B2
 - example: Embodiment 4, TABLE-US-00010 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.558
 - f_number: 2.9
-- half_field_deg: 40
+- half_field_deg: 80
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
-"Single focal length lens system, camera, and automobile". It has 5 elements and 7 aspheric
-surfaces. The focal length is 2.558 mm at f/2.9, with a half field of 40 degrees.
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single
+focal length lens system, camera, and automobile". It has 5 elements and 7 aspheric surfaces. The
+focal length is 2.558 mm at f/2.9, with a half field of 80 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 2.558 mm at f/2.9, with a half field of 40 degrees
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.0 degrees.
+- Half field: 80 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.5577 | mm | 0.0102 | printed | TABLE-US-00010 or the text next to it |
-| ih | image height of the chief ray, magnitude | 40.0 deg | 3.5931 | mm | 0.0719 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 80 deg | 3.5931 | mm | 0.0719 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,5 +82,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 1.82712). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

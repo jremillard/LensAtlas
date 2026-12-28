@@ -117,3 +117,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- The patent prints the aspheric tables of the second and third embodiments (Tables 6 and 10) with
+  the same numbers as Table 2 of the first; they are used as printed.

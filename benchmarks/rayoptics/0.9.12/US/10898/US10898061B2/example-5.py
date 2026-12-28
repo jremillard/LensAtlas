@@ -13,9 +13,9 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 6
 
-POSITIONS = {  # focal length, F-number, half field, d5, d13, d18
-    1: (1.37, 5.8, 37.2, 1.583, 0.33, -0.141906),
-    2: (1.75, 7.1, None, 0.115, 1.798, -0.951462),
+POSITIONS = {  # focal length, F-number, half field, object distance, d5, d13, d18
+    1: (1.37, 5.8, 74.4, 9.01, 1.583, 0.33, 0.040174),
+    2: (1.75, 7.1, 43.8, 2.2, 0.115, 1.798, 0.039765),
 }
 
 
@@ -48,10 +48,12 @@ def build(table, epd, angle):
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=True
+    )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -78,10 +80,9 @@ def chief_ray_height(opm):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

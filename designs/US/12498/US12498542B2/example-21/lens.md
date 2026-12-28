@@ -1,9 +1,9 @@
-# Camera lens, 14 elements, 14.56 mm, f/3.5
+# Wide-angle lens, 14 elements, 14.56 mm, f/3.5
 
 - lens: US12498542B2/example-21
 - source: US12498542B2
 - example: Example 21, TABLE-US-00072 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 14
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 14.56
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 72.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-14 elements and 8 aspheric surfaces. The focal length is 14.56 mm at f/3.5.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 14 elements and 8 aspheric surfaces. The focal length is 14.56 mm at f/3.5, with a half field of
+72.3 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 72.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -117,3 +118,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

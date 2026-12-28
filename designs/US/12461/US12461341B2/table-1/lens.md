@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 6.233 mm, f/1.64
+# Wide-angle lens, 8 elements, 6.233 mm, f/1.64
 
 - lens: US12461341B2/table-1
 - source: US12461341B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.233
 - f_number: 1.64
-- half_field_deg: not given
+- half_field_deg: 50.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 8 elements and 4 aspheric surfaces. The focal length is 6.233 mm at f/1.64.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 8 elements and 4 aspheric surfaces. The focal length is 6.233 mm at f/1.64, with a half field
+of 50.85 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 8 elements and 4 aspheric surfaces. The focal length is 6.233 mm at f/1.64.
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50.85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,6 +92,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated 38.5388), `bf` (calculated 5.44548). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element2` (calculated 38.5388): indices are printed rounded (nd 1.95), too
+  coarse; 38.54 vs 38.000.
+- **Doubtful value** `bf` (calculated 5.44548): same rounded indices; paraxial focus 5.445 vs 5.470.

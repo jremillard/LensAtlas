@@ -1,4 +1,4 @@
-"""US12517332B2/table-28: camera lens, 12 elements, 5.28 mm, f/2.8. Optiland 0.7.1.
+"""US12517332B2/table-28: wide-angle lens, 12 elements, 5.28 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

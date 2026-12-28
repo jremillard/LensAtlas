@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.68
 - f_number: 2.3
-- half_field_deg: not given
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 4 elements and
-8 aspheric surfaces. The focal length is 2.68 mm at f/2.3.
+8 aspheric surfaces. The focal length is 2.68 mm at f/2.3, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -27,14 +27,13 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,22 +54,23 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 
 Materials are index / Abbe number.
 
-| surface | K | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|
-| 2 | -1 | -3.38E-02 | -1.207E-01 | 0 | 0 | 0 | 0 |
-| 3 | -1 | 4.799E-01 | -5.332E-01 | -8.536E-03 | 0 | 0 | 0 |
-| 4 | -1 | 8.347E-01 | -5.726E-01 | 2.112E-02 | 0 | 0 | 0 |
-| 5 | -1 | 2.76E-01 | 2.162E-02 | -1.253E-01 | 0 | 0 | 0 |
-| 6 | -1 | -3.012E-01 | 3.276E-01 | -1.236E-01 | 0 | 0 | 0 |
-| 7 | -5.308 | 2.02E-01 | -3.056E-01 | 3.281E-01 | -1.092E-01 | 0 | 0 |
-| 8 | -1 | 4.931E-02 | 2.808E-02 | 6.462E-03 | -1.768E-02 | 6.816E-03 | -8.452E-04 |
-| 9 | -5.558 | 4.998E-02 | -9.423E-03 | -2.415E-03 | 1.933E-03 | -4.712E-04 | 4.178E-05 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | 0 | -6.376E-02 | -3.38E-02 | -1.207E-01 | 0 | 0 | 0 | 0 |
+| 3 | 0 | -1.579E-01 | 4.799E-01 | -5.332E-01 | -8.536E-03 | 0 | 0 | 0 |
+| 4 | 0 | -3.448E-01 | 8.347E-01 | -5.726E-01 | 2.112E-02 | 0 | 0 | 0 |
+| 5 | 0 | -2.117E-01 | 2.76E-01 | 2.162E-02 | -1.253E-01 | 0 | 0 | 0 |
+| 6 | 0 | 1.673E-01 | -3.012E-01 | 3.276E-01 | -1.236E-01 | 0 | 0 | 0 |
+| 7 | -4.308 | -1.851E-01 | 2.02E-01 | -3.056E-01 | 3.281E-01 | -1.092E-01 | 0 | 0 |
+| 8 | 0 | -3.048E-01 | 4.931E-02 | 2.808E-02 | 6.462E-03 | -1.768E-02 | 6.816E-03 | -8.452E-04 |
+| 9 | -4.558 | -1.368E-01 | 4.998E-02 | -9.423E-03 | -2.415E-03 | 1.933E-03 | -4.712E-04 | 4.178E-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.68 | mm | 0.0107 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.0 deg | 2.29 | mm | 0.0458 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +81,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.

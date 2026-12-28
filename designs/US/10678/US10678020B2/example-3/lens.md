@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 9 | 0 | -1.530626E-01 | -2.999588E-01 | 7.921745E-01 | -9.765142E-01 | 6.146528E-01 | -1.506038E-01 | 0 |
 | 10 | 71.37419 | -5.853174E-02 | -2.994899E-01 | 5.170956E-01 | -4.199935E-01 | 1.756842E-01 | -2.698906E-02 | 0 |
 | 11 | 8.042867 | -1.911985E-01 | 1.308913E-01 | 4.024057E-02 | -5.110691E-02 | 1.033988E-02 | 0 | 0 |
-| 12 | 0.4566465 | -2.01796E-01 | 1.666859E-01 | -1.025963E-01 | 3.504971E-02 | -5.775045E-03 | 0 | 0 |
+| 12 | 45.66465 | -2.01796E-01 | 1.666859E-01 | -1.025963E-01 | 3.504971E-02 | -5.775045E-03 | 0 | 0 |
 
 ## Expected results
 
@@ -89,6 +89,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.967956), `ih` (calculated 1.61074). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.
+- **Doubtful value** `bf` (calculated 0.967956): printed bf is the table distance from r12 to the
+  image plane with the filter in air (0.962), not the paraxial focus (0.968).

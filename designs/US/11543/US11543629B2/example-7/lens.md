@@ -1,25 +1,25 @@
-# Miniature camera lens, 5 elements, 0.89 mm, f/2.27
+# Wide-angle lens, 5 elements, 0.89 mm, f/2.27
 
 - lens: US11543629B2/example-7
 - source: US11543629B2
 - example: Example 7, TABLE-US-00013 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.89
 - f_number: 2.27
-- half_field_deg: not given
+- half_field_deg: 64.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
+A wide-angle lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
 including five lenses of −+−+− or −+−++ refractive powers". It has 5 elements and 10 aspheric
-surfaces. The focal length is 0.89 mm at f/2.27.
+surfaces. The focal length is 0.89 mm at f/2.27, with a half field of 64.3 degrees.
 
 ## Conventions
 
@@ -31,10 +31,10 @@ surfaces. The focal length is 0.89 mm at f/2.27.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 700 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 64.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,6 +93,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -2.4 | mm | 0.051 | printed | TABLE-US-00013 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 2.06 | mm | 0.0165 | printed | TABLE-US-00013 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 10 | mm | 0.08 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 64.3 deg | 1.82 | mm | 0.0364 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +104,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, object distance.
+- **Doubtful value** `f_element2` (calculated 0.998122): 1.01 vs 0.998, two-decimal index 1.55 is
+  rounded.
+- **Doubtful value** `f_element5` (calculated 9.91609): 10.00 vs 9.92, rounded index 1.67.

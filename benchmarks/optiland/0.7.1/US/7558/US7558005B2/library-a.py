@@ -1,4 +1,4 @@
-"""US7558005B2/library-a: miniature camera lens with plastic aspheres, f/2.95. Optiland 0.7.1."""
+"""US7558005B2/library-a: miniature camera lens with plastic aspheres, f/2.94. Optiland 0.7.1."""
 
 import json
 import math
@@ -11,6 +11,7 @@ from scipy.optimize import brentq
 INF = np.inf
 WAVES = (0.4861327, 0.5875618, 0.6562725)
 D = WAVES[1]
+E = 0.546074  # the printed focal lengths are for this wavelength
 FIELDS = (0, 22, 32.2)
 TOP = 33.0  # field angle above the printed image height
 
@@ -32,7 +33,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(first=1, last=10, angles=FIELDS):
+def build(first=1, last=10, angles=FIELDS, main=D):
     lens = Optic("US7558005B2/library-a")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass, *shape) in enumerate(ROWS[first - 1 : last], start=1):
@@ -54,8 +55,8 @@ def build(first=1, last=10, angles=FIELDS):
     lens.fields.set_type("angle")
     for angle in angles:
         lens.fields.add(y=angle)
-    for wave in WAVES:
-        lens.wavelengths.add(wave, is_primary=wave == D)
+    for wave in (WAVES[0], main, WAVES[2]):
+        lens.wavelengths.add(wave, is_primary=wave == main)
     return lens
 
 
@@ -73,9 +74,14 @@ def largest():
 lens = build()
 y, u = lens.paraxial.marginal_ray()
 f = value(lens.paraxial.f2())
-out = {"f": f, "zemax_f": abs(f), "zemax_bf": -value(y[-2]) / value(u[-2]), "zemax_ih": largest()}
+out = {
+    "f": value(build(main=E).paraxial.f2()),
+    "zemax_f": abs(f),
+    "zemax_bf": -value(y[-2]) / value(u[-2]),
+    "zemax_ih": largest(),
+}
 for first in (1, 3, 5, 7):
-    out[f"f_{first}_{first + 1}"] = value(build(first, first + 1).paraxial.f2())
+    out[f"f_{first}_{first + 1}"] = value(build(first, first + 1, main=E).paraxial.f2())
 
 chief = build(angles=(0, TOP))
 chief.ray_tracer.set_aiming("robust")

@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 6.866 mm
+# Wide-angle lens, 7 elements, 6.866 mm, f/1.8
 
 - lens: US9835831B2/table-11
 - source: US9835831B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.866
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 47.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.866 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.866 mm at
+f/1.8, with a half field of 47.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 3.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 47.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -42,11 +43,11 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 |---|---|---|---|---|
 | 1 | 3.601476359 | 0.889 | 1.544 / 55.96 | element 1, asphere |
 | 2 | 6.947158259 | 0.307 | air | asphere |
-| 3 | infinity | 0.1 | air |  |
+| 3 | infinity | 0.1 | air | stop |
 | 4 | 5.276720377 | 0.3 | 1.642 / 22.46 | element 2, asphere |
 | 5 | 4.503058022 | 0.136 | air | asphere |
 | 6 | 24.443000967 | 0.709 | 1.544 / 55.96 | element 3, asphere |
-| 7 | -9.832995605 | 0.443 | air | stop, asphere |
+| 7 | -9.832995605 | 0.443 | air | asphere |
 | 8 | -126.659175869 | 0.515 | 1.544 / 55.96 | element 4, asphere |
 | 9 | -11.818661867 | 0.599 | air | asphere |
 | 10 | -1.83031476 | 0.982 | 1.642 / 22.46 | element 5, asphere |
@@ -99,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.

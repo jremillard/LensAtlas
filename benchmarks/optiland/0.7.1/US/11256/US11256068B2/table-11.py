@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 EPD = 6.77 / 4  # the F-number is not given, and no result depends on it
+HALF_FIELD = 41.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (2.67, 1.031, (1.544, 56.1)),  # 1: stop
@@ -30,7 +31,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-3.48, 0.403, (1.544, 56.1)),
     (10.26, 0.181, None),
     (INF, 0.21, (1.514, 64.2)),  # 15
-    (INF, 0.509, None),
+    (INF, 0.521, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A20
@@ -78,7 +79,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -87,7 +90,15 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 # From surface 14, the last one with power.
 out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[13:-1])
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

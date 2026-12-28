@@ -87,5 +87,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -4.60484). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element2` (calculated -4.60484): printed f2 = -4.81, but printed radii,
+  thickness and n=1.640 of lens 2 give -4.60.

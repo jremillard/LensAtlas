@@ -19,8 +19,8 @@ POSITIONS = {  # focal length, F-number, d5, d11, d19, d21
     5: (12.04, 3.99, 8.59, 17.0, 3.94, 10.55),
 }
 
-ASPHERES = {  # surface: K, A4, A6
-    13: (-0.909166, -4.31754e-05, 3.48961e-07),
+ASPHERES = {  # surface: K, A4, A6, A8
+    13: (-0.909166, -4.31754e-05, 3.48961e-07, 1.04721e-08),
 }  # fmt: skip
 
 

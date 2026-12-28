@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 2.03 mm, f/1.85
+# Wide-angle lens, 7 elements, 2.03 mm, f/1.85
 
 - lens: US9291800B2/example-9
 - source: US9291800B2
 - example: Numerical Example 9, TABLE-US-00009 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.03
 - f_number: 1.85
-- half_field_deg: not given
+- half_field_deg: 59.23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup apparatus
-including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 2.03 mm at
-f/1.85.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup
+apparatus including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 2.03
+mm at f/1.85, with a half field of 59.23 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.85.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 59.23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +73,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.03 | mm | 0.00812 | printed | TABLE-US-00009 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.51 | mm | 0.006 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 59.23 deg | 3 | mm | 0.06 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,5 +84,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.5034). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `bf` (calculated 0.5034): the rounded table values give a paraxial focus of
+  0.503 against the printed 0.51.

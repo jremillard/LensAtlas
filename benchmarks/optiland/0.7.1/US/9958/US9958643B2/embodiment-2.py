@@ -1,4 +1,4 @@
-"""US9958643B2/embodiment-2: miniature camera lens, 4 elements, 1.323 mm. Optiland 0.7.1.
+"""US9958643B2/embodiment-2: miniature camera lens, 4 elements, 1.323 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 3
-EPD = 1.323 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.323 / 1.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (2.815155869, 0.175, (1.515, 56.55)),  # 1

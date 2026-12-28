@@ -108,7 +108,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 11 | 0 | 3.99513E-07 | 5.77528E-11 | -7.16919E-13 | 1.49059E-15 | -1.07142E-18 |
 | 20 | -17.0392 | -3.56784E-07 | 2.16965E-10 | -8.22372E-14 | 2.58987E-17 | -3.98128E-21 |
-| 26 | 115.185 | 3.26764E-08 | -1.57529E-10 | 0 | 9.2872E-17 | -5.21195E-20 |
+| 26 | 115.185 | 3.26764E-08 | -1.57529E-10 | -5.57145E-14 | 9.2872E-17 | -5.21195E-20 |
 
 ## Expected results
 
@@ -116,10 +116,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.7 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 10 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 32.3 deg, position 1 | 5.5 | mm | 0.11 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 100 | mm | 0.4 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 10 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 3.15 deg, position 2 | 5.5 | mm | 0.11 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 1087.5 | mm | 4.35 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 10 | mm | 0.544 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 0.29 deg, position 3 | 5.5 | mm | 0.11 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -130,3 +133,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful values** `ih_1` (calculated 5.32125), `ih_2` (calculated 5.65833): the printed height
+  is that without distortion.

@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 4 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -93,3 +94,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+  Something stays unclear, see below.
+- The text prints a FOV of 9.68 degrees for this embodiment, which cannot belong to an image height
+  of 4.00 mm at f = 4.728 mm; it looks like a misprint of a value near 80 degrees, but the right
+  digits are not certain, so no field angle is given.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 11.15 to 217.27
 - f_number: 4.12 to 4.84
-- half_field_deg: not given
+- half_field_deg: 34.15 to 1.95
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 18 elements and 4 aspheric surfaces. The focal length is 11.15 to 217.27
-mm at f/4.12 to 4.84. The table gives 3 positions.
+mm at f/4.12 to 4.84, with a half field of 34.15 to 1.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ mm at f/4.12 to 4.84. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d15 | d25 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11.15 | 4.12 | not given | 0.95 | 8.94 | 37.01 | 0.49 | 17.99 |
-| 2 | 55.61 | 4.63 | not given | 25.36 | 9.37 | 12.17 | 13.37 | 5.11 |
-| 3 | 217.27 | 4.84 | not given | 35.82 | 8.97 | 2.11 | 11.29 | 7.19 |
+| 1 | 11.15 | 4.12 | 34.15 | 0.95 | 8.94 | 37.01 | 0.49 | 17.99 |
+| 2 | 55.61 | 4.63 | 7.37 | 25.36 | 9.37 | 12.17 | 13.37 | 5.11 |
+| 3 | 217.27 | 4.84 | 1.95 | 35.82 | 8.97 | 2.11 | 11.29 | 7.19 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -114,6 +114,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 12.2101), `bf_2` (calculated 12.2092). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_1` (calculated 12.2101): printed BF 12.26 is the fixed air distance to the
+  image plane (3.79+2/1.51633+7.15=12.259); the paraxial focus at this position is 12.21.
+- **Doubtful value** `bf_2` (calculated 12.2092): same, paraxial focus 12.21 against the fixed
+  printed BF 12.26.

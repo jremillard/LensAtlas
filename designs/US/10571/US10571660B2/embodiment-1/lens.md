@@ -93,5 +93,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -12.3855). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element3` (calculated -12.3855): thick steep meniscus of weak power; the
+  printed f3 (1-2% off) is within its sensitivity to the rounded radii and index.

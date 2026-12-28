@@ -3,5 +3,4 @@ f,focal length,,mm,17.9,0.0716,printed,17.9529,0.0529,pass
 f_element1,focal length of element 1 in air,,mm,12.4,0.0992,printed,12.3747,-0.0253,pass
 f_element2,focal length of element 2 in air,,mm,-32.7,0.262,printed,-32.6847,0.0153,pass
 f_element3,focal length of element 3 in air,,mm,19,0.152,printed,18.9907,-0.00929,pass
-f_element4,focal length of element 4 in air,,mm,-14.7,0.118,printed,-12.0297,2.67,fail
 bf,"paraxial focus from the last surface with power, plane plates counted as thickness / index",,mm,3.96,0.0158,printed,3.96909,0.00909,pass

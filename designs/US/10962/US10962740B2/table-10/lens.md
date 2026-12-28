@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.9 mm
+# Miniature camera lens, 7 elements, 3.9 mm, f/1.53
 
 - lens: US10962740B2/table-10
 - source: US10962740B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.9
-- f_number: not given
+- f_number: 1.53
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly".
-It has 7 elements and 14 aspheric surfaces. The focal length is 3.9 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 3.9 mm at f/1.53.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 3.9 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,8 +56,7 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 3.9 mm.
 | 14 | 803.3138 | 0.36 | 1.54 / 55.8 | 13 in the patent, element 7, asphere |
 | 15 | 1.2718 | 0.6187 | air | 14 in the patent, asphere |
 | 16 | infinity | 0.21 | 1.52 / 64.2 | 15 in the patent |
-| 17 | infinity | 0.0635 | air | 16 in the patent |
-| 18 | infinity | -0.018519 | air | 17 in the patent, to the image |
+| 17 | infinity | 0.0635 | air | 16 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -110,6 +109,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.4 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -117,3 +117,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, number of surfaces.
+- **Doubtful value** `f_element5` (calculated 16.8548): printed 16.71, table gives 16.85; index
+  printed to 2 decimals only (1.73).
+- **Doubtful value** `f_element6` (calculated 3.00951): printed 2.98, table gives 3.010; index
+  printed to 2 decimals only (1.55).

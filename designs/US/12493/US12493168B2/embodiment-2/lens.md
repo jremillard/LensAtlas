@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 1.87 mm, f/1.79
+# Wide-angle lens, 7 elements, 1.87 mm, f/1.79
 
 - lens: US12493168B2/embodiment-2
 - source: US12493168B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.87
 - f_number: 1.79
-- half_field_deg: not given
+- half_field_deg: 105.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing system lens
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing system lens
 assembly, imaging apparatus and electronic device". It has 7 elements and 12 aspheric surfaces. The
-focal length is 1.87 mm at f/1.79.
+focal length is 1.87 mm at f/1.79, with a half field of 105.8 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.87 mm at f/1.79.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 105.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -110,6 +110,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.47 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -119,3 +120,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

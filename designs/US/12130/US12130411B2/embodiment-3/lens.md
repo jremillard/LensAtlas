@@ -5,20 +5,21 @@
 - example: Embodiment 3, TABLE-US-00007 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.182
 - f_number: 1.85
-- half_field_deg: not given
+- half_field_deg: 41.47
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 6 elements and 10 aspheric surfaces. The focal length is 4.182 mm at f/1.85.
+It has 6 elements and 12 aspheric surfaces. The focal length is 4.182 mm at f/1.85, with a half
+field of 41.47 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 4.182 mm at f/1.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.465 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -51,8 +52,8 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 4.182 mm at f/1.
 | 9 | 3.106 | 0.37 | air | 8 in the patent, asphere |
 | 10 | 6.053 | 0.819 | 1.5444 / 55.82 | 9 in the patent, element 5, asphere |
 | 11 | -2.065 | 0.472 | air | 10 in the patent, asphere |
-| 12 | -3.559 | 0.461 | 1.5444 / 55.82 | 11 in the patent, element 6 |
-| 13 | 2.048 | 0.469 | air | 12 in the patent |
+| 12 | -3.559 | 0.461 | 1.5444 / 55.82 | 11 in the patent, element 6, asphere |
+| 13 | 2.048 | 0.469 | air | 12 in the patent, asphere |
 | 14 | infinity | 0.11 | 1.5168 / 64.17 | 13 in the patent |
 | 15 | infinity | 0.317 | air | 14 in the patent, to the image |
 
@@ -70,6 +71,8 @@ Materials are index / Abbe number.
 | 9 | -49.615 | -1.8365E-01 | -1.2802E-02 | 2.5221E-01 | -4.4075E-01 | 4.2614E-01 | -2.3602E-01 | 7.4238E-02 |
 | 10 | -57.122 | 1.341E-02 | -5.0185E-02 | 6.6289E-02 | -6.1844E-02 | 3.5986E-02 | -1.3122E-02 | 2.8217E-03 |
 | 11 | -1.1673 | 8.029E-02 | -6.3126E-02 | 7.2285E-02 | -5.1567E-02 | 2.2604E-02 | -6.4549E-03 | 1.1708E-03 |
+| 12 | -0.25299 | -1.4527E-01 | 7.9207E-02 | -2.3776E-02 | 5.1734E-03 | -8.1142E-04 | 8.7499E-05 | -6.1502E-06 |
+| 13 | -10.931 | -9.0926E-02 | 5.357E-02 | -2.489E-02 | 8.1654E-03 | -1.8154E-03 | 2.6078E-04 | -2.2867E-05 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -83,6 +86,8 @@ Materials are index / Abbe number.
 | 9 | -1.2393E-02 | 8.5538E-04 |
 | 10 | -3.2549E-04 | 1.5958E-05 |
 | 11 | -1.2199E-04 | 5.5374E-06 |
+| 12 | 2.5693E-07 | -4.5007E-09 |
+| 13 | 1.1065E-06 | -2.2551E-08 |
 
 ## Expected results
 
@@ -95,6 +100,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -45.332 | mm | 0.363 | printed | TABLE-US-00007 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.921 | mm | 0.0234 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.311 | mm | 0.0185 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.465 deg | 3.905 | mm | 0.0781 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -105,5 +111,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -27.533). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.
+- The sixth lens has free-form surfaces (Table 9). They are nearly rotationally symmetric and are
+  shown with their x-z section (the X^n Y^0 terms). The printed IH 7.810 mm is the full diagonal.
+- **Doubtful value** `f_element2` (calculated -27.533): printed -27.22 against -27.533 from the
+  table; consistent with element focal lengths computed at a green wavelength (about 550 nm) rather
+  than with the printed d-line indices.

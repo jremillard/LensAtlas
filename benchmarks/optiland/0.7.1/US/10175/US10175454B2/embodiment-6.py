@@ -1,4 +1,4 @@
-"""US10175454B2/embodiment-6: miniature camera lens, 6 elements, 2.14 mm, f/2.4. Optiland 0.7.1.
+"""US10175454B2/embodiment-6: wide-angle lens, 6 elements, 2.14 mm, f/2.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 5.709 mm
+# Wide-angle lens, 6 elements, 5.709 mm, f/1.9
 
 - lens: US9733456B1/embodiment-2
 - source: US9733456B1
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.709
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.9
+- half_field_deg: 52.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 5.709 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 5.709 mm at
+f/1.9, with a half field of 52.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 52.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,5 +113,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -10.0343). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element3` (calculated -10.0343): element of n=1.642 gives a focal length
+  about 0.9% longer than printed, consistently across the patent; the printed value fits an index at
+  555 nm, not the listed one.

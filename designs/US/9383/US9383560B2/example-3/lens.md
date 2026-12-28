@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 1.61
-- half_field_deg: not given
+- half_field_deg: 35.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Zoom lens for projection and projection-type
-display apparatus". It has 16 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.61.
+display apparatus". It has 16 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.61,
+with a half field of 35.1 degrees.
 
 ## Conventions
 
@@ -27,13 +28,14 @@ display apparatus". It has 16 elements and 2 aspheric surfaces. The focal length
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -77,8 +79,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 88.9885 | 1.33243E-02 | -1.97178E-03 | -1.72635E-04 | -4.52789E-04 | 4.03943E-05 | -4.91652E-06 | 1.87561E-06 |
-| 2 | 0.441313 | 3.09175E-03 | 3.64395E-04 | -3.38774E-04 | -5.97589E-04 | -3.20819E-04 | 1.65023E-04 | -3.31414E-06 |
+| 1 | 87.9885 | 1.33243E-02 | -1.97178E-03 | -1.72635E-04 | -4.52789E-04 | 4.03943E-05 | -4.91652E-06 | 1.87561E-06 |
+| 2 | -0.558687 | 3.09175E-03 | 3.64395E-04 | -3.38774E-04 | -5.97589E-04 | -3.20819E-04 | 1.65023E-04 | -3.31414E-06 |
 
 | surface | A11 | A12 | A13 | A14 | A15 |
 |---|---|---|---|---|---|
@@ -91,6 +93,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.821 | mm | 0.00728 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 35.1 deg | 0.6963 | mm | 0.0139 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,3 +104,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

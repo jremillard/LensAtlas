@@ -94,7 +94,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 1 | 0 | 2.12899E-06 | -1.0131E-09 | 5.13195E-13 | -1.62296E-16 | 2.26583E-20 |
-| 9 | 0 | -1.53479E-06 | 2.96887E-10 | 0 | 3.73425E-17 | 0 |
+| 9 | 0 | -1.53479E-06 | 2.96887E-10 | -1.30537E-13 | 3.73425E-17 | 0 |
 | 26 | 0 | -1.81563E-06 | 9.59566E-11 | -4.43813E-13 | 0 | 0 |
 
 ## Expected results
@@ -103,10 +103,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 20.7 | mm | 0.0828 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 25.05 | mm | 0.1 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 46.27 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 29.75 | mm | 0.119 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 25.05 | mm | 0.1 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 36.03 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 48.99 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 25.05 | mm | 0.1 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 23.83 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -117,3 +120,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- Surface 9 A8 is misprinted as '-l.30537e-013' and read as -1.30537e-13.
+- **Doubtful value** `ih_1` (calculated 20.5892): the printed height is that without distortion.
+- **Doubtful value** `ih_2` (calculated 22.1191): printed image height 21.64 mm is the same at all
+  zoom positions; the real chief ray at the printed half field gives 22.12 mm (distortion).
+- **Doubtful value** `ih_3` (calculated 22.6086): printed image height 21.64 mm is the same at all
+  zoom positions; the real chief ray at the printed half field gives 22.61 mm (distortion).

@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11
 
-POSITIONS = {  # focal length, F-number, d4, d10, d19, d21, d23, d25
-    1: (9.5013, 2.89957, 0.5, 21.1442, 2.1062, 4.921, 10.4047, 1.342995),
-    2: (28.6531, 4.7184, 8.1372, 6.6667, 9.758, 13.8176, 8.8801, 1.354545),
-    3: (87.8077, 6.17431, 27.1585, 1.0, 13.686, 20.7059, 2.5335, 1.248634),
+POSITIONS = {  # focal length, F-number, half field, d4, d10, d19, d21, d23, d25
+    1: (9.5013, 2.89957, 41.9975, 0.5, 21.1442, 2.1062, 4.921, 10.4047, 1.342995),
+    2: (28.6531, 4.7184, 15.8108, 8.1372, 6.6667, 9.758, 13.8176, 8.8801, 1.354545),
+    3: (87.8077, 6.17431, 5.2783, 27.1585, 1.0, 13.686, 20.7059, 2.5335, 1.248634),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
@@ -68,7 +68,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US9857574B2/example-3")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -92,6 +92,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -102,10 +103,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

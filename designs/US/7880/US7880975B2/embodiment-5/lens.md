@@ -93,10 +93,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.93 | mm | 0.0197 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 2.63 | mm | 0.0105 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 37.87 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 11.57 | mm | 0.0463 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 2.73 | mm | 0.0109 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 18.32 deg, position 2 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 127.97 | mm | 0.512 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 0.81 | mm | 0.064 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.71 deg, position 3 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -107,6 +110,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 2.74601), `bf_3` (calculated 0.907266). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 3.49939): the printed height is that without distortion.
+- **Doubtful value** `bf_2` (calculated 2.74601): BF 2.73 vs 2.746 calculated; rounding of the
+  two-decimal zoom spaces.
+- **Doubtful value** `bf_3` (calculated 0.907266): tele BF 0.81 vs 0.907 (f 127.48 vs 127.97)
+  because the system is very sensitive to the rounded d5=28.96 (+0.01 mm gives f=127.97, BF 0.83);
+  lens file matches the table.

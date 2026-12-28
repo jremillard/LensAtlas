@@ -16,9 +16,9 @@ WAVELENGTH = 587.5618  # nm
 STOP = 7
 
 POSITIONS = {  # focal length, F-number, half field, d6, d12, d14, d19
-    1: (3.3499, 2.47058, 32.84565, 11.9088, 2.354, 1.6, 0.497568),
-    2: (7.8785, 3.77635, None, 3.8006, 3.568, 4.5766, 0.524349),
-    3: (18.5539, 7.02377, None, 0.5, 4.5, 13.3628, 0.441031),
+    1: (3.3499, 2.47058, 65.6913, 11.9088, 2.354, 1.6, 0.497568),
+    2: (7.8785, 3.77635, 27.6256, 3.8006, 3.568, 4.5766, 0.524349),
+    3: (18.5539, 7.02377, 11.9865, 0.5, 4.5, 13.3628, 0.441031),
 }
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -64,7 +64,9 @@ def build(table, epd, angle):
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=True
+    )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -103,9 +105,8 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

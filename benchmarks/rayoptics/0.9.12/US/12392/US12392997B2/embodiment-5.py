@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 400.0
 STOP = 1
 EPD = 3.72 / 2.35
 
@@ -32,11 +33,11 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 
 ASPHERES = {  # surface: K, A4, A6, ... A20
     2: (-4.5063, 1.2343e-01, -3.5574e-02, -1.4887e-01, 5.5035e-01, -9.6839e-01, 8.4884e-01, -2.9575e-01, 0.0, 0.0),
-    3: (-27.815, 0.0, -1.5097e-01, 8.6413e-01, -4.0326e+00, 1.2887e+01, -2.5792e+01, 2.9776e+01, -1.7176e+01, 3.7324e+00),
-    4: (-29.778, 1.7025e-02, -1.1558e-01, 2.9603e-01, -6.5899e-01, 4.7754e-01, 1.9889e+00, -6.9951e+00, 9.3333e+00, -4.2858e+00),
-    5: (-50.0, 0.0, -3.5503e-01, 5.0015e-01, -4.9904e-01, -5.3923e-01, 4.3659e+00, -6.5371e+00, 3.1102e+00, 0.0),
-    6: (-50.0, 0.0, -4.504e-01, 1.0993e+00, -2.5839e+00, 5.5318e+00, -5.7332e+00, 2.0932e+00, 3.8153e-03, 0.0),
-    7: (-50.0, 1.5768e-02, -1.3055e-01, 3.0334e-01, -1.77e-01, 8.3462e-02, -3.5624e-02, 0.0, 0.0, 0.0),
+    3: (-27.815, 1.7025e-02, -1.5097e-01, 8.6413e-01, -4.0326e+00, 1.2887e+01, -2.5792e+01, 2.9776e+01, -1.7176e+01, 3.7324e+00),
+    4: (-29.778, 1.5768e-02, -1.1558e-01, 2.9603e-01, -6.5899e-01, 4.7754e-01, 1.9889e+00, -6.9951e+00, 9.3333e+00, -4.2858e+00),
+    5: (-50.0, -1.0198e-01, -3.5503e-01, 5.0015e-01, -4.9904e-01, -5.3923e-01, 4.3659e+00, -6.5371e+00, 3.1102e+00, 0.0),
+    6: (-50.0, -2.9724e-02, -4.504e-01, 1.0993e+00, -2.5839e+00, 5.5318e+00, -5.7332e+00, 2.0932e+00, 3.8153e-03, 0.0),
+    7: (-50.0, 7.8166e-02, -1.3055e-01, 3.0334e-01, -1.77e-01, 8.3462e-02, -3.5624e-02, 0.0, 0.0, 0.0),
     8: (50.0, -1.1855e-01, 3.1379e-01, -1.1106e+00, 3.1337e+00, -6.4922e+00, 9.0173e+00, -7.9609e+00, 4.0233e+00, -8.8841e-01),
     9: (-40.0, -2.3157e-01, 2.7801e-01, -3.307e-01, 3.3921e-01, -2.6336e-01, 1.4073e-01, -4.8976e-02, 1.047e-02, -1.1096e-03),
     10: (-10.471, -2.6293e-02, -1.1601e-01, 2.6617e-01, -3.5516e-01, 2.9292e-01, -1.5578e-01, 5.0456e-02, -8.7868e-03, 6.1879e-04),
@@ -48,7 +49,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
 ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}  # number: front surface
 
 
-def build(table, epd, first=1):
+def build(table, epd, distance=1e10, first=1):
     """Surfaces of the lens from number `first` on."""
     opm = OpticalModel()
     opm.radius_mode = True
@@ -57,7 +58,7 @@ def build(table, epd, first=1):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=first):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -77,7 +78,7 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
-lens = build(ROWS, EPD)
+lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
 out = {"f": first_order(lens).efl}
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it

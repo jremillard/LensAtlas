@@ -1,4 +1,4 @@
-"""US8498063B2/embodiment-2: camera lens, 11 elements, 85.01 mm, f/1.44. RayOptics 0.9.12.
+"""US8498063B2/embodiment-2: camera lens, 11 elements, 84.91 mm, f/1.44. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 12
-EPD = 85.01 / 1.44
+EPD = 84.91 / 1.44
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (57.047, 11.039, (1.618, 63.4)),  # 1

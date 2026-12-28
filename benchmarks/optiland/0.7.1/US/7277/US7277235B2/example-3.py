@@ -1,4 +1,4 @@
-"""US7277235B2/example-3: zoom lens, 16 elements, 18.5 to 131 mm, f/3.8. Optiland 0.7.1.
+"""US7277235B2/example-3: zoom lens, 16 elements, 18.5 to 131 mm, f/3.8 to 5.9. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,7 +16,7 @@ STOP = 15
 POSITIONS = {  # focal length, F-number, d5, d14, d20, d29
     1: (18.5, 3.8, 2.46, 16.35, 14.93, 41.240261),
     2: (70.0, 3.8, 33.89, 6.4, 4.79, 64.702296),
-    3: (131.0, 3.8, 43.65, 2.9, 1.1, 77.484965),
+    3: (131.0, 5.9, 43.65, 2.9, 1.1, 77.484965),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

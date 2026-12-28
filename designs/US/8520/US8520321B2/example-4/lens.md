@@ -65,16 +65,16 @@ Materials are index / Abbe number.
 | 8 | -10 | -3.0191E-02 | -1.62333E-01 | 7.2165E-02 | -1.2087E-02 | 1.6039E-02 | 4.15E-04 | -5.037E-03 |
 | 9 | -6.77948 | 4.5174E-02 | -2.27122E-01 | 1.65611E-01 | -4.2182E-02 | -1.0724E-02 | 8.522E-03 | -1.649E-03 |
 
-| surface | A10 | A12 |
-|---|---|---|
-| 2 | -7.0853E-02 | 1.0541E-02 |
-| 3 | -6.9108E-02 | 9.137E-03 |
-| 4 | -1.8841E-02 | 0 |
-| 5 | -2.4126E-02 | 0 |
-| 6 | -7.912E-03 | 0 |
-| 7 | 0 | 0 |
-| 8 | 0 | 0 |
-| 9 | 0 | 0 |
+| surface | A10 | A12 | A16 | A18 |
+|---|---|---|---|---|
+| 2 | -7.0853E-02 | 1.0541E-02 | 0 | 0 |
+| 3 | -6.9108E-02 | 9.137E-03 | 6.36E-03 | -9.119E-03 |
+| 4 | -1.8841E-02 | 0 | 0 | 0 |
+| 5 | -2.4126E-02 | 0 | 0 | 0 |
+| 6 | -7.912E-03 | 0 | 0 | 0 |
+| 7 | 0 | 0 | 0 | 0 |
+| 8 | 0 | 0 | 0 | 0 |
+| 9 | 0 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.921 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -94,5 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -3.28179). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `f_element2` (calculated -3.28179): table 11 f2 matches an index of 1.62 for
+  lens 2, while the prescription prints 1.614, which gives -3.282.

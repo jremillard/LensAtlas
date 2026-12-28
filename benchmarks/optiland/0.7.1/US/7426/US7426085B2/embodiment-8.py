@@ -1,4 +1,5 @@
-"""US7426085B2/embodiment-8: zoom lens, 12 elements, 5.6 to 55.87 mm. Optiland 0.7.1.
+"""US7426085B2/embodiment-8: zoom lens, 12 elements, 5.6 to 55.87 mm, f/2.89 to 4.2. Optiland
+0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,12 +12,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 13
+STOP = 14
 
-POSITIONS = {  # focal length, F-number, d5, d13, d19, d21, d26; F/4 is assumed, no result depends on it
-    1: (5.6, 4.0, 0.6, 22.958, 6.87, 9.243, 1.091207),
-    2: (17.78, 4.0, 10.177, 9.039, 11.57, 18.463, 1.077287),
-    3: (55.87, 4.0, 19.495, 2.1, 21.064, 15.907, 1.114021),
+POSITIONS = {  # focal length, F-number, d5, d13, d19, d21, d26
+    1: (5.6, 2.89, 0.6, 22.958, 6.87, 9.243, 1.091207),
+    2: (17.78, 3.94, 10.177, 9.039, 11.57, 18.463, 1.077287),
+    3: (55.87, 4.2, 19.495, 2.1, 21.064, 15.907, 1.114021),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -41,8 +42,8 @@ def rows(d5, d13, d19, d21, d26):
         (-21.301, 0.72, (1.66547, 55.18)),  # 10
         (17.419, 0.485, None),
         (36.744, 2.0, (1.84666, 23.78)),
-        (-23.72, d13, None),  # 13: stop
-        (INF, 1.8, None),
+        (-23.72, d13, None),
+        (INF, 1.8, None),  # 14: stop
         (11.496, 2.0, (1.74993, 45.37)),  # 15
         (-73.174, 3.262, None),
         (11.831, 1.8, (1.6516, 58.44)),

@@ -67,16 +67,23 @@ def build(object_distance):
     return lens
 
 
-lens = build(0.15)
-lens.ray_tracer.set_aiming("robust")
+lens = build(0.15)  # the rays fill the paraxial entrance pupil, as in the Zemax report
+aimed = build(0.15)
+aimed.ray_tracer.set_aiming("robust")
 
 
 def spot(height):
     """RMS radius about the centroid in um, rays on a square grid over the pupil."""
-    rays = lens.trace(0, height / TOP, WAVE, 101, "uniform")
+    rays = aimed.trace(0, height / TOP, WAVE, 101, "uniform")
     ok = array(rays.i) > 0
     x, y = array(rays.x)[ok], array(rays.y)[ok]
     return 1000 * np.sqrt(np.mean((x - x.mean()) ** 2 + (y - y.mean()) ** 2))
+
+
+def magnification_at_image():
+    """Height of the chief ray of a small object height in the given image plane."""
+    small = 1e-3
+    return abs(value(lens.trace_generic(0, small / TOP, 0, 0, WAVE).y)) / small
 
 
 def largest():
@@ -91,12 +98,11 @@ def largest():
 
 far = build(INF)
 y, u = far.paraxial.marginal_ray()
-magnification = abs(value(lens.paraxial.magnification()))
-out = {"magnification": magnification}
+out = {"magnification": magnification_at_image()}
 for label, height in (("0", 0), ("0p07", 0.07), ("0p1", 0.1), ("0p12", TOP)):
     out[f"spot_{label}"] = spot(height)
 out["zemax_f"] = abs(value(far.paraxial.f2()))
 out["zemax_bf"] = -value(y[-2]) / value(u[-2])
-out["zemax_mag"] = magnification
+out["zemax_mag"] = abs(value(lens.paraxial.magnification()))
 out["zemax_ih"] = largest()
 print(json.dumps(out))

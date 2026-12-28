@@ -64,8 +64,8 @@ Materials are index / Abbe number.
 | 4 | -27.659 | -1.0142E+00 | -3.8787E-01 | 3.4345E+00 | -2.7249E+00 | 7.5682E+00 | -4.9468E+00 | 0 |
 | 5 | -1.6151 | -9.9782E-01 | 2.3224E-01 | -1.2878E-01 | -1.8875E+00 | -2.9876E+00 | 8.8042E-01 | 0 |
 | 6 | 20 | -1.2957E-01 | -7.5817E-01 | -4.7987E-01 | -1.5941E-01 | -2.9322E-01 | -3.9424E+00 | -2.1219E+00 |
-| 7 | -0.12163 | -1.7851E-01 | 4.5005E-01 | -6.8514E-01 | 1.2719E+00 | 4.3919E+00 | -1.2342E+00 | -4.0841E+00 |
-| 8 | -3.5814 | -3.6283E-01 | -4.6237E-01 | 1.9507E+00 | -7.7655E-01 | 1.8893E+00 | 2.7844E+00 | 0 |
+| 7 | -0.12163 | -1.7851E-01 | 4.5005E-01 | -6.8514E-01 | 1.2719E+00 | 4.3919E+00 | -1.2342E+00 | 0 |
+| 8 | -3.5814 | -3.6283E-01 | -4.6237E-01 | 1.9507E+00 | -7.7655E-01 | 1.8893E+00 | 2.7844E+00 | -4.0841E+00 |
 | 9 | -0.89916 | 6.4676E-01 | -8.0417E-01 | 3.6074E-01 | 7.7822E-01 | 2.1894E-01 | -1.3331E-01 | 1.8339E-01 |
 | 10 | -3.9638 | -4.8584E-01 | 1.0193E-01 | -1.1711E-01 | 1.831E-02 | 1.1139E-01 | 1.6245E-01 | -1.4253E-01 |
 | 11 | -3.09 | -4.1382E-01 | 1.9383E-01 | -6.2107E-02 | -6.4907E-03 | -1.4557E-03 | 5.606E-03 | 0 |
@@ -92,5 +92,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated 20.7948). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element5` (calculated 20.7948): weak meniscus element, rounded radii (table
+  20.79, printed 20.25).

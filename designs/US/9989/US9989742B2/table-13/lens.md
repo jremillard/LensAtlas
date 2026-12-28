@@ -29,6 +29,7 @@ positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -78,9 +79,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | -1.1413 | 2.77199E-04 | -1.54599E-06 | 1.54168E-08 | -7.92362E-11 |
-| 6 | -4.2267 | 3.16984E-04 | -1.834E-06 | 2.26955E-08 | -7.17311E-11 |
-| 21 | 0.7548 | 1.53565E-04 | 6.44429E-07 | 1.23132E-08 | -1.03969E-10 |
+| 4 | -2.1413 | 2.77199E-04 | -1.54599E-06 | 1.54168E-08 | -7.92362E-11 |
+| 6 | -5.2267 | 3.16984E-04 | -1.834E-06 | 2.26955E-08 | -7.17311E-11 |
+| 21 | -0.2452 | 1.53565E-04 | 6.44429E-07 | 1.23132E-08 | -1.03969E-10 |
 
 ## Expected results
 
@@ -91,8 +92,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 46.0 deg, position 1 | 8 | mm | 0.16 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 9.2 | mm | 0.051 | printed | TABLE-US-00013 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 2.173 | mm | 0.00869 | printed | TABLE-US-00013 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 38.985 deg, position 2 | 8 | mm | 0.16 | printed | TABLE-US-00013 or the text next to it |
 | f_3 | focal length | position 3 | 13.61 | mm | 0.0544 | printed | TABLE-US-00013 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 2.173 | mm | 0.00869 | printed | TABLE-US-00013 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 28.59 deg, position 3 | 8 | mm | 0.16 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +106,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful value** `ih_1` (calculated 7.34218): besides the conic error, the land 2ω (92.00)
+  repeats the underwater values; Y=8 at f=7.2 needs a half field near 48 deg.
+- **Doubtful values** `ih_2` (calculated 7.49873), `ih_3` (calculated 7.52735): the printed height
+  may be that of the image sensor, or a rounded field angle.

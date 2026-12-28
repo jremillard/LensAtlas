@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.689
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 15.12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 4 elements and 8 aspheric surfaces. The focal length is 10.689 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 10.689 mm, with a half field of 15.12
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 10.689 mm.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 15.12 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,16 +54,16 @@ has 4 elements and 8 aspheric surfaces. The focal length is 10.689 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | 1.12247811 | -2.93087621E-03 | -6.03090776E-04 | -9.43451358E-05 | 0 | 0 |
-| 2 | 0 | 3.08885231E-03 | -1.55177834E-03 | 1.35090893E-03 | 0 | 0 |
-| 3 | 0 | -9.71881812E-03 | -7.75346961E-04 | 1.46983797E-03 | 0 | 0 |
-| 4 | 0 | -1.67492903E-02 | 1.12149397E-03 | -2.38906969E-04 | 0 | 0 |
-| 5 | 0 | 4.27481176E-02 | -1.87912212E-02 | 9.0278655E-03 | -1.54167364E-03 | 7.24405414E-07 |
-| 6 | 0 | 4.14217107E-03 | -2.67943122E-03 | 2.3875287E-03 | -5.79265734E-04 | 2.64231849E-06 |
-| 7 | 0 | -3.44593845E-02 | 6.49482597E-03 | -5.91158915E-04 | 2.84559575E-05 | -5.93158735E-05 |
-| 8 | 0 | -1.23689361E-02 | -6.92154503E-04 | 7.76013714E-04 | -5.04688822E-05 | -5.27842068E-05 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.12247811 | -2.93087621E-03 | -6.03090776E-04 | -9.43451358E-05 | 1.54995264E-05 | -8.14345763E-06 | 0 |
+| 2 | 0 | 3.08885231E-03 | -1.55177834E-03 | 1.35090893E-03 | -4.95921618E-04 | 6.88446582E-05 | 0 |
+| 3 | 0 | -9.71881812E-03 | -7.75346961E-04 | 1.46983797E-03 | -5.84288723E-04 | 7.69230485E-05 | 0 |
+| 4 | 0 | -1.67492903E-02 | 1.12149397E-03 | -2.38906969E-04 | 7.49703655E-04 | -2.0101295E-04 | 0 |
+| 5 | 0 | 4.27481176E-02 | -1.87912212E-02 | 9.0278655E-03 | -1.54167364E-03 | 7.24405414E-07 | 1.22461623E-05 |
+| 6 | 0 | 4.14217107E-03 | -2.67943122E-03 | 2.3875287E-03 | -5.79265734E-04 | 2.64231849E-06 | 9.64415333E-06 |
+| 7 | 0 | -3.44593845E-02 | 6.49482597E-03 | -5.91158915E-04 | 2.84559575E-05 | -5.93158735E-05 | 0 |
+| 8 | 0 | -1.23689361E-02 | -6.92154503E-04 | 7.76013714E-04 | -5.04688822E-05 | -5.27842068E-05 | 0 |
 
 ## Expected results
 
@@ -79,3 +80,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- Table 2 prints no F (A14) value for S7 and S8.

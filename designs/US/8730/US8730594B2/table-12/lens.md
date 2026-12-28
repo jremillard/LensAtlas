@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.51 mm
+# Miniature camera lens, 4 elements, 3.51 mm, f/2.41
 
 - lens: US8730594B2/table-12
 - source: US8730594B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.51
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.41
+- half_field_deg: 39.07
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens for solid-state
-image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.51 mm.
+image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.51 mm at
+f/2.41, with a half field of 39.07 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image pickup element". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.07 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -54,17 +55,17 @@ image pickup element". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 2 | -1.079 | 1.951E-02 | 1.089E-02 | 1.176E-02 | -1.615E-01 | 0 | 0 |
-| 3 | -97 | -1.662E-01 | -2.397E-01 | 3.418E-01 | -1.517E-01 | 0 | 0 |
-| 4 | -26.19 | -9.826E-02 | -1.872E-01 | 3.005E-01 | 2.687E-01 | -2.657E-01 | 0 |
-| 5 | 0.3248 | 1.144E-01 | -8.212E-02 | 2.459E-01 | -1.522E-01 | 9.541E-02 | 3.205E-02 |
-| 6 | -1.66 | -4.829E-02 | 1.162E-02 | 3.507E-01 | -9.959E-01 | 8.245E-01 | -3.222E-02 |
-| 7 | -3.66123 | -1.604E-01 | 2.281E-01 | -1.421E-01 | 3.722E-02 | 3.641E-03 | -7.821E-03 |
-| 8 | -38.25 | -3.459E-02 | 7.723E-03 | -1.414E-04 | -5.914E-05 | 0 | 0 |
-| 9 | -10.199 | -8.064E-02 | 3.968E-02 | -1.711E-02 | 4.791E-03 | -8.654E-04 | 8.924E-05 |
-| 11 | 0.3418 | 0 | 0 | 0 | 0 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | -1.079 | 1.951E-02 | 1.089E-02 | 1.176E-02 | -1.615E-01 | 0 | 0 | 0 |
+| 3 | -97 | -1.662E-01 | -2.397E-01 | 3.418E-01 | -1.517E-01 | 0 | 0 | 0 |
+| 4 | -26.19 | -9.826E-02 | -1.872E-01 | 3.005E-01 | 2.687E-01 | -2.657E-01 | 0 | 0 |
+| 5 | 0.3248 | 1.144E-01 | -8.212E-02 | 2.459E-01 | -1.522E-01 | 9.541E-02 | 3.205E-02 | 0 |
+| 6 | -1.66 | -4.829E-02 | 1.162E-02 | 3.507E-01 | -9.959E-01 | 8.245E-01 | -3.222E-02 | -2.362E-01 |
+| 7 | -3.66123 | -1.604E-01 | 2.281E-01 | -1.421E-01 | 3.722E-02 | 3.641E-03 | -7.821E-03 | 2.056E-03 |
+| 8 | -38.25 | -3.459E-02 | 7.723E-03 | -1.414E-04 | -5.914E-05 | 0 | 0 | 0 |
+| 9 | -10.199 | -8.064E-02 | 3.968E-02 | -1.711E-02 | 4.791E-03 | -8.654E-04 | 8.924E-05 | -4.009E-06 |
+| 11 | 0.3418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

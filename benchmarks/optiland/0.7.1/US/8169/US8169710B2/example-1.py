@@ -1,4 +1,4 @@
-"""US8169710B2/example-1: zoom lens, 7 elements, 4.43 to 25.82 mm, f/2.84. Optiland 0.7.1.
+"""US8169710B2/example-1: zoom lens, 7 elements, 4.43 to 25.82 mm, f/2.84 to 8.52. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,7 +16,7 @@ STOP = 8  # not given in the patent
 POSITIONS = {  # focal length, F-number, d4, d8, d11, d13
     1: (4.43, 2.84, 15.1, 0.5, 3.8, 3.011),
     2: (10.69, 2.84, 4.044, 1.552, 5.939, 5.793),
-    3: (25.82, 2.84, 0.5, 3.3, 20.322, 4.229),
+    3: (25.82, 8.52, 0.5, 3.3, 20.322, 4.229),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

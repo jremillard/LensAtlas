@@ -1,4 +1,5 @@
-"""US8331033B2/embodiment-2: miniature camera lens, 6 elements, 3.754 mm, f/3.2. RayOptics 0.9.12.
+"""US8331033B2/embodiment-2: zoom lens, 6 elements, 3.754 to 10.699 mm, f/3.2 to 5.2. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,26 +14,12 @@ from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 5
-EPD = 3.754 / 3.2
-HALF_FIELD = 41.23235
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (-55.6233, 0.55, (1.7432, 49.34)),  # 1
-    (4.3538, 2.6584, None),
-    (4.7889, 0.8271, (1.63493, 23.89)),
-    (10.0506, 4.35777, None),
-    (0.0, 0.0, None),  # 5: stop
-    (2.1627, 1.2014, (1.53071, 55.67)),
-    (-4.5237, 0.2, None),
-    (-22.7535, 0.5, (1.63493, 23.89)),
-    (2.6428, 0.2018, None),
-    (2.2752, 0.8843, (1.53071, 55.67)),  # 10
-    (1.8986, 1.38855, None),
-    (43.0787, 1.5853, (1.63493, 23.89)),
-    (-8.6832, 0.8454, None),
-    (0.0, 0.4, (1.51633, 64.14)),
-    (0.0, 0.4, None),  # 15
-]
+POSITIONS = {  # focal length, F-number, half field, d2, d4, d11
+    1: (3.754, 3.2, 41.23235, 2.6584, 4.35777, 1.38855),
+    2: (6.0422, 4.4451, 25.3022, 0.72395, 4.06276, 3.61801),
+    3: (10.699, 5.2, 14.73385, 0.75945, 0.9075, 6.73777),
+}
 
 ASPHERES = {  # surface: K, A4, A6, A8
     1: (-5.0, -3.505e-04, -2.9877e-05, 1.2697e-06),
@@ -49,26 +36,54 @@ ASPHERES = {  # surface: K, A4, A6, A8
     13: (2.9075, -2.3112e-03, 6.1173e-04, 3.0823e-05),
 }  # fmt: skip
 
-opm = OpticalModel()
-opm.radius_mode = True
-sm, osp = opm["seq_model"], opm["optical_spec"]
-osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
-osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
-sm.do_apertures = False
-sm.gaps[0].thi = 1e10
-for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, *(glass or ())])
-    if number == STOP:
-        sm.set_stop()
-    if number in ASPHERES:
-        conic, *terms = ASPHERES[number]
-        sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius,
-            cc=conic,
-            coefs=[0.0, *terms],  # starts with r^2
-        )
-opm.update_model()
+
+def rows(d2, d4, d11):
+    """Surfaces 1 to 15: radius (0 is flat), thickness, (index, Abbe number)."""
+    return [
+        (-55.6233, 0.55, (1.7432, 49.34)),  # 1
+        (4.3538, d2, None),
+        (4.7889, 0.8271, (1.63493, 23.89)),
+        (10.0506, d4, None),
+        (0.0, 0.0, None),  # 5: stop
+        (2.1627, 1.2014, (1.53071, 55.67)),
+        (-4.5237, 0.2, None),
+        (-22.7535, 0.5, (1.63493, 23.89)),
+        (2.6428, 0.2018, None),
+        (2.2752, 0.8843, (1.53071, 55.67)),  # 10
+        (1.8986, d11, None),
+        (43.0787, 1.5853, (1.63493, 23.89)),
+        (-8.6832, 0.8454, None),
+        (0.0, 0.4, (1.51633, 64.14)),
+        (0.0, 0.4, None),  # 15
+    ]
+
+
+def build(table, epd, angle):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = 1e10
+    for number, (radius, thickness, glass) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, *(glass or ())])
+        if number == STOP:
+            sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def first_order(opm):
+    return opm["analysis_results"]["parax_data"].fod
 
 
 def chief_ray_height(opm):
@@ -84,11 +99,14 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-lens = opm
-out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-# From surface 13, the last one with power, with the plates as thickness / index.
-out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
-)
-out["ih"] = chief_ray_height(lens)
+out = {}
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number, angle)
+    out[f"f_{position}"] = first_order(lens).efl
+    # From surface 13, the last one with power, with the plates as thickness / index.
+    out[f"bf_{position}"] = first_order(lens).bfl + (
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[12:-1])
+    )
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

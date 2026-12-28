@@ -28,6 +28,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -67,8 +68,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 12 | 0 | -1.859695E-05 | -7.5650825E-05 | -1.1457091E-06 | 1.8461225E-07 | 4.2023954E-09 | -3.1989217E-10 | -2.4861296E-11 |
-| 13 | 0 | 1.064242E-05 | -7.7574207E-05 | 2.2802053E-06 | -2.750644E-09 | -5.5285163E-10 | 2.4912432E-10 | 1.7566501E-11 |
+| 12 | -1 | -1.859695E-05 | -7.5650825E-05 | -1.1457091E-06 | 1.8461225E-07 | 4.2023954E-09 | -3.1989217E-10 | -2.4861296E-11 |
+| 13 | -1 | 1.064242E-05 | -7.7574207E-05 | 2.2802053E-06 | -2.750644E-09 | -5.5285163E-10 | 2.4912432E-10 | 1.7566501E-11 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -96,3 +97,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

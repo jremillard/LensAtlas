@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.04 to 135.6
 - f_number: 1.44 to 5
-- half_field_deg: not given
+- half_field_deg: 36.5 to 1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup device including
 the same". It has 12 elements and 3 aspheric surfaces. The focal length is 3.04 to 135.6 mm at
-f/1.44 to 5. The table gives 3 positions.
+f/1.44 to 5, with a half field of 36.5 to 1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/1.44 to 5. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d15 | d19 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3.04 | 1.44 | not given | 0.62 | 28.24 | 5.32 | 10.07 | 5.39 |
-| 2 | 41.82 | 4.57 | not given | 24.37 | 4.5 | 4.75 | 4.61 | 11.42 |
-| 3 | 135.6 | 5 | not given | 27.61 | 1.26 | 1.5 | 18.26 | 1.02 |
+| 1 | 3.04 | 1.44 | 36.5 | 0.62 | 28.24 | 5.32 | 10.07 | 5.39 |
+| 2 | 41.82 | 4.57 | 3.1 | 24.37 | 4.5 | 4.75 | 4.61 | 11.42 |
+| 3 | 135.6 | 5 | 1 | 27.61 | 1.26 | 1.5 | 18.26 | 1.02 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,5 +102,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 6.08214). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_3` (calculated 6.08214): the patent means something else, or the number is
+  misprinted.

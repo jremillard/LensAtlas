@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.615
 - f_number: 1.81
-- half_field_deg: not given
+- half_field_deg: 38.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.615 mm at f/1.81.
+7 elements and 14 aspheric surfaces. The focal length is 3.615 mm at f/1.81, with a half field of
+38.6 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,7 +100,13 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 5.48244), `f_element2` (calculated -12.3065), `f_element4` (calculated
-  -8.8787), `f_element5` (calculated 260.167). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated 5.48244): printed 5.536, the table gives 5.482
+  (printed is 1% longer, the same in both embodiments; wavelength does not explain it for this
+  element).
+- **Doubtful value** `f_element2` (calculated -12.3065): printed -12.170 against -12.307, about 1%
+  off; the table's index is rounded or f is at another wavelength.
+- **Doubtful value** `f_element4` (calculated -8.8787): printed -8.750 against -8.879, same kind of
+  offset.
+- **Doubtful value** `f_element5` (calculated 260.167): nearly afocal element, printed 255.676
+  against 260.17.

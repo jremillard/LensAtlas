@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 2.413 mm
+# Miniature camera lens, 3 elements, 2.413 mm, f/2.2
 
 - lens: US9729771B2/embodiment-4
 - source: US9729771B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 2.413
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 36
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 2.413 mm.
+image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 2.413 mm at
+f/2.2, with a half field of 36 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 
 - Object at a distance of 600 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 36 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -47,8 +48,8 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 | 5 | -1.84 | 0.221643734 | air | asphere |
 | 6 | 1.114126731 | 0.505618418 | 1.544 / 56.09 | element 3, asphere |
 | 7 | 1.33 | 0.118863173 | air | asphere |
-| 8 | infinity | 0.21 | air |  |
-| 9 | infinity | 0.55007551 | air | to the image |
+| 8 | infinity | 0.21 | 1.5168 / 64.17 |  |
+| 9 | infinity | 0.60007552 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | 2.276 | mm | 0.0182 | printed | TABLE-US-00011 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -5.539 | mm | 0.0443 | printed | TABLE-US-00011 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.822 | mm | 0.0546 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 36 deg | 1.792 | mm | 0.0358 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,5 +81,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 6.91306). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, refractive indices, Abbe numbers, distance to the image.
+- The last space is 0.55007551 plus the 0.050000011 printed at the image plane (total HOS 2.900).
+- **Doubtful value** `f_element3` (calculated 6.91306): R7 is printed only as 1.33E+00; with it
+  element 3 gives 6.913, printed 6.822 (rounding and index wavelength).

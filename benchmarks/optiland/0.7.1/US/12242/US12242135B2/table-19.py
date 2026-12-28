@@ -1,4 +1,4 @@
-"""US12242135B2/table-19: camera lens, 6 elements, 10.238 mm, f/1.65. Optiland 0.7.1.
+"""US12242135B2/table-19: camera lens, 6 elements, 10.26 mm, f/1.65. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,8 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
-EPD = 10.238 / 1.65
-HALF_FIELD = 23.0
+EPD = 10.26 / 1.65
+HALF_FIELD = 28.575
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (17.587, 2.54, (1.776, 49.6)),  # 1
@@ -34,11 +34,11 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 7.378, None),
 ]
 
-ASPHERES = {  # surface: K, A4, A6, A8
-    1: (0.0, -6.01462e-05, 1.03259e-06, 2.11703e-08),
-    2: (0.0, -1.06559e-04, 9.759e-07, 9.80144e-08),
-    11: (0.0, -1.15624e-03, -4.7036e-05, -4.73566e-07),
-    12: (2.0204, -6.15169e-04, -4.7779e-05, 9.05485e-07),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    1: (0.0, -6.01462e-05, 1.03259e-06, 2.11703e-08, 1.23817e-10),
+    2: (0.0, -1.06559e-04, 9.759e-07, 9.80144e-08, -1.31001e-09),
+    11: (0.0, -1.15624e-03, -4.7036e-05, -4.73566e-07, 0.0),
+    12: (2.0204, -6.15169e-04, -4.7779e-05, 9.05485e-07, 0.0),
 }  # fmt: skip
 
 

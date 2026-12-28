@@ -1,24 +1,25 @@
-# Camera lens, 8 elements, 0.95 mm
+# Wide-angle lens, 8 elements, 0.95 mm, f/2.18
 
 - lens: US10564405B2/embodiment-2
 - source: US10564405B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.95
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.18
+- half_field_deg: 120
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Super wide-angle optical system". It
-has 8 elements and 6 aspheric surfaces. The focal length is 0.95 mm.
+A wide-angle lens by Samsung Electronics Co., Ltd. from the patent "Super wide-angle optical
+system". It has 8 elements and 6 aspheric surfaces. The focal length is 0.95 mm at f/2.18, with a
+half field of 120 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 8 elements and 6 aspheric surfaces. The focal length is 0.95 mm.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 120.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +88,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 87.424 to 165.267
 - f_number: 2.49 to 2.5
 - half_field_deg: 11.36 to 5.99
@@ -30,17 +30,17 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 12000 from surface 1.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d8 | d18 | d39 | d45 |
 |---|---|---|---|---|---|---|---|
-| 1 | 87.4243 | 2.48662 | 11.3591 | 2 | 49.3474 | 16.5087 | 0.392615 |
-| 2 | 120.1521 | 2.49963 | 8.2581 | 21.7998 | 23.4544 | 22.6019 | -0.174065 |
-| 3 | 165.2674 | 2.50137 | 5.9941 | 42.6112 | 2 | 23.245 | -1.22981 |
+| 1 | 87.4243 | 2.48662 | 11.3591 | 2 | 49.3474 | 16.5087 | 1.023234 |
+| 2 | 120.1521 | 2.49963 | 8.2581 | 21.7998 | 23.4544 | 22.6019 | 1.014277 |
+| 3 | 165.2674 | 2.50137 | 5.9941 | 42.6112 | 2 | 23.245 | 1.013552 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -117,6 +117,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.392615), `bf_2` (calculated -0.174065), `bf_3` (calculated -1.22981). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- **Doubtful values** `bf_1` (calculated 0.392615), `bf_2` (calculated -0.174065), `bf_3`
+  (calculated -1.22981): object is at about 12000 mm, not infinity.

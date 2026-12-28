@@ -1,24 +1,25 @@
-# Camera lens, 28 elements, 34 mm, f/2.7
+# Zoom lens, 28 elements, 34 to 255 mm, f/2.7
 
 - lens: US9001256B2/embodiment-4
 - source: US9001256B2
 - example: Numerical Embodiment 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 28
 - surfaces: sphere, odd asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 34
+- focal_length_mm: 34 to 255
 - f_number: 2.7
-- half_field_deg: not given
+- half_field_deg: 24.58 to 3.49
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
-including the same". It has 28 elements and 2 aspheric surfaces. The focal length is 34 mm at f/2.7.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
+including the same". It has 28 elements and 2 aspheric surfaces. The focal length is 34 to 255 mm at
+f/2.7, with a half field of 24.58 to 3.49 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ including the same". It has 28 elements and 2 aspheric surfaces. The focal lengt
 - Object at infinity.
 - Stop: surface 34.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d20 | d26 | d30 | d33 |
+|---|---|---|---|---|---|---|---|
+| 1 | 34 | 2.7 | 24.58 | 1.12 | 19.4 | 83.52 | 2 |
+| 2 | 102.47 | 2.7 | 8.63 | 65.93 | 7.71 | 22.33 | 10.06 |
+| 3 | 255 | 2.7 | 3.49 | 97.53 | 2.02 | 4.84 | 1.65 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -59,20 +68,20 @@ including the same". It has 28 elements and 2 aspheric surfaces. The focal lengt
 | 17 | 327.997 | 10.17 | 1.59522 / 67.7 | element 9 |
 | 18 | -585.797 | 0.2 | air |  |
 | 19 | 155.419 | 10.72 | 1.59522 / 67.7 | element 10 |
-| 20 | 1296.787 | 1.12 | air |  |
+| 20 | 1296.787 | d20 | air |  |
 | 21 | 165.395 | 2 | 1.7725 / 49.6 | element 11, asphere |
 | 22 | 37.146 | 14.11 | air |  |
 | 23 | -77.559 | 1.78 | 1.5924 / 68.3 | element 12 |
 | 24 | 113.504 | 0.2 | air |  |
 | 25 | 73.918 | 7.29 | 1.7552 / 27.5 | element 13 |
-| 26 | -296.384 | 19.4 | air |  |
+| 26 | -296.384 | d26 | air |  |
 | 27 | -277.366 | 3.96 | 1.738 / 32.3 | element 14 |
 | 28 | -79.369 | 2.01 | air |  |
 | 29 | -56.263 | 1.78 | 1.7725 / 49.6 | element 15 |
-| 30 | -2657.308 | 83.52 | air | asphere |
+| 30 | -2657.308 | d30 | air | asphere |
 | 31 | -66.369 | 1.78 | 1.804 / 46.6 | element 16 |
 | 32 | 193.076 | 4.48 | 1.92286 / 18.9 | element 17 |
-| 33 | -759.765 | 2 | air |  |
+| 33 | -759.765 | d33 | air |  |
 | 34 | infinity | 1.04 | air | stop |
 | 35 | 223.177 | 6.68 | 1.62041 / 60.3 | element 18 |
 | 36 | -68.375 | 0.15 | air |  |
@@ -111,8 +120,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34 | mm | 0.136 | printed | TABLE-US-00004 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| f_1 | focal length | position 1 | 34 | mm | 0.136 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 24.58 deg, position 1 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 102.47 | mm | 0.41 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.63 deg, position 2 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| f_3 | focal length | position 3 | 255 | mm | 1.02 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.49 deg, position 3 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,3 +139,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- **Doubtful value** `ih_1` (calculated 15.1662): the printed half field is atan(Y/f) without
+  distortion; the traced chief ray reaches 15.17 against the printed image height 15.55.
+- **Doubtful value** `ih_2` (calculated 16.0116): the printed half field is atan(Y/f) without
+  distortion; the traced chief ray reaches 16.01 against the printed image height 15.55.
+- **Doubtful value** `ih_3` (calculated 15.9647): the printed half field is atan(Y/f) without
+  distortion; the traced chief ray reaches 15.96 against the printed image height 15.55.

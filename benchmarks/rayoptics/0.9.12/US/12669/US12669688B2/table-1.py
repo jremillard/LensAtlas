@@ -1,4 +1,4 @@
-"""US12669688B2/table-1: camera lens, 8 elements, 16.2 mm. RayOptics 0.9.12.
+"""US12669688B2/table-1: camera lens, 8 elements, 16.2 mm, f/1.4. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 7  # not given in the patent
-EPD = 16.2 / 4  # the F-number is not given, and no result depends on it
+EPD = 16.2 / 1.4
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (68.992, 0.88, (1.603, 38)),  # 1

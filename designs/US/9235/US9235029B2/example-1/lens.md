@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -41,7 +41,7 @@ mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 4.367 | air | stop |
+| 1 | infinity | -0.182 | air | stop |
 | 2 | 1.58994 | 0.412 | 1.5339 / 55.95 | element 1, asphere |
 | 3 | 10.91677 | 0.1 | air | asphere |
 | 4 | -7.55071 | 0.349 | 1.6332 / 22 | element 2, asphere |
@@ -83,18 +83,18 @@ Materials are index / Abbe number.
 | 10 | 2.2928336E-02 | 5.8175333E-03 | -7.7556085E-03 | 1.0922126E-04 | 1.0757796E-03 | -3.716117E-05 | -1.5545326E-04 |
 | 11 | -4.3303095E-03 | -3.162081E-03 | 2.8880576E-03 | -9.6968859E-04 | 6.7008595E-05 | -4.0741827E-05 | 4.4484475E-05 |
 
-| surface | A17 |
-|---|---|
-| 2 | 4.2468422E+01 |
-| 3 | -6.3117794E+01 |
-| 4 | -7.8600554E+01 |
-| 5 | 2.8344015E+01 |
-| 6 | 5.0853395E+00 |
-| 7 | -1.0077295E-02 |
-| 8 | 1.3420231E-01 |
-| 9 | 7.987948E-04 |
-| 10 | 4.3839237E-05 |
-| 11 | -1.2244325E-05 |
+| surface | A17 | A18 |
+|---|---|---|
+| 2 | 4.2468422E+01 | -1.2671572E+01 |
+| 3 | -6.3117794E+01 | 2.05743E+01 |
+| 4 | -7.8600554E+01 | 1.168319E+01 |
+| 5 | 2.8344015E+01 | -1.3900572E+00 |
+| 6 | 5.0853395E+00 | -1.0502146E+00 |
+| 7 | -1.0077295E-02 | 4.9201423E-03 |
+| 8 | 1.3420231E-01 | -2.2707237E-02 |
+| 9 | 7.987948E-04 | -1.0608316E-04 |
+| 10 | 4.3839237E-05 | -3.6699768E-06 |
+| 11 | -1.2244325E-05 | 1.0668768E-06 |
 
 ## Expected results
 
@@ -112,3 +112,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: radii, thicknesses,
+  aspheric terms.

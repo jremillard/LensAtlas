@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 5.64
 - half_field_deg: 68.2
@@ -29,11 +29,11 @@ a half field of 68.2 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10.1 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 68.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,8 +51,7 @@ a half field of 68.2 degrees.
 | 10 | infinity | 0.3596 | 1.92286 / 20.88 | element 6 |
 | 11 | 2.2972 | 0.8714 | 1.6968 / 55.53 | element 7 |
 | 12 | -2.2972 | 0.6128 | air |  |
-| 13 | infinity | 3.0085 | 1.5592 / 53.92 |  |
-| 14 | infinity | -0.092669 | air | to the image |
+| 13 | infinity | 3.0085 | 1.5592 / 53.92 | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,3 +71,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: number of surfaces,
+  object distance.
+- Object distance 10.1 is the one given with the aberration diagrams; the table spacing to the image
+  plane belongs to it. The printed Bf is the back focus for an object at infinity.

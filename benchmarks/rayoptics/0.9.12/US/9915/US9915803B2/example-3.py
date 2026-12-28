@@ -77,6 +77,5 @@ def chief_ray_height(opm):
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

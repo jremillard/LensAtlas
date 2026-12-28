@@ -1,16 +1,16 @@
-# Miniature camera lens, 5 elements, 4.55 mm, f/2.95
+# Miniature camera lens, 4 elements, 4.55 mm, f/2.94
 
 - lens: US7558005B2/library-a
 - source: US7558005B2
 - example: LensLibrary design 7558005a
 - type: miniature camera lens
-- elements: 5
+- elements: 4
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.55
-- f_number: 2.95
+- f_number: 2.94
 - half_field_deg: 32.2
 - wavelength_um: 0.4861327, 0.5875618, 0.6562725
 - reading: LensLibrary
@@ -80,11 +80,11 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.55 | mm | 0.0182 | printed | text |
-| f_1_2 | focal length of surfaces 1-2 in air |  | 2.82 | mm | 0.0226 | printed | text |
-| f_3_4 | focal length of surfaces 3-4 in air |  | -5.67 | mm | 0.0454 | printed | text |
-| f_5_6 | focal length of surfaces 5-6 in air |  | 8.09 | mm | 0.0647 | printed | text |
-| f_7_8 | focal length of surfaces 7-8 in air |  | -6.14 | mm | 0.0491 | printed | text |
+| f | focal length | at 0.546074 um | 4.55 | mm | 0.0182 | printed | text |
+| f_1_2 | focal length of surfaces 1-2 in air | at 0.546074 um | 2.82 | mm | 0.0226 | printed | text |
+| f_3_4 | focal length of surfaces 3-4 in air | at 0.546074 um | -5.67 | mm | 0.0454 | printed | text |
+| f_5_6 | focal length of surfaces 5-6 in air | at 0.546074 um | 8.09 | mm | 0.0647 | printed | text |
+| f_7_8 | focal length of surfaces 7-8 in air | at 0.546074 um | -6.14 | mm | 0.0491 | printed | text |
 | dist | distortion | image height 2.85 | -0.5 | % | 0.1 | plot | distortion plot |
 | zemax_f | focal length, magnitude, in the image medium |  | 4.55419 | mm | 0.00455 | zemax | 7558005a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.456784 | mm | 0.000911 | zemax | 7558005a.txt |
@@ -101,3 +101,10 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7558005a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The f-number is the printed 2.94. The entrance pupil of 1.54 is from the library and gives 2.96.
+- The plate in front of the image is a filter and does not count as an element.
+- The patent does not say for which wavelength its focal lengths are. They follow from the table within 0.01 mm
+  at 0.546074 um, one of the wavelengths of its plots, for all 15 values of the three examples. At the d
+  line they are up to 1% longer. The conditions were changed to 0.546074 um after a first run had shown this.
+  The index there follows from the index and Abbe number at the d line.
+- A second AI compared the numbers with the source and corrected: number of elements; f-number; wavelength of the printed focal lengths.

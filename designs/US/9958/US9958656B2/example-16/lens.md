@@ -70,7 +70,7 @@ half field of 61.2 degrees.
 | 27 | -20.831 | 0.623 | air |  |
 | 28 | -26.28 | 0.5 | 1.85026 / 32.27 | element 15 |
 | 29 | 10.5 | 3.934 | 1.55332 / 71.68 | element 16 |
-| 30 | -25.08 | 14.614 | air | asphere, to the image |
+| 30 | -25.08 | 14.59 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -97,3 +97,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.

@@ -1,4 +1,4 @@
-"""US12791830B2/embodiment-3: miniature camera lens, 5 elements, 0.642 mm, f/1.8. Optiland 0.7.1.
+"""US12791830B2/embodiment-3: wide-angle lens, 5 elements, 0.642 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

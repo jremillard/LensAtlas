@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 21.6 mm
+# Camera lens, 9 elements, 21.6 mm, f/3.3
 
 - lens: US7411746B2/table-1
 - source: US7411746B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 21.6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.3
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Hoya Corporation from the patent "Wide-angle lens system". It has 9 elements and
-one aspheric surface. The focal length is 21.6 mm.
+one aspheric surface. The focal length is 21.6 mm at f/3.3, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ one aspheric surface. The focal length is 21.6 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 8.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -46,20 +46,21 @@ one aspheric surface. The focal length is 21.6 mm.
 | 4 | 8.178 | 6.75 | air |  |
 | 5 | 36.561 | 1.24 | 1.7725 / 49.6 | element 3 |
 | 6 | 8.178 | 5.67 | 1.69895 / 30.1 | element 4 |
-| 7 | 6403.341 | 4 | air |  |
-| 8 | -20.013 | 2.59 | 1.72916 / 54.7 | element 5 |
-| 9 | -8.6 | 1 | 1.74077 / 27.8 | element 6 |
-| 10 | infinity | 2.37 | 1.62299 / 58.2 | element 7 |
-| 11 | -19.142 | 0.1 | air |  |
-| 12 | -65.119 | 0.1 | 1.52972 / 42.7 | element 8, asphere |
-| 13 | -69.548 | 2.68 | 1.7725 / 49.6 | element 9 |
-| 14 | -14.886 | 36.701028 | air | to the image |
+| 7 | 6403.341 | 2 | air |  |
+| 8 | infinity | 2 | air | stop in the patent, stop |
+| 9 | -20.013 | 2.59 | 1.72916 / 54.7 | 8 in the patent, element 5 |
+| 10 | -8.6 | 1 | 1.74077 / 27.8 | 9 in the patent, element 6 |
+| 11 | infinity | 2.37 | 1.62299 / 58.2 | 10 in the patent, element 7 |
+| 12 | -19.142 | 0.1 | air | 11 in the patent |
+| 13 | -65.119 | 0.1 | 1.52972 / 42.7 | 12 in the patent, element 8, asphere |
+| 14 | -69.548 | 2.68 | 1.7725 / 49.6 | 13 in the patent, element 9 |
+| 15 | -14.886 | 36.701028 | air | 14 in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 12 | 0 | -4.1055E-05 | -1.2824E-08 |
+| 13 | 0 | -4.1055E-05 | -1.2824E-08 |
 
 ## Expected results
 
@@ -77,3 +78,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

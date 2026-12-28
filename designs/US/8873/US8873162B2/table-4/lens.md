@@ -1,37 +1,38 @@
-# Camera lens, 13 elements, 167.3 mm
+# Telephoto lens, 13 elements, 167.3 mm, f/4.4
 
 - lens: US8873162B2/table-4
 - source: US8873162B2
 - example: Table 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 13
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 167.3
-- f_number: not given
-- half_field_deg: not given
-- wavelength_um: 0.5876
+- f_number: 4.4
+- half_field_deg: 2.25
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A camera lens by Carl Zeiss Sports Optics GmbH from the patent "Optical system". It has 13 elements
-with spherical surfaces only. The focal length is 167.3 mm.
+A telephoto lens by Carl Zeiss Sports Optics GmbH from the patent "Optical system". It has 13
+elements with spherical surfaces only. The focal length is 167.3 mm at f/4.4, with a half field of
+2.25 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 2.25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  wavelength.

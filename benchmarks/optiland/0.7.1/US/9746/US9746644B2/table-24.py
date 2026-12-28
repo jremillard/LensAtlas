@@ -1,4 +1,4 @@
-"""US9746644B2/table-24: camera lens, 7 elements, 4.285 mm. Optiland 0.7.1.
+"""US9746644B2/table-24: wide-angle lens, 7 elements, 4.285 mm, f/2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
-EPD = 4.285 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.285 / 2
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (38.46574314, 4.419, (1.801, 34.97)),  # 1

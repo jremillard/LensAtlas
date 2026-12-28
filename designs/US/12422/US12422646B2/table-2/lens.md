@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 2.2 mm
+# Wide-angle lens, 7 elements, 2.2 mm, f/1.95
 
 - lens: US12422646B2/table-2
 - source: US12422646B2
 - example: Table 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.95
+- half_field_deg: 85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements with spherical surfaces only. The focal length is 2.2 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
+It has 7 elements with spherical surfaces only. The focal length is 2.2 mm at f/1.95, with a half
+field of 85 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ has 7 elements with spherical surfaces only. The focal length is 2.2 mm.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +81,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- The patent marks surfaces S5, S6, S13 and S15 as aspherical but prints no coefficients for them;
+  they are spheres here, so this is not the complete lens and its image quality is not that of the
+  patent.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

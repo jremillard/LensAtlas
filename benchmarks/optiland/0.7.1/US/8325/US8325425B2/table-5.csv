@@ -4,5 +4,7 @@ bf_1,paraxial focus from the last surface of the table,position 1,mm,0.49855,0.0
 ih_1,"image height of the chief ray, magnitude","32.0601 deg, position 1",mm,3.83,0.0766,printed,3.83264,0.00264,pass
 f_2,focal length,position 2,mm,17.3331,0.0693,printed,17.333,-0.000111,pass
 bf_2,paraxial focus from the last surface of the table,position 2,mm,0.53779,0.00867,printed,0.537564,-0.000226,pass
+ih_2,"image height of the chief ray, magnitude","12.5864 deg, position 2",mm,3.83,0.0766,printed,3.82983,-0.00017,pass
 f_3,focal length,position 3,mm,44.472,0.178,printed,44.4722,0.000191,pass
 bf_3,paraxial focus from the last surface of the table,position 3,mm,0.50695,0.0222,printed,0.506356,-0.000594,pass
+ih_3,"image height of the chief ray, magnitude","4.8709 deg, position 3",mm,3.83,0.0766,printed,3.82999,-5.83e-06,pass

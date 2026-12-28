@@ -1,10 +1,10 @@
-# Zoom lens, 9 elements, 6.7 to 19.1 mm, f/2.88 to 5
+# Zoom lens, 8 elements, 6.7 to 19.1 mm, f/2.88 to 5
 
 - lens: US6671103B2/embodiment-1
 - source: US6671103B2
 - example: embodiment 1 of the patent
 - type: zoom lens
-- elements: 9
+- elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
@@ -88,5 +88,10 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 ## Notes
 
-- The patent does not print the distance to the image. It is set to the focus.
+- The patent does not print the distance to the image. It is set to the focus of
+  position 1. The focus of position 3 is 0.017 farther back.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The text of the patent gives no F-number and no field for position 2. The values 3.85 and 19 degrees
+  are not from its tables. No expected value depends on them.
+- A second AI compared the numbers with the source and corrected: number of elements
+  (8, the plane glass block had been counted as a lens). The table and the other numbers agree.

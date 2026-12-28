@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 8.0
 STOP = 3
 EPD = 0.637 / 4.89
 
@@ -27,7 +28,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-3.235, 0.4046, None),  # 10
     (INF, 0.7, (2.001, 29.13)),
     (INF, 0.35, (1.51633, 64.06)),
-    (INF, -0.048422, None),
+    (INF, 0.0, None),
 ]
 
 
@@ -35,21 +36,23 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US11194150B2/example-4")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    lens.surfaces.add(
-        index=i,
-        radius=radius,
-        thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-        is_stop=i == STOP,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.wavelengths.add(WAVELENGTH, is_primary=True)
+def build(distance=INF):
+    lens = Optic("US11194150B2/example-4")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+        )
+    lens.surfaces.add(index=len(ROWS) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
 
 
 def paraxial_focus(lens):
@@ -58,7 +61,10 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+lens = build(distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
 # From surface 10, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[9:-1])
+out["bf"] = paraxial_focus(build()) + (
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[9:-1])
+)
 print(json.dumps(out))

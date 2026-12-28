@@ -13,11 +13,11 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 4
 
-POSITIONS = {  # focal length, F-number, half field, d3, d11
-    1: (3.12, 2.81, 37.665, 2.83, 0.48),
-    2: (3.4, 2.98, None, 2.6, 0.72),
-    3: (7.96, 4.97, None, 0.2, 3.12),
-    4: (7.74, 4.92, None, 0.3, 3.01),
+POSITIONS = {  # focal length, F-number, half field, object distance, d3, d11
+    1: (3.12, 2.81, 37.665, INF, 2.83, 0.48),
+    2: (3.4, 2.98, 34.16, 99.84, 2.6, 0.72),
+    3: (7.96, 4.97, 15.925, INF, 0.2, 3.12),
+    4: (7.74, 4.92, 16.37, 543.6, 0.3, 3.01),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -58,9 +58,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=INF):
     lens = Optic("US8503090B2/example-1")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -102,14 +102,13 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle, distance=distance)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 13, the last one with power.
-    out[f"bf_{position}"] = paraxial_focus(lens) + (
+    out[f"bf_{position}"] = paraxial_focus(build(table, focal / f_number, 0.0)) + (
         sum(thickness for _, thickness, _ in table[12:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

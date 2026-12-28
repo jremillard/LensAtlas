@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.054
 - f_number: 2.41
-- half_field_deg: not given
+- half_field_deg: 40.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
 equipped with the imaging lens". It has 6 elements and 12 aspheric surfaces. The focal length is
-3.054 mm at f/2.41.
+3.054 mm at f/2.41, with a half field of 40.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ equipped with the imaging lens". It has 6 elements and 12 aspheric surfaces. The
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

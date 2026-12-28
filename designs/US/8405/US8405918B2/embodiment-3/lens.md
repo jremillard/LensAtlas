@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.15 to 21.06
 - f_number: 3.05 to 6.86
-- half_field_deg: not given
+- half_field_deg: 39.17 to 10.38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 6 elements
-and 6 aspheric surfaces. The focal length is 5.15 to 21.06 mm at f/3.05 to 6.86. The table gives 3
-positions.
+and 6 aspheric surfaces. The focal length is 5.15 to 21.06 mm at f/3.05 to 6.86, with a half field
+of 39.17 to 10.38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 5.15 | 3.05 | not given | 15.318 | 4.084 | 2.978 |
-| 2 | 10.41 | 4.33 | not given | 5.671 | 9.574 | 2.531 |
-| 3 | 21.06 | 6.86 | not given | 0.7 | 19.508 | 2.156 |
+| 1 | 5.15 | 3.05 | 39.17 | 15.318 | 4.084 | 2.978 |
+| 2 | 10.41 | 4.33 | 20.57 | 5.671 | 9.574 | 2.531 |
+| 3 | 21.06 | 6.86 | 10.38 | 0.7 | 19.508 | 2.156 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,12 +70,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1 | -1.52102E-04 | -5E-06 | 4.609524E-08 | -7.22871E-09 |
-| 4 | -1 | -4.08076E-04 | -4E-06 | -1.766526E-07 | -3.566716E-09 |
-| 9 | -1 | -6.1747E-03 | -6.51564E-04 | 6.3E-05 | -7E-06 |
-| 10 | -1 | -2.58122E-03 | -4.20533E-04 | 6.5E-05 | -3E-06 |
-| 11 | -1 | 6.77123E-04 | -1.07281E-04 | 7E-06 | -1.367443E-07 |
-| 12 | -1 | 1.33929E-03 | -1.53386E-04 | 9E-06 | -1.775684E-07 |
+| 3 | 0 | -1.52102E-04 | -5E-06 | 4.609524E-08 | -7.22871E-09 |
+| 4 | 0 | -4.08076E-04 | -4E-06 | -1.766526E-07 | -3.566716E-09 |
+| 9 | 0 | -6.1747E-03 | -6.51564E-04 | 6.3E-05 | -7E-06 |
+| 10 | 0 | -2.58122E-03 | -4.20533E-04 | 6.5E-05 | -3E-06 |
+| 11 | 0 | 6.77123E-04 | -1.07281E-04 | 7E-06 | -1.367443E-07 |
+| 12 | 0 | 1.33929E-03 | -1.53386E-04 | 9E-06 | -1.775684E-07 |
 
 ## Expected results
 
@@ -95,3 +94,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 18.54 to 131 mm, f/3.8
+# Zoom lens, 16 elements, 18.54 to 131 mm, f/3.8 to 5.9
 
 - lens: US7277235B2/example-4
 - source: US7277235B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 18.54 to 131
-- f_number: 3.8
-- half_field_deg: 18.54
+- f_number: 3.8 to 5.9
+- half_field_deg: 38.85 to 6.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 16 elements and 2
-aspheric surfaces. The focal length is 18.54 to 131 mm at f/3.8, with a half field of 18.54 degrees.
-The table gives 3 positions.
+aspheric surfaces. The focal length is 18.54 to 131 mm at f/3.8 to 5.9, with a half field of 38.85
+to 6.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.54 | 3.8 | 18.54 | 2.51 | 17.64 | 14.4674 | 38.003004 |
-| 2 | 70 | 3.8 | 18.54 | 32.84 | 6.8 | 4.3874 | 61.005043 |
-| 3 | 131 | 3.8 | 18.54 | 43.08 | 2.9 | 1.1474 | 72.348373 |
+| 1 | 18.54 | 3.8 | 38.85 | 2.51 | 17.64 | 14.4674 | 38.003004 |
+| 2 | 70 | 3.8 | not given | 32.84 | 6.8 | 4.3874 | 61.005043 |
+| 3 | 131 | 5.9 | 6.1 | 43.08 | 2.9 | 1.1474 | 72.348373 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,6 +106,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 61.005), `bf_3` (calculated 72.3484). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `bf_2` (calculated 61.005): table 4 repeats Example 3's Bf 64.70; paraxial
+  focus is 61.01.
+- **Doubtful value** `bf_3` (calculated 72.3484): table 4 repeats Example 3's Bf 77.50; paraxial
+  focus is 72.35.

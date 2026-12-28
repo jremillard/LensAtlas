@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 10
 
-POSITIONS = {  # focal length, F-number, d3, d9, d15, d18
-    1: (5.15, 3.72, 0.3, 9.023, 3.942, 3.428227),
-    2: (11.14, 4.46, 4.831, 2.503, 3.338, 6.910251),
-    3: (24.11, 6.16, 9.943, 0.601, 12.658, 3.907618),
+POSITIONS = {  # focal length, F-number, d3, d9, d15, d17
+    1: (5.15, 3.72, 0.3, 9.023, 3.942, 3.427),
+    2: (11.14, 4.46, 4.831, 2.503, 3.338, 6.91),
+    3: (24.11, 6.16, 9.943, 0.601, 12.658, 3.909),
 }
 
 ASPHERES = {  # surface: K, A3, A4, ... A10
@@ -25,8 +25,8 @@ ASPHERES = {  # surface: K, A3, A4, ... A10
 }  # fmt: skip
 
 
-def rows(d3, d9, d15, d18):
-    """Surfaces 1 to 18: radius, thickness, (index, Abbe number)."""
+def rows(d3, d9, d15, d17):
+    """Surfaces 1 to 19: radius, thickness, (index, Abbe number)."""
     return [
         (22.0877, 0.63, (1.94595, 17.98)),  # 1
         (14.943, 2.35, (1.83481, 42.71)),
@@ -44,8 +44,9 @@ def rows(d3, d9, d15, d18):
         (5.7045, 0.89, (1.60596, 26.92)),
         (3.4351, d15, None),  # 15
         (11.5943, 1.82, (1.58913, 61.14)),
+        (INF, d17, None),
         (INF, 0.8, (1.5168, 64.2)),
-        (INF, d18, None),
+        (INF, 0.0, None),
     ]
 
 

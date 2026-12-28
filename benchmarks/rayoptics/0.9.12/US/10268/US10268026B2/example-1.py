@@ -1,4 +1,4 @@
-"""US10268026B2/example-1: zoom lens, 9 elements, 1 to 1.011 mm, f/2.06 to 0.04. RayOptics 0.9.12.
+"""US10268026B2/example-1: zoom lens, 9 elements, 1 to 1.011 mm, f/2.06 to 2.21. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,21 +12,21 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 7
+STOP = 8
 
-POSITIONS = {  # focal length, F-number, half field, d7, d16, d18, d22
-    1: (1.0, 2.0578, 38.6243, 0.562, 0.2953, 0.6395, 0.037756),
-    2: (0.9827, 0.0087, None, 0.562, 0.2024, 0.7324, 0.002453),
-    3: (1.0114, 0.0405, None, 0.4164, 0.1622, 0.9182, -0.143361),
+POSITIONS = {  # focal length, F-number, half field, object distance, d7, d16, d18
+    1: (1.0, 2.0578, 38.624, 1e10, 0.562, 0.2953, 0.6395),
+    2: (0.9827, 2.0578, None, 26.993, 0.562, 0.2024, 0.7324),
+    3: (1.0114, 2.21, None, 5.402, 0.4164, 0.1622, 0.9182),
 }
 
-ASPHERES = {  # surface: K, A4, A6, ... A18
-    2: (-0.2595, -4.021e-02, -3.5389e-01, 8.1231e-01, -2.8594e+00, 0.0, 0.0, 0.0, 0.0),
-    16: (0.0, 3.9172e-01, 7.631e-01, -6.1183e-02, 4.3105e+00, 0.0, 0.0, 2.953e-01, 6.395e-01),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    2: (-0.2595, -4.021e-02, -3.5389e-01, 8.1231e-01, -2.8594e+00),
+    16: (0.0, 3.9172e-01, 7.631e-01, -6.1183e-02, 4.3105e+00),
 }  # fmt: skip
 
 
-def rows(d7, d16, d18, d22):
+def rows(d7, d16, d18):
     """Surfaces 1 to 22: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (3.1165, 0.0865, (1.58887, 61.18)),  # 1
@@ -35,8 +35,8 @@ def rows(d7, d16, d18, d22):
         (-2.904, 0.0054, None),
         (2.9983, 0.1292, (1.91082, 35.25)),  # 5
         (-7.463, 0.2432, None),
-        (0.0, d7, None),  # 7: stop
-        (0.0, 0.0054, None),
+        (0.0, d7, None),
+        (0.0, 0.0054, None),  # 8: stop
         (0.9061, 0.2836, (1.49782, 82.57)),
         (-2.4942, 0.03, None),  # 10
         (1.3051, 0.1396, (1.816, 46.59)),
@@ -50,7 +50,7 @@ def rows(d7, d16, d18, d22):
         (0.0, 0.0859, (1.5168, 64.2)),
         (0.0, 0.0541, None),  # 20
         (0.0, 0.0378, (1.5168, 64.2)),
-        (0.0, d22, None),
+        (0.0, 0.0378, None),
     ]
 
 
@@ -62,7 +62,7 @@ def build(table, epd, angle):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -96,7 +96,7 @@ def chief_ray_height(opm):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = first_order(lens).efl

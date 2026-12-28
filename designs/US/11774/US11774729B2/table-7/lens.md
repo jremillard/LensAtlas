@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 1.187 mm, f/1.65
+# Wide-angle lens, 9 elements, 1.187 mm, f/1.65
 
 - lens: US11774729B2/table-7
 - source: US11774729B2
 - example: Table 7, TABLE-US-00007 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.187
 - f_number: 1.65
-- half_field_deg: not given
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 9 elements and 2 aspheric surfaces. The focal length is 1.187 mm at f/1.65.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 9 elements and 2 aspheric surfaces. The focal length is 1.187 mm at f/1.65, with a half field
+of 95 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 9 elements and 2 aspheric surfaces. The focal length is 1.187 mm at f/1.65.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,5 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element7` (calculated -2.73149). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element7` (calculated -2.73149): printed −2.709 is 0.85% off what the
+  rounded radii, thickness and index give (−2.731).

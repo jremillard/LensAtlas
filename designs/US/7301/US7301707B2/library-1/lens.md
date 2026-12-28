@@ -1,10 +1,10 @@
-# Lithography, lenses, 32 elements
+# Lithography, lenses, 31 elements
 
 - lens: US7301707B2/library-1
 - source: US7301707B2
 - example: LensLibrary design 7301707
 - type: lithography, lenses
-- elements: 32
+- elements: 31
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
@@ -211,3 +211,4 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - **Corrected** after the patent: the wavelength is 193 nm, the water has index 1.4368 and thickness
   1.99981835, the NA is 0.275 at the object and the stop is surface 55. The Zemax report of the
   library has the values before the correction, so it is not used here.
+- A second AI compared the numbers with the source and corrected: number of elements.

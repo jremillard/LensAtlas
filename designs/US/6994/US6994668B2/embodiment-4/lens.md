@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 1.742 mm
+# Wide-angle lens, 6 elements, 1.742 mm
 
 - lens: US6994668B2/embodiment-4
 - source: US6994668B2
 - example: Embodiment 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.742
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 67.02
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Fujinon Corporation from the patent "Four-group endoscope objective lens". It has 6
-elements with spherical surfaces only. The focal length is 1.742 mm.
+A wide-angle lens by Fujinon Corporation from the patent "Four-group endoscope objective lens". It
+has 6 elements with spherical surfaces only. The focal length is 1.742 mm, with a half field of
+67.02 degrees.
 
 ## Conventions
 
@@ -28,11 +29,11 @@ elements with spherical surfaces only. The focal length is 1.742 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 15 from surface 1.
 - Stop: surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 67.015 degrees.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -53,7 +54,7 @@ elements with spherical surfaces only. The focal length is 1.742 mm.
 | 13 | infinity | 0.035 | air |  |
 | 14 | infinity | 3.7 | 1.55919 / 53.9 |  |
 | 15 | infinity | 0.2 | 1.5168 / 64.2 |  |
-| 16 | infinity | -0.199102 | air | to the image |
+| 16 | infinity | -0.003039 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,6 +64,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.742 | mm | 0.00697 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 3.616 | mm | 0.0145 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 67.015 deg | 1.7496 | mm | 0.035 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -73,3 +75,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, distance to the image, object distance.

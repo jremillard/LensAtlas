@@ -29,7 +29,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (124.7523, 4.51, (1.59319, 67.87)),
     (-35.9919, 37.6981, None),
     (INF, 2.1, (1.5168, 64.11)),
-    (INF, 1.0, (2, 14.0003)),
+    (INF, 1.0, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -84,9 +84,7 @@ def chief_ray_height(lens):
 
 
 out = {"f": value(lens.paraxial.f2())}
-# From surface 12, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[11:-1])
-)
+# From surface 12, the last one with power.
+out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[11:-1])
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

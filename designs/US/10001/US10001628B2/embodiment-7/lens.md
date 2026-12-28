@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 1.998 mm
+# Wide-angle lens, 6 elements, 1.998 mm, f/1.4
 
 - lens: US10001628B2/embodiment-7
 - source: US10001628B2
 - example: Embodiment 7, TABLE-US-00023 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.998
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
-capturing system". It has 6 elements and 4 aspheric surfaces. The focal length is 1.998 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 4 aspheric surfaces. The focal length is 1.998 mm at f/1.4,
+with a half field of 90 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ capturing system". It has 6 elements and 4 aspheric surfaces. The focal length i
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,9 +45,9 @@ capturing system". It has 6 elements and 4 aspheric surfaces. The focal length i
 | 2 | 5.051306475 | 11.307 | air | asphere |
 | 3 | -29.30807508 | 2.332 | 1.497 / 81.61 | element 2 |
 | 4 | 9.268775637 | 2.317 | air |  |
-| 5 | 16.62741983 | 18.31 | 2.003 / 19.32 | element 3, stop |
+| 5 | 16.62741983 | 18.31 | 2.003 / 19.32 | element 3 |
 | 6 | 42.53643586 | 0.407 | air |  |
-| 7 | infinity | 0 | air |  |
+| 7 | infinity | 0 | air | stop |
 | 8 | 15.89888189 | 8.589 | 1.565 / 58 | element 4, asphere |
 | 9 | -6.395166287 | 0.063 | air | asphere |
 | 10 | 9.367929774 | 3.875 | 1.639 / 44.87 | element 5 |
@@ -54,7 +55,7 @@ capturing system". It has 6 elements and 4 aspheric surfaces. The focal length i
 | 12 | -11.7098406 | 7.95 | 2.003 / 19.32 | element 6 |
 | 13 | 328.4082186 | 0.45 | air |  |
 | 14 | infinity | 0.85 | 1.517 / 64.13 |  |
-| 15 | infinity | 0.038 | air | to the image |
+| 15 | infinity | 0.026 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -86,3 +87,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  distance to the image, stop.
+- **Doubtful values** `f_element3` (calculated 20.1027), `f_element6` (calculated -11.1424): printed
+  element focal length is at the 555 nm reference wavelength; the table index (2.003/19.32) is a
+  d-line value.

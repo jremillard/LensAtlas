@@ -1,26 +1,26 @@
-# Telephoto lens, 8 elements, 8.5 mm, f/4.05
+# Miniature camera lens, 8 elements, 8.5 mm, f/3.2
 
 - lens: US11644651B2/embodiment-3
 - source: US11644651B2
 - example: Embodiment 3, TABLE-US-00007 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.5
-- f_number: 4.05
-- half_field_deg: 9
+- f_number: 3.2
+- half_field_deg: 13.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system, image
-capturing unit and electronic device including eight lenses of +−+−++−+, +−+−+−+ or +−−+−−+−
-refractive powers". It has 8 elements and 14 aspheric surfaces. The focal length is 8.5 mm at
-f/4.05, with a half field of 9 degrees.
+A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system,
+image capturing unit and electronic device including eight lenses of +−+−++−+, +−+−+−+ or +−−+−−+−
+refractive powers". It has 8 elements and 14 aspheric surfaces. The focal length is 8.5 mm at f/3.2,
+with a half field of 13.7 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ f/4.05, with a half field of 9 degrees.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 9.0 degrees.
+- Half field: 13.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,11 +53,11 @@ f/4.05, with a half field of 9 degrees.
 | 9 | -7.086 | 0.571 | 1.639 / 23.5 | element 4, asphere |
 | 10 | 9.458 | 0.172 | air | asphere |
 | 11 | 7.976 | 0.868 | 1.804 / 46.6 | element 5 |
-| 12 | -200 | 2.608 | air |  |
+| 12 | -200 | 2.536 | air |  |
 | 13 | -9.026 | 0.32 | 1.669 / 19.5 | element 6, asphere |
 | 14 | -10.269 | 0.171 | air | asphere |
 | 15 | -4.372 | 0.32 | 1.544 / 56 | element 7, asphere |
-| 16 | -23.212 | 1.975 | air | asphere |
+| 16 | -23.212 | 2.047 | air | asphere |
 | 17 | 16.97 | 0.8 | 1.669 / 19.5 | element 8, asphere |
 | 18 | -11.465 | 0.5 | air | asphere |
 | 19 | infinity | 0.21 | 1.517 / 64.2 |  |
@@ -105,3 +105,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  thicknesses.

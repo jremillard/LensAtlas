@@ -92,13 +92,13 @@ Materials are index / Abbe number.
 | f | focal length |  | 5.6 | mm | 0.051 | printed | TABLE-US-00016 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 104.365 | mm | 0.835 | printed | TABLE-US-00016 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 4.586 | mm | 0.0367 | printed | TABLE-US-00016 or the text next to it |
-| f_element3 | focal length of element 3 in air |  | 9.894 | mm | 0.0792 | printed | TABLE-US-00016 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | -9.894 | mm | 0.0792 | printed | TABLE-US-00016 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 83.296 | mm | 0.666 | printed | TABLE-US-00016 or the text next to it |
-| f_element5 | focal length of element 5 in air |  | 32.375 | mm | 0.259 | printed | TABLE-US-00016 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -32.375 | mm | 0.259 | printed | TABLE-US-00016 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 22.463 | mm | 0.18 | printed | TABLE-US-00016 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 6.503 | mm | 0.052 | printed | TABLE-US-00016 or the text next to it |
-| f_element8 | focal length of element 8 in air |  | 20.628 | mm | 0.165 | printed | TABLE-US-00016 or the text next to it |
-| f_element9 | focal length of element 9 in air |  | 5.636 | mm | 0.0451 | printed | TABLE-US-00016 or the text next to it |
+| f_element8 | focal length of element 8 in air |  | -20.628 | mm | 0.165 | printed | TABLE-US-00016 or the text next to it |
+| f_element9 | focal length of element 9 in air |  | -5.636 | mm | 0.0451 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,7 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -9.89462), `f_element5` (calculated -32.3761), `f_element8` (calculated
-  -20.6301), `f_element9` (calculated -5.63471). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements.

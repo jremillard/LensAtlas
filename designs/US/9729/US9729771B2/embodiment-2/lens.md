@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 2.444 mm
+# Miniature camera lens, 3 elements, 2.444 mm, f/2.3445
 
 - lens: US9729771B2/embodiment-2
 - source: US9729771B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 2.444
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.3445
+- half_field_deg: 35.59
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 2.444 mm.
+image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 2.444 mm at
+f/2.34, with a half field of 35.59 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 
 - Object at a distance of 600 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.5926 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -47,7 +48,7 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 | 5 | -1.974163721 | 0.248 | air | asphere |
 | 6 | 1.031227636 | 0.505 | 1.535 / 56.07 | element 3, asphere |
 | 7 | 0.988319997 | 0.116 | air | asphere |
-| 8 | infinity | 0.21 | air |  |
+| 8 | infinity | 0.21 | 1.5168 / 64.17 |  |
 | 9 | infinity | 0.55 | air | to the image |
 
 Materials are index / Abbe number.
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  refractive indices, Abbe numbers.

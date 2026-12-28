@@ -1,31 +1,31 @@
-# Miniature camera lens, 4 elements, 6.19 mm, f/2.7
+# Infrared lens, 4 elements, 6.19 mm, f/2.7
 
 - lens: US8891178B2/embodiment-3
 - source: US8891178B2
 - example: Embodiment 3, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 4
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.19
 - f_number: 2.7
 - half_field_deg: 24.2
-- wavelength_um: 0.5876
+- wavelength_um: 0.8
 - reading: program
 
 ## Description
 
-A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical lens system". It has
-4 elements and 8 aspheric surfaces. The focal length is 6.19 mm at f/2.7, with a half field of 24.2
+An infrared lens by Largan Precision Co., Ltd. from the patent "Optical lens system". It has 4
+elements and 8 aspheric surfaces. The focal length is 6.19 mm at f/2.7, with a half field of 24.2
 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.8 um.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -46,7 +46,7 @@ degrees.
 | 3 | infinity | 0.252 | air | stop |
 | 4 | -2.58758 | 1.49 | 1.524 | element 2, asphere |
 | 5 | -4.7129 | 0.1 | air | asphere |
-| 6 | 2.37285 | 2.5 | 1.524 / 2.67 | element 3, asphere |
+| 6 | 2.37285 | 2.5 | 1.524 | element 3, asphere |
 | 7 | -2.17497 | 0.165 | air | asphere |
 | 8 | -1.56632 | 1.197 | 1.593 | element 4, asphere |
 | 9 | -4.4025 | 2 | air | asphere |
@@ -54,8 +54,6 @@ degrees.
 | 11 | infinity | 0.5 | air |  |
 | 12 | infinity | 0.55 | 1.51 |  |
 | 13 | infinity | 2.463 | air | to the image |
-
-Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
@@ -76,6 +74,7 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | -16.86 | mm | 0.135 | printed | TABLE-US-00006 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -14.44 | mm | 0.116 | printed | TABLE-US-00006 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -4.87 | mm | 0.039 | printed | TABLE-US-00006 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 2.67 | mm | 0.0214 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +87,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, Abbe numbers, wavelength.
+- Indices and focal lengths are for 800 nm; no Abbe numbers are printed.

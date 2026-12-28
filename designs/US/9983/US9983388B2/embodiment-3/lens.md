@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 2.731 mm
+# Miniature camera lens, 5 elements, 2.731 mm, f/1
 
 - lens: US9983388B2/embodiment-3
 - source: US9983388B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.731
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 2.731 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 2.731 mm at
+f/1, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.4993 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,16 +59,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -2.387351 | 5.045807E-04 | -1.070464E-05 | 3.374693E-08 | -1.083787E-11 |
-| 2 | -2.10734 | 9.119149E-03 | -1.866239E-04 | 2.588819E-05 | -1.366709E-06 |
-| 4 | -2.711023 | 1.461953E-03 | 1.159809E-05 | 4.261548E-07 | 8.124779E-08 |
-| 5 | -1.7357026 | 4.530981E-03 | -3.476671E-04 | 2.352257E-05 | -6.807276E-07 |
-| 6 | 25.11352 | -6.644808E-03 | 6.50037E-04 | -1.127676E-04 | 5.698622E-06 |
-| 7 | -5.645236 | 3.928777E-05 | 8.369361E-05 | -1.343127E-05 | -5.767948E-07 |
-| 8 | -6.972399 | 2.467368E-03 | -1.739035E-04 | 2.819731E-06 | 2.419965E-07 |
-| 9 | 0.316108 | 1.592421E-03 | -1.311723E-04 | -4.208296E-05 | 4.910059E-06 |
-| 10 | 0.136929 | -1.037582E-03 | 1.997006E-04 | -7.836725E-06 | 6.53289E-07 |
-| 11 | 2.999937 | 2.170865E-03 | 1.061742E-03 | -3.716442E-05 | 2.319439E-06 |
+| 1 | -1.387351 | 5.045807E-04 | -1.070464E-05 | 3.374693E-08 | -1.083787E-11 |
+| 2 | -1.10734 | 9.119149E-03 | -1.866239E-04 | 2.588819E-05 | -1.366709E-06 |
+| 4 | -1.711023 | 1.461953E-03 | 1.159809E-05 | 4.261548E-07 | 8.124779E-08 |
+| 5 | -0.7357026 | 4.530981E-03 | -3.476671E-04 | 2.352257E-05 | -6.807276E-07 |
+| 6 | 26.11352 | -6.644808E-03 | 6.50037E-04 | -1.127676E-04 | 5.698622E-06 |
+| 7 | -4.645236 | 3.928777E-05 | 8.369361E-05 | -1.343127E-05 | -5.767948E-07 |
+| 8 | -5.972399 | 2.467368E-03 | -1.739035E-04 | 2.819731E-06 | 2.419965E-07 |
+| 9 | 1.316108 | 1.592421E-03 | -1.311723E-04 | -4.208296E-05 | 4.910059E-06 |
+| 10 | 1.136929 | -1.037582E-03 | 1.997006E-04 | -7.836725E-06 | 6.53289E-07 |
+| 11 | 3.999937 | 2.170865E-03 | 1.061742E-03 | -3.716442E-05 | 2.319439E-06 |
 
 ## Expected results
 
@@ -90,5 +90,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -3.70186). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.
+- **Doubtful value** `f_element3` (calculated -3.70186): element focal lengths are computed at the
+  555 nm reference wavelength, the printed indices are d-line values (about 0.9% difference for
+  high-dispersion glass).

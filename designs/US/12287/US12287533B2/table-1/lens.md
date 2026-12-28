@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 2.066 mm
+# Wide-angle lens, 7 elements, 2.066 mm
 
 - lens: US12287533B2/table-1
 - source: US12287533B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.066
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 99
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
-imaging device". It has 7 elements and 6 aspheric surfaces. The focal length is 2.066 mm.
+A wide-angle lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly
+and imaging device". It has 7 elements and 6 aspheric surfaces. The focal length is 2.066 mm, with a
+half field of 99 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ imaging device". It has 7 elements and 6 aspheric surfaces. The focal length is 
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 99 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

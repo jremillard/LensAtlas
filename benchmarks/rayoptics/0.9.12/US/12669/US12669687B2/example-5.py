@@ -110,7 +110,10 @@ for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = first_order(lens).efl
-    out[f"bf_{position}"] = first_order(lens).bfl
+    # From surface 28, the last one with power, with the plates as thickness / index.
+    out[f"bf_{position}"] = first_order(lens).bfl + (
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[27:-1])
+    )
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

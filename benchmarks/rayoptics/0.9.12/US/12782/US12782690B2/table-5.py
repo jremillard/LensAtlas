@@ -1,4 +1,4 @@
-"""US12782690B2/table-5: miniature camera lens, 7 elements, 1.746 mm, f/1.43. RayOptics 0.9.12.
+"""US12782690B2/table-5: wide-angle lens, 7 elements, 1.746 mm, f/1.43. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

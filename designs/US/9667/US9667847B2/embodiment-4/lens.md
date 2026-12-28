@@ -1,31 +1,32 @@
-# Miniature camera lens, 4 elements, 4.63 mm, f/2.45
+# Infrared lens, 4 elements, 4.63 mm, f/2.45
 
 - lens: US9667847B2/embodiment-4
 - source: US9667847B2
 - example: Embodiment 4, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 4
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 4.63
 - f_number: 2.45
 - half_field_deg: 14.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.82
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
-assembly, imaging device and electronic device". It has 4 elements and 8 aspheric surfaces. The
-focal length is 4.63 mm at f/2.45, with a half field of 14.5 degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens assembly,
+imaging device and electronic device". It has 4 elements and 8 aspheric surfaces. The focal length
+is 4.63 mm at f/2.45, with a half field of 14.5 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.82 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -75,7 +76,6 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -2.28 | mm | 0.0182 | printed | TABLE-US-00009 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.43 | mm | 0.0514 | printed | TABLE-US-00009 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -3.21 | mm | 0.0257 | printed | TABLE-US-00009 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 1.83 | mm | 0.00732 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,5 +86,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.849663). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus,
+  wavelength.

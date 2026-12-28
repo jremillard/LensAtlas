@@ -1,4 +1,4 @@
-"""US11150442B2/example-4: zoom lens, 13 elements, 9 to 119.955 mm, f/41.22 to 6.63. RayOptics
+"""US11150442B2/example-4: zoom lens, 13 elements, 9 to 119.955 mm, f/4.12 to 6.63. RayOptics
 0.9.12.
 
 Written by a program from lens.md, not by hand.
@@ -15,10 +15,10 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 12
 
-POSITIONS = {  # focal length, F-number, half field, d5, d11, d19, d21, d23
-    1: (8.9996, 41.2186, 39.7843, 0.7669, 26.0974, 5.1117, 7.3902, 4.5309),
-    2: (32.7549, 5.13081, None, 17.2917, 7.6014, 7.9921, 19.1248, 3.4267),
-    3: (119.9549, 6.63113, None, 37.3441, 1.0, 2.5908, 38.2741, 2.0274),
+POSITIONS = {  # focal length, F-number, half field, d5, d11, d19, d21, d23, d28
+    1: (8.9996, 4.12186, 39.7843, 0.7669, 26.0974, 5.1117, 7.3902, 4.5309, 0.02848),
+    2: (32.7549, 5.13081, 13.5146, 17.2917, 7.6014, 7.9921, 19.1248, 3.4267, 0.02079),
+    3: (119.9549, 6.63113, 3.7437, 37.3441, 1.0, 2.5908, 38.2741, 2.0274, -0.00214),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -37,8 +37,8 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 }  # fmt: skip
 
 
-def rows(d5, d11, d19, d21, d23):
-    """Surfaces 1 to 27: radius (0 is flat), thickness, (index, Abbe number)."""
+def rows(d5, d11, d19, d21, d23, d28):
+    """Surfaces 1 to 28: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (73.1584, 1.0577, (1.90366, 31.3)),  # 1
         (38.5622, 4.2717, (1.59282, 68.6)),
@@ -67,6 +67,7 @@ def rows(d5, d11, d19, d21, d23):
         (-25.3338, 0.15, None),  # 25
         (0.0, 0.9, (1.5168, 64.2)),
         (0.0, 2.18, None),
+        (0.0, d28, None),
     ]
 
 
@@ -114,8 +115,8 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -124,3 +124,4 @@ Materials are index / Abbe number.
 - FIG. 2 labels its curves with the same angles. The upper end of each curve is therefore taken as
   the printed image height. This choice was made after a first run: with the angle instead, the
   distortion at the wide end is -12.3% and not the -15.7% of the plot.
+- A second AI compared the numbers with the source and found no mistake.

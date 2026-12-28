@@ -91,8 +91,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.35 | mm | 0.0134 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 42.11 deg, position 1 | 3.03 | mm | 0.0606 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 16.31 | mm | 0.0652 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 10.52 deg, position 2 | 3.03 | mm | 0.0606 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 38.2 | mm | 0.153 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.53 deg, position 3 | 3.03 | mm | 0.0606 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +106,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 2.60521): the printed height is that without distortion.

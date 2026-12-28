@@ -1,4 +1,4 @@
-"""US9557528B2/example-4: miniature camera lens, 5 elements, 6.34 mm. RayOptics 0.9.12.
+"""US9557528B2/example-4: miniature camera lens, 5 elements, 6.34 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,8 +9,9 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -7.96
 STOP = 8
-EPD = 6.34 / 4  # the F-number is not given, and no result depends on it
+EPD = 6.34 / 1.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 0.0, None),  # 1
@@ -61,6 +62,7 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
             cc=conic,
             coefs=[0.0, *terms],  # starts with r^2
         )
+sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
 opm.update_model()
 
 

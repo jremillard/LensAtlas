@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 75.907
 - f_number: 1.48
-- half_field_deg: not given
+- half_field_deg: 16.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by TAMRON CO., LTD. from the patent "Optical system, imaging device, and moving body".
-It has 8 elements and 2 aspheric surfaces. The focal length is 75.907 mm at f/1.48.
+It has 8 elements and 2 aspheric surfaces. The focal length is 75.907 mm at f/1.48, with a half
+field of 16.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 8 elements and 2 aspheric surfaces. The focal length is 75.907 mm at f/1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 16.098 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -46,7 +47,7 @@ It has 8 elements and 2 aspheric surfaces. The focal length is 75.907 mm at f/1.
 | 4 | 123.4468 | 6.739 | air |  |
 | 5 | -911.579 | 1.8 | 1.84666 / 23.78 | element 3 |
 | 6 | 41.5245 | 9.001 | air |  |
-| 7 | infinity | 2.508 | air |  |
+| 7 | infinity | 2.508 | air | stop |
 | 8 | 57.6803 | 5.163 | 1.8042 / 46.5 | element 4 |
 | 9 | 8704.3538 | 3.684 | air |  |
 | 10 | -941.887 | 1.297 | 1.48749 / 70.44 | element 5 |
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 75.907 | mm | 0.304 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 21.268 | mm | 0.0851 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 16.098 deg | 21.63 | mm | 0.433 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, stop.

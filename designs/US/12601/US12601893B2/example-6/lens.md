@@ -1,9 +1,9 @@
-# Miniature camera lens, 8 elements, 4.5 mm
+# Wide-angle lens, 8 elements, 4.5 mm
 
 - lens: US12601893B2/example-6
 - source: US12601893B2
 - example: Example 6, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.5
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 46.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 4.5 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
+It has 8 elements and 16 aspheric surfaces. The focal length is 4.5 mm, with a half field of 46.9
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 4.5 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 46.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,6 +113,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | 5.06 | mm | 0.0405 | printed | TABLE-US-00011 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 33.67 | mm | 0.269 | printed | TABLE-US-00011 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -3.26 | mm | 0.0261 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 46.9 deg | 5.107 | mm | 0.102 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -122,6 +124,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -13.9029), `f_element4` (calculated -36.5549), `f_element7` (calculated
-  34.1095). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `f_element2` (calculated -13.9029), `f_element4` (calculated -36.5549),
+  `f_element7` (calculated 34.1095): printed element focal lengths are about 1.3 % (high-dispersion
+  negative/weak elements) below the d-line values, as if computed near the e line.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.98
 - f_number: 2.7
-- half_field_deg: 14
+- half_field_deg: 14.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN Precision Co., Ltd. from the patent "Image capturing lens system,
 image capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal
-length is 9.98 mm at f/2.7, with a half field of 14 degrees.
+length is 9.98 mm at f/2.7, with a half field of 14.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ length is 9.98 mm at f/2.7, with a half field of 14 degrees.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.0 degrees.
+- Half field: 14.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

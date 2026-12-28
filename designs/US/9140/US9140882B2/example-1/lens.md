@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 4.05 to 68.8 mm, f/2.92 to 5.03
+# Zoom lens, 15 elements, 4.05 to 176.3 mm, f/2.92 to 6.13
 
 - lens: US9140882B2/example-1
 - source: US9140882B2
@@ -7,11 +7,11 @@
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 4
+- configurations: 5
 - object: infinity
-- focal_length_mm: 4.05 to 68.8
-- f_number: 2.92 to 5.03
-- half_field_deg: 44.95 to 6.75
+- focal_length_mm: 4.05 to 176.3
+- f_number: 2.92 to 6.13
+- half_field_deg: 44.95 to 1.29
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 manufacturing the zoom lens". It has 15 elements and 4 aspheric surfaces. The focal length is 4.05
-to 68.8 mm at f/2.92 to 5.03, with a half field of 44.95 to 6.75 degrees. The table gives 4
+to 176.3 mm at f/2.92 to 6.13, with a half field of 44.95 to 1.29 degrees. The table gives 5
 positions.
 
 ## Conventions
@@ -37,14 +37,15 @@ positions.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d14 | d24 | d27 | d31 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4.05 | 2.92177 | 44.95413 | 0.89999 | 35.8552 | 5.90788 | 3.85699 | 0.529991 |
-| 2 | 10.8 | 3.69237 | 20.71051 | 15.66279 | 15.78868 | 6.09366 | 10.8457 | 0.529891 |
-| 3 | 27.0015 | 4.52356 | 17.03048 | 33.38828 | 7.97902 | 5.49573 | 18.96913 | 0.529893 |
-| 4 | 68.8 | 5.02635 | 6.74718 | 48.83598 | 3.51541 | 5.49573 | 23.46913 | 0.530057 |
+| position | focal length | F-number | half field (deg) | d7 | d14 | d24 | d27 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.05 | 2.92177 | 44.95413 | 0.89999 | 35.8552 | 5.90788 | 3.85699 |
+| 2 | 10.8 | 3.69237 | 20.71051 | 15.66279 | 15.78868 | 6.09366 | 10.8457 |
+| 3 | 27.0015 | 4.52356 | 8.51524 | 33.38828 | 7.97902 | 5.49573 | 18.96913 |
+| 4 | 68.8 | 5.02635 | 3.37359 | 48.83598 | 3.51541 | 5.49573 | 23.46913 |
+| 5 | 176.29999 | 6.13185 | 1.29406 | 57.34782 | 1.85 | 30.46324 | 3.00164 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +83,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | infinity | 0.21 | 1.5168 / 63.88 |  |
 | 29 | infinity | 0.39 | air |  |
 | 30 | infinity | 0.5 | 1.5168 / 63.88 |  |
-| 31 | infinity | d31 | air | to the image |
+| 31 | infinity | 0.53 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,14 +99,20 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.05 | mm | 0.0162 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 44.95413 deg, position 1 | 3.5 | mm | 0.07 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.53 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 44.95413 deg, position 1 | 7 | mm | 0.14 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 10.8 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.71051 deg, position 2 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.53 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 27.0015 | mm | 0.108 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 8.51524 deg, position 3 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.53 | mm | 0.0135 | printed | TABLE-US-00001 or the text next to it |
 | f_4 | focal length | position 4 | 68.8 | mm | 0.275 | printed | TABLE-US-00001 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 3.37359 deg, position 4 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 0.53 | mm | 0.0344 | printed | TABLE-US-00001 or the text next to it |
+| f_5 | focal length | position 5 | 176.29999 | mm | 0.705 | printed | TABLE-US-00001 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 1.29406 deg, position 5 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
+| bf_5 | paraxial focus from the last surface of the table | position 5 | 0.53 | mm | 0.0881 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,5 +123,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.29994). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, distance to the image.
+- Printed Y (7.0 at wide angle, 7.8 otherwise) is taken as the image diameter; half of it is the
+  image height. D7 of the fifth position is printed as 'V57.34782' and read as 57.34782.
+- **Doubtful value** `ih_1` (calculated 3.29994): half of the printed Y=7.00 is 3.5; the
+  prescription gives 3.3 at the printed half field.
+- **Doubtful values** `ih_2` (calculated 4.04997), `ih_3` (calculated 4.05), `ih_4` (calculated
+  4.05001), `ih_5` (calculated 4.04998): half of the printed Y=7.80 is 3.9; the prescription gives
+  4.05 at the printed half field.

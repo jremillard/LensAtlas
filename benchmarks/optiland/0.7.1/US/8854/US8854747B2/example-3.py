@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
 EPD = 20 / 2.3
+HALF_FIELD = 34.33
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-33.227, 0.7, (1.51742, 52.4)),  # 1
@@ -32,8 +33,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
-    13: (-1.0, -8.95334e-05, -3.30014e-07, -6.38181e-09, -7.20222e-14, -1.49295e-13),
-    14: (-1.0, 4.67959e-05, -3.01129e-07, -1.33569e-09, -9.23216e-12, 3.68884e-14),
+    13: (0.0, -8.95334e-05, -3.30014e-07, -6.38181e-09, -7.20222e-14, -1.49295e-13),
+    14: (0.0, 4.67959e-05, -3.01129e-07, -1.33569e-09, -9.23216e-12, 3.68884e-14),
 }  # fmt: skip
 
 
@@ -64,8 +65,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

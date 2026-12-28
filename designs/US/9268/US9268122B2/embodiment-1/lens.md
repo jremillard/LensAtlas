@@ -81,3 +81,6 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 - The patent does not say how the focal length of this off-axis system is defined. The definition here
   is a choice, and other ones differ by several percent.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The description gives the distance between mirrors 1 and 2 once as 139.873 and once as 336.649. The
+  claims have 139.873, and with this value the image is sharp.
+- A second AI compared the numbers with the source and found no mistake.

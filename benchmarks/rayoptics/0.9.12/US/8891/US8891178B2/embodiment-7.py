@@ -12,8 +12,8 @@ WAVELENGTH = 587.5618  # nm
 STOP = 3
 EPD = 7.86 / 2.7
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number) or index
-    (3.9272, 0.671, (1.53, 8.11)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index
+    (3.9272, 0.671, 1.53),  # 1
     (42.9824, 0.029, None),
     (0.0, 0.686, None),  # 3: stop
     (-1.15585, 0.35, 1.53),
@@ -39,7 +39,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     9: (-1.0, 1.00477e-02, -4.1718e-04, 8.74516e-06, 9.09433e-07, 0.0, 0.0),
 }  # fmt: skip
 
-ELEMENTS = {2: 4, 3: 6, 4: 8}  # number: front surface
+ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8}  # number: front surface
 
 
 def build(table, epd, first=1):
@@ -53,9 +53,7 @@ def build(table, epd, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface(
-            [radius, thickness, *(glass if isinstance(glass, tuple) else [glass] if glass else [])]
-        )
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

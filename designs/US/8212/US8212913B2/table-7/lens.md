@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.753 to 83.979
 - f_number: 2.92 to 5.04
-- half_field_deg: 38.57 to 19.28
+- half_field_deg: 38.57 to 2.43
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 12 elements and 4 aspheric surfaces. The focal length is 4.753 to 83.979 mm at f/2.92 to
-5.04, with a half field of 38.57 to 19.28 degrees. The table gives 3 positions.
+5.04, with a half field of 38.57 to 2.43 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ It has 12 elements and 4 aspheric surfaces. The focal length is 4.753 to 83.979 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.7527 | 2.91865 | 38.5658 | 0.6 | 29.4831 | 6.5761 | 4.8935 |
-| 2 | 33.0026 | 3.30336 | 19.2829 | 24.4631 | 3.3553 | 3.4161 | 11.287 |
-| 3 | 83.9794 | 5.03762 | 19.2829 | 29.3748 | 2.1 | 23.0855 | 2.0923 |
+| 2 | 33.0026 | 3.30336 | 6.294 | 24.4631 | 3.3553 | 3.4161 | 11.287 |
+| 3 | 83.9794 | 5.03762 | 2.4278 | 29.3748 | 2.1 | 23.0855 | 2.0923 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,7 +89,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 4.7527 | mm | 0.019 | printed | TABLE-US-00007 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 38.5658 deg, position 1 | 3.6 | mm | 0.072 | printed | TABLE-US-00007 or the text next to it |
 | f_2 | focal length | position 2 | 33.0026 | mm | 0.132 | printed | TABLE-US-00007 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 6.294 deg, position 2 | 3.6 | mm | 0.072 | printed | TABLE-US-00007 or the text next to it |
 | f_3 | focal length | position 3 | 83.9794 | mm | 0.336 | printed | TABLE-US-00007 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.4278 deg, position 3 | 3.6 | mm | 0.072 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,3 +102,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

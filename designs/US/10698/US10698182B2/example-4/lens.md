@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 18.483 | mm | 0.0739 | printed | TABLE-US-00010 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 13.89 | mm | 0.0556 | printed | TABLE-US-00010 or the text next to it |
+| bf | paraxial focus from surface 18, plane plates counted as thickness / index |  | 13.89 | mm | 0.0556 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,5 +103,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 15.5423). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: surface of the back
+  focus.

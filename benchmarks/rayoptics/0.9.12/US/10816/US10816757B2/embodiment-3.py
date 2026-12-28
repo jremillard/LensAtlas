@@ -1,4 +1,4 @@
-"""US10816757B2/embodiment-3: camera lens, 5 elements, 4.86 mm. RayOptics 0.9.12.
+"""US10816757B2/embodiment-3: camera lens, 5 elements, 4.86 mm, f/1.64. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,7 +11,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 OBJECT_DISTANCE = 600.0
 STOP = 5
-EPD = 4.86 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.86 / 1.64
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (10.25290317, 0.6, (1.66672, 48.4005)),  # 1
@@ -30,16 +30,8 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
-    1: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    2: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    3: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    4: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    6: (-9.543304, -2.236423e-03, -1.821251e-03, 9.915869e-04, -2.513134e-04, 1.591844e-05, 2.579094e-06, -3.361716e-07),
-    7: (-1.1571941, 2.502012e-03, -2.178397e-03, 1.104085e-03, -2.795099e-04, 3.045933e-05, -8.023697e-07, -6.363948e-08),
-    8: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    9: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    10: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    11: (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    6: (-8.543304, -2.236423e-03, -1.821251e-03, 9.915869e-04, -2.513134e-04, 1.591844e-05, 2.579094e-06, -3.361716e-07),
+    7: (-0.1571941, 2.502012e-03, -2.178397e-03, 1.104085e-03, -2.795099e-04, 3.045933e-05, -8.023697e-07, -6.363948e-08),
 }  # fmt: skip
 
 ELEMENTS = {1: 1, 2: 3, 3: 6, 4: 8, 5: 10}  # number: front surface

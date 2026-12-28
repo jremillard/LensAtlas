@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.042
 - f_number: 2.07
-- half_field_deg: 53.5
+- half_field_deg: 107
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single
 focal length lens system, camera, and automobile". It has 5 elements and 3 aspheric surfaces. The
-focal length is 1.042 mm at f/2.07, with a half field of 53.5 degrees.
+focal length is 1.042 mm at f/2.07, with a half field of 107 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.042 mm at f/2.07, with a half field of 53.5 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 53.5 degrees.
+- Half field: 107 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,10 +67,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.0424 | mm | 0.006 | printed | TABLE-US-00016 or the text next to it |
-| ih | image height of the chief ray, magnitude | 53.5 deg | 1.9453 | mm | 0.0389 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 1.9453 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -78,5 +78,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 0.989215). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

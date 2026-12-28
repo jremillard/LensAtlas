@@ -16,8 +16,18 @@ ZNSE = IdealMaterial(2.406485)
 GAAS = IdealMaterial(3.277944)
 
 ASPHERES = {  # A4 to A10
-    2: (-1.547745221474695e-08, -1.5075369454960829e-12, -1.160279912206889e-16, -1.5259874964288014e-20),
-    8: (6.014024232772876e-08, 3.1706127414934025e-12, 1.085911922938822e-15, -6.577344638210474e-19),
+    2: (
+        -1.547745221474695e-08,
+        -1.5075369454960829e-12,
+        -1.160279912206889e-16,
+        -1.5259874964288014e-20,
+    ),
+    8: (
+        6.014024232772876e-08,
+        3.1706127414934025e-12,
+        1.085911922938822e-15,
+        -6.577344638210474e-19,
+    ),
 }
 
 ROWS = [  # radius, thickness, material
@@ -58,4 +68,8 @@ lens.fields.add(y=0)
 lens.wavelengths.add(MAIN, is_primary=True)
 
 focal = float(np.ravel(lens.paraxial.f2())[0])
-print(json.dumps({"f": focal, "fno": focal / EPD}))
+y, u = lens.paraxial.marginal_ray()
+back = -float(np.ravel(y[-2])[0]) / float(np.ravel(u[-2])[0])
+height = focal * np.tan(np.radians(2.8))  # Gaussian image height
+out = {"f": focal, "f_table": focal, "bf": back, "ih": float(height), "fno": focal / EPD}
+print(json.dumps(out))

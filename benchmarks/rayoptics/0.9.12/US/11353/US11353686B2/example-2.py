@@ -32,7 +32,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (1.5589, 0.5411, (1.537, 53.955)),
     (1.3718, 0.243, None),
     (0.0, 0.11, (1.519, 64.166)),  # 15
-    (0.0, 0.6673, None),
+    (0.0, 0.6699, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A20

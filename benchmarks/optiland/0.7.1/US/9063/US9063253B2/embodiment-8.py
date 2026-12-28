@@ -14,15 +14,15 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 14
 
-POSITIONS = {  # focal length, F-number, d7, d13, d14, d16, d19, d27, d28
-    1: (92.73, 2.88, 1.2001, 19.9758, 14.5889, 6.4281, 2.1476, 2.352, -0.000194),
-    2: (81.26, 4.43, 9.6636, 11.5123, 9.1257, 1.4208, 12.6181, 2.3642, -40.632368),
-    3: (64.27, 5.77, 19.0827, 2.0933, 1.7, 1.3855, 20.079, 2.2847, -64.911404),
+POSITIONS = {  # focal length, F-number, object distance, d7, d13, d14, d16, d19, d27
+    1: (92.73, 2.88, INF, 1.2001, 19.9758, 14.5889, 6.4281, 2.1476, 2.352),
+    2: (81.26, 4.43, 214.241, 9.6636, 11.5123, 9.1257, 1.4208, 12.6181, 2.3642),
+    3: (64.27, 5.77, 138.764, 19.0827, 2.0933, 1.7, 1.3855, 20.079, 2.2847),
 }
 
 
-def rows(d7, d13, d14, d16, d19, d27, d28):
-    """Surfaces 1 to 28: radius, thickness, (index, Abbe number)."""
+def rows(d7, d13, d14, d16, d19, d27):
+    """Surfaces 1 to 27: radius, thickness, (index, Abbe number)."""
     return [
         (165.2099, 5.45, (1.72, 50.23)),  # 1
         (-137.3248, 0.15, None),
@@ -51,7 +51,6 @@ def rows(d7, d13, d14, d16, d19, d27, d28):
         (-79.9676, 1.2, (1.84666, 23.78)),  # 25
         (117.604, 43.4987, None),
         (INF, d27, None),
-        (INF, d28, None),
     ]
 
 
@@ -61,7 +60,7 @@ def value(x):
 
 def build(table, epd):
     lens = Optic("US9063253B2/embodiment-8")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -79,7 +78,7 @@ def build(table, epd):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())

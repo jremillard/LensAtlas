@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 2.99
 - f_number: 2.83
 - half_field_deg: 37.2
@@ -31,7 +31,7 @@ degrees.
 
 ## System
 
-- Object at a distance of 100 from surface 1.
+- Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.2 degrees.
@@ -85,3 +85,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: object distance.
+- The spaces are those for an object at infinity; for an object at 100 mm the patent gives surface 3
+  thickness 0.211 mm and f = 2.97 mm.

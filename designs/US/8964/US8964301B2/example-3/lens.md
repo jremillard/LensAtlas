@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.29
 - f_number: 2 to 2.56
-- half_field_deg: not given
+- half_field_deg: 39 to 31.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens for projection and projection-type
 display apparatus". It has 15 elements with spherical surfaces only. The focal length is 1 to 1.29
-mm at f/2 to 2.56. The table gives 3 positions.
+mm at f/2 to 2.56, with a half field of 39 to 31.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +29,17 @@ mm at f/2 to 2.56. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 124.547 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d11 | d15 | d17 | d26 | d30 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2 | not given | 0.85 | 2.986 | 0.356 | 0.039 | -0.044069 |
-| 2 | 1.19 | 2.38 | not given | 0.394 | 2.453 | 1.132 | 0.252 | -0.062831 |
-| 3 | 1.29 | 2.56 | not given | 0.228 | 2.154 | 1.507 | 0.342 | -0.07379 |
+| 1 | 1 | 2 | 39 | 0.779 | 2.986 | 0.356 | 0.039 | 0.000126 |
+| 2 | 1.19 | 2.38 | 34 | 0.324 | 2.453 | 1.132 | 0.252 | -0.000858 |
+| 3 | 1.29 | 2.56 | 31.8 | 0.158 | 2.154 | 1.507 | 0.342 | -0.000875 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.89209), `bf_2` (calculated 1.87333), `bf_3` (calculated 1.86237). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field,
+  thicknesses, distance to the image, object distance.
+- **Doubtful values** `bf_1` (calculated 1.92842), `bf_2` (calculated 1.92417), `bf_3` (calculated
+  1.9222): spaces from the focusing table used; with the zoom-table spaces the printed Bf follows.

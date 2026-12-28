@@ -1,4 +1,4 @@
-"""US12596238B2/example-14: camera lens, 14 elements, 3.33 mm, f/1.87. Optiland 0.7.1.
+"""US12596238B2/example-14: infrared lens, 14 elements, 3.33 mm, f/1.87. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,42 +6,42 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 1.52958  # um
 STOP = 14
 EPD = 3.33 / 1.87
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (73.5274, 3.6212, (1.94732, 6.95)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (73.5274, 3.6212, 1.94732),  # 1
     (31.2893, 9.3837, None),
-    (29.0108, 11.9107, (2.45627, 3.72)),
+    (29.0108, 11.9107, 2.45627),
     (13.0364, 7.3557, None),
-    (-3190.0339, 4.3374, (1.94732, 6.95)),  # 5
+    (-3190.0339, 4.3374, 1.94732),  # 5
     (16.3596, 2.8213, None),
-    (34.6421, 1.7754, (1.94732, 6.95)),
+    (34.6421, 1.7754, 1.94732),
     (20.2173, 4.5996, None),
-    (-12.6405, 2.3914, (1.43023, 22.04)),
-    (111.9484, 7.7694, (1.86146, 5.84)),  # 10
+    (-12.6405, 2.3914, 1.43023),
+    (111.9484, 7.7694, 1.86146),  # 10
     (-21.2531, 3.8278, None),
-    (31.7882, 17.7601, (1.42625, 24.99)),
+    (31.7882, 17.7601, 1.42625),
     (-28.4769, 9.9287, None),
     (INF, 1.2028, None),  # 14: stop
-    (-11.5002, 0.8897, (1.43023, 22.04)),  # 15
+    (-11.5002, 0.8897, 1.43023),  # 15
     (-10.9353, 0.6096, None),
-    (13.8387, 4.7663, (1.42625, 24.99)),
-    (-9.7038, 0.8063, (1.80944, 6.9)),
+    (13.8387, 4.7663, 1.42625),
+    (-9.7038, 0.8063, 1.80944),
     (-481.5757, 0.2627, None),
-    (52.9806, 3.1975, (1.43023, 22.04)),  # 20
+    (52.9806, 3.1975, 1.43023),  # 20
     (-13.4856, 0.4395, None),
-    (-51.9592, 0.7146, (1.78784, 12.21)),
-    (42.8394, 1.4951, (1.64722, 12.33)),
+    (-51.9592, 0.7146, 1.78784),
+    (42.8394, 1.4951, 1.64722),
     (143.4324, 0.3573, None),
-    (23.5249, 5.1655, (1.4861, 19.45)),  # 25
+    (23.5249, 5.1655, 1.4861),  # 25
     (-14.3922, 1.0, None),
-    (INF, 1.0, (1.5005, 13.45)),
+    (INF, 1.0, 1.5005),
     (INF, 7.8735, None),
 ]
 
@@ -72,7 +72,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        material=IdealMaterial(glass) if glass else "air",
         is_stop=i == STOP,
         **extra,
     )
@@ -91,7 +91,5 @@ def paraxial_focus(lens):
 
 out = {"f": value(lens.paraxial.f2())}
 # From surface 26, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[25:-1])
-)
+out["bf"] = paraxial_focus(lens) + sum(t / (glass if glass else 1) for _, t, glass in ROWS[25:-1])
 print(json.dumps(out))

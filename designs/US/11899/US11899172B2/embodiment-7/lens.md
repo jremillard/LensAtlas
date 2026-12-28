@@ -1,23 +1,23 @@
-# Miniature camera lens, 5 elements, 3.41 mm, f/1.12
+# Infrared lens, 5 elements, 3.41 mm, f/1.12
 
 - lens: US11899172B2/embodiment-7
 - source: US11899172B2
 - example: Embodiment 7, TABLE-US-00018 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 5
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.41
 - f_number: 1.12
 - half_field_deg: 39
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly
 including five lenses +−++−, −++−, −−++−, +−+++, +++−+, +−+−+, +−+−−, or −++−+ of refractive powers,
 imaging apparatus and electronic device". It has 5 elements and 10 aspheric surfaces. The focal
 length is 3.41 mm at f/1.12, with a half field of 39 degrees.
@@ -26,7 +26,8 @@ length is 3.41 mm at f/1.12, with a half field of 39 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -107,5 +108,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -27.5011). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element4` (calculated -27.5011): printed f4 -27.26 is about 1% off the value
+  from the printed radii, thickness and index (-27.50).

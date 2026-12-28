@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 92.28 mm
+# Camera lens, 10 elements, 92.28 mm, f/2.9
 
 - lens: US9001440B2/table-21
 - source: US9001440B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 92.28
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.9
+- half_field_deg: 20.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Macro lens system". It has 10
-elements and one aspheric surface. The focal length is 92.28 mm.
+elements and one aspheric surface. The focal length is 92.28 mm at f/2.9, with a half field of 20.4
+degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ elements and one aspheric surface. The focal length is 92.28 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,6 +73,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 92.28 | mm | 0.369 | printed | TABLE-US-00021 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 60 | mm | 0.24 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 20.4 deg | 34.85 | mm | 0.697 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +84,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

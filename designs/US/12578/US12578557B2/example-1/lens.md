@@ -109,8 +109,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 37.12 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 61.33 | mm | 0.245 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 14.59 | mm | 0.0584 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 19.43 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 116.36 | mm | 0.465 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 14.59 | mm | 0.0584 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.53 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -121,5 +123,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 16.7741). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 16.7741): the printed height may be that of the image
+  sensor, or a rounded field angle.
+- **Doubtful values** `ih_2` (calculated 22.7821), `ih_3` (calculated 23.4334): the printed height
+  is that without distortion.

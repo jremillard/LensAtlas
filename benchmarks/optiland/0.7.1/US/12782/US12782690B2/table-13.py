@@ -1,4 +1,4 @@
-"""US12782690B2/table-13: miniature camera lens, 7 elements, 1.468 mm, f/1.43. Optiland 0.7.1.
+"""US12782690B2/table-13: wide-angle lens, 7 elements, 1.468 mm, f/1.43. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

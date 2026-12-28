@@ -1,4 +1,4 @@
-"""US7277235B2/example-4: zoom lens, 16 elements, 18.54 to 131 mm, f/3.8. RayOptics 0.9.12.
+"""US7277235B2/example-4: zoom lens, 16 elements, 18.54 to 131 mm, f/3.8 to 5.9. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ STOP = 15
 POSITIONS = {  # focal length, F-number, d5, d14, d20, d28
     1: (18.54, 3.8, 2.51, 17.64, 14.4674, 38.003004),
     2: (70.0, 3.8, 32.84, 6.8, 4.3874, 61.005043),
-    3: (131.0, 3.8, 43.08, 2.9, 1.1474, 72.348373),
+    3: (131.0, 5.9, 43.08, 2.9, 1.1474, 72.348373),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

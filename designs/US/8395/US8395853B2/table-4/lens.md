@@ -28,7 +28,6 @@ degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -62,12 +61,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -3.63631 | 9.28772E-03 | -1.44409E-03 | 6.84836E-05 | -3.59071E-06 | 0 |
-| 2 | -3.16471 | 1.0622E-01 | -2.57617E-02 | 8.81116E-03 | -9.45191E-04 | -8.33269E-05 |
-| 4 | -1 | 3.95681E-03 | 2.24058E-03 | -3.71702E-04 | 1.257E-04 | 0 |
-| 5 | -5.26661 | -1.1268E-02 | 3.78249E-03 | -1.12571E-03 | 2.73025E-04 | 0 |
-| 10 | -10.46205 | 2.63974E-02 | -3.92346E-03 | 1.89535E-04 | -2.88799E-05 | 0 |
-| 11 | -2 | 2.31453E-02 | 5.1478E-03 | -1.57901E-03 | 9.10225E-05 | 0 |
+| 1 | -2.63631 | 9.28772E-03 | -1.44409E-03 | 6.84836E-05 | -3.59071E-06 | 0 |
+| 2 | -2.16471 | 1.0622E-01 | -2.57617E-02 | 8.81116E-03 | -9.45191E-04 | -8.33269E-05 |
+| 4 | 0 | 3.95681E-03 | 2.24058E-03 | -3.71702E-04 | 1.257E-04 | 0 |
+| 5 | -4.26661 | -1.1268E-02 | 3.78249E-03 | -1.12571E-03 | 2.73025E-04 | 0 |
+| 10 | -9.46205 | 2.63974E-02 | -3.92346E-03 | 1.89535E-04 | -2.88799E-05 | 0 |
+| 11 | -1 | 2.31453E-02 | 5.1478E-03 | -1.57901E-03 | 9.10225E-05 | 0 |
 
 ## Expected results
 
@@ -91,3 +90,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

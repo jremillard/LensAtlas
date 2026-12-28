@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 3.346 mm
+# Wide-angle lens, 7 elements, 3.346 mm, f/2.04
 
 - lens: US11899171B2/table-9
 - source: US11899171B2
 - example: Table 9, TABLE-US-00009 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.346
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.04
+- half_field_deg: 50.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 7
-elements with spherical surfaces only. The focal length is 3.346 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It
+has 7 elements with spherical surfaces only. The focal length is 3.346 mm at f/2.04, with a half
+field of 50.15 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ elements with spherical surfaces only. The focal length is 3.346 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -5.39 | mm | 0.0431 | printed | TABLE-US-00009 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 2.254 | mm | 0.018 | printed | TABLE-US-00009 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -3.42 | mm | 0.0274 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.15 deg | 4 | mm | 0.08 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +81,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- All 14 lens surfaces are aspheric in the patent (Table 10), but the printed coefficients do not
+  give a traceable lens (truncated or too coarse), so the surfaces are shown as spheres and image
+  quality is not that of the patented design.
+- **Doubtful value** `ih` (no ray gets through): ImgH 4.000 belongs to the aspheric design; with the
+  surfaces as spheres the chief ray at 50.15 deg cannot be traced.

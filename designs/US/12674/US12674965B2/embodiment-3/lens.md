@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 1.6 mm, f/2
+# Wide-angle lens, 7 elements, 1.6 mm, f/2
 
 - lens: US12674965B2/embodiment-3
 - source: US12674965B2
 - example: Embodiment 3, TABLE-US-00005 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.6
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 97.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by CALIN TECHNOLOGY CO., LTD. from the patent "Optical imaging lens". It has
-7 elements and 10 aspheric surfaces. The focal length is 1.6 mm at f/2.
+A wide-angle lens by CALIN TECHNOLOGY CO., LTD. from the patent "Optical imaging lens". It has 7
+elements and 10 aspheric surfaces. The focal length is 1.6 mm at f/2, with a half field of 97.5
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by CALIN TECHNOLOGY CO., LTD. from the patent "Optical i
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 97.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,3 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated -9.1392): R=11.36/3.59, d=1.2, n=1.61 give -9.14,
+  printed -9.05 (index printed to two decimals only).

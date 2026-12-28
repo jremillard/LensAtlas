@@ -1,4 +1,4 @@
-"""US8437092B2/example-1: miniature camera lens, 5 elements, 3.89 mm. Optiland 0.7.1.
+"""US8437092B2/example-1: miniature camera lens, 5 elements, 3.89 mm, f/2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,12 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
-EPD = 3.89 / 4  # the F-number is not given, and no result depends on it
+STOP = 2
+EPD = 3.89 / 2
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (2.567, 0.597, (1.531, 56)),  # 1: stop
-    (7.004, 0.22, None),
+    (2.567, 0.597, (1.531, 56)),  # 1
+    (7.004, 0.22, None),  # 2: stop
     (8.844, 0.868, (1.531, 56)),
     (-2.099, 0.05, None),
     (-57.908, 0.508, (1.632, 23)),  # 5

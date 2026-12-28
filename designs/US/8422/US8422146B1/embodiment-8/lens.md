@@ -63,8 +63,8 @@ Materials are index / Abbe number.
 | 5 | -1 | -1.22136E-02 | -6.76718E-01 | -1.26351E+00 | 6.25174E+00 | -3.79937E+00 | 0 | 0 |
 | 6 | 1.50091 | 1.63334E-01 | 3.98815E-01 | 1.75515E+00 | -1.35372E+01 | 2.70638E+01 | -1.5223E+01 | -3.66533E+00 |
 | 7 | -3.1522 | -5.91292E-01 | 1.20848E+00 | -9.45887E-01 | 9.66313E-01 | 1.51969E+00 | -1.42172E+00 | -9.43446E-01 |
-| 8 | -1 | -1.66797E-01 | -4.37171E-02 | 2.88498E-01 | -1.62476E-01 | -2.47874E-03 | 2.38101E-02 | -1.5839E-03 |
-| 9 | -6.61295 | -3.15247E-01 | 3.30492E-01 | -3.22534E-01 | 2.20748E-01 | -9.35003E-02 | 2.07768E-02 | -4.86871E-03 |
+| 8 | -1 | -1.66797E-01 | -4.37171E-02 | 2.88498E-01 | -1.62476E-01 | -2.47874E-03 | 2.38101E-02 | -4.86871E-03 |
+| 9 | -6.61295 | -3.15247E-01 | 3.30492E-01 | -3.22534E-01 | 2.20748E-01 | -9.35003E-02 | 2.07768E-02 | -1.5839E-03 |
 
 ## Expected results
 
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

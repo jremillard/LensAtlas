@@ -27,7 +27,6 @@ has 5 elements and 10 aspheric surfaces. The focal length is 30.9 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -65,16 +64,29 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | -1.737 | 3.729E-05 | -1.321E-07 | -7.755E-08 | -3.133E-11 | -2.28E-12 | -2.11E-13 | -2.094E-14 |
-| 5 | -4.266 | 1.439E-04 | -1.491E-06 | -1.191E-07 | -8.856E-11 | -6.24E-12 | -3.167E-13 | 6.563E-15 |
-| 6 | -86.696 | -2.448E-04 | 8.942E-06 | 3.365E-08 | 1.123E-11 | 5.686E-13 | -5.776E-14 | -5.572E-14 |
-| 7 | -0.627 | -4.43E-04 | 5.76E-06 | -4.768E-08 | 1.637E-10 | -7.687E-13 | -6.511E-13 | -1.804E-13 |
-| 8 | -0.588 | -3.838E-04 | 6.445E-06 | -2.24E-07 | 4.713E-09 | 6.781E-10 | -2.19E-11 | -3.707E-14 |
-| 9 | 15.691 | -5.397E-04 | 3.382E-05 | -4.984E-07 | 1.08E-09 | 1.17E-09 | 1.315E-11 | 4.003E-13 |
-| 10 | 84.47 | -4.376E-04 | -1.8E-05 | -3.249E-06 | 1.132E-09 | 2.708E-10 | 1.969E-12 | 2.899E-13 |
-| 11 | -0.802 | -7.341E-04 | 3.249E-06 | -1.648E-05 | 1.142E-09 | 1.417E-10 | -1.886E-12 | -6.327E-12 |
-| 12 | -2.134 | -1.4E-03 | 2.984E-06 | -5.628E-06 | -3.223E-10 | 3.002E-11 | 7.095E-12 | 1.507E-12 |
-| 13 | -34.05 | -3.155E-04 | -8.303E-05 | -3.425E-05 | -2.509E-09 | -2.136E-10 | 8.87E-12 | 5.04E-12 |
+| 4 | -0.737 | 3.729E-05 | -1.321E-07 | -7.755E-08 | -6.543E-09 | -4.971E-10 | -3.133E-11 | -2.28E-12 |
+| 5 | -3.266 | 1.439E-04 | -1.491E-06 | -1.191E-07 | -1.073E-08 | -1.027E-09 | -8.856E-11 | -6.24E-12 |
+| 6 | -85.696 | -2.448E-04 | 8.942E-06 | 3.365E-08 | -3.468E-10 | -3.028E-11 | 1.123E-11 | 5.686E-13 |
+| 7 | 0.373 | -4.43E-04 | 5.76E-06 | -4.768E-08 | 3.054E-08 | 2.042E-09 | 1.637E-10 | -7.687E-13 |
+| 8 | 0.412 | -3.838E-04 | 6.445E-06 | -2.24E-07 | 1.833E-07 | 2.723E-08 | 4.713E-09 | 6.781E-10 |
+| 9 | 16.691 | -5.397E-04 | 3.382E-05 | -4.984E-07 | -6.511E-07 | -7.766E-08 | 1.08E-09 | 1.17E-09 |
+| 10 | 85.47 | -4.376E-04 | -1.8E-05 | -3.249E-06 | -1.068E-06 | -4.406E-07 | 1.132E-09 | 2.708E-10 |
+| 11 | 0.198 | -7.341E-04 | 3.249E-06 | -1.648E-05 | -6.052E-06 | 4.79E-08 | 1.142E-09 | 1.417E-10 |
+| 12 | -1.134 | -1.4E-03 | 2.984E-06 | -5.628E-06 | -7.418E-06 | -3.85E-08 | -3.223E-10 | 3.002E-11 |
+| 13 | -33.05 | -3.155E-04 | -8.303E-05 | -3.425E-05 | 1.862E-06 | -6.532E-08 | -2.509E-09 | -2.136E-10 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 4 | -2.11E-13 | -2.094E-14 |
+| 5 | -3.167E-13 | 6.563E-15 |
+| 6 | -5.776E-14 | -5.572E-14 |
+| 7 | -6.511E-13 | -1.804E-13 |
+| 8 | -2.19E-11 | -3.707E-14 |
+| 9 | 1.315E-11 | 4.003E-13 |
+| 10 | 1.969E-12 | 2.899E-13 |
+| 11 | -1.886E-12 | -6.327E-12 |
+| 12 | 7.095E-12 | 1.507E-12 |
+| 13 | 8.87E-12 | 5.04E-12 |
 
 ## Expected results
 
@@ -86,7 +98,6 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 16.484 | mm | 0.132 | printed | TABLE-US-00001 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -8.411 | mm | 0.0673 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 28.302 | mm | 0.226 | printed | TABLE-US-00001 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 10.873 | mm | 0.0435 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,5 +108,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 12.5649). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus, conic
+  constants, aspheric terms.

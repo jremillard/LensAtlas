@@ -1,4 +1,4 @@
-"""US11703666B2/embodiment-3: camera lens, 6 elements, 5.329 mm. Optiland 0.7.1.
+"""US11703666B2/embodiment-3: wide-angle lens, 6 elements, 5.329 mm, f/1.6. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
-EPD = 5.329 / 4  # the F-number is not given, and no result depends on it
+EPD = 5.329 / 1.6
+HALF_FIELD = 63.08
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (9.2, 1.06, (1.8513, 40.1)),  # 1
@@ -68,8 +69,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

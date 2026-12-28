@@ -110,9 +110,9 @@ for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    # From surface 20, the last one with power.
+    # From surface 20, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
-        sum(thickness for _, thickness, _ in table[19:-1])
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[19:-1])
     )
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)

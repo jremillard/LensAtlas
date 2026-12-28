@@ -1,4 +1,4 @@
-"""US10908391B2/embodiment-10: miniature camera lens, 4 elements, 3.86 mm, f/1.45. Optiland 0.7.1.
+"""US10908391B2/embodiment-10: infrared lens, 4 elements, 3.86 mm, f/1.45. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,27 +6,27 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.94  # um
 OBJECT_DISTANCE = 700.0
 STOP = 3
 EPD = 3.86 / 1.45
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (1.821, 0.999, (1.641, 19.4)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (1.821, 0.999, 1.641),  # 1
     (4.577, 0.217, None),
     (INF, 0.5, None),  # 3: stop
-    (-2.683, 0.249, (1.641, 19.4)),
+    (-2.683, 0.249, 1.641),
     (-15.87, -0.096, None),  # 5
     (INF, 0.189, None),
-    (5.06, 0.92, (1.641, 19.4)),
+    (5.06, 0.92, 1.641),
     (-5.648, 0.539, None),
-    (1.496, 0.454, (1.594, 26)),
+    (1.496, 0.454, 1.594),
     (1.106, 0.5, None),  # 10
-    (INF, 0.21, (1.508, 64.2)),
+    (INF, 0.21, 1.508),
     (INF, 0.312, None),
 ]
 
@@ -66,7 +66,7 @@ def build(table, epd, distance=INF, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

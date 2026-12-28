@@ -56,7 +56,7 @@ half field of 39.91 degrees.
 | 13 | 1.5589 | 0.5411 | 1.537 / 53.955 | element 7, asphere |
 | 14 | 1.3718 | 0.243 | air | asphere |
 | 15 | infinity | 0.11 | 1.519 / 64.166 |  |
-| 16 | infinity | 0.6673 | air | to the image |
+| 16 | infinity | 0.6699 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -117,3 +117,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.
+- The last spacing includes the 0.0026 mm printed in the image-surface row (TTL 5.1899). The
+  aspheric coefficients are printed to too few digits for the outer zones of the last faces, so rays
+  at the full field can not be traced.
+- **Doubtful value** `f_element7` (calculated 2041.63): very weak lens (printed 1998.195, table data
+  give 2042), sensitive to rounding.
+- **Doubtful value** `ih` (no ray gets through): printed image height 3.69; the full-field chief ray
+  fails because the aspheric coefficients of the last faces are printed to too few digits.

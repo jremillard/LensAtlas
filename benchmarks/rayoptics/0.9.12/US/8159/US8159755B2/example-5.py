@@ -12,7 +12,7 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 5
+STOP = 12
 
 POSITIONS = {  # focal length, F-number, half field, d4, d12, d14
     1: (4.8, 3.2, 43.45, 15.6, 3.03, 2.78),
@@ -39,14 +39,14 @@ def rows(d4, d12, d14):
         (6.982, 1.3, None),
         (11.559, 1.8, (2.0018, 19.3)),
         (41.025, d4, None),
-        (0.0, 0.0, None),  # 5: stop
+        (0.0, 0.0, None),  # 5
         (4.671, 1.7, (1.85135, 40.1)),
         (-65.725, 0.1, None),
         (46.2, 1.4, (2.00069, 25.46)),
         (3.792, 0.4, None),
         (6.341, 1.3, (1.497, 81.54)),  # 10
         (-16.835, 0.5, None),
-        (0.0, d12, None),
+        (0.0, d12, None),  # 12: stop
         (-47.748, 1.5, (1.8208, 42.71)),
         (-12.377, d14, None),
         (-9.8, 0.85, (1.5254, 56)),  # 15

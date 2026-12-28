@@ -1,4 +1,4 @@
-"""US8891178B2/embodiment-2: miniature camera lens, 4 elements, 5.74 mm, f/2.7. Optiland 0.7.1.
+"""US8891178B2/embodiment-2: infrared lens, 4 elements, 5.74 mm, f/2.7. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,21 +6,21 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial, IdealMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.8  # um
 STOP = 3
 EPD = 5.74 / 2.7
 
-ROWS = [  # radius, thickness, (index, Abbe number) or index
+ROWS = [  # radius, thickness, index at the wavelength
     (7.5008, 2.369, 1.524),  # 1
     (2.63081, 1.041, None),
     (INF, 0.161, None),  # 3: stop
     (-3.6081, 1.69, 1.524),
     (-5.1759, 0.1, None),  # 5
-    (2.55317, 2.5, (1.524, 2.75)),
+    (2.55317, 2.5, 1.524),
     (-2.1856, 0.244, None),
     (-1.59324, 1.062, 1.616),
     (-3.9953, 2.0, None),
@@ -41,7 +41,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     9: (-7.61229, 2.02439e-02, 6.02738e-04, -4.77163e-04, 1.5265e-05, 1.9091e-06, 0.0),
 }  # fmt: skip
 
-ELEMENTS = {1: 1, 2: 4, 4: 8}  # number: front surface
+ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8}  # number: front surface
 
 
 def value(x):
@@ -62,15 +62,11 @@ def build(table, epd, first=1, stop=STOP):
                 "conic": conic,
                 "coefficients": [0.0, *terms],  # starts with r^2
             }
-        if isinstance(glass, tuple):
-            glass = AbbeMaterial(*glass, model="buchdahl")
-        elif glass:
-            glass = IdealMaterial(glass)
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
-            material=glass or "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

@@ -1,4 +1,4 @@
-"""US11822060B2/table-1: camera lens, 5 elements, 17 mm. Optiland 0.7.1.
+"""US11822060B2/table-1: camera lens, 5 elements, 17 mm, f/3.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 17 / 4  # the F-number is not given, and no result depends on it
+EPD = 17 / 3.4
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.0, None),  # 1: stop

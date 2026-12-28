@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 15.28 to 130.97
 - f_number: 3.67 to 6.3
-- half_field_deg: not given
+- half_field_deg: 41.8 to 5.95
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 19 elements and 2 aspheric surfaces. The focal length is 15.28 to 130.97
-mm at f/3.67 to 6.3. The table gives 3 positions.
+mm at f/3.67 to 6.3, with a half field of 41.8 to 5.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ mm at f/3.67 to 6.3. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d22 | d28 | d31 | d33 | d35 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 15.28 | 3.67 | not given | 0.7 | 20.09 | 2.85 | 3.7 | 2.55 | 6.46 | 3.09 | 5.02 |
-| 2 | 44.53 | 5.67 | not given | 16.87 | 6.9 | 4.8 | 1.76 | 2.93 | 6.08 | 0.18 | 25 |
-| 3 | 130.97 | 6.3 | not given | 41.58 | 1.79 | 6.52 | 0.04 | 0.56 | 8.46 | 1.22 | 30.93 |
+| 1 | 15.28 | 3.67 | 41.8 | 0.7 | 20.09 | 2.85 | 3.7 | 2.55 | 6.46 | 3.09 | 5.02 |
+| 2 | 44.53 | 5.67 | 17.05 | 16.87 | 6.9 | 4.8 | 1.76 | 2.93 | 6.08 | 0.18 | 25 |
+| 3 | 130.97 | 6.3 | 5.95 | 41.58 | 1.79 | 6.52 | 0.04 | 0.56 | 8.46 | 1.22 | 30.93 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -114,3 +114,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

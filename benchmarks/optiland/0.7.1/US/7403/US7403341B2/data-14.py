@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 12
+STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d8
     1: (5.91, 3.26, 11.08, 8.36),
@@ -33,14 +33,14 @@ def rows(d4, d8):
         (4.272, 1.35, None),
         (6.53, 1.67, (2.0033, 28.27)),
         (10.551, d4, None),
-        (INF, -0.5, None),  # 5
+        (INF, -0.5, None),  # 5: stop
         (4.042, 3.55, (1.497, 81.61)),
         (-6.969, 1.11, (1.58393, 30.21)),
         (-75.231, d8, None),
         (INF, 0.76, (1.54771, 62.84)),
         (INF, 0.5, None),  # 10
         (INF, 0.5, (1.51633, 64.14)),
-        (INF, 0.39, None),  # 12: stop
+        (INF, 0.39, None),
     ]
 
 

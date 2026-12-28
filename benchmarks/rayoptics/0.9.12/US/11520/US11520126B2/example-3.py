@@ -12,12 +12,13 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 4000.0
 STOP = 20
 
 POSITIONS = {  # focal length, F-number, half field, d13, d19, d37, d43
-    1: (31.4887, 2.49826, 29.6087, 77.0039, 2.0, 16.5, 0.766498),
-    2: (36.8333, 2.50535, None, 44.2524, 32.3352, 19.1162, 0.682608),
-    3: (43.1684, 2.52409, None, 3.0, 54.4314, 24.5036, 0.538949),
+    1: (31.4887, 2.49826, 29.6087, 77.0039, 2.0, 16.5, 1.010344),
+    2: (36.8333, 2.50535, None, 44.2524, 32.3352, 19.1162, 1.016207),
+    3: (43.1684, 2.52409, None, 3.0, 54.4314, 24.5036, 0.997219),
 }
 
 
@@ -70,7 +71,7 @@ def rows(d13, d19, d37, d43):
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -78,7 +79,7 @@ def build(table, epd, angle):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -107,9 +108,9 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle or 0.0, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = first_order(lens).efl
-    out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number, 0.0)).bfl
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

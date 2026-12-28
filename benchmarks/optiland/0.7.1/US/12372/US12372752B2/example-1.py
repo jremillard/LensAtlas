@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 3
 EPD = 13 / 2.88
+HALF_FIELD = 31.25
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (6.172, 0.75, (1.788, 47.4)),  # 1
@@ -45,7 +46,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US12372752B2/example-1")
     lens.surfaces.add(index=0, thickness=INF)
@@ -71,6 +72,7 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -81,9 +83,18 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
 out["bf"] = paraxial_focus(lens)
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

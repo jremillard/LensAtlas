@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.8
 - f_number: 2.6
-- half_field_deg: not given
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It has 3 elements and
-6 aspheric surfaces. The focal length is 2.8 mm at f/2.6.
+6 aspheric surfaces. The focal length is 2.8 mm at f/2.6, with a half field of 32 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ A miniature camera lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 32.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,3 +76,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

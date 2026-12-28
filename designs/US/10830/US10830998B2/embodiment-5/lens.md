@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.59
 - f_number: 2.11
-- half_field_deg: not given
+- half_field_deg: 38.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD from the patent "Imaging
 lens and imaging device having the same". It has 5 elements and 9 aspheric surfaces. The focal
-length is 3.59 mm at f/2.11.
+length is 3.59 mm at f/2.11, with a half field of 38.75 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 3.59 mm at f/2.11.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 7 | -2.9056 | -1.1513E-02 | -1.2029E-03 | -1.063E-02 | -4.9489E-03 | 7.0667E-03 | 5.0867E-04 | 5.549E-05 |
 | 8 | 0 | 4.4059E-03 | -1.8419E-02 | -1.2815E-02 | -2.7765E-03 | 3.0009E-03 | -7.2185E-05 | 1.791E-04 |
 | 9 | -18.999 | 5.9383E-02 | -1.2483E-02 | -8.0904E-03 | -2.1494E-03 | 1.7722E-03 | -1.747E-04 | 8.5927E-06 |
-| 12 | 0 | 0 | 0 | 0 | 0 | 0 | 4.6968E-04 | 2.7256E-06 |
+| 12 | -7.1401 | -4.0124E-02 | -7.0125E-03 | 5.3673E-03 | 6.7972E-04 | -1.9758E-03 | 4.6968E-04 | 2.7256E-06 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.59 | mm | 0.0144 | printed | TABLE-US-00021 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.94 | mm | 0.0235 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.75 deg | 2.946 | mm | 0.0589 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,3 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.

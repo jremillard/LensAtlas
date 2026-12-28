@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 71.5 to 196
 - f_number: 2.9
-- half_field_deg: 11.2 to 28.95
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,7 @@
 
 A zoom lens by NIKON CORPORATION from the patent "Variable magnification optical system, optical
 device, and method for manufacturing variable magnification optical system". It has 22 elements with
-spherical surfaces only. The focal length is 71.5 to 196 mm at f/2.9, with a half field of 11.2 to
-28.95 degrees. The table gives 3 positions.
+spherical surfaces only. The focal length is 71.5 to 196 mm at f/2.9. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +32,14 @@ spherical surfaces only. The focal length is 71.5 to 196 mm at f/2.9, with a hal
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d25 | d30 | d41 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 71.5 | 2.9 | 11.2 | 3.014 | 50.598 | 16.922 | 1.903 | 53.992451 |
-| 2 | 135 | 2.9 | 10.275 | 34.034 | 19.577 | 14.105 | 4.72 | 53.906191 |
-| 3 | 196 | 2.9 | 28.95 | 50.952 | 2.66 | 16.921 | 1.903 | 53.95363 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d25 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 71.5 | 2.9 | not given | 3.014 | 50.598 | 16.922 | 1.903 |
+| 2 | 135 | 2.9 | not given | 34.034 | 19.577 | 14.105 | 4.72 |
+| 3 | 196 | 2.9 | not given | 50.952 | 2.66 | 16.921 | 1.903 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +87,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 38 | 101.229 | 3.85 | 1.59319 / 67.9 | element 21 |
 | 39 | -172.177 | 0.15 | air |  |
 | 40 | 47.985 | 3.9 | 1.71999 / 50.27 | element 22 |
-| 41 | 137.994 | d41 | air | to the image |
+| 41 | 137.994 | 54 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,7 +97,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 71.5 | mm | 0.286 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 54 | mm | 0.216 | printed | TABLE-US-00001 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 11.2 deg, position 1 | 21.6 | mm | 0.432 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 135 | mm | 0.54 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 54 | mm | 0.216 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 196 | mm | 0.784 | printed | TABLE-US-00001 or the text next to it |
@@ -106,6 +104,9 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 21.6 mm at position 1: no field angle is given for it.
+- Image height 21.6 mm at position 2: no field angle is given for it.
+- Image height 21.6 mm at position 3: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -113,5 +114,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 14.1673). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, distance to the image.
+- The printed field angles (2ω 22.4, 41.1, 57.9 at wide, middle and tele) are wrong: with an image
+  height of 21.6 mm the half angles would be about 16.8, 9.1 and 6.3 degrees (calculated from the
+  focal lengths, not printed).

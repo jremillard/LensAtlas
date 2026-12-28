@@ -5,7 +5,7 @@
 - example: Table 1, TABLE-US-00001 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -27,7 +27,6 @@ elements and 6 aspheric surfaces. The focal length is 3.64 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -57,14 +56,14 @@ elements and 6 aspheric surfaces. The focal length is 3.64 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -1 | 1.74E-04 | -1E-05 | 0 | 0 |
-| 2 | -1.854613 | -2.5E-04 | -8E-06 | -4E-06 | 0 |
-| 3 | -399.095496 | 4.8E-05 | -9.8E-05 | 6E-06 | 0 |
-| 4 | -1 | 2.952E-03 | 1.623E-03 | -7.28E-04 | 1.5E-04 |
-| 6 | -1 | -1.401E-03 | 4.47E-04 | 4E-06 | -3E-06 |
-| 7 | -1.927943 | 3.3E-05 | -2.02E-04 | 4.1E-05 | -4E-06 |
+| 1 | 0 | 1.74E-04 | -1E-05 | 0 | 0 |
+| 2 | -0.854613 | -2.5E-04 | -8E-06 | -4E-06 | 0 |
+| 3 | -398.095496 | 4.8E-05 | -9.8E-05 | 6E-06 | 0 |
+| 4 | 0 | 2.952E-03 | 1.623E-03 | -7.28E-04 | 1.5E-04 |
+| 6 | 0 | -1.401E-03 | 4.47E-04 | 4E-06 | -3E-06 |
+| 7 | -0.927943 | 3.3E-05 | -2.02E-04 | 4.1E-05 | -4E-06 |
 
 ## Expected results
 
@@ -86,6 +85,14 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -7.79886), `f_element2` (calculated 198.421), `f_element5` (calculated
-  -5.44065). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.
+- The indices are printed to two decimals only, so the calculated focal lengths differ by up to 3
+  percent from the printed ones and the paraxial focus lies short of the printed image distance. No
+  index is printed for the filter CF.
+- **Doubtful value** `f` (calculated 3.55997): printed 3.64, the table gives 3.56; indices rounded
+  to 1.54, 1.62, 1.6, 1.92.
+- **Doubtful value** `f_element1` (calculated -7.76945): printed -7.7 against -7.77 from the table.
+- **Doubtful value** `f_element3` (calculated 5.62089): printed 5.7 against 5.62 from the table
+  (rounded index).
+- **Doubtful value** `f_element5` (calculated -5.44065): printed -5.3 against -5.44 from the table.

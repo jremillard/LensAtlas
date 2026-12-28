@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.96 mm
+# Miniature camera lens, 5 elements, 3.96 mm, f/1.68
 
 - lens: US11099359B2/embodiment-7
 - source: US11099359B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.96
-- f_number: not given
+- f_number: 1.68
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 mm.
+assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 mm at f/1.68.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -40,7 +40,7 @@ assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -4.4041 | air | stop in the patent, stop |
+| 1 | infinity | -0.4041 | air | stop in the patent, stop |
 | 2 | 1.7074 | 0.8043 | 1.546 / 54.11 | 1 in the patent, element 1, asphere |
 | 3 | 14.5065 | 0.0783 | air | 2 in the patent, asphere |
 | 4 | -24.4158 | 0.212 | 1.666 / 20.37 | 3 in the patent, element 2, asphere |
@@ -101,6 +101,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.4 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -108,3 +109,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, thicknesses.
+- The stop distance is printed as -4.4041 mm; it is read as -0.4041 mm (all other embodiments have
+  -0.30 to -0.43 mm).

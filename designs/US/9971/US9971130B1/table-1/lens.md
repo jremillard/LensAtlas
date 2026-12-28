@@ -1,4 +1,4 @@
-# Miniature camera lens, 2 elements, 2.363 mm, f/4.5
+# Miniature camera lens, 2 elements, 2.363 mm, f/4
 
 - lens: US9971130B1/table-1
 - source: US9971130B1
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.363
-- f_number: 4.5
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Industrial Technology Research Institute from the patent "Composite array
-camera lens module". It has 2 elements and 4 aspheric surfaces. The focal length is 2.363 mm at
-f/4.5.
+camera lens module". It has 2 elements and 4 aspheric surfaces. The focal length is 2.363 mm at f/4,
+with a half field of 15 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/4.5.
 - Object at infinity.
 - Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

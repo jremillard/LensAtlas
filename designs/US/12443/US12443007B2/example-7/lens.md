@@ -1,9 +1,9 @@
-# Camera lens, 12 elements, 8.211 mm, f/3.6
+# Wide-angle lens, 12 elements, 8.211 mm, f/3.6
 
 - lens: US12443007B2/example-7
 - source: US12443007B2
 - example: Example 7, TABLE-US-00019 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 12
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.211
 - f_number: 3.6
-- half_field_deg: not given
+- half_field_deg: 62.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-12 elements and 6 aspheric surfaces. The focal length is 8.211 mm at f/3.6.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 12 elements and 6 aspheric surfaces. The focal length is 8.211 mm at f/3.6, with a half field of
+62.2 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 62.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -101,3 +102,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

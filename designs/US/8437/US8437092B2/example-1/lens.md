@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.89 mm
+# Miniature camera lens, 5 elements, 3.89 mm, f/2
 
 - lens: US8437092B2/example-1
 - source: US8437092B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.89
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 30.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Optical unit and image pickup
-apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.89 mm.
+apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.89 mm at f/2, with a
+half field of 30.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.89
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +42,7 @@ apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.89
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 2.567 | 0.597 | 1.531 / 56 | element 1, asphere |
-| 2 | 7.004 | 0.22 | air | asphere |
+| 2 | 7.004 | 0.22 | air | stop, asphere |
 | 3 | 8.844 | 0.868 | 1.531 / 56 | element 2, asphere |
 | 4 | -2.099 | 0.05 | air | asphere |
 | 5 | -57.908 | 0.508 | 1.632 / 23 | element 3, asphere |
@@ -83,3 +84,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.
+- The diaphragm lies between the first and second lens at a position that is not printed; it is put
+  on surface 2, the rear face of the first lens.

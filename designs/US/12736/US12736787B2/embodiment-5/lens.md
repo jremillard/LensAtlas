@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.591 mm
+# Miniature camera lens, 5 elements, 3.591 mm, f/2.2
 
 - lens: US12736787B2/embodiment-5
 - source: US12736787B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.591
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 40.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.591 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.591 mm at
+f/2.2, with a half field of 40.05 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at a distance of 600 from surface 1.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 20.646 | mm | 0.165 | printed | TABLE-US-00018 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 2.3971 | mm | 0.0192 | printed | TABLE-US-00018 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.101 | mm | 0.0168 | printed | TABLE-US-00018 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.05 deg | 3.05 | mm | 0.061 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

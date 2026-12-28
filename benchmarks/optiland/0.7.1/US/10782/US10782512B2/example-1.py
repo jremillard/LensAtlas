@@ -1,4 +1,5 @@
-"""US10782512B2/example-1: zoom lens, 18 elements, 16.49 to 77.79 mm, f/2.72. Optiland 0.7.1.
+"""US10782512B2/example-1: zoom lens, 18 elements, 16.49 to 77.79 mm, f/2.72 to 4.16. Optiland
+0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -15,8 +16,8 @@ STOP = 15
 
 POSITIONS = {  # focal length, F-number, half field, d5, d14, d22, d27, d32
     1: (16.49, 2.72, 43.2, 2.1, 18.846, 1.434, 9.397, 37.993874),
-    2: (35.0, 2.72, None, 17.73, 7.642, 6.306, 4.525, 49.377794),
-    3: (77.79, 2.72, None, 35.502, 1.11, 9.411, 1.42, 63.528107),
+    2: (35.0, 3.38, 22.0, 17.73, 7.642, 6.306, 4.525, 49.377794),
+    3: (77.79, 4.16, 10.4, 35.502, 1.11, 9.411, 1.42, 63.528107),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
@@ -114,9 +115,8 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

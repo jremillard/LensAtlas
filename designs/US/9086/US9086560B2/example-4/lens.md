@@ -94,10 +94,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 15.71 | mm | 0.0628 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 45.78 | mm | 0.183 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 39.7 deg, position 1 | 13.1 | mm | 0.262 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 19.44 | mm | 0.0778 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 45.78 | mm | 0.183 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 33.9 deg, position 2 | 13.1 | mm | 0.262 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 23.59 | mm | 0.0944 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 45.78 | mm | 0.183 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 29.0 deg, position 3 | 13.1 | mm | 0.262 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,6 +111,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 45.5226), `bf_3` (calculated 45.4083). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf_2` (calculated 45.5226): printed BF 45.78 is constant over zoom but the
+  table's paraxial focus gives 45.52.
+- **Doubtful value** `bf_3` (calculated 45.4083): printed BF 45.78 is constant over zoom but the
+  table's paraxial focus gives 45.41.

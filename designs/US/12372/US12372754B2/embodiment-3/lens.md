@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 0.56 mm, f/2.25
+# Wide-angle lens, 6 elements, 0.56 mm, f/2.25
 
 - lens: US12372754B2/embodiment-3
 - source: US12372754B2
 - example: Embodiment 3, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.56
 - f_number: 2.25
-- half_field_deg: not given
+- half_field_deg: 104.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens from the patent "Optical lens assembly and a photographing module". It has 6
-elements and 10 aspheric surfaces. The focal length is 0.56 mm at f/2.25.
+A wide-angle lens from the patent "Optical lens assembly and a photographing module". It has 6
+elements and 10 aspheric surfaces. The focal length is 0.56 mm at f/2.25, with a half field of 104.2
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 10 aspheric surfaces. The focal length is 0.56 mm at f/2.25.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 104.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,5 +106,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 2.29968). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element3` (calculated 2.29968): printed 2.28 vs 2.300 from the table (likely
+  other wavelength for the high-dispersion index).

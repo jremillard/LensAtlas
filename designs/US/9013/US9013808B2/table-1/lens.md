@@ -48,7 +48,7 @@ half field of 35.5 degrees.
 | 5 | 7.147 | 0.487 | air | asphere |
 | 6 | -7.332 | 0.254 | 1.634 / 23.8 | element 3, asphere |
 | 7 | 290.992 | 0.182 | air | asphere |
-| 8 | -2.631 | 0.499 | 1.544 / 4.9 | element 4, asphere |
+| 8 | -2.631 | 0.499 | 1.544 / 55.9 | element 4, asphere |
 | 9 | -1.413 | 0.084 | air | asphere |
 | 10 | -2.544 | 0.512 | 1.544 / 55.9 | element 5, asphere |
 | 11 | -1.149 | 0.258 | air | asphere |
@@ -70,9 +70,9 @@ Materials are index / Abbe number.
 | 8 | 3.4541 | 5.6955E-02 | 8.0441E-02 | -2.0499E-01 | 2.9243E-01 | -1.8032E-01 | 4.378E-02 |
 | 9 | -0.68492 | 1.1319E-02 | 1.6964E-02 | 9.4847E-03 | 4.4562E-03 | 0 | 0 |
 | 10 | 0.94504 | 8.6003E-03 | -5.773E-03 | -1.6335E-03 | 3.4666E-03 | 0 | 0 |
-| 11 | -4.8606 | -1.1731E-01 | 1.5331E-01 | -1.374E-01 | 6.8902E-02 | -1.4837E-02 | 0 |
-| 12 | -4.3806 | -1.0555E-02 | -2.5302E-02 | 1.2425E-02 | -9.3767E-04 | -1.6817E-04 | 0 |
-| 13 | -10.095 | -5.9176E-02 | 1.8968E-02 | -7.0289E-03 | 1.6479E-03 | -2.219E-04 | 0 |
+| 11 | -4.8606 | -1.1731E-01 | 1.5331E-01 | -1.374E-01 | 6.8902E-02 | -1.4837E-02 | 8.7228E-04 |
+| 12 | -4.3806 | -1.0555E-02 | -2.5302E-02 | 1.2425E-02 | -9.3767E-04 | -1.6817E-04 | 1.0664E-05 |
+| 13 | -10.095 | -5.9176E-02 | 1.8968E-02 | -7.0289E-03 | 1.6479E-03 | -2.219E-04 | 1.2652E-05 |
 
 ## Expected results
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers, aspheric
+  terms.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.025 to 47.897
 - f_number: 2.91 to 5.95
-- half_field_deg: not given
+- half_field_deg: 41.3 to 4.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Lens component, image forming optical system,
 and electronic image pickup apparatus using the same". It has 12 elements and 7 aspheric surfaces.
-The focal length is 5.025 to 47.897 mm at f/2.91 to 5.95. The table gives 3 positions.
+The focal length is 5.025 to 47.897 mm at f/2.91 to 5.95, with a half field of 41.3 to 4.6 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ The focal length is 5.025 to 47.897 mm at f/2.91 to 5.95. The table gives 3 posi
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d11 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.02526 | 2.9056 | not given | 0.2478 | 11.11782 | 5.56475 | 1.8 |
-| 2 | 14.48273 | 3.9846 | not given | 6.73631 | 4.3209 | 6.02679 | 6.37278 |
-| 3 | 47.89662 | 5.95 | not given | 12.97844 | 0.7 | 18.97111 | 2.45 |
+| 1 | 5.02526 | 2.9056 | 41.3 | 0.2478 | 11.11782 | 5.56475 | 1.8 |
+| 2 | 14.48273 | 3.9846 | 14.8 | 6.73631 | 4.3209 | 6.02679 | 6.37278 |
+| 3 | 47.89662 | 5.95 | 4.6 | 12.97844 | 0.7 | 18.97111 | 2.45 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,10 +92,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.02526 | mm | 0.0201 | printed | TABLE-US-00009 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.05651 | mm | 0.006 | printed | TABLE-US-00009 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.3 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00009 or the text next to it |
 | f_2 | focal length | position 2 | 14.48273 | mm | 0.0579 | printed | TABLE-US-00009 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.05502 | mm | 0.00724 | printed | TABLE-US-00009 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 14.8 deg, position 2 | 3.83 | mm | 0.0766 | printed | TABLE-US-00009 or the text next to it |
 | f_3 | focal length | position 3 | 47.89662 | mm | 0.192 | printed | TABLE-US-00009 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.05522 | mm | 0.0239 | printed | TABLE-US-00009 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.6 deg, position 3 | 3.83 | mm | 0.0766 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -105,6 +109,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 0.55589),
-  `bf_2` (calculated 0.553783), `bf_3` (calculated 0.552371). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `bf_1` (calculated 0.55589), `bf_2` (calculated 0.553783), `bf_3` (calculated
+  0.552371): printed BF 0.0565/0.0550/0.0552 has a misplaced zero; last space 0.5565 agrees with the
+  total length 36.58 and the paraxial focus 0.556.

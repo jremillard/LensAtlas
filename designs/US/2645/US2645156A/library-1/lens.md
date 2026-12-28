@@ -44,7 +44,7 @@ A five-lens objective by Albrecht Tronnier, of the Heliar and Ultron period, fro
 |---|---|---|---|---|---|
 | 1 | 30.81 | 7.702 | 1.6511 / 58.6 | 17 |  |
 | 2 | -89.35 | 1.849 | 1.60266 / 38.4 | 17 |  |
-| 3 | 580.38 | 3.521 | air | 14.86 |  |
+| 3 | 580.308 | 3.521 | air | 14.86 |  |
 | 4 | -80.63 | 1.849 | 1.64282 / 47.9 | 12.8 |  |
 | 5 | 28.34 | 4.625 | air | 11.51 |  |
 | 6 | infinity | 2.554 | air | 11.66 | stop |
@@ -72,6 +72,10 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.51 | printed | text |
+| bf | paraxial back focus, object at infinity | d line | 82.03 | mm | 0.328 | printed | table, p0' |
+| f12 | focal length of the front member alone (surfaces 1 to 3) | d line | 48.3 | mm | 0.386 | printed | text |
+| f3 | focal length of the middle lens alone (surfaces 4 and 5) | d line | -32.4 | mm | 0.259 | printed | text |
+| f45 | focal length of the rear member alone (surfaces 7 to 9) | d line | 61.2 | mm | 0.49 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 100.019 | mm | 0.1 | zemax | 2645156.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 82.04568 | mm | 0.082 | zemax | 2645156.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 49.41731 | mm | 0.494 | zemax | 2645156.txt |
@@ -87,3 +91,8 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/2645156.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent prints all lengths for a focal length of 1. The library rounded some radii, for example
+  30.81 for 30.809. Its third radius, 580.38, is a typing error for 580.308. That changes the focal
+  length by only 0.001%, so the Zemax values stay valid.
+- A second AI compared the numbers with the source and corrected: radius 3 is 580.308, not 580.38;
+  added the printed back focus and the focal lengths of the three members.

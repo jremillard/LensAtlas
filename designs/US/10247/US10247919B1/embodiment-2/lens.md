@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.81
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 38.34
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.81 mm at f/2.2.
+7 elements and 14 aspheric surfaces. The focal length is 3.81 mm at f/2.2, with a half field of
+38.34 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.345 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,13 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -38.0606), `f_element3` (calculated -12.9349), `f_element4` (calculated
-  -10.2701). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated -38.0606): printed -37.707 against -38.061 from the
+  table, about 1% off on a high-dispersion element, as if f was computed at another wavelength than
+  the d line.
+- **Doubtful value** `f_element3` (calculated -12.9349): printed -12.816 against -12.935 from the
+  table, about 1% off on a high-dispersion element, as if f was computed at another wavelength than
+  the d line.
+- **Doubtful value** `f_element4` (calculated -10.2701): printed -10.176 against -10.270 from the
+  table, about 1% off on a high-dispersion element, as if f was computed at another wavelength than
+  the d line.

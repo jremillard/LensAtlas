@@ -1,9 +1,9 @@
-# Miniature camera lens, 4 elements, 1 mm, f/2.8
+# Wide-angle lens, 4 elements, 1 mm, f/2.8
 
 - lens: US10642005B2/example-9
 - source: US10642005B2
 - example: Example 9, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere, even asphere, conic
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: finite
 - focal_length_mm: 1
 - f_number: 2.8
-- half_field_deg: 41.38
+- half_field_deg: 82.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus and optical
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus and optical
 apparatus using the same". It has 4 elements and 5 aspheric surfaces. The focal length is 1 mm at
-f/2.8, with a half field of 41.38 degrees.
+f/2.8, with a half field of 82.75 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.8, with a half field of 41.38 degrees.
 - Object at a distance of 14.05 from surface 1.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 41.375 degrees.
+- Half field: 82.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | TABLE-US-00009 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.73 | mm | 0.006 | printed | TABLE-US-00009 or the text next to it |
-| ih | image height of the chief ray, magnitude | 41.375 deg | 1.1 | mm | 0.051 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 82.75 deg | 1.1 | mm | 0.051 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,5 +80,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.669761), `ih`
-  (calculated 0.7324). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf` (calculated 0.669761): printed BF is the image distance for the finite
+  object (14.05); the calculated value is the infinity back focus.

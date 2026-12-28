@@ -1,10 +1,10 @@
-# Miniature camera lens, 6 elements, 6.69 mm, f/1.95
+# Miniature camera lens, 7 elements, 6.69 mm, f/1.95
 
 - lens: US12228702B2/example-1
 - source: US12228702B2
 - example: Example 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
-- elements: 6
+- elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
@@ -17,7 +17,7 @@
 
 ## Description
 
-A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 6
+A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 7
 elements and 14 aspheric surfaces. The focal length is 6.69 mm at f/1.95, with a half field of 42.5
 degrees.
 
@@ -48,13 +48,13 @@ degrees.
 | 5 | 24.937 | 0.05 | air | asphere |
 | 6 | 15.0229 | 0.3 | 1.671 / 19.24 | element 3, asphere |
 | 7 | 5.7129 | 0.4853 | air | asphere |
-| 8 | infinity | 0.4239 | 1.671 / 19.24 | asphere |
+| 8 | infinity | 0.4239 | 1.671 / 19.24 | element 4, asphere |
 | 9 | infinity | 0.6575 | air | asphere |
-| 10 | 18.5698 | 0.52 | 1.535 / 55.69 | element 4, asphere |
+| 10 | 18.5698 | 0.52 | 1.535 / 55.69 | element 5, asphere |
 | 11 | -66.4145 | 0.5419 | air | asphere |
-| 12 | 3.8326 | 0.55 | 1.671 / 19.24 | element 5, asphere |
+| 12 | 3.8326 | 0.55 | 1.671 / 19.24 | element 6, asphere |
 | 13 | 3.765 | 0.723 | air | asphere |
-| 14 | 35.6586 | 0.6892 | 1.535 / 55.69 | element 6, asphere |
+| 14 | 35.6586 | 0.6892 | 1.535 / 55.69 | element 7, asphere |
 | 15 | 3.4689 | 0.4 | air | asphere |
 | 16 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 17 | infinity | 0.5201 | air | to the image |
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.69 | mm | 0.0268 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.5 deg | 6.25 | mm | 0.125 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,3 +111,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, which
+  surfaces belong to an element.
+- Seven elements: surfaces 8-9 are the fourth lens, aspheric with infinite paraxial radius.

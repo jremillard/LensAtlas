@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.55 to 101.75
 - f_number: 3.58 to 4.1
-- half_field_deg: 24.73
+- half_field_deg: 38.04 to 7.11
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup apparatus". It has 16
 elements and 4 aspheric surfaces. The focal length is 18.55 to 101.75 mm at f/3.58 to 4.1, with a
-half field of 24.73 degrees. The table gives 3 positions.
+half field of 38.04 to 7.11 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ half field of 24.73 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d22 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.55 | 3.58 | 24.733 | 1.2 | 32.338 | 1.005 | 15.773 |
-| 2 | 43.48 | 3.9 | 24.733 | 18.322 | 15.215 | 5.226 | 11.552 |
-| 3 | 101.75 | 4.1 | 24.733 | 30.738 | 2.8 | 8.768 | 8.009 |
+| 1 | 18.55 | 3.58 | 38.04 | 1.2 | 32.338 | 1.005 | 15.773 |
+| 2 | 43.48 | 3.9 | 16.38 | 18.322 | 15.215 | 5.226 | 11.552 |
+| 3 | 101.75 | 4.1 | 7.11 | 30.738 | 2.8 | 8.768 | 8.009 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

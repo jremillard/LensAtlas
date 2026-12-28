@@ -32,7 +32,7 @@ with a half field of 43.7 to 8.99 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,14 +53,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.598 | 1.3 | air | asphere |
 | 3 | 10.221 | 1.8 | 2.0018 / 19.3 | element 2 |
 | 4 | 24.961 | d4 | air |  |
-| 5 | infinity | 0 | air | stop |
+| 5 | infinity | 0 | air |  |
 | 6 | 4.803 | 1.8 | 1.85135 / 40.1 | element 3, asphere |
 | 7 | -24.28 | 0.1 | air | asphere |
 | 8 | 49.783 | 1.4 | 2.00069 / 25.46 | element 4 |
 | 9 | 3.452 | 0.4 | air |  |
 | 10 | 6.315 | 1.3 | 1.5254 / 56 | element 5, asphere |
 | 11 | -14.385 | 0.5 | air | asphere |
-| 12 | infinity | d12 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | -100 | 0.6 | 1.883 / 40.76 | element 6 |
 | 14 | 11 | 2.3 | 1.83481 / 42.71 | element 7 |
 | 15 | -13.46 | d15 | air |  |
@@ -105,6 +105,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 1.63724), `bf_3` (calculated 1.6426). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: stop.
+- **Doubtful value** `bf_2` (calculated 1.63724): one BF (1.63) printed for all positions; the table
+  gives 1.637.
+- **Doubtful value** `bf_3` (calculated 1.6426): one BF printed for all positions; the table gives
+  1.643.

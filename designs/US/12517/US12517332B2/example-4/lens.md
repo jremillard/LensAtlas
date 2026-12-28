@@ -1,9 +1,9 @@
-# Camera lens, 15 elements, -2.86 mm, f/2.91
+# Wide-angle lens, 15 elements, -2.86 mm, f/2.91
 
 - lens: US12517332B2/example-4
 - source: US12517332B2
 - example: Numerical Example 4, TABLE-US-00022 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: -2.86
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup apparatus
-having the same". It has 15 elements and one aspheric surface. The focal length is -2.86 mm at
-f/2.91.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup
+apparatus having the same". It has 15 elements and one aspheric surface. The focal length is -2.86
+mm at f/2.91, with a half field of 100 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.91.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 100 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 5 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -95,5 +96,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 13.595). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `bf` (calculated 13.595): table gives 13.595 vs printed BF 13.65; rows of the
+  file match the patent table.

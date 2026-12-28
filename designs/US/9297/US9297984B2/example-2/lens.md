@@ -1,9 +1,9 @@
-# Camera lens, 16 elements, 293.991 mm, f/3.79
+# Telephoto lens, 16 elements, 293.991 mm, f/3.79
 
 - lens: US9297984B2/example-2
 - source: US9297984B2
 - example: Example 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 16
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 293.991
 - f_number: 3.79
-- half_field_deg: not given
+- half_field_deg: 2.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Image forming lens system and image pickup
+A telephoto lens by OLYMPUS CORPORATION from the patent "Image forming lens system and image pickup
 apparatus using the same". It has 16 elements with spherical surfaces only. The focal length is
-293.991 mm at f/3.79.
+293.991 mm at f/3.79, with a half field of 2.15 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ apparatus using the same". It has 16 elements with spherical surfaces only. The 
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 2.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 293.991 | mm | 1.18 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 38.733 | mm | 0.155 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 2.15 deg | 11.15 | mm | 0.223 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.76 to 13.6 mm, f/3.39
+# Zoom lens, 12 elements, 4.76 to 13.6 mm, f/3.39 to 5.1
 
 - lens: US7982966B2/example-1
 - source: US7982966B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.76 to 13.6
-- f_number: 3.39
-- half_field_deg: 4.76
+- f_number: 3.39 to 5.1
+- half_field_deg: 40.05 to 15.04
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 forming an image of an object". It has 12 elements and 4 aspheric surfaces. The focal length is 4.76
-to 13.6 mm at f/3.39, with a half field of 4.76 degrees. The table gives 3 positions.
+to 13.6 mm at f/3.39 to 5.1, with a half field of 40.05 to 15.04 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -40,9 +41,9 @@ to 13.6 mm at f/3.39, with a half field of 4.76 degrees. The table gives 3 posit
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d24 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.76 | 3.39 | 4.76 | 1.2108 | 6.4865 | 5.9585 | 5.1473 | 0.606631 |
-| 2 | 10.895 | 3.39 | 4.76 | 5.8514 | 1.846 | 2.3201 | 8.7857 | 0.609605 |
-| 3 | 13.6 | 3.39 | 4.76 | 6.6474 | 1.05 | 1.1 | 10.0058 | 0.61163 |
+| 1 | 4.76 | 3.39 | 40.05 | 1.2108 | 6.4865 | 5.9585 | 5.1473 | 0.606631 |
+| 2 | 10.895 | 4.5 | 18.62 | 5.8514 | 1.846 | 2.3201 | 8.7857 | 0.609605 |
+| 3 | 13.6 | 5.1 | 15.04 | 6.6474 | 1.05 | 1.1 | 10.0058 | 0.61163 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,6 +109,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.606631), `bf_2` (calculated 0.609605), `bf_3` (calculated 0.61163). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful values** `bf_1` (calculated 0.606631), `bf_2` (calculated 0.609605), `bf_3` (calculated
+  0.61163): printed Bf 0.600 against paraxial 0.607-0.612 from the rounded table.

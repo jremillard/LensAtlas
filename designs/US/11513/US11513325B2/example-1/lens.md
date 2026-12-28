@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 26.586 to 36.326
 - f_number: 2.5 to 2.52
 - half_field_deg: 33.94 to 25.8
@@ -30,17 +30,17 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 4000 from surface 1.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d15 | d21 | d39 | d45 |
 |---|---|---|---|---|---|---|---|
-| 1 | 26.586 | 2.4994 | 33.9358 | 84.2517 | 2 | 16.5 | 0.834947 |
-| 2 | 30.9495 | 2.50721 | 29.7135 | 49.4763 | 36.4577 | 19.3592 | 0.778433 |
-| 3 | 36.326 | 2.52404 | 25.7951 | 3 | 60.0946 | 25.3043 | 0.675639 |
+| 1 | 26.586 | 2.4994 | 33.9358 | 84.2517 | 2 | 16.5 | 1.00903 |
+| 2 | 30.9495 | 2.50721 | 29.7135 | 49.4763 | 36.4577 | 19.3592 | 1.01425 |
+| 3 | 36.326 | 2.52404 | 25.7951 | 3 | 60.0946 | 25.3043 | 1.00048 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -117,6 +117,15 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.834947), `bf_2` (calculated 0.778433), `bf_3` (calculated 0.675639). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- The table prints OBJECT PLANE ∞, but the printed spacings and BF are those of the lens focused at
+  4000 mm, the state the text gives for the aberration diagrams; with an infinite object the image
+  would not reach the printed BF.
+- **Doubtful value** `bf_1` (calculated 0.834947): printed BF 1.00903 is for the 4000 mm focus
+  (object at 4000 mm reproduces it to 0.0005); the value compared is for an infinite object.
+- **Doubtful value** `ih_1` (no ray gets through): no ray gets through at this field.
+- **Doubtful value** `bf_2` (calculated 0.778433): printed BF 1.01425 is for the 4000 mm focus
+  (object at 4000 mm reproduces it to 0.0005); the value compared is for an infinite object.
+- **Doubtful value** `bf_3` (calculated 0.675639): printed BF 1.00048 is for the 4000 mm focus
+  (object at 4000 mm reproduces it to 0.0005); the value compared is for an infinite object.

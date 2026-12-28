@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 2.37 mm, f/2.14
+# Miniature camera lens, 5 elements, 2.37 mm, f/2.155
 
 - lens: US10088652B2/table-11
 - source: US10088652B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 2.37
-- f_number: 2.14
+- f_number: 2.155
 - half_field_deg: 42.7
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Imaging lens and imaging
 apparatus including the same". It has 5 elements and 9 aspheric surfaces. The focal length is 2.37
-mm at f/2.14, with a half field of 42.7 degrees.
+mm at f/2.15, with a half field of 42.7 degrees.
 
 ## Conventions
 
@@ -100,3 +100,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.08 to 19.3
 - f_number: 3.6 to 5.18
-- half_field_deg: not given
+- half_field_deg: 36.31 to 8.84
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus having
 the same". It has 10 elements and 7 aspheric surfaces. The focal length is 4.08 to 19.3 mm at f/3.6
-to 5.18. The table gives 3 positions.
+to 5.18, with a half field of 36.31 to 8.84 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ to 5.18. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d17 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.08 | 3.6 | not given | 0.1 | 3.95 | 5.12 | 2.18 | 1.86 |
-| 2 | 8.85 | 4.55 | not given | 2.76 | 1.96 | 2.38 | 1.64 | 4.47 |
-| 3 | 19.3 | 5.18 | not given | 5.42 | 0.11 | 0.09 | 0.5 | 7.08 |
+| 1 | 4.08 | 3.6 | 36.31 | 0.1 | 3.95 | 5.12 | 2.18 | 1.86 |
+| 2 | 8.85 | 4.55 | 18.73 | 2.76 | 1.96 | 2.38 | 1.64 | 4.47 |
+| 3 | 19.3 | 5.18 | 8.84 | 5.42 | 0.11 | 0.09 | 0.5 | 7.08 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -105,5 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 7.77914). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_3` (calculated 7.77914): printed BF is the printed last spacing plus the
+  plate in air; the paraxial focus lies 0.02-0.04 mm beyond.

@@ -5,7 +5,7 @@
 - example: Example 5, TABLE-US-00005 in text.md
 - type: camera lens
 - elements: 45
-- surfaces: sphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by OLYMPUS CORPORATION from the patent "Stereoscopic-vision endoscope optical system
-and endoscope using the same". It has 45 elements with spherical surfaces only. The focal length is
-3 mm at f/4.1.
+and endoscope using the same". It has 45 elements and 2 aspheric surfaces. The focal length is 3 mm
+at f/4.1.
 
 ## Conventions
 
@@ -43,8 +43,8 @@ and endoscope using the same". It has 45 elements with spherical surfaces only. 
 |---|---|---|---|---|
 | 1 | infinity | 0.59 | 1.769 / 64.15 |  |
 | 2 | infinity | 0.29 | air |  |
-| 3 | infinity | 1.7 | 1.80625 / 40.91 | element 1 |
-| 4 | 1.107 | 0.78 | air | conic |
+| 3 | infinity | 1.7 | 1.80625 / 40.91 | element 1, asphere |
+| 4 | 1.107 | 0.78 | air | asphere |
 | 5 | infinity | 15.7 | 1.883 / 40.77 | element 2 |
 | 6 | -8.972 | 1.98 | air |  |
 | 7 | 28.276 | 2.84 | 1.72047 / 34.71 | element 3 |
@@ -138,9 +138,10 @@ and endoscope using the same". It has 45 elements with spherical surfaces only. 
 
 Materials are index / Abbe number.
 
-| surface | K |
-|---|---|
-| 4 | -0.2024 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | 0 | 1.726E-02 | -3.0368E-03 | 1.9675E-04 |
+| 4 | -0.2024 | 7.203E-03 | 1.4297E-02 | -5.5253E-02 |
 
 ## Expected results
 
@@ -150,6 +151,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.36 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -157,3 +159,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

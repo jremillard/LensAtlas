@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.75 mm
+# Miniature camera lens, 7 elements, 4.75 mm, f/1.44
 
 - lens: US11333854B2/table-1
 - source: US11333854B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.75
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.44
+- half_field_deg: 38.49
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Options Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 7 elements and 14 aspheric surfaces. The focal length is 4.75 mm.
+has 7 elements and 14 aspheric surfaces. The focal length is 4.75 mm at f/1.44, with a half field of
+38.49 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 7 elements and 14 aspheric surfaces. The focal length is 4.75 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.49 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.75 | mm | 0.019 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.49 deg | 3.852 | mm | 0.077 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,3 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

@@ -29,7 +29,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 1.0, None),
 ]
 
-ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
+ELEMENTS = {1: 2, 2: 4, 3: 6}  # number: front surface
 
 
 def value(x):

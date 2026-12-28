@@ -1,4 +1,4 @@
-"""US8111471B2/table-8: miniature camera lens, 4 elements, 2.46 mm. Optiland 0.7.1.
+"""US8111471B2/table-8: miniature camera lens, 4 elements, 2.46 mm, f/2.88. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,12 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
-EPD = 2.46 / 4  # the F-number is not given, and no result depends on it
+STOP = 2
+EPD = 2.46 / 2.88
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (0.946, 0.201, (1.514, 58.1)),  # 1: stop
-    (INF, 0.3, (1.6492, 29.9)),
+    (0.946, 0.201, (1.514, 58.1)),  # 1
+    (INF, 0.3, (1.6492, 29.9)),  # 2: stop
     (INF, 0.05, (1.514, 58.1)),
     (2.286, 0.459, None),
     (-2.341, 0.89, (1.5264, 53.8)),  # 5
@@ -28,7 +28,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    1: (0.93086, 0.0, -3.272e-01, 6.6567e-01, -1.4742e+00, 0.0, 0.0),
+    1: (0.93086, -4.4171e-02, -3.272e-01, 6.6567e-01, -1.4742e+00, 0.0, 0.0),
     4: (9.0114, 1.4931e-01, 3.9723e-01, -9.4261e-01, 6.4118e+00, 0.0, 0.0),
     5: (-8.0161, -2.6422e-01, -9.1341e-01, -3.7717e-01, 1.0403e+01, -3.2261e+01, 3.8107e+01),
     6: (-0.38908, -3.6779e-01, 7.4698e-01, -8.83e-01, 2.6488e-02, 6.9897e-01, -2.2672e-01),

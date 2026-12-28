@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 3.401 mm, f/1.79
+# Wide-angle lens, 7 elements, 3.401 mm, f/1.79
 
 - lens: US11347030B2/table-31
 - source: US11347030B2
 - example: Table 31, TABLE-US-00031 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 3.401
 - f_number: 1.79
-- half_field_deg: not given
+- half_field_deg: 46.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It has 7 elements and
-14 aspheric surfaces. The focal length is 3.401 mm at f/1.79.
+A wide-angle lens by Apple Inc. from the patent "Imaging lens system". It has 7 elements and 14
+aspheric surfaces. The focal length is 3.401 mm at f/1.79, with a half field of 46.9 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It 
 ## System
 
 - Object at infinity.
-- Stop: surface 2.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 46.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -41,8 +41,8 @@ A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 9.893 | 0.301 | 1.545 / 56 | element 1, asphere |
-| 2 | -20.15 | -0.072 | air | stop, asphere |
-| 3 | infinity | 0.156 | air |  |
+| 2 | -20.15 | -0.072 | air | asphere |
+| 3 | infinity | 0.156 | air | stop |
 | 4 | -15.153 | 0.47 | 1.545 / 56 | element 2, asphere |
 | 5 | -2.755 | 0.05 | air | asphere |
 | 6 | 2.749 | 0.282 | 1.671 / 19.5 | element 3, asphere |
@@ -110,3 +110,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

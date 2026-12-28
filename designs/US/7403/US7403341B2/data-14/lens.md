@@ -32,7 +32,7 @@ apparatus using the same". It has 4 elements and 3 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: surface 12.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -53,14 +53,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 4.272 | 1.35 | air | asphere |
 | 3 | 6.53 | 1.67 | 2.0033 / 28.27 | element 2 |
 | 4 | 10.551 | d4 | air |  |
-| 5 | infinity | -0.5 | air |  |
+| 5 | infinity | -0.5 | air | stop |
 | 6 | 4.042 | 3.55 | 1.497 / 81.61 | element 3, asphere |
 | 7 | -6.969 | 1.11 | 1.58393 / 30.21 | element 4 |
 | 8 | -75.231 | d8 | air | asphere |
 | 9 | infinity | 0.76 | 1.54771 / 62.84 |  |
 | 10 | infinity | 0.5 | air |  |
 | 11 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 12 | infinity | 0.39 | air | stop, to the image |
+| 12 | infinity | 0.39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

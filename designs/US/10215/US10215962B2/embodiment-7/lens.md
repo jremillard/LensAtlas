@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 0.65 mm, f/1.8
+# Wide-angle lens, 7 elements, 0.65 mm, f/1.8
 
 - lens: US10215962B2/embodiment-7
 - source: US10215962B2
 - example: Embodiment 7, TABLE-US-00018 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.65
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN Precision Co., Ltd. from the patent "Optical imaging lens system,
-image capturing unit and electronic device". It has 7 elements and 12 aspheric surfaces. The focal
-length is 0.65 mm at f/1.8.
+A wide-angle lens by LARGAN Precision Co., Ltd. from the patent "Optical imaging lens system, image
+capturing unit and electronic device". It has 7 elements and 12 aspheric surfaces. The focal length
+is 0.65 mm at f/1.8, with a half field of 95 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ length is 0.65 mm at f/1.8.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

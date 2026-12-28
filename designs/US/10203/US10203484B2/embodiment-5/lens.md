@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.127 mm
+# Wide-angle lens, 6 elements, 3.127 mm, f/1.8
 
 - lens: US10203484B2/embodiment-5
 - source: US10203484B2
 - example: Embodiment 5, TABLE-US-00019 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.127
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.127 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.127 mm at
+f/1.8, with a half field of 70 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,6 +95,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  13.2112), `f_element5` (calculated -5.66105). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element2` (calculated 13.2112): printed 13.091 is at the 555 nm reference
+  wavelength; d-line index gives 13.211.
+- **Doubtful value** `f_element5` (calculated -5.66105): printed -5.611 is at 555 nm; d-line gives
+  -5.661.

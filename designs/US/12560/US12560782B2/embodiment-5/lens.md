@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 4.495 mm
+# Wide-angle lens, 7 elements, 4.495 mm, f/1.8
 
 - lens: US12560782B2/embodiment-5
 - source: US12560782B2
 - example: Embodiment 5, TABLE-US-00009 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.495
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 50.23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 7
-elements and 6 aspheric surfaces. The focal length is 4.495 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It
+has 7 elements and 6 aspheric surfaces. The focal length is 4.495 mm at f/1.8, with a half field of
+50.23 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ elements and 6 aspheric surfaces. The focal length is 4.495 mm.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | -3.986 | mm | 0.0319 | printed | TABLE-US-00009 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 10.7948 | mm | 0.0864 | printed | TABLE-US-00009 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 7.3664 | mm | 0.0295 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.23 deg | 3.625 | mm | 0.0725 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (calculated 3.82472): the printed height may be that of the image sensor,
+  or a rounded field angle.

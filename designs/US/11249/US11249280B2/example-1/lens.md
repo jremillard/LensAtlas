@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.661
 - f_number: 1.99
-- half_field_deg: not given
+- half_field_deg: 41.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.661 mm at f/1.99.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.661 mm at f/1.99, with a
+half field of 41.05 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.661 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -43,7 +44,7 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.661 m
 | 1 | 1.32177197 | 0.4999327 | 1.546 / 56.114 | element 1, asphere |
 | 2 | 4.3592239 | 0.02 | air | asphere |
 | 3 | 3.55744846 | 0.15 | 1.669 / 20.353 | element 2, asphere |
-| 4 | 2.1807528 | 0.1605408 | air | asphere |
+| 4 | 2.1807528 | 0.1605408 | air | stop, asphere |
 | 5 | 3.19075254 | 0.2250968 | 1.546 / 56.114 | element 3, asphere |
 | 6 | 5.25704546 | 0.2445247 | air | asphere |
 | 7 | -19.346514 | 0.2574985 | 1.546 / 56.114 | element 4, asphere |
@@ -105,6 +106,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -14.053 | mm | 0.112 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 45.8 | mm | 0.366 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -19.47 | mm | 0.156 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.05 deg | 3.261 | mm | 0.0652 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,3 +117,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, stop.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

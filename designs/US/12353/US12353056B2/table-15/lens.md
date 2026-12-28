@@ -82,9 +82,9 @@ Materials are index / Abbe number.
 | 2 | 8.441E+01 | -6.816E+01 | 3.939E+01 | -1.586E+01 | 4.218E+00 | -6.66E-01 | 4.722E-02 |
 | 3 | 3.755E+02 | -3.881E+02 | 2.875E+02 | -1.487E+02 | 5.106E+01 | -1.045E+01 | 9.642E-01 |
 | 4 | -5.022E+03 | 7.115E+03 | -7.184E+03 | 5.038E+03 | -2.33E+03 | 6.389E+02 | -7.862E+01 |
-| 5 | 1.209E+04 | -1.689E+04 | 1.682E+04 | -1.164E+04 | 5.316E+03 | 0 | 1.752E+02 |
-| 6 | -5.706E+02 | 7.193E+02 | -6.479E+02 | 4.066E+02 | -1.687E+02 | 0 | -4.6E+00 |
-| 7 | 4.257E+02 | -5.676E+02 | 5.356E+02 | -3.491E+02 | 1.493E+02 | 0 | 4.257E+00 |
+| 5 | 1.209E+04 | -1.689E+04 | 1.682E+04 | -1.164E+04 | 5.316E+03 | -1.44E+03 | 1.752E+02 |
+| 6 | -5.706E+02 | 7.193E+02 | -6.479E+02 | 4.066E+02 | -1.687E+02 | 4.157E+01 | -4.6E+00 |
+| 7 | 4.257E+02 | -5.676E+02 | 5.356E+02 | -3.491E+02 | 1.493E+02 | -3.771E+01 | 4.257E+00 |
 | 8 | -5.418E+00 | -1.208E+00 | 4.386E+00 | -3.545E+00 | 1.529E+00 | -3.588E-01 | 3.618E-02 |
 | 9 | 1.322E+01 | -8.814E+00 | 4.172E+00 | -1.365E+00 | 2.919E-01 | -3.657E-02 | 2.023E-03 |
 | 10 | 1.584E+00 | -8.908E-01 | 3.564E-01 | -9.872E-02 | 1.793E-02 | -1.915E-03 | 9.098E-05 |
@@ -117,6 +117,8 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -17.3594), `f_element4` (calculated -20.8217), `f_element5` (calculated
-  -69.7568). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element2` (calculated -17.3594): printed -17.13 vs -17.36, printed element
+  focal lengths systematically differ from the d-line table.
+- **Doubtful value** `f_element4` (calculated -20.8217): same, -20.55 vs -20.82.
+- **Doubtful value** `f_element5` (calculated -69.7568): same, -69.16 vs -69.76.

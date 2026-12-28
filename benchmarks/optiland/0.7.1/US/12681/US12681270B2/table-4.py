@@ -1,4 +1,4 @@
-"""US12681270B2/table-4: miniature camera lens, 7 elements, 1.357 mm, f/2. Optiland 0.7.1.
+"""US12681270B2/table-4: wide-angle lens, 7 elements, 1.357 mm, f/2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 EPD = 1.357 / 2
+HALF_FIELD = 71.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (16.6058, 0.3138, (1.5463, 55.9861)),  # 1: stop
@@ -42,10 +43,10 @@ ASPHERES = {  # surface: K, A4, A6, ... A22
     6: (-13.6914, 1.555e-02, -3.218e-01, 1.655e+00, -4.444e+00, 7.218e+00, -7.488e+00, 5.645e+00, -3.782e+00, 2.064e+00, -5.457e-01),
     7: (20.7521, 1.49e-01, -4.163e-02, -1.546e+00, 6.772e+00, -1.241e+01, -8.17e-01, 4.662e+01, -8.675e+01, 6.915e+01, -2.124e+01),
     8: (-1.419, 3.133e-01, -9.965e-01, 4.011e+00, -1.413e+01, 3.026e+01, -4.076e+01, 3.517e+01, -1.894e+01, 5.82e+00, -7.81e-01),
-    9: (-1.3091, -1.61e-01, 1.393e+00, -6.059e+00, 1.937e+01, -4.881e+01, 8.36e+01, -9.082e+01, 0.0, 0.0, 0.0),
-    10: (-1.4678, -6.04e-01, 1.55e+00, -2.681e+00, 3.291e+00, -3.001e+00, 2.036e+00, -9.848e-01, 0.0, 0.0, 0.0),
-    11: (72.9444, -1.413e-01, 3.767e-01, -4.364e-01, 2.522e-01, -5.41e-02, -1.481e-02, 5.87e-03, 0.0, 0.0, 0.0),
-    12: (-0.3384, 1.065e-01, 1.213e-02, -1.21e-02, 2.961e-04, 1.208e-03, 6.347e-05, 1.36e-05, 0.0, 0.0, 0.0),
+    9: (-1.3091, -1.61e-01, 1.393e+00, -6.059e+00, 1.937e+01, -4.881e+01, 8.36e+01, -9.082e+01, 5.914e+01, -2.079e+01, 2.988e+00),
+    10: (-1.4678, -6.04e-01, 1.55e+00, -2.681e+00, 3.291e+00, -3.001e+00, 2.036e+00, -9.848e-01, 3.146e-01, -5.857e-02, 4.774e-03),
+    11: (72.9444, -1.413e-01, 3.767e-01, -4.364e-01, 2.522e-01, -5.41e-02, -1.481e-02, 5.87e-03, 4.19e-03, -2.732e-03, 4.507e-04),
+    12: (-0.3384, 1.065e-01, 1.213e-02, -1.21e-02, 2.961e-04, 1.208e-03, 6.347e-05, 1.36e-05, 7.385e-07, 1.887e-07, 0.0),
     13: (-0.303, -6.628e-02, -1.835e-02, 1.043e-02, -2.211e-03, -2.448e-04, 8.491e-05, 3.283e-07, 0.0, 0.0, 0.0),
     14: (-0.1011, -3.49e-02, -1.746e-02, 9.173e-03, -2.292e-03, 2.777e-04, -1.387e-05, -8.031e-08, 0.0, 0.0, 0.0),
 }  # fmt: skip
@@ -57,7 +58,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US12681270B2/table-4")
     lens.surfaces.add(index=0, thickness=INF)
@@ -83,12 +84,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

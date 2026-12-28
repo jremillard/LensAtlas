@@ -27,6 +27,7 @@ elements and 7 aspheric surfaces. The focal length is 4.52 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -60,13 +61,13 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 6 | 1 | 2.5444635E-03 | -3.6862842E-02 | -1.9252974E-03 | 9.3904882E-03 | -2.8052481E-03 | 2.6400828E-04 | 0 |
-| 7 | 0 | -5.557383E-03 | -2.6237183E-02 | -1.3483351E-02 | 1.7887641E-02 | -5.9332666E-03 | 5.738973E-04 | 7.7273291E-05 |
-| 8 | 1 | 0 | 3.8640978E-03 | 0 | 0 | 0 | 0 | 0 |
-| 9 | 1 | 0 | 1.0410642E-02 | 0 | 0 | 0 | 0 | 0 |
-| 10 | 0 | 6.4337595E-03 | -7.1379361E-03 | 1.1877928E-02 | -6.3239661E-03 | 1.4586679E-03 | -1.3168741E-04 | 0 |
-| 11 | 1 | -3.5602284E-04 | -3.8071905E-03 | -1.9214366E-03 | 3.1669223E-03 | -1.2081021E-03 | 1.4524116E-04 | 0 |
-| 12 | 0 | -8.0726145E-03 | 4.438904E-03 | -4.398812E-03 | 2.1650222E-03 | -7.6617337E-04 | 1.0781079E-04 | 0 |
+| 6 | 0 | 2.5444635E-03 | -3.6862842E-02 | -1.9252974E-03 | 9.3904882E-03 | -2.8052481E-03 | 2.6400828E-04 | 0 |
+| 7 | -1 | -5.557383E-03 | -2.6237183E-02 | -1.3483351E-02 | 1.7887641E-02 | -5.9332666E-03 | 5.738973E-04 | 7.7273291E-05 |
+| 8 | 0 | 0 | 3.8640978E-03 | 0 | 0 | 0 | 0 | 0 |
+| 9 | 0 | 0 | 1.0410642E-02 | 0 | 0 | 0 | 0 | 0 |
+| 10 | -1 | 6.4337595E-03 | -7.1379361E-03 | 1.1877928E-02 | -6.3239661E-03 | 1.4586679E-03 | -1.3168741E-04 | 0 |
+| 11 | 0 | -3.5602284E-04 | -3.8071905E-03 | -1.9214366E-03 | 3.1669223E-03 | -1.2081021E-03 | 1.4524116E-04 | 0 |
+| 12 | -1 | -8.0726145E-03 | 4.438904E-03 | -4.398812E-03 | 2.1650222E-03 | -7.6617337E-04 | 1.0781079E-04 | 0 |
 
 | surface | A10 |
 |---|---|
@@ -93,3 +94,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

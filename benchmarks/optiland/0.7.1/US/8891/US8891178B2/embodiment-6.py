@@ -6,7 +6,7 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial, IdealMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
@@ -14,8 +14,8 @@ WAVELENGTH = 0.5876  # um
 STOP = 3
 EPD = 6.03 / 2.5
 
-ROWS = [  # radius, thickness, (index, Abbe number) or index
-    (3.0696, 0.3, (1.544, 47.53)),  # 1
+ROWS = [  # radius, thickness, index
+    (3.0696, 0.3, 1.544),  # 1
     (3.363, 0.207, None),
     (INF, 0.435, None),  # 3: stop
     (-1.11825, 0.467, 1.544),
@@ -39,7 +39,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     9: (-1.0, 2.64225e-02, 2.35092e-04, 8.60373e-06, -4.13669e-05, 0.0, 0.0),
 }  # fmt: skip
 
-ELEMENTS = {2: 4, 3: 6, 4: 8}  # number: front surface
+ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8}  # number: front surface
 
 
 def value(x):
@@ -60,15 +60,11 @@ def build(table, epd, first=1, stop=STOP):
                 "conic": conic,
                 "coefficients": [0.0, *terms],  # starts with r^2
             }
-        if isinstance(glass, tuple):
-            glass = AbbeMaterial(*glass, model="buchdahl")
-        elif glass:
-            glass = IdealMaterial(glass)
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
-            material=glass or "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

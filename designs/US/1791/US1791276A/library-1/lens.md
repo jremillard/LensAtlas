@@ -83,3 +83,8 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/1791276.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The order of the surfaces is the reverse of the patent, so the image here is the object of the
+  microscope. The aperture and the field are those of the Zemax file, not of the patent.
+- The table of the patent prints r4 = -387.00, the drawing +387.00. The table is right: it gives the
+  focal length of 100, the other sign gives 237. It is the radius of surface 7 here.
+- A second AI compared the numbers with the source and found no mistake.

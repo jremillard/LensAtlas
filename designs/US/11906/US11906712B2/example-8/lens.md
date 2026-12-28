@@ -1,25 +1,25 @@
-# Camera lens, 8 elements, 0.341 mm, f/5
+# Wide-angle lens, 8 elements, 0.341 mm, f/5
 
 - lens: US11906712B2/example-8
 - source: US11906712B2
 - example: Example 8, TABLE-US-00008 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.341
 - f_number: 5
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Wide-angle optical system, image pickup
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Wide-angle optical system, image pickup
 apparatus, and image pickup system". It has 8 elements with spherical surfaces only. The focal
-length is 0.341 mm at f/5.
+length is 0.341 mm at f/5, with a half field of 90 degrees.
 
 ## Conventions
 
@@ -29,10 +29,10 @@ length is 0.341 mm at f/5.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10 from surface 1.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 0.5 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -75,3 +76,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, object distance.

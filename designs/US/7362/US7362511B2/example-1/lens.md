@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 160 to 400 mm, f/10
+# Zoom lens, 12 elements, 160 to 400 mm, f/10 to 25
 
 - lens: US7362511B2/example-1
 - source: US7362511B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 160 to 400
-- f_number: 10
+- f_number: 10 to 25
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system for microscope and microscope
 using the same". It has 12 elements with spherical surfaces only. The focal length is 160 to 400 mm
-at f/10. The table gives 3 positions.
+at f/10 to 25. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ at f/10. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -38,8 +38,8 @@ at f/10. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d9 | d14 | d19 |
 |---|---|---|---|---|---|---|
 | 1 | 160 | 10 | not given | 7.93665 | 26.99758 | 23.06375 |
-| 2 | 250 | 10 | not given | 32.04363 | 19.05768 | 6.89668 |
-| 3 | 400 | 10 | not given | 47.6262 | 5.9635 | 4.40828 |
+| 2 | 250 | 15.625 | not given | 32.04363 | 19.05768 | 6.89668 |
+| 3 | 400 | 25 | not given | 47.6262 | 5.9635 | 4.40828 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -47,7 +47,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 150 | 1 | air |  |
+| 1 | infinity | 150 | air | stop |
 | 2 | 144.041 | 5 | 1.56907 | element 1 |
 | 3 | -75.914 | 2 | 1.749501 | element 2 |
 | 4 | -160.021 | 4 | air |  |
@@ -90,3 +90,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, radii,
+  thicknesses, stop.
+- The middle F-number follows from the constant 16 mm entrance pupil; only the F-numbers of the two
+  ends are printed.

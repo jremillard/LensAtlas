@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 3.914 mm
+# Wide-angle lens, 7 elements, 3.914 mm, f/1.4
 
 - lens: US9746644B2/table-12
 - source: US9746644B2
 - example: Table 12, TABLE-US-00012 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.914
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 89.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY., LTD. from the patent "Optical image capturing
-system". It has 7 elements with spherical surfaces only. The focal length is 3.914 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY., LTD. from the patent "Optical image
+capturing system". It has 7 elements with spherical surfaces only. The focal length is 3.914 mm at
+f/1.4, with a half field of 89.95 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ system". It has 7 elements with spherical surfaces only. The focal length is 3.9
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 89.9524 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +81,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  -375.61), `f_element5` (calculated -4.98131). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element2` (calculated -375.61): weak element, very sensitive to index and
+  radius rounding; printed value differs from the table's own data.
+- **Doubtful value** `f_element5` (calculated -4.98131): element of n=1.65 or 2.003 gives a focal
+  length about 1% longer than printed, consistently; the printed value fits an index at 555 nm, not
+  the listed one.

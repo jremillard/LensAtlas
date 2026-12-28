@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 0.802
-- half_field_deg: 3
+- half_field_deg: 4.29
 - wavelength_um: 0.4861327, 0.5875618, 0.6562725
 - reading: LensLibrary
 
@@ -30,7 +30,7 @@ A microscope objective, from the patent "Objective lens for a microscope".
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter 1.2467.
-- Fields, field angle in deg, in y: 0, 2.1, 3.
+- Fields, field angle in deg, in y: 0, 2.1, 3, 4.29.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Image: surface 30, plane.
 
@@ -92,3 +92,6 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - **Corrected** after the patent: the index of lens L12 is 1.456, not 1.465, and the NA 0.62, not
   0.67. The Zemax report of the library has the values before the correction, so it is not used
   here.
+- The patent has an image height of 15 with a tube lens of 200, so 0.075 here and a half field of 4.29
+  degrees. The Zemax file only goes to 3 degrees, and the semi-diameters belong to that.
+- A second AI compared the numbers with the source and corrected: half field.

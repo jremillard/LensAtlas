@@ -7,15 +7,15 @@ import json
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 546.074  # nm
 STOP = 1  # not given in the patent
 EPD = 195 / 4  # the F-number is not given, and no result depends on it
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (175.3, 7.4, (1.4891, 70.2)),  # 1: stop
-    (-70.29, 2.6, (1.658, 39.5)),
+ROWS = [  # radius (0 is flat), thickness, index at the e line
+    (175.3, 7.4, 1.4891),  # 1: stop
+    (-70.29, 2.6, 1.658),
     (-137.69, 5.0, None),
-    (0.0, 45.0, (1.5187, 64)),
+    (0.0, 45.0, 1.5187),
     (0.0, 157.34, None),  # 5
 ]
 
@@ -28,7 +28,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, *(glass or ())])
+    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:
         sm.set_stop()
 opm.update_model()

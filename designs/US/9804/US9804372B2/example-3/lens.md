@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 30 mm, f/30
+# Camera lens, 10 elements, 30 mm, f/3.6
 
 - lens: US9804372B2/example-3
 - source: US9804372B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 30
-- f_number: 30
+- f_number: 3.6
 - half_field_deg: 24.48
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system and imaging apparatus
-including the same". It has 10 elements and 3 aspheric surfaces. The focal length is 30 mm at f/30,
+including the same". It has 10 elements and 3 aspheric surfaces. The focal length is 30 mm at f/3.6,
 with a half field of 24.48 degrees.
 
 ## Conventions
@@ -63,11 +63,11 @@ with a half field of 24.48 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -0.375093 | -3.42161E-06 | 7.08749E-07 | 5.14453E-10 |
-| 13 | 5.60586 | -5.62247E-05 | -1.37042E-07 | -7.10069E-11 |
-| 14 | 0.133673 | 6.81269E-05 | -2.54151E-08 | -6.75387E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.375093 | -3.42161E-06 | 7.08749E-07 | -4.04432E-08 | 5.14453E-10 |
+| 13 | 5.60586 | -5.62247E-05 | -1.37042E-07 | 8.66582E-09 | -7.10069E-11 |
+| 14 | 0.133673 | 6.81269E-05 | -2.54151E-08 | 9.16855E-09 | -6.75387E-11 |
 
 ## Expected results
 
@@ -75,6 +75,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 30 | mm | 0.12 | printed | TABLE-US-00003 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 13.99 | mm | 0.056 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 24.48 deg | 13.66 | mm | 0.273 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -85,3 +86,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, aspheric terms.

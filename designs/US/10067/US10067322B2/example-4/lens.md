@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 34.3
 - f_number: 1.45
-- half_field_deg: not given
+- half_field_deg: 32.24
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system, and optical apparatus
 including the same". It has 13 elements and 2 aspheric surfaces. The focal length is 34.3 mm at
-f/1.45.
+f/1.45, with a half field of 32.24 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.45.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 32.24 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,10 +68,10 @@ f/1.45.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 8 | 0 | -3.29635E-06 | -1.06088E-09 | 1.33588E-14 | -9.4924E-18 |
-| 23 | 0 | -6.98994E-06 | -7.36799E-10 | 6.43354E-15 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 8 | 0 | -3.29635E-06 | -1.06088E-09 | -8.0989E-12 | 1.33588E-14 | -9.4924E-18 |
+| 23 | 0 | -6.98994E-06 | -7.36799E-10 | -7.33127E-12 | 6.43354E-15 | 0 |
 
 ## Expected results
 
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 34.3 | mm | 0.137 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 39.05 | mm | 0.156 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 32.24 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

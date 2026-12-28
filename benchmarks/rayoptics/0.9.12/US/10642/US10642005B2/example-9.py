@@ -1,4 +1,4 @@
-"""US10642005B2/example-9: miniature camera lens, 4 elements, 1 mm, f/2.8. RayOptics 0.9.12.
+"""US10642005B2/example-9: wide-angle lens, 4 elements, 1 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -15,7 +15,7 @@ WAVELENGTH = 587.5618  # nm
 OBJECT_DISTANCE = 14.05
 STOP = 7
 EPD = 1 / 2.8
-HALF_FIELD = 41.375
+HALF_FIELD = 82.75
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (113.344, 0.34, (1.5311, 56)),  # 1
@@ -45,7 +45,9 @@ def build(angle, distance=1e10):
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=True
+    )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = distance

@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 18.4 mm
+# Camera lens, 8 elements, 18.4 mm, f/1.41
 
 - lens: US8089708B2/embodiment-1
 - source: US8089708B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 18.4
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.41
+- half_field_deg: 25.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Lens system, optical device with lens system,
 and method of manufacturing lens system". It has 8 elements with spherical surfaces only. The focal
-length is 18.4 mm.
+length is 18.4 mm at f/1.41, with a half field of 25.2 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ length is 18.4 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 25.195 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 18.4 | mm | 0.0736 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 25.195 deg | 8.5 | mm | 0.17 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -78,3 +79,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

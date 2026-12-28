@@ -15,7 +15,7 @@ STOP = 2
 EPD = 4.007 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (1.0, 4.007, None),  # 1
+    (INF, 0.0, None),  # 1
     (INF, -0.24, None),  # 2: stop
     (1.20078, 0.6, (1.544, 55.9)),
     (14.70467, 0.065, None),

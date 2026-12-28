@@ -1,4 +1,4 @@
-"""US10627604B2/example-6: camera lens, 5 elements, 2.64 mm, f/2.2. Optiland 0.7.1.
+"""US10627604B2/example-6: wide-angle lens, 5 elements, 2.64 mm, f/2.2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 6
+STOP = 7
 EPD = 2.64 / 2.2
 
 ROWS = [  # radius, thickness, (index, Abbe number)
@@ -20,8 +20,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (7.34, 0.4, (1.5348, 55.7)),
     (4.395, 3.585, None),
     (8.097, 4.02, (1.5348, 55.7)),  # 5
-    (-2.174, -0.386, None),  # 6: stop
-    (INF, 0.854, None),
+    (-2.174, -0.386, None),
+    (INF, 0.854, None),  # 7: stop
     (-134.118, 1.083, (1.5348, 55.7)),
     (-2.633, 0.098, None),
     (-3.823, 0.299, (1.6503, 21.5)),  # 10

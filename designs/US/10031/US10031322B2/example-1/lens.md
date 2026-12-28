@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 4.59 to 13.23 mm
+# Zoom lens, 9 elements, 4.59 to 13.23 mm, f/2.83 to 4.64
 
 - lens: US10031322B2/example-1
 - source: US10031322B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.59 to 13.23
-- f_number: not given
-- half_field_deg: 17 to 11.5
+- f_number: 2.83 to 4.64
+- half_field_deg: 32.75 to 11.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Electronic image pickup system". It has 9
-elements and 4 aspheric surfaces. The focal length is 4.59 to 13.23 mm, with a half field of 17 to
-11.5 degrees. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 4.59 to 13.23 mm at f/2.83 to 4.64, with a
+half field of 32.75 to 11.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ elements and 4 aspheric surfaces. The focal length is 4.59 to 13.23 mm, with a h
 
 - Object at infinity.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d8 | d13 | d15 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.59 | not given | not given | 12.93741 | 2.61607 | 1.09671 | 1.00016 |
-| 2 | 8.95 | not given | 17 | 5.34873 | 2.85689 | 5.22639 | 4.21405 |
-| 3 | 13.23 | not given | 11.5 | 2 | 0.5 | 10.38165 | 4.71724 |
+| 1 | 4.59 | 2.8316 | 32.75 | 12.93741 | 2.61607 | 1.09671 | 1.00016 |
+| 2 | 8.95 | 3.8724 | 17 | 5.34873 | 2.85689 | 5.22639 | 4.21405 |
+| 3 | 13.23 | 4.6438 | 11.5 | 2 | 0.5 | 10.38165 | 4.71724 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

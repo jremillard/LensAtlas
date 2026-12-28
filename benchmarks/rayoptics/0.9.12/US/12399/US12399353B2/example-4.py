@@ -1,4 +1,4 @@
-"""US12399353B2/example-4: telephoto lens, 19 elements, 588 mm, f/4. RayOptics 0.9.12.
+"""US12399353B2/example-4: telephoto lens, 19 elements, 588 mm, f/4.0999. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 20
-EPD = 588 / 4
+EPD = 588 / 4.0999
 HALF_FIELD = 2.07659
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

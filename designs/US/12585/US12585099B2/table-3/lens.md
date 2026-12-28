@@ -1,24 +1,25 @@
-# Camera lens, 12 elements, 6.57 mm
+# Telephoto lens, 12 elements, 6.57 mm, f/1.119
 
 - lens: US12585099B2/table-3
 - source: US12585099B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.57
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.119
+- half_field_deg: 2.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Microscope objective lens". It
-has 12 elements with spherical surfaces only. The focal length is 6.57 mm.
+A telephoto lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Microscope objective lens". It
+has 12 elements with spherical surfaces only. The focal length is 6.57 mm at f/1.12, with a half
+field of 2.09 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ has 12 elements with spherical surfaces only. The focal length is 6.57 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 2.09 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 | f_element10 | focal length of element 10 in air |  | -61.01 | mm | 0.488 | printed | TABLE-US-00003 or the text next to it |
 | f_element11 | focal length of element 11 in air |  | 72.738 | mm | 0.582 | printed | TABLE-US-00003 or the text next to it |
 | f_element12 | focal length of element 12 in air |  | 40.317 | mm | 0.323 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 2.09 deg | 0.24 | mm | 0.006 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- The printed field of view of 3.34° would give an image height of 0.19 mm, not the printed 0.240
+  mm; the half field used here is the one that reaches 0.240 mm.

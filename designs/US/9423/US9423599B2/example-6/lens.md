@@ -8,7 +8,7 @@
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.64
 - f_number: not given
 - half_field_deg: not given
@@ -28,20 +28,21 @@ table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 120.472 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d8 | d20 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 1.411 | 1.054 | 0.083 | 1.49 | -0.008063 |
-| 2 | 1.34 | not given | not given | 0.653 | 0.968 | 0.212 | 1.718 | -0.01396 |
-| 3 | 1.64 | not given | not given | 0.307 | 0.753 | 0.35 | 1.86 | -0.021725 |
+| 1 | 1 | not given | not given | 1.411 | 1.054 | 0.083 | 1.49 | 0.000147 |
+| 2 | 1.34 | not given | not given | 0.653 | 0.968 | 0.212 | 1.718 | 0.000738 |
+| 3 | 1.64 | not given | not given | 0.307 | 0.753 | 0.35 | 1.86 | 0.000508 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,8 +77,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1.88547 | 4.82221E-01 | 8.8772E-02 | -6.30184E-01 | 4.33252E-01 | -2.95186E-01 | 8.01222E-01 | -9.98347E-01 |
-| 2 | 5.28004 | 4.71871E-01 | -1.32657E-02 | -1.86318E-01 | -4.54146E-01 | 1.24011E+00 | -1.14556E+00 | 8.54298E-01 |
+| 1 | 0.88547 | 4.82221E-01 | 8.8772E-02 | -6.30184E-01 | 4.33252E-01 | -2.95186E-01 | 8.01222E-01 | -9.98347E-01 |
+| 2 | 4.28004 | 4.71871E-01 | -1.32657E-02 | -1.86318E-01 | -4.54146E-01 | 1.24011E+00 | -1.14556E+00 | 8.54298E-01 |
 
 | surface | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|
@@ -94,6 +95,9 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 0.553 mm at position 1: no field angle is given for it.
+- Image height 0.553 mm at position 2: no field angle is given for it.
+- Image height 0.553 mm at position 3: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -101,3 +105,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants, distance to the image, object distance.

@@ -1,9 +1,9 @@
-# Camera lens, 19 elements, 4.58 mm, f/1.9
+# Wide-angle lens, 19 elements, 4.58 mm, f/1.9
 
 - lens: US9201221B2/example-1
 - source: US9201221B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 19
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.58
 - f_number: 1.9
-- half_field_deg: not given
+- half_field_deg: 67.06
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Wide-angle projection lens and projection
+A wide-angle lens by FUJIFILM Corporation from the patent "Wide-angle projection lens and projection
 display device using the same". It has 19 elements and 6 aspheric surfaces. The focal length is 4.58
-mm at f/1.9.
+mm at f/1.9, with a half field of 67.06 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ mm at f/1.9.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 67.06 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,21 +81,21 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 1.24438E-04 | 1.76393E-05 | -5.56037E-07 | 1.9104E-09 | 1.77257E-10 | -2.27105E-12 | -2.39691E-14 |
-| 2 | 0 | 1.14607E-04 | 1.4206E-05 | -3.7825E-07 | 7.68102E-10 | 3.79499E-11 | 3.06278E-13 | 1.50931E-14 |
-| 3 | 0 | 3.89194E-06 | 1.44302E-06 | -5.5911E-08 | -1.04839E-11 | 1.28713E-11 | -1.60829E-14 | -1.76075E-15 |
-| 4 | 0 | 2.31288E-05 | -3.68041E-07 | -5.6211E-08 | 8.3422E-11 | 2.56072E-11 | -2.59905E-13 | -6.2872E-16 |
+| 1 | -1.1123 | 1.24438E-04 | 1.76393E-05 | -5.56037E-07 | 1.9104E-09 | 1.77257E-10 | -2.27105E-12 | -2.39691E-14 |
+| 2 | -3.79783 | 1.14607E-04 | 1.4206E-05 | -3.7825E-07 | 7.68102E-10 | 3.79499E-11 | 3.06278E-13 | 1.50931E-14 |
+| 3 | -0.9999997 | 3.89194E-06 | 1.44302E-06 | -5.5911E-08 | -1.04839E-11 | 1.28713E-11 | -1.60829E-14 | -1.76075E-15 |
+| 4 | -1.0000001 | 2.31288E-05 | -3.68041E-07 | -5.6211E-08 | 8.3422E-11 | 2.56072E-11 | -2.59905E-13 | -6.2872E-16 |
 | 24 | 0 | 0 | -2.59351E-05 | 4.75779E-06 | -1.42727E-07 | -4.41534E-08 | 7.80095E-09 | -6.03164E-10 |
 | 25 | 0 | 0 | -1.53198E-05 | 6.57667E-06 | -6.85448E-07 | 1.21106E-08 | 5.8653E-09 | -6.91668E-10 |
 
 | surface | A10 | A11 | A12 | A13 |
 |---|---|---|---|---|
-| 1 | 5.39789E-16 | 0 | 0 | 0 |
-| 2 | -3.45604E-16 | 1.56622E-18 | -8.07393E-20 | 4.28499E-22 |
-| 3 | 1.50409E-17 | -1.30153E-17 | 3.22119E-19 | 0 |
-| 4 | 1.00677E-17 | 0 | 0 | 0 |
-| 24 | 2.00483E-11 | -1.24345E-19 | 1.18328E-21 | -1.84015E-21 |
-| 25 | 2.48171E-11 | 2.03871E-20 | 1.35972E-21 | 0 |
+| 1 | 5.39789E-16 | 1.56622E-18 | -8.07393E-20 | 4.28499E-22 |
+| 2 | -3.45604E-16 | -1.30153E-17 | 3.22119E-19 | -1.84015E-21 |
+| 3 | 1.50409E-17 | -1.24345E-19 | 1.18328E-21 | 0 |
+| 4 | 1.00677E-17 | 2.03871E-20 | 1.35972E-21 | 0 |
+| 24 | 2.00483E-11 | 0 | 0 | 0 |
+| 25 | 2.48171E-11 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -115,3 +115,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants, aspheric terms.

@@ -72,12 +72,12 @@ Materials are index / Abbe number.
 | surface | K | A3 | A4 | A5 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|---|---|
 | 3 | 5.45871 | 0 | 6.38273E-07 | 0 | 1.74801E-09 | 0 | 0 | 0 |
-| 4 | 0 | 0 | 0 | 0 | 1.3514E-06 | 8.36127E-10 | 0 | 0 |
+| 4 | 0 | 0 | 0 | 0 | 1.3514E-06 | 8.36127E-10 | -2.32185E-10 | 0 |
 | 5 | -0.50547 | -3.87527E-05 | -7.27741E-05 | -2.11132E-07 | 3.73182E-06 | -2.45799E-07 | 1.76529E-08 | -3.51746E-10 |
 | 7 | -0.0469102 | 0 | 1.74746E-05 | 0 | -5.42923E-09 | -1.60151E-08 | 0 | 0 |
 | 8 | -1.18954 | 0 | -7.91658E-06 | 0 | 6.32232E-06 | 8.48089E-09 | -1.47795E-06 | 0 |
 | 9 | 0 | 0 | -2.93614E-04 | 0 | 5.36578E-05 | -1.59915E-05 | 0 | 0 |
-| 13 | 0.718687 | 0 | -2.42564E-04 | 0 | 1.56748E-05 | -1.10692E-06 | 6.15634E-08 | -1.35784E-09 |
+| 13 | 0.718687 | -8.55082E-05 | -2.42564E-04 | 0 | 1.56748E-05 | -1.10692E-06 | 6.15634E-08 | -1.35784E-09 |
 | 14 | 0 | 0 | -2.29158E-04 | 0 | 5.37351E-06 | 0 | 0 | 0 |
 
 ## Expected results
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

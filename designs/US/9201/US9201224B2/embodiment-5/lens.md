@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 19.7
 - f_number: 2.58
-- half_field_deg: not given
+- half_field_deg: 29.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Projector zoom lens and projector". It has 8
-elements and 2 aspheric surfaces. The focal length is 19.7 mm at f/2.58.
+elements and 2 aspheric surfaces. The focal length is 19.7 mm at f/2.58, with a half field of 29.1
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 2 aspheric surfaces. The focal length is 19.7 mm at f/2.58.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +81,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

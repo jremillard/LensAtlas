@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 10 mm, f/1.92
+# Wide-angle lens, 17 elements, 10 mm, f/1.92
 
 - lens: US9664884B2/example-8
 - source: US9664884B2
 - example: Example 8, TABLE-US-00022 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 17
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 1.92
-- half_field_deg: not given
+- half_field_deg: 51.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
-display device". It has 17 elements and 6 aspheric surfaces. The focal length is 10 mm at f/1.92.
+A wide-angle lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
+display device". It has 17 elements and 6 aspheric surfaces. The focal length is 10 mm at f/1.92,
+with a half field of 51.3 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ display device". It has 17 elements and 6 aspheric surfaces. The focal length is
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 51.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -118,3 +119,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

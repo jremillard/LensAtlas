@@ -1,4 +1,4 @@
-"""US12429670B2/embodiment-5: wide-angle lens, 5 elements, 0.8 mm, f/1.37. RayOptics 0.9.12.
+"""US12429670B2/embodiment-5: infrared lens, 5 elements, 0.8 mm, f/1.37. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,24 +8,24 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 940.0  # nm
 STOP = 5
 EPD = 0.8 / 1.37
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (-5.1168, 0.55, (1.616, 23.5)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (-5.1168, 0.55, 1.616),  # 1
     (1.23, 0.35, None),
-    (1.6019, 0.55, (1.553, 37.4)),
+    (1.6019, 0.55, 1.553),
     (1.7802, 0.45, None),
     (0.0, 0.039, None),  # 5: stop
-    (11.0447, 0.845, (1.57, 28.3)),
+    (11.0447, 0.845, 1.57),
     (-1.0964, 0.283, None),
-    (4.0184, 0.579, (1.571, 60.6)),
+    (4.0184, 0.579, 1.571),
     (2.8536, 0.19, None),
     (0.0, 0.152, None),  # 10
-    (0.9821, 0.514, (1.634, 20.3)),
+    (0.9821, 0.514, 1.634),
     (9.8039, 0.345, None),
-    (0.0, 0.21, (1.508, 64.2)),
+    (0.0, 0.21, 1.508),
     (0.0, 0.294, None),
 ]
 
@@ -56,7 +56,7 @@ def build(table, epd, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

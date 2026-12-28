@@ -1,25 +1,25 @@
-# Miniature camera lens, 5 elements, 2.788 mm
+# Wide-angle lens, 5 elements, 2.788 mm, f/1.8
 
 - lens: US12044847B2/table-14
 - source: US12044847B2
 - example: Table 14, TABLE-US-00014 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.788
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 101
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD from the patent "Movable
-carrier auxiliary system and vehicle auxiliary system". It has 5 elements and 8 aspheric surfaces.
-The focal length is 2.788 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD from the patent "Movable carrier
+auxiliary system and vehicle auxiliary system". It has 5 elements and 8 aspheric surfaces. The focal
+length is 2.788 mm at f/1.8, with a half field of 101 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ The focal length is 2.788 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 101 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 4 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -88,3 +89,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element5` (calculated -5.01982): focal length evidently computed at 555 nm,
+  the printed index 1.661 (Abbe 20.4) is the d-line value (calc -5.02 vs -4.975).

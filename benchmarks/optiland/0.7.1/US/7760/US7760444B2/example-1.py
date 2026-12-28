@@ -1,4 +1,4 @@
-"""US7760444B2/example-1: camera lens, 4 elements, 3.963 mm. Optiland 0.7.1.
+"""US7760444B2/example-1: camera lens, 4 elements, 3.963 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 3
-EPD = 3.963 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.963 / 1.8
+HALF_FIELD = 32.38
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (45.537, 0.8406, (1.48749, 70.23)),  # 1
@@ -59,8 +60,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

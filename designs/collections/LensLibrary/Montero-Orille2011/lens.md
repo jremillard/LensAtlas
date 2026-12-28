@@ -32,7 +32,10 @@ A Dyson spectrometer: a thick lens and a concave grating.
 
 - Object at a distance of 62.298 from surface 1, in a medium BK7.
 - Stop: surface 2.
-- F-number 1.5 (focal length divided by entrance pupil diameter).
+- F-number 1.5 (focal length divided by entrance pupil diameter). The focal length is 5160.088, so the
+  entrance pupil has a diameter of 3440.058. It lies 15860.92 in front of surface 1. The numerical
+  aperture at the object is 0.1657.
+- Rays are not aimed at the real stop. They go to the paraxial entrance pupil.
 - Fields, object height in mm, in y: 0.
 - Wavelengths: 0.4, 0.7, 1, 1.35, 1.7 um. The main one is 0.4 um.
 - Image: surface 4, plane.
@@ -69,3 +72,5 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/Montero-Orille2011.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and corrected: added the entrance pupil. The
+  F-number alone is misleading, because the spectrometer images 1:1 and works at f/3.

@@ -17,17 +17,17 @@ STOP = 21
 
 POSITIONS = {  # focal length, F-number, half field, d5, d13, d24, d29, d32, d36
     1: (206.0, 5.15, 5.84, 17.823, 50.844, 4.209, 2.5, 17.952, 60.539),
-    2: (295.398, 5.364, None, 33.918, 30.221, 7.333, 5.537, 20.626, 56.231),
-    3: (484.999, 6.482, None, 39.217, 1.0, 4.2, 16.148, 41.209, 52.093),
+    2: (295.398, 5.364, 4.06, 33.918, 30.221, 7.333, 5.537, 20.626, 56.231),
+    3: (484.999, 6.482, 2.5, 39.217, 1.0, 4.2, 16.148, 41.209, 52.093),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    33: (1.0, 1.59106e-06, 3.27161e-09, -1.06659e-11, 1.58785e-14),
+    33: (0.0, 1.59106e-06, 3.27161e-09, -1.06659e-11, 1.58785e-14),
 }  # fmt: skip
 
 
 def rows(d5, d13, d24, d29, d32, d36):
-    """Surfaces 1 to 37: radius (0 is flat), thickness, (index, Abbe number)."""
+    """Surfaces 1 to 38: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (112.63116, 11.5, (1.5186, 69.89)),  # 1
         (-6427.3971, 25.0, None),
@@ -66,6 +66,7 @@ def rows(d5, d13, d24, d29, d32, d36):
         (37.17378, 7.0, (1.64769, 33.72)),  # 35
         (-105.27614, d36, None),
         (0.0, 1.6, (1.5168, 63.88)),
+        (0.0, 0.5, None),
     ]
 
 
@@ -110,16 +111,14 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
-    out[f"f_{position}"] = first_order(lens).efl / 1.5168
+    lens = build(table, focal / f_number, angle)
+    out[f"f_{position}"] = first_order(lens).efl
     # From surface 36, the last one with power.
     out[f"bf_{position}"] = first_order(lens).bfl + (
         sum(thickness for _, thickness, _ in table[35:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | 3.72147 | 2.82999E-02 | -1.44233E-02 | 1.08416E-03 | -7.23917E-06 | 0 |
 | 11 | -7.25742 | 1.19414E-01 | -4.25677E-02 | 6.8646E-03 | -6.17852E-04 | 2.34147E-05 |
 | 12 | -0.837208 | -6.6871E-02 | 2.03052E-03 | 8.55185E-04 | -1.24435E-04 | 4.782E-06 |
-| 13 | -3.30201 | -3.43016E-02 | 0 | -2.61852E-04 | 7.9805E-06 | -1.68955E-07 |
+| 13 | -3.30201 | -3.43016E-02 | -4.2815E-03 | -2.61852E-04 | 7.9805E-06 | -1.68955E-07 |
 
 ## Expected results
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -4.956 | mm | 0.0396 | printed | TABLE-US-00004 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 5.591 | mm | 0.0447 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.45 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.75 deg | 3.88 | mm | 0.0776 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

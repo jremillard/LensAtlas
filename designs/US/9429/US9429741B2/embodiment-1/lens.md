@@ -1,4 +1,4 @@
-# Camera lens, 13 elements, 21.78 mm
+# Camera lens, 13 elements, 21.78 mm, f/2.8
 
 - lens: US9429741B2/embodiment-1
 - source: US9429741B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 21.78
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image projection apparatus
-including the same". It has 13 elements and 2 aspheric surfaces. The focal length is 21.78 mm.
+including the same". It has 13 elements and 2 aspheric surfaces. The focal length is 21.78 mm at
+f/2.8, with a half field of 31 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ including the same". It has 13 elements and 2 aspheric surfaces. The focal lengt
 ## System
 
 - Object at infinity.
-- Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -48,12 +49,12 @@ including the same". It has 13 elements and 2 aspheric surfaces. The focal lengt
 | 6 | 67.66 | 5.01 | air |  |
 | 7 | 264.92 | 4.55 | 1.806 / 33.3 | element 4 |
 | 8 | -56.77 | 35.45 | air |  |
-| 9 | infinity | 5.03 | air | stop |
+| 9 | infinity | 5.03 | air |  |
 | 10 | 47.3 | 2.35 | 1.487 / 70.2 | element 5 |
 | 11 | 55.12 | 15.57 | air |  |
 | 12 | 50.39 | 4.2 | 1.834 / 37.2 | element 6 |
 | 13 | -5389.26 | 6.28 | air |  |
-| 14 | infinity | 19.39 | air |  |
+| 14 | infinity | 19.39 | air | stop |
 | 15 | -150.01 | 1.3 | 1.806 / 33.3 | element 7 |
 | 16 | 18.79 | 8.4 | 1.618 / 63.3 | element 8 |
 | 17 | -30.81 | 1.21 | air |  |
@@ -74,10 +75,10 @@ including the same". It has 13 elements and 2 aspheric surfaces. The focal lengt
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 3 | 0 | 1.73E-05 | -3.17E-08 | 2.98E-11 | -1.13E-16 | -3.59E-19 | 6.86E-22 |
-| 4 | 0 | 1.22E-05 | -3.39E-08 | -1.53E-11 | 1.31E-15 | -5.79E-18 | 7.26E-21 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 3 | 0 | 1.73E-05 | -3.17E-08 | 2.98E-11 | 1.09E-13 | -1.13E-16 | -3.59E-19 | 6.86E-22 |
+| 4 | 0 | 1.22E-05 | -3.39E-08 | -1.53E-11 | 1.03E-13 | 1.31E-15 | -5.79E-18 | 7.26E-21 |
 
 ## Expected results
 
@@ -95,3 +96,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms, stop.

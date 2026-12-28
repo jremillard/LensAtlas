@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 36.5 | mm | 0.146 | printed | TABLE-US-00014 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 9.6 | mm | 0.051 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 30.7 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.

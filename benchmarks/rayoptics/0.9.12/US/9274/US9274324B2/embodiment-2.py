@@ -15,10 +15,10 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 14
 
-POSITIONS = {  # focal length, F-number, half field, d2, d8, d18, d23, d25
-    1: (5.9757, 1.44221, 37.2339, 0.5, 19.9474, 4.268, 1.2804, 3.535053),
-    2: (11.9349, 1.74828, None, 4.4699, 7.4873, 7.1562, 2.7091, 3.551472),
-    3: (23.9013, 2.2775, None, 7.8973, 0.15, 14.6481, 3.2971, 3.519705),
+POSITIONS = {  # focal length, F-number, half field, d2, d8, d18, d23
+    1: (5.9757, 1.44221, 37.2339, 0.5, 19.9474, 4.268, 1.2804),
+    2: (11.9349, 1.74828, 20.5966, 4.4699, 7.4873, 7.1562, 2.7091),
+    3: (23.9013, 2.2775, 10.1558, 7.8973, 0.15, 14.6481, 3.2971),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -32,7 +32,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 }  # fmt: skip
 
 
-def rows(d2, d8, d18, d23, d25):
+def rows(d2, d8, d18, d23):
     """Surfaces 1 to 25: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (18.769, 4.567, (1.618, 63.4)),  # 1
@@ -59,7 +59,7 @@ def rows(d2, d8, d18, d23, d25):
         (10.718, 1.381, (1.95747, 22.3)),
         (20.511, d23, None),
         (16.24, 0.75, (1.6355, 23.9)),
-        (12.702, d25, None),  # 25
+        (12.702, 3.53508, None),  # 25
     ]
 
 
@@ -107,9 +107,8 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

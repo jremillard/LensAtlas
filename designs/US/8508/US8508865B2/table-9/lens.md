@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.269
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 34.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Japan R D Center from the patent "Imaging lens". It has
-4 elements and 8 aspheric surfaces. The focal length is 3.269 mm at f/2.4.
+4 elements and 8 aspheric surfaces. The focal length is 3.269 mm at f/2.4, with a half field of 34.6
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC Technologies Japan R D Center from the patent "Im
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 34.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +81,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

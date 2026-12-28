@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 4.7 mm
+# Miniature camera lens, 3 elements, 4.7 mm, f/2.1
 
 - lens: US9661199B2/table-3
 - source: US9661199B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.7
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.1
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by SONY CORPORATION from the patent "Imaging apparatus and electronic device
 which can be reduced in height". It has 3 elements and 6 aspheric surfaces. The focal length is 4.7
-mm.
+mm at f/2.1, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -33,9 +33,10 @@ mm.
 
 - Object at infinity.
 - Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.0 degrees.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -9.55, not a plane.
 
 ## Prescription
 
@@ -77,3 +78,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  curved image surface.
+- The image surface is aspherical: radius -9.55, K 0.829, A4 6.89E-3, A6 -1.37E-3, A8 2.12E-4, A10
+  -1.15E-5; only the radius is represented. The running text also gives the half angle as 36.0
+  degrees; TABLE 5 says 35.0.

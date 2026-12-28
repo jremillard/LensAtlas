@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 4.38 mm, f/2.8
+# Wide-angle lens, 7 elements, 4.38 mm, f/2.8
 
 - lens: US12800878B2/embodiment-4
 - source: US12800878B2
 - example: Embodiment 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.38
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and imaging apparatus having
-the same". It has 7 elements and 6 aspheric surfaces. The focal length is 4.38 mm at f/2.8.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Optical system and imaging apparatus
+having the same". It has 7 elements and 6 aspheric surfaces. The focal length is 4.38 mm at f/2.8,
+with a half field of 90 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ the same". It has 7 elements and 6 aspheric surfaces. The focal length is 4.38 m
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,12 +62,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | -1.5553 | 2.035E-03 | -4.672E-04 | 7.196E-05 | -1.144E-05 | 8.964E-07 | -3.696E-08 | 7.803E-10 |
-| 4 | -1.7682 | 5.504E-03 | -1.152E-03 | -1.293E-03 | 5.35E-04 | -1.181E-04 | 1.707E-05 | -1.562E-06 |
-| 5 | -1 | -3.664E-03 | -4.244E-04 | 4.473E-04 | -8.862E-05 | 5.675E-06 | 5.5065E-07 | -1.298E-07 |
-| 6 | -1 | -1.413E-03 | -4.265E-04 | 6.189E-04 | -2.342E-04 | 4.96E-05 | -6.471E-06 | 5.148E-07 |
-| 13 | -1 | 1.133E-02 | -5.796E-03 | 1.694E-03 | -3.406E-04 | 4.642E-05 | -4.141E-06 | 2.245E-07 |
-| 14 | -1 | 2.836E-02 | -7.958E-03 | 1.011E-03 | 1.905E-05 | -1.504E-05 | 2.5115E-06 | -1.928E-07 |
+| 3 | -0.5553 | 2.035E-03 | -4.672E-04 | 7.196E-05 | -1.144E-05 | 8.964E-07 | -3.696E-08 | 7.803E-10 |
+| 4 | -0.7682 | 5.504E-03 | -1.152E-03 | -1.293E-03 | 5.35E-04 | -1.181E-04 | 1.707E-05 | -1.562E-06 |
+| 5 | 0 | -3.664E-03 | -4.244E-04 | 4.473E-04 | -8.862E-05 | 5.675E-06 | 5.5065E-07 | -1.298E-07 |
+| 6 | 0 | -1.413E-03 | -4.265E-04 | 6.189E-04 | -2.342E-04 | 4.96E-05 | -6.471E-06 | 5.148E-07 |
+| 13 | 0 | 1.133E-02 | -5.796E-03 | 1.694E-03 | -3.406E-04 | 4.642E-05 | -4.141E-06 | 2.245E-07 |
+| 14 | 0 | 2.836E-02 | -7.958E-03 | 1.011E-03 | 1.905E-05 | -1.504E-05 | 2.5115E-06 | -1.928E-07 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

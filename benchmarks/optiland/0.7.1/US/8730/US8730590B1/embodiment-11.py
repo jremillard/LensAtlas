@@ -1,4 +1,4 @@
-"""US8730590B1/embodiment-11: miniature camera lens, 4 elements, 1.48 mm, f/2.05. Optiland 0.7.1.
+"""US8730590B1/embodiment-11: infrared lens, 4 elements, 1.48 mm, f/2.05. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,23 +6,23 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial, IdealMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.83  # um
 STOP = 3
 EPD = 1.48 / 2.05
 
-ROWS = [  # radius, thickness, (index, Abbe number) or index
-    (1.379, 0.426, (1.616, 49.34)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (1.379, 0.426, 1.616),  # 1
     (1.275, 0.264, None),
     (INF, 0.081, None),  # 3: stop
     (3.274, 0.571, 1.507),
     (-1.631, 0.155, None),  # 5
-    (-0.6, 0.48, (1.528, 5.64)),
+    (-0.6, 0.48, 1.528),
     (-0.637, 0.03, None),
-    (0.736, 0.48, (1.616, 6.82)),
+    (0.736, 0.48, 1.616),
     (0.67, 0.45, None),
     (INF, 0.2, 1.51),  # 10
     (INF, 0.149, None),
@@ -39,7 +39,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A16
     9: (-2.4599, -4.4843e-01, 2.0428e-01, 5.2293e-01, -9.4715e-01, 6.723e-01, -2.3104e-01, 3.1378e-02),
 }  # fmt: skip
 
-ELEMENTS = {2: 4}  # number: front surface
+ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8}  # number: front surface
 
 
 def value(x):
@@ -60,15 +60,11 @@ def build(table, epd, first=1, stop=STOP):
                 "conic": conic,
                 "coefficients": [0.0, *terms],  # starts with r^2
             }
-        if isinstance(glass, tuple):
-            glass = AbbeMaterial(*glass, model="buchdahl")
-        elif glass:
-            glass = IdealMaterial(glass)
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
-            material=glass or "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

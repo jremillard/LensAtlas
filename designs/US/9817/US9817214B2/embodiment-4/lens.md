@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.44 mm, f/2.07
+# Miniature camera lens, 6 elements, 4.43 mm, f/2.09
 
 - lens: US9817214B2/embodiment-4
 - source: US9817214B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.44
-- f_number: 2.07
-- half_field_deg: 37
+- focal_length_mm: 4.43
+- f_number: 2.09
+- half_field_deg: 36
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lenses and
-photographing apparatus". It has 6 elements and 12 aspheric surfaces. The focal length is 4.44 mm at
-f/2.07, with a half field of 37 degrees.
+photographing apparatus". It has 6 elements and 12 aspheric surfaces. The focal length is 4.43 mm at
+f/2.09, with a half field of 36 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.07, with a half field of 37 degrees.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 37.0 degrees.
+- Half field: 36 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.44 | mm | 0.0178 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 4.43 | mm | 0.0177 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  focal length.

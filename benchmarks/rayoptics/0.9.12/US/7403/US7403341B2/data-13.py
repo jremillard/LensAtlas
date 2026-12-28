@@ -9,7 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 12
+STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d8
     1: (5.885, 3.3, 12.05, 8.39),
@@ -31,14 +31,14 @@ def rows(d4, d8):
         (4.306, 1.27, None),
         (7.232, 2.09, (2.00069, 25.46)),
         (15.661, d4, None),
-        (0.0, -0.5, None),  # 5
+        (0.0, -0.5, None),  # 5: stop
         (4.129, 3.8, (1.497, 81.61)),
         (-6.751, 1.44, (1.68893, 31.08)),
         (-33.079, d8, None),
         (0.0, 0.5, (1.51633, 64.14)),
         (0.0, 0.5, None),  # 10
         (0.0, 0.5, (1.51633, 64.14)),
-        (0.0, 0.6, None),  # 12: stop
+        (0.0, 0.6, None),
     ]
 
 

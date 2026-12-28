@@ -1,4 +1,4 @@
-# Zoom lens, 17 elements, 72.1 to 292 mm
+# Zoom lens, 17 elements, 72.1 to 292 mm, f/4.61 to 5.87
 
 - lens: US11175485B2/example-7
 - source: US11175485B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 72.1 to 292
-- f_number: not given
-- half_field_deg: 11.95 to 4.14
+- f_number: 4.61 to 5.87
+- half_field_deg: 16.76 to 4.14
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by NIKON CORPORATION from the patent "Zoom optical system, optical apparatus, imaging
 apparatus and method for manufacturing the zoom optical system". It has 17 elements with spherical
-surfaces only. The focal length is 72.1 to 292 mm, with a half field of 11.95 to 4.14 degrees. The
-table gives 3 positions.
+surfaces only. The focal length is 72.1 to 292 mm at f/4.61 to 5.87, with a half field of 16.76 to
+4.14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 19.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d22 | d26 | d30 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 72.1 | not given | not given | 2 | 43.342 | 2 | 19.235 | 38.522777 |
-| 2 | 99.9 | not given | 11.95 | 25.429 | 33.718 | 3.21 | 18.025 | 41.373574 |
-| 3 | 292 | not given | 4.14 | 72.273 | 2 | 3.71 | 17.525 | 61.524976 |
+| 1 | 72.1 | 4.61 | 16.76 | 2 | 43.342 | 2 | 19.235 | 38.522777 |
+| 2 | 99.9 | 4.79 | 11.95 | 25.429 | 33.718 | 3.21 | 18.025 | 41.373574 |
+| 3 | 292 | 5.87 | 4.14 | 72.273 | 2 | 3.71 | 17.525 | 61.524976 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,10 +87,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 72.1 | mm | 0.288 | printed | TABLE-US-00007 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 38.52 | mm | 0.154 | printed | TABLE-US-00007 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 16.76 deg, position 1 | 21.6 | mm | 0.432 | printed | TABLE-US-00007 or the text next to it |
 | f_2 | focal length | position 2 | 99.9 | mm | 0.4 | printed | TABLE-US-00007 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 41.37 | mm | 0.165 | printed | TABLE-US-00007 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 11.95 deg, position 2 | 21.6 | mm | 0.432 | printed | TABLE-US-00007 or the text next to it |
 | f_3 | focal length | position 3 | 292 | mm | 1.17 | printed | TABLE-US-00007 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 61.52 | mm | 0.246 | printed | TABLE-US-00007 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.14 deg, position 3 | 21.6 | mm | 0.432 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,3 +104,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

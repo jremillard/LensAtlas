@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 30 mm, f/3
+# Telephoto lens, 5 elements, 30 mm, f/3
 
 - lens: US11675161B2/embodiment-2
 - source: US11675161B2
 - example: Embodiment 2, TABLE-US-00005 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 5
 - surfaces: even asphere, conic
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 30
 - f_number: 3
-- half_field_deg: not given
+- half_field_deg: 5.61
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 5
-elements and 8 aspheric surfaces. The focal length is 30 mm at f/3.
+A telephoto lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 5
+elements and 8 aspheric surfaces. The focal length is 30 mm at f/3, with a half field of 5.61
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 8 aspheric surfaces. The focal length is 30 mm at f/3.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 5.61 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,6 +86,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 30 | mm | 0.12 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 5.61 deg | 2.93 | mm | 0.0586 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +97,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

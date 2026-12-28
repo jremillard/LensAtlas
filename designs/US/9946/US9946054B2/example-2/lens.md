@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 15 | 0 | -8.8667E-05 | 0 | 0 |
+| 15 | 0 | -8.8667E-05 | 5.68922E-07 | -5.36819E-08 |
 | 16 | 0 | 8.46965E-05 | 6.80374E-07 | -5.79594E-08 |
 
 ## Expected results
@@ -92,10 +92,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.9 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 11.06 | mm | 0.0442 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 39.17 deg, position 1 | 3.18 | mm | 0.0636 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 31.53 | mm | 0.126 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 12.11 | mm | 0.0484 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 7.01 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 255 | mm | 1.02 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 7.47 | mm | 0.128 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 0.87 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +109,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `ih_1` (calculated 2.70959): the printed height is that without distortion.

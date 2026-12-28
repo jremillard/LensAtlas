@@ -1,9 +1,9 @@
-# Miniature camera lens, 8 elements, 1.51 mm, f/1.93
+# Wide-angle lens, 8 elements, 1.51 mm, f/1.93
 
 - lens: US12687698B2/embodiment-2
 - source: US12687698B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.51
 - f_number: 1.93
-- half_field_deg: not given
+- half_field_deg: 95.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens
-assembly, image capturing unit and electronic device". It has 8 elements and 14 aspheric surfaces.
-The focal length is 1.51 mm at f/1.93.
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens assembly,
+image capturing unit and electronic device". It has 8 elements and 14 aspheric surfaces. The focal
+length is 1.51 mm at f/1.93, with a half field of 95.1 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ The focal length is 1.51 mm at f/1.93.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -119,3 +119,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

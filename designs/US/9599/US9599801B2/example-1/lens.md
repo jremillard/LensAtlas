@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10 to 15
 - f_number: 2.51 to 2.83
-- half_field_deg: not given
+- half_field_deg: 40.8 to 29.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 19 elements with spherical surfaces only. The focal length is 10 to 15 mm at
-f/2.51 to 2.83. The table gives 4 positions.
+f/2.51 to 2.83, with a half field of 40.8 to 29.8 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ f/2.51 to 2.83. The table gives 4 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d17 | d22 | d24 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 10 | 2.51 | not given | 18.708 | 41.35 | 1.507 | 0.377 |
-| 2 | 11.5 | 2.58 | not given | 12.206 | 35.194 | 9.935 | 4.608 |
-| 3 | 13 | 2.66 | not given | 7.641 | 28.048 | 17.689 | 8.564 |
-| 4 | 15 | 2.83 | not given | 3.472 | 17.947 | 26.386 | 14.136 |
+| 1 | 10 | 2.51 | 40.8 | 18.708 | 41.35 | 1.507 | 0.377 |
+| 2 | 11.5 | 2.58 | 36.9 | 12.206 | 35.194 | 9.935 | 4.608 |
+| 3 | 13 | 2.66 | 33.5 | 7.641 | 28.048 | 17.689 | 8.564 |
+| 4 | 15 | 2.83 | 29.8 | 3.472 | 17.947 | 26.386 | 14.136 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -78,8 +78,8 @@ def paraxial_focus(lens):
 
 lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
-# From surface 6, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[5:-1])
+# From surface 7, with the plates as thickness / index.
+out["bf"] = paraxial_focus(lens) + sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[6:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

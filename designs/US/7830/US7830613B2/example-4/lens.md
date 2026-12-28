@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 7 | 0 | 7.83716E-04 | -4.73526E-05 | 0 |
 | 11 | -0.939 | 6.11342E-04 | 2.85705E-05 | 0 |
 | 12 | 0 | -5.68675E-04 | 3.14012E-05 | 0 |
-| 16 | -0.686 | 5.5714E-03 | 0 | 3.1123E-05 |
+| 16 | -0.686 | 5.5714E-03 | 1.49217E-04 | 3.1123E-05 |
 | 17 | 0 | 2.41648E-05 | 1.36418E-07 | 0 |
 
 ## Expected results
@@ -104,6 +104,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 3.92009), `bf_2` (calculated 8.55834), `bf_3` (calculated 5.00027). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `bf_1` (calculated 3.92009): printed BF 3.97 equals the table spaces; paraxial
+  focus of the rounded data is 3.92.
+- **Doubtful value** `bf_2` (calculated 8.55834): printed BF 8.63 equals the table spaces; paraxial
+  focus of the rounded data is 8.558.
+- **Doubtful value** `bf_3` (calculated 5.00027): printed BF 5.15 equals the table spaces; paraxial
+  focus of the rounded data is 5.0.

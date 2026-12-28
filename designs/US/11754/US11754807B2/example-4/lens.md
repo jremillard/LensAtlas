@@ -93,3 +93,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 2.04623): the printed surfaces give about 2.05 at 39.2
+  degrees; ih 2.1 is the design image circle (coefficients match the table).

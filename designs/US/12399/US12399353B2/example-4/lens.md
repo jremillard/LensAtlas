@@ -1,4 +1,4 @@
-# Telephoto lens, 19 elements, 588 mm, f/4
+# Telephoto lens, 19 elements, 588 mm, f/4.0999
 
 - lens: US12399353B2/example-4
 - source: US12399353B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 588
-- f_number: 4
+- f_number: 4.0999
 - half_field_deg: 2.08
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A telephoto lens by Nikon Corporation from the patent "Optical system, optical apparatus and method
 for manufacturing the optical system". It has 19 elements with spherical surfaces only. The focal
-length is 588 mm at f/4, with a half field of 2.08 degrees.
+length is 588 mm at f/4.1, with a half field of 2.08 degrees.
 
 ## Conventions
 
@@ -96,5 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 32.9547). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.
+- **Doubtful value** `bf` (calculated 32.9547): printed Bf 33.4999 (consistent with TL 457.9999)
+  disagrees with the paraxial focus 32.955 of the printed table, whose f matches.

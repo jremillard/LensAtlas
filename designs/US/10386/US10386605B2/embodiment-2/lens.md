@@ -1,26 +1,26 @@
-# Camera lens, 5 elements, 10 mm, f/2.8
+# Zoom lens, 5 elements, 10 to 9.79 mm, f/2.8
 
 - lens: US10386605B2/embodiment-2
 - source: US10386605B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: finite
-- focal_length_mm: 10
+- focal_length_mm: 10 to 9.79
 - f_number: 2.8
-- half_field_deg: 14.1
+- half_field_deg: 14.1 to 13.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical photographing assembly, image
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Optical photographing assembly, image
 capturing apparatus, and electronic device comprising five-lens system having inflection point". It
-has 5 elements and 10 aspheric surfaces. The focal length is 10 mm at f/2.8, with a half field of
-14.1 degrees.
+has 5 elements and 10 aspheric surfaces. The focal length is 10 to 9.79 mm at f/2.8, with a half
+field of 14.1 to 13.9 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,11 +32,18 @@ has 5 elements and 10 aspheric surfaces. The focal length is 10 mm at f/2.8, wit
 
 ## System
 
-- Object at a distance of 400 from surface 1.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.1 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | d5 |
+|---|---|---|---|---|---|
+| 1 | 10 | 2.8 | 14.1 | infinity | 0.375 |
+| 2 | 9.79 | 2.8 | 13.9 | 400 | 0.428 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,7 +53,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 10 mm at f/2.8, wit
 | 2 | infinity | 1.426 | air |  |
 | 3 | infinity | -0.726 | air | stop |
 | 4 | 2.608 | 2.077 | 1.544 / 55.9 | element 1, asphere |
-| 5 | -43.274 | 0.375 | air | asphere |
+| 5 | -43.274 | d5 | air | asphere |
 | 6 | -2.113 | 0.468 | 1.66 / 20.4 | element 2, asphere |
 | 7 | -5.95 | 0.141 | air | asphere |
 | 8 | 8.592 | 0.679 | 1.66 / 20.4 | element 3, asphere |
@@ -79,12 +86,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
+| f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 4.6 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -5.22 | mm | 0.0418 | printed | TABLE-US-00003 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.72 | mm | 0.0538 | printed | TABLE-US-00003 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -6.69 | mm | 0.0535 | printed | TABLE-US-00003 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 84.15 | mm | 0.673 | printed | TABLE-US-00003 or the text next to it |
+| f_2 | focal length | position 2 | 9.79 | mm | 0.0392 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +105,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, object distance.

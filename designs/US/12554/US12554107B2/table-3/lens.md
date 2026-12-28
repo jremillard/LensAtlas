@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 2.88 mm, f/1.86
+# Wide-angle lens, 7 elements, 2.88 mm, f/1.86
 
 - lens: US12554107B2/table-3
 - source: US12554107B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.88
 - f_number: 1.86
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Ultra wide angle lens and
-imaging device". It has 7 elements and 2 aspheric surfaces. The focal length is 2.88 mm at f/1.86.
+A wide-angle lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Ultra wide angle lens
+and imaging device". It has 7 elements and 2 aspheric surfaces. The focal length is 2.88 mm at
+f/1.86, with a half field of 90 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ imaging device". It has 7 elements and 2 aspheric surfaces. The focal length is 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,8 +62,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 13 | -4.876 | -6.58E-04 | 8.8E-05 | -6.025E-06 | 5.725E-07 | -1.155E-08 |
-| 14 | -1.786 | 3.807E-04 | -4.523E-05 | 1.425E-05 | -1.292E-06 | 5.492E-08 |
+| 13 | -3.876 | -6.58E-04 | 8.8E-05 | -6.025E-06 | 5.725E-07 | -1.155E-08 |
+| 14 | -0.786 | 3.807E-04 | -4.523E-05 | 1.425E-05 | -1.292E-06 | 5.492E-08 |
 
 ## Expected results
 
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

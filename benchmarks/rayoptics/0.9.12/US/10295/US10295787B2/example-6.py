@@ -1,4 +1,4 @@
-"""US10295787B2/example-6: camera lens, 4 elements, 0.7 mm, f/5.22. RayOptics 0.9.12.
+"""US10295787B2/example-6: wide-angle lens, 4 elements, 0.7 mm, f/5.22. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -15.0
 STOP = 5
 EPD = 0.7 / 5.22
 
@@ -26,10 +27,10 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8
-    3: (-1.0, 2.60187e-02, -5.07766e-03, 3.76355e-04),
-    4: (-9.856, -1.6191e-02, 2.66712e-03, -1.96497e-04),
-    6: (-1.0, 8.72028e-02, -1.45021e-03, 5.65187e-02),
-    8: (-1.613, 1.20896e-01, -5.03443e-02, 1.92782e-02),
+    3: (0.0, 2.60187e-02, -5.07766e-03, 3.76355e-04),
+    4: (-8.856, -1.6191e-02, 2.66712e-03, -1.96497e-04),
+    6: (0.0, 8.72028e-02, -1.45021e-03, 5.65187e-02),
+    8: (-0.613, 1.20896e-01, -5.03443e-02, 1.92782e-02),
 }  # fmt: skip
 
 opm = OpticalModel()
@@ -51,6 +52,7 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
             cc=conic,
             coefs=[0.0, *terms],  # starts with r^2
         )
+sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
 opm.update_model()
 
 

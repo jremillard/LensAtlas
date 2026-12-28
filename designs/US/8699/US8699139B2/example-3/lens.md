@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 121.169
 - f_number: 2.5
 - half_field_deg: 9.37
@@ -29,7 +29,7 @@ The focal length is 121.169 mm at f/2.5, with a half field of 9.37 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 45000 from surface 1.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 9.37 degrees.
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 121.169 | mm | 0.485 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.0606 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 9.37 deg | 20 | mm | 0.4 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,5 +98,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.20224). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, object
+  distance.
+- **Doubtful value** `bf` (calculated 0.20224): the file puts the object at infinity (focus 0.20);
+  with the printed d0 = 45000 the table focuses at 0.53, near the printed 0.5.

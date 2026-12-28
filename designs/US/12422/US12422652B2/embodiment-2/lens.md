@@ -122,10 +122,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 15.65 | mm | 0.0626 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 40 | mm | 0.16 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 43.4 deg, position 1 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 46.99 | mm | 0.188 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 40 | mm | 0.16 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.48 deg, position 2 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 135.01 | mm | 0.54 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 40 | mm | 0.16 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.26 deg, position 3 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -136,5 +139,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 40.2937). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `ih_1` (calculated 13.9548), `ih_2` (calculated 15.5325), `ih_3` (calculated
+  15.2646): the printed height is that without distortion.
+- **Doubtful value** `bf_3` (calculated 40.2937): printed data too coarse at the telephoto position
+  (calc 40.29 vs 40.00); spaces and coefficients match the table.

@@ -1,10 +1,10 @@
-# Miniature camera lens, 8 elements, 3.63 mm, f/2.12
+# Miniature camera lens, 9 elements, 3.63 mm, f/2.12
 
 - lens: US11106014B2/embodiment-7
 - source: US11106014B2
 - example: Embodiment 7, TABLE-US-00018 in text.md
 - type: miniature camera lens
-- elements: 8
+- elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical photographing lens
 assembly comprising nine lenses of various refractive powers, image capturing unit and electronic
-device". It has 8 elements and 14 aspheric surfaces. The focal length is 3.63 mm at f/2.12, with a
+device". It has 9 elements and 14 aspheric surfaces. The focal length is 3.63 mm at f/2.12, with a
 half field of 44.6 degrees.
 
 ## Conventions
@@ -50,17 +50,17 @@ half field of 44.6 degrees.
 | 6 | -12.329 | 0.48 | 1.544 / 56 | element 3, asphere |
 | 7 | -2.503 | -0.23 | air | asphere |
 | 8 | infinity | 0.25 | air |  |
-| 9 | infinity | 0.18 | 1.584 / 28.2 | asphere |
+| 9 | infinity | 0.18 | 1.584 / 28.2 | element 4, asphere |
 | 10 | infinity | 0.058 | air |  |
-| 11 | -107.296 | 0.18 | 1.614 / 26 | element 4 |
+| 11 | -107.296 | 0.18 | 1.614 / 26 | element 5 |
 | 12 | 3.376 | 0.255 | air | asphere |
-| 13 | 11.3 | 0.532 | 1.562 / 44.6 | element 5, asphere |
+| 13 | 11.3 | 0.532 | 1.562 / 44.6 | element 6, asphere |
 | 14 | 6.272 | 0.2 | air | asphere |
-| 15 | -6.744 | 1.149 | 1.544 / 56 | element 6, asphere |
+| 15 | -6.744 | 1.149 | 1.544 / 56 | element 7, asphere |
 | 16 | -1.073 | 0.02 | air | asphere |
-| 17 | -2.382 | 0.38 | 1.614 / 26 | element 7, asphere |
+| 17 | -2.382 | 0.38 | 1.614 / 26 | element 8, asphere |
 | 18 | -4.88 | 0.02 | air | asphere |
-| 19 | 1.203 | 0.572 | 1.544 / 56 | element 8, asphere |
+| 19 | 1.203 | 0.572 | 1.544 / 56 | element 9, asphere |
 | 20 | 0.751 | 1 | air | asphere |
 | 21 | infinity | 0.11 | 1.517 / 64.2 |  |
 | 22 | infinity | 0.339 | air | to the image |
@@ -109,11 +109,11 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | -246.51 | mm | 1.97 | printed | TABLE-US-00018 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 7.63 | mm | 0.061 | printed | TABLE-US-00018 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 5.67 | mm | 0.0454 | printed | TABLE-US-00018 or the text next to it |
-| f_element4 | focal length of element 4 in air |  | -5.33 | mm | 0.0426 | printed | TABLE-US-00018 or the text next to it |
-| f_element5 | focal length of element 5 in air |  | -26.08 | mm | 0.209 | printed | TABLE-US-00018 or the text next to it |
-| f_element6 | focal length of element 6 in air |  | 2.19 | mm | 0.0175 | printed | TABLE-US-00018 or the text next to it |
-| f_element7 | focal length of element 7 in air |  | -8.05 | mm | 0.0644 | printed | TABLE-US-00018 or the text next to it |
-| f_element8 | focal length of element 8 in air |  | -6.63 | mm | 0.053 | printed | TABLE-US-00018 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -5.33 | mm | 0.0426 | printed | TABLE-US-00018 or the text next to it |
+| f_element6 | focal length of element 6 in air |  | -26.08 | mm | 0.209 | printed | TABLE-US-00018 or the text next to it |
+| f_element7 | focal length of element 7 in air |  | 2.19 | mm | 0.0175 | printed | TABLE-US-00018 or the text next to it |
+| f_element8 | focal length of element 8 in air |  | -8.05 | mm | 0.0644 | printed | TABLE-US-00018 or the text next to it |
+| f_element9 | focal length of element 9 in air |  | -6.63 | mm | 0.053 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -124,3 +124,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, which surfaces belong to an element.
+- The lens has nine elements. The 4th is flat on both sides (focal length printed as infinity) and
+  works only through its aspheric front face.

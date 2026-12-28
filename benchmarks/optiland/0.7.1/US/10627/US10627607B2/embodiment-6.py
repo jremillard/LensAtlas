@@ -1,4 +1,4 @@
-"""US10627607B2/embodiment-6: miniature camera lens, 8 elements, 3.11 mm. Optiland 0.7.1.
+"""US10627607B2/embodiment-6: wide-angle lens, 8 elements, 3.11 mm, f/2.9. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 9
-EPD = 3.11 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.11 / 2.9
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (14.809, 2.391, (1.8042, 46.5)),  # 1
@@ -88,16 +88,8 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
-# From surface 17, the last one with power.
-out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[16:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

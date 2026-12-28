@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.4 to 43.693
 - f_number: 3.63 to 5.67
-- half_field_deg: 40.45 to 20.23
+- half_field_deg: 40.45 to 14.16
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, interchangeable lens
 apparatus and camera system". It has 15 elements and one aspheric surface. The focal length is 14.4
-to 43.693 mm at f/3.63 to 5.67, with a half field of 40.45 to 20.23 degrees. The table gives 3
+to 43.693 mm at f/3.63 to 5.67, with a half field of 40.45 to 14.16 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -29,7 +29,6 @@ positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -42,8 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 14.4002 | 3.62531 | 40.4543 | 0.54 | 3.1685 | 11.3296 | 15.070026 |
-| 2 | 25.083 | 4.79832 | 20.22715 | 4.3311 | 2.6924 | 4.4773 | 26.581975 |
-| 3 | 43.6932 | 5.66523 | 20.22715 | 20.6494 | 3.7256 | 1.6 | 32.150295 |
+| 2 | 25.083 | 4.79832 | 24.6084 | 4.3311 | 2.6924 | 4.4773 | 26.581975 |
+| 3 | 43.6932 | 5.66523 | 14.1553 | 20.6494 | 3.7256 | 1.6 | 32.150295 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +80,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 20 | -1 | -4.64962E-05 | -1.26354E-07 | 7.29053E-09 | -1.62407E-10 |
+| 20 | 0 | -4.64962E-05 | -1.26354E-07 | 7.29053E-09 | -1.62407E-10 |
 
 ## Expected results
 
@@ -104,3 +103,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

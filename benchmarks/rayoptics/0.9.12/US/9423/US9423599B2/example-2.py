@@ -9,17 +9,18 @@ from rayoptics.elem.profiles import RadialPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 151.073
 STOP = 1  # not given in the patent
 
 POSITIONS = {  # focal length, F-number, d4, d8, d18, d20; F/4 is assumed, no result depends on it
-    1: (1.0, 4.0, 1.531, 0.074, 1.495, -0.007452),
-    2: (1.28, 4.0, 0.799, 0.127, 1.696, -0.01268),
-    3: (1.5, 4.0, 0.417, 0.178, 1.834, -0.015308),
+    1: (1.0, 4.0, 1.531, 0.074, 1.495, -0.000894),
+    2: (1.28, 4.0, 0.799, 0.127, 1.696, -0.001951),
+    3: (1.5, 4.0, 0.417, 0.178, 1.834, -0.000593),
 }
 
 ASPHERES = {  # surface: K, A4, A5, ... A16
-    1: (1.59756, 3.27341e-01, 2.25163e-01, -6.77775e-01, 5.12427e-01, -2.71038e-01, 1.88275e-01, -1.0157e-01, 2.01266e-01, -3.50013e-01, 2.51833e-01, -5.96811e-02, -1.12713e-02, 5.79712e-03),
-    2: (13.0165, 3.68166e-01, -4.63789e-02, 5.2767e-01, -2.54281e+00, 5.04794e+00, -5.67991e+00, 3.03259e+00, 3.25382e-01, -3.78473e-01, -1.84739e+00, 2.68859e+00, -1.57584e+00, 3.73772e-01),
+    1: (0.59756, 3.27341e-01, 2.25163e-01, -6.77775e-01, 5.12427e-01, -2.71038e-01, 1.88275e-01, -1.0157e-01, 2.01266e-01, -3.50013e-01, 2.51833e-01, -5.96811e-02, -1.12713e-02, 5.79712e-03),
+    2: (12.0165, 3.68166e-01, -4.63789e-02, 5.2767e-01, -2.54281e+00, 5.04794e+00, -5.67991e+00, 3.03259e+00, 3.25382e-01, -3.78473e-01, -1.84739e+00, 2.68859e+00, -1.57584e+00, 3.73772e-01),
 }  # fmt: skip
 
 
@@ -57,7 +58,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:

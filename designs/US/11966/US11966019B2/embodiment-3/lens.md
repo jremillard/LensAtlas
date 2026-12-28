@@ -117,5 +117,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 2.93922). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 2.93922): the table gives 2.94 at 20 deg against IH 3.000 (FOV
+  40 and IH are nominal).

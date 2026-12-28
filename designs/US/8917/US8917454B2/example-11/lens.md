@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 7 to 28
 - f_number: 4.22 to 7.79
-- half_field_deg: 9.31 to 9.77
+- half_field_deg: 32.66 to 8.25
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 5
 elements and 8 aspheric surfaces. The focal length is 7 to 28 mm at f/4.22 to 7.79, with a half
-field of 9.31 to 9.77 degrees. The table gives 2 positions.
+field of 32.66 to 8.25 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -39,8 +39,8 @@ field of 9.31 to 9.77 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 |
 |---|---|---|---|---|---|
-| 1 | 7 | 4.22 | 9.31 | 26.76 | 2.86 |
-| 2 | 28 | 7.79 | 9.77 | 1.17 | 21.5 |
+| 1 | 7 | 4.22 | 32.66 | 26.76 | 2.86 |
+| 2 | 28 | 7.79 | 8.25 | 1.17 | 21.5 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

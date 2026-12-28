@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 3.715 to 52.569 mm
+# Zoom lens, 13 elements, 3.715 to 52.569 mm, f/1.63 to 4.61
 
 - lens: US10502937B2/example-11
 - source: US10502937B2
@@ -10,16 +10,17 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.715 to 52.569
-- f_number: not given
-- half_field_deg: 16.35 to 4.15
+- f_number: 1.63 to 4.61
+- half_field_deg: 49.05 to 4.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Variable magnification optical system and image
-pickup apparatus using the same". It has 13 elements and 7 aspheric surfaces. The focal length is
-3.715 to 52.569 mm, with a half field of 16.35 to 4.15 degrees. The table gives 3 positions.
+pickup apparatus using the same". It has 13 elements and 8 aspheric surfaces. The focal length is
+3.715 to 52.569 mm at f/1.63 to 4.61, with a half field of 49.05 to 4.15 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -33,15 +34,15 @@ pickup apparatus using the same". It has 13 elements and 7 aspheric surfaces. Th
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d17 | d19 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 3.715 | not given | not given | 0.672 | 40.716 | 23.62 | 1.797 | 3.485 | 3.499327 |
-| 2 | 12.998 | not given | 16.35 | 22.587 | 18.801 | 8.272 | 6.383 | 14.247 | 3.500319 |
-| 3 | 52.569 | not given | 4.15 | 40.09 | 1.298 | 1.292 | 21.614 | 5.996 | 3.501679 |
+| 1 | 3.715 | 1.632 | 49.05 | 0.672 | 40.716 | 23.62 | 1.797 | 3.485 | 3.499327 |
+| 2 | 12.998 | 2.832 | 16.35 | 22.587 | 18.801 | 8.272 | 6.383 | 14.247 | 3.500319 |
+| 3 | 52.569 | 4.61 | 4.15 | 40.09 | 1.298 | 1.292 | 21.614 | 5.996 | 3.501679 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -39.954 | d17 | air |  |
 | 18 | -33.009 | 1.366 | 1.51633 / 64.14 | element 10, asphere |
 | 19 | 10.2 | d19 | air | asphere |
-| 20 | 11.74 | 5 | 1.59201 / 67.02 | element 11 |
+| 20 | 11.74 | 5 | 1.59201 / 67.02 | element 11, asphere |
 | 21 | -30.538 | 0.7 | air | asphere |
 | 22 | 56.202 | 0.55 | 1.91082 / 35.25 | element 12 |
 | 23 | 8.6 | 6.306 | 1.59282 / 68.63 | element 13 |
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 | 14 | 0 | 1.4861E-05 | 8.5805E-08 | -5.6752E-10 | -3.7301E-11 | 5.0346E-14 |
 | 18 | 0 | 3.8722E-04 | -1.0711E-05 | 1.4156E-07 | -5.8957E-10 | -2.5601E-12 |
 | 19 | 0 | 3.6419E-04 | -1.1035E-05 | 5.7766E-08 | 1.8271E-09 | -2.4222E-11 |
+| 20 | 0 | -9.5913E-06 | -3.2339E-07 | -6.0866E-08 | 1.59E-09 | -2.2086E-11 |
 | 21 | 0 | 2.3047E-04 | -4.4458E-06 | 7.4719E-08 | -1.5001E-09 | 5.2578E-12 |
 
 ## Expected results
@@ -94,10 +96,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.715 | mm | 0.0149 | printed | TABLE-US-00022 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.173 | mm | 0.0207 | printed | TABLE-US-00022 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 49.05 deg, position 1 | 4 | mm | 0.08 | printed | TABLE-US-00022 or the text next to it |
 | f_2 | focal length | position 2 | 12.998 | mm | 0.052 | printed | TABLE-US-00022 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 5.173 | mm | 0.0207 | printed | TABLE-US-00022 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.35 deg, position 2 | 4 | mm | 0.08 | printed | TABLE-US-00022 or the text next to it |
 | f_3 | focal length | position 3 | 52.569 | mm | 0.21 | printed | TABLE-US-00022 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 5.173 | mm | 0.0263 | printed | TABLE-US-00022 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.15 deg, position 3 | 4 | mm | 0.08 | printed | TABLE-US-00022 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,3 +113,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.

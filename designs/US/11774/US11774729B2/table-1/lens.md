@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 1.217 mm, f/1.64
+# Wide-angle lens, 9 elements, 1.217 mm, f/1.64
 
 - lens: US11774729B2/table-1
 - source: US11774729B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.217
 - f_number: 1.64
-- half_field_deg: not given
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 9 elements and 2 aspheric surfaces. The focal length is 1.217 mm at f/1.64.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 9 elements and 2 aspheric surfaces. The focal length is 1.217 mm at f/1.64, with a half field
+of 95 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 9 elements and 2 aspheric surfaces. The focal length is 1.217 mm at f/1.64.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

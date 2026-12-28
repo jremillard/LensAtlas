@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.13 to 32.32
 - f_number: 2.77 to 5.66
-- half_field_deg: not given
+- half_field_deg: 37.03 to 6.83
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and camera including the
 same". It has 9 elements and 9 aspheric surfaces. The focal length is 5.13 to 32.32 mm at f/2.77 to
-5.66. The table gives 3 positions.
+5.66, with a half field of 37.03 to 6.83 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ same". It has 9 elements and 9 aspheric surfaces. The focal length is 5.13 to 32
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.13 | 2.77 | not given | 0.66 | 21.56 | 6.93 | 2.47 | 1.357216 |
-| 2 | 14.66 | 3.93 | not given | 9.54 | 6.38 | 11.92 | 5.39 | 1.381198 |
-| 3 | 32.32 | 5.66 | not given | 18.17 | 1.74 | 23.85 | 6.71 | 1.412694 |
+| 1 | 5.13 | 2.77 | 37.03 | 0.66 | 21.56 | 6.93 | 2.47 | 1.357216 |
+| 2 | 14.66 | 3.93 | 14.78 | 9.54 | 6.38 | 11.92 | 5.39 | 1.381198 |
+| 3 | 32.32 | 5.66 | 6.83 | 18.17 | 1.74 | 23.85 | 6.71 | 1.412694 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

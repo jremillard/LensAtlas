@@ -1,9 +1,9 @@
-# Telephoto lens, 15 elements, 16.499 mm, f/4.1
+# Camera lens, 15 elements, 16.499 mm, f/4.1
 
 - lens: US10268030B2/example-5
 - source: US10268030B2
 - example: Example 5, TABLE-US-00017 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 15
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 16.499
 - f_number: 4.1
-- half_field_deg: 6.46
+- half_field_deg: 42.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
-15 elements and 8 aspheric surfaces. The focal length is 16.499 mm at f/4.1, with a half field of
-6.46 degrees.
+A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 15
+elements and 8 aspheric surfaces. The focal length is 16.499 mm at f/4.1, with a half field of 42.7
+degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging 
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.46 degrees.
+- Half field: 42.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -124,3 +124,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

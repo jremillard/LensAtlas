@@ -1,25 +1,25 @@
-# Camera lens, 5 elements, 2.953 mm
+# Wide-angle lens, 5 elements, 2.953 mm, f/1.6
 
 - lens: US12736801B2/embodiment-7
 - source: US12736801B2
 - example: Embodiment 7, TABLE-US-00013 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.953
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 65.04
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent
 "Temperature-adjustable optical imaging lens". It has 5 elements with spherical surfaces only. The
-focal length is 2.953 mm.
+focal length is 2.953 mm at f/1.6, with a half field of 65.04 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ focal length is 2.953 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 65.0361 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,3 +75,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. A
+  number may be misprinted in the patent.

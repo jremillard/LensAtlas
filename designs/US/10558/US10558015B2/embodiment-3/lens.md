@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 2.808 mm
+# Wide-angle lens, 6 elements, 2.808 mm, f/1.6
 
 - lens: US10558015B2/embodiment-3
 - source: US10558015B2
 - example: Embodiment 3, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.808
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 8 aspheric surfaces. The focal length is 2.808 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 8 aspheric surfaces. The focal length is 2.808 mm at f/1.6,
+with a half field of 100 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 8 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 100 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,6 +91,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -3226.5), `f_element4` (calculated -5.02231). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element2` (calculated -3226.5): nearly afocal thick element (f2 = -4537),
+  very sensitive to index and rounding.
+- **Doubtful value** `f_element4` (calculated -5.02231): printed element focal length differs about
+  1% from the listed index (high-dispersion material), apparently another wavelength.

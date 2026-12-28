@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 | 5 | -1 | 2.11342E-05 | 4.21453E-08 | -3.77216E-11 | 4.44697E-13 |
 | 11 | 0 | -5.01541E-06 | 1.10914E-09 | 4.72876E-11 | -3.5528E-13 |
 | 22 | 0 | 1.52181E-05 | -2.0973E-08 | -1.77284E-11 | -1.36838E-13 |
-| 24 | 0 | 0 | 3.56902E-08 | -3.36788E-11 | 3.80333E-13 |
+| 24 | 0 | 3.09258E-06 | 3.56902E-08 | -3.36788E-11 | 3.80333E-13 |
 
 ## Expected results
 
@@ -110,5 +110,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 21.2265). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

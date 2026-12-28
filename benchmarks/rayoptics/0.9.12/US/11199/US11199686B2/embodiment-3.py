@@ -1,4 +1,4 @@
-"""US11199686B2/embodiment-3: camera lens, 7 elements, 1.344 mm, f/1.8. RayOptics 0.9.12.
+"""US11199686B2/embodiment-3: wide-angle lens, 7 elements, 1.344 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

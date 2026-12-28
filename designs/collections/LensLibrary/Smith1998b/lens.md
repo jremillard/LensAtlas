@@ -28,7 +28,8 @@ A Tessar from W. J. Smith, 1998.
 ## System
 
 - Object at infinity.
-- Stop: surface 6.
+- Stop: surface 6. The Zemax report was made without ray aiming: the rays of every field fill the
+  paraxial entrance pupil.
 - F-number 3.5 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 11.3, 22.6.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
@@ -76,3 +77,4 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/Smith1998b.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and found no mistake.

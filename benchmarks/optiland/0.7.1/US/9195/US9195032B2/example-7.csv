@@ -4,5 +4,7 @@ bf_1,"paraxial focus from the last surface with power, plane plates counted as t
 ih_1,"image height of the chief ray, magnitude","40.655 deg, position 1",mm,3.67,0.0734,printed,3.6646,-0.0054,pass
 f_2,focal length,position 2,mm,9.58,0.0383,printed,9.58398,0.00398,pass
 bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,2.08,0.00832,printed,2.05803,-0.022,fail
+ih_2,"image height of the chief ray, magnitude","23.39 deg, position 2",mm,4.16,0.0832,printed,4.16109,0.00109,pass
 f_3,focal length,position 3,mm,19.26,0.077,printed,19.2643,0.00425,pass
 bf_3,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 3,mm,1.79,0.00963,printed,1.75286,-0.0371,fail
+ih_3,"image height of the chief ray, magnitude","11.9 deg, position 3",mm,4.16,0.0832,printed,4.15843,-0.00157,pass

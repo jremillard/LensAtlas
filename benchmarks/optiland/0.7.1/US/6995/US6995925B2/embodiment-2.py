@@ -7,11 +7,11 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import AbbeMaterialE
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d10
@@ -28,7 +28,7 @@ ASPHERES = {  # surface: K, A4, A6, A8
 
 
 def rows(d4, d10):
-    """Surfaces 1 to 12: radius, thickness, (index, Abbe number)."""
+    """Surfaces 1 to 12: radius, thickness, (index, Abbe number) at the e line."""
     return [
         (INF, 1.26, (1.51055, 56.3)),  # 1
         (4.514, 4.33, None),
@@ -65,7 +65,7 @@ def build(table, epd):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=AbbeMaterialE(*glass) if glass else "air",
             is_stop=i == STOP,
             **extra,
         )

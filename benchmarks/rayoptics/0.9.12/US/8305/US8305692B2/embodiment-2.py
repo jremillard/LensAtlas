@@ -11,9 +11,9 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 18  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d9, d17, d18, d25, d28
-    1: (61.5, 2.06, 1.0, 19.8528, 7.65, 1.0037, 41.763066),
-    2: (55.2183, 4.1, 19.4981, 1.3546, 1.5, 7.1537, -13.284539),
+POSITIONS = {  # focal length, F-number, object distance, d9, d17, d18, d25, d28
+    1: (61.5, 2.06, 1e10, 1.0, 19.8528, 7.65, 1.0037, 41.763066),
+    2: (55.2183, 4.1, 110.861, 19.4981, 1.3546, 1.5, 7.1537, 41.763341),
 }
 
 
@@ -59,7 +59,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -73,7 +73,7 @@ def first_order(opm):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = first_order(lens).efl

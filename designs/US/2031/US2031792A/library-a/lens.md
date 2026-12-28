@@ -29,7 +29,7 @@ menisci, from the patent "Anastigmatic objective for photography and projection"
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number 12.5 for real rays at the image (working F-number).
+- F-number 12.5 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 30, 45.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
@@ -56,7 +56,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 66 | mm | 0.51 | printed | text |
+| f | focal length |  | 66.0 | mm | 0.264 | printed | text |
 
 ## Printed but not compared
 
@@ -70,3 +70,6 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - **Corrected** after the patent: the central air gap is 12.98, not 13.98. The Zemax report of the
   library has the values before the correction, so it is not used here.
 - The patent has F/6.3 and 100 degrees; here it is F/12.5 and 90 degrees.
+- A second AI compared the numbers with the source and corrected: meaning of the
+  F-number, which is the image space F-number in the Zemax file and not the working F-number;
+  tolerance of the focal length (0.264 instead of 0.51), because the patent prints 66.0.

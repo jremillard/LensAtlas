@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.96 mm
+# Miniature camera lens, 5 elements, 3.96 mm, f/1.85
 
 - lens: US11099359B2/embodiment-11
 - source: US11099359B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.96
-- f_number: not given
+- f_number: 1.85
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 mm.
+assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 mm at f/1.85.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -54,8 +54,7 @@ assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.96 
 | 12 | 3.3812 | 0.4112 | 1.546 / 54.11 | 11 in the patent, element 5, asphere |
 | 13 | 1.1854 | 0.5392 | air | 12 in the patent, asphere |
 | 14 | infinity | 0.21 | 1.517 / 64.17 | 13 in the patent |
-| 15 | infinity | 0.4244 | air | 14 in the patent |
-| 16 | infinity | -0.003666 | air | 15 in the patent, to the image |
+| 15 | infinity | 0.4244 | air | 14 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -102,6 +101,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.6 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -109,3 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, number of surfaces.

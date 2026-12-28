@@ -83,3 +83,4 @@ Materials are index / Abbe number.
   1.4F", it falls from 4.3 to 0.8.
 - `petzval` is a small difference of large terms. Rounding the radii to three digits alone moves it
   by about 1.2 either way, more than the tolerance.
+- A second AI compared the numbers with the source and found no mistake.

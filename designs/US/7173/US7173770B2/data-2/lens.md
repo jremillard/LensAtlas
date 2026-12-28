@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.94 to 115.8
 - f_number: 6 to 13.4
-- half_field_deg: not given
+- half_field_deg: 37.5 to 10.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and imaging apparatus using the same".
-It has 6 elements and 3 aspheric surfaces. The focal length is 28.94 to 115.8 mm at f/6 to 13.4. The
-table gives 3 positions.
+It has 6 elements and 3 aspheric surfaces. The focal length is 28.94 to 115.8 mm at f/6 to 13.4,
+with a half field of 37.5 to 10.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d5 | d11 | d13 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.94 | 6 | not given | 1.82 | 2.65 | 12.76 | 8.446846 |
-| 2 | 57.95 | 9.2 | not given | 5.41 | 3.44 | 7.36 | 30.549744 |
-| 3 | 115.8 | 13.4 | not given | 12.77 | 4.22 | 3.68 | 65.235407 |
+| 1 | 28.94 | 6 | 37.5 | 1.82 | 2.65 | 12.76 | 8.446846 |
+| 2 | 57.95 | 9.2 | 20.3 | 5.41 | 3.44 | 7.36 | 30.549744 |
+| 3 | 115.8 | 13.4 | 10.5 | 12.77 | 4.22 | 3.68 | 65.235407 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 10 | 0 | -2.2952E-05 | 4.9641E-07 | 3.3577E-08 | 9.34E-11 |
-| 11 | 0 | 8.96E-05 | 1.7434E-05 | -2.0088E-08 | 9.1843E-10 |
+| 11 | 0 | 8.96E-05 | 1.7434E-06 | -2.0088E-08 | 9.1843E-10 |
 | 12 | 0 | 7.8974E-05 | 3.6755E-07 | -2.2277E-09 | 1.9965E-11 |
 
 ## Expected results
@@ -76,8 +76,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.94 | mm | 0.116 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 37.5 deg, position 1 | 21.63 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 57.95 | mm | 0.232 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.3 deg, position 2 | 21.63 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 115.8 | mm | 0.463 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.5 deg, position 3 | 21.63 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +91,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- Surface 11 A6 is printed as 1.7434 x 10^-5, a misprint: 1.7434 x 10^-6 is used.

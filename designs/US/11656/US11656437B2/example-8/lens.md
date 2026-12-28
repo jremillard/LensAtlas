@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 0.75 mm
+# Wide-angle lens, 6 elements, 0.75 mm
 
 - lens: US11656437B2/example-8
 - source: US11656437B2
 - example: Example 8, TABLE-US-00015 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.75
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging system
+A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging system
 including six lenses of −−++−+ refractive powers". It has 6 elements and 10 aspheric surfaces. The
-focal length is 0.75 mm.
+focal length is 0.75 mm, with a half field of 83 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 0.75 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 83.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +93,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated -3.67048): two-decimal/inconsistent index in the
+  table; printed focal length needs a higher index than 1.74.
+- **Doubtful value** `f_element3` (calculated 6.67849): two-decimal/inconsistent index in the table;
+  printed focal length needs a higher index than 1.62 (6.48 vs 6.68).
+- **Doubtful value** `f_element5` (calculated -1.21031): two-decimal/inconsistent index in the
+  table; printed focal length needs a higher index than 1.65.

@@ -59,15 +59,5 @@ lens.fields.add(y=0)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 out = {"f": value(lens.paraxial.f2())}
-# From surface 17, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[16:-1])
-)
 print(json.dumps(out))

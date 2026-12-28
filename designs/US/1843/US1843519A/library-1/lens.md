@@ -80,3 +80,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/1843519.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent prints r4 = 67.37 and the indices 1.5111 and 1.6199. The Zemax file has rounded them. The
+  focal length changes by less than 0.1%.
+- The example of the patent has an aperture ratio of 1:1.9. Here it is F/2.2, as in the Zemax file.
+- A second AI compared the numbers with the source and found no mistake.

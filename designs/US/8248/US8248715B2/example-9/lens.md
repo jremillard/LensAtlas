@@ -29,7 +29,7 @@ imaging lens". It has 6 elements with spherical surfaces only. The focal length 
 ## System
 
 - Object at infinity.
-- Stop: surface 6.
+- Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -43,8 +43,8 @@ imaging lens". It has 6 elements with spherical surfaces only. The focal length 
 | 3 | infinity | 0.8 | 1.755 / 52.3 | element 2 |
 | 4 | 3.4899 | 1.6635 | air |  |
 | 5 | -28.5642 | 2.4 | 1.9229 / 20.9 | element 3 |
-| 6 | -7.0607 | 2.9498 | air | stop |
-| 7 | infinity | 1.9004 | air |  |
+| 6 | -7.0607 | 2.9498 | air |  |
+| 7 | infinity | 1.9004 | air | stop |
 | 8 | 11.7305 | 2.8 | 1.755 / 52.3 | element 4 |
 | 9 | -3.4584 | 0.3502 | air |  |
 | 10 | -2.9601 | 1.0003 | 1.9229 / 18.9 | element 5 |
@@ -64,6 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.95 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -71,3 +72,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, stop.

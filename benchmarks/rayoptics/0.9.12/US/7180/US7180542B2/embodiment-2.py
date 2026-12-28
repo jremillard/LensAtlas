@@ -1,4 +1,4 @@
-"""US7180542B2/embodiment-2: zoom lens, 12 elements, 5 to 15 mm, f/3.4 to 3.24. RayOptics 0.9.12.
+"""US7180542B2/embodiment-2: zoom lens, 12 elements, 5 to 24 mm, f/3.4 to 3.24. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,6 +14,7 @@ STOP = 14
 POSITIONS = {  # focal length, F-number, d8, d13, d19, d23, d29
     1: (5.0, 3.4, 0.74, 12.947, 7.22, 2.047, 1.103795),
     2: (15.0, 3.24, 10.019, 3.669, 2.057, 7.21, 1.108973),
+    3: (24.0, 3.24, 12.717, 0.97, 3.601, 5.665, 1.111303),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8

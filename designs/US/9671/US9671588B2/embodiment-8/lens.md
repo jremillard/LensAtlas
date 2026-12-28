@@ -5,7 +5,7 @@
 - example: Embodiment 8, TABLE-US-00021 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -35,7 +35,8 @@ The focal length is 3.92 mm at f/2.28, with a half field of 38.2 degrees.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -66, not a plane.
 
 ## Prescription
 
@@ -55,8 +56,7 @@ The focal length is 3.92 mm at f/2.28, with a half field of 38.2 degrees.
 | 12 | 3.049 | 0.457 | 1.544 / 55.9 | element 6, asphere |
 | 13 | 0.828 | 0.5 | air | asphere |
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
-| 15 | infinity | 0.724 | air |  |
-| 16 | -66 | -0.003506 | air | to the image |
+| 15 | infinity | 0.724 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: number of surfaces,
+  curved image surface.

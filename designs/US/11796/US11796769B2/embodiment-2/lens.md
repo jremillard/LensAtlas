@@ -93,6 +93,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 16.931 | mm | 0.135 | printed | TABLE-US-00005 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 13.917 | mm | 0.111 | printed | TABLE-US-00005 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -4.739 | mm | 0.0379 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 31.35 deg | 3.28 | mm | 0.0656 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,6 +104,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -3.83909), `f_element3` (calculated 17.0796). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `f_element2` (calculated -3.83909): table 13 f2 does not follow from the
+  printed data (gives -3.84).
+- **Doubtful value** `f_element3` (calculated 17.0796): table 13 f3 does not follow from the printed
+  data (gives 17.08).

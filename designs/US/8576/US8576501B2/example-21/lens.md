@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 0.599 mm, f/2.74
+# Wide-angle lens, 5 elements, 0.599 mm, f/2.74
 
 - lens: US8576501B2/example-21
 - source: US8576501B2
 - example: Numerical Example 21, TABLE-US-00022 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.599
 - f_number: 2.74
-- half_field_deg: not given
+- half_field_deg: 101.96
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Wide-angle optical system,
-image pickup lens device, monitor camera, and digital apparatus". It has 5 elements and 8 aspheric
-surfaces. The focal length is 0.599 mm at f/2.74.
+A wide-angle lens by Konica Minolta Opto, Inc. from the patent "Wide-angle optical system, image
+pickup lens device, monitor camera, and digital apparatus". It has 5 elements and 8 aspheric
+surfaces. The focal length is 0.599 mm at f/2.74, with a half field of 101.96 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 0.599 mm at f/2.74.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 101.958 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.068 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -84,3 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

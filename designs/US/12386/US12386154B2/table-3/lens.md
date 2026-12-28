@@ -61,14 +61,25 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -0.121 | -8.37E-05 | 1.09E-06 | 2.61E-07 | -1.65E-09 | -2.35E-10 | -3.14E-11 | -5.15E-12 |
-| 2 | 569000 | 3.53E-05 | -2.35E-06 | -8.66E-07 | -4.25E-09 | -6.45E-10 | -7.84E-11 | -2.74E-12 |
-| 3 | -6040 | -4.45E-05 | -2.53E-06 | 2.12E-07 | 2.66E-09 | 3.37E-10 | 1.33E-11 | -1.17E-11 |
-| 4 | 716 | 5.35E-05 | 8.37E-06 | 7.06E-07 | 1.79E-09 | 3.72E-10 | 6.49E-11 | 7.42E-12 |
-| 5 | -0.0747 | -9.19E-05 | -2.72E-05 | -3.4E-06 | -1.24E-08 | -2.15E-09 | -2.8E-10 | 2E-12 |
-| 6 | -0.142 | -4.4E-05 | 1.54E-05 | 1.67E-06 | 8.11E-09 | 1.07E-09 | -3.02E-10 | -2.91E-10 |
-| 7 | 0.141 | 8.25E-05 | -1.23E-05 | -1.34E-06 | -1.34E-08 | -2.57E-09 | -7.57E-12 | 2.38E-10 |
-| 8 | -0.0975 | -5.58E-04 | -5.44E-05 | -1.56E-05 | -1.01E-07 | 7.35E-10 | 2.8E-09 | 1.05E-09 |
+| 1 | -0.121 | -8.37E-05 | 1.09E-06 | 2.61E-07 | -1.45E-08 | -8.59E-09 | -1.65E-09 | -2.35E-10 |
+| 2 | 569000 | 3.53E-05 | -2.35E-06 | -8.66E-07 | -1.58E-07 | -2.62E-08 | -4.25E-09 | -6.45E-10 |
+| 3 | -6040 | -4.45E-05 | -2.53E-06 | 2.12E-07 | 8.12E-08 | 1.63E-08 | 2.66E-09 | 3.37E-10 |
+| 4 | 716 | 5.35E-05 | 8.37E-06 | 7.06E-07 | 6.3E-08 | 8.77E-09 | 1.79E-09 | 3.72E-10 |
+| 5 | -0.0747 | -9.19E-05 | -2.72E-05 | -3.4E-06 | -4.37E-07 | -6.87E-08 | -1.24E-08 | -2.15E-09 |
+| 6 | -0.142 | -4.4E-05 | 1.54E-05 | 1.67E-06 | 1.64E-07 | 3.27E-08 | 8.11E-09 | 1.07E-09 |
+| 7 | 0.141 | 8.25E-05 | -1.23E-05 | -1.34E-06 | -1.48E-07 | -4.35E-08 | -1.34E-08 | -2.57E-09 |
+| 8 | -0.0975 | -5.58E-04 | -5.44E-05 | -1.56E-05 | -3.94E-06 | -7.51E-07 | -1.01E-07 | 7.35E-10 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 1 | -3.14E-11 | -5.15E-12 |
+| 2 | -7.84E-11 | -2.74E-12 |
+| 3 | 1.33E-11 | -1.17E-11 |
+| 4 | 6.49E-11 | 7.42E-12 |
+| 5 | -2.8E-10 | 2E-12 |
+| 6 | -3.02E-10 | -2.91E-10 |
+| 7 | -7.57E-12 | 2.38E-10 |
+| 8 | 2.8E-09 | 1.05E-09 |
 
 ## Expected results
 
@@ -82,6 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.1 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -89,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

@@ -53,7 +53,8 @@ The common objective of a stereo microscope, with the object in its focal plane,
 | 11 | -109.0283 | 81.10256702 | air | 32.05 | to the image |
 | 12 | infinity |  |  | 23.7 | image |
 
-Materials with two numbers are index / Abbe number at the d line (587.6 nm).
+Materials with two numbers are index / Abbe number. The patent prints them for the e line (546.1 nm).
+The Zemax file takes them for the d line (587.6 nm), and so do the values below.
 
 | material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
 |---|---|---|---|
@@ -88,3 +89,8 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7643216b.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- At 12 deg no ray reaches the lower edge of the stop: the paraxial stop radius is 26.41, and the
+  lowest point that a ray can reach is about -24.8. The upper edge ray lands at 21.0, so the 23.70
+  of `zemax_ih` belongs to no edge ray. Expect it to fail.
+- A second AI compared the numbers with the source and corrected: meaning of the index and Abbe
+  number (e line in the patent).

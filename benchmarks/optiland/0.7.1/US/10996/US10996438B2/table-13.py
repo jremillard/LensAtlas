@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
 EPD = 5.29 / 4  # the F-number is not given, and no result depends on it
+HALF_FIELD = 23.9
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (1.5395, 0.9138, (1.546, 56.11)),  # 1
@@ -43,14 +44,14 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     11: (99.0, -2.1864e-01, 4.4156e-01, -7.7441e-01, 8.5727e-01, -5.9758e-01, 2.6332e-01, -7.1573e-02, 1.0988e-02, -7.2909e-04),
 }  # fmt: skip
 
-ELEMENTS = {1: 1, 2: 3, 3: 6, 4: 8, 5: 10}  # number: front surface
+ELEMENTS = {1: 1, 3: 6, 4: 8}  # number: front surface
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US10996438B2/table-13")
     lens.surfaces.add(index=0, thickness=INF)
@@ -76,12 +77,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

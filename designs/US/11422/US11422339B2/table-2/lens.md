@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 2.2 mm
+# Wide-angle lens, 7 elements, 2.2 mm, f/1.95
 
 - lens: US11422339B2/table-2
 - source: US11422339B2
 - example: Table 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.95
+- half_field_deg: 85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements with spherical surfaces only. The focal length is 2.2 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
+It has 7 elements with spherical surfaces only. The focal length is 2.2 mm at f/1.95, with a half
+field of 85 degrees.
 
 ## Conventions
 
@@ -30,9 +31,9 @@ has 7 elements with spherical surfaces only. The focal length is 2.2 mm.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 85 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,8 +54,8 @@ has 7 elements with spherical surfaces only. The focal length is 2.2 mm.
 | 13 | -4.222 | 0.1 | air |  |
 | 14 | -3.729 | 0.95 | 1.632 / 23 | element 7 |
 | 15 | -26.01 | 1 | air |  |
-| 16 | 0.8 | 1.517 | air |  |
-| 17 | 1.926 | 0.905491 | air | to the image |
+| 16 | infinity | 0.8 | 1.517 / 64.1 |  |
+| 17 | infinity | 1.926 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -80,3 +81,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  radii, refractive indices, Abbe numbers, thicknesses, distance to the image.
+- S5, S6, S13 and S15 are marked aspherical but the patent prints no coefficients for them, so they
+  are spheres here and the image is not sharp as traced. The last distance 1.926 is the printed one
+  (it closes the stated total length 19.124).
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

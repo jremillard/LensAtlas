@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 15  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d9, d14, d15, d20, d22, d25
-    1: (61.5, 2.06, 1.4753, 17.3917, 13.0541, 1.8367, 1.6322, 41.780182),
-    2: (65.4478, 2.46, 4.6241, 14.2429, 9.8539, 2.4671, 4.202, 28.799291),
-    3: (52.0543, 4.1, 17.4561, 1.4109, 1.5, 1.5247, 13.4983, -10.087749),
+POSITIONS = {  # focal length, F-number, object distance, d9, d14, d15, d20, d22, d25
+    1: (61.5, 2.06, INF, 1.4753, 17.3917, 13.0541, 1.8367, 1.6322, 41.780182),
+    2: (65.4478, 2.46, 334.384, 4.6241, 14.2429, 9.8539, 2.4671, 4.202, 41.780185),
+    3: (52.0543, 4.1, 105.92, 17.4561, 1.4109, 1.5, 1.5247, 13.4983, 41.780329),
 }
 
 
@@ -58,7 +58,7 @@ def value(x):
 
 def build(table, epd):
     lens = Optic("US8305692B2/embodiment-3")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -76,7 +76,7 @@ def build(table, epd):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())

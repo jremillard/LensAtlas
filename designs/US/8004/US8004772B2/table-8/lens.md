@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.579 to 21.727
 - f_number: 2.91 to 6.13
-- half_field_deg: 43.52 to 10.88
+- half_field_deg: 43.52 to 9.85
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 8 elements and 6 aspheric surfaces. The focal length is 4.579 to 21.727 mm at f/2.91 to 6.13,
-with a half field of 43.52 to 10.88 degrees. The table gives 3 positions.
+with a half field of 43.52 to 9.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 43.52 to 10.88 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d13 | d15 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.5794 | 2.9105 | 43.523 | 13.7226 | 2.4384 | 3.776 | 0.415582 |
-| 2 | 10.3078 | 4.77133 | 21.7615 | 4.3 | 9.4758 | 3.2235 | 0.375412 |
-| 3 | 21.7266 | 6.1331 | 10.88075 | 0.2 | 21.9238 | 2.6013 | 0.37756 |
+| 2 | 10.3078 | 4.77133 | 20.3763 | 4.3 | 9.4758 | 3.2235 | 0.375412 |
+| 3 | 21.7266 | 6.1331 | 9.8525 | 0.2 | 21.9238 | 2.6013 | 0.37756 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,5 +101,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.87844). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih_1` (calculated 3.87844): printed image height (constant for all positions)
+  is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle
+  through the real distortion (positions 2 and 3 do match).

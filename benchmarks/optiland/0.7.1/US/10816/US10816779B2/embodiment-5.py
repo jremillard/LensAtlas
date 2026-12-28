@@ -1,4 +1,4 @@
-"""US10816779B2/embodiment-5: miniature camera lens, 4 elements, 0.68 mm. Optiland 0.7.1.
+"""US10816779B2/embodiment-5: wide-angle lens, 4 elements, 0.68 mm. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

@@ -80,8 +80,8 @@ Materials are index / Abbe number.
 | 9 | 0 | 3.44945E-03 | 5.80105E-04 | 0 |
 | 14 | 0 | -3.89612E-03 | -1.332E-03 | 0 |
 | 15 | 0 | 1E-03 | -1.15519E-03 | 0 |
-| 16 | 0 | -9.62673E-03 | -9.50932E-05 | 0 |
-| 17 | 0 | -1.09946E-04 | 0 | 0 |
+| 16 | 0 | -9.62673E-03 | -9.50932E-05 | 4.952E-05 |
+| 17 | 0 | -1.09946E-04 | 0 | 7.53191E-06 |
 
 ## Expected results
 
@@ -101,5 +101,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.49722). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- A8 of surfaces 16 and 17 is printed with impossible exponents (4.95200E+05, 7.53191E+06); it is
+  read as E-05 and E-06. The image height in the wide-angle position (about 3.5) does not agree with
+  the printed 2.9.
+- **Doubtful value** `ih_1` (calculated 3.49343): printed image height 2.9; the printed aspheric
+  coefficients are faulty and do not reproduce it.

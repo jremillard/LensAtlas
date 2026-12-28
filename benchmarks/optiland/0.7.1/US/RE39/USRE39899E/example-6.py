@@ -1,4 +1,4 @@
-"""USRE39899E/example-6: zoom lens, 8 elements, 2.478 to 7.162 mm. Optiland 0.7.1.
+"""USRE39899E/example-6: zoom lens, 8 elements, 2.478 to 7.162 mm, f/2.03 to 2.91. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 8
 
-POSITIONS = {  # focal length, F-number, d2, d7, d8, d13, d15; F/4 is assumed, no result depends on it
-    1: (2.478, 4.0, 0.38, 6.07, 3.25, 1.3, 2.826414),
-    2: (4.226, 4.0, 3.62, 2.83, 2.05, 1.88, 3.429516),
-    3: (7.162, 4.0, 5.92, 0.56, 0.56, 2.14, 4.651508),
+POSITIONS = {  # focal length, F-number, d2, d7, d8, d13, d15
+    1: (2.478, 2.03, 0.38, 6.07, 3.25, 1.3, 2.826414),
+    2: (4.226, 2.36, 3.62, 2.83, 2.05, 1.88, 3.429516),
+    3: (7.162, 2.91, 5.92, 0.56, 0.56, 2.14, 4.651508),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12

@@ -1,4 +1,4 @@
-"""US8659841B2/table-5: camera lens, 6 elements, 3.22 mm, f/4.5. Optiland 0.7.1.
+"""US8659841B2/table-5: wide-angle lens, 6 elements, 3.22 mm, f/4.5. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

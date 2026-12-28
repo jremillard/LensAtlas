@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 1 mm, f/2.55
+# Wide-angle lens, 11 elements, 1 mm, f/2.55
 
 - lens: US9645364B2/example-5
 - source: US9645364B2
 - example: Example 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.55
-- half_field_deg: not given
+- half_field_deg: 92.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-11 elements with spherical surfaces only. The focal length is 1 mm at f/2.55.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 11 elements with spherical surfaces only. The focal length is 1 mm at f/2.55, with a half field
+of 92.5 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 92.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +81,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

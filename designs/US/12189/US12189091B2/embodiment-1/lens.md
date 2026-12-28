@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 2.01 mm, f/2
+# Wide-angle lens, 7 elements, 2.01 mm, f/2
 
 - lens: US12189091B2/embodiment-1
 - source: US12189091B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.01
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 93.92
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens from the patent "Optical lens assembly and photographing module". It has 7
-elements and 10 aspheric surfaces. The focal length is 2.01 mm at f/2.
+A wide-angle lens from the patent "Optical lens assembly and photographing module". It has 7
+elements and 10 aspheric surfaces. The focal length is 2.01 mm at f/2, with a half field of 93.92
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 10 aspheric surfaces. The focal length is 2.01 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 93.925 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.581 mm
+# Miniature camera lens, 6 elements, 4.581 mm, f/1.6
 
 - lens: US9482847B1/embodiment-5
 - source: US9482847B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.581
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 40.01
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.581 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.581 mm at
+f/1.6, with a half field of 40.01 degrees.
 
 ## Conventions
 
@@ -31,20 +32,20 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.0102 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.081 | air |  |
+| 1 | infinity | -0.081 | air | stop |
 | 2 | 3.499376378 | 0.444 | 1.565 / 58 | element 1, asphere |
 | 3 | 4.757120049 | 0.168 | air | asphere |
 | 4 | 2.623658293 | 0.382 | 1.565 / 58 | element 2, asphere |
-| 5 | 4.389772121 | 0.745 | air | stop, asphere |
+| 5 | 4.389772121 | 0.745 | air | asphere |
 | 6 | -2.564491183 | 0.2 | 1.65 / 21.4 | element 3, asphere |
 | 7 | -7.158178111 | 0.109 | air | asphere |
 | 8 | 5.473933456 | 2.037 | 1.565 / 58 | element 4, asphere |
@@ -54,7 +55,7 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 | 12 | -6.445227323 | 0.329 | 1.565 / 54.5 | element 6, asphere |
 | 13 | 1.584949414 | 0.8 | air | asphere |
 | 14 | infinity | 0.2 | 1.517 / 64.13 |  |
-| 15 | infinity | 0.383 | air | to the image |
+| 15 | infinity | 0.4 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 5.184 | mm | 0.0415 | printed | TABLE-US-00019 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.802 | mm | 0.0224 | printed | TABLE-US-00019 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.211 | mm | 0.0177 | printed | TABLE-US-00019 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.0102 deg | 3.913 | mm | 0.0783 | printed | TABLE-US-00019 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,5 +96,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -6.25522). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, distance to the image, stop.
+- The stop is the plane row 0.081 behind the first lens vertex; the label 'Ape. stop' is printed one
+  group of rows too low. The last space is 0.383 plus the 0.017 printed at the image plane.
+- **Doubtful value** `f_element3` (calculated -6.25522): printed focal lengths are at the 555 nm
+  reference wavelength, the indices are d-line (-6.204 printed, -6.255 calculated).

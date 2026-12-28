@@ -36,7 +36,7 @@ is 10.3 mm at f/4.7, with a half field of 39.05 degrees.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.05 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -61,17 +61,17 @@ is 10.3 mm at f/4.7, with a half field of 39.05 degrees.
 | 17 | -24.5965 | 0.1 | air |  |
 | 18 | 22.9169 | 2.5 | 1.518601 / 69.97 | element 10 |
 | 19 | -20.0347 | 0.8 | 1.84666 / 23.78 | element 11 |
-| 20 | -37.9415 | 0.855 | air |  |
+| 20 | -37.9415 | 0.801 | air |  |
 | 21 | -31.8905 | 0.8 | 1.834807 / 42.72 | element 12 |
 | 22 | 31.4348 | 1.419 | air |  |
 | 23 | -16.4154 | 0.8 | 1.834807 / 42.72 | element 13 |
 | 24 | 39.1141 | 1.8 | 1.84666 / 23.78 | element 14 |
-| 25 | -18.0688 | 17.875 | air |  |
+| 25 | -18.0688 | 17.93 | air |  |
 | 26 | 67.892 | 4 | 1.49782 / 82.51 | element 15 |
 | 27 | -20.3825 | 4.416 | air |  |
 | 28 | 32.0419 | 4 | 1.49782 / 82.51 | element 16 |
 | 29 | -17.2951 | 1 | 1.85026 / 32.35 | element 17 |
-| 30 | -184.446 | 27.361752 | air | to the image |
+| 30 | -184.446 | 27.465 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses, distance
+  to the image.

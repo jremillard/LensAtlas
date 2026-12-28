@@ -1,4 +1,4 @@
-"""US9667847B2/embodiment-7: miniature camera lens, 4 elements, 3.85 mm, f/2. Optiland 0.7.1.
+"""US9667847B2/embodiment-7: infrared lens, 4 elements, 3.85 mm, f/2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,25 +6,25 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.82  # um
 STOP = 1
 EPD = 3.85 / 2
 
-ROWS = [  # radius, thickness, (index, Abbe number)
+ROWS = [  # radius, thickness, index at the wavelength
     (INF, -0.445, None),  # 1: stop
-    (1.205, 0.877, (1.507, 56.8)),
+    (1.205, 0.877, 1.507),
     (-5.55, 0.069, None),
-    (3.065, 0.271, (1.615, 23.4)),
+    (3.065, 0.271, 1.615),
     (1.013, 0.934, None),  # 5
-    (-11.641, 0.372, (1.615, 23.4)),
+    (-11.641, 0.372, 1.615),
     (-1.66, 0.103, None),
-    (-1.377, 0.28, (1.507, 56.8)),
+    (-1.377, 0.28, 1.507),
     (-32.019, 0.3, None),
-    (INF, 0.145, (1.51, 64.2)),  # 10
+    (INF, 0.145, 1.51),  # 10
     (INF, 0.509, None),
 ]
 
@@ -64,7 +64,7 @@ def build(table, epd, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )
@@ -76,16 +76,8 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
-# From surface 9, the last one with power.
-out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[8:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

@@ -1,6 +1,7 @@
 """US6423969B1/table-1: dual-band infrared objective. RayOptics 0.9.12."""
 
 import json
+import math
 
 from opticalglass.opticalmedium import InterpolatedMedium
 from rayoptics.elem.profiles import EvenPolynomial
@@ -9,8 +10,8 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 EPD = 95.25
 
 
-def material(name, n10, n8, n12):
-    return InterpolatedMedium(name, pairs=[(8000.0, n8), (10000.0, n10), (12000.0, n12)])
+def material(name, n10, n9, n11):
+    return InterpolatedMedium(name, pairs=[(9000.0, n9), (10000.0, n10), (11000.0, n11)])
 
 
 ZNS = material("ZNS_BROAD", 2.200833, 2.212892, 2.186965)
@@ -46,8 +47,8 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=2.0, flds=[0.0, 1.4, 2.0])
-osp["wvls"] = WvlSpec([(10000.0, 1.0), (8000.0, 1.0), (12000.0, 1.0)], ref_wl=0)
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=2.8, flds=[0.0, 1.96, 2.8])
+osp["wvls"] = WvlSpec([(10000.0, 1.0), (9000.0, 1.0), (11000.0, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for i, (radius, thickness, medium) in enumerate(ROWS, start=1):
@@ -58,5 +59,8 @@ for i, (radius, thickness, medium) in enumerate(ROWS, start=1):
         sm.set_stop()
 opm.update_model()
 
-focal = opm["analysis_results"]["parax_data"].fod.efl
-print(json.dumps({"f": focal, "fno": focal / EPD}))
+fod = opm["analysis_results"]["parax_data"].fod
+focal = fod.efl
+height = focal * math.tan(math.radians(2.8))  # Gaussian image height
+out = {"f": focal, "f_table": focal, "bf": fod.bfl, "ih": height, "fno": focal / EPD}
+print(json.dumps(out))

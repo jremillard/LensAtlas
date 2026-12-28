@@ -1,4 +1,4 @@
-# Infrared lens, 3 elements, 3.365 mm, f/8.14
+# Infrared lens, 3 elements, 3.365 mm, f/0.9618
 
 - lens: US11320630B2/example-1
 - source: US11320630B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.365
-- f_number: 8.14
-- half_field_deg: not given
+- f_number: 0.9618
+- half_field_deg: 92
 - wavelength_um: 10
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An infrared lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Lens
 system, interchangeable lens device, and camera system". It has 3 elements and 5 aspheric surfaces.
-The focal length is 3.365 mm at f/8.14.
+The focal length is 3.365 mm at f/0.96, with a half field of 92 degrees.
 
 ## Conventions
 
@@ -34,21 +34,21 @@ The focal length is 3.365 mm at f/8.14.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 92 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 20.05 | 3 | 2.585 / 9.48 | element 1 |
+| 1 | 20.05 | 3 | 2.585 | element 1 |
 | 2 | 7.19 | 5.27 | air | asphere |
-| 3 | -16.06 | 3.4 | 2.585 / 4.04 | element 2, asphere |
+| 3 | -16.06 | 3.4 | 2.585 | element 2, asphere |
 | 4 | -14.04 | 2.88 | air | asphere |
 | 5 | infinity | 0.39 | air | stop |
-| 6 | 31.4 | 6.08 | 2.585 / 4.67 | element 3, asphere |
+| 6 | 31.4 | 6.08 | 2.585 | element 3, asphere |
 | 7 | -12.6 | 5.5 | air | asphere |
-| 8 | infinity | 1 | 4.0031 / 4.28 |  |
+| 8 | infinity | 1 | 4.0031 |  |
 | 9 | infinity | 0.93 | air | to the image |
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
@@ -67,6 +67,7 @@ The focal length is 3.365 mm at f/8.14.
 
 ## Printed but not compared
 
+- Image height 4.07352 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -76,3 +77,8 @@ The focal length is 3.365 mm at f/8.14.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, Abbe numbers.
+- The column Y of the lens table is the effective radius; no Abbe numbers are printed.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

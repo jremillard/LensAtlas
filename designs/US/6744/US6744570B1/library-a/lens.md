@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, f/4
+# Miniature camera lens, 5 elements, 7.277 mm, f/4
 
 - lens: US6744570B1/library-a
 - source: US6744570B1
@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- focal_length_mm: 7.277
 - f_number: 4
 - half_field_deg: 30
 - wavelength_um: 0.4861327, 0.5875618, 0.6562725
@@ -56,21 +57,22 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.224 | 2.5359E-03 | 4.2096E-04 | 1.2178E-05 | 8.8312E-06 |
+| 1 | -0.22437 | 2.5359E-03 | 4.2096E-04 | 1.2178E-05 | 8.8312E-06 |
 | 2 | 15 | 6.0134E-03 | -1.2266E-03 | 5.8101E-04 | -1.1992E-04 |
 | 4 | 1 | -2.3442E-02 | -7.8672E-03 | 7.5751E-03 | -3.5641E-04 |
-| 5 | -0.733 | -3.8537E-03 | 6.4572E-04 | -2.0007E-04 | 4.8166E-04 |
-| 6 | -0.98 | -2.0508E-02 | 5.8512E-03 | -4.3953E-05 | -1.12E-04 |
-| 9 | -3.456 | -1.4117E-02 | 6.5211E-04 | -1.1832E-05 | -5.6001E-07 |
+| 5 | -0.73308 | -3.8537E-03 | 6.4572E-04 | -2.0007E-04 | 4.8166E-04 |
+| 6 | -0.980356 | -2.0508E-02 | 5.8512E-03 | -4.3953E-05 | -1.12E-04 |
+| 9 | -3.4561 | -1.4117E-02 | 6.5211E-04 | -1.1832E-05 | -5.6001E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 7.277 | mm | 0.0291 | printed | table 1 |
 | f_f1 | f/f1, f1 the first lens (surfaces 1-2) |  | 0.98 |  | 0.0098 | printed | table 5 |
 | f_fr | f/fR, fR all lenses behind the stop |  | -0.2 |  | 0.051 | printed | table 5 |
 | t4_f | thickness of the fourth lens over focal length (T4/f) |  | 0.11 |  | 0.0051 | printed | table 5 |
-| f1_f3 | f1/f3, magnitude, f3 the third lens |  | 0.34 |  | 0.0051 | printed | table 5 |
+| f_f3 | f/f3, magnitude, f3 the third lens |  | 0.34 |  | 0.0051 | printed | table 5 |
 | dist | distortion | image height 4.4 | -2.5 | % | 0.1 | plot | distortion plot |
 
 ## Printed but not compared
@@ -84,3 +86,8 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   `prescription_files/6744570a.txt`. They were converted by a script.
 - **Corrected** after the patent: A10 of surface 5 is 4.8166E-4, not 4.8166E-34. The Zemax report of
   the library has the values before the correction, so it is not used here.
+- The heading of table 5 has |f1/f3| for the values of condition (4), but the condition in the text is |f/f3|,
+  and the printed values are those of f/f3.
+- A second AI compared the numbers with the source and corrected: printed focal length added; ratio of
+  condition (4) is f/f3, not f1/f3; conics of surfaces 1, 5, 6 and 9 with all digits of the patent (the Zemax
+  file rounds them).

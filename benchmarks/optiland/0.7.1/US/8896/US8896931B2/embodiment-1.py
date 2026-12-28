@@ -1,4 +1,5 @@
-"""US8896931B2/embodiment-1: miniature camera lens, 7 elements, 6.7 mm, f/3.58. Optiland 0.7.1.
+"""US8896931B2/embodiment-1: zoom lens, 7 elements, 6.7 to 32.156 mm, f/3.6 to 4.12. Optiland
+0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,29 +13,12 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11
-EPD = 6.7 / 3.58
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (-219.982, 0.8, (1.635, 23.868)),  # 1
-    (37.795, 1.261, None),
-    (19.107, 4.963, (1.531, 55.907)),
-    (-26.558, 0.938, None),
-    (-11.325, 0.7, (1.531, 55.907)),  # 5
-    (5.38, 2.029, None),
-    (7.678, 1.554, (1.635, 23.868)),
-    (12.601, 16.49, None),
-    (9.267, 0.952, (1.531, 55.907)),
-    (18.326, 1.0, None),  # 10
-    (INF, 5.603, None),  # 11: stop
-    (7.099, 3.3, (1.497, 81.558)),
-    (-12.474, 0.801, None),
-    (11.525, 0.55, (1.635, 23.868)),
-    (5.469, 8.35, None),  # 15
-    (INF, 0.38, (1.552, 63.423)),
-    (INF, 1.84, None),
-    (INF, 0.5, (1.517, 64.197)),
-    (INF, 0.99, None),
-]
+POSITIONS = {  # focal length, F-number, d4, d8, d11, d15
+    1: (6.7, 3.6, 0.938, 16.49, 5.603, 8.35),
+    2: (14.679, 4.0, 9.584, 7.84, 3.215, 10.74),
+    3: (32.156, 4.12, 16.536, 0.89, 1.438, 12.52),
+}
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
     1: (0.0, -1.44e-05, 5.013e-07, -2.225e-09, 0.0),
@@ -53,35 +37,66 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 }  # fmt: skip
 
 
+def rows(d4, d8, d11, d15):
+    """Surfaces 1 to 19: radius, thickness, (index, Abbe number)."""
+    return [
+        (-219.982, 0.8, (1.635, 23.868)),  # 1
+        (37.795, 1.261, None),
+        (19.107, 4.963, (1.531, 55.907)),
+        (-26.558, d4, None),
+        (-11.325, 0.7, (1.531, 55.907)),  # 5
+        (5.38, 2.029, None),
+        (7.678, 1.554, (1.635, 23.868)),
+        (12.601, d8, None),
+        (9.267, 0.952, (1.531, 55.907)),
+        (18.326, 1.0, None),  # 10
+        (INF, d11, None),  # 11: stop
+        (7.099, 3.3, (1.497, 81.558)),
+        (-12.474, 0.801, None),
+        (11.525, 0.55, (1.635, 23.868)),
+        (5.469, d15, None),  # 15
+        (INF, 0.38, (1.552, 63.423)),
+        (INF, 1.84, None),
+        (INF, 0.5, (1.517, 64.197)),
+        (INF, 0.99, None),
+    ]
+
+
 def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US8896931B2/embodiment-1")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    extra = {}
-    if i in ASPHERES:
-        conic, *terms = ASPHERES[i]
-        extra = {
-            "surface_type": "even_asphere",
-            "conic": conic,
-            "coefficients": [0.0, *terms],  # starts with r^2
-        }
-    lens.surfaces.add(
-        index=i,
-        radius=radius,
-        thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-        is_stop=i == STOP,
-        **extra,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.wavelengths.add(WAVELENGTH, is_primary=True)
+def build(table, epd):
+    lens = Optic("US8896931B2/embodiment-1")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
 
 
-out = {"f": value(lens.paraxial.f2())}
+out = {}
+for position, (focal, f_number, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
 print(json.dumps(out))

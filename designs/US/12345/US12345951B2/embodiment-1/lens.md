@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 3.35 mm, f/2
+# Wide-angle lens, 8 elements, 3.35 mm, f/2
 
 - lens: US12345951B2/embodiment-1
 - source: US12345951B2
 - example: Embodiment 1, TABLE-US-00009 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.35
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 91
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 8 elements and 2 aspheric surfaces. The focal length is 3.35 mm at f/2.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 8 elements and 2 aspheric surfaces. The focal length is 3.35 mm at f/2, with a half field of
+91 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 8 elements and 2 aspheric surfaces. The focal length is 3.35 mm at f/2.
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 91 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +89,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element7` (calculated -7.08436): printed -7.01 vs -7.084 from the table;
+  index 2.00 / 18.00 is a coarsely rounded value.

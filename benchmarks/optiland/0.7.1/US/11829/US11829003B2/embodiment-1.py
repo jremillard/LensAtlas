@@ -35,6 +35,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-31.1879, 1.3, (1.54072, 47.2)),
     (-267.223, 18.419, None),
     (INF, 2.5, (1.5168, 64.2)),  # 20
+    (INF, 0.5, None),
 ]
 
 
@@ -66,6 +67,8 @@ def paraxial_focus(lens):
 
 
 out = {"f": value(lens.paraxial.f2())}
-# From surface 19, the last one with power.
-out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[18:-1])
+# From surface 19, the last one with power, with the plates as thickness / index.
+out["bf"] = paraxial_focus(lens) + (
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[18:-1])
+)
 print(json.dumps(out))

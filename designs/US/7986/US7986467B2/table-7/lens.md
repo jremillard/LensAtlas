@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.71 to 10.58
 - f_number: 2.87 to 5.51
-- half_field_deg: not given
+- half_field_deg: 32.45 to 11.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 6 elements
-and 8 aspheric surfaces. The focal length is 3.71 to 10.58 mm at f/2.87 to 5.51. The table gives 3
-positions.
+and 8 aspheric surfaces. The focal length is 3.71 to 10.58 mm at f/2.87 to 5.51, with a half field
+of 32.45 to 11.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d8 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 3.71 | 2.87 | not given | 1.1 | 7.18 | 3.2 |
-| 2 | 6.25 | 3.82 | not given | 2.78 | 3.12 | 5.58 |
-| 3 | 10.58 | 5.51 | not given | 1.1 | 0.6 | 9.78 |
+| 1 | 3.71 | 2.87 | 32.45 | 1.1 | 7.18 | 3.2 |
+| 2 | 6.25 | 3.82 | 19.25 | 2.78 | 3.12 | 5.58 |
+| 3 | 10.58 | 5.51 | 11.85 | 1.1 | 0.6 | 9.78 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

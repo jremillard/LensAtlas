@@ -1,4 +1,4 @@
-"""US9482847B1/embodiment-1: miniature camera lens, 6 elements, 5.291 mm. Optiland 0.7.1.
+"""US9482847B1/embodiment-1: miniature camera lens, 6 elements, 5.291 mm, f/1.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 3
-EPD = 5.291 / 4  # the F-number is not given, and no result depends on it
+EPD = 5.291 / 1.4
+HALF_FIELD = 36.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (4.255231799, 0.606, (1.565, 58)),  # 1
@@ -33,7 +34,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    1: (2.63542, -1.929774e-03, 1.05934e-04, -6.252834e-05, 0.0, 0.0, 0.0),
+    1: (2.63542, -1.929774e-03, 1.05934e-04, -6.252834e-05, -1.162103e-06, 0.0, 0.0),
     2: (-44.57762, 6.768194e-04, 1.070392e-03, -2.356378e-04, 3.5982e-05, 0.0, 0.0),
     4: (-46.04555, -1.480874e-02, -2.201509e-03, 9.922395e-04, -2.06067e-04, 0.0, 0.0),
     5: (-6.932651, -9.429077e-03, 1.285035e-03, -2.588209e-04, 4.991796e-06, 0.0, 0.0),
@@ -54,7 +55,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US9482847B1/embodiment-1")
     lens.surfaces.add(index=0, thickness=INF)
@@ -80,12 +81,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

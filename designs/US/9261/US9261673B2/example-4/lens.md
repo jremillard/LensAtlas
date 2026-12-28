@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 8 | 0 | -7.452E-03 | 2.441E-04 | 1.544E-04 | -4.022E-05 | -1.261E-07 | 2.097E-07 | 2.056E-08 |
 | 9 | 0 | -1.153E-03 | 4.274E-04 | -1.137E-05 | 5.141E-07 | -1.679E-06 | 6.825E-08 | 2.075E-08 |
 | 10 | 0 | -2.008E-03 | -5.326E-04 | -6.927E-05 | 3.698E-06 | -9.083E-07 | -2.415E-08 | 2.387E-09 |
-| 11 | 0 | -2.664E-03 | -4.928E-04 | 6.485E-06 | -1.39E-06 | 2.179E-08 | 0 | 2.577E-11 |
+| 11 | 0 | -2.664E-03 | -4.928E-04 | 6.485E-06 | -1.39E-06 | 2.179E-08 | 2.943E-09 | 2.577E-11 |
 | 12 | 0 | -7.128E-03 | -1.704E-06 | -2.063E-06 | 3.368E-07 | 1.676E-08 | 5.661E-10 | -9.29E-11 |
 | 13 | 0 | -7.959E-03 | 1.161E-04 | 1.846E-06 | -1.411E-07 | 2.493E-09 | -4.883E-11 | -1.244E-12 |
 | 14 | 0 | -1.477E-02 | 4.361E-04 | 2.104E-07 | 9.535E-08 | -2.529E-09 | -4.606E-10 | 1.104E-11 |
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- The second A4 of surface 11 (2.943E-09) is read as A14.

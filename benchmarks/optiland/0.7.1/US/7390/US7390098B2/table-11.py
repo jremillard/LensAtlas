@@ -1,4 +1,4 @@
-"""US7390098B2/table-11: camera lens, 11 elements, 7.098 mm. Optiland 0.7.1.
+"""US7390098B2/table-11: wide-angle lens, 11 elements, 7.098 mm, f/2.03. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,11 +11,11 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
-EPD = 7.098 / 4  # the F-number is not given, and no result depends on it
+STOP = 12
+EPD = 7.098 / 2.03
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (403.546, 3.7, (1.49015, 57.2)),  # 1: stop
+    (403.546, 3.7, (1.49015, 57.2)),  # 1
     (36.117, 16.389, None),
     (-193.196, 2.0, (1.713, 53.9)),
     (20.074, 40.0, None),
@@ -26,7 +26,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (20.668, 10.041, None),
     (22.355, 2.5, (1.62004, 36.3)),  # 10
     (46.72, 6.5, None),
-    (INF, 8.346, None),
+    (INF, 8.346, None),  # 12: stop
     (-66.952, 1.5, (1.834, 33.3)),
     (25.832, 5.0, (1.48749, 70.4)),
     (-42.734, 0.3, None),  # 15

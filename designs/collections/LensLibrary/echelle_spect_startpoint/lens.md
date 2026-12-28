@@ -7,7 +7,7 @@
 - elements: 4
 - surfaces: grating, ideal lens, mirror, tilted and decentered
 - materials: mirror
-- configurations: 2
+- configurations: 1
 - object: infinity
 - half_field_deg: 0
 - wavelength_um: 0.45, 0.55, 0.65
@@ -77,3 +77,5 @@ An echelle spectrometer with ideal lenses.
   script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- The Zemax file has two configurations, but nothing changes between them.
+- A second AI compared the numbers with the source and corrected: number of configurations.

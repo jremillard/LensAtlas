@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.018
 - f_number: 1.83
-- half_field_deg: not given
+- half_field_deg: 40.91
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens comprising first
 to sixth lenses". It has 6 elements with spherical surfaces only. The focal length is 5.018 mm at
-f/1.83.
+f/1.83, with a half field of 40.91 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/1.83.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.905 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -3.36 | mm | 0.0269 | printed | TABLE-US-00004 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 10.386 | mm | 0.0831 | printed | TABLE-US-00004 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 25.032 | mm | 0.2 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.905 deg | 3.46 | mm | 0.0692 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +81,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

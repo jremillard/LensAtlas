@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.684 mm
+# Miniature camera lens, 5 elements, 4.684 mm, f/1.6
 
 - lens: US9798111B2/embodiment-4
 - source: US9798111B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.684
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.684 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.684 mm at
+f/1.6, with a half field of 38 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,9 +67,9 @@ Materials are index / Abbe number.
 | 7 | -10.49579 | 3.959254E-02 | -2.424518E-02 | 5.346692E-03 | -1.803348E-03 | 1.391711E-03 | -5.970768E-04 |
 | 8 | 2.777743 | -4.515479E-02 | 1.288952E-02 | -1.856368E-02 | 6.219327E-03 | -9.279403E-04 | -1.44932E-04 |
 | 9 | 21.58668 | -4.161206E-03 | 1.377771E-02 | -5.815097E-03 | 6.207399E-04 | 5.047959E-04 | -3.037476E-04 |
-| 10 | -1.496856 | -4.179823E-02 | 3.031237E-02 | -6.745533E-03 | 7.035514E-04 | 3.112372E-04 | -1.496856E+00 |
-| 11 | -0.1133905 | -2.328204E-01 | 6.77213E-02 | -1.322223E-02 | -5.582678E-04 | 7.028594E-04 | -1.133905E-01 |
-| 12 | -5.701014 | -8.643635E-02 | 2.16913E-02 | -3.252516E-03 | -4.613532E-05 | 6.904817E-05 | -5.701014E+00 |
+| 10 | -1.496856 | -4.179823E-02 | 3.031237E-02 | -6.745533E-03 | 7.035514E-04 | 3.112372E-04 | 0 |
+| 11 | -0.1133905 | -2.328204E-01 | 6.77213E-02 | -1.322223E-02 | -5.582678E-04 | 7.028594E-04 | 0 |
+| 12 | -5.701014 | -8.643635E-02 | 2.16913E-02 | -3.252516E-03 | -4.613532E-05 | 6.904817E-05 | 0 |
 
 ## Expected results
 
@@ -90,3 +91,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.
+- Table 8 repeats the k values of surfaces 10, 11 and 12 as their A14 (misprint). The true A14
+  values are not printed and are taken as 0.

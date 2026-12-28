@@ -65,8 +65,8 @@ Materials are index / Abbe number.
 | 5 | 1.8156 | 2.5211E-04 | -3.7217E-03 | 6.6058E-03 | -5.9111E-03 | 1.9231E-03 | 2.1159E-04 | -1.787E-04 |
 | 7 | 0 | 8.3513E-03 | -3.6837E-04 | 2.2584E-03 | -3.0237E-03 | 1.8103E-03 | -5.7741E-04 | 8.169E-05 |
 | 8 | 0 | 1.5231E-02 | 1.6132E-03 | 1.0388E-03 | 5.5471E-03 | -1.1114E-02 | 6.9069E-03 | -1.4873E-03 |
-| 10 | 0 | 0 | 2.0843E-03 | -7.8798E-03 | 2.2036E-02 | -2.7074E-02 | 1.4306E-02 | -2.831E-03 |
-| 11 | 0 | 0 | 1.0817E-03 | -2.225E-03 | 3.4829E-03 | -3.3634E-03 | 1.4594E-03 | -2.3515E-04 |
+| 10 | 0 | -2.1471E-02 | 2.0843E-03 | -7.8798E-03 | 2.2036E-02 | -2.7074E-02 | 1.4306E-02 | -2.831E-03 |
+| 11 | 0 | -1.9936E-02 | 1.0817E-03 | -2.225E-03 | 3.4829E-03 | -3.3634E-03 | 1.4594E-03 | -2.3515E-04 |
 
 ## Expected results
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- Table 10 prints A4 of surface 10 with a comma ('-2,1471E-02'), read as -2.1471E-02.

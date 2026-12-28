@@ -1,4 +1,4 @@
-# Camera lens, 16 elements, 20 mm, f/2.5
+# Camera lens, 16 elements, 20 mm, f/2.7
 
 - lens: US9001429B2/example-4
 - source: US9001429B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 20
-- f_number: 2.5
-- half_field_deg: 20
+- f_number: 2.7
+- half_field_deg: 38.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by FUJIFILM Corporation from the patent "Optical system for projection and
 projection-type display apparatus". It has 16 elements with spherical surfaces only. The focal
-length is 20 mm at f/2.5, with a half field of 20 degrees.
+length is 20 mm at f/2.7, with a half field of 38.15 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 20 mm at f/2.5, with a half field of 20 degrees.
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.0 degrees.
+- Half field: 38.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 20 | mm | 0.08 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.15 deg | 15.6 | mm | 0.312 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,3 +87,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- The half field is not printed; 38.15° is derived by ray trace from the printed image circle
+  diameter of 31.20 mm.

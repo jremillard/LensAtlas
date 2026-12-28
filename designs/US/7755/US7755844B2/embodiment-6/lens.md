@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 9.05 to 42.62 mm
+# Zoom lens, 16 elements, 9.05 to 42.62 mm, f/2.76 to 5.39
 
 - lens: US7755844B2/embodiment-6
 - source: US7755844B2
@@ -10,8 +10,8 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 9.05 to 42.62
-- f_number: not given
-- half_field_deg: 18.1 to 9.05
+- f_number: 2.76 to 5.39
+- half_field_deg: 45.12 to 11.23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus equipped with the
 zoom lens and method for forming an image of an object and varying a focal length". It has 16
-elements and 3 aspheric surfaces. The focal length is 9.05 to 42.62 mm, with a half field of 18.1 to
-9.05 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 9.05 to 42.62 mm at f/2.76 to 5.39, with a
+half field of 45.12 to 11.23 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -35,16 +35,16 @@ elements and 3 aspheric surfaces. The focal length is 9.05 to 42.62 mm, with a h
 
 - Object at infinity.
 - Stop: surface 14.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d21 | d26 | d36 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 9.05 | not given | not given | 1.3 | 19.2299 | 3.7818 | 2.5 | 0.496639 |
-| 2 | 22.5194 | not given | 18.1 | 10.9538 | 6.386 | 1.9156 | 17.2955 | 0.487656 |
-| 3 | 35.8 | not given | 9.05 | 17.0431 | 2.9793 | 1.3026 | 28.363 | 0.479245 |
-| 4 | 42.62 | not given | 9.05 | 18.4328 | 1.8692 | 1.1078 | 34.3155 | 0.474301 |
+| 1 | 9.05 | 2.76 | 45.125 | 1.3 | 19.2299 | 3.7818 | 2.5 | 0.496639 |
+| 2 | 22.5194 | 3.95 | 20.64 | 10.9538 | 6.386 | 1.9156 | 17.2955 | 0.487656 |
+| 3 | 35.8 | 4.89 | 13.31 | 17.0431 | 2.9793 | 1.3026 | 28.363 | 0.479245 |
+| 4 | 42.62 | 5.39 | 11.23 | 18.4328 | 1.8692 | 1.1078 | 34.3155 | 0.474301 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,12 +103,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.05 | mm | 0.0362 | printed | TABLE-US-00021 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5 | mm | 0.051 | printed | TABLE-US-00021 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 45.125 deg, position 1 | 8.5 | mm | 0.17 | printed | TABLE-US-00021 or the text next to it |
 | f_2 | focal length | position 2 | 22.5194 | mm | 0.0901 | printed | TABLE-US-00021 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.4999 | mm | 0.0113 | printed | TABLE-US-00021 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.64 deg, position 2 | 8.5 | mm | 0.17 | printed | TABLE-US-00021 or the text next to it |
 | f_3 | focal length | position 3 | 35.8 | mm | 0.143 | printed | TABLE-US-00021 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.4999 | mm | 0.0179 | printed | TABLE-US-00021 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 13.31 deg, position 3 | 8.5 | mm | 0.17 | printed | TABLE-US-00021 or the text next to it |
 | f_4 | focal length | position 4 | 42.62 | mm | 0.17 | printed | TABLE-US-00021 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 0.4999 | mm | 0.0213 | printed | TABLE-US-00021 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 11.23 deg, position 4 | 8.5 | mm | 0.17 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -119,6 +123,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 0.487656),
-  `bf_3` (calculated 0.479245), `bf_4` (calculated 0.474301). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `bf_2` (calculated 0.487656): printed Bf 0.5; the paraxial focus of the rounded
+  data is 0.488.
+- **Doubtful value** `bf_3` (calculated 0.479245): printed Bf 0.5; the paraxial focus of the rounded
+  data is 0.479.
+- **Doubtful value** `bf_4` (calculated 0.474301): printed Bf 0.5; the paraxial focus of the rounded
+  data is 0.474.

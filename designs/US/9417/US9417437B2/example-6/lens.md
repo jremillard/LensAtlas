@@ -1,9 +1,9 @@
-# Miniature camera lens, 4 elements, 0.897 mm, f/2.44
+# Wide-angle lens, 4 elements, 0.897 mm, f/2.44
 
 - lens: US9417437B2/example-6
 - source: US9417437B2
 - example: Example 6, TABLE-US-00016 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.897
 - f_number: 2.44
-- half_field_deg: not given
+- half_field_deg: 107.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging
-apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.897 mm at f/2.44.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 4 elements and 6 aspheric surfaces. The focal length is 0.897 mm at f/2.44, with a half field of
+107.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.897
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 107.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -96,3 +97,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

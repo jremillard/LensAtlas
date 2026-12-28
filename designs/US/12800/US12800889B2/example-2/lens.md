@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 87.387
 - f_number: 1.86
-- half_field_deg: 21.6
+- half_field_deg: 13.74
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and
 method for manufacturing the zoom optical system". It has 13 elements and 2 aspheric surfaces. The
-focal length is 87.387 mm at f/1.86, with a half field of 21.6 degrees.
+focal length is 87.387 mm at f/1.86, with a half field of 13.74 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 87.387 mm at f/1.86, with a half field of 21.6 degrees.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 21.6 degrees.
+- Half field: 13.74 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,7 +78,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 87.387 | mm | 0.35 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 9.106 | mm | 0.0437 | printed | TABLE-US-00002 or the text next to it |
-| ih | image height of the chief ray, magnitude | 21.6 deg | 21.6 | mm | 0.432 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,5 +88,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 33.2654). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

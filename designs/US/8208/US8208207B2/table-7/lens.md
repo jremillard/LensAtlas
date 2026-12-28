@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 4.17 mm
+# Zoom lens, 6 elements, 4.17 to 20.329 mm, f/3.6 to 5.95
 
 - lens: US8208207B2/table-7
 - source: US8208207B2
 - example: Table 7, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.17
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.17 to 20.329
+- f_number: 3.6 to 5.95
+- half_field_deg: 49.6 to 11.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Hoya Corporation from the patent "Zoom lens system". It has 6 elements
-and 9 aspheric surfaces. The focal length is 4.17 mm.
+A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 6 elements and 9 aspheric
+surfaces. The focal length is 4.17 to 20.329 mm at f/3.6 to 5.95, with a half field of 49.6 to 11.3
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,9 +33,17 @@ and 9 aspheric surfaces. The focal length is 4.17 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 4.17 | 3.6 | 49.6 | 13.72 | 2.885 | 1.975 |
+| 2 | 10 | 5.509 | 22.3 | 4.171 | 7.333 | 3.29 |
+| 3 | 20.329 | 5.95 | 11.3 | 1.52 | 18.93 | 1.8 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,15 +52,15 @@ and 9 aspheric surfaces. The focal length is 4.17 mm.
 | 1 | 67.936 | 0.6 | 1.85135 / 40.1 | element 1, asphere |
 | 2 | 4.707 | 1.517 | air | asphere |
 | 3 | 6.671 | 1.402 | 2.00178 / 19.3 | element 2, asphere |
-| 4 | 10.441 | 13.72 | air | asphere |
+| 4 | 10.441 | d4 | air | asphere |
 | 5 | infinity | 0 | air | stop |
 | 6 | 4.927 | 1.783 | 1.61881 / 63.8 | element 3, asphere |
 | 7 | -12.057 | 0.1 | air | asphere |
 | 8 | 3.791 | 1.051 | 1.4971 / 81.6 | element 4, asphere |
 | 9 | 9.448 | 0.6 | 2.001 / 29.1 | element 5 |
-| 10 | 2.919 | 2.885 | air |  |
+| 10 | 2.919 | d10 | air |  |
 | 11 | 41.467 | 1.597 | 1.54358 / 55.7 | element 6, asphere |
-| 12 | -13.174 | 1.975 | air | asphere |
+| 12 | -13.174 | d12 | air | asphere |
 | 13 | infinity | 0.3 | 1.5168 / 64.2 |  |
 | 14 | infinity | 0.51 | air |  |
 | 15 | infinity | 0.5 | 1.5168 / 64.2 |  |
@@ -75,8 +84,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.17 | mm | 0.0167 | printed | TABLE-US-00007 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 0.59 | mm | 0.006 | printed | TABLE-US-00007 or the text next to it |
+| f_1 | focal length | position 1 | 4.17 | mm | 0.0167 | printed | TABLE-US-00007 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 49.6 deg, position 1 | 3.875 | mm | 0.0775 | printed | TABLE-US-00007 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.006 | printed | TABLE-US-00007 or the text next to it |
+| f_2 | focal length | position 2 | 10 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 22.3 deg, position 2 | 3.875 | mm | 0.0775 | printed | TABLE-US-00007 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.006 | printed | TABLE-US-00007 or the text next to it |
+| f_3 | focal length | position 3 | 20.329 | mm | 0.0813 | printed | TABLE-US-00007 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 11.3 deg, position 3 | 3.875 | mm | 0.0775 | printed | TABLE-US-00007 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.0102 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,3 +103,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- **Doubtful value** `ih_1` (no ray gets through): no ray gets through at this field.
+- **Doubtful value** `ih_2` (calculated 4.06391): printed Y = 3.875 at every position; the traced
+  real chief ray at the printed half angle gives 4.06 (distortion).
+- **Doubtful value** `ih_3` (calculated 4.06677): printed Y = 3.875 at every position; the traced
+  real chief ray at the printed half angle gives 4.07 (distortion).

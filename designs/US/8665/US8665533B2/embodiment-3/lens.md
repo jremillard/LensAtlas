@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.56
 - f_number: 3.4
-- half_field_deg: not given
+- half_field_deg: 31.65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and optical imaging device
 including the same". It has 5 elements and 6 aspheric surfaces. The focal length is 6.56 mm at
-f/3.4.
+f/3.4, with a half field of 31.65 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/3.4.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 31.65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,3 +83,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -1,4 +1,4 @@
-"""US7554748B2/embodiment-9: zoom lens, 4 elements, 4.5 to 6.75 mm, f/3.1 to 3.8. RayOptics 0.9.12.
+"""US7554748B2/embodiment-9: zoom lens, 4 elements, 4.5 to 9 mm, f/3.1 to 4.6. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,6 +14,7 @@ STOP = 5  # not given in the patent
 POSITIONS = {  # focal length, F-number, d4, d9
     1: (4.5, 3.1, 5.38, 4.72),
     2: (6.75, 3.8, 2.06, 6.06),
+    3: (9.0, 4.6, 0.4, 7.41),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

@@ -100,3 +100,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element7` (calculated 82.5688): weak meniscus element (R 1.425/1.253); table
+  gives 82.57, printed 83.35, within radius rounding.

@@ -55,10 +55,10 @@ a half field of 32.6 degrees.
 | 12 | 8.7 | 0.7 | 1.84666 / 23.78 | element 6 |
 | 13 | 3.5665 | 0.5 | air |  |
 | 14 | 14.6834 | 1.3 | 1.72916 / 54.68 | element 7 |
-| 15 | -14.3114 | 1.01401 | air |  |
+| 15 | -14.3114 | 1.09986 | air |  |
 | 16 | 7.2299 | 1.05 | 1.48749 / 70.23 | element 8 |
 | 17 | 37.5176 | 2 | air |  |
-| 18 | infinity | 2.75134 | air |  |
+| 18 | infinity | 2.6655 | air |  |
 | 19 | -39.6012 | 0.7 | 1.84666 / 23.78 | element 9 |
 | 20 | 10 | 1.2 | 1.7432 / 49.34 | element 10 |
 | 21 | -17.1302 | 0.7 | air | asphere |
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.2525 | mm | 0.013 | printed | TABLE-US-00033 or the text next to it |
+| ih | image height of the chief ray, magnitude | 32.6 deg | 1.98 | mm | 0.0396 | printed | TABLE-US-00033 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height,
+  thicknesses.

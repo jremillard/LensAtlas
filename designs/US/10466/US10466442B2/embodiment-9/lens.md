@@ -1,23 +1,23 @@
-# Telephoto lens, 4 elements, 3.29 mm, f/2.27
+# Infrared lens, 4 elements, 3.29 mm, f/2.27
 
 - lens: US10466442B2/embodiment-9
 - source: US10466442B2
 - example: Embodiment 9, TABLE-US-00024 in text.md
-- type: telephoto lens
+- type: infrared lens
 - elements: 4
 - surfaces: sphere, even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.29
 - f_number: 2.27
 - half_field_deg: 10.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Lens system, projection device,
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Lens system, projection device,
 detecting module and electronic device". It has 4 elements and 6 aspheric surfaces. The focal length
 is 3.29 mm at f/2.27, with a half field of 10.5 degrees.
 
@@ -25,7 +25,8 @@ is 3.29 mm at f/2.27, with a half field of 10.5 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -85,5 +86,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -20.6752). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element2` (calculated -20.6752): weak meniscus; its focal length is very
+  sensitive to the rounding of the data (calculated -20.68, printed -20.41).

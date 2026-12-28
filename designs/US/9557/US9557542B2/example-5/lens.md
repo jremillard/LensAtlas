@@ -42,7 +42,7 @@ to 6.42, with a half field of 41.53 to 5.99 degrees. The table gives 5 positions
 | 1 | 14.86 | 4.35 | 41.531 | 0.5 | 23.34 | 2 | 24.36 |
 | 2 | 23.78 | 4.45 | 25.607 | 2.97 | 13.66 | 5.99 | 25.43 |
 | 3 | 38.65 | 4.97 | 15.7265 | 9.34 | 7.21 | 12.59 | 20.89 |
-| 4 | 62.43 | 5.03 | 9.536 | 17.05 | 2.97 | 16.57 | 16.89 |
+| 4 | 62.43 | 5.03 | 9.768 | 17.05 | 2.97 | 16.57 | 16.89 |
 | 5 | 102.47 | 6.42 | 5.9935 | 22.49 | 0.5 | 9.58 | 27.94 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -109,3 +109,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- The angle of view at the fourth position is printed as 9.536 degrees and is read as 19.536, which
+  agrees with the printed image height 11.15.

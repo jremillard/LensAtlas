@@ -1,4 +1,4 @@
-"""US12287533B2/table-17: camera lens, 7 elements, 2.002 mm. Optiland 0.7.1.
+"""US12287533B2/table-17: wide-angle lens, 7 elements, 2.002 mm. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

@@ -132,6 +132,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -17.0861), `f_element4` (calculated 11322.8), `f_element7` (calculated
-  -18.0325). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element3` (calculated -17.0861): patent's focal lengths fit e-line indices,
+  table prints nd.
+- **Doubtful value** `f_element4` (calculated 11322.8): near-afocal element, sensitive (e-line
+  computation).
+- **Doubtful value** `f_element7` (calculated -18.0325): e-line computation.
+- **Doubtful value** `ih` (calculated 6.24583): edge chief ray fails just below 41.13 deg in the
+  model (5.60 at 39 deg, consistent with 6.017).

@@ -1,4 +1,4 @@
-"""US7317581B2/table-6: zoom lens, 10 elements, 10.58 to 17.7 mm. RayOptics 0.9.12.
+"""US7317581B2/table-6: zoom lens, 10 elements, 10.58 to 17.7 mm, f/3.6 to 4.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,19 +8,19 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 10
 
-POSITIONS = {  # focal length, F-number, d9, d18; F/4 is assumed, no result depends on it
-    1: (10.58, 4.0, 18.72, 38.49143),
-    2: (14.0, 4.0, 11.32, 45.367582),
-    3: (17.7, 4.0, 6.54, 52.79564),
+POSITIONS = {  # focal length, F-number, d9, d19
+    1: (10.58, 3.6, 17.52, 38.49143),
+    2: (14.0, 4.2, 10.12, 45.367582),
+    3: (17.7, 4.8, 5.34, 52.79564),
 }
 
 
-def rows(d9, d18):
-    """Surfaces 1 to 18: radius (0 is flat), thickness, (index, Abbe number)."""
+def rows(d9, d19):
+    """Surfaces 1 to 19: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
-        (92.075, 1.7, (1.72916, 54.7)),  # 1: stop
+        (92.075, 1.7, (1.72916, 54.7)),  # 1
         (19.511, 9.59, None),
         (29.664, 1.5, (1.7725, 49.6)),
         (15.517, 6.17, None),
@@ -29,15 +29,16 @@ def rows(d9, d18):
         (20.228, 9.03, (1.69895, 30.1)),
         (-15.0, 1.29, (1.804, 46.6)),
         (-133.567, d9, None),
-        (66.007, 2.45, (1.65128, 38.3)),  # 10
+        (0.0, 1.2, None),  # 10: stop
+        (66.007, 2.45, (1.65128, 38.3)),
         (-140.781, 0.1, None),
         (24.278, 4.48, (1.497, 81.6)),
         (-15.358, 6.54, (1.883, 40.8)),
-        (-37.011, 2.66, None),
-        (153.531, 1.5, (1.80518, 25.4)),  # 15
+        (-37.011, 2.66, None),  # 15
+        (153.531, 1.5, (1.80518, 25.4)),
         (24.038, 0.6, None),
         (52.705, 2.77, (1.6968, 55.5)),
-        (-26.623, d18, None),
+        (-26.623, d19, None),
     ]
 
 

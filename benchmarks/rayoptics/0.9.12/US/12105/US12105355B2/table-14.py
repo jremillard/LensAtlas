@@ -1,4 +1,4 @@
-"""US12105355B2/table-14: camera lens, 9 elements, 5.3 mm, f/3. RayOptics 0.9.12.
+"""US12105355B2/table-14: wide-angle lens, 9 elements, 5.3 mm, f/3. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

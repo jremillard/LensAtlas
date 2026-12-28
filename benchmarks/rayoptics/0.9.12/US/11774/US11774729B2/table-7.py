@@ -1,4 +1,4 @@
-"""US11774729B2/table-7: camera lens, 9 elements, 1.187 mm, f/1.65. RayOptics 0.9.12.
+"""US11774729B2/table-7: wide-angle lens, 9 elements, 1.187 mm, f/1.65. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

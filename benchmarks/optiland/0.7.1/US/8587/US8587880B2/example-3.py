@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 4
 EPD = 27.31 / 2.05
+HALF_FIELD = 27.6
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (27.476, 0.91, (1.801, 35)),  # 1
@@ -35,8 +36,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A3, A4, ... A20
-    10: (0.0, -6.6965837e-04, 3.931365e-04, -1.3659964e-04, 2.1878484e-05, -1.3010332e-06, -5.7622762e-08, 6.1319096e-10, 5.2758464e-10, 6.2675907e-11, 2.2249927e-12, -4.5830779e-13, -7.62275e-14, -6.9575454e-15, -3.8512124e-16, -8.3667533e-17, 1.1460958e-17, 9.5111154e-18, -8.8840709e-19),
-    11: (0.0, -1.5416151e-03, 2.0514481e-03, -1.5595949e-03, 6.9343117e-04, -1.7579514e-04, 2.2938492e-05, -1.2474966e-06, 1.7599233e-07, -6.314183e-08, 5.2062503e-09, 6.6786641e-10, -9.4598795e-11, -3.2251128e-12, 5.9849831e-13, 2.3319415e-14, -1.1807126e-15, -3.5026568e-16, 1.8755592e-17),
+    10: (-1.0, -6.6965837e-04, 3.931365e-04, -1.3659964e-04, 2.1878484e-05, -1.3010332e-06, -5.7622762e-08, 6.1319096e-10, 5.2758464e-10, 6.2675907e-11, 2.2249927e-12, -4.5830779e-13, -7.62275e-14, -6.9575454e-15, -3.8512124e-16, -8.3667533e-17, 1.1460958e-17, 9.5111154e-18, -8.8840709e-19),
+    11: (-1.0, -1.5416151e-03, 2.0514481e-03, -1.5595949e-03, 6.9343117e-04, -1.7579514e-04, 2.2938492e-05, -1.2474966e-06, 1.7599233e-07, -6.314183e-08, 5.2062503e-09, 6.6786641e-10, -9.4598795e-11, -3.2251128e-12, 5.9849831e-13, 2.3319415e-14, -1.1807126e-15, -3.5026568e-16, 1.8755592e-17),
 }  # fmt: skip
 
 
@@ -67,7 +68,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -76,9 +79,17 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 # From surface 15, the last one with power, with the plates as thickness / index.
 out["bf"] = paraxial_focus(lens) + (
     sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[14:-1])
 )
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

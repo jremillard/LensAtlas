@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 2.992 mm
+# Wide-angle lens, 5 elements, 2.992 mm, f/1.8
 
 - lens: US10215967B2/embodiment-2
 - source: US10215967B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere, conic
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.992
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 8 aspheric surfaces. The focal length is 2.992 mm.
+A wide-angle lens by ABILITY OPTO ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 5 elements and 8 aspheric surfaces. The focal length is 2.992 mm at f/1.8,
+with a half field of 100 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 5 elements and 8 aspheric surfaces. The focal le
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 100 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,22 +53,22 @@ image capturing system". It has 5 elements and 8 aspheric surfaces. The focal le
 | 10 | -8.698915212 | 1.39 | 2.002 / 19.32 | element 5, asphere |
 | 11 | 15.15272318 | 2.646 | air | asphere |
 | 12 | infinity | 1 | 1.517 / 64.135 |  |
-| 13 | infinity | 0.972 | air | to the image |
+| 13 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 1 | -1.0001 | 0 | 0 |
-| 2 | -1.0001 | 0 | 0 |
-| 3 | -1 | 7.051013E-03 | 0 |
-| 4 | -1 | 2.111711E-04 | 0 |
-| 6 | -1 | 3.167979E-04 | 0 |
-| 7 | -1 | 1.692276E-04 | 0 |
-| 8 | -1 | -1.968708E-04 | 0 |
-| 9 | -1 | 1.601234E-03 | 0 |
-| 10 | -1 | 3.571781E-04 | 9.208944E-07 |
-| 11 | -1 | 8.994073E-04 | 0 |
+| 1 | -0.0001 | 0 | 0 |
+| 2 | -0.0001 | 0 | 0 |
+| 3 | 0 | 7.051013E-05 | 0 |
+| 4 | 0 | 2.111711E-04 | 0 |
+| 6 | 0 | 3.167979E-04 | 0 |
+| 7 | 0 | 1.692276E-04 | 0 |
+| 8 | 0 | -1.968708E-04 | 0 |
+| 9 | 0 | 1.601234E-03 | 0 |
+| 10 | 0 | 3.571781E-04 | 9.208944E-07 |
+| 11 | 0 | 8.994073E-04 | 0 |
 
 ## Expected results
 
@@ -90,6 +90,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  58.9726), `f_element5` (calculated -5.359). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants, distance to the image, aspheric terms.
+- Surface 3 A4 is printed 7.051013E-03; read as 7.051013E-05, which agrees with the printed profile
+  arc length and gives a sharp image at F/1.8.
+- **Doubtful value** `f_element2` (calculated 58.9726): printed 59.9451, the table radii, thickness
+  and index give 58.97.
+- **Doubtful value** `f_element5` (calculated -5.359): printed -5.42046, the table gives -5.359.

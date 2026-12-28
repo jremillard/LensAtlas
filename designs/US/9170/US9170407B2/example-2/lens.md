@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.41 to 52.65
 - f_number: 3.67 to 7.19
-- half_field_deg: 5.44 to 4.21
+- half_field_deg: 8.41 to 4.21
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 9 elements and 5 aspheric surfaces. The focal length is 4.41 to 52.65 mm
-at f/3.67 to 7.19, with a half field of 5.44 to 4.21 degrees. The table gives 3 positions.
+at f/3.67 to 7.19, with a half field of 8.41 to 4.21 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,12 +34,12 @@ at f/3.67 to 7.19, with a half field of 5.44 to 4.21 degrees. The table gives 3 
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.41 | 3.67 | 5.44 | 0.33 | 15.4 | 3.55 | 2.6 |
+| 1 | 4.41 | 3.67 | not given | 0.33 | 15.4 | 3.55 | 2.6 |
 | 2 | 26.2 | 5.5 | 8.41 | 13.24 | 2.61 | 5.32 | 7.77 |
 | 3 | 52.65 | 7.19 | 4.21 | 16.41 | 0.55 | 15.7 | 3.1 |
 
@@ -100,5 +100,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 4.69373). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `bf_3` (calculated 4.69373): printed BF is the table's own distance to the
+  image (spaces plus filter t/n), not exactly the paraxial focus.

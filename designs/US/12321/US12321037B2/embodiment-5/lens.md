@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 0.96
 - f_number: 2.1
-- half_field_deg: 46.25
+- half_field_deg: 92.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by JIANGXI JINGCHAO OPTICAL CO., LTD. from the patent "Optical system, camera
 module, and automobile". It has 5 elements and 8 aspheric surfaces. The focal length is 0.96 mm at
-f/2.1, with a half field of 46.25 degrees.
+f/2.1, with a half field of 92.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.1, with a half field of 46.25 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 46.25 degrees.
+- Half field: 92.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,6 +90,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 6.71927), `f_element5` (calculated -7.43229). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element3` (calculated 6.71927): printed 6.643 vs 6.719 from the printed
+  table.
+- **Doubtful value** `f_element5` (calculated -7.43229): printed -7.372 vs -7.432 from the printed
+  table.

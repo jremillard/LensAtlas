@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 7.71 to 13.4 mm, f/2.88 to 3.98
+# Zoom lens, 7 elements, 7.71 to 22.1 mm, f/2.88 to 5.49
 
 - lens: US7656590B2/example-1
 - source: US7656590B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
-- focal_length_mm: 7.71 to 13.4
-- f_number: 2.88 to 3.98
-- half_field_deg: 31.75 to 18.72
+- focal_length_mm: 7.71 to 22.1
+- f_number: 2.88 to 5.49
+- half_field_deg: 31.75 to 11.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus". It has 7
-elements and 7 aspheric surfaces. The focal length is 7.71 to 13.4 mm at f/2.88 to 3.98, with a half
-field of 31.75 to 18.72 degrees. The table gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 7.71 to 22.1 mm at f/2.88 to 5.49, with a half
+field of 31.75 to 11.7 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -42,6 +42,8 @@ field of 31.75 to 18.72 degrees. The table gives 3 positions.
 | 1 | 7.71 | 2.88 | 31.755 | 15.26 | 1 | 2.76 | 3.76 |
 | 2 | 10.35 | 3.4 | 23.96 | 10.54 | 5.1 | 1.65 | 3.13 |
 | 3 | 13.4 | 3.98 | 18.72 | 7.33 | 7.34 | 2.46 | 2.66 |
+| 4 | 18.19 | 4.79 | 14.02 | 3.74 | 10.76 | 2.82 | 2.49 |
+| 5 | 22.1 | 5.49 | 11.695 | 2.18 | 12.11 | 4.55 | 2.27 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,12 +86,20 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.71 | mm | 0.0308 | printed | TABLE-US-00001 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.41 | mm | 0.0216 | printed | TABLE-US-00001 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 31.755 deg, position 1 | 4.55 | mm | 0.091 | printed | TABLE-US-00001 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.41 | mm | 0.0216 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 10.35 | mm | 0.0414 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 23.96 deg, position 2 | 4.55 | mm | 0.091 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.78 | mm | 0.0191 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 13.4 | mm | 0.0536 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 18.72 deg, position 3 | 4.55 | mm | 0.091 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 4.31 | mm | 0.0172 | printed | TABLE-US-00001 or the text next to it |
+| f_4 | focal length | position 4 | 18.19 | mm | 0.0728 | printed | TABLE-US-00001 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 14.02 deg, position 4 | 4.55 | mm | 0.091 | printed | TABLE-US-00001 or the text next to it |
+| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 4.14 | mm | 0.0166 | printed | TABLE-US-00001 or the text next to it |
+| f_5 | focal length | position 5 | 22.1 | mm | 0.0884 | printed | TABLE-US-00001 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 11.695 deg, position 5 | 4.55 | mm | 0.091 | printed | TABLE-US-00001 or the text next to it |
+| bf_5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 5 | 3.92 | mm | 0.0157 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,6 +110,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 5.36343), `bf_2` (calculated 4.71864), `bf_3` (calculated 4.22397). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- **Doubtful value** `bf_1` (calculated 5.36343): the patent means something else, or the number is
+  misprinted.
+- **Doubtful values** `bf_2` (calculated 4.71864), `bf_3` (calculated 4.22397), `bf_4` (calculated
+  4.02375), `bf_5` (calculated 3.76976): printed BF equals the table spaces with plates as
+  thickness/index; the paraxial focus of the rounded data is shorter.
+- **Doubtful value** `f_5` (calculated 22.2266): rounded spacings give 22.23 for the printed 22.1.

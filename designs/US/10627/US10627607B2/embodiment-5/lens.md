@@ -1,25 +1,25 @@
-# Miniature camera lens, 7 elements, 2.53 mm
+# Wide-angle lens, 7 elements, 2.53 mm, f/2.75
 
 - lens: US10627607B2/embodiment-5
 - source: US10627607B2
 - example: Embodiment 5, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.53
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.75
+- half_field_deg: 62.33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
+A wide-angle lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
 electronic apparatus including the same". It has 7 elements and 14 aspheric surfaces. The focal
-length is 2.53 mm.
+length is 2.53 mm at f/2.75, with a half field of 62.33 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ length is 2.53 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 62.325 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

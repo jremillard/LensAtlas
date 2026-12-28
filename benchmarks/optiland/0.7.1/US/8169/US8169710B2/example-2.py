@@ -1,4 +1,4 @@
-"""US8169710B2/example-2: zoom lens, 8 elements, 4.43 to 25.82 mm, f/2.58. Optiland 0.7.1.
+"""US8169710B2/example-2: zoom lens, 8 elements, 4.43 to 25.82 mm, f/2.58 to 6.98. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,12 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d9, d12, d14
     1: (4.43, 2.58, 17.0, 0.7, 3.8, 2.715),
     2: (10.7, 2.58, 4.984, 1.589, 7.245, 4.754),
-    3: (25.82, 2.58, 0.411, 3.411, 19.576, 4.6),
+    3: (25.82, 6.98, 0.411, 3.411, 19.576, 4.6),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -35,11 +35,11 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 def rows(d4, d9, d12, d14):
     """Surfaces 1 to 18: radius, thickness, (index, Abbe number)."""
     return [
-        (15.994, 1.0, (1.76802, 49.24)),  # 1: stop
+        (15.994, 1.0, (1.76802, 49.24)),  # 1
         (3.807, 2.5, None),
         (9.707, 1.3, (1.92286, 20.88)),
         (14.95, d4, None),
-        (6.346, 1.165, (1.82114, 24.06)),  # 5
+        (6.346, 1.165, (1.82114, 24.06)),  # 5: stop
         (9.371, 0.15, None),
         (5.587, 0.78, (1.84666, 23.78)),
         (3.6, 2.305, (1.497, 81.61)),

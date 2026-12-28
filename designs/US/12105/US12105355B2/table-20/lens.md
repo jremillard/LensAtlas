@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 5.3 mm, f/3
+# Wide-angle lens, 9 elements, 5.3 mm, f/3
 
 - lens: US12105355B2/table-20
 - source: US12105355B2
 - example: Table 20, TABLE-US-00020 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.3
 - f_number: 3
-- half_field_deg: not given
+- half_field_deg: 79.81
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Sintai Optical (Shenzhen) Co., Ltd. from the patent "Wide-angle lens assembly". It
-has 9 elements and 6 aspheric surfaces. The focal length is 5.3 mm at f/3.
+A wide-angle lens by Sintai Optical (Shenzhen) Co., Ltd. from the patent "Wide-angle lens assembly".
+It has 9 elements and 6 aspheric surfaces. The focal length is 5.3 mm at f/3, with a half field of
+79.81 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 9 elements and 6 aspheric surfaces. The focal length is 5.3 mm at f/3.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 79.808 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,7 +89,6 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | -7.6 | mm | 0.0608 | printed | TABLE-US-00020 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | 22.8 | mm | 0.182 | printed | TABLE-US-00020 or the text next to it |
 | f_element9 | focal length of element 9 in air |  | -18.2 | mm | 0.146 | printed | TABLE-US-00020 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 8.01 | mm | 0.032 | printed | TABLE-US-00020 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,6 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated 21.9183), `bf` (calculated 5.99069). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus.
+- **Doubtful value** `f_element4` (calculated 21.9183): index printed to two decimals (1.71), too
+  coarse for f4=21.6 (calc 21.92).

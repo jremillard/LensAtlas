@@ -49,46 +49,46 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 83.409 | 2.5 | 1.77297 / 49.6 | element 1, asphere |
+| 1 | 83.409 | 2.5 | 1.772491 / 49.6 | element 1, asphere |
 | 2 | 29.52 | 16.93 | air |  |
-| 3 | 63.802 | 2 | 1.77297 / 49.6 | element 2 |
+| 3 | 63.802 | 2 | 1.772491 / 49.6 | element 2 |
 | 4 | 31.287 | 18.01 | air |  |
-| 5 | -56.871 | 2 | 1.58955 / 61.1 | element 3 |
+| 5 | -56.871 | 2 | 1.589121 / 61.1 | element 3 |
 | 6 | -559.99 | 1.5 | air |  |
-| 7 | 70.893 | 5.61 | 1.92337 / 18.9 | element 4 |
+| 7 | 70.893 | 5.61 | 1.922851 / 18.9 | element 4 |
 | 8 | 200.025 | 3.93 | air |  |
-| 9 | 804.203 | 7.7 | 1.48789 / 70.2 | element 5 |
+| 9 | 804.203 | 7.7 | 1.487488 / 70.2 | element 5 |
 | 10 | -75.009 | 5.45 | air |  |
-| 11 | 463.19 | 2 | 1.84715 / 23.8 | element 6 |
-| 12 | 41.368 | 12 | 1.48789 / 70.2 | element 7 |
+| 11 | 463.19 | 2 | 1.846651 / 23.8 | element 6 |
+| 12 | 41.368 | 12 | 1.487488 / 70.2 | element 7 |
 | 13 | -175.227 | 0.15 | air |  |
-| 14 | 95.756 | 11.57 | 1.4974 / 81.5 | element 8 |
+| 14 | 95.756 | 11.57 | 1.496996 / 81.5 | element 8 |
 | 15 | -56.664 | 0.15 | air |  |
-| 16 | 47.943 | 4.19 | 1.77297 / 49.6 | element 9 |
+| 16 | 47.943 | 4.19 | 1.772491 / 49.6 | element 9 |
 | 17 | 110.525 | d17 | air |  |
-| 18 | 447.083 | 1.2 | 1.75547 / 52.3 | element 10 |
+| 18 | 447.083 | 1.2 | 1.754996 / 52.3 | element 10 |
 | 19 | 22.758 | 4.32 | air |  |
-| 20 | -117.751 | 1.2 | 1.4974 / 81.5 | element 11 |
-| 21 | 22.853 | 4.01 | 1.78517 / 26.3 | element 12 |
+| 20 | -117.751 | 1.2 | 1.496996 / 81.5 | element 11 |
+| 21 | 22.853 | 4.01 | 1.784688 / 26.3 | element 12 |
 | 22 | 101.016 | 4.25 | air |  |
-| 23 | -25.396 | 1.2 | 1.83449 / 37.2 | element 13 |
+| 23 | -25.396 | 1.2 | 1.833995 / 37.2 | element 13 |
 | 24 | -34.691 | d24 | air |  |
-| 25 | 216.389 | 2.74 | 1.65044 / 65.5 | element 14 |
+| 25 | 216.389 | 2.74 | 1.649995 / 65.5 | element 14 |
 | 26 | -97.018 | 0.2 | air |  |
-| 27 | 62.541 | 5.17 | 1.4974 / 81.5 | element 15 |
-| 28 | -37.393 | 1.4 | 1.83449 / 37.2 | element 16 |
+| 27 | 62.541 | 5.17 | 1.496996 / 81.5 | element 15 |
+| 28 | -37.393 | 1.4 | 1.833995 / 37.2 | element 16 |
 | 29 | -90.52 | d29 | air |  |
 | 30 | infinity | 1.42 | air | stop |
-| 31 | 44.514 | 5.87 | 1.76229 / 26.5 | element 17 |
-| 32 | -57.831 | 1.5 | 1.72093 / 34.7 | element 18 |
+| 31 | 44.514 | 5.87 | 1.761814 / 26.5 | element 17 |
+| 32 | -57.831 | 1.5 | 1.720465 / 34.7 | element 18 |
 | 33 | 37.064 | 10.68 | air |  |
-| 34 | 129.264 | 1.5 | 1.83449 / 37.2 | element 19 |
-| 35 | 44.467 | 5.52 | 1.4974 / 81.5 | element 20 |
+| 34 | 129.264 | 1.5 | 1.833995 / 37.2 | element 19 |
+| 35 | 44.467 | 5.52 | 1.496996 / 81.5 | element 20 |
 | 36 | -47.21 | 5.45 | air |  |
-| 37 | 38.045 | 5.67 | 1.4974 / 81.5 | element 21 |
-| 38 | -29.137 | 1.5 | 1.83449 / 37.2 | element 22 |
+| 37 | 38.045 | 5.67 | 1.496996 / 81.5 | element 21 |
+| 38 | -29.137 | 1.5 | 1.833995 / 37.2 | element 22 |
 | 39 | 34.796 | 5 | air |  |
-| 40 | 42.347 | 6.97 | 1.48789 / 70.2 | element 23 |
+| 40 | 42.347 | 6.97 | 1.487488 / 70.2 | element 23 |
 | 41 | -38.007 | 40.01 | air | to the image |
 
 Materials are index / Abbe number.
@@ -103,8 +103,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 13.99 | mm | 0.056 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 40.01 | mm | 0.16 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 48.02 deg, position 1 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 39.97 | mm | 0.16 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 40.01 | mm | 0.16 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 21.26 deg, position 2 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,3 +117,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height,
+  refractive indices.
+- The patent gives every air space nd = 1.00027, so its glass indices are absolute; here they are
+  divided by 1.00027 to be relative to air.
+- **Doubtful value** `ih_1` (calculated 14.8128): the printed height is that without distortion.
+- **Doubtful value** `ih_2` (calculated 16.3242): printed 15.55; the chief ray at 21.26 degrees
+  lands at 16.32 (tele distortion).

@@ -75,10 +75,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD)
 out = {"f": first_order(lens).efl}
-# From surface 11, the last one with power, with the plates as thickness / index.
-out["bf"] = first_order(lens).bfl + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[10:-1])
-)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

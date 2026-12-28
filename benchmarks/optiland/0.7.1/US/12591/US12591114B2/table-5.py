@@ -1,4 +1,4 @@
-"""US12591114B2/table-5: camera lens, 7 elements, 15.87 mm. Optiland 0.7.1.
+"""US12591114B2/table-5: camera lens, 7 elements, 15.87 mm, f/1.679. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
-EPD = 15.87 / 4  # the F-number is not given, and no result depends on it
+EPD = 15.87 / 1.679
+HALF_FIELD = 15.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-16.1545, 1.5, (1.64, 34.47)),  # 1
@@ -34,6 +35,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
+    3: (0.0, -3.8271e-05, 5.9776e-07, -3.4406e-08, 8.7411e-10, -5.812e-12, -4.3626e-14, 0.0),
+    4: (0.0, 4.1503e-05, 2.7181e-07, 1.4009e-08, -1.1311e-09, 3.6539e-11, -3.9143e-13, 0.0),
     13: (99.0, -2.0074e-03, -2.9249e-05, 6.1365e-06, -8.2939e-07, 6.4084e-08, -2.5213e-09, 3.9531e-11),
     14: (-62.8703, -1.2996e-03, -5.061e-05, 9.4551e-06, -9.5569e-07, 5.7514e-08, -1.8419e-09, 2.4052e-11),
 }  # fmt: skip
@@ -66,7 +69,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -75,7 +80,15 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 # From surface 14, the last one with power.
 out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[13:-1])
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

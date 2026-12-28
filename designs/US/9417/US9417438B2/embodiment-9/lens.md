@@ -5,7 +5,7 @@
 - example: Embodiment 9, TABLE-US-00024 in text.md
 - type: wide-angle lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -35,7 +35,8 @@ length is 2.12 mm at f/2.15, with a half field of 46.3 degrees.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 46.3 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -200, not a plane.
 
 ## Prescription
 
@@ -53,8 +54,7 @@ length is 2.12 mm at f/2.15, with a half field of 46.3 degrees.
 | 10 | 1.361 | 0.31 | 1.639 / 23.5 | element 5, asphere |
 | 11 | 0.485 | 0.7 | air | asphere |
 | 12 | infinity | 0.175 | 1.517 / 64.2 |  |
-| 13 | infinity | 0.423 | air |  |
-| 14 | -200 | -0.015173 | air | to the image |
+| 13 | infinity | 0.423 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: number of surfaces,
+  curved image surface.

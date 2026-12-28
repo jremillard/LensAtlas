@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 6.34 mm
+# Miniature camera lens, 5 elements, 6.34 mm, f/1.8
 
 - lens: US9557528B2/example-4
 - source: US9557528B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.34
-- f_number: not given
+- f_number: 1.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Konica Minolta, Inc. from the patent "Image pickup lens and image pickup
-device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm.
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm at f/1.8.
 
 ## Conventions
 
@@ -32,9 +32,10 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -7.96, not a plane.
 
 ## Prescription
 
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 4 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -86,3 +88,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, curved image surface.
+- The image surface is curved (radius -7.96). The image height is half of the printed 2Y = 8 mm,
+  which the patent measures as an arc along that surface.

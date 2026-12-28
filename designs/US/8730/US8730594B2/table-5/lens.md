@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.254 mm
+# Miniature camera lens, 4 elements, 3.254 mm, f/2.39
 
 - lens: US8730594B2/table-5
 - source: US8730594B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.254
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.39
+- half_field_deg: 34.71
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens for solid-state
-image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.254 mm.
+image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.254 mm at
+f/2.39, with a half field of 34.71 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image pickup element". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 34.7062 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,7 +56,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | -2.1934E-02 | -1.7794E-02 | -2.07293E-01 | 7.361262E-01 | -1.940794E+00 | 1.8001707E+00 | 0 |
+| 1 | 0 | -2.1934E-02 | -1.7794E-02 | -2.07293E-01 | 7.361262E-01 | -1.940794E+00 | 1.8001707E+00 | -8.66923E-01 |
 | 2 | 0 | 2.33877E-01 | -7.53654E-01 | 1.487462E-01 | 6.166109E-01 | 8.83973E-02 | -7.58143E-01 | 0 |
 | 3 | 0 | 4.017497E-01 | -9.9147E-01 | 7.11202E-02 | 3.7375529E+00 | -8.711756E+00 | 1.1057563E+01 | -5.775434E+00 |
 | 4 | 0 | 2.310361E-01 | -1.14023E-01 | -1.259055E+00 | 5.0729995E+00 | -7.881817E+00 | 4.9578771E+00 | 0 |
@@ -80,3 +81,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

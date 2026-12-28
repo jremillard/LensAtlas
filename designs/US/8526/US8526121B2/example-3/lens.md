@@ -92,10 +92,15 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.47 | mm | 0.0139 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.12 deg, position 1 | 3.03 | mm | 0.0606 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 25.36 | mm | 0.101 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 6.81 deg, position 2 | 3.03 | mm | 0.0606 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 67.78 | mm | 0.271 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.56 deg, position 3 | 3.03 | mm | 0.0606 | printed | TABLE-US-00003 or the text next to it |
 | f_4 | focal length | position 4 | 41.98 | mm | 0.168 | printed | TABLE-US-00003 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 4.13 deg, position 4 | 3.03 | mm | 0.0606 | printed | TABLE-US-00003 or the text next to it |
 | f_5 | focal length | position 5 | 11.96 | mm | 0.0478 | printed | TABLE-US-00003 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 14.22 deg, position 5 | 3.03 | mm | 0.0606 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +111,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 2.60567): the printed height is that without distortion.

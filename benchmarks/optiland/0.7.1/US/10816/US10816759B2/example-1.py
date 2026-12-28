@@ -61,8 +61,8 @@ def paraxial_focus(lens):
 
 
 out = {"f": value(lens.paraxial.f2())}
-# From surface 12, the last one with power, with the plates as thickness / index.
+# From surface 13, with the plates as thickness / index.
 out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[11:-1])
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
 )
 print(json.dumps(out))

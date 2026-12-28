@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, d6, d15, d18, d23, d25
-    1: (12.35, 1.75, 46.75, 1.34, 1.66, 10.69, 1.5),
-    2: (24.78, 2.8, 24.85, 12.33, 19.52, 2.73, 2.5),
-    3: (49.4, 4.3, 2.95, 35.03, 18.99, 2.73, 2.24),
+POSITIONS = {  # focal length, F-number, half field, d6, d15, d18, d23, d25
+    1: (12.35, 1.75, 41.04, 46.75, 1.34, 1.66, 10.69, 1.5),
+    2: (24.78, 2.8, 23.46, 24.85, 12.33, 19.52, 2.73, 2.5),
+    3: (49.4, 4.3, 12.28, 2.95, 35.03, 18.99, 2.73, 2.24),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
@@ -62,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US11061203B2/example-4")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -86,6 +86,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -96,13 +97,22 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 25, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[24:-1])
     )
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 61.5 to 55.218
 - f_number: 2.06 to 4.1
 - half_field_deg: 13.25
@@ -29,16 +29,16 @@ degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not marked. Surface 18 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the lens table for every position.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d9 | d17 | d18 | d25 | d28 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 61.5 | 2.06 | 13.25 | 1 | 19.8528 | 7.65 | 1.0037 | 41.763066 |
-| 2 | 55.2183 | 4.1 | 13.25 | 19.4981 | 1.3546 | 1.5 | 7.1537 | -13.284539 |
+| position | focal length | F-number | half field (deg) | object distance | d9 | d17 | d18 | d25 | d28 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 61.5 | 2.06 | 13.25 | infinity | 1 | 19.8528 | 7.65 | 1.0037 | 41.763066 |
+| 2 | 55.2183 | 4.1 | not given | 110.861 | 19.4981 | 1.3546 | 1.5 | 7.1537 | 41.763341 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +93,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, distance
+  to the image, object distance.
+- The positions after the first are close-up focus positions at about 1:1. Their object distances
+  are not printed; they are computed so that the image stays at the infinity back focus, giving from
+  surface 1 110.9 (m = -0.997). The close-up F-numbers are effective values.

@@ -1,9 +1,9 @@
-# Miniature camera lens, 9 elements, 1.03 mm, f/1.78
+# Wide-angle lens, 9 elements, 1.03 mm, f/1.78
 
 - lens: US10996444B2/embodiment-6
 - source: US10996444B2
 - example: Embodiment 6, TABLE-US-00015 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.03
 - f_number: 1.78
-- half_field_deg: not given
+- half_field_deg: 95.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
 assembly, imaging apparatus and electronic device". It has 9 elements and 12 aspheric surfaces. The
-focal length is 1.03 mm at f/1.78.
+focal length is 1.03 mm at f/1.78, with a half field of 95.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.03 mm at f/1.78.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,11 +65,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 3 | -87.496 | 4.1316E-03 | -9.8884E-04 | 1.771E-03 | -6.4669E-04 | 1.0138E-04 | 0 |
+| 3 | -87.496 | 4.1316E-03 | -9.8884E-04 | 1.771E-03 | -6.4669E-04 | 1.0138E-04 | -5.912E-06 |
 | 4 | 0.036801 | -6.471E-02 | 1.5653E-03 | -7.8353E-04 | 3.8697E-03 | -1.0039E-22 | 0 |
 | 5 | -27.51 | -1.9105E-01 | 2.9897E-02 | 0 | 0 | 0 | 0 |
 | 6 | 67.324 | -2.8043E-01 | 8.51E-02 | -1.3526E-02 | 1.7331E-02 | -1.0039E-22 | 0 |
-| 7 | -79.706 | -9.7472E-02 | -4.0835E-03 | 4.5362E-02 | -2.4022E-02 | -1.0039E-22 | -5.912E-06 |
+| 7 | -79.706 | -9.7472E-02 | -4.0835E-03 | 4.5362E-02 | -2.4022E-02 | -1.0039E-22 | 0 |
 | 8 | -1.7479 | 8.6658E-03 | -7.3984E-03 | 0 | 0 | 0 | 0 |
 | 9 | 14.988 | 7.6739E-02 | 6.4635E-04 | 0 | 0 | 0 | 0 |
 | 10 | -3.6771 | 2.4241E-02 | 3.7251E-03 | 0 | 0 | 0 | 0 |
@@ -102,3 +102,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.

@@ -12,12 +12,13 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 6000.0
 STOP = 17
 
 POSITIONS = {  # focal length, F-number, d4, d12, d25, d35, d41
-    1: (34.1777, 2.43344, 2.0, 44.7561, 2.0, 16.5, 0.814188),
-    2: (41.9805, 2.48036, 16.1671, 23.3636, 7.9383, 17.787, 0.723451),
-    3: (51.6888, 2.54896, 27.1616, 2.0, 16.8347, 19.2597, 0.582616),
+    1: (34.1777, 2.43344, 2.0, 44.7561, 2.0, 16.5, 1.006184),
+    2: (41.9805, 2.48036, 16.1671, 23.3636, 7.9383, 17.787, 1.012107),
+    3: (51.6888, 2.54896, 27.1616, 2.0, 16.8347, 19.2597, 1.019063),
 }
 
 
@@ -72,9 +73,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, distance=INF):
     lens = Optic("US11520126B2/example-8")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -100,7 +101,7 @@ def paraxial_focus(lens):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"bf_{position}"] = paraxial_focus(build(table, focal / f_number))
 print(json.dumps(out))

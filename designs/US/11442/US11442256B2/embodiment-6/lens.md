@@ -1,25 +1,25 @@
-# Camera lens, 5 elements, 14.01 mm
+# Telephoto lens, 5 elements, 14.01 mm, f/3.47
 
 - lens: US11442256B2/embodiment-6
 - source: US11442256B2
 - example: Embodiment 6, TABLE-US-00015 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.01
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.47
+- half_field_deg: 9.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly, imaging
-apparatus and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length is
-14.01 mm.
+A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly,
+imaging apparatus and electronic device". It has 5 elements and 10 aspheric surfaces. The focal
+length is 14.01 mm at f/3.47, with a half field of 9.8 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ apparatus and electronic device". It has 5 elements and 10 aspheric surfaces. Th
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 9.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

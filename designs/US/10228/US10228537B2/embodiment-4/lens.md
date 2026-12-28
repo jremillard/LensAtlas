@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 1.722 mm
+# Miniature camera lens, 5 elements, 1.722 mm, f/1.8
 
 - lens: US10228537B2/embodiment-4
 - source: US10228537B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.722
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 1.722 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 1.722 mm at
+f/1.8, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.5002 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,23 +53,23 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 | 10 | -0.686282559 | 0.05 | air | asphere |
 | 11 | 0.456205611 | 0.175 | 1.584 / 29.88 | element 5, asphere |
 | 12 | 0.375080677 | 0.203 | air | asphere |
-| 13 | infinity | 0.21 | air |  |
+| 13 | infinity | 0.21 | 1.517 / 64.13 |  |
 | 14 | infinity | 0.673 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | -2.950723 | -1.197605E-01 | -2.435654E-01 | -1.715377E+01 | 2.747782E+02 | -2.129839E+03 | 7.687053E+03 | -1.076907E+04 |
-| 3 | 8.103395 | -9.892352E-01 | 5.919625E+01 | -9.603301E+02 | 7.804978E+03 | -3.548852E+04 | 8.560111E+04 | -8.541082E+04 |
-| 5 | -58.8737 | -1.054903E+00 | 4.344479E+01 | -6.054026E+02 | 4.155566E+03 | -1.62636E+04 | 3.431336E+04 | -3.105347E+04 |
-| 6 | -5.98661 | -1.668044E+00 | 1.821918E+01 | -5.657275E+01 | -3.891625E+02 | 3.418535E+03 | -1.04401E+04 | 1.169574E+04 |
-| 7 | -8.198296 | -1.114269E+00 | 8.343382E+00 | -1.220607E+02 | 1.244095E+03 | -6.263706E+03 | 1.414815E+04 | -1.156356E+04 |
-| 8 | 13.17549 | 1.151068E+00 | -1.46516E+01 | 3.73692E+01 | 1.874445E+02 | -1.542361E+03 | 3.915368E+03 | -3.531158E+03 |
-| 9 | -2.400473 | 3.587332E+00 | -1.368882E+01 | -2.983834E+01 | 4.961881E+02 | -1.77754E+03 | 2.833025E+03 | -1.790455E+03 |
-| 10 | -6.053041 | -1.001727E+00 | -5.205602E+00 | 1.092455E+02 | -6.961878E+02 | 2.142875E+03 | -3.087899E+03 | 1.667098E+03 |
-| 11 | -3.381832 | -1.967152E+00 | -1.501052E-01 | 2.519714E+01 | -1.171926E+02 | 2.48182E+02 | -2.524856E+02 | 9.966209E+01 |
-| 12 | -2.864722 | -3.000915E+00 | 9.793078E+00 | -2.382153E+01 | 3.737966E+01 | -3.56508E+01 | 1.890907E+01 | -4.345413E+00 |
+| 2 | -1.950723 | -1.197605E-01 | -2.435654E-01 | -1.715377E+01 | 2.747782E+02 | -2.129839E+03 | 7.687053E+03 | -1.076907E+04 |
+| 3 | 9.103395 | -9.892352E-01 | 5.919625E+01 | -9.603301E+02 | 7.804978E+03 | -3.548852E+04 | 8.560111E+04 | -8.541082E+04 |
+| 5 | -57.8737 | -1.054903E+00 | 4.344479E+01 | -6.054026E+02 | 4.155566E+03 | -1.62636E+04 | 3.431336E+04 | -3.105347E+04 |
+| 6 | -4.98661 | -1.668044E+00 | 1.821918E+01 | -5.657275E+01 | -3.891625E+02 | 3.418535E+03 | -1.04401E+04 | 1.169574E+04 |
+| 7 | -7.198296 | -1.114269E+00 | 8.343382E+00 | -1.220607E+02 | 1.244095E+03 | -6.263706E+03 | 1.414815E+04 | -1.156356E+04 |
+| 8 | 14.17549 | 1.151068E+00 | -1.46516E+01 | 3.73692E+01 | 1.874445E+02 | -1.542361E+03 | 3.915368E+03 | -3.531158E+03 |
+| 9 | -1.400473 | 3.587332E+00 | -1.368882E+01 | -2.983834E+01 | 4.961881E+02 | -1.77754E+03 | 2.833025E+03 | -1.790455E+03 |
+| 10 | -5.053041 | -1.001727E+00 | -5.205602E+00 | 1.092455E+02 | -6.961878E+02 | 2.142875E+03 | -3.087899E+03 | 1.667098E+03 |
+| 11 | -2.381832 | -1.967152E+00 | -1.501052E-01 | 2.519714E+01 | -1.171926E+02 | 2.48182E+02 | -2.524856E+02 | 9.966209E+01 |
+| 12 | -1.864722 | -3.000915E+00 | 9.793078E+00 | -2.382153E+01 | 3.737966E+01 | -3.56508E+01 | 1.890907E+01 | -4.345413E+00 |
 
 ## Expected results
 
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 2.961 | mm | 0.0237 | printed | TABLE-US-00014 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 3.136 | mm | 0.0251 | printed | TABLE-US-00014 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -17.852 | mm | 0.143 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.5002 deg | 1.6 | mm | 0.051 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,6 +92,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -1.94751), `f_element3` (calculated 2.98849), `f_element5` (calculated
-  -17.6458). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, refractive indices, Abbe numbers, conic constants.
+- **Doubtful values** `f_element2` (calculated -1.94751), `f_element3` (calculated 2.98849),
+  `f_element5` (calculated -17.6458): printed focal length is at the 555 nm reference wavelength;
+  the table index is a d-line value.

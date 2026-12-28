@@ -5,17 +5,20 @@ Written by a program from lens.md, not by hand.
 """
 
 import json
+import math
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
+from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 28
 
-POSITIONS = {  # focal length, F-number, d17, d21, d24, d27
-    1: (18.5, 2.77, 0.33, 13.8, 38.44, 22.04),
-    2: (64.72, 2.77, 44.38, 11.01, 3.83, 15.39),
-    3: (125.38, 3.66, 55.4, 2.14, 15.07, 2.0),
+POSITIONS = {  # focal length, F-number, half field, d17, d21, d24, d27
+    1: (18.5, 2.77, 39.04, 0.33, 13.8, 38.44, 22.04),
+    2: (64.72, 2.77, 13.05, 44.38, 11.01, 3.83, 15.39),
+    3: (125.38, 3.66, 6.82, 55.4, 2.14, 15.07, 2.0),
 }
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -68,7 +71,7 @@ def rows(d17, d21, d24, d27):
         (-200.725, 1.0, (1.80518, 25.4)),
         (21.818, 4.76, None),  # 40
         (30.189, 5.65, (1.48749, 70.2)),
-        (-27.517, 1.0, (2.00069, 95.5)),
+        (-27.517, 1.0, (2.00069, 25.5)),
         (49.039, 10.94, None),
         (100.883, 5.44, (1.92286, 18.9)),
         (-41.914, 1.0, (2.00069, 25.5)),  # 45
@@ -76,12 +79,12 @@ def rows(d17, d21, d24, d27):
     ]
 
 
-def build(table, epd):
+def build(table, epd, angle):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -104,10 +107,24 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
+def chief_ray_height(opm):
+    """Height at the image, not a number if the ray is lost or misses the center of the stop."""
+    fld = opm["optical_spec"]["fov"].fields[1]
+    try:
+        fld.aim_info = trace.aim_chief_ray(opm, fld, WAVELENGTH)
+        ray, _, _ = trace.trace_base(opm, [0.0, 0.0], fld, WAVELENGTH)
+    except TraceError:
+        return math.nan
+    pupil = abs(opm["analysis_results"]["parax_data"].fod.enp_radius)
+    aimed = abs(float(ray[STOP][0][1])) < 1e-3 * pupil
+    return abs(float(ray[-1][0][1])) if aimed else math.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

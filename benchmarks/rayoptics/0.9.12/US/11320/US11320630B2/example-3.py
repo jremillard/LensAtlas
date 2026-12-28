@@ -1,4 +1,4 @@
-"""US11320630B2/example-3: infrared lens, 4 elements, 3.355 mm, f/7.36. RayOptics 0.9.12.
+"""US11320630B2/example-3: infrared lens, 4 elements, 3.355 mm, f/0.832. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 10000.0  # nm
 STOP = 5
-EPD = 3.355 / 7.36
+EPD = 3.355 / 0.832
 
 ROWS = [  # radius (0 is flat), thickness, index at the wavelength
     (11.591, 1.0, 2.585),  # 1

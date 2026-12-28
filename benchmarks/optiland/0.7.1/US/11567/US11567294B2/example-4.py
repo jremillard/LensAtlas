@@ -6,30 +6,30 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.75  # um
 STOP = 6
 EPD = 20 / 1.22
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (15.745, 2.7527, (1.68568, 52.59)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (15.745, 2.7527, 1.68568),  # 1
     (37.2858, 0.2361, None),
-    (11.8755, 4.2553, (1.87041, 40.18)),
-    (-1304.2244, 0.7949, (1.71398, 27.9)),
+    (11.8755, 4.2553, 1.87041),
+    (-1304.2244, 0.7949, 1.71398),
     (7.4551, 2.135, None),  # 5
     (INF, 0.7113, None),  # 6: stop
-    (56.3301, 3.9394, (1.68919, 54.93)),
-    (-7.3126, 0.7871, (1.78771, 24.87)),
+    (56.3301, 3.9394, 1.68919),
+    (-7.3126, 0.7871, 1.78771),
     (-35.6681, 0.236, None),
-    (57.3547, 4.2424, (1.82114, 36.63)),  # 10
-    (-9.4357, 0.933, (1.51154, 51.83)),
+    (57.3547, 4.2424, 1.82114),  # 10
+    (-9.4357, 0.933, 1.51154),
     (INF, 1.6989, None),
-    (-14.8964, 0.9443, (1.67698, 30.46)),
+    (-14.8964, 0.9443, 1.67698),
     (INF, 0.8238, None),
-    (INF, 4.3538, (1.48317, 69.78)),  # 15
+    (INF, 4.3538, 1.48317),  # 15
     (INF, 0.002954, None),
 ]
 
@@ -60,7 +60,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        material=IdealMaterial(glass) if glass else "air",
         is_stop=i == STOP,
         **extra,
     )
@@ -79,7 +79,5 @@ def paraxial_focus(lens):
 
 out = {"f": value(lens.paraxial.f2())}
 # From surface 13, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
-)
+out["bf"] = paraxial_focus(lens) + sum(t / (glass if glass else 1) for _, t, glass in ROWS[12:-1])
 print(json.dumps(out))

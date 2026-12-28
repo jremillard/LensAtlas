@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 2.708 mm, f/2.85
+# Wide-angle lens, 7 elements, 2.708 mm, f/2.85
 
 - lens: US9442277B1/embodiment-1
 - source: US9442277B1
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.708
 - f_number: 2.85
-- half_field_deg: not given
+- half_field_deg: 74.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AO Ether Optronics (Shenzhen) Limited from the patent "Wide-angle lens". It has 7
-elements and 4 aspheric surfaces. The focal length is 2.708 mm at f/2.85.
+A wide-angle lens by AO Ether Optronics (Shenzhen) Limited from the patent "Wide-angle lens". It has
+7 elements and 4 aspheric surfaces. The focal length is 2.708 mm at f/2.85, with a half field of
+74.45 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 4 aspheric surfaces. The focal length is 2.708 mm at f/2.85.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 74.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

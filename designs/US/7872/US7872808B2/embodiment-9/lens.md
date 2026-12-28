@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103 to 293
 - f_number: 4.6 to 5.6
-- half_field_deg: not given
+- half_field_deg: 11.86 to 4.22
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and camera including the
 same". It has 12 elements and one aspheric surface. The focal length is 103 to 293 mm at f/4.6 to
-5.6. The table gives 3 positions.
+5.6, with a half field of 11.86 to 4.22 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ same". It has 12 elements and one aspheric surface. The focal length is 103 to 2
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d9 | d14 | d17 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 103 | 4.6 | not given | 3.65 | 28.64 | 3.03 | 30.5 | 38.783864 |
-| 2 | 165.01 | 4.84 | not given | 31.26 | 11.37 | 19.35 | 22 | 43.829857 |
-| 3 | 293 | 5.6 | not given | 65.2 | 0.98 | 27.27 | 0.99 | 55.981932 |
+| 1 | 103 | 4.6 | 11.86 | 3.65 | 28.64 | 3.03 | 30.5 | 38.783864 |
+| 2 | 165.01 | 4.84 | 7.47 | 31.26 | 11.37 | 19.35 | 22 | 43.829857 |
+| 3 | 293 | 5.6 | 4.22 | 65.2 | 0.98 | 27.27 | 0.99 | 55.981932 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +76,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | -7.71946 | 5.52592E-07 | 6.3071E-10 | -2.89235E-12 | 2.9981E-15 |
+| 7 | -6.71946 | 5.52592E-07 | 6.3071E-10 | -2.89235E-12 | 2.9981E-15 |
 
 ## Expected results
 
@@ -96,3 +95,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

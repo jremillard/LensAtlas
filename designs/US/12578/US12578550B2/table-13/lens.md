@@ -1,4 +1,4 @@
-# Miniature camera lens, 10 elements, 6.85 mm
+# Miniature camera lens, 10 elements, 6.85 mm, f/1.586
 
 - lens: US12578550B2/table-13
 - source: US12578550B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.85
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.586
+- half_field_deg: 38.41
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 10 elements and 20 aspheric surfaces. The focal length is 6.85 mm.
+system". It has 10 elements and 20 aspheric surfaces. The focal length is 6.85 mm at f/1.59, with a
+half field of 38.41 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 10 elements and 20 aspheric surfaces. The focal length is 6.85 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.41 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,12 +82,12 @@ Materials are index / Abbe number.
 | 12 | -62.06 | -3.683E-02 | 2.692E-02 | -3.997E-02 | 3.125E-02 | 9.921E-03 | -5.183E-02 | 5.988E-02 |
 | 13 | -47.24 | -7.805E-02 | 5.895E-02 | 2.203E-06 | -1.25E-01 | 2.516E-01 | -2.845E-01 | 2.121E-01 |
 | 14 | 50.42 | -1.065E-01 | 1.065E-01 | -1.099E-01 | 1.095E-01 | -9.455E-02 | 6.154E-02 | -2.893E-02 |
-| 15 | 4.558 | 1.173E-02 | 8.991E-03 | -1.754E-02 | 2.389E-02 | -1.057E-02 | 3.095E-03 | -6.17E-04 |
-| 16 | 1.466 | 6.906E-03 | -2.143E-02 | 3.271E-02 | -1.258E-03 | -3.621E-04 | 2.177E-04 | -5.231E-05 |
-| 17 | -6.979 | 5.898E-03 | -2.848E-02 | 2.991E-02 | -3.084E-03 | 7.273E-04 | -1.258E-04 | 1.602E-05 |
-| 18 | -14.83 | 2.773E-02 | -2.856E-02 | 1.827E-02 | -8.358E-04 | 1.581E-04 | -2.182E-05 | 2.191E-06 |
-| 19 | 27.45 | -6.511E-02 | 2.167E-02 | -5.799E-03 | 3.9E-06 | 1.045E-06 | -1.835E-07 | 1.546E-08 |
-| 20 | -7.447 | -4.526E-02 | 1.908E-02 | -6.349E-03 | 3.944E-05 | -3.993E-06 | 3.006E-07 | -1.67E-08 |
+| 15 | 4.558 | 1.173E-02 | 8.991E-03 | -1.754E-02 | 2.847E-02 | -3.38E-02 | 2.389E-02 | -1.057E-02 |
+| 16 | 1.466 | 6.906E-03 | -2.143E-02 | 3.271E-02 | -2.455E-02 | 9.234E-03 | -1.258E-03 | -3.621E-04 |
+| 17 | -6.979 | 5.898E-03 | -2.848E-02 | 2.991E-02 | -2.046E-02 | 9.463E-03 | -3.084E-03 | 7.273E-04 |
+| 18 | -14.83 | 2.773E-02 | -2.856E-02 | 1.827E-02 | -8.958E-03 | 3.214E-03 | -8.358E-04 | 1.581E-04 |
+| 19 | 27.45 | -6.511E-02 | 2.167E-02 | -5.799E-03 | 1.117E-03 | -1.26E-04 | 3.9E-06 | 1.045E-06 |
+| 20 | -7.447 | -4.526E-02 | 1.908E-02 | -6.349E-03 | 1.578E-03 | -2.899E-04 | 3.944E-05 | -3.993E-06 |
 
 | surface | A18 | A20 | A22 | A24 | A26 | A28 | A30 |
 |---|---|---|---|---|---|---|---|
@@ -104,12 +105,12 @@ Materials are index / Abbe number.
 | 12 | -3.969E-02 | 1.717E-02 | -5.014E-03 | 9.826E-04 | -1.24E-04 | 9.118E-06 | -2.964E-07 |
 | 13 | -1.094E-01 | 3.971E-02 | -1.011E-02 | 1.768E-03 | -2.02E-04 | 1.359E-05 | -4.072E-07 |
 | 14 | 9.856E-03 | -2.455E-03 | 4.46E-04 | -5.778E-05 | 5.061E-06 | -2.682E-07 | 6.475E-09 |
-| 15 | 8.434E-05 | -7.768E-06 | 4.589E-07 | -1.557E-08 | 2.268E-10 | 0 | 0 |
-| 16 | 7.525E-06 | -6.921E-07 | 4.005E-08 | -1.334E-09 | 1.955E-11 | 0 | 0 |
-| 17 | -1.484E-06 | 9.733E-08 | -4.279E-09 | 1.129E-10 | -1.35E-12 | 0 | 0 |
-| 18 | -1.583E-07 | 8.006E-09 | -2.688E-10 | 5.378E-12 | -4.848E-14 | 0 | 0 |
-| 19 | -8.083E-10 | 2.746E-11 | -5.93E-13 | 7.428E-15 | -4.122E-17 | 0 | 0 |
-| 20 | 6.727E-10 | -1.905E-11 | 3.589E-13 | -4.029E-15 | 2.036E-17 | 0 | 0 |
+| 15 | 3.095E-03 | -6.17E-04 | 8.434E-05 | -7.768E-06 | 4.589E-07 | -1.557E-08 | 2.268E-10 |
+| 16 | 2.177E-04 | -5.231E-05 | 7.525E-06 | -6.921E-07 | 4.005E-08 | -1.334E-09 | 1.955E-11 |
+| 17 | -1.258E-04 | 1.602E-05 | -1.484E-06 | 9.733E-08 | -4.279E-09 | 1.129E-10 | -1.35E-12 |
+| 18 | -2.182E-05 | 2.191E-06 | -1.583E-07 | 8.006E-09 | -2.688E-10 | 5.378E-12 | -4.848E-14 |
+| 19 | -1.835E-07 | 1.546E-08 | -8.083E-10 | 2.746E-11 | -5.93E-13 | 7.428E-15 | -4.122E-17 |
+| 20 | 3.006E-07 | -1.67E-08 | 6.727E-10 | -1.905E-11 | 3.589E-13 | -4.029E-15 | 2.036E-17 |
 
 ## Expected results
 
@@ -127,6 +128,7 @@ Materials are index / Abbe number.
 | f_element9 | focal length of element 9 in air |  | 9.145 | mm | 0.0732 | printed | TABLE-US-00013 or the text next to it |
 | f_element10 | focal length of element 10 in air |  | -6.588 | mm | 0.0527 | printed | TABLE-US-00013 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 0.908 | mm | 0.006 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.41 deg | 6 | mm | 0.12 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -137,5 +139,14 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.856863). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- The aspheric coefficients up to the 30th power are printed with only four digits. That is too
+  coarse for the outer parts of the surfaces, so rays near the edge of the aperture and of the field
+  fail.
+- **Doubtful value** `bf` (calculated 0.856863): BFL is the distance to the printed image plane; the
+  paraxial focus of the table lies about 0.05 mm short of it.
+- **Doubtful value** `ih` (no ray gets through): four-digit coefficients up to the 30th power are
+  too coarse at the edge; the full-field chief ray fails (printed 6.0).
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

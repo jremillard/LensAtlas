@@ -86,3 +86,4 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/1998704a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- A second AI compared the numbers with the source and found no mistake.

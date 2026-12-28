@@ -34,6 +34,7 @@ only. The focal length is 5 mm at f/9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -5, not a plane.
 
 ## Prescription
 
@@ -63,3 +64,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: curved image surface.
+- Printed image heights: YO = 1 mm for the imaging optical system, YM = 4.05 mm for the image pickup
+  surface (the lens is shifted across it); no field angle is printed.

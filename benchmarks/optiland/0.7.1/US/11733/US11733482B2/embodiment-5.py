@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1
 EPD = 4.26 / 1.85
+HALF_FIELD = 41.035
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.68, None),  # 1: stop
@@ -43,6 +44,8 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     9: (-18.914, -2.0752e-01, 2.8625e-01, -3.99e-01, 4.0215e-01, -2.8741e-01, 1.3891e-01, -4.25e-02, 7.4003e-03, -5.5808e-04),
     10: (90.0, -7.0062e-02, 6.4941e-02, -6.887e-02, 5.6452e-02, -3.1974e-02, 1.1864e-02, -2.7017e-03, 3.4036e-04, -1.8159e-05),
     11: (-2.3363, 1.0474e-02, -5.3999e-02, 5.6746e-02, -3.8951e-02, 1.7883e-02, -4.9846e-03, 8.0404e-04, -6.9227e-05, 2.4668e-06),
+    12: (-11.256, -5.9421e-02, 1.124e-02, -1.2159e-04, -1.8649e-04, 2.489e-05, -1.3488e-06, 2.6853e-08, 0.0, 0.0),
+    13: (-6.5449, -3.8934e-02, 9.5334e-03, -1.6953e-03, 1.6767e-04, -8.7558e-06, 1.676e-07, 1.6463e-09, 0.0, 0.0),
 }  # fmt: skip
 
 ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}  # number: front surface
@@ -52,7 +55,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US11733482B2/embodiment-5")
     lens.surfaces.add(index=0, thickness=INF)
@@ -78,12 +81,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

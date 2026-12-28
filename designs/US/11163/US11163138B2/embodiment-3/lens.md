@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.489
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 40.19
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 comprising six lenses of −+++−+ refractive powers". It has 6 elements and 12 aspheric surfaces. The
-focal length is 3.489 mm at f/2.2.
+focal length is 3.489 mm at f/2.2, with a half field of 40.19 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 3.489 mm at f/2.2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.185 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,13 +72,14 @@ Materials are index / Abbe number.
 | 10 | -4.666 | -5.3315E-02 | -1.7623E-02 | -1.5046E-02 | 1.1314E-02 | -3.3457E-04 | -4.7026E-03 | -9.4773E-04 |
 | 11 | -4.9069 | 1.2261E-02 | -1.4954E-02 | 1.6874E-03 | 1.5334E-03 | 4.2435E-04 | 4.1623E-04 | -1.4636E-04 |
 | 12 | -0.12791 | -1.0593E-01 | 1.7405E-02 | 1.6657E-04 | -3.042E-03 | -3.8464E-06 | -1.0149E-05 | 1.4935E-06 |
-| 13 | -6.1942 | -4.643E-02 | 9.5723E-03 | -1.679E-03 | 1.2365E-04 | -2.0057E-06 | -4.7513E-07 | 2.1765E-03 |
+| 13 | -6.1942 | -4.643E-02 | 9.5723E-03 | -1.679E-03 | 1.2365E-04 | -2.0057E-06 | -4.7513E-07 | 2.1765E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.489 | mm | 0.014 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.185 deg | 2.933 | mm | 0.0587 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

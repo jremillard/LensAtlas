@@ -104,3 +104,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- The focus on the axis is not sharp at position 3 with the printed numbers and F-number. It gets
+  sharp with A4 of surface 8 with the opposite sign, so that term may be misprinted. The table has
+  it as printed.

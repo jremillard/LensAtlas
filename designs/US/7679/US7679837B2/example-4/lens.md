@@ -102,8 +102,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 38.5795 deg, position 1 | 3.6 | mm | 0.072 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 23.324 | mm | 0.0933 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.6 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.6365 deg, position 2 | 3.6 | mm | 0.072 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 114.24 | mm | 0.457 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.6 | mm | 0.0571 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.756 deg, position 3 | 3.6 | mm | 0.072 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -114,3 +116,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.

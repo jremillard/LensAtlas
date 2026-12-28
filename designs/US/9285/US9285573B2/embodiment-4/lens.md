@@ -97,8 +97,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 42.3856 deg, position 1 | 3.7 | mm | 0.074 | printed | TABLE-US-00011 or the text next to it |
 | f_2 | focal length | position 2 | 16.7994 | mm | 0.0672 | printed | TABLE-US-00011 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.74365 | mm | 0.0084 | printed | TABLE-US-00011 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 12.85 deg, position 2 | 3.902 | mm | 0.078 | printed | TABLE-US-00011 or the text next to it |
 | f_3 | focal length | position 3 | 60.9984 | mm | 0.244 | printed | TABLE-US-00011 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.74673 | mm | 0.0305 | printed | TABLE-US-00011 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.593 deg, position 3 | 3.902 | mm | 0.078 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,3 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (no ray gets through): calculation failure, not a table error; no ray
+  through the stop centre traces on the proper side at 42.39 deg and 4.52 comes from a spurious ray
+  (opposite image side); prescription and aspheres match the print.

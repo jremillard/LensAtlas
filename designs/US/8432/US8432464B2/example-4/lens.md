@@ -112,3 +112,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful values** `bf_1` (calculated 1.26088), `bf_2` (calculated 1.28128), `bf_3` (calculated
+  1.32377): printed BF 1.25 equals the table's last spaces in air, but the paraxial focus of the
+  printed table lies 0.15-0.3 behind it.

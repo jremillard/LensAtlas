@@ -28,7 +28,6 @@ mm at f/4.53 to 6.5, with a half field of 33.78 to 17.38 degrees. The table give
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -70,10 +69,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1 | -1.42036E-04 | 6.81082E-07 | -1.27645E-09 | -2.59087E-12 |
-| 4 | -1 | -1.5447E-04 | 8.17822E-07 | -2.40245E-09 | 7.64264E-13 |
-| 14 | -1 | 3.90803E-05 | 2.26763E-06 | -3.71828E-08 | 5.18172E-10 |
-| 15 | -1 | 6.95347E-05 | 1.53424E-06 | 0 | 0 |
+| 3 | 0 | -1.42036E-04 | 6.81082E-07 | -1.27645E-09 | -2.59087E-12 |
+| 4 | 0 | -1.5447E-04 | 8.17822E-07 | -2.40245E-09 | 7.64264E-13 |
+| 14 | 0 | 3.90803E-05 | 2.26763E-06 | -3.71828E-08 | 5.18172E-10 |
+| 15 | 0 | 6.95347E-05 | 1.53424E-06 | 0 | 0 |
 
 ## Expected results
 
@@ -81,10 +80,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.53 | mm | 0.0741 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 29.45 | mm | 0.118 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.78 deg, position 1 | 12.4 | mm | 0.248 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 30 | mm | 0.12 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 38.6 | mm | 0.154 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 24.48 deg, position 2 | 13.66 | mm | 0.273 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 43.65 | mm | 0.175 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 49.5 | mm | 0.198 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.38 deg, position 3 | 13.66 | mm | 0.273 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +97,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful values** `ih_1` (calculated 11.119), `ih_2` (calculated 13.3027): the printed height is
+  that without distortion.

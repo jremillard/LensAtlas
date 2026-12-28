@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 5.084 mm, f/1.6
+# Wide-angle lens, 7 elements, 5.084 mm, f/1.6
 
 - lens: US10698183B2/table-1
 - source: US10698183B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 5.084
 - f_number: 1.6
-- half_field_deg: not given
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by HOYA CORPORATION from the patent "Imaging optical system". It has 7 elements and 6
-aspheric surfaces. The focal length is 5.084 mm at f/1.6.
+A wide-angle lens by HOYA CORPORATION from the patent "Imaging optical system". It has 7 elements
+and 6 aspheric surfaces. The focal length is 5.084 mm at f/1.6, with a half field of 60 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 5.084 mm at f/1.6.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,6 +75,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.084 | mm | 0.0203 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 60 deg | 4.032 | mm | 0.0806 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -85,3 +86,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

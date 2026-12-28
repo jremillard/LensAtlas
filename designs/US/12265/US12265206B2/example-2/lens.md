@@ -99,6 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 2.15573), `bf_2` (calculated 2.18965), `bf_3` (calculated 2.24086). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful values** `bf_1` (calculated 2.15573), `bf_2` (calculated 2.18965), `bf_3` (calculated
+  2.24086): printed BF 2.13 is the last space; the paraxial focus of the printed (rounded) data lies
+  0.03-0.11 mm further, while all unit and cemented-lens focal lengths reproduce.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.46 mm
+# Miniature camera lens, 5 elements, 4.46 mm, f/1.11
 
 - lens: US11662557B2/example-1
 - source: US11662557B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.46
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.11
+- half_field_deg: 32.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 5 elements and 10 aspheric surfaces. The focal length is 4.46 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 4.46 mm at f/1.11, with a half field
+of 32.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 4.46 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -102,6 +103,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -196.197), `f_element5` (calculated 51.4036). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element4` (calculated -196.197): -200.01 vs -196.2; very weak lens,
+  sensitive to rounding of radii and index.
+- **Doubtful value** `f_element5` (calculated 51.4036): 50.84 vs 51.40; weak thick meniscus, same
+  cause.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.2 mm
+# Miniature camera lens, 7 elements, 6.2 mm, f/1.86
 
 - lens: US11867880B2/example-2
 - source: US11867880B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.86
+- half_field_deg: 43.93
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm at f/1.86, with a half field
+of 43.93 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 43.93 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 93.24 | mm | 0.746 | printed | TABLE-US-00003 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 9.14 | mm | 0.0731 | printed | TABLE-US-00003 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.09 | mm | 0.0327 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 43.93 deg | 6.12 | mm | 0.122 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,3 +118,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element1` (calculated 5.42617): index printed to two decimals (1.55; about
+  1.546 gives 5.47).
+- **Doubtful value** `ih` (calculated 6.25806): the printed height may be that of the image sensor,
+  or a rounded field angle.

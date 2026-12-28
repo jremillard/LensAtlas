@@ -1,23 +1,23 @@
-# Wide-angle lens, 3 elements, 1.2 mm, f/2.65
+# Infrared lens, 3 elements, 1.2 mm, f/2.65
 
 - lens: US10768394B2/embodiment-1
 - source: US10768394B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: wide-angle lens
+- type: infrared lens
 - elements: 3
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.2
 - f_number: 2.65
 - half_field_deg: 47.7
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 3
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 3
 elements and 8 aspheric surfaces. The focal length is 1.2 mm at f/2.65, with a half field of 47.7
 degrees.
 
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -86,6 +87,8 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -12.8008), `f_element3` (calculated 3.78112). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element1` (calculated -12.8008): weak meniscus, rounding of radii gives
+  -12.80 vs -12.69.
+- **Doubtful value** `f_element3` (calculated 3.78112): thick steep meniscus, rounding of the
+  printed radii gives 3.78 vs 3.74.

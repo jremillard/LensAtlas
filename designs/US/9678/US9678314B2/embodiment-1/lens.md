@@ -113,3 +113,4 @@ The curve is in `curves/distortion.csv`.
   h0 its height at a very small angle0. The image plane is not at the paraxial focus, so this
   differs from f tan(angle) by 0.5%. The curve in FIG. 5 starts flat at zero, as this definition
   does and f tan(angle) does not.
+- A second AI compared the numbers with the source and found no mistake.

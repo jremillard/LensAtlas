@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 14 mm
+# Camera lens, 7 elements, 14 mm, f/3.1
 
 - lens: US12411318B2/table-13
 - source: US12411318B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.1
+- half_field_deg: 16.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements and 14 aspheric surfaces. The focal length is 14 mm.
+has 7 elements and 14 aspheric surfaces. The focal length is 14 mm at f/3.1, with a half field of
+16.3 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 7 elements and 14 aspheric surfaces. The focal length is 14 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 16.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,7 +60,8 @@ has 7 elements and 14 aspheric surfaces. The focal length is 14 mm.
 | 17 | -25.92795 | 0.673 | 1.5441 / 56 | element 7, asphere |
 | 18 | 7.39724 | 3 | air | asphere |
 | 19 | infinity | 0.11 | 1.5167 / 64.1 |  |
-| 20 | infinity | 0.8062 | air | to the image |
+| 20 | infinity | 0.8062 | air |  |
+| 21 | infinity | 0.2398 | air | added in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -103,6 +105,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 14 | mm | 0.056 | printed | TABLE-US-00013 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 4.156 | mm | 0.0166 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 16.3 deg | 4 | mm | 0.08 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -113,3 +116,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, number of surfaces.
+- With the printed aspheric coefficients the rays near the rim at F/3.1 are strongly aberrated, and
+  no chief ray gets through at the printed half field of 16.3 degrees (it reaches the image height
+  of 4.0 at about 15.2 degrees).
+- **Doubtful value** `ih` (no ray gets through): printed 4.0 at 16.3 degrees; the chief ray is lost
+  there with the printed aspheres and reaches 4.0 at about 15.2 degrees.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

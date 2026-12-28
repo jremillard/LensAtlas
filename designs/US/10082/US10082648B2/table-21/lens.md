@@ -1,24 +1,24 @@
-# Camera lens, 6 elements, 6.26 mm, f/1.6
+# Wide-angle lens, 6 elements, 6.26 mm, f/1.6
 
 - lens: US10082648B2/table-21
 - source: US10082648B2
 - example: Table 21, TABLE-US-00021 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.26
 - f_number: 1.6
-- half_field_deg: not given
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by HOYA CORPORATION from the patent "Imaging optical system". It has 6 elements and 4
-aspheric surfaces. The focal length is 6.26 mm at f/1.6.
+A wide-angle lens by HOYA CORPORATION from the patent "Imaging optical system". It has 6 elements
+and 4 aspheric surfaces. The focal length is 6.26 mm at f/1.6, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 6.26 mm at f/1.6.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,18 +59,19 @@ aspheric surfaces. The focal length is 6.26 mm at f/1.6.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 1 | -1 | -3.47741E-04 | -1.38749E-05 | -1.44077E-06 | 7.07668E-08 | -1.15489E-09 | 6.76641E-12 |
-| 2 | -1 | 2.34139E-04 | -1.57714E-04 | -1.79401E-05 | 2.77809E-06 | -1.31636E-07 | 2.61888E-09 |
-| 3 | -1 | -8.50683E-04 | -1.57785E-04 | 2.1792E-05 | -2.65296E-06 | 1.86141E-07 | -5.8514E-09 |
-| 4 | -1 | -6.84008E-04 | -8.48713E-06 | -2.46909E-08 | -8.37064E-08 | 1.25123E-08 | -5.52069E-10 |
+| surface | K | A3 | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -1 | 0 | -3.47741E-04 | -1.38749E-05 | -1.44077E-06 | 7.07668E-08 | -1.15489E-09 | 6.76641E-12 |
+| 2 | -1 | 0 | 2.34139E-04 | -1.57714E-04 | -1.79401E-05 | 2.77809E-06 | -1.31636E-07 | 2.61888E-09 |
+| 3 | -1 | 9.86161E-05 | -8.50683E-04 | -1.57785E-04 | 2.1792E-05 | -2.65296E-06 | 1.86141E-07 | -5.8514E-09 |
+| 4 | -1 | 2.60017E-04 | -6.84008E-04 | -8.48713E-06 | -2.46909E-08 | -8.37064E-08 | 1.25123E-08 | -5.52069E-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.26 | mm | 0.025 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50 deg | 3.82 | mm | 0.0764 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

@@ -12,13 +12,13 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 10
+STOP = 11
 
 POSITIONS = {  # focal length, F-number, half field, d3, d9, d10, d17, d19, d22
     1: (4.41, 2.42, 44.84, 0.8, 21.32, 10.06, 2.82, 2.58, 4.99),
-    2: (16.02, 3.32, None, 17.58, 3.77, 4.32, 4.47, 2.66, 11.11),
-    3: (32.38, 4.32, None, 25.28, 1.41, 0.6, 6.35, 4.8, 16.03),
-    4: (65.06, 5.6, None, 36.17, 1.16, 0.36, 7.91, 21.97, 4.59),
+    2: (16.02, 3.32, 13.52, 17.58, 3.77, 4.32, 4.47, 2.66, 11.11),
+    3: (32.38, 4.32, 6.8, 25.28, 1.41, 0.6, 6.35, 4.8, 16.03),
+    4: (65.06, 5.6, 3.34, 36.17, 1.16, 0.36, 7.91, 21.97, 4.59),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -40,8 +40,8 @@ def rows(d3, d9, d10, d17, d19, d22):
         (58.169, 0.4, None),
         (26.569, 2.11, (1.92286, 18.9)),
         (-62.088, d9, None),
-        (INF, d10, None),  # 10: stop
-        (INF, 0.5, None),
+        (INF, d10, None),  # 10
+        (INF, 0.5, None),  # 11: stop
         (8.524, 2.63, (1.58313, 59.4)),
         (-72.381, 1.8, None),
         (23.478, 0.7, (1.80518, 25.4)),
@@ -108,12 +108,11 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 22, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[21:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

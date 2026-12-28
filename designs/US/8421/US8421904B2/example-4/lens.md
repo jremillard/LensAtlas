@@ -82,10 +82,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.36 | mm | 0.0214 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 36.6 deg, position 1 | 3.98 | mm | 0.0796 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 15.3 | mm | 0.0612 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.83 deg, position 2 | 4.63 | mm | 0.0926 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 25.24 | mm | 0.101 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.39 deg, position 3 | 4.63 | mm | 0.0926 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,5 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 0.412757). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 3.50359): the printed height is that without distortion.
+- **Doubtful value** `bf_3` (calculated 0.412757): printed back focus 0.50 is the fixed last space;
+  the rounded table focuses at 0.41 at tele.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.488
 - f_number: 2.8
-- half_field_deg: 44.55
+- half_field_deg: 44.44
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Optics, Inc. from the patent "Imaging optical system,
 imaging device, and digital apparatus". It has 4 elements and 8 aspheric surfaces. The focal length
-is 2.488 mm at f/2.8, with a half field of 44.55 degrees.
+is 2.488 mm at f/2.8, with a half field of 44.44 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 2.488 mm at f/2.8, with a half field of 44.55 degrees.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 44.55 degrees.
+- Half field: 44.437 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.488 | mm | 0.00995 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 44.437 deg | 2.434 | mm | 0.0487 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

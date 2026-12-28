@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.394 to 20.876
 - f_number: 1.65 to 3.52
-- half_field_deg: not given
+- half_field_deg: 64.09 to 12.83
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Panasonic Intellectual Property Management Co., Ltd. from the patent "Zoom lens
 system, image capturing device". It has 12 elements and 6 aspheric surfaces. The focal length is
-4.394 to 20.876 mm at f/1.65 to 3.52. The table gives 3 positions.
+4.394 to 20.876 mm at f/1.65 to 3.52, with a half field of 64.09 to 12.83 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ system, image capturing device". It has 12 elements and 6 aspheric surfaces. The
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d18 | d20 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.3944 | 1.65317 | not given | 28.6063 | 2.1062 | 3.8982 | 5.895704 |
-| 2 | 9.8343 | 2.26123 | not given | 9.3052 | 6.1302 | 8.8682 | 5.895605 |
-| 3 | 20.8758 | 3.51569 | not given | 2.0012 | 9.6858 | 23.0109 | 5.895137 |
+| 1 | 4.3944 | 1.65317 | 64.0909 | 28.6063 | 2.1062 | 3.8982 | 5.895704 |
+| 2 | 9.8343 | 2.26123 | 26.9414 | 9.3052 | 6.1302 | 8.8682 | 5.895605 |
+| 3 | 20.8758 | 3.51569 | 12.8251 | 2.0012 | 9.6858 | 23.0109 | 5.895137 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,3 +104,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

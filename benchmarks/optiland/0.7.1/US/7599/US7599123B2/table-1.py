@@ -1,4 +1,4 @@
-"""US7599123B2/table-1: zoom lens, 12 elements, 18.54 to 53.4 mm, f/3.62. Optiland 0.7.1.
+"""US7599123B2/table-1: zoom lens, 12 elements, 18.54 to 53.4 mm, f/3.62 to 5.78. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,7 +16,7 @@ STOP = 13
 POSITIONS = {  # focal length, F-number, d7, d12, d16, d21
     1: (18.54, 3.62, 29.917, 3.487, 12.74, 38.943929),
     2: (34.97, 3.62, 9.045, 9.501, 6.725, 51.586479),
-    3: (53.4, 3.62, 2.222, 14.075, 2.151, 66.280478),
+    3: (53.4, 5.78, 2.222, 14.075, 2.151, 66.280478),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

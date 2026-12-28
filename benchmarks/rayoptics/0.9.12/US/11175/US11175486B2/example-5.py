@@ -1,4 +1,4 @@
-"""US11175486B2/example-5: zoom lens, 30 elements, 20.859 to 412.583 mm, f/4.08 to 5.9. RayOptics
+"""US11175486B2/example-5: zoom lens, 30 elements, 20.859 to 800.97 mm, f/4.08 to 7.87. RayOptics
 0.9.12.
 
 Written by a program from lens.md, not by hand.
@@ -14,6 +14,7 @@ STOP = 24
 POSITIONS = {  # focal length, F-number, d7, d16, d23
     1: (20.859, 4.08, 3.296, 199.439, 3.28),
     2: (412.583, 5.9, 136.712, 31.078, 38.225),
+    3: (800.97, 7.87, 146.736, 4.83, 54.449),
 }
 
 

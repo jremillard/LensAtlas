@@ -67,7 +67,7 @@ Refractive index at each wavelength, as printed in the patent.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.51 | printed | table 3A |
+| f | focal length |  | 100.000 | mm | 0.4 | printed | table 3A |
 | fno | focal length over entrance pupil diameter |  | 1.2 |  | 0.006 | printed | table 3A |
 | strehl_9_0 | Strehl ratio | 9 um, 0 deg | 0.757 |  | 0.015 | printed | table 3A |
 | strehl_8_0 | Strehl ratio | 8 um, 0 deg | 0.962 |  | 0.015 | printed | table 3A |
@@ -88,3 +88,5 @@ Refractive index at each wavelength, as printed in the patent.
 - The patent does not say how the beam is limited off the axis. If the stop is filled exactly instead,
   the off-axis Strehl ratios at 9 and 8 um become 0.04 to 0.07 higher than printed.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- A second AI compared the numbers with the source and corrected: tolerance of the
+  focal length (0.4 instead of 0.51), because the patent prints 100.000.

@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 2.9 mm
+# Wide-angle lens, 5 elements, 2.9 mm, f/2.2
 
 - lens: US9703077B2/embodiment-3
 - source: US9703077B2
 - example: Embodiment 3, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.9
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 5 elements and 7 aspheric surfaces. The focal length is 2.9 mm.
+A wide-angle lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical image
+capturing system". It has 5 elements and 7 aspheric surfaces. The focal length is 2.9 mm at f/2.2,
+with a half field of 70 degrees.
 
 ## Conventions
 
@@ -33,8 +34,8 @@ image capturing system". It has 5 elements and 7 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -4.46251 | mm | 0.0357 | printed | TABLE-US-00007 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 4.50274 | mm | 0.036 | printed | TABLE-US-00007 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 52.222 | mm | 0.418 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 70 deg | 3.25 | mm | 0.065 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,3 +89,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (calculated 2.92998): printed HOI is 3.25 (27.1876/8.36542), the chief ray
+  at 70 degrees lands at 2.93; the inflection point HIF411 is also not reproduced, so the
+  coefficient table is probably not exactly that of this design.

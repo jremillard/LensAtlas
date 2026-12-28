@@ -110,5 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 18.7704). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih_1` (calculated 18.7713): printed image height 21.64 is the nominal
+  (distortion-corrected) sensor half diagonal; the printed half angle gives about 18.8 mm real
+  chief-ray height at wide.

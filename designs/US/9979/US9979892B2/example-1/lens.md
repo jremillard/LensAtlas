@@ -28,7 +28,6 @@ f/1.87 to 1.78, with a half field of 38.07 to 3.88 degrees. The table gives 3 po
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -104,8 +103,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 31 | -1 | -9.57947E-07 | -6.53262E-11 | -2.0071E-13 | 0 |
-| 44 | -1 | 4.28288E-07 | 2.77206E-10 | -5.06765E-15 | 1.71241E-16 |
+| 31 | 0 | -9.57947E-07 | -6.53262E-11 | -2.0071E-13 | 0 |
+| 44 | 0 | 4.28288E-07 | 2.77206E-10 | -5.06765E-15 | 1.71241E-16 |
 
 ## Expected results
 
@@ -113,10 +112,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.21 | mm | 0.0408 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 16.56 | mm | 0.0662 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.07 deg, position 1 | 8 | mm | 0.16 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 56.31 | mm | 0.225 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 16.56 | mm | 0.0662 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.09 deg, position 2 | 8 | mm | 0.16 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 117.88 | mm | 0.472 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 16.56 | mm | 0.0662 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.88 deg, position 3 | 8 | mm | 0.16 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -127,3 +129,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful value** `ih_1` (calculated 7.61991): the printed height is that without distortion.

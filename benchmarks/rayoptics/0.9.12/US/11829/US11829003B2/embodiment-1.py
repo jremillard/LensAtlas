@@ -32,6 +32,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-31.1879, 1.3, (1.54072, 47.2)),
     (-267.223, 18.419, None),
     (0.0, 2.5, (1.5168, 64.2)),  # 20
+    (0.0, 0.5, None),
 ]
 
 opm = OpticalModel()
@@ -49,11 +50,10 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
 opm.update_model()
 
 
-# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 lens = opm
-out = {"f": lens["analysis_results"]["parax_data"].fod.efl / 1.5168}
-# From surface 19, the last one with power.
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+# From surface 19, the last one with power, with the plates as thickness / index.
 out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(thickness for _, thickness, _ in ROWS[18:-1])
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[18:-1])
 )
 print(json.dumps(out))

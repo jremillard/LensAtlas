@@ -63,8 +63,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 10 | 0 | 1.5387555E-03 | -1.0083693E-03 | 2.5302484E-04 | -3.7318858E-05 | 1.2445779E-06 | 1.7628586E-07 | -2.256765E-09 |
-| 11 | 0 | 2.0469475E-03 | -1.1954551E-03 | 2.8785088E-04 | -3.6269736E-05 | 1.0269057E-06 | 7.6926863E-08 | 4.4207274E-09 |
+| 10 | -1 | 1.5387555E-03 | -1.0083693E-03 | 2.5302484E-04 | -3.7318858E-05 | 1.2445779E-06 | 1.7628586E-07 | -2.256765E-09 |
+| 11 | -1 | 2.0469475E-03 | -1.1954551E-03 | 2.8785088E-04 | -3.6269736E-05 | 1.0269057E-06 | 7.6926863E-08 | 4.4207274E-09 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -81,7 +81,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 23.7 | mm | 0.0948 | printed | TABLE-US-00003 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 5.41 | mm | 0.0216 | printed | TABLE-US-00003 or the text next to it |
+| bf | paraxial focus from surface 15, plane plates counted as thickness / index |  | 5.41 | mm | 0.0216 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 30.9 deg | 14.2 | mm | 0.284 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,5 +93,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 7.03719). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants, surface of the back focus.
+- BF is measured from surface 15, the flat rear face of the last lens element. The printed K = 0 of
+  the aspheric formula corresponds to a conic constant of -1.

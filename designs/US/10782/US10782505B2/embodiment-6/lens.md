@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging lens assembly,
-imaging apparatus and electronic device". It has 6 elements and 13 aspheric surfaces. The focal
+imaging apparatus and electronic device". It has 6 elements and 12 aspheric surfaces. The focal
 length is 6.28 mm at f/2.15, with a half field of 19.6 degrees.
 
 ## Conventions
@@ -43,7 +43,7 @@ length is 6.28 mm at f/2.15, with a half field of 19.6 degrees.
 |---|---|---|---|---|
 | 1 | 2.046 | 0.241 | 1.545 / 56 | element 1, asphere |
 | 2 | 1.872 | 0.683 | air | asphere |
-| 3 | infinity | -0.663 | air | stop, asphere |
+| 3 | infinity | -0.663 | air | stop |
 | 4 | 1.678 | 1.109 | 1.545 / 56 | element 2, asphere |
 | 5 | -11.838 | 0.205 | air | asphere |
 | 6 | 328.821 | 0.218 | 1.688 / 18.7 | element 3, asphere |
@@ -62,18 +62,17 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.34199 | -1.1303E-03 | 8.4947E-03 | -5.3916E-03 | 2.8217E-03 | -8.2679E-04 | 0 | 0 |
-| 2 | -0.18522 | -6.7632E-03 | 1.6796E-02 | -1.4034E-02 | 8.0651E-03 | -2.3334E-03 | 1.0529E-05 | 0 |
-| 3 | -0.36452 | -8.5579E-04 | -8.2415E-03 | 8.395E-03 | -2.739E-03 | 2.8656E-04 | -3.9852E-05 | 0 |
+| 2 | -0.18522 | -6.7632E-03 | 1.6796E-02 | -1.4034E-02 | 8.0651E-03 | -2.3334E-03 | 0 | 0 |
 | 4 | 0.0075498 | -5.8966E-03 | 4.6422E-03 | -9.9749E-03 | 6.5804E-03 | -2.7466E-03 | 3.8996E-04 | 0 |
 | 5 | -89.361 | -1.7471E-02 | 2.4316E-02 | -1.3728E-02 | 3.541E-03 | -3.7269E-04 | 1.872E-04 | 0 |
 | 6 | -65.735 | -1.004E-01 | 2.4177E-01 | -2.0584E-01 | 1.0457E-01 | -3.1461E-02 | 4.4118E-03 | 0 |
-| 7 | -36.296 | 3.195E-02 | 1.2319E-01 | -1.8414E-02 | -2.8125E-02 | 2.5556E-02 | 4.9333E-05 | 0 |
-| 8 | 2.2728 | -1.0135E-01 | 2.1107E-01 | -1.0963E-01 | 9.936E-03 | 1.7766E-02 | -6.7998E-03 | 4.2625E-06 |
+| 7 | -36.296 | 3.195E-02 | 1.2319E-01 | -1.8414E-02 | -2.8125E-02 | 2.5556E-02 | 0 | 0 |
+| 8 | 2.2728 | -1.0135E-01 | 2.1107E-01 | -1.0963E-01 | 9.936E-03 | 1.7766E-02 | -6.7998E-03 | 0 |
 | 9 | -30.197 | -9.0897E-03 | 1.2229E-01 | -3.8286E-02 | -3.4077E-02 | 3.5805E-02 | -1.0202E-02 | 0 |
 | 10 | 37.43 | -5.4644E-02 | -3.7945E-02 | 4.6558E-02 | -4.9034E-02 | 2.2471E-02 | -5.5561E-03 | 0 |
-| 11 | 4.4079 | -3.1504E-02 | -2.0298E-02 | 1.7252E-02 | -1.1117E-02 | 2.946E-03 | -4.2598E-04 | -7.8076E-06 |
-| 12 | -8.0948 | -1.1999E-01 | 3.4002E-02 | 6.4776E-03 | -9.7858E-03 | 3.673E-03 | -5.9083E-04 | 0 |
-| 13 | -26.636 | -1.064E-01 | 3.1984E-02 | -4.0751E-03 | -1.7403E-03 | 8.7516E-04 | -1.6596E-04 | -3.137E-07 |
+| 11 | 4.4079 | -3.1504E-02 | -2.0298E-02 | 1.7252E-02 | -1.1117E-02 | 2.946E-03 | -4.2598E-04 | 0 |
+| 12 | -8.0948 | -1.1999E-01 | 3.4002E-02 | 6.4776E-03 | -9.7858E-03 | 3.673E-03 | -5.9083E-04 | 3.4775E-05 |
+| 13 | -26.636 | -1.064E-01 | 3.1984E-02 | -4.0751E-03 | -1.7403E-03 | 8.7516E-04 | -1.6596E-04 | 1.234E-05 |
 
 ## Expected results
 
@@ -98,3 +97,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

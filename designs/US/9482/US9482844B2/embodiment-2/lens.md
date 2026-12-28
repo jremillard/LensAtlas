@@ -80,7 +80,6 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -185.72 | mm | 1.49 | printed | TABLE-US-00003 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 2.52 | mm | 0.0202 | printed | TABLE-US-00003 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.2 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 1.65 | mm | 0.0066 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,5 +92,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.977984). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus.

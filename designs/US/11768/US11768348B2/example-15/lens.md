@@ -97,10 +97,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 40 | mm | 0.16 | printed | TABLE-US-00015 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 43.92 | mm | 0.176 | printed | TABLE-US-00015 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 21.24 deg, position 1 | 15.55 | mm | 0.311 | printed | TABLE-US-00015 or the text next to it |
 | f_2 | focal length | position 2 | 76 | mm | 0.304 | printed | TABLE-US-00015 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 43.92 | mm | 0.176 | printed | TABLE-US-00015 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 11.56 deg, position 2 | 15.55 | mm | 0.311 | printed | TABLE-US-00015 or the text next to it |
 | f_3 | focal length | position 3 | 120 | mm | 0.48 | printed | TABLE-US-00015 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 43.92 | mm | 0.176 | printed | TABLE-US-00015 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 7.38 deg, position 3 | 15.55 | mm | 0.311 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
 
@@ -111,5 +114,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 44.1155),
-  `bf_3` (calculated 44.3082). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `ih_1` (calculated 15.1759), `ih_2` (calculated 16.0329), `ih_3` (calculated
+  16.1575): the printed height is that without distortion.
+- **Doubtful value** `bf_2` (calculated 44.1155): printed BF 43.92 is the fixed last spacing;
+  paraxial focus is 44.116.
+- **Doubtful value** `bf_3` (calculated 44.3082): same, paraxial 44.308.

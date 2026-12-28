@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.683
 - f_number: 2.01
-- half_field_deg: not given
+- half_field_deg: 39.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 4 elements and 8 aspheric surfaces. The focal length is 2.683 mm at f/2.01.
+has 4 elements and 8 aspheric surfaces. The focal length is 2.683 mm at f/2.01, with a half field of
+39.9 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 2.683 mm at f/2.01.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,13 +64,14 @@ Materials are index / Abbe number.
 | 6 | 44.701 | -2.2829E-02 | -2.4956E-02 | 5.1726E-01 | -1.0965E+00 | 1.0999E+00 | -5.7376E-01 | 1.2778E-01 |
 | 7 | -3.9488 | -4.1008E-01 | 1.006E+00 | -1.9422E+00 | 2.4824E+00 | -1.7017E+00 | 5.7335E-01 | -7.5131E-02 |
 | 8 | -141.22 | -1.3736E-01 | -7.6177E-03 | 9.1477E-02 | -5.6685E-02 | 1.6041E-02 | -2.203E-03 | 1.1183E-04 |
-| 9 | -4.9791 | -1.6565E-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 9 | -4.9791 | -1.6565E-01 | 1.2421E-01 | -7.4134E-02 | 3.0432E-02 | -7.9012E-03 | 1.1581E-03 | -7.2234E-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.683 | mm | 0.0107 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.9 deg | 2.297 | mm | 0.0459 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +82,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- The A6 of R8 is printed garbled as .sup. 1.242IE-01 and is read as 0.12421.

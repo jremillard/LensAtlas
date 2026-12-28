@@ -65,10 +65,10 @@ f/1.24, with a half field of 14.3 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 5 | -0.646456 | -1.63519E-07 | -2.76686E-11 | 1.00681E-17 |
-| 18 | 7.88575 | 3.04672E-07 | 3.32275E-10 | 1.27587E-15 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | -0.646456 | -1.63519E-07 | -2.76686E-11 | -4.93289E-14 | 1.00681E-17 |
+| 18 | 7.88575 | 3.04672E-07 | 3.32275E-10 | -1.04662E-12 | 1.27587E-15 |
 
 ## Expected results
 
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 85 | mm | 0.34 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 39.7 | mm | 0.159 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 14.3 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

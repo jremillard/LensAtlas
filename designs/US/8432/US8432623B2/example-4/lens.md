@@ -32,7 +32,7 @@ with a half field of 43.65 to 9.14 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,14 +53,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.176 | 1.3 | air | asphere |
 | 3 | 10.359 | 1.8 | 2.0018 / 19.3 | element 2 |
 | 4 | 29.108 | d4 | air |  |
-| 5 | infinity | 0 | air | stop |
+| 5 | infinity | 0 | air |  |
 | 6 | 4.947 | 1.5 | 1.85135 / 40.1 | element 3, asphere |
 | 7 | 21.566 | 0.8 | 1.902 / 25.1 | element 4 |
 | 8 | 6.291 | 0.3 | air | asphere |
 | 9 | 6.686 | 1.46 | 2.00069 / 25.46 | element 5 |
 | 10 | 4.056 | 1.7 | 1.497 / 81.54 | element 6 |
 | 11 | -23.182 | 0.5 | air | asphere |
-| 12 | infinity | d12 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | -100 | 3.02 | 1.8044 / 39.59 | element 7, asphere |
 | 14 | -14.045 | d14 | air | asphere |
 | 15 | -9.8 | 0.85 | 1.497 / 81.61 | element 8, asphere |
@@ -105,6 +105,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.61491), `bf_2` (calculated 1.61822), `bf_3` (calculated 1.60227). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: stop.
+- Surface 5 is a flare stop; the aperture stop is surface 12.
+- **Doubtful value** `bf_1` (calculated 1.61491): the patent means something else, or the number is
+  misprinted.
+- **Doubtful value** `bf_2` (calculated 1.61822): printed BF 1.63 equals the table's spaces behind
+  the last lens in air; the paraxial focus is 1.618.
+- **Doubtful value** `bf_3` (calculated 1.60227): printed BF 1.63 equals the table's spaces behind
+  the last lens in air; the paraxial focus is 1.602.

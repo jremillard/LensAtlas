@@ -76,10 +76,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.42 | mm | 0.0137 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.36 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 43.43 deg, position 1 | 3.24 | mm | 0.0648 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 5.99 | mm | 0.024 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.36 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 28.41 deg, position 2 | 3.24 | mm | 0.0648 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 8.56 | mm | 0.0342 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.36 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 20.74 deg, position 3 | 3.24 | mm | 0.0648 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,6 +93,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.344551), `bf_2` (calculated 0.337665), `bf_3` (calculated 0.32678). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf_1` (calculated 0.344551): printed BF 0.36 is the fixed last spacing;
+  paraxial image is 0.3446.
+- **Doubtful values** `ih_1` (calculated 2.47492), `ih_2` (calculated 2.95047), `ih_3` (calculated
+  3.10065): the printed height is that without distortion.
+- **Doubtful value** `bf_2` (calculated 0.337665): printed BF 0.36 is the fixed last spacing;
+  paraxial image is 0.3377.
+- **Doubtful value** `bf_3` (calculated 0.32678): printed BF 0.36 is the fixed last spacing;
+  paraxial image is 0.3268.

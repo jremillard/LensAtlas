@@ -1,10 +1,10 @@
-# Endoscope objective, 9 elements (Liang2002a)
+# Endoscope objective, 8 elements (Liang2002a)
 
 - lens: LensLibrary/Liang2002a
 - source: LensLibrary
 - example: LensLibrary design Liang2002a
 - type: endoscope objective
-- elements: 9
+- elements: 8
 - surfaces: sphere
 - materials: model glass, catalog glass
 - configurations: 1
@@ -28,6 +28,7 @@ A miniature objective for a confocal microendoscope, after C. Liang and others, 
 - Object at a distance of 5.63 from surface 1, in a medium 1.48 / 100.
 - Stop: surface 9.
 - The stop, surface 9, has a fixed semi-diameter of 1.8 and sets the beam.
+- Rays are aimed at the stop, so it is filled for every field.
 - Fields, object height in mm, in y: 0, 0.25, 0.5.
 - Wavelengths: 1.064 um. The main one is 1.064 um.
 - Image: surface 17, curved with radius -1.994.
@@ -63,7 +64,6 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | SF10 | 1.7021716 |
 | LAK10 | 1.7031108 |
 | 1.333044031 / 55.79432151 | 1.3262178 |
-| 1.333044031 / 55.79432151 | 1.3262178 |
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary. Use these numbers if the package has no such glass.
 
@@ -87,3 +87,6 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/Liang2002a.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and corrected: number of elements
+  (8, the water in front of the image had been counted as a lens); a row that stood twice in the table
+  of indices; the ray aiming of the Zemax file, which was missing.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.618
 - f_number: 1.69
-- half_field_deg: not given
+- half_field_deg: 39.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.618 mm at f/1.69.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.618 mm at f/1.69, with a half field
+of 39.03 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.618 mm at f/1.69.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.03 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,11 +74,27 @@ Materials are index / Abbe number.
 | 12 | 21.678 | -4.2478E-01 | 4.6457E-01 | -5.0779E-01 | 4.5275E-01 | -2.9354E-01 | 1.3267E-01 | -3.997E-02 |
 | 13 | -6.7533 | -1.9844E-01 | 1.7662E-01 | -1.1765E-01 | 5.4413E-02 | -1.7129E-02 | 3.5673E-03 | -4.6878E-04 |
 
+| surface | A18 | A20 |
+|---|---|---|
+| 2 | -4.0321E-03 | 2.5088E-03 |
+| 3 | -1.8965E-02 | -1.7639E-02 |
+| 4 | 1.1976E-02 | -5.7118E-02 |
+| 5 | 9.819E-04 | 4.1663E-03 |
+| 6 | -6.8737E-05 | 1.0377E-03 |
+| 7 | 1.0349E-04 | 1.2983E-05 |
+| 8 | 2.3051E-04 | 1.5868E-04 |
+| 9 | -5.151E-05 | 7.9882E-05 |
+| 10 | 1.9139E-05 | 2.4177E-05 |
+| 11 | -4.4485E-06 | -5.369E-06 |
+| 12 | 7.2465E-03 | -5.9181E-04 |
+| 13 | 3.5064E-05 | -1.1303E-06 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.618 | mm | 0.0145 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.03 deg | 2.911 | mm | 0.0582 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- The second pair of columns headed A14 and A16 in the table is read as A18 and A20.

@@ -11,12 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1
+STOP = 2
 EPD = 4 / 1.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (INF, 0.2831, None),  # 1: stop
-    (INF, -0.2831, None),
+    (INF, 0.2831, None),  # 1
+    (INF, -0.2831, None),  # 2: stop
     (2.2591, 0.5465, (1.545, 56)),
     (6.7599, 0.2615, None),
     (2.8241, 0.254, (1.661, 20.4)),  # 5

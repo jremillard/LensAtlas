@@ -6,7 +6,7 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import IdealMaterial
+from optiland.materials import AbbeMaterial
 from optiland.optic import Optic
 
 INF = np.inf
@@ -15,19 +15,19 @@ STOP = 8
 EPD = 10 / 2
 HALF_FIELD = 74.0
 
-ROWS = [  # radius, thickness, index
-    (62.26376, 5.26332, 1.772499),  # 1
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (62.26376, 5.26332, (1.772499, 49.599)),  # 1
     (15.90444, 14.91274, None),
-    (63.02606, 4.3861, 1.5168),
+    (63.02606, 4.3861, (1.5168, 64.119)),
     (13.16049, 5.87737, None),
     (INF, 0.92108, None),  # 5
-    (39.16568, 15.13204, 1.84666),
+    (39.16568, 15.13204, (1.84666, 23.778)),
     (-39.16568, 0.43861, None),
     (INF, 3.07027, None),  # 8: stop
-    (-99.87062, 4.3861, 1.92286),
-    (14.74168, 13.72849, 1.772499),  # 10
+    (-99.87062, 4.3861, (1.92286, 18.897)),
+    (14.74168, 13.72849, (1.772499, 49.599)),  # 10
     (-27.63638, 0.87722, None),
-    (35.64934, 8.7722, 1.804),
+    (35.64934, 8.7722, (1.804, 46.571)),
     (INF, 20.91381, None),
 ]
 
@@ -43,7 +43,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=IdealMaterial(glass) if glass else "air",
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
         is_stop=i == STOP,
     )
 lens.surfaces.add(index=len(ROWS) + 1)

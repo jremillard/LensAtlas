@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 36.5 mm
+# Camera lens, 4 elements, 36.5 mm, f/1.6
 
 - lens: US9661199B2/table-15
 - source: US9661199B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 36.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by SONY CORPORATION from the patent "Imaging apparatus and electronic device which can
-be reduced in height". It has 4 elements and 8 aspheric surfaces. The focal length is 36.5 mm.
+be reduced in height". It has 4 elements and 8 aspheric surfaces. The focal length is 36.5 mm at
+f/1.6, with a half field of 32 degrees.
 
 ## Conventions
 
@@ -32,9 +33,10 @@ be reduced in height". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32.0 degrees.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -75.73349, not a plane.
 
 ## Prescription
 
@@ -80,3 +82,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  curved image surface.
+- The image surface is aspherical: radius -75.73349, K 5.446, A4 9.40E-6, higher terms 0; only the
+  radius is represented.

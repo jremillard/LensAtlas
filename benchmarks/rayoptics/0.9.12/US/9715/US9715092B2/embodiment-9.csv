@@ -5,3 +5,4 @@ f_2,focal length,position 2,mm,2.74,0.011,printed,2.7411,0.0011,pass
 bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,5.74,0.023,printed,5.74543,0.00543,pass
 f_3,focal length,position 3,mm,8.17,0.0327,printed,8.16699,-0.00301,pass
 bf_3,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 3,mm,4.82,0.0193,printed,4.83216,0.0122,pass
+ih_3,"image height of the chief ray, magnitude","28.42 deg, position 3",mm,4,0.08,printed,4.00082,0.000818,pass

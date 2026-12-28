@@ -1,4 +1,5 @@
-"""US7164541B2/example-2-5: zoom lens, 12 elements, 5.8 to 17.3 mm. RayOptics 0.9.12.
+"""US7164541B2/example-2-5: zoom lens, 12 elements, 5.8 to 17.3 mm, f/2.81 to 4.2. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,9 +13,9 @@ WAVELENGTH = 587.5618  # nm
 STOP = 11
 
 POSITIONS = {  # focal length, F-number, d5, d10, d11, d19, d21; F/4 is assumed, no result depends on it
-    1: (5.8, 4.0, 1.2, 10.5, 6.02, 2.0, 3.310427),
+    1: (5.8, 2.81, 1.2, 10.5, 6.02, 2.0, 3.310427),
     2: (11.6, 4.0, 8.3, 3.4, 3.39, 2.49, 5.437871),
-    3: (17.3, 4.0, 10.7, 1.0, 1.0, 2.27, 8.034235),
+    3: (17.3, 4.2, 10.7, 1.0, 1.0, 2.27, 8.034235),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

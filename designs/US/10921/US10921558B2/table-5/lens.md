@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 2.613 mm, f/2
+# Miniature camera lens, 5 elements, 2.613 mm, f/2
 
 - lens: US10921558B2/table-5
 - source: US10921558B2
 - example: Table 5, TABLE-US-00005 in text.md
 - type: miniature camera lens
-- elements: 6
+- elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.613
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 44
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Apple Inc. from the patent "Wide field of view five element lens system".
-It has 6 elements and 10 aspheric surfaces. The focal length is 2.613 mm at f/2.
+It has 5 elements and 10 aspheric surfaces. The focal length is 2.613 mm at f/2, with a half field
+of 44 degrees.
 
 ## Conventions
 
@@ -33,30 +34,29 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 2.613 mm at f/2.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 44 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.8 | 1.525 / 54.5 | element 1 |
+| 1 | infinity | 0.8 | 1.525 / 54.5 |  |
 | 2 | -194 | 0.15 | air |  |
 | 3 | infinity | 0.093 | air | stop |
 | 4 | infinity | -0.093 | air |  |
-| 5 | 1.644 | 0.475 | 1.545 / 56 | element 2, asphere |
+| 5 | 1.644 | 0.475 | 1.545 / 56 | element 1, asphere |
 | 6 | 14.907 | 0.331 | air | asphere |
-| 7 | -13.821 | 0.308 | 1.678 / 19.5 | element 3, asphere |
+| 7 | -13.821 | 0.308 | 1.678 / 19.5 | element 2, asphere |
 | 8 | 8.973 | 0.094 | air | asphere |
-| 9 | -3.585 | 0.683 | 1.545 / 56 | element 4, asphere |
+| 9 | -3.585 | 0.683 | 1.545 / 56 | element 3, asphere |
 | 10 | -1.021 | 0.132 | air | asphere |
-| 11 | 5.795 | 0.351 | 1.661 / 20.4 | element 5, asphere |
+| 11 | 5.795 | 0.351 | 1.661 / 20.4 | element 4, asphere |
 | 12 | 2.521 | 0.181 | air | asphere |
-| 13 | 1.019 | 0.304 | 1.545 / 56 | element 6, asphere |
+| 13 | 1.019 | 0.304 | 1.545 / 56 | element 5, asphere |
 | 14 | 0.683 | 0.463 | air | asphere |
 | 15 | infinity | 0.21 | 1.517 / 64.2 |  |
-| 16 | infinity | 0.267 | air |  |
-| 17 | infinity | -0.038021 | air | to the image |
+| 16 | infinity | 0.267 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, number of
+  surfaces, which surfaces belong to an element.

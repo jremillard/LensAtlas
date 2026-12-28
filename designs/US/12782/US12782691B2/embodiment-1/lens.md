@@ -109,6 +109,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated -9.31936), `f_element6` (calculated 14.62). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element5` (calculated -9.31936): patent f5 is about 1% off the printed nd
+  (values apparently computed at 550 nm).
+- **Doubtful value** `f_element6` (calculated 14.62): same 1% discrepancy on this weak meniscus.

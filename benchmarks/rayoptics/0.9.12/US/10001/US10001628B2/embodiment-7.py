@@ -1,4 +1,4 @@
-"""US10001628B2/embodiment-7: camera lens, 6 elements, 1.998 mm. RayOptics 0.9.12.
+"""US10001628B2/embodiment-7: wide-angle lens, 6 elements, 1.998 mm, f/1.4. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,17 +9,17 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 5
-EPD = 1.998 / 4  # the F-number is not given, and no result depends on it
+STOP = 7
+EPD = 1.998 / 1.4
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (61.62430692, 3.444, (1.565, 58)),  # 1
     (5.051306475, 11.307, None),
     (-29.30807508, 2.332, (1.497, 81.61)),
     (9.268775637, 2.317, None),
-    (16.62741983, 18.31, (2.003, 19.32)),  # 5: stop
+    (16.62741983, 18.31, (2.003, 19.32)),  # 5
     (42.53643586, 0.407, None),
-    (0.0, 0.0, None),
+    (0.0, 0.0, None),  # 7: stop
     (15.89888189, 8.589, (1.565, 58)),
     (-6.395166287, 0.063, None),
     (9.367929774, 3.875, (1.639, 44.87)),  # 10
@@ -27,7 +27,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-11.7098406, 7.95, (2.003, 19.32)),
     (328.4082186, 0.45, None),
     (0.0, 0.85, (1.517, 64.13)),
-    (0.0, 0.038, None),  # 15
+    (0.0, 0.026, None),  # 15
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

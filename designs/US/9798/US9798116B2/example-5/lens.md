@@ -91,5 +91,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.04219). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `bf` (calculated 1.44219): printed bf 1.35 is from surface 11 with the plano
+  aspheric element 12-13 counted geometrically and only the IR filter (surf 14) as t/n
+  (0.2+0.2+0.3+0.3/1.517+0.451=1.349); the program's definition does not match this.

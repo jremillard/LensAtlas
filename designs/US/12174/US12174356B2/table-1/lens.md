@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 3 | 0 | -6.16999E-05 | 9.64091E-08 | -6.24666E-10 | 1.15838E-11 | 5.52161E-14 |
-| 4 | 0 | -7.5802E-05 | -6.07857E-10 | 1.24373E-09 | -5.09126E-12 | 0 |
+| 4 | 0 | -7.5802E-05 | -6.07857E-10 | 1.24373E-09 | -5.09126E-12 | -7.700126E-15 |
 | 14 | 0 | -8.02055E-05 | -6.36693E-07 | -8.04272E-10 | -6.04362E-11 | 0 |
 
 ## Expected results
@@ -79,10 +79,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 15.46 | mm | 0.0618 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 26.19 | mm | 0.105 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.73 deg, position 1 | 12.4 | mm | 0.248 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 24 | mm | 0.096 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 34.03 | mm | 0.136 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 29.65 deg, position 2 | 13.66 | mm | 0.273 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 43.65 | mm | 0.175 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 49.18 | mm | 0.197 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.38 deg, position 3 | 13.66 | mm | 0.273 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +96,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `ih_1` (no ray gets through): no ray gets through at this field.
+- **Doubtful value** `ih_2` (calculated 13.0036): the printed height is that without distortion.

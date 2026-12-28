@@ -52,18 +52,18 @@ half field of 29.5 degrees.
 | 9 | -1.229 | 0.126 | air | asphere |
 | 10 | 7.272 | 0.551 | 1.544 / 55.9 | element 5, asphere |
 | 11 | 1.037 | 0.3 | air | asphere |
-| 12 | infinity | 0.2 | air |  |
+| 12 | infinity | 0.2 | 1.517 / 64.2 |  |
 | 13 | infinity | 0.239 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0.37117 | -1.2314E-02 | 3.6489E-02 | 5.4296E-02 | -1.2933E-01 | 4.9301E-01 | -7.1684E-01 | -6.3652E+00 |
+| 1 | 0.37117 | -1.2314E-02 | 3.6489E-02 | 5.4296E-02 | -1.2933E-01 | 4.9301E-01 | -7.1684E-01 | 0 |
 | 2 | -53.035 | -1.7358E-01 | 7.9441E-01 | -1.668E+00 | 2.0857E+00 | -4.0436E+00 | 5.309E+00 | 0 |
 | 4 | -80.205 | -2.6986E-01 | -1.6659E+00 | 1.0381E+01 | -1.6659E+01 | -7.0086E+01 | 1.936E+02 | 0 |
 | 5 | -8.1337 | -4.1368E-01 | 7.2117E-01 | -4.252E-01 | 2.5484E+00 | -1.6687E+01 | 2.8639E+01 | 0 |
-| 6 | 11.801 | -2.9584E-01 | 1.841E-01 | -6.5961E-01 | 6.9006E+00 | -1.548E+00 | 1.5864E+01 | 0 |
+| 6 | 11.801 | -2.9584E-01 | 1.841E-01 | -6.5961E-01 | 6.9006E+00 | -1.548E+00 | 1.5864E+01 | -6.3652E+00 |
 | 7 | 0.26922 | -1.1855E-01 | -6.061E-01 | 1.0291E+00 | -7.7548E-01 | 9.0578E-01 | -3.098E-01 | 0 |
 | 8 | -0.26842 | 1.8343E-01 | -1.5809E+00 | 3.8848E+00 | -5.4758E+00 | 1.0735E+00 | 5.5965E+00 | -4.9032E+00 |
 | 9 | -0.7326 | -3.1414E-01 | 9.4158E-01 | -1.7772E+00 | 2.0374E+00 | -1.4172E+00 | -9.2227E-01 | 1.6034E+00 |
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: refractive indices,
+  Abbe numbers, aspheric terms.

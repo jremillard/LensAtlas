@@ -71,3 +71,6 @@ The 10 m Keck telescope with its F/13.66 secondary mirror.
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Keck_f13.zmx` and
   `prescription_files/Keck_f13.txt`. They were converted by a script.
+- Technical Note 163 is not part of the LensLibrary, so the second AI could compare only the values of
+  the Zemax file and its report.
+- A second AI compared the numbers with the source and found no mistake.

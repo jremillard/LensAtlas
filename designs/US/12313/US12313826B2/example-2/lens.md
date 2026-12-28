@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | -0.961 | -1.1E-05 | -2.98E-08 | 1.59E-10 | 2.68E-13 |
-| 4 | 0 | 0 | 8.87E-08 | 2.1E-10 | -2.3E-13 |
+| 4 | -0.792 | -3.6E-06 | 8.87E-08 | 2.1E-10 | -2.3E-13 |
 | 26 | 0 | 5.66E-05 | 5.08E-08 | -2.05E-09 | 3.5E-11 |
 
 ## Expected results
@@ -111,5 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 14.7757). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.
+- The values labelled 2ω in TABLE 2 (55.344, 43.833, 36.393) are in fact half angles (Y = 14.25 at f
+  = 10.31), so they are taken as half fields.

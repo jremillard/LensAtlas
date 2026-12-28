@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.586
 - f_number: 1.92
-- half_field_deg: not given
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.586 mm at f/1.92.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.586 mm at f/1.92, with a
+half field of 37.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.586 mm 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -111,6 +112,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.586 | mm | 0.0223 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 37.5 deg | 4.36 | mm | 0.0872 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -121,3 +123,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

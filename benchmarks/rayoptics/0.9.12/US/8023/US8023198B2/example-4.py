@@ -1,4 +1,4 @@
-"""US8023198B2/example-4: zoom lens, 7 elements, 6.87 to 25.9 mm, f/3.01. RayOptics 0.9.12.
+"""US8023198B2/example-4: zoom lens, 7 elements, 6.87 to 25.9 mm, f/3.01 to 6.97. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,8 +13,8 @@ STOP = 7
 
 POSITIONS = {  # focal length, F-number, d6, d13, d15
     1: (6.87, 3.01, 12.93, 4.38, 2.72),
-    2: (13.34, 3.01, 4.83, 10.4, 2.33),
-    3: (25.9, 3.01, 0.65, 21.3, 1.62),
+    2: (13.34, 4.36, 4.83, 10.4, 2.33),
+    3: (25.9, 6.97, 0.65, 21.3, 1.62),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

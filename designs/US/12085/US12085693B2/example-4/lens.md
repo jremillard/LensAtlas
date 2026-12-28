@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 0.93 mm
+# Wide-angle lens, 6 elements, 0.93 mm
 
 - lens: US12085693B2/example-4
 - source: US12085693B2
 - example: Example 4, TABLE-US-00010 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere, conic
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 0.93
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 82.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens group". It
-has 6 elements and 9 aspheric surfaces. The focal length is 0.93 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens group". It has 6
+elements and 9 aspheric surfaces. The focal length is 0.93 mm, with a half field of 82.5 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ has 6 elements and 9 aspheric surfaces. The focal length is 0.93 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 82.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 1.19 | mm | 0.00952 | printed | TABLE-US-00010 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -1.35 | mm | 0.0108 | printed | TABLE-US-00010 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 5.9 | mm | 0.051 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 82.5 deg | 1.2 | mm | 0.051 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,3 +93,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

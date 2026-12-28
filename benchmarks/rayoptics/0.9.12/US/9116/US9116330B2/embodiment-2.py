@@ -1,4 +1,4 @@
-"""US9116330B2/embodiment-2: camera lens, 6 elements, 2.75 mm, f/2.88. RayOptics 0.9.12.
+"""US9116330B2/embodiment-2: wide-angle lens, 6 elements, 2.75 mm, f/2.88. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

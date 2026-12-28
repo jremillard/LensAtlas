@@ -1,4 +1,4 @@
-"""US12443007B2/example-2: camera lens, 11 elements, 7.216 mm, f/4.12. RayOptics 0.9.12.
+"""US12443007B2/example-2: wide-angle lens, 11 elements, 7.216 mm, f/4.12. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

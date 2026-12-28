@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.638 mm
+# Miniature camera lens, 6 elements, 3.638 mm, f/2.04
 
 - lens: US11378777B2/embodiment-1
 - source: US11378777B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.638
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.04
+- half_field_deg: 41.52
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.638 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.638 mm at f/2.04, with a half field
+of 41.52 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.638 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.525 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.638 | mm | 0.0146 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.525 deg | 3.284 | mm | 0.0657 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

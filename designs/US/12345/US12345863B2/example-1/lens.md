@@ -78,15 +78,15 @@ Materials are index / Abbe number.
 | 24 | 0 | -2.36949E-05 | 4.59449E-08 | -2.40149E-10 | 4.37008E-14 | 0 |
 | 25 | 0 | 1.03885E-05 | -1.05283E-08 | 2.5373E-10 | -2.36282E-12 | 5.6556E-15 |
 | 26 | 0 | 5.70338E-05 | -5.96569E-07 | 1.49791E-09 | -2.21943E-12 | 0 |
-| 27 | 0 | 6.20655E-05 | -5.08156E-07 | 1.34161E-09 | 0 | 0 |
+| 27 | 0 | 6.20655E-05 | -5.08156E-07 | 1.34161E-09 | -1.31454E-12 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 19.752 | mm | 0.079 | printed | TABLE-US-00001 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 32.742 | mm | 0.131 | printed | TABLE-US-00001 or the text next to it |
 | ih | image height of the chief ray, magnitude | 47.0 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00001 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 13.307 | mm | 0.0532 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,6 +97,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 13.3071), `ih` (calculated 23.2724). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus, aspheric
+  terms.
+- Aspheric A10 values printed with a letter l for the digit 1 are read as 1; fB = 32.742 is the
+  focal length of group B, the back focus is Bf = 13.307.
+- **Doubtful value** `ih` (calculated 20.5775): printed Y 21.700; the chief ray at 47 deg lands at
+  20.58.

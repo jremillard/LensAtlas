@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.15 to 1.4
 - f_number: 6.06 to 7.39
-- half_field_deg: not given
+- half_field_deg: 79.95 to 45.18
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Endoscope objective optical system". It has 9
-elements with spherical surfaces only. The focal length is 1.15 to 1.4 mm at f/6.06 to 7.39. The
-table gives 2 positions.
+elements with spherical surfaces only. The focal length is 1.15 to 1.4 mm at f/6.06 to 7.39, with a
+half field of 79.95 to 45.18 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ table gives 2 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d15 | d27 |
 |---|---|---|---|---|---|---|
-| 1 | 1.15 | 6.06 | not given | 0.31 | 1.72 | -0.098489 |
-| 2 | 1.4 | 7.39 | not given | 1.71 | 0.32 | -0.679979 |
+| 1 | 1.15 | 6.06 | 79.955 | 0.31 | 1.72 | -0.098489 |
+| 2 | 1.4 | 7.39 | 45.18 | 1.71 | 0.32 | -0.679979 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

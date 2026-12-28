@@ -1,4 +1,4 @@
-"""US7692874B2/example-7: telephoto lens, 3 elements, 3.48 mm, f/2.8. Optiland 0.7.1.
+"""US7692874B2/example-7: miniature camera lens, 3 elements, 3.48 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,7 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1
 EPD = 3.48 / 2.8
-HALF_FIELD = -38.8
+HALF_FIELD = 38.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.24, None),  # 1: stop

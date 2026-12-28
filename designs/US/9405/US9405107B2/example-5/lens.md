@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 85.03
 - f_number: 2.7
-- half_field_deg: 1.23
+- half_field_deg: 10.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
 20 elements and one aspheric surface. The focal length is 85.03 mm at f/2.7, with a half field of
-1.23 degrees.
+10.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging 
 - Object at infinity.
 - Stop: surface 26.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.23 degrees.
+- Half field: 10.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

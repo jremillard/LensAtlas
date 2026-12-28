@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.78 mm
+# Miniature camera lens, 7 elements, 3.78 mm, f/1.57
 
 - lens: US11169353B2/table-8
 - source: US11169353B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.78
-- f_number: not given
+- f_number: 1.57
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly".
-It has 7 elements and 13 aspheric surfaces. The focal length is 3.78 mm.
+It has 7 elements and 13 aspheric surfaces. The focal length is 3.78 mm at f/1.57.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 7 elements and 13 aspheric surfaces. The focal length is 3.78 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.05 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -107,3 +108,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

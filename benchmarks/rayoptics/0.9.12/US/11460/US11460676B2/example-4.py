@@ -12,6 +12,7 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 546.074  # nm
+OBJECT_DISTANCE = 18.0
 STOP = 10
 EPD = 1.173 / 4.37
 HALF_FIELD = 69.6
@@ -38,7 +39,7 @@ ROWS = [  # radius (0 is flat), thickness, index at the e line
     (0.0, 0.22, None),
     (0.0, 6.541, 1.64129),  # 20
     (0.0, 0.3198, 1.507),
-    (0.0, -0.070594, None),
+    (0.0, 0.000359, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -54,7 +55,7 @@ osp["fov"] = FieldSpec(
 )
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:

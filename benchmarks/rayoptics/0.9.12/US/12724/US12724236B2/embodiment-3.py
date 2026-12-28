@@ -51,8 +51,6 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     15: (-1.08641773, 3.5308299e-02, -1.113041e-02, 2.2695e-03, -2.8935e-04, 2.37e-05, -1.26e-06, 4.32e-08, -8.81e-10, 8.53e-12),
     16: (-1.71984748, 6.74142e-04, -4.67364e-03, 1.100325e-03, -1.1811e-04, 7.44e-06, -2.95e-07, 7.32e-09, -1.05e-10, 6.66e-13),
     17: (-9.31229541, -1.21997e-02, 1.952112e-03, -2.6561e-04, 2.57e-05, -1.66e-06, 6.81e-08, -1.7e-09, 2.33e-11, -1.36e-13),
-    18: (0.0, -1.303242e-02, 1.0631297e-02, -1.999695e-02, 2.040677e-02, -1.318652e-02, 5.45e-03, -1.4e-03, 2.01e-04, -1.25e-05),
-    19: (0.0, -1.996794e-02, 1.456514e-02, -1.722457e-02, 1.1502915e-02, -4.73446e-03, 1.234391e-03, -2.02e-04, 1.91e-05, -8.1e-07),
 }  # fmt: skip
 
 opm = OpticalModel()
@@ -79,5 +77,8 @@ opm.update_model()
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl
+# From surface 17, the last one with power.
+out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
+    sum(thickness for _, thickness, _ in ROWS[16:-1])
+)
 print(json.dumps(out))

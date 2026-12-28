@@ -120,3 +120,4 @@ Materials are index / Abbe number at the d line, from the glass codes in Table 1
   not known. Expect `inc5` to `inc32` and `nay32` to fail.
 - The paper calls the third glass of the second element N-SF4 in Tables 8 and 9 and SF4 in Table 1.
   The glass code in Table 1 is that of SF4.
+- A second AI compared the numbers with the source and found no mistake.

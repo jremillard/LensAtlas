@@ -29,6 +29,7 @@ gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -86,13 +87,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 34 | 291.73653 | 1 | 1.816 / 46.59 | element 21 |
 | 35 | 37.17378 | 7 | 1.64769 / 33.72 | element 22 |
 | 36 | -105.27614 | d36 | air |  |
-| 37 | infinity | 1.6 | 1.5168 / 63.88 | to the image |
+| 37 | infinity | 1.6 | 1.5168 / 63.88 |  |
+| 38 | infinity | 0.5 | air | added in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 33 | 1 | 1.59106E-06 | 3.27161E-09 | -1.06659E-11 | 1.58785E-14 |
+| 33 | 0 | 1.59106E-06 | 3.27161E-09 | -1.06659E-11 | 1.58785E-14 |
 
 ## Expected results
 
@@ -103,8 +105,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 5.84 deg, position 1 | 21.63 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 295.398 | mm | 1.18 | printed | TABLE-US-00013 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power | position 2 | 58.331 | mm | 0.233 | printed | TABLE-US-00013 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 4.06 deg, position 2 | 21.63 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 | f_3 | focal length | position 3 | 484.999 | mm | 1.94 | printed | TABLE-US-00013 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power | position 3 | 54.193 | mm | 0.242 | printed | TABLE-US-00013 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.5 deg, position 3 | 21.63 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,3 +119,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, number
+  of surfaces.
+- A 0.5 mm air gap behind the last filter, not listed in the lens table, is taken from the printed
+  back focus.

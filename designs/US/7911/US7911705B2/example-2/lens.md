@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 42.51 to 31.1
 - f_number: 2.5
-- half_field_deg: 31.1
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Projection lens and projector". It has 17
-elements with spherical surfaces only. The focal length is 42.51 to 31.1 mm at f/2.5, with a half
-field of 31.1 degrees. The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 42.51 to 31.1 mm at f/2.5. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ field of 31.1 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d12 | d18 | d22 |
 |---|---|---|---|---|---|---|
-| 1 | 42.51 | 2.5 | 31.1 | 64.135 | 68.375 | 4.016 |
-| 2 | 36.8 | 2.5 | 31.1 | 87.52 | 36.046 | 12.96 |
-| 3 | 31.1 | 2.5 | 31.1 | 119.446 | 4.048 | 13.031 |
+| 1 | 42.51 | 2.5 | not given | 64.135 | 68.375 | 4.016 |
+| 2 | 36.8 | 2.5 | not given | 87.52 | 36.046 | 12.96 |
+| 3 | 31.1 | 2.5 | not given | 119.446 | 4.048 | 13.031 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,3 +106,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

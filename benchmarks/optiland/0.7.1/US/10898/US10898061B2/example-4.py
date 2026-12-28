@@ -13,9 +13,9 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, half field, d6, d13, d18
-    1: (1.0, 6.1, 67.9, 1.161, 1.047, -0.071833),
-    2: (1.34, 7.4, None, 0.12, 2.088, -0.693367),
+POSITIONS = {  # focal length, F-number, half field, object distance, d6, d13, d18
+    1: (1.0, 6.1, 67.9, 10.06, 1.161, 1.047, 0.019237),
+    2: (1.34, 7.4, 41.1, 1.89, 0.12, 2.088, 0.019539),
 }
 
 
@@ -49,7 +49,7 @@ def value(x):
 
 def build(table, epd, angle):
     lens = Optic("US10898061B2/example-4")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -76,10 +76,9 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

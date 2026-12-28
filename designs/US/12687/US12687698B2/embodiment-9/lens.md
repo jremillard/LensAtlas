@@ -1,9 +1,9 @@
-# Miniature camera lens, 8 elements, 1.19 mm, f/1.83
+# Wide-angle lens, 8 elements, 1.19 mm, f/1.83
 
 - lens: US12687698B2/embodiment-9
 - source: US12687698B2
 - example: Embodiment 9, TABLE-US-00024 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.19
 - f_number: 1.83
-- half_field_deg: not given
+- half_field_deg: 99.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens
-assembly, image capturing unit and electronic device". It has 8 elements and 10 aspheric surfaces.
-The focal length is 1.19 mm at f/1.83.
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens assembly,
+image capturing unit and electronic device". It has 8 elements and 10 aspheric surfaces. The focal
+length is 1.19 mm at f/1.83, with a half field of 99.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ The focal length is 1.19 mm at f/1.83.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 99.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,8 +83,8 @@ Materials are index / Abbe number.
 | 8 | 0 | 0 |
 | 10 | 0 | 0 |
 | 11 | 1.4387739E-01 | 0 |
-| 12 | 0 | 0 |
-| 13 | 3.3516124E-01 | 0 |
+| 12 | 3.3516124E-01 | 0 |
+| 13 | 0 | 0 |
 | 15 | 2.3660442E-03 | 0 |
 | 16 | 3.5244163E-03 | -2.2521948E-04 |
 
@@ -112,3 +112,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.

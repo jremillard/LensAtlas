@@ -8,10 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 6
-- object: infinity
+- object: finite
 - focal_length_mm: 10 to 12.6
 - f_number: 1.73 to 1.91
-- half_field_deg: not given
+- half_field_deg: 48 to 41.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection lens and projection display
 apparatus". It has 16 elements and 4 aspheric surfaces. The focal length is 10 to 12.6 mm at f/1.73
-to 1.91. The table gives 6 positions.
+to 1.91, with a half field of 48 to 41.5 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -31,20 +31,20 @@ to 1.91. The table gives 6 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d8 | d10 | d14 | d17 | d27 | d31 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 10 | 1.73 | not given | 8.3717 | 6.8213 | 15.4062 | 10.8283 | 8.381 | 0.5071 | 0.001021 |
-| 2 | 12.87 | 1.91 | not given | 8.3717 | 6.8213 | 4.9622 | 17.3326 | 1.5298 | 11.298 | 0.001904 |
-| 3 | 9.91 | 1.73 | not given | 7.4617 | 4.6938 | 18.5837 | 10.8283 | 8.381 | 0.5071 | -0.072566 |
-| 4 | 12.76 | 1.91 | not given | 7.4617 | 4.6938 | 8.1397 | 17.3326 | 1.5298 | 11.298 | -0.12002 |
-| 5 | 9.79 | 1.73 | not given | 6.0844 | 1.3844 | 23.4931 | 10.8283 | 8.381 | 0.5071 | -0.185054 |
-| 6 | 12.6 | 1.91 | not given | 6.0844 | 1.3844 | 13.0491 | 17.3326 | 1.5298 | 11.298 | -0.306428 |
+| position | focal length | F-number | half field (deg) | object distance | d6 | d8 | d10 | d14 | d17 | d27 | d31 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 10 | 1.73 | 48 | infinity | 8.3717 | 6.8213 | 15.4062 | 10.8283 | 8.381 | 0.5071 | 0.001021 |
+| 2 | 12.87 | 1.91 | 40.9 | infinity | 8.3717 | 6.8213 | 4.9622 | 17.3326 | 1.5298 | 11.298 | 0.001904 |
+| 3 | 9.91 | 1.73 | 48.3 | 1300 | 7.4617 | 4.6938 | 18.5837 | 10.8283 | 8.381 | 0.5071 | 0.001015 |
+| 4 | 12.76 | 1.91 | 41.2 | 1300 | 7.4617 | 4.6938 | 8.1397 | 17.3326 | 1.5298 | 11.298 | 0.001895 |
+| 5 | 9.79 | 1.73 | 48.6 | 480 | 6.0844 | 1.3844 | 23.4931 | 10.8283 | 8.381 | 0.5071 | 0.00101 |
+| 6 | 12.6 | 1.91 | 41.5 | 480 | 6.0844 | 1.3844 | 13.0491 | 17.3326 | 1.5298 | 11.298 | 0.001886 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -115,3 +115,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, distance
+  to the image, object distance.
+- Positions 1-2 are for projection distance infinity, 3-4 for 1300 and 5-6 for 480 (projection
+  distance taken from surface 1, in the units normalized to f = 10).

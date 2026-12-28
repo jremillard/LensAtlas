@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 23
 - f_number: 2.03
-- half_field_deg: 15.85
+- half_field_deg: 31.69
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by KONICA MINOLTA, INC. from the patent "Wide-angle lens system, image sensing optical
 device and digital apparatus". It has 8 elements and 2 aspheric surfaces. The focal length is 23 mm
-at f/2.03, with a half field of 15.85 degrees.
+at f/2.03, with a half field of 31.69 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ at f/2.03, with a half field of 15.85 degrees.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.8455 degrees.
+- Half field: 31.691 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 23 | mm | 0.092 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 31.691 deg | 14.2 | mm | 0.284 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +83,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 13.0098): the printed height is that without distortion.

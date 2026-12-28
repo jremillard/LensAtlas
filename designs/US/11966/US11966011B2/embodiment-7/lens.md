@@ -1,24 +1,25 @@
-# Camera lens, 5 elements, 1 mm
+# Wide-angle lens, 5 elements, 1 mm, f/1.96
 
 - lens: US11966011B2/embodiment-7
 - source: US11966011B2
 - example: Embodiment 7, TABLE-US-00019 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.96
+- half_field_deg: 102.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens assembly". It
-has 5 elements and 6 aspheric surfaces. The focal length is 1 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
+assembly". It has 5 elements and 6 aspheric surfaces. The focal length is 1 mm at f/1.96, with a
+half field of 102.1 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ has 5 elements and 6 aspheric surfaces. The focal length is 1 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 80 from surface 1.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 102.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,6 +86,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 3.53384), `f_element5` (calculated 4.2206). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  object distance.
+- **Doubtful value** `f_element3` (calculated 3.53384): 3.48 vs 3.534 from the table; rounded index.
+- **Doubtful value** `f_element5` (calculated 4.2206): printed f5 3.74 but the printed radii,
+  thickness and index 1.53 give 4.22; rows match the table.

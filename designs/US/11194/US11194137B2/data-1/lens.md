@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.3 to 9.51
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 90.5 to 91
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including same". It has 12 elements and 2 aspheric surfaces. The focal length is 5.3 to 9.51 mm at
-f/3.5. The table gives 2 positions.
+f/3.5, with a half field of 90.5 to 91 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ f/3.5. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d17 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.3 | 3.5 | not given | 14.45 | 0.9 | 5.18 | 11.09 |
-| 2 | 9.51 | 3.5 | not given | 1 | 2.3 | 3.78 | 16.77 |
+| 1 | 5.3 | 3.5 | 90.5 | 14.45 | 0.9 | 5.18 | 11.09 |
+| 2 | 9.51 | 3.5 | 91 | 1 | 2.3 | 3.78 | 16.77 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,6 +89,10 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 7.5 mm at position 1: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 13.5 mm at position 2: a field angle of 90 degrees or more can not be set up as an
+  angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -96,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

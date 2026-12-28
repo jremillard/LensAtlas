@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 17.5 to 119.8
 - f_number: 2.8 to 3.46
-- half_field_deg: not given
+- half_field_deg: 40.22 to 7.04
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 25 elements and 2 aspheric surfaces. The focal length is 17.5 to 119.8
-mm at f/2.8 to 3.46. The table gives 3 positions.
+mm at f/2.8 to 3.46, with a half field of 40.22 to 7.04 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,20 +28,21 @@ mm at f/2.8 to 3.46. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 30.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d18 | d22 | d26 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 17.5 | 2.8 | not given | 0.69 | 8.87 | 55.59 | 15.1 |
-| 2 | 50.99 | 2.8 | not given | 48.62 | 7.99 | 9.29 | 14.35 |
-| 3 | 119.8 | 3.46 | not given | 69.17 | 1.1 | 8.65 | 1.34 |
+| 1 | 17.5 | 2.8 | 40.22 | 0.69 | 8.87 | 55.59 | 15.1 |
+| 2 | 50.99 | 2.8 | 16.18 | 48.62 | 7.99 | 9.29 | 14.35 |
+| 3 | 119.8 | 3.46 | 7.04 | 69.17 | 1.1 | 8.65 | 1.34 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,8 +100,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 28.5714 | 4.7769E-07 | 6.21095E-11 | -1.74465E-13 | 8.53308E-17 | -2.19711E-20 |
-| 8 | -5.64629 | 4.25413E-07 | 8.68166E-11 | -6.00335E-14 | 7.56688E-18 | -7.67527E-22 |
+| 1 | 27.5714 | 4.7769E-07 | 6.21095E-11 | -1.74465E-13 | 8.53308E-17 | -2.19711E-20 |
+| 8 | -6.64629 | 4.25413E-07 | 8.68166E-11 | -6.00335E-14 | 7.56688E-18 | -7.67527E-22 |
 
 ## Expected results
 
@@ -108,10 +109,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 17.5 | mm | 0.07 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 46.02 | mm | 0.184 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 40.22 deg, position 1 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 50.99 | mm | 0.204 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 46.02 | mm | 0.184 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.18 deg, position 2 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 119.8 | mm | 0.479 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 46.02 | mm | 0.184 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 7.04 deg, position 3 | 14.8 | mm | 0.296 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -122,3 +126,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful value** `ih_1` (calculated 13.7607): the printed height is that without distortion.

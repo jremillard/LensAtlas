@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 5.19 mm
+# Miniature camera lens, 8 elements, 5.19 mm, f/1.4
 
 - lens: US11835686B2/embodiment-1
 - source: US11835686B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.19
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 40.23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens".
-It has 8 elements and 16 aspheric surfaces. The focal length is 5.19 mm.
+It has 8 elements and 16 aspheric surfaces. The focal length is 5.19 mm at f/1.4, with a half field
+of 40.23 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 8 elements and 16 aspheric surfaces. The focal length is 5.19 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -113,6 +114,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | -12.09 | mm | 0.0967 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 2.76 | mm | 0.0221 | printed | TABLE-US-00001 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -3.95 | mm | 0.0316 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.23 deg | 4.39 | mm | 0.0878 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,3 +125,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- Field angle is not printed; it follows from the printed f x tan(FOV/2) = 4.39 mm with f = 5.19 mm.

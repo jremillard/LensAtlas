@@ -1,25 +1,26 @@
-# Camera lens, 12 elements, 10.3 mm, f/3.63
+# Zoom lens, 12 elements, 10.3 to 29.1 mm, f/3.63 to 5.83
 
 - lens: US9097881B2/example-4
 - source: US9097881B2
 - example: Example 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10.3
-- f_number: 3.63
-- half_field_deg: 40.12
+- focal_length_mm: 10.3 to 29.1
+- f_number: 3.63 to 5.83
+- half_field_deg: 40.12 to 15.78
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Zoom lens system, optical apparatus and method
-for manufacturing zoom lens system". It has 12 elements and 3 aspheric surfaces. The focal length is
-10.3 mm at f/3.63, with a half field of 40.12 degrees.
+A zoom lens by Nikon Corporation from the patent "Zoom lens system, optical apparatus and method for
+manufacturing zoom lens system". It has 12 elements and 3 aspheric surfaces. The focal length is
+10.3 to 29.1 mm at f/3.63 to 5.83, with a half field of 40.12 to 15.78 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -35,8 +36,16 @@ for manufacturing zoom lens system". It has 12 elements and 3 aspheric surfaces.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.12 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d8 | d18 | d23 |
+|---|---|---|---|---|---|---|
+| 1 | 10.3 | 3.63 | 40.12 | 23.6823 | 0.96721 | 18.49472 |
+| 2 | 17.3 | 4.35 | 25.59 | 9.7015 | 1.02197 | 26.58717 |
+| 3 | 29.1 | 5.83 | 15.78 | 1.44017 | 0.99017 | 40.52334 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,7 +58,7 @@ for manufacturing zoom lens system". It has 12 elements and 3 aspheric surfaces.
 | 5 | 22.9775 | 2 | 1.84666 / 23.78 | element 3 |
 | 6 | 38.6113 | 0.2 | air |  |
 | 7 | 19.9798 | 2 | 1.80809 / 22.79 | element 4 |
-| 8 | 43.9471 | 23.6823 | air |  |
+| 8 | 43.9471 | d8 | air |  |
 | 9 | 18.8319 | 0.8 | 1.83441 / 37.28 | element 5, asphere |
 | 10 | 10.9539 | 2 | 1.729157 / 54.66 | element 6 |
 | 11 | 58.3204 | 4.45228 | air |  |
@@ -59,12 +68,12 @@ for manufacturing zoom lens system". It has 12 elements and 3 aspheric surfaces.
 | 15 | 33.397 | 1.85 | 1.6172 / 54.01 | element 8 |
 | 16 | -18.7603 | 1 | 1.755199 / 27.51 | element 9 |
 | 17 | -59.2931 | 0.6 | air |  |
-| 18 | infinity | 0.96721 | air |  |
+| 18 | infinity | d18 | air |  |
 | 19 | -83.0798 | 0.8 | 1.8061 / 40.94 | element 10 |
 | 20 | 13.0017 | 1.3 | 1.6779 / 55.4 | element 11 |
 | 21 | 24.8837 | 1.358 | air |  |
 | 22 | -266.4009 | 1.15 | 1.73077 / 40.51 | element 12 |
-| 23 | -38.714 | 18.495034 | air | asphere, to the image |
+| 23 | -38.714 | d23 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -78,9 +87,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10.3 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 18.49 | mm | 0.074 | printed | TABLE-US-00004 or the text next to it |
-| ih | image height of the chief ray, magnitude | 40.12 deg | 8.25 | mm | 0.165 | printed | TABLE-US-00004 or the text next to it |
+| f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 40.12 deg, position 1 | 8.25 | mm | 0.165 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 18.49 | mm | 0.074 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 17.3 | mm | 0.0692 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 25.59 deg, position 2 | 8.25 | mm | 0.165 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 26.59 | mm | 0.106 | printed | TABLE-US-00004 or the text next to it |
+| f_3 | focal length | position 3 | 29.1 | mm | 0.116 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 15.78 deg, position 3 | 8.25 | mm | 0.165 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 40.52 | mm | 0.162 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,3 +106,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, distance to the image.

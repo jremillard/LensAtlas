@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 7.66 mm, f/1.98
+# Miniature camera lens, 9 elements, 7.77 mm, f/1.98
 
 - lens: US12242033B2/embodiment-4
 - source: US12242033B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.66
+- focal_length_mm: 7.77
 - f_number: 1.98
-- half_field_deg: not given
+- half_field_deg: 41.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 7.66 mm at f/1.98.
+assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 7.77 mm at f/1.98, with a
+half field of 41.9 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 7.66 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -110,7 +111,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.66 | mm | 0.0306 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 7.77 | mm | 0.0311 | printed | TABLE-US-00007 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 7.49 | mm | 0.0599 | printed | TABLE-US-00007 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -19.39 | mm | 0.155 | printed | TABLE-US-00007 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 62.4 | mm | 0.499 | printed | TABLE-US-00007 or the text next to it |
@@ -120,6 +121,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | 27.96 | mm | 0.224 | printed | TABLE-US-00007 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | 12.56 | mm | 0.1 | printed | TABLE-US-00007 or the text next to it |
 | f_element9 | focal length of element 9 in air |  | -5.22 | mm | 0.0418 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.9 deg | 7.2 | mm | 0.144 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -130,3 +132,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, focal length.
+- **Doubtful value** `f` (calculated 7.66384): the printed f 7.77 is about 1.4% above what Table 7
+  gives (7.66), as in the other embodiments, probably because the indices are rounded to two
+  decimals.

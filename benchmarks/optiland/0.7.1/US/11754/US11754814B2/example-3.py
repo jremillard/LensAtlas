@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 EPD = 2.69 / 2
+HALF_FIELD = 42.9
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.095, None),  # 1: stop
@@ -34,7 +35,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     2: (0.0, -3.992709e-02, 9.175217e-02, -6.2853085e-01, 1.288895e+00, -1.211958e+00, 1.500982e-03, 0.0, 0.0, 0.0),
     3: (0.0, -1.733135e-01, -8.4132886e-02, -1.526177e-01, -1.551019e-01, 5.828682e-01, -4.717218e-01, 0.0, 0.0, 0.0),
     4: (0.0, -3.877875e-01, 3.007925e-01, -1.803132e+00, 2.795328e+00, -1.09987e+00, -1.661425e-01, 0.0, 0.0, 0.0),
-    5: (0.0, -2.742323e-01, 6.336667e-01, -1.338173e+00, 1.427221e+00, -7.8553776e-01, 1.8e-01, 0.0, 6e-07, 0.0),
+    5: (0.0, -2.742323e-01, 6.336667e-01, -1.338173e+00, 1.427221e+00, -7.8553776e-01, 1.8e-01, 0.0, 0.0, 0.0),
     6: (0.0, -3.22101e-01, 1.150857e+00, -5.567719e-01, -2.112198e+00, 3.973062e+00, -2.872331e+00, 7.8268e-01, 0.0, 0.0),
     7: (-4.118862, -6.471027e-01, 1.754452e+00, -3.222746e+00, 4.293519e+00, -3.542476e+00, 1.564534e+00, -2.726496e-01, 0.0, 0.0),
     8: (-1.0, 2.256261e-01, -2.302546e-01, -2.277997e-01, 5.692864e-01, -4.642349e-01, 1.9135095e-01, -2.878091e-02, 0.0, 0.0),
@@ -71,8 +72,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

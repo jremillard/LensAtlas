@@ -1,4 +1,4 @@
-"""US11262538B2/embodiment-7: miniature camera lens, 7 elements, 1.85 mm, f/2. RayOptics 0.9.12.
+"""US11262538B2/embodiment-7: wide-angle lens, 7 elements, 1.85 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

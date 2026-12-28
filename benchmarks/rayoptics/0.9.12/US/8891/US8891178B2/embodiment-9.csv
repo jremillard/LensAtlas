@@ -3,3 +3,4 @@ f,focal length,,mm,4.83,0.0193,printed,4.83921,0.00921,pass
 f_element2,focal length of element 2 in air,,mm,-3.99,0.0319,printed,-3.99012,-0.000123,pass
 f_element3,focal length of element 3 in air,,mm,2.23,0.0178,printed,2.22938,-0.000617,pass
 f_element4,focal length of element 4 in air,,mm,-5.39,0.0431,printed,-5.38844,0.00156,pass
+f_element1,focal length of element 1 in air,,mm,15.69,0.126,printed,15.7028,0.0128,pass

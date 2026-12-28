@@ -1,4 +1,4 @@
-"""US10197779B2/embodiment-5: camera lens, 10 elements, 2.02 mm, f/2.4. Optiland 0.7.1.
+"""US10197779B2/embodiment-5: wide-angle lens, 10 elements, 2.02 mm, f/2.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

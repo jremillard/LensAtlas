@@ -5,13 +5,13 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.822
 - f_number: 2.3
-- half_field_deg: not given
+- half_field_deg: 38.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
 equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is
-3.822 mm at f/2.3.
+3.822 mm at f/2.3, with a half field of 38.8 degrees.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 3.822 | air |  |
+| 1 | infinity | -0.051 | air | stop |
 | 2 | 2.07496 | 0.772 | 1.54488 / 54.87 | element 1, asphere |
 | 3 | -3.12768 | 0.1 | air | asphere |
 | 4 | -9.10366 | 0.25 | 1.63351 / 23.63 | element 2, asphere |
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, radii,
+  thicknesses, stop.

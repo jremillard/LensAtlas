@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 12.369 to 58.199
 - f_number: 3.57 to 5.78
-- half_field_deg: 43.45 to 10.86
+- half_field_deg: 43.45 to 10.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, interchangeable lens
 apparatus and camera system". It has 12 elements and 4 aspheric surfaces. The focal length is 12.369
-to 58.199 mm at f/3.57 to 5.78, with a half field of 43.45 to 10.86 degrees. The table gives 3
+to 58.199 mm at f/3.57 to 5.78, with a half field of 43.45 to 10.5 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -41,8 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d17 | d23 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 12.3694 | 3.56734 | 43.4525 | 0.8 | 15.3235 | 2.3385 | 4.1662 | 14.251624 |
-| 2 | 26.8235 | 4.75407 | 21.72625 | 12.2022 | 6.3161 | 4.5843 | 1.575 | 25.648496 |
-| 3 | 58.1992 | 5.78285 | 10.863125 | 26.0988 | 1.2987 | 3.8822 | 1.1381 | 38.096203 |
+| 2 | 26.8235 | 4.75407 | 21.9127 | 12.2022 | 6.3161 | 4.5843 | 1.575 | 25.648496 |
+| 3 | 58.1992 | 5.78285 | 10.503 | 26.0988 | 1.2987 | 3.8822 | 1.1381 | 38.096203 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

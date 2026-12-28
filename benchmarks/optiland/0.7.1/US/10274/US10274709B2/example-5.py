@@ -63,12 +63,5 @@ lens.fields.add(y=0)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 71.8 to 171 mm, f/4.49
+# Zoom lens, 19 elements, 71.8 to 171 mm, f/4.49 to 5.81
 
 - lens: US10261292B2/example-4
 - source: US10261292B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 71.8 to 171
-- f_number: 4.49
-- half_field_deg: 16.75 to 8.38
+- f_number: 4.49 to 5.81
+- half_field_deg: 16.75 to 7.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable power optical system, optical device, and
 method for producing variable power optical system". It has 19 elements and 3 aspheric surfaces. The
-focal length is 71.8 to 171 mm at f/4.49, with a half field of 16.75 to 8.38 degrees. The table
-gives 3 positions.
+focal length is 71.8 to 171 mm at f/4.49 to 5.81, with a half field of 16.75 to 7.05 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -36,14 +36,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d13 | d18 | d33 |
 |---|---|---|---|---|---|---|
 | 1 | 71.8 | 4.49 | 16.75 | 3 | 51.61 | 45.980248 |
-| 2 | 105 | 4.49 | 16.75 | 16.35 | 29.73 | 54.520463 |
-| 3 | 171 | 4.49 | 8.375 | 29.63 | 2.26 | 68.747533 |
+| 2 | 105 | 4.49 | not given | 16.35 | 29.73 | 54.520463 |
+| 3 | 171 | 5.81 | 7.05 | 29.63 | 2.26 | 68.747533 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,13 +99,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 71.8 | mm | 0.287 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 45.96 | mm | 0.184 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 16.75 deg, position 1 | 21.6 | mm | 0.432 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 105 | mm | 0.42 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 54.49 | mm | 0.218 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 171 | mm | 0.684 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 68.68 | mm | 0.275 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 7.05 deg, position 3 | 21.6 | mm | 0.432 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 21.6 mm at position 2: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -113,3 +116,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

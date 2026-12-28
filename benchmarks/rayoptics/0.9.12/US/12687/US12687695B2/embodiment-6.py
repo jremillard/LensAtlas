@@ -1,4 +1,4 @@
-"""US12687695B2/embodiment-6: camera lens, 12 elements, 36.496 mm. RayOptics 0.9.12.
+"""US12687695B2/embodiment-6: camera lens, 12 elements, 36.496 mm, f/1.587. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 36.496 / 4  # the F-number is not given, and no result depends on it
+EPD = 36.496 / 1.587
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (32.602, 7.228, (1.6134, 44.11)),  # 1: stop

@@ -1,4 +1,4 @@
-"""US8437092B2/example-2: miniature camera lens, 5 elements, 3.92 mm. RayOptics 0.9.12.
+"""US8437092B2/example-2: miniature camera lens, 5 elements, 3.92 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,12 +9,12 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
-EPD = 3.92 / 4  # the F-number is not given, and no result depends on it
+STOP = 2
+EPD = 3.92 / 2
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (3.683, 0.465, (1.531, 56)),  # 1: stop
-    (6.069, 0.26, None),
+    (3.683, 0.465, (1.531, 56)),  # 1
+    (6.069, 0.26, None),  # 2: stop
     (4.307, 0.746, (1.531, 56)),
     (-2.951, 0.05, None),
     (5.465, 0.613, (1.632, 23)),  # 5
@@ -28,16 +28,16 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    1: (-1.455, -2.43e-02, -9.73e-03, 1.04e-02, -3.36e-03),
-    2: (-11.0, -3.1e-02, -1.07e-02, 2.83e-02, -1.29e-02),
-    3: (2.473, -3.44e-02, -3.29e-02, 3.25e-02, -2.76e-02),
-    4: (-4.21, -3.21e-02, -1.96e-02, 1.07e-02, -1.09e-02),
-    5: (-11.0, -4.82e-02, 2.05e-02, -7.3e-03, 3.55e-03),
-    6: (-1.439, -6.67e-02, 2.52e-02, -9.94e-03, 3.69e-03),
-    7: (9.0, -4.01e-02, 2.81e-02, -2.72e-02, 4.82e-03),
-    8: (-4.056, -4.947e-02, 3.05e-02, -1.96e-02, 3.13e-03),
-    9: (-3.744, 1.39e-01, -1.27e-01, 4.06e-02, -5.15e-03),
-    10: (-11.0, 5.09e-02, -2.97e-02, 5.22e-03, -3.83e-04),
+    1: (-0.455, -2.43e-02, -9.73e-03, 1.04e-02, -3.36e-03),
+    2: (-10.0, -3.1e-02, -1.07e-02, 2.83e-02, -1.29e-02),
+    3: (3.473, -3.44e-02, -3.29e-02, 3.25e-02, -2.76e-02),
+    4: (-3.21, -3.21e-02, -1.96e-02, 1.07e-02, -1.09e-02),
+    5: (-10.0, -4.82e-02, 2.05e-02, -7.3e-03, 3.55e-03),
+    6: (-0.439, -6.67e-02, 2.52e-02, -9.94e-03, 3.69e-03),
+    7: (10.0, -4.01e-02, 2.81e-02, -2.72e-02, 4.82e-03),
+    8: (-3.056, -4.947e-02, 3.05e-02, -1.96e-02, 3.13e-03),
+    9: (-2.744, 1.39e-01, -1.27e-01, 4.06e-02, -5.15e-03),
+    10: (-10.0, 5.09e-02, -2.97e-02, 5.22e-03, -3.83e-04),
 }  # fmt: skip
 
 opm = OpticalModel()

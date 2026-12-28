@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.77
-- half_field_deg: not given
+- half_field_deg: 30.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus having the
-same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.77.
+same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.77, with a half
+field of 30.85 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.85 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,10 +59,10 @@ same". It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 2 | -1.55665 | 1.4761E-01 | -2.95829E-02 | -5.88716E-02 | 3.154797E-02 |
-| 6 | -0.10239 | -5.07761E-02 | -3.18134E-02 | -2.08294E-02 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 2 | -1.55665 | 1.4761E-01 | -2.95829E-02 | 3.79213E-02 | -5.88716E-02 | 3.154797E-02 |
+| 6 | -0.10239 | -5.07761E-02 | -3.18134E-02 | -5.79304E-02 | -2.08294E-02 | 0 |
 
 ## Expected results
 
@@ -78,3 +79,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.

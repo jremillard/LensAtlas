@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 49.544 to 103.7
 - f_number: 2.5 to 2.55
 - half_field_deg: 19.45 to 9.41
@@ -30,17 +30,17 @@ gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 4000 from surface 1.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d29 | d33 | d39 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 49.5435 | 2.50441 | 19.4494 | 2 | 42.5357 | 54.1414 | 1.1515 | 16.5 | 0.44119 |
-| 2 | 71.7373 | 2.5254 | 13.5236 | 29.4032 | 24.3229 | 35.0676 | 7.9079 | 19.6269 | -0.198426 |
-| 3 | 103.7 | 2.55051 | 9.4101 | 53.7528 | 6 | 16.9428 | 18.2924 | 21.3405 | -1.539082 |
+| 1 | 49.5435 | 2.50441 | 19.4494 | 2 | 42.5357 | 54.1414 | 1.1515 | 16.5 | 1.03768 |
+| 2 | 71.7373 | 2.5254 | 13.5236 | 29.4032 | 24.3229 | 35.0676 | 7.9079 | 19.6269 | 1.041269 |
+| 3 | 103.7 | 2.55051 | 9.4101 | 53.7528 | 6 | 16.9428 | 18.2924 | 21.3405 | 1.039606 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,6 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.44119), `bf_2` (calculated -0.198426), `bf_3` (calculated -1.53908). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- **Doubtful values** `bf_1` (calculated 0.44119), `bf_2` (calculated -0.198426), `bf_3` (calculated
+  -1.53908): object is at about 4000 mm, not infinity.

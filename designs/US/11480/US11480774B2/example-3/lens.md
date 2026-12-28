@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 82.5
 - f_number: 2.06
-- half_field_deg: not given
+- half_field_deg: 14.69
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and imaging apparatus having
-the same". It has 12 elements with spherical surfaces only. The focal length is 82.5 mm at f/2.06.
+the same". It has 12 elements with spherical surfaces only. The focal length is 82.5 mm at f/2.06,
+with a half field of 14.69 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ the same". It has 12 elements with spherical surfaces only. The focal length is 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 14.69 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,6 +71,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 82.5 | mm | 0.33 | printed | TABLE-US-00003 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 14.92 | mm | 0.0597 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 14.69 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +82,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 22.1608): the printed height is that without distortion.

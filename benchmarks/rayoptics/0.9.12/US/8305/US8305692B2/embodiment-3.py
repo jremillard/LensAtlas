@@ -11,10 +11,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 15  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d9, d14, d15, d20, d22, d25
-    1: (61.5, 2.06, 1.4753, 17.3917, 13.0541, 1.8367, 1.6322, 41.780182),
-    2: (65.4478, 2.46, 4.6241, 14.2429, 9.8539, 2.4671, 4.202, 28.799291),
-    3: (52.0543, 4.1, 17.4561, 1.4109, 1.5, 1.5247, 13.4983, -10.087749),
+POSITIONS = {  # focal length, F-number, object distance, d9, d14, d15, d20, d22, d25
+    1: (61.5, 2.06, 1e10, 1.4753, 17.3917, 13.0541, 1.8367, 1.6322, 41.780182),
+    2: (65.4478, 2.46, 334.384, 4.6241, 14.2429, 9.8539, 2.4671, 4.202, 41.780185),
+    3: (52.0543, 4.1, 105.92, 17.4561, 1.4109, 1.5, 1.5247, 13.4983, 41.780329),
 }
 
 
@@ -57,7 +57,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -71,7 +71,7 @@ def first_order(opm):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = first_order(lens).efl

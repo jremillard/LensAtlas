@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 3.5 mm, f/2.8
+# Wide-angle lens, 6 elements, 3.5 mm, f/2.8
 
 - lens: US7239457B2/embodiment-2
 - source: US7239457B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.5
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 48.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Eastman Kodak Company from the patent "Wide angle lens system and camera". It has 6
-elements and 2 aspheric surfaces. The focal length is 3.5 mm at f/2.8.
+A wide-angle lens by Eastman Kodak Company from the patent "Wide angle lens system and camera". It
+has 6 elements and 2 aspheric surfaces. The focal length is 3.5 mm at f/2.8, with a half field of
+48.2 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 2 aspheric surfaces. The focal length is 3.5 mm at f/2.8.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 48.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -46,21 +47,22 @@ elements and 2 aspheric surfaces. The focal length is 3.5 mm at f/2.8.
 | 4 | infinity | 0.45 | air |  |
 | 5 | 14.1 | 2 | 1.8467 / 23.8 | element 2 |
 | 6 | -67.8 | 2.5 | air |  |
-| 7 | 11.81 | 3 | 1.7292 / 54.7 | element 3 |
-| 8 | -4.04 | 0.85 | 1.8052 / 25.5 | element 4 |
-| 9 | -17.93 | 3.9 | air |  |
-| 10 | 25.39 | 2.5 | 1.64 / 60.2 | element 5 |
-| 11 | -6 | 0.9 | 1.7308 / 40.5 | element 6 |
-| 12 | -9.533 | 1.5 | air | asphere |
-| 13 | infinity | 1.5 | 1.5168 / 64.2 |  |
-| 14 | infinity | 1.406328 | air | to the image |
+| 7 | infinity | 0.55 | air | stop in the patent, stop |
+| 8 | 11.81 | 3 | 1.7292 / 54.7 | 7 in the patent, element 3 |
+| 9 | -4.04 | 0.85 | 1.8052 / 25.5 | 8 in the patent, element 4 |
+| 10 | -17.93 | 3.9 | air | 9 in the patent |
+| 11 | 25.39 | 2.5 | 1.64 / 60.2 | 10 in the patent, element 5 |
+| 12 | -6 | 0.9 | 1.7308 / 40.5 | 11 in the patent, element 6 |
+| 13 | -9.533 | 1.5 | air | 12 in the patent, asphere |
+| 14 | infinity | 1.5 | 1.5168 / 64.2 | 13 in the patent |
+| 15 | infinity | 1.406328 | air | 14 in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | -1.56 | 1.514E-03 | -1.7609E-06 | -6.5764E-07 | 3.1315E-08 |
-| 12 | 0 | 1.791E-03 | 5E-06 | 1.5E-06 | -2.5109E-08 |
+| 13 | 0 | 1.791E-03 | 5E-06 | 1.5E-06 | -2.5109E-08 |
 
 ## Expected results
 
@@ -77,3 +79,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, number of
+  surfaces.

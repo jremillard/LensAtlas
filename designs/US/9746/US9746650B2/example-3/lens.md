@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 16.55
 - f_number: 2.88
-- half_field_deg: 14.6
+- half_field_deg: 44.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 18
-elements and 5 aspheric surfaces. The focal length is 16.55 mm at f/2.88, with a half field of 14.6
+elements and 5 aspheric surfaces. The focal length is 16.55 mm at f/2.88, with a half field of 44.9
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.6 degrees.
+- Half field: 44.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,3 +112,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

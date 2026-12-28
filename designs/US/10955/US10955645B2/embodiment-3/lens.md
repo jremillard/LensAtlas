@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 8.461 mm
+# Camera lens, 10 elements, 8.461 mm, f/2.8
 
 - lens: US10955645B2/embodiment-3
 - source: US10955645B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.461
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 44.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 10 elements and 4 aspheric surfaces. The focal length is 8.461 mm.
+has 10 elements and 4 aspheric surfaces. The focal length is 8.461 mm at f/2.8, with a half field of
+44.09 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 10 elements and 4 aspheric surfaces. The focal length is 8.461 mm.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.092 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

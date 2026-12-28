@@ -1,10 +1,10 @@
-# Microscope objective, 9 elements, 2.59713 mm
+# Microscope objective, 8 elements, 2.59713 mm
 
 - lens: US2050024A/library-1
 - source: US2050024A
 - example: LensLibrary design 2050024
 - type: microscope objective
-- elements: 9
+- elements: 8
 - surfaces: sphere, ideal lens
 - materials: model glass
 - configurations: 1
@@ -88,3 +88,6 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/2050024.txt`. They were converted by a script.
 - Surface 8 has a radius of 13.152 here and 5.104 in the patent, and lens V an index of 1.62 instead
   of 1.52. Neither gives the focal length of the patent (5.0).
+- The focal length of 2.597 includes the ideal lens of the library. The numerical aperture, the object distance and
+  the field are also from the library, the patent does not state them.
+- A second AI compared the numbers with the source and corrected: number of elements, the ideal lens is not one of the patent.

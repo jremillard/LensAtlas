@@ -1,4 +1,4 @@
-"""US7474478B2/example-6: miniature camera lens, 4 elements, 4.7 mm. RayOptics 0.9.12.
+"""US7474478B2/example-6: miniature camera lens, 4 elements, 4.7 mm, f/3.26. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 4.7 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.7 / 3.26
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (2.207, 0.94, (1.5318, 56)),  # 1: stop

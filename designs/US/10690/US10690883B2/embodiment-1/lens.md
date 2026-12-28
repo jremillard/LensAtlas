@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 3.04 mm
+# Wide-angle lens, 5 elements, 3.04 mm, f/1.6
 
 - lens: US10690883B2/embodiment-1
 - source: US10690883B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.04
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.04 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.04 mm at f/1.6,
+with a half field of 50 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.001 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,5 +92,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated -2.34397). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element5` (calculated -2.34397): focal lengths are computed at the patent's
+  555 nm reference wavelength, the table indices are d-line; at the 555 nm index the element gives
+  the printed value.

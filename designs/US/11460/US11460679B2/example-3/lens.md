@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 1.09 mm, f/2
+# Wide-angle lens, 5 elements, 1.09 mm, f/2
 
 - lens: US11460679B2/example-3
 - source: US11460679B2
 - example: Example 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.09
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 103
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens". It has 5 elements
-and 6 aspheric surfaces. The focal length is 1.09 mm at f/2.
+A wide-angle lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens". It has 5
+elements and 6 aspheric surfaces. The focal length is 1.09 mm at f/2, with a half field of 103
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ and 6 aspheric surfaces. The focal length is 1.09 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 103.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.85 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -80,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

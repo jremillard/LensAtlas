@@ -64,8 +64,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 6.462 | 1.35 | 2.10225 / 16.8 | element 7 |
 | 14 | 3.994 | d14 | air | asphere |
 | 15 | 15 | 1.48 | 1.52542 / 55.78 | element 8, asphere |
-| 16 | -60.061 | d16 | air | asphere |
-| 17 | -15 | 0.8 | 1.52542 / 55.78 | element 9 |
+| 16 | -60.061 | d16 | air |  |
+| 17 | -15 | 0.8 | 1.52542 / 55.78 | element 9, asphere |
 | 18 | -14.474 | 0.1 | air |  |
 | 19 | infinity | 0.3 | 1.51633 / 64.14 |  |
 | 20 | infinity | 0.5 | air |  |
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 | 12 | -4.094 | 1.33854E-04 | -1.75238E-04 | 1.11412E-05 |
 | 14 | -0.696 | 2.85239E-03 | 2.68798E-04 | 0 |
 | 15 | 0 | 4.2297E-05 | -4.51175E-06 | 0 |
-| 16 | 0 | -5.7322E-04 | 2.6052E-05 | 0 |
+| 17 | 0 | -5.7322E-04 | 2.6052E-05 | 0 |
 
 ## Expected results
 
@@ -105,5 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.74618). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

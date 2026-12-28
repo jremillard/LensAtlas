@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.964 mm, f/2.29
+# Wide-angle lens, 5 elements, 1.964 mm, f/2.29
 
 - lens: US12158564B2/table-17
 - source: US12158564B2
 - example: Table 17, TABLE-US-00017 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.964
 - f_number: 2.29
-- half_field_deg: not given
+- half_field_deg: 52.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 1.964 mm at f/2.29.
+A wide-angle lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
+elements and 10 aspheric surfaces. The focal length is 1.964 mm at f/2.29, with a half field of 52.4
+degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ has 5 elements and 10 aspheric surfaces. The focal length is 1.964 mm at f/2.29.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 52.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,16 +59,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | -97.84 | 1.7209E-01 | -5.0767E+00 | 9.4671E+01 | -1.3097E+03 | 1.1576E+04 | -6.4681E+04 | 2.2118E+05 |
-| 3 | -99.955 | -4.5398E-01 | 1.3984E+00 | -2.2145E+01 | 1.7222E+02 | -8.0504E+02 | 2.2208E+03 | -3.2575E+03 |
-| 4 | 48.542 | -1.5644E-01 | -2.6326E+00 | 2.2017E+01 | -1.2942E+02 | 4.8246E+02 | -1.1627E+03 | 1.7805E+03 |
-| 5 | -135.48 | -7.0624E-01 | 3.5718E+00 | -1.7957E+01 | 5.9222E+01 | -1.3814E+02 | 2.1793E+02 | -2.1404E+02 |
-| 6 | 0.1783 | -2.0929E+00 | 5.086E+00 | 1.5373E+01 | -1.294E+02 | 3.7992E+02 | -6.1448E+02 | 5.776E+02 |
-| 7 | 1.9529 | -1.0858E+00 | 1.9601E+00 | 1.3302E+00 | -1.75E+01 | 4.6486E+01 | -6.4133E+01 | 4.9549E+01 |
-| 8 | -30.911 | 1.2511E+00 | -3.3674E+00 | 6.8641E+00 | -1.0739E+01 | 1.1628E+01 | -8.184E+00 | 3.5429E+00 |
-| 9 | -7.7737 | -3.0637E-02 | 1.8028E+00 | -3.914E+00 | 3.5751E+00 | -1.38E+00 | -3.0612E-02 | 2.0445E-01 |
-| 10 | -3.4868 | 6.7273E-01 | -2.3165E+00 | 3.9773E+00 | -4.5879E+00 | 3.2614E+00 | -1.3873E+00 | 3.4427E-01 |
-| 11 | -3.212 | 3.7014E-01 | -9.0619E-01 | 8.5166E-01 | -4.7556E-01 | 1.7126E-01 | -4.0115E-02 | 5.9021E-03 |
+| 2 | -96.84 | 1.7209E-01 | -5.0767E+00 | 9.4671E+01 | -1.3097E+03 | 1.1576E+04 | -6.4681E+04 | 2.2118E+05 |
+| 3 | -98.955 | -4.5398E-01 | 1.3984E+00 | -2.2145E+01 | 1.7222E+02 | -8.0504E+02 | 2.2208E+03 | -3.2575E+03 |
+| 4 | 49.542 | -1.5644E-01 | -2.6326E+00 | 2.2017E+01 | -1.2942E+02 | 4.8246E+02 | -1.1627E+03 | 1.7805E+03 |
+| 5 | -134.48 | -7.0624E-01 | 3.5718E+00 | -1.7957E+01 | 5.9222E+01 | -1.3814E+02 | 2.1793E+02 | -2.1404E+02 |
+| 6 | 1.1783 | -2.0929E+00 | 5.086E+00 | 1.5373E+01 | -1.294E+02 | 3.7992E+02 | -6.1448E+02 | 5.776E+02 |
+| 7 | 2.9529 | -1.0858E+00 | 1.9601E+00 | 1.3302E+00 | -1.75E+01 | 4.6486E+01 | -6.4133E+01 | 4.9549E+01 |
+| 8 | -29.911 | 1.2511E+00 | -3.3674E+00 | 6.8641E+00 | -1.0739E+01 | 1.1628E+01 | -8.184E+00 | 3.5429E+00 |
+| 9 | -6.7737 | -3.0637E-02 | 1.8028E+00 | -3.914E+00 | 3.5751E+00 | -1.38E+00 | -3.0612E-02 | 2.0445E-01 |
+| 10 | -2.4868 | 6.7273E-01 | -2.3165E+00 | 3.9773E+00 | -4.5879E+00 | 3.2614E+00 | -1.3873E+00 | 3.4427E-01 |
+| 11 | -2.212 | 3.7014E-01 | -9.0619E-01 | 8.5166E-01 | -4.7556E-01 | 1.7126E-01 | -4.0115E-02 | 5.9021E-03 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.964 | mm | 0.00786 | printed | TABLE-US-00017 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.4 deg | 2.934 | mm | 0.0587 | printed | TABLE-US-00017 or the text next to it |
 
 ## Printed but not compared
 
@@ -98,3 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful value** `ih` (calculated 3.01562): the printed height may be that of the image sensor,
+  or a rounded field angle.

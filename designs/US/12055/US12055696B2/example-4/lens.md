@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.188
 - f_number: 3.06
 - half_field_deg: not given
@@ -29,7 +29,7 @@ surfaces only. The focal length is 0.188 mm at f/3.06.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 20 from surface 1.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
@@ -74,3 +74,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: object distance.
+- The object surface is curved (radius 20 mm, 20 mm in front of surface 1). The patent prints a half
+  angle of view of 179°, not entered as a field angle.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

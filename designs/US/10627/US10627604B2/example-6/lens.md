@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 2.64 mm, f/2.2
+# Wide-angle lens, 5 elements, 2.64 mm, f/2.2
 
 - lens: US10627604B2/example-6
 - source: US10627604B2
 - example: Example 6, TABLE-US-00011 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere, conic
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.64
 - f_number: 2.2
-- half_field_deg: 35
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and 6 aspheric
-surfaces. The focal length is 2.64 mm at f/2.2, with a half field of 35 degrees.
+A wide-angle lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and 6
+aspheric surfaces. The focal length is 2.64 mm at f/2.2, with a half field of 70 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ surfaces. The focal length is 2.64 mm at f/2.2, with a half field of 35 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 6.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0 degrees.
+- Half field: 70.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -45,8 +45,8 @@ surfaces. The focal length is 2.64 mm at f/2.2, with a half field of 35 degrees.
 | 3 | 7.34 | 0.4 | 1.5348 / 55.7 | element 2, conic |
 | 4 | 4.395 | 3.585 | air | conic |
 | 5 | 8.097 | 4.02 | 1.5348 / 55.7 | element 3, asphere |
-| 6 | -2.174 | -0.386 | air | stop, asphere |
-| 7 | infinity | 0.854 | air |  |
+| 6 | -2.174 | -0.386 | air | asphere |
+| 7 | infinity | 0.854 | air | stop |
 | 8 | -134.118 | 1.083 | 1.5348 / 55.7 | element 4, asphere |
 | 9 | -2.633 | 0.098 | air | asphere |
 | 10 | -3.823 | 0.299 | 1.6503 / 21.5 | element 5, asphere |
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

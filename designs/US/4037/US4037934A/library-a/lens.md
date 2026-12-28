@@ -90,3 +90,6 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/4037934a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent prints 1.755 for the cemented radius (surface 7) in the description and 1.775 in the claim. The
+  value of the description is used.
+- A second AI compared the numbers with the source and found no mistake.

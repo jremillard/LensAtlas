@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 1.8 mm, f/2.8
+# Wide-angle lens, 9 elements, 1.8 mm, f/2.8
 
 - lens: US11252394B2/embodiment-4
 - source: US11252394B2
 - example: Numerical Embodiment 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.8
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 90.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and imaging apparatus
-including the same". It has 9 elements and 3 aspheric surfaces. The focal length is 1.8 mm at f/2.8.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and imaging apparatus
+including the same". It has 9 elements and 3 aspheric surfaces. The focal length is 1.8 mm at f/2.8,
+with a half field of 90.2 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ including the same". It has 9 elements and 3 aspheric surfaces. The focal length
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.5 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -86,3 +88,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

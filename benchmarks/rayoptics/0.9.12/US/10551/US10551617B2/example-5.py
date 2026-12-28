@@ -12,12 +12,13 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -65.361
 STOP = 5
 
 POSITIONS = {  # focal length, F-number, half field, d4, d9
     1: (5.0, 3.31, 41.42, 13.24, 5.11),
-    2: (10.01, 4.45, None, 4.39, 8.95),
-    3: (14.81, 5.54, None, 1.51, 12.74),
+    2: (10.01, 4.45, 21.325, 4.39, 8.95),
+    3: (14.81, 5.54, 14.43, 1.51, 12.74),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -66,6 +67,7 @@ def build(table, epd, angle):
                 cc=conic,
                 coefs=[0.0, *terms],  # starts with r^2
             )
+    sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
     opm.update_model()
     return opm
 
@@ -90,12 +92,11 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 9, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = first_order(lens).bfl + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[8:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

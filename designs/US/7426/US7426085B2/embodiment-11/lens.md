@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 5.6 to 55.94 mm
+# Zoom lens, 13 elements, 5.6 to 55.94 mm, f/2.87 to 3.97
 
 - lens: US7426085B2/embodiment-11
 - source: US7426085B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.6 to 55.94
-- f_number: not given
-- half_field_deg: 10.21 to 3.27
+- f_number: 2.87 to 3.97
+- half_field_deg: 29.75 to 3.27
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Matsushita Electric Industrial Co., Ltd. from the patent "Lens barrel, imaging device
-and camera". It has 13 elements and 3 aspheric surfaces. The focal length is 5.6 to 55.94 mm, with a
-half field of 10.21 to 3.27 degrees. The table gives 3 positions.
+and camera". It has 13 elements and 3 aspheric surfaces. The focal length is 5.6 to 55.94 mm at
+f/2.87 to 3.97, with a half field of 29.75 to 3.27 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ half field of 10.21 to 3.27 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 12.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 13.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d20 | d25 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.6 | not given | not given | 0.6 | 22.459 | 6.295 | 10.884 | 1.087756 |
-| 2 | 17.78 | not given | 10.21 | 12.631 | 9.128 | 9.908 | 20.602 | 1.087775 |
-| 3 | 55.94 | not given | 3.27 | 23.49 | 1.9 | 13.587 | 24.151 | 1.10152 |
+| 1 | 5.6 | 2.87 | 29.75 | 0.6 | 22.459 | 6.295 | 10.884 | 1.087756 |
+| 2 | 17.78 | 3.75 | 10.21 | 12.631 | 9.128 | 9.908 | 20.602 | 1.087775 |
+| 3 | 55.94 | 3.97 | 3.27 | 23.49 | 1.9 | 13.587 | 24.151 | 1.10152 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,8 +60,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 25.174 | 0.711 | air | asphere |
 | 10 | -35.648 | 0.65 | 1.7725 / 49.65 | element 6 |
 | 11 | 14.715 | 2 | 1.84666 / 23.78258 | element 7 |
-| 12 | -48.522 | d12 | air | stop |
-| 13 | infinity | 1.6 | air |  |
+| 12 | -48.522 | d12 | air |  |
+| 13 | infinity | 1.6 | air | stop |
 | 14 | 11.653 | 2 | 1.74993 / 45.37 | element 8, asphere |
 | 15 | 4504.53 | 2.46 | air |  |
 | 16 | 9.179 | 1.8 | 1.6516 / 58.44 | element 9 |
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.

@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 2.833 mm, f/1.86
+# Wide-angle lens, 6 elements, 2.833 mm, f/1.86
 
 - lens: US10156698B2/embodiment-3
 - source: US10156698B2
 - example: Embodiment 3, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.833
 - f_number: 1.86
-- half_field_deg: not given
+- half_field_deg: 66.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 6 elements and 2 aspheric surfaces. The focal length is 2.833 mm at f/1.86.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 6 elements and 2 aspheric surfaces. The focal length is 2.833 mm at f/1.86, with a half field
+of 66.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 2 aspheric surfaces. The focal length is 2.833 mm at f/1.86.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 66.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,3 +79,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

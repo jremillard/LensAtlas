@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.77 mm
+# Miniature camera lens, 5 elements, 3.77 mm, f/2.22
 
 - lens: US9557528B2/example-2
 - source: US9557528B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.77
-- f_number: not given
+- f_number: 2.22
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Konica Minolta, Inc. from the patent "Image pickup lens and image pickup
-device". It has 5 elements and 11 aspheric surfaces. The focal length is 3.77 mm.
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 3.77 mm at f/2.22.
 
 ## Conventions
 
@@ -32,15 +32,16 @@ device". It has 5 elements and 11 aspheric surfaces. The focal length is 3.77 mm
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -10.346, not a plane.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0 | air | asphere |
+| 1 | infinity | 0 | air |  |
 | 2 | 2.246 | 0.79 | 1.5447 / 56.2 | element 1, asphere |
 | 3 | -12.11 | 0.01 | air | asphere |
 | 4 | infinity | 0.09 | air | stop |
@@ -57,19 +58,18 @@ device". It has 5 elements and 11 aspheric surfaces. The focal length is 3.77 mm
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | -2.81E+00 | 2.4E+00 | 0 | 0 | 0 | 0 | 0 |
-| 2 | -0.45246 | 0 | -1.0932E-02 | 3.6384E-03 | -1.8871E-02 | 1.2051E-02 | -4.4115E-03 | 1.0313E-04 |
-| 3 | 49.619 | 0 | -3.63E-02 | 1.0895E-01 | -1.9197E-01 | 1.9397E-01 | -1.155E-01 | 2.8105E-02 |
-| 5 | 4.0042 | 0 | -4.9226E-02 | 1.8739E-01 | -2.187E-01 | 1.3043E-01 | -3.359E-02 | -1.8412E-04 |
-| 6 | -9.5512 | 0 | -9.3803E-03 | 1.106E-01 | -8.1446E-02 | 2.2637E-02 | -6.5756E-03 | 5.9251E-03 |
-| 7 | 24.268 | 0 | -6.4209E-02 | -9.1824E-03 | 4.8691E-02 | -6.9118E-02 | 5.2774E-02 | -1.6442E-02 |
-| 8 | -25.925 | 0 | -3.7441E-02 | 2.7196E-03 | -1.9187E-02 | 8.9742E-03 | 2.3239E-03 | -6.8528E-04 |
-| 9 | 3.3241 | 0 | 1.5964E-02 | 8.4941E-03 | -6.4774E-03 | -1.4912E-03 | 1.7909E-03 | -2.4621E-04 |
-| 10 | -4.9008 | 0 | -4.3541E-02 | 3.2728E-02 | -3.0077E-03 | -9.9776E-05 | -3.7246E-04 | 8.1688E-05 |
-| 11 | 3.9174 | 0 | -9.3039E-02 | 2.365E-02 | -4.5756E-04 | -5.7828E-04 | 8.0939E-05 | -3.2607E-06 |
-| 12 | -9.2347 | 0 | -5.4027E-02 | 1.3428E-02 | -2.5193E-03 | 2.676E-04 | -9.9631E-06 | -6.7193E-08 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 2 | -0.45246 | -1.0932E-02 | 3.6384E-03 | -1.8871E-02 | 1.2051E-02 | -4.4115E-03 | 1.0313E-04 |
+| 3 | 49.619 | -3.63E-02 | 1.0895E-01 | -1.9197E-01 | 1.9397E-01 | -1.155E-01 | 2.8105E-02 |
+| 5 | 4.0042 | -4.9226E-02 | 1.8739E-01 | -2.187E-01 | 1.3043E-01 | -3.359E-02 | -1.8412E-04 |
+| 6 | -9.5512 | -9.3803E-03 | 1.106E-01 | -8.1446E-02 | 2.2637E-02 | -6.5756E-03 | 5.9251E-03 |
+| 7 | 24.268 | -6.4209E-02 | -9.1824E-03 | 4.8691E-02 | -6.9118E-02 | 5.2774E-02 | -1.6442E-02 |
+| 8 | -25.925 | -3.7441E-02 | 2.7196E-03 | -1.9187E-02 | 8.9742E-03 | 2.3239E-03 | -6.8528E-04 |
+| 9 | 3.3241 | 1.5964E-02 | 8.4941E-03 | -6.4774E-03 | -1.4912E-03 | 1.7909E-03 | -2.4621E-04 |
+| 10 | -4.9008 | -4.3541E-02 | 3.2728E-02 | -3.0077E-03 | -9.9776E-05 | -3.7246E-04 | 8.1688E-05 |
+| 11 | 3.9174 | -9.3039E-02 | 2.365E-02 | -4.5756E-04 | -5.7828E-04 | 8.0939E-05 | -3.2607E-06 |
+| 12 | -9.2347 | -5.4027E-02 | 1.3428E-02 | -2.5193E-03 | 2.676E-04 | -9.9631E-06 | -6.7193E-08 |
 
 ## Expected results
 
@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.872 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -87,5 +88,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.769396). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, aspheric terms, curved image surface.
+- The image surface is curved (radius -10.346). The image height is half of the printed 2Y = 5.744
+  mm, which the patent measures as an arc along that surface.
+- **Doubtful value** `bf` (calculated 0.769396): printed fB = 0.78, the table's last space is 0.77
+  (paraxial air length 0.769).

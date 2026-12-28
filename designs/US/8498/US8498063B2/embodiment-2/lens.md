@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 85.01 mm, f/1.44
+# Camera lens, 11 elements, 84.91 mm, f/1.44
 
 - lens: US8498063B2/embodiment-2
 - source: US8498063B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 85.01
+- focal_length_mm: 84.91
 - f_number: 1.44
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Telephoto lens system". It has 11
-elements with spherical surfaces only. The focal length is 85.01 mm at f/1.44.
+elements with spherical surfaces only. The focal length is 84.91 mm at f/1.44.
 
 ## Conventions
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 85.01 | mm | 0.34 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 84.91 | mm | 0.34 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: focal length.

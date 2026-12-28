@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1.7 to 1.63
 - f_number: 7.93 to 7.94
 - half_field_deg: not given
@@ -29,16 +29,16 @@ table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d4 | d6 | d19 |
+| position | focal length | F-number | half field (deg) | object distance | d4 | d6 |
 |---|---|---|---|---|---|---|
-| 1 | 1.7 | 7.93 | not given | 0.34 | 0.92 | -0.158556 |
-| 2 | 1.63 | 7.94 | not given | 0.78 | 0.48 | -0.429615 |
+| 1 | 1.7 | 7.93 | not given | 18.7 | 0.34 | 0.92 |
+| 2 | 1.63 | 7.94 | not given | 5.66 | 0.78 | 0.48 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,8 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 15 | infinity | 0.4 | 1.52498 / 59.89 |  |
 | 16 | infinity | 0.3 | air |  |
 | 17 | infinity | 0.4 | 1.51825 / 64.14 |  |
-| 18 | infinity | 1 | 1.50801 / 60 |  |
-| 19 | infinity | d19 | air | to the image |
+| 18 | infinity | 1 | 1.50801 / 60 | to the image |
 
 Materials are index / Abbe number.
 
@@ -77,6 +76,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.72 mm at position 1: no field angle is given for it.
+- Image height 1.72 mm at position 2: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -84,3 +85,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, number
+  of surfaces, object distance.
+- The two states are ordinary and near observation, with object point distances 18.7 and 5.66 mm,
+  taken from surface 1.

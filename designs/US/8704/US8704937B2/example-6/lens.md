@@ -1,9 +1,9 @@
-# Miniature camera lens, 4 elements, 2.393 mm, f/2.4
+# Wide-angle lens, 4 elements, 2.393 mm, f/2.4
 
 - lens: US8704937B2/example-6
 - source: US8704937B2
 - example: Example 6, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.393
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 46.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Konica Minolta Optics, Inc. from the patent "Imaging optical system,
-imaging device, and digital apparatus". It has 4 elements and 8 aspheric surfaces. The focal length
-is 2.393 mm at f/2.4.
+A wide-angle lens by Konica Minolta Optics, Inc. from the patent "Imaging optical system, imaging
+device, and digital apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 2.393
+mm at f/2.4, with a half field of 46.25 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 2.393 mm at f/2.4.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 46.246 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.393 | mm | 0.00957 | printed | TABLE-US-00006 or the text next to it |
+| ih | image height of the chief ray, magnitude | 46.246 deg | 2.39 | mm | 0.0478 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

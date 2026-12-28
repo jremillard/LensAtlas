@@ -1,4 +1,4 @@
-"""US12399353B2/example-4: telephoto lens, 19 elements, 588 mm, f/4. Optiland 0.7.1.
+"""US12399353B2/example-4: telephoto lens, 19 elements, 588 mm, f/4.0999. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 20
-EPD = 588 / 4
+EPD = 588 / 4.0999
 HALF_FIELD = 2.07659
 
 ROWS = [  # radius, thickness, (index, Abbe number)

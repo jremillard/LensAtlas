@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 71.8 to 194.5
 - f_number: 2.9
-- half_field_deg: 17
+- half_field_deg: 17 to 6.19
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Tamron Co., Ltd. from the patent "Inner focusing telephotographing zoom lens". It has
 23 elements with spherical surfaces only. The focal length is 71.8 to 194.5 mm at f/2.9, with a half
-field of 17 degrees. The table gives 3 positions.
+field of 17 to 6.19 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ field of 17 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 21 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d10 | d15 | d20 | d41 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 71.8 | 2.9 | 16.995 | 4.2635 | 18.2735 | 25.3011 | 15.6989 | 52.278058 |
-| 2 | 135 | 2.9 | 16.995 | 31.2149 | 14.4022 | 12.8457 | 5.0743 | 52.27723 |
-| 3 | 194.5 | 2.9 | 16.995 | 40.2635 | 20.2735 | 1.5 | 1.5 | 52.276274 |
+| 2 | 135 | 2.9 | not given | 31.2149 | 14.4022 | 12.8457 | 5.0743 | 52.27723 |
+| 3 | 194.5 | 2.9 | 6.19 | 40.2635 | 20.2735 | 1.5 | 1.5 | 52.276274 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -1,25 +1,26 @@
-# Camera lens, 5 elements, 10.04 mm, f/2.8
+# Zoom lens, 5 elements, 10.04 to 15.01 mm, f/2.8 to 4
 
 - lens: US12210143B2/embodiment-2
 - source: US12210143B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 10.04
-- f_number: 2.8
-- half_field_deg: 15.9
+- focal_length_mm: 10.04 to 15.01
+- f_number: 2.8 to 4
+- half_field_deg: 15.9 to 9.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
 capturing unit and electronic device". It has 5 elements and 8 aspheric surfaces. The focal length
-is 10.04 mm at f/2.8, with a half field of 15.9 degrees.
+is 10.04 to 15.01 mm at f/2.8 to 4, with a half field of 15.9 to 9.5 degrees. The table gives 2
+positions.
 
 ## Conventions
 
@@ -34,8 +35,15 @@ is 10.04 mm at f/2.8, with a half field of 15.9 degrees.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.9 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d8 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 10.04 | 2.8 | 15.9 | 4.042 | 3.492 | 1.247 |
+| 2 | 15.01 | 4 | 9.5 | 1.203 | 0.132 | 7.446 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,15 +53,15 @@ is 10.04 mm at f/2.8, with a half field of 15.9 degrees.
 | 2 | 5.3844 | 1.625 | 1.545 / 56.1 | element 1, asphere |
 | 3 | 11.9925 | 0.743 | air | asphere |
 | 4 | 6.5623 | 0.6 | 1.614 / 26 | element 2, asphere |
-| 5 | 3.2009 | 4.042 | air | asphere |
+| 5 | 3.2009 | d5 | air | asphere |
 | 6 | infinity | -0.105 | air | stop |
 | 7 | 9.4625 | 2.424 | 1.803 / 46.8 | element 3 |
-| 8 | -11.5128 | 3.492 | air |  |
+| 8 | -11.5128 | d8 | air |  |
 | 9 | 11.093 | 1 | 1.669 / 19.5 | element 4, asphere |
 | 10 | 7.4006 | 0.265 | air | asphere |
 | 11 | 10.3336 | 0.6 | 1.544 / 56 | element 5, asphere |
 | 12 | 5.1335 | 0.157 | air | asphere |
-| 13 | infinity | 1.247 | air |  |
+| 13 | infinity | d13 | air |  |
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.6 | air | to the image |
 
@@ -85,12 +93,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10.04 | mm | 0.0402 | printed | TABLE-US-00004 or the text next to it |
+| f_1 | focal length | position 1 | 10.04 | mm | 0.0402 | printed | TABLE-US-00004 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 16.5 | mm | 0.132 | printed | TABLE-US-00004 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -10.92 | mm | 0.0874 | printed | TABLE-US-00004 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.82 | mm | 0.0546 | printed | TABLE-US-00004 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -37.28 | mm | 0.298 | printed | TABLE-US-00004 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -19.55 | mm | 0.156 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 15.01 | mm | 0.06 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,3 +110,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- Zoom lens; the states with the object at infinity are given.

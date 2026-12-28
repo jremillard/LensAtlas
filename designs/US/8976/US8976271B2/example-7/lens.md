@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.03 to 68.66
 - f_number: 2.88 to 5.94
-- half_field_deg: not given
+- half_field_deg: 33.69 to 11.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup apparatus".
-It has 11 elements and 6 aspheric surfaces. The focal length is 18.03 to 68.66 mm at f/2.88 to 5.94.
-The table gives 3 positions.
+It has 11 elements and 6 aspheric surfaces. The focal length is 18.03 to 68.66 mm at f/2.88 to 5.94,
+with a half field of 33.69 to 11.25 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d20 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 18.03 | 2.88 | not given | 1.1 | 23.85 | 0.77 | 11.46 | 6.32 |
-| 2 | 47.42 | 4.57 | not given | 14.03 | 6.03 | 2.42 | 29.23 | 5.03 |
-| 3 | 68.66 | 5.94 | not given | 20.22 | 0.99 | 16.5 | 23.11 | 6.09 |
+| 1 | 18.03 | 2.88 | 33.69 | 1.1 | 23.85 | 0.77 | 11.46 | 6.32 |
+| 2 | 47.42 | 4.57 | 15.83 | 14.03 | 6.03 | 2.42 | 29.23 | 5.03 |
+| 3 | 68.66 | 5.94 | 11.25 | 20.22 | 0.99 | 16.5 | 23.11 | 6.09 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,10 +94,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.03 | mm | 0.0721 | printed | TABLE-US-00008 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 2.34 | mm | 0.00936 | printed | TABLE-US-00008 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.69 deg, position 1 | 12.02 | mm | 0.24 | printed | TABLE-US-00008 or the text next to it |
 | f_2 | focal length | position 2 | 47.42 | mm | 0.19 | printed | TABLE-US-00008 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 2.34 | mm | 0.0237 | printed | TABLE-US-00008 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 15.83 deg, position 2 | 13.45 | mm | 0.269 | printed | TABLE-US-00008 or the text next to it |
 | f_3 | focal length | position 3 | 68.66 | mm | 0.275 | printed | TABLE-US-00008 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 2.34 | mm | 0.0343 | printed | TABLE-US-00008 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 11.25 deg, position 3 | 13.66 | mm | 0.273 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,6 +111,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 2.39622), `bf_2` (calculated 2.44794), `bf_3` (calculated 2.49492). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `bf_1` (calculated 2.39622), `bf_2` (calculated 2.44794), `bf_3` (calculated
+  2.49492): printed back focus 2.34 is the fixed last spacing; the paraxial focus of the tabulated
+  data lies 0.06-0.15 mm behind it.
+- **Doubtful values** `ih_1` (calculated 10.5164), `ih_2` (calculated 13.0243), `ih_3` (calculated
+  13.1013): the printed height is that without distortion.

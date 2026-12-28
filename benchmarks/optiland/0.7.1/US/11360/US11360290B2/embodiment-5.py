@@ -1,4 +1,4 @@
-"""US11360290B2/embodiment-5: telephoto lens, 3 elements, 3.49 mm, f/2.63. Optiland 0.7.1.
+"""US11360290B2/embodiment-5: infrared lens, 3 elements, 3.49 mm, f/2.63. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,22 +6,22 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.94  # um
 OBJECT_DISTANCE = 400.0
 STOP = 1
 EPD = 3.49 / 2.63
 
-ROWS = [  # radius, thickness, (index, Abbe number)
+ROWS = [  # radius, thickness, index at the wavelength
     (INF, -0.226, None),  # 1: stop
-    (1.052, 1.1, (1.641, 19.4)),
+    (1.052, 1.1, 1.641),
     (-45.249, 0.03, None),
-    (1.052, 0.255, (1.641, 19.4)),
+    (1.052, 0.255, 1.641),
     (0.398, 0.949, None),  # 5
-    (-2.826, 0.666, (1.641, 19.4)),
+    (-2.826, 0.666, 1.641),
     (-0.909, 0.2, None),
 ]
 
@@ -30,8 +30,8 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
     3: (-99.0, 1.7467e-01, -5.968e-01, -2.4896e+00, 7.0244e+00),
     4: (2.6576, -1.1084e+00, -8.1632e-01, -9.8414e+00, 1.4417e+01),
     5: (-0.25492, -1.6941e+00, -1.2505e+00, -2.1087e+01, 0.0),
-    6: (7.8147, -1.5488e-01, -3.3582e-01, -8.5337e-02, 0.0),
-    7: (-0.5256, -8.4249e-02, -1.3833e-01, 0.0, 0.0),
+    6: (7.8147, -1.5488e-01, -3.3582e-01, 0.0, 0.0),
+    7: (-0.5256, -8.4249e-02, -1.3833e-01, -8.5337e-02, 0.0),
 }  # fmt: skip
 
 ELEMENTS = {1: 2, 2: 4, 3: 6}  # number: front surface
@@ -59,7 +59,7 @@ def build(table, epd, distance=INF, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

@@ -68,7 +68,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | infinity | 1 | 1.923 / 20.88 | element 10 |
 | 18 | 9.845 | 1.812 | 1.639 / 55.45 | element 11 |
 | 19 | -12.477 | d19 | air |  |
-| 20 | 172.006 | 0.6 | 1.623 / 5.82 | element 12, asphere |
+| 20 | 172.006 | 0.6 | 1.623 / 58.2 | element 12, asphere |
 | 21 | 5.454 | 2.87 | air | asphere |
 | 22 | 6.543 | 2.7 | 1.497 / 81.56 | element 13, asphere |
 | 23 | -12.975 | 1.498 | air | asphere |
@@ -108,3 +108,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

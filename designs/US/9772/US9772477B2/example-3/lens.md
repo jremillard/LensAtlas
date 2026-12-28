@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 1.2
 - f_number: 1.51 to 1.72
-- half_field_deg: not given
+- half_field_deg: 28.8 to 24.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 12 elements and 4 aspheric surfaces. The focal length is 1 to 1.2 mm at
-f/1.51 to 1.72. The table gives 3 positions.
+f/1.51 to 1.72, with a half field of 28.8 to 24.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/1.51 to 1.72. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.51 | not given | 0.35 | 0.8339 | 0.0519 | 0.0223 | -0.010934 |
-| 2 | 1.13 | 1.62 | not given | 0.1665 | 0.6819 | 0.2348 | 0.1749 | -0.01403 |
-| 3 | 1.2 | 1.72 | not given | 0.086 | 0.5874 | 0.3309 | 0.2539 | -0.015887 |
+| 1 | 1 | 1.51 | 28.8 | 0.332 | 0.8339 | 0.0519 | 0.0223 | 0.00019 |
+| 2 | 1.13 | 1.62 | 25.7 | 0.1485 | 0.6819 | 0.2348 | 0.1749 | 0.000178 |
+| 3 | 1.2 | 1.72 | 24.3 | 0.0679 | 0.5874 | 0.3309 | 0.2539 | 0.000229 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field,
+  thicknesses, distance to the image.

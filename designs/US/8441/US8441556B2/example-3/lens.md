@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.53 | mm | 0.0181 | printed | TABLE-US-00003 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 44.66 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 44.66 deg, position 1 | 3.58 | mm | 0.0716 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 15.58 | mm | 0.0623 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 69.68 | mm | 0.279 | printed | TABLE-US-00003 or the text next to it |
 | f_4 | focal length | position 4 | 10.05 | mm | 0.0402 | printed | TABLE-US-00003 or the text next to it |
@@ -110,3 +110,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- The printed image height at the wide-angle end is 3.58, while the printed half angle 44.66 degrees
+  traces to 3.83.
+- **Doubtful value** `ih_1` (calculated 3.83012): the printed height may be that of the image
+  sensor, or a rounded field angle.

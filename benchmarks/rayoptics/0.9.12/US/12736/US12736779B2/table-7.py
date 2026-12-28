@@ -1,4 +1,4 @@
-"""US12736779B2/table-7: miniature camera lens, 8 elements, 6.258 mm. RayOptics 0.9.12.
+"""US12736779B2/table-7: wide-angle lens, 8 elements, 6.258 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

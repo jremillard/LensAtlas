@@ -74,8 +74,10 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 
 ## Notes
 
-- A ray trace gives a focal length of 95.4, which is 0.7% more than printed. The spots are no larger
+- A ray trace gives a focal length of 95.5, which is 0.8% more than printed. The spots are no larger
   than diffraction allows, so the table is complete.
 - The patent does not say how the focal length of this off-axis system is defined. The definition here
   is a choice, and other ones differ by several percent.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- A second AI compared the numbers with the source and corrected: the ray-traced
+  focal length in these notes (95.5, not 95.4). The table and the other numbers agree.

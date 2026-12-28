@@ -1,4 +1,4 @@
-"""US10921558B2/table-5: miniature camera lens, 6 elements, 2.613 mm, f/2. Optiland 0.7.1.
+"""US10921558B2/table-5: miniature camera lens, 5 elements, 2.613 mm, f/2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -31,7 +31,6 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (0.683, 0.463, None),
     (INF, 0.21, (1.517, 64.2)),  # 15
     (INF, 0.267, None),
-    (INF, -0.038021, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A20

@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 4.043 to 19.609 mm
+# Zoom lens, 5 elements, 4.043 to 19.609 mm, f/3.5 to 5.95
 
 - lens: US8208207B2/table-1
 - source: US8208207B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.043 to 19.609
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5 to 5.95
+- half_field_deg: 51.9 to 11.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 5 elements and 10
-aspheric surfaces. The focal length is 4.043 to 19.609 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 4.043 to 19.609 mm at f/3.5 to 5.95, with a half field of
+51.9 to 11.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ aspheric surfaces. The focal length is 4.043 to 19.609 mm. The table gives 3 pos
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d15 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.043 | not given | not given | 12.867 | 2.671 | 2.73 | 0.586836 |
-| 2 | 11.961 | not given | not given | 2.787 | 11.88 | 1.975 | 0.577658 |
-| 3 | 19.609 | not given | not given | 0.676 | 19.802 | 1.65 | 0.565837 |
+| 1 | 4.043 | 3.5 | 51.9 | 12.867 | 2.671 | 2.73 | 0.586836 |
+| 2 | 11.961 | 6.317 | 18.7 | 2.787 | 11.88 | 1.975 | 0.577658 |
+| 3 | 19.609 | 5.95 | 11.8 | 0.676 | 19.802 | 1.65 | 0.565837 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,10 +86,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.043 | mm | 0.0162 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 51.9 deg, position 1 | 3.875 | mm | 0.0775 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 11.961 | mm | 0.0478 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 18.7 deg, position 2 | 3.875 | mm | 0.0775 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 19.609 | mm | 0.0784 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.0098 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 11.8 deg, position 3 | 3.875 | mm | 0.0775 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,6 +103,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 0.577658), `bf_3` (calculated 0.565837). The patent means something else, or the
-  number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih_1` (no ray gets through): no ray gets through at this field.
+- **Doubtful value** `bf_2` (calculated 0.577658): one fB (0.59) printed for all positions; the
+  table's paraxial focus is 0.578.
+- **Doubtful values** `ih_2` (calculated 4.04985), `ih_3` (calculated 4.07655): the printed height
+  may be that of the image sensor, or a rounded field angle.
+- **Doubtful value** `bf_3` (calculated 0.565837): one fB printed for all positions; the table gives
+  0.566.

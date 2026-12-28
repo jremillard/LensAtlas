@@ -93,10 +93,11 @@ small = 1e-3
 scale = height(small) / math.tan(math.radians(small))
 angle = brentq(lambda a: height(a) - 4.4, 20, TOP)
 out = {
+    "f": f,
     "f_f1": f / f1,
     "f_fr": f / f_rear,
     "t4_f": ROWS[7][1] / f,
-    "f1_f3": abs(f1 / f3),
+    "f_f3": abs(f / f3),
     "dist": 100 * (4.4 / (scale * math.tan(math.radians(angle))) - 1),
     "zemax_f": abs(f),
     "zemax_bf": -value(y[-2]) / value(u[-2]),

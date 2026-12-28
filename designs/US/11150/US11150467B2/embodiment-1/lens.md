@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 8.1 mm, f/4
+# Wide-angle lens, 7 elements, 8.1 mm, f/4
 
 - lens: US11150467B2/embodiment-1
 - source: US11150467B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,16 +11,17 @@
 - object: infinity
 - focal_length_mm: 8.1
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 90.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus
-including the same consisting of two lens units of −+ refractive powers having seven lenses of
-−−++−+− refractive powers or eighth lenses of −−++−+−+ refractive powers". It has 7 elements and 2
-aspheric surfaces. The focal length is 8.1 mm at f/4.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup
+apparatus including the same consisting of two lens units of −+ refractive powers having seven
+lenses of −−++−+− refractive powers or eighth lenses of −−++−+−+ refractive powers". It has 7
+elements and 2 aspheric surfaces. The focal length is 8.1 mm at f/4, with a half field of 90.84
+degrees.
 
 ## Conventions
 
@@ -35,7 +36,7 @@ aspheric surfaces. The focal length is 8.1 mm at f/4.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90.84 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,6 +75,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 11.5 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -81,3 +83,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

@@ -1,4 +1,4 @@
-# Zoom lens, 20 elements, 14.4 to 27.39 mm, f/2.91
+# Zoom lens, 20 elements, 14.4 to 27.39 mm, f/2.91 to 2.89
 
 - lens: US11448893B2/example-1
 - source: US11448893B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 14.4 to 27.39
-- f_number: 2.91
-- half_field_deg: 57.5
+- f_number: 2.91 to 2.89
+- half_field_deg: 57.5 to 37.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by NIKON CORPORATION from the patent "Zoom optical system, optical apparatus and method
 for manufacturing the zoom optical system". It has 20 elements and 3 aspheric surfaces. The focal
-length is 14.4 to 27.39 mm at f/2.91, with a half field of 57.5 degrees. The table gives 3
-positions.
+length is 14.4 to 27.39 mm at f/2.91 to 2.89, with a half field of 57.5 to 37.5 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -42,8 +42,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d11 | d18 | d20 | d21 | d27 | d36 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 14.4 | 2.91 | 57.5 | 32.973 | 9.159 | 2 | 2.66 | 17.759 | 38.10651 |
-| 2 | 17.23 | 2.91 | 57.5 | 21.896 | 10.341 | 5.151 | 3.799 | 13.867 | 40.846589 |
-| 3 | 27.39 | 2.91 | 57.5 | 1.3 | 14.876 | 14.545 | 3.225 | 1.7 | 53.651871 |
+| 2 | 17.23 | 2.89 | 51.6 | 21.896 | 10.341 | 5.151 | 3.799 | 13.867 | 40.846589 |
+| 3 | 27.39 | 2.89 | 37.5 | 1.3 | 14.876 | 14.545 | 3.225 | 1.7 | 53.651871 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -117,3 +117,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

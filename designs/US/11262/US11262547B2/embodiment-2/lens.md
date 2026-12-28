@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.941
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 38.47
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including seven lenses of ++−−−+− or ++−−−++ refractive powers". It has 7 elements and 14 aspheric
-surfaces. The focal length is 4.941 mm at f/2.
+surfaces. The focal length is 4.941 mm at f/2, with a half field of 38.47 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 4.941 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.465 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,6 +90,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -8.505 | mm | 0.068 | printed | TABLE-US-00005 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 8.398 | mm | 0.0672 | printed | TABLE-US-00005 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -466.559 | mm | 3.73 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.465 deg | 3.925 | mm | 0.0785 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,6 +101,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -158.613), `f_element7` (calculated -431.142). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element4` (calculated -158.613): weak lens (printed -157.256, table gives
+  -158.6), rounding too coarse.
+- **Doubtful value** `f_element7` (calculated -431.142): very weak meniscus (printed -466.559, table
+  gives -431), sensitive to rounding.
+- **Doubtful value** `ih` (calculated 4.00899): the printed height is that without distortion.

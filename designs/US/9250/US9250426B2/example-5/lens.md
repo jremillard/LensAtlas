@@ -98,10 +98,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.25 | mm | 0.017 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.84 | mm | 0.0234 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 35.2 deg, position 1 | 3 | mm | 0.06 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 71.59 | mm | 0.286 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 5.84 | mm | 0.0358 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 2.4 deg, position 2 | 3 | mm | 0.06 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 213.01 | mm | 0.852 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 5.84 | mm | 0.107 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 0.81 deg, position 3 | 3 | mm | 0.06 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -112,5 +115,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 5.68928). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `ih_1` (calculated 2.81439), `ih_3` (calculated 3.1153): the printed height is
+  that without distortion.
+- **Doubtful value** `bf_3` (calculated 5.68928): at the long tele end (f 213) the rounded spacings
+  give a paraxial focus of 5.69 against the printed BF 5.84; the table distances themselves give
+  5.84.

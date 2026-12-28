@@ -1,4 +1,4 @@
-"""US8937773B2/example-4: camera lens, 11 elements, 1 mm. Optiland 0.7.1.
+"""US8937773B2/example-4: wide-angle lens, 11 elements, 1 mm, f/2.43. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,11 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
-EPD = 1 / 4  # the F-number is not given, and no result depends on it
+STOP = 14
+EPD = 1 / 2.43
+HALF_FIELD = 62.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (11.0683, 0.7074, (1.491, 57.58)),  # 1: stop
+    (11.0683, 0.7074, (1.491, 57.58)),  # 1
     (3.5564, 3.479, None),
     (9.2249, 0.3144, (1.8061, 33.27)),
     (2.845, 1.2196, None),
@@ -28,7 +29,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (3.4847, 1.5721, (1.54072, 47.23)),
     (-14.0652, 1.9941, None),
     (-4.5157, 0.1888, (1.804, 46.58)),
-    (7.3753, 0.0316, None),
+    (7.3753, 0.0316, None),  # 14: stop
     (3.6443, 0.9434, (1.58313, 59.46)),  # 15
     (-3.6841, 0.1487, None),
     (5.4066, 0.7281, (1.48749, 70.23)),
@@ -42,8 +43,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A3, A4, ... A10
-    1: (-6.3152503, 1.19303e-02, -1.9946283e-03, 0.0, 4.256179e-05, -1.565318e-06, -2.4953421e-07, 5.542318e-10, 2.5320293e-09),
-    2: (-1.00000418198, 1.8996373e-02, -2.9852069e-03, 0.0, -4.1570218e-05, 3.8920747e-06, 5.2712891e-07, 1.1725887e-07, -1.6005831e-08),
+    1: (-6.3152503, 1.19303e-02, -1.9946283e-03, -1.4350875e-05, 4.256179e-05, -1.565318e-06, -2.4953421e-07, 5.542318e-10, 2.5320293e-09),
+    2: (-1.00000418198, 1.8996373e-02, -2.9852069e-03, -1.69009e-04, -4.1570218e-05, 3.8920747e-06, 5.2712891e-07, 1.1725887e-07, -1.6005831e-08),
     15: (0.0, 0.0, -2.038044e-02, 0.0, -2.8532257e-03, 0.0, -1.4086324e-04, 0.0, -2.9931843e-03),
     16: (0.0, 0.0, 1.9938452e-02, 0.0, 5.4627405e-03, 0.0, -6.0925453e-03, 0.0, 2.3244323e-03),
 }  # fmt: skip
@@ -76,7 +77,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -85,9 +88,17 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 # From surface 22, the last one with power, with the plates as thickness / index.
 out["bf"] = paraxial_focus(lens) + (
     sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[21:-1])
 )
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

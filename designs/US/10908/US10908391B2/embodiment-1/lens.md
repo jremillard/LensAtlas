@@ -1,31 +1,32 @@
-# Miniature camera lens, 4 elements, 1.86 mm, f/1.11
+# Infrared lens, 4 elements, 1.86 mm, f/1.11
 
 - lens: US10908391B2/embodiment-1
 - source: US10908391B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 4
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.86
 - f_number: 1.11
 - half_field_deg: 38.8
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens
-assembly, image capturing unit and electronic device". It has 4 elements and 8 aspheric surfaces.
-The focal length is 1.86 mm at f/1.11, with a half field of 38.8 degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly, image
+capturing unit and electronic device". It has 4 elements and 8 aspheric surfaces. The focal length
+is 1.86 mm at f/1.11, with a half field of 38.8 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -85,5 +86,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated 28.8333). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element4` (calculated 28.8333): printed 28.41, table gives 28.83; weak
+  meniscus element, very sensitive to the rounding of radii and index.

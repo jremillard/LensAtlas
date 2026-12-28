@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.6 to 134.9
 - f_number: 3.6 to 5.8
-- half_field_deg: not given
+- half_field_deg: 38.35 to 5.87
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Pentax Ricoh Imaging Company, Ltd. from the patent "High zoom-ratio zoom lens
 system". It has 14 elements and 2 aspheric surfaces. The focal length is 18.6 to 134.9 mm at f/3.6
-to 5.8. The table gives 3 positions.
+to 5.8, with a half field of 38.35 to 5.87 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ to 5.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d21 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.6 | 3.6 | not given | 2.352 | 18.957 | 6.732 | 37.863507 |
-| 2 | 69.88 | 5.27 | not given | 32.8 | 6.6 | 2.542 | 62.710412 |
-| 3 | 134.9 | 5.8 | not given | 44.886 | 1.94 | 2 | 72.35342 |
+| 1 | 18.6 | 3.6 | 38.35 | 2.352 | 18.957 | 6.732 | 37.863507 |
+| 2 | 69.88 | 5.27 | 11.17 | 32.8 | 6.6 | 2.542 | 62.710412 |
+| 3 | 134.9 | 5.8 | 5.87 | 44.886 | 1.94 | 2 | 72.35342 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,10 +78,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 6 | 0 | 3.07E-05 | -9.139E-08 | 2.722E-10 |
-| 26 | 0 | 6.65E-05 | 2.357E-07 | 9.755E-10 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 3.07E-05 | -9.139E-08 | 2.722E-10 | -2.337E-13 |
+| 26 | 0 | 6.65E-05 | 2.357E-07 | 9.755E-10 | 0 |
 
 ## Expected results
 
@@ -89,10 +89,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.6 | mm | 0.0744 | printed | TABLE-US-00025 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 37.866 | mm | 0.151 | printed | TABLE-US-00025 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.35 deg, position 1 | 14.24 | mm | 0.285 | printed | TABLE-US-00025 or the text next to it |
 | f_2 | focal length | position 2 | 69.88 | mm | 0.28 | printed | TABLE-US-00025 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 62.716 | mm | 0.251 | printed | TABLE-US-00025 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 11.17 deg, position 2 | 14.24 | mm | 0.285 | printed | TABLE-US-00025 or the text next to it |
 | f_3 | focal length | position 3 | 134.9 | mm | 0.54 | printed | TABLE-US-00025 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 72.361 | mm | 0.289 | printed | TABLE-US-00025 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 5.87 deg, position 3 | 14.24 | mm | 0.285 | printed | TABLE-US-00025 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +106,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

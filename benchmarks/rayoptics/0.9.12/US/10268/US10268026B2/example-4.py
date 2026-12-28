@@ -1,5 +1,5 @@
-"""US10268026B2/example-4: lens with several focus positions, 9 elements, 1 to 0.984 mm, f/2.05 to
-0.01. RayOptics 0.9.12.
+"""US10268026B2/example-4: lens with several focus positions, 9 elements, 1 to 0.984 mm, f/2.05.
+RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,21 +13,21 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 7
+STOP = 8
 
-POSITIONS = {  # focal length, F-number, half field, d16, d18, d22
-    1: (1.0, 2.051, 38.624, 0.277, 0.675, 0.037825),
-    2: (0.996, 0.002, None, 0.254, 0.698, 0.028631),
-    3: (0.984, 0.009, None, 0.19, 0.762, 0.002419),
+POSITIONS = {  # focal length, F-number, half field, object distance, d16, d18
+    1: (1.0, 2.051, 38.624, 1e10, 0.277, 0.675),
+    2: (0.996, 2.051, None, 107.787, 0.254, 0.698),
+    3: (0.984, 2.051, None, 27.011, 0.19, 0.762),
 }
 
-ASPHERES = {  # surface: K, A4, A6, ... A18
-    2: (-0.2534, -2.9535e-02, -3.0881e-01, 7.8703e-01, -2.6992e+00, 0.0, 0.0, 0.0, 0.0),
-    16: (0.0, 4.0859e-01, 8.1892e-01, -3.512e-01, 3.6169e+00, 0.0, 0.0, 2.77e-01, 6.75e-01),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    2: (-0.2534, -2.9535e-02, -3.0881e-01, 7.8703e-01, -2.6992e+00),
+    16: (0.0, 4.0859e-01, 8.1892e-01, -3.512e-01, 3.6169e+00),
 }  # fmt: skip
 
 
-def rows(d16, d18, d22):
+def rows(d16, d18):
     """Surfaces 1 to 22: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (2.1637, 0.0865, (1.6516, 58.57)),  # 1
@@ -36,8 +36,8 @@ def rows(d16, d18, d22):
         (-2.5109, 0.0054, None),
         (2.4999, 0.1198, (1.9108, 35.25)),  # 5
         (-52.2956, 0.2432, None),
-        (0.0, 0.569, None),  # 7: stop
-        (0.0, 0.0054, None),
+        (0.0, 0.569, None),
+        (0.0, 0.0054, None),  # 8: stop
         (0.937, 0.2274, (1.4978, 82.57)),
         (-2.6585, 0.03, None),  # 10
         (1.291, 0.1576, (1.816, 46.59)),
@@ -51,11 +51,11 @@ def rows(d16, d18, d22):
         (0.0, 0.0859, (1.5168, 64.2)),
         (0.0, 0.0541, None),  # 20
         (0.0, 0.0378, (1.5168, 64.2)),
-        (0.0, d22, None),
+        (0.0, 0.0378, None),
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -63,7 +63,7 @@ def build(table, epd, angle):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -97,11 +97,11 @@ def chief_ray_height(opm):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle or 0.0, distance=distance)
     out[f"f_{position}"] = first_order(lens).efl
-    out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number, 0.0)).bfl
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -15,19 +15,19 @@ STOP = 8
 EPD = 10 / 2
 HALF_FIELD = 75.0
 
-ROWS = [  # radius (0 is flat), thickness, index
-    (65.09584, 5.2174, 1.863679),  # 1
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (65.09584, 5.2174, (1.863679, 40.806)),  # 1
     (21.47854, 12.95977, None),
-    (34.1216, 4.34783, 1.706687),
+    (34.1216, 4.34783, (1.706687, 50.346)),
     (12.27371, 9.04696, None),
-    (44.71569, 12.17392, 1.904013),  # 5
-    (-29.53316, 5.2174, 1.508839),
+    (44.71569, 12.17392, (1.904013, 17.984)),  # 5
+    (-29.53316, 5.2174, (1.508839, 64.199)),
     (177.83059, 0.43478, None),
     (0.0, 2.17392, None),  # 8: stop
-    (-498.34767, 4.34783, 1.904013),
-    (13.5304, 13.52147, 1.79993),  # 10
+    (-498.34767, 4.34783, (1.904013, 17.984)),
+    (13.5304, 13.52147, (1.79993, 46.57)),  # 10
     (-28.75281, 0.86957, None),
-    (32.05316, 8.69566, 1.863679),
+    (32.05316, 8.69566, (1.863679, 40.806)),
     (566.27068, 19.68928, None),
 ]
 
@@ -42,7 +42,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
+    sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:
         sm.set_stop()
 opm.update_model()

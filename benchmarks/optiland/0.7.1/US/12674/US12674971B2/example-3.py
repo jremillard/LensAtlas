@@ -13,9 +13,9 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, d4, d6, d15
-    1: (0.48, 3.68, 0.53, 1.15, -0.014648),
-    2: (0.47, 3.68, 0.73, 0.95, -0.060295),
+POSITIONS = {  # focal length, F-number, object distance, d4, d6, d15
+    1: (0.48, 3.68, 10.0, 0.53, 1.15, 0.007409),
+    2: (0.47, 3.68, 2.65, 0.73, 0.95, 0.008098),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -52,7 +52,7 @@ def value(x):
 
 def build(table, epd):
     lens = Optic("US12674971B2/example-3")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -79,7 +79,7 @@ def build(table, epd):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())

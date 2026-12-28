@@ -88,7 +88,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 39 | infinity | 5 | air |  |
 | 40 | infinity | 3 | 1.48749 / 70.45 |  |
 | 41 | infinity | 0.5 | air |  |
-| 42 | infinity | 1.25 | air | to the image |
+| 42 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,10 +98,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 47.514 | mm | 0.19 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 108.884 | mm | 0.436 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 21.459 deg, position 1 | 18.68 | mm | 0.374 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 52.793 | mm | 0.211 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 108.875 | mm | 0.435 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 19.446 deg, position 2 | 18.68 | mm | 0.374 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 59.393 | mm | 0.238 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 108.871 | mm | 0.435 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.401 deg, position 3 | 18.68 | mm | 0.374 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -112,3 +115,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, distance
+  to the image.

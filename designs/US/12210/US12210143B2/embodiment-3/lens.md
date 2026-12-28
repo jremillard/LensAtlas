@@ -1,25 +1,26 @@
-# Camera lens, 5 elements, 10.6 mm, f/2.84
+# Zoom lens, 5 elements, 10.6 to 15.86 mm, f/2.84 to 4.32
 
 - lens: US12210143B2/embodiment-3
 - source: US12210143B2
 - example: Embodiment 3, TABLE-US-00007 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 10.6
-- f_number: 2.84
-- half_field_deg: 13.7
+- focal_length_mm: 10.6 to 15.86
+- f_number: 2.84 to 4.32
+- half_field_deg: 13.7 to 8.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
 capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length
-is 10.6 mm at f/2.84, with a half field of 13.7 degrees.
+is 10.6 to 15.86 mm at f/2.84 to 4.32, with a half field of 13.7 to 8.9 degrees. The table gives 2
+positions.
 
 ## Conventions
 
@@ -34,8 +35,15 @@ is 10.6 mm at f/2.84, with a half field of 13.7 degrees.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 13.7 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d8 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 10.6 | 2.84 | 13.7 | 5.022 | 2.705 | 1.062 |
+| 2 | 15.86 | 4.32 | 8.9 | 1.129 | 0.481 | 7.179 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,15 +53,15 @@ is 10.6 mm at f/2.84, with a half field of 13.7 degrees.
 | 2 | 5.4726 | 1.36 | 1.545 / 56.1 | element 1, asphere |
 | 3 | 13.228 | 0.261 | air | asphere |
 | 4 | 6.972 | 0.6 | 1.614 / 25.6 | element 2, asphere |
-| 5 | 3.8078 | 5.022 | air | asphere |
+| 5 | 3.8078 | d5 | air | asphere |
 | 6 | infinity | -0.185 | air | stop |
 | 7 | 5.9521 | 2.47 | 1.693 / 53.2 | element 3, asphere |
-| 8 | -18.0815 | 2.705 | air | asphere |
+| 8 | -18.0815 | d8 | air | asphere |
 | 9 | -5.6644 | 1 | 1.686 / 18.4 | element 4, asphere |
 | 10 | -5.9841 | 0.051 | air | asphere |
 | 11 | -13.6111 | 1.207 | 1.534 / 56 | element 5, asphere |
 | 12 | 7.7798 | 0.153 | air | asphere |
-| 13 | infinity | 1.062 | air |  |
+| 13 | infinity | d13 | air |  |
 | 14 | infinity | 0.3 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.6 | air | to the image |
 
@@ -89,12 +97,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10.6 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
+| f_1 | focal length | position 1 | 10.6 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 16.13 | mm | 0.129 | printed | TABLE-US-00007 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -14.72 | mm | 0.118 | printed | TABLE-US-00007 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.74 | mm | 0.0539 | printed | TABLE-US-00007 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 566.5 | mm | 4.53 | printed | TABLE-US-00007 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -9.09 | mm | 0.0727 | printed | TABLE-US-00007 or the text next to it |
+| f_2 | focal length | position 2 | 15.86 | mm | 0.0634 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -105,3 +114,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- Zoom lens; the states with the object at infinity are given.

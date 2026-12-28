@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103 to 135.01
 - f_number: 4.63 to 5.05
-- half_field_deg: not given
+- half_field_deg: 11.86 to 9.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and optical apparatus including the
 same". It has 20 elements and 2 aspheric surfaces. The focal length is 103 to 135.01 mm at f/4.63 to
-5.05. The table gives 5 positions.
+5.05, with a half field of 11.86 to 9.1 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ same". It has 20 elements and 2 aspheric surfaces. The focal length is 103 to 13
 - Object at infinity.
 - Stop: surface 21.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d21 | d23 | d31 | d37 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 103 | 4.63 | not given | 18.36 | 25.64 | 6.45 | 11.78 | 15.95 | 3.62 |
-| 2 | 200.04 | 5.38 | not given | 55.11 | 18.19 | 7.67 | 4.35 | 10.32 | 22.81 |
-| 3 | 389.14 | 5.83 | not given | 82.79 | 2 | 6.53 | 2.58 | 1.93 | 44.71 |
-| 4 | 300.23 | 5.4 | not given | 76.31 | 12.11 | 7.22 | 1.75 | 5.15 | 30.76 |
-| 5 | 135.01 | 5.05 | not given | 33.62 | 25.07 | 7.18 | 8.1 | 13.06 | 14.38 |
+| 1 | 103 | 4.63 | 11.86 | 18.36 | 25.64 | 6.45 | 11.78 | 15.95 | 3.62 |
+| 2 | 200.04 | 5.38 | 6.17 | 55.11 | 18.19 | 7.67 | 4.35 | 10.32 | 22.81 |
+| 3 | 389.14 | 5.83 | 3.18 | 82.79 | 2 | 6.53 | 2.58 | 1.93 | 44.71 |
+| 4 | 300.23 | 5.4 | 4.12 | 76.31 | 12.11 | 7.22 | 1.75 | 5.15 | 30.76 |
+| 5 | 135.01 | 5.05 | 9.1 | 33.62 | 25.07 | 7.18 | 8.1 | 13.06 | 14.38 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -123,3 +123,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

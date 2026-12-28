@@ -1,24 +1,25 @@
-# Camera lens, 4 elements, 0.43 mm
+# Wide-angle lens, 4 elements, 0.43 mm
 
 - lens: US11931004B2/example-4
 - source: US11931004B2
 - example: Example 4, TABLE-US-00010 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.43
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 52.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Objective optical system". It has 4 elements
-with spherical surfaces only. The focal length is 0.43 mm.
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Objective optical system". It has 4
+elements with spherical surfaces only. The focal length is 0.43 mm, with a half field of 52.5
+degrees.
 
 ## Conventions
 
@@ -28,10 +29,10 @@ with spherical surfaces only. The focal length is 0.43 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 10 from surface 1.
+- Stop: surface 8.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 52.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -45,7 +46,7 @@ with spherical surfaces only. The focal length is 0.43 mm.
 | 5 | 0.5 | 1 | 1.58913 / 61.13 | element 3 |
 | 6 | -0.5 | 0.1 | 1.561 / 35.4683 | element 4 |
 | 7 | infinity | 1000 | air |  |
-| 8 | infinity | -1000 | air |  |
+| 8 | infinity | -1000 | air | stop |
 | 9 | infinity | -0.2635 | air | to the image |
 
 Materials are index / Abbe number.
@@ -55,6 +56,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.43 | mm | 0.006 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.5 deg | 0.3025 | mm | 0.00605 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -65,3 +67,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, stop, object distance.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

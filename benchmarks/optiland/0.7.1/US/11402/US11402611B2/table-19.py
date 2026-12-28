@@ -1,4 +1,4 @@
-"""US11402611B2/table-19: miniature camera lens, 5 elements, 3.7 mm. Optiland 0.7.1.
+"""US11402611B2/table-19: miniature camera lens, 5 elements, 3.7 mm, f/1.78. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1
-EPD = 3.7 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.7 / 1.78
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.2222, None),  # 1: stop

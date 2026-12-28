@@ -1,5 +1,4 @@
-"""US11906703B2/embodiment-1: miniature camera lens, 9 elements, 6.734 mm, f/2.42. RayOptics
-0.9.12.
+"""US11906703B2/embodiment-1: miniature camera lens, 9 elements, 6.734 mm, f/1.7. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +13,7 @@ from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1
-EPD = 6.734 / 2.42
+EPD = 6.734 / 1.7
 HALF_FIELD = 41.0
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

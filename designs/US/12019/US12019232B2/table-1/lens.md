@@ -1,9 +1,9 @@
-# Miniature camera lens, 2 elements, 0.385 mm, f/2.76
+# Wide-angle lens, 2 elements, 0.385 mm, f/2.76
 
 - lens: US12019232B2/table-1
 - source: US12019232B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: finite
 - focal_length_mm: 0.385
 - f_number: 2.76
-- half_field_deg: not given
+- half_field_deg: 62.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Endoscope lens,
-camera module and endoscope". It has 2 elements and 4 aspheric surfaces. The focal length is 0.385
-mm at f/2.76.
+A wide-angle lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Endoscope lens, camera
+module and endoscope". It has 2 elements and 4 aspheric surfaces. The focal length is 0.385 mm at
+f/2.76, with a half field of 62.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ mm at f/2.76.
 - Object at a distance of 10 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 62.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

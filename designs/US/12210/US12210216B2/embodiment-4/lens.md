@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 2.425 mm
+# Wide-angle lens, 7 elements, 2.425 mm, f/1.64
 
 - lens: US12210216B2/embodiment-4
 - source: US12210216B2
 - example: Embodiment 4, TABLE-US-00011 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: finite
 - focal_length_mm: 2.425
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.64
+- half_field_deg: 76.54
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
-capturing system". It has 7 elements with spherical surfaces only. The focal length is 2.425 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 7 elements with spherical surfaces only. The focal length is 2.425 mm at
+f/1.64, with a half field of 76.54 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ capturing system". It has 7 elements with spherical surfaces only. The focal len
 
 - Object at a distance of 5000 from surface 1.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 76.5404 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,6 +71,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 9.136 | mm | 0.0731 | printed | TABLE-US-00011 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 6.397 | mm | 0.0512 | printed | TABLE-US-00011 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -6.989 | mm | 0.0559 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 76.5404 deg | 3.91 | mm | 0.0782 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,5 +82,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element7` (calculated
-  -7.05815). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element7` (calculated -7.05815): element focal lengths are computed at the
+  555 nm reference wavelength, not with the listed d-line index 1.946/17.94.
+- **Doubtful value** `ih` (calculated 3.27777): the printed height may be that of the image sensor,
+  or a rounded field angle.

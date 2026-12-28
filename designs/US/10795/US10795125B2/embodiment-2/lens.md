@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.07
 - f_number: 1.78
-- half_field_deg: not given
+- half_field_deg: 40.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Ptd. Ltd. from the patent "Camera optical lens". It
-has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm at f/1.78.
+has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm at f/1.78, with a half field of
+40.03 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm at f/1.78.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.03 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,6 +90,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 2.057 | mm | 0.0165 | printed | TABLE-US-00005 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -26.031 | mm | 0.208 | printed | TABLE-US-00005 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -1.965 | mm | 0.0157 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.03 deg | 3.475 | mm | 0.0695 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,6 +101,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -22.1473), `f_element3` (calculated -17.5248), `f_element6` (calculated
-  -26.2608). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element2` (calculated -22.1473): printed f2 is about 1% smaller than the
+  table's indices give; only the high-dispersion elements differ, so the patent likely computed at a
+  shorter wavelength than d.
+- **Doubtful values** `f_element3` (calculated -17.5248), `f_element6` (calculated -26.2608): same
+  cause.

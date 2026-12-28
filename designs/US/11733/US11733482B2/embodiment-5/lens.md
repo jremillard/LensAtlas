@@ -5,20 +5,21 @@
 - example: Embodiment 5, TABLE-US-00013 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.26
 - f_number: 1.85
-- half_field_deg: not given
+- half_field_deg: 41.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 6 elements and 10 aspheric surfaces. The focal length is 4.26 mm at f/1.85.
+It has 6 elements and 12 aspheric surfaces. The focal length is 4.26 mm at f/1.85, with a half field
+of 41.03 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 4.26 mm at f/1.8
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.035 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -51,8 +52,8 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 4.26 mm at f/1.8
 | 9 | 3.022 | 0.244 | air | 8 in the patent, asphere |
 | 10 | 569.057 | 1.226 | 1.5444 / 55.82 | 9 in the patent, element 5, asphere |
 | 11 | -1.264 | 0.476 | air | 10 in the patent, asphere |
-| 12 | -12.415 | 0.45 | 1.5438 / 56.03 | 11 in the patent, element 6 |
-| 13 | 1.451 | 0.5 | air | 12 in the patent |
+| 12 | -12.415 | 0.45 | 1.5438 / 56.03 | 11 in the patent, element 6, asphere |
+| 13 | 1.451 | 0.5 | air | 12 in the patent, asphere |
 | 14 | infinity | 0.21 | 1.5168 / 64.17 | 13 in the patent |
 | 15 | infinity | 0.416 | air | 14 in the patent, to the image |
 
@@ -70,6 +71,8 @@ Materials are index / Abbe number.
 | 9 | -18.914 | -2.0752E-01 | 2.8625E-01 | -3.99E-01 | 4.0215E-01 | -2.8741E-01 | 1.3891E-01 | -4.25E-02 |
 | 10 | 90 | -7.0062E-02 | 6.4941E-02 | -6.887E-02 | 5.6452E-02 | -3.1974E-02 | 1.1864E-02 | -2.7017E-03 |
 | 11 | -2.3363 | 1.0474E-02 | -5.3999E-02 | 5.6746E-02 | -3.8951E-02 | 1.7883E-02 | -4.9846E-03 | 8.0404E-04 |
+| 12 | -11.256 | -5.9421E-02 | 1.124E-02 | -1.2159E-04 | -1.8649E-04 | 2.489E-05 | -1.3488E-06 | 2.6853E-08 |
+| 13 | -6.5449 | -3.8934E-02 | 9.5334E-03 | -1.6953E-03 | 1.6767E-04 | -8.7558E-06 | 1.676E-07 | 1.6463E-09 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -83,6 +86,8 @@ Materials are index / Abbe number.
 | 9 | 7.4003E-03 | -5.5808E-04 |
 | 10 | 3.4036E-04 | -1.8159E-05 |
 | 11 | -6.9227E-05 | 2.4668E-06 |
+| 12 | 0 | 0 |
+| 13 | 0 | 0 |
 
 ## Expected results
 
@@ -95,6 +100,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -47.617 | mm | 0.381 | printed | TABLE-US-00013 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.309 | mm | 0.0185 | printed | TABLE-US-00013 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -2.352 | mm | 0.0188 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.035 deg | 4 | mm | 0.08 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -105,3 +111,14 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.
+- R11 and R12 are free-form surfaces in X and Y (Table 15); they differ from rotational symmetry by
+  under about 1 %, so they are given here as rotationally symmetric aspheres with the pure Y terms.
+  The printed image height 8.000 mm is the full diagonal.
+- **Doubtful value** `f_element2` (calculated -8.50547): printed -8.404, radii, thickness and index
+  1.68 give -8.505.
+- **Doubtful value** `f_element4` (calculated -48.0218): printed -47.617, radii and index give
+  -48.02.
+- **Doubtful value** `ih` (calculated 3.7154): printed half diagonal 4.0; the chief ray at 41.035°
+  lands at 3.72.

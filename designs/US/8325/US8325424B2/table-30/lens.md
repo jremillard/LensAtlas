@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.168 to 24.323
 - f_number: 3.27 to 6.18
-- half_field_deg: 38.25 to 9.56
+- half_field_deg: 38.25 to 8.95
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 8 elements and 4 aspheric surfaces. The focal length is 5.168 to 24.323 mm at f/3.27 to 6.18,
-with a half field of 38.25 to 9.56 degrees. The table gives 3 positions.
+with a half field of 38.25 to 8.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 38.25 to 9.56 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d3 | d7 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 5.1677 | 3.26552 | 38.2451 | 0.6 | 16.3737 | 2.4277 | 5.3218 | 0.492451 |
-| 2 | 11.2241 | 3.95949 | 19.12255 | 9.2713 | 6.6282 | 5.096 | 6.0394 | 0.491232 |
-| 3 | 24.3226 | 6.17921 | 9.561275 | 11.8247 | 1.3 | 17.3459 | 2.3979 | 0.493598 |
+| 2 | 11.2241 | 3.95949 | 18.4933 | 9.2713 | 6.6282 | 5.096 | 6.0394 | 0.491232 |
+| 3 | 24.3226 | 6.17921 | 8.9525 | 11.8247 | 1.3 | 17.3459 | 2.3979 | 0.493598 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,8 +85,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 38.2451 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00030 or the text next to it |
 | f_2 | focal length | position 2 | 11.2241 | mm | 0.0449 | printed | TABLE-US-00030 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.49148 | mm | 0.006 | printed | TABLE-US-00030 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 18.4933 deg, position 2 | 3.83 | mm | 0.0766 | printed | TABLE-US-00030 or the text next to it |
 | f_3 | focal length | position 3 | 24.3226 | mm | 0.0973 | printed | TABLE-US-00030 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.49424 | mm | 0.0122 | printed | TABLE-US-00030 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 8.9525 deg, position 3 | 3.83 | mm | 0.0766 | printed | TABLE-US-00030 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +99,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

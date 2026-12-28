@@ -33,7 +33,7 @@ field of 10.4 degrees.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 10.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -63,7 +63,7 @@ field of 10.4 degrees.
 | 22 | -29.9832 | 1.4005 | 1.94595 / 17.98 | element 13 |
 | 23 | -73.7262 | 34.1033 | air |  |
 | 24 | infinity | 3.2 | 1.5168 / 64.2 |  |
-| 25 | infinity | 0.098924 | air | to the image |
+| 25 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,3 +83,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.

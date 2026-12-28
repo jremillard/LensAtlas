@@ -56,7 +56,7 @@ field of 38.43 degrees.
 | 13 | -4.337 | 0.331 | 1.546 / 56.114 | element 7, asphere |
 | 14 | 1.7397 | 0.1457 | air | asphere |
 | 15 | infinity | 0.11 | 1.519 / 64.166 |  |
-| 16 | infinity | 0.5893 | air | to the image |
+| 16 | infinity | 0.5993 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -117,3 +117,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.
+- **Doubtful value** `ih` (no ray gets through): printed IMG HT 3.25; no ray reaches this field,
+  most likely because the aspheric coefficients are printed with only 4 decimals.

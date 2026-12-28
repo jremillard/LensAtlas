@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 9.796 mm
+# Miniature camera lens, 8 elements, 9.796 mm, f/1.7717
 
 - lens: US12504607B2/table-5
 - source: US12504607B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 9.796
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.7717
+- half_field_deg: 39.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.796 mm.
+system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.796 mm at f/1.77, with a
+half field of 39.09 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.796 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.0948 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,14 +72,14 @@ Materials are index / Abbe number.
 | 6 | 5.98 | -3.18E-03 | -4.08E-03 | 7.51E-03 | -9.42E-03 | 9.07E-03 | -6.62E-03 | 3.6E-03 |
 | 7 | -11.2 | -4.66E-03 | 2.83E-03 | -8.83E-03 | 1.72E-02 | -2.12E-02 | 1.79E-02 | -1.06E-02 |
 | 8 | 20.5 | -5.39E-03 | -1.53E-05 | 2.74E-03 | -7.17E-03 | 1.09E-02 | -1.06E-02 | 7.05E-03 |
-| 9 | 96.4 | -1.41E-02 | 3.27E-03 | -5.17E-03 | 5.52E-03 | -3.04E-03 | 1.19E-03 | -3.27E-04 |
-| 10 | 70.8 | -1.78E-02 | 1.1E-03 | 6.99E-03 | -1.06E-02 | 5.39E-03 | -1.98E-03 | 5.23E-04 |
-| 11 | 75.7 | -2.94E-02 | 6.1E-03 | 1.5E-03 | -3.96E-04 | 3.46E-05 | 1.96E-05 | -9.25E-06 |
-| 12 | -96.5 | -3.54E-02 | 5.85E-03 | 5.88E-04 | 1.32E-04 | -6.59E-05 | 1.87E-05 | -3.44E-06 |
-| 13 | -4.88 | 4.71E-03 | -7.88E-03 | 2E-03 | -5.39E-05 | 1.25E-05 | -1.87E-06 | 1.86E-07 |
-| 14 | 93.7 | 2.16E-02 | -2.19E-03 | -4.58E-03 | 1.68E-04 | -2.35E-05 | 2.38E-06 | -1.74E-07 |
-| 15 | -30 | -7.13E-02 | 3.06E-02 | -1.1E-02 | 6.76E-05 | -6E-06 | 3.77E-07 | -1.68E-08 |
-| 16 | -7.38 | -4.87E-02 | 1.86E-02 | -5.92E-03 | 3.22E-05 | -3.01E-06 | 2.06E-07 | -1.03E-08 |
+| 9 | 96.4 | -1.41E-02 | 3.27E-03 | -5.17E-03 | 6.73E-03 | -7.14E-03 | 5.52E-03 | -3.04E-03 |
+| 10 | 70.8 | -1.78E-02 | 1.1E-03 | 6.99E-03 | -1.39E-02 | 1.48E-02 | -1.06E-02 | 5.39E-03 |
+| 11 | 75.7 | -2.94E-02 | 6.1E-03 | 1.5E-03 | -2.63E-03 | 1.39E-03 | -3.96E-04 | 3.46E-05 |
+| 12 | -96.5 | -3.54E-02 | 5.85E-03 | 5.88E-04 | -5.17E-04 | -3.94E-05 | 1.32E-04 | -6.59E-05 |
+| 13 | -4.88 | 4.71E-03 | -7.88E-03 | 2E-03 | -4.47E-04 | 1.55E-04 | -5.39E-05 | 1.25E-05 |
+| 14 | 93.7 | 2.16E-02 | -2.19E-03 | -4.58E-03 | 2.72E-03 | -8.36E-04 | 1.68E-04 | -2.35E-05 |
+| 15 | -30 | -7.13E-02 | 3.06E-02 | -1.1E-02 | 2.93E-03 | -5.35E-04 | 6.76E-05 | -6E-06 |
+| 16 | -7.38 | -4.87E-02 | 1.86E-02 | -5.92E-03 | 1.43E-03 | -2.51E-04 | 3.22E-05 | -3.01E-06 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -90,14 +91,14 @@ Materials are index / Abbe number.
 | 6 | -1.44E-03 | 4.23E-04 |
 | 7 | 4.52E-03 | -1.39E-03 |
 | 8 | -3.29E-03 | 1.09E-03 |
-| 9 | 0 | 0 |
-| 10 | 0 | 0 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
-| 13 | 0 | 0 |
-| 14 | 0 | 0 |
-| 15 | 0 | 0 |
-| 16 | 0 | 0 |
+| 9 | 1.19E-03 | -3.27E-04 |
+| 10 | -1.98E-03 | 5.23E-04 |
+| 11 | 1.96E-05 | -9.25E-06 |
+| 12 | 1.87E-05 | -3.44E-06 |
+| 13 | -1.87E-06 | 1.86E-07 |
+| 14 | 2.38E-06 | -1.74E-07 |
+| 15 | 3.77E-07 | -1.68E-08 |
+| 16 | 2.06E-07 | -1.03E-08 |
 
 ## Expected results
 
@@ -113,6 +114,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | 10.0579 | mm | 0.0805 | printed | TABLE-US-00005 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -7.6941 | mm | 0.0616 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 2.7682 | mm | 0.0111 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.0948 deg | 8.166 | mm | 0.163 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,3 +125,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- The patent prints the aspheric terms only up to order 20. They grow quickly towards the edge, so
+  rays at the printed F-number miss a surface: higher terms seem to be left out of the table.
+- **Doubtful value** `ih` (no ray gets through): no ray reaches the field edge; the printed aspheric
+  terms stop at order 20 and seem incomplete.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

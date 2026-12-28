@@ -1,4 +1,4 @@
-"""US12481131B2/embodiment-2: wide-angle lens, 9 elements, 3.9 mm, f/1.5. RayOptics 0.9.12.
+"""US12481131B2/embodiment-2: wide-angle lens, 8 elements, 3.9 mm, f/1.5. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -40,7 +40,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
     16: (-43.2444, 3.8950194e-03, 5.0999656e-04, -5.3619313e-05, 2.2754707e-06, -6.1240152e-08),
 }  # fmt: skip
 
-ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 8, 6: 10, 7: 12, 8: 15, 9: 17}  # number: front surface
+ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 8, 5: 10, 6: 12, 7: 15, 8: 17}  # number: front surface
 
 
 def build(table, epd, first=1):

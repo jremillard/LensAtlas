@@ -1,4 +1,4 @@
-"""US10007086B2/embodiment-7: camera lens, 10 elements, 3.67 mm, f/1.5. RayOptics 0.9.12.
+"""US10007086B2/embodiment-7: infrared lens, 10 elements, 3.67 mm, f/1.5. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -7,29 +7,29 @@ import json
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 900.0  # nm
 STOP = 7
 EPD = 3.67 / 1.5
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (6.558, 0.8, (1.77, 44.1)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (6.558, 0.8, 1.77),  # 1
     (2.598, 1.863, None),
-    (-15.029, 0.619, (1.697, 29.5)),
-    (7.467, 0.01, (1.502, 38.8)),
-    (7.467, 1.789, (1.993, 29.1)),  # 5
+    (-15.029, 0.619, 1.697),
+    (7.467, 0.01, 1.502),
+    (7.467, 1.789, 1.993),  # 5
     (-13.068, 0.1, None),
     (0.0, 0.1, None),  # 7: stop
-    (9.13, 1.814, (1.789, 40.6)),
-    (-7.088, 0.01, (1.502, 38.8)),
-    (-7.088, 0.6, (1.993, 29.1)),  # 10
+    (9.13, 1.814, 1.789),
+    (-7.088, 0.01, 1.502),
+    (-7.088, 0.6, 1.993),  # 10
     (10.084, 0.476, None),
-    (-16.775, 2.198, (1.789, 40.6)),
+    (-16.775, 2.198, 1.789),
     (-5.482, 0.1, None),
-    (32.709, 1.634, (1.789, 40.6)),
+    (32.709, 1.634, 1.789),
     (-14.789, 0.1, None),  # 15
-    (8.596, 2.787, (1.789, 40.6)),
+    (8.596, 2.787, 1.789),
     (13.556, 1.5, None),
-    (0.0, 0.4, (1.509, 64.2)),
+    (0.0, 0.4, 1.509),
     (0.0, 1.999, None),
 ]
 
@@ -47,7 +47,7 @@ def build(table, epd, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
     opm.update_model()

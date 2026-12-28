@@ -28,7 +28,6 @@ and 4 aspheric surfaces. The focal length is 1 to 3.62 mm at f/4.64 to 6.49, wit
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -78,10 +77,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 17 | -1 | -7.41237E-01 | -3.10429E+01 | 1.32468E+04 | 8.96268E+03 |
-| 18 | -1 | 2.12773E+00 | 9.44297E+01 | 4.03824E+03 | 2.78726E+05 |
-| 19 | -1 | 4.32488E+01 | -2.6048E+03 | 5.69705E+04 | 2.78726E+05 |
-| 20 | -1 | 4.4336E+01 | -2.77038E+03 | 7.06497E+04 | -2.78726E+05 |
+| 17 | 0 | -7.41237E-01 | -3.10429E+01 | 1.32468E+04 | 8.96268E+03 |
+| 18 | 0 | 2.12773E+00 | 9.44297E+01 | 4.03824E+03 | 2.78726E+05 |
+| 19 | 0 | 4.32488E+01 | -2.6048E+03 | 5.69705E+04 | 2.78726E+05 |
+| 20 | 0 | 4.4336E+01 | -2.77038E+03 | 7.06497E+04 | -2.78726E+05 |
 
 ## Expected results
 
@@ -103,5 +102,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 0.921839). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.
+- **Doubtful value** `bf_3` (calculated 0.921839): printed Bf 0.929, the rounded table focuses at
+  0.922.

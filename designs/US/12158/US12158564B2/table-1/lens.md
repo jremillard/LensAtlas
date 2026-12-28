@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 2.488 mm, f/2.29
+# Wide-angle lens, 5 elements, 2.488 mm, f/2.29
 
 - lens: US12158564B2/table-1
 - source: US12158564B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.488
 - f_number: 2.29
-- half_field_deg: not given
+- half_field_deg: 52.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 2.488 mm at f/2.29.
+A wide-angle lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
+elements and 10 aspheric surfaces. The focal length is 2.488 mm at f/2.29, with a half field of 52.4
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 2.488 mm at f/2.29.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 52.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.488 | mm | 0.00995 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.4 deg | 2.934 | mm | 0.0587 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 3.04008): the printed height may be that of the image sensor,
+  or a rounded field angle.

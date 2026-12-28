@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.007
 - f_number: 3.61
-- half_field_deg: 45
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by Panasonic Corporation from the patent "Imaging optical system, interchangeable
 lens apparatus and camera system". It has 10 elements with spherical surfaces only. The focal length
-is 8.007 mm at f/3.61, with a half field of 45 degrees.
+is 8.007 mm at f/3.61, with a half field of 90 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ is 8.007 mm at f/3.61, with a half field of 45 degrees.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 45.0 degrees.
+- Half field: 90.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -66,10 +66,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.007 | mm | 0.032 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 15.423 | mm | 0.0617 | printed | TABLE-US-00005 or the text next to it |
-| ih | image height of the chief ray, magnitude | 45.0 deg | 10.829 | mm | 0.217 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 10.829 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -77,5 +77,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 6.13028). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

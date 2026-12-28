@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5 to 19.42
 - f_number: 2.7 to 6
-- half_field_deg: not given
+- half_field_deg: 39.7 to 11.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Hoya Corporation from the patent "Zoom lens system and electronic imaging device
 using the same". It has 7 elements and 6 aspheric surfaces. The focal length is 5 to 19.42 mm at
-f/2.7 to 6. The table gives 3 positions.
+f/2.7 to 6, with a half field of 39.7 to 11.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ f/2.7 to 6. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5 | 2.7 | not given | 15.185 | 2.926 | 3.196 | 0.588376 |
-| 2 | 9.62 | 3.8 | not given | 5.994 | 8.326 | 2.673 | 0.586716 |
-| 3 | 19.42 | 6 | not given | 0.956 | 18.406 | 1.606 | 0.580271 |
+| 1 | 5 | 2.7 | 39.7 | 15.185 | 2.926 | 3.196 | 0.588376 |
+| 2 | 9.62 | 3.8 | 22.9 | 5.994 | 8.326 | 2.673 | 0.586716 |
+| 3 | 19.42 | 6 | 11.6 | 0.956 | 18.406 | 1.606 | 0.580271 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -55,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 10.708 | 0.2 | air | asphere |
 | 5 | 10.854 | 1.5 | 1.94595 / 18 | element 3 |
 | 6 | 16.478 | d6 | air |  |
-| 7 | 4.748 | 1.8 | 1.883 / 40.8 | element 4 |
+| 7 | 4.748 | 1.8 | 1.883 / 40.8 | element 4, stop |
 | 8 | -7.911 | 0.6 | 1.76182 / 26.6 | element 5 |
 | 9 | 4.7 | 0.55 | air |  |
 | 10 | 4.339 | 1.1 | 1.54358 / 55.7 | element 6, asphere |
@@ -98,5 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 0.580271). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.
+- **Doubtful value** `bf_3` (calculated 0.580271): printed fB 0.59 for all positions; paraxial focus
+  of the rounded tele spaces is 0.580.

@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.1
 - f_number: 2.27
 - half_field_deg: 40
@@ -31,11 +31,11 @@ focal length is 2.1 mm at f/2.27, with a half field of 40 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 900 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -49,7 +49,7 @@ focal length is 2.1 mm at f/2.27, with a half field of 40 degrees.
 | 6 | 1.396 | 0.62 | 1.544 / 55.9 | element 3, asphere |
 | 7 | 1.102 | 0.276 | air | asphere |
 | 8 | infinity | 0.21 | 1.517 / 64.2 |  |
-| 9 | infinity | 0.26437 | air | to the image |
+| 9 | infinity | 0.323 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -80,3 +80,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- Mode 1 (object at 900 mm). The focus tunable component (CTt 0.273 mm, ft -1296.56 mm, in front of
+  the stop) is not in Table 1A and is left out.

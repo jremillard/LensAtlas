@@ -66,8 +66,8 @@ Materials are index / Abbe number.
 | 6 | 98.5753 | -1.30604E-02 | -2.12854E-01 | 8.64194E-01 | -1.82552E+00 | 1.53268E+00 | 0 | 0 |
 | 7 | -1.62802 | -1.4594E-01 | -2.4834E-02 | 6.84441E-02 | -1.06978E-01 | 2.67007E-02 | 0 | 0 |
 | 8 | -73.8931 | -9.95861E-02 | -6.50342E-02 | 7.7815E-02 | -1.94907E-02 | -1.66671E-02 | 7.17302E-03 | 0 |
-| 9 | 3.46857 | -9.92647E-02 | -3.12987E-02 | 7.16008E-02 | -4.42569E-02 | 1.24135E-02 | -1.31004E-03 | -1.18201E-05 |
-| 10 | 0.168191 | -2.05305E-02 | -6.4037E-03 | 8.19318E-03 | -1.22946E-03 | 1.67017E-04 | 3.88966E-05 | 0 |
+| 9 | 3.46857 | -9.92647E-02 | -3.12987E-02 | 7.16008E-02 | -4.42569E-02 | 1.24135E-02 | -1.31004E-03 | 0 |
+| 10 | 0.168191 | -2.05305E-02 | -6.4037E-03 | 8.19318E-03 | -1.22946E-03 | 1.67017E-04 | 3.88966E-05 | -1.18201E-05 |
 | 11 | 14.0256 | -6.57721E-02 | 5.92159E-03 | -8.80514E-04 | 1.42304E-04 | -5.50847E-05 | -7.72666E-06 | 6.61565E-06 |
 
 ## Expected results
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

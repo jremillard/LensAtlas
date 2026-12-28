@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.69
 - f_number: 1.57
-- half_field_deg: not given
+- half_field_deg: 41.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including seven lenses of +−+−++− refractive powers". It has 7 elements and 14 aspheric surfaces.
-The focal length is 6.69 mm at f/1.57.
+The focal length is 6.69 mm at f/1.57, with a half field of 41.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ The focal length is 6.69 mm at f/1.57.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.69 | mm | 0.0268 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.5 deg | 6 | mm | 0.12 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,3 +111,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 5.78899): the printed height is that without distortion.

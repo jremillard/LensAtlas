@@ -1,4 +1,4 @@
-"""US10663842B2/table-2: zoom lens, 18 elements, 22.75 to 39.95 mm. RayOptics 0.9.12.
+"""US10663842B2/table-2: zoom lens, 18 elements, 22.75 to 39.95 mm, f/2.1 to 2.4. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,11 +9,11 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 17
+STOP = 18
 
-POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d22, d28, d32; F/4 is assumed, no result depends on it
-    1: (22.75, 4.0, 30.41, 3.64, 3.62, 41.54, 5.55, 6.87, 7.92),
-    2: (39.95, 4.0, 6.69, 19.9, 15.27, 5.89, 2.0, 19.05, 30.74),
+POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d22, d28, d32
+    1: (22.75, 2.1, 30.41, 3.64, 3.62, 41.54, 5.55, 6.87, 7.92),
+    2: (39.95, 2.4, 6.69, 19.9, 15.27, 5.89, 2.0, 19.05, 30.74),
 }
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -41,8 +41,8 @@ def rows(d10, d12, d15, d17, d22, d28, d32):
         (-106.51, 1.82, (1.805, 25.5)),
         (382.04, d15, None),  # 15
         (-437.78, 1.6, (1.717, 47.9)),
-        (52.09, d17, None),  # 17: stop
-        (0.0, 7.22, None),
+        (52.09, d17, None),
+        (0.0, 7.22, None),  # 18: stop
         (-35.0, 1.6, (1.606, 43.7)),
         (-207.39, 0.75, None),  # 20
         (103.61, 5.57, (1.808, 22.8)),
@@ -98,8 +98,5 @@ for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = first_order(lens).efl
-    # From surface 34, the last one with power.
-    out[f"bf_{position}"] = first_order(lens).bfl + (
-        sum(thickness for _, thickness, _ in table[33:-1])
-    )
+    out[f"bf_{position}"] = first_order(lens).bfl
 print(json.dumps(out))

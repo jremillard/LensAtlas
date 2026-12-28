@@ -83,3 +83,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent. Something stays unclear, see below.
+- Surfaces 7 and 11 are marked aspheric in Table 19, but Table 20 gives no coefficients for them;
+  they are shown as spheres.

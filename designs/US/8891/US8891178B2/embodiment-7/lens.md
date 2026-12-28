@@ -41,7 +41,7 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 3.9272 | 0.671 | 1.53 / 8.11 | element 1, asphere |
+| 1 | 3.9272 | 0.671 | 1.53 | element 1, asphere |
 | 2 | 42.9824 | 0.029 | air | asphere |
 | 3 | infinity | 0.686 | air | stop |
 | 4 | -1.15585 | 0.35 | 1.53 | element 2, asphere |
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -2.39 | mm | 0.0191 | printed | TABLE-US-00018 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 2.18 | mm | 0.0174 | printed | TABLE-US-00018 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -5.94 | mm | 0.0475 | printed | TABLE-US-00018 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 8.11 | mm | 0.0649 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +89,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, Abbe numbers.
+- No Abbe numbers are printed.

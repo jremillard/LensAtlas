@@ -1,4 +1,4 @@
-"""US9541735B2/example-3: miniature camera lens, 4 elements, 0.626 mm, f/2.86. Optiland 0.7.1.
+"""US9541735B2/example-3: wide-angle lens, 4 elements, 0.626 mm, f/2.86. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

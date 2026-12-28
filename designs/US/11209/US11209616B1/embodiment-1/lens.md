@@ -105,3 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 4.4978): IH 4.595 does not fit the printed FOV 77.45 deg for
+  f=5.478 (ray gives 4.498); embodiment 3 reaches 4.595 at 78.62, so the FOV is probably misprinted.

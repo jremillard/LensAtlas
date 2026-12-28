@@ -28,7 +28,6 @@ has 29 elements and 3 aspheric surfaces. The focal length is 7.28 mm at f/1.76, 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -103,9 +102,9 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 13 | -0.501786 | -3.31149E-07 | 2.95583E-06 | -4.00773E-08 | 2.21467E-08 | -5.61469E-09 | 7.33531E-10 | -5.4929E-11 |
-| 21 | -2.48686 | -4.57837E-08 | 3.86319E-07 | -3.0348E-09 | 1.46291E-10 | -3.8783E-13 | -4.10001E-13 | 2.63636E-14 |
-| 29 | 0.82313 | -4.15136E-07 | 4.29654E-08 | -8.49989E-08 | 1.26702E-08 | -1.10137E-09 | 5.47075E-11 | -1.30109E-12 |
+| 13 | 0.498214 | -3.31149E-07 | 2.95583E-06 | -4.00773E-08 | 2.21467E-08 | -5.61469E-09 | 7.33531E-10 | -5.4929E-11 |
+| 21 | -1.48686 | -4.57837E-08 | 3.86319E-07 | -3.0348E-09 | 1.46291E-10 | -3.8783E-13 | -4.10001E-13 | 2.63636E-14 |
+| 29 | 1.82313 | -4.15136E-07 | 4.29654E-08 | -8.49989E-08 | 1.26702E-08 | -1.10137E-09 | 5.47075E-11 | -1.30109E-12 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -119,6 +118,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 7.28 | mm | 0.0291 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 13.24 | mm | 0.053 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 37.07 deg | 5.5 | mm | 0.11 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -129,3 +129,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

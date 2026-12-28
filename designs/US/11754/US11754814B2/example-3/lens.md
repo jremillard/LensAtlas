@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.69
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 42.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens". It has 5
-elements and 10 aspheric surfaces. The focal length is 2.69 mm at f/2.
+elements and 10 aspheric surfaces. The focal length is 2.69 mm at f/2, with a half field of 42.9
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 10 aspheric surfaces. The focal length is 2.69 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +75,7 @@ Materials are index / Abbe number.
 | 2 | 0 | 0 |
 | 3 | 0 | 0 |
 | 4 | 0 | 0 |
-| 5 | 6E-07 | 0 |
+| 5 | 0 | 0 |
 | 6 | 0 | 0 |
 | 7 | 0 | 0 |
 | 8 | 0 | 0 |
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.69 | mm | 0.0108 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.9 deg | 2.52 | mm | 0.0504 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,3 +101,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

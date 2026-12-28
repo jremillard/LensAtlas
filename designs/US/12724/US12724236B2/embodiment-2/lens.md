@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by LG INNOTEK CO., LTD. from the patent "Optical system". It has 8 elements
-and 18 aspheric surfaces. The focal length is 6.852 mm.
+and 16 aspheric surfaces. The focal length is 6.852 mm.
 
 ## Conventions
 
@@ -57,8 +57,8 @@ and 18 aspheric surfaces. The focal length is 6.852 mm.
 | 15 | -2.483 | 0.306 | air | 14 in the patent, asphere |
 | 16 | -4.628 | 0.749 | 1.5343 / 55.656 | 15 in the patent, element 8, asphere |
 | 17 | 2.595 | 0.428 | air | 16 in the patent, asphere |
-| 18 | infinity | 0.21 | 1.5231 / 54.49 | 17 in the patent, asphere |
-| 19 | infinity | 0.64 | air | 18 in the patent, asphere, to the image |
+| 18 | infinity | 0.21 | 1.5231 / 54.49 | 17 in the patent |
+| 19 | infinity | 0.64 | air | 18 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -80,8 +80,6 @@ Materials are index / Abbe number.
 | 15 | -1.10530355 | 5.7024289E-02 | -2.46293E-02 | 6.831321E-03 | -1.16848E-03 | 1.25E-04 | -8.16E-06 | 2.92E-07 |
 | 16 | -1.66750197 | 1.410473E-03 | -1.117943E-02 | 3.706994E-03 | -5.614E-04 | 4.97E-05 | -2.73E-06 | 9.22E-08 |
 | 17 | -9.14926454 | -1.781606E-02 | 3.359641E-03 | -5.3463E-04 | 6.29E-05 | -5.06E-06 | 2.58E-07 | -7.72E-09 |
-| 18 | 0 | -2.223933E-02 | 2.4059551E-02 | -5.833109E-02 | 7.8025879E-02 | -6.44542E-02 | 3.34E-02 | -1.06E-02 |
-| 19 | 0 | -2.223933E-02 | 2.4059551E-02 | -5.833109E-02 | 7.8025879E-02 | -6.44542E-02 | 3.3420267E-02 | -1.06E-02 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -101,18 +99,17 @@ Materials are index / Abbe number.
 | 15 | -3.87E-09 | -2.53E-11 |
 | 16 | -1.76E-09 | 1.45E-11 |
 | 17 | 1.21E-10 | -7.5E-13 |
-| 18 | 1.87E-03 | -1.41E-04 |
-| 19 | 1.87E-03 | -1.41E-04 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.852 | mm | 0.0274 | printed | TABLE-US-00003 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 1.278 | mm | 0.006 | printed | TABLE-US-00003 or the text next to it |
+| bf | paraxial focus from the last surface with power |  | 1.278 | mm | 0.006 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 6 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -120,5 +117,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.639285). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, back
+  focus, aspheric terms.

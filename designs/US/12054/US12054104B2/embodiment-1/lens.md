@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 3.462 mm, f/1.8
+# Wide-angle lens, 6 elements, 3.462 mm, f/1.8
 
 - lens: US12054104B2/embodiment-1
 - source: US12054104B2
 - example: Embodiment 1, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.462
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 67
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Wide-angle lens, camera
-module and vehicle camera". It has 6 elements and 2 aspheric surfaces. The focal length is 3.462 mm
-at f/1.8.
+A wide-angle lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Wide-angle lens,
+camera module and vehicle camera". It has 6 elements and 2 aspheric surfaces. The focal length is
+3.462 mm at f/1.8, with a half field of 67 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ at f/1.8.
 ## System
 
 - Object at infinity.
-- Stop: surface 6.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 67.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -46,8 +46,8 @@ at f/1.8.
 | 3 | 1243.35 | 0.8 | 1.497 / 81.6 | element 2 |
 | 4 | 4.165 | 0.64 | air |  |
 | 5 | 7.122 | 3.16 | 2.001 / 25.4 | element 3 |
-| 6 | -21.368 | 0.15 | air | stop |
-| 7 | infinity | 0.67 | air |  |
+| 6 | -21.368 | 0.15 | air |  |
+| 7 | infinity | 0.67 | air | stop |
 | 8 | -7.175 | 0.65 | 1.847 / 23.8 | element 4 |
 | 9 | 5.476 | 2.55 | 1.755 / 52.3 | element 5 |
 | 10 | -5.666 | 0.1 | air |  |
@@ -80,3 +80,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

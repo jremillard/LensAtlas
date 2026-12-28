@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 0.833 mm, f/1.8
+# Wide-angle lens, 5 elements, 0.833 mm, f/1.8
 
 - lens: US12791830B2/embodiment-1
 - source: US12791830B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.833
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 97
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 8 aspheric surfaces. The focal length is 0.833 mm at f/1.8.
+A wide-angle lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
+elements and 8 aspheric surfaces. The focal length is 0.833 mm at f/1.8, with a half field of 97
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 5 elements and 8 aspheric surfaces. The focal length is 0.833 mm at f/1.8.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 97 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,6 +92,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.382 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -98,5 +100,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 3.23938). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element3` (calculated 3.23938): patent's focal lengths of high-dispersion
+  (nd 1.66) elements differ about 0.7-1% from the printed nd (apparently computed at the stated 550
+  nm).

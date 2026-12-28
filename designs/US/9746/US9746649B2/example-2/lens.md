@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 16.492
 - f_number: 2.88
-- half_field_deg: 28.3
+- half_field_deg: 43.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 17
-elements and 6 aspheric surfaces. The focal length is 16.492 mm at f/2.88, with a half field of 28.3
+elements and 6 aspheric surfaces. The focal length is 16.492 mm at f/2.88, with a half field of 43.4
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 28.3 degrees.
+- Half field: 43.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,14 +86,14 @@ Materials are index / Abbe number.
 | 22 | 0 | -6.9438028E-05 | 5.1694854E-06 | -5.3141923E-07 | -5.4939173E-08 | 1.3456267E-08 | 6.2400311E-10 | -2.3068662E-10 |
 | 23 | 0 | 4.2172253E-07 | 2.4603725E-06 | 5.6813906E-07 | -2.5134824E-07 | 2.1034835E-08 | 2.2589783E-09 | -3.9432402E-10 |
 
-| surface | A11 | A12 |
-|---|---|---|
-| 6 | -5.679711E-14 | 2.311429E-14 |
-| 7 | -4.3832129E-12 | -2.2424127E-12 |
-| 13 | -1.0444535E-12 | -1.2103292E-15 |
-| 14 | 3.1119769E-13 | -1.6732195E-13 |
-| 22 | -3.650248E-12 | 2.2954541E-12 |
-| 23 | -5.8112435E-12 | 2.9647347E-12 |
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 6 | -5.679711E-14 | 2.311429E-14 | 1.8100796E-17 | -4.5226749E-17 | 3.9766943E-19 | 2.3880803E-20 |
+| 7 | -4.3832129E-12 | -2.2424127E-12 | 1.9261678E-14 | 5.7153805E-15 | 3.6051947E-16 | -2.8728456E-17 |
+| 13 | -1.0444535E-12 | -1.2103292E-15 | 0 | 0 | 0 | 0 |
+| 14 | 3.1119769E-13 | -1.6732195E-13 | 0 | 0 | 0 | 0 |
+| 22 | -3.650248E-12 | 2.2954541E-12 | 2.7633652E-14 | -1.4614387E-14 | -1.232649E-16 | 4.5852693E-17 |
+| 23 | -5.8112435E-12 | 2.9647347E-12 | 9.7998563E-15 | -1.1245406E-14 | -6.0807879E-16 | 6.4589171E-17 |
 
 ## Expected results
 
@@ -110,3 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- A13-A16 are printed with only two values per block of three surfaces; they are assigned to
+  surfaces 6, 7 and 22, 23, which a ray trace confirms.

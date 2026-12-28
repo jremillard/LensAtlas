@@ -85,3 +85,6 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/2117252a.zmx` and
   `prescription_files/2117252a.txt`. They were converted by a script.
 - The patent has F/2; here it is F/6.
+- This is example I of the patent, whose table is for a focal length of 1. The stop in the middle of the air space
+  is from the library.
+- A second AI compared the numbers with the source and found no mistake.

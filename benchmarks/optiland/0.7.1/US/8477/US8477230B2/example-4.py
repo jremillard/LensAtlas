@@ -13,10 +13,12 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 4
 
-POSITIONS = {  # focal length, F-number, d3, d9, d11, d16
-    1: (6.3, 2.45, 15.21, 2.08, 3.08, -0.000274),
-    2: (13.67, 3.84, 5.66, 8.83, 2.13, -0.000975),
-    3: (30.56, 6.73, 0.3, 20.87, 1.8, -0.012337),
+POSITIONS = {  # focal length, F-number, d3, d9, d11
+    1: (6.3, 2.45, 15.21, 2.08, 3.08),
+    2: (9.13, 2.99, 9.69, 4.83, 2.73),
+    3: (13.67, 3.84, 5.66, 8.83, 2.13),
+    4: (20.41, 5.02, 2.57, 13.78, 1.84),
+    5: (30.56, 6.73, 0.3, 20.87, 1.8),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -29,7 +31,7 @@ ASPHERES = {  # surface: K, A4, A6, A8
 }  # fmt: skip
 
 
-def rows(d3, d9, d11, d16):
+def rows(d3, d9, d11):
     """Surfaces 1 to 16: radius, thickness, (index, Abbe number)."""
     return [
         (-10.845, 0.7, (1.52542, 55.78)),  # 1
@@ -47,7 +49,7 @@ def rows(d3, d9, d11, d16):
         (-10.0, 0.3, None),
         (INF, 0.5, (1.51633, 64.14)),
         (INF, 0.5, None),  # 15
-        (INF, d16, None),
+        (INF, 0.0, None),
     ]
 
 
@@ -83,9 +85,19 @@ def build(table, epd):
     return lens
 
 
+def paraxial_focus(lens):
+    """Distance from the last surface of the table, for light parallel to the axis."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())
+    # From surface 13, the last one with power, with the plates as thickness / index.
+    out[f"bf_{position}"] = paraxial_focus(lens) + (
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[12:-1])
+    )
 print(json.dumps(out))

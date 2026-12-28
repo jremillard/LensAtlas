@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 0.48
 - f_number: 3.67
 - half_field_deg: 62.01
@@ -28,20 +28,19 @@ length is 0.48 mm at f/3.67, with a half field of 62.01 degrees. The table gives
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d4 | d6 | d15 |
-|---|---|---|---|---|---|---|
-| 1 | 0.48 | 3.67 | 62.005 | 0.45 | 1.28 | -0.014967 |
-| 2 | 0.48 | 3.67 | 62.005 | 0.65 | 1.08 | -0.057612 |
+| position | focal length | F-number | half field (deg) | object distance | d4 | d6 | d15 |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.48 | 3.67 | 62.005 | 13 | 0.45 | 1.28 | 0.002031 |
+| 2 | 0.48 | 3.67 | 62.005 | 2.7 | 0.65 | 1.08 | 0.01144 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,9 +68,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -4.372 | 1.6463E+00 | -2.92809E+00 | 3.44475E+00 | 0 | 0 |
-| 5 | -1 | -2.58176E-01 | 3.60095E-01 | -3.91154E+00 | 1.57092E+01 | -1.5797E+01 |
-| 6 | -1 | -1.09866E-01 | -4.34314E-01 | 1.26895E+00 | 0 | 0 |
+| 2 | -3.372 | 1.6463E+00 | -2.92809E+00 | 3.44475E+00 | 0 | 0 |
+| 5 | 0 | -2.58176E-01 | 3.60095E-01 | -3.91154E+00 | 1.57092E+01 | -1.5797E+01 |
+| 6 | 0 | -1.09866E-01 | -4.34314E-01 | 1.26895E+00 | 0 | 0 |
 
 ## Expected results
 
@@ -89,3 +88,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  distance to the image, object distance.
+- The two positions are for object distances of 13 mm and 2.7 mm; the patent prints d15 = 0 to the
+  image, and the paraxial image used here lies within 0.02 mm of it.

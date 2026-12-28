@@ -1,4 +1,4 @@
-"""US9244251B2/embodiment-1: miniature camera lens, 4 elements, 1.47 mm. RayOptics 0.9.12.
+"""US9244251B2/embodiment-1: wide-angle lens, 4 elements, 1.47 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

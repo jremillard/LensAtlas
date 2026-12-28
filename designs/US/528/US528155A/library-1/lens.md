@@ -18,7 +18,7 @@
 ## Description
 
 A symmetric anastigmat by Emil von Höegh and Carl Paul Goerz, the Dagor type: two cemented triplets
-around the stop, from the patent "TEXT NOT AVAILABLE".
+around the stop, from the patent "Lens for optical purposes".
 
 ## Conventions
 
@@ -76,7 +76,9 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 
 ## Printed but not compared
 
-- Other numbers and plots: see the source.
+- Distance of the focus for rays near the axis, D line: 223.275 mm. The table gives it with the indices of the
+  patent (see the notes), but not with the rounded ones used here.
+- Other numbers: see the source.
 
 ## Notes
 
@@ -85,3 +87,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/0528155.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent prints the indices 1.61310, 1.56804 and 1.51497 for the D line and 1.62683, 1.58182 and 1.52663 for
+  the G' line, but no Abbe numbers. The library rounded two of them to 1.568 and 1.515, and the Zemax values need
+  these. With the indices of the patent the focal length is 240.24 and the back focus 223.26.
+- A second AI compared the numbers with the source and corrected: title of the patent in the description.

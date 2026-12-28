@@ -77,3 +77,4 @@ A spectrometer with one concave spherical grating.
   script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and found no mistake.

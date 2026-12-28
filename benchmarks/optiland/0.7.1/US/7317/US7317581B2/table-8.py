@@ -1,4 +1,4 @@
-"""US7317581B2/table-8: zoom lens, 10 elements, 10.71 to 17.7 mm. Optiland 0.7.1.
+"""US7317581B2/table-8: zoom lens, 10 elements, 10.71 to 17.7 mm, f/3.6 to 4.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,19 +11,19 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 10
 
-POSITIONS = {  # focal length, F-number, d9, d18; F/4 is assumed, no result depends on it
-    1: (10.71, 4.0, 18.79, 38.984095),
-    2: (14.0, 4.0, 11.97, 45.636341),
-    3: (17.7, 4.0, 7.33, 53.110875),
+POSITIONS = {  # focal length, F-number, d9, d19
+    1: (10.71, 3.6, 17.59, 38.984095),
+    2: (14.0, 4.2, 10.77, 45.636341),
+    3: (17.7, 4.8, 6.13, 53.110875),
 }
 
 
-def rows(d9, d18):
-    """Surfaces 1 to 18: radius, thickness, (index, Abbe number)."""
+def rows(d9, d19):
+    """Surfaces 1 to 19: radius, thickness, (index, Abbe number)."""
     return [
-        (91.097, 1.7, (1.72916, 54.7)),  # 1: stop
+        (91.097, 1.7, (1.72916, 54.7)),  # 1
         (19.094, 8.37, None),
         (24.296, 1.5, (1.7725, 49.6)),
         (15.375, 6.67, None),
@@ -32,15 +32,16 @@ def rows(d9, d18):
         (19.572, 9.39, (1.69895, 30.1)),
         (-15.0, 1.2, (1.804, 46.6)),
         (-775.094, d9, None),
-        (107.747, 2.45, (1.65128, 38.3)),  # 10
+        (INF, 1.2, None),  # 10: stop
+        (107.747, 2.45, (1.65128, 38.3)),
         (-76.232, 0.1, None),
         (25.406, 4.48, (1.497, 81.6)),
         (-15.138, 6.54, (1.883, 40.8)),
-        (-35.872, 2.7, None),
-        (159.879, 1.5, (1.80518, 25.4)),  # 15
+        (-35.872, 2.7, None),  # 15
+        (159.879, 1.5, (1.80518, 25.4)),
         (25.759, 0.6, None),
         (58.471, 2.77, (1.6968, 55.5)),
-        (-26.477, d18, None),
+        (-26.477, d19, None),
     ]
 
 

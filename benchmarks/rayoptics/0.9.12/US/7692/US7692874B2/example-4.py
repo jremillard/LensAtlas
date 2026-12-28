@@ -1,4 +1,4 @@
-"""US7692874B2/example-4: telephoto lens, 3 elements, 3.77 mm, f/2.8. RayOptics 0.9.12.
+"""US7692874B2/example-4: miniature camera lens, 3 elements, 3.77 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 1
 EPD = 3.77 / 2.8
-HALF_FIELD = -36.8
+HALF_FIELD = 36.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 0.1, None),  # 1: stop

@@ -1,4 +1,4 @@
-"""US9835829B2/embodiment-5: miniature camera lens, 5 elements, 1.174 mm. RayOptics 0.9.12.
+"""US9835829B2/embodiment-5: wide-angle lens, 5 elements, 1.174 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 5
-EPD = 1.174 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.174 / 1.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (40.22805, 7.97905, (1.565, 58)),  # 1
@@ -29,9 +29,9 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    1: (0.432575, 1.38216e-05, -1.6522e-06, -3.95917e-09, 2.09628e-10, -2.86973e-13, -3.08344e-15),
-    2: (-0.794138, 7.79532e-05, -1.87356e-07, 9.86538e-11, -4.14409e-11, 1.42065e-12, -6.591e-15),
-    3: (-50.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    1: (0.432575, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    2: (-0.794138, 1.38216e-05, -1.6522e-06, -3.95917e-09, 2.09628e-10, -2.86973e-13, -3.08344e-15),
+    3: (-50.0, 7.79532e-05, -1.87356e-07, 9.86538e-11, -4.14409e-11, 1.42065e-12, -6.591e-15),
     4: (3.124682, 3.03009e-04, -2.83718e-05, 2.28052e-06, -3.9877e-08, -3.17951e-12, 1.25435e-14),
     6: (-7.66839, 6.50228e-03, -8.72992e-04, 1.33073e-04, -1.00686e-05, 2.30144e-19, 8.76433e-20),
     7: (-49.992715, -5.32697e-03, 2.65009e-04, 9.64475e-05, -1.19181e-05, -2.13985e-19, 4.21422e-19),

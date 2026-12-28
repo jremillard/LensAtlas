@@ -1,4 +1,4 @@
-"""US8498063B2/embodiment-2: camera lens, 11 elements, 85.01 mm, f/1.44. Optiland 0.7.1.
+"""US8498063B2/embodiment-2: camera lens, 11 elements, 84.91 mm, f/1.44. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 12
-EPD = 85.01 / 1.44
+EPD = 84.91 / 1.44
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (57.047, 11.039, (1.618, 63.4)),  # 1

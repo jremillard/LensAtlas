@@ -125,3 +125,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element2` (calculated -15.4329): element focal lengths computed at about 546
+  nm, not d line.
+- **Doubtful value** `f_element5` (calculated 969.903): computed at 546 nm (gives 958.2 exactly).
+- **Doubtful value** `f_element6` (calculated 317.571): computed at 546 nm (gives about 315).
+- **Doubtful value** `ih` (calculated 6.84549): not a file error; 'nan' is a ray-trace failure. A
+  robust trace gives 6.85 at 42.5 deg against the printed sensor half diagonal 7.15.

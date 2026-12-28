@@ -1,4 +1,7 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_1,focal length,position 1,mm,18.54,0.0742,printed,18.5278,-0.0122,pass
+ih_1,"image height of the chief ray, magnitude","47.605 deg, position 1",mm,20.31,0.406,printed,17.7548,-2.56,fail
 f_2,focal length,position 2,mm,42.33,0.169,printed,42.2988,-0.0312,pass
+ih_2,"image height of the chief ray, magnitude","27.065 deg, position 2",mm,21.63,0.433,printed,22.3381,0.708,fail
 f_3,focal length,position 3,mm,67.57,0.27,printed,67.5205,-0.0495,pass
+ih_3,"image height of the chief ray, magnitude","17.735 deg, position 3",mm,21.61,0.432,printed,22.5337,0.924,fail

@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 6.734 mm, f/2.42
+# Miniature camera lens, 9 elements, 6.734 mm, f/1.7
 
 - lens: US11906703B2/embodiment-1
 - source: US11906703B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.734
-- f_number: 2.42
+- f_number: 1.7
 - half_field_deg: 41
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 6.734 mm at f/2.42, with a
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 6.734 mm at f/1.7, with a
 half field of 41 degrees.
 
 ## Conventions
@@ -132,6 +132,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -18.1761), `f_element6` (calculated -15.6384), `f_element7` (calculated
-  -48.8103). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.
+- **Doubtful value** `f_element3` (calculated -18.1761): patent's focal lengths fit e-line indices
+  (-17.95), table prints nd.
+- **Doubtful value** `f_element6` (calculated -15.6384): e-line value -15.51.
+- **Doubtful value** `f_element7` (calculated -48.8103): e-line value -48.30.

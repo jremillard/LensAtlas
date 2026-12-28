@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.12 mm, f/3.05
+# Wide-angle lens, 5 elements, 1.12 mm, f/3.05
 
 - lens: US8699150B1/embodiment-6
 - source: US8699150B1
 - example: Embodiment 6, TABLE-US-00015 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.12
 - f_number: 3.05
-- half_field_deg: not given
+- half_field_deg: 93
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Largan Precision Co., Ltd. from the patent "Wide-angle image capturing
-lens assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 1.12 mm at f/3.05.
+A wide-angle lens by Largan Precision Co., Ltd. from the patent "Wide-angle image capturing lens
+assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 1.12 mm at f/3.05, with a
+half field of 93 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ lens assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 93.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +92,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

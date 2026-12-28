@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 13
 
-POSITIONS = {  # focal length, F-number, d5, d10, d19, d21, d23, d25
-    1: (46.3497, 4.12039, 1.314, 26.9275, 2.8399, 22.5378, 2.0899, 15.049679),
-    2: (88.7127, 4.94435, 15.0273, 13.2142, 6.5131, 15.8042, 5.1503, 15.04921),
-    3: (169.7506, 5.7688, 27.2023, 1.0393, 2.6, 16.1489, 8.7188, 15.047798),
+POSITIONS = {  # focal length, F-number, half field, d5, d10, d19, d21, d23, d25
+    1: (46.3497, 4.12039, 13.2846, 1.314, 26.9275, 2.8399, 22.5378, 2.0899, 15.049679),
+    2: (88.7127, 4.94435, 6.8431, 15.0273, 13.2142, 6.5131, 15.8042, 5.1503, 15.04921),
+    3: (169.7506, 5.7688, 3.5702, 27.2023, 1.0393, 2.6, 16.1489, 8.7188, 15.047798),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -62,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US8537249B2/embodiment-11")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -86,6 +86,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -96,10 +97,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

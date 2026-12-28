@@ -1,4 +1,4 @@
-"""US8767307B2/table-9: camera lens, 5 elements, 1 mm, f/7.1. RayOptics 0.9.12.
+"""US8767307B2/table-9: wide-angle lens, 5 elements, 1 mm, f/7.1. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -15,7 +15,7 @@ WAVELENGTH = 546.074  # nm
 OBJECT_DISTANCE = 8.9635
 STOP = 3
 EPD = 1 / 7.1
-HALF_FIELD = 32.5
+HALF_FIELD = 65.0
 
 ROWS = [  # radius (0 is flat), thickness, index at the e line
     (0.0, 0.239, 1.51825),  # 1
@@ -45,7 +45,9 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True
+)
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = OBJECT_DISTANCE

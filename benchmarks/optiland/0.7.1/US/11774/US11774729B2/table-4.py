@@ -1,4 +1,4 @@
-"""US11774729B2/table-4: camera lens, 9 elements, 1.189 mm, f/1.65. Optiland 0.7.1.
+"""US11774729B2/table-4: wide-angle lens, 9 elements, 1.189 mm, f/1.65. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

@@ -1,4 +1,4 @@
-# Telescope, mirrors, 3 elements, 100 mm, f/3.09
+# Telescope, mirrors, 3 elements, 100 mm, f/3.0
 
 - lens: US4265510A/system-30
 - source: US4265510A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 3.09
+- f_number: 3.0
 - half_field_deg: 5.706
 - wavelength_um: 10
 - reading: AI
@@ -39,7 +39,7 @@ from the patent "Three mirror anastigmatic optical system".
 - Entrance pupil diameter 32.4.
 - Fields, field angle in deg as (x, y): (0, -2.5), (0, -2.25), (0, -2.75), (5, -2.5), (5, -2.25),
   (5, -2.75).
-- Wavelengths: 10 um. The main one is 10 um.
+- Wavelengths: 10 um. The patent gives none, and the mirrors do not depend on it.
 - Image: surface 17, plane.
 
 ## Prescription
@@ -104,3 +104,5 @@ from the patent "Three mirror anastigmatic optical system".
 - The patent does not define the focal length of the tilted system. With this definition it is 100.0;
   the three mirrors without tilts and decenters would have 97.3.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The patent prints an F-number of 3.0. The printed focal length over the pupil diameter is 3.09.
+- A second AI compared the numbers with the source and corrected: F-number.

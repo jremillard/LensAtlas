@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.203 to 23.066
 - f_number: 3.65 to 4.66
-- half_field_deg: not given
+- half_field_deg: 33.21 to 9.23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup apparatus". It has 11
-elements and 7 aspheric surfaces. The focal length is 6.203 to 23.066 mm at f/3.65 to 4.66. The
-table gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 6.203 to 23.066 mm at f/3.65 to 4.66, with a
+half field of 33.21 to 9.23 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d17 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.203 | 3.65 | not given | 0.4 | 6.856 | 7.74 | 0.9 |
-| 2 | 10.662 | 3.81 | not given | 3.788 | 3.468 | 4.905 | 3.735 |
-| 3 | 23.066 | 4.66 | not given | 6.856 | 0.4 | 0.695 | 7.945 |
+| 1 | 6.203 | 3.65 | 33.207 | 0.4 | 6.856 | 7.74 | 0.9 |
+| 2 | 10.662 | 3.81 | 19.556 | 3.788 | 3.468 | 4.905 | 3.735 |
+| 3 | 23.066 | 4.66 | 9.229 | 6.856 | 0.4 | 0.695 | 7.945 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -26.916 | d13 | air |  |
 | 14 | 12.892 | 1.362 | 1.58313 / 59.5 | element 7, asphere |
 | 15 | -13.293 | 0.2 | air | asphere |
-| 16 | infinity | 1.5 | air |  |
+| 16 | infinity | 1.5 | air | stop |
 | 17 | infinity | d17 | air |  |
 | 18 | 13.635 | 2.813 | 1.58313 / 59.5 | element 8, asphere |
 | 19 | -5.606 | 0.43 | 1.8061 / 33.3 | element 9 |
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.567 mm
+# Miniature camera lens, 6 elements, 4.567 mm, f/2.4
 
 - lens: US9348114B2/table-12
 - source: US9348114B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.567
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO.LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.567 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.567 mm at
+f/2.4, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,12 +67,12 @@ Materials are index / Abbe number.
 | 5 | -49.999998 | 1.31131E-03 | 2.87494E-03 | 2.78772E-03 | 9.37523E-03 | 0 | 0 |
 | 6 | -3.791064 | -1.50183E-02 | -4.47163E-03 | 4.58034E-03 | 8.10034E-04 | 0 | 0 |
 | 7 | 0.283189 | 6.91832E-03 | -1.87602E-03 | 2.21338E-03 | 1.03394E-03 | 0 | 0 |
-| 8 | -49.389846 | -1.69831E-02 | 1.93845E-03 | 6.55558E-04 | -6.26094E-05 | -2.13845E-05 | -3.0345E-05 |
-| 9 | -32.176759 | -1.586E-02 | 4.25313E-05 | -4.61431E-04 | 1.04429E-04 | 2.04281E-05 | -6.69976E-07 |
-| 10 | 14.077961 | -2.39761E-03 | -7.30547E-03 | -4.77328E-04 | 1.78972E-04 | -1.221E-04 | 1.16307E-05 |
-| 11 | -11.462744 | -1.38475E-02 | -1.69941E-03 | -1.89888E-04 | -1.0715E-05 | 9.98866E-06 | -7.29028E-07 |
-| 12 | 0.075252 | -2.25431E-02 | -4.19947E-03 | 2.64139E-03 | 1.35659E-04 | 0 | 0 |
-| 13 | -37.581096 | -3.12228E-02 | 4.01892E-03 | -3.77452E-04 | -3.4353E-05 | 0 | 0 |
+| 8 | -49.389846 | -1.69831E-02 | 1.93845E-03 | 6.55558E-04 | -6.26094E-05 | 0 | 0 |
+| 9 | -32.176759 | -1.586E-02 | 4.25313E-05 | -4.61431E-04 | 1.04429E-04 | 0 | 0 |
+| 10 | 14.077961 | -2.39761E-03 | -7.30547E-03 | -4.77328E-04 | 1.78972E-04 | -2.13845E-05 | -3.0345E-05 |
+| 11 | -11.462744 | -1.38475E-02 | -1.69941E-03 | -1.89888E-04 | -1.0715E-05 | 2.04281E-05 | -6.69976E-07 |
+| 12 | 0.075252 | -2.25431E-02 | -4.19947E-03 | 2.64139E-03 | 1.35659E-04 | -1.221E-04 | 1.16307E-05 |
+| 13 | -37.581096 | -3.12228E-02 | 4.01892E-03 | -3.77452E-04 | -3.4353E-05 | 9.98866E-06 | -7.29028E-07 |
 
 ## Expected results
 
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -26.413 | mm | 0.211 | printed | TABLE-US-00012 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 5.971 | mm | 0.0478 | printed | TABLE-US-00012 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -3.003 | mm | 0.024 | printed | TABLE-US-00012 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40 deg | 3.832 | mm | 0.0766 | printed | TABLE-US-00012 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,7 +98,10 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 4.31714), `f_element2` (calculated -7.69009), `f_element5` (calculated
-  5.89663), `f_element6` (calculated -2.97393). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- **Doubtful value** `f_element1` (calculated 4.31714): printed 4.431, table gives 4.317.
+- **Doubtful value** `f_element2` (calculated -7.69009): printed -7.783, table gives -7.690.
+- **Doubtful value** `f_element5` (calculated 5.89663): printed 5.971, table gives 5.897.
+- **Doubtful value** `f_element6` (calculated -2.97393): printed -3.003, table gives -2.974.
+- **Doubtful value** `ih` (calculated 3.91953): the printed height is that without distortion.

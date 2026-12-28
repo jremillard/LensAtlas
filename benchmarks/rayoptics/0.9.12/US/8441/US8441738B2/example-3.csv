@@ -1,7 +1,10 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_1,focal length,position 1,mm,10.26,0.041,printed,10.2635,0.00351,pass
 bf_1,paraxial focus from the last surface of the table,position 1,mm,9.99,0.04,printed,9.98852,-0.00148,pass
+ih_1,"image height of the chief ray, magnitude","37.94 deg, position 1",mm,8,0.16,printed,7.66762,-0.332,fail
 f_2,focal length,position 2,mm,28.86,0.115,printed,28.8467,-0.0133,pass
 bf_2,paraxial focus from the last surface of the table,position 2,mm,9.99,0.04,printed,9.99506,0.00506,pass
+ih_2,"image height of the chief ray, magnitude","15.5 deg, position 2",mm,8,0.16,printed,8.32277,0.323,fail
 f_3,focal length,position 3,mm,118,0.472,printed,117.689,-0.311,pass
 bf_3,paraxial focus from the last surface of the table,position 3,mm,9.99,0.059,printed,10.1001,0.11,fail
+ih_3,"image height of the chief ray, magnitude","3.88 deg, position 3",mm,8,0.16,printed,8.05544,0.0554,pass

@@ -1,4 +1,4 @@
-"""US11899280B2/table-3: camera lens, 12 elements, 25 mm. Optiland 0.7.1.
+"""US11899280B2/table-3: camera lens, 12 elements, 25 mm, f/1.6. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 10
-EPD = 25 / 4  # the F-number is not given, and no result depends on it
+EPD = 25 / 1.6
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-90.774, 1.2, (1.801, 34.97)),  # 1

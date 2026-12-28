@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 1 to 5.18 mm, f/3.42
+# Zoom lens, 10 elements, 1 to 5.18 mm, f/3.42 to 5.26
 
 - lens: US7920332B2/example-3
 - source: US7920332B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 5.18
-- f_number: 3.42
-- half_field_deg: not given
+- f_number: 3.42 to 5.26
+- half_field_deg: 38.22 to 7.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Variable-focal-length lens system and imaging
-apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 1 to 5.18 mm at f/3.42.
-The table gives 3 positions.
+apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 1 to 5.18 mm at f/3.42
+to 5.26, with a half field of 38.22 to 7.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d13 | d16 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 3.42 | not given | 0.078 | 1.517 | 0.906 | 0.569 | 0.621 | 0.135755 |
-| 2 | 2.23 | 3.42 | not given | 1.029 | 0.71 | 1.173 | 1.294 | 0.436 | 0.135002 |
-| 3 | 5.18 | 3.42 | not given | 1.98 | 0.024 | 1.666 | 1.578 | 0.345 | 0.133732 |
+| 1 | 1 | 3.42 | 38.22 | 0.078 | 1.517 | 0.906 | 0.569 | 0.621 | 0.135755 |
+| 2 | 2.23 | 4.4 | 18.285 | 1.029 | 0.71 | 1.173 | 1.294 | 0.436 | 0.135002 |
+| 3 | 5.18 | 5.26 | 7.945 | 1.98 | 0.024 | 1.666 | 1.578 | 0.345 | 0.133732 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,12 +72,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 5 | 0.2358 | -3.62278E-02 | -1.7137E-01 | 3.61696E-01 |
-| 11 | -2.1529 | -1.97512E-02 | -7.1741E-03 | -1.08141E-01 |
-| 16 | 0 | 1.20955E-01 | 7.80125E-02 | -3.96449E-02 |
-| 17 | 0 | 1.2275E-02 | 3.7107E-03 | -1.16457E-02 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 0.2358 | -3.62278E-02 | -1.7137E-01 | 3.61696E-01 | -9.26748E-01 |
+| 11 | -2.1529 | -1.97512E-02 | -7.1741E-03 | -1.08141E-01 | 0 |
+| 16 | 0 | 1.20955E-01 | 7.80125E-02 | -3.96449E-02 | 0 |
+| 17 | 0 | 1.2275E-02 | 3.7107E-03 | -1.16457E-02 | 0 |
 
 ## Expected results
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

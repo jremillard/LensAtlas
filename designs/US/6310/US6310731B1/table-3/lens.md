@@ -85,3 +85,7 @@ Materials with two numbers are index / Abbe number at the e line (546.1 nm).
   then the printed focal lengths follow.
 - The patent does not mark the stop. No expected value depends on it.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The patent does not print the field. The field angles here are a choice. No expected value depends
+  on them.
+- A second AI compared the numbers with the source and corrected: a missing remark
+  that the field is not from the patent. The table and the other numbers agree.

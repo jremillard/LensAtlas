@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.62 mm
+# Miniature camera lens, 3 elements, 3.62 mm, f/2.84
 
 - lens: US8558939B2/example-6
 - source: US8558939B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.62
-- f_number: not given
+- f_number: 2.84
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Konica Minolta Advanced Layers, Inc. from the patent "Image pickup lens
-and image pickup apparatus". It has 3 elements and 6 aspheric surfaces. The focal length is 3.62 mm.
+and image pickup apparatus". It has 3 elements and 6 aspheric surfaces. The focal length is 3.62 mm
+at f/2.84.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ and image pickup apparatus". It has 3 elements and 6 aspheric surfaces. The foca
 
 - Object at infinity.
 - Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.24 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -80,5 +82,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.107625). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.
+- **Doubtful value** `bf` (calculated 0.107625): fB printed to two decimals as a design value;
+  paraxial focus of the printed table is 0.1076.

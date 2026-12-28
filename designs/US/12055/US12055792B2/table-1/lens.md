@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 5.13 mm
+# Miniature camera lens, 7 elements, 5.13 mm, f/1.8
 
 - lens: US12055792B2/table-1
 - source: US12055792B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.13
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 41.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.13 mm.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.13 mm at f/1.8, with a
+half field of 41.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.13 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,7 +56,7 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.13 mm
 | 13 | -6.45 | 0.33 | 1.544 / 56.1 | element 7, asphere |
 | 14 | 3.37 | 0.181 | air | asphere |
 | 15 | infinity | 0.11 | 1.514 / 64.1 |  |
-| 16 | infinity | 0.635 | air | to the image |
+| 16 | infinity | 0.65 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | 4.944 | mm | 0.0396 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.003 | mm | 0.032 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 0.941 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.1 deg | 4.546 | mm | 0.0909 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,6 +118,18 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -13.0439), `f_element4` (calculated -12.1156), `bf` (calculated
-  0.919452). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, distance to the image.
+- The stop is not marked in the table; the text only says one may be disposed between the second and
+  third lenses. Table 2 prints identical coefficients for S10 and S11 (apparently a misprint), and
+  the coefficients are coarsely rounded, so full-aperture image quality is not that of the design.
+- **Doubtful value** `f_element2` (calculated -13.0439): printed f2 -12.86 does not follow from the
+  rounded table (-13.04).
+- **Doubtful value** `f_element4` (calculated -12.1156): printed f4 -11.95 does not follow from the
+  rounded table (-12.12).
+- **Doubtful value** `bf` (calculated 0.919452): BFL 0.941 is the table distance from S14 to the
+  image; the paraxial focus of the rounded table is at 0.919.
+- **Doubtful value** `ih` (no ray gets through): printed IH 4.546; with these coefficients the chief
+  ray at the full field cannot be traced.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

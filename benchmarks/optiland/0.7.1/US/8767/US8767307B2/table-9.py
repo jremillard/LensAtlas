@@ -1,4 +1,4 @@
-"""US8767307B2/table-9: camera lens, 5 elements, 1 mm, f/7.1. Optiland 0.7.1.
+"""US8767307B2/table-9: wide-angle lens, 5 elements, 1 mm, f/7.1. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ WAVELENGTH = 0.546074  # um
 OBJECT_DISTANCE = 8.9635
 STOP = 3
 EPD = 1 / 7.1
-HALF_FIELD = 32.5
+HALF_FIELD = 65.0
 
 ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (INF, 0.239, (1.51825, 64.14)),  # 1

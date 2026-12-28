@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 20.215 mm
+# Camera lens, 7 elements, 20.215 mm, f/1.6
 
 - lens: US10359606B2/embodiment-4
 - source: US10359606B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 20.215
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 20
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
-capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 20.215 mm.
+capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 20.215 mm at
+f/1.6, with a half field of 20 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ capturing system". It has 7 elements and 14 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,6 +90,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 96.945 | mm | 0.776 | printed | TABLE-US-00014 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -19.309 | mm | 0.154 | printed | TABLE-US-00014 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 56.159 | mm | 0.449 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 20 deg | 7.5 | mm | 0.15 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,7 +101,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated 422.771), `f_element3` (calculated -17.2174), `f_element5` (calculated
-  97.841), `f_element7` (calculated 56.67). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful values** `f_element2` (calculated 422.771), `f_element3` (calculated -17.2174),
+  `f_element5` (calculated 97.841), `f_element7` (calculated 56.67): patent's element focal lengths
+  are at 555 nm, the table index is at the d line (about 1% difference).

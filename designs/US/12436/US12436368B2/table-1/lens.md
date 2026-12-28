@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 1.91 mm
+# Wide-angle lens, 7 elements, 1.91 mm, f/1.859
 
 - lens: US12436368B2/table-1
 - source: US12436368B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.91
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.859
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 12 aspheric surfaces. The focal length is 1.91 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It
+has 7 elements and 12 aspheric surfaces. The focal length is 1.91 mm at f/1.86, with a half field of
+95 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 7 elements and 12 aspheric surfaces. The focal length is 1.91 mm
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -100,3 +101,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

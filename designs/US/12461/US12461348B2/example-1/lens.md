@@ -28,7 +28,6 @@ f/4.08 to 4.12, with a half field of 61.36 to 48.13 degrees. The table gives 3 p
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -84,11 +83,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -1 | 2.59429E-06 | -2.61399E-08 | 5.21697E-11 | -5.59197E-14 | 3.27515E-17 | -8.57311E-21 |
-| 2 | -1.876022 | 9.21103E-06 | -3.58438E-08 | -4.52147E-11 | 2.92832E-13 | -4.25258E-16 | 2.03592E-19 |
-| 20 | -1 | 2.45229E-05 | -3.72036E-08 | -1.088E-09 | 1.0397E-11 | -1.91023E-14 | 0 |
-| 26 | -1 | 1.66615E-04 | -1.90317E-06 | 1.2323E-08 | -9.41453E-11 | 4.39584E-13 | 0 |
-| 27 | -1 | 1.69532E-04 | -1.38711E-06 | 4.53596E-09 | -6.87436E-12 | 2.41668E-14 | 0 |
+| 1 | 0 | 2.59429E-06 | -2.61399E-08 | 5.21697E-11 | -5.59197E-14 | 3.27515E-17 | -8.57311E-21 |
+| 2 | -0.876022 | 9.21103E-06 | -3.58438E-08 | -4.52147E-11 | 2.92832E-13 | -4.25258E-16 | 2.03592E-19 |
+| 20 | 0 | 2.45229E-05 | -3.72036E-08 | -1.088E-09 | 1.0397E-11 | -1.91023E-14 | 0 |
+| 26 | 0 | 1.66615E-04 | -1.90317E-06 | 1.2323E-08 | -9.41453E-11 | 4.39584E-13 | 0 |
+| 27 | 0 | 1.69532E-04 | -1.38711E-06 | 4.53596E-09 | -6.87436E-12 | 2.41668E-14 | 0 |
 
 ## Expected results
 
@@ -96,10 +95,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.33 | mm | 0.0413 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 12.13 | mm | 0.0485 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 61.36 deg, position 1 | 18.92 | mm | 0.378 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 15 | mm | 0.06 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 12.13 | mm | 0.0485 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 55.26 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 19.39 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 12.13 | mm | 0.0485 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 48.13 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,6 +112,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 12.054), `bf_2` (calculated 12.0207), `bf_3` (calculated 11.9804). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful values** `bf_1` (calculated 12.054), `bf_2` (calculated 12.0207), `bf_3` (calculated
+  11.9804): the printed surfaces 13-27 give group 3 f=49.32, not the printed 49.46, so the paraxial
+  focus is 12.05/12.02/11.98 against BF 12.13; rows match the table.
+- **Doubtful values** `ih_1` (calculated 16.956), `ih_2` (calculated 21.0137): the printed height is
+  that without distortion.

@@ -12,7 +12,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 16
 
 POSITIONS = {  # focal length, F-number, d6, d13, d17, d20
     1: (6.203, 3.65, 0.4, 6.856, 7.74, 0.9),
@@ -34,7 +34,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 def rows(d6, d13, d17, d20):
     """Surfaces 1 to 26: radius, thickness, (index, Abbe number)."""
     return [
-        (36.704, 0.75, (1.92286, 20.9)),  # 1: stop
+        (36.704, 0.75, (1.92286, 20.9)),  # 1
         (11.511, 1.55, None),
         (INF, 8.1, (1.90366, 42.984)),
         (INF, 0.2, None),
@@ -49,7 +49,7 @@ def rows(d6, d13, d17, d20):
         (-26.916, d13, None),
         (12.892, 1.362, (1.58313, 59.5)),
         (-13.293, 0.2, None),  # 15
-        (INF, 1.5, None),
+        (INF, 1.5, None),  # 16: stop
         (INF, d17, None),
         (13.635, 2.813, (1.58313, 59.5)),
         (-5.606, 0.43, (1.8061, 33.3)),

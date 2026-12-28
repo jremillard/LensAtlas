@@ -1,4 +1,4 @@
-"""US12481131B2/embodiment-6: wide-angle lens, 9 elements, 3.91 mm, f/1.45. Optiland 0.7.1.
+"""US12481131B2/embodiment-6: wide-angle lens, 8 elements, 3.91 mm, f/1.45. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -46,7 +46,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     18: (-49.644, -6.4341308e-03, 6.3427783e-05, 2.2535889e-04, -2.4925293e-05, 1.0645735e-06, -1.6405314e-08),
 }  # fmt: skip
 
-ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 8, 6: 10, 7: 12, 8: 15, 9: 17}  # number: front surface
+ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 8, 5: 10, 6: 12, 7: 15, 8: 17}  # number: front surface
 
 
 def value(x):

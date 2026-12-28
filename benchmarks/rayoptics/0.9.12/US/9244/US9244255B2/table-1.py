@@ -5,7 +5,7 @@ Written by a program from lens.md, not by hand.
 
 import json
 
-from rayoptics.elem.profiles import RadialPolynomial
+from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
@@ -28,13 +28,13 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 0.64, None),
 ]
 
-ASPHERES = {  # surface: K, A2, A3, A4, A5
-    1: (-1.0, 1.74e-04, -1e-05, 0.0, 0.0),
-    2: (-1.854613, -2.5e-04, -8e-06, -4e-06, 0.0),
-    3: (-399.095496, 4.8e-05, -9.8e-05, 6e-06, 0.0),
-    4: (-1.0, 2.952e-03, 1.623e-03, -7.28e-04, 1.5e-04),
-    6: (-1.0, -1.401e-03, 4.47e-04, 4e-06, -3e-06),
-    7: (-1.927943, 3.3e-05, -2.02e-04, 4.1e-05, -4e-06),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    1: (0.0, 1.74e-04, -1e-05, 0.0, 0.0),
+    2: (-0.854613, -2.5e-04, -8e-06, -4e-06, 0.0),
+    3: (-398.095496, 4.8e-05, -9.8e-05, 6e-06, 0.0),
+    4: (0.0, 2.952e-03, 1.623e-03, -7.28e-04, 1.5e-04),
+    6: (0.0, -1.401e-03, 4.47e-04, 4e-06, -3e-06),
+    7: (-0.927943, 3.3e-05, -2.02e-04, 4.1e-05, -4e-06),
 }  # fmt: skip
 
 ELEMENTS = {1: 1, 2: 3, 3: 6, 4: 8, 5: 10}  # number: front surface
@@ -56,10 +56,10 @@ def build(table, epd, first=1):
             sm.set_stop()
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
-            sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
                 r=radius,
                 cc=conic,
-                coefs=[0.0, *terms],  # starts with r^1
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm

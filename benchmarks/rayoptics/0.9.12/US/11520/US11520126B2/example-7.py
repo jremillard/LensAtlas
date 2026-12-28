@@ -9,12 +9,13 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 4000.0
 STOP = 13
 
 POSITIONS = {  # focal length, F-number, d4, d10, d12, d29, d33, d39
-    1: (49.5435, 2.50441, 2.0, 42.5357, 54.1414, 1.1515, 16.5, 0.44119),
-    2: (71.7373, 2.5254, 29.4032, 24.3229, 35.0676, 7.9079, 19.6269, -0.198426),
-    3: (103.7, 2.55051, 53.7528, 6.0, 16.9428, 18.2924, 21.3405, -1.539082),
+    1: (49.5435, 2.50441, 2.0, 42.5357, 54.1414, 1.1515, 16.5, 1.03768),
+    2: (71.7373, 2.5254, 29.4032, 24.3229, 35.0676, 7.9079, 19.6269, 1.041269),
+    3: (103.7, 2.55051, 53.7528, 6.0, 16.9428, 18.2924, 21.3405, 1.039606),
 }
 
 
@@ -63,7 +64,7 @@ def rows(d4, d10, d12, d29, d33, d39):
     ]
 
 
-def build(table, epd):
+def build(table, epd, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -71,7 +72,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -87,7 +88,7 @@ def first_order(opm):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = first_order(lens).efl
-    out[f"bf_{position}"] = first_order(lens).bfl
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number)).bfl
 print(json.dumps(out))

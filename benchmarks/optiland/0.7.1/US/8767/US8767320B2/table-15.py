@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 15.1
 STOP = 5
 EPD = 1.279 / 7.5
 HALF_FIELD = 74.4
@@ -27,7 +28,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (2.672, 1.288, (1.7725, 49.6)),
     (-1.941, 1.41, None),  # 10
     (INF, 1.0, (1.5168, 64.2)),
-    (INF, -0.081274, None),
+    (INF, 0.02, None),
 ]
 
 
@@ -36,7 +37,7 @@ def value(x):
 
 
 lens = Optic("US8767320B2/table-15")
-lens.surfaces.add(index=0, thickness=INF)
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     lens.surfaces.add(
         index=i,

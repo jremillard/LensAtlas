@@ -31,7 +31,8 @@ objective lens".
 ## System
 
 - Object at a distance of 0.15 from surface 1, in a medium BK7.
-- Stop: surface 5.
+- Stop: surface 5. The Zemax report was made without ray aiming: the rays of every field fill the
+  paraxial entrance pupil.
 - Numerical aperture at the object 0.4.
 - Fields, object height in mm, in y: 0, 0.06, 0.12.
 - Wavelengths: 0.59 um. The main one is 0.59 um.
@@ -68,7 +69,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification |  | 7 |  | 0.51 | printed | table 2 |
+| magnification | magnification, magnitude | chief ray of a small object height, at the given image plane | 7 |  | 0.51 | printed | text before table 1 |
 | zemax_f | focal length, magnitude, in the image medium |  | 0.7798751 | mm | 0.00078 | zemax | Liang2006a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -3.109099 | mm | 0.00311 | zemax | Liang2006a.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 7.136755 |  | 0.0143 | zemax | Liang2006a.txt |
@@ -88,3 +89,6 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/Liang2006a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The magnification of 7 is compared at the given image plane. The Zemax magnification is that of the
+  paraxial image, which lies in another plane (2.457 behind the last surface, not 2.414).
+- A second AI compared the numbers with the source and corrected: meaning and place of the printed magnification.

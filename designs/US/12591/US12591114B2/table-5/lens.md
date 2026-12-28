@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 15.87 mm
+# Camera lens, 7 elements, 15.87 mm, f/1.679
 
 - lens: US12591114B2/table-5
 - source: US12591114B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 15.87
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.679
+- half_field_deg: 15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ningbo Sunny Automotive Optech Co., Ltd. from the patent "Optical lens assembly and
-electronic device". It has 7 elements and 2 aspheric surfaces. The focal length is 15.87 mm.
+electronic device". It has 7 elements and 4 aspheric surfaces. The focal length is 15.87 mm at
+f/1.68, with a half field of 15 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -42,8 +43,8 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 |---|---|---|---|---|
 | 1 | -16.1545 | 1.5 | 1.64 / 34.47 | element 1 |
 | 2 | 29.3143 | 1.325 | air |  |
-| 3 | 22.4413 | 3.5 | 1.69 / 31.08 | element 2 |
-| 4 | -70.5212 | 0.9161 | air |  |
+| 3 | 22.4413 | 3.5 | 1.69 / 31.08 | element 2, asphere |
+| 4 | -70.5212 | 0.9161 | air | asphere |
 | 5 | infinity | 0.1 | air | stop in the patent, stop |
 | 6 | 17.665 | 4.3217 | 1.44 / 95.1 | element 3 |
 | 7 | -17.665 | 1.7245 | air |  |
@@ -61,6 +62,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
+| 3 | 0 | -3.8271E-05 | 5.9776E-07 | -3.4406E-08 | 8.7411E-10 | -5.812E-12 | -4.3626E-14 | 0 |
+| 4 | 0 | 4.1503E-05 | 2.7181E-07 | 1.4009E-08 | -1.1311E-09 | 3.6539E-11 | -3.9143E-13 | 0 |
 | 13 | 99 | -2.0074E-03 | -2.9249E-05 | 6.1365E-06 | -8.2939E-07 | 6.4084E-08 | -2.5213E-09 | 3.9531E-11 |
 | 14 | -62.8703 | -1.2996E-03 | -5.061E-05 | 9.4551E-06 | -9.5569E-07 | 5.7514E-08 | -1.8419E-09 | 2.4052E-11 |
 
@@ -70,6 +73,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 15.87 | mm | 0.0635 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 4.12 | mm | 0.0165 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 15 deg | 4.18 | mm | 0.0836 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,5 +84,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 4.06036). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- **Doubtful value** `bf` (calculated 4.06036): BFL 4.12 is the sum of the table spacings from the
+  last lens surface to the image plane; the paraxial focus lies slightly off that plane.

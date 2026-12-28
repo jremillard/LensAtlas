@@ -74,8 +74,8 @@ Materials are index / Abbe number.
 | 9 | 0 | 2.8649E-03 | -2.2987E-02 | 2.4692E-02 | -2.4624E-02 | 1.6727E-02 | -7.2924E-03 | 1.9486E-03 |
 | 10 | 0 | -1.2403E-02 | -1.1957E-02 | 1.089E-02 | -6.3979E-03 | 2.931E-03 | -9.6631E-04 | 2.0544E-04 |
 | 11 | 0 | -2.0719E-02 | 1.4201E-04 | 7.1625E-04 | 2.6685E-04 | -2.8838E-04 | 9.1964E-05 | -1.4989E-05 |
-| 12 | 0 | -5.7024E-03 | -5.0508E-03 | 3.8933E-03 | -1.9767E-03 | 6.0763E-04 | 1.1768E-04 | 1.4169E-05 |
-| 13 | 0 | -7.9212E-03 | -2.01E-03 | 1.587E-03 | 0 | 1.0558E-04 | -1.0217E-05 | 4.3474E-07 |
+| 12 | 0 | -5.7024E-03 | -5.0508E-03 | 3.8933E-03 | -1.9767E-03 | 6.0763E-04 | -1.1768E-04 | 1.4169E-05 |
+| 13 | 0 | -7.9212E-03 | -2.01E-03 | 1.587E-03 | -5.6352E-04 | 1.0558E-04 | -1.0217E-05 | 4.3474E-07 |
 | 14 | -0.6486 | -7.377E-03 | -1.3039E-03 | 2.0998E-04 | -1.9182E-05 | 4.3804E-07 | 7.4692E-08 | -6.3634E-09 |
 | 15 | 0 | 3.9986E-03 | -2.6172E-03 | 3.3795E-04 | -2.4378E-05 | 9.3362E-07 | 2.2885E-09 | -1.9395E-09 |
 | 16 | -1.3454 | 1.2619E-03 | -1.6696E-03 | 3.4211E-04 | -3.0269E-05 | 1.5164E-06 | -4.6391E-08 | 8.6372E-10 |
@@ -123,3 +123,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- Two printed signs were restored: A10 of surface 13 is printed as −5.6352E04 and read as
+  −5.6352E−04; A14 of surface 12 is printed as +1.1768E−04 and read as −1.1768E−04, because with the
+  plus sign the surface is off by metres near its edge.

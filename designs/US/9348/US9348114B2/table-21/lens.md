@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.41 mm
+# Miniature camera lens, 6 elements, 3.41 mm, f/1.6
 
 - lens: US9348114B2/table-21
 - source: US9348114B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.41
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO.LTD. from the patent "Optical
-image capturing system". It has 6 elements and 13 aspheric surfaces. The focal length is 3.41 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.41 mm at
+f/1.6, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 13 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +45,7 @@ image capturing system". It has 6 elements and 13 aspheric surfaces. The focal l
 | 2 | -2.7238 | 0.05 | air | asphere |
 | 3 | 1.75077 | 0.607991 | 1.514 / 56.8 | element 2, asphere |
 | 4 | 1.8455 | 0.18158 | air | asphere |
-| 5 | infinity | 0.513609 | air | stop, asphere |
+| 5 | infinity | 0.513609 | air | stop |
 | 6 | -18.2384 | 0.3 | 1.64 / 23.3 | element 3, asphere |
 | 7 | 8.26991 | 0.204738 | air | asphere |
 | 8 | -22.1908 | 1.658505 | 1.565 / 58 | element 4, asphere |
@@ -64,15 +65,14 @@ Materials are index / Abbe number.
 | 2 | -11.036674 | 5.03166E-04 | 2.32672E-03 | -5.63876E-04 | 1.40065E-04 | 0 | 0 |
 | 3 | 0.080969 | -3.93643E-02 | 1.25249E-02 | -4.20858E-03 | 1.81054E-03 | 0 | 0 |
 | 4 | -0.431337 | -1.25856E-01 | 7.29069E-02 | -4.04386E-02 | 9.12356E-03 | 0 | 0 |
-| 5 | -0.896763 | -3.52914E-01 | 3.22138E-02 | 4.68349E-02 | -2.11963E-01 | 0 | 0 |
 | 6 | -50 | -6.90487E-02 | -2.0666E-02 | 3.04592E-03 | -1.037E-02 | 0 | 0 |
 | 7 | 26.569462 | -6.01076E-03 | -3.02137E-03 | -5.26965E-04 | -2.54771E-04 | 0 | 0 |
-| 8 | 35.086989 | 1.02717E-02 | 3.92766E-03 | -1.4949E-03 | -2.97257E-05 | -6.83557E-05 | -1.72867E-05 |
-| 9 | -0.325961 | -6.4839E-03 | -3.86372E-04 | -9.04322E-04 | 1.68613E-04 | 4.14314E-04 | -6.90825E-05 |
-| 10 | -37.032714 | 1.09364E-02 | 1.39802E-03 | -8.05563E-04 | 5.47966E-05 | 5.60637E-03 | -9.01213E-04 |
-| 11 | -8.512798 | 1.15922E-02 | 1.03579E-04 | 9.26978E-05 | -7.19812E-05 | 0 | 0 |
-| 12 | -50 | -4.7147E-02 | 5.6781E-03 | 5.73099E-04 | -1.21133E-04 | 5.79251E-05 | -6.07829E-06 |
-| 13 | -4.901484 | -2.80659E-02 | 3.16122E-03 | -2.56016E-04 | -9.3635E-06 | 0 | 0 |
+| 8 | 35.086989 | 1.02717E-02 | 3.92766E-03 | -1.4949E-03 | -2.97257E-05 | 0 | 0 |
+| 9 | -0.325961 | -6.4839E-03 | -3.86372E-04 | -9.04322E-04 | 1.68613E-04 | 0 | 0 |
+| 10 | -37.032714 | 1.09364E-02 | 1.39802E-03 | -8.05563E-04 | 5.47966E-05 | 2.29782E-05 | -4.35436E-06 |
+| 11 | -8.512798 | 1.15922E-02 | 1.03579E-04 | 9.26978E-05 | -7.19812E-05 | -9.07611E-06 | 7.82106E-07 |
+| 12 | -50 | -4.7147E-02 | 5.6781E-03 | 5.73099E-04 | -1.21133E-04 | -2.67642E-05 | 9.04593E-07 |
+| 13 | -4.901484 | -2.80659E-02 | 3.16122E-03 | -2.56016E-04 | -9.3635E-06 | -7.92063E-06 | 9.63749E-07 |
 
 ## Expected results
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 4.09 | mm | 0.0327 | printed | TABLE-US-00021 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 1.955 | mm | 0.0156 | printed | TABLE-US-00021 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.558 | mm | 0.0125 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 35 deg | 2.3876 | mm | 0.0478 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +98,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, conic constants, aspheric terms.
+- **Doubtful value** `ih` (calculated 2.43707): the printed height is that without distortion.

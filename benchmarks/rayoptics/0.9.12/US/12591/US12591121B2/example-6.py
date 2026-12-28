@@ -17,17 +17,17 @@ STOP = 23
 
 POSITIONS = {  # focal length, F-number, half field, d7, d15, d26, d31, d34, d38
     1: (206.0, 5.598, 5.87, 32.126, 74.374, 4.2, 2.5, 27.455, 63.738),
-    2: (332.574, 5.596, None, 56.552, 49.804, 4.932, 3.043, 27.827, 62.235),
-    3: (679.001, 7.702, None, 65.499, 1.0, 11.029, 12.974, 55.943, 57.946),
+    2: (332.574, 5.596, 3.62, 56.552, 49.804, 4.932, 3.043, 27.827, 62.235),
+    3: (679.001, 7.702, 1.79, 65.499, 1.0, 11.029, 12.974, 55.943, 57.946),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    35: (1.0, 1.81575e-06, -3.86294e-10, 7.26574e-12, -1.32629e-14),
+    35: (0.0, 1.81575e-06, -3.86294e-10, 7.26574e-12, -1.32629e-14),
 }  # fmt: skip
 
 
 def rows(d7, d15, d26, d31, d34, d38):
-    """Surfaces 1 to 39: radius (0 is flat), thickness, (index, Abbe number)."""
+    """Surfaces 1 to 40: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (199.65699, 5.5, (1.48749, 70.3)),  # 1
         (870.00053, 0.2, None),
@@ -68,6 +68,7 @@ def rows(d7, d15, d26, d31, d34, d38):
         (33.88278, 6.5, (1.64769, 33.7)),
         (-81.90306, d38, None),
         (0.0, 1.6, (1.5168, 63.8)),
+        (0.0, 0.5, None),  # 40
     ]
 
 
@@ -112,16 +113,14 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
-    out[f"f_{position}"] = first_order(lens).efl / 1.5168
+    lens = build(table, focal / f_number, angle)
+    out[f"f_{position}"] = first_order(lens).efl
     # From surface 38, the last one with power.
     out[f"bf_{position}"] = first_order(lens).bfl + (
         sum(thickness for _, thickness, _ in table[37:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

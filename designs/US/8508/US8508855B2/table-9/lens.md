@@ -35,7 +35,7 @@ f/2.2, with a half field of 17.8 degrees.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.8 degrees.
-- Image plane: the last thickness is the calculated paraxial image of the object.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -83,3 +83,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.

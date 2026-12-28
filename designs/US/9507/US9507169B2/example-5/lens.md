@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 28.88 to 290.84 mm, f/4.12
+# Zoom lens, 18 elements, 28.88 to 290.84 mm, f/3.6 to 6.46
 
 - lens: US9507169B2/example-5
 - source: US9507169B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 28.88 to 290.84
-- f_number: 4.12
-- half_field_deg: not given
+- f_number: 3.6 to 6.46
+- half_field_deg: 38.16 to 4.17
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Tamron Co., Ltd. from the patent "Zoom lens and imaging apparatus". It has 18
-elements and 6 aspheric surfaces. The focal length is 28.88 to 290.84 mm at f/4.12. The table gives
-3 positions.
+elements and 6 aspheric surfaces. The focal length is 28.88 to 290.84 mm at f/3.6 to 6.46, with a
+half field of 38.16 to 4.17 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ elements and 6 aspheric surfaces. The focal length is 28.88 to 290.84 mm at f/4.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d24 | d27 | d31 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 28.88 | 4.12 | not given | 1 | 28.943 | 1.989 | 26.738 | 12.101 |
-| 2 | 90.03 | 4.12 | not given | 38.036 | 6.151 | 12.893 | 23.633 | 27.493 |
-| 3 | 290.84 | 4.12 | not given | 90.871 | 1.5 | 1.987 | 36.915 | 59.499 |
+| 1 | 28.88 | 3.6 | 38.16 | 1 | 28.943 | 1.989 | 26.738 | 12.101 |
+| 2 | 90.03 | 5.27 | 13.09 | 38.036 | 6.151 | 12.893 | 23.633 | 27.493 |
+| 3 | 290.84 | 6.46 | 4.17 | 90.871 | 1.5 | 1.987 | 36.915 | 59.499 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

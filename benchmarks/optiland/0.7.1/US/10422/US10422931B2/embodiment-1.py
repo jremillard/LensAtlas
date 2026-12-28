@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 900.0
 STOP = 1
 EPD = 2.1 / 2.27
 
@@ -23,7 +24,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (1.396, 0.62, (1.544, 55.9)),
     (1.102, 0.276, None),
     (INF, 0.21, (1.517, 64.2)),
-    (INF, 0.26437, None),
+    (INF, 0.323, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -42,10 +43,10 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, distance=INF, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US10422931B2/embodiment-1")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         number = first + i - 1  # in the lens
@@ -72,7 +73,7 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-lens = build(ROWS, EPD)
+lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it

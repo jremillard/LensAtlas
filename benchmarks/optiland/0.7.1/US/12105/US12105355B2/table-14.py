@@ -1,4 +1,4 @@
-"""US12105355B2/table-14: camera lens, 9 elements, 5.3 mm, f/3. Optiland 0.7.1.
+"""US12105355B2/table-14: wide-angle lens, 9 elements, 5.3 mm, f/3. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

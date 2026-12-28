@@ -35,7 +35,7 @@ is 5.96 mm at f/1.89, with a half field of 45.6 degrees.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 45.6 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ is 5.96 mm at f/1.89, with a half field of 45.6 degrees.
 | 16 | -2.0521 | 0.519 | 1.614 / 25.6 | element 7, asphere |
 | 17 | -12.3011 | 0.216 | air | asphere |
 | 18 | infinity | 0.11 | 1.785 / 25.7 |  |
-| 19 | infinity | -0.014135 | air | to the image |
+| 19 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -119,3 +119,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image.

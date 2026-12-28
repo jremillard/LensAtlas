@@ -1,4 +1,4 @@
-"""US7554748B2/embodiment-2: zoom lens, 4 elements, 4.5 to 6.75 mm, f/2.8 to 4. Optiland 0.7.1.
+"""US7554748B2/embodiment-2: zoom lens, 4 elements, 4.5 to 9 mm, f/2.8 to 5. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,6 +16,7 @@ STOP = 5  # not given in the patent
 POSITIONS = {  # focal length, F-number, d4, d9
     1: (4.5, 2.8, 4.81, 4.49),
     2: (6.75, 4.0, 1.6, 5.77),
+    3: (9.0, 5.0, 0.0, 7.04),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

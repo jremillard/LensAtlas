@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 7.49 mm, f/3.24
+# Miniature camera lens, 8 elements, 7.49 mm, f/3.21
 
 - lens: US11644651B2/embodiment-1
 - source: US11644651B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.49
-- f_number: 3.24
-- half_field_deg: 13.7
+- f_number: 3.21
+- half_field_deg: 13.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system,
 image capturing unit and electronic device including eight lenses of +−+−++−+, +−+−+−+ or +−−+−−+−
 refractive powers". It has 8 elements and 16 aspheric surfaces. The focal length is 7.49 mm at
-f/3.24, with a half field of 13.7 degrees.
+f/3.21, with a half field of 13.8 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ f/3.24, with a half field of 13.7 degrees.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 13.7 degrees.
+- Half field: 13.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,11 +53,11 @@ f/3.24, with a half field of 13.7 degrees.
 | 9 | -4.267 | 0.3 | 1.614 / 26 | element 4, asphere |
 | 10 | -163.82 | 0.182 | air | asphere |
 | 11 | -500 | 0.544 | 1.529 / 58 | element 5, asphere |
-| 12 | -7.171 | 1.863 | air | asphere |
+| 12 | -7.171 | 1.803 | air | asphere |
 | 13 | 6.344 | 0.675 | 1.701 / 14.8 | element 6, asphere |
 | 14 | 11.406 | 0.17 | air | asphere |
 | 15 | -4.584 | 0.3 | 1.614 / 26 | element 7, asphere |
-| 16 | 30.485 | 3.432 | air | asphere |
+| 16 | 30.485 | 3.493 | air | asphere |
 | 17 | 4.706 | 0.691 | 1.686 / 18.4 | element 8, asphere |
 | 18 | 10.204 | 0.5 | air | asphere |
 | 19 | infinity | 0.21 | 1.517 / 64.2 |  |
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  thicknesses.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 9.334 mm
+# Miniature camera lens, 8 elements, 9.334 mm, f/1.7941
 
 - lens: US12504607B2/table-11
 - source: US12504607B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 9.334
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.7941
+- half_field_deg: 40.46
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.334 mm.
+system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.334 mm at f/1.79, with a
+half field of 40.46 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 9.334 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.45885 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -113,6 +114,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | 8.1715 | mm | 0.0654 | printed | TABLE-US-00011 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -7.1443 | mm | 0.0572 | printed | TABLE-US-00011 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 2.6537 | mm | 0.0106 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.45885 deg | 8.516 | mm | 0.17 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,5 +125,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 2.64067). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `bf` (calculated 2.64067): printed BFL 2.6537 is the table distance including
+  the 0.0067 thickness listed on the image-plane row S19; paraxial focus is 2.641.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

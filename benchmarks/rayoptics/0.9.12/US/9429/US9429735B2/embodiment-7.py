@@ -71,7 +71,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD)
 out = {"f": first_order(lens).efl}
-out["bf"] = first_order(lens).bfl
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

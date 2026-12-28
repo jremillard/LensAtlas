@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 6
-- object: infinity
+- object: finite
 - focal_length_mm: 102.81 to 175.49
 - f_number: 4.6 to 5.1
-- half_field_deg: not given
+- half_field_deg: 11.9 to 3.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by RICOH COMPANY, LTD. from the patent "Zoom lens, lens barrel, and image-capturing
 device". It has 22 elements with spherical surfaces only. The focal length is 102.81 to 175.49 mm at
-f/4.6 to 5.1. The table gives 6 positions.
+f/4.6 to 5.1, with a half field of 11.9 to 3.7 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -29,20 +29,20 @@ f/4.6 to 5.1. The table gives 6 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d17 | d22 | d23 | d26 | d33 | d41 | d43 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 102.81 | 4.6 | not given | 1.5 | 34.707 | 1.61 | 7.6 | 19.53 | 9.051 | 67.068 | 1.005125 |
-| 2 | 200.4 | 5.1 | not given | 62.048 | 21.732 | 3.147 | 24.525 | 14.043 | 6.543 | 69.577 | 1.003889 |
-| 3 | 388.73 | 5.8 | not given | 91.383 | 1.4 | 15 | 42.546 | 4.5 | 1.35 | 74.771 | 1.009958 |
-| 4 | 90.17 | 4.7 | not given | 1.5 | 34.707 | 1.61 | 3.659 | 23.471 | 11.022 | 65.098 | -11.356099 |
-| 5 | 140.65 | 4.8 | not given | 62.048 | 21.732 | 3.147 | 18.544 | 20.024 | 12.524 | 63.596 | -30.695128 |
-| 6 | 175.49 | 5.1 | not given | 91.383 | 1.4 | 15 | 34.233 | 12.813 | 17.976 | 58.145 | -56.715134 |
+| position | focal length | F-number | half field (deg) | object distance | d6 | d17 | d22 | d23 | d26 | d33 | d41 | d43 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 102.81 | 4.6 | 11.9 | infinity | 1.5 | 34.707 | 1.61 | 7.6 | 19.53 | 9.051 | 67.068 | 1.005125 |
+| 2 | 200.4 | 5.1 | 6 | infinity | 62.048 | 21.732 | 3.147 | 24.525 | 14.043 | 6.543 | 69.577 | 1.003889 |
+| 3 | 388.73 | 5.8 | 3.1 | infinity | 91.383 | 1.4 | 15 | 42.546 | 4.5 | 1.35 | 74.771 | 1.009958 |
+| 4 | 90.17 | 4.7 | 12 | 663.8 | 1.5 | 34.707 | 1.61 | 3.659 | 23.471 | 11.022 | 65.098 | 1.004981 |
+| 5 | 140.65 | 4.8 | 6.3 | 603.4 | 62.048 | 21.732 | 3.147 | 18.544 | 20.024 | 12.524 | 63.596 | 1.005683 |
+| 6 | 175.49 | 5.1 | 3.7 | 574.1 | 91.383 | 1.4 | 15 | 34.233 | 12.813 | 17.976 | 58.145 | 1.012135 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,17 +101,23 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 102.81 | mm | 0.411 | printed | TABLE-US-00021 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 11.9 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 69.06 | mm | 0.276 | printed | TABLE-US-00021 or the text next to it |
 | f_2 | focal length | position 2 | 200.4 | mm | 0.802 | printed | TABLE-US-00021 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 6.0 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 71.57 | mm | 0.286 | printed | TABLE-US-00021 or the text next to it |
 | f_3 | focal length | position 3 | 388.73 | mm | 1.55 | printed | TABLE-US-00021 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.1 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 76.76 | mm | 0.307 | printed | TABLE-US-00021 or the text next to it |
 | f_4 | focal length | position 4 | 90.17 | mm | 0.361 | printed | TABLE-US-00021 or the text next to it |
-| bf_4 | paraxial focus from the last surface with power | position 4 | 67.09 | mm | 0.268 | printed | TABLE-US-00021 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 12.0 deg, position 4 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
+| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 67.09 | mm | 0.268 | printed | TABLE-US-00021 or the text next to it |
 | f_5 | focal length | position 5 | 140.65 | mm | 0.563 | printed | TABLE-US-00021 or the text next to it |
-| bf_5 | paraxial focus from the last surface with power | position 5 | 65.59 | mm | 0.262 | printed | TABLE-US-00021 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 6.3 deg, position 5 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
+| bf_5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 5 | 65.59 | mm | 0.262 | printed | TABLE-US-00021 or the text next to it |
 | f_6 | focal length | position 6 | 175.49 | mm | 0.702 | printed | TABLE-US-00021 or the text next to it |
-| bf_6 | paraxial focus from the last surface with power | position 6 | 60.13 | mm | 0.241 | printed | TABLE-US-00021 or the text next to it |
+| ih_6 | image height of the chief ray, magnitude | 3.7 deg, position 6 | 21.64 | mm | 0.433 | printed | TABLE-US-00021 or the text next to it |
+| bf_6 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 6 | 60.13 | mm | 0.241 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -122,6 +128,19 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_4` (calculated 55.2419),
-  `bf_5` (calculated 34.4009), `bf_6` (calculated 2.92987). The patent means something else, or the
-  number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, back focus, distance to the image, object distance.
+- Positions 4-6 are the short-distance states. The object distance is not printed; it is computed
+  paraxially (from surface 1) so that the image stays at the infinity image plane, and it reproduces
+  the printed magnification −0.137 −0.225 −0.329.
+- **Doubtful value** `bf_4` (calculated 54.7311): the printed BF at short distance is the distance
+  to the image of the close object; the calculated 54.7311 mm is the paraxial back focus for an
+  object at infinity.
+- **Doubtful value** `ih_5` (calculated 21.1497): Y 21.64 is the sensor half diagonal for every
+  state; the trace at the printed W (rounded to 0.1 deg) gives 21.1497 mm (distortion).
+- **Doubtful value** `bf_5` (calculated 33.8901): the printed BF at short distance is the distance
+  to the image of the close object; the calculated 33.8901 mm is the paraxial back focus for an
+  object at infinity.
+- **Doubtful value** `bf_6` (calculated 2.4191): the printed BF at short distance is the distance to
+  the image of the close object; the calculated 2.4191 mm is the paraxial back focus for an object
+  at infinity.

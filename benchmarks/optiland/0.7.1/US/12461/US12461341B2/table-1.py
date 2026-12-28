@@ -1,4 +1,4 @@
-"""US12461341B2/table-1: camera lens, 8 elements, 6.233 mm, f/1.64. Optiland 0.7.1.
+"""US12461341B2/table-1: wide-angle lens, 8 elements, 6.233 mm, f/1.64. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

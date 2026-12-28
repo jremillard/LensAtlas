@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.3465 | 1.8835E-04 | 0 | 1.8553E-09 | 3.2823E-11 |
+| 2 | -1.3465 | 1.8835E-04 | 2.7229E-07 | 1.8553E-09 | 3.2823E-11 |
 | 8 | 0 | 8.4311E-05 | 1.2541E-06 | -4.5796E-08 | 9.0906E-10 |
 
 ## Expected results
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

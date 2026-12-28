@@ -36,7 +36,7 @@ for manufacturing zoom lens system". It has 22 elements and 2 aspheric surfaces.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.3 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -63,12 +63,12 @@ for manufacturing zoom lens system". It has 22 elements and 2 aspheric surfaces.
 | 19 | -41.7038 | 0.3 | air |  |
 | 20 | 47.8525 | 1.6 | 1.6968 / 55.52 | element 13 |
 | 21 | -59.5425 | 0.5 | air |  |
-| 22 | infinity | 2.557 | air | stop |
+| 22 | infinity | 2.508 | air | stop |
 | 23 | -33.1327 | 0.8 | 1.816 / 46.59 | element 14 |
 | 24 | 23.8736 | 0.7 | air |  |
 | 25 | -23.1424 | 0.8 | 1.816 / 46.59 | element 15 |
 | 26 | 16.9872 | 2 | 1.80809 / 22.74 | element 16 |
-| 27 | -33.9829 | 17.341 | air |  |
+| 27 | -33.9829 | 17.391 | air |  |
 | 28 | 49.4602 | 3.5 | 1.58913 / 61.18 | element 17 |
 | 29 | -19.7954 | 0.1 | air | asphere |
 | 30 | 23.4122 | 4.4 | 1.49782 / 82.57 | element 18 |
@@ -78,7 +78,7 @@ for manufacturing zoom lens system". It has 22 elements and 2 aspheric surfaces.
 | 34 | 14.9004 | 4 | 1.51742 / 52.2 | element 21 |
 | 35 | -50.2458 | 1.45 | air |  |
 | 36 | -30.394 | 1 | 2.00069 / 25.46 | element 22 |
-| 37 | -82.9601 | 21.672203 | air | to the image |
+| 37 | -82.9601 | 21.775 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -104,5 +104,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 21.6722). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses, distance
+  to the image.

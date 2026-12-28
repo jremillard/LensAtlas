@@ -1,4 +1,4 @@
-"""US10466442B2/embodiment-7: telephoto lens, 4 elements, 3.25 mm, f/2.08. RayOptics 0.9.12.
+"""US10466442B2/embodiment-7: infrared lens, 4 elements, 3.25 mm, f/2.08. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,24 +8,24 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 940.0  # nm
 OBJECT_DISTANCE = 650.0
 STOP = 1
 EPD = 3.25 / 2.08
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
     (0.0, 0.015, None),  # 1: stop
-    (0.0, 0.2, (1.451, 67.8)),
+    (0.0, 0.2, 1.451),
     (0.0, 0.015, None),
-    (0.0, 0.2, (1.508, 64.2)),
+    (0.0, 0.2, 1.508),
     (0.0, 0.08, None),  # 5
-    (1.135, 0.8, (1.553, 37.4)),
+    (1.135, 0.8, 1.553),
     (-1.001, 0.104, None),
-    (-0.933, 0.544, (1.641, 19.5)),
+    (-0.933, 0.544, 1.641),
     (1.297, 0.133, None),
-    (0.459, 0.25, (1.641, 19.5)),  # 10
+    (0.459, 0.25, 1.641),  # 10
     (0.395, 0.76, None),
-    (-5.908, 0.509, (1.604, 36.3)),
+    (-5.908, 0.509, 1.604),
     (-0.981, 0.08, None),
 ]
 
@@ -54,7 +54,7 @@ def build(table, epd, distance=1e10, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

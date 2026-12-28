@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 4.35 mm, f/1.86
+# Wide-angle lens, 7 elements, 4.42 mm, f/1.87
 
 - lens: US11899175B2/example-4
 - source: US11899175B2
 - example: Example 4, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.35
-- f_number: 1.86
-- half_field_deg: not given
+- focal_length_mm: 4.42
+- f_number: 1.87
+- half_field_deg: 50.89
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.35 mm at f/1.86.
+A wide-angle lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.42 mm at f/1.87, with a
+half field of 50.89 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.35 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50.89 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,7 +99,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.35 | mm | 0.0174 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 4.42 | mm | 0.0177 | printed | TABLE-US-00007 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | -1026.16 | mm | 8.21 | printed | TABLE-US-00007 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 8.46 | mm | 0.0677 | printed | TABLE-US-00007 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 8.13 | mm | 0.065 | printed | TABLE-US-00007 or the text next to it |
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -8.84 | mm | 0.0707 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 3.22 | mm | 0.0258 | printed | TABLE-US-00007 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.77 | mm | 0.0382 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.89 deg | 5.35 | mm | 0.107 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,3 +118,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, focal length.
+- **Doubtful value** `f` (calculated 4.36578): the table with two-decimal indices gives f=4.366
+  against the printed 4.42.
+- **Doubtful value** `f_element1` (calculated -1034.51): element 1 is almost afocal (f about -1030),
+  hypersensitive to rounding.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

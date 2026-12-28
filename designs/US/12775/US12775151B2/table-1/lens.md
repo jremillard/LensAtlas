@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 6.551 mm
+# Miniature camera lens, 8 elements, 6.551 mm, f/1.57
 
 - lens: US12775151B2/table-1
 - source: US12775151B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.551
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.57
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 6.551 mm.
+system". It has 8 elements and 16 aspheric surfaces. The focal length is 6.551 mm at f/1.57, with a
+half field of 42.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 6.551 m
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,7 +58,7 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 6.551 m
 | 15 | 32.196 | 0.43 | 1.537 / 55.735 | element 8, asphere |
 | 16 | 2.499 | 0.241 | air | asphere |
 | 17 | infinity | 0.21 | 1.519 / 64.197 |  |
-| 18 | infinity | 0.77 | air | to the image |
+| 18 | infinity | 0.79 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -113,6 +114,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | 6.5144 | mm | 0.0521 | printed | TABLE-US-00001 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -5.0707 | mm | 0.0406 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 1.2412 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.5 deg | 6.129 | mm | 0.123 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,5 +125,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.22554). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, distance to the image.
+- **Doubtful value** `bf` (calculated 1.22554): printed BFL 1.2412 is the sum of the gaps up to the
+  imaging plane (including the S19 offset 0.02), not the paraxial focus.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

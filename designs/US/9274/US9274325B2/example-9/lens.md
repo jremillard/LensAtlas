@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 55 to 245
 - f_number: 4.5 to 6.45
-- half_field_deg: not given
+- half_field_deg: 13.95 to 3.19
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup device provided
 with the same". It has 17 elements and 3 aspheric surfaces. The focal length is 55 to 245 mm at
-f/4.5 to 6.45. The table gives 3 positions.
+f/4.5 to 6.45, with a half field of 13.95 to 3.19 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/4.5 to 6.45. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d23 | d26 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 55 | 4.5 | not given | 1.17 | 16.6 | 3.96 | 16.03 | 18 |
-| 2 | 134 | 5.29 | not given | 41.84 | 4.99 | 7.23 | 17.73 | 21.16 |
-| 3 | 245 | 6.45 | not given | 55.87 | 0.88 | 2.1 | 22.53 | 39.41 |
+| 1 | 55 | 4.5 | 13.95 | 1.17 | 16.6 | 3.96 | 16.03 | 18 |
+| 2 | 134 | 5.29 | 5.82 | 41.84 | 4.99 | 7.23 | 17.73 | 21.16 |
+| 3 | 245 | 6.45 | 3.19 | 55.87 | 0.88 | 2.1 | 22.53 | 39.41 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,11 +83,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A12 |
-|---|---|---|---|---|---|
-| 11 | 0 | 2.04336E-06 | 4.24691E-09 | 4.27758E-12 | 0 |
-| 17 | 0 | -7.77587E-05 | 3.76104E-07 | 6.7524E-09 | -4.05035E-13 |
-| 18 | 0 | -4.21165E-07 | 5.40618E-07 | 8.15067E-09 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 11 | 0 | 2.04336E-06 | 4.24691E-09 | 4.27758E-12 | 0 | 0 |
+| 17 | 0 | -7.77587E-05 | 3.76104E-07 | 6.7524E-09 | 3.55612E-11 | -4.05035E-13 |
+| 18 | 0 | -4.21165E-07 | 5.40618E-07 | 8.15067E-09 | 0 | 0 |
 
 ## Expected results
 
@@ -95,10 +95,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 55 | mm | 0.22 | printed | TABLE-US-00009 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 20.57 | mm | 0.0823 | printed | TABLE-US-00009 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 13.95 deg, position 1 | 13.66 | mm | 0.273 | printed | TABLE-US-00009 or the text next to it |
 | f_2 | focal length | position 2 | 134 | mm | 0.536 | printed | TABLE-US-00009 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 23.72 | mm | 0.0949 | printed | TABLE-US-00009 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 5.82 deg, position 2 | 13.66 | mm | 0.273 | printed | TABLE-US-00009 or the text next to it |
 | f_3 | focal length | position 3 | 245 | mm | 0.98 | printed | TABLE-US-00009 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 41.97 | mm | 0.168 | printed | TABLE-US-00009 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.19 deg, position 3 | 13.66 | mm | 0.273 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,3 +112,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- **Doubtful value** `ih_2` (calculated 13.9911): printed image height 13.66; the real chief ray at
+  the printed half angle 5.82 reaches 13.99 (distortion, rounded sensor size).

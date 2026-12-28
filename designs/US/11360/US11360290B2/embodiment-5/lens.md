@@ -1,23 +1,23 @@
-# Telephoto lens, 3 elements, 3.49 mm, f/2.63
+# Infrared lens, 3 elements, 3.49 mm, f/2.63
 
 - lens: US11360290B2/embodiment-5
 - source: US11360290B2
 - example: Embodiment 5, TABLE-US-00012 in text.md
-- type: telephoto lens
+- type: infrared lens
 - elements: 3
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.49
 - f_number: 2.63
 - half_field_deg: 8.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Lens system, projection apparatus,
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Lens system, projection apparatus,
 detecting module and electronic device". It has 3 elements and 6 aspheric surfaces. The focal length
 is 3.49 mm at f/2.63, with a half field of 8.1 degrees.
 
@@ -25,7 +25,8 @@ is 3.49 mm at f/2.63, with a half field of 8.1 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -57,8 +58,8 @@ Materials are index / Abbe number.
 | 3 | -99 | 1.7467E-01 | -5.968E-01 | -2.4896E+00 | 7.0244E+00 |
 | 4 | 2.6576 | -1.1084E+00 | -8.1632E-01 | -9.8414E+00 | 1.4417E+01 |
 | 5 | -0.25492 | -1.6941E+00 | -1.2505E+00 | -2.1087E+01 | 0 |
-| 6 | 7.8147 | -1.5488E-01 | -3.3582E-01 | -8.5337E-02 | 0 |
-| 7 | -0.5256 | -8.4249E-02 | -1.3833E-01 | 0 | 0 |
+| 6 | 7.8147 | -1.5488E-01 | -3.3582E-01 | 0 | 0 |
+| 7 | -0.5256 | -8.4249E-02 | -1.3833E-01 | -8.5337E-02 | 0 |
 
 ## Expected results
 
@@ -80,3 +81,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms,
+  wavelength.

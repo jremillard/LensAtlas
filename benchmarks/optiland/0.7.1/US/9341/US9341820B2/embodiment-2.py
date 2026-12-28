@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+IMAGE_RADIUS = -30.0
 STOP = 1
 EPD = 8.88 / 2
 
@@ -28,7 +29,6 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (28.436, 1.549, None),
     (INF, 0.4, (1.517, 64.2)),
     (INF, 2.541, None),
-    (-30.0, 0.00602, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -73,7 +73,7 @@ def build(table, epd, first=1, stop=STOP):
             is_stop=i == stop,
             **extra,
         )
-    lens.surfaces.add(index=len(table) + 1)
+    lens.surfaces.add(index=len(table) + 1, radius=IMAGE_RADIUS)
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)

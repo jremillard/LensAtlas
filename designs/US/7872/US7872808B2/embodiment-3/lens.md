@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.13 to 34.37
 - f_number: 2.88 to 5.37
-- half_field_deg: not given
+- half_field_deg: 37.03 to 6.42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and camera including the
 same". It has 8 elements and 9 aspheric surfaces. The focal length is 5.13 to 34.37 mm at f/2.88 to
-5.37. The table gives 3 positions.
+5.37, with a half field of 37.03 to 6.42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ same". It has 8 elements and 9 aspheric surfaces. The focal length is 5.13 to 34
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.13 | 2.88 | not given | 0.66 | 22.84 | 8.12 | 1.3 | 0.976998 |
-| 2 | 15.36 | 4.06 | not given | 12.38 | 6.68 | 11.25 | 4.81 | 0.995853 |
-| 3 | 34.37 | 5.37 | not given | 25.04 | 1.5 | 16.4 | 7.38 | 1.05068 |
+| 1 | 5.13 | 2.88 | 37.03 | 0.66 | 22.84 | 8.12 | 1.3 | 0.976998 |
+| 2 | 15.36 | 4.06 | 14.14 | 12.38 | 6.68 | 11.25 | 4.81 | 0.995853 |
+| 3 | 34.37 | 5.37 | 6.42 | 25.04 | 1.5 | 16.4 | 7.38 | 1.05068 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 | 7 | 0 | -3.67155E-04 | 2.20449E-06 | 7.67983E-08 | -1.71934E-09 |
 | 9 | 0.381628 | -6.15598E-04 | -1.32764E-05 | -5.92384E-07 | 0 |
 | 10 | -16.2077 | 1.38585E-04 | -1.38644E-06 | 0 | 0 |
-| 14 | -6.17633 | -3.39938E-04 | 0 | -1.2131E-08 | -2.71496E-09 |
+| 14 | -6.17633 | -3.39938E-04 | -2.91859E-06 | -1.2131E-08 | -2.71496E-09 |
 | 15 | 0 | -7.3284E-04 | 2.24396E-06 | -1.2451E-08 | -2.64574E-09 |
 
 ## Expected results
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.

@@ -11,9 +11,9 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 4200.0
 STOP = 33
 EPD = -9.002 / 2.49
-HALF_FIELD = 45.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (58.2907, 3.5, (1.90366, 31.3)),  # 1
@@ -66,7 +66,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 1.0, (1.47401, 65.4)),
     (INF, 1.0, None),
     (INF, 3.0, (1.50847, 61.2)),  # 50
-    (INF, 0.988977, None),
+    (INF, 1.008164, None),
 ]
 
 
@@ -74,23 +74,23 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US11513325B2/example-4")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    lens.surfaces.add(
-        index=i,
-        radius=radius,
-        thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-        is_stop=i == STOP,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.fields.add(y=HALF_FIELD)
-lens.wavelengths.add(WAVELENGTH, is_primary=True)
-lens.ray_tracer.set_aiming("robust")
+def build(distance=INF):
+    lens = Optic("US11513325B2/example-4")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+        )
+    lens.surfaces.add(index=len(ROWS) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
 
 
 def paraxial_focus(lens):
@@ -99,14 +99,7 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
-def chief_ray_height(lens):
-    try:
-        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
-    except ValueError:  # no chief ray found
-        return np.nan
-
-
+lens = build(distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
-out["ih"] = chief_ray_height(lens)
+out["bf"] = paraxial_focus(build())
 print(json.dumps(out))

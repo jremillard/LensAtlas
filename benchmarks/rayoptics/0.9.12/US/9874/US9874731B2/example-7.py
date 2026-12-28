@@ -1,4 +1,4 @@
-"""US9874731B2/example-7: telephoto lens, 30 elements, 12.12 mm, f/2.85. RayOptics 0.9.12.
+"""US9874731B2/example-7: wide-angle lens, 30 elements, 12.12 mm, f/2.85. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

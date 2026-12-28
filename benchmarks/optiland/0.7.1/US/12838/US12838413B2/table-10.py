@@ -1,4 +1,4 @@
-"""US12838413B2/table-10: camera lens, 7 elements, 5.7 mm, f/1.8. Optiland 0.7.1.
+"""US12838413B2/table-10: wide-angle lens, 7 elements, 5.7 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -79,16 +79,8 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
-# From surface 14, the last one with power.
-out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[13:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

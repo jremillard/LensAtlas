@@ -1,4 +1,4 @@
-"""US9667847B2/embodiment-4: miniature camera lens, 4 elements, 4.63 mm, f/2.45. RayOptics 0.9.12.
+"""US9667847B2/embodiment-4: infrared lens, 4 elements, 4.63 mm, f/2.45. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,22 +8,22 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 820.0  # nm
 OBJECT_DISTANCE = 500.0
 STOP = 3
 EPD = 4.63 / 2.45
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (1.226, 0.792, (1.528, 55.7)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (1.226, 0.792, 1.528),  # 1
     (-2.983, -0.094, None),
     (0.0, 0.144, None),  # 3: stop
-    (-5.773, 0.245, (1.621, 23.5)),
+    (-5.773, 0.245, 1.621),
     (1.909, 1.534, None),  # 5
-    (-1.935, 0.264, (1.621, 23.5)),
+    (-1.935, 0.264, 1.621),
     (-1.371, 0.108, None),
-    (-1.032, 0.28, (1.537, 55.9)),
+    (-1.032, 0.28, 1.537),
     (-2.814, 0.3, None),
-    (0.0, 0.21, (1.51, 64.2)),  # 10
+    (0.0, 0.21, 1.51),  # 10
     (0.0, 0.397, None),
 ]
 
@@ -52,7 +52,7 @@ def build(table, epd, distance=1e10, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:
@@ -72,8 +72,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
 out = {"f": first_order(lens).efl}
-# From surface 9, the last one with power.
-out["bf"] = first_order(build(ROWS, EPD)).bfl + sum(thickness for _, thickness, _ in ROWS[8:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

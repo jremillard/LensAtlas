@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 3.543 mm
+# Wide-angle lens, 7 elements, 3.543 mm, f/1.9696
 
 - lens: US12535660B2/table-11
 - source: US12535660B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.543
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.9696
+- half_field_deg: 55.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.543 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It
+has 7 elements and 14 aspheric surfaces. The focal length is 3.543 mm at f/1.97, with a half field
+of 55.9 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.543 m
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 55.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,7 +57,7 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.543 m
 | 14 | 8.1504 | 0.5 | 1.5458 / 56 | element 7, asphere |
 | 15 | 3.7755 | 0.2888 | air | asphere |
 | 16 | infinity | 0.21 | 1.5168 / 64.2 |  |
-| 17 | infinity | 0.6773 | air | to the image |
+| 17 | infinity | 0.69 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,26 +70,26 @@ Materials are index / Abbe number.
 | 6 | 85.6148 | -1.25E-02 | -1.56E-02 | 3.2E-02 | -1.201E-01 | 1.559E-01 | -1.07E-01 | 4.57E-02 |
 | 7 | 1.4355 | -7.06E-02 | -1.193E-01 | 1.2783E+00 | -7.0302E+00 | 2.42571E+01 | -5.5168E+01 | 8.28134E+01 |
 | 8 | 6.266 | -2.647E-01 | 5.427E-01 | -3.5107E+00 | 1.63515E+01 | -4.93148E+01 | 1.016907E+02 | -1.482555E+02 |
-| 9 | 99 | -1.059E-01 | -1.77E-02 | -3.68E-01 | 5.2128E+00 | -4.4839E+00 | 2.7138E+00 | -1.1714E+00 |
-| 10 | -33.7649 | 7.71E-02 | -3.004E-01 | 2.001E-01 | 1.4408E+00 | -9.52E-01 | 4.091E-01 | -1.139E-01 |
-| 11 | -1.096 | 1.908E-01 | -3.521E-01 | 5.635E-01 | -4.349E-01 | 2.067E-01 | -7E-02 | 1.69E-02 |
-| 12 | -2.2665 | -2.121E-01 | 1.663E-01 | -8.9E-02 | 1.1E-03 | -1E-04 | 0 | 0 |
-| 13 | -4.3538 | -1.194E-01 | 1.143E-01 | -6.52E-02 | 1.1E-03 | -1E-04 | 0 | 0 |
-| 14 | -7.0057 | -7.82E-02 | 4.64E-02 | -1.37E-02 | 0 | 0 | 0 | 0 |
+| 9 | 99 | -1.059E-01 | -1.77E-02 | -3.68E-01 | 1.925E+00 | -4.0832E+00 | 5.2128E+00 | -4.4839E+00 |
+| 10 | -33.7649 | 7.71E-02 | -3.004E-01 | 2.001E-01 | 5.297E-01 | -1.3215E+00 | 1.4408E+00 | -9.52E-01 |
+| 11 | -1.096 | 1.908E-01 | -3.521E-01 | 5.635E-01 | -7.04E-01 | 6.525E-01 | -4.349E-01 | 2.067E-01 |
+| 12 | -2.2665 | -2.121E-01 | 1.663E-01 | -8.9E-02 | 3.06E-02 | -7E-03 | 1.1E-03 | -1E-04 |
+| 13 | -4.3538 | -1.194E-01 | 1.143E-01 | -6.52E-02 | 2.4E-02 | -6.1E-03 | 1.1E-03 | -1E-04 |
+| 14 | -7.0057 | -7.82E-02 | 4.64E-02 | -1.37E-02 | 2.3E-03 | -2E-04 | 0 | 0 |
 | 15 | -19.6569 | -9.2E-03 | 9E-04 | 0 | 0 | 0 | 0 | 0 |
 
 | surface | A18 | A20 | A22 | A24 | A26 | A28 | A30 |
 |---|---|---|---|---|---|---|---|
-| 1 | -1.2E-03 | 0 | 2E-04 | 0 | 0 | 0 | 0 |
-| 2 | -7.248E-01 | -8.01E-02 | 2.81E-01 | 1.63E-02 | -2.2E-03 | 2E-04 | 0 |
-| 3 | -6.818E-01 | -4.63E-02 | 2.12E-01 | 6.9E-03 | -7E-04 | 0 | 0 |
-| 4 | 5.43E-02 | 1.977E-01 | -2.781E-01 | -7.29E-02 | 1.54E-02 | -1.8E-03 | 1E-04 |
-| 6 | -1.31E-02 | -3E-04 | 2.6E-03 | 0 | 0 | 0 | 0 |
-| 7 | -7.79338E+01 | 8.2401E+00 | 3.61013E+01 | -2.34488E+01 | 1.50081E+01 | -4.5698E+00 | 5.67E-01 |
-| 8 | 1.553042E+02 | 6.31365E+01 | -1.172393E+02 | -2.36183E+01 | 5.8208E+00 | -8.484E-01 | 5.53E-02 |
-| 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | -1.2E-03 | 2E-04 | 0 | 0 | 0 | 0 | 0 |
+| 2 | -7.248E-01 | 2.81E-01 | -8.01E-02 | 1.63E-02 | -2.2E-03 | 2E-04 | 0 |
+| 3 | -6.818E-01 | 2.12E-01 | -4.63E-02 | 6.9E-03 | -7E-04 | 0 | 0 |
+| 4 | 5.43E-02 | -2.781E-01 | 1.977E-01 | -7.29E-02 | 1.54E-02 | -1.8E-03 | 1E-04 |
+| 6 | -1.31E-02 | 2.6E-03 | -3E-04 | 0 | 0 | 0 | 0 |
+| 7 | -7.79338E+01 | 3.61013E+01 | 8.2401E+00 | -2.34488E+01 | 1.50081E+01 | -4.5698E+00 | 5.67E-01 |
+| 8 | 1.553042E+02 | -1.172393E+02 | 6.31365E+01 | -2.36183E+01 | 5.8208E+00 | -8.484E-01 | 5.53E-02 |
+| 9 | 2.7138E+00 | -1.1714E+00 | 3.585E-01 | -7.59E-02 | 1.06E-02 | -9E-04 | 0 |
+| 10 | 4.091E-01 | -1.139E-01 | 1.89E-02 | -1.3E-03 | -1E-04 | 0 | 0 |
+| 11 | -7E-02 | 1.69E-02 | -2.9E-03 | 3E-04 | 0 | 0 | 0 |
 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -107,6 +108,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | -4.3412 | mm | 0.0347 | printed | TABLE-US-00011 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -13.4289 | mm | 0.107 | printed | TABLE-US-00011 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 1.1888 | mm | 0.006 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 55.9 deg | 5.12 | mm | 0.102 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -117,5 +119,16 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.17574). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, distance to the image, aspheric terms.
+- The aspheric table names its rows A to H, J, I, M, N, O, P without saying which powers the last
+  ones belong to; they are read in the printed order, r^4 to r^30. Read this way, axis rays reach
+  the image at the printed F-number 1.9696 but with a blur of 0.009 f; stopped down to about F/2.4
+  it is sharp. The printed effective radius of the stop (0.772 mm) also fits about F/2.3, not
+  1.9696.
+- **Doubtful value** `bf` (calculated 1.17574): the printed BFL 1.1888 is the distance to the image
+  plane including the 0.6773+0.0127 after the filter; the paraxial focus lies at 1.1757.
+- **Doubtful value** `ih` (no ray gets through): printed 5.12; no chief ray at the printed half
+  field passes the front lenses with the coefficients rounded to four decimals.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

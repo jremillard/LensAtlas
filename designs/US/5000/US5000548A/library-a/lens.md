@@ -32,6 +32,8 @@ A microscope objective, from the patent "Microscope objective".
 - Numerical aperture at the object 0.25.
 - Fields, object height in mm, in y: 0, 0.5.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
+- Rays are not aimed at the real stop. They go to the paraxial entrance pupil, 17.714 behind
+  surface 1 with a diameter of 15.805.
 - Image: surface 9, plane.
 
 ## Prescription
@@ -60,6 +62,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | image distance at the d line |  | 170 | mm | 0.68 | printed | text |
+| f | focal length | d line | 16.3 | mm | 0.0652 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 16.32088 | mm | 0.0163 | zemax | 5000548a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 6.822254 | mm | 0.00682 | zemax | 5000548a.txt |
 | zemax_mag | paraxial magnification, magnitude |  | 10.0232 |  | 0.02 | zemax | 5000548a.txt |
@@ -78,3 +81,5 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   agree, apart from rounding, scale and focus.
 - The patent shows focus within 0.05 mm from 0.40 to 0.75 um. The glasses named here give 1.3 to 1.6
   mm, so their dispersion is not that of the patent.
+- A second AI compared the numbers with the source and corrected: added the printed focal length `f`
+  and how the rays are aimed.

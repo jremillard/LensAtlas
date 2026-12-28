@@ -81,10 +81,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.066 | mm | 0.0163 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.957 | mm | 0.0158 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 40.01 deg, position 1 | 2.9 | mm | 0.058 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 8.172 | mm | 0.0327 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.035 | mm | 0.0161 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 22.17 deg, position 2 | 3.25 | mm | 0.065 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 16.424 | mm | 0.0657 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 4.194 | mm | 0.0168 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 11.19 deg, position 3 | 3.25 | mm | 0.065 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,5 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 4.17278). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf_3` (calculated 4.17278): printed air BF equals the table spaces; the
+  paraxial focus of the rounded table differs by a few hundredths.

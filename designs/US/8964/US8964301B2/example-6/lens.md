@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.29
 - f_number: 2 to 2.48
-- half_field_deg: not given
+- half_field_deg: 38.4 to 31.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens for projection and projection-type
 display apparatus". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.29
-mm at f/2 to 2.48. The table gives 3 positions.
+mm at f/2 to 2.48, with a half field of 38.4 to 31.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +29,17 @@ mm at f/2 to 2.48. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 122.333 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d12 | d16 | d20 | d29 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2 | not given | 0.696 | 2.627 | 0.517 | 0.043 | -0.034616 |
-| 2 | 1.19 | 2.33 | not given | 0.318 | 1.962 | 1.327 | 0.276 | -0.049465 |
-| 3 | 1.29 | 2.48 | not given | 0.186 | 1.605 | 1.72 | 0.373 | -0.057944 |
+| 1 | 1 | 2 | 38.4 | 0.638 | 2.627 | 0.517 | 0.043 | 0.000061 |
+| 2 | 1.19 | 2.33 | 33.5 | 0.26 | 1.962 | 1.327 | 0.276 | -0.000336 |
+| 3 | 1.29 | 2.48 | 31.3 | 0.128 | 1.605 | 1.72 | 0.373 | -0.000161 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,11 +88,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | TABLE-US-00016 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 2.01 | mm | 0.00804 | printed | TABLE-US-00016 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 1.93 | mm | 0.00772 | printed | TABLE-US-00016 or the text next to it |
 | f_2 | focal length | position 2 | 1.19 | mm | 0.006 | printed | TABLE-US-00016 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 2.01 | mm | 0.00804 | printed | TABLE-US-00016 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 1.93 | mm | 0.00772 | printed | TABLE-US-00016 or the text next to it |
 | f_3 | focal length | position 3 | 1.29 | mm | 0.006 | printed | TABLE-US-00016 or the text next to it |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 1.94 | mm | 0.00776 | printed | TABLE-US-00016 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 1.93 | mm | 0.00772 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,6 +103,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.89375), `bf_2` (calculated 1.8789), `bf_3` (calculated 1.87042). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus, thicknesses, distance to the image, object distance.
+- **Doubtful values** `bf_1` (calculated 1.92042), `bf_2` (calculated 1.9167), `bf_3` (calculated
+  1.91489): value taken from another example's column; Example 6 Bf is 1.93, and the spaces were
+  wrong.

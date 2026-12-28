@@ -1,4 +1,4 @@
-"""US12554107B2/table-3: camera lens, 7 elements, 2.88 mm, f/1.86. RayOptics 0.9.12.
+"""US12554107B2/table-3: wide-angle lens, 7 elements, 2.88 mm, f/1.86. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -32,8 +32,8 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
-    13: (-4.876, -6.58e-04, 8.8e-05, -6.025e-06, 5.725e-07, -1.155e-08),
-    14: (-1.786, 3.807e-04, -4.523e-05, 1.425e-05, -1.292e-06, 5.492e-08),
+    13: (-3.876, -6.58e-04, 8.8e-05, -6.025e-06, 5.725e-07, -1.155e-08),
+    14: (-0.786, 3.807e-04, -4.523e-05, 1.425e-05, -1.292e-06, 5.492e-08),
 }  # fmt: skip
 
 opm = OpticalModel()

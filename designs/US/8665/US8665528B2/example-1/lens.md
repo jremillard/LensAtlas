@@ -81,10 +81,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.18 | mm | 0.0167 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.52 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 39.18 deg, position 1 | 3.41 | mm | 0.0682 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 10.32 | mm | 0.0413 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.52 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.58 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 16.43 | mm | 0.0657 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.52 | mm | 0.00822 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 13.27 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,6 +98,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.500421), `bf_2` (calculated 0.500708), `bf_3` (calculated 0.508909). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf_1` (calculated 0.500421): printed BF 0.52, the table's paraxial focus is
+  0.500.
+- **Doubtful values** `ih_1` (calculated 2.95179), `ih_3` (calculated 3.96088): the printed height
+  is that without distortion.
+- **Doubtful value** `bf_2` (calculated 0.500708): printed BF 0.52, paraxial focus 0.501.
+- **Doubtful value** `bf_3` (calculated 0.508909): printed BF 0.52, paraxial focus 0.509.

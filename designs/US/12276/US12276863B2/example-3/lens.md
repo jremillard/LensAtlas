@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.284
 - f_number: 2.88
 - half_field_deg: 54
@@ -31,7 +31,7 @@ a half field of 54 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 54.0 degrees.
@@ -79,3 +79,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: object distance.
+- Focused at the printed object distance of 10 mm; with the printed BF of 0.02 the on-axis image is
+  slightly less sharp than for an object at 5 mm.

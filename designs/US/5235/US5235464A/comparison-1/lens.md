@@ -48,7 +48,7 @@ Gradient: n(r) = 1.72151 -2.6321E-03 r² + 1.9674E-06 r⁴ at the d line, with r
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 20 | mm | 0.51 | printed | text |
+| f | focal length |  | 20.0 | mm | 0.08 | printed | text |
 
 ## Printed but not compared
 
@@ -59,3 +59,5 @@ Gradient: n(r) = 1.72151 -2.6321E-03 r² + 1.9674E-06 r⁴ at the d line, with r
 - The patent does not print the focus or an aperture stop. The image is at the paraxial focus, and
   the stop is at the front surface.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- A second AI compared the numbers with the source and corrected: tolerance of the
+  focal length (0.08 instead of 0.51), because the patent prints 20.0.

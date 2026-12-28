@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -4.377
 STOP = 1
 EPD = 3.25 / 1.8
 
@@ -48,6 +49,7 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
             cc=conic,
             coefs=[0.0, *terms],  # starts with r^2
         )
+sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
 opm.update_model()
 
 

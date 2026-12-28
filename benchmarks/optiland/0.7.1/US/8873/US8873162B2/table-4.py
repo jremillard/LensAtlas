@@ -1,4 +1,4 @@
-"""US8873162B2/table-4: camera lens, 13 elements, 167.3 mm. Optiland 0.7.1.
+"""US8873162B2/table-4: telephoto lens, 13 elements, 167.3 mm, f/4.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,15 +6,15 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import AbbeMaterialE
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 STOP = 1  # not given in the patent
-EPD = 167.3 / 4  # the F-number is not given, and no result depends on it
+EPD = 167.3 / 4.4
 
-ROWS = [  # radius, thickness, (index, Abbe number)
+ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (193.452, 8.8, (1.48915, 70.2)),  # 1: stop
     (-461.963, 0.3, None),
     (133.33, 13.8, (1.49845, 81.1)),
@@ -54,7 +54,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        material=AbbeMaterialE(*glass) if glass else "air",
         is_stop=i == STOP,
     )
 lens.surfaces.add(index=len(ROWS) + 1)

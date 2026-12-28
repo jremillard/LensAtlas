@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 6.5 to 24.8 mm, f/3 to 3.25
+# Zoom lens, 14 elements, 6.5 to 95 mm, f/3 to 3.5
 
 - lens: US10209496B2/example-2
 - source: US10209496B2
@@ -7,10 +7,10 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.5 to 24.8
-- f_number: 3 to 3.25
+- focal_length_mm: 6.5 to 95
+- f_number: 3 to 3.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
-including the same". It has 14 elements and 2 aspheric surfaces. The focal length is 6.5 to 24.8 mm
-at f/3 to 3.25. The table gives 2 positions.
+including the same". It has 14 elements and 2 aspheric surfaces. The focal length is 6.5 to 95 mm at
+f/3 to 3.5. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,6 +41,7 @@ at f/3 to 3.25. The table gives 2 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 6.5 | 3 | not given | 0.89 | 35.93 | 13.22 | 6.68 |
 | 2 | 24.8 | 3.25 | not given | 23.35 | 13.48 | 7.06 | 12.84 |
+| 3 | 95 | 3.5 | not given | 36.39 | 0.43 | 0.17 | 19.74 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,10 +78,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 15 | 0 | -4.45E-05 | -2.95E-06 | -5.59E-09 |
-| 16 | 0 | 5.95E-05 | -2.53E-06 | -9.19E-09 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 15 | 0 | -4.45E-05 | -2.95E-06 | -5.59E-09 | 4.52E-10 |
+| 16 | 0 | 5.95E-05 | -2.53E-06 | -9.19E-09 | 7.29E-10 |
 
 ## Expected results
 
@@ -88,9 +89,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.5 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 24.8 | mm | 0.0992 | printed | TABLE-US-00002 or the text next to it |
+| f_3 | focal length | position 3 | 95 | mm | 0.38 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 3 mm at position 1: no field angle is given for it.
+- Image height 3 mm at position 2: no field angle is given for it.
+- Image height 3 mm at position 3: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -98,3 +103,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, aspheric terms.

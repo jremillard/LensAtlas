@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.898
 - f_number: 2.18
-- half_field_deg: not given
+- half_field_deg: 37.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.898 mm at f/2.18.
+7 elements and 14 aspheric surfaces. The focal length is 3.898 mm at f/2.18, with a half field of
+37.4 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -23.6337), `f_element4` (calculated 107.302), `f_element7` (calculated
-  -3.30952). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element1` (calculated -23.6337): printed -23.426 is 0.9% from the table's
+  radii and index (-23.63); only low-Abbe elements are off, as if f was computed at another
+  wavelength (about 555 nm).
+- **Doubtful value** `f_element4` (calculated 107.302): printed 106.339 against 107.30, same 0.9%
+  offset on a low-Abbe element.
+- **Doubtful value** `f_element7` (calculated -3.30952): printed -3.281 against -3.310, same 0.9%
+  offset on a low-Abbe element.

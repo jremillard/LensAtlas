@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 10.238 mm
+# Camera lens, 6 elements, 10.238 mm, f/1.65
 
 - lens: US12242135B2/table-1
 - source: US12242135B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10.238
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.65
+- half_field_deg: 28.63
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 6
-elements and 4 aspheric surfaces. The focal length is 10.238 mm.
+elements and 4 aspheric surfaces. The focal length is 10.238 mm at f/1.65, with a half field of
+28.63 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ elements and 4 aspheric surfaces. The focal length is 10.238 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 28.63 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,12 +60,12 @@ elements and 4 aspheric surfaces. The focal length is 10.238 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 3 | 0.5442806 | 2.165512E-04 |
-| 4 | -1.567027 | 5.90281E-04 |
-| 11 | 0 | -1.948717E-03 |
-| 12 | 0 | -8.032534E-04 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 3 | 0.5442806 | 2.165512E-04 | 0 | 0 | 0 | 0 |
+| 4 | -1.567027 | 5.90281E-04 | 0 | 0 | 0 | 0 |
+| 11 | 0 | -1.948717E-03 | -1.404632E-04 | 1.190215E-05 | -1.106931E-06 | 2.610738E-08 |
+| 12 | 0 | -8.032534E-04 | -1.053855E-04 | 2.275369E-06 | 4.361826E-09 | -3.299868E-10 |
 
 ## Expected results
 
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 6.0497 | mm | 0.0484 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -6.0578 | mm | 0.0485 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 86.5118 | mm | 0.692 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 28.63 deg | 5.143 | mm | 0.103 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,3 +89,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- Short coefficient rows lose their column positions in the text; they are read as belonging to S11
+  and S12, which ray tracing supports.

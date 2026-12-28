@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 2.5
-- half_field_deg: not given
+- half_field_deg: 24.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 14 elements with spherical surfaces only. The focal length is 10 mm at
-f/2.5.
+f/2.5, with a half field of 24.3 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/2.5.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 24.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -77,7 +77,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10 | mm | 0.051 | printed | TABLE-US-00020 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 35.4911 | mm | 0.142 | printed | TABLE-US-00020 or the text next to it |
+| ih | image height of the chief ray, magnitude | 24.3 deg | 4.4685 | mm | 0.0894 | printed | TABLE-US-00020 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 26.2796 | mm | 0.105 | printed | TABLE-US-00020 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,5 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 36.151). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, back focus.

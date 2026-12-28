@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 17 mm
+# Camera lens, 5 elements, 17 mm, f/3.4
 
 - lens: US11822060B2/table-1
 - source: US11822060B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 17
-- f_number: not given
+- f_number: 3.4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Camera module and portable
-terminal". It has 5 elements and 10 aspheric surfaces. The focal length is 17 mm.
+terminal". It has 5 elements and 10 aspheric surfaces. The focal length is 17 mm at f/3.4.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ terminal". It has 5 elements and 10 aspheric surfaces. The focal length is 17 mm
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.
+- Equation 1 shows (1+K), but the printed K values only give a corrected lens when read as 1+K, so
+  they are kept as converted (K−1).

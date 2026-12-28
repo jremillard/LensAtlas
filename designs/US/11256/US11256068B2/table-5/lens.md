@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.5
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system
 having seven lenses of +−+−−+− or +−+−++− refractive powers". It has 7 elements and 14 aspheric
-surfaces. The focal length is 5.5 mm.
+surfaces. The focal length is 5.5 mm, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ surfaces. The focal length is 5.5 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,7 +56,7 @@ surfaces. The focal length is 5.5 mm.
 | 13 | -3.58 | 0.4 | 1.544 / 56.1 | element 7, asphere |
 | 14 | 3.42 | 0.305 | air | asphere |
 | 15 | infinity | 0.21 | 1.514 / 64.1 |  |
-| 16 | infinity | 0.467 | air | to the image |
+| 16 | infinity | 0.482 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.5 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 0.9966 | mm | 0.006 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40 deg | 4.65 | mm | 0.093 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,5 +111,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.972889). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, distance to the image.
+- The last spacing includes the 0.015 mm printed in the image-plane row. The aspheric coefficients
+  are printed to only four decimals, so rays at the outer field can't be reproduced. The patent says
+  only that a stop may be placed between the 2nd and 3rd lenses.
+- **Doubtful value** `bf` (calculated 0.972889): printed BFL 0.9966 is the table distance from S14
+  to the image (0.305 + 0.21 + 0.482); the paraxial focus from the rounded data gives 0.97289.
+- **Doubtful value** `ih` (no ray gets through): printed IH 4.65; the chief ray can't be traced
+  because the aspheric coefficients are rounded to four decimals.

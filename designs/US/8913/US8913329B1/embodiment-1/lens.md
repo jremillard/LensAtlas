@@ -44,7 +44,7 @@ degrees.
 | 1 | 1.419 | 0.508 | 1.565 / 54.5 | element 1, asphere |
 | 2 | 5.82 | 0.12 | air | asphere |
 | 3 | infinity | 0.131 | air | stop |
-| 4 | -5.338 | 0.303 | 1.585 / 54.5 | element 2, asphere |
+| 4 | -5.338 | 0.303 | 1.565 / 54.5 | element 2, asphere |
 | 5 | -4.513 | 0.195 | air | asphere |
 | 6 | 47.819 | 0.249 | 1.64 / 23.3 | element 3, asphere |
 | 7 | 5.861 | 0.166 | air | asphere |
@@ -92,5 +92,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated 43.9568). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: refractive indices.

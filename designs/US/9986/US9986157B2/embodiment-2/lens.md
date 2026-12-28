@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 6 mm
+# Camera lens, 6 elements, 6 mm, f/2.6
 
 - lens: US9986157B2/embodiment-2
 - source: US9986157B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.6
+- half_field_deg: 27
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Imaging optical system, camera apparatus and
-stereo camera apparatus". It has 6 elements with spherical surfaces only. The focal length is 6 mm.
+stereo camera apparatus". It has 6 elements with spherical surfaces only. The focal length is 6 mm
+at f/2.6, with a half field of 27 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ stereo camera apparatus". It has 6 elements with spherical surfaces only. The fo
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 27.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,3 +74,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

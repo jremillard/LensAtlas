@@ -57,7 +57,8 @@ The common objective of a stereo microscope, with the object in its focal plane,
 | 15 | -330.28404 | 61.02749212 | air | 31.5 | to the image |
 | 16 | infinity |  |  | 14.2 | image |
 
-Materials with two numbers are index / Abbe number at the d line (587.6 nm).
+Materials with two numbers are index / Abbe number. The patent prints them for the e line (546.1 nm).
+The Zemax file takes them for the d line (587.6 nm), and so do the values below.
 
 | material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
 |---|---|---|---|
@@ -76,7 +77,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 80 | mm | 0.51 | printed | text |
-| wd | working distance |  | 61 | mm | 0.51 | printed | text |
+| wd | working distance |  | 61 | mm | 0.244 | printed | text |
 | zemax_f | focal length, magnitude, in the image medium |  | 79.9999 | mm | 0.08 | zemax | 7643216c.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 61.02749 | mm | 0.061 | zemax | 7643216c.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 14.199395 | mm | 0.142 | zemax | 7643216c.txt |
@@ -92,3 +93,5 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7643216c.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- A second AI compared the numbers with the source and corrected: meaning of the index and Abbe
+  number (e line in the patent); tolerance of `wd` (the patent prints 61.00000).

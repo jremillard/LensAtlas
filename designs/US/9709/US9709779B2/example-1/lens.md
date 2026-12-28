@@ -29,6 +29,7 @@ degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -88,9 +89,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 6 | -20 | 9.19258E-05 | -6.71049E-07 | 3.76181E-09 | -1.11659E-11 |
-| 21 | -13.2727 | 1.25451E-05 | 1.56196E-07 | -2.20815E-09 | 0 |
-| 33 | -0.9208 | -8.91367E-05 | -1.72158E-06 | 2.40673E-08 | -6.77013E-10 |
+| 6 | -21 | 9.19258E-05 | -6.71049E-07 | 3.76181E-09 | -1.11659E-11 |
+| 21 | -14.2727 | 1.25451E-05 | 1.56196E-07 | -2.20815E-09 | 0 |
+| 33 | -1.9208 | -8.91367E-05 | -1.72158E-06 | 2.40673E-08 | -6.77013E-10 |
 
 ## Expected results
 
@@ -113,3 +114,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

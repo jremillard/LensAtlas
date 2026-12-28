@@ -47,9 +47,9 @@ for manufacturing optical system". It has 10 elements and 3 aspheric surfaces. T
 | 3 | -41.8065 | 3.2 | 1.76802 / 49.23 | element 2 |
 | 4 | 17.5136 | 3.8 | air | asphere |
 | 5 | 14.4408 | 2.3 | 1.92286 / 20.88 | element 3 |
-| 6 | 23.094 | 12.14042 | air |  |
+| 6 | 23.094 | 11.9986 | air |  |
 | 7 | 13.219 | 1.5 | 1.755 / 52.32 | element 4 |
-| 8 | 37.929 | 1.45551 | air |  |
+| 8 | 37.929 | 1.5974 | air |  |
 | 9 | infinity | 1.5 | air | stop |
 | 10 | 21.6826 | 6.5 | 1.49782 / 82.56 | element 5 |
 | 11 | -9.3713 | 1 | 1.883 / 40.77 | element 6 |
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.9 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 14.6644 | mm | 0.0587 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 49.415 deg | 7.962 | mm | 0.159 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,5 +88,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 14.5979). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height,
+  thicknesses.
+- **Doubtful value** `ih` (calculated 7.29965): the printed height is that without distortion.

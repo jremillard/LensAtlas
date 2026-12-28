@@ -1,9 +1,9 @@
-# Camera lens, 18 elements, 293.997 mm, f/4.08
+# Telephoto lens, 18 elements, 293.997 mm, f/4.08
 
 - lens: US9519124B2/example-4
 - source: US9519124B2
 - example: Example 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 18
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 293.997
 - f_number: 4.08
-- half_field_deg: not given
+- half_field_deg: 2.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Single focal length lens system and image
+A telephoto lens by Olympus Corporation from the patent "Single focal length lens system and image
 pickup apparatus using the same". It has 18 elements with spherical surfaces only. The focal length
-is 293.997 mm at f/4.08.
+is 293.997 mm at f/4.08, with a half field of 2.15 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ is 293.997 mm at f/4.08.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 2.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 293.997 | mm | 1.18 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 32.899 | mm | 0.147 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 2.15 deg | 11.45 | mm | 0.229 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,3 +91,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 11.1419): the printed height may be that of the image sensor,
+  or a rounded field angle.

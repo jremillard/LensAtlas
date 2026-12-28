@@ -67,10 +67,10 @@ Materials are index / Abbe number.
 | 2 | -1140 | 1.83E-05 | 4.04E-07 | -3.13E-08 | -1.39E-08 | -4.24E-09 | -9.97E-10 | -1.62E-10 |
 | 3 | -2230 | -8.5E-06 | 2.89E-07 | 7.42E-08 | 1.71E-08 | 5.29E-09 | 1.47E-09 | 3.27E-10 |
 | 4 | 22.5 | 1.03E-05 | 9.24E-07 | 2.94E-07 | 7.15E-08 | 1.23E-08 | 1.23E-09 | -1.36E-10 |
-| 5 | -0.0161 | -2.37E-05 | -3.01E-06 | -8E-07 | -8.08E-09 | -1.04E-09 | 8.63E-12 | 7.06E-11 |
-| 6 | -0.0167 | 2.65E-05 | 3.23E-06 | 8.21E-07 | 1.09E-08 | 1.38E-09 | -1.17E-10 | -1.72E-10 |
-| 7 | -0.0336 | -3.47E-05 | -4.82E-06 | -1.25E-06 | -3.65E-08 | -9.98E-09 | -2.64E-09 | -6.95E-10 |
-| 8 | -0.00263 | 1.34E-05 | -1.81E-05 | -8.03E-06 | -1.9E-07 | -4.13E-08 | -9.22E-09 | -1.11E-09 |
+| 5 | -0.0161 | -2.37E-05 | -3.01E-06 | -8E-07 | -2.06E-07 | -4.49E-08 | -8.08E-09 | -1.04E-09 |
+| 6 | -0.0167 | 2.65E-05 | 3.23E-06 | 8.21E-07 | 2.31E-07 | 5.56E-08 | 1.09E-08 | 1.38E-09 |
+| 7 | -0.0336 | -3.47E-05 | -4.82E-06 | -1.25E-06 | -4.08E-07 | -1.27E-07 | -3.65E-08 | -9.98E-09 |
+| 8 | -0.00263 | 1.34E-05 | -1.81E-05 | -8.03E-06 | -2.53E-06 | -7.13E-07 | -1.9E-07 | -4.13E-08 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -78,10 +78,10 @@ Materials are index / Abbe number.
 | 2 | -6.19E-12 | 8.24E-12 |
 | 3 | 5.38E-11 | 3.62E-12 |
 | 4 | -1.25E-10 | -4.77E-11 |
-| 5 | 0 | 0 |
-| 6 | 0 | 0 |
-| 7 | 0 | 0 |
-| 8 | 0 | 0 |
+| 5 | 8.63E-12 | 7.06E-11 |
+| 6 | -1.17E-10 | -1.72E-10 |
+| 7 | -2.64E-09 | -6.95E-10 |
+| 8 | -9.22E-09 | -1.11E-09 |
 
 ## Expected results
 
@@ -95,6 +95,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.1 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -102,3 +103,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

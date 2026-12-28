@@ -1,4 +1,4 @@
-"""US9348115B1/embodiment-2: miniature camera lens, 5 elements, 1.35 mm, f/2.2. Optiland 0.7.1.
+"""US9348115B1/embodiment-2: wide-angle lens, 5 elements, 1.35 mm, f/2.2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

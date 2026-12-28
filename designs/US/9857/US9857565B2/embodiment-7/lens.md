@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 3.492 mm
+# Wide-angle lens, 7 elements, 3.492 mm, f/2
 
 - lens: US9857565B2/embodiment-7
 - source: US9857565B2
 - example: Embodiment 7, TABLE-US-00023 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.492
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 87.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
-capturing system". It has 7 elements and 2 aspheric surfaces. The focal length is 3.492 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 7 elements and 2 aspheric surfaces. The focal length is 3.492 mm at f/2,
+with a half field of 87.7 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ capturing system". It has 7 elements and 2 aspheric surfaces. The focal length i
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 87.6999 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +71,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.4923 | mm | 0.014 | printed | TABLE-US-00023 or the text next to it |
-| f_element1 | focal length of element 1 in air |  | 16.674986 | mm | 0.133 | printed | TABLE-US-00023 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | -16.674986 | mm | 0.133 | printed | TABLE-US-00023 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -7.282311 | mm | 0.0583 | printed | TABLE-US-00023 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 8.311417 | mm | 0.0665 | printed | TABLE-US-00023 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 10.726642 | mm | 0.0858 | printed | TABLE-US-00023 or the text next to it |
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -16.7346), `f_element5` (calculated -6.84631). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  focal lengths of the elements.
+- **Doubtful value** `f_element5` (calculated -6.84631): printed focal length is at the 555 nm
+  reference wavelength, the indices are d-line values.

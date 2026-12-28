@@ -1,26 +1,26 @@
-# Telephoto lens, 8 elements, 10.04 mm, f/4.69
+# Camera lens, 8 elements, 10.04 mm, f/3.46
 
 - lens: US11644651B2/embodiment-5
 - source: US11644651B2
 - example: Embodiment 5, TABLE-US-00013 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 8
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10.04
-- f_number: 4.69
-- half_field_deg: 6.8
+- f_number: 3.46
+- half_field_deg: 13.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system, image
+A camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system, image
 capturing unit and electronic device including eight lenses of +−+−++−+, +−+−+−+ or +−−+−−+−
 refractive powers". It has 8 elements and 16 aspheric surfaces. The focal length is 10.04 mm at
-f/4.69, with a half field of 6.8 degrees.
+f/3.46, with a half field of 13.8 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ f/4.69, with a half field of 6.8 degrees.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.8 degrees.
+- Half field: 13.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

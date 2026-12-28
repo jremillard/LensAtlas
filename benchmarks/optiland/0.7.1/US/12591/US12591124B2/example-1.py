@@ -1,4 +1,4 @@
-"""US12591124B2/example-1: camera lens, 6 elements, 200 mm. Optiland 0.7.1.
+"""US12591124B2/example-1: camera lens, 6 elements, 200 mm, f/5.714. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 200 / 4  # the F-number is not given, and no result depends on it
+EPD = 200 / 5.714
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 170.0, None),  # 1: stop

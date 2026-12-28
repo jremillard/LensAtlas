@@ -28,7 +28,6 @@ half field of 62.01 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -83,12 +82,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | -1 | -1.07909E-05 | -2.02966E-09 | 0 |
-| 4 | -2.093 | 4.6959E-06 | -4.70577E-08 | 0 |
-| 5 | -1 | 3.2964E-06 | -2.88879E-09 | 0 |
-| 6 | -0.949 | 2.39408E-05 | -7.49904E-08 | 2.6714E-10 |
-| 13 | -1 | 3.81583E-06 | 1.14549E-07 | 0 |
-| 35 | -1 | -3.18526E-05 | 2.34882E-08 | 0 |
+| 3 | 0 | -1.07909E-05 | -2.02966E-09 | 0 |
+| 4 | -1.093 | 4.6959E-06 | -4.70577E-08 | 0 |
+| 5 | 0 | 3.2964E-06 | -2.88879E-09 | 0 |
+| 6 | 0.051 | 2.39408E-05 | -7.49904E-08 | 2.6714E-10 |
+| 13 | 0 | 3.81583E-06 | 1.14549E-07 | 0 |
+| 35 | 0 | -3.18526E-05 | 2.34882E-08 | 0 |
 
 ## Expected results
 
@@ -106,3 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

@@ -99,6 +99,9 @@ def chief_ray_height(lens):
 
 
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
+# From surface 15, the last one with power, with the plates as thickness / index.
+out["bf"] = paraxial_focus(lens) + (
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[14:-1])
+)
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

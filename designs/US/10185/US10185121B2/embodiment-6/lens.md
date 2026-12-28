@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 1.756 mm
+# Miniature camera lens, 4 elements, 1.756 mm, f/2.037
 
 - lens: US10185121B2/embodiment-6
 - source: US10185121B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.756
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.037
+- half_field_deg: 44
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 1.756 mm.
+image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 1.756 mm at
+f/2.04, with a half field of 44 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 4 elements and 8 aspheric surfaces. The focal le
 
 - Object at a distance of 600 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.0016 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,3 +95,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

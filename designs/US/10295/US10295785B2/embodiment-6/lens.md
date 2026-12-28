@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 8.259 mm
+# Miniature camera lens, 7 elements, 8.259 mm, f/1.4
 
 - lens: US10295785B2/embodiment-6
 - source: US10295785B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.259
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 8.259 mm.
+image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 8.259 mm at
+f/1.4, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -33,8 +34,8 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,14 +70,14 @@ Materials are index / Abbe number.
 | 5 | 0 | -1.08021E-02 | -7.31736E-05 | 1.80317E-05 | -3.09578E-06 |
 | 6 | 0 | -6.35038E-03 | -2.275E-04 | -1.22835E-06 | -9.05325E-07 |
 | 7 | 0 | -5.5812E-03 | 4.3552E-05 | -1.39864E-06 | -6.79016E-08 |
-| 8 | 0 | -1.63416E-03 | 8.56437E-05 | -1.01809E-05 | -7.33584E-08 |
-| 9 | -5.180968 | -1.38324E-03 | -1.18127E-04 | 1.03416E-05 | -3.34786E-07 |
-| 10 | -6.859986 | 9.37551E-04 | 4.52929E-05 | -1.94722E-06 | 4.45261E-08 |
-| 11 | -2.927565 | -7.27402E-04 | 2.15537E-05 | -1.10265E-06 | 6.33913E-08 |
-| 12 | -11.569375 | 3.40542E-03 | -2.76232E-04 | 8.45204E-06 | -2.71285E-07 |
-| 13 | -1.696079 | 1.0899E-03 | -6.06066E-05 | -4.44237E-06 | 1.08531E-07 |
-| 14 | -1.107181 | -3.23765E-03 | 5.46806E-05 | 3.28949E-06 | -8.0725E-08 |
-| 15 | -4.616654 | -2.16274E-03 | 3.14064E-05 | -7.54622E-08 | -2.63984E-09 |
+| 8 | 5.074513 | -1.63416E-03 | 8.56437E-05 | -1.01809E-05 | -7.33584E-08 |
+| 9 | -4.180968 | -1.38324E-03 | -1.18127E-04 | 1.03416E-05 | -3.34786E-07 |
+| 10 | -5.859986 | 9.37551E-04 | 4.52929E-05 | -1.94722E-06 | 4.45261E-08 |
+| 11 | -1.927565 | -7.27402E-04 | 2.15537E-05 | -1.10265E-06 | 6.33913E-08 |
+| 12 | -10.569375 | 3.40542E-03 | -2.76232E-04 | 8.45204E-06 | -2.71285E-07 |
+| 13 | -0.696079 | 1.0899E-03 | -6.06066E-05 | -4.44237E-06 | 1.08531E-07 |
+| 14 | -0.107181 | -3.23765E-03 | 5.46806E-05 | 3.28949E-06 | -8.0725E-08 |
+| 15 | -3.616654 | -2.16274E-03 | 3.14064E-05 | -7.54622E-08 | -2.63984E-09 |
 
 ## Expected results
 
@@ -100,6 +101,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -22.8488), `f_element7` (calculated -7.27584). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.
+- **Doubtful values** `f_element3` (calculated -22.8488), `f_element7` (calculated -7.27584): patent
+  computes focal lengths at 555 nm; the table's indices are d-line (about 1% for high-dispersion
+  elements).

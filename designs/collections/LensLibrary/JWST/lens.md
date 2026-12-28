@@ -42,7 +42,7 @@ A model of the James Webb Space Telescope with three curved mirrors.
 
 | surface | radius | thickness | material | semi-diameter | remarks |
 |---|---|---|---|---|---|
-| 1 | infinity | 7500 | air | 3507 | hole of radius 407 |
+| 1 | infinity | 7500 | air | 3507 | aperture, blocks rays closer than 407 or farther than 3500 from the axis, not used for the values below |
 | 2 | -16000 | -7187.9 | mirror | 3500 | stop, conic |
 | 3 | -1895.7 | 5672.4 | mirror | 364.9 | conic |
 | 4 | infinity | 2455.3 | air | 55.94 | first image plane |
@@ -60,7 +60,7 @@ A model of the James Webb Space Telescope with three curved mirrors.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | zemax_f | focal length, magnitude, in the image medium |  | 116387.8 | mm | 116 | zemax | JWST.txt |
-| zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -5120.192 | mm | 23.3 | zemax | JWST.txt |
+| zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | -5120.192 | mm | 5.12 | zemax | JWST.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 115.1829 | mm | 1.15 | zemax | JWST.txt |
 
 ## Printed but not compared
@@ -76,3 +76,5 @@ A model of the James Webb Space Telescope with three curved mirrors.
   2301.01779).
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and corrected: meaning of the aperture at surface
+  1; tolerance of `zemax_bf` (0.1%).

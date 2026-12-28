@@ -1,4 +1,4 @@
-"""US12601898B2/example-8: camera lens, 12 elements, 145.51 mm, f/8.27. Optiland 0.7.1.
+"""US12601898B2/example-8: telephoto lens, 12 elements, 145.51 mm, f/8.27. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 10
 EPD = 145.51 / 8.27
+HALF_FIELD = 10.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (34.889, 1.5003, (1.64769, 33.84)),  # 1
@@ -38,7 +39,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-13.0096, 0.9996, (1.94595, 17.98)),
     (-24.4761, 34.8473, None),
     (INF, 3.2, (1.5168, 64.2)),
-    (INF, 0.117312, None),
+    (INF, 0.0, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A5, ... A20
@@ -74,8 +75,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

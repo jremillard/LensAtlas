@@ -1,23 +1,23 @@
-# Miniature camera lens, 6 elements, 2.69 mm, f/1.6
+# Infrared lens, 6 elements, 2.69 mm, f/1.6
 
 - lens: US10895716B2/embodiment-3
 - source: US10895716B2
 - example: Embodiment 3, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 6
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.69
 - f_number: 1.6
 - half_field_deg: 42.6
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 6
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 6
 elements and 12 aspheric surfaces. The focal length is 2.69 mm at f/1.6, with a half field of 42.6
 degrees.
 
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -111,5 +112,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element6` (calculated -42.697). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element6` (calculated -42.697): weak element (-41.9); the 2% difference is
+  within the rounding of the printed radii and indices.

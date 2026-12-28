@@ -132,7 +132,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 22.8755), `f_element5` (calculated -8.91995), `f_element8` (calculated
-  -61.8957), `f_element9` (calculated -9.21859). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element3` (calculated 22.8755): printed focal lengths of the 1.6613 elements
+  are about 1.1% below what the listed index gives.
+- **Doubtful value** `f_element5` (calculated -8.91995): same (index 1.6613).
+- **Doubtful value** `f_element8` (calculated -61.8957): same (index 1.6613), about 1% off.
+- **Doubtful value** `f_element9` (calculated -9.21859): same, about 0.9% off (index 1.6359).
+- **Doubtful value** `ih` (calculated 6.15419): the printed height may be that of the image sensor,
+  or a rounded field angle.

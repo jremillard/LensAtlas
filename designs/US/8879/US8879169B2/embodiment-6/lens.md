@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Image capturing lens system".
-It has 3 elements and 7 aspheric surfaces. The focal length is 1.64 mm at f/2.65, with a half field
+It has 3 elements and 6 aspheric surfaces. The focal length is 1.64 mm at f/2.65, with a half field
 of 38.3 degrees.
 
 ## Conventions
@@ -42,7 +42,7 @@ of 38.3 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.037 | air | stop, asphere |
+| 1 | infinity | -0.037 | air | stop |
 | 2 | 0.798 | 0.545 | 1.514 / 56.8 | element 1, asphere |
 | 3 | 15.728 | 0.17 | air | asphere |
 | 4 | -0.559 | 0.181 | 1.633 / 23.4 | element 2, asphere |
@@ -58,13 +58,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0 | 0 | 0 | 0 | 0 | 4.8799E+02 | -1.3014E-01 |
-| 2 | -13.826 | 3.0011E+00 | -2.3432E+01 | 1.7258E+02 | -7.0543E+02 | 0 | 0 |
-| 3 | -1 | 1.2978E-01 | -1.2237E+01 | 5.3713E+01 | -2.544E+02 | 0 | 0 |
-| 4 | -0.57361 | 4.9898E+00 | -4.5047E+01 | 2.3387E+02 | -4.7041E+02 | 0 | 0 |
-| 5 | -3.4585 | -7.6669E-01 | 3.1551E+00 | -1.7702E+01 | 1.7629E+02 | 0 | 0 |
-| 6 | -10.3206 | -9.1142E-01 | 2.0806E+00 | -2.0438E+00 | 8.1875E-01 | 0 | 0 |
-| 7 | -6.5852 | -2.8255E-01 | 1.9539E-01 | 6.9216E-02 | 0 | 0 | 0 |
+| 2 | -12.826 | 3.0011E+00 | -2.3432E+01 | 1.7258E+02 | -7.0543E+02 | 4.8799E+02 | 0 |
+| 3 | 0 | 1.2978E-01 | -1.2237E+01 | 5.3713E+01 | -2.544E+02 | 1.6541E+02 | 0 |
+| 4 | 0.42639 | 4.9898E+00 | -4.5047E+01 | 2.3387E+02 | -4.7041E+02 | 1.0946E+02 | 0 |
+| 5 | -2.4585 | -7.6669E-01 | 3.1551E+00 | -1.7702E+01 | 1.7629E+02 | -3.4664E+02 | 0 |
+| 6 | -9.3206 | -9.1142E-01 | 2.0806E+00 | -2.0438E+00 | 8.1875E-01 | 4.7063E-02 | -1.3014E-01 |
+| 7 | -5.5852 | -2.8255E-01 | 1.9539E-01 | 6.9216E-02 | -2.6072E-01 | 2.0213E-01 | -6.0054E-02 |
 
 ## Expected results
 
@@ -86,3 +85,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

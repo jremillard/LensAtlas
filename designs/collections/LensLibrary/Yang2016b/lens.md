@@ -112,3 +112,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Yang2016b.zmx` and
   `prescription_files/Yang2016b.txt`. They were converted by a script.
+- The thesis was not available to the second reader, so the printed values were not compared with
+  it. The numbers of the Zemax file agree.
+- A second AI compared the numbers with the source and found no mistake. The source here is the Zemax
+  file.

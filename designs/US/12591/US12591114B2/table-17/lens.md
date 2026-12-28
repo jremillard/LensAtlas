@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 14.517 mm
+# Camera lens, 7 elements, 14.517 mm, f/1.645
 
 - lens: US12591114B2/table-17
 - source: US12591114B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.517
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.645
+- half_field_deg: 15.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ningbo Sunny Automotive Optech Co., Ltd. from the patent "Optical lens assembly and
-electronic device". It has 7 elements and 4 aspheric surfaces. The focal length is 14.517 mm.
+electronic device". It has 7 elements and 4 aspheric surfaces. The focal length is 14.517 mm at
+f/1.65, with a half field of 15.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ electronic device". It has 7 elements and 4 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 15.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 14.517 | mm | 0.0581 | printed | TABLE-US-00017 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 3.728 | mm | 0.0149 | printed | TABLE-US-00017 or the text next to it |
+| ih | image height of the chief ray, magnitude | 15.5 deg | 4.0245 | mm | 0.0805 | printed | TABLE-US-00017 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,5 +85,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 3.80604). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `bf` (calculated 3.80604): BFL 3.728 is the sum of the table spacings from the
+  last lens surface to the image plane; the paraxial focus lies slightly off that plane.

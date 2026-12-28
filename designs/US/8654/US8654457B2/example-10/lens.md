@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.064 mm, f/2.76
+# Wide-angle lens, 5 elements, 1.064 mm, f/2.76
 
 - lens: US8654457B2/example-10
 - source: US8654457B2
 - example: Numerical Example 10, TABLE-US-00010 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.064
 - f_number: 2.76
-- half_field_deg: not given
+- half_field_deg: 93
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Wide-angle optical system, and
-imaging device". It has 5 elements and 8 aspheric surfaces. The focal length is 1.064 mm at f/2.76.
+A wide-angle lens by Konica Minolta Opto, Inc. from the patent "Wide-angle optical system, and
+imaging device". It has 5 elements and 8 aspheric surfaces. The focal length is 1.064 mm at f/2.76,
+with a half field of 93 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ imaging device". It has 5 elements and 8 aspheric surfaces. The focal length is 
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 93.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.14 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

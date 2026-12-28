@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 2.402 mm
+# Wide-angle lens, 6 elements, 2.402 mm
 
 - lens: US9429739B2/embodiment-3
 - source: US9429739B2
 - example: Embodiment 3, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.402
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 6 elements with spherical surfaces only. The focal length is 2.402 mm.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 6 elements with spherical surfaces only. The focal length is 2.402 mm, with a half field of
+75 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ has 6 elements with spherical surfaces only. The focal length is 2.402 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +45,7 @@ has 6 elements with spherical surfaces only. The focal length is 2.402 mm.
 | 4 | 2.98 | 3.477516 | air |  |
 | 5 | -14.021 | 1.4 | 1.8366 / 25.2 | element 3 |
 | 6 | -5.154 | 0.18765 | air |  |
-| 7 | infinity | 0.4 | air |  |
+| 7 | infinity | 0.4 | air | stop |
 | 8 | infinity | 2.996662 | air |  |
 | 9 | 871.324 | 1.4 | 1.6088 / 70.84 | element 4 |
 | 10 | -7.966 | 0.1 | air |  |
@@ -71,3 +72,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.
+- The patent has two stops (surfaces 7 and 8); the first stop ST31 on surface 7 is taken as the
+  aperture stop.

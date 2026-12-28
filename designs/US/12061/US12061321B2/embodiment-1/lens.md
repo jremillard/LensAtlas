@@ -118,6 +118,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated 200.877), `ih` (calculated 6.3847). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- The text prints IH 6.347 mm for this embodiment, Table 13 prints 6.247 mm.
+- **Doubtful value** `f_element4` (calculated 200.877): very weak element, printed f4 199.005
+  against 200.88 from the rounded table.
+- **Doubtful value** `ih` (calculated 6.3847): printed 6.247 (Table 13) or 6.347 (text); the traced
+  chief ray at 42.495 deg gives 6.38 mm.

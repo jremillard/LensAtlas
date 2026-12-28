@@ -1,9 +1,9 @@
-# Camera lens, 18 elements, -4.32 mm, f/2.91
+# Wide-angle lens, 18 elements, -4.32 mm, f/2.91
 
 - lens: US12517332B2/example-2
 - source: US12517332B2
 - example: Numerical Example 2, TABLE-US-00010 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: -4.32
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 113.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup apparatus
-having the same". It has 18 elements and one aspheric surface. The focal length is -4.32 mm at
-f/2.91.
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image pickup
+apparatus having the same". It has 18 elements and one aspheric surface. The focal length is -4.32
+mm at f/2.91, with a half field of 113.09 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.91.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 113.09 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,6 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 8.55 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -100,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

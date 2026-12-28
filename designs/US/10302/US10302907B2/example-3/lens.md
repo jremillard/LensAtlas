@@ -41,16 +41,16 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 6.2875 | 3.3 | 1.88154 / 31.31 | element 1 |
+| 1 | 6.2875 | 3.3 | 1.90366 / 31.31 | element 1 |
 | 2 | infinity | 0.46 | air |  |
-| 3 | -3.9756 | 0.8 | 1.61351 / 23.61 | element 2, asphere |
+| 3 | -3.9756 | 0.8 | 1.6336 / 23.61 | element 2, asphere |
 | 4 | 3.3376 | 0.4 | air | asphere |
 | 5 | infinity | 0.15 | air | stop |
-| 6 | 5.2917 | 2.8 | 1.52316 / 55.44 | element 3, asphere |
+| 6 | 5.2917 | 2.8 | 1.53114 / 55.44 | element 3, asphere |
 | 7 | -7.524 | 0.2 | air | asphere |
-| 8 | 4.2916 | 2.3 | 1.52316 / 55.44 | element 4, asphere |
+| 8 | 4.2916 | 2.3 | 1.53114 / 55.44 | element 4, asphere |
 | 9 | infinity | 0.05 | air |  |
-| 10 | infinity | 1 | 1.50992 / 64.2 |  |
+| 10 | infinity | 1 | 1.5168 / 64.2 |  |
 | 11 | infinity | 3.7346 | air | to the image |
 
 Materials are index / Abbe number.
@@ -80,3 +80,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: refractive indices.

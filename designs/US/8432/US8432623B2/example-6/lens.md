@@ -32,7 +32,7 @@ same". It has 10 elements and 8 aspheric surfaces. The focal length is 4.8 to 23
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,14 +53,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.523 | 1.3 | air | asphere |
 | 3 | 10.56 | 1.8 | 2.0018 / 19.3 | element 2 |
 | 4 | 30.216 | d4 | air |  |
-| 5 | infinity | 0 | air | stop |
+| 5 | infinity | 0 | air |  |
 | 6 | 5.203 | 1.5 | 1.85135 / 40.1 | element 3, asphere |
 | 7 | 17.507 | 0.8 | 1.902 / 25.1 | element 4 |
 | 8 | 4.446 | 0.3 | 1.51556 / 37.55 | element 5, asphere |
 | 9 | 4.73 | 1.37 | 2.00069 / 25.46 | element 6 |
 | 10 | 4.1 | 1.78 | 1.497 / 81.54 | element 7 |
 | 11 | -23.372 | 0.5 | air | asphere |
-| 12 | infinity | d12 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | -285.731 | 0.6 | 1.883 / 40.76 | element 8 |
 | 14 | 10.71 | 2.3 | 1.73077 / 40.5 | element 9 |
 | 15 | -10.51 | d15 | air | asphere |
@@ -105,3 +105,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.
+- Surface 5 is a flare stop; the aperture stop is surface 12.

@@ -94,5 +94,12 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/4505553.zmx` and
   `prescription_files/4505553.txt`. They were converted by a script.
 - Three radii are 1.624, 1.801 and 4.168 here and 1.336, 1.717 and 4.112 in the patent (scaled by
-  1.6). It is not clear which are right.
+  1.6). The patent is right: its radii give f = 1.000 and f1 = 6.43, and it prints 1 and 6.4. The radii
+  of the Zemax file give 1.014 and 5.28 at the scale of the patent. They are kept here, because the
+  values with `zemax_` belong to them.
+- Two smaller differences from the patent: surface 13 has the radius -12.279 instead of -12.294, and
+  the glass of surface 14 is BK10 (1.4978 / 67) instead of 1.497 / 81.61.
 - Scaled by 1.6 from embodiment 2 of the patent, and so are the expected values.
+- A second AI compared the numbers with the source and corrected: the note on
+  the three radii that differ from the patent, and two more differences. The numbers of the Zemax file
+  agree.

@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by LARGAN Precision Co., Ltd. from the patent "Photographing optical lens
-assembly, image capturing unit and electronic device". It has 5 elements and 11 aspheric surfaces.
+assembly, image capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces.
 The focal length is 9.04 mm at f/2.65, with a half field of 17.8 degrees.
 
 ## Conventions
@@ -41,7 +41,7 @@ The focal length is 9.04 mm at f/2.65, with a half field of 17.8 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.205 | air | stop, asphere |
+| 1 | infinity | -0.205 | air | stop |
 | 2 | 5.396 | 2.156 | 1.544 / 55.9 | element 1, asphere |
 | 3 | -5.024 | 0.05 | air | asphere |
 | 4 | -4.336 | 1.063 | 1.639 / 23.5 | element 2, asphere |
@@ -60,7 +60,6 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1.2419 | -1.7224E-03 | -4.8706E-04 | -4.1739E-04 | 1.437E-04 | -4.1975E-05 | 5.3969E-06 | -2.9207E-07 |
 | 2 | -2.9099 | -3.0554E-03 | -4.2463E-04 | -3.6597E-04 | 1.5156E-04 | -3.9411E-05 | 3.9072E-06 | 2.6251E-08 |
 | 3 | 1.3026 | 1.6496E-02 | -1.5129E-02 | 2.9776E-03 | 1.3047E-03 | -7.5869E-04 | 1.5211E-04 | -1.2644E-05 |
 | 4 | 1.4614 | 3.405E-02 | -1.6629E-02 | 4.3047E-03 | 4.2647E-04 | -4.8873E-04 | 1.2506E-04 | -1.3724E-05 |
@@ -92,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

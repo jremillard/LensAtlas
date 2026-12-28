@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 5.33 mm
+# Wide-angle lens, 6 elements, 5.33 mm, f/1.6
 
 - lens: US11703666B2/embodiment-6
 - source: US11703666B2
 - example: Embodiment 6, TABLE-US-00021 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.33
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 59.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by TAMRON CO., LTD. from the patent "Imaging lens and imaging device". It has 6
-elements and 4 aspheric surfaces. The focal length is 5.33 mm.
+A wide-angle lens by TAMRON CO., LTD. from the patent "Imaging lens and imaging device". It has 6
+elements and 4 aspheric surfaces. The focal length is 5.33 mm at f/1.6, with a half field of 59.1
+degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ elements and 4 aspheric surfaces. The focal length is 5.33 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 59.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,6 +71,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.33 | mm | 0.0213 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 59.1 deg | 4.46 | mm | 0.0892 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

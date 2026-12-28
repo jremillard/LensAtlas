@@ -1,4 +1,4 @@
-"""US11460676B2/example-2: camera lens, 8 elements, 1.101 mm, f/4.25. RayOptics 0.9.12.
+"""US11460676B2/example-2: wide-angle lens, 8 elements, 1.101 mm, f/4.25. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,9 +12,10 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 546.074  # nm
+OBJECT_DISTANCE = 18.0
 STOP = 10
 EPD = 1.101 / 4.25
-HALF_FIELD = 40.25
+HALF_FIELD = 80.5
 
 ROWS = [  # radius (0 is flat), thickness, index at the e line
     (0.0, 0.4, 1.88815),  # 1
@@ -38,7 +39,7 @@ ROWS = [  # radius (0 is flat), thickness, index at the e line
     (0.0, 0.22, None),
     (0.0, 5.541, 1.64129),  # 20
     (0.0, 0.3179, 1.507),
-    (0.0, -0.063156, None),
+    (0.0, 0.000147, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -49,10 +50,12 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True
+)
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:

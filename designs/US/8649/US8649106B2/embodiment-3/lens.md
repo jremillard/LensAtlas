@@ -32,7 +32,7 @@ mm at f/2.42 to 5.6, with a half field of 44.84 to 3.34 degrees. The table gives
 ## System
 
 - Object at infinity.
-- Stop: surface 10.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -59,8 +59,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 58.169 | 0.4 | air |  |
 | 8 | 26.569 | 2.11 | 1.92286 / 18.9 | element 5 |
 | 9 | -62.088 | d9 | air |  |
-| 10 | infinity | d10 | air | stop |
-| 11 | infinity | 0.5 | air |  |
+| 10 | infinity | d10 | air |  |
+| 11 | infinity | 0.5 | air | stop |
 | 12 | 8.524 | 2.63 | 1.58313 / 59.4 | element 6, asphere |
 | 13 | -72.381 | 1.8 | air | asphere |
 | 14 | 23.478 | 0.7 | 1.80518 / 25.4 | element 7 |
@@ -92,10 +92,13 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 44.84 deg, position 1 | 3.5 | mm | 0.07 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 16.02 | mm | 0.0641 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 12.65 | mm | 0.0506 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 13.52 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 32.38 | mm | 0.13 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 17.56 | mm | 0.0702 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.8 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00003 or the text next to it |
 | f_4 | focal length | position 4 | 65.06 | mm | 0.26 | printed | TABLE-US-00003 or the text next to it |
 | bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 6.12 | mm | 0.0325 | printed | TABLE-US-00003 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 3.34 deg, position 4 | 3.88 | mm | 0.0776 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, stop.

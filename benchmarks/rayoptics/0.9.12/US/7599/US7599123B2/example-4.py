@@ -1,4 +1,5 @@
-"""US7599123B2/example-4: zoom lens, 12 elements, 18.54 to 53.4 mm, f/3.62. RayOptics 0.9.12.
+"""US7599123B2/example-4: zoom lens, 12 elements, 18.54 to 53.4 mm, f/3.62 to 5.78. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +15,7 @@ STOP = 13
 POSITIONS = {  # focal length, F-number, d7, d12, d16, d21
     1: (18.54, 3.62, 29.667, 3.387, 12.84, 38.94565),
     2: (34.98, 3.62, 8.795, 9.401, 6.825, 51.591753),
-    3: (53.4, 3.62, 1.972, 13.975, 2.251, 66.284585),
+    3: (53.4, 5.78, 1.972, 13.975, 2.251, 66.284585),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.41 mm
+# Miniature camera lens, 4 elements, 2.41 mm, f/1.44
 
 - lens: US11662551B2/embodiment-9
 - source: US11662551B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.41
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.44
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical lens assembly, image
 capturing unit and electronic device". It has 4 elements and 8 aspheric surfaces. The focal length
-is 2.41 mm.
+is 2.41 mm at f/1.44, with a half field of 39.1 degrees.
 
 ## Conventions
 
@@ -28,14 +28,13 @@ is 2.41 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,14 +58,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | -91 | 4.0583E-01 | -1.7338E+00 | 5.7624E+00 | -1.3296E+01 | 1.8965E+01 | -1.4894E+01 | 4.8942E+00 |
-| 3 | -1 | -1.5843E-01 | -1.1178E-02 | 5.5219E-02 | -9.5718E-02 | 2.3511E-01 | -2.9093E-01 | 1.3105E-01 |
-| 5 | -1 | -2.2043E-01 | -1.2233E-01 | -1.7282E+00 | 8.8233E+00 | -2.5672E+01 | 4.4158E+01 | -4.3036E+01 |
-| 6 | -1 | 5.4948E-02 | -4.5173E-01 | 4.6281E-02 | 1.2246E+00 | -2.9423E+00 | 3.5126E+00 | -2.3623E+00 |
-| 7 | -1.96517 | 4.0683E-01 | -6.7892E-01 | 8.6181E-01 | -1.7179E-01 | -7.7729E-01 | 5.3285E-01 | 1.5092E-01 |
-| 8 | -2 | 1.0402E-01 | -4.4571E-01 | 1.8552E+00 | -4.9037E+00 | 7.9281E+00 | -7.6605E+00 | 4.2986E+00 |
-| 9 | -2 | -3.9442E-01 | 1.6296E-01 | -1.1473E-02 | -2.8894E-02 | 3.928E-03 | 1.1314E-02 | -6.7672E-03 |
-| 10 | -2 | -6.5853E-01 | 6.5064E-01 | -5.794E-01 | 3.9954E-01 | -1.9869E-01 | 6.7168E-02 | -1.4468E-02 |
+| 2 | -90 | 4.0583E-01 | -1.7338E+00 | 5.7624E+00 | -1.3296E+01 | 1.8965E+01 | -1.4894E+01 | 4.8942E+00 |
+| 3 | 0 | -1.5843E-01 | -1.1178E-02 | 5.5219E-02 | -9.5718E-02 | 2.3511E-01 | -2.9093E-01 | 1.3105E-01 |
+| 5 | 0 | -2.2043E-01 | -1.2233E-01 | -1.7282E+00 | 8.8233E+00 | -2.5672E+01 | 4.4158E+01 | -4.3036E+01 |
+| 6 | 0 | 5.4948E-02 | -4.5173E-01 | 4.6281E-02 | 1.2246E+00 | -2.9423E+00 | 3.5126E+00 | -2.3623E+00 |
+| 7 | -0.96517 | 4.0683E-01 | -6.7892E-01 | 8.6181E-01 | -1.7179E-01 | -7.7729E-01 | 5.3285E-01 | 1.5092E-01 |
+| 8 | -1 | 1.0402E-01 | -4.4571E-01 | 1.8552E+00 | -4.9037E+00 | 7.9281E+00 | -7.6605E+00 | 4.2986E+00 |
+| 9 | -1 | -3.9442E-01 | 1.6296E-01 | -1.1473E-02 | -2.8894E-02 | 3.928E-03 | 1.1314E-02 | -6.7672E-03 |
+| 10 | -1 | -6.5853E-01 | 6.5064E-01 | -5.794E-01 | 3.9954E-01 | -1.9869E-01 | 6.7168E-02 | -1.4468E-02 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -98,3 +97,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.

@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 5.8 to 29 mm
+# Zoom lens, 12 elements, 5.8 to 29 mm, f/3.01 to 4.58
 
 - lens: US7164541B2/example-2-4
 - source: US7164541B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.8 to 29
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.01 to 4.58
+- half_field_deg: 40.16 to 8.91
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 12 elements and 4 aspheric surfaces. The focal length is 5.8 to 29 mm. The table
-gives 3 positions.
+terminal". It has 12 elements and 4 aspheric surfaces. The focal length is 5.8 to 29 mm at f/3.01 to
+4.58, with a half field of 40.16 to 8.91 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,16 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.8 | not given | not given | 1.2 | 21.48 | 8.69 | 2.07 | 1.635958 |
+| 1 | 5.8 | 3.01 | 40.16 | 1.2 | 21.48 | 8.69 | 2.07 | 1.635958 |
 | 2 | 17.4 | not given | not given | 17.54 | 5.14 | 4.6 | 5.23 | 2.573283 |
-| 3 | 29 | not given | not given | 21.68 | 1 | 1 | 9.18 | 2.2161 |
+| 3 | 29 | 4.58 | 8.91 | 21.68 | 1 | 1 | 9.18 | 2.2161 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +100,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

@@ -1,4 +1,4 @@
-"""US7821720B2/library-a: wide-angle lens, f = 0.96, fields to 85 degrees. RayOptics 0.9.12."""
+"""US7821720B2/library-a: endoscope objective, f = 0.96, fields to 85 degrees. RayOptics 0.9.12."""
 
 import json
 import math
@@ -8,41 +8,44 @@ from opticalglass.opticalmedium import ConstantIndex
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 
-WAVELENGTH = 550.0
+D = 587.5618  # nm, for the values of the patent
+ZEMAX = 550.0  # for the values of the Zemax file, which has other indices
 FIELDS = (0.0, 25.0, 50.0, 85.0)
 EPD = 0.5
 STOP = 5
 START = 1.0  # object plane in front of the first vertex for the traced rays
 BACK = 6.0  # rays start this far in front of the paraxial entrance pupil
 
-ROWS = [  # radius (0 is flat), thickness, medium with the index listed at 0.55 um
-    (24.0, 0.25, ()),
-    (23.24, 0.42, (ConstantIndex(1.5636941, "1.562/71.2"),)),
-    (0.80385, 0.703, ()),
-    (0.0, 1.44, (ConstantIndex(1.7629203, "1.755/20.1"),)),
-    (0.0, 0.1, ()),
-    (-4.83861, 0.807, (ConstantIndex(1.6232119, "1.62/41.0"),)),
-    (-1.81488, 0.1, ()),
-    (4.91982, 1.098, (ConstantIndex(1.5607084, "1.559/70.2"),)),
-    (-3.63847, 0.098, ()),
-    (2.6188, 1.2, (ConstantIndex(1.6232119, "1.62/41.0"),)),
-    (-1.94907, 0.433, (ConstantIndex(1.7629203, "1.755/20.1"),)),
-    (0.0, 0.1, ()),
-    (0.0, 1.5, (ConstantIndex(1.4599516, "1.458/50.0"),)),
-    (0.0, 0.087, ()),
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number), index of the Zemax file at 0.55 um
+    (24.0, 0.25, (), None),
+    (23.24, 0.42, (1.562712, 63.76), 1.5636941),
+    (0.80385, 0.703, (), None),
+    (0.0, 1.44, (1.755201, 27.58), 1.7629203),
+    (0.0, 0.1, (), None),  # stop
+    (-4.83861, 0.807, (1.62041, 60.32), 1.6232119),
+    (-1.81488, 0.1, (), None),
+    (4.91982, 1.098, (1.559702, 63.97), 1.5607084),
+    (-3.63847, 0.098, (), None),
+    (2.6188, 1.2, (1.62041, 60.32), 1.6232119),
+    (-1.94907, 0.433, (1.755201, 27.58), 1.7629203),
+    (0.0, 0.1, (), None),
+    (0.0, 1.5, (1.4585, 67.8), 1.4599516),
+    (0.0, 0.087, (), None),
 ]
 
 
-def build(rows, object_distance, stop):
+def build(rows, object_distance, stop, wavelength=D):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
-    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    osp["wvls"] = WvlSpec([(wavelength, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = object_distance
-    for number, (radius, thickness, glass) in enumerate(rows, start=1):
+    for number, (radius, thickness, glass, zemax) in enumerate(rows, start=1):
+        if glass and wavelength == ZEMAX:
+            glass = (ConstantIndex(zemax, f"n{number}"),)
         sm.add_surface([radius, thickness, *glass])
         if number == stop:
             sm.set_stop()
@@ -55,10 +58,10 @@ def group(first, last):
     return build(ROWS[first - 1 : last], 1e10, 1)["analysis_results"]["parax_data"].fod.efl
 
 
-parax = build(ROWS, 1e10, STOP)["analysis_results"]["parax_data"]
+parax = build(ROWS, 1e10, STOP, ZEMAX)["analysis_results"]["parax_data"]
 fod = parax.fod
 stop_radius = abs(parax.ax_ray[STOP][0])
-lens = build(ROWS, START, STOP)["seq_model"]
+lens = build(ROWS, START, STOP, ZEMAX)["seq_model"]
 
 
 def aim(target, guess, angle):
@@ -74,7 +77,7 @@ def aim(target, guess, angle):
 
     def shoot(xu):
         start = base + np.array([xu[0], 0.0, 0.0]) + xu[1] * across
-        return trace.trace(lens, start, direction, WAVELENGTH)[0]
+        return trace.trace(lens, start, direction, ZEMAX)[0]
 
     xu = guess.copy()
     for _ in range(40):
@@ -82,7 +85,9 @@ def aim(target, guess, angle):
         miss = ray[STOP][0][:2] - target
         if np.abs(miss).max() < 1e-9 * stop_radius:
             return ray, xu
-        columns = [(shoot(xu + step)[STOP][0][:2] - target - miss) / 1e-7 for step in 1e-7 * np.eye(2)]
+        columns = [
+            (shoot(xu + step)[STOP][0][:2] - target - miss) / 1e-7 for step in 1e-7 * np.eye(2)
+        ]
         xu = xu - np.linalg.solve(np.column_stack(columns), miss)
     raise RuntimeError("ray not aimed")
 
@@ -107,5 +112,15 @@ for angle in FIELDS:
             xu = new
         largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
-print(json.dumps({"f": fod.efl, "f_2_5": group(2, 5), "f_6_14": group(6, 14),
-                  "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest}))
+print(
+    json.dumps(
+        {
+            "f": group(1, len(ROWS)),
+            "f_2_5": group(2, 5),
+            "f_6_14": group(6, 14),
+            "zemax_f": abs(fod.efl),
+            "zemax_bf": fod.bfl,
+            "zemax_ih": largest,
+        }
+    )
+)

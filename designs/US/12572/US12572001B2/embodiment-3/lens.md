@@ -87,10 +87,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.97 | mm | 0.0399 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 10.06 | mm | 0.0402 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 49.63 deg, position 1 | 11.72 | mm | 0.234 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 12.66 | mm | 0.0506 | printed | TABLE-US-00003 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 10.06 | mm | 0.0402 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 44.83 deg, position 2 | 12.58 | mm | 0.252 | printed | TABLE-US-00003 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 12.25 | mm | 0.049 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 14.64 | mm | 0.0586 | printed | TABLE-US-00003 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 10.06 | mm | 0.0402 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 41.54 deg, position 3 | 12.97 | mm | 0.259 | printed | TABLE-US-00003 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 14.31 | mm | 0.0572 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,6 +104,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 12.2506), `bf_3` (calculated 14.2892). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, back
+  focus.
+- **Doubtful values** `ih_1` (calculated 10.2141), `ih_2` (calculated 11.6361), `ih_3` (calculated
+  12.3534): the printed height is that without distortion.

@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 25.754 to 48.493
 - f_number: 2.06
-- half_field_deg: not given
+- half_field_deg: 41.73 to 22.77
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging device". It has 19 elements
-and 5 aspheric surfaces. The focal length is 25.754 to 48.493 mm at f/2.06. The table gives 3
-positions.
+and 5 aspheric surfaces. The focal length is 25.754 to 48.493 mm at f/2.06, with a half field of
+41.73 to 22.77 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d19 | d24 | d27 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 25.754 | 2.06 | not given | 24.459 | 1 | 7.382 | 0.995 | 2.944 | 13.5 |
-| 2 | 35.344 | 2.06 | not given | 12.31 | 8.274 | 4.306 | 2.58 | 8.12 | 13.5 |
-| 3 | 48.493 | 2.06 | not given | 3.764 | 16.208 | 1 | 4.895 | 15.359 | 13.556 |
+| 1 | 25.754 | 2.06 | 41.735 | 24.459 | 1 | 7.382 | 0.995 | 2.944 | 13.5 |
+| 2 | 35.344 | 2.06 | 31.049 | 12.31 | 8.274 | 4.306 | 2.58 | 8.12 | 13.5 |
+| 3 | 48.493 | 2.06 | 22.775 | 3.764 | 16.208 | 1 | 4.895 | 15.359 | 13.556 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -113,3 +113,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

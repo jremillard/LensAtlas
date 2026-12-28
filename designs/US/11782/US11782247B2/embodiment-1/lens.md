@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.592
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 38.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 3.592 mm at f/2.
+has 5 elements and 10 aspheric surfaces. The focal length is 3.592 mm at f/2, with a half field of
+38.4 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 3.592 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -81.067 | mm | 0.649 | printed | TABLE-US-00001 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 2.25 | mm | 0.018 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -1.774 | mm | 0.0142 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.4 deg | 2.92 | mm | 0.0584 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,6 +91,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -6.16253), `f_element3` (calculated -81.7654). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element2` (calculated -6.16253): printed −6.109 is about 0.9% off what
+  radii, thickness and index 1.6614 give (−6.163).
+- **Doubtful value** `f_element3` (calculated -81.7654): same, −81.067 against −81.77.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

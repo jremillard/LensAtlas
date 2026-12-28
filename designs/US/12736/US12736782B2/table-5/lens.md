@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.008
 - f_number: 2.2
 - half_field_deg: not given
@@ -32,7 +32,7 @@ The focal length is 2.008 mm at f/2.2.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 700 from surface 1.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
@@ -66,14 +66,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1 | 4.34329E-02 | -1.09093E-02 | 1.02587E-03 | -3.6321E-05 |
-| 4 | -1 | 5.78845E-02 | -9.81146E-03 | 1.04755E-02 | -8.19866E-03 |
-| 5 | -1 | -2.13395E-02 | 1.61479E-02 | -2.36362E-02 | 6.46186E-03 |
-| 6 | -1 | -2.55478E-02 | 3.07277E-03 | -8.5978E-03 | 5.25169E-03 |
-| 12 | -1 | -4.93431E-02 | 9.95146E-03 | -3.50929E-03 | -2.65482E-03 |
-| 13 | -1 | -4.72026E-02 | 2.24194E-02 | -5.89121E-03 | 5.0064E-04 |
-| 14 | -1 | -3.81349E-02 | 7.25573E-03 | -1.0466E-03 | -2.66265E-05 |
-| 15 | -1 | 1.13085E-03 | 0 | 0 | 0 |
+| 3 | 0 | 4.34329E-02 | -1.09093E-02 | 1.02587E-03 | -3.6321E-05 |
+| 4 | 0 | 5.78845E-02 | -9.81146E-03 | 1.04755E-02 | -8.19866E-03 |
+| 5 | 0 | -2.13395E-02 | 1.61479E-02 | -2.36362E-02 | 6.46186E-03 |
+| 6 | 0 | -2.55478E-02 | 3.07277E-03 | -8.5978E-03 | 5.25169E-03 |
+| 12 | 0 | -4.93431E-02 | 9.95146E-03 | -3.50929E-03 | -2.65482E-03 |
+| 13 | 0 | -4.72026E-02 | 2.24194E-02 | -5.89121E-03 | 5.0064E-04 |
+| 14 | 0 | -3.81349E-02 | 7.25573E-03 | -1.0466E-03 | -2.66265E-05 |
+| 15 | 0 | 1.13085E-03 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -93,3 +93,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  object distance.
+- The object surface is curved (radius 700) at distance 700; only the distance is used here. The
+  printed maximum image height 3.992 (Table 26) is not reached by a chief ray through the stop
+  centre with these surfaces.

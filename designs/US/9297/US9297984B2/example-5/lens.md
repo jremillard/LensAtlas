@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 294.001 mm, f/4.13
+# Telephoto lens, 17 elements, 294.001 mm, f/4.13
 
 - lens: US9297984B2/example-5
 - source: US9297984B2
 - example: Example 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 294.001
 - f_number: 4.13
-- half_field_deg: not given
+- half_field_deg: 2.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Image forming lens system and image pickup
+A telephoto lens by OLYMPUS CORPORATION from the patent "Image forming lens system and image pickup
 apparatus using the same". It has 17 elements with spherical surfaces only. The focal length is
-294.001 mm at f/4.13.
+294.001 mm at f/4.13, with a half field of 2.15 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ apparatus using the same". It has 17 elements with spherical surfaces only. The 
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 2.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -83,6 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 294.001 | mm | 1.18 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 48.975 | mm | 0.196 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 2.15 deg | 11.45 | mm | 0.229 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 11.0909): the printed height may be that of the image sensor,
+  or a rounded field angle.

@@ -5,7 +5,7 @@
 - example: Numerical Example 1, TABLE-US-00003 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,13 +18,15 @@
 ## Description
 
 A camera lens by Olympus Corporation from the patent "Image pickup device and image pickup optical
-system". It has 5 elements with spherical surfaces only. The focal length is 5.56 mm at f/2.88.
+system". It has 5 elements and one aspheric surface. The focal length is 5.56 mm at f/2.88.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,7 +49,7 @@ system". It has 5 elements with spherical surfaces only. The focal length is 5.5
 | 7 | -8.754 | 0.8 | 1.84666 / 23.78 | element 3 |
 | 8 | 10.5 | 3.77 | 1.72916 / 54.68 | element 4 |
 | 9 | -5.469 | 0.15 | air |  |
-| 10 | 10.25 | 3.33 | 1.56384 / 60.67 | element 5 |
+| 10 | 10.25 | 3.33 | 1.56384 / 60.67 | element 5, asphere |
 | 11 | -12.678 | 2 | air |  |
 | 12 | infinity | 1.91 | 1.51633 / 64.14 |  |
 | 13 | infinity | 0.8 | 1.51633 / 64.14 |  |
@@ -56,6 +58,10 @@ system". It has 5 elements with spherical surfaces only. The focal length is 5.5
 | 16 | infinity | 1.4633 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 10 | 0 | -3.6137E-04 | 6.0453E-07 |
 
 ## Expected results
 
@@ -72,3 +78,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

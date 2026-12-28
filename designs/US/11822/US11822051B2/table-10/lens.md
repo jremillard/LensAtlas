@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 12.8 mm
+# Camera lens, 7 elements, 12.8 mm, f/3.4
 
 - lens: US11822051B2/table-10
 - source: US11822051B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 12.8
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.4
+- half_field_deg: 14.58
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements and 14 aspheric surfaces. The focal length is 12.8 mm.
+has 7 elements and 14 aspheric surfaces. The focal length is 12.8 mm at f/3.4, with a half field of
+14.58 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 7 elements and 14 aspheric surfaces. The focal length is 12.8 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 14.58 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -104,6 +105,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 12.8 | mm | 0.0512 | printed | TABLE-US-00010 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 3.56 | mm | 0.0142 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 14.58 deg | 3.266 | mm | 0.0653 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -114,5 +116,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 3.57882). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `bf` (calculated 3.57882): printed BFL 3.560 is the sum of the printed spaces
+  from the last lens to the image plane; the paraxial focus differs by about 0.02.
+- **Doubtful value** `ih` (calculated 2.71903): the printed height is that without distortion.

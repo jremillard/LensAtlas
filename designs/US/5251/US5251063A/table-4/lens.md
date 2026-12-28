@@ -32,6 +32,7 @@ three-lens objective with aspherical-surfaces".
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter 66.66666.
+- The light fills the paraxial entrance pupil. Rays are not aimed at the stop.
 - Fields, field angle in deg, in y: 0, 3.5, 5.
 - Wavelengths: 9, 8, 12 um. The main one is 9 um.
 - Image: surface 8, plane.
@@ -66,7 +67,7 @@ Refractive index at each wavelength, as printed in the patent.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.51 | printed | table 4A |
+| f | focal length |  | 100.000 | mm | 0.4 | printed | table 4A |
 | fno | focal length over entrance pupil diameter |  | 1.5 |  | 0.006 | printed | table 4A |
 | strehl_9_0 | Strehl ratio | 9 um, 0 deg | 0.957 |  | 0.015 | printed | table 4A |
 | strehl_8_0 | Strehl ratio | 8 um, 0 deg | 0.997 |  | 0.015 | printed | table 4A |
@@ -85,3 +86,8 @@ Refractive index at each wavelength, as printed in the patent.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The patent does not say how the beam is limited off the axis. The definition is the one of table 3.
+  If the stop is filled exactly instead, the Strehl ratio at 8 um and 5 degrees becomes 0.04 higher.
+- A second AI compared the numbers with the source and corrected: tolerance of the
+  focal length (0.4 instead of 0.51), because the patent prints 100.000; how the beam is limited,
+  which was missing.

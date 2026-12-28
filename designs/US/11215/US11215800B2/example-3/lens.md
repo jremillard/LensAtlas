@@ -90,3 +90,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 3.89863): the chief ray is totally reflected at surface 11
+  above about 38.5 deg (program nan); an own trace reaches ih 3.74 near 38.4 deg, so the data agree
+  with ih but not exactly with ω 39.2.

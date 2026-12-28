@@ -96,3 +96,4 @@ The curve is in `curves/mtf.csv`.
 
 - In FIG. 5 the lines for the three field positions nearly coincide. The values are for all of
   them, and only the axis is compared.
+- A second AI compared the numbers with the source and found no mistake.

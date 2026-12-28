@@ -5,7 +5,7 @@
 - example: Embodiment 5, TABLE-US-00009 in text.md
 - type: miniature camera lens
 - elements: 8
-- surfaces: even asphere, conic
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL, CO., LTD from the patent "Camera lens group". It
-has 8 elements and 15 aspheric surfaces. The focal length is 7.3 mm.
+has 8 elements and 16 aspheric surfaces. The focal length is 7.3 mm.
 
 ## Conventions
 
@@ -45,7 +45,7 @@ has 8 elements and 15 aspheric surfaces. The focal length is 7.3 mm.
 | 3 | 11.5141 | 0.0317 | air | 2 in the patent, asphere |
 | 4 | 6.9 | 0.2346 | 1.68 / 20.4 | 3 in the patent, element 2, asphere |
 | 5 | 4.4325 | 0.2865 | air | 4 in the patent, asphere |
-| 6 | 9.4354 | 0.3259 | 1.547 / 56.1 | 5 in the patent, element 3, conic |
+| 6 | 9.4354 | 0.3259 | 1.547 / 56.1 | 5 in the patent, element 3, asphere |
 | 7 | 9.0994 | 0.3381 | air | 6 in the patent, asphere |
 | 8 | 195.8708 | 0.6273 | 1.571 / 37.3 | 7 in the patent, element 4, asphere |
 | 9 | -9.4745 | 0.248 | air | 8 in the patent, asphere |
@@ -66,9 +66,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0.0029 | -7.0789E-04 | 4.5347E-03 | -7.9718E-03 | 8.1107E-03 | -5.0106E-03 | 1.9001E-03 | -4.3386E-04 |
 | 3 | -0.1401 | 5.7665E-03 | -1.4084E-02 | 1.5877E-02 | -1.2552E-02 | 7.2109E-03 | -2.8535E-03 | 7.2453E-04 |
-| 4 | 0.0941 | 7.1482E-03 | -1.5385E-02 | 0 | 0 | 0 | 0 | 0 |
+| 4 | 0.0941 | 7.1482E-03 | -1.5385E-02 | 1.9893E-02 | -1.7926E-02 | 1.1321E-02 | -4.6796E-03 | 1.2039E-03 |
 | 5 | -0.0252 | 4.8566E-03 | -2.3203E-03 | 4.0746E-03 | -4.6909E-03 | 3.9653E-03 | -2.068E-03 | 6.4138E-04 |
-| 6 | 5.7227 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 5.7227 | -7.9421E-03 | 3.9255E-03 | -5.54E-03 | 6.8104E-03 | -5.0672E-03 | 2.3854E-03 | -6.8424E-04 |
 | 7 | -98.7768 | 3.4082E-03 | -5.2974E-04 | -7.6342E-03 | 1.2156E-02 | -1.0151E-02 | 5.1576E-03 | -1.5774E-03 |
 | 8 | 0 | -1.4443E-02 | 1.2459E-02 | -2.8343E-02 | 3.1682E-02 | -2.2565E-02 | 1.0202E-02 | -2.855E-03 |
 | 9 | 0 | -2.174E-03 | -1.9613E-02 | 2.8636E-02 | -2.8909E-02 | 1.8375E-02 | -7.3516E-03 | 1.7936E-03 |
@@ -85,9 +85,9 @@ Materials are index / Abbe number.
 |---|---|---|
 | 2 | 5.4833E-05 | -2.9563E-06 |
 | 3 | -1.0521E-04 | 6.5908E-06 |
-| 4 | 0 | 0 |
+| 4 | -1.7552E-04 | 1.1093E-05 |
 | 5 | -1.0868E-04 | 7.6927E-06 |
-| 6 | 0 | 0 |
+| 6 | 1.1167E-04 | -7.9461E-06 |
 | 7 | 2.6788E-04 | -1.9271E-05 |
 | 8 | 4.5288E-04 | -3.1322E-05 |
 | 9 | -2.4333E-04 | 1.4052E-05 |
@@ -123,3 +123,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

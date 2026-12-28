@@ -98,3 +98,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- Lens 5 is printed with Abbe number 65.9 at index 1.544, probably a misprint for 55.9; the printed
+  value is kept.

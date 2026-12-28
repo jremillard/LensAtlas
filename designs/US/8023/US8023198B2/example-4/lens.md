@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.87 to 25.9 mm, f/3.01
+# Zoom lens, 7 elements, 6.87 to 25.9 mm, f/3.01 to 6.97
 
 - lens: US8023198B2/example-4
 - source: US8023198B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.87 to 25.9
-- f_number: 3.01
-- half_field_deg: 32.24
+- f_number: 3.01 to 6.97
+- half_field_deg: 32.24 to 9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Lens system and optical apparatus having this lens
-system". It has 7 elements and 3 aspheric surfaces. The focal length is 6.87 to 25.9 mm at f/3.01,
-with a half field of 32.24 degrees. The table gives 3 positions.
+system". It has 7 elements and 3 aspheric surfaces. The focal length is 6.87 to 25.9 mm at f/3.01 to
+6.97, with a half field of 32.24 to 9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ with a half field of 32.24 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
 |---|---|---|---|---|---|---|
 | 1 | 6.87 | 3.01 | 32.24 | 12.93 | 4.38 | 2.72 |
-| 2 | 13.34 | 3.01 | 32.24 | 4.83 | 10.4 | 2.33 |
-| 3 | 25.9 | 3.01 | 32.24 | 0.65 | 21.3 | 1.62 |
+| 2 | 13.34 | 4.36 | not given | 4.83 | 10.4 | 2.33 |
+| 3 | 25.9 | 6.97 | 9 | 0.65 | 21.3 | 1.62 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

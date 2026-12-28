@@ -42,7 +42,7 @@ The 3.5 m WIYN telescope on Kitt Peak, a two-mirror Ritchey-Chretien system.
 
 | surface | radius | thickness | material | semi-diameter | remarks |
 |---|---|---|---|---|---|
-| 1 | infinity | 4300 | air | 3515 | hole of radius 650 |
+| 1 | infinity | 4300 | air | 3515 | blocks rays closer than 650 to the axis |
 | 2 | -12253.5 | -4202.869 | mirror | 3502 | stop, conic |
 | 3 | -5332 | 4202.869 | mirror | 1148 | conic |
 | 4 | infinity | 2708.511447 | air | 489.2 | to the image |
@@ -76,3 +76,7 @@ The 3.5 m WIYN telescope on Kitt Peak, a two-mirror Ritchey-Chretien system.
   `prescription_files/WIYN.txt`. They were converted by a script.
 - The LensLibrary file has an entrance pupil of 7000 mm, twice the 3.5 m of the real telescope. It is
   kept, because the Zemax values hold for it. Only `fno` uses the real diameter.
+- The aperture of surface 1 in the Zemax file also ends at a radius of 3500. The edge rays of `zemax_ih`
+  ignore that.
+- A second AI compared the numbers with the Zemax file and its report and corrected: remark of surface 1 (a
+  central obscuration, not a hole). The printed values from wiyn.org were not looked up again.

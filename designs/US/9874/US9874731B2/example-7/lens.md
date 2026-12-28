@@ -1,9 +1,9 @@
-# Telephoto lens, 30 elements, 12.12 mm, f/2.85
+# Wide-angle lens, 30 elements, 12.12 mm, f/2.85
 
 - lens: US9874731B2/example-7
 - source: US9874731B2
 - example: Example 7, TABLE-US-00025 in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 30
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 12.12
 - f_number: 2.85
-- half_field_deg: 10.56
+- half_field_deg: 51
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
-30 elements and 3 aspheric surfaces. The focal length is 12.12 mm at f/2.85, with a half field of
-10.56 degrees.
+A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
+30 elements and 3 aspheric surfaces. The focal length is 12.12 mm at f/2.85, with a half field of 51
+degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ A telephoto lens by FUJIFILM Corporation from the patent "Zoom lens and imaging 
 - Object at infinity.
 - Stop: surface 34.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 10.563 degrees.
+- Half field: 51.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -133,3 +133,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

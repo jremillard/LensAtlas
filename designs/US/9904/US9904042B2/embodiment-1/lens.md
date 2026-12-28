@@ -1,10 +1,10 @@
-# Zoom lens, 16 elements, 3.71 to 207.767 mm, f/2.9 to 6.1
+# Zoom lens, 14 elements, 3.71 to 207.767 mm, f/2.9 to 6.1
 
 - lens: US9904042B2/embodiment-1
 - source: US9904042B2
 - example: Embodiment 1, TABLE-US-00002 in text.md
 - type: zoom lens
-- elements: 16
+- elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
-system, imaging device and camera". It has 16 elements and 9 aspheric surfaces. The focal length is
+system, imaging device and camera". It has 14 elements and 9 aspheric surfaces. The focal length is
 3.71 to 207.767 mm at f/2.9 to 6.1, with a half field of 47.76 to 1.06 degrees. The table gives 3
 positions.
 
@@ -51,33 +51,33 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 86.0023 | 1.35 | 1.8061 / 33.3 | element 1 |
-| 2 | 47.464 | 0.01 | 1.56732 / 42.8 | element 2 |
-| 3 | 47.464 | 4.4355 | 1.497 / 81.6 | element 3 |
+| 2 | 47.464 | 0.01 | 1.56732 / 42.8 |  |
+| 3 | 47.464 | 4.4355 | 1.497 / 81.6 | element 2 |
 | 4 | -1202.978 | 0.2 | air |  |
-| 5 | 47.377 | 3.4311 | 1.497 / 81.6 | element 4 |
+| 5 | 47.377 | 3.4311 | 1.497 / 81.6 | element 3 |
 | 6 | 281.3797 | d6 | air |  |
-| 7 | 547.8252 | 0.7 | 1.8042 / 46.5 | element 5 |
+| 7 | 547.8252 | 0.7 | 1.8042 / 46.5 | element 4 |
 | 8 | 9.4165 | 5.5554 | air |  |
-| 9 | -16.5197 | 0.7 | 1.76681 / 49.7 | element 6, asphere |
+| 9 | -16.5197 | 0.7 | 1.76681 / 49.7 | element 5, asphere |
 | 10 | 38.3482 | 0.435 | air | asphere |
-| 11 | 20.8094 | 2.0826 | 1.94595 / 18 | element 7 |
+| 11 | 20.8094 | 2.0826 | 1.94595 / 18 | element 6 |
 | 12 | 947.2969 | d12 | air |  |
 | 13 | infinity | 0.5 | air | stop |
-| 14 | 11.7226 | 2.8664 | 1.58332 / 59.1 | element 8, asphere |
+| 14 | 11.7226 | 2.8664 | 1.58332 / 59.1 | element 7, asphere |
 | 15 | -40.6251 | 1.3897 | air | asphere |
-| 16 | 14.5181 | 2.4519 | 1.497 / 81.6 | element 9 |
-| 17 | -19.8765 | 0.01 | 1.56732 / 42.8 | element 10 |
-| 18 | -19.8765 | 0.5 | 1.8061 / 33.3 | element 11 |
+| 16 | 14.5181 | 2.4519 | 1.497 / 81.6 | element 8 |
+| 17 | -19.8765 | 0.01 | 1.56732 / 42.8 |  |
+| 18 | -19.8765 | 0.5 | 1.8061 / 33.3 | element 9 |
 | 19 | 11.2853 | 1.3245 | air |  |
-| 20 | -73.0993 | 1.9048 | 1.58144 / 40.9 | element 12 |
+| 20 | -73.0993 | 1.9048 | 1.58144 / 40.9 | element 10 |
 | 21 | -14.3787 | d21 | air |  |
-| 22 | -25.3533 | 0.6 | 1.6355 / 23.9 | element 13, asphere |
+| 22 | -25.3533 | 0.6 | 1.6355 / 23.9 | element 11, asphere |
 | 23 | -54.0047 | 0.2 | air |  |
-| 24 | 22.1439 | 1.8054 | 1.5441 / 56.1 | element 14 |
+| 24 | 22.1439 | 1.8054 | 1.5441 / 56.1 | element 12 |
 | 25 | -40.0345 | d25 | air | asphere |
-| 26 | -162.844 | 0.6 | 1.5441 / 56.1 | element 15, asphere |
+| 26 | -162.844 | 0.6 | 1.5441 / 56.1 | element 13, asphere |
 | 27 | 15.5653 | d27 | air |  |
-| 28 | -31.0118 | 1.6406 | 1.5441 / 56.1 | element 16, asphere |
+| 28 | -31.0118 | 1.6406 | 1.5441 / 56.1 | element 14, asphere |
 | 29 | -7.9593 | d29 | air | asphere |
 | 30 | infinity | 0.78 | 1.5168 / 64.2 |  |
 | 31 | infinity | d31 | air | to the image |
@@ -117,3 +117,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: which surfaces belong
+  to an element.
+- The 0.01 mm layers (n 1.56732) at surfaces 2 and 17 are cement, not lenses.

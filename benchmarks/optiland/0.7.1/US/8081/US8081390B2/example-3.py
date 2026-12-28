@@ -1,4 +1,4 @@
-"""US8081390B2/example-3: zoom lens, 17 elements, 82.4 to 388 mm. Optiland 0.7.1.
+"""US8081390B2/example-3: zoom lens, 17 elements, 82.4 to 388 mm, f/4.6 to 5.7. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 19  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d5, d13, d19, d21, d26, d29; F/4 is assumed, no result depends on it
-    1: (82.4, 4.0, 3.2, 21.21, 3.98, 40.26, 28.3, 41.006255),
-    2: (200.0, 4.0, 43.26, 11.6, 13.6, 29.88, 18.33, 61.3359),
-    3: (388.0, 4.0, 61.37, 1.4, 23.79, 31.96, 3.92, 73.660635),
+POSITIONS = {  # focal length, F-number, d5, d13, d19, d21, d26, d29
+    1: (82.4, 4.6, 3.2, 21.21, 3.98, 40.26, 28.3, 41.006255),
+    2: (200.0, 5.2, 43.26, 11.6, 13.6, 29.88, 18.33, 61.3359),
+    3: (388.0, 5.7, 61.37, 1.4, 23.79, 31.96, 3.92, 73.660635),
 }
 
 

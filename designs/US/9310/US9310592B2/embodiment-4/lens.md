@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 17.5 to 118.91
 - f_number: 2.8 to 3.36
-- half_field_deg: 17
+- half_field_deg: 40.22 to 7.09
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 27 elements and 2 aspheric surfaces. The focal length is 17.5 to 118.91
-mm at f/2.8 to 3.36, with a half field of 17 degrees. The table gives 3 positions.
+mm at f/2.8 to 3.36, with a half field of 40.22 to 7.09 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,6 +28,7 @@ mm at f/2.8 to 3.36, with a half field of 17 degrees. The table gives 3 position
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -39,9 +40,9 @@ mm at f/2.8 to 3.36, with a half field of 17 degrees. The table gives 3 position
 
 | position | focal length | F-number | half field (deg) | d18 | d26 | d29 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 17.5 | 2.8 | 17 | 2.02 | 47.42 | 6.67 | 10.01 |
-| 2 | 50.16 | 2.79 | 17 | 41.12 | 12.01 | 8.61 | 4.37 |
-| 3 | 118.91 | 3.36 | 17 | 59.95 | 4.49 | 0.81 | 0.87 |
+| 1 | 17.5 | 2.8 | 40.22 | 2.02 | 47.42 | 6.67 | 10.01 |
+| 2 | 50.16 | 2.79 | 16.44 | 41.12 | 12.01 | 8.61 | 4.37 |
+| 3 | 118.91 | 3.36 | 7.09 | 59.95 | 4.49 | 0.81 | 0.87 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,8 +103,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 4.94774 | 1.63648E-07 | -8.59936E-12 | -2.11218E-15 | -7.22054E-19 | -4.44198E-22 |
-| 8 | -2.4347 | 2.38022E-07 | -2.7991E-11 | 2.48574E-14 | -2.40771E-17 | 6.24794E-21 |
+| 1 | 3.94774 | 1.63648E-07 | -8.59936E-12 | -2.11218E-15 | -7.22054E-19 | -4.44198E-22 |
+| 8 | -3.4347 | 2.38022E-07 | -2.7991E-11 | 2.48574E-14 | -2.40771E-17 | 6.24794E-21 |
 
 ## Expected results
 
@@ -111,11 +112,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 17.5 | mm | 0.07 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 46.01 | mm | 0.184 | printed | TABLE-US-00004 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 17.0 deg, position 1 | 14.8 | mm | 0.296 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 40.22 deg, position 1 | 14.8 | mm | 0.296 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 50.16 | mm | 0.201 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 46.01 | mm | 0.184 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.44 deg, position 2 | 14.8 | mm | 0.296 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 118.91 | mm | 0.476 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 46.01 | mm | 0.184 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 7.09 deg, position 3 | 14.8 | mm | 0.296 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -126,5 +129,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 5.28382). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful value** `ih_1` (calculated 13.5591): compared at a half field of 17 deg instead of the
+  printed 40.22.

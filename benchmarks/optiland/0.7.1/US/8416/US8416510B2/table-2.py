@@ -1,4 +1,4 @@
-"""US8416510B2/table-2: camera lens, 5 elements, 1.815 mm, f/2.1. Optiland 0.7.1.
+"""US8416510B2/table-2: wide-angle lens, 5 elements, 1.815 mm, f/2.1. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

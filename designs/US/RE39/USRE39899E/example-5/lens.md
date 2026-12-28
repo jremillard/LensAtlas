@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 3.538 to 10.193 mm
+# Zoom lens, 9 elements, 3.538 to 10.193 mm, f/1.99 to 2.71
 
 - lens: USRE39899E/example-5
 - source: USRE39899E
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.538 to 10.193
-- f_number: not given
+- f_number: 1.99 to 2.71
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements and 3
-aspheric surfaces. The focal length is 3.538 to 10.193 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 3.538 to 10.193 mm at f/1.99 to 2.71. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ aspheric surfaces. The focal length is 3.538 to 10.193 mm. The table gives 3 pos
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d10 | d15 | d17 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3.538 | not given | not given | 0.49 | 5.6 | 3.2 | 1.45 | 3.521262 |
-| 2 | 6.063 | not given | not given | 3.25 | 2.83 | 2.06 | 1.97 | 4.135785 |
-| 3 | 10.193 | not given | not given | 5.27 | 0.84 | 0.6 | 2.55 | 5.018688 |
+| 1 | 3.538 | 1.99 | not given | 0.49 | 5.6 | 3.2 | 1.45 | 3.521262 |
+| 2 | 6.063 | 2.27 | not given | 3.25 | 2.83 | 2.06 | 1.97 | 4.135785 |
+| 3 | 10.193 | 2.71 | not given | 5.27 | 0.84 | 0.6 | 2.55 | 5.018688 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,6 +85,9 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.25 mm at position 1: no field angle is given for it.
+- Image height 2.25 mm at position 2: no field angle is given for it.
+- Image height 2.25 mm at position 3: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -91,3 +95,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

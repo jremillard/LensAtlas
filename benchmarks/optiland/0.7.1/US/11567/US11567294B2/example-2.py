@@ -6,29 +6,29 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.75  # um
 STOP = 6
 EPD = 20 / 1.22
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (15.8688, 3.0112, (1.70504, 53.34)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (15.8688, 3.0112, 1.70504),  # 1
     (40.0579, 0.2809, None),
-    (11.9187, 3.9303, (1.8583, 40.15)),
-    (INF, 0.8094, (1.74591, 25.96)),
+    (11.9187, 3.9303, 1.8583),
+    (INF, 0.8094, 1.74591),
     (7.9375, 2.2566, None),  # 5
     (INF, 0.9467, None),  # 6: stop
-    (-279.4345, 0.7938, (1.73995, 26.96)),
-    (7.8809, 3.933, (1.8234, 42.16)),
+    (-279.4345, 0.7938, 1.73995),
+    (7.8809, 3.933, 1.8234),
     (-70.8083, 0.2943, None),
-    (32.1787, 4.1266, (1.89607, 34.68)),  # 10
+    (32.1787, 4.1266, 1.89607),  # 10
     (-97.437, 2.3578, None),
-    (-16.6814, 0.9437, (1.57718, 58.85)),
+    (-16.6814, 0.9437, 1.57718),
     (-437.1354, 0.8236, None),
-    (INF, 4.3554, (1.48317, 69.78)),
+    (INF, 4.3554, 1.48317),
     (INF, 0.001098, None),  # 15
 ]
 
@@ -59,7 +59,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        material=IdealMaterial(glass) if glass else "air",
         is_stop=i == STOP,
         **extra,
     )
@@ -78,7 +78,5 @@ def paraxial_focus(lens):
 
 out = {"f": value(lens.paraxial.f2())}
 # From surface 13, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(lens) + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
-)
+out["bf"] = paraxial_focus(lens) + sum(t / (glass if glass else 1) for _, t, glass in ROWS[12:-1])
 print(json.dumps(out))

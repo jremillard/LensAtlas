@@ -1,10 +1,10 @@
-# Miniature camera lens, 6 elements, 6.02 mm, f/2.8
+# Miniature camera lens, 5 elements, 6.02 mm, f/2.8
 
 - lens: US7502181B2/example-4
 - source: US7502181B2
 - example: example 4 of the patent
 - type: miniature camera lens
-- elements: 6
+- elements: 5
 - surfaces: odd asphere
 - materials: model glass
 - configurations: 1
@@ -90,3 +90,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 - The aspheric terms are printed with two digits only.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The plate in front of the image is a filter and does not count as an element.
+- The patent writes its conic term as KA, with KA = 1 for a sphere. K here is KA - 1.
+- A second AI corrected the number of elements. The lens data are in figure 8, a picture that it did not have, so it
+  could not compare them. The focal lengths of all five lenses and a sharp image support them.

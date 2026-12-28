@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 1.42 mm
+# Wide-angle lens, 6 elements, 1.42 mm, f/1.8
 
 - lens: US11714261B2/table-1
 - source: US11714261B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.42
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 90.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 6 elements with spherical surfaces only. The focal length is 1.42 mm.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 6 elements with spherical surfaces only. The focal length is 1.42 mm at f/1.8, with a half
+field of 90.5 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ has 6 elements with spherical surfaces only. The focal length is 1.42 mm.
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 90.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 4.1335), `f_element4` (calculated -2.72195), `bf` (calculated 3.33628).
-  The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element3` (calculated 4.1335): printed focal lengths of the 1.946 glass
+  elements correspond to an index near 1.955, not the listed one.
+- **Doubtful value** `f_element4` (calculated -2.72195): same as fe3 (element of index 1.946).
+- **Doubtful value** `bf` (calculated 3.33628): printed BFL 3.31 is the plain sum 0.3+0.71+2.30227;
+  paraxial focus lies at 3.336.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 1.7
 - f_number: 1.7 to 1.99
-- half_field_deg: not given
+- half_field_deg: 16.2 to 9.65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 15 elements with spherical surfaces only. The focal length is 1 to 1.7 mm at
-f/1.7 to 1.99. The table gives 3 positions.
+f/1.7 to 1.99, with a half field of 16.2 to 9.65 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ f/1.7 to 1.99. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d15 | d19 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.7 | not given | 0.6912 | 0.0109 | 0.6065 | 0.0133 | 0.0108 | 0.000228 |
-| 2 | 1.304 | 1.85 | not given | 0.4063 | 0.1412 | 0.5087 | 0.1087 | 0.1678 | 0.000243 |
-| 3 | 1.7 | 1.99 | not given | 0.1559 | 0.4088 | 0.4235 | 0.2694 | 0.0751 | 0.000239 |
+| 1 | 1 | 1.7 | 16.2 | 0.6912 | 0.0109 | 0.6065 | 0.0133 | 0.0108 | 0.000228 |
+| 2 | 1.304 | 1.85 | 12.6 | 0.4063 | 0.1412 | 0.5087 | 0.1087 | 0.1678 | 0.000243 |
+| 3 | 1.7 | 1.99 | 9.65 | 0.1559 | 0.4088 | 0.4235 | 0.2694 | 0.0751 | 0.000239 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

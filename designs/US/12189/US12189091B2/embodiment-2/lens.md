@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 1.16 mm, f/2.4
+# Wide-angle lens, 7 elements, 1.16 mm, f/2.4
 
 - lens: US12189091B2/embodiment-2
 - source: US12189091B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.16
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 89.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens from the patent "Optical lens assembly and photographing module". It has 7
-elements and 10 aspheric surfaces. The focal length is 1.16 mm at f/2.4.
+A wide-angle lens from the patent "Optical lens assembly and photographing module". It has 7
+elements and 10 aspheric surfaces. The focal length is 1.16 mm at f/2.4, with a half field of 89.95
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 10 aspheric surfaces. The focal length is 1.16 mm at f/2.4.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 89.95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,6 +96,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 5.95277), `f_element5` (calculated -1.79883), `f_element7` (calculated
-  -4.12575). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful values** `f_element3` (calculated 5.95277), `f_element5` (calculated -1.79883),
+  `f_element7` (calculated -4.12575): element focal lengths computed at about 546 nm, not with the
+  d-line index 1.661/20.4.

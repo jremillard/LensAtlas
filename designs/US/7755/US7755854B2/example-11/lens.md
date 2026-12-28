@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.99 mm
+# Miniature camera lens, 4 elements, 3.99 mm, f/2.88
 
 - lens: US7755854B2/example-11
 - source: US7755854B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.99
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.88
+- half_field_deg: 29.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
 pickup apparatus and mobile terminal". It has 4 elements and 8 aspheric surfaces. The focal length
-is 3.99 mm.
+is 3.99 mm at f/2.88, with a half field of 29.8 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ is 3.99 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 29.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.99 | mm | 0.016 | printed | TABLE-US-00031 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.64 | mm | 0.006 | printed | TABLE-US-00031 or the text next to it |
+| ih | image height of the chief ray, magnitude | 29.8 deg | 2.24 | mm | 0.0448 | printed | TABLE-US-00031 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +83,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

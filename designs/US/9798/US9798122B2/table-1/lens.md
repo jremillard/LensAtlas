@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 72.06 to 194 mm
+# Zoom lens, 19 elements, 72.06 to 194 mm, f/2.9
 
 - lens: US9798122B2/table-1
 - source: US9798122B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 72.06 to 194
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.9
+- half_field_deg: 17.2 to 6.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by RICOH IMAGING COMPANY, LTD. from the patent "Zoom lens system". It has 19 elements
-with spherical surfaces only. The focal length is 72.06 to 194 mm. The table gives 3 positions.
+with spherical surfaces only. The focal length is 72.06 to 194 mm at f/2.9, with a half field of
+17.2 to 6.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +31,15 @@ with spherical surfaces only. The focal length is 72.06 to 194 mm. The table giv
 
 - Object at infinity.
 - Stop: surface 23.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d20 | d22 | d35 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 72.06 | not given | not given | 3.3 | 27.09 | 8.58 | 31.73 | 48.25447 |
-| 2 | 100 | not given | not given | 20.97 | 21.74 | 10.89 | 17.09 | 48.2601 |
-| 3 | 194 | not given | not given | 43.94 | 4 | 20.96 | 1.8 | 48.260977 |
+| 1 | 72.06 | 2.9 | 17.2 | 3.3 | 27.09 | 8.58 | 31.73 | 48.25447 |
+| 2 | 100 | 2.9 | 12.2 | 20.97 | 21.74 | 10.89 | 17.09 | 48.2601 |
+| 3 | 194 | 2.9 | 6.2 | 43.94 | 4 | 20.96 | 1.8 | 48.260977 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,10 +91,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 72.06 | mm | 0.288 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 37.79 | mm | 0.151 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 17.2 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 100 | mm | 0.4 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 37.79 | mm | 0.151 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 12.2 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 194 | mm | 0.776 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 37.79 | mm | 0.151 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.2 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -104,6 +108,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 48.2545), `bf_2` (calculated 48.2601), `bf_3` (calculated 48.261). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful values** `bf_1` (calculated 48.2545), `bf_2` (calculated 48.2601), `bf_3` (calculated
+  48.261): printed fB 37.79 contradicts the patent's own L: L minus the sum of the spaces is 48.29
+  at the short end, which agrees with the computed focus.

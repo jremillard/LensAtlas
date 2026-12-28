@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.77 mm, f/2.48
+# Miniature camera lens, 5 elements, 3.82 mm, f/2.48
 
 - lens: US11914222B2/example-5
 - source: US11914222B2
@@ -8,17 +8,18 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 3.77
+- object: finite
+- focal_length_mm: 3.82
 - f_number: 2.48
-- half_field_deg: not given
+- half_field_deg: 39.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging system".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.77 mm at f/2.48.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.82 mm at f/2.48, with a half field
+of 39.8 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.77 mm at f/2.4
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 391.5783 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,12 +87,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.77 | mm | 0.0151 | printed | TABLE-US-00009 or the text next to it |
+| f | focal length |  | 3.82 | mm | 0.0153 | printed | TABLE-US-00009 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 3.19 | mm | 0.0255 | printed | TABLE-US-00009 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -7.38 | mm | 0.059 | printed | TABLE-US-00009 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | -20.24 | mm | 0.162 | printed | TABLE-US-00009 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 3.43 | mm | 0.0274 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.88 | mm | 0.023 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.8 deg | 3.28 | mm | 0.0656 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,3 +104,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, focal length, object distance.
+- **Doubtful value** `f` (calculated 3.76519): the patent means something else, or the number is
+  misprinted.
+- **Doubtful value** `f_element1` (calculated 3.16231): 3.19 vs 3.162; index printed rounded to
+  1.55.

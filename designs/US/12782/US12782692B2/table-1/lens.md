@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 2.466 mm, f/2.26
+# Wide-angle lens, 6 elements, 2.466 mm, f/2.26
 
 - lens: US12782692B2/table-1
 - source: US12782692B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.466
 - f_number: 2.26
-- half_field_deg: not given
+- half_field_deg: 72.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAG OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens".
-It has 6 elements and 10 aspheric surfaces. The focal length is 2.466 mm at f/2.26.
+A wide-angle lens by AAG OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has
+6 elements and 10 aspheric surfaces. The focal length is 2.466 mm at f/2.26, with a half field of
+72.8 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 2.466 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 72.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,6 +98,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 3.828 | mm | 0.0306 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -3.084 | mm | 0.0247 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 5.348 | mm | 0.0428 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 72.8 deg | 3.648 | mm | 0.073 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -107,6 +109,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -36.242), `f_element5` (calculated -3.11067). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `f_element2` (calculated -36.242), `f_element5` (calculated -3.11067):
+  patent's focal lengths of high-dispersion (nd 1.66) elements differ about 0.7-1% from the printed
+  nd (apparently computed at the stated 550 nm).
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 149.5 mm, f/2
+# Telephoto lens, 11 elements, 149.5 mm, f/2
 
 - lens: US7593163B2/table-2
 - source: US7593163B2
 - example: Table 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 149.5
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 4.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Imaging Corp. from the patent "Rear converter lens apparatus and taking
+A telephoto lens by Olympus Imaging Corp. from the patent "Rear converter lens apparatus and taking
 system comprising the same". It has 11 elements with spherical surfaces only. The focal length is
-149.5 mm at f/2.
+149.5 mm at f/2, with a half field of 4.4 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ system comprising the same". It has 11 elements with spherical surfaces only. Th
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 4.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 149.5 | mm | 0.598 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 44.5951 | mm | 0.178 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 4.4 deg | 11.45 | mm | 0.229 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

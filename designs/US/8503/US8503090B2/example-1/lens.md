@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
-- object: infinity
+- object: finite
 - focal_length_mm: 3.12 to 7.74
 - f_number: 2.81 to 4.92
 - half_field_deg: 37.66 to 16.37
@@ -31,18 +31,18 @@ mm at f/2.81 to 4.92, with a half field of 37.66 to 16.37 degrees. The table giv
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d3 | d11 |
-|---|---|---|---|---|---|
-| 1 | 3.12 | 2.81 | 37.665 | 2.83 | 0.48 |
-| 2 | 3.4 | 2.98 | 34.16 | 2.6 | 0.72 |
-| 3 | 7.96 | 4.97 | 15.925 | 0.2 | 3.12 |
-| 4 | 7.74 | 4.92 | 16.37 | 0.3 | 3.01 |
+| position | focal length | F-number | half field (deg) | object distance | d3 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 3.12 | 2.81 | 37.665 | infinity | 2.83 | 0.48 |
+| 2 | 3.4 | 2.98 | 34.16 | 99.84 | 2.6 | 0.72 |
+| 3 | 7.96 | 4.97 | 15.925 | infinity | 0.2 | 3.12 |
+| 4 | 7.74 | 4.92 | 16.37 | 543.6 | 0.3 | 3.01 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,10 +89,13 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 37.665 deg, position 1 | 2.25 | mm | 0.045 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 3.4 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power | position 2 | 0.9 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 34.16 deg, position 2 | 2.25 | mm | 0.045 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 7.96 | mm | 0.0318 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power | position 3 | 0.9 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 15.925 deg, position 3 | 2.25 | mm | 0.045 | printed | TABLE-US-00001 or the text next to it |
 | f_4 | focal length | position 4 | 7.74 | mm | 0.031 | printed | TABLE-US-00001 or the text next to it |
 | bf_4 | paraxial focus from the last surface with power | position 4 | 0.9 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 16.37 deg, position 4 | 2.25 | mm | 0.045 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,6 +106,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 0.785803), `bf_4` (calculated 0.790668). The patent means something else, or the
-  number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, object
+  distance.
+- Positions 2 and 4 are close-up states. Their object distances are not printed; 99.8 and 543.6 mm
+  from surface 1 keep the image at the printed place.
+- **Doubtful values** `bf_2` (calculated 0.785803), `bf_4` (calculated 0.790668): this position is
+  focused on a close object; the printed BF 0.90 is met with the object distance, the calculated
+  value is for an object at infinity.

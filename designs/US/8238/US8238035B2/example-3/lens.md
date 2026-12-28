@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 7 | 18.1311 | 3.2422E-05 | -4.0541E-07 | 3.7525E-09 | -1.7137E-11 | 3.2072E-14 |
-| 8 | 0.204 | 9.2398E-06 | -5.4202E-07 | 0 | -3.5394E-11 | 0 |
+| 8 | 0.204 | 9.2398E-06 | -5.4202E-07 | 4.4512E-09 | -3.5394E-11 | 0 |
 | 17 | -0.5447 | -1.539E-05 | 9.4736E-08 | 2.8325E-10 | -3.1053E-11 | 0 |
 | 18 | -27.1957 | -9.3004E-07 | 2.7346E-07 | -4.2851E-09 | 5.8264E-11 | -7.3895E-13 |
 | 22 | 0.2126 | -1.1506E-05 | 4.9249E-07 | 8.127E-10 | 2.7368E-11 | 0 |
@@ -108,5 +108,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 11.0759). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

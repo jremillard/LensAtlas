@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 8.901 to 8.687
 - f_number: not given
 - half_field_deg: not given
@@ -29,17 +29,17 @@ The focal length is 8.901 to 8.687 mm. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 21 from surface 1.
 - Stop: surface 10.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d9 | d26 |
 |---|---|---|---|---|---|
-| 1 | 8.9012 | not given | not given | 25 | -16.47877 |
-| 2 | 8.7928 | not given | not given | 15 | -15.478503 |
-| 3 | 8.687 | not given | not given | 5 | -14.502311 |
+| 1 | 8.9012 | not given | not given | 25 | 72.766672 |
+| 2 | 8.7928 | not given | not given | 15 | 72.774308 |
+| 3 | 8.687 | not given | not given | 5 | 72.78196 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated -16.4788), `bf_2` (calculated -15.4785), `bf_3` (calculated -14.5023). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- **Doubtful values** `bf_1` (calculated -16.4788), `bf_2` (calculated -15.4785), `bf_3` (calculated
+  -14.5023): printed BF is the image distance for an object 21 mm before surface 1, not for
+  infinity.

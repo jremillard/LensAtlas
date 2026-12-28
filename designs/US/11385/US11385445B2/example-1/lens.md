@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 6 mm, f/1.6
+# Wide-angle lens, 5 elements, 6 mm, f/1.6
 
 - lens: US11385445B2/example-1
 - source: US11385445B2
 - example: Numerical Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 6
 - f_number: 1.6
-- half_field_deg: 25
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single-focus
-lens system and camera". It has 5 elements and 6 aspheric surfaces. The focal length is 6 mm at
-f/1.6, with a half field of 25 degrees.
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
+"Single-focus lens system and camera". It has 5 elements and 6 aspheric surfaces. The focal length
+is 6 mm at f/1.6, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.6, with a half field of 25 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 25.0 degrees.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.0001 | mm | 0.024 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50 deg | 3.5657 | mm | 0.0713 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +83,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

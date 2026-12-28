@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.56
 - f_number: 2.13
-- half_field_deg: not given
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by NANCHANG O-FILM OPTICAL-ELECTRONIC TECH CO., LTD from the patent "Imaging
 lens and imaging device having the same". It has 5 elements and 9 aspheric surfaces. The focal
-length is 3.56 mm at f/2.13.
+length is 3.56 mm at f/2.13, with a half field of 39.1 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 3.56 mm at f/2.13.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,6 +97,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.56 | mm | 0.0142 | printed | TABLE-US-00011 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -3.44 | mm | 0.0275 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.1 deg | 2.946 | mm | 0.0589 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -107,3 +108,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 2.8451): the printed height is that without distortion.

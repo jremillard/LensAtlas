@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 546.074  # nm
+OBJECT_DISTANCE = 60.0
 STOP = 8
 EPD = 1.451 / 4  # the F-number is not given, and no result depends on it
 
@@ -49,7 +50,7 @@ osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
 osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:

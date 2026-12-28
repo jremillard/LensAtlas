@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 23.71 to 17.14
 - f_number: 2.5
 - half_field_deg: 25.54 to 33.43
@@ -30,7 +30,7 @@ positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10260 from surface 1.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
@@ -97,10 +97,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 23.71 | mm | 0.0948 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 64.17 | mm | 0.257 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 25.54 deg, position 1 | 11.35 | mm | 0.227 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 20.15 | mm | 0.0806 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 64.17 | mm | 0.257 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 29.33 deg, position 2 | 11.35 | mm | 0.227 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 17.14 | mm | 0.0686 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 64.17 | mm | 0.257 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 33.43 deg, position 3 | 11.35 | mm | 0.227 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -111,6 +114,14 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 64.5915), `bf_2` (calculated 64.584), `bf_3` (calculated 64.5807). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, object
+  distance.
+- The spacings are for projection onto a screen 10260 mm from surface 1.
+- **Doubtful values** `bf_1` (calculated 64.5915), `bf_2` (calculated 64.584), `bf_3` (calculated
+  64.5807): the spacings give the printed 64.17 but the paraxial focus is at about 64.6 and the
+  group focal lengths differ from the printed ones by up to 1.3%, so a printed prescription number
+  is probably wrong.
+- **Doubtful values** `ih_1` (no ray gets through), `ih_2` (no ray gets through), `ih_3` (no ray
+  gets through): the calculator returns no chief ray with a finite screen (the zero-thickness
+  surface 1 stops its solver); traced in small steps the ray lands at 11.22/11.17/11.15 for printed
+  11.35 (distortion).

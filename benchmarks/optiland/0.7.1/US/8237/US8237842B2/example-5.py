@@ -6,7 +6,7 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import IdealMaterial
+from optiland.materials import AbbeMaterial
 from optiland.optic import Optic
 
 INF = np.inf
@@ -15,18 +15,18 @@ STOP = 7
 EPD = 10 / 2
 HALF_FIELD = 75.0
 
-ROWS = [  # radius, thickness, index
-    (58.8735, 5.17346, 1.700394),  # 1
+ROWS = [  # radius, thickness, (index, Abbe number)
+    (58.8735, 5.17346, (1.700394, 53.868)),  # 1
     (15.52039, 16.81376, None),
-    (627.2788, 4.31122, 1.508385),
+    (627.2788, 4.31122, (1.508385, 64.14)),
     (11.67276, 6.46683, None),
-    (28.05962, 16.38264, 1.778828),  # 5
+    (28.05962, 16.38264, (1.778828, 25.426)),  # 5
     (-28.05962, 0.43112, None),
     (INF, 2.15561, None),  # 7: stop
-    (INF, 4.31122, 1.778828),
-    (14.00909, 13.36478, 1.629519),
+    (INF, 4.31122, (1.778828, 25.426)),
+    (14.00909, 13.36478, (1.629519, 60.077)),
     (-37.86187, 0.86224, None),  # 10
-    (34.08571, 8.62244, 1.788074),
+    (34.08571, 8.62244, (1.788074, 46.571)),
     (INF, 18.10719, None),
 ]
 
@@ -54,7 +54,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=IdealMaterial(glass) if glass else "air",
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
         is_stop=i == STOP,
         **extra,
     )

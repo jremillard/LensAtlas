@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.3
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 29.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Konica Minolta Opto, Inc. from the patent "Small imaging lens and imaging
-apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 6.3 mm at f/2.88.
+apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 6.3 mm at f/2.88, with a
+half field of 29.1 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 6.3 m
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

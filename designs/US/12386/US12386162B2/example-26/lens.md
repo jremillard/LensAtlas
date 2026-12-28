@@ -83,7 +83,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 51.6 | mm | 0.206 | printed | TABLE-US-00026 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 13.1 | mm | 0.0524 | printed | TABLE-US-00026 or the text next to it |
+| ih | image height of the chief ray, magnitude | 22.7 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00026 or the text next to it |
+| bf | paraxial focus from surface 24 |  | 13.1 | mm | 0.0524 | printed | TABLE-US-00026 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,5 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 13.5643). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, back
+  focus, surface of the back focus.
+- BF 13.1 is measured from surface 24, the flat rear face of the last lens; BFa is the same distance
+  with the 1.6 filter taken in air.

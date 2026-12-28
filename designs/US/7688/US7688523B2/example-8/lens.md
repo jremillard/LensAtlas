@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 5.842 mm
+# Miniature camera lens, 4 elements, 5.842 mm, f/2.88
 
 - lens: US7688523B2/example-8
 - source: US7688523B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.842
-- f_number: not given
+- f_number: 2.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens". It has 4
-elements and 8 aspheric surfaces. The focal length is 5.842 mm.
+elements and 8 aspheric surfaces. The focal length is 5.842 mm at f/2.88.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements and 8 aspheric surfaces. The focal length is 5.842 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.564 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

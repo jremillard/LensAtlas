@@ -32,7 +32,7 @@ half field of 40.9 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 14.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -54,8 +54,8 @@ half field of 40.9 degrees.
 | 11 | 55.654 | 7.3 | 1.804 / 46.6 | element 6 |
 | 12 | -44.368 | 2 | air |  |
 | 13 | -160.594 | 1.48 | 1.7552 / 27.5 | element 7 |
-| 14 | 83.004 | 3.13 | air | stop |
-| 15 | infinity | 8.68 | air |  |
+| 14 | 83.004 | 3.13 | air |  |
+| 15 | infinity | 8.68 | air | stop |
 | 16 | -17.472 | 1.5 | 1.84666 / 23.8 | element 8 |
 | 17 | 42.214 | 6.75 | 1.603 / 65.4 | element 9 |
 | 18 | -26.911 | 0.15 | air | asphere |
@@ -86,3 +86,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

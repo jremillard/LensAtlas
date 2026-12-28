@@ -1,23 +1,23 @@
-# Wide-angle lens, 5 elements, 0.85 mm, f/1.8
+# Infrared lens, 5 elements, 0.85 mm, f/1.8
 
 - lens: US11762173B2/embodiment-3
 - source: US11762173B2
 - example: Embodiment 3, TABLE-US-00008 in text.md
-- type: wide-angle lens
+- type: infrared lens
 - elements: 5
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.85
 - f_number: 1.8
 - half_field_deg: 60.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
 elements and 10 aspheric surfaces. The focal length is 0.85 mm at f/1.8, with a half field of 60.4
 degrees.
 
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -63,7 +64,7 @@ Materials are index / Abbe number.
 | 2 | 2.5605 | 3.3347E-01 | -1.4129E-01 | -1.7666E-01 | 1.2223E-01 | -1.9431E-02 | 0 | 0 |
 | 3 | -3.3423 | 5.0456E-01 | -1.722E+00 | 8.1107E+00 | -3.0272E+01 | 3.0184E+01 | 0 | 0 |
 | 4 | -0.20526 | 3.8739E-01 | -4.1328E-01 | 1.3294E+01 | -5.9826E-01 | -2.1619E+01 | 0 | 0 |
-| 6 | 42.275 | 0 | -3.4414E-01 | -2.8684E+00 | 1.3846E+01 | 0 | 0 | 0 |
+| 6 | 42.275 | -6.4296E-02 | -3.4414E-01 | -2.8684E+00 | 1.3846E+01 | 0 | 0 | 0 |
 | 7 | -0.68545 | 3.8158E-01 | -1.7917E+00 | 3.2222E+00 | -3.3615E+00 | 7.1968E-01 | 3.7988E+00 | 3.7471E-03 |
 | 8 | -31.221 | -2.0304E-01 | -1.0408E+00 | 1.178E+00 | -1.8332E-01 | -3.2662E+00 | 0 | 0 |
 | 9 | -8.0509 | -1.6909E-01 | -1.3128E-01 | -9.3849E-03 | 3.8215E-01 | -4.0394E-01 | 1.3762E-01 | 3.4611E-02 |
@@ -92,3 +93,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms,
+  wavelength.

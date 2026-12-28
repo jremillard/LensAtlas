@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 1.85 mm, f/2
+# Wide-angle lens, 6 elements, 1.85 mm, f/2
 
 - lens: US10564398B2/table-3
 - source: US10564398B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere, conic
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.85
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Rays Optics Inc. from the patent "Lens and manufacturing method thereof". It has 6
-elements and 8 aspheric surfaces. The focal length is 1.85 mm at f/2.
+A wide-angle lens by Rays Optics Inc. from the patent "Lens and manufacturing method thereof". It
+has 6 elements and 8 aspheric surfaces. The focal length is 1.85 mm at f/2, with a half field of 70
+degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ elements and 8 aspheric surfaces. The focal length is 1.85 mm at f/2.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 70 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,16 +64,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -38 | 1.6E-04 | 4.4E-06 | 5.4E-09 | 0 |
-| 2 | -1.95 | -2.8E-03 | 2.5E-03 | -2.3E-04 | -1.4E-06 |
-| 3 | -12 | -2.1E-02 | 5.9E-03 | -6E-04 | 2.2E-05 |
-| 4 | -1 | -1.7E-02 | 1.2E-02 | -2E-03 | 2.8E-04 |
-| 5 | -84 | 0 | 0 | 0 | 0 |
-| 6 | -2.3 | 0 | 0 | 0 | 0 |
-| 10 | 17 | -1.7E-02 | 3E-03 | -5.6E-04 | 0 |
-| 11 | -0.83 | -3.8E-02 | 1E-02 | -1.8E-03 | 1.2E-04 |
-| 12 | -1.3 | -2.8E-02 | 5.4E-03 | -6.4E-04 | 3E-05 |
-| 13 | -1.75 | -5.8E-05 | -5.1E-04 | 3.3E-05 | 0 |
+| 1 | -37 | 1.6E-04 | 4.4E-06 | 5.4E-09 | 0 |
+| 2 | -0.95 | -2.8E-03 | 2.5E-03 | -2.3E-04 | -1.4E-06 |
+| 3 | -11 | -2.1E-02 | 5.9E-03 | -6E-04 | 2.2E-05 |
+| 4 | 0 | -1.7E-02 | 1.2E-02 | -2E-03 | 2.8E-04 |
+| 5 | -83 | 0 | 0 | 0 | 0 |
+| 6 | -1.3 | 0 | 0 | 0 | 0 |
+| 10 | 18 | -1.7E-02 | 3E-03 | -5.6E-04 | 0 |
+| 11 | 0.17 | -3.8E-02 | 1E-02 | -1.8E-03 | 1.2E-04 |
+| 12 | -0.3 | -2.8E-02 | 5.4E-03 | -6.4E-04 | 3E-05 |
+| 13 | -0.75 | -5.8E-05 | -5.1E-04 | 3.3E-05 | 0 |
 
 ## Expected results
 
@@ -90,3 +90,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.
+- The table prints the image surface S18 at 0.1 behind the cover glass (interval 0.0), but with the
+  two-digit data the paraxial focus is 0.18 short of it (and the stated TTL 16.1 is 0.1 less than
+  the sum of the intervals), so the image is kept at the paraxial focus.

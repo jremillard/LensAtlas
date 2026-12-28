@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 1.041 mm
+# Miniature camera lens, 4 elements, 1.041 mm, f/1.4
 
 - lens: US10642003B2/table-19
 - source: US10642003B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.041
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 44.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing module". It has 4 elements and 8 aspheric surfaces. The focal length is 1.041 mm.
+image capturing module". It has 4 elements and 8 aspheric surfaces. The focal length is 1.041 mm at
+f/1.4, with a half field of 44.03 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing module". It has 4 elements and 8 aspheric surfaces. The focal le
 
 - Object at a distance of 600 from surface 1.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.0346 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,5 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  -14.6962). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element2` (calculated -14.6962): printed f2 is 0.9% off the listed index
+  (n=1.642), apparently another wavelength.

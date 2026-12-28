@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 10.0
 STOP = 6
 EPD = 0.284 / 2.88
 HALF_FIELD = 54.0
@@ -41,10 +42,10 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle=0.0, first=1, stop=STOP):
+def build(table, epd, angle=0.0, distance=INF, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US12276863B2/example-3")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         number = first + i - 1  # in the lens
@@ -80,7 +81,7 @@ def chief_ray_height(lens):
         return np.nan
 
 
-lens = build(ROWS, EPD, HALF_FIELD)
+lens = build(ROWS, EPD, HALF_FIELD, distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
 out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():

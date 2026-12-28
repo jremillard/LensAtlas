@@ -1,4 +1,4 @@
-"""US9904042B2/embodiment-1: zoom lens, 16 elements, 3.71 to 207.767 mm, f/2.9 to 6.1. RayOptics
+"""US9904042B2/embodiment-1: zoom lens, 14 elements, 3.71 to 207.767 mm, f/2.9 to 6.1. RayOptics
 0.9.12.
 
 Written by a program from lens.md, not by hand.

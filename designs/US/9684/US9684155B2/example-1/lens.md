@@ -32,7 +32,7 @@ mm at f/4.12, with a half field of 62.36 to 42.9 degrees. The table gives 3 posi
 ## System
 
 - Object at infinity.
-- Stop: surface 13.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -61,8 +61,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 64.103 | 0.89 | air |  |
 | 11 | 39.327 | 6.4 | 1.72047 / 34.7 | element 6 |
 | 12 | -123.615 | d12 | air |  |
-| 13 | infinity | d13 | air | stop |
-| 14 | infinity | d14 | air |  |
+| 13 | infinity | d13 | air |  |
+| 14 | infinity | d14 | air | stop |
 | 15 | 20.914 | 1.1 | 2.001 / 29.1 | element 7 |
 | 16 | 15.6 | 7.47 | 1.57501 / 41.5 | element 8 |
 | 17 | -34.531 | 2.04 | air |  |
@@ -95,10 +95,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 11.33 | mm | 0.0453 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 39.88 | mm | 0.16 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 62.36 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 17.32 | mm | 0.0693 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 52.64 | mm | 0.211 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 51.32 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 23.28 | mm | 0.0931 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 65.4 | mm | 0.262 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 42.9 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,3 +112,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, stop.

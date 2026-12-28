@@ -1,25 +1,26 @@
-# Camera lens, 7 elements, 3.267 mm
+# Wide-angle lens, 7 elements, 3.267 mm, f/1.64
 
 - lens: US12270973B2/embodiment-6
 - source: US12270973B2
 - example: Embodiment 6, TABLE-US-00024 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.267
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.64
+- half_field_deg: 56
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
 capturing system including seven lenses of −+−++−+, −+++−++ or −−++−++ refractive powers". It has 7
-elements with spherical surfaces only. The focal length is 3.267 mm.
+elements with spherical surfaces only. The focal length is 3.267 mm at f/1.64, with a half field of
+56 degrees.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ elements with spherical surfaces only. The focal length is 3.267 mm.
 
 - Object at a distance of 5000 from surface 1.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 56 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,6 +72,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -9.006 | mm | 0.072 | printed | TABLE-US-00024 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 8.336 | mm | 0.0667 | printed | TABLE-US-00024 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 16.499 | mm | 0.132 | printed | TABLE-US-00024 or the text next to it |
+| ih | image height of the chief ray, magnitude | 56 deg | 3.91 | mm | 0.0782 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,5 +85,8 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element5` (calculated
-  -9.09098). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element5` (calculated -9.09098): computed at the 555 nm reference
+  wavelength, not with the listed d-line index 1.946/17.94.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

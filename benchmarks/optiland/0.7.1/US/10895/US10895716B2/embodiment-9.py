@@ -1,4 +1,4 @@
-"""US10895716B2/embodiment-9: wide-angle lens, 6 elements, 1.68 mm, f/2.24. Optiland 0.7.1.
+"""US10895716B2/embodiment-9: infrared lens, 6 elements, 1.68 mm, f/2.24. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,30 +6,30 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.94  # um
 STOP = 5
 EPD = 1.68 / 2.24
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (-7.77, 0.515, (1.594, 26)),  # 1
+ROWS = [  # radius, thickness, index at the wavelength
+    (-7.77, 0.515, 1.594),  # 1
     (1.713, 0.593, None),
-    (2.633, 0.424, (1.649, 18.4)),
+    (2.633, 0.424, 1.649),
     (2.353, 0.391, None),
     (INF, -0.064, None),  # 5: stop
-    (2.72, 0.794, (1.594, 26)),
+    (2.72, 0.794, 1.594),
     (-3.084, 0.081, None),
-    (2.374, 0.851, (1.55, 58)),
+    (2.374, 0.851, 1.55),
     (-0.982, 0.065, None),
-    (-0.657, 0.437, (1.649, 18.4)),  # 10
+    (-0.657, 0.437, 1.649),  # 10
     (-2.81, 0.016, None),
     (INF, 0.348, None),
-    (1.055, 0.542, (1.649, 18.4)),
+    (1.055, 0.542, 1.649),
     (1.336, 0.6, None),
-    (INF, 0.145, (1.508, 64.2)),  # 15
+    (INF, 0.145, 1.508),  # 15
     (INF, 0.58, None),
 ]
 
@@ -73,7 +73,7 @@ def build(table, epd, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

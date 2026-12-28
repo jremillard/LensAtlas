@@ -1,9 +1,9 @@
-# Camera lens, 18 elements, 14.35 mm, f/2.89
+# Wide-angle lens, 18 elements, 14.35 mm, f/2.89
 
 - lens: US7649699B2/embodiment-5
 - source: US7649699B2
 - example: Numerical Embodiment 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 14.35
 - f_number: 2.89
-- half_field_deg: not given
+- half_field_deg: 56.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Cemented lens and optical system having the
-same". It has 18 elements and one aspheric surface. The focal length is 14.35 mm at f/2.89.
+A wide-angle lens by Canon Kabushiki Kaisha from the patent "Cemented lens and optical system having
+the same". It has 18 elements and one aspheric surface. The focal length is 14.35 mm at f/2.89, with
+a half field of 56.4 degrees.
 
 ## Conventions
 
@@ -33,8 +34,8 @@ same". It has 18 elements and one aspheric surface. The focal length is 14.35 mm
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 56.4 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -68,8 +69,7 @@ same". It has 18 elements and one aspheric surface. The focal length is 14.35 mm
 | 26 | 27.565 | 3.81 | 1.487 / 70.4 | element 17 |
 | 27 | -23.397 | 0.2 | air |  |
 | 28 | 53.779 | 4.67 | 1.6532 / 57.4 | element 18 |
-| 29 | -33.909 | 38.48 | air |  |
-| 30 | 31 | -0.014783 | air | to the image |
+| 29 | -33.909 | 38.48 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -82,7 +82,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 14.35 | mm | 0.0574 | printed | TABLE-US-00005 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 38.48 | mm | 0.154 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 56.4 deg | 21.6 | mm | 0.432 | printed | TABLE-US-00005 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 38.48 | mm | 0.154 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,5 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.0147832). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, back focus, number of surfaces.
+- **Doubtful value** `ih` (calculated 20.9375): printed image height 21.60; the traced real chief
+  ray gives 20.94 at 56.4 degrees (distortion or rounding of the field angle).

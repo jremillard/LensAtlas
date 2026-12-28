@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.408 mm
+# Miniature camera lens, 6 elements, 3.408 mm, f/2.4
 
 - lens: US9411131B2/embodiment-6
 - source: US9411131B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.408
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.408 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.408 mm at
+f/2.4, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 6.792 | mm | 0.0543 | printed | TABLE-US-00015 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -3.144 | mm | 0.0252 | printed | TABLE-US-00015 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -97.429 | mm | 0.779 | printed | TABLE-US-00015 or the text next to it |
+| ih | image height of the chief ray, magnitude | 35 deg | 2.3927 | mm | 0.0479 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,3 +98,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (calculated 2.03944): the printed height is that without distortion.

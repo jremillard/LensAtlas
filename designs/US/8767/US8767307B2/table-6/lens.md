@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 1 mm, f/7.1
+# Wide-angle lens, 5 elements, 1 mm, f/7.1
 
 - lens: US8767307B2/table-6
 - source: US8767307B2
 - example: Table 6, TABLE-US-00006 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: finite
 - focal_length_mm: 1
 - f_number: 7.1
-- half_field_deg: 40.5
+- half_field_deg: 81
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Medical Systems Corp. from the patent "Objective optical system". It has 5
-elements and 3 aspheric surfaces. The focal length is 1 mm at f/7.1, with a half field of 40.5
+A wide-angle lens by Olympus Medical Systems Corp. from the patent "Objective optical system". It
+has 5 elements and 3 aspheric surfaces. The focal length is 1 mm at f/7.1, with a half field of 81
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at a distance of 10.7407 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.5 degrees.
+- Half field: 81.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | TABLE-US-00006 or the text next to it |
-| ih | image height of the chief ray, magnitude | 40.5 deg | 0.942 | mm | 0.0188 | printed | TABLE-US-00006 or the text next to it |
+| ih | image height of the chief ray, magnitude | 81.0 deg | 0.942 | mm | 0.0188 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +82,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - An AI added the object distance and the image distance from the table by hand.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

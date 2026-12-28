@@ -28,7 +28,6 @@ is 7.79 mm at f/1.6, with a half field of 20.8 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -64,10 +63,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 12 | 21.516 | 2.5315E-03 | -6.6091E-04 | 6.7945E-05 | -3.3848E-06 | -1.442E-07 | 1.8645E-08 |
-| 13 | 35.872 | -2.3104E-03 | 4.937E-04 | -1.0403E-04 | 1.1268E-05 | -7.3728E-07 | 6.9715E-20 |
-| 14 | -4.8895 | -1.1743E-02 | -1.8341E-04 | 1.0484E-05 | -8.8605E-07 | 4.0054E-15 | 4.6237E-17 |
-| 15 | -1.046134 | -2.2728E-02 | 4.5498E-04 | -2.2112E-05 | 4.2558E-07 | -1.7198E-17 | -1.7669E-20 |
+| 12 | 22.516 | 2.5315E-03 | -6.6091E-04 | 6.7945E-05 | -3.3848E-06 | -1.442E-07 | 1.8645E-08 |
+| 13 | 36.872 | -2.3104E-03 | 4.937E-04 | -1.0403E-04 | 1.1268E-05 | -7.3728E-07 | 6.9715E-20 |
+| 14 | -3.8895 | -1.1743E-02 | -1.8341E-04 | 1.0484E-05 | -8.8605E-07 | 4.0054E-15 | 4.6237E-17 |
+| 15 | -0.046134 | -2.2728E-02 | 4.5498E-04 | -2.2112E-05 | 4.2558E-07 | -1.7198E-17 | -1.7669E-20 |
 
 ## Expected results
 
@@ -91,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

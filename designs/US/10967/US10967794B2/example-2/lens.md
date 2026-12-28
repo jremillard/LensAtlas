@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 0.995 to 2.997
 - f_number: 2.06 to 3.66
-- half_field_deg: 35.84
+- half_field_deg: 101 to 35.84
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
 system, imaging device having zoom lens system, and vehicle having imaging device". It has 9
 elements and 8 aspheric surfaces. The focal length is 0.995 to 2.997 mm at f/2.06 to 3.66, with a
-half field of 35.84 degrees. The table gives 2 positions.
+half field of 101 to 35.84 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -35,12 +35,12 @@ half field of 35.84 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 |
 |---|---|---|---|---|---|
-| 1 | 0.9947 | 2.06113 | not given | 6.2212 | 0.6 |
+| 1 | 0.9947 | 2.06113 | 101 | 6.2212 | 0.6 |
 | 2 | 2.9974 | 3.66045 | 35.836 | 0.3 | 6.5212 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -88,9 +88,12 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 0.9947 | mm | 0.006 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 2.9974 | mm | 0.012 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 35.836 deg, position 2 | 2.2 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 1.9208 mm at position 1: a field angle of 90 degrees or more can not be set up as an
+  angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -98,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

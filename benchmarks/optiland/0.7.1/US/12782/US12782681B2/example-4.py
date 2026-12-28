@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 3
 EPD = 2.946 / 2.57
+HALF_FIELD = 52.75
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-3.658, 0.5, (1.53504, 55.7)),  # 1
@@ -44,7 +45,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
     10: (3.72147, 2.82999e-02, -1.44233e-02, 1.08416e-03, -7.23917e-06, 0.0),
     11: (-7.25742, 1.19414e-01, -4.25677e-02, 6.8646e-03, -6.17852e-04, 2.34147e-05),
     12: (-0.837208, -6.6871e-02, 2.03052e-03, 8.55185e-04, -1.24435e-04, 4.782e-06),
-    13: (-3.30201, -3.43016e-02, 0.0, -2.61852e-04, 7.9805e-06, -1.68955e-07),
+    13: (-3.30201, -3.43016e-02, -4.2815e-03, -2.61852e-04, 7.9805e-06, -1.68955e-07),
 }  # fmt: skip
 
 ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8, 5: 10}  # number: front surface
@@ -54,7 +55,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US12782681B2/example-4")
     lens.surfaces.add(index=0, thickness=INF)
@@ -80,6 +81,7 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -90,12 +92,21 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
 # From surface 13, the last one with power, with the plates as thickness / index.
 out["bf"] = paraxial_focus(lens) + (
     sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
 )
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

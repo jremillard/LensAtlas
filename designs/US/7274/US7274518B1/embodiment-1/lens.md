@@ -5,7 +5,7 @@
 - example: Embodiment 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical system for taking
-image". It has 4 elements and 7 aspheric surfaces. The focal length is 3.85 mm at f/2.8, with a half
+image". It has 4 elements and 8 aspheric surfaces. The focal length is 3.85 mm at f/2.8, with a half
 field of 29.9 degrees.
 
 ## Conventions
@@ -43,7 +43,7 @@ field of 29.9 degrees.
 |---|---|---|---|---|
 | 1 | infinity | -0.02 | air | stop |
 | 2 | 1.75798 | 0.609 | 1.543 / 60.3 | element 1, asphere |
-| 3 | 99.87 | 0.247 | air |  |
+| 3 | 99.87 | 0.247 | air | asphere |
 | 4 | -100 | 0.429 | 1.606 / 26.6 | element 2, asphere |
 | 5 | 3.071 | 0.534 | air | asphere |
 | 6 | -2.51471 | 0.529 | 1.53 / 55.8 | element 3, asphere |
@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 2 | 0.188592 | 8.13905E-03 | -4.06376E-02 | 5.04608E-02 | -2.48135E-04 | 0 |
+| 3 | 0 | -2.35664E-02 | 1.75148E-02 | -4.68464E-02 | 1.44328E-01 | 0 |
 | 4 | -1 | -3.11759E-02 | -2.29712E-01 | 4.19668E-01 | -1.425E-01 | 0 |
 | 5 | 3.7254 | 5.91267E-02 | -2.55755E-01 | 2.74685E-01 | -1.05927E-01 | 2.25516E-02 |
 | 6 | -19.3123 | 3.03524E-01 | -2.47497E-01 | 8.81763E-02 | -8.67488E-03 | -8.94778E-03 |
@@ -86,6 +87,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -4.90896), `f_element3` (calculated 8.6825), `f_element4` (calculated
-  103.386). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element2` (calculated -4.90896): patent rounds indices to three decimals; f2
+  about 1% off.
+- **Doubtful value** `f_element3` (calculated 8.6825): patent rounds indices to three decimals; f3
+  about 1% off (1.530 printed, 1.535 likely).
+- **Doubtful value** `f_element4` (calculated 103.386): patent rounds indices to three decimals;
+  very weak element, f4=100.01 is sensitive (calc 103.4).

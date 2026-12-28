@@ -80,10 +80,11 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 7.224 | mm | 0.0289 | printed | table 2 |
 | f_f1 | f/f1, f1 the first lens (surfaces 1-2) |  | 1.12 |  | 0.0112 | printed | table 5 |
 | f_fr | f/fR, fR all lenses behind the stop |  | -0.48 |  | 0.0051 | printed | table 5 |
 | t4_f | thickness of the fourth lens over focal length (T4/f) |  | 0.13 |  | 0.0051 | printed | table 5 |
-| f1_f3 | f1/f3, magnitude, f3 the third lens |  | 0.24 |  | 0.0051 | printed | table 5 |
+| f_f3 | f/f3, magnitude, f3 the third lens |  | 0.24 |  | 0.0051 | printed | table 5 |
 | dist | distortion | image height 4.4 | -2.5 | % | 0.1 | plot | distortion plot |
 | zemax_f | focal length, magnitude, in the image medium |  | 7.218049 | mm | 0.00722 | zemax | 6744570b.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 0.5396699 | mm | 0.00144 | zemax | 6744570b.txt |
@@ -100,3 +101,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/6744570b.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The heading of table 5 has |f1/f3| for the values of condition (4), but the condition in the text is |f/f3|,
+  and the printed values are those of f/f3.
+- A second AI compared the numbers with the source and corrected: printed focal length added; ratio of
+  condition (4) is f/f3, not f1/f3. The distortion was read again from figure 6C, with the same value.

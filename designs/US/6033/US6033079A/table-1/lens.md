@@ -99,3 +99,4 @@ lithography".
   relative to the ring at 120 mm.
 - The composite wavefront error is the root mean square over the five fields.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- A second AI compared the numbers with the source and found no mistake.

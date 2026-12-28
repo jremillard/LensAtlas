@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.74 to 26.7
 - f_number: 2.2 to 2.64
-- half_field_deg: not given
+- half_field_deg: 33.7 to 22.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fujinon Corporation from the patent "Zoom lens for projection and projection display
 device". It has 11 elements and 2 aspheric surfaces. The focal length is 16.74 to 26.7 mm at f/2.2
-to 2.64. The table gives 3 positions.
+to 2.64, with a half field of 33.7 to 22.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ to 2.64. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d11 | d13 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 16.74 | 2.2 | not given | 20.07 | 19.91 | 1.02 | 34.8 | 0.531026 |
-| 2 | 21.15 | 2.4 | not given | 10.82 | 19.49 | 2.78 | 39.8 | 0.434454 |
-| 3 | 26.7 | 2.64 | not given | 4.7 | 16.48 | 5.01 | 45.31 | 0.301638 |
+| 1 | 16.74 | 2.2 | 33.7 | 20.07 | 19.91 | 1.02 | 34.8 | 0.531026 |
+| 2 | 21.15 | 2.4 | 27.65 | 10.82 | 19.49 | 2.78 | 39.8 | 0.434454 |
+| 3 | 26.7 | 2.64 | 22.35 | 4.7 | 16.48 | 5.01 | 45.31 | 0.301638 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

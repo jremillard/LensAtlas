@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24.72 to 67.9
 - f_number: 4.1
-- half_field_deg: 42.42 to 6.7
+- half_field_deg: 42.42 to 16.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 12
 elements and 9 aspheric surfaces. The focal length is 24.72 to 67.9 mm at f/4.1, with a half field
-of 42.42 to 6.7 degrees. The table gives 3 positions.
+of 42.42 to 16.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,7 @@ of 42.42 to 6.7 degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 24.72 | 4.1 | 42.42 | 0.8 | 22.44 | 5.86 | 5.58 | 22.065575 |
 | 2 | 47 | 4.1 | 23.61 | 15.69 | 7.35 | 3.59 | 7.84 | 35.911967 |
-| 3 | 67.9 | 4.1 | 6.7 | 26.16 | 2.16 | 2 | 9.44 | 45.746766 |
+| 3 | 67.9 | 4.1 | 16.7 | 26.16 | 2.16 | 2 | 9.44 | 45.746766 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,5 +107,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 22.0656). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- The telephoto half field is printed as 6.70, read as 16.7.
+- **Doubtful value** `bf_1` (calculated 22.0656): the printed Bf 21.95 is not reproduced by the
+  printed table (22.07); rows read correctly.

@@ -1,4 +1,4 @@
-"""US8098441B2/embodiment-17: camera lens, 5 elements, 1 mm, f/6.01. Optiland 0.7.1.
+"""US8098441B2/embodiment-17: wide-angle lens, 5 elements, 1 mm, f/6.01. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,16 +6,17 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import AbbeMaterialE
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 OBJECT_DISTANCE = 8.5
 STOP = 4
 EPD = 1 / 6.01
+HALF_FIELD = 76.80901
 
-ROWS = [  # radius, thickness, (index, Abbe number)
+ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (8.5688, 0.4896, (1.88815, 40.76)),  # 1
     (0.7351, 0.5413, None),
     (5.1986, 0.627, (1.85504, 23.78)),
@@ -38,7 +39,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(distance=INF):
+def build(angle, distance=INF):
     lens = Optic("US8098441B2/embodiment-17")
     lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
@@ -54,7 +55,7 @@ def build(distance=INF):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=AbbeMaterialE(*glass) if glass else "air",
             is_stop=i == STOP,
             **extra,
         )
@@ -62,6 +63,7 @@ def build(distance=INF):
     lens.set_aperture("EPD", EPD)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -72,10 +74,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
-lens = build(distance=OBJECT_DISTANCE)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(HALF_FIELD, distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
 # From surface 9, the last one with power, with the plates as thickness / index.
-out["bf"] = paraxial_focus(build()) + (
+out["bf"] = paraxial_focus(build(0.0)) + (
     sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[8:-1])
 )
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

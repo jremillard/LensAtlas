@@ -101,3 +101,4 @@ The path of the light, which follows from this:
   0.13 units closer and no light reaches it. A first version of this file used the paraxial focus.
 - `d80_axis` is very sensitive: moving the image plane by 0.001 units changes it by 3 to 5 arc
   seconds.
+- A second AI compared the numbers with the source and found no mistake.

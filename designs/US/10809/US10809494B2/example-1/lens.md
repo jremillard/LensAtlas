@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | 6 | 0 | -1.633799E-01 | -4.141071E-01 | 3.028476E+00 | -1.15169E+01 | 2.479507E+01 | -2.749487E+01 | 1.237204E+01 |
 | 7 | 0 | -5.007662E-02 | 4.421675E-05 | 4.734433E-01 | -1.395972E+00 | 2.639468E+00 | -2.568046E+00 | 7E-01 |
 | 8 | 0 | 1.582924E-02 | -1.193175E-01 | 1.467223E-01 | -7.789333E-02 | 2.200698E-02 | -3.175992E-03 | 1.818016E-04 |
-| 9 | 0 | 1.243904E-01 | -2.014576E-01 | 1.218527E-01 | -3.691744E-02 | 7.063018E-03 | -8.917531E-04 | 7.673108E-05 |
+| 9 | 0 | 1.243904E-01 | -2.014576E-01 | 1.218527E-01 | -3.891744E-02 | 7.063018E-03 | -8.917531E-04 | 7.673108E-05 |
 | 10 | 0 | 5.814651E-02 | -4.068109E-02 | -2.028018E-02 | 2.920151E-02 | -1.174178E-02 | 2.094079E-03 | -1.419559E-04 |
 | 11 | 0 | -4.340858E-02 | 2.026847E-02 | -6.462364E-03 | -1.96131E-03 | 1.919025E-03 | -4.487499E-04 | 3.52936E-05 |
 
@@ -85,3 +85,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- A10 of surface 9 is printed as −3.691744E−02; it is read as −3.891744E−02, without which the
+  full-field ray fails.

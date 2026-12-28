@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.7 to 17.64
 - f_number: 1.6 to 1.8
-- half_field_deg: not given
+- half_field_deg: 28.6 to 24.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fujinon Corporation from the patent "Projecting zoom lens and projection type display
 device". It has 11 elements with spherical surfaces only. The focal length is 14.7 to 17.64 mm at
-f/1.6 to 1.8. The table gives 2 positions.
+f/1.6 to 1.8, with a half field of 28.6 to 24.4 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ f/1.6 to 1.8. The table gives 2 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d10 | d12 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.7 | 1.6 | not given | 8.32 | 23.62 | 1 | 0.94 | -0.111682 |
-| 2 | 17.64 | 1.8 | not given | 0.99 | 24.07 | 4.63 | 4.18 | -0.154811 |
+| 1 | 14.7 | 1.6 | 28.6 | 8.32 | 23.62 | 1 | 0.94 | -0.111682 |
+| 2 | 17.64 | 1.8 | 24.4 | 0.99 | 24.07 | 4.63 | 4.18 | -0.154811 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,3 +88,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

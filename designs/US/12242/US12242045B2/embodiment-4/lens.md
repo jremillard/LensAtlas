@@ -28,7 +28,6 @@ with a half field of 57 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -64,20 +63,20 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 98 | 1.47E-01 | -1.01E-01 | 6.8E-02 | -2.57E-02 | -3.39E-03 | 9.8E-03 | -4.97E-03 |
-| 2 | -4.7 | 2.44E-01 | -1.33E-01 | 6.25E-01 | -2.56E+00 | 7.3E+00 | -1.27E+01 | 1.3E+01 |
-| 3 | -9.58 | 2.26E-01 | -2.13E-01 | 1.04E+00 | -3.13E+00 | 6.49E+00 | -8.76E+00 | 7.54E+00 |
-| 4 | 1.05 | 1.4E-01 | 1.41E-01 | -1.82E-01 | 2.2E+00 | -1.1E+01 | 3.21E+01 | -5.02E+01 |
-| 6 | 13.9 | 4.51E-03 | 1.01E+00 | -1.55E+01 | 1.37E+02 | -7.4E+02 | 2.45E+03 | -4.79E+03 |
-| 7 | -1.355 | -1.23E-01 | 9.88E-02 | -4.18E-01 | 1.31E+00 | -3.61E+00 | 7.26E+00 | -9.33E+00 |
-| 8 | -100 | -2.13E-01 | 3.4E-01 | -7.82E-01 | 9.26E-01 | -1.36E-01 | -1.24E+00 | 1.75E+00 |
-| 9 | -4.54 | -2.1E-01 | 4.73E-01 | -8.62E-01 | 1.08E+00 | -8.91E-01 | 4.74E-01 | -1.53E-01 |
-| 10 | 2.4 | -1.71E-01 | 2.11E-01 | -1.18E-01 | -4.89E-02 | 1.39E-01 | -1.06E-01 | 4.13E-02 |
-| 11 | -0.111 | -6.1E-02 | -1.67E-01 | 3.21E-01 | -4.07E-01 | 3.46E-01 | -1.9E-01 | 6.49E-02 |
-| 12 | -8.57 | 1.38E-01 | -2.17E-01 | 2.29E-01 | -1.67E-01 | 8.32E-02 | -2.75E-02 | 5.64E-03 |
-| 13 | -3.16 | 1.18E-01 | -8.85E-02 | 8.69E-02 | -4.56E-02 | 1.17E-02 | -1.28E-03 | -1.55E-05 |
-| 14 | -3.74 | -3.87E-02 | -1.66E-01 | 1.63E-01 | -8.21E-02 | 2.52E-02 | -4.75E-03 | 5.31E-04 |
-| 15 | -2.53 | -3.01E-01 | 1.75E-01 | -7.33E-02 | 2.24E-02 | -4.95E-03 | 7.61E-04 | -7.55E-05 |
+| 1 | 99 | 1.47E-01 | -1.01E-01 | 6.8E-02 | -2.57E-02 | -3.39E-03 | 9.8E-03 | -4.97E-03 |
+| 2 | -3.7 | 2.44E-01 | -1.33E-01 | 6.25E-01 | -2.56E+00 | 7.3E+00 | -1.27E+01 | 1.3E+01 |
+| 3 | -8.58 | 2.26E-01 | -2.13E-01 | 1.04E+00 | -3.13E+00 | 6.49E+00 | -8.76E+00 | 7.54E+00 |
+| 4 | 2.05 | 1.4E-01 | 1.41E-01 | -1.82E-01 | 2.2E+00 | -1.1E+01 | 3.21E+01 | -5.02E+01 |
+| 6 | 14.9 | 4.51E-03 | 1.01E+00 | -1.55E+01 | 1.37E+02 | -7.4E+02 | 2.45E+03 | -4.79E+03 |
+| 7 | -0.355 | -1.23E-01 | 9.88E-02 | -4.18E-01 | 1.31E+00 | -3.61E+00 | 7.26E+00 | -9.33E+00 |
+| 8 | -99 | -2.13E-01 | 3.4E-01 | -7.82E-01 | 9.26E-01 | -1.36E-01 | -1.24E+00 | 1.75E+00 |
+| 9 | -3.54 | -2.1E-01 | 4.73E-01 | -8.62E-01 | 1.08E+00 | -8.91E-01 | 4.74E-01 | -1.53E-01 |
+| 10 | 3.4 | -1.71E-01 | 2.11E-01 | -1.18E-01 | -4.89E-02 | 1.39E-01 | -1.06E-01 | 4.13E-02 |
+| 11 | 0.889 | -6.1E-02 | -1.67E-01 | 3.21E-01 | -4.07E-01 | 3.46E-01 | -1.9E-01 | 6.49E-02 |
+| 12 | -7.57 | 1.38E-01 | -2.17E-01 | 2.29E-01 | -1.67E-01 | 8.32E-02 | -2.75E-02 | 5.64E-03 |
+| 13 | -2.16 | 1.18E-01 | -8.85E-02 | 8.69E-02 | -4.56E-02 | 1.17E-02 | -1.28E-03 | -1.55E-05 |
+| 14 | -2.74 | -3.87E-02 | -1.66E-01 | 1.63E-01 | -8.21E-02 | 2.52E-02 | -4.75E-03 | 5.31E-04 |
+| 15 | -1.53 | -3.01E-01 | 1.75E-01 | -7.33E-02 | 2.24E-02 | -4.95E-03 | 7.61E-04 | -7.55E-05 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -108,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 41.69 | mm | 0.334 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 2.23 | mm | 0.0178 | printed | TABLE-US-00007 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.7 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 57.0 deg | 3.4 | mm | 0.068 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -118,3 +118,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

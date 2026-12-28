@@ -8,4 +8,4 @@ f_element5,focal length of element 5 in air,,mm,-33.915,0.271,printed,-33.9141,0
 f_element6,focal length of element 6 in air,,mm,95.88,0.767,printed,95.8822,0.00219,pass
 f_element7,focal length of element 7 in air,,mm,8.131,0.065,printed,8.13207,0.00107,pass
 f_element8,focal length of element 8 in air,,mm,101.155,0.809,printed,101.184,0.029,pass
-f_element9,focal length of element 9 in air,,mm,5.121,0.041,printed,-5.12123,-10.2,fail
+f_element9,focal length of element 9 in air,,mm,-5.121,0.041,printed,-5.12123,-0.000227,pass

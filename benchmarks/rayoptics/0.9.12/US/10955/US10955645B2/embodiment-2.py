@@ -1,4 +1,4 @@
-"""US10955645B2/embodiment-2: camera lens, 10 elements, 8.461 mm. RayOptics 0.9.12.
+"""US10955645B2/embodiment-2: camera lens, 10 elements, 8.472 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 12
-EPD = 8.461 / 4  # the F-number is not given, and no result depends on it
+EPD = 8.472 / 2.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (15.251, 0.8, (1.68, 31.4)),  # 1

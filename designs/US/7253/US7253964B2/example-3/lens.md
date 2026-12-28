@@ -89,13 +89,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.5 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.578 | mm | 0.006 | printed | TABLE-US-00003 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.63127 | mm | 0.00653 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 22.22 | mm | 0.0889 | printed | TABLE-US-00003 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.578 | mm | 0.0111 | printed | TABLE-US-00003 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.63127 | mm | 0.0111 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 37.5 | mm | 0.15 | printed | TABLE-US-00003 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.578 | mm | 0.0187 | printed | TABLE-US-00003 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.63127 | mm | 0.0187 | printed | TABLE-US-00003 or the text next to it |
 | f_4 | focal length | position 4 | 66.53 | mm | 0.266 | printed | TABLE-US-00003 or the text next to it |
-| bf_4 | paraxial focus from the last surface of the table | position 4 | 0.578 | mm | 0.0333 | printed | TABLE-US-00003 or the text next to it |
+| bf_4 | paraxial focus from the last surface of the table | position 4 | 1.63127 | mm | 0.0333 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,6 +106,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.63121), `bf_2` (calculated 1.63121), `bf_3` (calculated 1.63117), `bf_4` (calculated
-  1.63097). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus.

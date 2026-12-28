@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 4.1 mm
+# Miniature camera lens, 8 elements, 4.1 mm, f/1.73
 
 - lens: US10976520B2/embodiment-1
 - source: US10976520B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.73
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 4.1 mm.
+assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 4.1 mm at f/1.73, with a
+half field of 39 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 4.1 m
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -123,3 +124,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element2` (calculated -689.324): very weak meniscus with index printed to 2
+  decimals; table gives -689 vs printed -662.87.
+- The focus on the axis is not sharp with the printed numbers and F-number. It gets sharp with A8 of
+  surface 11 a hundred times as large, so that term may be misprinted. The table has it as printed.

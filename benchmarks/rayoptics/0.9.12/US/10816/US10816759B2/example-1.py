@@ -46,8 +46,8 @@ opm.update_model()
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-# From surface 12, the last one with power, with the plates as thickness / index.
+# From surface 13, with the plates as thickness / index.
 out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[11:-1])
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[12:-1])
 )
 print(json.dumps(out))

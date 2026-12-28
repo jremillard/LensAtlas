@@ -17,8 +17,8 @@ STOP = 16
 
 POSITIONS = {  # focal length, F-number, half field, d5, d13, d19, d21
     1: (12.62, 4.0, 45.75, 0.88, 23.99, 3.27, 6.21),
-    2: (35.64, 5.87, None, 15.02, 9.08, 8.2, 14.8),
-    3: (100.96, 6.89, None, 33.0, 0.5, 12.07, 16.37),
+    2: (35.64, 5.87, 17.1, 15.02, 9.08, 8.2, 14.8),
+    3: (100.96, 6.89, 6.165, 33.0, 0.5, 12.07, 16.37),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -105,8 +105,7 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

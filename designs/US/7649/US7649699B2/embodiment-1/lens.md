@@ -1,9 +1,9 @@
-# Camera lens, 20 elements, 293.99 mm, f/4.14
+# Telephoto lens, 20 elements, 293.99 mm, f/4.14
 
 - lens: US7649699B2/embodiment-1
 - source: US7649699B2
 - example: Numerical Embodiment 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 20
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 293.99
 - f_number: 4.14
-- half_field_deg: not given
+- half_field_deg: 4.21
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Cemented lens and optical system having the
-same". It has 20 elements and one aspheric surface. The focal length is 293.99 mm at f/4.14.
+A telephoto lens by Canon Kabushiki Kaisha from the patent "Cemented lens and optical system having
+the same". It has 20 elements and one aspheric surface. The focal length is 293.99 mm at f/4.14,
+with a half field of 4.21 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ same". It has 20 elements and one aspheric surface. The focal length is 293.99 m
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 4.21 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,9 +77,9 @@ same". It has 20 elements and one aspheric surface. The focal length is 293.99 m
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | -0.42536 | 7.8768E-09 | 2.2046E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -0.42536 | 7.8768E-09 | 2.2046E-12 | 2.8013E-15 | -5.8089E-19 |
 
 ## Expected results
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 293.99 | mm | 1.18 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 83.95 | mm | 0.336 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 4.21 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

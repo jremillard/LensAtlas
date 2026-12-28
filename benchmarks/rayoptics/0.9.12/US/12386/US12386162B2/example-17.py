@@ -89,9 +89,9 @@ def chief_ray_height(opm):
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-# From surface 23, the last one with power, with the plates as thickness / index.
+# From surface 24.
 out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[22:-1])
+    sum(thickness for _, thickness, _ in ROWS[23:-1])
 )
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

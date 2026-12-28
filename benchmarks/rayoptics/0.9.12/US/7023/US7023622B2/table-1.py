@@ -53,6 +53,7 @@ def build(object_distance):
 lens = build(OBJECT)
 sm = lens["seq_model"]
 fod = lens["analysis_results"]["parax_data"].fod
+# RayOptics puts this pupil too close, because the object lies in glass.
 # The rays of an object point fill the paraxial entrance pupil. NA = n sin(u) on the axis.
 DISTANCE = OBJECT + fod.enp_dist
 RADIUS = math.tan(math.asin(NA / N_BK7)) * DISTANCE
@@ -78,7 +79,8 @@ def largest_distance():
 
 
 far = build(1e10)["analysis_results"]["parax_data"].fod
-out = {"magnification": abs(float(fod.m))}
+small = 1e-3  # object height of the chief ray for the magnification in the given image plane
+out = {"magnification": float(abs(image_point(small, 0.0, 0.0)[1])) / small}
 out["zemax_f"] = abs(float(far.efl))
 out["zemax_bf"] = float(far.bfl)
 out["zemax_mag"] = abs(float(fod.m))

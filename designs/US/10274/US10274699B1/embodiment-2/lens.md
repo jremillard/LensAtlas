@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.204 mm, f/5.65
+# Miniature camera lens, 6 elements, 4.204 mm, f/2
 
 - lens: US10274699B1/embodiment-2
 - source: US10274699B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.204
-- f_number: 5.65
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 39.88
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 4.204 mm at f/5.65.
+6 elements and 12 aspheric surfaces. The focal length is 4.204 mm at f/2, with a half field of 39.88
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.875 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,26 +59,27 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 
 Materials are index / Abbe number.
 
-| surface | K | A14 | A16 |
-|---|---|---|---|
-| 2 | 0 | -1.7624E-01 | -2.0004142E-02 |
-| 3 | 0 | -8.0212E+00 | -9.5674E-02 |
-| 4 | 0 | -4.6532E+00 | -8.329667E-03 |
-| 5 | 0 | 1.2434E+01 | -4.9040532E-02 |
-| 6 | 0 | 1.3712E+03 | -7.9717655E-02 |
-| 7 | 0 | -5.1473E+02 | -2.808545E-02 |
-| 8 | 0 | 2.3012E+00 | 1.7645008E-02 |
-| 9 | 0 | -2.4984E-01 | -2.652391E-03 |
-| 10 | 0 | -2.8625E+01 | 7.857159E-02 |
-| 11 | 0 | -1.0224E+01 | -1.014476E-01 |
-| 12 | 0 | -2.6308E+01 | -1.014476E-01 |
-| 13 | 0 | -1.0656E+01 | -1.366642E-01 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | -0.17624 | -2.0004142E-02 | 6.555162E-03 | -1.8082446E-02 | 1.3844307E-02 | -6.835989E-03 | 1.706186E-03 | -1.36E-05 |
+| 3 | -8.0212 | -9.5674E-02 | 2.6621064E-02 | 1.5294603E-02 | -3.634345E-03 | -1.3731412E-02 | 1.2074289E-02 | 6.55773E-04 |
+| 4 | -4.6532 | -8.329667E-03 | -2.1412634E-02 | 2.0017163E-02 | 4.5591959E-02 | -7.2152985E-02 | 3.8170665E-02 | -1.1032E-04 |
+| 5 | 12.434 | -4.9040532E-02 | -5.1962785E-02 | -2.6381471E-02 | 7.0201971E-02 | -7.7633717E-02 | 3.4221114E-02 | -3.83E-03 |
+| 6 | 1371.2 | -7.9717655E-02 | -5.4848386E-02 | -7.5257942E-02 | -1.1547118E-02 | 3.1962923E-02 | 1.685988E-03 | 9.99102E-04 |
+| 7 | -514.73 | -2.808545E-02 | 6.628622E-02 | -1.5795923E-01 | 1.7011739E-01 | -9.4641562E-02 | 2.0322826E-02 | -1.45948E-04 |
+| 8 | 2.3012 | 1.7645008E-02 | 6.1624026E-02 | 6.7010003E-02 | -6.1995491E-02 | -1.2980092E-02 | 2.4048708E-02 | -5.68E-03 |
+| 9 | -0.24984 | -2.652391E-03 | -7.6045439E-02 | 1.3021537E-01 | -1.003098E-01 | 4.0155164E-02 | -4.892559E-03 | 3.42E-05 |
+| 10 | -28.625 | 7.857159E-02 | -2.235707E-01 | 3.7476056E-01 | -4.5131252E-01 | 3.094781E-01 | -1.11E-01 | 1.6127719E-02 |
+| 11 | -10.224 | -1.014476E-01 | 2.2271127E-01 | -2.7133955E-01 | 1.7587764E-01 | -6.466264E-02 | 1.264369E-02 | -1.01E-03 |
+| 12 | -26.308 | -1.014476E-01 | 3.2791479E-02 | -2.419589E-03 | -2.16596E-04 | 1.89903E-05 | 7.52689E-06 | -1.11E-06 |
+| 13 | -10.656 | -1.366642E-01 | 1.7949835E-02 | -3.244164E-03 | 3.4E-04 | -1.86E-05 | 3.78E-07 | -4.21E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.204 | mm | 0.0168 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.875 deg | 3.512 | mm | 0.0702 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, conic constants, aspheric terms.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

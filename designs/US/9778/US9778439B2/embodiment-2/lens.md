@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.06 mm
+# Miniature camera lens, 3 elements, 3.06 mm, f/2.2
 
 - lens: US9778439B2/embodiment-2
 - source: US9778439B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 3.06
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 42.88
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 3.06 mm.
+image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 3.06 mm at
+f/2.2, with a half field of 42.88 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 
 - Object at a distance of 6000 from surface 1.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.883 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,6 +79,7 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | 2.394 | mm | 0.0192 | printed | TABLE-US-00003 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -4.729 | mm | 0.0378 | printed | TABLE-US-00003 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 9.533 | mm | 0.0763 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.883 deg | 2.856 | mm | 0.0571 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

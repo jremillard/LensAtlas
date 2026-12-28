@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 2.214 mm
+# Miniature camera lens, 5 elements, 2.214 mm, f/1.8301
 
 - lens: US9684150B2/embodiment-4
 - source: US9684150B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.214
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8301
+- half_field_deg: 39.02
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 2.214 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 2.214 mm at
+f/1.83, with a half field of 39.02 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.0158 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +64,7 @@ Materials are index / Abbe number.
 | 3 | 1128.56 | -9.955889E-01 | 5.524404E+00 | -1.242678E+01 | -3.665508E+01 | 2.557769E+02 | -5.249939E+02 | 3.812455E+02 |
 | 5 | -80.69214 | -7.861613E-01 | 4.416204E+00 | -5.660714E+00 | -5.05444E+01 | 2.313746E+02 | -3.87761E+02 | 2.311124E+02 |
 | 6 | -13.66661 | -1.720934E-01 | 2.068884E+00 | -5.926265E+00 | 7.743336E+00 | -2.018253E+01 | 6.045431E+01 | -6.836498E+01 |
-| 7 | -54.242 | -6.057671E-03 | 0 | -4.244115E+00 | 5.237343E+01 | -1.971893E+02 | 3.568213E+02 | -2.503223E+02 |
+| 7 | -54.242 | -6.057671E-03 | -1.073101E+00 | -4.244115E+00 | 5.237343E+01 | -1.971893E+02 | 3.568213E+02 | -2.503223E+02 |
 | 8 | -208.6725 | -5.020523E-02 | -4.314041E-01 | -3.323453E+00 | 1.830206E+01 | -5.286698E+01 | 7.459554E+01 | -3.279505E+01 |
 | 9 | 1.192571 | 5.768865E-01 | -4.904417E+00 | 4.104439E+01 | -2.256471E+02 | 7.981593E+02 | -1.803021E+03 | 2.480124E+03 |
 | 10 | -3.402716 | -2.509288E-01 | -1.125075E+00 | 1.038892E+01 | -3.84438E+01 | 9.043555E+01 | -1.271533E+02 | 1.002431E+02 |
@@ -103,5 +104,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -3.79892). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.
+- **Doubtful value** `f_element2` (calculated -3.79892): patent's element focal lengths are for its
+  555 nm reference wavelength, indices are d-line.

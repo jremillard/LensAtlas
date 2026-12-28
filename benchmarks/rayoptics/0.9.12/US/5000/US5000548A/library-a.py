@@ -63,5 +63,15 @@ for height in FIELDS:
             ray = trace.trace(lens, start, direction, wavelength)[0]
             largest = max(largest, math.hypot(*ray[-1][0][:2]))
 
-print(json.dumps({"bf": fod.img_dist, "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl,
-                  "zemax_mag": abs(fod.m), "zemax_ih": largest}))
+print(
+    json.dumps(
+        {
+            "bf": fod.img_dist,
+            "f": fod.efl,
+            "zemax_f": abs(fod.efl),
+            "zemax_bf": fod.bfl,
+            "zemax_mag": abs(fod.m),
+            "zemax_ih": largest,
+        }
+    )
+)

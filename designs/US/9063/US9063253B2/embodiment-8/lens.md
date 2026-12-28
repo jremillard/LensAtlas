@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 92.73 to 64.27
 - f_number: 2.88 to 5.77
 - half_field_deg: 13.11 to 4.02
@@ -29,17 +29,17 @@ to 4.02 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d13 | d14 | d16 | d19 | d27 | d28 |
+| position | focal length | F-number | half field (deg) | object distance | d7 | d13 | d14 | d16 | d19 | d27 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 92.73 | 2.88 | 13.11 | 1.2001 | 19.9758 | 14.5889 | 6.4281 | 2.1476 | 2.352 | -0.000194 |
-| 2 | 81.26 | 4.43 | 7.73 | 9.6636 | 11.5123 | 9.1257 | 1.4208 | 12.6181 | 2.3642 | -40.632368 |
-| 3 | 64.27 | 5.77 | 4.02 | 19.0827 | 2.0933 | 1.7 | 1.3855 | 20.079 | 2.2847 | -64.911404 |
+| 1 | 92.73 | 2.88 | 13.11 | infinity | 1.2001 | 19.9758 | 14.5889 | 6.4281 | 2.1476 | 2.352 |
+| 2 | 81.26 | 4.43 | 7.73 | 214.241 | 9.6636 | 11.5123 | 9.1257 | 1.4208 | 12.6181 | 2.3642 |
+| 3 | 64.27 | 5.77 | 4.02 | 138.764 | 19.0827 | 2.0933 | 1.7 | 1.3855 | 20.079 | 2.2847 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,8 +73,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | -190.284 | 5.7513 | air |  |
 | 25 | -79.9676 | 1.2 | 1.84666 / 23.78 | element 14 |
 | 26 | 117.604 | 43.4987 | air |  |
-| 27 | infinity | d27 | air |  |
-| 28 | infinity | d28 | air | to the image |
+| 27 | infinity | d27 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -95,3 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: number of surfaces,
+  object distance.
+- Positions 2 and 3 are the close-ups at 0.5x and 1.0x. Their object distances are not printed; they
+  are computed from the printed distances and give magnifications of 0.50 and 1.01.

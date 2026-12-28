@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | 1 | 0 | 1.35727E-06 | 1.47334E-06 | -1.42102E-08 | 0 |
 | 2 | -2.429 | 1.32442E-03 | -1.7304E-05 | 4.97598E-07 | -5.2631E-09 |
 | 5 | -0.255852 | -3.19809E-04 | -7.69713E-06 | 5.94453E-07 | -5.01903E-08 |
-| 13 | -831.012 | 4.71327E-04 | 0 | 1.21214E-06 | -1.84005E-08 |
+| 13 | -831.012 | 4.71327E-04 | -3.30079E-05 | 1.21214E-06 | -1.84005E-08 |
 
 ## Expected results
 
@@ -81,10 +81,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.43 | mm | 0.0177 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.17 deg, position 1 | 3.88 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 12.57 | mm | 0.0503 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.13 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 20.85 | mm | 0.0834 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.53 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,5 +98,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 0.943375). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `ih_1` (calculated 3.27136): the printed height is that without distortion.
+- **Doubtful value** `bf_3` (calculated 0.943375): BF printed as one rounded constant for all zoom
+  positions; paraxial focus of the printed table is 0.9434.

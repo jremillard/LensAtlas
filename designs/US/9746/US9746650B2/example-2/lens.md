@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 17.5
 - f_number: 2.88
-- half_field_deg: 25.6
+- half_field_deg: 41.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 18
-elements and 6 aspheric surfaces. The focal length is 17.5 mm at f/2.88, with a half field of 25.6
+elements and 6 aspheric surfaces. The focal length is 17.5 mm at f/2.88, with a half field of 41.8
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 25.6 degrees.
+- Half field: 41.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,14 +88,14 @@ Materials are index / Abbe number.
 | 24 | 0 | -2.3576847E-05 | -1.7131604E-07 | -1.6285813E-07 | 3.6801875E-08 | -7.8661933E-10 | -3.4203485E-10 | 8.9192949E-14 |
 | 25 | 0 | 2.1859445E-05 | -5.8470454E-06 | 8.9178132E-07 | -1.7829465E-08 | -5.2497097E-09 | -1.5296509E-10 | 3.816222E-11 |
 
-| surface | A11 | A12 |
-|---|---|---|
-| 6 | -1.5356971E-14 | -2.4312443E-15 |
-| 7 | 1.1349856E-11 | 9.4448552E-14 |
-| 15 | 1.752449E-12 | -1.030085E-13 |
-| 16 | -7.83858E-13 | -2.9050457E-14 |
-| 24 | 3.328505E-12 | 1.3292463E-13 |
-| 25 | 2.4547345E-12 | 6.0048694E-14 |
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 6 | -1.5356971E-14 | -2.4312443E-15 | -8.5106875E-17 | 3.9703906E-18 | 5.6263898E-19 | -1.9930005E-20 |
+| 7 | 1.1349856E-11 | 9.4448552E-14 | -7.6839418E-14 | -2.6433171E-15 | 5.6967697E-16 | -1.6468255E-17 |
+| 15 | 1.752449E-12 | -1.030085E-13 | 0 | 0 | 0 | 0 |
+| 16 | -7.83858E-13 | -2.9050457E-14 | 0 | 0 | 0 | 0 |
+| 24 | 3.328505E-12 | 1.3292463E-13 | -5.1657412E-15 | -3.2096116E-15 | -5.1830079E-17 | 2.0460142E-17 |
+| 25 | 2.4547345E-12 | 6.0048694E-14 | 4.9353444E-15 | -3.1199947E-15 | -4.2902031E-16 | 4.5865461E-17 |
 
 ## Expected results
 
@@ -112,3 +112,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- A13-A16 are printed with only two values per block of three surfaces; they are assigned to
+  surfaces 6, 7 and 24, 25, which a ray trace confirms.

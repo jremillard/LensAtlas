@@ -80,11 +80,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 4 | -0.475949 | -6.29028E-06 | -3.11309E-08 | 5.20437E-14 | -3.03565E-15 |
-| 25 | -0.475949 | -3.82214E-05 | -5.08157E-07 | 1.2299E-10 | -7.47246E-13 |
-| 28 | 0 | 5.68874E-05 | 1.239E-07 | -1.4226E-10 | 7.39419E-13 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 4 | -0.475949 | -6.29028E-06 | -3.11309E-08 | -1.05016E-10 | 5.20437E-14 | -3.03565E-15 |
+| 25 | -0.475949 | -3.82214E-05 | -5.08157E-07 | -7.83186E-09 | 1.2299E-10 | -7.47246E-13 |
+| 28 | 0 | 5.68874E-05 | 1.239E-07 | 1.4062E-08 | -1.4226E-10 | 7.39419E-13 |
 
 ## Expected results
 
@@ -92,10 +92,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.66 | mm | 0.0506 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 30.88 | mm | 0.124 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 47.11 deg, position 1 | 13.63 | mm | 0.273 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 16.37 | mm | 0.0655 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 36.91 | mm | 0.148 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 39.79 deg, position 2 | 13.63 | mm | 0.273 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 18.24 | mm | 0.073 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 40.32 | mm | 0.161 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 36.76 deg, position 3 | 13.63 | mm | 0.273 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +109,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful value** `ih_1` (calculated 13.3461): the printed height is that without distortion.

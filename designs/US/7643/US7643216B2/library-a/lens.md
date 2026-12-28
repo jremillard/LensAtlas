@@ -57,7 +57,8 @@ The common objective of a stereo microscope, with the object in its focal plane,
 | 15 | 143.2834 | 34.01168179 | air | 28.7 | to the image |
 | 16 | infinity |  |  | 7.19 | image |
 
-Materials with two numbers are index / Abbe number at the d line (587.6 nm).
+Materials with two numbers are index / Abbe number. The patent prints them for the e line (546.1 nm).
+The Zemax file takes them for the d line (587.6 nm), and so do the values below.
 
 | material | 0.4861327 um | 0.5875618 um | 0.6562725 um |
 |---|---|---|---|
@@ -91,3 +92,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7643216a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- **Doubtful in the source:** the table gives a focal length of 50.68 and a working distance of
+  34.01, not 50 and 33.234.
+- A second AI compared the numbers with the source and corrected: meaning of the index and Abbe
+  number (e line in the patent).

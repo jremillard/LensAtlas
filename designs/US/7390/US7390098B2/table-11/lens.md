@@ -1,25 +1,26 @@
-# Camera lens, 11 elements, 7.098 mm
+# Wide-angle lens, 11 elements, 7.098 mm, f/2.03
 
 - lens: US7390098B2/table-11
 - source: US7390098B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.098
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.03
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Matsushita Electric Industrial Co., Ltd. from the patent "Projection lens, and
+A wide-angle lens by Matsushita Electric Industrial Co., Ltd. from the patent "Projection lens, and
 projection display apparatus and rear projection display apparatus using the projection lens". It
-has 11 elements and 2 aspheric surfaces. The focal length is 7.098 mm.
+has 11 elements and 2 aspheric surfaces. The focal length is 7.098 mm at f/2.03, with a half field
+of 45 degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ has 11 elements and 2 aspheric surfaces. The focal length is 7.098 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 45.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,7 +53,7 @@ has 11 elements and 2 aspheric surfaces. The focal length is 7.098 mm.
 | 9 | 20.668 | 10.041 | air |  |
 | 10 | 22.355 | 2.5 | 1.62004 / 36.3 | element 5 |
 | 11 | 46.72 | 6.5 | air |  |
-| 12 | infinity | 8.346 | air |  |
+| 12 | infinity | 8.346 | air | stop |
 | 13 | -66.952 | 1.5 | 1.834 / 33.3 | element 6 |
 | 14 | 25.832 | 5 | 1.48749 / 70.4 | element 7 |
 | 15 | -42.734 | 0.3 | air |  |
@@ -86,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.

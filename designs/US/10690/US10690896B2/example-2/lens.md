@@ -77,10 +77,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | -1 | 1.72915E-05 | 4.86464E-08 |
-| 21 | -1 | 3.10082E-05 | 1.62502E-09 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -1 | 1.72915E-05 | 4.86464E-08 | -1.24525E-10 | 4.71298E-13 |
+| 21 | -1 | 3.10082E-05 | 1.62502E-09 | -1.149E-10 | 1.87133E-13 |
 
 ## Expected results
 
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `ih_1` (calculated 14.7505): printed Y = 14.25 is the nominal image height, the
+  same in every example, not the traced chief-ray height at 40.3 deg.

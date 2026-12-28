@@ -1,4 +1,4 @@
-"""US9429741B2/embodiment-1: camera lens, 13 elements, 21.78 mm. RayOptics 0.9.12.
+"""US9429741B2/embodiment-1: camera lens, 13 elements, 21.78 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,8 +9,8 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 9
-EPD = 21.78 / 4  # the F-number is not given, and no result depends on it
+STOP = 14
+EPD = 21.78 / 2.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (35.62, 2.5, (1.805, 25.4)),  # 1
@@ -21,12 +21,12 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (67.66, 5.01, None),
     (264.92, 4.55, (1.806, 33.3)),
     (-56.77, 35.45, None),
-    (0.0, 5.03, None),  # 9: stop
+    (0.0, 5.03, None),
     (47.3, 2.35, (1.487, 70.2)),  # 10
     (55.12, 15.57, None),
     (50.39, 4.2, (1.834, 37.2)),
     (-5389.26, 6.28, None),
-    (0.0, 19.39, None),
+    (0.0, 19.39, None),  # 14: stop
     (-150.01, 1.3, (1.806, 33.3)),  # 15
     (18.79, 8.4, (1.618, 63.3)),
     (-30.81, 1.21, None),
@@ -46,9 +46,9 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 2.3, (1.516, 64.1)),
 ]
 
-ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    3: (0.0, 1.73e-05, -3.17e-08, 2.98e-11, -1.13e-16, -3.59e-19, 6.86e-22),
-    4: (0.0, 1.22e-05, -3.39e-08, -1.53e-11, 1.31e-15, -5.79e-18, 7.26e-21),
+ASPHERES = {  # surface: K, A4, A6, ... A16
+    3: (0.0, 1.73e-05, -3.17e-08, 2.98e-11, 1.09e-13, -1.13e-16, -3.59e-19, 6.86e-22),
+    4: (0.0, 1.22e-05, -3.39e-08, -1.53e-11, 1.03e-13, 1.31e-15, -5.79e-18, 7.26e-21),
 }  # fmt: skip
 
 opm = OpticalModel()

@@ -77,10 +77,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 10 | 0 | -3.0504146E-05 | -8.710954E-07 | 6.1640122E-08 | -8.1344166E-10 | 1.1688253E-10 |
-| 16 | 0 | 9.5693369E-06 | 3.8981932E-07 | 9.7560606E-09 | -3.4077716E-09 | 1.3511561E-10 |
-| 27 | 0 | -1.6102072E-04 | -3.8127423E-06 | 1.9142668E-08 | -1.549014E-08 | 3.7722472E-10 |
-| 28 | 0 | -1.212619E-04 | 1.2411844E-06 | -6.6858332E-07 | -1.0013489E-08 | 0 |
+| 10 | 0 | -3.0504146E-05 | -8.710954E-07 | 6.1640122E-08 | -8.1344166E-10 | 0 |
+| 16 | 0 | 9.5693369E-06 | 3.8981932E-07 | 9.7560606E-09 | -3.4077716E-09 | 1.1688253E-10 |
+| 27 | 0 | -1.6102072E-04 | -3.8127423E-06 | 1.9142668E-08 | -1.549014E-08 | 1.3511561E-10 |
+| 28 | 0 | -1.212619E-04 | 1.2411844E-06 | -6.6858332E-07 | -1.0013489E-08 | 3.7722472E-10 |
 
 ## Expected results
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

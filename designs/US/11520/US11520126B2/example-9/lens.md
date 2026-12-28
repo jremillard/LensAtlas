@@ -117,6 +117,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.411965), `bf_2` (calculated -0.149209), `bf_3` (calculated -1.19683). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent. Something stays unclear, see below.
+- The printed BF of about 1.02 and the zoom spacings belong to a finite projection distance that the
+  patent does not state (about 12 m would fit); the table prints OBJECT PLANE ∞.
+- **Doubtful value** `bf_1` (calculated 0.411965): printed 1.02659 is for an unstated finite object
+  distance.
+- **Doubtful value** `bf_2` (calculated -0.149209): printed 1.01686 is for an unstated finite object
+  distance.
+- **Doubtful value** `bf_3` (calculated -1.19683): printed 1.01656 is for an unstated finite object
+  distance.

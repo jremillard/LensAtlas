@@ -1,4 +1,4 @@
-"""US9880373B2/embodiment-1: miniature camera lens, 4 elements, 6.29 mm, f/3. Optiland 0.7.1.
+"""US9880373B2/embodiment-1: miniature camera lens, 5 elements, 6.29 mm, f/3. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -43,7 +43,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A16
     11: (0.0, -4.5634e-02, 1.7063e-02, -5.1959e-03, 8.1941e-04, -8.4222e-05, 7.3868e-06, -3.379e-07),
 }  # fmt: skip
 
-ELEMENTS = {1: 2, 2: 4, 3: 8, 4: 10}  # number: front surface
+ELEMENTS = {1: 2, 2: 4, 4: 8, 5: 10}  # number: front surface
 
 
 def value(x):

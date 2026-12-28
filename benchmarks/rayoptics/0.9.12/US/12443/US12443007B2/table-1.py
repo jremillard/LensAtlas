@@ -1,4 +1,4 @@
-"""US12443007B2/table-1: camera lens, 11 elements, 8.245 mm, f/3.6. RayOptics 0.9.12.
+"""US12443007B2/table-1: wide-angle lens, 11 elements, 8.245 mm, f/3.6. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

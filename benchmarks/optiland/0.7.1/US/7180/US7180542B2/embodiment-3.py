@@ -1,4 +1,4 @@
-"""US7180542B2/embodiment-3: zoom lens, 11 elements, 5 to 15 mm, f/3.4 to 3.24. Optiland 0.7.1.
+"""US7180542B2/embodiment-3: zoom lens, 11 elements, 5 to 24 mm, f/3.4 to 3.24. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,6 +16,7 @@ STOP = 14
 POSITIONS = {  # focal length, F-number, d8, d13, d19, d23, d27
     1: (5.0, 3.4, 0.74, 13.355, 5.119, 4.994, 2.700881),
     2: (15.0, 3.24, 10.218, 3.877, 2.05, 8.062, 2.703653),
+    3: (24.0, 3.24, 13.125, 0.97, 3.574, 6.539, 2.703701),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8

@@ -1,4 +1,4 @@
-"""US7599123B2/example-6: zoom lens, 11 elements, 18.5 to 53.4 mm, f/3.65. Optiland 0.7.1.
+"""US7599123B2/example-6: zoom lens, 11 elements, 18.5 to 53.4 mm, f/3.65 to 5.91. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,7 +16,7 @@ STOP = 11
 POSITIONS = {  # focal length, F-number, d7, d10, d14, d19
     1: (18.5, 3.65, 28.375, 1.683, 13.736, 38.618288),
     2: (34.97, 3.65, 8.244, 8.198, 7.162, 51.230745),
-    3: (53.4, 3.65, 1.722, 13.271, 2.148, 65.950456),
+    3: (53.4, 5.91, 1.722, 13.271, 2.148, 65.950456),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

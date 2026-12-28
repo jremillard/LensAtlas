@@ -13,18 +13,18 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 9
 
-POSITIONS = {  # focal length, F-number, d6, d21
-    1: (8.16, 4.08, 24.031, 17.323),
-    2: (15.68, 5.77, 1.5, 29.738),
+POSITIONS = {  # focal length, F-number, half field, d6, d21
+    1: (8.16, 4.08, 55.95, 24.031, 17.323),
+    2: (15.68, 5.77, 34.6, 1.5, 29.738),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
-    1: (186.82, 1.683e-05, -1.173e-07, 4.407e-10, -5.779e-13, 0.0),
-    2: (-1.988, -6.429e-05, 6.826e-08, -4.804e-09, 4.02e-11, -7.592e-14),
-    3: (-1.6094, 4.891e-06, 1.699e-07, -2.416e-10, 5.664e-13, 0.0),
-    4: (-1.0, 1.132e-04, 4.594e-07, -3.55e-10, -8.878e-12, 0.0),
-    20: (-1.0, -1.53e-05, 7.722e-07, 2.27e-10, 1.883e-11, 0.0),
-    21: (-4.326, 2.344e-05, 8.464e-07, -2.149e-09, 9.076e-11, 0.0),
+    1: (187.82, 1.683e-05, -1.173e-07, 4.407e-10, -5.779e-13, 0.0),
+    2: (-0.988, -6.429e-05, 6.826e-08, -4.804e-09, 4.02e-11, -7.592e-14),
+    3: (-0.6094, 4.891e-06, 1.699e-07, -2.416e-10, 5.664e-13, 0.0),
+    4: (0.0, 1.132e-04, 4.594e-07, -3.55e-10, -8.878e-12, 0.0),
+    20: (0.0, -1.53e-05, 7.722e-07, 2.27e-10, 1.883e-11, 0.0),
+    21: (-3.326, 2.344e-05, 8.464e-07, -2.149e-09, 9.076e-11, 0.0),
 }  # fmt: skip
 
 
@@ -59,7 +59,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US8169714B2/example-5")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -83,6 +83,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -93,10 +94,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 5.05 mm
+# Miniature camera lens, 7 elements, 5.05 mm, f/1.92
 
 - lens: US12228795B2/table-7
 - source: US12228795B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.05
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.92
+- half_field_deg: 44
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.05 mm.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.05 mm at f/1.92, with a
+half field of 44 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.05 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,7 +106,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -15.6639 | mm | 0.125 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 3.8283 | mm | 0.0306 | printed | TABLE-US-00007 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -3.0987 | mm | 0.0248 | printed | TABLE-US-00007 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 1.1102 | mm | 0.006 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 44.0 deg | 5.11 | mm | 0.102 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,5 +117,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.10024). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, back focus.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

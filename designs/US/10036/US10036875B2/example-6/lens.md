@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 1.67 mm
+# Wide-angle lens, 5 elements, 1.64 mm, f/2.4
 
 - lens: US10036875B2/example-6
 - source: US10036875B2
 - example: Example 6, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 1.67
-- f_number: not given
-- half_field_deg: not given
+- object: finite
+- focal_length_mm: 1.64
+- f_number: 2.4
+- half_field_deg: 50.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Wide-angle imaging
-lens". It has 5 elements and 10 aspheric surfaces. The focal length is 1.67 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Wide-angle imaging lens". It
+has 5 elements and 10 aspheric surfaces. The focal length is 1.64 mm at f/2.4, with a half field of
+50.1 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ lens". It has 5 elements and 10 aspheric surfaces. The focal length is 1.67 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 500 from surface 1.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,7 +74,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.67 | mm | 0.00668 | printed | TABLE-US-00011 or the text next to it |
+| f | focal length |  | 1.64 | mm | 0.00656 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -84,3 +85,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  focal length, object distance.
+- **Doubtful value** `f` (calculated 1.66437): the patent means something else, or the number is
+  misprinted.

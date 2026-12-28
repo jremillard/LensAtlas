@@ -11,30 +11,30 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 15
 
-POSITIONS = {  # focal length, F-number, d5, d14, d20, d29, d31, d33, d38
-    1: (23.7, 2.91, 0.8, 17.51, 7.96, 4.39, 6.3, 4.38, 0.035376),
-    2: (41.27, 2.91, 16.17, 7.19, 3.78, 3.36, 8.41, 15.41, 0.043146),
-    3: (67.9, 2.91, 30.38, 1.54, 1.6, 2.0, 13.71, 26.01, 0.017084),
+POSITIONS = {  # focal length, F-number, half field, d5, d14, d20, d29, d31, d33, d38
+    1: (23.7, 2.91, 42.395, 0.8, 17.51, 7.96, 4.39, 6.3, 4.38, 0.035376),
+    2: (41.27, 2.91, 27.66, 16.17, 7.19, 3.78, 3.36, 8.41, 15.41, 0.043146),
+    3: (67.9, 2.91, 17.68, 30.38, 1.54, 1.6, 2.0, 13.71, 26.01, 0.017084),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    6: (0.0, 3.14565e-07, 3.99692e-09, 0.0, -6.7959e-15, 3.16336e-17, -2.23702e-20),
-    7: (0.0, -1.637e-07, -2.9241e-09, 0.0, 0.0, 0.0, 0.0),
-    16: (0.0, -3.13148e-06, -7.0774e-09, 0.0, 0.0, 0.0, 0.0),
-    28: (0.0, -1.46353e-05, -1.7937e-09, 0.0, 0.0, 0.0, 0.0),
-    29: (0.0, 1.32029e-05, -4.09632e-08, 0.0, 0.0, 0.0, 0.0),
-    30: (0.0, 1.61962e-05, -3.89656e-08, 0.0, 0.0, 0.0, 0.0),
-    31: (0.0, 1.37378e-05, -4.82862e-09, 0.0, 0.0, 0.0, 0.0),
-    32: (0.0, 2.48758e-06, -3.39981e-09, 0.0, 0.0, 0.0, 0.0),
+    6: (0.0, 3.14565e-07, 3.99692e-09, -8.13208e-12, -6.7959e-15, 3.16336e-17, -2.23702e-20),
+    7: (0.0, -1.637e-07, -2.9241e-09, 6.55114e-11, -1.75669e-13, 0.0, 0.0),
+    16: (0.0, -3.13148e-06, -7.0774e-09, 1.58284e-11, -1.26483e-13, 0.0, 0.0),
+    28: (0.0, -1.46353e-05, -1.7937e-09, -9.13904e-12, 0.0, 0.0, 0.0),
+    29: (0.0, 1.32029e-05, -4.09632e-08, 8.97916e-11, -2.25443e-13, 0.0, 0.0),
+    30: (0.0, 1.61962e-05, -3.89656e-08, 2.38656e-11, 0.0, 0.0, 0.0),
+    31: (0.0, 1.37378e-05, -4.82862e-09, -5.68009e-11, -9.94801e-14, 0.0, 0.0),
+    32: (0.0, 2.48758e-06, -3.39981e-09, 1.75199e-11, -3.33691e-14, 0.0, 0.0),
 }  # fmt: skip
 
 
 def rows(d5, d14, d20, d29, d31, d33, d38):
     """Surfaces 1 to 38: radius, thickness, (index, Abbe number)."""
     return [
-        (244.446, 2.1, (1.86966, 20)),  # 1: stop
+        (244.446, 2.1, (1.86966, 20)),  # 1
         (138.453, 5.48, (1.59282, 68.6)),
         (INF, 0.25, None),
         (61.328, 5.89, (1.8042, 46.5)),
@@ -48,7 +48,7 @@ def rows(d5, d14, d20, d29, d31, d33, d38):
         (89.779, 4.28, None),
         (-30.809, 0.9, (1.6968, 55.5)),
         (-44.53, d14, None),
-        (INF, 0.8, None),  # 15
+        (INF, 0.8, None),  # 15: stop
         (34.294, 3.34, (1.85108, 40.1)),
         (200.0, 0.2, None),
         (61.494, 3.91, (1.437, 95.1)),
@@ -79,7 +79,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US12627890B1/example-5")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -103,13 +103,23 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

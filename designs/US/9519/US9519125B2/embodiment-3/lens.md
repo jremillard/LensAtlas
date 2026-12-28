@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.45 to 47.85
 - f_number: 3.29 to 6.67
-- half_field_deg: not given
+- half_field_deg: 41.44 to 4.69
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and photographing apparatus
 having the same". It has 9 elements and 6 aspheric surfaces. The focal length is 4.45 to 47.85 mm at
-f/3.29 to 6.67. The table gives 3 positions.
+f/3.29 to 6.67, with a half field of 41.44 to 4.69 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/3.29 to 6.67. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.45 | 3.29 | not given | 0.74 | 14.1 | 3.53 | 3.79 |
-| 2 | 15.78 | 5.42 | not given | 8.85 | 5.37 | 12.01 | 2.96 |
-| 3 | 47.85 | 6.67 | not given | 18.28 | 0.51 | 16.3 | 2.32 |
+| 1 | 4.45 | 3.29 | 41.44 | 0.74 | 14.1 | 3.53 | 3.79 |
+| 2 | 15.78 | 5.42 | 13.98 | 8.85 | 5.37 | 12.01 | 2.96 |
+| 3 | 47.85 | 6.67 | 4.69 | 18.28 | 0.51 | 16.3 | 2.32 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

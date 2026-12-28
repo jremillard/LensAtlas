@@ -79,7 +79,7 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 | f | focal length |  | 15.99 | mm | 0.064 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
 | bf | back focus, from the last surface with power |  | 38.09 | mm | 0.152 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
 | ih | image height of the chief ray, magnitude | 90 deg | 20.8 | mm | 0.416 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
-| lateral | largest lateral color |  | 10.3 | um | 0.3 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
+| lateral | largest difference between the image heights of the chief rays of the three wavelengths | 0, 30, 60 and 90 deg | 10.3 | um | 0.3 | printed | Yan, master's thesis, University of Arizona 2016, tables 6.4 and 6.6 |
 | zemax_f | focal length, magnitude, in the image medium |  | 15.9877 | mm | 0.016 | zemax | Yang2016a.txt |
 | zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 38.25245 | mm | 0.0383 | zemax | Yang2016a.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 21.96205 | mm | 0.22 | zemax | Yang2016a.txt |
@@ -93,3 +93,10 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Yang2016a.zmx` and
   `prescription_files/Yang2016a.txt`. They were converted by a script.
+- The thesis was not available to the second reader, so the four printed values were not compared
+  with it. The definition of `lateral` is an assumption.
+- The table gives a chief ray height of 21.88 at 90 deg and a paraxial back focus of 38.25. The
+  printed 20.8 and 38.09 do not follow from it. Expect `ih` and `bf` to fail.
+- `lateral` depends strongly on the dispersion curves: the Zemax indices above give 9.90 um.
+- A second AI compared the numbers with the source and corrected: exact definition of `lateral`. The
+  numbers of the Zemax file agree.

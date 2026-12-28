@@ -1,9 +1,9 @@
-# Camera lens, 8 elements, 18.4 mm, f/5.72
+# Wide-angle lens, 8 elements, 18.4 mm, f/5.72
 
 - lens: US12724252B2/example-1
 - source: US12724252B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.4
 - f_number: 5.72
-- half_field_deg: 19.63
+- half_field_deg: 50.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and
+A wide-angle lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and
 method for manufacturing the zoom optical system". It has 8 elements and 7 aspheric surfaces. The
-focal length is 18.4 mm at f/5.72, with a half field of 19.63 degrees.
+focal length is 18.4 mm at f/5.72, with a half field of 50.09 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ focal length is 18.4 mm at f/5.72, with a half field of 19.63 degrees.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 19.629 degrees.
+- Half field: 50.09 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 18.4 | mm | 0.0736 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 8.581 | mm | 0.0343 | printed | TABLE-US-00001 or the text next to it |
-| ih | image height of the chief ray, magnitude | 19.629 deg | 19.629 | mm | 0.393 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.09 deg | 19.629 | mm | 0.393 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,5 +89,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 6.50772). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

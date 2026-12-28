@@ -1,24 +1,24 @@
-# Miniature camera lens, 7 elements, 6.158 mm
+# Wide-angle lens, 7 elements, 6.158 mm, f/1.4
 
 - lens: US11567299B2/embodiment-3
 - source: US11567299B2
 - example: Embodiment 3, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.158
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens from the patent "Optical image capturing system". It has 7 elements and 12
-aspheric surfaces. The focal length is 6.158 mm.
+A wide-angle lens from the patent "Optical image capturing system". It has 7 elements and 12
+aspheric surfaces. The focal length is 6.158 mm at f/1.4, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ aspheric surfaces. The focal length is 6.158 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ aspheric surfaces. The focal length is 6.158 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | -0.468 | air | stop |
-| 2 | 5.4014152 | 0.493 | 2.001 / 8.44 | element 1 |
+| 2 | 5.4014152 | 0.493 | 2.001 / 29.13 | element 1 |
 | 3 | 14.13623705 | 0.05 | air |  |
 | 4 | 11.65854746 | 0.2 | 1.661 / 20.4 | element 2, asphere |
 | 5 | 5.499580028 | 0.794 | air | asphere |
@@ -96,6 +96,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -15.9556), `f_element4` (calculated -72.7976). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  Abbe numbers.
+- **Doubtful value** `f_element2` (calculated -15.9556): printed -15.818 vs -15.956 from the data;
+  matches n about 1.667 instead of the printed 1.661.
+- **Doubtful value** `f_element4` (calculated -72.7976): printed -72.195 vs -72.798 from the data;
+  matches n about 1.667 instead of the printed 1.661.

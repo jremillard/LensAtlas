@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 1.815 mm, f/2.1
+# Wide-angle lens, 5 elements, 1.815 mm, f/2.1
 
 - lens: US8416510B2/table-2
 - source: US8416510B2
 - example: Table 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.815
 - f_number: 2.1
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Optical Logic Inc. from the patent "Imaging lens". It has 5 elements and 4 aspheric
-surfaces. The focal length is 1.815 mm at f/2.1.
+A wide-angle lens by Optical Logic Inc. from the patent "Imaging lens". It has 5 elements and 4
+aspheric surfaces. The focal length is 1.815 mm at f/2.1, with a half field of 90 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ surfaces. The focal length is 1.815 mm at f/2.1.
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

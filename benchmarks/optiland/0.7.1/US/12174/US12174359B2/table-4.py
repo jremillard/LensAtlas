@@ -6,15 +6,15 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import AbbeMaterialE
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 STOP = 1  # not given in the patent
 EPD = 195 / 4  # the F-number is not given, and no result depends on it
 
-ROWS = [  # radius, thickness, (index, Abbe number)
+ROWS = [  # radius, thickness, (index, Abbe number) at the e line
     (175.3, 7.4, (1.4891, 70.2)),  # 1: stop
     (-70.29, 2.6, (1.658, 39.5)),
     (-137.69, 5.0, None),
@@ -34,7 +34,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         index=i,
         radius=radius,
         thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        material=AbbeMaterialE(*glass) if glass else "air",
         is_stop=i == STOP,
     )
 lens.surfaces.add(index=len(ROWS) + 1)

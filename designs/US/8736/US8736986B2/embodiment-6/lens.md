@@ -55,15 +55,15 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 1 | -4.8536 | -2.9274E-02 | -2.1279E-01 | -4.299E-01 | 6.2622E-01 | -1.5695E+00 | 2.0042E+00 | 0 |
 | 2 | 50 | -2.8652E-01 | -2.3473E-01 | -6.2913E-01 | 3.77E+00 | -2.9803E+00 | -1.2483E-05 | 0 |
-| 4 | -49.133 | -2.7943E-01 | -8.1656E-02 | -1.1884E+00 | 3.103E+00 | -4.4078E+00 | -4.351E+00 | 2.2486E-04 |
-| 5 | -0.29209 | -5.4008E-02 | -1.0497E-01 | 8.6979E-02 | -5.4904E-02 | 1.5792E-02 | -2.6208E-03 | 0 |
+| 4 | -49.133 | -2.7943E-01 | -8.1656E-02 | -1.1884E+00 | 3.103E+00 | -4.4078E+00 | -4.351E+00 | 0 |
+| 5 | -0.29209 | -5.4008E-02 | -1.0497E-01 | 8.6979E-02 | -5.4904E-02 | 1.5792E-02 | -2.6208E-03 | 2.2486E-04 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.87 | mm | 0.0115 | printed | TABLE-US-00015 or the text next to it |
-| f_element1 | focal length of element 1 in air |  | 279 | mm | 2.23 | printed | TABLE-US-00015 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 2.79 | mm | 0.0223 | printed | TABLE-US-00015 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -14.42 | mm | 0.115 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
@@ -77,5 +77,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 2.78787). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, aspheric terms.

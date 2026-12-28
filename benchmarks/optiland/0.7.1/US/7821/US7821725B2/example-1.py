@@ -1,4 +1,4 @@
-"""US7821725B2/example-1: camera lens, 4 elements, 2.9 mm. Optiland 0.7.1.
+"""US7821725B2/example-1: camera lens, 4 elements, 2.9 mm, f/2.88. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 2
-EPD = 2.9 / 4  # the F-number is not given, and no result depends on it
+EPD = 2.9 / 2.88
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (0.932, 0.25, (1.513, 55)),  # 1

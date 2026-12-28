@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.071
 - f_number: 1.95
-- half_field_deg: not given
+- half_field_deg: 44.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Changzhou Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 6.071 mm at f/1.95.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 6.071 mm at f/1.95, with a
+half field of 44.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 6.071 mm 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 44.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -120,6 +121,7 @@ Materials are index / Abbe number.
 | f_element7 | focal length of element 7 in air |  | 16.754 | mm | 0.134 | printed | TABLE-US-00005 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -56.451 | mm | 0.452 | printed | TABLE-US-00005 or the text next to it |
 | f_element9 | focal length of element 9 in air |  | -8.959 | mm | 0.0717 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 44.5 deg | 6 | mm | 0.12 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -130,7 +132,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 18.6375), `f_element5` (calculated -8.05211), `f_element8` (calculated
-  -56.996), `f_element9` (calculated -9.04169). The patent means something else, or the number was
-  misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element3` (calculated 18.6375): printed focal lengths of the 1.6613 elements
+  are about 1.2% below what the listed index gives.
+- **Doubtful value** `f_element5` (calculated -8.05211): same (index 1.6613).
+- **Doubtful value** `f_element8` (calculated -56.996): same (index 1.6613), about 1% off.
+- **Doubtful value** `f_element9` (calculated -9.04169): same, about 0.9% off (index 1.6359).

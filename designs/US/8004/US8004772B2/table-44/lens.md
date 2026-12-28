@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.944 to 24.589
 - f_number: 2.87 to 6.03
-- half_field_deg: 40.6 to 10.15
+- half_field_deg: 40.6 to 8.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 7 elements and 5 aspheric surfaces. The focal length is 4.944 to 24.589 mm at f/2.87 to 6.03,
-with a half field of 40.6 to 10.15 degrees. The table gives 3 positions.
+with a half field of 40.6 to 8.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 40.6 to 10.15 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d11 | d13 | d17 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.944 | 2.86849 | 40.5984 | 15.4234 | 2.636 | 3.3894 | 0.429109 |
-| 2 | 10.9999 | 4.47181 | 20.2992 | 4.4723 | 7.7519 | 4.023 | 0.352292 |
-| 3 | 24.5887 | 6.02934 | 10.1496 | 0.2 | 21.3068 | 2.6861 | 0.387003 |
+| 2 | 10.9999 | 4.47181 | 18.7047 | 4.4723 | 7.7519 | 4.023 | 0.352292 |
+| 3 | 24.5887 | 6.02934 | 8.5997 | 0.2 | 21.3068 | 2.6861 | 0.387003 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,5 +98,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.70945). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih_1` (calculated 3.70945): printed image height (constant for all positions)
+  is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle
+  through the real distortion (positions 2 and 3 do match).

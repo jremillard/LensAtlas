@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.1 to 15.01
 - f_number: 4.1
-- half_field_deg: not given
+- half_field_deg: 90.14 to 90.39
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and imaging apparatus having the
 same". It has 13 elements with spherical surfaces only. The focal length is 8.1 to 15.01 mm at
-f/4.1. The table gives 3 positions.
+f/4.1, with a half field of 90.14 to 90.39 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ f/4.1. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d18 | d25 |
 |---|---|---|---|---|---|---|
-| 1 | 8.1 | 4.1 | not given | 30.21 | 6.14 | 11.78 |
-| 2 | 12.51 | 4.1 | not given | 10.77 | 4.56 | 20.27 |
-| 3 | 15.01 | 4.1 | not given | 4.99 | 4.41 | 24.66 |
+| 1 | 8.1 | 4.1 | 90.14 | 30.21 | 6.14 | 11.78 |
+| 2 | 12.51 | 4.1 | 90.45 | 10.77 | 4.56 | 20.27 |
+| 3 | 15.01 | 4.1 | 90.39 | 4.99 | 4.41 | 24.66 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,6 +88,12 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 11.5 mm at position 1: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 18 mm at position 2: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 21.6 mm at position 3: a field angle of 90 degrees or more can not be set up as an
+  angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -95,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

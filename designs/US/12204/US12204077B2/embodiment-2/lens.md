@@ -111,3 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 3.80899): not a file error; IH 4.000 is the common sensor half
+  diagonal. The real chief ray at 39.55 deg gives 3.81 (the surface polynomial turns at the very
+  edge).

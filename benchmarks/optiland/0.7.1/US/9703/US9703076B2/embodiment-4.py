@@ -1,4 +1,4 @@
-"""US9703076B2/embodiment-4: camera lens, 5 elements, 3.091 mm. Optiland 0.7.1.
+"""US9703076B2/embodiment-4: wide-angle lens, 5 elements, 3.091 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
-EPD = 3.091 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.091 / 1.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-364.725, 1.020897, (1.63853, 55.45)),  # 1

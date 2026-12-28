@@ -55,14 +55,14 @@ field of 31.7 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 3.6567E-02 | 9.28051E-02 | -1.73164E-01 | 0 |
-| 2 | 0 | 5.121E-02 | -6.00915E-01 | 1.02124E+00 | 0 |
-| 4 | 0 | -1.36123E-01 | -2.91997E+00 | 1.79892E+01 | -6.29711E+01 |
-| 5 | 0 | -8.93404E-02 | 5.88791E-01 | 1.64984E-01 | 0 |
-| 6 | 0 | -1.24396E-01 | 1.34962E-01 | -7.5636E-02 | 0 |
-| 7 | 0 | -1.68098E-01 | 6.08137E-02 | -2.3583E-02 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | -0.448235 | 3.6567E-02 | 9.28051E-02 | -1.73164E-01 | 0 | 0 |
+| 2 | -33.1506 | 5.121E-02 | -6.00915E-01 | 1.02124E+00 | 0 | 0 |
+| 4 | -1.12702 | -1.36123E-01 | -2.91997E+00 | 1.79892E+01 | -6.29711E+01 | 6.53559E+01 |
+| 5 | -0.181125 | -8.93404E-02 | 5.88791E-01 | 1.64984E-01 | 0 | 0 |
+| 6 | -29.0359 | -1.24396E-01 | 1.34962E-01 | -7.5636E-02 | 2.09185E-02 | -2.34988E-03 |
+| 7 | -6.90682 | -1.68098E-01 | 6.08137E-02 | -2.3583E-02 | 6.08246E-03 | -1.07127E-03 |
 
 ## Expected results
 
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

@@ -91,12 +91,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.58 | mm | 0.0183 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 13.18 | mm | 0.0527 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.22 deg, position 1 | 3 | mm | 0.06 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 34.85 | mm | 0.139 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 22.67 | mm | 0.0907 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 4.92 deg, position 2 | 3 | mm | 0.06 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 65.14 | mm | 0.261 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 20.73 | mm | 0.0829 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.64 deg, position 3 | 3 | mm | 0.06 | printed | TABLE-US-00002 or the text next to it |
 | f_4 | focal length | position 4 | 149.95 | mm | 0.6 | printed | TABLE-US-00002 or the text next to it |
 | bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 5.38 | mm | 0.075 | printed | TABLE-US-00002 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 1.15 deg, position 4 | 3 | mm | 0.06 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -107,5 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_4`
-  (calculated 5.47108). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih_1` (calculated 2.87346): the printed height is that without distortion.
+- **Doubtful value** `bf_4` (calculated 5.47108): printed BF 5.38 equals the spacings (d24 2.40 +
+  3.00/1.51633 + 1.00), but the paraxial focus of the rounded table at f=150 is 5.47.

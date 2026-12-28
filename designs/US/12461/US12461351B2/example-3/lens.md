@@ -91,9 +91,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 26 | 0 | 1.2174E-06 | -3.38308E-11 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 26 | 0 | 1.2174E-06 | -3.38308E-11 | -6.88824E-14 |
 
 ## Expected results
 
@@ -101,10 +101,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 45.23 | mm | 0.181 | printed | TABLE-US-00007 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 53.6 | mm | 0.214 | printed | TABLE-US-00007 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 27.16 deg, position 1 | 23.2 | mm | 0.464 | printed | TABLE-US-00007 or the text next to it |
 | f_2 | focal length | position 2 | 72.47 | mm | 0.29 | printed | TABLE-US-00007 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 53.6 | mm | 0.214 | printed | TABLE-US-00007 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.75 deg, position 2 | 23.2 | mm | 0.464 | printed | TABLE-US-00007 or the text next to it |
 | f_3 | focal length | position 3 | 130.93 | mm | 0.524 | printed | TABLE-US-00007 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 53.6 | mm | 0.214 | printed | TABLE-US-00007 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.05 deg, position 3 | 23.2 | mm | 0.464 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,3 +118,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- **Doubtful values** `ih_1` (calculated 22.375), `ih_2` (calculated 24.1626), `ih_3` (calculated
+  24.5819): the printed height is that without distortion.

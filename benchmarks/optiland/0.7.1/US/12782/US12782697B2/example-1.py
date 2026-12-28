@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 31
 EPD = 7.48 / 1.77
+HALF_FIELD = 36.33
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-1989.919, 6.0, (1.83481, 42.7)),  # 1
@@ -74,9 +75,9 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A3, A4, ... A16
-    13: (1.0, -4.0506e-07, 2.79674e-06, -4.83707e-08, 2.18657e-08, -5.56176e-09, 7.32202e-10, -5.49621e-11, 2.12926e-12, -7.40424e-15, -3.50563e-15, 1.86927e-16, -4.90182e-18, 6.78738e-20, -3.80788e-22),
-    21: (-3.0, -1.6259e-07, 3.8151e-07, -2.84792e-09, 1.54971e-10, -1.05666e-12, -3.83744e-13, 2.55941e-14, -8.68258e-16, 2.02105e-17, -3.54544e-19, 4.69195e-21, -6.3908e-23, 1.05641e-24, -9.01375e-27),
-    29: (-2.75661, -4.66698e-07, 2.81546e-08, -8.40144e-08, 1.27106e-08, -1.10345e-09, 5.47326e-11, -1.30281e-12, -3.03591e-15, 7.47107e-16, 4.91519e-18, -1.13669e-18, 3.18642e-20, -3.85878e-22, 1.79803e-24),
+    13: (2.0, -4.0506e-07, 2.79674e-06, -4.83707e-08, 2.18657e-08, -5.56176e-09, 7.32202e-10, -5.49621e-11, 2.12926e-12, -7.40424e-15, -3.50563e-15, 1.86927e-16, -4.90182e-18, 6.78738e-20, -3.80788e-22),
+    21: (-2.0, -1.6259e-07, 3.8151e-07, -2.84792e-09, 1.54971e-10, -1.05666e-12, -3.83744e-13, 2.55941e-14, -8.68258e-16, 2.02105e-17, -3.54544e-19, 4.69195e-21, -6.3908e-23, 1.05641e-24, -9.01375e-27),
+    29: (-1.75661, -4.66698e-07, 2.81546e-08, -8.40144e-08, 1.27106e-08, -1.10345e-09, 5.47326e-11, -1.30281e-12, -3.03591e-15, 7.47107e-16, 4.91519e-18, -1.13669e-18, 3.18642e-20, -3.85878e-22, 1.79803e-24),
 }  # fmt: skip
 
 
@@ -107,7 +108,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -116,6 +119,14 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 out["bf"] = paraxial_focus(lens)
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

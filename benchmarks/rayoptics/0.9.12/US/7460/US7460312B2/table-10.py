@@ -1,4 +1,4 @@
-"""US7460312B2/table-10: zoom lens, 7 elements, 8.1 to 23.15 mm. RayOptics 0.9.12.
+"""US7460312B2/table-10: zoom lens, 7 elements, 8.1 to 23.15 mm, f/2.9 to 5.5. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,42 +9,43 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 5
 
-POSITIONS = {  # focal length, F-number, d4, d9, d12, d16; F/4 is assumed, no result depends on it
-    1: (8.1, 4.0, 15.88, 4.99, 3.13, 0.591368),
-    2: (13.7, 4.0, 7.54, 10.93, 2.3, 0.590928),
-    3: (23.15, 4.0, 2.4, 19.5, 1.3, 0.584736),
+POSITIONS = {  # focal length, F-number, d4, d10, d13, d17
+    1: (8.1, 2.9, 15.28, 4.99, 3.13, 0.591368),
+    2: (13.7, 3.8, 6.94, 10.93, 2.3, 0.590928),
+    3: (23.15, 5.5, 1.8, 19.5, 1.3, 0.584736),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8
     3: (0.0, -4.6203e-05, -8.2348e-07, 3.7448e-08),
     4: (0.0, -1.8821e-04, -5.371e-07, -7.5388e-10),
-    5: (0.0, -4.5726e-04, 3.248e-06, -9.7755e-07),
-    6: (0.0, 1.0819e-04, 4.5225e-06, -7.8139e-07),
-    10: (0.0, -5.0747e-05, 3.0417e-06, -5.3035e-08),
+    6: (0.0, -4.5726e-04, 3.248e-06, -9.7755e-07),
+    7: (0.0, 1.0819e-04, 4.5225e-06, -7.8139e-07),
+    11: (0.0, -5.0747e-05, 3.0417e-06, -5.3035e-08),
 }  # fmt: skip
 
 
-def rows(d4, d9, d12, d16):
-    """Surfaces 1 to 16: radius (0 is flat), thickness, (index, Abbe number)."""
+def rows(d4, d10, d13, d17):
+    """Surfaces 1 to 17: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
-        (1290.007, 0.7, (1.883, 40.8)),  # 1: stop
+        (1290.007, 0.7, (1.883, 40.8)),  # 1
         (8.454, 2.0, None),
         (19.527, 1.85, (1.83291, 24.1)),
         (-1000.0, d4, None),
-        (6.416, 1.85, (1.58636, 60.9)),  # 5
+        (0.0, 0.6, None),  # 5: stop
+        (6.416, 1.85, (1.58636, 60.9)),
         (-24.239, 0.1, None),
         (8.522, 1.6, (1.7725, 49.6)),
         (-16.422, 1.5, (1.8061, 33.3)),
-        (3.905, d9, None),
-        (47.492, 2.4, (1.688, 55.8)),  # 10
+        (3.905, d10, None),  # 10
+        (47.492, 2.4, (1.688, 55.8)),
         (-12.987, 0.9, (1.6727, 32.1)),
-        (-19.802, d12, None),
+        (-19.802, d13, None),
         (0.0, 0.9, (1.51633, 64.1)),
-        (0.0, 0.51, None),
-        (0.0, 0.5, (1.51633, 64.1)),  # 15
-        (0.0, d16, None),
+        (0.0, 0.51, None),  # 15
+        (0.0, 0.5, (1.51633, 64.1)),
+        (0.0, d17, None),
     ]
 
 

@@ -39,17 +39,17 @@ f/2, with a half field of 75 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 63.29116 | 5.21748 | 1.788074 | element 1 |
+| 1 | 63.29116 | 5.21748 | 1.788074 / 46.571 | element 1 |
 | 2 | 15.65243 | 14.89999 | air |  |
-| 3 | 78.71576 | 4.3479 | 1.508385 | element 2 |
+| 3 | 78.71576 | 4.3479 | 1.508385 / 64.14 | element 2 |
 | 4 | 12.92904 | 6.86592 | air |  |
-| 5 | 36.3369 | 16.81893 | 1.817226 | element 3 |
+| 5 | 36.3369 | 16.81893 | 1.817226 / 23.778 | element 3 |
 | 6 | -36.3369 | 0.43479 | air |  |
 | 7 | infinity | 2.17395 | air | stop |
-| 8 | infinity | 4.3479 | 1.817226 | element 4 |
-| 9 | 13.60496 | 13.41992 | 1.684734 | element 5 |
+| 8 | infinity | 4.3479 | 1.817226 / 23.778 | element 4 |
+| 9 | 13.60496 | 13.41992 | 1.684734 / 55.535 | element 5 |
 | 10 | -30.06466 | 0.86958 | air |  |
-| 11 | 39.66773 | 8.69579 | 1.788074 | element 6 |
+| 11 | 39.66773 | 8.69579 | 1.788074 / 46.571 | element 6 |
 | 12 | infinity | 19.73552 | air | to the image |
 
 Materials are index / Abbe number.
@@ -70,3 +70,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

@@ -16,8 +16,8 @@ STOP = 13
 
 POSITIONS = {  # focal length, F-number, half field, d6, d12, d19, d21, d23, d25
     1: (4.6466, 3.21632, 42.0235, 0.3, 16.0289, 1.5129, 2.4853, 4.7679, 0.779364),
-    2: (14.2428, 4.83255, None, 7.6536, 5.67, 7.4323, 3.9951, 4.5287, 0.751535),
-    3: (43.6536, 6.12759, None, 17.95, 0.5031, 11.3336, 5.9037, 2.6676, 0.738896),
+    2: (14.2428, 4.83255, 15.0548, 7.6536, 5.67, 7.4323, 3.9951, 4.5287, 0.751535),
+    3: (43.6536, 6.12759, 5.0078, 17.95, 0.5031, 11.3336, 5.9037, 2.6676, 0.738896),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
@@ -114,9 +114,8 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

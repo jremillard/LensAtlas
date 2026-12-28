@@ -30,7 +30,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (147.415, 4.5, (1.59319, 67.87)),
     (-34.8052, 37.6932, None),
     (0.0, 2.11, (1.5168, 64.11)),
-    (0.0, 1.0, (2, 14.111)),
+    (0.0, 1.0, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -73,12 +73,11 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 lens = opm
-out = {"f": lens["analysis_results"]["parax_data"].fod.efl / 2}
-# From surface 12, the last one with power.
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+# From surface 12, the last one with power, with the plates as thickness / index.
 out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(thickness for _, thickness, _ in ROWS[11:-1])
+    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[11:-1])
 )
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

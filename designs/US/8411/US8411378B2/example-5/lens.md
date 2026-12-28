@@ -90,16 +90,16 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.06 | mm | 0.0242 | printed | TABLE-US-00005 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
+| bf_1 | paraxial focus from surface 19, plane plates counted as thickness / index | position 1 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 39.345 deg, position 1 | 4.63 | mm | 0.0926 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 8.49 | mm | 0.034 | printed | TABLE-US-00005 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
+| bf_2 | paraxial focus from surface 19, plane plates counted as thickness / index | position 2 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 11.9 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
+| bf_3 | paraxial focus from surface 19, plane plates counted as thickness / index | position 3 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
 | f_4 | focal length | position 4 | 16.69 | mm | 0.0668 | printed | TABLE-US-00005 or the text next to it |
-| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
+| bf_4 | paraxial focus from surface 19, plane plates counted as thickness / index | position 4 | 2.65 | mm | 0.0106 | printed | TABLE-US-00005 or the text next to it |
 | f_5 | focal length | position 5 | 23.5 | mm | 0.094 | printed | TABLE-US-00005 or the text next to it |
-| bf_5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 5 | 2.65 | mm | 0.0118 | printed | TABLE-US-00005 or the text next to it |
+| bf_5 | paraxial focus from surface 19, plane plates counted as thickness / index | position 5 | 2.65 | mm | 0.0118 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,6 +110,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 3.28076), `bf_2` (calculated 3.28646), `bf_3` (calculated 3.28841), `bf_4` (calculated
-  3.2842), `bf_5` (calculated 3.28056). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: surface of the back
+  focus.
+- The printed BF 2.65 is measured from surface 19, the flat rear face of the last lens element.

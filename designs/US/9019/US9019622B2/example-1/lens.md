@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.407 to 176.3
 - f_number: 2.91 to 6.08
-- half_field_deg: 44.16 to 2.58
+- half_field_deg: 44.16 to 1.29
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 manufacturing zoom lens". It has 13 elements and 2 aspheric surfaces. The focal length is 4.407 to
-176.3 mm at f/2.91 to 6.08, with a half field of 44.16 to 2.58 degrees. The table gives 4 positions.
+176.3 mm at f/2.91 to 6.08, with a half field of 44.16 to 1.29 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -41,9 +41,9 @@ manufacturing zoom lens". It has 13 elements and 2 aspheric surfaces. The focal 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d21 | d24 | d28 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.4075 | 2.90944 | 44.164 | 0.90008 | 34.0504 | 7.45633 | 5.72394 | 0.52972 |
-| 2 | 15.7 | 3.97722 | 28.78854 | 21.69449 | 12.025 | 7.9162 | 15.19647 | 0.528578 |
-| 3 | 47.60001 | 4.78754 | 9.6667 | 43.46347 | 5.16835 | 6.0854 | 23.65638 | 0.527087 |
-| 4 | 176.30006 | 6.08031 | 2.58228 | 57.97994 | 1.84997 | 34.64074 | 3.03952 | 0.527383 |
+| 2 | 15.7 | 3.97722 | 14.39427 | 21.69449 | 12.025 | 7.9162 | 15.19647 | 0.528578 |
+| 3 | 47.60001 | 4.78754 | 4.83335 | 43.46347 | 5.16835 | 6.0854 | 23.65638 | 0.527087 |
+| 4 | 176.30006 | 6.08031 | 1.29114 | 57.97994 | 1.84997 | 34.64074 | 3.03952 | 0.527383 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,10 +96,13 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 44.164 deg, position 1 | 7 | mm | 0.14 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 15.7 | mm | 0.0628 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.53 | mm | 0.00785 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 14.39427 deg, position 2 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 47.60001 | mm | 0.19 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.53 | mm | 0.0238 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.83335 deg, position 3 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 | f_4 | focal length | position 4 | 176.30006 | mm | 0.705 | printed | TABLE-US-00001 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 0.52999 | mm | 0.0882 | printed | TABLE-US-00001 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 1.29114 deg, position 4 | 3.9 | mm | 0.078 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,5 +113,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.4998). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih_1` (calculated 3.4998): printed Y (7.0, 7.8) is the full image diagonal;
+  half is 3.5 / 3.9.
+- **Doubtful values** `ih_2` (calculated 4.04961), `ih_3` (calculated 4.04946): the printed height
+  may be that of the image sensor, or a rounded field angle.
+- **Doubtful value** `ih_4` (calculated 4.04978): the printed height is that without distortion.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.52 mm
+# Miniature camera lens, 5 elements, 5.52 mm, f/2.47
 
 - lens: US11442256B2/embodiment-1
 - source: US11442256B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.52
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.47
+- half_field_deg: 22.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens
 assembly, imaging apparatus and electronic device". It has 5 elements and 10 aspheric surfaces. The
-focal length is 5.52 mm.
+focal length is 5.52 mm at f/2.47, with a half field of 22.3 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ focal length is 5.52 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 22.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,3 +106,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

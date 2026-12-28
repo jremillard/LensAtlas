@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 40.8
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 14.78
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by OLYMPUS CORPORATION from the patent "Zoom lens". It has 16 elements and 5 aspheric
-surfaces. The focal length is 40.8 mm at f/2.88.
+surfaces. The focal length is 40.8 mm at f/2.88, with a half field of 14.78 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ surfaces. The focal length is 40.8 mm at f/2.88.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 14.775 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,6 +90,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 40.8 | mm | 0.163 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 29.2 | mm | 0.117 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 14.775 deg | 10.82 | mm | 0.216 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

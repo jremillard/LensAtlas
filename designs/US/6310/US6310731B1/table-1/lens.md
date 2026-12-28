@@ -79,3 +79,7 @@ Materials are index / Abbe number at the e line.
 ## Printed but not compared
 
 - FIG. 1, field curvature: drawn by hand, and the field is not given.
+
+## Notes
+
+- A second AI compared the numbers with the source and found no mistake.

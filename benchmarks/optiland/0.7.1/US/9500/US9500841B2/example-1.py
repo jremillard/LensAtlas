@@ -1,4 +1,4 @@
-"""US9500841B2/example-1: zoom lens, 8 elements, 5.1 to 19.89 mm. Optiland 0.7.1.
+"""US9500841B2/example-1: zoom lens, 8 elements, 5.1 to 19.89 mm, f/2.06 to 4.94. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,20 +13,20 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, d6, d14, d16, d18; F/4 is assumed, no result depends on it
-    1: (5.1, 4.0, 18.67, 4.72, 3.02, 1.17),
-    2: (10.09, 4.0, 10.28, 3.01, 13.63, 0.66),
-    3: (19.89, 4.0, 1.0, 5.33, 20.96, 0.3),
+POSITIONS = {  # focal length, F-number, half field, d6, d14, d16, d18
+    1: (5.1, 2.06, 40.5, 18.67, 4.72, 3.02, 1.17),
+    2: (10.09, 3.33, 19.77, 10.28, 3.01, 13.63, 0.66),
+    3: (19.89, 4.94, 10.26, 1.0, 5.33, 20.96, 0.3),
 }
 
-ASPHERES = {  # surface: K, A4, A6, ... A18
-    1: (0.0, -7.76207e-05, 1.07789e-06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    2: (0.0, -6.11238e-04, 8.19472e-07, -9.3422e-08, 0.0, 0.0, 0.0, 0.0, 0.0),
-    8: (0.0, -1.32252e-04, -1.0512e-06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
-    9: (0.0, 2.00471e-04, -1.41408e-06, 1.61251e-08, 0.0, 0.0, 0.0, 0.0, 0.0),
-    15: (0.0, 3.408e-04, -1.74875e-05, 1.1955e-06, 0.0, 0.0, 0.0, 0.0, 0.0),
-    16: (0.0, 3.66164e-04, -2.04341e-05, 1.51914e-06, 0.0, 0.0, 0.0, 0.0, 0.0),
-    18: (-0.643, 3.79772e-03, -1.76528e-04, 5.12058e-06, 0.0, 0.0, 0.0, 3.02e+00, 1.17e+00),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    1: (0.0, -7.76207e-05, 1.07789e-06, 0.0, 0.0),
+    2: (0.0, -6.11238e-04, 8.19472e-07, -9.3422e-08, 0.0),
+    8: (0.0, -1.32252e-04, -1.0512e-06, 0.0, 0.0),
+    9: (0.0, 2.00471e-04, -1.41408e-06, 1.61251e-08, 0.0),
+    15: (0.0, 3.408e-04, -1.74875e-05, 1.1955e-06, 0.0),
+    16: (0.0, 3.66164e-04, -2.04341e-05, 1.51914e-06, 0.0),
+    18: (-0.643, 3.79772e-03, -1.76528e-04, 5.12058e-06, -6.43661e-08),
 }  # fmt: skip
 
 
@@ -62,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US9500841B2/example-1")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -86,13 +86,23 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -14,9 +14,9 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 546.074  # nm
 STOP = 8
 
-POSITIONS = {  # focal length, F-number, half field, d8, d10, d18
-    1: (0.999, 3.04, 73.4, 0.032, 1.162, -0.036661),
-    2: (1.034, 3.15, None, 0.658, 0.536, -0.10848),
+POSITIONS = {  # focal length, F-number, half field, object distance, d8, d10, d18
+    1: (0.999, 3.04, 73.4, 26.5, 0.032, 1.162, -0.000681),
+    2: (1.034, 3.15, None, 8.7, 0.658, 0.536, -0.000652),
 }
 
 
@@ -54,7 +54,7 @@ def build(table, epd, angle):
     )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
@@ -81,7 +81,7 @@ def chief_ray_height(opm):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = first_order(lens).efl

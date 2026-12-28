@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 61.5 to 52.054
 - f_number: 2.06 to 4.1
 - half_field_deg: 13.3
@@ -29,17 +29,17 @@ degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the lens table for every position.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d9 | d14 | d15 | d20 | d22 | d25 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 61.5 | 2.06 | 13.3 | 1.4753 | 17.3917 | 13.0541 | 1.8367 | 1.6322 | 41.780182 |
-| 2 | 65.4478 | 2.46 | 13.3 | 4.6241 | 14.2429 | 9.8539 | 2.4671 | 4.202 | 28.799291 |
-| 3 | 52.0543 | 4.1 | 13.3 | 17.4561 | 1.4109 | 1.5 | 1.5247 | 13.4983 | -10.087749 |
+| position | focal length | F-number | half field (deg) | object distance | d9 | d14 | d15 | d20 | d22 | d25 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 61.5 | 2.06 | 13.3 | infinity | 1.4753 | 17.3917 | 13.0541 | 1.8367 | 1.6322 | 41.780182 |
+| 2 | 65.4478 | 2.46 | not given | 334.384 | 4.6241 | 14.2429 | 9.8539 | 2.4671 | 4.202 | 41.780185 |
+| 3 | 52.0543 | 4.1 | not given | 105.92 | 17.4561 | 1.4109 | 1.5 | 1.5247 | 13.4983 | 41.780329 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +92,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, distance
+  to the image, object distance.
+- The positions after the first are close-up focus positions at about 1:5 and 1:1. Their object
+  distances are not printed; they are computed so that the image stays at the infinity back focus,
+  giving from surface 1 334.4 (m = -0.198) and 105.9 (m = -0.996). The close-up F-numbers are
+  effective values.

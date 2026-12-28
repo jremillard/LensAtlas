@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.39 to 28.74
 - f_number: 1.85 to 2.6
-- half_field_deg: not given
+- half_field_deg: 33.56 to 23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus
 including the same". It has 13 elements and 2 aspheric surfaces. The focal length is 18.39 to 28.74
-mm at f/1.85 to 2.6. The table gives 3 positions.
+mm at f/1.85 to 2.6, with a half field of 33.56 to 23 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ mm at f/1.85 to 2.6. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d16 | d18 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 18.39 | 1.85 | not given | 31.19 | 34.95 | 0.7 | 9.51 | 0.65 |
-| 2 | 22.02 | 2.14 | not given | 22.28 | 31.31 | 6.79 | 10.36 | 6.26 |
-| 3 | 28.74 | 2.6 | not given | 12.34 | 23.24 | 18.32 | 8.29 | 14.81 |
+| 1 | 18.39 | 1.85 | 33.56 | 31.19 | 34.95 | 0.7 | 9.51 | 0.65 |
+| 2 | 22.02 | 2.14 | 28.99 | 22.28 | 31.31 | 6.79 | 10.36 | 6.26 |
+| 3 | 28.74 | 2.6 | 23 | 12.34 | 23.24 | 18.32 | 8.29 | 14.81 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -527.088 | 1.95 | air |  |
 | 13 | -67.641 | 2.2 | 1.65844 / 50.9 | element 7 |
 | 14 | -646.266 | d14 | air |  |
-| 15 | 85.211 | 2.61 | 1.56384 / 60.7 | element 8 |
+| 15 | 85.211 | 2.61 | 1.56384 / 60.7 | element 8, stop |
 | 16 | -68.338 | d16 | air |  |
 | 17 | 30.967 | 1 | 1.72342 / 38 | element 9 |
 | 18 | 20.99 | d18 | air |  |
@@ -92,10 +92,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.39 | mm | 0.0736 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.25 | mm | 0.0092 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.56 deg, position 1 | 12.2 | mm | 0.244 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 22.02 | mm | 0.0881 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.25 | mm | 0.011 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 28.99 deg, position 2 | 12.2 | mm | 0.244 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 28.74 | mm | 0.115 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.25 | mm | 0.0144 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 23.0 deg, position 3 | 12.2 | mm | 0.244 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,6 +109,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.269448), `bf_2` (calculated 0.262629). The patent means something else, or the
-  number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, stop.
+- **Doubtful value** `bf_1` (calculated 0.269448): printed BF 0.25 for all positions; the table's
+  paraxial focus is 0.269.
+- **Doubtful value** `bf_2` (calculated 0.262629): printed BF 0.25; the table gives 0.263.

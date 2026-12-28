@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 17.515 to 48.508
 - f_number: 4.12 to 4.14
-- half_field_deg: not given
+- half_field_deg: 54 to 22.99
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging device". It has 15 elements
-and 7 aspheric surfaces. The focal length is 17.515 to 48.508 mm at f/4.12 to 4.14. The table gives
-3 positions.
+and 7 aspheric surfaces. The focal length is 17.515 to 48.508 mm at f/4.12 to 4.14, with a half
+field of 54 to 22.99 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ and 7 aspheric surfaces. The focal length is 17.515 to 48.508 mm at f/4.12 to 4.
 - Object at infinity.
 - Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d21 | d23 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 17.515 | 4.12 | not given | 34.997 | 1.361 | 5.309 | 2.054 | 3.929 | 13.5 |
-| 2 | 29.145 | 4.12 | not given | 15.146 | 3.441 | 3.228 | 2.199 | 5.882 | 22.103 |
-| 3 | 48.508 | 4.141 | not given | 1 | 5.67 | 1 | 3.507 | 6.559 | 34.624 |
+| 1 | 17.515 | 4.12 | 54.004 | 34.997 | 1.361 | 5.309 | 2.054 | 3.929 | 13.5 |
+| 2 | 29.145 | 4.12 | 35.867 | 15.146 | 3.441 | 3.228 | 2.199 | 5.882 | 22.103 |
+| 3 | 48.508 | 4.141 | 22.99 | 1 | 5.67 | 1 | 3.507 | 6.559 | 34.624 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,3 +110,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

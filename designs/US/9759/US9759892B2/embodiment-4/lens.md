@@ -61,9 +61,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -1 | 3.0929E-03 | -4.054E-04 | 1.9478E-05 | -3.4127E-07 | 0 |
-| 2 | -0.73229 | 1.352E-02 | 4.7611E-04 | 4.2899E-04 | -5.6233E-05 | -1.8707E-11 |
-| 3 | -99 | 5.0926E-03 | 7.4164E-04 | -1.7611E-04 | -1.4492E-05 | 4.342E-18 |
+| 1 | -1 | 3.0929E-03 | -4.054E-04 | 1.9478E-05 | -3.4127E-07 | -1.8707E-11 |
+| 2 | -0.73229 | 1.352E-02 | 4.7611E-04 | 4.2899E-04 | -5.6233E-05 | 4.342E-18 |
+| 3 | -99 | 5.0926E-03 | 7.4164E-04 | -1.7611E-04 | -1.4492E-05 | 0 |
 | 4 | -99 | 1.5119E-02 | 5.5886E-03 | -1.672E-03 | 1.2146E-04 | 0 |
 | 5 | -44.13 | 3.216E-02 | -2.5613E-03 | -1.5003E-04 | 8.1511E-05 | 0 |
 | 6 | 1.93 | -2.1314E-03 | 9.2143E-04 | -3.2448E-04 | 9.6002E-05 | 0 |
@@ -94,3 +94,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- The blank cells of the A12 row are lost; −1.8707E−11 is read as surface 1 as in embodiments 1 and
+  2. The column of the second value is uncertain (taken as surface 2); its effect is negligible on
+  any surface.

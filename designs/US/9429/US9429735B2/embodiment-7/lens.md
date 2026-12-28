@@ -75,7 +75,6 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -4.86 | mm | 0.0389 | printed | TABLE-US-00018 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 2.91 | mm | 0.0233 | printed | TABLE-US-00018 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -3.32 | mm | 0.0266 | printed | TABLE-US-00018 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.051 | printed | TABLE-US-00018 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,5 +85,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.891142). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: back focus.

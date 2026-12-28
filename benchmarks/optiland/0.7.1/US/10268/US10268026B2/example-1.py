@@ -1,4 +1,4 @@
-"""US10268026B2/example-1: zoom lens, 9 elements, 1 to 1.011 mm, f/2.06 to 0.04. Optiland 0.7.1.
+"""US10268026B2/example-1: zoom lens, 9 elements, 1 to 1.011 mm, f/2.06 to 2.21. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,21 +11,21 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 7
+STOP = 8
 
-POSITIONS = {  # focal length, F-number, half field, d7, d16, d18, d22
-    1: (1.0, 2.0578, 38.6243, 0.562, 0.2953, 0.6395, 0.037756),
-    2: (0.9827, 0.0087, None, 0.562, 0.2024, 0.7324, 0.002453),
-    3: (1.0114, 0.0405, None, 0.4164, 0.1622, 0.9182, -0.143361),
+POSITIONS = {  # focal length, F-number, half field, object distance, d7, d16, d18
+    1: (1.0, 2.0578, 38.624, INF, 0.562, 0.2953, 0.6395),
+    2: (0.9827, 2.0578, None, 26.993, 0.562, 0.2024, 0.7324),
+    3: (1.0114, 2.21, None, 5.402, 0.4164, 0.1622, 0.9182),
 }
 
-ASPHERES = {  # surface: K, A4, A6, ... A18
-    2: (-0.2595, -4.021e-02, -3.5389e-01, 8.1231e-01, -2.8594e+00, 0.0, 0.0, 0.0, 0.0),
-    16: (0.0, 3.9172e-01, 7.631e-01, -6.1183e-02, 4.3105e+00, 0.0, 0.0, 2.953e-01, 6.395e-01),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    2: (-0.2595, -4.021e-02, -3.5389e-01, 8.1231e-01, -2.8594e+00),
+    16: (0.0, 3.9172e-01, 7.631e-01, -6.1183e-02, 4.3105e+00),
 }  # fmt: skip
 
 
-def rows(d7, d16, d18, d22):
+def rows(d7, d16, d18):
     """Surfaces 1 to 22: radius, thickness, (index, Abbe number)."""
     return [
         (3.1165, 0.0865, (1.58887, 61.18)),  # 1
@@ -34,8 +34,8 @@ def rows(d7, d16, d18, d22):
         (-2.904, 0.0054, None),
         (2.9983, 0.1292, (1.91082, 35.25)),  # 5
         (-7.463, 0.2432, None),
-        (INF, d7, None),  # 7: stop
-        (INF, 0.0054, None),
+        (INF, d7, None),
+        (INF, 0.0054, None),  # 8: stop
         (0.9061, 0.2836, (1.49782, 82.57)),
         (-2.4942, 0.03, None),  # 10
         (1.3051, 0.1396, (1.816, 46.59)),
@@ -49,7 +49,7 @@ def rows(d7, d16, d18, d22):
         (INF, 0.0859, (1.5168, 64.2)),
         (INF, 0.0541, None),  # 20
         (INF, 0.0378, (1.5168, 64.2)),
-        (INF, d22, None),
+        (INF, 0.0378, None),
     ]
 
 
@@ -59,7 +59,7 @@ def value(x):
 
 def build(table, epd, angle):
     lens = Optic("US10268026B2/example-1")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -95,7 +95,7 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())

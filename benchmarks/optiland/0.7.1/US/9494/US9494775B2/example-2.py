@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 16
 
-POSITIONS = {  # focal length, F-number, d3, d9, d16, d21, d25, d27
-    1: (12.84, 2.06, 0.84, 26.9, 1.87, 1.79, 4.68, 2.7),
-    2: (22.91, 3.5, 6.97, 13.58, 1.75, 3.32, 4.9, 8.56),
-    3: (62.76, 4.02, 21.03, 1.02, 1.31, 11.72, 7.88, 14.55),
+POSITIONS = {  # focal length, F-number, half field, d3, d9, d16, d21, d25, d27
+    1: (12.84, 2.06, 35.53, 0.84, 26.9, 1.87, 1.79, 4.68, 2.7),
+    2: (22.91, 3.5, 24.55, 6.97, 13.58, 1.75, 3.32, 4.9, 8.56),
+    3: (62.76, 4.02, 10.16, 21.03, 1.02, 1.31, 11.72, 7.88, 14.55),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -69,7 +69,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US9494775B2/example-2")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -93,6 +93,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -103,13 +104,22 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 27, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[26:-1])
     )
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 5.59 mm, f/4.1
+# Wide-angle lens, 11 elements, 5.59 mm, f/4.1
 
 - lens: US12742945B2/example-1
 - source: US12742945B2
 - example: Numerical Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.59
 - f_number: 4.1
-- half_field_deg: not given
+- half_field_deg: 102.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Stereoscopic optical system and image
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Stereoscopic optical system and image
 pickup apparatus". It has 11 elements and one aspheric surface. The focal length is 5.59 mm at
-f/4.1.
+f/4.1, with a half field of 102.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/4.1.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 102.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +88,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

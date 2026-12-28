@@ -13,12 +13,12 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 14
 
-POSITIONS = {  # focal length, F-number, d5, d13, d14, d21, d23, d25
-    1: (4.4, 2.87, 0.7, 37.5, 4.67, 4.39, 8.43, 0.997482),
-    2: (12.45, 3.72, 15.9, 14.14, 2.03, 5.08, 15.12, 0.997296),
-    3: (125.8, 5.29, 57.4, 1.77, 1.49, 26.19, 8.44, 1.006291),
-    4: (5.6, 3.08, 2.65, 29.97, 3.26, 4.71, 9.67, 1.001933),
-    5: (30.51, 4.43, 36.95, 4.26, 4.42, 7.38, 19.46, 1.007031),
+POSITIONS = {  # focal length, F-number, half field, d5, d13, d14, d21, d23, d25
+    1: (4.4, 2.87, 38.4, 0.7, 37.5, 4.67, 4.39, 8.43, 0.997482),
+    2: (12.45, 3.72, 17.29, 15.9, 14.14, 2.03, 5.08, 15.12, 0.997296),
+    3: (125.8, 5.29, 1.76, 57.4, 1.77, 1.49, 26.19, 8.44, 1.006291),
+    4: (5.6, 3.08, 34.67, 2.65, 29.97, 3.26, 4.71, 9.67, 1.001933),
+    5: (30.51, 4.43, 7.24, 36.95, 4.26, 4.42, 7.38, 19.46, 1.007031),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8
@@ -62,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US7982967B2/example-6")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -86,6 +86,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -96,13 +97,22 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 23, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[22:-1])
     )
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

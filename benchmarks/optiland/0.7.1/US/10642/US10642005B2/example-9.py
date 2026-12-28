@@ -1,4 +1,4 @@
-"""US10642005B2/example-9: miniature camera lens, 4 elements, 1 mm, f/2.8. Optiland 0.7.1.
+"""US10642005B2/example-9: wide-angle lens, 4 elements, 1 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 14.05
 STOP = 7
 EPD = 1 / 2.8
-HALF_FIELD = 41.375
+HALF_FIELD = 82.75
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (113.344, 0.34, (1.5311, 56)),  # 1

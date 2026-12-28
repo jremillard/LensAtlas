@@ -1,23 +1,24 @@
-# Microscope objective, 9 elements, 26.7021 mm, f/1.34 (Yu2024)
+# Microscope objective, 6 elements, 20.0031 mm, f/1 (Yu2024)
 
 - lens: LensLibrary/Yu2024
 - source: LensLibrary
 - example: LensLibrary design Yu2024
 - type: microscope objective
-- elements: 9
+- elements: 6
 - surfaces: sphere
 - materials: catalog glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 26.7021
-- f_number: 1.34
+- focal_length_mm: 20.0031
+- f_number: 1
 - wavelength_um: 0.8, 1.05, 1.3
 - reading: LensLibrary
 
 ## Description
 
-An objective for two-photon microscopy with water immersion, a long working distance and a large
-field (Yu and others, Nature Methods, 2024).
+An air objective for two-photon microscopy with a working distance of 20 mm and a large field (Yu and
+others, Nature Methods, 2024). It focuses through a cover glass into water. The focal length in the
+water is 26.7 mm.
 
 ## Conventions
 
@@ -71,7 +72,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_air | focal length in air |  | 20 | mm | 0.2 | printed | Yu et al., Nature Methods 2024 |
-| na | NA |  | 0.5 |  | 0.051 | printed | Yu et al., Nature Methods 2024 |
+| na | numerical aperture at the image: index of the water times the sine of the marginal ray | 0.8 um, axis | 0.5 |  | 0.051 | printed | Yu et al., Nature Methods 2024 |
 | zemax_f | focal length, magnitude, in the image medium |  | 26.70212 | mm | 0.0267 | zemax | Yu2024.txt |
 | zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 2.8868535 | mm | 0.0289 | zemax | Yu2024.txt |
 
@@ -84,3 +85,7 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Yu2024.zmx` and
   `prescription_files/Yu2024.txt`. They were converted by a script.
+- A second AI compared the numbers with the source and corrected: number of elements
+  (6, the cover glass and the water had been counted as lenses); it is an air objective, not one for
+  water immersion; focal length and F-number of the header are now those in air; the definition of the
+  numerical aperture.

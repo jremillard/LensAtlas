@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 12.09
 - f_number: 3.05
-- half_field_deg: 11
+- half_field_deg: 11.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Imaging lens assembly, image
 capturing unit and electronic device". It has 6 elements and 12 aspheric surfaces. The focal length
-is 12.09 mm at f/3.05, with a half field of 11 degrees.
+is 12.09 mm at f/3.05, with a half field of 11.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 12.09 mm at f/3.05, with a half field of 11 degrees.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 11.0 degrees.
+- Half field: 11.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

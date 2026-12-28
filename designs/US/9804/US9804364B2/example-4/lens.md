@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 6.776 mm, f/245
+# Miniature camera lens, 6 elements, 6.776 mm, f/2.45
 
 - lens: US9804364B2/example-4
 - source: US9804364B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.776
-- f_number: 245
+- f_number: 2.45
 - half_field_deg: 41.3
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Image pickup lens". It has 6 elements
-and 12 aspheric surfaces. The focal length is 6.776 mm at f/245, with a half field of 41.3 degrees.
+and 12 aspheric surfaces. The focal length is 6.776 mm at f/2.45, with a half field of 41.3 degrees.
 
 ## Conventions
 
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.776 | mm | 0.0271 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.3 deg | 5.98 | mm | 0.12 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

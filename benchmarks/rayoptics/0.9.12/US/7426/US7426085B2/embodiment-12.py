@@ -1,4 +1,5 @@
-"""US7426085B2/embodiment-12: zoom lens, 12 elements, 5.6 to 55.92 mm. RayOptics 0.9.12.
+"""US7426085B2/embodiment-12: zoom lens, 12 elements, 5.6 to 55.92 mm, f/3.02 to 4.63. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,12 +10,12 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 11
+STOP = 12
 
-POSITIONS = {  # focal length, F-number, d5, d11, d17, d19, d24; F/4 is assumed, no result depends on it
-    1: (5.6, 4.0, 0.6, 23.928, 4.482, 9.787, 1.090489),
-    2: (17.77, 4.0, 11.503, 8.932, 10.595, 18.67, 1.097608),
-    3: (55.92, 4.0, 24.26, 1.867, 15.187, 21.143, 1.09412),
+POSITIONS = {  # focal length, F-number, d5, d11, d17, d19, d24
+    1: (5.6, 3.02, 0.6, 23.928, 4.482, 9.787, 1.090489),
+    2: (17.77, 4.27, 11.503, 8.932, 10.595, 18.67, 1.097608),
+    3: (55.92, 4.63, 24.26, 1.867, 15.187, 21.143, 1.09412),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -37,8 +38,8 @@ def rows(d5, d11, d17, d19, d24):
         (0.0, 9.955, (1.60602, 57.44)),
         (8.982, 0.889, None),
         (14.445, 1.956, (1.84666, 23.78)),  # 10
-        (124.554, d11, None),  # 11: stop
-        (0.0, 1.6, None),
+        (124.554, d11, None),
+        (0.0, 1.6, None),  # 12: stop
         (11.406, 2.222, (1.74993, 45.37)),
         (-179.729, 2.364, None),
         (9.109, 1.778, (1.6516, 58.44)),  # 15

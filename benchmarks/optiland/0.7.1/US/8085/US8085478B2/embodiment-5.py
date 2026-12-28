@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 10
 
-POSITIONS = {  # focal length, F-number, d4, d10, d12
-    1: (4.55, 2.88, 13.64, 4.91, 3.6),
-    2: (13.23, 5.46, 2.46, 14.48, 3.58),
-    3: (21.07, 7.78, 0.29, 23.08, 3.56),
+POSITIONS = {  # focal length, F-number, half field, d4, d10, d12
+    1: (4.55, 2.88, 36.88, 13.64, 4.91, 3.6),
+    2: (13.23, 5.46, 16.32, 2.46, 14.48, 3.58),
+    3: (21.07, 7.78, 10.42, 0.29, 23.08, 3.56),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
@@ -51,7 +51,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US8085478B2/embodiment-5")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -75,6 +75,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -85,10 +86,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -87,8 +87,14 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.11 | mm | 0.0484 | printed | TABLE-US-00006 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.6 deg, position 1 | 10.75 | mm | 0.215 | printed | TABLE-US-00006 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 14.11 | mm | 0.0564 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 23.53 | mm | 0.0941 | printed | TABLE-US-00006 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 24.55 deg, position 2 | 10.75 | mm | 0.215 | printed | TABLE-US-00006 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 8.75 | mm | 0.035 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 47.24 | mm | 0.189 | printed | TABLE-US-00006 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 12.82 deg, position 3 | 10.75 | mm | 0.215 | printed | TABLE-US-00006 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 10.47 | mm | 0.0419 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,3 +105,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, back
+  focus.
+- **Doubtful value** `ih_1` (calculated 8.3171): the printed height is that without distortion.
+- **Doubtful value** `ih_2` (calculated 9.94577): the printed image height is 10.75 mm; the traced
+  chief ray reaches 9.95 because of barrel distortion.

@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 1.068 mm, f/2.8
+# Wide-angle lens, 6 elements, 1.068 mm, f/2.8
 
 - lens: US9638889B2/embodiment-3
 - source: US9638889B2
 - example: Embodiment 3, TABLE-US-00005 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.068
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 90.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It
-has 6 elements and 10 aspheric surfaces. The focal length is 1.068 mm at f/2.8.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 6
+elements and 10 aspheric surfaces. The focal length is 1.068 mm at f/2.8, with a half field of 90.35
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 10 aspheric surfaces. The focal length is 1.068 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90.35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,3 +87,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -17,8 +17,8 @@ STOP = 15  # not given in the patent
 
 POSITIONS = {  # focal length, F-number, half field, d6, d10, d15, d25, d29
     1: (41.3024, 3.59997, 15.3082, 1.8818, 6.7906, 13.0171, 19.0991, 21.7754),
-    2: (89.3487, 4.12017, None, 28.9308, 2.0677, 8.8851, 12.5989, 29.6883),
-    3: (192.9906, 5.8006, None, 39.1703, 3.5347, 1.1406, 1.41, 55.7664),
+    2: (89.3487, 4.12017, 6.955, 28.9308, 2.0677, 8.8851, 12.5989, 29.6883),
+    3: (192.9906, 5.8006, 3.2157, 39.1703, 3.5347, 1.1406, 1.41, 55.7664),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -108,9 +108,8 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

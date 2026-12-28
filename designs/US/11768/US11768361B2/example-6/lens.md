@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 28 to 220
 - f_number: 4.12 to 6.49
-- half_field_deg: not given
+- half_field_deg: 34.16 to 5.62
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image capturing apparatus". It
-has 21 elements and 2 aspheric surfaces. The focal length is 28 to 220 mm at f/4.12 to 6.49. The
-table gives 3 positions.
+has 21 elements and 2 aspheric surfaces. The focal length is 28 to 220 mm at f/4.12 to 6.49, with a
+half field of 34.16 to 5.62 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d21 | d24 | d29 | d32 | d35 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 28 | 4.12 | not given | 0.75 | 24.14 | 3 | 11.68 | 5.25 | 8.48 | 11.43 |
-| 2 | 70 | 5.4 | not given | 26.69 | 11.38 | 2.97 | 5.61 | 5.21 | 12.35 | 28.68 |
-| 3 | 220 | 6.49 | not given | 67.57 | 2.35 | 2 | 1 | 1.5 | 27.9 | 26.01 |
+| 1 | 28 | 4.12 | 34.16 | 0.75 | 24.14 | 3 | 11.68 | 5.25 | 8.48 | 11.43 |
+| 2 | 70 | 5.4 | 17.18 | 26.69 | 11.38 | 2.97 | 5.61 | 5.21 | 12.35 | 28.68 |
+| 3 | 220 | 6.49 | 5.62 | 67.57 | 2.35 | 2 | 1 | 1.5 | 27.9 | 26.01 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,10 +98,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28 | mm | 0.112 | printed | TABLE-US-00006 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 11.43 | mm | 0.0457 | printed | TABLE-US-00006 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 34.16 deg, position 1 | 19 | mm | 0.38 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | TABLE-US-00006 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 28.68 | mm | 0.115 | printed | TABLE-US-00006 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.18 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 220 | mm | 0.88 | printed | TABLE-US-00006 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 26.01 | mm | 0.11 | printed | TABLE-US-00006 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 5.62 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -112,3 +115,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `ih_1` (calculated 16.973), `ih_2` (calculated 22.224), `ih_3` (calculated
+  23.136): the printed height is that without distortion.

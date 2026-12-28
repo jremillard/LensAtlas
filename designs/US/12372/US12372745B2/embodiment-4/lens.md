@@ -104,6 +104,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -2.96468), `ih` (calculated 2.85694). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element3` (calculated -2.96468): printed -2.938 vs -2.965 at the listed
+  index 1.661 (the difference fits a 555 nm index).
+- **Doubtful value** `ih` (calculated 2.85694): calc 2.857 vs printed ImgH 2.94 (nominal sensor half
+  diagonal possible).

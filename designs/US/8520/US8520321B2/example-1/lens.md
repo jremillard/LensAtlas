@@ -65,16 +65,16 @@ Materials are index / Abbe number.
 | 8 | -10 | -3.1081E-02 | -1.63997E-01 | 7.0842E-02 | -1.2504E-02 | 1.5874E-02 | 4.29E-04 | -5.028E-03 |
 | 9 | -6.36825 | 5.7652E-02 | -2.37382E-01 | 1.68737E-01 | -4.1728E-02 | -1.0708E-02 | 8.474E-03 | -1.662E-03 |
 
-| surface | A10 | A12 |
-|---|---|---|
-| 2 | -5.8759E-02 | 1.8339E-02 |
-| 3 | -6.3591E-02 | 1.1704E-02 |
-| 4 | -1.6542E-02 | 0 |
-| 5 | -2.6803E-02 | 0 |
-| 6 | -4.574E-03 | 0 |
-| 7 | -9.63E-03 | 0 |
-| 8 | 1.165E-03 | 0 |
-| 9 | 6.7E-05 | 0 |
+| surface | A10 | A12 | A16 | A18 |
+|---|---|---|---|---|
+| 2 | -5.8759E-02 | 1.8339E-02 | 0 | 0 |
+| 3 | -6.3591E-02 | 1.1704E-02 | 9.588E-03 | -9.119E-03 |
+| 4 | -1.6542E-02 | 0 | 0 | 0 |
+| 5 | -2.6803E-02 | 0 | 0 | 0 |
+| 6 | -4.574E-03 | 0 | 0 | 0 |
+| 7 | -9.63E-03 | 0 | 0 | 0 |
+| 8 | 1.165E-03 | 0 | 0 | 0 |
+| 9 | 6.7E-05 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.921 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -94,3 +95,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

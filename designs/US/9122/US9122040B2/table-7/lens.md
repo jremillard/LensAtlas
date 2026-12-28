@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 4.4 mm, f/1.4
+# Wide-angle lens, 11 elements, 4.4 mm, f/1.4
 
 - lens: US9122040B2/table-7
 - source: US9122040B2
 - example: Table 7, TABLE-US-00007 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.4
 - f_number: 1.4
-- half_field_deg: not given
+- half_field_deg: 50.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by RICOH IMAGING COMPANY, LTD. from the patent "Superwide-angle lens system". It has
-11 elements and 4 aspheric surfaces. The focal length is 4.4 mm at f/1.4.
+A wide-angle lens by RICOH IMAGING COMPANY, LTD. from the patent "Superwide-angle lens system". It
+has 11 elements and 4 aspheric surfaces. The focal length is 4.4 mm at f/1.4, with a half field of
+50.1 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by RICOH IMAGING COMPANY, LTD. from the patent "Superwide-angle le
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.4 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 2.01 | mm | 0.00804 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.1 deg | 5 | mm | 0.1 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

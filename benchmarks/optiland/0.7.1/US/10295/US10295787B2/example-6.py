@@ -1,4 +1,4 @@
-"""US10295787B2/example-6: camera lens, 4 elements, 0.7 mm, f/5.22. Optiland 0.7.1.
+"""US10295787B2/example-6: wide-angle lens, 4 elements, 0.7 mm, f/5.22. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+IMAGE_RADIUS = -15.0
 STOP = 5
 EPD = 0.7 / 5.22
 
@@ -28,10 +29,10 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8
-    3: (-1.0, 2.60187e-02, -5.07766e-03, 3.76355e-04),
-    4: (-9.856, -1.6191e-02, 2.66712e-03, -1.96497e-04),
-    6: (-1.0, 8.72028e-02, -1.45021e-03, 5.65187e-02),
-    8: (-1.613, 1.20896e-01, -5.03443e-02, 1.92782e-02),
+    3: (0.0, 2.60187e-02, -5.07766e-03, 3.76355e-04),
+    4: (-8.856, -1.6191e-02, 2.66712e-03, -1.96497e-04),
+    6: (0.0, 8.72028e-02, -1.45021e-03, 5.65187e-02),
+    8: (-0.613, 1.20896e-01, -5.03443e-02, 1.92782e-02),
 }  # fmt: skip
 
 
@@ -58,7 +59,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         is_stop=i == STOP,
         **extra,
     )
-lens.surfaces.add(index=len(ROWS) + 1)
+lens.surfaces.add(index=len(ROWS) + 1, radius=IMAGE_RADIUS)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)

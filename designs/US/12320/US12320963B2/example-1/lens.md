@@ -113,3 +113,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih_1` (calculated 17.5771): printed 21.64 is the sensor half diagonal; with
+  the wide-end distortion the 59.63 deg ray lands near 17.6 (at tele 42.88 deg it matches).

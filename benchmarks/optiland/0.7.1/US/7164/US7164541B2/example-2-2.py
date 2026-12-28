@@ -1,4 +1,4 @@
-"""US7164541B2/example-2-2: zoom lens, 12 elements, 5.8 to 23.2 mm. Optiland 0.7.1.
+"""US7164541B2/example-2-2: zoom lens, 12 elements, 5.8 to 23.2 mm, f/2.77 to 4.17. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,9 +14,9 @@ WAVELENGTH = 0.5876  # um
 STOP = 11
 
 POSITIONS = {  # focal length, F-number, d5, d10, d11, d19, d23; F/4 is assumed, no result depends on it
-    1: (5.8, 4.0, 1.2, 18.5, 7.91, 2.0, 0.990197),
+    1: (5.8, 2.77, 1.2, 18.5, 7.91, 2.0, 0.990197),
     2: (14.5, 4.0, 14.43, 5.27, 4.12, 5.8, 0.987069),
-    3: (23.2, 4.0, 18.7, 1.0, 1.0, 8.92, 0.981007),
+    3: (23.2, 4.17, 18.7, 1.0, 1.0, 8.92, 0.981007),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

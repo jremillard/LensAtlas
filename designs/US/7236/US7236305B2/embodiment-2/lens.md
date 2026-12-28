@@ -1,25 +1,25 @@
-# Camera lens, 30 elements, 10 mm, f/1.8
+# Zoom lens, 30 elements, 10 to 441.1 mm, f/1.8 to 3.1
 
 - lens: US7236305B2/embodiment-2
 - source: US7236305B2
 - example: Numerical Embodiment 2, TABLE-US-00004 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 30
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 10
-- f_number: 1.8
-- half_field_deg: 28.8
+- focal_length_mm: 10 to 441.1
+- f_number: 1.8 to 3.1
+- half_field_deg: 28.8 to 0.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
-the same". It has 30 elements with spherical surfaces only. The focal length is 10 mm at f/1.8, with
-a half field of 28.8 degrees.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
+the same". It has 30 elements with spherical surfaces only. The focal length is 10 to 441.1 mm at
+f/1.8 to 3.1, with a half field of 28.8 to 0.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,8 +32,15 @@ a half field of 28.8 degrees.
 - Object at infinity.
 - Stop: surface 30.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 28.8 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d12 | d19 | d29 |
+|---|---|---|---|---|---|---|
+| 1 | 10 | 1.8 | 28.8 | 2.4 | 176.2 | 3.3 |
+| 2 | 441.1 | 3.1 | 0.7 | 121.4 | 0.14 | 60.36 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,14 +57,14 @@ a half field of 28.8 degrees.
 | 9 | 189.702 | 18.57 | 1.43496 / 95.1 | element 5 |
 | 10 | -890.21 | 0.3 | air |  |
 | 11 | 149.88 | 11.18 | 1.49845 / 81.6 | element 6 |
-| 12 | 393.239 | 2.4 | air |  |
+| 12 | 393.239 | d12 | air |  |
 | 13 | 521.146 | 2 | 1.77621 / 49.6 | element 7 |
 | 14 | 53.105 | 4.73 | air |  |
 | 15 | -148.563 | 1.8 | 1.77621 / 49.6 | element 8 |
 | 16 | 51.373 | 6.72 | air |  |
 | 17 | -66.261 | 1.8 | 1.79025 / 50 | element 9 |
 | 18 | 47.388 | 7.8 | 1.93306 / 21.3 | element 10 |
-| 19 | -366.607 | 176.2 | air |  |
+| 19 | -366.607 | d19 | air |  |
 | 20 | 633.05 | 6.36 | 1.43985 / 95 | element 11 |
 | 21 | -113.045 | 0.3 | air |  |
 | 22 | 201.15 | 2.5 | 1.65223 / 33.8 | element 12 |
@@ -67,7 +74,7 @@ a half field of 28.8 degrees.
 | 26 | -75.433 | 2.5 | 1.85501 / 23.9 | element 15 |
 | 27 | -155.034 | 0.2 | air |  |
 | 28 | 95.626 | 4.25 | 1.48915 / 70.2 | element 16 |
-| 29 | 293.766 | 3.3 | air |  |
+| 29 | 293.766 | d29 | air |  |
 | 30 | infinity | 3.29 | air | stop |
 | 31 | -98.009 | 1.8 | 1.88814 / 40.8 | element 17 |
 | 32 | 42.998 | 0.2 | air |  |
@@ -104,7 +111,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 441.1 | mm | 1.76 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,3 +123,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- The f=69.79 position is left out because its F-number is not printed.

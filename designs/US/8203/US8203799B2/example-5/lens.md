@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.202 to 9.602
 - f_number: 2.8 to 5.57
-- half_field_deg: not given
+- half_field_deg: 38.6 to 12.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Lens component, image forming optical system,
 and electronic image pickup apparatus using the same". It has 7 elements and 7 aspheric surfaces.
-The focal length is 3.202 to 9.602 mm at f/2.8 to 5.57. The table gives 3 positions.
+The focal length is 3.202 to 9.602 mm at f/2.8 to 5.57, with a half field of 38.6 to 12.9 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ The focal length is 3.202 to 9.602 mm at f/2.8 to 5.57. The table gives 3 positi
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d10 |
 |---|---|---|---|---|---|---|
-| 1 | 3.2024 | 2.8 | not given | 5.7586 | 0.70762 | 1.81426 |
-| 2 | 5.52859 | 3.7887 | not given | 2.49827 | 3.32057 | 1.47518 |
-| 3 | 9.60234 | 5.5747 | not given | 0.66791 | 6.80144 | 0.81259 |
+| 1 | 3.2024 | 2.8 | 38.6 | 5.7586 | 0.70762 | 1.81426 |
+| 2 | 5.52859 | 3.7887 | 21.7 | 2.49827 | 3.32057 | 1.47518 |
+| 3 | 9.60234 | 5.5747 | 12.9 | 0.66791 | 6.80144 | 0.81259 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,10 +84,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.2024 | mm | 0.0128 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.31809 | mm | 0.006 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.6 deg, position 1 | 2.25 | mm | 0.045 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 5.52859 | mm | 0.0221 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.31802 | mm | 0.006 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 21.7 deg, position 2 | 2.25 | mm | 0.045 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 9.60234 | mm | 0.0384 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.3182 | mm | 0.006 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 12.9 deg, position 3 | 2.25 | mm | 0.045 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

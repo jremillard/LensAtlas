@@ -19,8 +19,10 @@ FIELD_Y = -14.0
 
 STOP_Z = -127.722
 MIRROR2_Z = STOP_Z + 121.183
-IMAGE_Z = MIRROR2_Z - 206.455  # the plane is not tilted
+IMAGE_Z = MIRROR2_Z - 206.455
+IMAGE_Y = -180.163
 STOP_TILT = -24.78  # deg, same sense as the table
+IMAGE_TILT = -18.32
 
 TERMS = {  # powers of x and y: coefficients of surfaces 1 and 6
     (0, 1): (-6.4880997149e-01, -3.6959918412e-01),
@@ -53,7 +55,7 @@ lens.surfaces.add(index=0, z=-INF)
 lens.surfaces.add(index=1, z=0.0, radius=183.213171, conic=-0.0293511225, **freeform(0))
 lens.surfaces.add(index=2, z=STOP_Z, rx=math.radians(STOP_TILT), material="mirror", is_stop=True)
 lens.surfaces.add(index=3, z=MIRROR2_Z, radius=-290.0501444, conic=-2.872462318, **freeform(1))
-lens.surfaces.add(index=4, z=IMAGE_Z)
+lens.surfaces.add(index=4, y=IMAGE_Y, z=IMAGE_Z, rx=math.radians(IMAGE_TILT))
 lens.wavelengths.add(WAVE, is_primary=True)
 
 M, N = math.sin(math.radians(FIELD_Y)), math.cos(math.radians(FIELD_Y))
@@ -64,7 +66,9 @@ def trace(x, y, tan_x=0.0):
     x, y = np.atleast_1d(x).astype(float), np.atleast_1d(y).astype(float)
     one = np.ones_like(x)
     k = 1 / math.sqrt(1 + (tan_x * N) ** 2)
-    rays = RealRays(x, y, -200.0 * one, tan_x * N * k * one, M * k * one, N * k * one, one, WAVE * one)
+    rays = RealRays(
+        x, y, -200.0 * one, tan_x * N * k * one, M * k * one, N * k * one, one, WAVE * one
+    )
     lens.surfaces.trace(rays)
     return rays
 

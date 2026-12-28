@@ -1,25 +1,26 @@
-# Camera lens, 5 elements, 10.08 mm, f/3.11
+# Zoom lens, 5 elements, 10.08 to 19.98 mm, f/3.11 to 5.97
 
 - lens: US12210143B2/embodiment-1
 - source: US12210143B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10.08
-- f_number: 3.11
-- half_field_deg: 14.5
+- focal_length_mm: 10.08 to 19.98
+- f_number: 3.11 to 5.97
+- half_field_deg: 14.5 to 7.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
 capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length
-is 10.08 mm at f/3.11, with a half field of 14.5 degrees.
+is 10.08 to 19.98 mm at f/3.11 to 5.97, with a half field of 14.5 to 7.2 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,8 +35,16 @@ is 10.08 mm at f/3.11, with a half field of 14.5 degrees.
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.5 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d8 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 10.08 | 3.11 | 14.5 | 7.331 | 2.93 | 0.962 |
+| 2 | 15 | 4.56 | 9.6 | 4.524 | 1.269 | 5.43 |
+| 3 | 19.98 | 5.97 | 7.2 | 1.029 | 0.434 | 9.76 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,14 +54,14 @@ is 10.08 mm at f/3.11, with a half field of 14.5 degrees.
 | 2 | 5.6062 | 0.803 | 1.545 / 56.1 | element 1, asphere |
 | 3 | 10.4454 | 0.397 | air | asphere |
 | 4 | 8.1886 | 0.6 | 1.566 / 37.4 | element 2, asphere |
-| 5 | 4.304 | 7.331 | air | asphere |
+| 5 | 4.304 | d5 | air | asphere |
 | 6 | infinity | -0.192 | air | stop |
 | 7 | 5.3914 | 2.5 | 1.589 / 61.2 | element 3, asphere |
-| 8 | -11.8246 | 2.93 | air | asphere |
+| 8 | -11.8246 | d8 | air | asphere |
 | 9 | -6.265 | 1.5 | 1.686 / 18.4 | element 4, asphere |
 | 10 | -6.6999 | 0.057 | air | asphere |
 | 11 | -39.0733 | 1.49 | 1.544 / 56 | element 5, asphere |
-| 12 | 4.6915 | 0.962 | air | asphere |
+| 12 | 4.6915 | d12 | air | asphere |
 | 13 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 14 | infinity | 0.6 | air | to the image |
 
@@ -88,12 +97,14 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10.08 | mm | 0.0403 | printed | TABLE-US-00001 or the text next to it |
+| f_1 | focal length | position 1 | 10.08 | mm | 0.0403 | printed | TABLE-US-00001 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 20.98 | mm | 0.168 | printed | TABLE-US-00001 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -16.98 | mm | 0.136 | printed | TABLE-US-00001 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 6.64 | mm | 0.0531 | printed | TABLE-US-00001 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 348.67 | mm | 2.79 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -7.61 | mm | 0.0609 | printed | TABLE-US-00001 or the text next to it |
+| f_2 | focal length | position 2 | 15 | mm | 0.06 | printed | TABLE-US-00001 or the text next to it |
+| f_3 | focal length | position 3 | 19.98 | mm | 0.0799 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -104,3 +115,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- Zoom lens with three zoom states at infinity; Table 1B also prints states focused at 1000 mm,
+  without focal lengths, which are not included.

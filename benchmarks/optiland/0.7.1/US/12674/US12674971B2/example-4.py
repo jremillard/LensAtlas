@@ -14,15 +14,15 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, d4, d6, d15
-    1: (0.48, 3.67, 0.45, 1.28, -0.014967),
-    2: (0.48, 3.67, 0.65, 1.08, -0.057612),
+POSITIONS = {  # focal length, F-number, object distance, d4, d6, d15
+    1: (0.48, 3.67, 13.0, 0.45, 1.28, 0.002031),
+    2: (0.48, 3.67, 2.7, 0.65, 1.08, 0.01144),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
-    2: (-4.372, 1.6463e+00, -2.92809e+00, 3.44475e+00, 0.0, 0.0),
-    5: (-1.0, -2.58176e-01, 3.60095e-01, -3.91154e+00, 1.57092e+01, -1.5797e+01),
-    6: (-1.0, -1.09866e-01, -4.34314e-01, 1.26895e+00, 0.0, 0.0),
+    2: (-3.372, 1.6463e+00, -2.92809e+00, 3.44475e+00, 0.0, 0.0),
+    5: (0.0, -2.58176e-01, 3.60095e-01, -3.91154e+00, 1.57092e+01, -1.5797e+01),
+    6: (0.0, -1.09866e-01, -4.34314e-01, 1.26895e+00, 0.0, 0.0),
 }  # fmt: skip
 
 
@@ -53,7 +53,7 @@ def value(x):
 
 def build(table, epd):
     lens = Optic("US12674971B2/example-4")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -80,7 +80,7 @@ def build(table, epd):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())

@@ -1,4 +1,4 @@
-"""US10627607B2/embodiment-6: miniature camera lens, 8 elements, 3.11 mm. RayOptics 0.9.12.
+"""US10627607B2/embodiment-6: wide-angle lens, 8 elements, 3.11 mm, f/2.9. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 9
-EPD = 3.11 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.11 / 2.9
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (14.809, 2.391, (1.8042, 46.5)),  # 1
@@ -83,8 +83,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD)
 out = {"f": first_order(lens).efl}
-# From surface 17, the last one with power.
-out["bf"] = first_order(lens).bfl + sum(thickness for _, thickness, _ in ROWS[16:-1])
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

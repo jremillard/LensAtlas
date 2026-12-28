@@ -1,10 +1,10 @@
-# Wide-angle lens, 5 elements, 2.5 mm, f/1.8
+# Wide-angle lens, 6 elements, 2.5 mm, f/1.8
 
 - lens: US11668901B2/example-6
 - source: US11668901B2
 - example: Example 6, TABLE-US-00006 in text.md
 - type: wide-angle lens
-- elements: 5
+- elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
@@ -17,7 +17,7 @@
 
 ## Description
 
-A wide-angle lens by TOKYO VISIONARY OPTICS CO., LTD from the patent "Imaging lens". It has 5
+A wide-angle lens by TOKYO VISIONARY OPTICS CO., LTD from the patent "Imaging lens". It has 6
 elements and 12 aspheric surfaces. The focal length is 2.5 mm at f/1.8, with a half field of 52.3
 degrees.
 
@@ -50,9 +50,9 @@ degrees.
 | 7 | -1.6067 | 0.02 | air | asphere |
 | 8 | 7.8466 | 0.5631 | 1.544 / 55.86 | element 4, asphere |
 | 9 | -1.4775 | 0.02 | air | asphere |
-| 10 | infinity | 0.2889 | 1.614 / 25.58 | asphere |
+| 10 | infinity | 0.2889 | 1.614 / 25.58 | element 5, asphere |
 | 11 | infinity | 0.1274 | air | asphere |
-| 12 | 0.9109 | 0.3914 | 1.535 / 55.66 | element 5, asphere |
+| 12 | 0.9109 | 0.3914 | 1.535 / 55.66 | element 6, asphere |
 | 13 | 0.6369 | 0.5 | air | asphere |
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.3697 | air | to the image |
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.5 | mm | 0.051 | printed | TABLE-US-00006 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.3 deg | 3.26 | mm | 0.0652 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -104,3 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, which
+  surfaces belong to an element.
+- Surfaces 10-11 are the aspheric fifth lens, with flat vertex radii: there are six elements.

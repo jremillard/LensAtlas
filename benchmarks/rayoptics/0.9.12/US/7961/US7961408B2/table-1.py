@@ -1,4 +1,4 @@
-"""US7961408B2/table-1: camera lens, 5 elements, 2.294 mm. RayOptics 0.9.12.
+"""US7961408B2/table-1: wide-angle lens, 5 elements, 2.294 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

@@ -1,4 +1,4 @@
-"""US9746644B2/table-24: camera lens, 7 elements, 4.285 mm. RayOptics 0.9.12.
+"""US9746644B2/table-24: wide-angle lens, 7 elements, 4.285 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 7
-EPD = 4.285 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.285 / 2
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (38.46574314, 4.419, (1.801, 34.97)),  # 1

@@ -32,7 +32,8 @@ A fisheye lens after K. Miyamoto, 1964, with a field of 180 degrees.
 - Entrance pupil diameter 2.
 - Fields, field angle in deg, in y: 0, 60, 90.
 - Wavelengths: 0.5875618 um. The main one is 0.5875618 um.
-- Rays are aimed at the stop, so its paraxial size is filled for every field.
+- Rays are aimed at the stop. Its radius for every field is 2.5388, the height of the real edge ray of
+  the axial beam at surface 10 (the paraxial one is 2.5310).
 - Image: surface 18, plane.
 
 ## Prescription
@@ -93,3 +94,4 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/Miyamoto1964.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- A second AI compared the numbers with the source and corrected: size of the stop that the rays fill.

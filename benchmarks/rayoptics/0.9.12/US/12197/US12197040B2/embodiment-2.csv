@@ -8,3 +8,4 @@ f_element5,focal length of element 5 in air,,mm,15.46,0.124,printed,15.4694,0.00
 f_element6,focal length of element 6 in air,,mm,23.59,0.189,printed,23.5912,0.00117,pass
 f_element7,focal length of element 7 in air,,mm,-4.63,0.037,printed,-4.63292,-0.00292,pass
 f_element8,focal length of element 8 in air,,mm,31.95,0.256,printed,31.9593,0.00931,pass
+ih,"image height of the chief ray, magnitude",38.4 deg,mm,5.64,0.113,printed,5.98541,0.345,fail

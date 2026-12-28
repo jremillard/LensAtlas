@@ -94,10 +94,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.97 | mm | 0.0199 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.13 | mm | 0.0125 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 37.63 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 12.78 | mm | 0.0511 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.41 | mm | 0.0176 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.68 deg, position 2 | 3.83 | mm | 0.0766 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 126 | mm | 0.504 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 2.45 | mm | 0.063 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.74 deg, position 3 | 3.83 | mm | 0.0766 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,5 +111,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 3.14364). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf_1` (calculated 3.14364): BF 3.13 vs 3.144 calculated; rounding of the
+  two-decimal zoom spaces.
+- **Doubtful values** `ih_1` (calculated 3.51324), `ih_3` (calculated 3.90779): the printed height
+  is that without distortion.

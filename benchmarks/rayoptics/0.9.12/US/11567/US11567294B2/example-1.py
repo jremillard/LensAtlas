@@ -8,25 +8,25 @@ import json
 from rayoptics.elem.profiles import RadialPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 750.0  # nm
 STOP = 6
 EPD = 20 / 1.22
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (15.7604, 2.795, (1.70504, 53.34)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (15.7604, 2.795, 1.70504),  # 1
     (34.4818, 0.2775, None),
-    (11.6975, 4.4114, (1.8583, 40.15)),
-    (-87.886, 0.8657, (1.72594, 27.23)),
+    (11.6975, 4.4114, 1.8583),
+    (-87.886, 0.8657, 1.72594),
     (7.5646, 2.0219, None),  # 5
     (0.0, 0.7249, None),  # 6: stop
-    (41.7257, 3.9336, (1.7211, 54.07)),
-    (-7.3344, 0.7858, (1.78771, 24.87)),
+    (41.7257, 3.9336, 1.7211),
+    (-7.3344, 0.7858, 1.78771),
     (-141.9597, 0.2361, None),
-    (48.8223, 4.1994, (1.90008, 23.41)),  # 10
+    (48.8223, 4.1994, 1.90008),  # 10
     (-24.527, 1.9573, None),
-    (-12.1696, 0.9415, (1.57718, 58.85)),
+    (-12.1696, 0.9415, 1.57718),
     (0.0, 0.8342, None),
-    (0.0, 4.3473, (1.48317, 69.78)),
+    (0.0, 4.3473, 1.48317),
     (0.0, 0.004314, None),  # 15
 ]
 
@@ -46,7 +46,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, *(glass or ())])
+    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:
         sm.set_stop()
     if number in ASPHERES:
@@ -63,6 +63,6 @@ lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
 # From surface 12, the last one with power, with the plates as thickness / index.
 out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl + (
-    sum(t / (glass[0] if glass else 1) for _, t, glass in ROWS[11:-1])
+    sum(t / (glass if glass else 1) for _, t, glass in ROWS[11:-1])
 )
 print(json.dumps(out))

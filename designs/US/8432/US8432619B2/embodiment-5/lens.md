@@ -5,7 +5,7 @@
 - example: Embodiment 5, TABLE-US-00013 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Image capturing lens
-assembly". It has 6 elements and 10 aspheric surfaces. The focal length is 5.56 mm at f/3.4, with a
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.56 mm at f/3.4, with a
 half field of 31.4 degrees.
 
 ## Conventions
@@ -45,7 +45,7 @@ half field of 31.4 degrees.
 | 2 | -168.8039 | 0.072 | air | asphere |
 | 3 | 1.84235 | 0.344 | 1.633 / 23.4 | element 2, asphere |
 | 4 | 1.03567 | 0.433 | air | asphere |
-| 5 | 3.7001 | 0.801 | 1.543 / 56.5 | element 3 |
+| 5 | 3.7001 | 0.801 | 1.543 / 56.5 | element 3, asphere |
 | 6 | -2.29883 | -0.083 | air | asphere |
 | 7 | infinity | 0.797 | air | stop |
 | 8 | 3.214 | 0.313 | 1.633 / 23.4 | element 4, asphere |
@@ -53,7 +53,7 @@ half field of 31.4 degrees.
 | 10 | -7.1486 | 0.55 | 1.543 / 56.5 | element 5, asphere |
 | 11 | -7.4508 | 0.498 | air | asphere |
 | 12 | -1.62522 | 0.7 | 1.535 / 56.3 | element 6, asphere |
-| 13 | -3.1207 | 0.3 | air |  |
+| 13 | -3.1207 | 0.3 | air | asphere |
 | 14 | infinity | 0.2 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.336 | air | to the image |
 
@@ -61,16 +61,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | -2.19812E-02 | -4.61785E-03 | 1.99133E-05 | 3.27875E-04 | 0 | 0 | 0 |
-| 2 | 0 | -4.37846E-02 | 8.76649E-03 | -8.60805E-04 | 1.18858E-04 | 0 | 0 | 0 |
-| 3 | 0 | -7.12648E-02 | -4.90498E-03 | 5.22638E-03 | -1.03347E-02 | -1.50194E-05 | -3.7902E-06 | 0 |
-| 4 | 0 | -1.383E-01 | -7.84759E-02 | 6.57157E-02 | -1.03014E-01 | 0 | 0 | 0 |
-| 6 | 0 | -3.13721E-02 | -4.6313E-02 | 1.86286E-01 | -2.44232E-01 | 1.6942E-01 | 0 | 0 |
-| 8 | 0 | -2.32848E-01 | 1.04631E-02 | -3.25399E-02 | 6.7725E-02 | -6.95135E-02 | 2.67203E-02 | 0 |
-| 9 | 0 | -1.71636E-01 | 1.36403E-02 | 3.38555E-02 | -3.16638E-02 | 1.39916E-02 | -2.4881E-03 | 0 |
-| 10 | 0 | -1.48136E-02 | -1.48872E-02 | 6.85556E-03 | 2.61209E-03 | 1.11241E-03 | -1.01343E-03 | 0 |
-| 11 | 0 | -4.06792E-03 | -2.67028E-02 | 7.6604E-03 | -2.17598E-04 | -4.94294E-05 | 0 | 0 |
-| 12 | 0 | 1.09658E-01 | -1.77479E-02 | 4.63129E-03 | -3.48722E-04 | 3.76375E-04 | -3.33796E-05 | 8.84572E-05 |
+| 1 | -1.78207 | -2.19812E-02 | -4.61785E-03 | 1.99133E-05 | 3.27875E-04 | -1.50194E-05 | -3.7902E-06 | 0 |
+| 2 | 20.7088 | -4.37846E-02 | 8.76649E-03 | -8.60805E-04 | 1.18858E-04 | 0 | 0 | 0 |
+| 3 | -0.0395486 | -7.12648E-02 | -4.90498E-03 | 5.22638E-03 | -1.03347E-02 | 0 | 0 | 0 |
+| 4 | 0.106476 | -1.383E-01 | -7.84759E-02 | 6.57157E-02 | -1.03014E-01 | 0 | 0 | 0 |
+| 5 | 2.55284 | -3.13721E-02 | -4.6313E-02 | 1.86286E-01 | -2.44232E-01 | 1.6942E-01 | 0 | 0 |
+| 6 | -2.40679 | -1.0922E-01 | 2.27852E-02 | -1.71297E-02 | 4.40879E-03 | 0 | 0 | 0 |
+| 8 | 5.40005 | -2.32848E-01 | 1.04631E-02 | -3.25399E-02 | 6.7725E-02 | -6.95135E-02 | 2.67203E-02 | 0 |
+| 9 | 0.547247 | -1.71636E-01 | 1.36403E-02 | 3.38555E-02 | -3.16638E-02 | 1.39916E-02 | -2.4881E-03 | 0 |
+| 10 | -1.19165 | -1.48136E-02 | -1.48872E-02 | 6.85556E-03 | 2.61209E-03 | 1.11241E-03 | -1.01343E-03 | 8.84572E-05 |
+| 11 | 6.93312 | -4.06792E-03 | -2.67028E-02 | 7.6604E-03 | -2.17598E-04 | 0 | 0 | 0 |
+| 12 | -0.36228 | 1.09658E-01 | -1.77479E-02 | 4.63129E-03 | -3.48722E-04 | -4.94294E-05 | 0 | 0 |
+| 13 | -12.6944 | -9.65406E-02 | 2.46331E-02 | 2.55174E-03 | -2.06257E-03 | 3.76375E-04 | -3.33796E-05 | 0 |
 
 ## Expected results
 
@@ -95,3 +97,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

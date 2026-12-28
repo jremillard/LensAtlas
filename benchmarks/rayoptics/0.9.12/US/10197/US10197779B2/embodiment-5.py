@@ -1,4 +1,4 @@
-"""US10197779B2/embodiment-5: camera lens, 10 elements, 2.02 mm, f/2.4. RayOptics 0.9.12.
+"""US10197779B2/embodiment-5: wide-angle lens, 10 elements, 2.02 mm, f/2.4. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

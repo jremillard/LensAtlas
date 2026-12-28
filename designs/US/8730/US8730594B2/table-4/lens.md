@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.254 mm
+# Miniature camera lens, 4 elements, 3.254 mm, f/2.39
 
 - lens: US8730594B2/table-4
 - source: US8730594B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.254
-- f_number: not given
+- f_number: 2.39
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens for solid-state
-image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.254 mm.
+image pickup element". It has 4 elements and 8 aspheric surfaces. The focal length is 3.254 mm at
+f/2.39.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ image pickup element". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -48,7 +49,7 @@ image pickup element". It has 4 elements and 8 aspheric surfaces. The focal leng
 | 6 | -0.74176 | 0.097 | air | asphere |
 | 7 | -66.6666 | 0.4 | 1.534383 / 56.2012 | element 4, asphere |
 | 8 | 0.930527 | 0.3 | air | asphere |
-| 9 | infinity | 0.3 | 1.516798 / 64.1983 | conic |
+| 9 | infinity | 0.3 | 1.516798 / 64.1983 |  |
 | 10 | infinity | 0.692804 | air | conic, to the image |
 
 Materials are index / Abbe number.
@@ -60,10 +61,9 @@ Materials are index / Abbe number.
 | 3 | 0 | 4.0175E-01 | -9.9147E-01 | 6.4008E-02 | 3.737553E+00 | -8.71176E+00 | 8.06443E+00 | 0 |
 | 4 | 0 | 2.31036E-01 | -1.1402E-01 | -1.25906E+00 | 5.073E+00 | -7.88182E+00 | 4.95788E+00 | 0 |
 | 5 | 0 | -3.14E-03 | -6.925E-02 | -2.2973E-01 | 5.00472E-01 | 5.45578E-01 | -2.42023E+00 | 0 |
-| 6 | 0 | 6.99389E-01 | -1.18383E+00 | 1.719871E+00 | -1.26434E+00 | 4.41837E-01 | 0 | 0 |
-| 7 | -0.60024 | -1.5423E-01 | -7.843E-02 | 2.50205E-01 | -2.117E-01 | 8.0131E-02 | -1.123E-02 | 0 |
-| 8 | 0 | -2.1551E-01 | 2.16347E-01 | -2.0344E-01 | 1.30067E-01 | -5.224E-02 | 1.02E-02 | -5.13E-04 |
-| 9 | -7.42076 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | -0.60024 | 6.99389E-01 | -1.18383E+00 | 1.719871E+00 | -1.26434E+00 | 4.41837E-01 | 0 | 0 |
+| 7 | 0 | -1.5423E-01 | -7.843E-02 | 2.50205E-01 | -2.117E-01 | 8.0131E-02 | -1.123E-02 | 0 |
+| 8 | -7.42076 | -2.1551E-01 | 2.16347E-01 | -2.0344E-01 | 1.30067E-01 | -5.224E-02 | 1.02E-02 | -5.13E-04 |
 | 10 | 0.133872 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Expected results
@@ -81,3 +81,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, conic
+  constants.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

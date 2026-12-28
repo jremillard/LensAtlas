@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 71.5 to 194
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 17.5 to 6.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Tamron Co., Ltd. from the patent "Telephoto zoom lens". It has 18 elements with
-spherical surfaces only. The focal length is 71.5 to 194 mm at f/2.88. The table gives 3 positions.
+spherical surfaces only. The focal length is 71.5 to 194 mm at f/2.88, with a half field of 17.5 to
+6.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +32,14 @@ spherical surfaces only. The focal length is 71.5 to 194 mm at f/2.88. The table
 - Object at infinity.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d16 | d21 |
 |---|---|---|---|---|---|---|
-| 1 | 71.5 | 2.88 | not given | 1.196 | 32.139 | 12.812 |
-| 2 | 117.4 | 2.88 | not given | 23.894 | 20.845 | 1.408 |
-| 3 | 194 | 2.88 | not given | 37.806 | 2.041 | 6.3 |
+| 1 | 71.5 | 2.88 | 17.5 | 1.196 | 32.139 | 12.812 |
+| 2 | 117.4 | 2.88 | 10.4 | 23.894 | 20.845 | 1.408 |
+| 3 | 194 | 2.88 | 6.2 | 37.806 | 2.041 | 6.3 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,3 +99,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- The aberration charts give an image height of 14.5 mm, which does not agree with these field
+  angles (they correspond to about 22 mm).

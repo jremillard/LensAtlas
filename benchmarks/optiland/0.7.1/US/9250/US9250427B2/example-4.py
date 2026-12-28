@@ -13,13 +13,13 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d6, d8, d10, d14, d17, d28, d32
-    1: (10.0, 1.9, 9.9399, 5.8172, 14.0399, 18.7526, 10.0382, 1.5583, -0.000201),
-    2: (13.0, 2.1, 9.9399, 5.8172, 3.9434, 26.5845, 1.7247, 12.1364, 0.000341),
-    3: (9.98, 1.9, 9.3207, 7.5221, 13.05, 18.7526, 10.0382, 1.5583, -0.075177),
-    4: (12.98, 2.1, 9.3207, 7.5221, 2.9534, 26.5845, 1.7247, 12.1364, -0.126367),
-    5: (9.94, 1.9, 8.2502, 10.3468, 11.4503, 18.7526, 10.0382, 1.5583, -0.19451),
-    6: (12.94, 2.1, 8.2502, 10.3468, 1.3537, 26.5845, 1.7247, 12.1364, -0.328353),
+POSITIONS = {  # focal length, F-number, object distance, d6, d8, d10, d14, d17, d28, d32
+    1: (10.0, 1.9, INF, 9.9399, 5.8172, 14.0399, 18.7526, 10.0382, 1.5583, -0.000201),
+    2: (13.0, 2.1, INF, 9.9399, 5.8172, 3.9434, 26.5845, 1.7247, 12.1364, 0.000341),
+    3: (9.98, 1.9, 1300.0, 9.3207, 7.5221, 13.05, 18.7526, 10.0382, 1.5583, -0.000209),
+    4: (12.98, 2.1, 1300.0, 9.3207, 7.5221, 2.9534, 26.5845, 1.7247, 12.1364, 0.000384),
+    5: (9.94, 1.9, 480.0, 8.2502, 10.3468, 11.4503, 18.7526, 10.0382, 1.5583, -0.000212),
+    6: (12.94, 2.1, 480.0, 8.2502, 10.3468, 1.3537, 26.5845, 1.7247, 12.1364, 0.000379),
 }
 
 ASPHERES = {  # surface: K, A3, A4, ... A15
@@ -73,7 +73,7 @@ def value(x):
 
 def build(table, epd):
     lens = Optic("US9250427B2/example-4")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -100,7 +100,7 @@ def build(table, epd):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())

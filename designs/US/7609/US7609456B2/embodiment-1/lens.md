@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 18.5 to 68.02 mm
+# Zoom lens, 11 elements, 18.5 to 68.02 mm, f/4 to 5.8
 
 - lens: US7609456B2/embodiment-1
 - source: US7609456B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 18.5 to 68.02
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4 to 5.8
+- half_field_deg: 38.8 to 11.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Standard zoom lens system". It has 11 elements and
-2 aspheric surfaces. The focal length is 18.5 to 68.02 mm. The table gives 3 positions.
+2 aspheric surfaces. The focal length is 18.5 to 68.02 mm at f/4 to 5.8, with a half field of 38.8
+to 11.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ A zoom lens by Hoya Corporation from the patent "Standard zoom lens system". It 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d14 | d19 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | d15 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.5 | not given | not given | 2.5 | 26.88 | 8.02 | 39.452571 |
-| 2 | 34.87 | not given | not given | 19 | 11.5 | 4.8 | 56.34146 |
-| 3 | 68.02 | not given | not given | 45.66 | 3.5 | 3.13 | 75.019964 |
+| 1 | 18.5 | 4 | 38.8 | 2.5 | 25.38 | 8.02 | 39.452571 |
+| 2 | 34.87 | 4.8 | 22 | 19 | 10 | 4.8 | 56.34146 |
+| 3 | 68.02 | 5.8 | 11.6 | 45.66 | 2 | 3.13 | 75.019964 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,23 +58,24 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 17.057 | 2.03 | air |  |
 | 8 | 18.51 | 4.68 | 1.84666 / 23.8 | element 5 |
 | 9 | 46.571 | d9 | air |  |
-| 10 | 24.526 | 2.58 | 1.48749 / 70.2 | element 6 |
-| 11 | -76.618 | 2.32 | air |  |
-| 12 | 19.014 | 2.8 | 1.48749 / 70.2 | element 7 |
-| 13 | -44.479 | 1 | 1.744 / 44.8 | element 8 |
-| 14 | 35.612 | d14 | air |  |
-| 15 | -35.677 | 2 | 1.52538 / 56.3 | element 9, asphere |
-| 16 | -33.862 | 0.91 | air | asphere |
-| 17 | -27.811 | 5.95 | 1.48749 / 70.2 | element 10 |
-| 18 | -10.81 | 1.2 | 1.80518 / 25.4 | element 11 |
-| 19 | -13.633 | d19 | air | to the image |
+| 10 | infinity | 1.5 | air | stop in the patent, stop |
+| 11 | 24.526 | 2.58 | 1.48749 / 70.2 | 10 in the patent, element 6 |
+| 12 | -76.618 | 2.32 | air | 11 in the patent |
+| 13 | 19.014 | 2.8 | 1.48749 / 70.2 | 12 in the patent, element 7 |
+| 14 | -44.479 | 1 | 1.744 / 44.8 | 13 in the patent, element 8 |
+| 15 | 35.612 | d15 | air | 14 in the patent |
+| 16 | -35.677 | 2 | 1.52538 / 56.3 | 15 in the patent, element 9, asphere |
+| 17 | -33.862 | 0.91 | air | 16 in the patent, asphere |
+| 18 | -27.811 | 5.95 | 1.48749 / 70.2 | 17 in the patent, element 10 |
+| 19 | -10.81 | 1.2 | 1.80518 / 25.4 | 18 in the patent, element 11 |
+| 20 | -13.633 | d20 | air | 19 in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 15 | 0 | -9.0398E-06 | 0 | 0 |
-| 16 | 0 | 6.4536E-05 | 3.7474E-07 | -1.7095E-09 |
+| 16 | 0 | -9.0398E-06 | 0 | 0 |
+| 17 | 0 | 6.4536E-05 | 3.7474E-07 | -1.7095E-09 |
 
 ## Expected results
 
@@ -95,3 +97,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

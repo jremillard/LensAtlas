@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.886
 - f_number: 8.78
 - half_field_deg: 79.2
@@ -29,7 +29,7 @@ f/8.78, with a half field of 79.2 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 11.192 from surface 1.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 79.2 degrees.
@@ -75,3 +75,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: object distance.
+- The object surface is curved, with radius 11.192 at a distance of 11.192.

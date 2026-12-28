@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 55.443 to 291.003
 - f_number: 4.2 to 6.42
-- half_field_deg: not given
+- half_field_deg: 14.9 to 2.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by RICOH IMAGING COMPANY, LTD. from the patent "Zoom lens system". It has 16 elements
-with spherical surfaces only. The focal length is 55.443 to 291.003 mm at f/4.2 to 6.42. The table
-gives 3 positions.
+with spherical surfaces only. The focal length is 55.443 to 291.003 mm at f/4.2 to 6.42, with a half
+field of 14.9 to 2.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d17 | d19 | d24 | d27 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 55.443 | 4.2 | not given | 2.717 | 35.162 | 6.82 | 20.558 | 8.04 | 39.137827 |
-| 2 | 101.06 | 4.61 | not given | 47.731 | 22.807 | 7.034 | 13.178 | 8.552 | 46.008682 |
-| 3 | 291.003 | 6.42 | not given | 88.629 | 3.255 | 24.997 | 3.973 | 3.3 | 60.481455 |
+| 1 | 55.443 | 4.2 | 14.9 | 2.717 | 35.162 | 6.82 | 20.558 | 8.04 | 39.137827 |
+| 2 | 101.06 | 4.61 | 8 | 47.731 | 22.807 | 7.034 | 13.178 | 8.552 | 46.008682 |
+| 3 | 291.003 | 6.42 | 2.7 | 88.629 | 3.255 | 24.997 | 3.973 | 3.3 | 60.481455 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,10 +83,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 55.443 | mm | 0.222 | printed | TABLE-US-00031 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 39.132 | mm | 0.157 | printed | TABLE-US-00031 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 14.9 deg, position 1 | 14.24 | mm | 0.285 | printed | TABLE-US-00031 or the text next to it |
 | f_2 | focal length | position 2 | 101.06 | mm | 0.404 | printed | TABLE-US-00031 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 46 | mm | 0.184 | printed | TABLE-US-00031 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.0 deg, position 2 | 14.24 | mm | 0.285 | printed | TABLE-US-00031 or the text next to it |
 | f_3 | focal length | position 3 | 291.003 | mm | 1.16 | printed | TABLE-US-00031 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 60.457 | mm | 0.242 | printed | TABLE-US-00031 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.7 deg, position 3 | 14.24 | mm | 0.285 | printed | TABLE-US-00031 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.936
 - f_number: 2.14
-- half_field_deg: not given
+- half_field_deg: 42.73
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Changzhou AAC Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 5 elements and 10 aspheric surfaces. The focal length is 2.936 mm at f/2.14.
+lens". It has 5 elements and 10 aspheric surfaces. The focal length is 2.936 mm at f/2.14, with a
+half field of 42.73 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ lens". It has 5 elements and 10 aspheric surfaces. The focal length is 2.936 mm 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.735 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.936 | mm | 0.0117 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.735 deg | 2.837 | mm | 0.0567 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +99,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

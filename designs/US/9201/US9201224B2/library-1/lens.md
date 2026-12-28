@@ -40,7 +40,7 @@ A zoom lens for a projector, from the patent "Projector zoom lens and projector"
 | position | F-number | half field (deg) | d4 | d12 |
 |---|---|---|---|---|
 | 1 | 2.55 | 29.6 | 17.79 | 27.89 |
-| 2 | 2.75 | 26.4 | 10.73 | 30.38 |
+| 2 | 2.74 | 26.4 | 10.73 | 30.38 |
 | 3 | 2.97 | 23.2 | 4.45 | 33.26 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -95,3 +95,9 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   `prescription_files/9201224a.txt`. They were converted by a script.
 - **Corrected** after the patent: the aspheric terms of surfaces 2 and 10 start with r^4, not r^2.
   The Zemax report of the library has the values before the correction, so it is not used here.
+- The formula of the patent has 1 - k (H/r)^2 under the root. The distortion plots only fit with the
+  usual 1 - (1 + k) (H/r)^2, which is used here: the other reading gives +10% at position 1.
+- The half field of 26.4 deg is that of the Zemax file. The patent does not print one for the middle
+  position. Its Table 21 prints 58.2 deg for the full field at position 1, its text 59.2.
+- A second AI compared the numbers with the source and corrected: F-number of position 2 is 2.74
+  (FIG. 6), not 2.75.

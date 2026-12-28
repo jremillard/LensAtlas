@@ -1,23 +1,23 @@
-# Wide-angle lens, 6 elements, 3.22 mm, f/1.75
+# Infrared lens, 6 elements, 3.22 mm, f/1.75
 
 - lens: US12800881B2/embodiment-10
 - source: US12800881B2
 - example: Embodiment 10, TABLE-US-00027 in text.md
-- type: wide-angle lens
+- type: infrared lens
 - elements: 6
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.22
 - f_number: 1.75
 - half_field_deg: 58
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical system
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical system
 comprising six lenses, image capturing unit and electronic device". It has 6 elements and 12
 aspheric surfaces. The focal length is 3.22 mm at f/1.75, with a half field of 58 degrees.
 
@@ -25,7 +25,8 @@ aspheric surfaces. The focal length is 3.22 mm at f/1.75, with a half field of 5
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -96,3 +97,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.

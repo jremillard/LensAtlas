@@ -36,7 +36,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-1.4479, 0.1876, None),
     (INF, 0.4211, (1.51633, 64.14)),
     (INF, 0.4169, (1.6135, 50.2)),
-    (INF, -0.051195, None),  # 20
+    (INF, 0.0, None),  # 20
 ]
 
 

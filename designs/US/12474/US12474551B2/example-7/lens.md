@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 30.286
 - f_number: 2.9
-- half_field_deg: not given
+- half_field_deg: 24.94
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-10 elements and 6 aspheric surfaces. The focal length is 30.286 mm at f/2.9.
+10 elements and 6 aspheric surfaces. The focal length is 30.286 mm at f/2.9, with a half field of
+24.94 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 24.94 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 30.286 | mm | 0.121 | printed | TABLE-US-00025 or the text next to it |
+| ih | image height of the chief ray, magnitude | 24.94 deg | 14.2 | mm | 0.284 | printed | TABLE-US-00025 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

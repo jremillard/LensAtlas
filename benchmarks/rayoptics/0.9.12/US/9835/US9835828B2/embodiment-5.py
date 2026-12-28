@@ -1,4 +1,4 @@
-"""US9835828B2/embodiment-5: miniature camera lens, 5 elements, 2.872 mm. RayOptics 0.9.12.
+"""US9835828B2/embodiment-5: wide-angle lens, 5 elements, 2.872 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 5
-EPD = 2.872 / 4  # the F-number is not given, and no result depends on it
+EPD = 2.872 / 1.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (245.986, 8.0, (1.617998, 63.3959)),  # 1

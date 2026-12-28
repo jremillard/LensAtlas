@@ -1,4 +1,4 @@
-"""US11320630B2/example-3: infrared lens, 4 elements, 3.355 mm, f/7.36. Optiland 0.7.1.
+"""US11320630B2/example-3: infrared lens, 4 elements, 3.355 mm, f/0.832. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 10  # um
 STOP = 5
-EPD = 3.355 / 7.36
+EPD = 3.355 / 0.832
 
 ROWS = [  # radius, thickness, index at the wavelength
     (11.591, 1.0, 2.585),  # 1

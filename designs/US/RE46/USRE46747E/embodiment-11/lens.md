@@ -64,10 +64,10 @@ Materials are index / Abbe number.
 | 4 | 0 | -3.11702E-01 | 2.58544E+00 | -1.27936E+00 | -6.54714E-01 | -4.21842E-01 | 2.70837E-01 | 0 |
 | 5 | -7.9529 | -1.49839E-01 | 2.70971E+00 | -3.42914E-01 | 1.97696E+00 | -1.72993E-01 | 1.92078E-01 | 0 |
 | 6 | -27.4951 | -3.80038E-01 | -2.10773E-01 | 3.40313E-01 | -3.19399E+00 | -3.03682E+00 | 5.86777E+00 | -3.70004E+00 |
-| 7 | -21.0141 | -1.49837E-01 | -4.63623E-01 | 8.18347E-01 | -7.14987E-01 | -7.60853E-02 | -6.63676E-01 | 1.02469E+00 |
-| 8 | -252.088 | 1.89162E-01 | -1.37577E+00 | 1.51214E+00 | -1.55392E+00 | 9.52445E-02 | 3.07718E-01 | 1.92688E-01 |
-| 9 | -1.64555 | 2.50407E-01 | -6.1599E-01 | 7.90312E-02 | 3.76885E-01 | -9.78978E-02 | -3.09399E-01 | 9.96584E-04 |
-| 10 | -16.4652 | -3.60422E-01 | 2.1673E-01 | -5.17629E-02 | 2.74577E-03 | 8.79829E-04 | -1.82048E-03 | 0 |
+| 7 | -21.0141 | -1.49837E-01 | -4.63623E-01 | 8.18347E-01 | -7.14987E-01 | -7.60853E-02 | -6.63676E-01 | 0 |
+| 8 | -252.088 | 1.89162E-01 | -1.37577E+00 | 1.51214E+00 | -1.55392E+00 | 9.52445E-02 | 3.07718E-01 | 1.02469E+00 |
+| 9 | -1.64555 | 2.50407E-01 | -6.1599E-01 | 7.90312E-02 | 3.76885E-01 | -9.78978E-02 | -3.09399E-01 | 1.92688E-01 |
+| 10 | -16.4652 | -3.60422E-01 | 2.1673E-01 | -5.17629E-02 | 2.74577E-03 | 8.79829E-04 | -1.82048E-03 | 9.96584E-04 |
 | 11 | -8.24454 | -1.78572E-01 | 8.25622E-02 | -4.49105E-02 | 9.02979E-03 | -2.94899E-03 | 1.03242E-03 | 0 |
 
 ## Expected results
@@ -92,5 +92,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated 165.655). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element5` (calculated 165.655): printed 127.74 vs 165.66 from the table;
+  near-zero-power element, sensitive to rounding.

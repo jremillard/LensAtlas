@@ -1,4 +1,4 @@
-"""US12687695B2/embodiment-5: camera lens, 12 elements, 36.493 mm. Optiland 0.7.1.
+"""US12687695B2/embodiment-5: camera lens, 12 elements, 36.493 mm, f/1.521. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 36.493 / 4  # the F-number is not given, and no result depends on it
+EPD = 36.493 / 1.521
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (37.836, 4.214, (1.804, 46.57)),  # 1: stop

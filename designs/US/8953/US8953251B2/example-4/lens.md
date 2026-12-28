@@ -94,10 +94,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.16 | mm | 0.0206 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.14 deg, position 1 | 3.37 | mm | 0.0674 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 12.65 | mm | 0.0506 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 17.03 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 74.61 | mm | 0.298 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.5 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.97 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,6 +111,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.442493), `bf_2` (calculated 0.421252), `bf_3` (calculated 0.352508). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `bf_1` (calculated 0.442493), `bf_2` (calculated 0.421252), `bf_3` (calculated
+  0.352508): printed BF 0.50 is just the last tabulated spacing to the image plane, not a computed
+  paraxial focus, which lies short of it at this position.
+- **Doubtful values** `ih_1` (calculated 3.00276), `ih_2` (calculated 3.79117): the printed height
+  is that without distortion.

@@ -1,4 +1,4 @@
-"""US12800878B2/embodiment-1: camera lens, 7 elements, 4.38 mm, f/2.8. Optiland 0.7.1.
+"""US12800878B2/embodiment-1: wide-angle lens, 7 elements, 4.38 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

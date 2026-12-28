@@ -1,10 +1,10 @@
-# Miniature camera lens, 5 elements, 5.84 mm, f/2.41
+# Miniature camera lens, 6 elements, 5.84 mm, f/2.41
 
 - lens: US12313907B2/example-4
 - source: US12313907B2
 - example: Example 4, TABLE-US-00004 in text.md
 - type: miniature camera lens
-- elements: 5
+- elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
@@ -17,7 +17,7 @@
 
 ## Description
 
-A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 5
+A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 6
 elements and 12 aspheric surfaces. The focal length is 5.84 mm at f/2.41, with a half field of 26.3
 degrees.
 
@@ -48,11 +48,11 @@ degrees.
 | 5 | 2.4219 | 0.3338 | air | asphere |
 | 6 | 6.224 | 0.279 | 1.535 / 55.66 | element 3, asphere |
 | 7 | 5.6537 | 0.4639 | air | asphere |
-| 8 | infinity | 0.2407 | 1.661 / 20.37 | asphere |
+| 8 | infinity | 0.2407 | 1.661 / 20.37 | element 4, asphere |
 | 9 | infinity | 0.7708 | air | asphere |
-| 10 | 18.7606 | 0.3627 | 1.544 / 55.86 | element 4, asphere |
+| 10 | 18.7606 | 0.3627 | 1.544 / 55.86 | element 5, asphere |
 | 11 | 3.8422 | 0.2458 | air | asphere |
-| 12 | -33.4749 | 0.5882 | 1.661 / 20.37 | element 5, asphere |
+| 12 | -33.4749 | 0.5882 | 1.661 / 20.37 | element 6, asphere |
 | 13 | -56.4318 | 0.3 | air | asphere |
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.4364 | air | to the image |
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.84 | mm | 0.0234 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 26.3 deg | 2.91 | mm | 0.0582 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, which
+  surfaces belong to an element.
+- Six elements: surfaces 8-9 are the fourth lens, aspheric with infinite paraxial radius.

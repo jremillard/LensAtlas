@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.8 to 646.8
 - f_number: 1.8 to 3.25
-- half_field_deg: not given
+- half_field_deg: 29.3 to 0.49
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 28 elements with spherical surfaces only. The focal length is 9.8 to
-646.8 mm at f/1.8 to 3.25. The table gives 4 positions.
+646.8 mm at f/1.8 to 3.25, with a half field of 29.3 to 0.49 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ including the same". It has 28 elements with spherical surfaces only. The focal 
 - Object at infinity.
 - Stop: surface 36.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d12 | d21 | d23 | d35 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9.8 | 1.8 | not given | 3.89 | 0.95 | 243.36 | 2.36 |
-| 2 | 13.41 | 1.79 | not given | 30.67 | 3.33 | 211.85 | 4.71 |
-| 3 | 65.33 | 1.79 | not given | 118.89 | 0.99 | 105.27 | 25.42 |
-| 4 | 646.8 | 3.25 | not given | 161.43 | 0.95 | 1 | 87.18 |
+| 1 | 9.8 | 1.8 | 29.3 | 3.89 | 0.95 | 243.36 | 2.36 |
+| 2 | 13.41 | 1.79 | 22.3 | 30.67 | 3.33 | 211.85 | 4.71 |
+| 3 | 65.33 | 1.79 | 4.81 | 118.89 | 0.99 | 105.27 | 25.42 |
+| 4 | 646.8 | 3.25 | 0.49 | 161.43 | 0.95 | 1 | 87.18 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -140,12 +140,16 @@ Materials are index / Abbe number.
 | f_element27 | focal length of element 27 in air |  | -80.48 | mm | 0.644 | printed | TABLE-US-00004 or the text next to it |
 | f_element28 | focal length of element 28 in air |  | 174.97 | mm | 1.4 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 9.56 | mm | 0.0382 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 29.3 deg, position 1 | 5.5 | mm | 0.11 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 13.41 | mm | 0.0536 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 9.56 | mm | 0.0382 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 22.3 deg, position 2 | 5.5 | mm | 0.11 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 65.33 | mm | 0.261 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 9.56 | mm | 0.0382 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.81 deg, position 3 | 5.5 | mm | 0.11 | printed | TABLE-US-00004 or the text next to it |
 | f_4 | focal length | position 4 | 646.8 | mm | 2.59 | printed | TABLE-US-00004 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 9.56 | mm | 0.323 | printed | TABLE-US-00004 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 0.49 deg, position 4 | 5.5 | mm | 0.11 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -156,6 +160,15 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element10` (calculated
-  54.9215), `f_element16` (calculated -188.356), `f_element20` (calculated 63.3785), `f_element22`
-  (calculated 90.9241). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element10` (calculated 54.9215): element focal lengths follow the e line,
+  not the d-line index (high-dispersion glass): printed 54.2, table gives 54.92 at d.
+- **Doubtful value** `f_element16` (calculated -188.356): element focal lengths follow the e line,
+  not the d-line index (high-dispersion glass): printed -186.56, table gives -188.36 at d.
+- **Doubtful value** `f_element20` (calculated 63.3785): element focal lengths follow the e line,
+  not the d-line index (high-dispersion glass): printed 62.71, table gives 63.38 at d.
+- **Doubtful value** `f_element22` (calculated 90.9241): element focal lengths follow the e line,
+  not the d-line index (high-dispersion glass): printed 90.04, table gives 90.92 at d.
+- **Doubtful values** `ih_2` (calculated 5.77465), `ih_3` (calculated 5.68013), `ih_4` (calculated
+  5.6384): the printed height is that without distortion.

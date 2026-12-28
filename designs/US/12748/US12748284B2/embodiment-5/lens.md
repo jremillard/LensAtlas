@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 1.278 mm
+# Wide-angle lens, 7 elements, 1.278 mm, f/1.84
 
 - lens: US12748284B2/embodiment-5
 - source: US12748284B2
 - example: Embodiment 5, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.278
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.84
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 12 aspheric surfaces. The focal length is 1.278 mm.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It
+has 7 elements and 12 aspheric surfaces. The focal length is 1.278 mm at f/1.84, with a half field
+of 95 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 7 elements and 12 aspheric surfaces. The focal length is 1.278 m
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,18 +65,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 1.86206E+00 | -4.3711E-01 | 1.0665E-01 | -1.793E-02 |
-| 4 | 0 | 5.4975E-01 | 2.014E-02 | -1.869E-02 | -3.79E-03 |
-| 5 | 0 | -9.545E-02 | -4.39E-03 | 2.8E-04 | 7.1E-04 |
-| 6 | 0 | 1.181E-02 | 1.1E-03 | 2.9E-04 | -3E-05 |
-| 8 | 0 | -2.869E-02 | -8.61E-03 | -1.72E-03 | -1.8E-04 |
-| 9 | 0 | -6.965E-02 | -1.18E-02 | -2.61E-03 | -1.7E-04 |
-| 10 | 0 | -3.2926E-01 | 2.512E-02 | 1.42E-03 | 3.3E-04 |
-| 11 | 0 | -3.9055E-01 | 1.785E-02 | -2.56E-03 | -2.4E-04 |
-| 12 | 0 | -1.125E-02 | -7.34E-03 | 2.02E-03 | -4.6E-04 |
-| 13 | 0 | 2.0233E-01 | 9.528E-02 | -2.299E-02 | 6.74E-03 |
-| 14 | 0 | 3.1869E-01 | -3.614E-02 | -2.268E-02 | 3.62E-03 |
-| 15 | 0 | 6.7508E-01 | -1.4952E-01 | 3.161E-02 | -1.07E-03 |
+| 3 | 0 | 1.849135E-02 | -1.61798E-03 | 6.516997E-05 | -1.014295E-06 |
+| 4 | 0 | 1.86472E-02 | 4.142165E-03 | 1.653208E-03 | -4.331883E-04 |
+| 5 | 0 | -5.446925E-03 | 1.129655E-03 | -5.726133E-04 | 6.859103E-05 |
+| 6 | 0 | 1.74716E-03 | -6.120519E-04 | 3.490581E-04 | -3.09558E-05 |
+| 8 | 0 | -1.376905E-03 | -1.339332E-03 | -2.009276E-04 | -8.022427E-04 |
+| 9 | 0 | -7.616649E-03 | 7.427435E-04 | -9.123688E-04 | -2.565169E-04 |
+| 10 | 0 | -8.208224E-02 | 1.160298E-02 | -1.475888E-03 | 5.782955E-04 |
+| 11 | 0 | -6.46106E-02 | 7.864177E-03 | -1.798978E-04 | -1.646844E-04 |
+| 12 | 0 | 5.559983E-03 | -4.437868E-03 | 1.032838E-03 | -9.195085E-05 |
+| 13 | 0 | -3.757198E-02 | 2.459955E-02 | -4.524837E-03 | 3.275781E-04 |
+| 14 | 0 | 1.484307E-03 | 1.312264E-02 | -3.229362E-03 | 1.93787E-04 |
+| 15 | 0 | 3.928181E-02 | -6.958779E-03 | 4.762347E-04 | -7.546498E-06 |
 
 ## Expected results
 
@@ -93,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.879 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -100,3 +102,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- Table 10 coefficients A-D are not powers of r in mm. They were read as Q-con (Forbes) coefficients
+  of r divided by the effective radius of Table 9 and converted to A4-A10; the patent's formula does
+  not say this, but only this reading gives sharp images and about the printed image height.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

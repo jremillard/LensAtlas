@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.9 to 18.76
 - f_number: 2.95 to 6.64
-- half_field_deg: 42.77
+- half_field_deg: 42.77 to 11.41
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus equipped
 with same". It has 6 elements and 7 aspheric surfaces. The focal length is 4.9 to 18.76 mm at f/2.95
-to 6.64, with a half field of 42.77 degrees. The table gives 3 positions.
+to 6.64, with a half field of 42.77 to 11.41 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ to 6.64, with a half field of 42.77 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
 | 1 | 4.9 | 2.95 | 42.775 | 10.85 | 2.47 | 3.78 |
-| 2 | 9.34 | 4.17 | 42.775 | 4.56 | 7.94 | 3.28 |
-| 3 | 18.76 | 6.64 | 42.775 | 0.75 | 17.9 | 3.26 |
+| 2 | 9.34 | 4.17 | 22.355 | 4.56 | 7.94 | 3.28 |
+| 3 | 18.76 | 6.64 | 11.41 | 0.75 | 17.9 | 3.26 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

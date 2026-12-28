@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 2.5 mm at f/2.2, with a half field of 70 
 ## System
 
 - Object at infinity.
-- Stop: surface 6.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 70.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -45,8 +45,8 @@ aspheric surfaces. The focal length is 2.5 mm at f/2.2, with a half field of 70 
 | 3 | 3.309 | 0.4 | 1.5348 / 55.7 | element 2, conic |
 | 4 | 2.985 | 1.786 | air | conic |
 | 5 | -3.253 | 2.484 | 1.5348 / 55.7 | element 3, asphere |
-| 6 | -3.334 | 0.845 | air | stop, asphere |
-| 7 | infinity | 0.797 | air |  |
+| 6 | -3.334 | 0.845 | air | asphere |
+| 7 | infinity | 0.797 | air | stop |
 | 8 | 2.988 | 1.877 | 1.5348 / 55.7 | element 4, asphere |
 | 9 | -1.871 | 0.101 | air | asphere |
 | 10 | -2.263 | 0.296 | 1.6503 / 21.5 | element 5, asphere |
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

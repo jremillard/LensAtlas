@@ -1,4 +1,4 @@
-"""US9429739B2/embodiment-2: camera lens, 6 elements, 2.036 mm. RayOptics 0.9.12.
+"""US9429739B2/embodiment-2: wide-angle lens, 6 elements, 2.036 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,18 +9,18 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 8
 EPD = 2.036 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (16.339, 2.2, (1.7725, 51.6)),  # 1: stop
+    (16.339, 2.2, (1.7725, 51.6)),  # 1
     (3.2, 3.191, None),
     (74.576, 0.8, (1.535, 54.71)),
     (2.597, 1.16, None),
     (9.622, 2.0, (1.6142, 29.58)),  # 5
     (-6.159, 1.489, None),
     (0.0, 1.1, None),
-    (0.0, 1.09, None),
+    (0.0, 1.09, None),  # 8: stop
     (41.09, 1.345, (1.5913, 63.14)),
     (-4.32, 0.1, None),  # 10
     (9.71, 0.55, (1.9429, 17.9)),
@@ -31,9 +31,9 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    4: (-1.482909622, -2.60575e-03, -7.4802228e-04, 1.7268449e-05, -4.4051336e-06),
-    5: (-1.0, -2.676009e-04, -4.1678164e-04, 7.1327382e-05, -4.81105e-06),
-    9: (-1.0, -5.077612e-03, 1.2955517e-03, -4.4681899e-04, 5.8194312e-05),
+    4: (-0.482909622, -2.60575e-03, -7.4802228e-04, 1.7268449e-05, -4.4051336e-06),
+    5: (0.0, -2.676009e-04, -4.1678164e-04, 7.1327382e-05, -4.81105e-06),
+    9: (0.0, -5.077612e-03, 1.2955517e-03, -4.4681899e-04, 5.8194312e-05),
 }  # fmt: skip
 
 opm = OpticalModel()

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 5.645 mm
+# Miniature camera lens, 7 elements, 5.645 mm, f/1.6
 
 - lens: US11243383B2/embodiment-2
 - source: US11243383B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.645
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 38.59
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 comprising seven lenses of +−−+−+− refractive powers". It has 7 elements and 14 aspheric surfaces.
-The focal length is 5.645 mm.
+The focal length is 5.645 mm at f/1.6, with a half field of 38.59 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ The focal length is 5.645 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.585 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 6 | -13.464 | -4.7228E-02 | 8.4424E-03 | -1.1891E-02 | 7.595E-03 | -4.1606E-03 | 1.8175E-03 | -7.47E-04 |
 | 7 | -27.201 | -2.1391E-02 | -3.3292E-02 | 4.0572E-02 | -3.5377E-02 | 2.2973E-02 | -1.0552E-02 | 3.092E-03 |
 | 8 | 17.819 | 5.6434E-03 | -3.4647E-02 | 2.4373E-02 | -5.2239E-03 | -1.8945E-03 | 1.4152E-03 | -3.4826E-04 |
-| 9 | -21.022 | -1.3684E-02 | 3.1714E-03 | -8.8854E-03 | 6.6773E-03 | -2.5145E-03 | 6.695E-04 | 0 |
+| 9 | -21.022 | -1.3684E-02 | 3.1714E-03 | -8.8854E-03 | 6.6773E-03 | -2.5145E-03 | 6.695E-04 | -1.473E-04 |
 | 10 | 11.47 | -3.4193E-02 | 3.3143E-02 | -2.4412E-02 | 1.0485E-02 | -3.2416E-03 | 7.4769E-04 | -1.1894E-04 |
 | 11 | 8.8989 | -1.0598E-01 | 7.0334E-02 | -3.1042E-02 | 8.4953E-03 | -1.522E-03 | 1.8992E-04 | -1.6768E-05 |
 | 12 | -3.2981 | -1.3248E-02 | 1.7144E-03 | -5.7895E-03 | 2.4939E-03 | -5.9546E-04 | 8.9412E-05 | -8.0316E-06 |
@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 | 6 | 2.1605E-04 | -2.5799E-05 |
 | 7 | -5.0346E-04 | 3.4527E-05 |
 | 8 | 3.984E-05 | -1.7855E-06 |
-| 9 | 0 | 0 |
+| 9 | 2.2114E-05 | -1.4372E-06 |
 | 10 | 1.1073E-05 | -4.3844E-07 |
 | 11 | 9.5458E-07 | -2.5863E-08 |
 | 12 | 3.8789E-07 | -7.7073E-09 |
@@ -107,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -21095.804 | mm | 169 | printed | TABLE-US-00005 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 6.621 | mm | 0.053 | printed | TABLE-US-00005 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.667 | mm | 0.0373 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.585 deg | 4.595 | mm | 0.0919 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -117,3 +118,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- The conic constant of surface 6 is printed as −13.464 and again as −15.464; −13.464 is used. The
+  difference hardly matters.
+- **Doubtful value** `f_element5` (calculated -19059.3): element 5 is nearly powerless, so the
+  3-decimal data cannot reproduce -21095.804 (gives -19059).

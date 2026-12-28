@@ -124,6 +124,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 8 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -131,6 +132,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -16.1671), `f_element6` (calculated -44.3865), `f_element8` (calculated
-  10.5496), `bf` (calculated 1.75726). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `f_element4` (calculated -16.1671), `f_element6` (calculated -44.3865),
+  `f_element8` (calculated 10.5496): printed element focal length fits the e line (546 nm, the
+  patent's aberration wavelength); the table's indices are d-line values.
+- **Doubtful value** `bf` (calculated 1.75726): printed BFL is just the sum of the printed gaps
+  behind the last lens; the paraxial focus with the d-line indices is about 0.015 longer.

@@ -38,11 +38,11 @@ gives 3 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d25 | d29 | d31 | d33 | d37 | d39 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 24.84 | 2.92728 | 41.0488 | 1 | 25.9929 | 3.5926 | 2.977 | 11.0043 | 3.5504 | 18.9162 | 1.657078 |
-| 2 | 40.8776 | 2.92703 | 27.9617 | 13.4445 | 10.8551 | 1.5593 | 3.6205 | 12.9949 | 2.6123 | 28.9895 | 1.729068 |
-| 3 | 67.5503 | 2.92709 | 17.4216 | 27.5307 | 0.6543 | 1 | 4.8909 | 16.4729 | 2.6369 | 38.2108 | 1.733542 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d25 | d29 | d31 | d33 | d37 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 24.84 | 2.92728 | 41.0488 | 1 | 25.9929 | 3.5926 | 2.977 | 11.0043 | 3.5504 | 18.9162 |
+| 2 | 40.8776 | 2.92703 | 27.9617 | 13.4445 | 10.8551 | 1.5593 | 3.6205 | 12.9949 | 2.6123 | 28.9895 |
+| 3 | 67.5503 | 2.92709 | 17.4216 | 27.5307 | 0.6543 | 1 | 4.8909 | 16.4729 | 2.6369 | 38.2108 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,10 +85,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 33 | 28.4361 | d33 | air | asphere |
 | 34 | 55.4225 | 5.6953 | 1.84666 / 23.8 | element 19 |
 | 35 | -82.6857 | 1.3097 | air |  |
-| 36 | -160.4704 | 0.2 | 1.95375 / 32.3 | element 20 |
+| 36 | -160.4704 | 1.2 | 1.95375 / 32.3 | element 20 |
 | 37 | 168.0432 | d37 | air |  |
 | 38 | infinity | 2.1 | 1.5168 / 64.2 |  |
-| 39 | infinity | d39 | air | to the image |
+| 39 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -110,8 +110,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 41.0488 deg, position 1 | 19.671 | mm | 0.393 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 40.8776 | mm | 0.164 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 27.9617 deg, position 2 | 21.63 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 67.5503 | mm | 0.27 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.4216 deg, position 3 | 21.63 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -122,6 +124,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 1.65708), `bf_2` (calculated 1.72907), `bf_3` (calculated 1.73354). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height,
+  thicknesses, distance to the image.
+- Surface 36 thickness is misprinted as .20000 and is read as 1.20000; the patent prints BF =
+  1.00000 as the last space.

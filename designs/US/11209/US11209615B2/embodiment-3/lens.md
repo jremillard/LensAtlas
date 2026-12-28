@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.492
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 42.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.492 mm at f/2.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.492 mm at f/2, with a half field of
+42.4 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.492 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.395 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 73.676 | mm | 0.589 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -10.425 | mm | 0.0834 | printed | TABLE-US-00009 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -19.234 | mm | 0.154 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.395 deg | 3.282 | mm | 0.0656 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,3 +111,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element2` (calculated -10.0861): printed f2 -9.973 does not follow from
+  R3/R4/d3/nd2 (gives -10.086).
+- **Doubtful value** `f_element4` (calculated 75.028): printed f4 73.676 does not follow from the
+  printed element-4 data (gives 75.03).

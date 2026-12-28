@@ -28,7 +28,6 @@ half field of 34 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -60,18 +59,18 @@ half field of 34 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -2.79007 | -3.2E-04 | -6.93E-03 | -8.09E-05 |
-| 3 | 0.014251 | -1.208E-02 | -5.79E-03 | -2.2E-04 |
-| 4 | -429.018 | -1.579E-02 | 4.587E-03 | -9.8E-04 |
-| 5 | -1.07654 | -6.87E-03 | 5.291E-03 | 1.016E-03 |
-| 6 | -2.02436 | 3.291E-03 | 4.976E-03 | 2.467E-03 |
-| 7 | -2.05811 | 3.1569E-02 | -2.48E-03 | 8.12E-04 |
-| 8 | -840.609 | 6.125E-03 | -5.24E-03 | 1.87E-04 |
-| 9 | 403.1097 | -3.2E-04 | -2.58E-03 | -4.13E-05 |
-| 10 | -20.4234 | -3.519E-02 | 9.2E-04 | 2.91E-04 |
-| 11 | -7.13598 | -2.203E-02 | 1.276E-03 | -3.48E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -1.79007 | -3.2E-04 | -6.93E-03 | -8.09E-05 | -1.67E-03 |
+| 3 | 1.014251 | -1.208E-02 | -5.79E-03 | -2.2E-04 | -2.7E-04 |
+| 4 | -428.018 | -1.579E-02 | 4.587E-03 | -9.8E-04 | 8.55E-04 |
+| 5 | -0.07654 | -6.87E-03 | 5.291E-03 | 1.016E-03 | -1.9E-04 |
+| 6 | -1.02436 | 3.291E-03 | 4.976E-03 | 2.467E-03 | -9.62E-05 |
+| 7 | -1.05811 | 3.1569E-02 | -2.48E-03 | 8.12E-04 | 3.43E-04 |
+| 8 | -839.609 | 6.125E-03 | -5.24E-03 | 1.87E-04 | -3.59E-05 |
+| 9 | 404.1097 | -3.2E-04 | -2.58E-03 | -4.13E-05 | 4E-05 |
+| 10 | -19.4234 | -3.519E-02 | 9.2E-04 | 2.91E-04 | -1.59E-05 |
+| 11 | -6.13598 | -2.203E-02 | 1.276E-03 | -3.48E-05 | -2.4E-06 |
 
 ## Expected results
 
@@ -88,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

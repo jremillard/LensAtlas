@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.1 mm
+# Miniature camera lens, 7 elements, 4.1 mm, f/1.64
 
 - lens: US11966014B2/example-5
 - source: US11966014B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.64
+- half_field_deg: 40.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-group". It has 7 elements and 14 aspheric surfaces. The focal length is 4.1 mm.
+group". It has 7 elements and 14 aspheric surfaces. The focal length is 4.1 mm at f/1.64, with a
+half field of 40.45 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ group". It has 7 elements and 14 aspheric surfaces. The focal length is 4.1 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -7.2 | mm | 0.0576 | printed | TABLE-US-00013 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 4.01 | mm | 0.0321 | printed | TABLE-US-00013 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -3.29 | mm | 0.0263 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.45 deg | 3.54 | mm | 0.0708 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,3 +118,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

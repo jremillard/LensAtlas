@@ -103,3 +103,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- The asphere table prints only one A12 value (-1.39564E-14) for surfaces 17 and 18; it is given to
+  surface 17. Which surface it belongs to cannot be told from the text.

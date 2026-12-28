@@ -1,4 +1,4 @@
-"""US11841486B2/example-10: camera lens, 16 elements, 87.302 mm, f/1.86. RayOptics 0.9.12.
+"""US11841486B2/example-10: telephoto lens, 16 elements, 87.302 mm, f/1.86. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

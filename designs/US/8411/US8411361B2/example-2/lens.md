@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 5.17 to 17.249 mm, f/3.76
+# Zoom lens, 13 elements, 5.17 to 17.249 mm, f/3.76 to 4.94
 
 - lens: US8411361B2/example-2
 - source: US8411361B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.17 to 17.249
-- f_number: 3.76
-- half_field_deg: not given
+- f_number: 3.76 to 4.94
+- half_field_deg: 40.04 to 12.87
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, and optical apparatus and method for
 forming an image of an object using the zoom lens". It has 13 elements and 5 aspheric surfaces. The
-focal length is 5.17 to 17.249 mm at f/3.76. The table gives 3 positions.
+focal length is 5.17 to 17.249 mm at f/3.76 to 4.94, with a half field of 40.04 to 12.87 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +36,14 @@ focal length is 5.17 to 17.249 mm at f/3.76. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d22 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.17 | 3.76 | not given | 0.8 | 7.4419 | 7.9695 | 4.2568 | 0.605152 |
-| 2 | 11.2098 | 3.76 | not given | 5.5202 | 2.7214 | 3.6539 | 8.572 | 0.607388 |
-| 3 | 17.2492 | 3.76 | not given | 7.0423 | 1.2 | 1.0129 | 11.2124 | 0.609021 |
+| 1 | 5.17 | 3.76 | 40.04 | 0.8 | 7.4419 | 7.9695 | 4.2568 | 0.605152 |
+| 2 | 11.2098 | 4.16 | 19.575 | 5.5202 | 2.7214 | 3.6539 | 8.572 | 0.607388 |
+| 3 | 17.2492 | 4.94 | 12.865 | 7.0423 | 1.2 | 1.0129 | 11.2124 | 0.609021 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,10 +97,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.17 | mm | 0.0207 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5977 | mm | 0.006 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 40.04 deg, position 1 | 4.05 | mm | 0.081 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 11.2098 | mm | 0.0448 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.598 | mm | 0.006 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 19.575 deg, position 2 | 4.05 | mm | 0.081 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 17.2492 | mm | 0.069 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.5975 | mm | 0.00862 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 12.865 deg, position 3 | 4.05 | mm | 0.081 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,6 +114,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 0.605152),
-  `bf_2` (calculated 0.607388), `bf_3` (calculated 0.609021). The patent means something else, or
-  the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful values** `bf_1` (calculated 0.605152), `bf_2` (calculated 0.607388), `bf_3` (calculated
+  0.609021): the printed Bf (0.5977-0.598) differs by about 0.01 from the paraxial focus of the
+  printed, rounded table.

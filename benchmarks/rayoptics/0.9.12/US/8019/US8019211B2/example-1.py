@@ -15,7 +15,7 @@ WAVELENGTH = 587.5618  # nm
 STOP = 14
 
 POSITIONS = {  # focal length, F-number, half field, d6, d10, d13, d14, d22, d27
-    1: (7.2035, 4.05159, 33.1781, 4.6119, 22.8402, 4.1081, 6.573, 1.4352, 15.378436),
+    1: (7.2035, 4.05159, 66.3562, 4.6119, 22.8402, 4.1081, 6.573, 1.4352, 15.378436),
     2: (9.9014, 4.05132, None, 5.0002, 11.3397, 4.5451, 4.341, 5.6908, 15.379741),
     3: (13.6074, 4.05095, None, 5.1228, 3.8203, 4.5451, 2.9031, 11.0038, 15.380345),
 }
@@ -64,7 +64,9 @@ def build(table, epd, angle):
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=True
+    )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10

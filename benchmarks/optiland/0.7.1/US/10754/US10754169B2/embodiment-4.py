@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 12
 EPD = 84 / 1.45
+HALF_FIELD = 14.44
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (69.898, 5.5, (2.001, 29.1)),  # 1
@@ -43,7 +44,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    25: (34.2232, 3.1456e-06, 1.32292e-09, -1.17149e-12, 1.73525e-15),
+    25: (35.2232, 3.1456e-06, 1.32292e-09, -1.17149e-12, 1.73525e-15),
 }  # fmt: skip
 
 
@@ -74,7 +75,9 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
 
 
 def paraxial_focus(lens):
@@ -83,6 +86,14 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {"f": value(lens.paraxial.f2())}
 out["bf"] = paraxial_focus(lens)
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

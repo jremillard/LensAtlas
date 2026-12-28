@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 1 mm, f/5.02
+# Wide-angle lens, 4 elements, 1 mm, f/5.02
 
 - lens: US7085064B2/data-4
 - source: US7085064B2
 - example: Numerical Data 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: finite
 - focal_length_mm: 1
 - f_number: 5.02
-- half_field_deg: not given
+- half_field_deg: 58.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Object lens and endoscope using it". It has 4
-elements with spherical surfaces only. The focal length is 1 mm at f/5.02.
+A wide-angle lens by Olympus Corporation from the patent "Object lens and endoscope using it". It
+has 4 elements with spherical surfaces only. The focal length is 1 mm at f/5.02, with a half field
+of 58.35 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ elements with spherical surfaces only. The focal length is 1 mm at f/5.02.
 - Object at a distance of 9.3606 from surface 1.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 58.35 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,6 +69,7 @@ Materials are index / Abbe number.
 | f | focal length |  | 1 | mm | 0.051 | printed | TABLE-US-00004 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | -1.002 | mm | 0.00802 | printed | TABLE-US-00004 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 2.085 | mm | 0.0167 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 58.35 deg | 0.927 | mm | 0.0185 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -78,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

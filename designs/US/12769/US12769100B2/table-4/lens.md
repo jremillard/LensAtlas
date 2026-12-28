@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging device". It has 20 elements
-and 5 aspheric surfaces. The focal length is 41.208 to 388.127 mm at f/4.1 to 7.3, with a half field
+and 4 aspheric surfaces. The focal length is 41.208 to 388.127 mm at f/4.1 to 7.3, with a half field
 of 27.97 to 3.1 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -73,7 +73,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 22 | -147.89 | d22 | air | asphere |
 | 23 | 57.367 | 7.065 | 1.61881 / 63.85 | element 14, asphere |
 | 24 | -34.92 | 0.7 | air | asphere |
-| 25 | -40.685 | 0.8 | 2.001 / 29.13 | element 15, asphere |
+| 25 | -40.685 | 0.8 | 2.001 / 29.13 | element 15 |
 | 26 | 55.601 | 8.122 | 1.6727 / 32.17 | element 16 |
 | 27 | -30.562 | d27 | air |  |
 | 28 | 42.904 | 0.8 | 1.497 / 81.61 | element 17 |
@@ -93,8 +93,7 @@ Materials are index / Abbe number.
 | 12 | 0 | -7.77392E-06 | -2.66664E-09 | 3.20187E-11 | -2.38381E-13 | 5.83556E-16 |
 | 22 | 0 | 2.1046E-06 | -3.44074E-09 | 2.85676E-11 | -2.7024E-13 | 7.35697E-16 |
 | 23 | 0 | -1.75463E-05 | -4.19083E-08 | 2.62623E-11 | -1.07886E-12 | 1.20097E-15 |
-| 24 | 0 | 4.54385E-07 | -3.31177E-08 | 0 | 0 | 0 |
-| 25 | 0 | 0 | 0 | -5.21278E-11 | -4.4747E-13 | 6.52249E-16 |
+| 24 | 0 | 4.54385E-07 | -3.31177E-08 | -5.21278E-11 | -4.4747E-13 | 6.52249E-16 |
 
 ## Expected results
 
@@ -113,3 +112,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

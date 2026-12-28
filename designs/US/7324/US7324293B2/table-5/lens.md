@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 21.6 mm
+# Camera lens, 9 elements, 21.6 mm, f/3.3
 
 - lens: US7324293B2/table-5
 - source: US7324293B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 21.6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.3
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by PENTAX Corporation from the patent "Wide-angle lens system". It has 9 elements and
-one aspheric surface. The focal length is 21.6 mm.
+one aspheric surface. The focal length is 21.6 mm at f/3.3, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ one aspheric surface. The focal length is 21.6 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -48,14 +48,15 @@ one aspheric surface. The focal length is 21.6 mm.
 | 6 | 25.571 | 1.2 | 1.7725 / 49.6 | element 4 |
 | 7 | 10.183 | 1.42 | air |  |
 | 8 | 14.055 | 3.28 | 1.80518 / 25.4 | element 5 |
-| 9 | 1551.792 | 4.93 | air |  |
-| 10 | -6615.794 | 2.32 | 1.53172 / 48.9 | element 6 |
-| 11 | -17.53 | 1.5 | 1.80518 / 25.4 | element 7 |
-| 12 | 43.071 | 0.53 | air |  |
-| 13 | -255.095 | 2.97 | 1.497 / 81.6 | element 8 |
-| 14 | -11.269 | 0.1 | air |  |
-| 15 | -91.438 | 2.08 | 1.6968 / 55.5 | element 9 |
-| 16 | -19.36 | 38.516837 | air | to the image |
+| 9 | 1551.792 | 3.68 | air |  |
+| 10 | infinity | 1.25 | air | stop in the patent, stop |
+| 11 | -6615.794 | 2.32 | 1.53172 / 48.9 | 10 in the patent, element 6 |
+| 12 | -17.53 | 1.5 | 1.80518 / 25.4 | 11 in the patent, element 7 |
+| 13 | 43.071 | 0.53 | air | 12 in the patent |
+| 14 | -255.095 | 2.97 | 1.497 / 81.6 | 13 in the patent, element 8 |
+| 15 | -11.269 | 0.1 | air | 14 in the patent |
+| 16 | -91.438 | 2.08 | 1.6968 / 55.5 | 15 in the patent, element 9 |
+| 17 | -19.36 | 38.516837 | air | 16 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

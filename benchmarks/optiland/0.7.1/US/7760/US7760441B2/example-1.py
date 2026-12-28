@@ -1,4 +1,4 @@
-"""US7760441B2/example-1: zoom lens, 8 elements, 6.46 to 14.09 mm, f/3.7 to 5.04. Optiland 0.7.1.
+"""US7760441B2/example-1: zoom lens, 8 elements, 6.46 to 31.25 mm, f/3.7 to 5.89. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -15,8 +15,10 @@ STOP = 9
 
 POSITIONS = {  # focal length, F-number, half field, d3, d8, d13, d15
     1: (6.46, 3.7, 32.39, 0.41, 8.59, 2.95, 4.14),
-    2: (9.42, 4.69, None, 1.5, 6.91, 8.12, 2.81),
-    3: (14.09, 5.04, None, 5.13, 4.68, 9.0, 3.91),
+    2: (9.42, 4.69, 22.85, 1.5, 6.91, 8.12, 2.81),
+    3: (14.09, 5.04, 15.14, 5.13, 4.68, 9.0, 3.91),
+    4: (21.02, 5.51, 10.19, 8.49, 3.25, 11.15, 3.51),
+    5: (31.25, 5.89, 6.94, 11.16, 1.4, 12.74, 3.33),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -104,12 +106,11 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 15, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[14:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

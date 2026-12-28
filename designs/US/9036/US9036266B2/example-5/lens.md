@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.29
 - f_number: 2 to 2.6
-- half_field_deg: not given
+- half_field_deg: 38.4 to 31.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM CORPORATION from the patent "Zoom lens for projection and projection-type
 display apparatus". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.29
-mm at f/2 to 2.6. The table gives 3 positions.
+mm at f/2 to 2.6, with a half field of 38.4 to 31.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +29,17 @@ mm at f/2 to 2.6. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 122.35 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d12 | d16 | d18 | d28 | d32 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2 | not given | 0.81 | 2.976 | 0.112 | 0.079 | -0.037093 |
-| 2 | 1.19 | 2.41 | not given | 0.352 | 2.384 | 0.936 | 0.305 | -0.052891 |
-| 3 | 1.29 | 2.6 | not given | 0.183 | 2.051 | 1.324 | 0.419 | -0.062121 |
+| position | focal length | F-number | half field (deg) | d12 | d16 | d18 | d28 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 2 | 38.4 | 0.753 | 2.976 | 0.112 | 0.079 |
+| 2 | 1.19 | 2.41 | 33.5 | 0.295 | 2.384 | 0.936 | 0.305 |
+| 3 | 1.29 | 2.6 | 31.3 | 0.126 | 2.051 | 1.324 | 0.419 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +78,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 29 | 4.858 | 0.3 | 1.5638 / 60.67 | element 16 |
 | 30 | -6.724 | 0.919 | air |  |
 | 31 | infinity | 1.531 | 1.5168 / 64.2 |  |
-| 32 | infinity | d32 | air | to the image |
+| 32 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -102,3 +102,13 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field,
+  thicknesses, distance to the image, object distance.
+- Spaces and angles of view are those of Table 14 (projection distance 122.350); the image is at the
+  rear of the plate, where the printed back focus of 1.93 holds.
+- **Doubtful value** `bf_1` (calculated 1.91943): the printed Bf 1.93 is for the projection distance
+  of 122.35 (0.919 + 1.531/1.5168 = 1.928); the value calculated for an object at infinity is 1.919.
+- **Doubtful value** `bf_2` (calculated 1.91539): the printed Bf 1.93 is for the projection distance
+  of 122.35 (0.919 + 1.531/1.5168 = 1.928); the value calculated for an object at infinity is 1.915.
+- **Doubtful value** `bf_3` (calculated 1.91319): the printed Bf 1.93 is for the projection distance
+  of 122.35 (0.919 + 1.531/1.5168 = 1.928); the value calculated for an object at infinity is 1.913.

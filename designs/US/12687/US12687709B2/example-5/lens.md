@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 102.9 | mm | 0.412 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 16.67 | mm | 0.0667 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 12.01 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,5 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 16.9931). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf` (calculated 16.9931): the printed rows reproduce f=102.9 and all four
+  group focal lengths but give a back focus of 16.99, not 16.67 (and neither value adds up to the
+  printed TL 151.46).

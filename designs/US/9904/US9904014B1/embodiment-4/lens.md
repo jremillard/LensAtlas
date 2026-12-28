@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 2.595 mm
+# Wide-angle lens, 7 elements, 2.595 mm, f/1.6
 
 - lens: US9904014B1/embodiment-4
 - source: US9904014B1
 - example: Embodiment 4, TABLE-US-00014 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.595
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 2.595 mm.
+A wide-angle lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical image
+capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 2.595 mm at
+f/1.6, with a half field of 100 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 100 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 30.8779), `f_element5` (calculated -10.2763). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element3` (calculated 30.8779): patent's element focal length is at the 555
+  nm reference; the printed index 2.002 is the d-line value.
+- **Doubtful value** `f_element5` (calculated -10.2763): patent's element focal length is at the 555
+  nm reference; the printed index 1.661 is the d-line value.

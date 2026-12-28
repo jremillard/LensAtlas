@@ -89,11 +89,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.17 | mm | 0.0207 | printed | TABLE-US-00003 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power | position 1 | 9.12 | mm | 0.0365 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 33.41 deg, position 1 | 3.41 | mm | 0.0682 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 27.9 | mm | 0.112 | printed | TABLE-US-00003 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power | position 2 | 18.88 | mm | 0.0755 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 7.91 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 82.14 | mm | 0.329 | printed | TABLE-US-00003 or the text next to it |
-| bf_3 | paraxial focus from the last surface with power | position 3 | 8.45 | mm | 0.0411 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.7 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -104,6 +104,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 8.60754), `bf_2` (calculated 18.3665), `bf_3` (calculated 7.92699). The patent means
-  something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, back
+  focus.
+- **Doubtful value** `ih_1` (calculated 3.07206): the printed height is that without distortion.

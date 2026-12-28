@@ -103,6 +103,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -3.03 | mm | 0.0242 | printed | TABLE-US-00020 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 6.33 | mm | 0.0506 | printed | TABLE-US-00020 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.69 | mm | 0.0375 | printed | TABLE-US-00020 or the text next to it |
+| ih | image height of the chief ray, magnitude | 85.0 deg | 2.87 | mm | 0.0574 | printed | TABLE-US-00020 or the text next to it |
 
 ## Printed but not compared
 
@@ -113,3 +114,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `f_element5` (calculated -3.06433): the focal lengths are given for the
+  reference wavelength 555 nm, the indices for the d line; this explains the 1 % on the
+  high-dispersion element.

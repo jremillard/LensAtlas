@@ -125,3 +125,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element3` (calculated 1686.88): element focal lengths are computed at 546
+  nm, not with the printed d-line indices; near-afocal element is very sensitive to this.
+- **Doubtful value** `f_element5` (calculated -30.6053): computed at 546 nm (gives about -30.25 to
+  -30.3).
+- **Doubtful value** `f_element8` (calculated -1.76641): computed at 546 nm (gives about -1.748).
+- **Doubtful value** `ih` (calculated 2.76688): IH 2.940 is the common image height of all
+  embodiments (TTL/IH condition); the real chief ray at 50.4 deg gives 2.77.

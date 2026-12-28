@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 57.404
 - f_number: 2.5
 - half_field_deg: 19.21
@@ -29,7 +29,7 @@ The focal length is 57.404 mm at f/2.5, with a half field of 19.21 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 45000 from surface 1.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.207 degrees.
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 57.404 | mm | 0.23 | printed | TABLE-US-00009 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.051 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 19.207 deg | 20 | mm | 0.4 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, object
+  distance.

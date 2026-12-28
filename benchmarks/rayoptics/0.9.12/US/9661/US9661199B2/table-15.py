@@ -1,4 +1,4 @@
-"""US9661199B2/table-15: camera lens, 4 elements, 36.5 mm. RayOptics 0.9.12.
+"""US9661199B2/table-15: camera lens, 4 elements, 36.5 mm, f/1.6. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,8 +9,9 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -75.73349
 STOP = 5  # not given in the patent
-EPD = 36.5 / 4  # the F-number is not given, and no result depends on it
+EPD = 36.5 / 1.6
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (20.72, 3.939, (1.8, 45.5)),  # 1
@@ -56,6 +57,7 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
             cc=conic,
             coefs=[0.0, *terms],  # starts with r^2
         )
+sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
 opm.update_model()
 
 

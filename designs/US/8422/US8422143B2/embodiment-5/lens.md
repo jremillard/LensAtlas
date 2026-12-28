@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 12.33 to 23.91 mm
+# Zoom lens, 14 elements, 12.33 to 23.91 mm, f/3.6 to 4.6
 
 - lens: US8422143B2/embodiment-5
 - source: US8422143B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.33 to 23.91
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.6 to 4.6
+- half_field_deg: 50.6 to 30.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Retrofocus wide-angle lens system
 and optical instrument provided with the same". It has 14 elements and 3 aspheric surfaces. The
-focal length is 12.33 to 23.91 mm. The table gives 3 positions.
+focal length is 12.33 to 23.91 mm at f/3.6 to 4.6, with a half field of 50.6 to 30.5 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +34,15 @@ focal length is 12.33 to 23.91 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 16.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d10 | d15 | d21 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 12.33 | not given | not given | 12.24 | 21.01 | 2.2 | 7.7 | 37.907806 |
-| 2 | 16.04 | not given | not given | 5.46 | 15.24 | 4.04 | 7.39 | 42.158669 |
-| 3 | 23.91 | not given | not given | 3.88 | 4 | 8.9 | 5.6 | 50.341619 |
+| 1 | 12.33 | 3.6 | 50.6 | 12.24 | 21.01 | 2.2 | 7.7 | 37.907806 |
+| 2 | 16.04 | 3.9 | 42.1 | 5.46 | 15.24 | 4.04 | 7.39 | 42.158669 |
+| 3 | 23.91 | 4.6 | 30.5 | 3.88 | 4 | 8.9 | 5.6 | 50.341619 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,10 +93,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.33 | mm | 0.0493 | printed | TABLE-US-00013 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 37.91 | mm | 0.152 | printed | TABLE-US-00013 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 50.6 deg, position 1 | 14.24 | mm | 0.285 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 16.04 | mm | 0.0642 | printed | TABLE-US-00013 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 42.16 | mm | 0.169 | printed | TABLE-US-00013 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 42.1 deg, position 2 | 14.24 | mm | 0.285 | printed | TABLE-US-00013 or the text next to it |
 | f_3 | focal length | position 3 | 23.91 | mm | 0.0956 | printed | TABLE-US-00013 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 50.34 | mm | 0.201 | printed | TABLE-US-00013 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 30.5 deg, position 3 | 14.24 | mm | 0.285 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +110,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

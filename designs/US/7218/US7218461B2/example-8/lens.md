@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.86 mm
+# Miniature camera lens, 3 elements, 3.86 mm, f/4.12
 
 - lens: US7218461B2/example-8
 - source: US7218461B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.86
-- f_number: not given
+- f_number: 4.12
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
 pickup apparatus and mobile terminal". It has 3 elements and 6 aspheric surfaces. The focal length
-is 3.86 mm.
+is 3.86 mm at f/4.12.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ is 3.86 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.2 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -78,3 +79,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

@@ -1,4 +1,4 @@
-"""US11841486B2/example-12: camera lens, 17 elements, 77.634 mm, f/1.65. Optiland 0.7.1.
+"""US11841486B2/example-12: telephoto lens, 17 elements, 77.634 mm, f/1.65. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

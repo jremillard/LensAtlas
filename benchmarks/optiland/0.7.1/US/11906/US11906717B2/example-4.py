@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d5, d10, d16, d20, d23, d26, d29
-    1: (71.7497, 4.10186, 4.0, 26.7423, 6.7865, 2.0, 14.8856, 33.3441, 16.72993),
-    2: (149.9985, 5.30852, 36.9777, 14.3995, 2.9348, 6.0636, 20.9786, 16.4524, 39.659998),
-    3: (292.9931, 5.85256, 65.5719, 2.5, 2.9011, 2.0, 31.8631, 2.0, 59.227389),
+POSITIONS = {  # focal length, F-number, half field, d5, d10, d16, d20, d23, d26, d29
+    1: (71.7497, 4.10186, 16.9066, 4.0, 26.7423, 6.7865, 2.0, 14.8856, 33.3441, 16.72993),
+    2: (149.9985, 5.30852, 8.076, 36.9777, 14.3995, 2.9348, 6.0636, 20.9786, 16.4524, 39.659998),
+    3: (292.9931, 5.85256, 4.1596, 65.5719, 2.5, 2.9011, 2.0, 31.8631, 2.0, 59.227389),
 }
 
 
@@ -60,7 +60,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US11906717B2/example-4")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -75,6 +75,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -85,10 +86,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-"""US10209496B2/example-2: zoom lens, 14 elements, 6.5 to 24.8 mm, f/3 to 3.25. Optiland 0.7.1.
+"""US10209496B2/example-2: zoom lens, 14 elements, 6.5 to 95 mm, f/3 to 3.5. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,11 +16,12 @@ STOP = 14
 POSITIONS = {  # focal length, F-number, d6, d13, d14, d24
     1: (6.5, 3.0, 0.89, 35.93, 13.22, 6.68),
     2: (24.8, 3.25, 23.35, 13.48, 7.06, 12.84),
+    3: (95.0, 3.5, 36.39, 0.43, 0.17, 19.74),
 }
 
-ASPHERES = {  # surface: K, A4, A6, A8
-    15: (0.0, -4.45e-05, -2.95e-06, -5.59e-09),
-    16: (0.0, 5.95e-05, -2.53e-06, -9.19e-09),
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    15: (0.0, -4.45e-05, -2.95e-06, -5.59e-09, 4.52e-10),
+    16: (0.0, 5.95e-05, -2.53e-06, -9.19e-09, 7.29e-10),
 }  # fmt: skip
 
 

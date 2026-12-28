@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 16 | -1 | 3.4E-07 | -6.46E-10 |
+| 16 | 0 | 3.4E-07 | -6.46E-10 |
 
 ## Expected results
 
@@ -81,5 +81,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 33.4692). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.
+- **Doubtful value** `bf` (calculated 33.4692): table 16 as printed gives f=50.53 but back focus
+  33.47, not the printed 37.255; no single wrong value reconciles both.

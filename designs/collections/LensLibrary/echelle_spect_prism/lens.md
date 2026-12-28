@@ -91,3 +91,6 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/echelle_spect_prism_prescription.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- The Zemax file has two more configurations, which differ only in the order of the grating: -55 and
+  -56. This lens is the first one.
+- A second AI compared the numbers with the source and found no mistake.

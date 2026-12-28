@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 1.64 mm, f/2.43
+# Wide-angle lens, 6 elements, 1.64 mm, f/2.43
 
 - lens: US11194127B2/embodiment-4
 - source: US11194127B2
 - example: Embodiment 4, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.64
 - f_number: 2.43
-- half_field_deg: not given
+- half_field_deg: 78
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
 assembly, imaging apparatus and electronic device". It has 6 elements and 12 aspheric surfaces. The
-focal length is 1.64 mm at f/2.43.
+focal length is 1.64 mm at f/2.43, with a half field of 78 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ focal length is 1.64 mm at f/2.43.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 78.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -45,7 +45,7 @@ focal length is 1.64 mm at f/2.43.
 | 2 | 5.326 | 0.534 | air | asphere |
 | 3 | 3.13 | 0.266 | 1.669 / 19.4 | element 2, asphere |
 | 4 | 6.139 | 0.28 | air | asphere |
-| 5 | 9.166 | 0.752 | 1.544 / 56 | element 3, asphere |
+| 5 | 9.166 | 0.752 | 1.544 / 56 | element 3, stop, asphere |
 | 6 | -0.898 | 0.035 | air | asphere |
 | 7 | 3.344 | 0.25 | 1.669 / 19.4 | element 4, asphere |
 | 8 | 1.338 | 0.435 | air | asphere |
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

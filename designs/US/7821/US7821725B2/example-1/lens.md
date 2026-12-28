@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 2.9 mm
+# Camera lens, 4 elements, 2.9 mm, f/2.88
 
 - lens: US7821725B2/example-1
 - source: US7821725B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.9
-- f_number: not given
+- f_number: 2.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image pickup
 apparatus and mobile terminal". It has 4 elements and 4 aspheric surfaces. The focal length is 2.9
-mm.
+mm at f/2.88.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ mm.
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.75 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -77,5 +78,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.217557). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.
+- **Doubtful value** `bf` (calculated 0.217557): printed fB 0.23; the paraxial focus of the printed
+  data is 0.218.

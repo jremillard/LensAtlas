@@ -1,4 +1,4 @@
-"""US11906712B2/example-14: camera lens, 8 elements, 0.323 mm, f/3.68. Optiland 0.7.1.
+"""US11906712B2/example-14: wide-angle lens, 8 elements, 0.323 mm, f/3.68. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 10.0
 STOP = 12
 EPD = 0.323 / 3.68
 
@@ -43,7 +44,7 @@ def value(x):
 
 
 lens = Optic("US11906712B2/example-14")
-lens.surfaces.add(index=0, thickness=INF)
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     lens.surfaces.add(
         index=i,

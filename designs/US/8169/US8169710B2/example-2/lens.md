@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 4.43 to 25.82 mm, f/2.58
+# Zoom lens, 8 elements, 4.43 to 25.82 mm, f/2.58 to 6.98
 
 - lens: US8169710B2/example-2
 - source: US8169710B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.43 to 25.82
-- f_number: 2.58
-- half_field_deg: not given
+- f_number: 2.58 to 6.98
+- half_field_deg: 41.34 to 8.59
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image capture apparatus". It has 8
-elements and 9 aspheric surfaces. The focal length is 4.43 to 25.82 mm at f/2.58. The table gives 3
-positions.
+elements and 9 aspheric surfaces. The focal length is 4.43 to 25.82 mm at f/2.58 to 6.98, with a
+half field of 41.34 to 8.59 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.43 | 2.58 | not given | 17 | 0.7 | 3.8 | 2.715 |
+| 1 | 4.43 | 2.58 | 41.34 | 17 | 0.7 | 3.8 | 2.715 |
 | 2 | 10.7 | 2.58 | not given | 4.984 | 1.589 | 7.245 | 4.754 |
-| 3 | 25.82 | 2.58 | not given | 0.411 | 3.411 | 19.576 | 4.6 |
+| 3 | 25.82 | 6.98 | 8.59 | 0.411 | 3.411 | 19.576 | 4.6 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 3.807 | 2.5 | air | asphere |
 | 3 | 9.707 | 1.3 | 1.92286 / 20.88 | element 2, asphere |
 | 4 | 14.95 | d4 | air | asphere |
-| 5 | 6.346 | 1.165 | 1.82114 / 24.06 | element 3, asphere |
+| 5 | 6.346 | 1.165 | 1.82114 / 24.06 | element 3, stop, asphere |
 | 6 | 9.371 | 0.15 | air | asphere |
 | 7 | 5.587 | 0.78 | 1.84666 / 23.78 | element 4 |
 | 8 | 3.6 | 2.305 | 1.497 / 81.61 | element 5 |
@@ -99,3 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.
+- Rays near the edge of the pupil do not reach the focus at position 2 with the printed numbers and
+  F-number. A number may be misprinted in the patent.

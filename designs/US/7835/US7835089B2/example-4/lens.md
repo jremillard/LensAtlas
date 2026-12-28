@@ -110,3 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent. Something stays unclear, see below.
+- The printed half angles of view at the intermediate and telephoto positions (20.01 and 11.72
+  degrees) do not fit the image height 4.05 (they give about 3.70 and 5.13 mm); they look
+  misprinted.

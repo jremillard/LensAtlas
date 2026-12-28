@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.013 mm, f/2.8
+# Wide-angle lens, 5 elements, 1.013 mm, f/2.8
 
 - lens: US10067315B2/embodiment-4
 - source: US10067315B2
 - example: Embodiment 4, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.013
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 104.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It
-has 5 elements and 8 aspheric surfaces. The focal length is 1.013 mm at f/2.8.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 5
+elements and 8 aspheric surfaces. The focal length is 1.013 mm at f/2.8, with a half field of 104.9
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 5 elements and 8 aspheric surfaces. The focal length is 1.013 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 104.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,16 +57,16 @@ has 5 elements and 8 aspheric surfaces. The focal length is 1.013 mm at f/2.8.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | -48.038 | -6.1938E-04 | -1.2647E-04 | -1.8048E-06 |
-| 4 | -0.50968 | -5.6331E-02 | -2.1117E-02 | 6.1287E-04 |
-| 5 | -0.055547 | 2.3674E-03 | -1.1668E-02 | -1.9075E-03 |
-| 6 | -3.6371 | 6.7639E-02 | -1.0009E-01 | 1.2567E-01 |
-| 8 | -64.015 | 1.5483E-02 | 4.553E-03 | -4.1206E-03 |
-| 9 | -1.254 | -1.3189E-02 | 4.9595E-03 | 6.9072E-04 |
-| 10 | -13.71 | -2.034E-02 | -3.7299E-03 | -3.4246E-04 |
-| 11 | -11.102 | 7.6055E-03 | 4.5033E-04 | -1.5931E-03 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 3 | -48.038 | -6.1938E-04 | -1.2647E-04 | -1.8048E-06 | 3.8228E-06 | -2.1427E-07 |
+| 4 | -0.50968 | -5.6331E-02 | -2.1117E-02 | 6.1287E-04 | 1.8181E-04 | -4.0696E-04 |
+| 5 | -0.055547 | 2.3674E-03 | -1.1668E-02 | -1.9075E-03 | 1.0866E-03 | -1.7308E-04 |
+| 6 | -3.6371 | 6.7639E-02 | -1.0009E-01 | 1.2567E-01 | -8.024E-02 | 1.8096E-02 |
+| 8 | -64.015 | 1.5483E-02 | 4.553E-03 | -4.1206E-03 | 2.2282E-04 | -6.2233E-05 |
+| 9 | -1.254 | -1.3189E-02 | 4.9595E-03 | 6.9072E-04 | 4.1304E-04 | -6.2233E-05 |
+| 10 | -13.71 | -2.034E-02 | -3.7299E-03 | -3.4246E-04 | -6.4514E-05 | 7.8409E-05 |
+| 11 | -11.102 | 7.6055E-03 | 4.5033E-04 | -1.5931E-03 | -1.7098E-04 | 6.2233E-05 |
 
 ## Expected results
 
@@ -75,6 +76,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.25 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -82,3 +84,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

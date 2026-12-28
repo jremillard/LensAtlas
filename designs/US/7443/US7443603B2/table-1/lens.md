@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 12.35 to 27.2 mm
+# Zoom lens, 19 elements, 12.35 to 27.2 mm, f/4.1
 
 - lens: US7443603B2/table-1
 - source: US7443603B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.35 to 27.2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1
+- half_field_deg: 50.5 to 27.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Wide-angle zoom lens system". It has 19 elements
-and 3 aspheric surfaces. The focal length is 12.35 to 27.2 mm. The table gives 3 positions.
+and 3 aspheric surfaces. The focal length is 12.35 to 27.2 mm at f/4.1, with a half field of 50.5 to
+27.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ and 3 aspheric surfaces. The focal length is 12.35 to 27.2 mm. The table gives 3
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 17.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d16 | d22 | d31 |
 |---|---|---|---|---|---|---|---|
-| 1 | 12.35 | not given | not given | 22.74 | 2.92 | 16.61 | 39.106101 |
-| 2 | 18 | not given | not given | 11.23 | 8.49 | 11.04 | 45.236983 |
-| 3 | 27.2 | not given | not given | 3.73 | 15.71 | 3.82 | 56.217028 |
+| 1 | 12.35 | 4.1 | 50.5 | 22.74 | 2.92 | 16.61 | 39.106101 |
+| 2 | 18 | 4.1 | 38.5 | 11.23 | 8.49 | 11.04 | 45.236983 |
+| 3 | 27.2 | 4.1 | 27.3 | 3.73 | 15.71 | 3.82 | 56.217028 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -81.31 | 1.63 | air |  |
 | 15 | 27.064 | 3.48 | 1.56732 / 42.8 | element 9 |
 | 16 | -52.067 | d16 | air |  |
-| 17 | -1135.057 | 1.78 | 1.51633 / 64.1 | element 10 |
+| 17 | -1135.057 | 1.78 | 1.51633 / 64.1 | element 10, stop |
 | 18 | -34.252 | 1.1 | 1.804 / 46.6 | element 11 |
 | 19 | 73.268 | 1.03 | air |  |
 | 20 | -40.185 | 1.1 | 1.8044 / 39.6 | element 12 |
@@ -82,11 +83,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 6 | 0 | -4.2793E-05 | -6.3602E-09 |
-| 7 | 0 | 4.5876E-06 | 6.3267E-08 |
-| 29 | 0 | -2.0106E-05 | -2.2331E-09 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 6 | 0 | -4.2793E-05 | -6.3602E-09 | 0 |
+| 7 | 0 | 4.5876E-06 | 6.3267E-08 | 1.2729E-10 |
+| 29 | 0 | -2.0106E-05 | -2.2331E-09 | 1.6723E-11 |
 
 ## Expected results
 
@@ -108,3 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms, stop.

@@ -37,11 +37,11 @@ half field of 43.84 to 17.66 degrees. The table gives 3 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d11 | d19 | d21 | d25 | d27 | d28 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 20.61 | 4.12 | 43.84 | 0.8 | 20.05 | 3.69 | 2.29 | 12.01 | 15.51 | 0.015307 |
-| 2 | 35.77 | 4.13 | 31.14 | 11.55 | 10.07 | 1.8 | 2 | 14.19 | 27.03 | -0.010725 |
-| 3 | 67.89 | 4.14 | 17.665 | 33.18 | 2 | 1.2 | 4.57 | 12.23 | 41.18 | -0.100577 |
+| position | focal length | F-number | half field (deg) | d3 | d11 | d19 | d21 | d25 | d27 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 20.61 | 4.12 | 43.84 | 0.8 | 20.05 | 3.69 | 2.29 | 12.01 | 15.51 |
+| 2 | 35.77 | 4.13 | 31.14 | 11.55 | 10.07 | 1.8 | 2 | 14.19 | 27.03 |
+| 3 | 67.89 | 4.14 | 17.665 | 33.18 | 2 | 1.2 | 4.57 | 12.23 | 41.18 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +76,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 25 | 36.495 | d25 | air | asphere |
 | 26 | -21.191 | 1 | 1.497 / 81.6 | element 14 |
 | 27 | -33 | d27 | air |  |
-| 28 | infinity | d28 | air | to the image |
+| 28 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,8 +96,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 20.61 | mm | 0.0824 | printed | TABLE-US-00051 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 43.84 deg, position 1 | 19.79 | mm | 0.396 | printed | TABLE-US-00051 or the text next to it |
 | f_2 | focal length | position 2 | 35.77 | mm | 0.143 | printed | TABLE-US-00051 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 31.14 deg, position 2 | 21.61 | mm | 0.432 | printed | TABLE-US-00051 or the text next to it |
 | f_3 | focal length | position 3 | 67.89 | mm | 0.272 | printed | TABLE-US-00051 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.665 deg, position 3 | 21.62 | mm | 0.432 | printed | TABLE-US-00051 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,3 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, distance
+  to the image.
+- **Doubtful values** `ih_1` (calculated 17.2676), `ih_3` (calculated 22.8866): the printed height
+  is that without distortion.

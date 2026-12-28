@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5.2 to 14.99 mm
+# Zoom lens, 11 elements, 5.2 to 14.99 mm, f/2.64 to 4.59
 
 - lens: US7589910B2/embodiment-2
 - source: US7589910B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.2 to 14.99
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.64 to 4.59
+- half_field_deg: 43.27 to 17.51
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and personal digital
-assistant". It has 11 elements and 3 aspheric surfaces. The focal length is 5.2 to 14.99 mm. The
-table gives 3 positions.
+assistant". It has 11 elements and 4 aspheric surfaces. The focal length is 5.2 to 14.99 mm at
+f/2.64 to 4.59, with a half field of 43.27 to 17.51 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,16 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d17 | d19 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.2 | not given | not given | 21.394 | 3.67 | 3.942 | 0.600188 |
+| 1 | 5.2 | 2.64 | 43.27 | 21.394 | 3.67 | 3.942 | 0.600188 |
 | 2 | 8.83 | not given | not given | 7.964 | 7.459 | 4.803 | 0.600464 |
-| 3 | 14.99 | not given | not given | 1.817 | 17.706 | 2.819 | 0.599577 |
+| 3 | 14.99 | 4.59 | 17.51 | 1.817 | 17.706 | 2.819 | 0.599577 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 23.933 | 1.6 | 1.7331 / 48.89 | element 1 |
-| 2 | 9.257 | 4.18 | air |  |
+| 2 | 9.257 | 4.18 | air | asphere |
 | 3 | -120.099 | 1.2 | 1.7725 / 49.6 | element 2 |
 | 4 | 11.127 | 3.62 | air |  |
 | 5 | 19.306 | 3.69 | 1.801 / 34.97 | element 3 |
@@ -74,19 +75,29 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 9 | -1 | 1.04029E-04 | -2.77447E-07 | -6.56948E-08 | 1.04196E-09 |
-| 17 | -1 | 1.48398E-04 | 1.72916E-05 | -3.99171E-06 | 1.80296E-07 |
-| 19 | -1 | 7.02797E-05 | -7.99511E-06 | 1.94122E-07 | -2.22699E-09 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 2 | 0 | -1.32978E-04 | -7.12156E-07 | -5.44124E-09 | -1.64121E-10 | -3.45408E-12 | 2.29505E-14 | 9.05635E-16 |
+| 9 | 0 | -1.04029E-04 | -2.77447E-07 | -6.56948E-08 | 1.04196E-09 | 0 | 0 | 0 |
+| 17 | 0 | 1.48398E-04 | 1.72916E-05 | -3.99171E-06 | 1.80296E-07 | 0 | 0 | 0 |
+| 19 | 0 | 7.02797E-05 | -7.99511E-06 | 1.94122E-07 | -2.22699E-09 | 0 | 0 | 0 |
+
+| surface | A18 |
+|---|---|
+| 2 | -1.23794E-17 |
+| 9 | 0 |
+| 17 | 0 |
+| 19 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.2 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 43.27 deg, position 1 | 4.7 | mm | 0.094 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 8.83 | mm | 0.0353 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 14.99 | mm | 0.06 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.51 deg, position 3 | 4.7 | mm | 0.094 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +108,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, conic constants, aspheric terms.
+- The ninth surface's A4 is printed as +1.04029E-4; it is read as -1.04029E-4, without which the
+  axis spot is some hundred times larger.

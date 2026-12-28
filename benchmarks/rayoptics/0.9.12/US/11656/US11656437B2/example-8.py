@@ -1,4 +1,4 @@
-"""US11656437B2/example-8: miniature camera lens, 6 elements, 0.75 mm. RayOptics 0.9.12.
+"""US11656437B2/example-8: wide-angle lens, 6 elements, 0.75 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

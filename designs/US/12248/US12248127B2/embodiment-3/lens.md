@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 6 | 0 | -2.42337E-06 | 0 | 0 | 0 | 0 |
+| 6 | 0 | -2.42337E-06 | -4.13743E-09 | -1.0093E-11 | 6.08312E-14 | -1.34618E-16 |
 | 8 | 0 | -7.53617E-06 | 2.23917E-08 | 2.23406E-11 | 1.62568E-12 | -5.76875E-15 |
 | 9 | 0 | 1.48132E-05 | 3.88226E-08 | 1.2126E-10 | 1.24904E-12 | -4.43535E-15 |
 | 23 | 0 | -9.92712E-05 | 1.9662E-07 | 3.1224E-10 | -7.57955E-12 | 3.296E-14 |
@@ -95,6 +95,9 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 21.633 mm at position 1: no field angle is given for it.
+- Image height 21.633 mm at position 2: no field angle is given for it.
+- Image height 21.633 mm at position 3: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -102,3 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- Surface 6 A6 is misprinted as -4.1374.3E-09 and is read as -4.13743E-09.

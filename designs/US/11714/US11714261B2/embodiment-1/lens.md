@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 1.384 mm
+# Wide-angle lens, 6 elements, 1.384 mm, f/1.8
 
 - lens: US11714261B2/embodiment-1
 - source: US11714261B2
 - example: Embodiment 1, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.384
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 91
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly". It
-has 6 elements with spherical surfaces only. The focal length is 1.384 mm.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Wide-angle lens assembly".
+It has 6 elements with spherical surfaces only. The focal length is 1.384 mm at f/1.8, with a half
+field of 91 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ has 6 elements with spherical surfaces only. The focal length is 1.384 mm.
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 91 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -4.15789), `f_element6` (calculated -3.9381). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element1` (calculated -4.15789): printed −4.633 does not follow from the
+  printed radii, thickness and index (−4.158), though total f = 1.384 does.
+- **Doubtful value** `f_element6` (calculated -3.9381): printed value of the 1.946 glass element
+  corresponds to an index near 1.955.

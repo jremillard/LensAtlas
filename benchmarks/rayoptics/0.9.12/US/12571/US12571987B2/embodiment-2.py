@@ -1,4 +1,4 @@
-"""US12571987B2/embodiment-2: camera lens, 4 elements, 18.003 mm. RayOptics 0.9.12.
+"""US12571987B2/embodiment-2: camera lens, 4 elements, 18.003 mm, f/3.6. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 18.003 / 4  # the F-number is not given, and no result depends on it
+EPD = 18.003 / 3.6
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (5.428, 1.2, (1.537, 55.7)),  # 1: stop
@@ -74,7 +74,6 @@ def first_order(opm):
 
 lens = build(ROWS, EPD)
 out = {"f": first_order(lens).efl}
-out["bf"] = first_order(lens).bfl
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

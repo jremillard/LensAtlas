@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 41.158 to 77.548
 - f_number: 13.72 to 25.85
-- half_field_deg: not given
+- half_field_deg: 15.01 to 7.71
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Tamron Co., Ltd. from the patent "Variable-magnification optical system and imaging
 apparatus". It has 10 elements with spherical surfaces only. The focal length is 41.158 to 77.548 mm
-at f/13.72 to 25.85. The table gives 3 positions.
+at f/13.72 to 25.85, with a half field of 15.01 to 7.71 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ at f/13.72 to 25.85. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 41.158 | 13.72 | not given | 1.922 | 24.236 | 17.4 |
-| 2 | 56.997 | 18.999 | not given | 9.924 | 22.607 | 11.027 |
-| 3 | 77.548 | 25.849 | not given | 15.232 | 25.282 | 3.044 |
+| 1 | 41.158 | 13.72 | 15.013 | 1.922 | 24.236 | 17.4 |
+| 2 | 56.997 | 18.999 | 10.59 | 9.924 | 22.607 | 11.027 |
+| 3 | 77.548 | 25.849 | 7.712 | 15.232 | 25.282 | 3.044 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,10 +75,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 41.158 | mm | 0.165 | printed | TABLE-US-00006 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 15.236 | mm | 0.0609 | printed | TABLE-US-00006 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 15.013 deg, position 1 | 10.82 | mm | 0.216 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 56.997 | mm | 0.228 | printed | TABLE-US-00006 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 15.236 | mm | 0.0609 | printed | TABLE-US-00006 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 10.59 deg, position 2 | 10.82 | mm | 0.216 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 77.548 | mm | 0.31 | printed | TABLE-US-00006 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 15.236 | mm | 0.0609 | printed | TABLE-US-00006 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 7.712 deg, position 3 | 10.82 | mm | 0.216 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,6 +92,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 15.1609), `bf_2` (calculated 15.1636). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `bf_1` (calculated 15.1609): printed back focus 15.236 is the fixed distance to
+  the image plane (11.47 + 4.2/1.5168 + 1); paraxial focus at this position is 15.161.
+- **Doubtful value** `bf_2` (calculated 15.1636): same, paraxial focus 15.164.

@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -66.0
 STOP = 1
 EPD = 3.92 / 2.28
 
@@ -28,7 +29,6 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.828, 0.5, None),
     (0.0, 0.21, (1.517, 64.2)),
     (0.0, 0.724, None),  # 15
-    (-66.0, -0.003506, None),
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -70,6 +70,7 @@ def build(table, epd, first=1):
                 cc=conic,
                 coefs=[0.0, *terms],  # starts with r^2
             )
+    sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
     opm.update_model()
     return opm
 

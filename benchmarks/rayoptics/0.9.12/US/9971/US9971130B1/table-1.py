@@ -1,4 +1,4 @@
-"""US9971130B1/table-1: miniature camera lens, 2 elements, 2.363 mm, f/4.5. RayOptics 0.9.12.
+"""US9971130B1/table-1: miniature camera lens, 2 elements, 2.363 mm, f/4. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 3  # not given in the patent
-EPD = 2.363 / 4.5
+EPD = 2.363 / 4
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (2.8197, 0.9361, (1.4925, 59.37)),  # 1

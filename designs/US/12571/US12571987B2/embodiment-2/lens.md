@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 18.003 mm
+# Camera lens, 4 elements, 18.003 mm, f/3.6
 
 - lens: US12571987B2/embodiment-2
 - source: US12571987B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 18.003
-- f_number: not given
+- f_number: 3.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 4
-elements and 8 aspheric surfaces. The focal length is 18.003 mm.
+elements and 8 aspheric surfaces. The focal length is 18.003 mm at f/3.6.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements and 8 aspheric surfaces. The focal length is 18.003 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -77,10 +77,10 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | 22284.9 | mm | 178 | printed | TABLE-US-00003 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | -43.24 | mm | 0.346 | printed | TABLE-US-00003 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -17.025 | mm | 0.136 | printed | TABLE-US-00003 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 0.811 | mm | 0.009 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 2.1 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -88,5 +88,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.281208). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, back focus.

@@ -1,9 +1,9 @@
-# Camera lens, 10 elements, 2 mm, f/2
+# Wide-angle lens, 10 elements, 2 mm, f/2
 
 - lens: US10197779B2/embodiment-3
 - source: US10197779B2
 - example: Numerical Embodiment 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup apparatus
-including the same". It has 10 elements and 6 aspheric surfaces. The focal length is 2 mm at f/2.
+A wide-angle lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup
+apparatus including the same". It has 10 elements and 6 aspheric surfaces. The focal length is 2 mm
+at f/2, with a half field of 100 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ including the same". It has 10 elements and 6 aspheric surfaces. The focal lengt
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 100.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 4.76 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

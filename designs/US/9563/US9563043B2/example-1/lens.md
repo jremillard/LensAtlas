@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | infinity | 0.7 | air | stop |
 | 13 | 10.1948 | 2.55 | 1.6935 / 53.2 | element 7, asphere |
 | 14 | -35.4141 | 0.5 | air | asphere |
-| 15 | 9.1807 | 2 | 1.6 / 65.4 | element 8 |
+| 15 | 9.1807 | 2 | 1.603 / 65.4 | element 8 |
 | 16 | 132.3288 | 0.6 | 1.74951 / 35.3 | element 9 |
 | 17 | 6.8378 | 1.35 | air |  |
 | 18 | -31.9343 | 0.6 | 1.74951 / 35.3 | element 10 |
@@ -109,6 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.436863), `bf_2` (calculated 0.485608), `bf_3` (calculated 0.586234). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: refractive indices.

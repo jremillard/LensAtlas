@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 1.59 mm, f/1.92
+# Wide-angle lens, 4 elements, 1.59 mm, f/1.92
 
 - lens: US10295787B2/example-5
 - source: US10295787B2
 - example: Example 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.59
 - f_number: 1.92
-- half_field_deg: not given
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus". It has 4 elements and
-3 aspheric surfaces. The focal length is 1.59 mm at f/1.92.
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus". It has 4 elements
+and 3 aspheric surfaces. The focal length is 1.59 mm at f/1.92, with a half field of 105 degrees.
 
 ## Conventions
 
@@ -33,8 +33,9 @@ A camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus". I
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 105 degrees.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -4.5, not a plane.
 
 ## Prescription
 
@@ -65,6 +66,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.8 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -72,3 +74,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, curved image surface.

@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 4.305 mm, f/2.04
+# Wide-angle lens, 7 elements, 4.305 mm, f/2.04
 
 - lens: US12800883B2/table-1
 - source: US12800883B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.305
 - f_number: 2.04
-- half_field_deg: not given
+- half_field_deg: 69.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has 7
-elements and 4 aspheric surfaces. The focal length is 4.305 mm at f/2.04.
+A wide-angle lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has
+7 elements and 4 aspheric surfaces. The focal length is 4.305 mm at f/2.04, with a half field of
+69.8 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 4 aspheric surfaces. The focal length is 4.305 mm at f/2.04.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 69.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 4.432 | mm | 0.0355 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -4.071 | mm | 0.0326 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 34.872 | mm | 0.279 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 69.8 deg | 4.45 | mm | 0.089 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,3 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

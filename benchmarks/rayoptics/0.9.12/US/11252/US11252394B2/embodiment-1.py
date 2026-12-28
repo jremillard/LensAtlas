@@ -1,4 +1,4 @@
-"""US11252394B2/embodiment-1: camera lens, 11 elements, 5.57 mm, f/2.8. RayOptics 0.9.12.
+"""US11252394B2/embodiment-1: wide-angle lens, 11 elements, 5.57 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

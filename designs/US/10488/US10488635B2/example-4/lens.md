@@ -1,9 +1,9 @@
-# Miniature camera lens, 3 elements, 0.66 mm, f/3.06
+# Wide-angle lens, 3 elements, 0.66 mm, f/3.06
 
 - lens: US10488635B2/example-4
 - source: US10488635B2
 - example: Example 4, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 0.66
 - f_number: 3.06
-- half_field_deg: not given
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus". It has 3
-elements and 5 aspheric surfaces. The focal length is 0.66 mm at f/3.06.
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus". It has 3 elements
+and 5 aspheric surfaces. The focal length is 0.66 mm at f/3.06, with a half field of 105 degrees.
 
 ## Conventions
 
@@ -33,8 +33,9 @@ elements and 5 aspheric surfaces. The focal length is 0.66 mm at f/3.06.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 105.0 degrees.
 - Image plane at the printed distance, the last thickness.
+- The image surface is a sphere with a radius of -1.509, not a plane.
 
 ## Prescription
 
@@ -68,6 +69,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 0.73 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -75,3 +77,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, curved image surface.

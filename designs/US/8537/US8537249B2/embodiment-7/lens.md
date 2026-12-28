@@ -58,11 +58,11 @@ mm at f/3.61, with a half field of 39.96 degrees.
 | 15 | infinity | 3.5 | air | stop |
 | 16 | 17.0523 | 3.1893 | 1.5425 / 62.9 | element 9, asphere |
 | 17 | -10.1879 | 0.5 | 1.78472 / 25.7 | element 10 |
-| 18 | -16.0374 | 3.2037 | air |  |
+| 18 | -16.0374 | 3.1 | air |  |
 | 19 | 18.5254 | 0.6 | 1.8061 / 33.3 | element 11 |
 | 20 | 10.9853 | 4.3231 | air |  |
 | 21 | -17.0297 | 0.6 | 1.8061 / 33.3 | element 12 |
-| 22 | -32.9561 | 2.1836 | air |  |
+| 22 | -32.9561 | 2.2873 | air |  |
 | 23 | 131.4028 | 3.8636 | 1.81 / 41 | element 13 |
 | 24 | -34.0204 | 14.729081 | air | asphere, to the image |
 
@@ -93,5 +93,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 14.7291). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses.

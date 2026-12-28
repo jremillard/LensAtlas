@@ -1,4 +1,4 @@
-"""US10976522B2/table-16: camera lens, 6 elements, 10.5 mm, f/2.8. Optiland 0.7.1.
+"""US10976522B2/table-16: wide-angle lens, 6 elements, 10.5 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
 EPD = 10.5 / 2.8
+HALF_FIELD = 47.5
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (6.67, 7.519, (1.55332, 71.7)),  # 1
@@ -31,15 +32,15 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.045, None),
 ]
 
-ASPHERES = {  # surface: K, A4, A6, ... A18
-    1: (-1.0, -4.68585e-05, 1.6373e-06, -1.16499e-06, 5.1715e-08, -9.99113e-10, 8.12299e-12, -9.59135e-15, -1.31691e-16),
-    2: (-1.0, 9.11228e-04, -2.25029e-04, 7.07205e-06, 1.41834e-06, -1.0988e-07, 2.23537e-09, 0.0, 0.0),
-    3: (-1.0, 8.27426e-03, -1.03965e-03, 7.7708e-05, -3.09459e-06, 5.00864e-08, 0.0, 0.0, 0.0),
-    4: (-1.0, 1.00936e-02, -2.07292e-03, 2.02109e-04, -1.02253e-05, 2.10735e-07, 0.0, 0.0, 0.0),
-    6: (0.0, -1.86732e-03, 8.29552e-04, 2.46472e-04, -5.28461e-04, 0.0, 0.0, 0.0, 0.0),
-    7: (0.0, 8.76462e-04, 8.31948e-04, 1.18117e-05, -9.06662e-05, 0.0, 0.0, 0.0, 0.0),
-    11: (0.0, -2.17872e-03, -1.56166e-04, 1.14937e-04, -1.13989e-05, 3.56844e-07, 0.0, 0.0, 0.0),
-    12: (0.0, -1.89998e-02, 5.03376e-03, -8.23333e-04, 7.83692e-05, -2.82353e-06, 0.0, 0.0, 0.0),
+ASPHERES = {  # surface: K, A3, A4, ... A18
+    1: (-1.0, -3.80056e-04, -4.68585e-05, 0.0, 1.6373e-06, 0.0, -1.16499e-06, 0.0, 5.1715e-08, 0.0, -9.99113e-10, 0.0, 8.12299e-12, 0.0, -9.59135e-15, 0.0, -1.31691e-16),
+    2: (-1.0, -3.05202e-03, 9.11228e-04, 0.0, -2.25029e-04, 0.0, 7.07205e-06, 0.0, 1.41834e-06, 0.0, -1.0988e-07, 0.0, 2.23537e-09, 0.0, 0.0, 0.0, 0.0),
+    3: (-1.0, 0.0, 8.27426e-03, 0.0, -1.03965e-03, 0.0, 7.7708e-05, 0.0, -3.09459e-06, 0.0, 5.00864e-08, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    4: (-1.0, 0.0, 1.00936e-02, 0.0, -2.07292e-03, 0.0, 2.02109e-04, 0.0, -1.02253e-05, 0.0, 2.10735e-07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    6: (0.0, 0.0, -1.86732e-03, 0.0, 8.29552e-04, 0.0, 2.46472e-04, 0.0, -5.28461e-04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    7: (0.0, 0.0, 8.76462e-04, 0.0, 8.31948e-04, 0.0, 1.18117e-05, 0.0, -9.06662e-05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    11: (0.0, 0.0, -2.17872e-03, 0.0, -1.56166e-04, 0.0, 1.14937e-04, 0.0, -1.13989e-05, 0.0, 3.56844e-07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    12: (0.0, 0.0, -1.89998e-02, 0.0, 5.03376e-03, 0.0, -8.23333e-04, 0.0, 7.83692e-05, 0.0, -2.82353e-06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
 }  # fmt: skip
 
 
@@ -54,9 +55,9 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     if i in ASPHERES:
         conic, *terms = ASPHERES[i]
         extra = {
-            "surface_type": "even_asphere",
+            "surface_type": "odd_asphere",
             "conic": conic,
-            "coefficients": [0.0, *terms],  # starts with r^2
+            "coefficients": [0.0, 0.0, *terms],  # starts with r^1
         }
     lens.surfaces.add(
         index=i,
@@ -70,8 +71,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

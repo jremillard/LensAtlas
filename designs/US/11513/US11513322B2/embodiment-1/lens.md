@@ -1,9 +1,9 @@
-# Miniature camera lens, 8 elements, 7.736 mm, f/1.98
+# Wide-angle lens, 8 elements, 7.736 mm, f/1.98
 
 - lens: US11513322B2/embodiment-1
 - source: US11513322B2
 - example: Embodiment 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.736
 - f_number: 1.98
-- half_field_deg: not given
+- half_field_deg: 45.24
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
-including eight lenses of +−+−−−+− refractive powers". It has 8 elements and 16 aspheric surfaces.
-The focal length is 7.736 mm at f/1.98.
+A wide-angle lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens including
+eight lenses of +−+−−−+− refractive powers". It has 8 elements and 16 aspheric surfaces. The focal
+length is 7.736 mm at f/1.98, with a half field of 45.24 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ The focal length is 7.736 mm at f/1.98.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 45.245 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,6 +106,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 7.736 | mm | 0.0309 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 45.245 deg | 8 | mm | 0.16 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,3 +117,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 8.15 mm, f/2.19
+# Wide-angle lens, 11 elements, 8.15 mm, f/2.19
 
 - lens: US9739985B2/example-4
 - source: US9739985B2
 - example: Example 4, TABLE-US-00010 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.15
 - f_number: 2.19
-- half_field_deg: not given
+- half_field_deg: 54.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Projection lens and projection display
-apparatus". It has 11 elements and 3 aspheric surfaces. The focal length is 8.15 mm at f/2.19.
+A wide-angle lens by FUJIFILM Corporation from the patent "Projection lens and projection display
+apparatus". It has 11 elements and 3 aspheric surfaces. The focal length is 8.15 mm at f/2.19, with
+a half field of 54.7 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ apparatus". It has 11 elements and 3 aspheric surfaces. The focal length is 8.15
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 54.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.15 | mm | 0.0326 | printed | TABLE-US-00010 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 29.33 | mm | 0.117 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 54.7 deg | 11.54 | mm | 0.231 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,3 +94,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 10.36 mm, f/2.8
+# Wide-angle lens, 11 elements, 10.36 mm, f/2.8
 
 - lens: US12498542B2/example-5
 - source: US12498542B2
 - example: Example 5, TABLE-US-00017 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.36
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 89.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-11 elements and 6 aspheric surfaces. The focal length is 10.36 mm at f/2.8.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 11 elements and 6 aspheric surfaces. The focal length is 10.36 mm at f/2.8, with a half field of
+89.3 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 89.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,9 +66,9 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | -4.3656718 | 9.106877E-04 | 4.2736945E-04 | 4.9040643E-04 | -1.645445E-04 | 1.7410842E-05 | -4.0959597E-07 | 0 |
-| 4 | 0.411909 | 1.0044266E-03 | 1.3144063E-03 | -4.5680656E-04 | 3.9404907E-04 | -1.4249505E-04 | 2.3242054E-05 | 0 |
-| 7 | 2.1183955 | 1.8062847E-04 | -1.4369068E-04 | -9.7235763E-05 | 2.8131202E-05 | -2.0188794E-06 | -6.4134441E-07 | 0 |
+| 3 | -4.3656718 | 9.106877E-04 | 4.2736945E-04 | 4.9040643E-04 | -1.645445E-04 | 1.7410842E-05 | -4.0959597E-07 | -1.4926052E-08 |
+| 4 | 0.411909 | 1.0044266E-03 | 1.3144063E-03 | -4.5680656E-04 | 3.9404907E-04 | -1.4249505E-04 | 2.3242054E-05 | -1.565331E-06 |
+| 7 | 2.1183955 | 1.8062847E-04 | -1.4369068E-04 | -9.7235763E-05 | 2.8131202E-05 | -2.0188794E-06 | -6.4134441E-07 | 7.4078682E-09 |
 | 8 | -3.2993387 | 3.7804067E-05 | 1.167217E-04 | -3.6066366E-04 | 1.6161486E-04 | -2.7413602E-05 | -3.1057989E-06 | 1.5762176E-06 |
 | 16 | 5.7408567 | -3.543648E-04 | 5.6099319E-04 | -2.7923145E-04 | 1.0504048E-04 | -1.7008899E-05 | -5.2800121E-07 | 6.0803311E-07 |
 | 17 | 0.18744 | 2.1477612E-04 | 7.5060755E-06 | 2.0965275E-04 | -1.1253216E-04 | 3.8953201E-05 | -5.9063021E-06 | 7.0957684E-09 |
@@ -97,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.

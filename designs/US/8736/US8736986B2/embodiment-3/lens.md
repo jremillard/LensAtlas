@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Photographing lens assembly".
-It has 2 elements and 5 aspheric surfaces. The focal length is 2.66 mm at f/2.8, with a half field
+It has 2 elements and 4 aspheric surfaces. The focal length is 2.66 mm at f/2.8, with a half field
 of 32.6 degrees.
 
 ## Conventions
@@ -41,7 +41,7 @@ of 32.6 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.073 | air | stop, asphere |
+| 1 | infinity | -0.073 | air | stop |
 | 2 | 1.344 | 1.04 | 1.544 / 55.9 | element 1, asphere |
 | 3 | -10.862 | 0.514 | air | asphere |
 | 4 | 28.71 | 0.933 | 1.64 / 23.3 | element 2, asphere |
@@ -53,8 +53,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -5.214 | -5.1365E-02 | -1.6723E-01 | -2.9197E-01 | 4.9325E-01 | -5.372E-01 | 0 |
-| 2 | -2.1866 | -2.1322E-01 | 3.4377E+00 | -2.0173E+01 | 5.1391E+01 | -4.4781E+01 | 2.1878E-03 |
+| 2 | -2.1866 | -2.1322E-01 | 3.4377E+00 | -2.0173E+01 | 5.1391E+01 | -4.4781E+01 | 0 |
 | 3 | -30 | -3.2361E-01 | 6.9639E-01 | -2.5046E+00 | 2.9469E+00 | -1.5102E+00 | 0 |
 | 4 | 30 | -5.7823E-01 | -8.7973E-01 | 8.934E+00 | -4.4576E+01 | 9.7113E+01 | -8.8882E+01 |
 | 5 | -5.9694 | -2.3683E-01 | 2.1074E-01 | -2.1459E-01 | 1.3497E-01 | -5.2349E-02 | 9.2034E-03 |
@@ -78,3 +77,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

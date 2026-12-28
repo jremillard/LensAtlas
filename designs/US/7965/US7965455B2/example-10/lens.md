@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.1
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 35.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Image pickup lens and image pickup
-apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 5.1 mm at f/4.
+apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 5.1 mm at f/4, with a
+half field of 35.9 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 5.1 m
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,11 +57,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | -11.15 | 6.062E-02 | -6.006E-02 | 2.032E-02 | 0 | 0 | 0 | 0 |
-| 3 | 9.485 | -4.818E-02 | -8.611E-03 | -3.694E-03 | 0 | 0 | 0 | 0 |
-| 4 | 0 | -2.163E-02 | -9.582E-04 | 1.788E-02 | 0 | 0 | 0 | 0 |
-| 5 | 1.361 | 1.382E-02 | -2.489E-03 | 7.942E-03 | 0 | 0 | 0 | 0 |
-| 6 | 1.397 | 3.563E-02 | -1.458E-02 | 1.167E-04 | 0 | 0 | 0 | 0 |
+| 2 | -11.15 | 6.062E-02 | -6.006E-02 | 2.032E-02 | -8.936E-03 | 0 | 0 | 0 |
+| 3 | 9.485 | -4.818E-02 | -8.611E-03 | -3.694E-03 | -2.25E-03 | 0 | 0 | 0 |
+| 4 | 0 | -2.163E-02 | -9.582E-04 | 1.788E-02 | -4.822E-03 | 0 | 0 | 0 |
+| 5 | 1.361 | 1.382E-02 | -2.489E-03 | 7.942E-03 | 3.891E-05 | 0 | 0 | 0 |
+| 6 | 1.397 | 3.563E-02 | -1.458E-02 | 1.167E-04 | -5.727E-04 | 0 | 0 | 0 |
 | 7 | -4.117 | -6.274E-02 | 3.581E-02 | -1.595E-02 | 5.514E-03 | -1.917E-03 | 5.22E-04 | -5.727E-05 |
 | 8 | 0 | -5.756E-02 | 1.463E-02 | -3.005E-03 | 3.635E-04 | -1.774E-05 | 0 | 0 |
 | 9 | -6.45 | -3.08E-02 | 5.432E-03 | -8.12E-04 | 5.911E-05 | -1.871E-06 | 0 | 0 |
@@ -82,5 +83,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -9.56557). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- **Doubtful value** `f_element2` (calculated -9.56557): printed f2=-9.469 vs -9.566 at the d-line
+  indices; it matches an e-line index (about 1.639).

@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 11 mm, f/2.72
+# Camera lens, 5 elements, 11 mm, f/2.75
 
 - lens: US10698177B2/table-1
 - source: US10698177B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 11
-- f_number: 2.72
+- f_number: 2.75
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 5
-elements and 10 aspheric surfaces. The focal length is 11 mm at f/2.72.
+elements and 10 aspheric surfaces. The focal length is 11 mm at f/2.75.
 
 ## Conventions
 
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.

@@ -1,4 +1,4 @@
-"""US9804361B2/embodiment-6: miniature camera lens, 4 elements, 1.535 mm. Optiland 0.7.1.
+"""US9804361B2/embodiment-6: wide-angle lens, 4 elements, 1.535 mm, f/2.02. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,7 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 600.0
 STOP = 7
-EPD = 1.535 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.535 / 2.02
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (14.30143084, 0.8, (1.786, 44.2)),  # 1

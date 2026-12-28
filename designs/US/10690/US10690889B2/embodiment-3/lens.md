@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 6.209 mm
+# Miniature camera lens, 5 elements, 6.209 mm, f/1.8
 
 - lens: US10690889B2/embodiment-3
 - source: US10690889B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.209
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 20
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 6.209 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 6.209 mm at
+f/1.8, with a half field of 20 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 19.9963 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,6 +90,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated 60.4716), `f_element4` (calculated -3.08671). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful values** `f_element2` (calculated 60.4716), `f_element4` (calculated -3.08671): focal
+  lengths are computed at the patent's 555 nm reference wavelength, the table indices are d-line; at
+  the 555 nm index the element gives the printed value.

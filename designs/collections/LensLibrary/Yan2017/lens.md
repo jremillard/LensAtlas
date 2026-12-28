@@ -34,7 +34,8 @@ A fisheye zoom lens for photography with a field of 180 degrees at every zoom po
 - Aperture: see the table.
 - Fields, field angle in deg, in y: 0, 30, 60, 90.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
-- Rays are aimed at the stop, so its paraxial size is filled for every field.
+- Rays are aimed at the stop. It is filled for every field up to the height of the real edge ray of the
+  axial beam.
 - Image: surface 21, plane.
 
 | position | F-number | half field (deg) | d8 | d20 |
@@ -116,3 +117,5 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Yan2017.zmx` and
   `prescription_files/Yan2017a.txt`. They were converted by a script.
+- A second AI compared the numbers with the source and corrected: size of the stop that the rays fill.
+- The paper is not free, so its printed values could not be compared a second time.

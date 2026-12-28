@@ -5,6 +5,7 @@ Written by a program from lens.md, not by hand.
 
 import json
 
+from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
@@ -30,6 +31,10 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 1.4633, None),
 ]
 
+ASPHERES = {  # surface: K, A4, A6
+    10: (0.0, -3.6137e-04, 6.0453e-07),
+}  # fmt: skip
+
 opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -42,6 +47,13 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:
         sm.set_stop()
+    if number in ASPHERES:
+        conic, *terms = ASPHERES[number]
+        sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+            r=radius,
+            cc=conic,
+            coefs=[0.0, *terms],  # starts with r^2
+        )
 opm.update_model()
 
 

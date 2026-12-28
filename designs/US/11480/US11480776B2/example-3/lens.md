@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.1 to 14.9
 - f_number: 4.1
-- half_field_deg: not given
+- half_field_deg: 91.88 to 90.31
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and imaging apparatus having the
-same". It has 11 elements with spherical surfaces only. The focal length is 8.1 to 14.9 mm at f/4.1.
-The table gives 3 positions.
+same". It has 11 elements with spherical surfaces only. The focal length is 8.1 to 14.9 mm at f/4.1,
+with a half field of 91.88 to 90.31 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d16 | d22 |
 |---|---|---|---|---|---|---|
-| 1 | 8.1 | 4.1 | not given | 25.51 | 4.8 | 13.32 |
-| 2 | 11.12 | 4.1 | not given | 12.33 | 4.85 | 17.61 |
-| 3 | 14.9 | 4.1 | not given | 3.31 | 4.77 | 23.08 |
+| 1 | 8.1 | 4.1 | 91.88 | 25.51 | 4.8 | 13.32 |
+| 2 | 11.12 | 4.1 | 90.77 | 12.33 | 4.85 | 17.61 |
+| 3 | 14.9 | 4.1 | 90.31 | 3.31 | 4.77 | 23.08 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,6 +85,12 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 11.5 mm at position 1: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 16 mm at position 2: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 21.6 mm at position 3: a field angle of 90 degrees or more can not be set up as an
+  angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -92,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

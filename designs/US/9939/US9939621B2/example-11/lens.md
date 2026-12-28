@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 10.2 to 29.4 mm, f/3.6
+# Zoom lens, 9 elements, 10.2 to 29.4 mm, f/3.6 to 6.4
 
 - lens: US9939621B2/example-11
 - source: US9939621B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 10.2 to 29.4
-- f_number: 3.6
-- half_field_deg: not given
+- f_number: 3.6 to 6.4
+- half_field_deg: 38.1 to 15.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 manufacturing the zoom lens". It has 9 elements and 7 aspheric surfaces. The focal length is 10.2 to
-29.4 mm at f/3.6. The table gives 3 positions.
+29.4 mm at f/3.6 to 6.4, with a half field of 38.1 to 15.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ manufacturing the zoom lens". It has 9 elements and 7 aspheric surfaces. The foc
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 10.2 | 3.6 | not given | 18.51 | 1.57 | 5.36 | 13.268895 |
+| 1 | 10.2 | 3.6 | 38.1 | 18.51 | 1.57 | 5.36 | 13.268895 |
 | 2 | 20 | 3.6 | not given | 6.32 | 6.56 | 8.74 | 13.360058 |
-| 3 | 29.4 | 3.6 | not given | 2.14 | 11.21 | 11.31 | 13.204399 |
+| 3 | 29.4 | 6.4 | 15.2 | 2.14 | 11.21 | 11.31 | 13.204399 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,13 +85,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.2 | mm | 0.051 | printed | TABLE-US-00011 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 13.3 | mm | 0.0532 | printed | TABLE-US-00011 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.1 deg, position 1 | 8.19 | mm | 0.164 | printed | TABLE-US-00011 or the text next to it |
 | f_2 | focal length | position 2 | 20 | mm | 0.08 | printed | TABLE-US-00011 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 13.3 | mm | 0.0532 | printed | TABLE-US-00011 or the text next to it |
 | f_3 | focal length | position 3 | 29.4 | mm | 0.118 | printed | TABLE-US-00011 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 13.3 | mm | 0.0532 | printed | TABLE-US-00011 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 15.2 deg, position 3 | 8.19 | mm | 0.164 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 8.19 mm at position 2: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -99,5 +102,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 13.3601),
-  `bf_3` (calculated 13.2044). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih_1` (calculated 7.61755): the printed height may be that of the image
+  sensor, or a rounded field angle.
+- **Doubtful values** `bf_2` (calculated 13.3601), `bf_3` (calculated 13.2044): printed BF is
+  nominal; paraxial focus of the printed (3-decimal index) data differs slightly at this position.

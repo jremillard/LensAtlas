@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.042 mm
+# Miniature camera lens, 3 elements, 3.042 mm, f/1
 
 - lens: US10007087B2/embodiment-3
 - source: US10007087B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.042
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 3.042 mm.
+image capturing system". It has 3 elements and 6 aspheric surfaces. The focal length is 3.042 mm at
+f/1, with a half field of 37.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.4961 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -48,7 +49,7 @@ image capturing system". It has 3 elements and 6 aspheric surfaces. The focal le
 | 6 | 3.24157329 | 2.704 | 1.565 / 58 | element 3, asphere |
 | 7 | -4.387987585 | 0.45 | air | asphere |
 | 8 | infinity | 0.85 | 1.517 / 64.13 |  |
-| 9 | infinity | 0.271 | air | to the image |
+| 9 | infinity | 0.276 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | -6.74 | mm | 0.0539 | printed | TABLE-US-00007 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 4.34 | mm | 0.0347 | printed | TABLE-US-00007 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 3.77 | mm | 0.0302 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 37.4961 deg | 2.5 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,3 +81,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, distance to the image.

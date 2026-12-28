@@ -94,7 +94,7 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | 4.539 | mm | 0.0363 | printed | TABLE-US-00024 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | -9.49 | mm | 0.0759 | printed | TABLE-US-00024 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 34.689 | mm | 0.278 | printed | TABLE-US-00024 or the text next to it |
-| f_element5 | focal length of element 5 in air |  | 78.894 | mm | 0.631 | printed | TABLE-US-00024 or the text next to it |
+| f_element5 | focal length of element 5 in air |  | -78.894 | mm | 0.631 | printed | TABLE-US-00024 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -101.232 | mm | 0.81 | printed | TABLE-US-00024 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 5.999 | mm | 0.048 | printed | TABLE-US-00024 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -22.071 | mm | 0.177 | printed | TABLE-US-00024 or the text next to it |
@@ -109,5 +109,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated -78.8946). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements.

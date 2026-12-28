@@ -1,4 +1,4 @@
-"""US11252394B2/embodiment-3: camera lens, 9 elements, 4.4 mm, f/4. Optiland 0.7.1.
+"""US11252394B2/embodiment-3: wide-angle lens, 9 elements, 4.4 mm, f/4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

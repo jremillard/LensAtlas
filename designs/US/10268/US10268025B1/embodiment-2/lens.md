@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.791
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 38.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.791 mm at f/2.2.
+7 elements and 14 aspheric surfaces. The focal length is 3.791 mm at f/2.2, with a half field of
+38.35 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.355 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,6 +90,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 2.773 | mm | 0.0222 | printed | TABLE-US-00005 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -7.621 | mm | 0.061 | printed | TABLE-US-00005 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -5.088 | mm | 0.0407 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.355 deg | 2.994 | mm | 0.0599 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,6 +101,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -37.8737), `f_element3` (calculated -10.8268), `f_element4` (calculated
-  -9.86888). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `f_element1` (calculated -37.8737), `f_element3` (calculated -10.8268),
+  `f_element4` (calculated -9.86888): printed value is about 1% short of the value from the table's
+  d-line index (high-dispersion element, probably another wavelength).

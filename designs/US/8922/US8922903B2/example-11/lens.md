@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 1.7
 - f_number: 2.2 to 2.82
-- half_field_deg: not given
+- half_field_deg: 12.5 to 7.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 14 elements with spherical surfaces only. The focal length is 1 to 1.7 mm at
-f/2.2 to 2.82. The table gives 3 positions.
+f/2.2 to 2.82, with a half field of 12.5 to 7.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ f/2.2 to 2.82. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d16 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.2 | not given | 0.5857 | 0.0847 | 0.424 | 0.0653 | 0.1267 | 0.000142 |
-| 2 | 1.304 | 2.44 | not given | 0.3149 | 0.2231 | 0.443 | 0.1327 | 0.1727 | 0.000168 |
-| 3 | 1.7 | 2.82 | not given | 0.0801 | 0.3392 | 0.2924 | 0.2768 | 0.298 | 0.000112 |
+| 1 | 1 | 2.2 | 12.5 | 0.5857 | 0.0847 | 0.424 | 0.0653 | 0.1267 | 0.000142 |
+| 2 | 1.304 | 2.44 | 9.55 | 0.3149 | 0.2231 | 0.443 | 0.1327 | 0.1727 | 0.000168 |
+| 3 | 1.7 | 2.82 | 7.35 | 0.0801 | 0.3392 | 0.2924 | 0.2768 | 0.298 | 0.000112 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

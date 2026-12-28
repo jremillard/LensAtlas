@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 7.963 mm
+# Miniature camera lens, 7 elements, 7.963 mm, f/1.2
 
 - lens: US9835831B2/table-23
 - source: US9835831B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.963
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.2
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 7.963 mm.
+image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 7.963 mm at
+f/1.2, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.4993 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,20 +63,20 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -0.2740509 | 6.063994E-05 | 3.106379E-07 | 7.03707E-09 | 1.847E-11 | -6.9E-13 | 0 |
-| 2 | 49 | 2.538166E-04 | 1.510051E-06 | 3.273984E-08 | 4.391E-10 | -9.58E-12 | 7E-14 |
-| 4 | 6.032207 | -5.64585E-05 | 8.820465E-06 | 2.27492E-08 | -1.9174E-09 | 6.62E-12 | 4E-14 |
-| 5 | -1.9630902 | 5.076614E-04 | 9.249612E-07 | 8.824704E-07 | 2.278497E-08 | -1.10084E-09 | 5.46E-12 |
-| 6 | -0.0460009 | -2.373762E-04 | -1.167773E-05 | 2.041107E-06 | -1.142338E-08 | -9.73638E-09 | 4.5166E-10 |
-| 7 | -51 | -5.368718E-04 | 8.509966E-06 | 4.016836E-07 | 4.836128E-08 | -7.58346E-09 | 4.2202E-10 |
-| 8 | -1.2096807 | 4.498802E-03 | -1.075804E-05 | -7.841815E-07 | 2.845209E-08 | 5.70849E-09 | -3.092E-11 |
-| 9 | -4.552125 | 1.783222E-03 | 1.129836E-05 | -5.336123E-07 | -4.8514E-10 | -2.19E-11 | -2.75E-12 |
-| 10 | -48.37869 | -3.51253E-04 | 9.947697E-06 | -2.123288E-07 | -2.45431E-09 | 2.9766E-10 | -4.76E-12 |
-| 11 | -0.5071997 | -3.205531E-04 | 4.753289E-06 | -6.764542E-08 | -1.7154E-09 | 2.994E-11 | -6E-14 |
-| 12 | -0.5628262 | 8.511538E-05 | -1.481707E-06 | 7.64132E-09 | -1.6241E-10 | -1.92E-12 | 5E-14 |
-| 13 | -20.87535 | 4.739271E-05 | -1.077151E-06 | -3.657354E-08 | -1.2232E-10 | 1.138E-11 | -3E-14 |
-| 14 | -1.08551448 | 1.851742E-04 | 2.069437E-06 | 3.531386E-08 | 3.9041E-10 | -2.621E-11 | 3.6E-13 |
-| 15 | -3.740577 | 5.330067E-04 | 6.847817E-06 | -1.15663E-09 | -1.58224E-09 | -2.478E-11 | 5.6E-13 |
+| 1 | 0.7259491 | 6.063994E-05 | 3.106379E-07 | 7.03707E-09 | 1.847E-11 | -6.9E-13 | 0 |
+| 2 | 50 | 2.538166E-04 | 1.510051E-06 | 3.273984E-08 | 4.391E-10 | -9.58E-12 | 7E-14 |
+| 4 | 7.032207 | -5.64585E-05 | 8.820465E-06 | 2.27492E-08 | -1.9174E-09 | 6.62E-12 | 4E-14 |
+| 5 | -0.9630902 | 5.076614E-04 | 9.249612E-07 | 8.824704E-07 | 2.278497E-08 | -1.10084E-09 | 5.46E-12 |
+| 6 | 0.9539991 | -2.373762E-04 | -1.167773E-05 | 2.041107E-06 | -1.142338E-08 | -9.73638E-09 | 4.5166E-10 |
+| 7 | -50 | -5.368718E-04 | 8.509966E-06 | 4.016836E-07 | 4.836128E-08 | -7.58346E-09 | 4.2202E-10 |
+| 8 | -0.2096807 | 4.498802E-03 | -1.075804E-05 | -7.841815E-07 | 2.845209E-08 | 5.70849E-09 | -3.092E-11 |
+| 9 | -3.552125 | 1.783222E-03 | 1.129836E-05 | -5.336123E-07 | -4.8514E-10 | -2.19E-11 | -2.75E-12 |
+| 10 | -47.37869 | -3.51253E-04 | 9.947697E-06 | -2.123288E-07 | -2.45431E-09 | 2.9766E-10 | -4.76E-12 |
+| 11 | 0.4928003 | -3.205531E-04 | 4.753289E-06 | -6.764542E-08 | -1.7154E-09 | 2.994E-11 | -6E-14 |
+| 12 | 0.4371738 | 8.511538E-05 | -1.481707E-06 | 7.64132E-09 | -1.6241E-10 | -1.92E-12 | 5E-14 |
+| 13 | -19.87535 | 4.739271E-05 | -1.077151E-06 | -3.657354E-08 | -1.2232E-10 | 1.138E-11 | -3E-14 |
+| 14 | -0.08551448 | 1.851742E-04 | 2.069437E-06 | 3.531386E-08 | 3.9041E-10 | -2.621E-11 | 3.6E-13 |
+| 15 | -2.740577 | 5.330067E-04 | 6.847817E-06 | -1.15663E-09 | -1.58224E-09 | -2.478E-11 | 5.6E-13 |
 
 ## Expected results
 
@@ -100,6 +100,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 39.1784), `f_element7` (calculated -26.0987). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.
+- **Doubtful values** `f_element1` (calculated 39.1784), `f_element7` (calculated -26.0987): printed
+  focal length is at the 555 nm reference wavelength, the indices are d-line values.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

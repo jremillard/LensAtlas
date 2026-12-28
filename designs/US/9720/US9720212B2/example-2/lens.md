@@ -32,7 +32,7 @@ unit". It has 10 elements and 4 aspheric surfaces. The focal length is 10.3 to 1
 ## System
 
 - Object at infinity.
-- Stop: surface 10.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -58,8 +58,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -173.849 | d7 | air |  |
 | 8 | 12.6607 | 0.75 | 1.91082 / 35.3 | element 5 |
 | 9 | 7.843 | 3.95 | 1.58913 / 61.2 | element 6 |
-| 10 | -39.7982 | 1 | air | stop |
-| 11 | infinity | d11 | air |  |
+| 10 | -39.7982 | 1 | air |  |
+| 11 | infinity | d11 | air | stop |
 | 12 | -94.1194 | 1 | 1.55332 / 71.7 | element 7 |
 | 13 | 39.3323 | d13 | air | asphere |
 | 14 | 29.7065 | 4.25 | 1.55332 / 71.7 | element 8 |
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

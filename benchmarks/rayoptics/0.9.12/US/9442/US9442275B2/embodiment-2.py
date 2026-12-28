@@ -1,16 +1,20 @@
-"""US9442275B2/embodiment-2: miniature camera lens, 6 elements, 4.572 mm. RayOptics 0.9.12.
+"""US9442275B2/embodiment-2: miniature camera lens, 6 elements, 4.572 mm, f/1.6. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
 
 import json
+import math
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
+from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1
-EPD = 4.572 / 4  # the F-number is not given, and no result depends on it
+EPD = 4.572 / 1.6
+HALF_FIELD = 40.0
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, -0.08107, None),  # 1: stop
@@ -38,23 +42,23 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     6: (1.374078, 2.91825e-02, -1.141e-02, 3.95588e-04, 6.91389e-04, 0.0, 0.0),
     7: (4.19442, 4.10708e-03, 8.47317e-04, -3.69577e-04, -8.1186e-05, 0.0, 0.0),
     8: (-48.781708, -1.59373e-03, -8.58368e-04, 1.14046e-04, -6.0951e-05, 0.0, 0.0),
-    9: (2.437829, -2.39937e-02, 1.51221e-03, 2.33463e-04, -4.26985e-05, -1.5214e-06, -1.92662e-07),
-    10: (-4.851063, -2.03035e-02, -1.1807e-03, 7.9282e-05, 4.69609e-06, 1.19431e-07, 9.81245e-08),
-    11: (-9.407283, 4.67311e-03, -4.89093e-04, -5.23374e-05, -3.6365e-06, -2.60696e-09, -5.74474e-09),
-    12: (0.267119, 8.91534e-04, 4.43036e-04, -4.88599e-06, -1.03781e-06, 0.0, 0.0),
+    9: (2.437829, -2.39937e-02, 1.51221e-03, 2.33463e-04, -4.26985e-05, 0.0, 0.0),
+    10: (-4.851063, -2.03035e-02, -1.1807e-03, 7.9282e-05, 4.69609e-06, -1.5214e-06, -1.92662e-07),
+    11: (-9.407283, 4.67311e-03, -4.89093e-04, -5.23374e-05, -3.6365e-06, 1.19431e-07, 9.81245e-08),
+    12: (0.267119, 8.91534e-04, 4.43036e-04, -4.88599e-06, -1.03781e-06, -2.60696e-09, -5.74474e-09),
     13: (-5.024131, -7.74943e-03, 3.20348e-04, 5.86142e-06, -1.87555e-06, -2.20388e-08, 2.00387e-09),
 }  # fmt: skip
 
 ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}  # number: front surface
 
 
-def build(table, epd, first=1):
+def build(table, epd, angle=0.0, first=1):
     """Surfaces of the lens from number `first` on."""
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -77,8 +81,22 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(opm):
+    """Height at the image, not a number if the ray is lost or misses the center of the stop."""
+    fld = opm["optical_spec"]["fov"].fields[1]
+    try:
+        fld.aim_info = trace.aim_chief_ray(opm, fld, WAVELENGTH)
+        ray, _, _ = trace.trace_base(opm, [0.0, 0.0], fld, WAVELENGTH)
+    except TraceError:
+        return math.nan
+    pupil = abs(opm["analysis_results"]["parax_data"].fod.enp_radius)
+    aimed = abs(float(ray[STOP][0][1])) < 1e-3 * pupil
+    return abs(float(ray[-1][0][1])) if aimed else math.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": first_order(lens).efl}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

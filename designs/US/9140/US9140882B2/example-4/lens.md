@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.05 to 176.3
 - f_number: 2.92 to 6.1
-- half_field_deg: 46.56 to 2.6
+- half_field_deg: 46.56 to 1.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus, and method for
 manufacturing the zoom lens". It has 15 elements and 4 aspheric surfaces. The focal length is 4.05
-to 176.3 mm at f/2.92 to 6.1, with a half field of 46.56 to 2.6 degrees. The table gives 5
+to 176.3 mm at f/2.92 to 6.1, with a half field of 46.56 to 1.3 degrees. The table gives 5
 positions.
 
 ## Conventions
@@ -43,9 +43,9 @@ positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.04999 | 2.91874 | 46.56023 | 0.89998 | 35.76116 | 6.03285 | 4.83196 | 0.529848 |
 | 2 | 10.79998 | 3.71182 | 20.77681 | 15.68434 | 15.85696 | 7.04324 | 11.32534 | 0.529743 |
-| 3 | 27.00005 | 4.50821 | 17.07212 | 33.4857 | 7.7692 | 5.57862 | 19.98638 | 0.52958 |
-| 4 | 68.80017 | 5.00673 | 6.76148 | 49.02588 | 3.30159 | 5.57862 | 24.48645 | 0.529403 |
-| 5 | 176.29984 | 6.10493 | 2.5969 | 57.66328 | 1.85 | 31.56489 | 3.00019 | 0.528784 |
+| 3 | 27.00005 | 4.50821 | 8.53606 | 33.4857 | 7.7692 | 5.57862 | 19.98638 | 0.52958 |
+| 4 | 68.80017 | 5.00673 | 3.38074 | 49.02588 | 3.30159 | 5.57862 | 24.48645 | 0.529403 |
+| 5 | 176.29984 | 6.10493 | 1.29845 | 57.66328 | 1.85 | 31.56489 | 3.00019 | 0.528784 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,15 +100,18 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.04999 | mm | 0.0162 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.52998 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 46.56023 deg, position 1 | 7 | mm | 0.14 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 10.79998 | mm | 0.0432 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.52995 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.77681 deg, position 2 | 3.9 | mm | 0.078 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 27.00005 | mm | 0.108 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.52991 | mm | 0.0135 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 8.53606 deg, position 3 | 3.9 | mm | 0.078 | printed | TABLE-US-00004 or the text next to it |
 | f_4 | focal length | position 4 | 68.80017 | mm | 0.275 | printed | TABLE-US-00004 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 0.52988 | mm | 0.0344 | printed | TABLE-US-00004 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 3.38074 deg, position 4 | 3.9 | mm | 0.078 | printed | TABLE-US-00004 or the text next to it |
 | f_5 | focal length | position 5 | 176.29984 | mm | 0.705 | printed | TABLE-US-00004 or the text next to it |
 | bf_5 | paraxial focus from the last surface of the table | position 5 | 0.52983 | mm | 0.0881 | printed | TABLE-US-00004 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 1.29845 deg, position 5 | 3.9 | mm | 0.078 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -119,5 +122,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.5). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `ih_2` (calculated 4.04999), `ih_3` (calculated 4.04998), `ih_4` (calculated
+  4.04998), `ih_5` (calculated 4.05003): the printed height may be that of the image sensor, or a
+  rounded field angle.

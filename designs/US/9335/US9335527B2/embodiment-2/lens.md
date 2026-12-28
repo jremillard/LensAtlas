@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.87
 - f_number: 3.17
-- half_field_deg: not given
+- half_field_deg: 40.37
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and electronic apparatus
 including the same". It has 9 elements and 8 aspheric surfaces. The focal length is 4.87 mm at
-f/3.17.
+f/3.17, with a half field of 40.37 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/3.17.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.37 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

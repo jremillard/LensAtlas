@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.41 mm
+# Miniature camera lens, 6 elements, 3.41 mm, f/2.4
 
 - lens: US9335519B2/embodiment-3
 - source: US9335519B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.41
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.41 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.41 mm at
+f/2.4, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 4.77 | mm | 0.0382 | printed | TABLE-US-00006 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 1.655 | mm | 0.0132 | printed | TABLE-US-00006 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.912 | mm | 0.0153 | printed | TABLE-US-00006 or the text next to it |
+| ih | image height of the chief ray, magnitude | 35 deg | 2.3877 | mm | 0.0478 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (calculated 2.44742): the printed height is that without distortion.

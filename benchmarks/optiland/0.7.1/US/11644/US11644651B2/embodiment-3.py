@@ -1,4 +1,4 @@
-"""US11644651B2/embodiment-3: telephoto lens, 8 elements, 8.5 mm, f/4.05. Optiland 0.7.1.
+"""US11644651B2/embodiment-3: miniature camera lens, 8 elements, 8.5 mm, f/3.2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 8
-EPD = 8.5 / 4.05
+EPD = 8.5 / 3.2
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.524, None),  # 1
@@ -26,11 +26,11 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-7.086, 0.571, (1.639, 23.5)),
     (9.458, 0.172, None),  # 10
     (7.976, 0.868, (1.804, 46.6)),
-    (-200.0, 2.608, None),
+    (-200.0, 2.536, None),
     (-9.026, 0.32, (1.669, 19.5)),
     (-10.269, 0.171, None),
     (-4.372, 0.32, (1.544, 56)),  # 15
-    (-23.212, 1.975, None),
+    (-23.212, 2.047, None),
     (16.97, 0.8, (1.669, 19.5)),
     (-11.465, 0.5, None),
     (INF, 0.21, (1.517, 64.2)),

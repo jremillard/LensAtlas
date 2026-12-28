@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 16.48 to 48.5 mm
+# Zoom lens, 18 elements, 16.48 to 48.5 mm, f/2.9
 
 - lens: US7301711B2/table-5
 - source: US7301711B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.9
+- half_field_deg: 42 to 16.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by PENTAX Corporation from the patent "Fast zoom lens system". It has 18 elements and 3
-aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/2.9, with a half field of 42 to 16.3
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ aspheric surfaces. The focal length is 16.48 to 48.5 mm. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 18.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d17 | d23 | d31 |
+| position | focal length | F-number | half field (deg) | d5 | d17 | d24 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16.48 | not given | not given | 3.1 | 22.5 | 6.17 | 39.11724 |
-| 2 | 29.61 | not given | not given | 16.99 | 9.55 | 3.2 | 53.830617 |
-| 3 | 48.5 | not given | not given | 37.9 | 4.1 | 2 | 65.500857 |
+| 1 | 16.48 | 2.9 | 42 | 3.1 | 21.4 | 6.17 | 39.11724 |
+| 2 | 29.61 | 2.9 | 25.7 | 16.99 | 8.45 | 3.2 | 53.830617 |
+| 3 | 48.5 | 2.9 | 16.3 | 37.9 | 3 | 2 | 65.500857 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,28 +66,29 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 15 | -26.289 | 1.2 | 1.80399 / 46.6 | element 9 |
 | 16 | 57.123 | 2.98 | 1.805 / 25.4 | element 10 |
 | 17 | -59.459 | d17 | air |  |
-| 18 | 72.249 | 3 | 1.497 / 81.6 | element 11 |
-| 19 | -2125.705 | 0.2 | air |  |
-| 20 | 30.408 | 8.3 | 1.58636 / 60.9 | element 12, asphere |
-| 21 | -54.693 | 3.21 | air |  |
-| 22 | -27.226 | 1.3 | 1.834 / 37.2 | element 13 |
-| 23 | 163.995 | d23 | air |  |
-| 24 | 47.752 | 7.13 | 1.497 / 81.6 | element 14 |
-| 25 | -36.91 | 0.2 | air |  |
-| 26 | 80.484 | 4.94 | 1.48749 / 70.2 | element 15 |
-| 27 | -55.224 | 1.26 | 1.80518 / 25.4 | element 16 |
-| 28 | -606.968 | 3.53 | air |  |
-| 29 | -2231.16 | 0.2 | 1.52972 / 42.7 | element 17, asphere |
-| 30 | -143.173 | 3.08 | 1.7725 / 49.6 | element 18 |
-| 31 | -56.177 | d31 | air | to the image |
+| 18 | infinity | 1.1 | air | stop in the patent, stop |
+| 19 | 72.249 | 3 | 1.497 / 81.6 | 18 in the patent, element 11 |
+| 20 | -2125.705 | 0.2 | air | 19 in the patent |
+| 21 | 30.408 | 8.3 | 1.58636 / 60.9 | 20 in the patent, element 12, asphere |
+| 22 | -54.693 | 3.21 | air | 21 in the patent |
+| 23 | -27.226 | 1.3 | 1.834 / 37.2 | 22 in the patent, element 13 |
+| 24 | 163.995 | d24 | air | 23 in the patent |
+| 25 | 47.752 | 7.13 | 1.497 / 81.6 | 24 in the patent, element 14 |
+| 26 | -36.91 | 0.2 | air | 25 in the patent |
+| 27 | 80.484 | 4.94 | 1.48749 / 70.2 | 26 in the patent, element 15 |
+| 28 | -55.224 | 1.26 | 1.80518 / 25.4 | 27 in the patent, element 16 |
+| 29 | -606.968 | 3.53 | air | 28 in the patent |
+| 30 | -2231.16 | 0.2 | 1.52972 / 42.7 | 29 in the patent, element 17, asphere |
+| 31 | -143.173 | 3.08 | 1.7725 / 49.6 | 30 in the patent, element 18 |
+| 32 | -56.177 | d32 | air | 31 in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 6 | 0 | 1.2012E-05 | -1.683E-08 | 2.9206E-11 |
-| 20 | 0 | -4.646E-07 | 4.9779E-09 | 2.3052E-11 |
-| 29 | 0 | -1.6478E-05 | -1.2918E-08 | -2.3672E-11 |
+| 21 | 0 | -4.646E-07 | 4.9779E-09 | 2.3052E-11 |
+| 30 | 0 | -1.6478E-05 | -1.2918E-08 | -2.3672E-11 |
 
 ## Expected results
 
@@ -108,3 +110,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.

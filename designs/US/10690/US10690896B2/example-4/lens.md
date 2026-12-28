@@ -39,11 +39,11 @@ to 15.38 degrees. The table gives 3 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d12 | d18 | d21 | d25 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.62 | 40.295 | 37.04 | 3.03 | 1.7 | 8.27 | 41.809655 |
-| 2 | 35 | 4.6 | 22.945 | 12.65 | 1.94 | 5.44 | 4.81 | 57.962297 |
-| 3 | 53.4 | 5.88 | 15.38 | 3.4 | 1.78 | 9.04 | 1.2 | 74.714523 |
+| position | focal length | F-number | half field (deg) | d8 | d10 | d12 | d18 | d21 | d25 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 18.5 | 3.62 | 40.295 | 37.04 | 6.41 | 3.03 | 1.7 | 8.27 | 41.809655 |
+| 2 | 35 | 4.6 | 22.945 | 12.65 | 7.23 | 1.94 | 5.44 | 4.81 | 57.962297 |
+| 3 | 53.4 | 5.88 | 15.38 | 3.4 | 7.4 | 1.78 | 9.04 | 1.2 | 74.714523 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 20.9 | 4.97 | 1.84666 / 23.8 | element 5 |
 | 8 | 39.72 | d8 | air |  |
 | 9 | 91.28 | 1.69 | 1.48749 / 70.31 | element 6 |
-| 10 | -64.46 | 7.4 | air |  |
+| 10 | -64.46 | d10 | air |  |
 | 11 | -31.66 | 0.8 | 1.7725 / 49.62 | element 7 |
 | 12 | -113.87 | d12 | air |  |
 | 13 | 45.03 | 2.87 | 1.60311 / 60.69 | element 8 |
@@ -79,10 +79,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 5 | -1 | 7.02973E-06 | 1.5375E-08 |
-| 23 | -1 | 2.52535E-05 | 1.69828E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | -1 | 7.02973E-06 | 1.5375E-08 | -2.66094E-11 | 4.94903E-14 |
+| 23 | -1 | 2.52535E-05 | 1.69828E-07 | -4.24774E-09 | 3.75173E-11 |
 
 ## Expected results
 
@@ -105,6 +105,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 41.8097), `ih_1` (calculated 14.6342), `bf_2` (calculated 57.9623), `bf_3` (calculated
-  74.7145). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses, aspheric
+  terms.
+- The printed back focus row (43.82, 59.84, 76.07) repeats that of the preceding example and
+  contradicts the printed total lengths.
+- **Doubtful values** `bf_1` (calculated 41.8115), `bf_2` (calculated 58.0043), `bf_3` (calculated
+  74.7145): table 5's Bf row (43.82 59.84 76.07) repeats Table 4's; TL minus the thicknesses gives
+  about 41.8, 58.0 and 74.7, as calculated.
+- **Doubtful value** `ih_1` (calculated 14.7501): printed Y = 14.25 is the nominal image height; the
+  real chief ray at 40.3 deg lands at 14.75 (distortion).

@@ -8,12 +8,13 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 124.553
 STOP = 1  # not given in the patent
 
 POSITIONS = {  # focal length, F-number, d12, d16, d18, d27, d31
-    1: (1.0, 2.0, 0.848, 3.124, 0.204, 0.026, -0.03342),
-    2: (1.19, 2.43, 0.365, 2.566, 1.027, 0.244, -0.047775),
-    3: (1.29, 2.63, 0.188, 2.253, 1.425, 0.336, -0.056124),
+    1: (1.0, 2.0, 0.794, 3.124, 0.204, 0.026, 0.001069),
+    2: (1.19, 2.43, 0.311, 2.566, 1.027, 0.244, 0.001119),
+    3: (1.29, 2.63, 0.134, 2.253, 1.425, 0.336, 0.001373),
 }
 
 
@@ -54,7 +55,7 @@ def rows(d12, d16, d18, d27, d31):
     ]
 
 
-def build(table, epd):
+def build(table, epd, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -62,7 +63,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -78,10 +79,10 @@ def first_order(opm):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 29, the last one with power, with the plates as thickness / index.
-    out[f"bf_{position}"] = first_order(lens).bfl + (
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number)).bfl + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[28:-1])
     )
 print(json.dumps(out))

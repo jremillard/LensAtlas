@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 4.35 mm
+# Miniature camera lens, 3 elements, 4.35 mm, f/4.15
 
 - lens: US7196855B2/example-7
 - source: US7196855B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.35
-- f_number: not given
+- f_number: 4.15
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Corporation from the patent "Image-capturing lens, image-capturing
 device and image capturing unit". It has 3 elements and 6 aspheric surfaces. The focal length is
-4.35 mm.
+4.35 mm at f/4.15.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ device and image capturing unit". It has 3 elements and 6 aspheric surfaces. The
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -41,7 +41,7 @@ device and image capturing unit". It has 3 elements and 6 aspheric surfaces. The
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 3.239 | 1.1 | 1.525 / 56 | element 1, asphere |
+| 1 | 3.239 | 1.1 | 1.525 / 56 | element 1, stop, asphere |
 | 2 | -1.997 | 0.58 | air | asphere |
 | 3 | -0.876 | 0.7 | 1.607 / 27 | element 2, asphere |
 | 4 | -2.667 | 0.52 | air | asphere |
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.5 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, stop.

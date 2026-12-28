@@ -60,14 +60,14 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0.12141 | -2.722E-03 | 3.2053E-01 | -2.516E+00 | 9.2329E+00 | -1.5899E+01 | -1.4301E+00 | 0 |
-| 3 | 49.993 | -2.6837E-01 | -2.8432E-01 | -7.6066E-01 | -1.2268E+00 | -8.8057E+00 | -4.2028E+00 | -3.5523E+01 |
+| 3 | 49.993 | -2.6837E-01 | -2.8432E-01 | -7.6066E-01 | -1.2268E+00 | -8.8057E+00 | -4.2028E+00 | 0 |
 | 4 | 36.063 | -1.0048E+00 | -9.7577E-01 | 1.5652E+00 | -1.1527E+01 | -6.3945E-01 | -3.1412E-01 | 0 |
 | 5 | -9.6466 | -1.8407E-01 | -3.8202E-01 | -9.9083E-01 | 9.5252E+00 | -3.0331E+01 | 2.8245E+01 | 0 |
-| 6 | 50 | 1.7927E-02 | -8.3856E-01 | 4.7984E+00 | -6.5062E+00 | -1.2641E+01 | 4.066E+01 | 0 |
-| 7 | -2.8641 | 1.1773E-01 | -9.9172E-01 | 2.7677E+00 | -5.0681E+00 | 6.0736E+00 | -2.5627E+00 | 1.7914E+01 |
-| 8 | -3.2474 | 6.6901E-01 | -1.1498E+00 | 4.5827E+00 | -1.8083E+01 | 3.6775E+01 | -3.9857E+01 | -6.3077E-01 |
-| 9 | -5.3355 | -9.7207E-02 | 1.9872E+00 | -5.4583E+00 | 8.816E+00 | -8.2354E+00 | 3.819E+00 | -6.7494E-01 |
-| 10 | -2.1787 | -1.5887E+00 | 3.8896E+00 | -7.85E+00 | 1.098E+01 | -8.9628E+00 | 3.8446E+00 | 0 |
+| 6 | 50 | 1.7927E-02 | -8.3856E-01 | 4.7984E+00 | -6.5062E+00 | -1.2641E+01 | 4.066E+01 | -3.5523E+01 |
+| 7 | -2.8641 | 1.1773E-01 | -9.9172E-01 | 2.7677E+00 | -5.0681E+00 | 6.0736E+00 | -2.5627E+00 | 0 |
+| 8 | -3.2474 | 6.6901E-01 | -1.1498E+00 | 4.5827E+00 | -1.8083E+01 | 3.6775E+01 | -3.9857E+01 | 1.7914E+01 |
+| 9 | -5.3355 | -9.7207E-02 | 1.9872E+00 | -5.4583E+00 | 8.816E+00 | -8.2354E+00 | 3.819E+00 | -6.3077E-01 |
+| 10 | -2.1787 | -1.5887E+00 | 3.8896E+00 | -7.85E+00 | 1.098E+01 | -8.9628E+00 | 3.8446E+00 | -6.7494E-01 |
 | 11 | -5.3413 | -6.4899E-01 | 1.2388E+00 | -1.9676E+00 | 2.0619E+00 | -1.3318E+00 | 4.7638E-01 | -7.1422E-02 |
 
 ## Expected results
@@ -92,5 +92,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -4.95204). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element4` (calculated -4.95204): thin meniscus, 3-decimal radii are too
+  coarse (table -4.95, printed -4.91).

@@ -97,3 +97,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 20.9811): printed Ymax 21.6 is the nominal frame half
+  diagonal; the correctly transcribed table gives a 20.98 mm chief-ray height at 2w/2=12.21 (about
+  -4.9% distortion).

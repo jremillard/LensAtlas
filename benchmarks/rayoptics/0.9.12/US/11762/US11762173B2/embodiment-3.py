@@ -1,4 +1,4 @@
-"""US11762173B2/embodiment-3: wide-angle lens, 5 elements, 0.85 mm, f/1.8. RayOptics 0.9.12.
+"""US11762173B2/embodiment-3: infrared lens, 5 elements, 0.85 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,23 +8,23 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 940.0  # nm
 STOP = 5
 EPD = 0.85 / 1.8
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (-1.992, 0.768, (1.526, 61.5)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the wavelength
+    (-1.992, 0.768, 1.526),  # 1
     (2.574, 0.602, None),
-    (0.941, 0.22, (1.641, 19.5)),
+    (0.941, 0.22, 1.641),
     (1.079, 0.215, None),
     (0.0, 0.053, None),  # 5: stop
-    (6.551, 0.806, (1.7, 29.2)),
+    (6.551, 0.806, 1.7),
     (-0.722, 0.02, None),
-    (1.113, 0.154, (1.641, 19.5)),
+    (1.113, 0.154, 1.641),
     (0.627, 0.503, None),
-    (1.28, 0.626, (1.641, 19.5)),  # 10
+    (1.28, 0.626, 1.641),  # 10
     (2.241, 0.2, None),
-    (0.0, 0.08, (1.508, 64.2)),
+    (0.0, 0.08, 1.508),
     (0.0, 0.097, None),
 ]
 
@@ -33,7 +33,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A16
     2: (2.5605, 3.3347e-01, -1.4129e-01, -1.7666e-01, 1.2223e-01, -1.9431e-02, 0.0, 0.0),
     3: (-3.3423, 5.0456e-01, -1.722e+00, 8.1107e+00, -3.0272e+01, 3.0184e+01, 0.0, 0.0),
     4: (-0.20526, 3.8739e-01, -4.1328e-01, 1.3294e+01, -5.9826e-01, -2.1619e+01, 0.0, 0.0),
-    6: (42.275, 0.0, -3.4414e-01, -2.8684e+00, 1.3846e+01, 0.0, 0.0, 0.0),
+    6: (42.275, -6.4296e-02, -3.4414e-01, -2.8684e+00, 1.3846e+01, 0.0, 0.0, 0.0),
     7: (-0.68545, 3.8158e-01, -1.7917e+00, 3.2222e+00, -3.3615e+00, 7.1968e-01, 3.7988e+00, 3.7471e-03),
     8: (-31.221, -2.0304e-01, -1.0408e+00, 1.178e+00, -1.8332e-01, -3.2662e+00, 0.0, 0.0),
     9: (-8.0509, -1.6909e-01, -1.3128e-01, -9.3849e-03, 3.8215e-01, -4.0394e-01, 1.3762e-01, 3.4611e-02),
@@ -55,7 +55,7 @@ def build(table, epd, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

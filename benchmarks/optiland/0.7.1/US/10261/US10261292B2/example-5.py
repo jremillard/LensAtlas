@@ -1,4 +1,4 @@
-"""US10261292B2/example-5: zoom lens, 19 elements, 51.6 to 120 mm, f/4.5. Optiland 0.7.1.
+"""US10261292B2/example-5: zoom lens, 19 elements, 51.6 to 120 mm, f/4.5 to 5.68. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,7 +16,7 @@ STOP = 19
 POSITIONS = {  # focal length, F-number, half field, d13, d18, d33
     1: (51.6, 4.5, 15.95, 3.13, 34.86, 38.578826),
     2: (75.0, 4.5, None, 11.86, 19.77, 44.950323),
-    3: (120.0, 4.5, None, 20.49, 0.98, 55.137838),
+    3: (120.0, 5.68, 6.885, 20.49, 0.98, 55.137838),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

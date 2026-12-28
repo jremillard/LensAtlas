@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 0.557 to 0.543
 - f_number: 3.53 to 3.52
 - half_field_deg: 63.55 to 65.65
@@ -29,16 +29,16 @@ f/3.53 to 3.52, with a half field of 63.55 to 65.65 degrees. The table gives 2 p
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d4 | d6 | d15 |
+| position | focal length | F-number | half field (deg) | object distance | d4 | d6 |
 |---|---|---|---|---|---|---|
-| 1 | 0.557 | 3.53 | 63.55 | 0.842 | 0.4636 | -0.024689 |
-| 2 | 0.543 | 3.52 | 65.65 | 0.952 | 0.3535 | -0.05641 |
+| 1 | 0.557 | 3.53 | 63.55 | 12 | 0.842 | 0.4636 |
+| 2 | 0.543 | 3.52 | 65.65 | 4.67 | 0.952 | 0.3535 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -59,8 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | -0.8328 | 0.223 | 1.93429 / 18.9 | element 5 |
 | 12 | -2.1041 | 0.61 | air |  |
 | 13 | infinity | 0.65 | 1.51825 / 64.14 |  |
-| 14 | infinity | 0.38 | 1.507 / 63.26 |  |
-| 15 | infinity | d15 | air | to the image |
+| 14 | infinity | 0.38 | 1.507 / 63.26 | to the image |
 
 Materials are index / Abbe number.
 
@@ -81,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: number of surfaces,
+  object distance.

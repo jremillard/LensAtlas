@@ -1,4 +1,5 @@
-"""US7911706B2/example-4: zoom lens, 12 elements, 4.76 to 13.6 mm. RayOptics 0.9.12.
+"""US7911706B2/example-4: zoom lens, 12 elements, 4.76 to 13.6 mm, f/3.35 to 4.94. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,10 +12,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 16
 
-POSITIONS = {  # focal length, F-number, d8, d13, d19, d24, d28; F/4 is assumed, no result depends on it
-    1: (4.76, 4.0, 1.2138, 6.5459, 5.7301, 4.8182, 0.599935),
-    2: (10.895, 4.0, 5.8763, 1.8835, 2.2438, 8.3044, 0.598219),
-    3: (13.6, 4.0, 6.7098, 1.05, 1.1, 9.4483, 0.597187),
+POSITIONS = {  # focal length, F-number, d8, d13, d19, d24, d28
+    1: (4.76, 3.35, 1.2138, 6.5459, 5.7301, 4.8182, 0.599935),
+    2: (10.895, 4.42, 5.8763, 1.8835, 2.2438, 8.3044, 0.598219),
+    3: (13.6, 4.94, 6.7098, 1.05, 1.1, 9.4483, 0.597187),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10

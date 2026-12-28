@@ -118,5 +118,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -4.69247). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element4` (calculated -4.69247): printed f4 about 0.9% short of what index
+  1.6700 gives.
+- **Doubtful value** `ih` (calculated 5.3268): above about 46 degrees the chief ray passes the
+  height where surface R10 (k 25.014, r −13.026, as printed) stops being defined.

@@ -82,3 +82,4 @@ well corrected except for color, which the invention then removes with diffracti
 
 - In the spherical aberration plot of FIG. 6 the number -2.0 stands at the wrong tick. The scale is
   taken from the right side, where 2.0 is 98 pixels from zero.
+- A second AI compared the numbers with the source and found no mistake.

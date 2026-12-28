@@ -48,11 +48,11 @@ length is 5.45 mm at f/2.6, with a half field of 22.2 degrees.
 | 5 | 2.303 | 0.464 | air | asphere |
 | 6 | 10.423 | 0.285 | 1.64 / 23.3 | element 3, asphere |
 | 7 | 7.364 | 0.697 | air | asphere |
-| 8 | -2.296 | 0.397 | 1.64 / 55.8 | element 4, asphere |
+| 8 | -2.296 | 0.397 | 1.64 / 23.3 | element 4, asphere |
 | 9 | -3.045 | 0.035 | air | asphere |
-| 10 | 1.143 | 0.277 | 1.53 / 64.2 | element 5, asphere |
+| 10 | 1.143 | 0.277 | 1.53 / 55.8 | element 5, asphere |
 | 11 | 1.052 | 0.7 | air | asphere |
-| 12 | infinity | 0.3 | air |  |
+| 12 | infinity | 0.3 | 1.517 / 64.2 |  |
 | 13 | infinity | 0.93 | air | to the image |
 
 Materials are index / Abbe number.
@@ -92,5 +92,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated 457.94). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: refractive indices,
+  Abbe numbers.
+- **Doubtful value** `f_element5` (calculated 457.94): nearly powerless element; printed 419.32, the
+  table gives 457.9.

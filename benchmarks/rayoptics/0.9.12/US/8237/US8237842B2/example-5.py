@@ -16,18 +16,18 @@ STOP = 7
 EPD = 10 / 2
 HALF_FIELD = 75.0
 
-ROWS = [  # radius (0 is flat), thickness, index
-    (58.8735, 5.17346, 1.700394),  # 1
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (58.8735, 5.17346, (1.700394, 53.868)),  # 1
     (15.52039, 16.81376, None),
-    (627.2788, 4.31122, 1.508385),
+    (627.2788, 4.31122, (1.508385, 64.14)),
     (11.67276, 6.46683, None),
-    (28.05962, 16.38264, 1.778828),  # 5
+    (28.05962, 16.38264, (1.778828, 25.426)),  # 5
     (-28.05962, 0.43112, None),
     (0.0, 2.15561, None),  # 7: stop
-    (0.0, 4.31122, 1.778828),
-    (14.00909, 13.36478, 1.629519),
+    (0.0, 4.31122, (1.778828, 25.426)),
+    (14.00909, 13.36478, (1.629519, 60.077)),
     (-37.86187, 0.86224, None),  # 10
-    (34.08571, 8.62244, 1.788074),
+    (34.08571, 8.62244, (1.788074, 46.571)),
     (0.0, 18.10719, None),
 ]
 
@@ -46,7 +46,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
+    sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:
         sm.set_stop()
     if number in ASPHERES:

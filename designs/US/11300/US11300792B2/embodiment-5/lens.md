@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 16.9 mm
+# Camera lens, 5 elements, 16.9 mm, f/2.25
 
 - lens: US11300792B2/embodiment-5
 - source: US11300792B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 16.9
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.25
+- half_field_deg: 22
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Shenzhen Nade Optical Co., Ltd from the patent "Eyepiece optical system and
-head-mounted display". It has 5 elements with spherical surfaces only. The focal length is 16.9 mm.
+head-mounted display". It has 5 elements with spherical surfaces only. The focal length is 16.9 mm
+at f/2.25, with a half field of 22 degrees.
 
 ## Conventions
 
@@ -29,25 +30,26 @@ head-mounted display". It has 5 elements with spherical surfaces only. The focal
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 22 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 16.847 | 4.773 | 1.734 / 51.494 | element 1 |
-| 2 | -64.779 | 0.1789 | air |  |
-| 3 | 12.51 | 3.42 | 1.631 / 23.416 | element 2 |
-| 4 | 5.116 | 2.783 | air |  |
-| 5 | 14.5 | 6.3713 | 1.622 / 53.199 | element 3 |
-| 6 | -50.44 | 0.3346 | air |  |
-| 7 | 18.867 | 4.39 | 1.4565 / 90.2697 | element 4 |
-| 8 | -19.97 | 0.103 | air |  |
-| 9 | 9.3285 | 1.497 | 1.6497 / 21.45 | element 5 |
-| 10 | 5.1716 | 3.1349 | air | to the image |
+| 1 | infinity | 15 | air | stop in the patent, stop |
+| 2 | 16.847 | 4.773 | 1.734 / 51.494 | 1 in the patent, element 1 |
+| 3 | -64.779 | 0.1789 | air | 2 in the patent |
+| 4 | 12.51 | 3.42 | 1.631 / 23.416 | 3 in the patent, element 2 |
+| 5 | 5.116 | 2.783 | air | 4 in the patent |
+| 6 | 14.5 | 6.3713 | 1.622 / 53.199 | 5 in the patent, element 3 |
+| 7 | -50.44 | 0.3346 | air | 6 in the patent |
+| 8 | 18.867 | 4.39 | 1.4565 / 90.2697 | 7 in the patent, element 4 |
+| 9 | -19.97 | 0.103 | air | 8 in the patent |
+| 10 | 9.3285 | 1.497 | 1.6497 / 21.45 | 9 in the patent, element 5 |
+| 11 | 5.1716 | 3.1349 | air | 10 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -66,3 +68,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  number of surfaces.
+- Eyepiece traced from the eye side; the stop is the virtual pupil of 7.5 mm diameter, 15 mm in
+  front of the first surface (F/2.25 follows from it). The patent calls several surfaces aspheric
+  but prints no coefficients for this embodiment, so they are spheres here and rays at larger field
+  angles are lost.

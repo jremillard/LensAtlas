@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 18.5 to 131 mm, f/3.8
+# Zoom lens, 16 elements, 18.5 to 131 mm, f/3.8 to 5.9
 
 - lens: US7277235B2/example-3
 - source: US7277235B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 18.5 to 131
-- f_number: 3.8
-- half_field_deg: 18.54
+- f_number: 3.8 to 5.9
+- half_field_deg: 38.8 to 6.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 16 elements and 2
-aspheric surfaces. The focal length is 18.5 to 131 mm at f/3.8, with a half field of 18.54 degrees.
-The table gives 3 positions.
+aspheric surfaces. The focal length is 18.5 to 131 mm at f/3.8 to 5.9, with a half field of 38.8 to
+6.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.8 | 18.54 | 2.46 | 16.35 | 14.93 | 41.240261 |
-| 2 | 70 | 3.8 | 18.54 | 33.89 | 6.4 | 4.79 | 64.702296 |
-| 3 | 131 | 3.8 | 18.54 | 43.65 | 2.9 | 1.1 | 77.484965 |
+| 1 | 18.5 | 3.8 | 38.8 | 2.46 | 16.35 | 14.93 | 41.240261 |
+| 2 | 70 | 3.8 | not given | 33.89 | 6.4 | 4.79 | 64.702296 |
+| 3 | 131 | 5.9 | 6.1 | 43.65 | 2.9 | 1.1 | 77.484965 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

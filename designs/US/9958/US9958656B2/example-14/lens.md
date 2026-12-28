@@ -1,9 +1,9 @@
-# Camera lens, 18 elements, 7.14 mm, f/2.88
+# Wide-angle lens, 18 elements, 7.14 mm, f/2.88
 
 - lens: US9958656B2/example-14
 - source: US9958656B2
 - example: Example 14, TABLE-US-00014 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.14
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 57.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using the
-same". It has 18 elements and 5 aspheric surfaces. The focal length is 7.14 mm at f/2.88.
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using
+the same". It has 18 elements and 5 aspheric surfaces. The focal length is 7.14 mm at f/2.88, with a
+half field of 57.35 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ same". It has 18 elements and 5 aspheric surfaces. The focal length is 7.14 mm a
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 57.35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,6 +91,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 7.14 | mm | 0.0286 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 57.35 deg | 10.25 | mm | 0.205 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,3 +102,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

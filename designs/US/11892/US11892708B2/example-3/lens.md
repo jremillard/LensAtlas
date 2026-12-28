@@ -1,9 +1,9 @@
-# Camera lens, 12 elements, 4.74 mm, f/2.8
+# Wide-angle lens, 12 elements, 4.74 mm, f/2.8
 
 - lens: US11892708B2/example-3
 - source: US11892708B2
 - example: Numerical Example 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.74
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 105.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Stereoscopic optical system and image
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Stereoscopic optical system and image
 pickup apparatus". It has 12 elements and one aspheric surface. The focal length is 4.74 mm at
-f/2.8.
+f/2.8, with a half field of 105.75 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.8.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 105.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 8.75 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11
 
-POSITIONS = {  # focal length, F-number, d5, d11, d16, d18, d24, d26, d29
-    1: (1.0006, 4.1872, 0.0164, 0.0716, 0.0576, 0.098, 0.0405, 0.437, 0.184758),
-    2: (1.6494, 4.16482, 0.4616, 0.119, 0.0139, 0.0958, 0.1252, 0.2051, 0.493113),
-    3: (2.7179, 4.18341, 0.7732, 0.0209, 0.0139, 0.1373, 0.2984, 0.0209, 0.617185),
+POSITIONS = {  # focal length, F-number, half field, d5, d11, d16, d18, d24, d26, d29
+    1: (1.0006, 4.1872, 16.782, 0.0164, 0.0716, 0.0576, 0.098, 0.0405, 0.437, 0.184758),
+    2: (1.6494, 4.16482, 10.2455, 0.4616, 0.119, 0.0139, 0.0958, 0.1252, 0.2051, 0.493113),
+    3: (2.7179, 4.18341, 6.2157, 0.7732, 0.0209, 0.0139, 0.1373, 0.2984, 0.0209, 0.617185),
 }
 
 
@@ -60,7 +60,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US9488813B2/embodiment-1")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -75,6 +75,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -85,10 +86,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

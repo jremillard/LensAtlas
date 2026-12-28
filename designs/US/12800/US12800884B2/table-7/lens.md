@@ -94,3 +94,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- The patent contradicts itself: the printed spaces (last air space 3.5946, TTL 25.686) end 3.695 mm
+  before the paraxial focus. The image is put at the paraxial focus, in an added plane row.

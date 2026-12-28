@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.49 to 131.47
 - f_number: 3.6 to 5.88
-- half_field_deg: not given
+- half_field_deg: 36.46 to 5.93
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 19 elements and one aspheric surface. The focal length is 18.49 to
-131.47 mm at f/3.6 to 5.88. The table gives 3 positions.
+131.47 mm at f/3.6 to 5.88, with a half field of 36.46 to 5.93 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ including the same". It has 19 elements and one aspheric surface. The focal leng
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d22 | d28 | d31 | d33 | d35 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 18.49 | 3.6 | not given | 0.85 | 19.79 | 1.82 | 3.58 | 1.99 | 9.07 | 3 | 6.98 |
-| 2 | 47.96 | 5.29 | not given | 13.91 | 7.38 | 3.08 | 2.31 | 3.19 | 7.87 | 2.39 | 23.88 |
-| 3 | 131.47 | 5.88 | not given | 35.72 | 1.77 | 4.22 | 1.18 | 1.08 | 9.98 | 8.97 | 25.48 |
+| 1 | 18.49 | 3.6 | 36.46 | 0.85 | 19.79 | 1.82 | 3.58 | 1.99 | 9.07 | 3 | 6.98 |
+| 2 | 47.96 | 5.29 | 15.9 | 13.91 | 7.38 | 3.08 | 2.31 | 3.19 | 7.87 | 2.39 | 23.88 |
+| 3 | 131.47 | 5.88 | 5.93 | 35.72 | 1.77 | 4.22 | 1.18 | 1.08 | 9.98 | 8.97 | 25.48 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -113,3 +113,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

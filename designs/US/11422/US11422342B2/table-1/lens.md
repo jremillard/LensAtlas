@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.354 mm
+# Miniature camera lens, 6 elements, 3.354 mm, f/1.8
 
 - lens: US11422342B2/table-1
 - source: US11422342B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.354
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 42.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including six lenses of +-+-+—refractive powers". It has 6 elements and 12 aspheric surfaces. The
-focal length is 3.354 mm.
+focal length is 3.354 mm at f/1.8, with a half field of 42.55 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ focal length is 3.354 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.545 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.354 | mm | 0.0134 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.545 deg | 3.147 | mm | 0.0629 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

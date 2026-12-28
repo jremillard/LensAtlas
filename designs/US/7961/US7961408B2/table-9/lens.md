@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 2.462 mm
+# Wide-angle lens, 5 elements, 2.462 mm
 
 - lens: US7961408B2/table-9
 - source: US7961408B2
 - example: Table 9, TABLE-US-00009 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.462
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Create Electronic Optical Co., Ltd. from the patent "Five-lens image lens system".
-It has 5 elements and 3 aspheric surfaces. The focal length is 2.462 mm.
+A wide-angle lens by Create Electronic Optical Co., Ltd. from the patent "Five-lens image lens
+system". It has 5 elements and 3 aspheric surfaces. The focal length is 2.462 mm, with a half field
+of 55 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ It has 5 elements and 3 aspheric surfaces. The focal length is 2.462 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 55 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,9 +57,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 1 | 113.90755 | 5.0821E-03 | 6E-05 |
-| 2 | -0.44735 | -5.8137E-03 | 0 |
-| 3 | -67.76446 | -2.2212E-03 | -3.77E-03 |
+| 1 | 114.90755 | 5.0821E-03 | 6E-05 |
+| 2 | 0.55265 | -5.8137E-03 | 0 |
+| 3 | -66.76446 | -2.2212E-03 | -3.77E-03 |
 
 ## Expected results
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

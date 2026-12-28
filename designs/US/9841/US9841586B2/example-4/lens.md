@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 25.878
 - f_number: 1.76
-- half_field_deg: not given
+- half_field_deg: 23.63
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single focal
 length lens system, interchangeable lens apparatus, and camera system". It has 8 elements and 4
-aspheric surfaces. The focal length is 25.878 mm at f/1.76.
+aspheric surfaces. The focal length is 25.878 mm at f/1.76, with a half field of 23.63 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ aspheric surfaces. The focal length is 25.878 mm at f/1.76.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 23.6324 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 25.8784 | mm | 0.104 | printed | TABLE-US-00022 or the text next to it |
+| ih | image height of the chief ray, magnitude | 23.6324 deg | 10.815 | mm | 0.216 | printed | TABLE-US-00022 or the text next to it |
 
 ## Printed but not compared
 
@@ -84,3 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

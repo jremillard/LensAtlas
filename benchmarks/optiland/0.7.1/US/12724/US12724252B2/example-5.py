@@ -1,4 +1,4 @@
-"""US12724252B2/example-5: camera lens, 9 elements, 18.4 mm, f/5.71. Optiland 0.7.1.
+"""US12724252B2/example-5: wide-angle lens, 9 elements, 18.4 mm, f/5.71. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,7 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 7
 EPD = 18.4 / 5.71
-HALF_FIELD = 19.701
+HALF_FIELD = 49.998
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-281.384, 1.0, (1.72916, 54.61)),  # 1

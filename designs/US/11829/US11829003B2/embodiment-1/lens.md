@@ -58,7 +58,8 @@ aperture and inner-focus type". It has 10 elements with spherical surfaces only.
 | 17 | -40.1384 | 6.469 | air |  |
 | 18 | -31.1879 | 1.3 | 1.54072 / 47.2 | element 10 |
 | 19 | -267.223 | 18.419 | air |  |
-| 20 | infinity | 2.5 | 1.5168 / 64.2 | to the image |
+| 20 | infinity | 2.5 | 1.5168 / 64.2 |  |
+| 21 | infinity | 0.5 | air | added in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 70 | mm | 0.28 | printed | TABLE-US-00001 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 20.63 | mm | 0.0825 | printed | TABLE-US-00001 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 20.633 | mm | 0.0825 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -78,3 +79,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: back focus, number of
+  surfaces.
+- The last surface of Table 1 (21, flat, gap D3 = 0.5 to the image) follows the filter.

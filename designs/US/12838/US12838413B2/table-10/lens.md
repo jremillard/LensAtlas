@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 5.7 mm, f/1.8
+# Wide-angle lens, 7 elements, 5.7 mm, f/1.8
 
 - lens: US12838413B2/table-10
 - source: US12838413B2
 - example: Table 10, TABLE-US-00010 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.7
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 49.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 7
-elements and 4 aspheric surfaces. The focal length is 5.7 mm at f/1.8.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 7
+elements and 4 aspheric surfaces. The focal length is 5.7 mm at f/1.8, with a half field of 49.4
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 4 aspheric surfaces. The focal length is 5.7 mm at f/1.8.
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 49.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +81,6 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 10.174 | mm | 0.0814 | printed | TABLE-US-00010 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -6.144 | mm | 0.0492 | printed | TABLE-US-00010 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 10.88 | mm | 0.087 | printed | TABLE-US-00010 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 7.01 | mm | 0.028 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,3 +91,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus.
+- **Doubtful value** `f_element6` (calculated -6.22648): nd printed to only two decimals (1.74) and
+  values rounded, about 1.3% off.

@@ -1,4 +1,4 @@
-# Telephoto lens, 17 elements, 130.98 mm, f/1.85
+# Telephoto lens, 17 elements, 130.95 mm, f/1.86
 
 - lens: US12449646B2/example-4
 - source: US12449646B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 130.98
-- f_number: 1.85
+- focal_length_mm: 130.95
+- f_number: 1.86
 - half_field_deg: 9.38
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A telephoto lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup
 apparatus having the same". It has 17 elements with spherical surfaces only. The focal length is
-130.98 mm at f/1.85, with a half field of 9.38 degrees.
+130.95 mm at f/1.86, with a half field of 9.38 degrees.
 
 ## Conventions
 
@@ -78,8 +78,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 130.98 | mm | 0.524 | printed | TABLE-US-00004 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 17.45 | mm | 0.0698 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 130.95 | mm | 0.524 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 9.38 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00004 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 14.42 | mm | 0.0655 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,5 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 14.9065). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, back focus, focal length.

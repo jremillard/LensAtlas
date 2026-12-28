@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.43 to 6.68
 - f_number: 3.15 to 3.5
-- half_field_deg: not given
+- half_field_deg: 36.3 to 29.11
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 13 elements and 5 aspheric surfaces. The focal length is 4.43 to 6.68 mm
-at f/3.15 to 3.5. The table gives 5 positions.
+at f/3.15 to 3.5, with a half field of 36.3 to 29.11 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ at f/3.15 to 3.5. The table gives 5 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d20 | d23 | d27 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.43 | 3.15 | not given | 0.96 | 23.96 | 1.85 | 1.87 | 8.58 |
-| 2 | 12.23 | 4.15 | not given | 9.62 | 9.83 | 1.55 | 3.84 | 16.99 |
-| 3 | 167.3 | 7.1 | not given | 33.46 | 0.98 | 8.65 | 25.82 | 4.8 |
-| 4 | 78.77 | 5.16 | not given | 30.96 | 2.09 | 8.3 | 11.81 | 18.17 |
-| 5 | 6.68 | 3.5 | not given | 3.36 | 16.36 | 1.78 | 2.48 | 11.6 |
+| 1 | 4.43 | 3.15 | 36.3 | 0.96 | 23.96 | 1.85 | 1.87 | 8.58 |
+| 2 | 12.23 | 4.15 | 17.58 | 9.62 | 9.83 | 1.55 | 3.84 | 16.99 |
+| 3 | 167.3 | 7.1 | 1.33 | 33.46 | 0.98 | 8.65 | 25.82 | 4.8 |
+| 4 | 78.77 | 5.16 | 2.82 | 30.96 | 2.09 | 8.3 | 11.81 | 18.17 |
+| 5 | 6.68 | 3.5 | 29.11 | 3.36 | 16.36 | 1.78 | 2.48 | 11.6 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -115,3 +115,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

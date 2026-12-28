@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 6
+STOP = 7
 EPD = 1.45 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius, thickness, (index, Abbe number)
@@ -20,8 +20,8 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.8, (1.755, 52.3)),
     (3.4899, 1.6635, None),
     (-28.5642, 2.4, (1.9229, 20.9)),  # 5
-    (-7.0607, 2.9498, None),  # 6: stop
-    (INF, 1.9004, None),
+    (-7.0607, 2.9498, None),
+    (INF, 1.9004, None),  # 7: stop
     (11.7305, 2.8, (1.755, 52.3)),
     (-3.4584, 0.3502, None),
     (-2.9601, 1.0003, (1.9229, 18.9)),  # 10

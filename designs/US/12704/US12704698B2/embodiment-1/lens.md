@@ -1,4 +1,4 @@
-# Wide-angle lens, 5 elements, 4 mm, f/1.6
+# Wide-angle lens, 5 elements, 4 mm, f/1.59
 
 - lens: US12704698B2/embodiment-1
 - source: US12704698B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4
-- f_number: 1.6
+- f_number: 1.59
 - half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by DENSO CORPORATION from the patent "Imaging optical system". It has 5 elements
-and 10 aspheric surfaces. The focal length is 4 mm at f/1.6, with a half field of 60 degrees.
+and 10 aspheric surfaces. The focal length is 4 mm at f/1.59, with a half field of 60 degrees.
 
 ## Conventions
 
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.

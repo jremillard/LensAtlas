@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.2 mm, f/2.02
+# Wide-angle lens, 5 elements, 1.2 mm, f/2.02
 
 - lens: US9348115B1/embodiment-4
 - source: US9348115B1
 - example: Embodiment 4, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.2
 - f_number: 2.02
-- half_field_deg: not given
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing lens system,
-image capturing device and electronic terminal". It has 5 elements and 8 aspheric surfaces. The
-focal length is 1.2 mm at f/2.02.
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing lens system, image
+capturing device and electronic terminal". It has 5 elements and 8 aspheric surfaces. The focal
+length is 1.2 mm at f/2.02, with a half field of 95 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.2 mm at f/2.02.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

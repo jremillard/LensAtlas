@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.429 mm, f/2.22
+# Wide-angle lens, 5 elements, 1.429 mm, f/2.22
 
 - lens: US11467380B2/embodiment-2
 - source: US11467380B2
 - example: Embodiment 2, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.429
 - f_number: 2.22
-- half_field_deg: not given
+- half_field_deg: 59.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 1.429 mm at f/2.22.
+A wide-angle lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 5
+elements and 10 aspheric surfaces. The focal length is 1.429 mm at f/2.22, with a half field of 59.9
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 1.429 mm at f/2.22.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 59.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,6 +93,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -4.551 | mm | 0.0364 | printed | TABLE-US-00009 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 1.711 | mm | 0.0137 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.136 | mm | 0.0171 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 59.9 deg | 1.815 | mm | 0.0363 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,6 +104,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -4.58782), `f_element5` (calculated -2.15509). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `f_element3` (calculated -4.58782): printed -4.551, table data give -4.588 (the
+  value fits n about 1.667, table prints 1.661).
+- **Doubtful value** `f_element5` (calculated -2.15509): printed -2.136, table data give -2.155
+  (same cause).
+- **Doubtful value** `ih` (no ray gets through): printed 1.815; the calculator finds no chief ray at
+  the printed half angle 59.9°.

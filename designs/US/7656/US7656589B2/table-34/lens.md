@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.78 to 45.22 mm
+# Zoom lens, 12 elements, 4.78 to 45.22 mm, f/3.37 to 4.94
 
 - lens: US7656589B2/table-34
 - source: US7656589B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.78 to 45.22
-- f_number: not given
-- half_field_deg: 13.51 to 4.47
+- f_number: 3.37 to 4.94
+- half_field_deg: 38.41 to 4.47
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 12 elements and 4 aspheric surfaces. The focal length is 4.78 to 45.22 mm, with a half field
-of 13.51 to 4.47 degrees. The table gives 3 positions.
+It has 12 elements and 4 aspheric surfaces. The focal length is 4.78 to 45.22 mm at f/3.37 to 4.94,
+with a half field of 38.41 to 4.47 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ of 13.51 to 4.47 degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d17 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.78 | not given | not given | 0.6 | 16.003 | 3.177 | 4.313 | 0.933057 |
-| 2 | 14.73 | not given | 13.51 | 7.693 | 4.983 | 9.271 | 9.471 | 0.937117 |
-| 3 | 45.22 | not given | 4.47 | 20.326 | 1.15 | 12.094 | 6.349 | 0.930308 |
+| 1 | 4.78 | 3.37 | 38.41 | 0.6 | 16.003 | 3.177 | 4.313 | 0.933057 |
+| 2 | 14.73 | 4.92 | 13.51 | 7.693 | 4.983 | 9.271 | 9.471 | 0.937117 |
+| 3 | 45.22 | 4.94 | 4.47 | 20.326 | 1.15 | 12.094 | 6.349 | 0.930308 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,8 +59,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | -10.207 | 0.6 | 1.6968 / 55.5 | element 5 |
 | 9 | 138.636 | 0.282 | air |  |
 | 10 | 21.331 | 1.43 | 1.92286 / 20.9 | element 6 |
-| 11 | -34.11 | d11 | air | stop |
-| 12 | infinity | 0.3 | air |  |
+| 11 | -34.11 | d11 | air |  |
+| 12 | infinity | 0.3 | air | stop |
 | 13 | 4.948 | 2.027 | 1.48749 / 70.4 | element 7 |
 | 14 | 324.565 | 1.638 | air |  |
 | 15 | 13.243 | 1.343 | 1.80359 / 40.8 | element 8, asphere |
@@ -79,10 +78,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 6 | -1 | 2.94E-05 | -5.88E-07 | -7.06E-09 | 3.19E-10 |
-| 7 | -1 | -3.61E-04 | -2.16E-05 | 1.21E-06 | -9.26E-08 |
-| 15 | -1 | -1.31E-03 | -3E-05 | -9.17E-06 | 6.26E-07 |
-| 22 | -1 | 9.57E-04 | -1.04E-04 | 6.34E-06 | -1.55E-07 |
+| 6 | 0 | 2.94E-05 | -5.88E-07 | -7.06E-09 | 3.19E-10 |
+| 7 | 0 | -3.61E-04 | -2.16E-05 | 1.21E-06 | -9.26E-08 |
+| 15 | 0 | -1.31E-03 | -3E-05 | -9.17E-06 | 6.26E-07 |
+| 22 | 0 | 9.57E-04 | -1.04E-04 | 6.34E-06 | -1.55E-07 |
 
 ## Expected results
 
@@ -101,3 +100,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants, stop.

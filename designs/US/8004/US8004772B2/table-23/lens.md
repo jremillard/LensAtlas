@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.673 to 25.833
 - f_number: 2.95 to 7.24
-- half_field_deg: 42.61 to 21.31
+- half_field_deg: 42.61 to 8.39
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 8 elements and 6 aspheric surfaces. The focal length is 4.673 to 25.833 mm at f/2.95 to 7.24,
-with a half field of 42.61 to 21.31 degrees. The table gives 3 positions.
+with a half field of 42.61 to 8.39 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 42.61 to 21.31 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d13 | d15 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.6725 | 2.9473 | 42.6119 | 13.7226 | 2.3123 | 4.008 | 0.405568 |
-| 2 | 10.3808 | 4.77127 | 21.30595 | 4.3 | 9.1093 | 3.7965 | 0.365651 |
-| 3 | 25.8329 | 7.24009 | 21.30595 | 0.2 | 26.0977 | 0.7195 | 0.385516 |
+| 2 | 10.3808 | 4.77127 | 20.1748 | 4.3 | 9.1093 | 3.7965 | 0.365651 |
+| 3 | 25.8329 | 7.24009 | 8.3929 | 0.2 | 26.0977 | 0.7195 | 0.385516 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +101,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih_1` (no ray gets through): printed image height (constant for all positions)
+  is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle
+  through the real distortion (positions 2 and 3 do match).

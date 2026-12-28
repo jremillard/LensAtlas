@@ -35,7 +35,7 @@ display apparatus". It has 4 elements and 7 aspheric surfaces. The focal length 
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the last thickness is the calculated paraxial image of the object.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 0.56 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -101,3 +102,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.

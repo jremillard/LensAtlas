@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.673 mm
+# Miniature camera lens, 5 elements, 5.673 mm, f/2.8
 
 - lens: US7965454B2/example-7
 - source: US7965454B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.673
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens and small-size
 image pickup apparatus using the same". It has 5 elements and 10 aspheric surfaces. The focal length
-is 5.673 mm.
+is 5.673 mm at f/2.8.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ is 5.673 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -53,7 +53,7 @@ is 5.673 mm.
 | 10 | -6.064 | 0.45 | 1.5447 / 56.2 | element 5, asphere |
 | 11 | 2.87 | 0.829 | air | asphere |
 | 12 | infinity | 0.3 | 1.5163 / 64.1 |  |
-| 13 | infinity | 0.15774 | air | to the image |
+| 13 | infinity | 0.303 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.508 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -86,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, distance to the image.

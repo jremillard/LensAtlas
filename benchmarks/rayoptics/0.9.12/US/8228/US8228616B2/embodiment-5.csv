@@ -1,13 +1,19 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_1,focal length,position 1,mm,4.23,0.0169,printed,4.22692,-0.00308,pass
 bf_1,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 1,mm,22.93,0.0917,printed,22.9302,0.000244,pass
+ih_1,"image height of the chief ray, magnitude","35.63 deg, position 1",mm,3.03,0.0606,printed,2.86667,-0.163,fail
 f_2,focal length,position 2,mm,22.82,0.0913,printed,22.8159,-0.00408,pass
 bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,26.58,0.106,printed,26.5769,-0.00307,pass
+ih_2,"image height of the chief ray, magnitude","7.56 deg, position 2",mm,3.03,0.0606,printed,3.03314,0.00314,pass
 f_3,focal length,position 3,mm,75.72,0.303,printed,75.7272,0.0072,pass
 bf_3,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 3,mm,23.76,0.095,printed,23.7527,-0.00728,pass
+ih_3,"image height of the chief ray, magnitude","2.29 deg, position 3",mm,3.03,0.0606,printed,3.01686,-0.0131,pass
 f_4,focal length,position 4,mm,7.78,0.0311,printed,7.78448,0.00448,pass
 bf_4,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 4,mm,24.39,0.0976,printed,24.3884,-0.0016,pass
+ih_4,"image height of the chief ray, magnitude","21.26 deg, position 4",mm,3.03,0.0606,printed,3.16117,0.131,fail
 f_5,focal length,position 5,mm,42.69,0.171,printed,42.6858,-0.00416,pass
 bf_5,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 5,mm,26.46,0.106,printed,26.4558,-0.00425,pass
+ih_5,"image height of the chief ray, magnitude","4.06 deg, position 5",mm,3.03,0.0606,printed,3.01189,-0.0181,pass
 f_6,focal length,position 6,mm,6.06,0.0242,printed,6.06141,0.00141,pass
 bf_6,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 6,mm,23.79,0.0952,printed,23.7839,-0.0061,pass
+ih_6,"image height of the chief ray, magnitude","26.55 deg, position 6",mm,3.03,0.0606,printed,3.15643,0.126,fail

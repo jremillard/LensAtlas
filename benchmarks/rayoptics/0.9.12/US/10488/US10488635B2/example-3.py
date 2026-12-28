@@ -1,4 +1,4 @@
-"""US10488635B2/example-3: camera lens, 4 elements, 0.63 mm, f/2.96. RayOptics 0.9.12.
+"""US10488635B2/example-3: wide-angle lens, 4 elements, 0.63 mm, f/2.96. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+IMAGE_RADIUS = -1.426
 STOP = 5
 EPD = 0.63 / 2.96
 
@@ -51,6 +52,7 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
             cc=conic,
             coefs=[0.0, *terms],  # starts with r^2
         )
+sm.ifcs[-1].profile_cv = 1 / IMAGE_RADIUS
 opm.update_model()
 
 

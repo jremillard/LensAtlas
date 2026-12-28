@@ -96,3 +96,4 @@ formulas, not from the patent:
 ## Notes
 
 - `focus3` and `focus5` depend on the dispersion formulas, which the patent does not name.
+- A second AI compared the numbers with the source and found no mistake.

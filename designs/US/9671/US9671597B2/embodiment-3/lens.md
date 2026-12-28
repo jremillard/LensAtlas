@@ -1,4 +1,4 @@
-# Camera lens, 16 elements, 17.1 mm
+# Camera lens, 16 elements, 17.1 mm, f/4
 
 - lens: US9671597B2/embodiment-3
 - source: US9671597B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 17.1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 14.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Zoom lens unit, imaging device, and monitoring
-video camera". It has 16 elements with spherical surfaces only. The focal length is 17.1 mm.
+video camera". It has 16 elements with spherical surfaces only. The focal length is 17.1 mm at f/4,
+with a half field of 14.1 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ video camera". It has 16 elements with spherical surfaces only. The focal length
 
 - Object at infinity.
 - Stop: surface 21.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 14.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 17.1 | mm | 0.0684 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 14.1 deg | 4 | mm | 0.08 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

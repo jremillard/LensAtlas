@@ -1,13 +1,19 @@
 id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
 f_1,focal length,position 1,mm,4.4,0.051,printed,4.39953,-0.00047,pass
 bf_1,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 1,mm,7.98,0.0319,printed,7.98463,0.00463,pass
+ih_1,"image height of the chief ray, magnitude","38.4 deg, position 1",mm,3.49,0.0698,printed,3.0455,-0.445,fail
 f_2,focal length,position 2,mm,12.24,0.049,printed,12.2406,0.00056,pass
 bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,8.61,0.0344,printed,8.62158,0.0116,pass
+ih_2,"image height of the chief ray, magnitude","17.57 deg, position 2",mm,3.88,0.0776,printed,3.9029,0.0229,pass
 f_3,focal length,position 3,mm,126,0.504,printed,125.981,-0.0188,pass
 bf_3,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 3,mm,10.47,0.063,printed,10.4621,-0.00792,pass
+ih_3,"image height of the chief ray, magnitude","1.76 deg, position 3",mm,3.88,0.0776,printed,3.90994,0.0299,pass
 f_4,focal length,position 4,mm,5.68,0.0227,printed,5.67728,-0.00272,pass
 bf_4,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 4,mm,7.22,0.0289,printed,7.22047,0.000471,pass
+ih_4,"image height of the chief ray, magnitude","34.31 deg, position 4",mm,3.88,0.0776,printed,3.57874,-0.301,fail
 f_5,focal length,position 5,mm,26.26,0.105,printed,26.2428,-0.0172,pass
 bf_5,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 5,mm,15.02,0.0601,printed,15.0093,-0.0107,pass
+ih_5,"image height of the chief ray, magnitude","8.39 deg, position 5",mm,3.88,0.0776,printed,3.92263,0.0426,pass
 f_6,focal length,position 6,mm,76,0.304,printed,75.9929,-0.00707,pass
 bf_6,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 6,mm,18.23,0.0729,printed,18.2455,0.0155,pass
+ih_6,"image height of the chief ray, magnitude","2.92 deg, position 6",mm,3.88,0.0776,printed,3.89696,0.017,pass

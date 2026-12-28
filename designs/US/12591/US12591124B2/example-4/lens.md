@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 200 mm
+# Camera lens, 6 elements, 200 mm, f/5.714
 
 - lens: US12591124B2/example-4
 - source: US12591124B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 200
-- f_number: not given
+- f_number: 5.714
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by NIKON CORPORATION from the patent "Microscope optical system, microscope device,
 and image formation lens". It has 6 elements with spherical surfaces only. The focal length is 200
-mm.
+mm at f/5.71.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 12.5 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -68,3 +69,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

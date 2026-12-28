@@ -11,7 +11,6 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-OBJECT_DISTANCE = 100.0
 STOP = 1
 EPD = 3.03 / 2.65
 
@@ -29,15 +28,15 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.561, None),
 ]
 
-ASPHERES = {  # surface: K, A4, A6, ... A16
-    2: (0.18173, -5.8036e-03, 2.1847e-02, -1.022e-01, -6.1981e-02, 6.4363e-01, 6.0392e-01, -2.8605e+00),
-    3: (100.0, 2.5381e-02, 2.6858e-02, -2.3503e-01, 8.2075e-01, -4.4193e-01, -1.1346e-01, -1.2852e+00),
-    4: (-23.391, -2.5509e-02, -2.3157e-02, 4.9293e-02, 5.0942e-02, 2.4687e-01, -8.807e-02, -5.84e-01),
-    5: (1.5483, 8.4516e-03, -4.1096e-03, -2.1311e-02, 9.7674e-02, 7.948e-03, -6.4252e-03, -7.6596e-02),
-    6: (100.0, 1.6012e-03, 2.5125e-02, 5.7102e-02, -1.5662e-01, 2.6052e-01, -1.51e-01, 2.1984e-02),
-    7: (-4.1135, -1.9311e-01, 1.3261e-01, -9.2975e-02, 4.9956e-02, 1.9202e-02, -1.3641e-02, 3.3764e-03),
-    8: (-1.0, -1.9397e-01, -2.9642e-02, 1.1613e-01, -9.6448e-02, 4.7145e-02, -9.8911e-03, 3.4815e-04),
-    9: (-7.8911, -1.692e-01, 9.5521e-02, -4.5552e-02, 1.4459e-02, -3.4865e-03, 6.9322e-04, -8.2036e-05),
+ASPHERES = {  # surface: K, A4, A5, ... A16
+    2: (0.18173, -5.8036e-03, 1.901e-02, 2.1847e-02, 3.008e-02, -1.022e-01, 4.2552e-02, -6.1981e-02, 5.0844e-02, 6.4363e-01, 6.0112e-02, 6.0392e-01, 1.087e-01, -2.8605e+00),
+    3: (100.0, 2.5381e-02, 3.7905e-02, 2.6858e-02, 3.5112e-02, -2.3503e-01, 4.978e-02, 8.2075e-01, 8.4017e-02, -4.4193e-01, 1.3544e-01, -1.1346e-01, 1.6629e-01, -1.2852e+00),
+    4: (-23.391, -2.5509e-02, 0.0, -2.3157e-02, 0.0, 4.9293e-02, 0.0, 5.0942e-02, 0.0, 2.4687e-01, 0.0, -8.807e-02, 0.0, -5.84e-01),
+    5: (1.5483, 8.4516e-03, 0.0, -4.1096e-03, 0.0, -2.1311e-02, 0.0, 9.7674e-02, 0.0, 7.948e-03, 0.0, -6.4252e-03, 0.0, -7.6596e-02),
+    6: (100.0, 1.6012e-03, 0.0, 2.5125e-02, 0.0, 5.7102e-02, 0.0, -1.5662e-01, 0.0, 2.6052e-01, 0.0, -1.51e-01, 0.0, 2.1984e-02),
+    7: (-4.1135, -1.9311e-01, 0.0, 1.3261e-01, 0.0, -9.2975e-02, 0.0, 4.9956e-02, 0.0, 1.9202e-02, 0.0, -1.3641e-02, 0.0, 3.3764e-03),
+    8: (-1.0, -1.9397e-01, 0.0, -2.9642e-02, 0.0, 1.1613e-01, 0.0, -9.6448e-02, 0.0, 4.7145e-02, 0.0, -9.8911e-03, 0.0, 3.4815e-04),
+    9: (-7.8911, -1.692e-01, 0.0, 9.5521e-02, 0.0, -4.5552e-02, 0.0, 1.4459e-02, 0.0, -3.4865e-03, 0.0, 6.9322e-04, 0.0, -8.2036e-05),
 }  # fmt: skip
 
 ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
@@ -47,19 +46,19 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, distance=INF, first=1, stop=STOP):
+def build(table, epd, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US8817391B2/embodiment-3")
-    lens.surfaces.add(index=0, thickness=distance)
+    lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         number = first + i - 1  # in the lens
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             extra = {
-                "surface_type": "even_asphere",
+                "surface_type": "odd_asphere",
                 "conic": conic,
-                "coefficients": [0.0, *terms],  # starts with r^2
+                "coefficients": [0.0, 0.0, 0.0, *terms],  # starts with r^1
             }
         lens.surfaces.add(
             index=i,
@@ -77,7 +76,7 @@ def build(table, epd, distance=INF, first=1, stop=STOP):
     return lens
 
 
-lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
+lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it

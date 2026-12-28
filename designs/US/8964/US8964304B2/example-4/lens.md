@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | 7 | 0.509956 | 0 | -1.43755E-04 | 0 | 8.99152E-06 | -1.48617E-07 | 0 | 0 |
 | 8 | -0.946213 | 0 | -7.91132E-05 | 0 | -2.68622E-05 | -3.8381E-06 | -2.25872E-06 | 0 |
 | 9 | 0 | 0 | -4.11085E-04 | 0 | 2.69388E-05 | -2.71779E-05 | 0 | 0 |
-| 13 | -3.56709 | 0 | 2.25243E-04 | 0 | -2.32025E-06 | 3.13733E-08 | 0 | 0 |
+| 13 | -3.56709 | -1.3086E-04 | 2.25243E-04 | 0 | -2.32025E-06 | 3.13733E-08 | 0 | 0 |
 | 14 | 0 | 0 | -9.47252E-05 | 0 | 0 | 0 | 0 | 0 |
 
 ## Expected results
@@ -101,3 +101,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

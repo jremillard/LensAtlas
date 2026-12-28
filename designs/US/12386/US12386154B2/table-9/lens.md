@@ -63,10 +63,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -0.248 | -1.36E-04 | -9.94E-06 | -6.83E-07 | -2.51E-10 | -1.55E-11 | -4.29E-12 | -2.57E-12 |
-| 2 | -526 | 7.07E-05 | 3.29E-06 | -6.52E-08 | -1.48E-09 | -1.86E-10 | -9.4E-12 | 6.09E-12 |
-| 3 | -2870 | -2.79E-05 | -1.36E-07 | 3.07E-07 | 1.61E-09 | 1.7E-10 | 1.15E-12 | -8.41E-12 |
-| 4 | -388000 | 3.67E-06 | -1.01E-06 | -2.13E-07 | 1.16E-09 | 2.66E-10 | 2.23E-11 | -8.69E-12 |
+| 1 | -0.248 | -1.36E-04 | -9.94E-06 | -6.83E-07 | -4.67E-08 | -3.49E-09 | -2.51E-10 | -1.55E-11 |
+| 2 | -526 | 7.07E-05 | 3.29E-06 | -6.52E-08 | -5.17E-08 | -9.82E-09 | -1.48E-09 | -1.86E-10 |
+| 3 | -2870 | -2.79E-05 | -1.36E-07 | 3.07E-07 | 7.38E-08 | 1.2E-08 | 1.61E-09 | 1.7E-10 |
+| 4 | -388000 | 3.67E-06 | -1.01E-06 | -2.13E-07 | -2.61E-08 | 9.62E-10 | 1.16E-09 | 2.66E-10 |
 | 5 | 1.05 | 2.98E-05 | 3.93E-06 | 4.62E-07 | 7.92E-08 | 8.2E-09 | -4.76E-10 | -3.78E-10 |
 | 6 | -201 | -7.58E-05 | -7.35E-06 | -6.77E-07 | -1.34E-07 | -2.66E-08 | -4.72E-09 | -1.09E-09 |
 | 7 | 0.179 | 4.94E-05 | -3.32E-06 | -2.03E-06 | -4.73E-07 | -1.12E-07 | -3.03E-08 | -8.66E-09 |
@@ -74,10 +74,10 @@ Materials are index / Abbe number.
 
 | surface | A18 | A20 |
 |---|---|---|
-| 1 | 0 | 0 |
-| 2 | 0 | 0 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
+| 1 | -4.29E-12 | -2.57E-12 |
+| 2 | -9.4E-12 | 6.09E-12 |
+| 3 | 1.15E-12 | -8.41E-12 |
+| 4 | 2.23E-11 | -8.69E-12 |
 | 5 | -5.21E-11 | 1.97E-11 |
 | 6 | -4.27E-10 | -1.96E-10 |
 | 7 | -2.49E-09 | -7.1E-10 |
@@ -95,6 +95,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.4 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -102,3 +103,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

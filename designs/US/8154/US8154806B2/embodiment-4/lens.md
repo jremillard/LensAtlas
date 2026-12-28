@@ -78,13 +78,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 1.52213 | -6.9605E-07 | 3.4969E-08 | 1.55607E-10 |
-| 4 | 10.9115 | 9.6839E-06 | 2.42334E-08 | 8.44382E-10 |
-| 9 | -7.43571 | 4.79997E-05 | 1.60149E-06 | -4.58529E-08 |
-| 14 | 1.55204 | -3.12111E-04 | -1.39192E-06 | -1.51094E-07 |
-| 21 | 1.86927 | -1.6021E-04 | 1.19015E-05 | -5.29046E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 1.52213 | -6.9605E-07 | 3.4969E-08 | 1.55607E-10 | -4.90068E-13 |
+| 4 | 10.9115 | 9.6839E-06 | 2.42334E-08 | 8.44382E-10 | -4.16289E-12 |
+| 9 | -7.43571 | 4.79997E-05 | 1.60149E-06 | -4.58529E-08 | 9.26837E-10 |
+| 14 | 1.55204 | -3.12111E-04 | -1.39192E-06 | -1.51094E-07 | 3.1405E-09 |
+| 21 | 1.86927 | -1.6021E-04 | 1.19015E-05 | -5.29046E-07 | 1.00131E-08 |
 
 ## Expected results
 
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

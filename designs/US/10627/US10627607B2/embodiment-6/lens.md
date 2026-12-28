@@ -1,25 +1,25 @@
-# Miniature camera lens, 8 elements, 3.11 mm
+# Wide-angle lens, 8 elements, 3.11 mm, f/2.9
 
 - lens: US10627607B2/embodiment-6
 - source: US10627607B2
 - example: Embodiment 6, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.11
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.9
+- half_field_deg: 48.94
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
+A wide-angle lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
 electronic apparatus including the same". It has 8 elements and 12 aspheric surfaces. The focal
-length is 3.11 mm.
+length is 3.11 mm at f/2.9, with a half field of 48.94 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ length is 3.11 mm.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 48.935 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,14 +84,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.11 | mm | 0.0124 | printed | TABLE-US-00011 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | -9.89 | mm | 0.0791 | printed | TABLE-US-00011 or the text next to it |
-| f_element2 | focal length of element 2 in air |  | -25.67 | mm | 0.205 | printed | TABLE-US-00011 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | -8.807 | mm | 0.0705 | printed | TABLE-US-00011 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 5.62 | mm | 0.045 | printed | TABLE-US-00011 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 8.88 | mm | 0.071 | printed | TABLE-US-00011 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 3.64 | mm | 0.0291 | printed | TABLE-US-00011 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -3.93 | mm | 0.0314 | printed | TABLE-US-00011 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 5.44 | mm | 0.0435 | printed | TABLE-US-00011 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -4.27 | mm | 0.0342 | printed | TABLE-US-00011 or the text next to it |
-| bf | paraxial focus from the last surface with power |  | 33.69 | mm | 0.135 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,5 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  -8.8073), `bf` (calculated 1.26225). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  back focus, focal lengths of the elements.

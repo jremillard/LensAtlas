@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 12.4 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.95 | mm | 0.0078 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 32.83 deg | 8 | mm | 0.16 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,5 +83,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.93592). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `bf` (calculated 1.93592): rounding in the patent data; the table gives the
+  printed BF to its image plane, the paraxial focus is about 0.01 mm short of it.
+- **Doubtful value** `ih` (calculated 7.71147): the printed height is that without distortion.

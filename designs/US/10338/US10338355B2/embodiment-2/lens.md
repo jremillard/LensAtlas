@@ -1,31 +1,31 @@
-# Miniature camera lens, 4 elements, 5.29 mm, f/2.2
+# Infrared lens, 4 elements, 5.29 mm, f/2.2
 
 - lens: US10338355B2/embodiment-2
 - source: US10338355B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 4
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.29
 - f_number: 2.2
 - half_field_deg: 32
-- wavelength_um: 0.5876
+- wavelength_um: 0.83
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Lens assembly". It has 4
-elements and 8 aspheric surfaces. The focal length is 5.29 mm at f/2.2, with a half field of 32
-degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Lens assembly". It has 4 elements
+and 8 aspheric surfaces. The focal length is 5.29 mm at f/2.2, with a half field of 32 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.83 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -63,8 +63,8 @@ Materials are index / Abbe number.
 | 5 | -2.6464 | -8.1472E-02 | 2.0949E-02 | 1.6227E-02 | -4.3577E-02 | 4.2891E-02 | -1.1321E-02 | 0 |
 | 6 | 0.18525 | -1.6127E-02 | 6.4768E-02 | -5.9831E-03 | -3.4749E-02 | 2.4229E-02 | -4.6441E-03 | 0 |
 | 7 | -4.1809 | -1.1507E-01 | 1.2222E-01 | -7.4934E-02 | 3.4251E-02 | -1.1976E-02 | 2.5363E-03 | -2.258E-04 |
-| 8 | -4.0568 | 1.3016E-01 | -7.1639E-02 | 2.2199E-02 | -4.1194E-03 | 4.0622E-04 | -1.5952E-05 | 2.3792E-08 |
-| 9 | 4.4934 | 1.5359E-02 | -1.6427E-02 | 4.4071E-03 | -6.6584E-04 | 5.1909E-05 | -1.9046E-06 | 0 |
+| 8 | -4.0568 | 1.3016E-01 | -7.1639E-02 | 2.2199E-02 | -4.1194E-03 | 4.0622E-04 | -1.5952E-05 | 0 |
+| 9 | 4.4934 | 1.5359E-02 | -1.6427E-02 | 4.4071E-03 | -6.6584E-04 | 5.1909E-05 | -1.9046E-06 | 2.3792E-08 |
 
 ## Expected results
 
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms,
+  wavelength.

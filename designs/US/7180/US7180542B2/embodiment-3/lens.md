@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5 to 15 mm, f/3.4 to 3.24
+# Zoom lens, 11 elements, 5 to 24 mm, f/3.4 to 3.24
 
 - lens: US7180542B2/embodiment-3
 - source: US7180542B2
@@ -7,9 +7,9 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5 to 15
+- focal_length_mm: 5 to 24
 - f_number: 3.4 to 3.24
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging lens device and digital camera having the
-imaging lens device". It has 11 elements and 3 aspheric surfaces. The focal length is 5 to 15 mm at
-f/3.4 to 3.24. The table gives 2 positions.
+imaging lens device". It has 11 elements and 3 aspheric surfaces. The focal length is 5 to 24 mm at
+f/3.4 to 3.24. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,6 +41,7 @@ f/3.4 to 3.24. The table gives 2 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 5 | 3.4 | not given | 0.74 | 13.355 | 5.119 | 4.994 | 2.700881 |
 | 2 | 15 | 3.24 | not given | 10.218 | 3.877 | 2.05 | 8.062 | 2.703653 |
+| 3 | 24 | 3.24 | not given | 13.125 | 0.97 | 3.574 | 6.539 | 2.703701 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,6 +91,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 15 | mm | 0.06 | printed | TABLE-US-00013 or the text next to it |
+| f_3 | focal length | position 3 | 24 | mm | 0.096 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,3 +102,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses, distance to the image.
+- The last space at f=24 is not printed; it is the paraxial focus.

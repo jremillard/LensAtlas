@@ -1,4 +1,4 @@
-"""US9429739B2/embodiment-3: camera lens, 6 elements, 2.402 mm. RayOptics 0.9.12.
+"""US9429739B2/embodiment-3: wide-angle lens, 6 elements, 2.402 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -8,17 +8,17 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 7
 EPD = 2.402 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (10.0, 0.7, (1.79, 54.32)),  # 1: stop
+    (10.0, 0.7, (1.79, 54.32)),  # 1
     (2.98, 2.04, None),
     (5.336, 0.6, (2.05, 46)),
     (2.98, 3.477516, None),
     (-14.021, 1.4, (1.8366, 25.2)),  # 5
     (-5.154, 0.18765, None),
-    (0.0, 0.4, None),
+    (0.0, 0.4, None),  # 7: stop
     (0.0, 2.996662, None),
     (871.324, 1.4, (1.6088, 70.84)),
     (-7.966, 0.1, None),  # 10

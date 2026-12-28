@@ -79,5 +79,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 14.7515). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 14.7515): 2ω = 45.6 with f = 36 gives a calculated image
+  height of 14.75, but Y = 14.10 is printed (same value as in all other examples).

@@ -79,3 +79,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 3.31474): file data match Table (f and BF agree); real chief
+  ray at 74.4 deg lands at 3.31, 3.17 is reached near 71.6 deg; 3.17 is f*tan of the printed
+  paraxial half angle (53.12 deg) and may be the nominal sensor height.

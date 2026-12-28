@@ -55,14 +55,14 @@ has 3 elements and 6 aspheric surfaces. The focal length is 1.71 mm at f/2.45, w
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | -30.6219 | 8.68037E-01 | -9.26242E+00 | 3.15216E+01 | -8.34567E+01 | 0 |
-| 2 | 0 | -1.08757E+00 | 1.6045E+00 | -1.75517E+01 | 6.85792E+01 | 0 |
-| 4 | -1.56705 | -1.19908E+00 | 1.44074E+01 | 4.23773E+01 | -2.74531E+02 | -3.92894E+01 |
-| 5 | -2.14534 | -1.07927E+00 | 8.62823E+00 | 1.35041E+01 | -5.65339E+01 | -2.02685E+00 |
-| 6 | -26.388 | 4.28386E-02 | -1.39005E-01 | 7.96876E-02 | 4.82155E-02 | -3.2329E-02 |
-| 7 | -34.5754 | -3.77127E-01 | 6.67E-01 | -9.33889E-01 | 7.30652E-01 | -3.4859E-01 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 1 | -30.6219 | 8.68037E-01 | -9.26242E+00 | 3.15216E+01 | -8.34567E+01 | 0 | 0 |
+| 2 | 0 | -1.08757E+00 | 1.6045E+00 | -1.75517E+01 | 6.85792E+01 | 0 | 0 |
+| 4 | -1.56705 | -1.19908E+00 | 1.44074E+01 | 4.23773E+01 | -2.74531E+02 | -3.92894E+01 | 0 |
+| 5 | -2.14534 | -1.07927E+00 | 8.62823E+00 | 1.35041E+01 | -5.65339E+01 | -2.02685E+00 | 0 |
+| 6 | -26.388 | 4.28386E-02 | -1.39005E-01 | 7.96876E-02 | 4.82155E-02 | -3.2329E-02 | 0 |
+| 7 | -34.5754 | -3.77127E-01 | 6.67E-01 | -9.33889E-01 | 7.30652E-01 | -3.4859E-01 | 8.67165E-02 |
 
 ## Expected results
 
@@ -84,5 +84,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -113.177). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element2` (calculated -113.177): weak meniscus; printed d=0.233 and radii
+  are too coarse for f2 (a change of 0.0005 in d moves it from -113 to -125).

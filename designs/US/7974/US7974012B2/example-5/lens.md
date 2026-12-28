@@ -51,36 +51,36 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 153.8859 | 1.8 | 1.84666 | element 1 |
-| 2 | 57.0964 | 7.087 | 1.630009 | element 2 |
+| 1 | 153.8859 | 1.8 | 1.84666 / 23.78 | element 1 |
+| 2 | 57.0964 | 7.087 | 1.630009 / 61.28 | element 2 |
 | 3 | 3646.5256 | 0.1 | air |  |
-| 4 | 48.8123 | 4.415 | 1.81547 | element 3 |
+| 4 | 48.8123 | 4.415 | 1.81547 / 46.65 | element 3 |
 | 5 | 138.1872 | d5 | air |  |
-| 6 | 99.0907 | 0.2 | 1.55389 | element 4, asphere |
-| 7 | 69.8084 | 1 | 1.825495 | element 5 |
+| 6 | 99.0907 | 0.2 | 1.55389 / 38.09 | element 4, asphere |
+| 7 | 69.8084 | 1 | 1.825495 / 44.24 | element 5 |
 | 8 | 11.3523 | 6.3636 | air |  |
-| 9 | -26.7608 | 1 | 1.834 | element 6 |
+| 9 | -26.7608 | 1 | 1.834 / 42.6 | element 6 |
 | 10 | 37.866 | 0.5309 | air |  |
-| 11 | 29.7415 | 5.0776 | 1.848386 | element 7 |
+| 11 | 29.7415 | 5.0776 | 1.848386 / 22.93 | element 7 |
 | 12 | -24.9665 | 0.8398 | air |  |
-| 13 | -20.4861 | 1.0028 | 1.832305 | element 8 |
+| 13 | -20.4861 | 1.0028 | 1.832305 / 37.93 | element 8 |
 | 14 | -62.1035 | d14 | air |  |
 | 15 | infinity | 1.1 | air | stop |
-| 16 | 28.8737 | 1.75 | 1.84666 | element 9 |
-| 17 | 17.205 | 4.1402 | 1.519 | element 10 |
+| 16 | 28.8737 | 1.75 | 1.84666 / 23.78 | element 9 |
+| 17 | 17.205 | 4.1402 | 1.519 / 59.42 | element 10 |
 | 18 | -28.5208 | 0.2 | air |  |
-| 19 | 22.7031 | 2.351 | 1.498 | element 11 |
+| 19 | 22.7031 | 2.351 | 1.498 / 82.49 | element 11 |
 | 20 | 150.0469 | d20 | air |  |
-| 21 | -41.4874 | 0.15 | 1.55389 | element 12, asphere |
-| 22 | -36.4874 | 1 | 1.834 | element 13 |
-| 23 | 15.4285 | 3.0254 | 1.805181 | element 14 |
+| 21 | -41.4874 | 0.15 | 1.55389 / 38.09 | element 12, asphere |
+| 22 | -36.4874 | 1 | 1.834 / 37.16 | element 13 |
+| 23 | 15.4285 | 3.0254 | 1.805181 / 25.43 | element 14 |
 | 24 | 480.3477 | 4.5 | air |  |
-| 25 | -19.6899 | 1 | 1.820865 | element 15 |
+| 25 | -19.6899 | 1 | 1.820865 / 40.29 | element 15 |
 | 26 | -51.7953 | d26 | air |  |
-| 27 | 39.2092 | 5.9232 | 1.494313 | element 16 |
+| 27 | 39.2092 | 5.9232 | 1.494313 / 69.65 | element 16 |
 | 28 | -19.8633 | 0.6672 | air |  |
-| 29 | 41.5729 | 7.0735 | 1.48749 | element 17 |
-| 30 | -15.2714 | 1.4 | 1.8061 | element 18 |
+| 29 | 41.5729 | 7.0735 | 1.48749 / 70.41 | element 17 |
+| 30 | -15.2714 | 1.4 | 1.8061 / 40.78 | element 18 |
 | 31 | -67.991 | d31 | air | asphere, to the image |
 
 Materials are index / Abbe number.
@@ -112,3 +112,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

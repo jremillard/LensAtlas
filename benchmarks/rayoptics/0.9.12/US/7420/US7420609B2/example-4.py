@@ -1,4 +1,4 @@
-"""US7420609B2/example-4: miniature camera lens, 3 elements, 5.42 mm. RayOptics 0.9.12.
+"""US7420609B2/example-4: miniature camera lens, 3 elements, 5.42 mm, f/2.88. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 3
-EPD = 5.42 / 4  # the F-number is not given, and no result depends on it
+EPD = 5.42 / 2.88
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (2.432, 1.25, (1.58913, 61.2)),  # 1

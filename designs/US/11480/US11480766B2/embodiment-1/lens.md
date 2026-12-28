@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.369
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 42.08
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera lens". It has 6
-elements and 12 aspheric surfaces. The focal length is 6.369 mm at f/2.
+elements and 12 aspheric surfaces. The focal length is 6.369 mm at f/2, with a half field of 42.08
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 12 aspheric surfaces. The focal length is 6.369 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.075 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,7 +86,7 @@ Materials are index / Abbe number.
 | 9 | 2.717E-06 | -7.3008E-08 |
 | 10 | 8.8769E-08 | -1.4634E-09 |
 | 11 | 8.3833E-09 | -8.2244E-11 |
-| 12 | 1.0364E-08 | -9.0157E-12 |
+| 12 | 1.0364E-09 | -9.0157E-12 |
 
 ## Expected results
 
@@ -98,6 +99,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -9.004 | mm | 0.072 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 11.343 | mm | 0.0907 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -6.774 | mm | 0.0542 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 42.075 deg | 6.05 | mm | 0.121 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -108,3 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- **Doubtful value** `ih` (calculated 5.7087): the printed height may be that of the image sensor,
+  or a rounded field angle.

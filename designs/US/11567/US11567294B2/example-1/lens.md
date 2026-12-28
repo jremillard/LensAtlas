@@ -6,13 +6,13 @@
 - type: camera lens
 - elements: 7
 - surfaces: sphere, odd asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 20
 - f_number: 1.22
 - half_field_deg: 20.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.75
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.75 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -96,3 +97,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `bf` (calculated 4.36655): printed Bf is correct from the last (plano,
+  aspheric) surface of the last lens; the calculation started one surface earlier and counted that
+  lens as a plate.

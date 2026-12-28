@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.572 mm
+# Miniature camera lens, 7 elements, 4.572 mm, f/2
 
 - lens: US9348113B2/table-6
 - source: US9348113B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.572
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO.LTD. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.572 mm.
+image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.572 mm at
+f/2, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,8 +70,8 @@ Materials are index / Abbe number.
 | 6 | 11.511117 | -1.12976E-02 | -1.05403E-02 | -1.67228E-03 | 5.97801E-04 | 0 | 0 |
 | 7 | -50 | -5.06681E-03 | -8.71238E-03 | -1.30073E-03 | -1.51067E-04 | 0 | 0 |
 | 8 | -8.387968 | -4.77471E-03 | -1.13776E-03 | -3.79868E-05 | -5.94383E-05 | 0 | 0 |
-| 9 | -10.084497 | -9.45197E-03 | -2.5239E-04 | -6.25262E-05 | -3.28088E-05 | -4.45309E-06 | -2.11574E-06 |
-| 10 | -21.814536 | -1.89927E-02 | 1.40796E-03 | -6.62896E-04 | -5.77386E-05 | 0 | 0 |
+| 9 | -10.084497 | -9.45197E-03 | -2.5239E-04 | -6.25262E-05 | -3.28088E-05 | 0 | 0 |
+| 10 | -21.814536 | -1.89927E-02 | 1.40796E-03 | -6.62896E-04 | -5.77386E-05 | -4.45309E-06 | -2.11574E-06 |
 | 11 | -1.977364 | 2.12693E-03 | 8.09418E-04 | 1.73159E-04 | 6.40561E-06 | -1.80035E-06 | -6.35294E-07 |
 | 12 | -0.189956 | 1.37038E-02 | -1.0134E-03 | 8.89894E-05 | 4.68212E-05 | 4.24385E-06 | -6.87562E-07 |
 | 13 | -0.012338 | 3.06638E-03 | -5.02083E-04 | -4.41194E-05 | -9.4804E-07 | 3.32117E-07 | 7.72687E-08 |
@@ -101,3 +102,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

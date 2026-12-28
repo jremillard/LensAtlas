@@ -1,25 +1,25 @@
-# Telephoto lens, 17 elements, 1 mm, f/2.52
+# Camera lens, 17 elements, 1 mm, f/1.66
 
 - lens: US9170408B2/example-2
 - source: US9170408B2
 - example: Example 2, TABLE-US-00004 in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 17
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 2.52
-- half_field_deg: 6.8
+- f_number: 1.66
+- half_field_deg: 38.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM CORPORATION from the patent "Zoom lens having four lens groups and
-imaging device using same". It has 17 elements and 2 aspheric surfaces. The focal length is 1 mm at
-f/2.52, with a half field of 6.8 degrees.
+A camera lens by FUJIFILM CORPORATION from the patent "Zoom lens having four lens groups and imaging
+device using same". It has 17 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.66,
+with a half field of 38.2 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.52, with a half field of 6.8 degrees.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.8 degrees.
+- Half field: 38.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -102,3 +102,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

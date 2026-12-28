@@ -1,4 +1,4 @@
-"""US9519121B2/example-7: miniature camera lens, 5 elements, 0.915 mm, f/2.42. RayOptics 0.9.12.
+"""US9519121B2/example-7: wide-angle lens, 5 elements, 0.915 mm, f/2.42. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

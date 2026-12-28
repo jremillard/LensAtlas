@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 588 mm, f/4.12
+# Telephoto lens, 17 elements, 588 mm, f/4.12
 
 - lens: US11048068B2/example-1
 - source: US11048068B2
 - example: Numerical Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 588
 - f_number: 4.12
-- half_field_deg: not given
+- half_field_deg: 2.11
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image capturing
+A telephoto lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image capturing
 apparatus including the same". It has 17 elements with spherical surfaces only. The focal length is
-588 mm at f/4.12.
+588 mm at f/4.12, with a half field of 2.11 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ apparatus including the same". It has 17 elements with spherical surfaces only. 
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 2.11 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 588 | mm | 2.35 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 30 | mm | 0.294 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 2.11 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,3 +88,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

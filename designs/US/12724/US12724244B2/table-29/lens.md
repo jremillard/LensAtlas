@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 7.956 mm
+# Camera lens, 7 elements, 7.962 mm, f/1.6117
 
 - lens: US12724244B2/table-29
 - source: US12724244B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.956
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 7.962
+- f_number: 1.6117
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens assembly and
-electronic device". It has 7 elements and 2 aspheric surfaces. The focal length is 7.956 mm.
+electronic device". It has 7 elements and 2 aspheric surfaces. The focal length is 7.962 mm at
+f/1.61, with a half field of 35 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,7 +76,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.9563 | mm | 0.0318 | printed | TABLE-US-00029 or the text next to it |
+| f | focal length |  | 7.9616 | mm | 0.0318 | printed | TABLE-US-00029 or the text next to it |
 
 ## Printed but not compared
 
@@ -86,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  focal length.

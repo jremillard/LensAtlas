@@ -11,15 +11,16 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 5
 EPD = 4.283 / 1.59
+HALF_FIELD = 39.91
 
 ROWS = [  # radius, thickness, (index, Abbe number)
-    (2.097707, 0.484782, (1.546, 56.114)),  # 1: stop
+    (2.097707, 0.484782, (1.546, 56.114)),  # 1
     (3.212251, 0.123479, None),
     (2.895677, 0.623098, (1.546, 56.114)),
     (-16.0261, 0.02, None),
-    (4.647233, 0.2, (1.679, 19.236)),  # 5
+    (4.647233, 0.2, (1.679, 19.236)),  # 5: stop
     (2.307581, 0.603147, None),
     (-1200.0, 0.298374, (1.679, 19.236)),
     (-1200.0, 0.210734, None),
@@ -57,7 +58,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US11249280B2/example-3")
     lens.surfaces.add(index=0, thickness=INF)
@@ -83,12 +84,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

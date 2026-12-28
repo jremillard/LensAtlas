@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.482 mm
+# Miniature camera lens, 4 elements, 3.482 mm, f/2.2
 
 - lens: US9488801B1/embodiment-2
 - source: US9488801B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.482
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 40.73
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO.LTD. from the patent "Optical
-image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.482 mm.
+image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.482 mm at
+f/2.2, with a half field of 40.73 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 4 elements and 8 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.7309 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,8 +74,8 @@ Materials are index / Abbe number.
 | 5 | 0 | 0 |
 | 6 | 3.124122E-03 | -2.015581E-03 |
 | 7 | 1.555718E-01 | -1.523912E-02 |
-| 8 | -5.143568E-03 | -6.97617E+01 |
-| 9 | -4.824882E-06 | -1.03791E+01 |
+| 8 | -5.143568E-03 | 0 |
+| 9 | -4.824882E-06 | 0 |
 
 ## Expected results
 
@@ -85,6 +86,7 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -13.547 | mm | 0.108 | printed | TABLE-US-00003 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 2.239 | mm | 0.0179 | printed | TABLE-US-00003 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -2.216 | mm | 0.0177 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.7309 deg | 3.046 | mm | 0.0609 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,5 +97,12 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -13.6609). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- Surfaces 8 and 9 are unreliable: their printed A20 values (E+01) are impossible and are left out,
+  and the two surfaces do not reproduce the patent's inflection-point table (surfaces 2 to 7 do), so
+  off-axis drawings of the last element are wrong.
+- **Doubtful value** `f_element2` (calculated -13.6609): printed -13.547 is at the 555 nm reference
+  wavelength, the indices are d-line (-13.661 calculated).
+- **Doubtful value** `ih` (calculated 4.51589): printed HOI is 3.046 (4.45/1.46093); the printed
+  coefficients of surfaces 8 and 9 are wrong somewhere and the chief ray lands at 4.52.

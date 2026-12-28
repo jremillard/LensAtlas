@@ -12,12 +12,13 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 4000.0
 STOP = 20
 
 POSITIONS = {  # focal length, F-number, half field, d13, d19, d37, d43
-    1: (31.4881, 2.49951, 29.6093, 77.094, 2.0, 16.5, 0.766534),
-    2: (36.8327, 2.50704, None, 44.306, 32.3714, 19.1165, 0.682512),
-    3: (43.168, 2.52632, None, 3.0, 54.4914, 24.5049, 0.538873),
+    1: (31.4881, 2.49951, 29.6093, 77.094, 2.0, 16.5, 1.010373),
+    2: (36.8327, 2.50704, None, 44.306, 32.3714, 19.1165, 1.016103),
+    3: (43.168, 2.52632, None, 3.0, 54.4914, 24.5049, 0.99714),
 }
 
 
@@ -74,9 +75,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=INF):
     lens = Optic("US11513325B2/example-3")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -111,9 +112,9 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle or 0.0, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"bf_{position}"] = paraxial_focus(build(table, focal / f_number, 0.0))
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

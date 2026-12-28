@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.43 to 25.82 mm, f/2.84
+# Zoom lens, 7 elements, 4.43 to 25.82 mm, f/2.84 to 8.52
 
 - lens: US8169710B2/example-1
 - source: US8169710B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.43 to 25.82
-- f_number: 2.84
-- half_field_deg: 41.37
+- f_number: 2.84 to 8.52
+- half_field_deg: 41.37 to 8.59
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image capture apparatus". It has 7
-elements and 9 aspheric surfaces. The focal length is 4.43 to 25.82 mm at f/2.84, with a half field
-of 41.37 degrees. The table gives 3 positions.
+elements and 9 aspheric surfaces. The focal length is 4.43 to 25.82 mm at f/2.84 to 8.52, with a
+half field of 41.37 to 8.59 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ of 41.37 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d11 | d13 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.43 | 2.84 | 41.37 | 15.1 | 0.5 | 3.8 | 3.011 |
-| 2 | 10.69 | 2.84 | 41.37 | 4.044 | 1.552 | 5.939 | 5.793 |
-| 3 | 25.82 | 2.84 | 41.37 | 0.5 | 3.3 | 20.322 | 4.229 |
+| 2 | 10.69 | 2.84 | not given | 4.044 | 1.552 | 5.939 | 5.793 |
+| 3 | 25.82 | 8.52 | 8.59 | 0.5 | 3.3 | 20.322 | 4.229 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,3 +98,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- The focus on the axis is not sharp at position 2 with the printed numbers and F-number. A number
+  may be misprinted in the patent.

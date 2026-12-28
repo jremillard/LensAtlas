@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 1.174 mm
+# Wide-angle lens, 5 elements, 1.174 mm, f/1.8
 
 - lens: US9835829B2/embodiment-5
 - source: US9835829B2
 - example: Embodiment 5, TABLE-US-00019 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere, conic
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.174
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 9 aspheric surfaces. The focal length is 1.174 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 5 elements and 9 aspheric surfaces. The focal length is 1.174 mm at f/1.8,
+with a half field of 70 degrees.
 
 ## Conventions
 
@@ -32,17 +33,17 @@ image capturing system". It has 5 elements and 9 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 40.22805 | 7.97905 | 1.565 / 58 | element 1, asphere |
+| 1 | 40.22805 | 7.97905 | 1.565 / 58 | element 1, conic |
 | 2 | 6.30816 | 21.79378 | air | asphere |
-| 3 | -100.262 | 1.208962 | 1.565 / 58 | element 2, conic |
+| 3 | -100.262 | 1.208962 | 1.565 / 58 | element 2, asphere |
 | 4 | 10.4778 | 12.54886 | air | asphere |
 | 5 | infinity | 0.26643 | air | stop |
 | 6 | 4.29722 | 0.829451 | 1.514 / 56.8 | element 3, asphere |
@@ -58,9 +59,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.432575 | 1.38216E-05 | -1.6522E-06 | -3.95917E-09 | 2.09628E-10 | -2.86973E-13 | -3.08344E-15 |
-| 2 | -0.794138 | 7.79532E-05 | -1.87356E-07 | 9.86538E-11 | -4.14409E-11 | 1.42065E-12 | -6.591E-15 |
-| 3 | -50 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0.432575 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | -0.794138 | 1.38216E-05 | -1.6522E-06 | -3.95917E-09 | 2.09628E-10 | -2.86973E-13 | -3.08344E-15 |
+| 3 | -50 | 7.79532E-05 | -1.87356E-07 | 9.86538E-11 | -4.14409E-11 | 1.42065E-12 | -6.591E-15 |
 | 4 | 3.124682 | 3.03009E-04 | -2.83718E-05 | 2.28052E-06 | -3.9877E-08 | -3.17951E-12 | 1.25435E-14 |
 | 6 | -7.66839 | 6.50228E-03 | -8.72992E-04 | 1.33073E-04 | -1.00686E-05 | 2.30144E-19 | 8.76433E-20 |
 | 7 | -49.992715 | -5.32697E-03 | 2.65009E-04 | 9.64475E-05 | -1.19181E-05 | -2.13985E-19 | 4.21422E-19 |
@@ -91,3 +92,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

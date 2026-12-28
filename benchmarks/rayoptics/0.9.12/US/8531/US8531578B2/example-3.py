@@ -1,4 +1,4 @@
-"""US8531578B2/example-3: miniature camera lens, 4 elements, 0.753 mm, f/2.8. RayOptics 0.9.12.
+"""US8531578B2/example-3: wide-angle lens, 4 elements, 0.753 mm, f/2.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

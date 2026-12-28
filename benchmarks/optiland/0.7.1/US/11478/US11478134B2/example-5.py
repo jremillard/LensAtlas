@@ -111,7 +111,10 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.105286, None),
 ]
 
-CONICS = {4: -0.2024}  # by surface
+ASPHERES = {  # surface: K, A4, A6, A8
+    3: (0.0, 1.726e-02, -3.0368e-03, 1.9675e-04),
+    4: (-0.2024, 7.203e-03, 1.4297e-02, -5.5253e-02),
+}  # fmt: skip
 
 
 def value(x):
@@ -122,8 +125,13 @@ lens = Optic("US11478134B2/example-5")
 lens.surfaces.add(index=0, thickness=INF)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     extra = {}
-    if i in CONICS:
-        extra = {"conic": CONICS[i]}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],  # starts with r^2
+        }
     lens.surfaces.add(
         index=i,
         radius=radius,

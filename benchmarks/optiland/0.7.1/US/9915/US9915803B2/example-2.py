@@ -74,12 +74,6 @@ lens.wavelengths.add(WAVELENGTH, is_primary=True)
 lens.ray_tracer.set_aiming("robust")
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
-    y, u = lens.paraxial.marginal_ray()
-    return -value(y[-2]) / value(u[-2])
-
-
 def chief_ray_height(lens):
     try:
         return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
@@ -88,6 +82,5 @@ def chief_ray_height(lens):
 
 
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

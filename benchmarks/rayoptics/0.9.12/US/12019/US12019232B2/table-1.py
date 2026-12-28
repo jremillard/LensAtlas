@@ -1,4 +1,4 @@
-"""US12019232B2/table-1: miniature camera lens, 2 elements, 0.385 mm, f/2.76. RayOptics 0.9.12.
+"""US12019232B2/table-1: wide-angle lens, 2 elements, 0.385 mm, f/2.76. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

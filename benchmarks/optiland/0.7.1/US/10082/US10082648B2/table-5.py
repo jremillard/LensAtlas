@@ -1,4 +1,4 @@
-"""US10082648B2/table-5: camera lens, 6 elements, 6.26 mm, f/1.6. Optiland 0.7.1.
+"""US10082648B2/table-5: wide-angle lens, 6 elements, 6.26 mm, f/1.6. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
 EPD = 6.26 / 1.6
+HALF_FIELD = 50.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (7.91, 4.123, (1.58313, 59.5)),  # 1
@@ -36,8 +37,8 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
     2: (-1.0, -1.49875e-03, -8.09204e-05, 1.7264e-07, 5.18399e-07),
     3: (-1.0, -1.72566e-03, -1.07195e-04, 2.37421e-06, -3.39708e-07),
     4: (-1.0, -8.83476e-04, -7.55926e-06, -2.28436e-06, 1.33515e-07),
-    12: (0.0, -4.13067e-04, 2.47787e-05, -1.66662e-06, 3.17848e-08),
-    13: (0.0, -8.9109e-04, 5.73049e-05, -3.97714e-06, 9.353e-08),
+    11: (0.0, -4.13067e-04, 2.47787e-05, -1.66662e-06, 3.17848e-08),
+    12: (0.0, -8.9109e-04, 5.73049e-05, -3.97714e-06, 9.353e-08),
 }  # fmt: skip
 
 
@@ -68,8 +69,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

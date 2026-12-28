@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 22.363 mm, f/4.04
+# Telephoto lens, 4 elements, 22.363 mm, f/4.04
 
 - lens: US12782684B2/embodiment-10
 - source: US12782684B2
 - example: Embodiment 10, TABLE-US-00019 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 22.363
 - f_number: 4.04
-- half_field_deg: not given
+- half_field_deg: 9.02
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 4 elements and 6 aspheric surfaces. The focal length is 22.363 mm at f/4.04.
+A telephoto lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
+has 4 elements and 6 aspheric surfaces. The focal length is 22.363 mm at f/4.04, with a half field
+of 9.02 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 4 elements and 6 aspheric surfaces. The focal length is 22.363 mm at f/4.04.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 9.015 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 14.669 | mm | 0.117 | printed | TABLE-US-00019 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -27.355 | mm | 0.219 | printed | TABLE-US-00019 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 10.945 | mm | 0.0438 | printed | TABLE-US-00019 or the text next to it |
+| ih | image height of the chief ray, magnitude | 9.015 deg | 3.58 | mm | 0.0716 | printed | TABLE-US-00019 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,3 +94,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

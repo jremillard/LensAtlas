@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.361
 - f_number: 1.65
-- half_field_deg: not given
+- half_field_deg: 40.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It has 7 elements and
-14 aspheric surfaces. The focal length is 4.361 mm at f/1.65.
+14 aspheric surfaces. The focal length is 4.361 mm at f/1.65, with a half field of 40.15 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It 
 ## System
 
 - Object at infinity.
-- Stop: surface 2.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -41,8 +41,8 @@ A miniature camera lens by Apple Inc. from the patent "Imaging lens system". It 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 3.368 | 0.454 | 1.678 / 55.3 | element 1, asphere |
-| 2 | 26.231 | 0.085 | air | stop, asphere |
-| 3 | infinity | -0.035 | air |  |
+| 2 | 26.231 | 0.085 | air | asphere |
+| 3 | infinity | -0.035 | air | stop |
 | 4 | 68.151 | 0.447 | 1.545 / 56 | element 2, asphere |
 | 5 | -15.443 | 0.065 | air | asphere |
 | 6 | 3.535 | 0.27 | 1.671 / 19.5 | element 3, asphere |
@@ -110,3 +110,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

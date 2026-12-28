@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.43 to 6.52
 - f_number: 3.33 to 3.76
-- half_field_deg: not given
+- half_field_deg: 36.31 to 29.69
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 13 elements and 5 aspheric surfaces. The focal length is 4.43 to 6.52 mm
-at f/3.33 to 3.76. The table gives 5 positions.
+at f/3.33 to 3.76, with a half field of 36.31 to 29.69 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ at f/3.33 to 3.76. The table gives 5 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d20 | d23 | d27 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.43 | 3.33 | not given | 0.41 | 26.9 | 1.85 | 2.89 | 7 |
-| 2 | 11.43 | 4.44 | not given | 8.98 | 12.62 | 2.16 | 5.36 | 13.7 |
-| 3 | 167.3 | 7.1 | not given | 34.18 | 0.98 | 5.04 | 23.53 | 2.75 |
-| 4 | 80 | 5.43 | not given | 31.47 | 2.31 | 5.54 | 9.96 | 15.73 |
-| 5 | 6.52 | 3.76 | not given | 2.78 | 19.29 | 1.99 | 3.72 | 9.42 |
+| 1 | 4.43 | 3.33 | 36.31 | 0.41 | 26.9 | 1.85 | 2.89 | 7 |
+| 2 | 11.43 | 4.44 | 18.72 | 8.98 | 12.62 | 2.16 | 5.36 | 13.7 |
+| 3 | 167.3 | 7.1 | 1.33 | 34.18 | 0.98 | 5.04 | 23.53 | 2.75 |
+| 4 | 80 | 5.43 | 2.77 | 31.47 | 2.31 | 5.54 | 9.96 | 15.73 |
+| 5 | 6.52 | 3.76 | 29.69 | 2.78 | 19.29 | 1.99 | 3.72 | 9.42 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -115,3 +115,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

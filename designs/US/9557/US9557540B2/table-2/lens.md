@@ -62,7 +62,7 @@ length is 294.894 mm at f/4.14, with a half field of 2.1 degrees.
 | 21 | 23.584 | 5.3 | 1.53996 / 59.46 | element 13 |
 | 22 | -95.147 | 3.1 | air |  |
 | 23 | 210.359 | 3.3 | 1.84666 / 23.78 | element 14 |
-| 24 | -34.267 | 0.9 | 1.7725 / 49 | element 15 |
+| 24 | -34.267 | 0.9 | 1.7725 / 49.6 | element 15 |
 | 25 | 26.998 | 3.917 | air |  |
 | 26 | -40.458 | 0.8 | 1.72916 / 54.68 | element 16 |
 | 27 | 52.932 | 3.3 | air |  |
@@ -90,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

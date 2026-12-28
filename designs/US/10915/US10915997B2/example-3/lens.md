@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.53 mm
+# Miniature camera lens, 5 elements, 3.53 mm, f/2.07
 
 - lens: US10915997B2/example-3
 - source: US10915997B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.53
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.07
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by SONY CORPORATION from the patent "Imaging device and imaging lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 3.53 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 3.53 mm at f/2.07, with a half field of
+38 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 5 elements and 10 aspheric surfaces. The focal length is 3.53 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,3 +113,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
+  aspheric terms are printed with few digits, and rounding alone can cause this.

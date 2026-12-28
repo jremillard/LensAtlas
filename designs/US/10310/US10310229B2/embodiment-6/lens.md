@@ -1,10 +1,10 @@
-# Miniature camera lens, 4 elements, 4.44 mm, f/2.1
+# Miniature camera lens, 6 elements, 4.44 mm, f/2.1
 
 - lens: US10310229B2/embodiment-6
 - source: US10310229B2
 - example: Embodiment 6, TABLE-US-00015 in text.md
 - type: miniature camera lens
-- elements: 4
+- elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by LARGAN Precision Co., Ltd. from the patent "Photographing optical lens
-assembly, image capturing unit and electronic device". It has 4 elements and 12 aspheric surfaces.
+assembly, image capturing unit and electronic device". It has 6 elements and 12 aspheric surfaces.
 The focal length is 4.44 mm at f/2.1, with a half field of 34.2 degrees.
 
 ## Conventions
@@ -48,11 +48,11 @@ The focal length is 4.44 mm at f/2.1, with a half field of 34.2 degrees.
 | 5 | infinity | 0.035 | air | stop |
 | 6 | 6.672 | 0.2 | 1.671 / 19.3 | element 3, asphere |
 | 7 | 2.777 | 0.452 | air | asphere |
-| 8 | infinity | 0.51 | 1.671 / 19.3 | asphere |
+| 8 | infinity | 0.51 | 1.671 / 19.3 | element 4, asphere |
 | 9 | infinity | 0.447 | air | asphere |
-| 10 | infinity | 0.476 | 1.639 / 23.3 | asphere |
+| 10 | infinity | 0.476 | 1.639 / 23.3 | element 5, asphere |
 | 11 | infinity | 0.273 | air | asphere |
-| 12 | 3.021 | 0.698 | 1.534 / 55.9 | element 4, asphere |
+| 12 | 3.021 | 0.698 | 1.534 / 55.9 | element 6, asphere |
 | 13 | 1.691 | 0.28 | air | asphere |
 | 14 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 15 | infinity | 0.465 | air | to the image |
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 | f_element1 | focal length of element 1 in air |  | 20.64 | mm | 0.165 | printed | TABLE-US-00015 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 3.36 | mm | 0.0269 | printed | TABLE-US-00015 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | -7.24 | mm | 0.0579 | printed | TABLE-US-00015 or the text next to it |
-| f_element4 | focal length of element 4 in air |  | -8.8 | mm | 0.0704 | printed | TABLE-US-00015 or the text next to it |
+| f_element6 | focal length of element 6 in air |  | -8.8 | mm | 0.0704 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +93,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, which surfaces belong to an element.
+- Lenses 4 and 5 have flat base radii (printed focal length Infinity) and act only through their
+  aspheric terms.

@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 10.6 mm, f/1.8
+# Wide-angle lens, 7 elements, 10.6 mm, f/1.8
 
 - lens: US12196926B2/example-2
 - source: US12196926B2
 - example: Numerical Example 2, TABLE-US-00002 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.6
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus,
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus,
 on-board system, and moving apparatus". It has 7 elements and 4 aspheric surfaces. The focal length
-is 10.6 mm at f/1.8.
+is 10.6 mm at f/1.8, with a half field of 60 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 10.6 mm at f/1.8.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

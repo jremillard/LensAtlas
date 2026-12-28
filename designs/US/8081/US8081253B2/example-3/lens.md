@@ -69,14 +69,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | 0 | 1.4862E-03 | -3.26084E-05 | -1.55682E-07 | 7.46342E-09 | 0 |
-| 2 | 0.392 | 1.5571E-03 | 1.17426E-05 | -2.92295E-07 | -1.27276E-07 | 0 |
-| 3 | 0 | 2.81277E-04 | 2.02191E-07 | 0 | 2.1004E-08 | 2.0141E-09 |
-| 6 | -2.195 | 1.00603E-03 | -1.08685E-04 | 1.06757E-06 | -1.49012E-06 | 0 |
-| 7 | 0 | 1.64463E-04 | -4.05406E-05 | -1.34042E-05 | 0 | 0 |
-| 13 | -1.481 | 1.97334E-04 | -1.36749E-05 | 1.20016E-07 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 | 1.4862E-03 | -3.26084E-05 | -1.55682E-07 | 7.46342E-09 | 0 | 0 |
+| 2 | 0.392 | 1.5571E-03 | 1.17426E-05 | -2.92295E-07 | -1.27276E-07 | 0 | 0 |
+| 3 | 0 | 2.81277E-04 | 2.02191E-07 | 0 | 2.1004E-08 | 2.0141E-09 | -1.39554E-10 |
+| 6 | -2.195 | 1.00603E-03 | -1.08685E-04 | 1.06757E-06 | -1.49012E-06 | 0 | 0 |
+| 7 | 0 | 1.64463E-04 | -4.05406E-05 | -1.34042E-05 | 0 | 0 | 0 |
+| 13 | -1.481 | 1.97334E-04 | -1.36749E-05 | 1.20016E-07 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `ih_1` (calculated 3.60212): with A14 the real trace gives 3.60 at all three
+  positions, against the printed IH 3.85.

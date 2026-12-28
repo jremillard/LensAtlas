@@ -39,7 +39,7 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 - Fields, field angle in deg as (x, y): (0, -14), (0, -10), (0, -18), (3.2, -14), (3.2, -10), (3.2,
   -18).
 - Wavelengths: 10 um. The main one is 10 um.
-- Image: surface 10, plane.
+- Image: surface 8, plane, tilted. Its center is 180.163 below the axis.
 
 ## Prescription
 
@@ -51,10 +51,8 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 | 4 | coordinate break |  | 0 |  |  |
 | 5 | coordinate break |  | 121.183 |  |  |
 | 6 | XY polynomial | -290.0501444 | -206.455 | mirror |  |
-| 7 | coordinate break |  | 0 |  |  |
-| 8 | sphere | infinity | 0 | air |  |
-| 9 | coordinate break |  | 0 |  | to the image |
-| 10 | coordinate break |  |  |  | image |
+| 7 | coordinate break |  | 0 |  | to the image |
+| 8 | sphere | infinity |  |  | detector, image |
 
 | term | surface 1 | surface 6 |
 |---|---|---|
@@ -77,8 +75,6 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 | 4 | 0 | 0 | 24.78 | 0 | 0 | decenter first |
 | 5 | 0 | 0 | 0 | 0 | 0 | decenter first |
 | 7 | 0 | -180.163 | -18.32 | 0 | 0 | decenter first |
-| 9 | 0 | 0 | 18.32 | 0 | 0 | decenter first |
-| 10 | 0 | 180.163 | 0 | 0 | 0 | decenter first |
 
 ## Expected results
 
@@ -96,3 +92,8 @@ University, from the patent "Off-axial three-mirror optical system with freeform
 - The patent does not say how the focal length of this off-axis system is defined. The definition here
   is a choice, and other ones differ by several percent.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The patent does not define the sense of its "counterclockwise" angles. With the signs given here the rms
+  spot size on the detector is 3 to 7 um for all six fields, well below the diffraction limit, as the patent
+  says. The other sign of the detector tilt gives more than 1 mm.
+- A second AI compared the numbers with the source and corrected: the image is the tilted detector (surface
+  8), not an untilted plane behind two more coordinate breaks.

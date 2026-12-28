@@ -105,3 +105,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 5.03242): the ray calculation breaks down at the outermost
+  field (extreme asphere zone); up to 38 deg the heights agree with IH 5.264.

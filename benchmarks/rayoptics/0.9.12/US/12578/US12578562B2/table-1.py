@@ -1,4 +1,4 @@
-"""US12578562B2/table-1: camera lens, 19 elements, 16.5 mm, f/2.91. RayOptics 0.9.12.
+"""US12578562B2/table-1: wide-angle lens, 19 elements, 16.5 mm, f/2.91. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -14,7 +14,7 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 18
 EPD = 16.5 / 2.91
-HALF_FIELD = 43.772
+HALF_FIELD = 52.752
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (104.5721, 2.8, (1.82098, 42.5)),  # 1

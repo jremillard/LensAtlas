@@ -1,31 +1,31 @@
-# Miniature camera lens, 4 elements, 4.94 mm, f/2.25
+# Infrared lens, 4 elements, 4.94 mm, f/2.25
 
 - lens: US10338355B2/embodiment-3
 - source: US10338355B2
 - example: Embodiment 3, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 4
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.94
 - f_number: 2.25
 - half_field_deg: 33.2
-- wavelength_um: 0.5876
+- wavelength_um: 0.93
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Lens assembly". It has 4
-elements and 8 aspheric surfaces. The focal length is 4.94 mm at f/2.25, with a half field of 33.2
-degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Lens assembly". It has 4 elements
+and 8 aspheric surfaces. The focal length is 4.94 mm at f/2.25, with a half field of 33.2 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.93 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.

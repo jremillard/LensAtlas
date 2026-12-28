@@ -1,4 +1,4 @@
-"""US11194127B2/embodiment-4: miniature camera lens, 6 elements, 1.64 mm, f/2.43. RayOptics 0.9.12.
+"""US11194127B2/embodiment-4: wide-angle lens, 6 elements, 1.64 mm, f/2.43. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,15 +9,15 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 5
 EPD = 1.64 / 2.43
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (-2.532, 0.28, (1.545, 56.1)),  # 1: stop
+    (-2.532, 0.28, (1.545, 56.1)),  # 1
     (5.326, 0.534, None),
     (3.13, 0.266, (1.669, 19.4)),
     (6.139, 0.28, None),
-    (9.166, 0.752, (1.544, 56)),  # 5
+    (9.166, 0.752, (1.544, 56)),  # 5: stop
     (-0.898, 0.035, None),
     (3.344, 0.25, (1.669, 19.4)),
     (1.338, 0.435, None),

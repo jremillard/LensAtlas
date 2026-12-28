@@ -11,8 +11,10 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 45000.0
 STOP = 23
 EPD = 145.345 / 2.5
+HALF_FIELD = 7.832
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (704.229, 9.097, (1.80611, 40.73)),  # 1
@@ -61,21 +63,24 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US8699139B2/example-5")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    lens.surfaces.add(
-        index=i,
-        radius=radius,
-        thickness=thickness,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-        is_stop=i == STOP,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.wavelengths.add(WAVELENGTH, is_primary=True)
+def build(angle, distance=INF):
+    lens = Optic("US8699139B2/example-5")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            is_stop=i == STOP,
+        )
+    lens.surfaces.add(index=len(ROWS) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.fields.add(y=angle)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
 
 
 def paraxial_focus(lens):
@@ -84,6 +89,16 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(HALF_FIELD, distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
-out["bf"] = paraxial_focus(lens)
+out["bf"] = paraxial_focus(build(0.0))
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

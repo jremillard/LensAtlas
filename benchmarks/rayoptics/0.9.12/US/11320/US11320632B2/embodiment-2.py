@@ -1,10 +1,11 @@
-"""US11320632B2/embodiment-2: camera lens, 7 elements, 4.31 mm. RayOptics 0.9.12.
+"""US11320632B2/embodiment-2: miniature camera lens, 7 elements, 4.31 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
 
 import json
 
+from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
@@ -30,6 +31,23 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 0.6413, None),
 ]
 
+ASPHERES = {  # surface: K, A4, A6, ... A20
+    1: (-1.656, 1.7e-02, 6.1e-02, -1.91e-01, 3.45e-01, -3.91e-01, 2.76e-01, -1.18e-01, 2.8e-02, -3e-03),
+    2: (-29.549, 2.4e-02, -1.75e-01, 2.27e-01, -1.4e-01, 1.3e-02, 3.9e-02, -2.8e-02, 8e-03, -1e-03),
+    3: (-31.058, 2.9e-02, -2.35e-01, 2.36e-01, 1.78e-01, -6.2e-01, 6.43e-01, -3.46e-01, 9.7e-02, -1.1e-02),
+    4: (4.285, 5e-03, -1.64e-01, 3.6e-02, 6.43e-01, -1.605e+00, 2.015e+00, -1.469e+00, 5.92e-01, -1.02e-01),
+    5: (-11.842, 1.3e-02, 9.4e-02, -7.91e-01, 2.3e+00, -4.209e+00, 4.814e+00, -3.282e+00, 1.228e+00, -1.95e-01),
+    6: (-43.654, -8.2e-02, 3.24e-01, -1.289e+00, 3.146e+00, -5.876e+00, 7.418e+00, -5.593e+00, 2.264e+00, -3.8e-01),
+    7: (-0.42, -2.23e-01, 5.89e-01, -1.974e+00, 5.123e+00, -9.881e+00, 1.2421e+01, -9.265e+00, 3.709e+00, -6.15e-01),
+    8: (-2.376, -2.9e-02, -6.4e-02, 4.29e-01, -1.093e+00, 1.409e+00, -1.004e+00, 4.04e-01, -9.1e-02, 1.1e-02),
+    9: (0.0, 1.07e-01, -1.122e+00, 3.496e+00, -6.753e+00, 8.525e+00, -7.072e+00, 3.709e+00, -1.114e+00, 1.46e-01),
+    10: (0.0, 3.97e-01, -1.761e+00, 3.408e+00, -4.196e+00, 3.399e+00, -1.796e+00, 5.94e-01, -1.11e-01, 9e-03),
+    11: (0.0, 6.23e-01, -1.6e+00, 2.343e+00, -2.377e+00, 1.623e+00, -7.24e-01, 2.01e-01, -3.1e-02, 2e-03),
+    12: (0.0, 2.2e-01, -2.72e-01, 1.68e-01, -7.2e-02, 2.3e-02, -5e-03, 1e-03, 0.0, 0.0),
+    13: (-10.608, -1.98e-01, 7.7e-02, -1.2e-02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+    14: (-6.924, -1.02e-01, 2.9e-02, -5e-03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+}  # fmt: skip
+
 ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 7, 5: 9, 6: 11}  # number: front surface
 
 
@@ -47,6 +65,13 @@ def build(table, epd, first=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
             sm.set_stop()
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
     opm.update_model()
     return opm
 

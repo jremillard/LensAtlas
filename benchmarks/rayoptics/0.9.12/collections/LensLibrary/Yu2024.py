@@ -1,4 +1,4 @@
-"""LensLibrary/Yu2024: water-immersion objective for 0.8 to 1.3 um, f = 20 mm in air. RayOptics 0.9.12."""
+"""LensLibrary/Yu2024: air objective for 0.8 to 1.3 um, focus in water, f = 20 mm in air. RayOptics 0.9.12."""
 
 import json
 import math

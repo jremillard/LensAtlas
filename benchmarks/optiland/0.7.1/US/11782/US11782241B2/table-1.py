@@ -1,4 +1,4 @@
-"""US11782241B2/table-1: miniature camera lens, 8 elements, 5.426 mm. Optiland 0.7.1.
+"""US11782241B2/table-1: miniature camera lens, 8 elements, 5.426 mm, f/1.483. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 6
-EPD = 5.426 / 4  # the F-number is not given, and no result depends on it
+EPD = 5.426 / 1.483
+HALF_FIELD = 41.372
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (2.908, 0.476, (1.546, 56.093)),  # 1
@@ -61,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US11782241B2/table-1")
     lens.surfaces.add(index=0, thickness=INF)
@@ -87,12 +88,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

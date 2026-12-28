@@ -1,9 +1,9 @@
-# Camera lens, 22 elements, -3.48 mm, f/2
+# Wide-angle lens, 22 elements, -3.48 mm, f/2
 
 - lens: US10101641B2/example-7
 - source: US10101641B2
 - example: Example 7, TABLE-US-00025 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 22
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: -3.48
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 70.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Zoom lens, projection display device, and
-imaging apparatus". It has 22 elements and 6 aspheric surfaces. The focal length is -3.48 mm at f/2.
+A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens, projection display device, and
+imaging apparatus". It has 22 elements and 6 aspheric surfaces. The focal length is -3.48 mm at f/2,
+with a half field of 70.7 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ imaging apparatus". It has 22 elements and 6 aspheric surfaces. The focal length
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 70.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -129,3 +130,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

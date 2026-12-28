@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 1.691 mm, f/2.31
+# Wide-angle lens, 6 elements, 1.691 mm, f/2.31
 
 - lens: US8416510B2/table-5
 - source: US8416510B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.691
 - f_number: 2.31
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Optical Logic Inc. from the patent "Imaging lens". It has 6 elements and 2 aspheric
-surfaces. The focal length is 1.691 mm at f/2.31.
+A wide-angle lens by Optical Logic Inc. from the patent "Imaging lens". It has 6 elements and 2
+aspheric surfaces. The focal length is 1.691 mm at f/2.31, with a half field of 90 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 1.691 mm at f/2.31.
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,3 +78,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- The aspheric formula is not legible in the text. The conic constants of this example are taken as
+  printed k minus 1, which gives the sharper image; examples 1 to 4 of the same patent use the
+  printed k directly, so this reading is uncertain.

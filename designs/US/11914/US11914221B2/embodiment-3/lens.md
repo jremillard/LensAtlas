@@ -99,3 +99,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 2.97053): the table's rays give about 2.97 near 39.7 deg
+  against IH 2.91 (2%, edge rays barely trace); coefficients match TABLE 10.

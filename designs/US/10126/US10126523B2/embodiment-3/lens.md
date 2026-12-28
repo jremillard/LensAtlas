@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.1 to 19.35
 - f_number: 3.62 to 5.75
-- half_field_deg: not given
+- half_field_deg: 33.36 to 8.81
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus having
 the same". It has 12 elements and 7 aspheric surfaces. The focal length is 4.1 to 19.35 mm at f/3.62
-to 5.75. The table gives 3 positions.
+to 5.75, with a half field of 33.36 to 8.81 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ to 5.75. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d19 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.1 | 3.62 | not given | 0.3 | 3.74 | 5.19 | 3.06 | 2.68 |
-| 2 | 9.27 | 4.8 | not given | 2.99 | 1.58 | 2.48 | 2.73 | 5.18 |
-| 3 | 19.35 | 5.75 | not given | 5.67 | 0.3 | 0.09 | 1.23 | 7.68 |
+| 1 | 4.1 | 3.62 | 33.36 | 0.3 | 3.74 | 5.19 | 3.06 | 2.68 |
+| 2 | 9.27 | 4.8 | 17.94 | 2.99 | 1.58 | 2.48 | 2.73 | 5.18 |
+| 3 | 19.35 | 5.75 | 8.81 | 5.67 | 0.3 | 0.09 | 1.23 | 7.68 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -21.265 | 0.3 | 1.83481 / 42.7 | element 4 |
 | 10 | 5.268 | 0.9 | 1.92286 / 18.9 | element 5 |
 | 11 | -23.349 | d11 | air |  |
-| 12 | 6.845 | 1.1 | 1.4971 / 81.6 | element 6, asphere |
+| 12 | 6.845 | 1.1 | 1.4971 / 81.6 | element 6, stop, asphere |
 | 13 | -5.08 | 0.3 | 1.91082 / 35.3 | element 7 |
 | 14 | -11.554 | d14 | air |  |
 | 15 | 15.525 | 2 | 1.55332 / 71.7 | element 8, asphere |
@@ -106,3 +106,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.
+- The table has no stop row; the stop is placed from the printed entrance pupil position. The
+  printed half angle of view equals atan(image height / f), so it does not include distortion.

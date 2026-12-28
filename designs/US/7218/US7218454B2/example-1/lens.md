@@ -29,7 +29,7 @@ with spherical surfaces only. The focal length is 0.5 mm.
 ## System
 
 - Object at infinity.
-- Stop: surface 2.
+- Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -39,8 +39,8 @@ with spherical surfaces only. The focal length is 0.5 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 0.2782 | 1.55919 / 53.9 | element 1 |
-| 2 | 0.7716 | 0.3292 | air | stop |
-| 3 | infinity | 0.0464 | air |  |
+| 2 | 0.7716 | 0.3292 | air |  |
+| 3 | infinity | 0.0464 | air | stop |
 | 4 | -1.124 | 0.5101 | 1.816 / 46.7 | element 2 |
 | 5 | -0.5379 | 0.1855 | air |  |
 | 6 | 1.0897 | 1.3711 | 1.713 / 53.9 | element 3 |
@@ -66,3 +66,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

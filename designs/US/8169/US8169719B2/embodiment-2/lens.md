@@ -53,7 +53,7 @@ half field of 32.52 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A18 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.6858 | 1.391E-02 | 8.98E-05 | 2.696E-03 | -7.952E-04 | 0 | 0 | 0 |
 | 2 | 18.4882 | -1.557E-02 | -1.068E-02 | 7.844E-04 | -4.827E-03 | 0 | 0 | 0 |
@@ -61,6 +61,15 @@ Materials are index / Abbe number.
 | 5 | 0.4237 | -2.418E-02 | 3.98E-02 | -1.249E-02 | 4.833E-03 | 0 | 0 | 0 |
 | 6 | -48.0081 | -1.175E-02 | 4.749E-03 | -5.716E-04 | 2.676E-05 | 0 | 0 | 0 |
 | 7 | -32.1804 | -1.473E-02 | 5.95E-05 | 9.708E-05 | -1.029E-06 | 0 | 0 | 0 |
+
+| surface | A18 |
+|---|---|
+| 1 | 0 |
+| 2 | 0 |
+| 4 | -1.281E-05 |
+| 5 | 0 |
+| 6 | 0 |
+| 7 | 0 |
 
 ## Expected results
 
@@ -77,3 +86,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

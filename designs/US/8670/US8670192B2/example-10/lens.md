@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 4.39 mm
+# Camera lens, 5 elements, 4.39 mm
 
 - lens: US8670192B2/example-10
 - source: US8670192B2
 - example: Example 10, TABLE-US-00010 in text.md
-- type: miniature camera lens
+- type: camera lens
 - elements: 5
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A miniature camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging
-apparatus". It has 5 elements and 7 aspheric surfaces. The focal length is 4.39 mm.
+A camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It has 5
+elements and 6 aspheric surfaces. The focal length is 4.39 mm.
 
 ## Conventions
 
@@ -44,7 +44,7 @@ apparatus". It has 5 elements and 7 aspheric surfaces. The focal length is 4.39 
 | 2 | 3.2384 | 2.1398 | air |  |
 | 3 | 7.6293 | 3.4858 | 1.804 / 46.6 | element 2 |
 | 4 | -6.5984 | 0.9013 | air |  |
-| 5 | infinity | 1.8113 | air | stop, asphere |
+| 5 | infinity | 1.8113 | air | stop |
 | 6 | -3.052 | 0.7 | 1.61396 / 25.5 | element 3, asphere |
 | 7 | 6.9639 | 0.15 | air | asphere |
 | 8 | 4.6065 | 1.7582 | 1.53389 / 56 | element 4, asphere |
@@ -58,17 +58,15 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 5 | 10 | 0 | 2.2235938E-03 | 1.2193945E-04 | -1.1982907E-04 | 0 | 0 | 0 |
 | 6 | -1 | 2.0722181E-03 | -1.2362155E-03 | -6.1834968E-04 | -7.8133295E-05 | 4.6035219E-05 | 3.285482E-05 | -3.1171885E-05 |
 | 7 | -1 | -1.7812604E-03 | -1.6535624E-03 | -3.3775493E-04 | 1.3913228E-04 | 4.9807935E-05 | -2.2114935E-04 | 7.7273291E-05 |
 | 8 | -4.1504 | -4.5711547E-04 | 3.5222935E-03 | 5.2499046E-05 | -3.4015944E-05 | -1.5481925E-05 | -1.9392023E-06 | -1.5712458E-05 |
 | 9 | -6.247 | -2.6909203E-03 | -4.1504499E-04 | -1.9663766E-06 | 3.0684511E-04 | 6.5483691E-05 | 2.4460013E-05 | 0 |
-| 10 | -1 | -2.4699929E-03 | -1.9346358E-04 | -3.8738403E-05 | 0 | 3.0838719E-05 | 4.5327337E-05 | 0 |
-| 11 | 0 | 0 | 0 | 0 | 0 | 2.5384594E-05 | 7.6931898E-05 | 0 |
+| 10 | -1 | -2.4699929E-03 | -1.9346358E-04 | -3.8738403E-05 | -2.1593064E-05 | 3.0838719E-05 | 4.5327337E-05 | 0 |
+| 11 | -1 | 2.2235938E-03 | 1.2193945E-04 | -1.1982907E-04 | -8.5511696E-05 | 2.5384594E-05 | 7.6931898E-05 | 0 |
 
 | surface | A10 |
 |---|---|
-| 5 | 0 |
 | 6 | -3.649551E-06 |
 | 7 | -1.4400348E-05 |
 | 8 | 5.3320077E-06 |
@@ -91,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

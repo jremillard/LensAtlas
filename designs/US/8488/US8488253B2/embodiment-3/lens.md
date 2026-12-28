@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 30 to 240
 - f_number: 2.8 to 2.82
-- half_field_deg: not given
+- half_field_deg: 27.4 to 3.71
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 27 elements and 2 aspheric surfaces. The focal length is 30 to 240 mm at
-f/2.8 to 2.82. The table gives 5 positions.
+f/2.8 to 2.82, with a half field of 27.4 to 3.71 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -34,16 +34,16 @@ f/2.8 to 2.82. The table gives 5 positions.
 - Object at infinity.
 - Stop: surface 30.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d18 | d26 | d29 | d52 |
 |---|---|---|---|---|---|---|---|
-| 1 | 30 | 2.8 | not given | 0.7 | 95.35 | 11.12 | 44.860166 |
-| 2 | 60 | 2.8 | not given | 43.3 | 43.12 | 20.74 | 44.868781 |
-| 3 | 90 | 2.8 | not given | 61.5 | 21.48 | 24.19 | 44.849496 |
-| 4 | 120 | 2.8 | not given | 72.16 | 10.61 | 24.39 | 44.851932 |
-| 5 | 240 | 2.82 | not given | 91.46 | 4.11 | 11.6 | 44.784049 |
+| 1 | 30 | 2.8 | 27.4 | 0.7 | 95.35 | 11.12 | 44.860166 |
+| 2 | 60 | 2.8 | 14.53 | 43.3 | 43.12 | 20.74 | 44.868781 |
+| 3 | 90 | 2.8 | 9.8 | 61.5 | 21.48 | 24.19 | 44.849496 |
+| 4 | 120 | 2.8 | 7.38 | 72.16 | 10.61 | 24.39 | 44.851932 |
+| 5 | 240 | 2.82 | 3.71 | 91.46 | 4.11 | 11.6 | 44.784049 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -117,14 +117,19 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 30 | mm | 0.12 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 44.83 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 27.4 deg, position 1 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 60 | mm | 0.24 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 44.83 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 14.53 deg, position 2 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 90 | mm | 0.36 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 44.83 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 9.8 deg, position 3 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 | f_4 | focal length | position 4 | 120 | mm | 0.48 | printed | TABLE-US-00003 or the text next to it |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 44.83 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| ih_4 | image height of the chief ray, magnitude | 7.38 deg, position 4 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 | f_5 | focal length | position 5 | 240 | mm | 0.96 | printed | TABLE-US-00003 or the text next to it |
 | bf_5 | paraxial focus from the last surface of the table | position 5 | 44.83 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| ih_5 | image height of the chief ray, magnitude | 3.71 deg, position 5 | 15.55 | mm | 0.311 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -135,3 +140,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `ih_1` (calculated 14.9736), `ih_2` (calculated 16.1174), `ih_3` (calculated
+  16.1377), `ih_4` (calculated 16.096), `ih_5` (calculated 16.0409): the printed height is that
+  without distortion.

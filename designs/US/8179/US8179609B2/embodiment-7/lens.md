@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8 to 166.98
 - f_number: 1.9 to 2.7
-- half_field_deg: not given
+- half_field_deg: 34.51 to 1.89
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 20 elements and one aspheric surface. The focal length is 8 to 166.98 mm
-at f/1.9 to 2.7. The table gives 3 positions.
+at f/1.9 to 2.7, with a half field of 34.51 to 1.89 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ at f/1.9 to 2.7. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d18 | d22 | d39 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 8 | 1.9 | not given | 1.07 | 54.39 | 7.94 | 7.62 | 8.007666 |
-| 2 | 14.77 | 1.89 | not given | 17.78 | 24.79 | 11.85 | 16.6 | 8.003291 |
-| 3 | 166.98 | 2.7 | not given | 50.23 | 6.75 | 2.13 | 11.91 | 8.036832 |
+| 1 | 8 | 1.9 | 34.51 | 1.07 | 54.39 | 7.94 | 7.62 | 8.007666 |
+| 2 | 14.77 | 1.89 | 20.42 | 17.78 | 24.79 | 11.85 | 16.6 | 8.003291 |
+| 3 | 166.98 | 2.7 | 1.89 | 50.23 | 6.75 | 2.13 | 11.91 | 8.036832 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,7 +93,7 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 9 | -73027.9 | 1.11462E-05 | 2.35118E-05 | -7.04812E-07 | -1.36122E-07 | 1.01416E-08 | -5.91701E-10 | 1.05593E-10 |
+| 9 | -73026.9 | 1.11462E-05 | 2.35118E-05 | -7.04812E-07 | -1.36122E-07 | 1.01416E-08 | -5.91701E-10 | 1.05593E-10 |
 
 | surface | A10 | A11 | A12 |
 |---|---|---|---|
@@ -106,10 +105,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | TABLE-US-00008 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8 | mm | 0.051 | printed | TABLE-US-00008 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 34.51 deg, position 1 | 5.5 | mm | 0.11 | printed | TABLE-US-00008 or the text next to it |
 | f_2 | focal length | position 2 | 14.77 | mm | 0.0591 | printed | TABLE-US-00008 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 8 | mm | 0.051 | printed | TABLE-US-00008 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 20.42 deg, position 2 | 5.5 | mm | 0.11 | printed | TABLE-US-00008 or the text next to it |
 | f_3 | focal length | position 3 | 166.98 | mm | 0.668 | printed | TABLE-US-00008 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 8 | mm | 0.0835 | printed | TABLE-US-00008 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.89 deg, position 3 | 5.5 | mm | 0.11 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 
@@ -120,3 +122,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful values** `ih_1` (calculated 5.23912), `ih_2` (calculated 5.91755), `ih_3` (calculated
+  5.61366): the printed height is that without distortion.

@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.834 mm
+# Wide-angle lens, 6 elements, 3.834 mm, f/2
 
 - lens: US9690075B2/embodiment-5
 - source: US9690075B2
 - example: Embodiment 5, TABLE-US-00012 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.834
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.834 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.834 mm at f/2,
+with a half field of 45 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,12 +67,12 @@ Materials are index / Abbe number.
 | 5 | 24.583356 | -4.27728E-03 | -9.33349E-03 | -8.54537E-03 | 3.12035E-03 | 0 | 0 |
 | 6 | -25.001967 | -2.25266E-03 | -8.64103E-03 | 2.93351E-03 | -1.93581E-03 | 0 | 0 |
 | 7 | -12.821488 | -4.58218E-02 | -7.95743E-03 | 5.21564E-03 | -1.55447E-03 | 0 | 0 |
-| 8 | -6.774694 | 3.66103E-03 | -3.04655E-03 | 6.25305E-05 | 2.11192E-05 | 1.07215E-05 | -2.87685E-05 |
-| 9 | -49.998611 | -3.75054E-03 | 1.80365E-03 | 1.88218E-04 | -2.07381E-04 | -2.08707E-05 | 2.63986E-06 |
-| 10 | -1.786825 | -3.85058E-02 | -6.88251E-03 | 1.53477E-03 | 2.77274E-04 | 2.16119E-04 | -2.60452E-05 |
-| 11 | -6.078994 | -1.26197E-02 | 4.01272E-04 | 3.26186E-04 | -7.46187E-06 | -9.76374E-07 | 2.29272E-08 |
-| 12 | -42.290606 | -2.98305E-02 | 1.04354E-02 | -3.8797E-03 | -8.64244E-05 | 0 | 0 |
-| 13 | -7.2226 | -1.03214E-02 | -7.55628E-04 | 1.12212E-04 | -3.71575E-07 | 0 | 0 |
+| 8 | -6.774694 | 3.66103E-03 | -3.04655E-03 | 6.25305E-05 | 2.11192E-05 | 0 | 0 |
+| 9 | -49.998611 | -3.75054E-03 | 1.80365E-03 | 1.88218E-04 | -2.07381E-04 | 0 | 0 |
+| 10 | -1.786825 | -3.85058E-02 | -6.88251E-03 | 1.53477E-03 | 2.77274E-04 | 1.07215E-05 | -2.87685E-05 |
+| 11 | -6.078994 | -1.26197E-02 | 4.01272E-04 | 3.26186E-04 | -7.46187E-06 | -2.08707E-05 | 2.63986E-06 |
+| 12 | -42.290606 | -2.98305E-02 | 1.04354E-02 | -3.8797E-03 | -8.64244E-05 | 2.16119E-04 | -2.60452E-05 |
+| 13 | -7.2226 | -1.03214E-02 | -7.55628E-04 | 1.12212E-04 | -3.71575E-07 | -9.76374E-07 | 2.29272E-08 |
 
 ## Expected results
 
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 6.63655 | mm | 0.0531 | printed | TABLE-US-00012 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.14391 | mm | 0.0172 | printed | TABLE-US-00012 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.66054 | mm | 0.0133 | printed | TABLE-US-00012 or the text next to it |
+| ih | image height of the chief ray, magnitude | 45 deg | 3.913 | mm | 0.0783 | printed | TABLE-US-00012 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,5 +98,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -5.73543). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- **Doubtful value** `f_element2` (calculated -5.73543): patent's element focal lengths are for its
+  555 nm reference wavelength, indices are d-line.

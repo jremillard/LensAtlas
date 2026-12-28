@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.5 mm
+# Miniature camera lens, 5 elements, 3.5 mm, f/1.4
 
 - lens: US11592647B2/embodiment-5
 - source: US11592647B2
@@ -8,17 +8,18 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 40.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.5 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.5 mm at f/1.4, with a half field
+of 40.9 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.5 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 450 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,6 +93,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 5.43 | mm | 0.0434 | printed | TABLE-US-00009 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 3.33 | mm | 0.0266 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -4.62 | mm | 0.037 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.9 deg | 2.95 | mm | 0.059 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,5 +104,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated 3.29821). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, object distance.
+- **Doubtful value** `f_element4` (calculated 3.29821): 3.33 vs 3.298, about 1%; printed indices are
+  rounded to two decimals.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

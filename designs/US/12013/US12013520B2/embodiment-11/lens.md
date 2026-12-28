@@ -125,10 +125,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.41 | mm | 0.0336 | printed | TABLE-US-00011 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 15.32 | mm | 0.0613 | printed | TABLE-US-00011 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 47.73 deg, position 1 | 9.25 | mm | 0.185 | printed | TABLE-US-00011 or the text next to it |
 | f_2 | focal length | position 2 | 42.05 | mm | 0.168 | printed | TABLE-US-00011 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 15.32 | mm | 0.0613 | printed | TABLE-US-00011 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 12.41 deg, position 2 | 9.25 | mm | 0.185 | printed | TABLE-US-00011 or the text next to it |
 | f_3 | focal length | position 3 | 168.18 | mm | 0.673 | printed | TABLE-US-00011 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 15.32 | mm | 0.0841 | printed | TABLE-US-00011 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.15 deg, position 3 | 9.25 | mm | 0.185 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -139,5 +142,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 15.1775). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful values** `ih_1` (calculated 8.58926), `ih_2` (calculated 9.67497), `ih_3` (calculated
+  9.45396): the printed height is that without distortion.
+- **Doubtful value** `bf_3` (calculated 15.1775): rounded table data at the 168 mm tele position
+  give 15.18 against printed BF 15.32.

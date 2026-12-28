@@ -1,9 +1,9 @@
-# Miniature camera lens, 4 elements, 1.47 mm
+# Wide-angle lens, 4 elements, 1.47 mm
 
 - lens: US9244251B2/embodiment-2
 - source: US9244251B2
 - example: Embodiment 2, TABLE-US-00006 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.47
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Sekonix Co., Ltd. from the patent "Wide-angle photographic lens system
-enabling correction of distortion". It has 4 elements and 8 aspheric surfaces. The focal length is
-1.47 mm.
+A wide-angle lens by Sekonix Co., Ltd. from the patent "Wide-angle photographic lens system enabling
+correction of distortion". It has 4 elements and 8 aspheric surfaces. The focal length is 1.47 mm,
+with a half field of 50 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ enabling correction of distortion". It has 4 elements and 8 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.47 | mm | 0.006 | printed | TABLE-US-00006 or the text next to it |
-| f_element1 | focal length of element 1 in air |  | 1.91 | mm | 0.0153 | printed | TABLE-US-00006 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 48.78 | mm | 0.39 | printed | TABLE-US-00006 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | 2.33 | mm | 0.0186 | printed | TABLE-US-00006 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 1.51 | mm | 0.0121 | printed | TABLE-US-00006 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -2.22 | mm | 0.0178 | printed | TABLE-US-00006 or the text next to it |
@@ -85,5 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 49.0567). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, focal
+  lengths of the elements.

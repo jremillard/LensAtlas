@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 79.213 mm, f/1.65
+# Telephoto lens, 17 elements, 79.213 mm, f/1.65
 
 - lens: US11841486B2/example-11
 - source: US11841486B2
 - example: Example 11, TABLE-US-00040 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 79.213
 - f_number: 1.65
-- half_field_deg: not given
+- half_field_deg: 10.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-17 elements with spherical surfaces only. The focal length is 79.213 mm at f/1.65.
+A telephoto lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 17 elements with spherical surfaces only. The focal length is 79.213 mm at f/1.65, with a half
+field of 10.1 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 10.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

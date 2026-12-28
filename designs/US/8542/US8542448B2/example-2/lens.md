@@ -67,8 +67,8 @@ Materials are index / Abbe number.
 | 7 | -27.175779 | -4.0561762E-03 | -1.0789741E-02 | -2.4097992E-04 | 1.1293396E-04 | 6.1600782E-04 | -8.3544753E-05 | 1.4808904E-04 |
 | 8 | 14.299905 | 1.1685255E-03 | -1.7438475E-03 | 5.8203725E-03 | -2.0761412E-03 | -9.3910685E-04 | 2.9758505E-04 | 5.2252684E-05 |
 | 9 | -4.5983808 | -8.4636881E-03 | 1.3787508E-03 | 1.2422599E-03 | 6.5833052E-04 | -6.5627483E-04 | 1.0716329E-04 | -5.4582236E-06 |
-| 10 | -15.174418 | -1.3842331E-02 | -1.2824758E-02 | 2.2140203E-03 | 0 | 1.0097307E-04 | 1.9623729E-05 | -1.0211352E-05 |
-| 11 | 0 | 0 | 0 | 0 | 0 | -5.8918611E-04 | 1.1156463E-04 | -6.1031809E-06 |
+| 10 | -15.174418 | -1.3842331E-02 | -1.2824758E-02 | 2.2140203E-03 | -9.7724127E-05 | 1.0097307E-04 | 1.9623729E-05 | -1.0211352E-05 |
+| 11 | -5.4788536 | -5.9362225E-03 | -1.7007892E-02 | 5.0884361E-03 | 5.4825985E-04 | -5.8918611E-04 | 1.1156463E-04 | -6.1031809E-06 |
 
 | surface | A10 |
 |---|---|
@@ -102,3 +102,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.

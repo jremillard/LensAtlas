@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.986 mm
+# Miniature camera lens, 5 elements, 4.986 mm, f/2.8
 
 - lens: USRE45941E/embodiment-6
 - source: USRE45941E
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.986
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Image pickup lens for solid-state
-image pickup element". It has 5 elements and 10 aspheric surfaces. The focal length is 4.986 mm.
+image pickup element". It has 5 elements and 10 aspheric surfaces. The focal length is 4.986 mm at
+f/2.8.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ image pickup element". It has 5 elements and 10 aspheric surfaces. The focal len
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -86,3 +87,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.

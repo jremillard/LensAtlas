@@ -123,3 +123,4 @@ mirror and then through a hole in the fifth. The system is 1.5 m long.
 - **The table is too coarse for the wavefront error.** The rotations are printed to 0.001 degrees.
   A change of 0.0004 degrees in M6 alone moves the wavefront error by more than 0.5 waves. Expect
   `rms` to fail in a correct program.
+- A second AI compared the numbers with the source and found no mistake.

@@ -21,7 +21,7 @@ POSITIONS = {  # focal length, F-number, half field, d4, d10, d12, d25
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    20: (-1.0, -4.64962e-05, -1.26354e-07, 7.29053e-09, -1.62407e-10),
+    20: (0.0, -4.64962e-05, -1.26354e-07, 7.29053e-09, -1.62407e-10),
 }  # fmt: skip
 
 

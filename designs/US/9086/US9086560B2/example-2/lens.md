@@ -32,7 +32,7 @@ mm at f/2.09 to 2.34, with a half field of 39.7 to 29 degrees. The table gives 3
 ## System
 
 - Object at infinity.
-- Stop: surface 15.
+- Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -63,11 +63,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -4185.435 | d12 | air |  |
 | 13 | 74.561 | 3.97 | 1.76182 / 26.5 | element 7 |
 | 14 | 4474.99 | 16.01 | air |  |
-| 15 | infinity | d15 | air | stop |
+| 15 | infinity | d15 | air |  |
 | 16 | 237.197 | 5.34 | 1.51633 / 64.1 | element 8 |
 | 17 | -26.786 | 3.06 | 1.883 / 40.8 | element 9 |
 | 18 | -40.11 | d18 | air |  |
-| 19 | infinity | 0.69 | air |  |
+| 19 | infinity | 0.69 | air | stop |
 | 20 | -75.983 | 1.3 | 1.85026 / 32.3 | element 10 |
 | 21 | 23.251 | 6.37 | 1.51633 / 64.1 | element 11 |
 | 22 | -37.163 | d22 | air |  |
@@ -101,10 +101,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 15.71 | mm | 0.0628 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 45.76 | mm | 0.183 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 39.7 deg, position 1 | 13.1 | mm | 0.262 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 19.32 | mm | 0.0773 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 45.76 | mm | 0.183 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 34.0 deg, position 2 | 13.1 | mm | 0.262 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 23.57 | mm | 0.0943 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 45.76 | mm | 0.183 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 29.0 deg, position 3 | 13.1 | mm | 0.262 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,6 +118,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 45.5242), `bf_3` (calculated 45.4163). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height, stop.
+- **Doubtful value** `bf_2` (calculated 45.5242): printed BF 45.76 is constant over zoom but the
+  table's paraxial focus gives 45.52.
+- **Doubtful value** `bf_3` (calculated 45.4163): printed BF 45.76 is constant over zoom but the
+  table's paraxial focus gives 45.42.

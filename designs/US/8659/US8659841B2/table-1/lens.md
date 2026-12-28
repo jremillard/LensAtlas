@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 3.24 mm, f/4.8
+# Wide-angle lens, 6 elements, 3.24 mm, f/4.8
 
 - lens: US8659841B2/table-1
 - source: US8659841B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.24
 - f_number: 4.8
-- half_field_deg: not given
+- half_field_deg: 89
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Superwide-angle lens system".
-It has 6 elements with spherical surfaces only. The focal length is 3.24 mm at f/4.8.
+A wide-angle lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Superwide-angle lens
+system". It has 6 elements with spherical surfaces only. The focal length is 3.24 mm at f/4.8, with
+a half field of 89 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ It has 6 elements with spherical surfaces only. The focal length is 3.24 mm at f
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 89.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -71,3 +72,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

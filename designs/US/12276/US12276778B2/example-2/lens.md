@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 15.451 to 29.1
 - f_number: 2.91 to 2.99
-- half_field_deg: not given
+- half_field_deg: 55.84 to 35.26
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging device". It has 16 elements
-and 6 aspheric surfaces. The focal length is 15.451 to 29.1 mm at f/2.91 to 2.99. The table gives 3
-positions.
+and 6 aspheric surfaces. The focal length is 15.451 to 29.1 mm at f/2.91 to 2.99, with a half field
+of 55.84 to 35.26 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d18 | d23 | d25 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 15.451 | 2.91 | not given | 24.106 | 1 | 4.362 | 1.999 | 2.907 | 13.768 |
-| 2 | 21.205 | 2.91 | not given | 11.497 | 2.845 | 2.517 | 2.447 | 3.442 | 18.493 |
-| 3 | 29.1 | 2.991 | not given | 1 | 4.362 | 1 | 3.578 | 3.445 | 24.224 |
+| 1 | 15.451 | 2.91 | 55.841 | 24.106 | 1 | 4.362 | 1.999 | 2.907 | 13.768 |
+| 2 | 21.205 | 2.91 | 45.071 | 11.497 | 2.845 | 2.517 | 2.447 | 3.442 | 18.493 |
+| 3 | 29.1 | 2.991 | 35.258 | 1 | 4.362 | 1 | 3.578 | 3.445 | 24.224 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -48,7 +48,9 @@ An early anastigmat by Paul Rudolph of Zeiss, from the patent "TEXT NOT AVAILABL
 | 7 | -20.4 | 93.52433473 | air | 5.703 | to the image |
 | 8 | infinity |  |  | 57.96 | image |
 
-Materials with two numbers are index / Abbe number at the d line (587.6 nm).
+Materials with two numbers are index / dispersion number. The index is for the D line. The second
+number is not the usual Abbe number: it is (nD - 1) / (nG' - nD), where G' is the hydrogen line at
+434.0 nm, one over the relative dispersion that the patent prints.
 
 ## Expected results
 
@@ -67,3 +69,5 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   `prescription_files/0895045b.txt`. They were converted by a script.
 - **Corrected** after the patent: the index of the second lens is 1.5639, not 1.5939. The Zemax
   report of the library has the values before the correction, so it is not used here.
+- A second AI compared the numbers with the source and corrected: meaning of the second glass number
+  (not an Abbe number for F and C).

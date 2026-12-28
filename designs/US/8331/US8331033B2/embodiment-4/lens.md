@@ -1,25 +1,25 @@
-# Miniature camera lens, 6 elements, 3.754 mm, f/3.2
+# Zoom lens, 6 elements, 3.754 to 10.699 mm, f/3.2 to 5.2
 
 - lens: US8331033B2/embodiment-4
 - source: US8331033B2
 - example: Numerical Embodiment 4, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 3.754
-- f_number: 3.2
-- half_field_deg: 41.24
+- focal_length_mm: 3.754 to 10.699
+- f_number: 3.2 to 5.2
+- half_field_deg: 41.24 to 14.73
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Olympus Corporation from the patent "Zoom optical system and image pickup
-apparatus provided with the same". It has 6 elements and 12 aspheric surfaces. The focal length is
-3.754 mm at f/3.2, with a half field of 41.24 degrees.
+A zoom lens by Olympus Corporation from the patent "Zoom optical system and image pickup apparatus
+provided with the same". It has 6 elements and 12 aspheric surfaces. The focal length is 3.754 to
+10.699 mm at f/3.2 to 5.2, with a half field of 41.24 to 14.73 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,24 +34,32 @@ apparatus provided with the same". It has 6 elements and 12 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 41.23755 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d2 | d4 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 3.754 | 3.2 | 41.23755 | 2.66967 | 4.3591 | 1.37792 |
+| 2 | 6.0206 | 4.416 | 25.53605 | 0.7 | 4.10576 | 3.60092 |
+| 3 | 10.6988 | 5.2 | 14.73425 | 0.78255 | 0.87677 | 6.74737 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -39.6101 | 0.55 | 1.7432 / 49.34 | element 1, asphere |
-| 2 | 4.5728 | 2.66967 | air | asphere |
+| 2 | 4.5728 | d2 | air | asphere |
 | 3 | 4.9091 | 0.7619 | 1.6298 / 19.2 | element 2, asphere |
-| 4 | 10.0889 | 4.3591 | air | asphere |
+| 4 | 10.0889 | d4 | air | asphere |
 | 5 | infinity | 0 | air | stop |
 | 6 | 2.1873 | 1.1902 | 1.53071 / 55.67 | element 3, asphere |
 | 7 | -3.7832 | 0.2 | air | asphere |
 | 8 | -11.1657 | 0.5 | 1.63493 / 23.89 | element 4, asphere |
 | 9 | 2.6071 | 0.2 | air | asphere |
 | 10 | 2.1724 | 0.8988 | 1.53071 / 55.67 | element 5, asphere |
-| 11 | 1.9094 | 1.37792 | air | asphere |
+| 11 | 1.9094 | d11 | air | asphere |
 | 12 | 26.1549 | 1.6156 | 1.6298 / 19.2 | element 6, asphere |
 | 13 | -10.6782 | 0.8768 | air | asphere |
 | 14 | infinity | 0.4 | 1.51633 / 64.14 |  |
@@ -78,9 +86,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.754 | mm | 0.015 | printed | TABLE-US-00004 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.5406 | mm | 0.00616 | printed | TABLE-US-00004 or the text next to it |
-| ih | image height of the chief ray, magnitude | 41.23755 deg | 2.9 | mm | 0.058 | printed | TABLE-US-00004 or the text next to it |
+| f_1 | focal length | position 1 | 3.754 | mm | 0.015 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 41.23755 deg, position 1 | 2.9 | mm | 0.058 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 1.5406 | mm | 0.00616 | printed | TABLE-US-00004 or the text next to it |
+| f_2 | focal length | position 2 | 6.0206 | mm | 0.0241 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 25.53605 deg, position 2 | 2.9 | mm | 0.058 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 1.5406 | mm | 0.00616 | printed | TABLE-US-00004 or the text next to it |
+| f_3 | focal length | position 3 | 10.6988 | mm | 0.0428 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 14.73425 deg, position 3 | 2.9 | mm | 0.058 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 1.5406 | mm | 0.00616 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,5 +105,14 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 1.56961). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- Zoom lens with wide-angle, middle and telephoto positions, focused at infinity. The printed BF is
+  the sum of the printed distances to the design image plane (plate as t/n), which differs from the
+  paraxial focus by up to 0.14 mm.
+- **Doubtful value** `bf_1` (calculated 1.56961): the patent means something else, or the number is
+  misprinted.
+- **Doubtful value** `bf_2` (calculated 1.48949): printed BF 1.5406 is the sum of the printed
+  distances to the design image plane; the paraxial focus is 1.4895.
+- **Doubtful value** `bf_3` (calculated 1.43585): printed BF 1.5406 is the sum of the printed
+  distances to the design image plane; the paraxial focus is 1.4359.

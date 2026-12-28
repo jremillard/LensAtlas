@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 35.947 mm
+# Telephoto lens, 7 elements, 35.947 mm, f/2.4
 
 - lens: US12099168B2/embodiment-2
 - source: US12099168B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 35.947
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 6.22
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
-capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 35.947 mm.
+A telephoto lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 35.947 mm at
+f/2.4, with a half field of 6.22 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ capturing system". It has 7 elements and 14 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 6.2233 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 109.219 | mm | 0.874 | printed | TABLE-US-00003 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 27.571 | mm | 0.221 | printed | TABLE-US-00003 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -18.637 | mm | 0.149 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 6.2233 deg | 3.91 | mm | 0.0782 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,5 +118,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element7` (calculated -18.7925). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element7` (calculated -18.7925): focal length evidently computed at the 555
+  nm 'd-line' reference of the header, while 1.661/20.36 is the d-line index (-18.637 vs -18.79).
+- **Doubtful value** `ih` (calculated 3.99993): the printed height is that without distortion.

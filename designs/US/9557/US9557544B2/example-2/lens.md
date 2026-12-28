@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.89 to 8.86
 - f_number: 1.65 to 2.8
-- half_field_deg: not given
+- half_field_deg: 36.1 to 10.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including zoom lens". It has 5 elements and 2 aspheric surfaces. The focal length is 2.89 to 8.86 mm
-at f/1.65 to 2.8. The table gives 3 positions.
+at f/1.65 to 2.8, with a half field of 36.1 to 10.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/1.65 to 2.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d5 | d11 |
 |---|---|---|---|---|---|---|
-| 1 | 2.89 | 1.65 | not given | 6.73 | 5.92 | 4.11 |
-| 2 | 5.1 | 2.07 | not given | 2.45 | 3.73 | 6.3 |
-| 3 | 8.86 | 2.8 | not given | 2.59 | 0 | 10.03 |
+| 1 | 2.89 | 1.65 | 36.1 | 6.73 | 5.92 | 4.11 |
+| 2 | 5.1 | 2.07 | 18.3 | 2.45 | 3.73 | 6.3 |
+| 3 | 8.86 | 2.8 | 10.2 | 2.59 | 0 | 10.03 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,10 +76,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 2.89 | mm | 0.0116 | printed | TABLE-US-00002 or the text next to it |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 6.39 | mm | 0.0256 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 36.1 deg, position 1 | 1.58 | mm | 0.0316 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 5.1 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 8.58 | mm | 0.0343 | printed | TABLE-US-00002 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 18.3 deg, position 2 | 1.58 | mm | 0.0316 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 8.86 | mm | 0.0354 | printed | TABLE-US-00002 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 12.31 | mm | 0.0492 | printed | TABLE-US-00002 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 10.2 deg, position 3 | 1.58 | mm | 0.0316 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,3 +93,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

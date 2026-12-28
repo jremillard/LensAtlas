@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 5.801 mm
+# Wide-angle lens, 7 elements, 5.801 mm
 
 - lens: US12360344B2/table-11
 - source: US12360344B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.801
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 53
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens and
-electronic device". It has 7 elements and 6 aspheric surfaces. The focal length is 5.801 mm.
+A wide-angle lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens and
+electronic device". It has 7 elements and 6 aspheric surfaces. The focal length is 5.801 mm, with a
+half field of 53 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ electronic device". It has 7 elements and 6 aspheric surfaces. The focal length 
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 53 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.8006 | mm | 0.0232 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 53 deg | 5.051 | mm | 0.101 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,3 +85,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- H = 10.102 from Table 25-a is taken as the full image diameter (as a half height it would exceed
+  f·tan 53°).

@@ -1,25 +1,25 @@
-# Camera lens, 12 elements, 25.69 mm
+# Wide-angle lens, 12 elements, 25.69 mm, f/4.1
 
 - lens: US8422143B2/embodiment-1
 - source: US8422143B2
 - example: Numerical Embodiment 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 25.69
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1
+- half_field_deg: 54.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Retrofocus wide-angle lens
+A wide-angle lens by Pentax Ricoh Imaging Company, Ltd. from the patent "Retrofocus wide-angle lens
 system and optical instrument provided with the same". It has 12 elements and 3 aspheric surfaces.
-The focal length is 25.69 mm.
+The focal length is 25.69 mm at f/4.1, with a half field of 54.7 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ The focal length is 25.69 mm.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 54.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 25.69 | mm | 0.103 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 62.01 | mm | 0.248 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 54.7 deg | 34.85 | mm | 0.697 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

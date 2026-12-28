@@ -1,9 +1,9 @@
-# Camera lens, 19 elements, -4.47 mm, f/2.51
+# Wide-angle lens, 19 elements, -4.47 mm, f/2.51
 
 - lens: US10101641B2/example-1
 - source: US10101641B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 19
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: -4.47
 - f_number: 2.51
-- half_field_deg: not given
+- half_field_deg: 65.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Zoom lens, projection display device, and
+A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens, projection display device, and
 imaging apparatus". It has 19 elements and 6 aspheric surfaces. The focal length is -4.47 mm at
-f/2.51.
+f/2.51, with a half field of 65.8 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/2.51.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 65.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -116,3 +116,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

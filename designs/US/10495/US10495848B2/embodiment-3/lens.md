@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 3.413 mm, f/1.8
+# Wide-angle lens, 6 elements, 3.413 mm, f/1.8
 
 - lens: US10495848B2/embodiment-3
 - source: US10495848B2
 - example: Embodiment 3, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.413
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 45.82
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 3.413 mm at f/1.8.
+A wide-angle lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has 6
+elements and 12 aspheric surfaces. The focal length is 3.413 mm at f/1.8, with a half field of 45.82
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 45.82 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.413 | mm | 0.0137 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 45.82 deg | 3.512 | mm | 0.0702 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

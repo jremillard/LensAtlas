@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 1 to 1.022 mm, f/2.05 to 0.04
+# Zoom lens, 9 elements, 1 to 1.022 mm, f/2.05 to 2.23
 
 - lens: US10268026B2/example-2
 - source: US10268026B2
@@ -8,10 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.022
-- f_number: 2.05 to 0.04
-- half_field_deg: 38.62 to 4.41
+- f_number: 2.05 to 2.23
+- half_field_deg: 38.62
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Optical system, optical apparatus and method for
 manufacturing the optical system". It has 9 elements and 2 aspheric surfaces. The focal length is 1
-to 1.022 mm at f/2.05 to 0.04, with a half field of 38.62 to 4.41 degrees. The table gives 3
-positions.
+to 1.022 mm at f/2.05 to 2.23, with a half field of 38.62 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,17 +32,17 @@ positions.
 
 ## System
 
-- Object at infinity.
-- Stop: surface 7.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the lens table for every position.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d16 | d18 | d22 |
+| position | focal length | F-number | half field (deg) | object distance | d7 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.0506 | 38.6241 | 0.5707 | 0.2796 | 0.6777 | 0.037851 |
-| 2 | 0.9837 | 0.0088 | 22.2827 | 0.5707 | 0.1939 | 0.7634 | 0.00252 |
-| 3 | 1.0222 | 0.0403 | 4.4077 | 0.4133 | 0.1622 | 0.9525 | -0.146961 |
+| 1 | 1 | 2.0506 | 38.624 | infinity | 0.5707 | 0.2796 | 0.6777 |
+| 2 | 0.9837 | 2.0506 | not given | 27.086 | 0.5707 | 0.1939 | 0.7634 |
+| 3 | 1.0222 | 2.23 | not given | 5.407 | 0.4133 | 0.1622 | 0.9525 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,8 +56,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | -2.5052 | 0.0054 | air |  |
 | 5 | 2.5066 | 0.1196 | 1.91082 / 35.25 | element 3 |
 | 6 | -51.3167 | 0.2432 | air |  |
-| 7 | infinity | d7 | air | stop |
-| 8 | infinity | 0.0054 | air |  |
+| 7 | infinity | d7 | air |  |
+| 8 | infinity | 0.0054 | air | stop |
 | 9 | 0.9353 | 0.2267 | 1.49782 / 82.57 | element 4 |
 | 10 | -2.6799 | 0.03 | air |  |
 | 11 | 1.3064 | 0.1581 | 1.816 / 46.59 | element 5 |
@@ -72,21 +71,21 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | infinity | 0.0859 | 1.5168 / 64.2 |  |
 | 20 | infinity | 0.0541 | air |  |
 | 21 | infinity | 0.0378 | 1.5168 / 64.2 |  |
-| 22 | infinity | d22 | air | to the image |
+| 22 | infinity | 0.0378 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A16 | A18 |
-|---|---|---|---|---|---|---|---|
-| 2 | -0.2541 | -3.1095E-02 | -3.1108E-01 | 7.8697E-01 | -2.7179E+00 | 0 | 0 |
-| 16 | 0 | 3.8533E-01 | 6.7573E-01 | 1.5412E-01 | 2.8386E+00 | 2.796E-01 | 6.777E-01 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.2541 | -3.1095E-02 | -3.1108E-01 | 7.8697E-01 | -2.7179E+00 |
+| 16 | 0 | 3.8533E-01 | 6.7573E-01 | 1.5412E-01 | 2.8386E+00 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | TABLE-US-00002 or the text next to it |
-| ih_1 | image height of the chief ray, magnitude | 38.6241 deg, position 1 | 0.783 | mm | 0.0157 | printed | TABLE-US-00002 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 38.624 deg, position 1 | 0.783 | mm | 0.0157 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 0.9837 | mm | 0.006 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 1.0222 | mm | 0.006 | printed | TABLE-US-00002 or the text next to it |
 
@@ -99,3 +98,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  distance to the image, aspheric terms, stop, object distance.
+- Positions 2 and 3 are close focus: their object distances (from surface 1) are not printed and
+  were calculated so that the image falls at BF 0.0378; the printed ω there is the object height and
+  the printed FNO the object-side numerical aperture.

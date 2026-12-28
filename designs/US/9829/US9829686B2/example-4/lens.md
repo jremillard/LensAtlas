@@ -1,25 +1,25 @@
-# Wide-angle lens, 17 elements, 4.57 mm, f/2.88
+# Zoom lens, 17 elements, 4.57 to 179.46 mm, f/2.88 to 5.88
 
 - lens: US9829686B2/example-4
 - source: US9829686B2
 - example: Example 4, TABLE-US-00013 in text.md
-- type: wide-angle lens
+- type: zoom lens
 - elements: 17
 - surfaces: sphere, odd asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.57
-- f_number: 2.88
-- half_field_deg: 46.5
+- focal_length_mm: 4.57 to 179.46
+- f_number: 2.88 to 5.88
+- half_field_deg: 46.5 to 1.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
-17 elements and 6 aspheric surfaces. The focal length is 4.57 mm at f/2.88, with a half field of
-46.5 degrees.
+A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 17
+elements and 6 aspheric surfaces. The focal length is 4.57 to 179.46 mm at f/2.88 to 5.88, with a
+half field of 46.5 to 1.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 46.5 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d12 | d24 | d28 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.57 | 2.88 | 46.5 | 0.59 | 45.29 | 2.35 | 3.32 |
+| 2 | 54.13 | 5.27 | 4.1 | 62.96 | 9.21 | 14.1 | 14.06 |
+| 3 | 179.46 | 5.88 | 1.2 | 81.96 | 1.12 | 21.72 | 15.24 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,14 +53,14 @@ A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging
 | 2 | 57.3492 | 7.31 | 1.497 / 81.54 | element 2 |
 | 3 | -206.6698 | 0.1 | air |  |
 | 4 | 56.6857 | 4.77 | 1.6223 / 53.17 | element 3 |
-| 5 | 679.1503 | 0.59 | air |  |
+| 5 | 679.1503 | d5 | air |  |
 | 6 | 74.3771 | 1 | 1.8061 / 40.92 | element 4 |
 | 7 | 11.6956 | 4.63 | air |  |
 | 8 | -33.9767 | 0.91 | 1.72 / 50.23 | element 5 |
 | 9 | 13.476 | 4.22 | 1.92286 / 20.88 | element 6 |
 | 10 | 4864.0229 | 1.73 | air |  |
 | 11 | -18.5327 | 0.85 | 1.8061 / 40.92 | element 7 |
-| 12 | -47.2029 | 45.29 | air |  |
+| 12 | -47.2029 | d12 | air |  |
 | 13 | infinity | 1.1 | air | stop |
 | 14 | 13.9062 | 5.54 | 1.497 / 81.54 | element 8 |
 | 15 | -13.7154 | 1.19 | 1.72047 / 34.71 | element 9 |
@@ -64,11 +72,11 @@ A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging
 | 21 | 14.0941 | 4.42 | air | asphere |
 | 22 | 20.3355 | 1.01 | 1.8 / 29.84 | element 13 |
 | 23 | 11.2613 | 3.86 | 1.62299 / 58.16 | element 14 |
-| 24 | -97.2295 | 2.35 | air |  |
+| 24 | -97.2295 | d24 | air |  |
 | 25 | 72.2832 | 1.48 | 1.83481 / 42.73 | element 15 |
 | 26 | 10.8183 | 0.3 | air |  |
 | 27 | 11.3883 | 1.1 | 1.53388 / 55.37 | element 16, asphere |
-| 28 | 14.8632 | 3.32 | air | asphere |
+| 28 | 14.8632 | d28 | air | asphere |
 | 29 | -74.558 | 2.28 | 1.53388 / 55.37 | element 17, asphere |
 | 30 | -8.0224 | 1.1 | air | asphere |
 | 31 | infinity | 0.3 | 1.5168 / 64.2 |  |
@@ -109,7 +117,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.57 | mm | 0.0183 | printed | TABLE-US-00013 or the text next to it |
+| f_1 | focal length | position 1 | 4.57 | mm | 0.0183 | printed | TABLE-US-00013 or the text next to it |
+| f_2 | focal length | position 2 | 54.13 | mm | 0.217 | printed | TABLE-US-00013 or the text next to it |
+| f_3 | focal length | position 3 | 179.46 | mm | 0.718 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -120,3 +130,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.

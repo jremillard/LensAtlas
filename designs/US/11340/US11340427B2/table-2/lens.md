@@ -27,7 +27,6 @@ vehicle camera". It has 7 elements and 4 aspheric surfaces. The focal length is 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -62,10 +61,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 4 | -2.670138 | -8.022639E-05 | -4.302874E-07 | -1.08551E-08 | 7.123604E-11 | 0 |
-| 5 | -9.862262 | -2.201658E-05 | -1.618435E-07 | -8.234636E-09 | 9.767447E-11 | 0 |
-| 13 | -6.956645 | -8.492779E-04 | 5.495009E-05 | -3.232166E-06 | 1.033001E-07 | -1.285605E-09 |
-| 14 | -17.121277 | -3.339555E-04 | 3.810517E-05 | -1.821911E-06 | 3.618848E-08 | -6.152127E-11 |
+| 4 | -1.670138 | -8.022639E-05 | -4.302874E-07 | -1.08551E-08 | 7.123604E-11 | 0 |
+| 5 | -8.862262 | -2.201658E-05 | -1.618435E-07 | -8.234636E-09 | 9.767447E-11 | 0 |
+| 13 | -5.956645 | -8.492779E-04 | 5.495009E-05 | -3.232166E-06 | 1.033001E-07 | -1.285605E-09 |
+| 14 | -16.121277 | -3.339555E-04 | 3.810517E-05 | -1.821911E-06 | 3.618848E-08 | -6.152127E-11 |
 
 ## Expected results
 
@@ -82,3 +81,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

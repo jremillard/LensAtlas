@@ -1,4 +1,5 @@
-"""US10295890B2/example-4: zoom lens, 18 elements, 22.77 to 40.08 mm. RayOptics 0.9.12.
+"""US10295890B2/example-4: zoom lens, 18 elements, 22.77 to 40.08 mm, f/2.1 to 2.4. RayOptics
+0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,11 +10,12 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 17
+OBJECT_DISTANCE = 2050.0
+STOP = 18
 
-POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d22, d28, d32; F/4 is assumed, no result depends on it
-    1: (22.77, 4.0, 21.16, 2.5, 3.82, 45.65, 5.9, 5.85, 8.31),
-    2: (40.08, 4.0, 0.74, 17.14, 16.0, 6.91, 2.0, 16.73, 31.29),
+POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d22, d28, d32
+    1: (22.77, 2.1, 21.16, 2.5, 3.82, 45.65, 5.9, 5.85, 8.31),
+    2: (40.08, 2.4, 0.74, 17.14, 16.0, 6.91, 2.0, 16.73, 31.29),
 }
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -41,8 +43,8 @@ def rows(d10, d12, d15, d17, d22, d28, d32):
         (-116.65, 1.8, (1.805, 25.5)),
         (183.86, d15, None),  # 15
         (-1326.11, 1.6, (1.717, 47.9)),
-        (49.68, d17, None),  # 17: stop
-        (0.0, 7.2, None),
+        (49.68, d17, None),
+        (0.0, 7.2, None),  # 18: stop
         (-34.37, 1.6, (1.606, 43.7)),
         (-202.07, 0.75, None),  # 20
         (104.1, 5.52, (1.808, 22.8)),
@@ -65,7 +67,7 @@ def rows(d10, d12, d15, d17, d22, d28, d32):
     ]
 
 
-def build(table, epd):
+def build(table, epd, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -73,7 +75,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -96,10 +98,10 @@ def first_order(opm):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 34, the last one with power.
-    out[f"bf_{position}"] = first_order(lens).bfl + (
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number)).bfl + (
         sum(thickness for _, thickness, _ in table[33:-1])
     )
 print(json.dumps(out))

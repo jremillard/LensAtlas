@@ -5,7 +5,7 @@
 - example: Example 1, TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -40,7 +40,7 @@ provided with the same". It has 5 elements and 10 aspheric surfaces. The focal l
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 4.007 | air |  |
+| 1 | infinity | 0 | air |  |
 | 2 | infinity | -0.24 | air | stop in the patent, stop |
 | 3 | 1.20078 | 0.6 | 1.544 / 55.9 | 2 in the patent, element 1, asphere |
 | 4 | 14.70467 | 0.065 | air | 3 in the patent, asphere |
@@ -86,3 +86,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: radii, thicknesses.

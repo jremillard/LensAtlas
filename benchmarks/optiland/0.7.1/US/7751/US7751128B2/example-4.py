@@ -1,4 +1,4 @@
-"""US7751128B2/example-4: camera lens, 3 elements, 1.75 mm, f/2.8. Optiland 0.7.1.
+"""US7751128B2/example-4: wide-angle lens, 3 elements, 1.75 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 5
 EPD = 1.75 / 2.8
+HALF_FIELD = 59.08
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (39.022, 0.9, (1.56384, 60.31)),  # 1
@@ -61,8 +62,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

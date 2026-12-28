@@ -28,7 +28,8 @@ A three-element objective by Pestrecov, from the patent "Three element objective
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
+- Stop: surface 5. The Zemax report was made without ray aiming: the rays of every field fill the
+  paraxial entrance pupil.
 - F-number 2.7 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 10, 14.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
@@ -78,3 +79,5 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/2453260.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
+- The patent does not give the field and the place of the stop. They are those of the Zemax file.
+- A second AI compared the numbers with the source and found no mistake.

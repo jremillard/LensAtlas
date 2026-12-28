@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 1.357 mm, f/2
+# Wide-angle lens, 7 elements, 1.357 mm, f/2
 
 - lens: US12681270B2/table-4
 - source: US12681270B2
 - example: Table 4, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.357
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 71.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Huawei Technologies Co., Ltd. from the patent "Optical lens, camera
-module, and electronic device". It has 7 elements and 14 aspheric surfaces. The focal length is
-1.357 mm at f/2.
+A wide-angle lens by Huawei Technologies Co., Ltd. from the patent "Optical lens, camera module, and
+electronic device". It has 7 elements and 14 aspheric surfaces. The focal length is 1.357 mm at f/2,
+with a half field of 71.8 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ module, and electronic device". It has 7 elements and 14 aspheric surfaces. The 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 71.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,10 +87,10 @@ Materials are index / Abbe number.
 | 6 | -3.782E+00 | 2.064E+00 | -5.457E-01 |
 | 7 | -8.675E+01 | 6.915E+01 | -2.124E+01 |
 | 8 | -1.894E+01 | 5.82E+00 | -7.81E-01 |
-| 9 | 0 | 0 | 0 |
-| 10 | 0 | 0 | 0 |
-| 11 | 0 | 0 | 0 |
-| 12 | 0 | 0 | 0 |
+| 9 | 5.914E+01 | -2.079E+01 | 2.988E+00 |
+| 10 | 3.146E-01 | -5.857E-02 | 4.774E-03 |
+| 11 | 4.19E-03 | -2.732E-03 | 4.507E-04 |
+| 12 | 7.385E-07 | 1.887E-07 | 0 |
 | 13 | 0 | 0 | 0 |
 | 14 | 0 | 0 | 0 |
 
@@ -106,6 +106,7 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | -1.578 | mm | 0.0126 | printed | TABLE-US-00004 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 2.708 | mm | 0.0217 | printed | TABLE-US-00004 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 11.886 | mm | 0.0951 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 71.8 deg | 3.3415 | mm | 0.0668 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -116,3 +117,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- The printed formula has 1-Kc^2r^2, but K is used as the usual conic constant (1+K under the root),
+  which focuses far better; the sign form is taken as a misprint. The patent gives no stop position,
+  so the stop is taken at the first surface and the chief ray cannot be traced to the full field.
+- **Doubtful value** `ih` (no ray gets through): printed 3.3415 (half of IMH 6.683); no stop
+  position is given, and with the stop at the first surface no chief ray gets through.

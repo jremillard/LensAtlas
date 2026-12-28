@@ -36,7 +36,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-1.4479, 0.1876, None),
     (0.0, 0.4211, (1.51633, 64.14)),
     (0.0, 0.4169, (1.6135, 50.2)),
-    (0.0, -0.051195, None),  # 20
+    (0.0, 0.0, None),  # 20
 ]
 
 opm = OpticalModel()

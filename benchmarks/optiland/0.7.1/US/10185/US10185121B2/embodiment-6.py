@@ -1,4 +1,4 @@
-"""US10185121B2/embodiment-6: miniature camera lens, 4 elements, 1.756 mm. Optiland 0.7.1.
+"""US10185121B2/embodiment-6: miniature camera lens, 4 elements, 1.756 mm, f/2.037. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,7 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 600.0
 STOP = 1  # not given in the patent
-EPD = 1.756 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.756 / 2.037
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (1.213383203, 0.287, (1.535, 56.27)),  # 1: stop

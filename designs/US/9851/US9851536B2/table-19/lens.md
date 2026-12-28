@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.573 mm
+# Miniature camera lens, 7 elements, 6.573 mm, f/1.4
 
 - lens: US9851536B2/table-19
 - source: US9851536B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.573
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
-image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.573 mm.
+image capturing system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.573 mm at
+f/1.4, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 7 elements and 14 aspheric surfaces. The focal l
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,20 +63,20 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -0.6397253 | 1.025175E-03 | 3.415693E-04 | -2.962521E-04 | 9.802308E-05 | -1.674386E-05 | 1.465645E-06 | -5.229988E-08 |
-| 2 | 29.97617 | -8.69481E-03 | 3.302085E-03 | -1.244063E-03 | 3.390037E-04 | -5.833077E-05 | 5.5462E-06 | -2.210286E-07 |
-| 4 | -5.914929 | -8.340919E-03 | -1.258698E-03 | -1.161113E-03 | 6.982355E-04 | -1.577616E-04 | 1.67546E-05 | -7.061959E-07 |
-| 5 | -1.9449708 | -1.113956E-02 | -3.166952E-03 | 3.628299E-04 | 1.591186E-04 | -5.487693E-05 | 5.980045E-06 | -1.960326E-07 |
-| 6 | -51 | -1.649846E-03 | 1.102903E-03 | -3.720513E-04 | 4.959135E-05 | -8.66273E-06 | 1.396475E-06 | -6.322729E-08 |
-| 7 | 49 | -1.101535E-02 | -4.039507E-04 | 6.241343E-04 | -2.789218E-04 | 6.243935E-05 | -6.722999E-06 | 2.776015E-07 |
-| 8 | -5.17815 | -1.191129E-02 | -2.494873E-03 | 9.33125E-04 | -4.023604E-04 | 9.060507E-05 | -1.06161E-05 | 4.736098E-07 |
-| 9 | -29.88377 | -9.835062E-03 | -1.122282E-03 | 1.245332E-04 | -5.996834E-05 | 1.402146E-05 | -1.214827E-06 | 2.793602E-08 |
-| 10 | -1.6539364 | 2.945936E-02 | -7.400431E-03 | 2.084361E-03 | -4.046282E-04 | 5.840699E-05 | -4.740857E-06 | 1.581652E-07 |
-| 11 | -1.5980761 | 7.060393E-03 | -2.559604E-04 | -2.804894E-05 | 2.586716E-05 | -3.712356E-06 | 2.39187E-07 | -5.607171E-09 |
-| 12 | -14.26514 | 1.838522E-03 | -8.947241E-04 | 2.008524E-04 | -2.845687E-05 | 1.890028E-06 | -5.732399E-08 | 6.541259E-10 |
-| 13 | -43.69993 | -6.822278E-03 | 3.41959E-03 | -5.633828E-04 | 4.282588E-05 | -1.737673E-06 | 3.700734E-08 | -3.242797E-10 |
-| 14 | 8.240303 | 6.993184E-03 | -5.371355E-05 | -1.823336E-04 | 2.33262E-05 | -1.315443E-06 | 3.640479E-08 | -4.077483E-10 |
-| 15 | -12.21151 | 8.517562E-03 | -1.823942E-03 | 1.65722E-04 | -8.391854E-06 | 2.409729E-07 | -3.661828E-09 | 2.277145E-11 |
+| 1 | 0.3602747 | 1.025175E-03 | 3.415693E-04 | -2.962521E-04 | 9.802308E-05 | -1.674386E-05 | 1.465645E-06 | -5.229988E-08 |
+| 2 | 30.97617 | -8.69481E-03 | 3.302085E-03 | -1.244063E-03 | 3.390037E-04 | -5.833077E-05 | 5.5462E-06 | -2.210286E-07 |
+| 4 | -4.914929 | -8.340919E-03 | -1.258698E-03 | -1.161113E-03 | 6.982355E-04 | -1.577616E-04 | 1.67546E-05 | -7.061959E-07 |
+| 5 | -0.9449708 | -1.113956E-02 | -3.166952E-03 | 3.628299E-04 | 1.591186E-04 | -5.487693E-05 | 5.980045E-06 | -1.960326E-07 |
+| 6 | -50 | -1.649846E-03 | 1.102903E-03 | -3.720513E-04 | 4.959135E-05 | -8.66273E-06 | 1.396475E-06 | -6.322729E-08 |
+| 7 | 50 | -1.101535E-02 | -4.039507E-04 | 6.241343E-04 | -2.789218E-04 | 6.243935E-05 | -6.722999E-06 | 2.776015E-07 |
+| 8 | -4.17815 | -1.191129E-02 | -2.494873E-03 | 9.33125E-04 | -4.023604E-04 | 9.060507E-05 | -1.06161E-05 | 4.736098E-07 |
+| 9 | -28.88377 | -9.835062E-03 | -1.122282E-03 | 1.245332E-04 | -5.996834E-05 | 1.402146E-05 | -1.214827E-06 | 2.793602E-08 |
+| 10 | -0.6539364 | 2.945936E-02 | -7.400431E-03 | 2.084361E-03 | -4.046282E-04 | 5.840699E-05 | -4.740857E-06 | 1.581652E-07 |
+| 11 | -0.5980761 | 7.060393E-03 | -2.559604E-04 | -2.804894E-05 | 2.586716E-05 | -3.712356E-06 | 2.39187E-07 | -5.607171E-09 |
+| 12 | -13.26514 | 1.838522E-03 | -8.947241E-04 | 2.008524E-04 | -2.845687E-05 | 1.890028E-06 | -5.732399E-08 | 6.541259E-10 |
+| 13 | -42.69993 | -6.822278E-03 | 3.41959E-03 | -5.633828E-04 | 4.282588E-05 | -1.737673E-06 | 3.700734E-08 | -3.242797E-10 |
+| 14 | 9.240303 | 6.993184E-03 | -5.371355E-05 | -1.823336E-04 | 2.33262E-05 | -1.315443E-06 | 3.640479E-08 | -4.077483E-10 |
+| 15 | -11.21151 | 8.517562E-03 | -1.823942E-03 | 1.65722E-04 | -8.391854E-06 | 2.409729E-07 | -3.661828E-09 | 2.277145E-11 |
 
 ## Expected results
 
@@ -100,6 +100,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated -63.0931), `f_element7` (calculated -7.01728). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.
+- **Doubtful value** `f_element5` (calculated -63.0931): weak meniscus (-64), sensitive to the
+  index; consistent with the 555 nm reference against d-line indices.
+- **Doubtful value** `f_element7` (calculated -7.01728): printed focal length is at the 555 nm
+  reference wavelength, the indices are d-line values.

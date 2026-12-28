@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.46
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by SAMSUNG ELECTRONICS CO., LTD. from the patent "Wide-field imaging lens
 and optical image capturing device for electronic mobile devices". It has 5 elements and 10 aspheric
-surfaces. The focal length is 2.46 mm at f/1.8.
+surfaces. The focal length is 2.46 mm at f/1.8, with a half field of 39 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 2.46 mm at f/1.8.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

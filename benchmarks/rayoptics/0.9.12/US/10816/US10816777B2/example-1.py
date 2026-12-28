@@ -9,6 +9,7 @@ from rayoptics.elem.profiles import RadialPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 193.406
 STOP = 30
 EPD = -1 / 1.91
 
@@ -51,7 +52,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (13.8428, 0.9568, (1.92286, 20.88)),
     (-27.2944, 3.2889, None),
     (0.0, 6.7786, (1.51633, 64.14)),
-    (0.0, -0.005085, None),
+    (0.0, -0.000034, None),
 ]
 
 ASPHERES = {  # surface: K, A3, A4, ... A20
@@ -68,7 +69,7 @@ osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
 osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:

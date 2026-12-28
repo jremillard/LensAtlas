@@ -28,7 +28,6 @@ degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -66,22 +65,22 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1 | -1.974E-02 | -1.716E-03 | -1.116E-03 | 9.962E-04 | -3.584E-04 | 8.193E-05 | -1.195E-05 |
-| 2 | -1 | -2.27E-02 | -5.992E-03 | 3.513E-03 | -3.103E-03 | 2.043E-03 | -7.758E-04 | 1.705E-04 |
-| 4 | -3.839 | 7.212E-03 | -4.181E-03 | 3.159E-03 | -4.026E-03 | 2.57E-03 | -8.997E-04 | 1.814E-04 |
-| 5 | -101 | 1.224E-02 | -4.638E-02 | 4.725E-02 | -2.989E-02 | 1.318E-02 | -3.963E-03 | 7.549E-04 |
-| 6 | -7.091 | -2.166E-02 | 2.433E-02 | -2.281E-02 | 1.897E-02 | -9.439E-03 | 2.934E-03 | -5.799E-04 |
-| 7 | -1 | 2.405E-02 | -2.01E-02 | -1.203E-02 | 2.474E-02 | -1.565E-02 | 5.684E-03 | -1.267E-03 |
-| 8 | -1 | -3.023E-02 | 3.136E-02 | -6.414E-02 | 5.857E-02 | -2.942E-02 | 9.073E-03 | -1.728E-03 |
-| 9 | -5.102 | -1.69E-02 | 4.553E-02 | -5.57E-02 | 3.961E-02 | -1.529E-02 | 2.727E-03 | 9.274E-05 |
-| 10 | -1 | -4.092E-02 | 1.334E-02 | 6.728E-04 | -5.723E-03 | 4.72E-03 | -2.656E-03 | 1.021E-03 |
-| 11 | -1 | -3.221E-02 | -2.474E-02 | 5.981E-02 | -6.728E-02 | 4.543E-02 | -1.931E-02 | 5.042E-03 |
-| 12 | -1 | -1.261E-02 | 9.419E-05 | -1.94E-02 | 1.963E-02 | -1.045E-02 | 3.103E-03 | -4.725E-04 |
-| 13 | -1 | 2.904E-02 | -5.55E-02 | 1.045E-02 | 1.225E-02 | -9.782E-03 | 3.366E-03 | -6.237E-04 |
-| 14 | -1 | 7.452E-02 | -9.795E-02 | 3.936E-02 | -6.555E-03 | -7.74E-04 | 5.85E-04 | -1.187E-04 |
-| 15 | -1 | 6.919E-02 | -7.392E-02 | 3.208E-02 | -8.523E-03 | 1.447E-03 | -1.56E-04 | 1.025E-05 |
-| 16 | -4.766 | -1.4E-01 | 3.585E-02 | -6.161E-03 | 9.909E-04 | -1.41E-04 | 1.439E-05 | -9.183E-07 |
-| 17 | -9.17 | -8.079E-02 | 2.526E-02 | -5.474E-03 | 8.372E-04 | -8.927E-05 | 6.367E-06 | -2.865E-07 |
+| 1 | 0 | -1.974E-02 | -1.716E-03 | -1.116E-03 | 9.962E-04 | -3.584E-04 | 8.193E-05 | -1.195E-05 |
+| 2 | 0 | -2.27E-02 | -5.992E-03 | 3.513E-03 | -3.103E-03 | 2.043E-03 | -7.758E-04 | 1.705E-04 |
+| 4 | -2.839 | 7.212E-03 | -4.181E-03 | 3.159E-03 | -4.026E-03 | 2.57E-03 | -8.997E-04 | 1.814E-04 |
+| 5 | -100 | 1.224E-02 | -4.638E-02 | 4.725E-02 | -2.989E-02 | 1.318E-02 | -3.963E-03 | 7.549E-04 |
+| 6 | -6.091 | -2.166E-02 | 2.433E-02 | -2.281E-02 | 1.897E-02 | -9.439E-03 | 2.934E-03 | -5.799E-04 |
+| 7 | 0 | 2.405E-02 | -2.01E-02 | -1.203E-02 | 2.474E-02 | -1.565E-02 | 5.684E-03 | -1.267E-03 |
+| 8 | 0 | -3.023E-02 | 3.136E-02 | -6.414E-02 | 5.857E-02 | -2.942E-02 | 9.073E-03 | -1.728E-03 |
+| 9 | -4.102 | -1.69E-02 | 4.553E-02 | -5.57E-02 | 3.961E-02 | -1.529E-02 | 2.727E-03 | 9.274E-05 |
+| 10 | 0 | -4.092E-02 | 1.334E-02 | 6.728E-04 | -5.723E-03 | 4.72E-03 | -2.656E-03 | 1.021E-03 |
+| 11 | 0 | -3.221E-02 | -2.474E-02 | 5.981E-02 | -6.728E-02 | 4.543E-02 | -1.931E-02 | 5.042E-03 |
+| 12 | 0 | -1.261E-02 | 9.419E-05 | -1.94E-02 | 1.963E-02 | -1.045E-02 | 3.103E-03 | -4.725E-04 |
+| 13 | 0 | 2.904E-02 | -5.55E-02 | 1.045E-02 | 1.225E-02 | -9.782E-03 | 3.366E-03 | -6.237E-04 |
+| 14 | 0 | 7.452E-02 | -9.795E-02 | 3.936E-02 | -6.555E-03 | -7.74E-04 | 5.85E-04 | -1.187E-04 |
+| 15 | 0 | 6.919E-02 | -7.392E-02 | 3.208E-02 | -8.523E-03 | 1.447E-03 | -1.56E-04 | 1.025E-05 |
+| 16 | -3.766 | -1.4E-01 | 3.585E-02 | -6.161E-03 | 9.909E-04 | -1.41E-04 | 1.439E-05 | -9.183E-07 |
+| 17 | -8.17 | -8.079E-02 | 2.526E-02 | -5.474E-03 | 8.372E-04 | -8.927E-05 | 6.367E-06 | -2.865E-07 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -115,6 +114,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | -100.655 | mm | 0.805 | printed | TABLE-US-00021 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 17.539 | mm | 0.14 | printed | TABLE-US-00021 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -5.844 | mm | 0.0468 | printed | TABLE-US-00021 or the text next to it |
+| ih | image height of the chief ray, magnitude | 34.8 deg | 4.63 | mm | 0.0926 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 
@@ -125,3 +125,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- With the printed conic constants and coefficients the outer quarter of the F/1.9 aperture is
+  strongly aberrated (about 0.1 mm at the rim); one printed aspheric value is probably wrong, which
+  one cannot be told.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

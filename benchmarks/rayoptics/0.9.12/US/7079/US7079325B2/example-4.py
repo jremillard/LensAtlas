@@ -1,4 +1,4 @@
-"""US7079325B2/example-4: camera lens, 8 elements, 1 mm, f/3.58. RayOptics 0.9.12.
+"""US7079325B2/example-4: camera lens, 8 elements, 1 mm, f/3. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 9
-EPD = 1 / 3.58
+EPD = 1 / 3
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-1.916, 0.066, (1.84666, 23.82)),  # 1

@@ -41,7 +41,7 @@ to 11.33, with a half field of 4.95 to 2.07 degrees. The table gives 3 positions
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 250 | 7.63 | 4.95 | 65.81 | 78.31 | 10.19 | 20 | 10 | 70.11 |
 | 2 | 416.21 | 9.8 | 2.98 | 83.22 | 42.49 | 7.87 | 10.35 | 14.43 | 113.47 |
-| 3 | 600 | 11.33 | 2.07 | 102.6 | 2.62 | 5.79 | 1 | 17.98 | 161.73 |
+| 3 | 600 | 11.33 | 2.07 | 102.6 | 2.62 | 5.28 | 1 | 17.98 | 161.73 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,10 +83,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 250 | mm | 1 | printed | TABLE-US-00013 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 70.11 | mm | 0.28 | printed | TABLE-US-00013 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 4.95 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 416.21 | mm | 1.66 | printed | TABLE-US-00013 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 113.47 | mm | 0.454 | printed | TABLE-US-00013 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 2.98 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 | f_3 | focal length | position 3 | 600 | mm | 2.4 | printed | TABLE-US-00013 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 161.73 | mm | 0.647 | printed | TABLE-US-00013 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 2.07 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,5 +100,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_3`
-  (calculated 160.64). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: image height,
+  thicknesses.
+- The telephoto d13 is misprinted as 5.79 and is read as 5.28, which gives the printed overall
+  length 329.37.
+- **Doubtful value** `ih_1` (calculated 22.2767): the printed height is that without distortion.

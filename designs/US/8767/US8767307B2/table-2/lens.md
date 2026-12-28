@@ -78,3 +78,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - An AI added the object distance and the image distance from the table by hand.
+- A second AI compared the numbers with the text of the patent and found no mistake.

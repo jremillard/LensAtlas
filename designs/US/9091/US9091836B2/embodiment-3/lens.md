@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.21
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 34.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Lens module". It has
-5 elements and 10 aspheric surfaces. The focal length is 4.21 mm at f/2.2.
+5 elements and 10 aspheric surfaces. The focal length is 4.21 mm at f/2.2, with a half field of
+34.85 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 34.85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,5 +90,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated -100.379). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- This prescription (Table 7) is the patent's Fourth Embodiment, not the third.
+- **Doubtful value** `f_element4` (calculated -100.379): the text and Table 11 print f4 = -95.01,
+  the Table 7 prescription gives -100.38.

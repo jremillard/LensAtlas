@@ -1,4 +1,4 @@
-"""LensLibrary/Yu2024: water-immersion objective for two-photon microscopy. Optiland 0.7.1."""
+"""LensLibrary/Yu2024: long-working-distance air objective for two-photon microscopy. Optiland 0.7.1."""
 
 import json
 

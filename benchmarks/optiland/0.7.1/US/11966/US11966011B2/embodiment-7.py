@@ -1,4 +1,4 @@
-"""US11966011B2/embodiment-7: camera lens, 5 elements, 1 mm. Optiland 0.7.1.
+"""US11966011B2/embodiment-7: wide-angle lens, 5 elements, 1 mm, f/1.96. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,8 +11,9 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 80.0
 STOP = 7
-EPD = 1 / 4  # the F-number is not given, and no result depends on it
+EPD = 1 / 1.96
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (10.0, 1.0, (1.84, 42.9)),  # 1
@@ -46,10 +47,10 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, distance=INF, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US11966011B2/embodiment-7")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         number = first + i - 1  # in the lens
@@ -76,7 +77,7 @@ def build(table, epd, first=1, stop=STOP):
     return lens
 
 
-lens = build(ROWS, EPD)
+lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
 out = {"f": value(lens.paraxial.f2())}
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it

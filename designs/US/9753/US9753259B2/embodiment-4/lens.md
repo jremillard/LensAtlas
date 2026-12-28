@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 2.46 mm
+# Wide-angle lens, 6 elements, 2.46 mm, f/1.6
 
 - lens: US9753259B2/embodiment-4
 - source: US9753259B2
 - example: Embodiment 4, TABLE-US-00014 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.46
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 6 elements and 8 aspheric surfaces. The focal length is 2.46 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 6 elements and 8 aspheric surfaces. The focal length is 2.46 mm at f/1.6,
+with a half field of 70 degrees.
 
 ## Conventions
 
@@ -33,8 +34,8 @@ image capturing system". It has 6 elements and 8 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -45,8 +46,8 @@ image capturing system". It has 6 elements and 8 aspheric surfaces. The focal le
 | 2 | 7.47121 | 1.351266 | air |  |
 | 3 | 11.11563 | 2.699904 | 1.565 / 54.5 | element 2, asphere |
 | 4 | 2.78934 | 3.099904 | air | asphere |
-| 5 | 13.82223 | 9.974673 | 2.00272 / 19.32 | element 3, conic |
-| 6 | 11.10334 | 0.28217 | air | conic |
+| 5 | 13.82223 | 9.974673 | 2.00272 / 19.32 | element 3 |
+| 6 | 11.10334 | 0.28217 | air |  |
 | 7 | infinity | 0.05 | air | stop |
 | 8 | 6.91461 | 1.422216 | 1.565 / 58 | element 4, asphere |
 | 9 | -9.34498 | 0.05 | air | asphere |
@@ -63,8 +64,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 3 | -3.895753 | -6.872493E-04 | -5.713381E-05 | -4.922138E-07 | 4.37928E-08 |
 | 4 | -1.5305419 | -5.196963E-04 | -9.126514E-05 | 7.401893E-06 | -1.324272E-06 |
-| 5 | -1 | 0 | 0 | 0 | 0 |
-| 6 | -1 | 0 | 0 | 0 | 0 |
 | 8 | 0.287252 | 4.118629E-04 | -1.136292E-05 | -2.276806E-06 | 9.598033E-08 |
 | 9 | -1.07238133 | 8.346616E-05 | 3.769059E-06 | -9.982125E-07 | 7.401288E-08 |
 | 10 | -2.102549 | -3.694356E-04 | -6.297694E-05 | 2.259523E-06 | -4.631574E-07 |
@@ -83,6 +82,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 7.24079 | mm | 0.0579 | printed | TABLE-US-00014 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 7.96895 | mm | 0.0638 | printed | TABLE-US-00014 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | 30.0923 | mm | 0.241 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 70 deg | 4 | mm | 0.08 | printed | TABLE-US-00014 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,6 +93,15 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated 67.2711), `f_element6` (calculated 30.3505). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, conic constants.
+- The aspheric data of this embodiment do not agree with its own inflection-point and arc-length
+  tables, so off-axis drawings are unreliable.
+- **Doubtful value** `f_element3` (calculated 67.2711): printed 65.9907 fits an index at 555 nm, the
+  listed indices are d-line (67.27).
+- **Doubtful value** `f_element6` (calculated 30.3505): printed 30.0923 fits an index at 555 nm, the
+  listed indices are d-line (30.35).
+- **Doubtful value** `ih` (calculated 2.2192): printed HOI is 4.0 (30/7.5) but the printed
+  prescription puts the chief ray at 70 degrees at 2.22.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

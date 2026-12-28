@@ -1,4 +1,4 @@
-"""US12345951B2/embodiment-1: camera lens, 8 elements, 3.35 mm, f/2. RayOptics 0.9.12.
+"""US12345951B2/embodiment-1: wide-angle lens, 8 elements, 3.35 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """

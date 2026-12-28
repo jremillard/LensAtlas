@@ -1,24 +1,25 @@
-# Camera lens, 13 elements, 1 mm
+# Wide-angle lens, 13 elements, 1 mm, f/2.41
 
 - lens: US8937773B2/example-3
 - source: US8937773B2
 - example: Example 3, TABLE-US-00005 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 13
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.41
+- half_field_deg: 61.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Fujifilm Corporation from the patent "Projection lens and projection display
-apparatus". It has 13 elements and 4 aspheric surfaces. The focal length is 1 mm.
+A wide-angle lens by Fujifilm Corporation from the patent "Projection lens and projection display
+apparatus". It has 13 elements and 4 aspheric surfaces. The focal length is 1 mm at f/2.41, with a
+half field of 61.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ apparatus". It has 13 elements and 4 aspheric surfaces. The focal length is 1 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 23.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 61.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +63,7 @@ apparatus". It has 13 elements and 4 aspheric surfaces. The focal length is 1 mm
 | 20 | 2.7234 | 0.8138 | 1.58313 / 59.46 | element 11, asphere |
 | 21 | -3.5848 | 0.0761 | air | asphere |
 | 22 | -35.0929 | 0.9318 | 1.80518 / 25.42 | element 12 |
-| 23 | 2.3992 | 0.0062 | air |  |
+| 23 | 2.3992 | 0.0062 | air | stop |
 | 24 | 2.474 | 0.9209 | 1.48749 / 70.23 | element 13 |
 | 25 | -2.474 | 3.5719 | air |  |
 | 26 | infinity | 0.1631 | 1.51633 / 64.14 |  |
@@ -90,6 +91,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 3.782 | mm | 0.0151 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 61.5 deg | 1.879 | mm | 0.0376 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,3 +104,10 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, stop.
+- No stop is marked in the patent. Surface 23 is used because the printed reduction-side pupil
+  distance (-5.098) puts the stop just (0.14 mm) in front of it; with the stop on surface 1 no
+  off-axis rays pass. The image height is half the printed image circle diameter.
+- **Doubtful value** `ih` (no ray gets through): the printed image height is 1.879 (half of Im.φ
+  3.758); the chief ray traced with the printed aspheres is lost above about 50 degrees.

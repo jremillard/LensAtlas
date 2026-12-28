@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 0.91 mm, f/2
+# Wide-angle lens, 7 elements, 0.91 mm, f/2
 
 - lens: US10698180B2/embodiment-6
 - source: US10698180B2
 - example: Embodiment 6, TABLE-US-00015 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.91
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 96.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens assembly, image
-capturing unit and electronic device". It has 7 elements and 8 aspheric surfaces. The focal length
-is 0.91 mm at f/2.
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens assembly,
+image capturing unit and electronic device". It has 7 elements and 8 aspheric surfaces. The focal
+length is 0.91 mm at f/2, with a half field of 96.4 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 0.91 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 96.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

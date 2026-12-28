@@ -5,7 +5,7 @@
 - example: Embodiment 11, TABLE-US-00040 in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: odd asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing lens assembly,
-image capturing unit and electronic device". It has 4 elements and 9 aspheric surfaces. The focal
+image capturing unit and electronic device". It has 4 elements and 8 aspheric surfaces. The focal
 length is 8.61 mm at f/2.05, with a half field of 13.1 degrees.
 
 ## Conventions
@@ -41,7 +41,7 @@ length is 8.61 mm at f/2.05, with a half field of 13.1 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -1.016 | air | stop, asphere |
+| 1 | infinity | -1.016 | air | stop |
 | 2 | 2.5572 | 1.74 | 1.545 / 56.1 | element 1, asphere |
 | 3 | -6.267 | 0.06 | air | asphere |
 | 4 | 6.6955 | 0.411 | 1.614 / 25.6 | element 2, asphere |
@@ -58,41 +58,27 @@ length is 8.61 mm at f/2.05, with a half field of 13.1 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A1 | A2 | A3 | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | -6.995793E-05 | -9.617386E-04 | 1.560573E-04 | 1.321483E-03 | -1.829376E-03 | 1.153006E-03 | -5.355816E-04 |
-| 2 | -4.827283 | 0 | 0 | 0 | 3.5251024E-02 | 0 | -6.78949694E-03 | 0 |
-| 3 | -14.44012 | 0 | 0 | 0 | 3.55385205E-03 | 0 | -1.32612828E-05 | 0 |
-| 4 | 5.480658 | 0 | 0 | 0 | -7.24137494E-02 | 0 | 3.21869933E-02 | 0 |
-| 5 | -7.062648 | 0 | 0 | 0 | 4.06007344E-02 | 0 | -5.07536103E-02 | 0 |
-| 9 | -13.16745 | 0 | 0 | 0 | -9.22991357E-02 | 0 | 1.52611941E-01 | 0 |
-| 10 | 2.346047 | 0 | 0 | 0 | -2.71744213E-01 | 0 | 7.35950641E-01 | 0 |
-| 11 | 4.79861 | 0 | 0 | 0 | -2.76512584E-01 | 0 | 9.03636164E-01 | 0 |
-| 12 | 25.61551 | 0 | 0 | 0 | -8.64642741E-03 | 0 | -3.22885328E-03 | 0 |
+| 2 | -4.827283 | 3.5251024E-02 | -6.78949694E-03 | 1.64367185E-03 | -2.40218423E-04 | 1.66899294E-05 | -2.96813217E-07 | 0 |
+| 3 | -14.44012 | 3.55385205E-03 | -1.32612828E-05 | 4.78684635E-04 | -3.37133992E-04 | 8.42440575E-05 | -7.34014649E-06 | 0 |
+| 4 | 5.480658 | -7.24137494E-02 | 3.21869933E-02 | -7.19120725E-03 | 2.54164144E-04 | 2.59090775E-04 | -4.08803611E-05 | 0 |
+| 5 | -7.062648 | 4.06007344E-02 | -5.07536103E-02 | 6.23952212E-02 | -3.91043729E-02 | 1.34119123E-02 | -1.84289978E-03 | 0 |
+| 9 | -13.16745 | -9.22991357E-02 | 1.52611941E-01 | -4.52698538E-01 | 7.74339054E-01 | -8.31780968E-01 | 5.60231917E-01 | -2.27570879E-01 |
+| 10 | 2.346047 | -2.71744213E-01 | 7.35950641E-01 | -1.2993518E+00 | 1.38944957E+00 | -9.42161701E-01 | 4.07855773E-01 | -1.08856976E-01 |
+| 11 | 4.79861 | -2.76512584E-01 | 9.03636164E-01 | -1.60635514E+00 | 1.72965158E+00 | -1.19222448E+00 | 5.32559369E-01 | -1.49706384E-01 |
+| 12 | 25.61551 | -8.64642741E-03 | -3.22885328E-03 | -3.82288349E-03 | -6.68384215E-04 | 3.71802041E-03 | -2.60561066E-03 | 8.58241028E-04 |
 
-| surface | A8 | A9 | A10 | A12 | A14 | A16 | A18 |
-|---|---|---|---|---|---|---|---|
-| 1 | 2.007424E-04 | -5.130121E-05 | 6.439034E-06 | 0 | 0 | 0 | 0 |
-| 2 | 1.64367185E-03 | 0 | -2.40218423E-04 | 1.66899294E-05 | -2.96813217E-07 | 0 | 0 |
-| 3 | 4.78684635E-04 | 0 | -3.37133992E-04 | 8.42440575E-05 | -7.34014649E-06 | 0 | 0 |
-| 4 | -7.19120725E-03 | 0 | 2.54164144E-04 | 2.59090775E-04 | -4.08803611E-05 | 0 | 0 |
-| 5 | 6.23952212E-02 | 0 | -3.91043729E-02 | 1.34119123E-02 | -1.84289978E-03 | 0 | 0 |
-| 9 | -4.52698538E-01 | 0 | 7.74339054E-01 | -8.31780968E-01 | 5.60231917E-01 | -2.27570879E-01 | 5.02161382E-02 |
-| 10 | -1.2993518E+00 | 0 | 1.38944957E+00 | -9.42161701E-01 | 4.07855773E-01 | -1.08856976E-01 | 1.61281967E-02 |
-| 11 | -1.60635514E+00 | 0 | 1.72965158E+00 | -1.19222448E+00 | 5.32559369E-01 | -1.49706384E-01 | 2.40494707E-02 |
-| 12 | -3.82288349E-03 | 0 | -6.68384215E-04 | 3.71802041E-03 | -2.60561066E-03 | 8.58241028E-04 | -1.4270437E-04 |
-
-| surface | A20 |
-|---|---|
-| 1 | 0 |
-| 2 | 0 |
-| 3 | 0 |
-| 4 | 0 |
-| 5 | 0 |
-| 9 | -4.53662144E-03 |
-| 10 | -9.90719176E-04 |
-| 11 | -1.67392674E-03 |
-| 12 | 9.75576397E-06 |
+| surface | A18 | A20 |
+|---|---|---|
+| 2 | 0 | 0 |
+| 3 | 0 | 0 |
+| 4 | 0 | 0 |
+| 5 | 0 | 0 |
+| 9 | 5.02161382E-02 | -4.53662144E-03 |
+| 10 | 1.61281967E-02 | -9.90719176E-04 |
+| 11 | 2.40494707E-02 | -1.67392674E-03 |
+| 12 | -1.4270437E-04 | 9.75576397E-06 |
 
 ## Expected results
 
@@ -113,3 +99,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- The image-side surface of lens 3 is a metasurface (surface 7); its phase profile cannot be
+  represented and the surface is flat here.

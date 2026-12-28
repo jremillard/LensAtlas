@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 1.62 mm, f/1.8
+# Wide-angle lens, 7 elements, 1.62 mm, f/1.8
 
 - lens: US11415775B2/embodiment-1
 - source: US11415775B2
 - example: Embodiment 1, TABLE-US-00004 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 1.62
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 106.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Ultra-wide-angle lens
+A wide-angle lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Ultra-wide-angle lens
 including six lenses of --++-+ refractive powers, or seven lenses of --++-++ or ---+-++ refractive
-powers". It has 7 elements and 4 aspheric surfaces. The focal length is 1.62 mm at f/1.8.
+powers". It has 7 elements and 4 aspheric surfaces. The focal length is 1.62 mm at f/1.8, with a
+half field of 106.3 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ powers". It has 7 elements and 4 aspheric surfaces. The focal length is 1.62 mm 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 106.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,3 +83,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

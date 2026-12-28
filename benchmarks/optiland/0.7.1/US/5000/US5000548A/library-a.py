@@ -70,6 +70,7 @@ y, u = lens.paraxial.marginal_ray()
 y_far, u_far = far.paraxial.marginal_ray()
 out = {
     "bf": -value(y[-2]) / value(u[-2]),
+    "f": value(far.paraxial.f2()),
     "zemax_f": abs(value(far.paraxial.f2())),
     "zemax_bf": -value(y_far[-2]) / value(u_far[-2]),
     "zemax_mag": abs(value(lens.paraxial.magnification())),

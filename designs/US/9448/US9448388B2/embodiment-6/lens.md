@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 3.06 mm
+# Wide-angle lens, 5 elements, 3.06 mm, f/2
 
 - lens: US9448388B2/embodiment-6
 - source: US9448388B2
 - example: Embodiment 6, TABLE-US-00019 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.06
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.06 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.06 mm at f/2,
+with a half field of 50 degrees.
 
 ## Conventions
 
@@ -31,18 +32,18 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 3.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 3.50904 | 0.796742 | 1.514 / 56.8 | element 1, stop, asphere |
+| 1 | 3.50904 | 0.796742 | 1.514 / 56.8 | element 1, asphere |
 | 2 | 1.59356 | 4.172675 | air | asphere |
-| 3 | infinity | -0.36597 | air |  |
+| 3 | infinity | -0.36597 | air | stop |
 | 4 | 2.36495 | 0.703695 | 1.565 / 58 | element 2, asphere |
 | 5 | -9.20538 | 0.766828 | air | asphere |
 | 6 | -3.96665 | 0.773956 | 1.565 / 58 | element 3, asphere |
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | 26.056 | mm | 0.208 | printed | TABLE-US-00019 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 4.09863 | mm | 0.0328 | printed | TABLE-US-00019 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -4.31667 | mm | 0.0345 | printed | TABLE-US-00019 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50 deg | 3.74 | mm | 0.0748 | printed | TABLE-US-00019 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, stop.

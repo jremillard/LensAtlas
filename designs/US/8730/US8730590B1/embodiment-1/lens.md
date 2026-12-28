@@ -41,14 +41,14 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.53 | 0.504 | 1.537 / 8.41 | element 1, asphere |
+| 1 | 1.53 | 0.504 | 1.537 | element 1, asphere |
 | 2 | 2.048 | 0.161 | air | asphere |
 | 3 | infinity | 0.051 | air | stop |
-| 4 | -17.732 | 0.512 | 1.537 / 2.88 | element 2, asphere |
+| 4 | -17.732 | 0.512 | 1.537 | element 2, asphere |
 | 5 | -1.435 | 0.179 | air | asphere |
-| 6 | -0.591 | 0.411 | 1.537 / 6.53 | element 3, asphere |
+| 6 | -0.591 | 0.411 | 1.537 | element 3, asphere |
 | 7 | -0.628 | 0.03 | air | asphere |
-| 8 | 0.636 | 0.384 | 1.527 / 5.33 | element 4, asphere |
+| 8 | 0.636 | 0.384 | 1.527 | element 4, asphere |
 | 9 | 0.651 | 0.45 | air | asphere |
 | 10 | infinity | 0.3 | 1.51 |  |
 | 11 | infinity | 0.184 | air | to the image |
@@ -69,6 +69,10 @@ degrees.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.5 | mm | 0.051 | printed | TABLE-US-00001 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 8.41 | mm | 0.0673 | printed | TABLE-US-00001 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | 2.88 | mm | 0.023 | printed | TABLE-US-00001 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 6.53 | mm | 0.0522 | printed | TABLE-US-00001 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | 5.33 | mm | 0.0426 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +85,6 @@ degrees.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, Abbe numbers.
+- The table prints no Abbe numbers; its last column is the focal length of each lens element.

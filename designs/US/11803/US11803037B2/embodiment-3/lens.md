@@ -104,6 +104,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -8.39514), `f_element5` (calculated -801.473). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `f_element2` (calculated -8.39514): table 13 f2 -8.323 does not follow exactly
+  from the printed data (gives -8.40).
+- **Doubtful value** `f_element5` (calculated -801.473): element 5 is almost afocal, so its focal
+  length is hypersensitive to rounding of R9, R10 and the index.
+- **Doubtful value** `ih` (calculated 3.97461): the edge ray cannot be traced to 47.2 deg with the
+  printed aspheres.

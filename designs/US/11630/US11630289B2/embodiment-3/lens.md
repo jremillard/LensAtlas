@@ -1,25 +1,25 @@
-# Telephoto lens, 5 elements, 8.51 mm, f/4.45
+# Miniature camera lens, 5 elements, 8.51 mm, f/3.05
 
 - lens: US11630289B2/embodiment-3
 - source: US11630289B2
 - example: Embodiment 3, TABLE-US-00007 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.51
-- f_number: 4.45
-- half_field_deg: 5.3
+- f_number: 3.05
+- half_field_deg: 13.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system, image
-capturing unit and electronic device". It has 5 elements and 13 aspheric surfaces. The focal length
-is 8.51 mm at f/4.45, with a half field of 5.3 degrees.
+A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens system,
+image capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal
+length is 8.51 mm at f/3.05, with a half field of 13.7 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 8.51 mm at f/4.45, with a half field of 5.3 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.3 degrees.
+- Half field: 13.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -47,13 +47,13 @@ is 8.51 mm at f/4.45, with a half field of 5.3 degrees.
 | 4 | 1.729 | 6.227 | air | asphere |
 | 5 | 5.206 | 1.744 | 1.544 / 56 | element 3, asphere |
 | 6 | -12.633 | -0.02 | air | asphere |
-| 7 | infinity | 5.056 | air | stop, asphere |
+| 7 | infinity | 5.056 | air | stop |
 | 8 | -16.945 | 1 | 1.669 / 19.5 | element 4, asphere |
 | 9 | 7.666 | 0.227 | air | asphere |
 | 10 | -13.53 | 1 | 1.544 / 56 | element 5, asphere |
 | 11 | -3.059 | 0.5 | air | asphere |
-| 12 | infinity | 0.21 | 1.517 / 64.2 | asphere |
-| 13 | infinity | 5.286 | air | asphere, to the image |
+| 12 | infinity | 0.21 | 1.517 / 64.2 |  |
+| 13 | infinity | 5.286 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,13 +65,10 @@ Materials are index / Abbe number.
 | 4 | -1.6674 | -7.0849E-03 | 1.0049E-03 | -3.8075E-06 | -3.8365E-05 | 1.0204E-05 | -1.3637E-06 | 6.8695E-08 |
 | 5 | 2.8397 | -2.528E-03 | -2.833E-05 | -9.1157E-05 | 3.6043E-05 | -1.0256E-05 | 1.4821E-06 | -1.0046E-07 |
 | 6 | -80.494 | -3.7709E-03 | 1.4539E-03 | -3.9902E-04 | 1.1911E-04 | -2.3765E-05 | 2.8158E-06 | -1.3604E-07 |
-| 7 | -1.7406 | -9.5186E-03 | 2.7212E-03 | -8.9803E-04 | 2.409E-04 | -8.0331E-05 | 1.538E-05 | -9.3673E-07 |
 | 8 | 5 | -1.8585E-02 | -2.7613E-03 | 2.4406E-03 | -6.9649E-04 | 1.0151E-04 | -5.5754E-06 | -1.0496E-07 |
 | 9 | -69.986 | 1.3837E-02 | -1.8018E-02 | 6.7447E-03 | -1.4084E-03 | 1.593E-04 | -7.3197E-06 | -1.3832E-07 |
 | 10 | -62.362 | 1.8408E-02 | -9.7685E-03 | 1.4557E-03 | 3.3874E-04 | -1.4676E-04 | 1.9395E-05 | -9.5792E-07 |
 | 11 | -5.2428 | -1.2763E-02 | 6.5829E-04 | 1.6555E-03 | -9.0256E-04 | 2.5159E-04 | -3.4681E-05 | 1.8135E-06 |
-| 12 | -25.139 | 1.226E-02 | -2.1963E-02 | 8.5705E-03 | -1.2752E-03 | -1.8003E-05 | 1.611E-05 | 0 |
-| 13 | -39.337 | 9.0922E-03 | -5.7658E-03 | -4.1173E-03 | 5.4841E-03 | -1.9969E-03 | 3.1274E-04 | -1.8366E-05 |
 
 | surface | A18 |
 |---|---|
@@ -81,13 +78,10 @@ Materials are index / Abbe number.
 | 4 | 0 |
 | 5 | 1.4984E-08 |
 | 6 | -1.466E-07 |
-| 7 | 0 |
 | 8 | 0 |
 | 9 | 0 |
 | 10 | 0 |
 | 11 | 0 |
-| 12 | 0 |
-| 13 | 0 |
 
 ## Expected results
 
@@ -109,3 +103,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants, aspheric terms.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

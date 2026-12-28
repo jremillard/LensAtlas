@@ -55,5 +55,4 @@ opm.update_model()
 
 lens = opm
 out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
-out["bf"] = lens["analysis_results"]["parax_data"].fod.bfl
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.41 mm
+# Miniature camera lens, 5 elements, 3.41 mm, f/1.8
 
 - lens: US10996437B2/table-37
 - source: US10996437B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.41
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 43.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Imaging lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.41 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.41 mm at f/1.8, with a half field
+of 43.4 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.41 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 43.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +63,7 @@ Materials are index / Abbe number.
 | 3 | -98.3028 | -8.07E-02 | 2.6162E-01 | -2.491E-01 | -1.8014E+00 | 7.5359E+00 | -1.4309E+01 | 1.5077E+01 |
 | 4 | 61.5837 | -1.0784E-01 | 5.462E-01 | -1.0807E+00 | 2.1444E-01 | 4.6725E+00 | -1.314E+01 | 1.77E+01 |
 | 5 | 0.7448 | -1.075E-01 | 2.9853E-01 | -4.622E-01 | 9.961E-01 | -3.9322E+00 | 1.1357E+01 | -1.8479E+01 |
-| 6 | 86.1136 | -2.2934E-01 | 1.1405E+00 | -9.203E+00 | 0 | 0 | 0 | 0 |
+| 6 | 86.1136 | -2.2934E-01 | 1.1405E+00 | -9.203E+00 | 4.5162E+01 | -1.3914E+02 | 2.6925E+02 | -3.1754E+02 |
 | 7 | 60.6968 | -8.9659E-02 | -2.0145E-01 | 1.1124E+00 | -4.3707E+00 | 1.0305E+01 | -1.5111E+01 | 1.3481E+01 |
 | 8 | 25.3624 | 8.3968E-03 | 3.0137E-02 | -1.6752E-01 | 6.8817E-02 | 2.3315E-01 | -3.9035E-01 | 2.6107E-01 |
 | 9 | -4.6194 | -6.7394E-02 | 5.4299E-02 | -7.841E-02 | 4.9968E-02 | 2.1714E-02 | -3.6314E-02 | 1.5859E-02 |
@@ -75,7 +76,7 @@ Materials are index / Abbe number.
 | 3 | -8.4736E+00 | 1.9748E+00 |
 | 4 | -1.2367E+01 | 3.5618E+00 |
 | 5 | 1.5732E+01 | -5.4139E+00 |
-| 6 | 0 | 0 |
+| 6 | 2.0807E+02 | -5.7681E+01 |
 | 7 | -6.7263E+00 | 1.4535E+00 |
 | 8 | -8.2819E-02 | 1.0439E-02 |
 | 9 | -3.0879E-03 | 2.3255E-04 |
@@ -102,3 +103,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

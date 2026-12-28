@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 1 to 1.7 mm
+# Zoom lens, 15 elements, 1 to 1.7 mm, f/1.6
 
 - lens: US9122045B2/example-1
 - source: US9122045B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 1.7
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 25.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM CORPORATION from the patent "Projection zoom lens and projection type
-display device". It has 15 elements and 2 aspheric surfaces. The focal length is 1 to 1.7 mm. The
-table gives 3 positions.
+display device". It has 15 elements and 2 aspheric surfaces. The focal length is 1 to 1.7 mm at
+f/1.6, with a half field of 25.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,18 +28,20 @@ table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d16 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 1.027 | 1.172 | 0.205 | 0.162 | 0.018 | -0.00551 |
+| 1 | 1 | 1.6 | 25.7 | 1.027 | 1.172 | 0.205 | 0.162 | 0.018 | -0.00551 |
 | 2 | 1.37 | not given | not given | 0.416 | 0.95 | 0.137 | 0.723 | 0.355 | -0.007979 |
 | 3 | 1.7 | not given | not given | 0.165 | 0.447 | 0.297 | 1.117 | 0.554 | -0.010427 |
 
@@ -83,8 +85,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1.46131 | 3.087E-02 | 8.0117E-01 | -2.09194E+00 | 2.5139E+00 | -1.35907E+00 | -1.2616E-01 | 6.4962E-01 |
-| 2 | -68.22073 | -4.7466E-01 | 7.0697E-01 | 2.1811E+00 | -8.45358E+00 | 1.13335E+01 | -5.17836E+00 | -2.57573E+00 |
+| 1 | -2.46131 | 3.087E-02 | 8.0117E-01 | -2.09194E+00 | 2.5139E+00 | -1.35907E+00 | -1.2616E-01 | 6.4962E-01 |
+| 2 | -69.22073 | -4.7466E-01 | 7.0697E-01 | 2.1811E+00 | -8.45358E+00 | 1.13335E+01 | -5.17836E+00 | -2.57573E+00 |
 
 | surface | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|
@@ -108,3 +110,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.

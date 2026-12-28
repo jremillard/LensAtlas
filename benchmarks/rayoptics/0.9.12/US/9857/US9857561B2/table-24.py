@@ -1,4 +1,4 @@
-"""US9857561B2/table-24: miniature camera lens, 7 elements, 3.619 mm. RayOptics 0.9.12.
+"""US9857561B2/table-24: wide-angle lens, 7 elements, 3.619 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 7
-EPD = 3.619 / 4  # the F-number is not given, and no result depends on it
+EPD = 3.619 / 1.8
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (46.10426334, 1.607, (1.565, 58)),  # 1

@@ -1,4 +1,4 @@
-# Zoom lens, 17 elements, 24.7 to 67.8 mm
+# Zoom lens, 17 elements, 24.7 to 67.8 mm, f/2.88
 
 - lens: US10386606B2/embodiment-1
 - source: US10386606B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 24.7 to 67.8
-- f_number: not given
-- half_field_deg: 35.16 to 17.44
+- f_number: 2.88
+- half_field_deg: 43.09 to 17.44
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and imaging device". It has
-17 elements and 8 aspheric surfaces. The focal length is 24.7 to 67.8 mm, with a half field of 35.16
-to 17.44 degrees. The table gives 3 positions.
+17 elements and 8 aspheric surfaces. The focal length is 24.7 to 67.8 mm at f/2.88, with a half
+field of 43.09 to 17.44 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ to 17.44 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d19 | d23 | d32 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 24.7 | not given | not given | 0.836 | 13.272 | 13.558 | 2.547 | 5.968 | 11.102 |
-| 2 | 32 | not given | 35.16 | 1.402 | 12.789 | 7.916 | 3.241 | 4.456 | 18.045 |
-| 3 | 67.8 | not given | 17.44 | 30.643 | 8.73 | 1.4 | 2.53 | 2.109 | 31.678 |
+| 1 | 24.7 | 2.88 | 43.09 | 0.836 | 13.272 | 13.558 | 2.547 | 5.968 | 11.102 |
+| 2 | 32 | 2.88 | 35.16 | 1.402 | 12.789 | 7.916 | 3.241 | 4.456 | 18.045 |
+| 3 | 67.8 | 2.88 | 17.44 | 30.643 | 8.73 | 1.4 | 2.53 | 2.109 | 31.678 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,8 +102,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.7 | mm | 0.0988 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 43.09 deg, position 1 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 32 | mm | 0.128 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 35.16 deg, position 2 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 67.8 | mm | 0.271 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 17.44 deg, position 3 | 21.64 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -114,3 +117,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- The focus on the axis is not sharp at position 3 with the printed numbers and F-number. It gets
+  sharp with A8 of surface 21 with the opposite sign, so that term may be misprinted. The table has
+  it as printed.

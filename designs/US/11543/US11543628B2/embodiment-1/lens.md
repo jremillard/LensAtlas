@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.765
 - f_number: 1.75
-- half_field_deg: not given
+- half_field_deg: 40.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera lens". It has 8
-elements and 16 aspheric surfaces. The focal length is 6.765 mm at f/1.75.
+elements and 16 aspheric surfaces. The focal length is 6.765 mm at f/1.75, with a half field of
+40.95 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 16 aspheric surfaces. The focal length is 6.765 mm at f/1.75.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.955 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,6 +113,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | 103.091 | mm | 0.825 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 168.789 | mm | 1.35 | printed | TABLE-US-00001 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -6.884 | mm | 0.0551 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.955 deg | 6.016 | mm | 0.12 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -122,3 +124,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.

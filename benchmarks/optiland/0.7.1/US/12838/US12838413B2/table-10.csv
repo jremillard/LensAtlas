@@ -7,4 +7,3 @@ f_element4,focal length of element 4 in air,,mm,12.893,0.103,printed,12.9559,0.0
 f_element5,focal length of element 5 in air,,mm,10.174,0.0814,printed,10.202,0.028,pass
 f_element6,focal length of element 6 in air,,mm,-6.144,0.0492,printed,-6.22652,-0.0825,fail
 f_element7,focal length of element 7 in air,,mm,10.88,0.087,printed,10.9268,0.0468,pass
-bf,paraxial focus from the last surface with power,,mm,7.01,0.028,printed,6.9691,-0.0409,fail

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 43.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Zoom lens for projection and projection-type
-display apparatus". It has 17 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.4.
+display apparatus". It has 17 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.4,
+with a half field of 43.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ display apparatus". It has 17 elements and 2 aspheric surfaces. The focal length
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 43.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.2 | 8.88629E-03 | 6.52304E-02 | -2.57746E-02 | 1.67479E-03 | 6.42427E-04 | 6.29479E-05 | -2.86761E-05 |
-| 2 | -3.79783 | 1.38954E-02 | 4.53365E-02 | 0 | -9.4857E-04 | -1.43694E-03 | 3.24794E-04 | 1.8424E-04 |
+| 2 | -3.79783 | 1.38954E-02 | 4.53365E-02 | -9.25232E-03 | -9.4857E-04 | -1.43694E-03 | 3.24794E-04 | 1.8424E-04 |
 
 | surface | A10 | A11 | A12 | A13 |
 |---|---|---|---|---|
@@ -105,3 +106,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- Surface 2 A5 is misprinted as -9.2S232E-03 and read as -9.25232E-03.

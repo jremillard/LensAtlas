@@ -11,15 +11,15 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 14
 
-POSITIONS = {  # focal length, F-number, d7, d13, d14, d16, d19, d27, d28
-    1: (92.73, 2.88, 1.2001, 19.9758, 14.5889, 6.4281, 2.1476, 2.352, -0.000194),
-    2: (81.26, 4.43, 9.6636, 11.5123, 9.1257, 1.4208, 12.6181, 2.3642, -40.632368),
-    3: (64.27, 5.77, 19.0827, 2.0933, 1.7, 1.3855, 20.079, 2.2847, -64.911404),
+POSITIONS = {  # focal length, F-number, object distance, d7, d13, d14, d16, d19, d27
+    1: (92.73, 2.88, 1e10, 1.2001, 19.9758, 14.5889, 6.4281, 2.1476, 2.352),
+    2: (81.26, 4.43, 214.241, 9.6636, 11.5123, 9.1257, 1.4208, 12.6181, 2.3642),
+    3: (64.27, 5.77, 138.764, 19.0827, 2.0933, 1.7, 1.3855, 20.079, 2.2847),
 }
 
 
-def rows(d7, d13, d14, d16, d19, d27, d28):
-    """Surfaces 1 to 28: radius (0 is flat), thickness, (index, Abbe number)."""
+def rows(d7, d13, d14, d16, d19, d27):
+    """Surfaces 1 to 27: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (165.2099, 5.45, (1.72, 50.23)),  # 1
         (-137.3248, 0.15, None),
@@ -48,7 +48,6 @@ def rows(d7, d13, d14, d16, d19, d27, d28):
         (-79.9676, 1.2, (1.84666, 23.78)),  # 25
         (117.604, 43.4987, None),
         (0.0, d27, None),
-        (0.0, d28, None),
     ]
 
 
@@ -60,7 +59,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -74,7 +73,7 @@ def first_order(opm):
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = first_order(lens).efl

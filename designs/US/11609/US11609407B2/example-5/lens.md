@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 7.2 | mm | 0.051 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 16.0 deg | 2.04 | mm | 0.0408 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -98,3 +99,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. A
+  number may be misprinted in the patent.

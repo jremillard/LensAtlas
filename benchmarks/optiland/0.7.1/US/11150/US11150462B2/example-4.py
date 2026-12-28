@@ -13,9 +13,9 @@ INF = np.inf
 WAVELENGTH = 0.546074  # um
 STOP = 10
 
-POSITIONS = {  # focal length, F-number, half field, d10, d12, d17
-    1: (1.0, 3.81, 67.3, 0.034, 1.012, -0.034618),
-    2: (1.025, 3.94, None, 0.497, 0.56, -0.102114),
+POSITIONS = {  # focal length, F-number, half field, object distance, d10, d12, d17
+    1: (1.0, 3.81, 67.3, 27.5, 0.034, 1.012, 0.000182),
+    2: (1.025, 3.94, None, 9.1, 0.497, 0.56, -0.000309),
 }
 
 
@@ -48,7 +48,7 @@ def value(x):
 
 def build(table, epd, angle):
     lens = Optic("US11150462B2/example-4")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -75,7 +75,7 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())

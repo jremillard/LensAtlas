@@ -1,23 +1,23 @@
-# Wide-angle lens, 5 elements, 1.71 mm, f/1.49
+# Infrared lens, 5 elements, 1.71 mm, f/1.49
 
 - lens: US11194126B2/embodiment-2
 - source: US11194126B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: wide-angle lens
+- type: infrared lens
 - elements: 5
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.71
 - f_number: 1.49
 - half_field_deg: 57.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
 
-A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Electronic device". It has 5
 elements and 10 aspheric surfaces. The focal length is 1.71 mm at f/1.49, with a half field of 57.4
 degrees.
 
@@ -25,7 +25,8 @@ degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.94 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -92,3 +93,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.

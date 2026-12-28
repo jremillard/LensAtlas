@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 22.75 to 39.95 mm
+# Zoom lens, 18 elements, 22.75 to 39.95 mm, f/2.1 to 2.4
 
 - lens: US10663842B2/table-2
 - source: US10663842B2
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 22.75 to 39.95
-- f_number: not given
-- half_field_deg: 0.04
+- f_number: 2.1 to 2.4
+- half_field_deg: 30.7 to 18.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image projection
-apparatus". It has 18 elements and 2 aspheric surfaces. The focal length is 22.75 to 39.95 mm, with
-a half field of 0.04 degrees. The table gives 2 positions.
+apparatus". It has 18 elements and 2 aspheric surfaces. The focal length is 22.75 to 39.95 mm at
+f/2.1 to 2.4, with a half field of 30.7 to 18.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ a half field of 0.04 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 17.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 18.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d12 | d15 | d17 | d22 | d28 | d32 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 22.75 | not given | not given | 30.41 | 3.64 | 3.62 | 41.54 | 5.55 | 6.87 | 7.92 |
-| 2 | 39.95 | not given | 0.044 | 6.69 | 19.9 | 15.27 | 5.89 | 2 | 19.05 | 30.74 |
+| 1 | 22.75 | 2.1 | 30.7 | 30.41 | 3.64 | 3.62 | 41.54 | 5.55 | 6.87 | 7.92 |
+| 2 | 39.95 | 2.4 | 18.7 | 6.69 | 19.9 | 15.27 | 5.89 | 2 | 19.05 | 30.74 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,8 +64,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -106.51 | 1.82 | 1.805 / 25.5 | element 8 |
 | 15 | 382.04 | d15 | air |  |
 | 16 | -437.78 | 1.6 | 1.717 / 47.9 | element 9 |
-| 17 | 52.09 | d17 | air | stop |
-| 18 | infinity | 7.22 | air |  |
+| 17 | 52.09 | d17 | air |  |
+| 18 | infinity | 7.22 | air | stop |
 | 19 | -35 | 1.6 | 1.606 / 43.7 | element 10 |
 | 20 | -207.39 | 0.75 | air |  |
 | 21 | 103.61 | 5.57 | 1.808 / 22.8 | element 11 |
@@ -98,9 +98,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 22.75 | mm | 0.091 | printed | TABLE-US-00002 or the text next to it |
-| bf_1 | paraxial focus from the last surface with power | position 1 | 72.5 | mm | 0.29 | printed | TABLE-US-00002 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 72.5 | mm | 0.29 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 39.95 | mm | 0.16 | printed | TABLE-US-00002 or the text next to it |
-| bf_2 | paraxial focus from the last surface with power | position 2 | 72.5 | mm | 0.29 | printed | TABLE-US-00002 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 72.5 | mm | 0.29 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -111,5 +111,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 72.1075). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  back focus, stop.
+- **Doubtful value** `bf_1` (calculated 9.88203): the patent means something else, or the number is
+  misprinted.
+- **Doubtful value** `bf_2` (calculated 9.40746): printed BF 72.5 is the table distance after r34
+  (4.5+38.7+19.5+d37), the same at both zooms, not a paraxial focus.

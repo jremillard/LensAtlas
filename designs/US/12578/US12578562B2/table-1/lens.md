@@ -1,9 +1,9 @@
-# Camera lens, 19 elements, 16.5 mm, f/2.91
+# Wide-angle lens, 19 elements, 16.5 mm, f/2.91
 
 - lens: US12578562B2/table-1
 - source: US12578562B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 19
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 16.5
 - f_number: 2.91
-- half_field_deg: 43.77
+- half_field_deg: 52.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Optical system, optical apparatus and method for
-manufacturing the optical system". It has 19 elements and 5 aspheric surfaces. The focal length is
-16.5 mm at f/2.91, with a half field of 43.77 degrees.
+A wide-angle lens by Nikon Corporation from the patent "Optical system, optical apparatus and method
+for manufacturing the optical system". It has 19 elements and 5 aspheric surfaces. The focal length
+is 16.5 mm at f/2.91, with a half field of 52.75 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ manufacturing the optical system". It has 19 elements and 5 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 43.772 degrees.
+- Half field: 52.752 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -96,7 +96,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 16.5 | mm | 0.066 | printed | TABLE-US-00001 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 14.914 | mm | 0.0597 | printed | TABLE-US-00001 or the text next to it |
-| ih | image height of the chief ray, magnitude | 43.772 deg | 20.787 | mm | 0.416 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 52.752 deg | 20.787 | mm | 0.416 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -107,5 +107,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih`
-  (calculated 15.04). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih` (calculated 19.5628): the printed height may be that of the image sensor,
+  or a rounded field angle.

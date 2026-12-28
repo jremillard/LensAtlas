@@ -1,4 +1,4 @@
-"""US9651757B2/embodiment-4: miniature camera lens, 5 elements, 3.688 mm. RayOptics 0.9.12.
+"""US9651757B2/embodiment-4: miniature camera lens, 5 elements, 3.688 mm, f/2.05. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,12 +9,12 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
-EPD = 3.688 / 4  # the F-number is not given, and no result depends on it
+STOP = 2
+EPD = 3.688 / 2.05
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (0.0, 0.0, None),  # 1: stop
-    (1.661715, 0.613259, (1.535, 56.1)),
+    (0.0, 0.0, None),  # 1
+    (1.661715, 0.613259, (1.535, 56.1)),  # 2: stop
     (9.5, 0.03841, None),
     (4.410298, 0.3, (1.643, 22.5)),
     (2.095114, 0.3, None),  # 5

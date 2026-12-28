@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.546074  # um
+OBJECT_DISTANCE = 60.0
 STOP = 8
 EPD = 1.46 / 4  # the F-number is not given, and no result depends on it
 
@@ -50,7 +51,7 @@ def value(x):
 
 
 lens = Optic("US10842360B2/example-3")
-lens.surfaces.add(index=0, thickness=INF)
+lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
     extra = {}
     if i in ASPHERES:

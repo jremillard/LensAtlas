@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 2.48
-- half_field_deg: not given
+- half_field_deg: 18.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by FUJIFILM Corporation from the patent "Projection zoom lens and projection type
 display device". It has 15 elements with spherical surfaces only. The focal length is 10 mm at
-f/2.48.
+f/2.48, with a half field of 18.3 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/2.48.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 18.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -86,3 +86,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

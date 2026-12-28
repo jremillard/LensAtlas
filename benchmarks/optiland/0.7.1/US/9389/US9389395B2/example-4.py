@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1
 EPD = 2.68 / 2.3
+HALF_FIELD = 40.0
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.06, None),  # 1: stop
@@ -29,14 +30,14 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
-    2: (-1.0, 0.0, -3.38e-02, -1.207e-01, 0.0, 0.0, 0.0, 0.0),
-    3: (-1.0, 0.0, 4.799e-01, -5.332e-01, -8.536e-03, 0.0, 0.0, 0.0),
-    4: (-1.0, 0.0, 8.347e-01, -5.726e-01, 2.112e-02, 0.0, 0.0, 0.0),
-    5: (-1.0, 0.0, 2.76e-01, 2.162e-02, -1.253e-01, 0.0, 0.0, 0.0),
-    6: (-1.0, 0.0, -3.012e-01, 3.276e-01, -1.236e-01, 0.0, 0.0, 0.0),
-    7: (-5.308, 0.0, 2.02e-01, -3.056e-01, 3.281e-01, -1.092e-01, 0.0, 0.0),
-    8: (-1.0, 0.0, 4.931e-02, 2.808e-02, 6.462e-03, -1.768e-02, 6.816e-03, -8.452e-04),
-    9: (-5.558, 0.0, 4.998e-02, -9.423e-03, -2.415e-03, 1.933e-03, -4.712e-04, 4.178e-05),
+    2: (0.0, -6.376e-02, -3.38e-02, -1.207e-01, 0.0, 0.0, 0.0, 0.0),
+    3: (0.0, -1.579e-01, 4.799e-01, -5.332e-01, -8.536e-03, 0.0, 0.0, 0.0),
+    4: (0.0, -3.448e-01, 8.347e-01, -5.726e-01, 2.112e-02, 0.0, 0.0, 0.0),
+    5: (0.0, -2.117e-01, 2.76e-01, 2.162e-02, -1.253e-01, 0.0, 0.0, 0.0),
+    6: (0.0, 1.673e-01, -3.012e-01, 3.276e-01, -1.236e-01, 0.0, 0.0, 0.0),
+    7: (-4.308, -1.851e-01, 2.02e-01, -3.056e-01, 3.281e-01, -1.092e-01, 0.0, 0.0),
+    8: (0.0, -3.048e-01, 4.931e-02, 2.808e-02, 6.462e-03, -1.768e-02, 6.816e-03, -8.452e-04),
+    9: (-4.558, -1.368e-01, 4.998e-02, -9.423e-03, -2.415e-03, 1.933e-03, -4.712e-04, 4.178e-05),
 }  # fmt: skip
 
 
@@ -67,8 +68,18 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(WAVELENGTH, is_primary=True)
+lens.ray_tracer.set_aiming("robust")
+
+
+def chief_ray_height(lens):
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
 
 
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

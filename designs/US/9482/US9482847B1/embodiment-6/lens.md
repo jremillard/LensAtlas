@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.202 mm
+# Wide-angle lens, 6 elements, 3.202 mm, f/2.4
 
 - lens: US9482847B1/embodiment-6
 - source: US9482847B1
 - example: Embodiment 6, TABLE-US-00024 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.202
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.202 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.202 mm at
+f/2.4, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.001 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 2.309 | mm | 0.0185 | printed | TABLE-US-00024 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 10.424 | mm | 0.0834 | printed | TABLE-US-00024 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.655 | mm | 0.0132 | printed | TABLE-US-00024 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.001 deg | 3.913 | mm | 0.0783 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,6 +96,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element3` (calculated -34.5479), `f_element5` (calculated 10.5225). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `f_element3` (calculated -34.5479): printed focal lengths are at 555 nm,
+  indices are d-line (-35.04 vs -34.55).
+- **Doubtful value** `f_element5` (calculated 10.5225): printed focal lengths are at 555 nm, indices
+  are d-line (10.42 vs 10.52).

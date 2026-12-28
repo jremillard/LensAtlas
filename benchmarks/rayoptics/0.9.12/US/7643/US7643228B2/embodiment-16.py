@@ -43,7 +43,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    3: (-1.0, 7.5524e-06, 1.0025e-09, -4.2264e-12, 8.3574e-15),
+    3: (0.0, 7.5524e-06, 1.0025e-09, -4.2264e-12, 8.3574e-15),
 }  # fmt: skip
 
 opm = OpticalModel()

@@ -42,13 +42,13 @@ of 35.6 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | -0.105 | air | stop |
-| 2 | 1.188 | 0.489 | 1.542 / 2.83 | element 1, asphere |
+| 2 | 1.188 | 0.489 | 1.542 | element 1, asphere |
 | 3 | 4.516 | 0.44 | air | asphere |
-| 4 | -4.513 | 0.221 | 1.634 / 59.23 | element 2, asphere |
+| 4 | -4.513 | 0.221 | 1.634 | element 2, asphere |
 | 5 | -4.106 | 0.11 | air | asphere |
-| 6 | -0.95 | 0.54 | 1.535 / 32.35 | element 3, asphere |
+| 6 | -0.95 | 0.54 | 1.535 | element 3, asphere |
 | 7 | -1.079 | 0.04 | air | asphere |
-| 8 | 1.146 | 0.706 | 1.535 / 48.56 | element 4, asphere |
+| 8 | 1.146 | 0.706 | 1.535 | element 4, asphere |
 | 9 | 0.941 | 0.5 | air | asphere |
 | 10 | infinity | 0.145 | 1.517 |  |
 | 11 | infinity | 0.217 | air | to the image |
@@ -71,6 +71,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.44 | mm | 0.00976 | printed | TABLE-US-00024 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 2.83 | mm | 0.0226 | printed | TABLE-US-00024 or the text next to it |
+| f_element2 | focal length of element 2 in air |  | 59.23 | mm | 0.474 | printed | TABLE-US-00024 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 32.35 | mm | 0.259 | printed | TABLE-US-00024 or the text next to it |
+| f_element4 | focal length of element 4 in air |  | 48.56 | mm | 0.388 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,3 +87,9 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
+  elements, Abbe numbers.
+- The table prints no Abbe numbers; its last column is the focal length of each lens element.
+- **Doubtful value** `f_element4` (calculated 49.0848): the printed element focal length 48.56 is
+  not met (49.08 calculated); the element is weak, so the three-digit index and rounded radii shift
+  it.

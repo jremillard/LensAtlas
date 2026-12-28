@@ -50,7 +50,7 @@ half field of 61.22 degrees.
 | 7 | -44.673 | 1.15 | 1.804 / 46.57 | element 4 |
 | 8 | 20.635 | 1.53 | air |  |
 | 9 | 27.042 | 3.9 | 1.90366 / 31.32 | element 5 |
-| 10 | -210.877 | 16.22 | air |  |
+| 10 | -210.877 | 16.05 | air |  |
 | 11 | 90.19 | 2.22 | 1.61772 / 49.81 | element 6 |
 | 12 | -71.803 | 1.13 | air | asphere |
 | 13 | 39.213 | 0.76 | 1.7552 / 27.51 | element 7 |
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses.

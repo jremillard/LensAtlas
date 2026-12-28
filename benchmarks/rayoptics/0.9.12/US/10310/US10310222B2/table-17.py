@@ -9,12 +9,12 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1
+STOP = 2
 EPD = 3.4 / 2
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (0.0, 0.15, None),  # 1: stop
-    (0.0, -0.15, None),
+    (0.0, 0.15, None),  # 1
+    (0.0, -0.15, None),  # 2: stop
     (2.1748, 0.445, (1.545, 56)),
     (5.78, 0.3013, None),
     (3.8696, 0.254, (1.64, 23.5)),  # 5

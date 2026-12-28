@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.5
 - f_number: 1.9
-- half_field_deg: not given
+- half_field_deg: 30.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by PENTAX Ricoh Imaging Company, Ltd. from the patent "Photographing lens system". It
-has 8 elements and 3 aspheric surfaces. The focal length is 8.5 mm at f/1.9.
+has 8 elements and 3 aspheric surfaces. The focal length is 8.5 mm at f/1.9, with a half field of
+30.6 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 8 elements and 3 aspheric surfaces. The focal length is 8.5 mm at f/1.9.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,6 +73,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.5 | mm | 0.051 | printed | TABLE-US-00010 or the text next to it |
+| ih | image height of the chief ray, magnitude | 30.6 deg | 4.65 | mm | 0.093 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +84,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

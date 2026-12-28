@@ -11,6 +11,7 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 546.074  # nm
+OBJECT_DISTANCE = 11.9
 STOP = 5
 EPD = 1 / 4.58
 HALF_FIELD = 68.3
@@ -29,7 +30,6 @@ ROWS = [  # radius (0 is flat), thickness, index at the e line
     (5.2211, 0.895, 1.51825),
     (0.0, 0.0149, 1.515),
     (0.0, 0.7459, 1.6135),
-    (0.0, -0.060497, None),
 ]
 
 opm = OpticalModel()
@@ -41,7 +41,7 @@ osp["fov"] = FieldSpec(
 )
 osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
-sm.gaps[0].thi = 1e10
+sm.gaps[0].thi = OBJECT_DISTANCE
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:
@@ -62,7 +62,8 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
+# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 lens = opm
-out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+out = {"f": lens["analysis_results"]["parax_data"].fod.efl / 1.6135}
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

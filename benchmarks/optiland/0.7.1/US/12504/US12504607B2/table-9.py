@@ -1,4 +1,4 @@
-"""US12504607B2/table-9: miniature camera lens, 8 elements, 9.283 mm. Optiland 0.7.1.
+"""US12504607B2/table-9: miniature camera lens, 8 elements, 9.283 mm, f/1.813. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 9.283 / 4  # the F-number is not given, and no result depends on it
+EPD = 9.283 / 1.813
+HALF_FIELD = 40.61125
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (3.5434, 0.5697, (1.546, 56)),  # 1: stop
@@ -44,14 +45,14 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     6: (5.84, -2.71e-03, -2.12e-03, 4.67e-03, -5.81e-03, 4.4e-03, -1.85e-03, 1.42e-04, 3.19e-04, -2.11e-04),
     7: (-14.2, -4.83e-03, 2.89e-03, -8.01e-03, 1.62e-02, -2.15e-02, 1.96e-02, -1.26e-02, 5.84e-03, -1.95e-03),
     8: (23.9, -5.16e-03, -2.36e-03, 1.05e-02, -2.36e-02, 3.45e-02, -3.45e-02, 2.42e-02, -1.21e-02, 4.34e-03),
-    9: (38.6, -1.64e-02, 3.95e-03, -1.55e-02, 5.32e-02, -3.7e-02, 1.83e-02, -6.5e-03, 0.0, 0.0),
-    10: (-4.44, -1.8e-02, -3.49e-03, 1.52e-02, -1.64e-02, 8.27e-03, -3.04e-03, 8.09e-04, 0.0, 0.0),
-    11: (95.7, -3.06e-02, 7.77e-03, -3.61e-03, 6.07e-03, -2.8e-03, 8.92e-04, -2.01e-04, 0.0, 0.0),
-    12: (80.6, -4.14e-02, 4.82e-03, 1.21e-03, 1.17e-03, -4.37e-04, 1.08e-04, -1.83e-05, 0.0, 0.0),
-    13: (-7.12, 6.82e-03, -1.28e-02, 5.68e-03, -1.43e-04, 2.53e-05, -3.18e-06, 2.78e-07, 0.0, 0.0),
-    14: (94.6, 2.33e-02, -5.88e-03, -2.27e-03, 1.37e-04, -1.93e-05, 1.91e-06, -1.36e-07, 0.0, 0.0),
-    15: (-36.5, -7.66e-02, 2.85e-02, -8.66e-03, 4.11e-05, -3.37e-06, 1.96e-07, -8.14e-09, 0.0, 0.0),
-    16: (-7.65, -5.04e-02, 1.77e-02, -4.83e-03, 1.77e-05, -1.48e-06, 9.02e-08, -4e-09, 0.0, 0.0),
+    9: (38.6, -1.64e-02, 3.95e-03, -1.55e-02, 3.58e-02, -5.33e-02, 5.32e-02, -3.7e-02, 1.83e-02, -6.5e-03),
+    10: (-4.44, -1.8e-02, -3.49e-03, 1.52e-02, -2.37e-02, 2.35e-02, -1.64e-02, 8.27e-03, -3.04e-03, 8.09e-04),
+    11: (95.7, -3.06e-02, 7.77e-03, -3.61e-03, 7.16e-03, -8.64e-03, 6.07e-03, -2.8e-03, 8.92e-04, -2.01e-04),
+    12: (80.6, -4.14e-02, 4.82e-03, 1.21e-03, 9.34e-04, -1.84e-03, 1.17e-03, -4.37e-04, 1.08e-04, -1.83e-05),
+    13: (-7.12, 6.82e-03, -1.28e-02, 5.68e-03, -2e-03, 5.96e-04, -1.43e-04, 2.53e-05, -3.18e-06, 2.78e-07),
+    14: (94.6, 2.33e-02, -5.88e-03, -2.27e-03, 1.95e-03, -6.59e-04, 1.37e-04, -1.93e-05, 1.91e-06, -1.36e-07),
+    15: (-36.5, -7.66e-02, 2.85e-02, -8.66e-03, 2.07e-03, -3.5e-04, 4.11e-05, -3.37e-06, 1.96e-07, -8.14e-09),
+    16: (-7.65, -5.04e-02, 1.77e-02, -4.83e-03, 1.01e-03, -1.56e-04, 1.77e-05, -1.48e-06, 9.02e-08, -4e-09),
 }  # fmt: skip
 
 ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 7, 5: 9, 6: 11, 7: 13, 8: 15}  # number: front surface
@@ -61,7 +62,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US12504607B2/table-9")
     lens.surfaces.add(index=0, thickness=INF)
@@ -87,6 +88,7 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -97,10 +99,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
 # From surface 16, the last one with power.
 out["bf"] = paraxial_focus(lens) + sum(thickness for _, thickness, _ in ROWS[15:-1])
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

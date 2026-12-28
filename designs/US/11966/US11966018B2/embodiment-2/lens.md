@@ -123,3 +123,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 4.92416): model chief ray fails below 40 deg (3.46 at 35 deg,
+  consistent with 4.443 at 42.6); coefficients not suspicious.

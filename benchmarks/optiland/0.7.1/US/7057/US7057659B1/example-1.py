@@ -33,6 +33,10 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 1.4633, None),
 ]
 
+ASPHERES = {  # surface: K, A4, A6
+    10: (0.0, -3.6137e-04, 6.0453e-07),
+}  # fmt: skip
+
 
 def value(x):
     return float(np.ravel(x)[0])
@@ -41,12 +45,21 @@ def value(x):
 lens = Optic("US7057659B1/example-1")
 lens.surfaces.add(index=0, thickness=INF)
 for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+    extra = {}
+    if i in ASPHERES:
+        conic, *terms = ASPHERES[i]
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],  # starts with r^2
+        }
     lens.surfaces.add(
         index=i,
         radius=radius,
         thickness=thickness,
         material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
         is_stop=i == STOP,
+        **extra,
     )
 lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)

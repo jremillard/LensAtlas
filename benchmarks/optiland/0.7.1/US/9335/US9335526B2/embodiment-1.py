@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 12
 
-POSITIONS = {  # focal length, F-number, half field, d3, d11, d12, d20, d23, d26
-    1: (12.4203, 4.00036, 42.1346, 0.7, 34.8894, 15.7802, 1.6, 4.9748, 17.9172),
-    2: (34.6205, 5.00034, None, 17.687, 17.9019, 3.858, 3.8322, 14.6653, 17.937453),
-    3: (96.5032, 5.8003, None, 34.5875, 1.0, 2.0198, 6.6347, 13.7024, 18.007352),
+POSITIONS = {  # focal length, F-number, half field, d3, d11, d12, d20, d23
+    1: (12.4203, 4.00036, 42.1346, 0.7, 34.8894, 15.7802, 1.6, 4.9748),
+    2: (34.6205, 5.00034, 17.3551, 17.687, 17.9019, 3.858, 3.8322, 14.6653),
+    3: (96.5032, 5.8003, 6.2652, 34.5875, 1.0, 2.0198, 6.6347, 13.7024),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -30,7 +30,7 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10
 }  # fmt: skip
 
 
-def rows(d3, d11, d12, d20, d23, d26):
+def rows(d3, d11, d12, d20, d23):
     """Surfaces 1 to 26: radius, thickness, (index, Abbe number)."""
     return [
         (38.267, 1.5, (1.94391, 25.2)),  # 1
@@ -58,7 +58,7 @@ def rows(d3, d11, d12, d20, d23, d26):
         (11.676, d23, None),
         (41.8689, 7.239, (1.58913, 61.3)),
         (-19.129, 0.7, (1.98162, 29.5)),  # 25
-        (-29.2899, d26, None),
+        (-29.2899, 18.0, None),
     ]
 
 
@@ -112,9 +112,8 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

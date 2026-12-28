@@ -36,7 +36,7 @@ is 14.26 mm at f/2.92, with a half field of 31.25 degrees.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.25 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,13 +53,13 @@ is 14.26 mm at f/2.92, with a half field of 31.25 degrees.
 | 9 | -15.1471 | 2.88 | 1.755 / 52.32 | element 4 |
 | 10 | -6.7013 | 0.2 | air |  |
 | 11 | 23.0044 | 2.94 | 1.59201 / 67.02 | element 5 |
-| 12 | -20.7345 | 8.96 | air | asphere |
+| 12 | -20.7345 | 7.7203 | air | asphere |
 | 13 | infinity | 0.5 | 1.51633 / 64.14 |  |
 | 14 | infinity | 4.6 | air |  |
 | 15 | infinity | 1.87 | 1.51633 / 64.14 |  |
 | 16 | infinity | 0.3 | air |  |
 | 17 | infinity | 0.7 | 1.51633 / 64.14 |  |
-| 18 | infinity | -0.709556 | air | to the image |
+| 18 | infinity | 0.5348 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,5 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.709556). The
-  patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: thicknesses, distance
+  to the image.

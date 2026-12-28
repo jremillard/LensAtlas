@@ -1,4 +1,4 @@
-"""US11243383B2/embodiment-2: miniature camera lens, 7 elements, 5.645 mm. Optiland 0.7.1.
+"""US11243383B2/embodiment-2: miniature camera lens, 7 elements, 5.645 mm, f/1.6. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,8 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1
-EPD = 5.645 / 4  # the F-number is not given, and no result depends on it
+EPD = 5.645 / 1.6
+HALF_FIELD = 38.585
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, -0.706, None),  # 1: stop
@@ -42,7 +43,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     6: (-13.464, -4.7228e-02, 8.4424e-03, -1.1891e-02, 7.595e-03, -4.1606e-03, 1.8175e-03, -7.47e-04, 2.1605e-04, -2.5799e-05),
     7: (-27.201, -2.1391e-02, -3.3292e-02, 4.0572e-02, -3.5377e-02, 2.2973e-02, -1.0552e-02, 3.092e-03, -5.0346e-04, 3.4527e-05),
     8: (17.819, 5.6434e-03, -3.4647e-02, 2.4373e-02, -5.2239e-03, -1.8945e-03, 1.4152e-03, -3.4826e-04, 3.984e-05, -1.7855e-06),
-    9: (-21.022, -1.3684e-02, 3.1714e-03, -8.8854e-03, 6.6773e-03, -2.5145e-03, 6.695e-04, 0.0, 0.0, 0.0),
+    9: (-21.022, -1.3684e-02, 3.1714e-03, -8.8854e-03, 6.6773e-03, -2.5145e-03, 6.695e-04, -1.473e-04, 2.2114e-05, -1.4372e-06),
     10: (11.47, -3.4193e-02, 3.3143e-02, -2.4412e-02, 1.0485e-02, -3.2416e-03, 7.4769e-04, -1.1894e-04, 1.1073e-05, -4.3844e-07),
     11: (8.8989, -1.0598e-01, 7.0334e-02, -3.1042e-02, 8.4953e-03, -1.522e-03, 1.8992e-04, -1.6768e-05, 9.5458e-07, -2.5863e-08),
     12: (-3.2981, -1.3248e-02, 1.7144e-03, -5.7895e-03, 2.4939e-03, -5.9546e-04, 8.9412e-05, -8.0316e-06, 3.8789e-07, -7.7073e-09),
@@ -58,7 +59,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US11243383B2/embodiment-2")
     lens.surfaces.add(index=0, thickness=INF)
@@ -84,12 +85,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

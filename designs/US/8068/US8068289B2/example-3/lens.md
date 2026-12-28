@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 48.85 to 77 mm, f/2.5
+# Zoom lens, 13 elements, 48.85 to 77 mm, f/2.5 to 3.2
 
 - lens: US8068289B2/example-3
 - source: US8068289B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 48.85 to 77
-- f_number: 2.5
-- half_field_deg: 27.93
+- f_number: 2.5 to 3.2
+- half_field_deg: 27.93 to 18.59
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus having
-the same". It has 13 elements and 2 aspheric surfaces. The focal length is 48.85 to 77 mm at f/2.5,
-with a half field of 27.93 degrees. The table gives 3 positions.
+the same". It has 13 elements and 2 aspheric surfaces. The focal length is 48.85 to 77 mm at f/2.5
+to 3.2, with a half field of 27.93 to 18.59 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 27.93 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 10.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ with a half field of 27.93 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d8 | d11 | d14 | d18 | d27 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 48.85 | 2.5 | 27.93 | 38.51 | 9.62 | 0.76 | 10.9 | 14.483986 |
-| 2 | 62.7 | 2.5 | 27.93 | 21.05 | 12.27 | 7.11 | 19.35 | 14.489069 |
-| 3 | 77 | 2.5 | 27.93 | 7.8 | 12.56 | 18.6 | 20.83 | 14.488494 |
+| 2 | 62.7 | 2.85 | 22.44 | 21.05 | 12.27 | 7.11 | 19.35 | 14.489069 |
+| 3 | 77 | 3.2 | 18.59 | 7.8 | 12.56 | 18.6 | 20.83 | 14.488494 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -58,8 +58,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 50.072 | 4.5 | 1.60562 / 43.7 | element 4 |
 | 8 | 129.707 | d8 | air |  |
 | 9 | 83.077 | 4.4 | 1.64 / 60.1 | element 5, asphere |
-| 10 | -128.042 | 7 | air | stop |
-| 11 | infinity | d11 | air |  |
+| 10 | -128.042 | 7 | air |  |
+| 11 | infinity | d11 | air | stop |
 | 12 | -253.928 | 7.3 | 1.7725 / 49.6 | element 6 |
 | 13 | -34.913 | 2.2 | 1.74077 / 27.8 | element 7 |
 | 14 | -104.388 | d14 | air |  |
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop.

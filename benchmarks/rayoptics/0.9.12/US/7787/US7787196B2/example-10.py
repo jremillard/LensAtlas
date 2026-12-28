@@ -26,7 +26,7 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, 1.0, None),
 ]
 
-ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
+ELEMENTS = {1: 2, 2: 4, 3: 6}  # number: front surface
 
 
 def build(table, epd, first=1):

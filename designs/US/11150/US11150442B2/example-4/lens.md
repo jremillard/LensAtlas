@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 9 to 119.955 mm, f/41.22 to 6.63
+# Zoom lens, 13 elements, 9 to 119.955 mm, f/4.12 to 6.63
 
 - lens: US11150442B2/example-4
 - source: US11150442B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 9 to 119.955
-- f_number: 41.22 to 6.63
+- f_number: 4.12 to 6.63
 - half_field_deg: 39.78 to 3.74
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
 system and imaging device". It has 13 elements and 12 aspheric surfaces. The focal length is 9 to
-119.955 mm at f/41.22 to 6.63, with a half field of 39.78 to 3.74 degrees. The table gives 3
+119.955 mm at f/4.12 to 6.63, with a half field of 39.78 to 3.74 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -38,11 +38,11 @@ positions.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d19 | d21 | d23 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 8.9996 | 41.2186 | 39.7843 | 0.7669 | 26.0974 | 5.1117 | 7.3902 | 4.5309 |
-| 2 | 32.7549 | 5.13081 | 13.5146 | 17.2917 | 7.6014 | 7.9921 | 19.1248 | 3.4267 |
-| 3 | 119.9549 | 6.63113 | 3.7437 | 37.3441 | 1 | 2.5908 | 38.2741 | 2.0274 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d19 | d21 | d23 | d28 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 8.9996 | 4.12186 | 39.7843 | 0.7669 | 26.0974 | 5.1117 | 7.3902 | 4.5309 | 0.02848 |
+| 2 | 32.7549 | 5.13081 | 13.5146 | 17.2917 | 7.6014 | 7.9921 | 19.1248 | 3.4267 | 0.02079 |
+| 3 | 119.9549 | 6.63113 | 3.7437 | 37.3441 | 1 | 2.5908 | 38.2741 | 2.0274 | -0.00214 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +76,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | -10.6308 | 1.7616 | 1.5338 / 55.6 | element 13, asphere |
 | 25 | -25.3338 | 0.15 | air | asphere |
 | 26 | infinity | 0.9 | 1.5168 / 64.2 |  |
-| 27 | infinity | 2.18 | air | to the image |
+| 27 | infinity | 2.18 | air |  |
+| 28 | infinity | d28 | air | added in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -101,8 +102,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.9996 | mm | 0.036 | printed | TABLE-US-00004 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 39.7843 deg, position 1 | 6.9 | mm | 0.138 | printed | TABLE-US-00004 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.02848 | mm | 0.006 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 32.7549 | mm | 0.131 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 13.5146 deg, position 2 | 7.8 | mm | 0.156 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.02079 | mm | 0.0164 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 119.9549 | mm | 0.48 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.7437 deg, position 3 | 7.4 | mm | 0.148 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | -0.00214 | mm | 0.06 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -113,5 +119,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 6.6363). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, back focus, number of surfaces.
+- The wide-angle F number is printed as 41.2186, a misprint for 4.12186. The image lies at the
+  printed BF beyond the last 2.18 spacing (table rows 27 and 28).
+- **Doubtful value** `ih_1` (calculated 6.64063): table data agree with the text and the other
+  positions match; traced chief ray 6.64 vs printed 6.9 at half field 39.7843.

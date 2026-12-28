@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1.014 to 1.038
 - f_number: 2.95 to 3.04
 - half_field_deg: 72.5 to 66.8
@@ -29,16 +29,16 @@ field of 72.5 to 66.8 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d10 | d12 | d18 |
-|---|---|---|---|---|---|---|
-| 1 | 1.014 | 2.95 | 72.5 | 0.033 | 1.158 | -0.028413 |
-| 2 | 1.038 | 3.04 | 66.8 | 0.614 | 0.577 | -0.098514 |
+| position | focal length | F-number | half field (deg) | object distance | d10 | d12 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.014 | 2.95 | 72.5 | 27.3 | 0.033 | 1.158 | 0.007653 |
+| 2 | 1.038 | 3.04 | 66.8 | 8.95 | 0.614 | 0.577 | 0.007646 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.

@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 8 | 0 | -1.04917E-06 | -1.42831E-09 | 4.66129E-12 | -6.33796E-15 |
-| 17 | 0 | 1.6596E-05 | 5.96989E-08 | 0 | 1.19611E-13 |
+| 17 | 0 | 1.6596E-05 | 5.96989E-08 | -6.57382E-11 | 1.19611E-13 |
 | 18 | 0 | 2.95825E-05 | 7.91633E-08 | 0 | 0 |
 | 25 | 0 | 4.39415E-06 | -1.10198E-08 | 5.26933E-11 | -1.66739E-13 |
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 36.5 | mm | 0.146 | printed | TABLE-US-00016 or the text next to it |
 | bf | paraxial focus from the last surface with power |  | 9.6 | mm | 0.051 | printed | TABLE-US-00016 or the text next to it |
+| ih | image height of the chief ray, magnitude | 30.8 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +96,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.

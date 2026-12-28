@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 1.689 mm, f/1.43
+# Wide-angle lens, 7 elements, 1.689 mm, f/1.43
 
 - lens: US12782690B2/table-17
 - source: US12782690B2
 - example: Table 17, TABLE-US-00017 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.689
 - f_number: 1.43
-- half_field_deg: not given
+- half_field_deg: 93.31
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens".
-It has 7 elements and 10 aspheric surfaces. The focal length is 1.689 mm at f/1.43.
+A wide-angle lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has
+7 elements and 10 aspheric surfaces. The focal length is 1.689 mm at f/1.43, with a half field of
+93.31 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 1.689 mm at f/1.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 93.305 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -101,6 +102,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 2.83 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -108,6 +110,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated -7.01402), `f_element3` (calculated 11.6506), `f_element6` (calculated
-  -2.36974). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful values** `f_element1` (calculated -7.01402), `f_element3` (calculated 11.6506),
+  `f_element6` (calculated -2.36974): patent's focal lengths of the high-dispersion elements differ
+  about 0.9% from the printed nd values (apparently computed with index at the stated 550 nm).

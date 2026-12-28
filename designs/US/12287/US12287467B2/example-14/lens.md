@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.55 to 193.94
 - f_number: 3.6 to 6.5
-- half_field_deg: not given
+- half_field_deg: 40.4 to 4.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 16
-elements and 8 aspheric surfaces. The focal length is 18.55 to 193.94 mm at f/3.6 to 6.5. The table
-gives 3 positions.
+elements and 8 aspheric surfaces. The focal length is 18.55 to 193.94 mm at f/3.6 to 6.5, with a
+half field of 40.4 to 4.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d22 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 18.55 | 3.6 | not given | 0.8 | 23.076 | 0.9565 | 12.9357 | 10.9302 |
-| 2 | 52.66 | 4.99 | not given | 25.6262 | 7.9162 | 3.826 | 10.0662 | 28.9652 |
-| 3 | 193.94 | 6.5 | not given | 60.547 | 0.7446 | 0.9766 | 12.9156 | 51.0013 |
+| 1 | 18.55 | 3.6 | 40.4 | 0.8 | 23.076 | 0.9565 | 12.9357 | 10.9302 |
+| 2 | 52.66 | 4.99 | 15 | 25.6262 | 7.9162 | 3.826 | 10.0662 | 28.9652 |
+| 3 | 193.94 | 6.5 | 4.2 | 60.547 | 0.7446 | 0.9766 | 12.9156 | 51.0013 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -131,3 +131,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

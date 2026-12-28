@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 31.488 to 43.168
 - f_number: 2.5 to 2.53
 - half_field_deg: 29.61 to 22.14
@@ -30,17 +30,17 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 4000 from surface 1.
 - Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d13 | d19 | d37 | d43 |
 |---|---|---|---|---|---|---|---|
-| 1 | 31.4881 | 2.49951 | 29.6093 | 77.094 | 2 | 16.5 | 0.766534 |
-| 2 | 36.8327 | 2.50704 | 25.6352 | 44.306 | 32.3714 | 19.1165 | 0.682512 |
-| 3 | 43.168 | 2.52632 | 22.1374 | 3 | 54.4914 | 24.5049 | 0.538873 |
+| 1 | 31.4881 | 2.49951 | 29.6093 | 77.094 | 2 | 16.5 | 1.010373 |
+| 2 | 36.8327 | 2.50704 | 25.6352 | 44.306 | 32.3714 | 19.1165 | 1.016103 |
+| 3 | 43.168 | 2.52632 | 22.1374 | 3 | 54.4914 | 24.5049 | 0.99714 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -115,6 +115,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.766534), `bf_2` (calculated 0.682512), `bf_3` (calculated 0.538873). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  object distance.
+- **Doubtful values** `bf_1` (calculated 0.766534), `bf_2` (calculated 0.682512), `bf_3` (calculated
+  0.538873): object is at about 4000 mm, not infinity; then the focus matches the printed BF.

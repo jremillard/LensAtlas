@@ -1,4 +1,4 @@
-# Camera lens, 14 elements, 95.48 mm, f/2.92
+# Camera lens, 14 elements, 95.36 mm, f/2.92
 
 - lens: US11256062B2/example-3
 - source: US11256062B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 95.48
+- focal_length_mm: 95.36
 - f_number: 2.92
 - half_field_deg: 12.78
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus".
-It has 14 elements with spherical surfaces only. The focal length is 95.48 mm at f/2.92, with a half
+It has 14 elements with spherical surfaces only. The focal length is 95.36 mm at f/2.92, with a half
 field of 12.78 degrees.
 
 ## Conventions
@@ -72,8 +72,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 95.48 | mm | 0.382 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 95.36 | mm | 0.381 | printed | TABLE-US-00003 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 15.84 | mm | 0.0634 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 12.78 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -84,3 +85,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, focal
+  length.
+- **Doubtful value** `ih` (calculated 22.1738): the printed height is that without distortion.

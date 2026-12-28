@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 0.95 mm, f/2
+# Wide-angle lens, 7 elements, 0.95 mm, f/2
 
 - lens: US11262538B2/embodiment-6
 - source: US11262538B2
 - example: Embodiment 6, TABLE-US-00015 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.95
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens
-system, image capturing unit and electronic device". It has 7 elements and 10 aspheric surfaces. The
-focal length is 0.95 mm at f/2.
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens system,
+image capturing unit and electronic device". It has 7 elements and 10 aspheric surfaces. The focal
+length is 0.95 mm at f/2, with a half field of 105 degrees.
 
 ## Conventions
 
@@ -28,14 +28,13 @@ focal length is 0.95 mm at f/2.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 105 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,16 +63,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -91 | 2.5756E-03 | 1.6755E-04 | 5.0043E-06 | 0 |
-| 4 | -4.8376 | 8.6193E-02 | -3.2543E-02 | 7.0724E-03 | 0 |
-| 5 | -3.3663 | -9.0587E-02 | 3.6234E-02 | -4.6702E-03 | 0 |
-| 6 | -0.28032 | -1.2485E-01 | 3.3453E-02 | -2.2316E-03 | 0 |
-| 7 | -3.447 | -1.1196E-02 | 9.572E-03 | -3.2405E-03 | 0 |
-| 8 | -1.0039388 | 1.2149E-01 | -5.371E-02 | 8.5247E-03 | 0 |
-| 10 | -9.4816 | 9.2814E-02 | -1.24E-01 | 3.3452E-02 | 2.3761E-02 |
-| 11 | -2.0968 | 1.5131E-01 | -3.4859E-01 | 1.6334E-01 | -1.9811E-02 |
-| 12 | -3.138 | 5.4021E-01 | -6.2414E-01 | 2.3638E-01 | -2.279E-02 |
-| 13 | -2.1047 | 1.473E-02 | -3.264E-04 | -5.0326E-05 | 0 |
+| 3 | -90 | 2.5756E-03 | 1.6755E-04 | 5.0043E-06 | 0 |
+| 4 | -3.8376 | 8.6193E-02 | -3.2543E-02 | 7.0724E-03 | 0 |
+| 5 | -2.3663 | -9.0587E-02 | 3.6234E-02 | -4.6702E-03 | 0 |
+| 6 | 0.71968 | -1.2485E-01 | 3.3453E-02 | -2.2316E-03 | 0 |
+| 7 | -2.447 | -1.1196E-02 | 9.572E-03 | -3.2405E-03 | 0 |
+| 8 | -0.0039388 | 1.2149E-01 | -5.371E-02 | 8.5247E-03 | 0 |
+| 10 | -8.4816 | 9.2814E-02 | -1.24E-01 | 3.3452E-02 | 2.3761E-02 |
+| 11 | -1.0968 | 1.5131E-01 | -3.4859E-01 | 1.6334E-01 | -1.9811E-02 |
+| 12 | -2.138 | 5.4021E-01 | -6.2414E-01 | 2.3638E-01 | -2.279E-02 |
+| 13 | -1.1047 | 1.473E-02 | -3.264E-04 | -5.0326E-05 | 0 |
 
 ## Expected results
 
@@ -96,3 +95,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.
+- The focus on the axis is not sharp with the printed numbers and F-number. A number may be
+  misprinted in the patent.

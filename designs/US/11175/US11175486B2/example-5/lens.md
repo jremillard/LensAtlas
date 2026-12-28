@@ -1,4 +1,4 @@
-# Zoom lens, 30 elements, 20.859 to 412.583 mm, f/4.08 to 5.9
+# Zoom lens, 30 elements, 20.859 to 800.97 mm, f/4.08 to 7.87
 
 - lens: US11175486B2/example-5
 - source: US11175486B2
@@ -7,19 +7,19 @@
 - elements: 30
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 20.859 to 412.583
-- f_number: 4.08 to 5.9
-- half_field_deg: 12.1 to 0.6
+- focal_length_mm: 20.859 to 800.97
+- f_number: 4.08 to 7.87
+- half_field_deg: 12.1 to 0.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 30
-elements with spherical surfaces only. The focal length is 20.859 to 412.583 mm at f/4.08 to 5.9,
-with a half field of 12.1 to 0.6 degrees. The table gives 2 positions.
+elements with spherical surfaces only. The focal length is 20.859 to 800.97 mm at f/4.08 to 7.87,
+with a half field of 12.1 to 0.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,6 +39,7 @@ with a half field of 12.1 to 0.6 degrees. The table gives 2 positions.
 |---|---|---|---|---|---|---|
 | 1 | 20.859 | 4.08 | 12.1 | 3.296 | 199.439 | 3.28 |
 | 2 | 412.583 | 5.9 | 0.6 | 136.712 | 31.078 | 38.225 |
+| 3 | 800.97 | 7.87 | 0.3 | 146.736 | 4.83 | 54.449 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -114,6 +115,8 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 11.773 | mm | 0.0471 | printed | TABLE-US-00013 or the text next to it |
 | f_2 | focal length | position 2 | 412.583 | mm | 1.65 | printed | TABLE-US-00013 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 11.773 | mm | 0.206 | printed | TABLE-US-00013 or the text next to it |
+| f_3 | focal length | position 3 | 800.97 | mm | 3.2 | printed | TABLE-US-00013 or the text next to it |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 11.773 | mm | 0.4 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -124,3 +127,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- The telephoto column prints the focal length as 800.97C and DD[16] as 4.83C; the C is read as a
+  final 0.

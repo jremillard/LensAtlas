@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 35.32
 - f_number: 1.45
-- half_field_deg: not given
+- half_field_deg: 31.49
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus
 having the same". It has 13 elements and 3 aspheric surfaces. The focal length is 35.32 mm at
-f/1.45.
+f/1.45, with a half field of 31.49 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.45.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 31.49 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 35.32 | mm | 0.141 | printed | TABLE-US-00003 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 38.09 | mm | 0.152 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 31.49 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,3 +91,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.
+- **Doubtful value** `ih` (calculated 21.1544): the printed height is that without distortion.

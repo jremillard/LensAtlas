@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.7 to 315
 - f_number: 3.3 to 7.5
-- half_field_deg: not given
+- half_field_deg: 40.63 to 0.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and imaging apparatus including the
 same". It has 17 elements and 2 aspheric surfaces. The focal length is 3.7 to 315 mm at f/3.3 to
-7.5. The table gives 3 positions.
+7.5, with a half field of 40.63 to 0.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ same". It has 17 elements and 2 aspheric surfaces. The focal length is 3.7 to 31
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d16 | d26 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3.7 | 3.3 | not given | 0.75 | 32.79 | 12.41 | 5.78 | 7.23 |
-| 2 | 36.65 | 5.49 | not given | 44.52 | 6.2 | 2.04 | 11.87 | 30.4 |
-| 3 | 315 | 7.5 | not given | 70.01 | 1.09 | 0.32 | 40.31 | 5.98 |
+| 1 | 3.7 | 3.3 | 40.63 | 0.75 | 32.79 | 12.41 | 5.78 | 7.23 |
+| 2 | 36.65 | 5.49 | 6.04 | 44.52 | 6.2 | 2.04 | 11.87 | 30.4 |
+| 3 | 315 | 7.5 | 0.7 | 70.01 | 1.09 | 0.32 | 40.31 | 5.98 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,11 +95,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.7 | mm | 0.051 | printed | TABLE-US-00006 or the text next to it |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.31 | mm | 0.006 | printed | TABLE-US-00006 or the text next to it |
+| bf_1 | paraxial focus from surface 31, plane plates counted as thickness / index | position 1 | 1.31 | mm | 0.006 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 36.65 | mm | 0.147 | printed | TABLE-US-00006 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.31 | mm | 0.0183 | printed | TABLE-US-00006 or the text next to it |
+| bf_2 | paraxial focus from surface 31, plane plates counted as thickness / index | position 2 | 1.31 | mm | 0.0183 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 315 | mm | 1.26 | printed | TABLE-US-00006 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.31 | mm | 0.158 | printed | TABLE-US-00006 or the text next to it |
+| bf_3 | paraxial focus from surface 31, plane plates counted as thickness / index | position 3 | 1.31 | mm | 0.158 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
@@ -110,6 +110,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_1`
-  (calculated 0.508574), `bf_2` (calculated 0.504583), `bf_3` (calculated 0.495441). The patent
-  means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus, surface of the back focus.
+- Back focus 1.31 is counted as an air length from surface 31, the plane rear face of the last lens.
+- **Doubtful value** `bf_1` (calculated 1.31832): paraxial air length from surface 31 is 1.318
+  against 1.31, probably rounding of the printed spacings.

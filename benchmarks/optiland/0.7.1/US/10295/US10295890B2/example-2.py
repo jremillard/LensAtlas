@@ -1,4 +1,4 @@
-"""US10295890B2/example-2: zoom lens, 18 elements, 22.77 to 39.97 mm. Optiland 0.7.1.
+"""US10295890B2/example-2: zoom lens, 18 elements, 22.77 to 39.97 mm, f/2.1 to 2.4. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,11 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 17
+OBJECT_DISTANCE = 2050.0
+STOP = 18
 
-POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d28, d32; F/4 is assumed, no result depends on it
-    1: (22.77, 4.0, 32.15, 2.53, 4.77, 43.25, 2.0, 6.92),
-    2: (39.97, 4.0, 8.34, 19.45, 13.36, 5.8, 15.15, 29.52),
+POSITIONS = {  # focal length, F-number, d10, d12, d15, d17, d28, d32
+    1: (22.77, 2.1, 32.15, 2.53, 4.77, 43.25, 2.0, 6.92),
+    2: (39.97, 2.4, 8.34, 19.45, 13.36, 5.8, 15.15, 29.52),
 }
 
 ASPHERES = {  # surface: K, A4, A6, ... A16
@@ -43,8 +44,8 @@ def rows(d10, d12, d15, d17, d28, d32):
         (-173.05, 1.85, (1.805, 25.5)),
         (117.44, d15, None),  # 15
         (-526.52, 1.6, (1.717, 47.9)),
-        (49.97, d17, None),  # 17: stop
-        (INF, 6.64, None),
+        (49.97, d17, None),
+        (INF, 6.64, None),  # 18: stop
         (-38.83, 1.6, (1.606, 43.7)),
         (-542.98, 0.75, None),  # 20
         (104.57, 5.21, (1.808, 22.8)),
@@ -71,9 +72,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, distance=INF):
     lens = Optic("US10295890B2/example-2")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
@@ -108,10 +109,10 @@ def paraxial_focus(lens):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 34, the last one with power.
-    out[f"bf_{position}"] = paraxial_focus(lens) + (
+    out[f"bf_{position}"] = paraxial_focus(build(table, focal / f_number)) + (
         sum(thickness for _, thickness, _ in table[33:-1])
     )
 print(json.dumps(out))

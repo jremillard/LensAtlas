@@ -29,9 +29,13 @@ f_element26,focal length of element 26 in air,,mm,59.6,0.477,printed,59.8016,0.2
 f_element27,focal length of element 27 in air,,mm,-80.48,0.644,printed,-80.9919,-0.512,pass
 f_element28,focal length of element 28 in air,,mm,174.97,1.4,printed,175.667,0.697,pass
 bf_1,paraxial focus from the last surface of the table,position 1,mm,9.56,0.0382,printed,9.55786,-0.00214,pass
+ih_1,"image height of the chief ray, magnitude","29.3 deg, position 1",mm,5.5,0.11,printed,5.40231,-0.0977,pass
 f_2,focal length,position 2,mm,13.41,0.0536,printed,13.4284,0.0184,pass
 bf_2,paraxial focus from the last surface of the table,position 2,mm,9.56,0.0382,printed,9.56021,0.00021,pass
+ih_2,"image height of the chief ray, magnitude","22.3 deg, position 2",mm,5.5,0.11,printed,5.77465,0.275,fail
 f_3,focal length,position 3,mm,65.33,0.261,printed,65.4002,0.0702,pass
 bf_3,paraxial focus from the last surface of the table,position 3,mm,9.56,0.0382,printed,9.56314,0.00314,pass
+ih_3,"image height of the chief ray, magnitude","4.81 deg, position 3",mm,5.5,0.11,printed,5.68013,0.18,fail
 f_4,focal length,position 4,mm,646.8,2.59,printed,646.666,-0.134,pass
 bf_4,paraxial focus from the last surface of the table,position 4,mm,9.56,0.323,printed,9.50057,-0.0594,pass
+ih_4,"image height of the chief ray, magnitude","0.49 deg, position 4",mm,5.5,0.11,printed,5.63839,0.138,fail

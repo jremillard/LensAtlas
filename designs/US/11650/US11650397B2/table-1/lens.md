@@ -53,9 +53,9 @@ elements and 4 aspheric surfaces. The focal length is 14.257 mm.
 | 11 | 18.264 | 4.535 | air |  |
 | 12 | 26.083 | 7.204 | 1.5928 / 68.62 | element 6 |
 | 13 | -31.09 | 8.682 | air |  |
-| 14 | -45.976 | 3.05 | 1.7555 / 45.59 | element 7 |
+| 14 | -45.976 | 3.05 | 1.7555 / 45.59 | element 7, asphere |
 | 15 | -120 | 0.5 | air | asphere |
-| 16 | infinity | 1.1 | 1.5168 / 64.17 | asphere |
+| 16 | infinity | 1.1 | 1.5168 / 64.17 |  |
 | 17 | infinity | 0.5 | air |  |
 | 18 | infinity | 1.1 | 1.5168 / 64.17 |  |
 | 19 | infinity | 3.388 | air | to the image |
@@ -66,8 +66,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 8 | -0.77205 | 5.294E-06 | 3.4185E-08 | 0 | 0 |
 | 9 | -3.466 | 2.7021E-05 | -3.4495E-08 | 0 | 0 |
-| 15 | 0 | -7.9572E-05 | -2.2783E-07 | -9.8448E-10 | 1.3392E-11 |
-| 16 | 0 | -7.5011E-05 | -3.6238E-07 | 1.9905E-09 | 5.4521E-13 |
+| 14 | 0 | -7.9572E-05 | -2.2783E-07 | -9.8448E-10 | 1.3392E-11 |
+| 15 | 0 | -7.5011E-05 | -3.6238E-07 | 1.9905E-09 | 5.4521E-13 |
 
 ## Expected results
 
@@ -92,5 +92,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 6.08134). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

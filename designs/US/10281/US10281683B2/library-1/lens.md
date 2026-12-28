@@ -1,17 +1,17 @@
-# Miniature camera lens, 7 elements, 4.51 mm, f/1.64
+# Miniature camera lens, 6 elements, 4.51 mm, f/1.68
 
 - lens: US10281683B2/library-1
 - source: US10281683B2
 - example: LensLibrary design 10281683
 - type: miniature camera lens
-- elements: 7
+- elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.51
-- f_number: 1.64
-- half_field_deg: 20
+- f_number: 1.68
+- half_field_deg: 40.5
 - wavelength_um: 0.4861327, 0.5875618, 0.6562725
 - reading: LensLibrary
 
@@ -25,14 +25,14 @@ A lens for a mobile phone, with plastic aspheres, from the patent "Imaging lens 
 - Thickness is the distance to the next surface along z.
 - Conic and asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and
   r is the distance from the axis. K = 0 is a sphere.
-- Semi-diameters are those of the Zemax file. They only limit rays where the remarks say so.
+- Semi-diameters are those of the Zemax file, for its smaller field of 20 degrees and entrance pupil of 2.75. They only limit rays where the remarks say so.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3.
-- Entrance pupil diameter 2.75.
-- Fields, field angle in deg, in y: 0, 10, 20.
+- Entrance pupil diameter 2.68.
+- Fields, field angle in deg, in y: 0, 20.25, 40.5.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Image: surface 18, plane.
 
@@ -63,7 +63,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | 0 | 1.400407E-04 | -2.874923E-03 | 8.591565E-03 | -7.70953E-03 | 3.398327E-03 | -5.911396E-04 | 0 |
+| 4 | 0 | 1.400407E-04 | -2.874932E-03 | 8.591565E-03 | -7.70953E-03 | 3.398327E-03 | -5.911396E-04 | 0 |
 | 5 | 0 | -1.774044E-02 | 1.114244E-02 | -8.412104E-03 | 3.928201E-03 | -5.330747E-04 | -2.233758E-04 | 0 |
 | 6 | 0 | -1.047521E-01 | -5.338767E-03 | 1.266271E-02 | -1.084964E-03 | -1.347644E-03 | 0 | 0 |
 | 7 | 0 | -7.172266E-02 | -1.704263E-02 | 3.367332E-02 | -1.864968E-02 | 3.007473E-03 | 0 | 0 |
@@ -96,8 +96,9 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.51 | mm | 0.018 | printed | text |
-| f_f1 | f/f1 |  | 0.77 |  | 0.0077 | printed | text |
-| dist | distortion | image height 4.0 | -0.8 | % | 0.1 | plot | distortion plot |
+| f_f1 | f/f1 |  | 0.77 |  | 0.0077 | printed | table 3 |
+| f_f3 | f/f3 |  | 0.67 |  | 0.0067 | printed | table 3 |
+| dist | distortion | image height 4.0 | -0.8 | % | 0.1 | plot | figure 4 |
 
 ## Printed but not compared
 
@@ -111,5 +112,10 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - **Corrected** after the patent: the last radius is 1.7799, not 1.799, and four aspheres have terms
   in r^18 and r^20. The Zemax report of the library has the values before the correction, so it is
   not used here.
-- The library uses a half field of 20 degrees. The patent has 40.5. The printed focal length of 4.51
-  does not follow from the table.
+- The library uses a half field of 20 degrees and an entrance pupil of 2.75. The patent has 40.5 degrees and
+  f/1.68 with an aperture of about 2.68, which are used here. The printed focal length of 4.51
+  does not follow from the table, which gives 4.707. The printed f/f1 and f/f3 fit 4.707.
+- The patent prints an Abbe number of 20.4 for lenses 2 and 4 in table 1 and 20.5 in table 3.
+- The patent allows a second stop at surface 11, but prints no size for it.
+- The plate in front of the image is a filter and does not count as an element.
+- A second AI compared the numbers with the source and corrected: number of elements; f-number; entrance pupil; half field; r^6 term of surface 4; f/f3 added.

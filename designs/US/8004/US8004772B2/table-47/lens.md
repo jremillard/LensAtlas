@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.823 to 23.869
 - f_number: 2.93 to 6.02
-- half_field_deg: 41.29 to 10.32
+- half_field_deg: 41.29 to 8.83
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 7 elements and 5 aspheric surfaces. The focal length is 4.823 to 23.869 mm at f/2.93 to 6.02,
-with a half field of 41.29 to 10.32 degrees. The table gives 3 positions.
+with a half field of 41.29 to 8.83 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ with a half field of 41.29 to 10.32 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d11 | d13 | d17 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.823 | 2.92673 | 41.2896 | 15.5588 | 2.636 | 3.2715 | 0.429663 |
-| 2 | 9.8989 | 4.29935 | 20.6448 | 5.1363 | 6.7258 | 3.9858 | 0.358665 |
-| 3 | 23.8686 | 6.02423 | 10.3224 | 0.2 | 20.8516 | 2.6861 | 0.388056 |
+| 2 | 9.8989 | 4.29935 | 20.6747 | 5.1363 | 6.7258 | 3.9858 | 0.358665 |
+| 3 | 23.8686 | 6.02423 | 8.8279 | 0.2 | 20.8516 | 2.6861 | 0.388056 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,5 +98,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `ih_1`
-  (calculated 3.67158). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `ih_1` (calculated 3.67158): printed image height (constant for all positions)
+  is the sensor half diagonal; at the wide-angle limit it does not match the printed half angle
+  through the real distortion (positions 2 and 3 do match).

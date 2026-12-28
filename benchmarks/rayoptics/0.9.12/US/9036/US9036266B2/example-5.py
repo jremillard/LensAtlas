@@ -8,16 +8,17 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 122.35
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d12, d16, d18, d28, d32
-    1: (1.0, 2.0, 0.81, 2.976, 0.112, 0.079, -0.037093),
-    2: (1.19, 2.41, 0.352, 2.384, 0.936, 0.305, -0.052891),
-    3: (1.29, 2.6, 0.183, 2.051, 1.324, 0.419, -0.062121),
+POSITIONS = {  # focal length, F-number, d12, d16, d18, d28
+    1: (1.0, 2.0, 0.753, 2.976, 0.112, 0.079),
+    2: (1.19, 2.41, 0.295, 2.384, 0.936, 0.305),
+    3: (1.29, 2.6, 0.126, 2.051, 1.324, 0.419),
 }
 
 
-def rows(d12, d16, d18, d28, d32):
+def rows(d12, d16, d18, d28):
     """Surfaces 1 to 32: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (3.93, 0.557, (1.7725, 49.6)),  # 1: stop
@@ -51,11 +52,11 @@ def rows(d12, d16, d18, d28, d32):
         (4.858, 0.3, (1.5638, 60.67)),
         (-6.724, 0.919, None),  # 30
         (0.0, 1.531, (1.5168, 64.2)),
-        (0.0, d32, None),
+        (0.0, 0.0, None),
     ]
 
 
-def build(table, epd):
+def build(table, epd, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -63,7 +64,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -79,10 +80,10 @@ def first_order(opm):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 30, the last one with power, with the plates as thickness / index.
-    out[f"bf_{position}"] = first_order(lens).bfl + (
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number)).bfl + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[29:-1])
     )
 print(json.dumps(out))

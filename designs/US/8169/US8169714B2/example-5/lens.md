@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.16 to 15.68
 - f_number: 4.08 to 5.77
-- half_field_deg: not given
+- half_field_deg: 55.95 to 34.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Two-unit zoom lens system and image pickup
 apparatus using the same". It has 12 elements and 6 aspheric surfaces. The focal length is 8.16 to
-15.68 mm at f/4.08 to 5.77. The table gives 2 positions.
+15.68 mm at f/4.08 to 5.77, with a half field of 55.95 to 34.6 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -28,20 +28,19 @@ apparatus using the same". It has 12 elements and 6 aspheric surfaces. The focal
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d21 |
 |---|---|---|---|---|---|
-| 1 | 8.16 | 4.08 | not given | 24.031 | 17.323 |
-| 2 | 15.68 | 5.77 | not given | 1.5 | 29.738 |
+| 1 | 8.16 | 4.08 | 55.95 | 24.031 | 17.323 |
+| 2 | 15.68 | 5.77 | 34.6 | 1.5 | 29.738 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,12 +74,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 186.82 | 1.683E-05 | -1.173E-07 | 4.407E-10 | -5.779E-13 | 0 |
-| 2 | -1.988 | -6.429E-05 | 6.826E-08 | -4.804E-09 | 4.02E-11 | -7.592E-14 |
-| 3 | -1.6094 | 4.891E-06 | 1.699E-07 | -2.416E-10 | 5.664E-13 | 0 |
-| 4 | -1 | 1.132E-04 | 4.594E-07 | -3.55E-10 | -8.878E-12 | 0 |
-| 20 | -1 | -1.53E-05 | 7.722E-07 | 2.27E-10 | 1.883E-11 | 0 |
-| 21 | -4.326 | 2.344E-05 | 8.464E-07 | -2.149E-09 | 9.076E-11 | 0 |
+| 1 | 187.82 | 1.683E-05 | -1.173E-07 | 4.407E-10 | -5.779E-13 | 0 |
+| 2 | -0.988 | -6.429E-05 | 6.826E-08 | -4.804E-09 | 4.02E-11 | -7.592E-14 |
+| 3 | -0.6094 | 4.891E-06 | 1.699E-07 | -2.416E-10 | 5.664E-13 | 0 |
+| 4 | 0 | 1.132E-04 | 4.594E-07 | -3.55E-10 | -8.878E-12 | 0 |
+| 20 | 0 | -1.53E-05 | 7.722E-07 | 2.27E-10 | 1.883E-11 | 0 |
+| 21 | -3.326 | 2.344E-05 | 8.464E-07 | -2.149E-09 | 9.076E-11 | 0 |
 
 ## Expected results
 
@@ -88,8 +87,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.16 | mm | 0.0326 | printed | TABLE-US-00005 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 17.323 | mm | 0.0693 | printed | TABLE-US-00005 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 55.95 deg, position 1 | 10.82 | mm | 0.216 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 15.68 | mm | 0.0627 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 29.738 | mm | 0.119 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 34.6 deg, position 2 | 10.82 | mm | 0.216 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -100,3 +101,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.

@@ -60,11 +60,11 @@ f/2.81, with a half field of 15.25 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 1.68232 | -1.85834E-06 | -8.50891E-08 | -5.70978E-12 |
-| 2 | -1.04294 | 2.15754E-04 | 3.22993E-06 | 4.18884E-10 |
-| 6 | -0.397654 | 4.83993E-06 | 2.44915E-06 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 1.68232 | -1.85834E-06 | -8.50891E-08 | -4.09423E-09 | -5.70978E-12 |
+| 2 | -1.04294 | 2.15754E-04 | 3.22993E-06 | -7.72372E-08 | 4.18884E-10 |
+| 6 | -0.397654 | 4.83993E-06 | 2.44915E-06 | -4.14938E-09 | 0 |
 
 ## Expected results
 
@@ -81,3 +81,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

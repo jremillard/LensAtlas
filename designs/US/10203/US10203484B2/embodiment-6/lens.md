@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 2.124 mm
+# Wide-angle lens, 6 elements, 2.124 mm, f/2.2
 
 - lens: US10203484B2/embodiment-6
 - source: US10203484B2
 - example: Embodiment 6, TABLE-US-00024 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.124
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 110
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
-capturing system". It has 6 elements with spherical surfaces only. The focal length is 2.124 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements with spherical surfaces only. The focal length is 2.124 mm at
+f/2.2, with a half field of 110 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ capturing system". It has 6 elements with spherical surfaces only. The focal len
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 110 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,5 +78,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element5` (calculated
-  -6.86955). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element5` (calculated -6.86955): printed -6.811 is at the 555 nm reference
+  wavelength; d-line index gives -6.870.

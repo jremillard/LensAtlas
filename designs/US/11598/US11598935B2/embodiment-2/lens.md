@@ -1,9 +1,9 @@
-# Miniature camera lens, 9 elements, 3.59 mm, f/2.08
+# Wide-angle lens, 9 elements, 3.59 mm, f/2.08
 
 - lens: US11598935B2/embodiment-2
 - source: US11598935B2
 - example: Embodiment 2, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: even asphere
 - materials: model glass
@@ -11,16 +11,16 @@
 - object: infinity
 - focal_length_mm: 3.59
 - f_number: 2.08
-- half_field_deg: not given
+- half_field_deg: 62.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Imaging optical lens assembly
 including nine lenses of −++−++−+−, ++−++−−+−, −+−++−−+−, −+−++−++−, +−−++−−+− or +−−++−++−
 refractive powers, image capturing unit and electronic device". It has 9 elements and 18 aspheric
-surfaces. The focal length is 3.59 mm at f/2.08.
+surfaces. The focal length is 3.59 mm at f/2.08, with a half field of 62.3 degrees.
 
 ## Conventions
 
@@ -33,9 +33,9 @@ surfaces. The focal length is 3.59 mm at f/2.08.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 62.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -46,7 +46,7 @@ surfaces. The focal length is 3.59 mm at f/2.08.
 | 2 | 3.998 | 1.515 | air | asphere |
 | 3 | 2.27 | 0.933 | 1.583 / 30.2 | element 2, asphere |
 | 4 | 3.151 | 0.573 | air | asphere |
-| 5 | 6.943 | 0.407 | 1.544 / 56 | element 3, asphere |
+| 5 | 6.943 | 0.407 | 1.544 / 56 | element 3, stop, asphere |
 | 6 | 42.638 | 0.059 | air | asphere |
 | 7 | -450.357 | 0.251 | 1.686 / 18.4 | element 4, asphere |
 | 8 | 17.766 | 0.032 | air | asphere |
@@ -131,3 +131,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, stop.

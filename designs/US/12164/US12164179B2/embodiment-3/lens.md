@@ -118,6 +118,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -17.5635), `f_element4` (calculated 43.7208). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful values** `f_element2` (calculated -17.5635), `f_element4` (calculated 43.7208):
+  computed at 546/550 nm (the patent calls 550 nm its d line), not with the listed d-line indices.
+- **Doubtful value** `ih` (calculated 7.41622): not a file error; 'nan' is a ray-trace failure. The
+  surface 14/15 polynomials diverge at the very edge: a robust trace gives 5.83 at 40 deg and 7.42
+  at 42.5 deg against IH 6.247.

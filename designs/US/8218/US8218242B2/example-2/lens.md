@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 6.18 to 23.3 mm, f/2.79
+# Zoom lens, 9 elements, 6.18 to 23.3 mm, f/2.79 to 6.13
 
 - lens: US8218242B2/example-2
 - source: US8218242B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.18 to 23.3
-- f_number: 2.79
-- half_field_deg: 39.3
+- f_number: 2.79 to 6.13
+- half_field_deg: 39.3 to 11.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens and optical apparatus equipped with this
-zoom lens". It has 9 elements and 4 aspheric surfaces. The focal length is 6.18 to 23.3 mm at
-f/2.79, with a half field of 39.3 degrees. The table gives 3 positions.
+zoom lens". It has 9 elements and 4 aspheric surfaces. The focal length is 6.18 to 23.3 mm at f/2.79
+to 6.13, with a half field of 39.3 to 11.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,8 +41,8 @@ f/2.79, with a half field of 39.3 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.18 | 2.79 | 39.3 | 20.5184 | 4.0172 | 5.2351 | 1.130368 |
-| 2 | 12 | 2.79 | 39.3 | 8.8276 | 13.6062 | 3.5878 | 1.100631 |
-| 3 | 23.3 | 2.79 | 39.3 | 2.1085 | 27.9646 | 2.2742 | 1.106694 |
+| 2 | 12 | 3.98 | 22.4 | 8.8276 | 13.6062 | 3.5878 | 1.100631 |
+| 3 | 23.3 | 6.13 | 11.8 | 2.1085 | 27.9646 | 2.2742 | 1.106694 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,12 +72,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 1 | 1 | 9E-05 | -1E-07 | 0 |
-| 2 | -0.0904 | 7.2878E-05 | 1.4518E-06 | 1.7916E-10 |
-| 10 | 0 | -4.7969E-05 | 0 | 0 |
-| 13 | 0 | -5.0112E-04 | -1.4933E-05 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 1 | 9E-05 | -1E-07 | 0 | 0 |
+| 2 | -0.0904 | 7.2878E-05 | 1.4518E-06 | 0 | 1.7916E-10 |
+| 10 | 0 | -4.7969E-05 | 0 | -7.4668E-08 | 0 |
+| 13 | 0 | -5.0112E-04 | -1.4933E-05 | 0 | 0 |
 
 ## Expected results
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  aspheric terms.

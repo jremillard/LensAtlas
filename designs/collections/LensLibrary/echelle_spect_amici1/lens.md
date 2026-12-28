@@ -103,3 +103,6 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
   `prescription_files/echelle_spect_amici1_prescription.txt`. They were converted by a script.
 - No published numbers for this design were found, so all expected values are from a Zemax report.
   They only show that a package agrees with Zemax.
+- The Zemax file has three configurations with the grating orders -54, -55 and -56. This file and
+  its expected value are for order -55.
+- A second AI compared the numbers with the source and found no mistake.

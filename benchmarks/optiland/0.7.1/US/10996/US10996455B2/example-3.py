@@ -14,14 +14,14 @@ INF = np.inf
 WAVELENGTH = 0.546074  # um
 STOP = 10
 
-POSITIONS = {  # focal length, F-number, half field, d7, d9, d10, d13, d22
-    1: (1.049, 3.615, 40.05, 0.9606, 0.1884, 0.3962, 0.6377, -0.050535),
-    2: (1.334, 3.956, None, 0.0697, 1.0793, 0.7026, 0.3313, -0.476086),
+POSITIONS = {  # focal length, F-number, half field, object distance, d7, d9, d10, d13
+    1: (1.049, 3.615, 80.1, 26.35, 0.9606, 0.1884, 0.3962, 0.6377),
+    2: (1.334, 3.956, None, 2.55, 0.0697, 1.0793, 0.7026, 0.3313),
 }
 
 
-def rows(d7, d9, d10, d13, d22):
-    """Surfaces 1 to 22: radius, thickness, (index, Abbe number) at the e line."""
+def rows(d7, d9, d10, d13):
+    """Surfaces 1 to 21: radius, thickness, (index, Abbe number) at the e line."""
     return [
         (INF, 0.383, (1.88815, 40.76)),  # 1
         (1.317, 1.176, None),
@@ -44,7 +44,6 @@ def rows(d7, d9, d10, d13, d22):
         (INF, 0.45, (1.51825, 64.14)),
         (INF, 0.6586, None),  # 20
         (INF, 0.55, (1.56606, 60.67)),
-        (INF, d22, None),
     ]
 
 
@@ -54,7 +53,7 @@ def value(x):
 
 def build(table, epd, angle):
     lens = Optic("US10996455B2/example-3")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -81,7 +80,7 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())

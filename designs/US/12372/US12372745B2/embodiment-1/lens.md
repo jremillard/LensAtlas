@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.863
 - f_number: 2.2
 - half_field_deg: 53.2
@@ -31,7 +31,7 @@ length is 1.863 mm at f/2.2, with a half field of 53.2 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 400 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 53.2 degrees.
@@ -93,6 +93,7 @@ Materials are index / Abbe number.
 | f_element3 | focal length of element 3 in air |  | -5.041 | mm | 0.0403 | printed | TABLE-US-00001 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | 1.706 | mm | 0.0136 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | -2.284 | mm | 0.0183 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 53.2 deg | 2.28 | mm | 0.0456 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -103,3 +104,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, object
+  distance.

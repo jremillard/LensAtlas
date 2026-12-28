@@ -1,4 +1,4 @@
-"""US7362511B2/example-3: zoom lens, 12 elements, 160 to 400 mm, f/10. Optiland 0.7.1.
+"""US7362511B2/example-3: zoom lens, 12 elements, 160 to 400 mm, f/10 to 25. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,19 +11,19 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 1
 
 POSITIONS = {  # focal length, F-number, d7, d12, d17
     1: (160.0, 10.0, 7.93531, 26.78329, 23.30197),
-    2: (250.0, 10.0, 31.71283, 18.89774, 7.41),
-    3: (400.0, 10.0, 47.12635, 5.88585, 5.00838),
+    2: (250.0, 15.625, 31.71283, 18.89774, 7.41),
+    3: (400.0, 25.0, 47.12635, 5.88585, 5.00838),
 }
 
 
 def rows(d7, d12, d17):
     """Surfaces 1 to 21: radius, thickness, index."""
     return [
-        (150.0, 1.0, None),  # 1: stop
+        (INF, 150.0, None),  # 1: stop
         (144.041, 4.5, 1.56907),
         (-75.627, 2.5, 1.7495),
         (-160.021, 53.0, None),

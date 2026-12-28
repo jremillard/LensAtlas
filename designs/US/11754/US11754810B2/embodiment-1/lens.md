@@ -111,3 +111,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and found no mistake.
+- **Doubtful value** `ih` (calculated 5.91367): chief ray traces to 5.21 at 39 degrees but above
+  about 40 degrees fails at parsed surface 11 with the printed coefficients (which agree with the
+  inflexion-point table).

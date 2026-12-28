@@ -14,10 +14,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d4, d10, d19, d21, d23, d25
-    1: (9.4983, 3.42136, 0.5, 17.6258, 3.6167, 2.9824, 8.6993, 2.041598),
-    2: (28.6903, 5.44159, 5.8582, 6.0853, 9.2648, 16.6444, 6.0844, 1.985452),
-    3: (87.8039, 6.64748, 23.6873, 1.0, 10.7131, 24.704, 2.0, 1.962511),
+POSITIONS = {  # focal length, F-number, half field, d4, d10, d19, d21, d23, d25
+    1: (9.4983, 3.42136, 40.3572, 0.5, 17.6258, 3.6167, 2.9824, 8.6993, 2.041598),
+    2: (28.6903, 5.44159, 13.0953, 5.8582, 6.0853, 9.2648, 16.6444, 6.0844, 1.985452),
+    3: (87.8039, 6.64748, 5.0525, 23.6873, 1.0, 10.7131, 24.704, 2.0, 1.962511),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -69,7 +69,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US9857574B2/example-2")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -93,6 +93,7 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
@@ -103,10 +104,19 @@ def paraxial_focus(lens):
     return -value(y[-2]) / value(u[-2])
 
 
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

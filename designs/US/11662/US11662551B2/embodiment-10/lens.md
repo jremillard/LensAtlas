@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.5 mm
+# Miniature camera lens, 4 elements, 2.5 mm, f/2.2
 
 - lens: US11662551B2/embodiment-10
 - source: US11662551B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 32.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical lens assembly, image
 capturing unit and electronic device". It has 4 elements and 8 aspheric surfaces. The focal length
-is 2.5 mm.
+is 2.5 mm at f/2.2, with a half field of 32.1 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ is 2.5 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,3 +97,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

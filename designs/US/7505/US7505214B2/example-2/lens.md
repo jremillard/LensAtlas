@@ -71,10 +71,10 @@ half field of 26.8 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 13 | -0.563151 | -1.42807E-05 | -8.61976E-08 |
-| 18 | 4.82109 | -9.90828E-05 | 1.01528E-07 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 13 | -0.563151 | -1.42807E-05 | -8.61976E-08 | -9.72875E-10 |
+| 18 | 4.82109 | -9.90828E-05 | 1.01528E-07 | -3.9891E-09 |
 
 ## Expected results
 
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.

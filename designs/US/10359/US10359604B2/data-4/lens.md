@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 19 to 90
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 39.3 to 9.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 22 elements and 3 aspheric surfaces. The focal length is 19 to 90 mm at
-f/4. The table gives 3 positions.
+f/4, with a half field of 39.3 to 9.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/4. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d15 | d22 | d27 | d33 | d36 | d41 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 19 | 4 | not given | 1.29 | 33.5 | 33.31 | 3.05 | 16.47 | 50.07 |
-| 2 | 40 | 4 | not given | 18.48 | 16.31 | 16.33 | 20.02 | 11.53 | 55.01 |
-| 3 | 90 | 4 | not given | 33 | 1.79 | 1.99 | 34.37 | 3.44 | 63.1 |
+| 1 | 19 | 4 | 39.3 | 1.29 | 33.5 | 33.31 | 3.05 | 16.47 | 50.07 |
+| 2 | 40 | 4 | 21.22 | 18.48 | 16.31 | 16.33 | 20.02 | 11.53 | 55.01 |
+| 3 | 90 | 4 | 9.8 | 33 | 1.79 | 1.99 | 34.37 | 3.44 | 63.1 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -119,3 +119,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

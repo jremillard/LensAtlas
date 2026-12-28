@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.75 mm
+# Miniature camera lens, 4 elements, 2.75 mm, f/2.88
 
 - lens: US8111471B2/table-6
 - source: US8111471B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.75
-- f_number: not given
+- f_number: 2.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device,
-and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal length is 2.75 mm.
+and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal length is 2.75 mm at
+f/2.88.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal len
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -41,7 +42,7 @@ and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal len
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 0.877 | 0.242 | 1.514 / 58.1 | element 1, asphere |
-| 2 | infinity | 0.3 | 1.6492 / 29.9 |  |
+| 2 | infinity | 0.3 | 1.6492 / 29.9 | stop |
 | 3 | infinity | 0.05 | 1.514 / 58.1 | element 2 |
 | 4 | 1.924 | 0.506 | air | asphere |
 | 5 | -1.512 | 0.538 | 1.5264 / 53.8 | element 3, asphere |
@@ -71,6 +72,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 1.75 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -78,3 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height, stop.

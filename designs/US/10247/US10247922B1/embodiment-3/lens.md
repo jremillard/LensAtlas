@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 3.884
 - f_number: 2.16
-- half_field_deg: not given
+- half_field_deg: 37.37
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens from the patent "Camera optical lens". It has 7 elements and 14 aspheric
-surfaces. The focal length is 3.884 mm at f/2.16.
+surfaces. The focal length is 3.884 mm at f/2.16, with a half field of 37.37 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ surfaces. The focal length is 3.884 mm at f/2.16.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.37 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +99,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element4` (calculated 16.041), `f_element7` (calculated -4.29207). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- **Doubtful value** `f_element4` (calculated 16.041): printed 15.902 against 16.041 from the table,
+  about 1% off on a high-dispersion element, as if f was computed at another wavelength than the d
+  line.
+- **Doubtful value** `f_element7` (calculated -4.29207): printed -4.255 against -4.292 from the
+  table, about 1% off on a high-dispersion element, as if f was computed at another wavelength than
+  the d line.

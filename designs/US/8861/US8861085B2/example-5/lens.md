@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.12
 - f_number: 2.87
-- half_field_deg: not given
+- half_field_deg: 37.58
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Fixed focal length lens having image
 stabilization function and optical apparatus". It has 9 elements and one aspheric surface. The focal
-length is 28.12 mm at f/2.87.
+length is 28.12 mm at f/2.87, with a half field of 37.58 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ length is 28.12 mm at f/2.87.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.58 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,9 +61,9 @@ length is 28.12 mm at f/2.87.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 16 | 0 | -2.57033E-05 | -2.05401E-09 | 2.17418E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 16 | 0 | -2.57033E-05 | -2.05401E-09 | -5.98214E-10 | 2.17418E-12 |
 
 ## Expected results
 
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 28.12 | mm | 0.112 | printed | TABLE-US-00005 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 37.9 | mm | 0.152 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 37.58 deg | 21.64 | mm | 0.433 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +82,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- **Doubtful value** `ih` (calculated 21.1831): the printed height is that without distortion.

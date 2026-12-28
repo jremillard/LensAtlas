@@ -107,7 +107,6 @@ Materials are index / Abbe number.
 | f_element5 | focal length of element 5 in air |  | 2.18 | mm | 0.0174 | printed | TABLE-US-00007 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -5.86 | mm | 0.0469 | printed | TABLE-US-00007 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | -4.34 | mm | 0.0347 | printed | TABLE-US-00007 or the text next to it |
-| ih | image height of the chief ray, magnitude | 44.9 deg | -2.3 | mm | 0.051 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -120,3 +119,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: image height.

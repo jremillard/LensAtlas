@@ -1,4 +1,4 @@
-"""US9557528B2/example-4: miniature camera lens, 5 elements, 6.34 mm. Optiland 0.7.1.
+"""US9557528B2/example-4: miniature camera lens, 5 elements, 6.34 mm, f/1.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,8 +11,9 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+IMAGE_RADIUS = -7.96
 STOP = 8
-EPD = 6.34 / 4  # the F-number is not given, and no result depends on it
+EPD = 6.34 / 1.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.0, None),  # 1
@@ -68,7 +69,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         is_stop=i == STOP,
         **extra,
     )
-lens.surfaces.add(index=len(ROWS) + 1)
+lens.surfaces.add(index=len(ROWS) + 1, radius=IMAGE_RADIUS)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)

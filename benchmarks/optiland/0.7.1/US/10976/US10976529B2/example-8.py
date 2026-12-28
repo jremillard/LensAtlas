@@ -134,8 +134,8 @@ for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
     out[f"f_{position}"] = value(lens.paraxial.f2())
-    # From surface 53, the last one with power, with the plates as thickness / index.
+    # From surface 54, with the plates as thickness / index.
     out[f"bf_{position}"] = paraxial_focus(lens) + (
-        sum(t / (glass[0] if glass else 1) for _, t, glass in table[52:-1])
+        sum(t / (glass[0] if glass else 1) for _, t, glass in table[53:-1])
     )
 print(json.dumps(out))

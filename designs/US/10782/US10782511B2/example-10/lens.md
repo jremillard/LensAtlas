@@ -8,7 +8,7 @@
 - surfaces: sphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.265
 - f_number: 3.79
 - half_field_deg: 45
@@ -32,11 +32,11 @@ f/3.79, with a half field of 45 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: surface 3.
+- Object at a distance of 20 from surface 1.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 45.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -44,15 +44,15 @@ f/3.79, with a half field of 45 degrees.
 |---|---|---|---|---|
 | 1 | infinity | 0.18 | 1.7682 / 71.79 | element 1 |
 | 2 | 0.25 | 0.09 | air |  |
-| 3 | infinity | 0.01 | air | stop |
+| 3 | infinity | 0.01 | air |  |
 | 4 | infinity | 0.25 | 1.521 / 65.13 |  |
 | 5 | infinity | 0.01 | air |  |
-| 6 | infinity | 0.02 | air |  |
+| 6 | infinity | 0.02 | air | stop |
 | 7 | 0.633 | 0.37 | 1.6779 / 54.89 | element 2 |
 | 8 | -0.3005 | 0.2054 | air | conic |
 | 9 | infinity | 0.3 | 1.51633 / 64.14 |  |
 | 10 | infinity | 0.3 | 1.51633 / 64.14 |  |
-| 11 | infinity | -0.036561 | air | to the image |
+| 11 | infinity | -0.033089 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: distance to the image,
+  stop, object distance.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10 to 11.98
 - f_number: 2.4 to 2.68
-- half_field_deg: not given
+- half_field_deg: 29.9 to 25.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by FUJIFILM Corporation from the patent "Variable magnification optical system for
 projection and projection-type display apparatus". It has 6 elements and 2 aspheric surfaces. The
-focal length is 10 to 11.98 mm at f/2.4 to 2.68. The table gives 3 positions.
+focal length is 10 to 11.98 mm at f/2.4 to 2.68, with a half field of 29.9 to 25.4 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -28,20 +29,21 @@ focal length is 10 to 11.98 mm at f/2.4 to 2.68. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 10 | 2.4 | not given | 23.33 | 10.914 | 0.429632 |
-| 2 | 10.99 | 2.54 | not given | 20.097 | 11.602 | 0.414272 |
-| 3 | 11.98 | 2.68 | not given | 17.403 | 12.29 | 0.397425 |
+| 1 | 10 | 2.4 | 29.9 | 23.33 | 10.914 | 0.429632 |
+| 2 | 10.99 | 2.54 | 27.5 | 20.097 | 11.602 | 0.414272 |
+| 3 | 11.98 | 2.68 | 25.4 | 17.403 | 12.29 | 0.397425 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,8 +70,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 1 | 2.498982E-04 | -6.695187E-07 | 1.763736E-09 | 2.084136E-12 |
-| 2 | 1 | 2.515328E-04 | -3.943301E-07 | -7.688987E-10 | 2.038361E-11 |
+| 1 | 0 | 2.498982E-04 | -6.695187E-07 | 1.763736E-09 | 2.084136E-12 |
+| 2 | 0 | 2.515328E-04 | -3.943301E-07 | -7.688987E-10 | 2.038361E-11 |
 
 ## Expected results
 
@@ -91,3 +93,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, conic
+  constants.

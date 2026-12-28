@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.788
 - f_number: 2.1
-- half_field_deg: not given
+- half_field_deg: 38.16
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 3.788 mm at f/2.1.
+6 elements and 12 aspheric surfaces. The focal length is 3.788 mm at f/2.1, with a half field of
+38.16 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.155 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,7 +67,7 @@ Materials are index / Abbe number.
 | 5 | 99 | -4.7407E-02 | 3.5286E-02 | 2.1555E-02 | -1.0367E-02 | 3.8535E-02 | -2.3572E-02 | -9.416E-03 |
 | 6 | -0.63218 | -2.8859E-01 | -2.9855E-02 | 8.6677E-02 | -6.0682E-02 | 2.6559E-02 | 1.1895E-01 | -1.0344E-01 |
 | 7 | -0.29874 | -2.1716E-01 | 3.4961E-02 | -2.2312E-02 | 2.1387E-02 | 2.236E-02 | -7.982E-03 | -4.7238E-03 |
-| 8 | 0.69979 | 2.3095E-01 | -9.9451E-02 | -5.6059E-03 | -7.6013E-03 | 4.7292E-03 | 6.542E-03 | 1E+00 |
+| 8 | 0.69979 | 2.3095E-01 | -9.9451E-02 | -5.6059E-03 | -7.6013E-03 | 4.7292E-03 | 6.542E-03 | 1.2784E-03 |
 | 9 | -5.1336 | -1.7734E-02 | -1.8206E-02 | -3.8275E-03 | -2.7793E-03 | -2.4071E-04 | 1.5203E-03 | 3.6007E-04 |
 | 10 | -2.2089 | -5.0774E-02 | 1.266E-02 | -1.9147E-03 | -1.755E-04 | -1.0073E-05 | 1.5679E-05 | -1.4069E-06 |
 | 11 | -0.40248 | 8.2286E-02 | -1.4477E-02 | 8.5163E-04 | 3.8834E-05 | -2.1039E-05 | 2.3218E-07 | 0 |
@@ -78,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.788 | mm | 0.0152 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 38.155 deg | 2.994 | mm | 0.0599 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.
+- Surface 8 A16 is misprinted '1 2784E-03' and read as 0.0012784.

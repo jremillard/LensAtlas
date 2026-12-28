@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 55.5
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 13.42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 16 elements with
-spherical surfaces only. The focal length is 55.5 mm at f/2.
+spherical surfaces only. The focal length is 55.5 mm at f/2, with a half field of 13.42 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ spherical surfaces only. The focal length is 55.5 mm at f/2.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 13.4181 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +89,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

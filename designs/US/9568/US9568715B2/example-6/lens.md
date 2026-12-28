@@ -1,9 +1,9 @@
-# Camera lens, 14 elements, 4.04 mm, f/2.91
+# Wide-angle lens, 14 elements, 4.04 mm, f/2.91
 
 - lens: US9568715B2/example-6
 - source: US9568715B2
 - example: Example 6, TABLE-US-00021 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 14
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.04
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 49.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 14
-elements and 10 aspheric surfaces. The focal length is 4.04 mm at f/2.91.
+A wide-angle lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has
+14 elements and 10 aspheric surfaces. The focal length is 4.04 mm at f/2.91, with a half field of
+49.1 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 10 aspheric surfaces. The focal length is 4.04 mm at f/2.91.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 49.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -117,3 +118,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

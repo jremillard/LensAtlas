@@ -1,39 +1,40 @@
-# Camera lens, 8 elements, 25 mm, f/1.4
+# Infrared lens, 8 elements, 25 mm, f/1.4
 
 - lens: US11480762B2/table-4
 - source: US11480762B2
 - example: Table 4, TABLE-US-00004 in text.md
-- type: camera lens
+- type: infrared lens
 - elements: 8
 - surfaces: sphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 25
 - f_number: 1.4
-- half_field_deg: not given
-- wavelength_um: 0.5876
+- half_field_deg: 14.24
+- wavelength_um: 0.9
 - reading: program
 
 ## Description
 
-A camera lens by KYOCERA SOC CORPORATION from the patent "Short-wavelength infrared imaging lens and
-imaging device including two lens groups of −+ refractive powers having seven lenses of −++−−++
+An infrared lens by KYOCERA SOC CORPORATION from the patent "Short-wavelength infrared imaging lens
+and imaging device including two lens groups of −+ refractive powers having seven lenses of −++−−++
 refractive powers or eight lenses of −+++−−++ refractive powers". It has 8 elements with spherical
-surfaces only. The focal length is 25 mm at f/1.4.
+surfaces only. The focal length is 25 mm at f/1.4, with a half field of 14.24 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.9 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 14.24 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +69,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 25 | mm | 0.1 | printed | TABLE-US-00004 or the text next to it |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 18.04 | mm | 0.0722 | printed | TABLE-US-00004 or the text next to it |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 17.79 | mm | 0.0712 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -79,5 +80,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 17.8081). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus, wavelength.

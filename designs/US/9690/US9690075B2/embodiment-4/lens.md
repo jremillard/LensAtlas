@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.293 mm
+# Wide-angle lens, 6 elements, 3.293 mm, f/2.4
 
 - lens: US9690075B2/embodiment-4
 - source: US9690075B2
 - example: Embodiment 4, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.293
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.293 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
+capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.293 mm at
+f/2.4, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,8 +68,8 @@ Materials are index / Abbe number.
 | 6 | -31.51925 | 3.90152E-04 | -1.77561E-02 | 1.06212E-03 | -3.8182E-03 | 0 | 0 |
 | 7 | 48.960235 | -4.68979E-02 | -3.1899E-03 | 5.24508E-05 | -2.04625E-03 | 0 | 0 |
 | 8 | -25.911874 | 2.1815E-03 | 1.55065E-03 | 6.7479E-04 | -2.6029E-04 | 0 | 0 |
-| 9 | -50 | 5.13773E-03 | 1.88969E-03 | 4.27282E-04 | -8.95322E-04 | -1.76769E-05 | -4.16118E-05 |
-| 10 | -50 | -7.14985E-02 | 1.22018E-02 | -7.84665E-04 | -2.40109E-04 | 0 | 0 |
+| 9 | -50 | 5.13773E-03 | 1.88969E-03 | 4.27282E-04 | -8.95322E-04 | 0 | 0 |
+| 10 | -50 | -7.14985E-02 | 1.22018E-02 | -7.84665E-04 | -2.40109E-04 | -1.76769E-05 | -4.16118E-05 |
 | 11 | -0.767309 | 1.7714E-02 | 8.80222E-04 | 1.03814E-03 | 1.40165E-04 | -8.77338E-06 | -2.16103E-05 |
 | 12 | -0.008001 | 3.69278E-02 | 1.00995E-02 | -1.01854E-02 | 1.83712E-03 | 3.65006E-04 | -8.98571E-05 |
 | 13 | -10.337418 | -1.60135E-02 | 6.56862E-04 | -2.05268E-05 | -2.72275E-06 | -1.51322E-07 | -1.92028E-09 |
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | 100 | mm | 0.8 | printed | TABLE-US-00009 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 2.49871 | mm | 0.02 | printed | TABLE-US-00009 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.68735 | mm | 0.0135 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50 deg | 3.913 | mm | 0.0783 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,5 +98,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element6` (calculated -1.70174). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- **Doubtful value** `f_element6` (calculated -1.70174): patent's element focal lengths are for its
+  555 nm reference wavelength, indices are d-line.

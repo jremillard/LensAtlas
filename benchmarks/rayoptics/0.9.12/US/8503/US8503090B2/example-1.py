@@ -14,11 +14,11 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 STOP = 4
 
-POSITIONS = {  # focal length, F-number, half field, d3, d11
-    1: (3.12, 2.81, 37.665, 2.83, 0.48),
-    2: (3.4, 2.98, None, 2.6, 0.72),
-    3: (7.96, 4.97, None, 0.2, 3.12),
-    4: (7.74, 4.92, None, 0.3, 3.01),
+POSITIONS = {  # focal length, F-number, half field, object distance, d3, d11
+    1: (3.12, 2.81, 37.665, 1e10, 2.83, 0.48),
+    2: (3.4, 2.98, 34.16, 99.84, 2.6, 0.72),
+    3: (7.96, 4.97, 15.925, 1e10, 0.2, 3.12),
+    4: (7.74, 4.92, 16.37, 543.6, 0.3, 3.01),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -55,7 +55,7 @@ def rows(d3, d11):
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -63,7 +63,7 @@ def build(table, epd, angle):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -97,14 +97,13 @@ def chief_ray_height(opm):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle, distance=distance)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 13, the last one with power.
-    out[f"bf_{position}"] = first_order(lens).bfl + (
+    out[f"bf_{position}"] = first_order(build(table, focal / f_number, 0.0)).bfl + (
         sum(thickness for _, thickness, _ in table[12:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

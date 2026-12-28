@@ -13,6 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 EPD = 3.59 / 2.11
+HALF_FIELD = 38.75
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (INF, 0.0, None),  # 1: stop
@@ -38,7 +39,7 @@ ASPHERES = {  # surface: K, A3, A4, ... A20
     7: (-2.9056, -1.1513e-02, -1.2029e-03, -1.063e-02, -4.9489e-03, 7.0667e-03, 5.0867e-04, 5.549e-05, 3.2128e-05, 1.9538e-05, 1.4351e-05, 9.1808e-06, 4.8947e-06, 2.4366e-06, 1.4347e-06, 8.4321e-07, 4.6426e-07, 2.5079e-07, 1.299e-07),
     8: (0.0, 4.4059e-03, -1.8419e-02, -1.2815e-02, -2.7765e-03, 3.0009e-03, -7.2185e-05, 1.791e-04, 8.3104e-05, 2.7672e-05, 9.475e-06, 5.3922e-06, 1.2494e-06, 8.7008e-07, -1.9483e-08, 1.2161e-08, -6.4807e-08, -1.5336e-08, 5.1279e-08),
     9: (-18.999, 5.9383e-02, -1.2483e-02, -8.0904e-03, -2.1494e-03, 1.7722e-03, -1.747e-04, 8.5927e-06, 2.0063e-06, -1.22e-07, -1.6869e-07, -8.4002e-08, -4.0785e-08, -1.158e-08, -6.3157e-09, -1.7613e-09, -7.4214e-10, -2.4992e-10, -9.2374e-11),
-    12: (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.6968e-04, 2.7256e-06, 1.0497e-06, 4.2839e-07, 5.423e-08, 1.8862e-08, -9.6992e-10, -9.7301e-10, -8.5302e-10, -3.3559e-10, -1.1315e-10, -4.0619e-11, -1.1259e-11),
+    12: (-7.1401, -4.0124e-02, -7.0125e-03, 5.3673e-03, 6.7972e-04, -1.9758e-03, 4.6968e-04, 2.7256e-06, 1.0497e-06, 4.2839e-07, 5.423e-08, 1.8862e-08, -9.6992e-10, -9.7301e-10, -8.5302e-10, -3.3559e-10, -1.1315e-10, -4.0619e-11, -1.1259e-11),
 }  # fmt: skip
 
 ELEMENTS = {5: 11}  # number: front surface
@@ -48,7 +49,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
+def build(table, epd, angle=0.0, first=1, stop=STOP):
     """Surfaces of the lens from number `first` on."""
     lens = Optic("US10830998B2/embodiment-5")
     lens.surfaces.add(index=0, thickness=INF)
@@ -74,12 +75,22 @@ def build(table, epd, first=1, stop=STOP):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
+def chief_ray_height(lens):
+    lens.ray_tracer.set_aiming("robust")
+    try:
+        return abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
+    except ValueError:  # no chief ray found
+        return np.nan
+
+
+lens = build(ROWS, EPD, HALF_FIELD)
 out = {"f": value(lens.paraxial.f2())}
+out["ih"] = chief_ray_height(lens)
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

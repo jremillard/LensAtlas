@@ -65,9 +65,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 5.6512 | 1.32957E-05 | 3.7189E-08 | 0 | 0 |
+| 5 | 4.6512 | 1.32957E-05 | 3.7189E-08 | 0 | 0 |
 | 13 | -0.5677 | -1.05001E-05 | -8.81582E-08 | 4.96402E-10 | -7.84585E-13 |
-| 15 | 1 | 1.632E-05 | 5.26856E-08 | -1.38087E-10 | 2.83555E-13 |
+| 15 | 0 | 1.632E-05 | 5.26856E-08 | -1.38087E-10 | 2.83555E-13 |
 
 ## Expected results
 
@@ -75,6 +75,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 28.802 | mm | 0.115 | printed | TABLE-US-00004 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 0.86 | mm | 0.0144 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 37.036 deg | 21.7 | mm | 0.434 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -85,3 +86,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.
+- Surface 13 is printed as κ = -0.5677; it is used as the conic constant K as it stands, because κ-1
+  as the patent's formula requires gives an image height of 23.4 instead of 21.7 and a much worse
+  image.

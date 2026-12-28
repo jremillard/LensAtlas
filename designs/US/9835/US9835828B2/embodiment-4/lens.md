@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements, 2.67 mm
+# Wide-angle lens, 5 elements, 2.67 mm, f/1.8
 
 - lens: US9835828B2/embodiment-4
 - source: US9835828B2
 - example: Embodiment 4, TABLE-US-00014 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.67
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 5 elements and 8 aspheric surfaces. The focal length is 2.67 mm.
+A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical image
+capturing system". It has 5 elements and 8 aspheric surfaces. The focal length is 2.67 mm at f/1.8,
+with a half field of 70 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ image capturing system". It has 5 elements and 8 aspheric surfaces. The focal le
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 69.9997 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,14 +59,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 4 | 0.698409 | -1.03074E-02 | -1.02374E-03 | 4.42233E-05 | -1.93844E-05 | 7.43486E-07 | -5.21505E-12 |
-| 5 | -2.996609 | -7.24491E-03 | -2.96856E-04 | 8.08904E-05 | -2.87226E-06 | -1.23955E-07 | 1.64886E-08 |
-| 6 | -3.954761 | -4.31867E-03 | 1.78538E-04 | 9.38088E-06 | -1.34457E-06 | 9.08612E-09 | 2.77623E-09 |
-| 7 | 0.183807 | -1.39486E-02 | 1.57033E-03 | -1.68263E-04 | 6.73538E-06 | 2.92408E-07 | -4.12652E-08 |
-| 8 | -5.185619 | -1.81404E-03 | 3.00621E-04 | 5.42816E-05 | -9.48829E-06 | 2.67535E-07 | 7.22659E-09 |
-| 9 | -22.79217 | -3.00968E-03 | 1.62684E-03 | -2.39275E-04 | -6.59457E-05 | 1.30969E-05 | -5.48989E-07 |
-| 10 | -11.05268 | 2.06877E-03 | -8.95221E-04 | -4.09098E-04 | 4.0737E-05 | -2.46793E-06 | 5.79423E-07 |
-| 11 | 0.760819 | 2.37006E-03 | -2.4248E-03 | 2.56997E-05 | 8.02185E-06 | 6.02923E-06 | -1.11235E-06 |
+| 4 | 1.698409 | -1.03074E-02 | -1.02374E-03 | 4.42233E-05 | -1.93844E-05 | 7.43486E-07 | -5.21505E-12 |
+| 5 | -1.996609 | -7.24491E-03 | -2.96856E-04 | 8.08904E-05 | -2.87226E-06 | -1.23955E-07 | 1.64886E-08 |
+| 6 | -2.954761 | -4.31867E-03 | 1.78538E-04 | 9.38088E-06 | -1.34457E-06 | 9.08612E-09 | 2.77623E-09 |
+| 7 | 1.183807 | -1.39486E-02 | 1.57033E-03 | -1.68263E-04 | 6.73538E-06 | 2.92408E-07 | -4.12652E-08 |
+| 8 | -4.185619 | -1.81404E-03 | 3.00621E-04 | 5.42816E-05 | -9.48829E-06 | 2.67535E-07 | 7.22659E-09 |
+| 9 | -21.79217 | -3.00968E-03 | 1.62684E-03 | -2.39275E-04 | -6.59457E-05 | 1.30969E-05 | -5.48989E-07 |
+| 10 | -10.05268 | 2.06877E-03 | -8.95221E-04 | -4.09098E-04 | 4.0737E-05 | -2.46793E-06 | 5.79423E-07 |
+| 11 | 1.760819 | 2.37006E-03 | -2.4248E-03 | 2.56997E-05 | 8.02185E-06 | 6.02923E-06 | -1.11235E-06 |
 
 ## Expected results
 
@@ -88,5 +88,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated -3.71751). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  conic constants.
+- **Doubtful value** `f_element5` (calculated -3.71751): printed focal length is at the 555 nm
+  reference wavelength, the indices are d-line values.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.57 to 128
 - f_number: 1.85 to 5
-- half_field_deg: not given
+- half_field_deg: 38.2 to 1.02
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup device including
 the same". It has 13 elements and 3 aspheric surfaces. The focal length is 2.57 to 128 mm at f/1.85
-to 5. The table gives 3 positions.
+to 5, with a half field of 38.2 to 1.02 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ to 5. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d15 | d21 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2.57 | 1.85 | not given | 0.6 | 38.4 | 14.63 | 5.66 | 5.09 |
-| 2 | 45.55 | 4.62 | not given | 34.56 | 2.53 | 5.28 | 8.18 | 14.32 |
-| 3 | 128 | 5 | not given | 39.25 | 1.26 | 1.5 | 16.46 | 6.52 |
+| 1 | 2.57 | 1.85 | 38.2 | 0.6 | 38.4 | 14.63 | 5.66 | 5.09 |
+| 2 | 45.55 | 4.62 | 2.83 | 34.56 | 2.53 | 5.28 | 8.18 | 14.32 |
+| 3 | 128 | 5 | 1.02 | 39.25 | 1.26 | 1.5 | 16.46 | 6.52 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|
 | 16 | -0.699625 | 3.89767E-06 | 3.50418E-07 | -9.73835E-09 |
 | 17 | -7457500 | 2.74544E-05 | 3.27957E-09 | -7.76768E-09 |
-| 22 | -0.854658 | -2.48572E-66 | 6.34107E-08 | 0 |
+| 22 | -0.854658 | -2.48572E-06 | 6.34107E-08 | 0 |
 
 ## Expected results
 
@@ -104,3 +104,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, aspheric
+  terms.
+- Surface 22 A4 is printed as -2.48572e-066; it is read as -2.48572e-006.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.266
 - f_number: 2.48
-- half_field_deg: not given
+- half_field_deg: 41.19
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.266 mm at f/2.48.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.266 mm at f/2.48, with a half
+field of 41.19 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.266 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.19 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,8 +65,8 @@ Materials are index / Abbe number.
 | 5 | 30.058 | -1.466E-01 | 2.424E+00 | -1.6453E+01 | 6.0646E+01 | -1.3388E+02 | 1.8272E+02 | -1.5108E+02 |
 | 6 | 110.76 | -1.5187E-01 | 2.9487E+00 | -1.4609E+01 | 4.0283E+01 | -7.1058E+01 | 8.2648E+01 | -6.1915E+01 |
 | 7 | 168.09 | -5.2002E-01 | 2.6344E+00 | -8.357E+00 | 1.5743E+01 | -1.8688E+01 | 1.4038E+01 | -6.379E+00 |
-| 8 | -26.703 | -8.3803E-02 | 3.8651E-01 | -7.5425E-01 | 9.0687E-01 | -8.4386E-01 | 6.0621E+01 | -3.1349E-01 |
-| 9 | -14.19 | 2.0836E-02 | 3.9405E-02 | 2.4588E-01 | -3.6587E-01 | 2.0818E-01 | -5.8568E-02 | 7.7998E-03 |
+| 8 | -26.703 | -8.3803E-02 | 3.8651E-01 | -7.5425E-01 | 9.0687E-01 | -8.4386E-01 | 6.0621E-01 | -3.1349E-01 |
+| 9 | -0.1419 | 2.0836E-02 | 3.9405E-02 | 2.4588E-01 | -3.6587E-01 | 2.0818E-01 | -5.8568E-02 | 7.7998E-03 |
 | 10 | -92.887 | -5.6883E-01 | 5.1139E-01 | -2.6874E-01 | 1.1576E-01 | -4.4088E-02 | 1.2977E-02 | -2.523E-03 |
 | 11 | -4.8736 | -2.5664E-01 | 2.6211E-01 | -2.0468E-01 | 1.1613E-01 | -4.5901E-02 | 1.1957E-02 | -1.928E-03 |
 
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.266 | mm | 0.0131 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.19 deg | 2.93 | mm | 0.0586 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +99,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants, aspheric terms.
+- The conic constant of surface 9 is printed as −14.190 and again as −0.14190; −0.1419 is used
+  because it reproduces the printed inflection points (0.605 and 1.065 mm). A14 of surface 8 is
+  printed as 6.0621E+01 and read as 6.0621E−01. Another misprint seems to remain in surface 3 or 6,
+  so rays beyond about 0.6 of the field are not reliable.
+- **Doubtful value** `ih` (no ray gets through): a misprint seems to remain in the coefficients of
+  surface 3 or 6; the full-field chief ray fails (printed IH 2.93).

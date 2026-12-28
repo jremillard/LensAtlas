@@ -53,7 +53,9 @@ def build(rows, object_distance, epd, stop=STOP):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -108,11 +110,18 @@ guess = math.atan(IMAGE_HEIGHT / focal)
 angle = brentq(lambda a: chief_height(a) - IMAGE_HEIGHT, 0.9 * guess, 1.05 * guess)
 
 scale = chief_height(1e-3) / math.tan(1e-3)  # height of a small angle, in the image plane
-print(json.dumps({
-    "f_f1": focal / focal_length(1, 2),
-    "f_fr": focal / focal_length(4, 9),  # rear lens unit: lenses 2 to 4
-    "t4_f": ROWS[7][1] / focal,
-    "f1_f3": abs(focal_length(1, 2) / focal_length(6, 7)),  # the patent's table gives |f1/f3|
-    "dist": 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1),
-    "zemax_f": abs(focal), "zemax_bf": fod.bfl, "zemax_ih": largest,
-}))
+print(
+    json.dumps(
+        {
+            "f": focal,
+            "f_f1": focal / focal_length(1, 2),
+            "f_fr": focal / focal_length(4, 9),  # rear lens unit: lenses 2 to 4
+            "t4_f": ROWS[7][1] / focal,
+            "f_f3": abs(focal / focal_length(6, 7)),
+            "dist": 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1),
+            "zemax_f": abs(focal),
+            "zemax_bf": fod.bfl,
+            "zemax_ih": largest,
+        }
+    )
+)

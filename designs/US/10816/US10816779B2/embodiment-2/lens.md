@@ -1,9 +1,9 @@
-# Miniature camera lens, 4 elements, 0.67 mm
+# Wide-angle lens, 4 elements, 0.67 mm
 
 - lens: US10816779B2/embodiment-2
 - source: US10816779B2
 - example: Embodiment 2, TABLE-US-00004 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.67
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 61.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Wide-angle lens
-assembly and imaging device". It has 4 elements and 7 aspheric surfaces. The focal length is 0.67
-mm.
+A wide-angle lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Wide-angle lens assembly and
+imaging device". It has 4 elements and 7 aspheric surfaces. The focal length is 0.67 mm, with a half
+field of 61.9 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ mm.
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 61.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.036 mm
+# Miniature camera lens, 5 elements, 3.036 mm, f/1.6
 
 - lens: US9678304B2/embodiment-3
 - source: US9678304B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.036
-- f_number: not given
+- f_number: 1.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Ability Opto-Electronics Technology from the patent "Optical image
-capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.036 mm.
+capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.036 mm at
+f/1.6.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ capturing system". It has 5 elements and 10 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -89,3 +90,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number.

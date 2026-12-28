@@ -11,16 +11,17 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+OBJECT_DISTANCE = 122.35
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d12, d16, d18, d28, d32
-    1: (1.0, 2.0, 0.81, 2.976, 0.112, 0.079, -0.037093),
-    2: (1.19, 2.41, 0.352, 2.384, 0.936, 0.305, -0.052891),
-    3: (1.29, 2.6, 0.183, 2.051, 1.324, 0.419, -0.062121),
+POSITIONS = {  # focal length, F-number, d12, d16, d18, d28
+    1: (1.0, 2.0, 0.753, 2.976, 0.112, 0.079),
+    2: (1.19, 2.41, 0.295, 2.384, 0.936, 0.305),
+    3: (1.29, 2.6, 0.126, 2.051, 1.324, 0.419),
 }
 
 
-def rows(d12, d16, d18, d28, d32):
+def rows(d12, d16, d18, d28):
     """Surfaces 1 to 32: radius, thickness, (index, Abbe number)."""
     return [
         (3.93, 0.557, (1.7725, 49.6)),  # 1: stop
@@ -54,7 +55,7 @@ def rows(d12, d16, d18, d28, d32):
         (4.858, 0.3, (1.5638, 60.67)),
         (-6.724, 0.919, None),  # 30
         (INF, 1.531, (1.5168, 64.2)),
-        (INF, d32, None),
+        (INF, 0.0, None),
     ]
 
 
@@ -62,9 +63,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, distance=INF):
     lens = Optic("US9036266B2/example-5")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -90,10 +91,10 @@ def paraxial_focus(lens):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=OBJECT_DISTANCE)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     # From surface 30, the last one with power, with the plates as thickness / index.
-    out[f"bf_{position}"] = paraxial_focus(lens) + (
+    out[f"bf_{position}"] = paraxial_focus(build(table, focal / f_number)) + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[29:-1])
     )
 print(json.dumps(out))

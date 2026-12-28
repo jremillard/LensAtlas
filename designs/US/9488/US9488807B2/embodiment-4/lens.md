@@ -1,31 +1,32 @@
-# Miniature camera lens, 5 elements, 5.45 mm, f/1.35
+# Infrared lens, 5 elements, 5.45 mm, f/1.35
 
 - lens: US9488807B2/embodiment-4
 - source: US9488807B2
 - example: Embodiment 4, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 5
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.45
 - f_number: 1.35
 - half_field_deg: 30.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.85
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens
-assembly, image capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces.
-The focal length is 5.45 mm at f/1.35, with a half field of 30.1 degrees.
+An infrared lens by LARGAN PRECISION CO., LTD. from the patent "Optical imaging lens assembly, image
+capturing unit and electronic device". It has 5 elements and 10 aspheric surfaces. The focal length
+is 5.45 mm at f/1.35, with a half field of 30.1 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.85 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -90,3 +91,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.

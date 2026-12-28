@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 90.25 mm
+# Camera lens, 10 elements, 90.25 mm, f/2.88
 
 - lens: US9201219B2/table-73
 - source: US9201219B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 90.25
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.88
+- half_field_deg: 21.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH IMAGING COMPANY, LTD. from the patent "Close-distance correcting lens
-system". It has 10 elements and one aspheric surface. The focal length is 90.25 mm.
+system". It has 10 elements and one aspheric surface. The focal length is 90.25 mm at f/2.88, with a
+half field of 21.1 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 10 elements and one aspheric surface. The focal length is 90.25 
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 21.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 90.25 | mm | 0.361 | printed | TABLE-US-00073 or the text next to it |
 | bf | paraxial focus from the last surface of the table |  | 68.02 | mm | 0.272 | printed | TABLE-US-00073 or the text next to it |
+| ih | image height of the chief ray, magnitude | 21.1 deg | 34.85 | mm | 0.697 | printed | TABLE-US-00073 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.

@@ -1,30 +1,32 @@
-# Camera lens, 14 elements, 3.33 mm, f/1.87
+# Infrared lens, 14 elements, 3.33 mm, f/1.87
 
 - lens: US12596238B2/example-14
 - source: US12596238B2
 - example: Example 14, TABLE-US-00040 in text.md
-- type: camera lens
+- type: infrared lens
 - elements: 14
 - surfaces: sphere, odd asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.33
 - f_number: 1.87
-- half_field_deg: not given
-- wavelength_um: 0.5876
+- half_field_deg: 89.2
+- wavelength_um: 1.52958
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging device". It has 14
-elements and 4 aspheric surfaces. The focal length is 3.33 mm at f/1.87.
+An infrared lens by FUJIFILM Corporation from the patent "Imaging lens and imaging device". It has
+14 elements and 4 aspheric surfaces. The focal length is 3.33 mm at f/1.87, with a half field of
+89.2 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 1.52958 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -33,7 +35,7 @@ elements and 4 aspheric surfaces. The focal length is 3.33 mm at f/1.87.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 89.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -108,3 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field,
+  wavelength.
+- Indices and the printed ν values refer to 1529.58 nm (short-wave infrared); the ν values are not
+  d-line Abbe numbers.

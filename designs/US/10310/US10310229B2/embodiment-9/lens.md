@@ -1,31 +1,32 @@
-# Miniature camera lens, 6 elements, 4.02 mm, f/2.13
+# Infrared lens, 6 elements, 4.02 mm, f/2.13
 
 - lens: US10310229B2/embodiment-9
 - source: US10310229B2
 - example: Embodiment 9, TABLE-US-00024 in text.md
-- type: miniature camera lens
+- type: infrared lens
 - elements: 6
 - surfaces: even asphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.02
 - f_number: 2.13
 - half_field_deg: 35.7
-- wavelength_um: 0.5876
+- wavelength_um: 0.865
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN Precision Co., Ltd. from the patent "Photographing optical lens
-assembly, image capturing unit and electronic device". It has 6 elements and 12 aspheric surfaces.
-The focal length is 4.02 mm at f/2.13, with a half field of 35.7 degrees.
+An infrared lens by LARGAN Precision Co., Ltd. from the patent "Photographing optical lens assembly,
+image capturing unit and electronic device". It has 6 elements and 12 aspheric surfaces. The focal
+length is 4.02 mm at f/2.13, with a half field of 35.7 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.865 um.
+- The Abbe number is the one the patent prints, for the d line. No expected value depends on it.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -95,6 +96,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element1` (calculated 104.779), `f_element6` (calculated 126.102). The patent means something
-  else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: wavelength.
+- **Doubtful value** `f_element1` (calculated 104.779): very weak element; its printed focal length
+  is very sensitive to the rounding of radii, thickness and index (calculated 104.8, printed
+  105.70).
+- **Doubtful value** `f_element6` (calculated 126.102): very weak element; its printed focal length
+  is very sensitive to the rounding of radii, thickness and index (calculated 126.1, printed
+  127.95).

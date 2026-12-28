@@ -1,6 +1,6 @@
 """LensLibrary/Miyamoto1964: fisheye lens of 180 deg, f = 8 mm. RayOptics 0.9.12.
 
-Rays are aimed at the paraxial stop size on the real stop.
+Rays are aimed at the stop. Its size is that of the real edge ray of the axial beam.
 """
 
 import json
@@ -53,7 +53,6 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
 opm.update_model()
 parax = opm["analysis_results"]["parax_data"]
 data = parax.fod
-stop_radius = abs(parax.ax_ray[STOP][0])
 sm.gaps[0].thi = 10.0
 opm.update_model()
 pupil_z = 10.0 + data.enp_dist
@@ -66,6 +65,9 @@ def shoot(angle, uv):
     across = np.array([0.0, math.cos(a), -math.sin(a)])
     start = np.array([uv[0], 0.0, pupil_z]) + uv[1] * across - START * direction
     return trace.trace(sm, start, direction, D_NM, intersect_obj=False)[0]
+
+
+stop_radius = shoot(0.0, (0.0, 1.0))[STOP][0][1]  # pupil diameter 2
 
 
 def aim(angle, target, guess):
@@ -104,4 +106,8 @@ for angle in ANGLES:
             point = shoot(angle, uv)[-1][0]
         largest = max(largest, math.hypot(point[0], point[1]))
 
-print(json.dumps({"zemax_f": float(abs(data.efl)), "zemax_bf": float(data.bfl), "zemax_ih": float(largest)}))
+print(
+    json.dumps(
+        {"zemax_f": float(abs(data.efl)), "zemax_bf": float(data.bfl), "zemax_ih": float(largest)}
+    )
+)

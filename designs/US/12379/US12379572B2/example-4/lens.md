@@ -83,3 +83,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent. Something stays unclear, see below.
+- Table 8 prints 2ω = 3.2° but Table 11 prints ω = 1.39°; the half field follows Table 11.

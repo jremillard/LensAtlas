@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.68 to 18.95
 - f_number: 3.31 to 5.76
-- half_field_deg: not given
+- half_field_deg: 30.12 to 11.56
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
 the same". It has 5 elements and 4 aspheric surfaces. The focal length is 6.68 to 18.95 mm at f/3.31
-to 5.76. The table gives 3 positions.
+to 5.76, with a half field of 30.12 to 11.56 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ to 5.76. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 6.68 | 3.31 | not given | 13.96 | 10.76 | 0.985004 |
-| 2 | 12.82 | 4.53 | not given | 3.86 | 15.44 | 0.988683 |
-| 3 | 18.95 | 5.76 | not given | 0.3 | 20.12 | 0.994133 |
+| 1 | 6.68 | 3.31 | 30.12 | 13.96 | 10.76 | 0.985004 |
+| 2 | 12.82 | 4.53 | 16.82 | 3.86 | 15.44 | 0.988683 |
+| 3 | 18.95 | 5.76 | 11.56 | 0.3 | 20.12 | 0.994133 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 8.69 | 1.8 | air | asphere |
 | 3 | 17.014 | 1.5 | 1.84666 / 23.8 | element 2 |
 | 4 | -130.205 | d4 | air |  |
-| 5 | 5.388 | 2 | 1.59201 / 67 | element 3, asphere |
+| 5 | 5.388 | 2 | 1.59201 / 67 | element 3, stop, asphere |
 | 6 | -9.087 | 0.3 | air | asphere |
 | 7 | -4.695 | 0.8 | 1.51633 / 64.1 | element 4 |
 | 8 | -5.288 | 0.1 | air |  |
@@ -77,10 +77,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.68 | mm | 0.0267 | printed | TABLE-US-00009 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.98 | mm | 0.006 | printed | TABLE-US-00009 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 30.12 deg, position 1 | 3.88 | mm | 0.0776 | printed | TABLE-US-00009 or the text next to it |
 | f_2 | focal length | position 2 | 12.82 | mm | 0.0513 | printed | TABLE-US-00009 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.98 | mm | 0.00641 | printed | TABLE-US-00009 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.82 deg, position 2 | 3.88 | mm | 0.0776 | printed | TABLE-US-00009 or the text next to it |
 | f_3 | focal length | position 3 | 18.95 | mm | 0.0758 | printed | TABLE-US-00009 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.98 | mm | 0.00947 | printed | TABLE-US-00009 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 11.56 deg, position 3 | 3.88 | mm | 0.0776 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,6 +94,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 0.988683), `bf_3` (calculated 0.994133). The patent means something else, or the
-  number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, stop.
+- **Doubtful values** `ih_1` (calculated 3.3564), `ih_2` (calculated 3.78262): the printed height is
+  that without distortion.
+- **Doubtful values** `bf_2` (calculated 0.988683), `bf_3` (calculated 0.994133): one BF (0.98)
+  printed for all positions; the table gives 0.989-0.994.

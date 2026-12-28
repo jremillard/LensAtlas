@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Image forming optical system and electronic
-image pickup apparatus equipped with same". It has 9 elements and 9 aspheric surfaces. The focal
+image pickup apparatus equipped with same". It has 9 elements and 8 aspheric surfaces. The focal
 length is 5.042 to 48.609 mm at f/2.91 to 6, with a half field of 40.35 to 4.43 degrees. The table
 gives 3 positions.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 38.8392 | 3.8776 | 1.7432 / 49.34 | element 1 |
-| 2 | -30.5816 | 0.1003 | 1.63399 / 23.39 | element 2, asphere |
+| 2 | -30.5816 | 0.1003 | 1.63399 / 23.39 | element 2 |
 | 3 | -167.1533 | d3 | air | asphere |
 | 4 | 329.0172 | 0.8 | 1.85135 / 40.1 | element 3, asphere |
 | 5 | 6.5764 | 2.779 | air | asphere |
@@ -75,7 +75,6 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | 0 | 2.4255E-05 | -1.6024E-07 | 1.0292E-08 | 0 | 0 |
 | 3 | 0 | 7.0692E-06 | -7.0296E-11 | 2.8247E-10 | -3.3634E-12 | 0 |
 | 4 | 0 | -2.2158E-04 | 1.5111E-05 | -7.2165E-07 | 1.5107E-08 | -1.26E-10 |
 | 5 | 0 | 1.709E-05 | 1.7653E-05 | -1.7011E-07 | 1.7201E-09 | -1.1848E-09 |
@@ -94,8 +93,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 40.35 deg, position 1 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 15.62604 | mm | 0.0625 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 2.79519 | mm | 0.0112 | printed | TABLE-US-00005 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 13.46 deg, position 2 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 48.60895 | mm | 0.194 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 4.00499 | mm | 0.0243 | printed | TABLE-US-00005 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 4.43 deg, position 3 | 3.83 | mm | 0.0766 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -106,3 +107,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
+  terms.
+- The patent lists aspheric data for surface 2 (the same as in Example 4), but surface 2 is not
+  marked aspheric and only a spherical surface 2 gives the printed image height 3.83.

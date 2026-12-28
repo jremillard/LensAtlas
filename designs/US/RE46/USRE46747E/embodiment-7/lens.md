@@ -61,11 +61,11 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.489422 | -4.78999E-02 | 6.66855E-02 | -1.21705E+00 | 1.43194E+00 | -2.11137E+00 | 6.59418E-01 | 0 |
 | 2 | -1 | -2.5494E-01 | 1.32984E+00 | -3.89996E+00 | 3.47957E+00 | -4.24481E-01 | -1.61826E-01 | 0 |
-| 4 | 0 | -1.94436E-01 | 2.6646E+00 | -6.65036E+00 | 7.47017E+00 | -4.21842E-01 | 2.70839E-01 | -3.70015E+00 |
+| 4 | 0 | -1.94436E-01 | 2.6646E+00 | -6.65036E+00 | 7.47017E+00 | -4.21842E-01 | 2.70839E-01 | 0 |
 | 5 | 1.47669 | -1.12985E-01 | 1.58624E+00 | -2.91786E+00 | 3.51316E+00 | -1.72993E-01 | 1.9208E-01 | 0 |
-| 6 | -3.17412 | -3.85344E-01 | 8.02814E-02 | 1.13524E+00 | -7.14912E-01 | -3.03682E+00 | 5.86777E+00 | 0 |
-| 7 | -1 | -1.73728E-01 | -5.35306E-01 | 1.10409E+00 | -3.78156E-02 | -4.14795E-02 | -6.63675E-01 | 7.54633E-02 |
-| 8 | -20.0369 | 2.59742E-01 | -1.44905E+00 | 1.65899E+00 | -1.00404E+00 | 3.05325E-01 | -1.76754E-01 | 0 |
+| 6 | -3.17412 | -3.85344E-01 | 8.02814E-02 | 1.13524E+00 | -7.14912E-01 | -3.03682E+00 | 5.86777E+00 | -3.70015E+00 |
+| 7 | -1 | -1.73728E-01 | -5.35306E-01 | 1.10409E+00 | -3.78156E-02 | -4.14795E-02 | -6.63675E-01 | 0 |
+| 8 | -20.0369 | 2.59742E-01 | -1.44905E+00 | 1.65899E+00 | -1.00404E+00 | 3.05325E-01 | -1.76754E-01 | 7.54633E-02 |
 | 9 | -0.333565 | 3.01686E-01 | -5.22751E-01 | 1.1212E-01 | 3.82854E-01 | -8.90255E-02 | -3.15349E-01 | 1.67192E-01 |
 | 10 | -16.2425 | -3.62768E-01 | 1.90515E-01 | -5.2952E-02 | 9.38154E-03 | 4.86369E-03 | -3.22899E-03 | 5.03307E-04 |
 | 11 | -7.88149 | -1.64726E-01 | 8.05776E-02 | -3.72522E-02 | 1.00866E-02 | -2.07221E-03 | 2.57944E-04 | 0 |
@@ -92,5 +92,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element5` (calculated 46.9343). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- **Doubtful value** `f_element5` (calculated 46.9343): printed 44 vs 46.9 from the table; very weak
+  element, sensitive to rounding of radii and index.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.67 to 8.32
 - f_number: 1.6 to 3.5
-- half_field_deg: not given
+- half_field_deg: 95.11 to 27.71
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 11 elements and 2 aspheric surfaces. The focal length is 1.67 to 8.32 mm
-at f/1.6 to 3.5. The table gives 3 positions.
+at f/1.6 to 3.5, with a half field of 95.11 to 27.71 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/1.6 to 3.5. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d9 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1.67 | 1.6 | not given | 0.5 | 25.26 | 1.5 | 1.66 |
-| 2 | 2.76 | 1.86 | not given | 0.56 | 13.04 | 3.63 | 2.76 |
-| 3 | 8.32 | 3.5 | not given | 0.62 | 1.5 | 7.59 | 15.9 |
+| 1 | 1.67 | 1.6 | 95.11 | 0.5 | 25.26 | 1.5 | 1.66 |
+| 2 | 2.76 | 1.86 | 94.95 | 0.56 | 13.04 | 3.63 | 2.76 |
+| 3 | 8.32 | 3.5 | 27.71 | 0.62 | 1.5 | 7.59 | 15.9 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,9 +90,14 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.82 | mm | 0.0193 | printed | TABLE-US-00008 or the text next to it |
 | f_3 | focal length | position 3 | 8.32 | mm | 0.0333 | printed | TABLE-US-00008 or the text next to it |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 4.82 | mm | 0.0193 | printed | TABLE-US-00008 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 27.71 deg, position 3 | 4 | mm | 0.08 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 2.4 mm at position 1: a field angle of 90 degrees or more can not be set up as an
+  angle.
+- Image height 4 mm at position 2: a field angle of 90 degrees or more can not be set up as an
+  angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -100,3 +105,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height.

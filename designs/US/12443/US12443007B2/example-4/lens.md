@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 10.341 mm, f/2.88
+# Wide-angle lens, 11 elements, 10.341 mm, f/2.88
 
 - lens: US12443007B2/example-4
 - source: US12443007B2
 - example: Example 4, TABLE-US-00010 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.341
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 56.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-11 elements and 6 aspheric surfaces. The focal length is 10.341 mm at f/2.88.
+A wide-angle lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It
+has 11 elements and 6 aspheric surfaces. The focal length is 10.341 mm at f/2.88, with a half field
+of 56.7 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 56.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,3 +100,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

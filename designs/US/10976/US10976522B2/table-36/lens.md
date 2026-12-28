@@ -1,24 +1,24 @@
-# Miniature camera lens, 5 elements, 8 mm, f/2.81
+# Wide-angle lens, 5 elements, 8 mm, f/2.81
 
 - lens: US10976522B2/table-36
 - source: US10976522B2
 - example: Table 36, TABLE-US-00036 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8
 - f_number: 2.81
-- half_field_deg: not given
+- half_field_deg: 47.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by HOYA CORPORATION from the patent "Imaging optical system". It has 5
-elements and 8 aspheric surfaces. The focal length is 8 mm at f/2.81.
+A wide-angle lens by HOYA CORPORATION from the patent "Imaging optical system". It has 5 elements
+and 8 aspheric surfaces. The focal length is 8 mm at f/2.81, with a half field of 47.5 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ elements and 8 aspheric surfaces. The focal length is 8 mm at f/2.81.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 47.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,33 +56,34 @@ elements and 8 aspheric surfaces. The focal length is 8 mm at f/2.81.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+| surface | K | A3 | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1 | 6.31639E-04 | -6.7079E-06 | -1.86775E-06 | 8.16489E-08 | -1.64775E-09 | 1.12765E-11 | 1.07069E-13 |
-| 2 | -1 | 1.83934E-03 | 7.81713E-05 | -1.58449E-05 | 1.39356E-06 | -5.28451E-08 | 7.06666E-10 | 0 |
-| 3 | -1 | 2.14392E-03 | -3.3426E-05 | -4.55573E-07 | 1.59491E-08 | 0 | 0 | 0 |
-| 4 | -1 | 1.5332E-03 | -4.69685E-04 | 3.39062E-05 | -7.69176E-07 | 0 | 0 | 0 |
-| 6 | 0 | -3.55892E-03 | 5.13818E-05 | -1.10728E-04 | 0 | 0 | 0 | 0 |
-| 7 | 0 | 2.91219E-03 | -3.63311E-05 | -6.0434E-05 | 0 | 0 | 0 | 0 |
-| 10 | 0 | -8.35728E-05 | 1.01615E-03 | -2.91007E-04 | 3.73162E-05 | -1.94978E-06 | 0 | 0 |
-| 11 | 0 | -1.66114E-02 | 3.83103E-03 | -5.59721E-04 | 4.75497E-05 | -1.73329E-06 | 0 | 0 |
+| 1 | -1 | -2.64797E-03 | 6.31639E-04 | -6.7079E-06 | -1.86775E-06 | 8.16489E-08 | -1.64775E-09 | 1.12765E-11 |
+| 2 | -1 | -4.95585E-03 | 1.83934E-03 | 7.81713E-05 | -1.58449E-05 | 1.39356E-06 | -5.28451E-08 | 7.06666E-10 |
+| 3 | -1 | 0 | 2.14392E-03 | -3.3426E-05 | -4.55573E-07 | 1.59491E-08 | 0 | 0 |
+| 4 | -1 | 0 | 1.5332E-03 | -4.69685E-04 | 3.39062E-05 | -7.69176E-07 | 0 | 0 |
+| 6 | 0 | 0 | -3.55892E-03 | 5.13818E-05 | -1.10728E-04 | 0 | 0 | 0 |
+| 7 | 0 | 0 | 2.91219E-03 | -3.63311E-05 | -6.0434E-05 | 0 | 0 | 0 |
+| 10 | 0 | 0 | -8.35728E-05 | 1.01615E-03 | -2.91007E-04 | 3.73162E-05 | -1.94978E-06 | 0 |
+| 11 | 0 | 0 | -1.66114E-02 | 3.83103E-03 | -5.59721E-04 | 4.75497E-05 | -1.73329E-06 | 0 |
 
-| surface | A18 |
-|---|---|
-| 1 | -1.44916E-15 |
-| 2 | 0 |
-| 3 | 0 |
-| 4 | 0 |
-| 6 | 0 |
-| 7 | 0 |
-| 10 | 0 |
-| 11 | 0 |
+| surface | A16 | A18 |
+|---|---|---|
+| 1 | 1.07069E-13 | -1.44916E-15 |
+| 2 | 0 | 0 |
+| 3 | 0 | 0 |
+| 4 | 0 | 0 |
+| 6 | 0 | 0 |
+| 7 | 0 | 0 |
+| 10 | 0 | 0 |
+| 11 | 0 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8 | mm | 0.051 | printed | TABLE-US-00036 or the text next to it |
+| ih | image height of the chief ray, magnitude | 47.5 deg | 2.784 | mm | 0.0557 | printed | TABLE-US-00036 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +94,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, aspheric terms.

@@ -1,4 +1,4 @@
-"""US10488635B2/example-3: camera lens, 4 elements, 0.63 mm, f/2.96. Optiland 0.7.1.
+"""US10488635B2/example-3: wide-angle lens, 4 elements, 0.63 mm, f/2.96. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,6 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
+IMAGE_RADIUS = -1.426
 STOP = 5
 EPD = 0.63 / 2.96
 
@@ -58,7 +59,7 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         is_stop=i == STOP,
         **extra,
     )
-lens.surfaces.add(index=len(ROWS) + 1)
+lens.surfaces.add(index=len(ROWS) + 1, radius=IMAGE_RADIUS)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)

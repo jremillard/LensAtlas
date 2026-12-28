@@ -79,3 +79,6 @@ Refractive index at each wavelength, from the OHARA glasses that have the printe
   fold, and the scan angle is the field angle. This is right along the scan line (y), but across it
   (x) only on the axis.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
+- The patent gives neither the diameter of the beam nor the scan angle. The entrance pupil of 5 and the largest
+  angle are assumptions. At 27.8 degrees the image height is about 160 mm.
+- A second AI compared the numbers with the source and found no mistake.

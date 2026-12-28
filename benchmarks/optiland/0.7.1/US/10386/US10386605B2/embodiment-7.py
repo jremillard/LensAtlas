@@ -1,4 +1,4 @@
-"""US10386605B2/embodiment-7: miniature camera lens, 5 elements, 9.99 mm, f/2.8. Optiland 0.7.1.
+"""US10386605B2/embodiment-7: zoom lens, 5 elements, 9.99 to 9.79 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,29 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-OBJECT_DISTANCE = 400.0
 STOP = 3
-EPD = 9.99 / 2.8
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (INF, 5.0, (1.66, 20.4)),  # 1
-    (INF, 1.024, None),
-    (INF, -0.724, None),  # 3: stop
-    (2.608, 2.106, (1.544, 55.9)),
-    (-49.903, 0.367, None),  # 5
-    (-2.193, 0.461, (1.66, 20.4)),
-    (-6.505, 0.144, None),
-    (8.55, 0.626, (1.66, 20.4)),
-    (-8.918, 0.348, None),
-    (-1.946, 0.514, (1.615, 26)),  # 10
-    (-4.198, 0.126, None),
-    (11.083, 0.441, (1.544, 55.9)),
-    (15.791, 0.2, None),
-    (INF, 0.21, (1.517, 64.2)),
-    (INF, 0.2, None),  # 15
-    (INF, 5.1, (1.544, 55.9)),
-    (INF, 0.682, None),
-]
+POSITIONS = {  # focal length, F-number, object distance, d5, d17
+    1: (9.99, 2.8, INF, 0.367, 0.682),
+    2: (9.79, 2.8, 400.0, 0.42, 0.685),
+}
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     4: (0.3217, -2.2026e-03, 5.9217e-05, -1.7406e-04, 4.4954e-05, -5.9234e-06, 0.0),
@@ -47,6 +30,30 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
     12: (-6.8825, -1.0981e-01, 7.4213e-02, -8.9219e-02, 5.2804e-02, -1.3026e-02, 1.1762e-03),
     13: (72.913, -8.4919e-02, 3.4875e-02, -2.9555e-02, 1.6995e-02, -4.7038e-03, 5.2824e-04),
 }  # fmt: skip
+
+
+def rows(d5, d17):
+    """Surfaces 1 to 17: radius, thickness, (index, Abbe number)."""
+    return [
+        (INF, 5.0, (1.66, 20.4)),  # 1
+        (INF, 1.024, None),
+        (INF, -0.724, None),  # 3: stop
+        (2.608, 2.106, (1.544, 55.9)),
+        (-49.903, d5, None),  # 5
+        (-2.193, 0.461, (1.66, 20.4)),
+        (-6.505, 0.144, None),
+        (8.55, 0.626, (1.66, 20.4)),
+        (-8.918, 0.348, None),
+        (-1.946, 0.514, (1.615, 26)),  # 10
+        (-4.198, 0.126, None),
+        (11.083, 0.441, (1.544, 55.9)),
+        (15.791, 0.2, None),
+        (INF, 0.21, (1.517, 64.2)),
+        (INF, 0.2, None),  # 15
+        (INF, 5.1, (1.544, 55.9)),
+        (INF, d17, None),
+    ]
+
 
 ELEMENTS = {1: 4, 2: 6, 3: 8, 4: 10, 5: 12}  # number: front surface
 
@@ -85,10 +92,13 @@ def build(table, epd, distance=INF, first=1, stop=STOP):
     return lens
 
 
-lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
-out = {"f": value(lens.paraxial.f2())}
+out = {}
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
+    table = rows(*spaces)
+    lens = build(table, focal / f_number, distance=distance)
+    out[f"f_{position}"] = value(lens.paraxial.f2())
 for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
+    radius, thickness, _ = table[front]  # the rear surface, with air behind it
+    pair = [table[front - 1], (radius, thickness, None)]
     out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
 print(json.dumps(out))

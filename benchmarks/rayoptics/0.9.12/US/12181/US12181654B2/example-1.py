@@ -14,14 +14,14 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 546.074  # nm
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, half field, d4, d6, d15
-    1: (0.569, 3.12, 61.0, 0.26, 0.595, -0.015395),
-    2: (0.551, 3.11, None, 0.4395, 0.4155, -0.081433),
+POSITIONS = {  # focal length, F-number, half field, object distance, d4, d6
+    1: (0.569, 3.12, 61.0, 20.0, 0.26, 0.595),
+    2: (0.551, 3.11, None, 3.15, 0.4395, 0.4155),
 }
 
 
-def rows(d4, d6, d15):
-    """Surfaces 1 to 15: radius (0 is flat), thickness, index at the e line."""
+def rows(d4, d6):
+    """Surfaces 1 to 14: radius (0 is flat), thickness, index at the e line."""
     return [
         (0.0, 0.167, 1.88815),  # 1
         (0.6092, 0.4, None),
@@ -37,7 +37,6 @@ def rows(d4, d6, d15):
         (-4.3605, 0.802, None),
         (1.2968, 0.7, 1.51825),
         (0.0, 0.4, 1.507),
-        (0.0, d15, None),  # 15
     ]
 
 
@@ -51,7 +50,7 @@ def build(table, epd, angle):
     )
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
@@ -77,11 +76,12 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
+# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number, angle or 0.0)
-    out[f"f_{position}"] = first_order(lens).efl
+    out[f"f_{position}"] = first_order(lens).efl / 1.507
     if angle:
         out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-"""US7760441B2/example-2: zoom lens, 8 elements, 6.45 to 13.86 mm, f/3.8 to 4.96. RayOptics 0.9.12.
+"""US7760441B2/example-2: zoom lens, 8 elements, 6.45 to 31 mm, f/3.8 to 5.65. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -16,8 +16,10 @@ STOP = 10
 
 POSITIONS = {  # focal length, F-number, half field, d4, d9, d14, d16
     1: (6.45, 3.8, 32.15, 0.37, 9.99, 4.12, 4.3),
-    2: (9.42, 4.69, None, 1.07, 7.12, 8.23, 4.07),
-    3: (13.86, 4.96, None, 5.05, 4.81, 8.95, 4.96),
+    2: (9.42, 4.69, 23.17, 1.07, 7.12, 8.23, 4.07),
+    3: (13.86, 4.96, 15.59, 5.05, 4.81, 8.95, 4.96),
+    4: (20.85, 5.33, 10.39, 9.1, 3.48, 11.07, 4.05),
+    5: (31.0, 5.65, 7.11, 11.71, 1.09, 12.49, 4.06),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -99,12 +101,11 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle)
     out[f"f_{position}"] = first_order(lens).efl
     # From surface 16, the last one with power, with the plates as thickness / index.
     out[f"bf_{position}"] = first_order(lens).bfl + (
         sum(t / (glass[0] if glass else 1) for _, t, glass in table[15:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

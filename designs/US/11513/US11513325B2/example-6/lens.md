@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: -8.652
 - f_number: 2.49
-- half_field_deg: 51
+- half_field_deg: 102
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
 "Projection lens system and image projection device". It has 22 elements with spherical surfaces
-only. The focal length is -8.652 mm at f/2.49, with a half field of 51 degrees.
+only. The focal length is -8.652 mm at f/2.49, with a half field of 102 degrees.
 
 ## Conventions
 
@@ -29,11 +29,11 @@ only. The focal length is -8.652 mm at f/2.49, with a half field of 51 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 5200 from surface 1.
 - Stop: surface 33.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 51.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 102.0 degrees.
+- Image plane: the last thickness is the calculated paraxial image of the object.
 
 ## Prescription
 
@@ -89,7 +89,7 @@ only. The focal length is -8.652 mm at f/2.49, with a half field of 51 degrees.
 | 48 | infinity | 1 | 1.47401 / 65.4 |  |
 | 49 | infinity | 1 | air |  |
 | 50 | infinity | 3 | 1.50847 / 61.2 |  |
-| 51 | infinity | 0.996976 | air | to the image |
+| 51 | infinity | 1.011304 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,11 +98,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | -8.6519 | mm | 0.0346 | printed | TABLE-US-00022 or the text next to it |
-| bf | paraxial focus from the last surface of the table |  | 15.462 | mm | 0.0618 | printed | TABLE-US-00022 or the text next to it |
-| ih | image height of the chief ray, magnitude | 51.0 deg | 15.2911 | mm | 0.306 | printed | TABLE-US-00022 or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 1.01709 | mm | 0.006 | printed | TABLE-US-00022 or the text next to it |
 
 ## Printed but not compared
 
+- Image height 15.2911 mm: a field angle of 90 degrees or more can not be set up as an angle.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -110,6 +110,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf`
-  (calculated 0.996976), `ih` (calculated 7.68977). The patent means something else, or the number
-  was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, back
+  focus, distance to the image, object distance.
+- **Doubtful value** `bf` (calculated 0.996976): value is the effective diameter column of the BF
+  row; printed BF is 1.01709.

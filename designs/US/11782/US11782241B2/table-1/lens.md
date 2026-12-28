@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 5.426 mm
+# Miniature camera lens, 8 elements, 5.426 mm, f/1.483
 
 - lens: US11782241B2/table-1
 - source: US11782241B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.426
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.483
+- half_field_deg: 41.37
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system
 including eight lenses of ++−+−−+−, ++−+−+−− or ++−+−++− refractive powers". It has 8 elements and
-16 aspheric surfaces. The focal length is 5.426 mm.
+16 aspheric surfaces. The focal length is 5.426 mm at f/1.48, with a half field of 41.37 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ including eight lenses of ++−+−−+−, ++−+−+−− or ++−+−++− r
 
 - Object at infinity.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.372 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -113,6 +113,7 @@ Materials are index / Abbe number.
 | f_element6 | focal length of element 6 in air |  | -121.424 | mm | 0.971 | printed | TABLE-US-00001 or the text next to it |
 | f_element7 | focal length of element 7 in air |  | 5.222 | mm | 0.0418 | printed | TABLE-US-00001 or the text next to it |
 | f_element8 | focal length of element 8 in air |  | -4.889 | mm | 0.0391 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 41.372 deg | 4.85 | mm | 0.097 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -123,3 +124,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height.
+- **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
+  printed with few digits, and rounding alone can cause this.

@@ -27,6 +27,7 @@ elements and 2 aspheric surfaces. The focal length is 10.13 mm.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -58,8 +59,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0.7217884 | -1.36693E-03 | 1.3835279E-03 | -9.0882039E-04 | 1.6359548E-04 | 1.9568894E-04 | -1.5386793E-04 | 4.1918986E-05 |
-| 4 | -2.129809 | -9.9218022E-04 | 7.3431062E-04 | -7.3135958E-04 | 1.7691122E-04 | 5.702785E-06 | -2.2950808E-05 | 7.1230757E-06 |
+| 3 | -0.2782116 | -1.36693E-03 | 1.3835279E-03 | -9.0882039E-04 | 1.6359548E-04 | 1.9568894E-04 | -1.5386793E-04 | 4.1918986E-05 |
+| 4 | -3.129809 | -9.9218022E-04 | 7.3431062E-04 | -7.3135958E-04 | 1.7691122E-04 | 5.702785E-06 | -2.2950808E-05 | 7.1230757E-06 |
 
 | surface | A10 |
 |---|---|
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants.

@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 1 mm, f/2.45
+# Camera lens, 8 elements, 1 mm, f/2.6
 
 - lens: US7079325B2/example-2
 - source: US7079325B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 2.45
+- f_number: 2.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Minolta Co., Ltd. from the patent "Taking lens apparatus". It has 8 elements and 6
-aspheric surfaces. The focal length is 1 mm at f/2.45.
+aspheric surfaces. The focal length is 1 mm at f/2.6.
 
 ## Conventions
 
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 0.77 mm: no field angle is given for it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: F-number, image
+  height.

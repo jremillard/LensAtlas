@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 32.016
 - f_number: 1.03
-- half_field_deg: not given
+- half_field_deg: 24.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-17 elements and 2 aspheric surfaces. The focal length is 32.016 mm at f/1.03.
+17 elements and 2 aspheric surfaces. The focal length is 32.016 mm at f/1.03, with a half field of
+24.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 - Object at infinity.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 24.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -103,3 +104,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.

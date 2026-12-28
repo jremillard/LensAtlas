@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 1.333 mm, f/2
+# Wide-angle lens, 6 elements, 1.333 mm, f/2
 
 - lens: US10859795B2/embodiment-3
 - source: US10859795B2
 - example: Embodiment 3, TABLE-US-00007 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.333
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 6
-elements and 8 aspheric surfaces. The focal length is 1.333 mm at f/2.
+A wide-angle lens by SINAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 6
+elements and 8 aspheric surfaces. The focal length is 1.333 mm at f/2, with a half field of 90
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 8 aspheric surfaces. The focal length is 1.333 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,3 +87,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field.
+- The printed 'half field of view 180°' is read as the full field of view.

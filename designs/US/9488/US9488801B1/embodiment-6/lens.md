@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.5 mm
+# Miniature camera lens, 4 elements, 3.5 mm, f/2.23
 
 - lens: US9488801B1/embodiment-6
 - source: US9488801B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.23
+- half_field_deg: 39.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO.LTD. from the patent "Optical
-image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.5 mm.
+image capturing system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.5 mm at
+f/2.23, with a half field of 39.4 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 4 elements and 8 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.4017 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +69,7 @@ Materials are index / Abbe number.
 |---|---|---|
 | 1 | 0 | 0 |
 | 2 | 0 | 0 |
-| 3 | 7.077524E+00 | 0 |
+| 3 | 7.077524E+00 | -1.318581E+00 |
 | 4 | 0 | 0 |
 | 5 | 2.221444E+00 | -3.811012E-01 |
 | 6 | 3.287134E-01 | -3.317522E-02 |
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -8.288 | mm | 0.0663 | printed | TABLE-US-00019 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 1.855 | mm | 0.0148 | printed | TABLE-US-00019 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -1.728 | mm | 0.0138 | printed | TABLE-US-00019 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.4017 deg | 2.934 | mm | 0.0587 | printed | TABLE-US-00019 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,5 +98,9 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these:
-  `f_element2` (calculated -8.35957). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  image height, aspheric terms.
+- Surface 3 A20 is misprinted as -1.31858.1E+00 and read as -1.318581, which matches the patent's
+  inflection-point table.
+- **Doubtful value** `f_element2` (calculated -8.35957): printed -8.288 is at the 555 nm reference
+  wavelength, the indices are d-line (-8.36 calculated).

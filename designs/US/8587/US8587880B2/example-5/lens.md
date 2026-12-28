@@ -28,6 +28,7 @@ f/2.05, with a half field of 31.3 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -63,8 +64,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 10 | 0 | -3.3901719E-04 | -2.742077E-04 | -1.2706151E-04 | 2.8192771E-05 | -2.574088E-06 | -1.0321955E-07 | 7.4809013E-09 |
-| 11 | 0 | -1.083455E-03 | 1.388129E-03 | -1.4949587E-03 | 6.8663603E-04 | -1.7544353E-04 | 2.2965022E-05 | -1.2476081E-06 |
+| 10 | -1 | -3.3901719E-04 | -2.742077E-04 | -1.2706151E-04 | 2.8192771E-05 | -2.574088E-06 | -1.0321955E-07 | 7.4809013E-09 |
+| 11 | -1 | -1.083455E-03 | 1.388129E-03 | -1.4949587E-03 | 6.8663603E-04 | -1.7544353E-04 | 2.2965022E-05 | -1.2476081E-06 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 23.45 | mm | 0.0938 | printed | TABLE-US-00009 or the text next to it |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 5.04 | mm | 0.0202 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 31.3 deg | 14.2 | mm | 0.284 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,3 +94,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height, conic
+  constants.

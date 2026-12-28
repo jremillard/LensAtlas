@@ -11,6 +11,7 @@ from rayoptics.raytr.traceerror import TraceError
 from scipy.optimize import brentq
 
 WAVELENGTHS = (486.1327, 587.5618, 656.2725)
+E = 546.074  # the printed focal lengths are for this wavelength
 FIELDS = (0.0, 22.0, 32.2)
 EPD = 1.54
 STOP = 1
@@ -36,13 +37,13 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A10
 ]  # fmt: skip
 
 
-def build(rows, object_distance):
+def build(rows, object_distance, main=WAVELENGTHS[1]):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=max(FIELDS), flds=list(FIELDS))
-    osp["wvls"] = WvlSpec([(w, 1.0) for w in WAVELENGTHS], ref_wl=1)
+    osp["wvls"] = WvlSpec([(w, 1.0) for w in (WAVELENGTHS[0], main, WAVELENGTHS[2])], ref_wl=1)
     sm.do_apertures = False
     sm.gaps[0].thi = object_distance
     for number, (radius, thickness, glass, *shape) in enumerate(rows, start=1):
@@ -52,15 +53,17 @@ def build(rows, object_distance):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
 
 
 def focal_length(first, last):
-    """Surfaces first to last in air."""
-    return build(ROWS[first - 1 : last], 1e10)["analysis_results"]["parax_data"].fod.efl
+    """Surfaces first to last in air, at the wavelength of the printed values."""
+    return build(ROWS[first - 1 : last], 1e10, E)["analysis_results"]["parax_data"].fod.efl
 
 
 fod = build(ROWS, 1e10)["analysis_results"]["parax_data"].fod
@@ -103,9 +106,18 @@ guess = math.atan(IMAGE_HEIGHT / fod.efl)
 angle = brentq(lambda a: chief_height(a) - IMAGE_HEIGHT, 0.9 * guess, 1.05 * guess)
 
 scale = chief_height(1e-3) / math.tan(1e-3)  # height of a small angle, in the image plane
-print(json.dumps({
-    "f": fod.efl, "f_1_2": focal_length(1, 2), "f_3_4": focal_length(3, 4),
-    "f_5_6": focal_length(5, 6), "f_7_8": focal_length(7, 8),
-    "dist": 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1),
-    "zemax_f": abs(fod.efl), "zemax_bf": fod.bfl, "zemax_ih": largest,
-}))
+print(
+    json.dumps(
+        {
+            "f": focal_length(1, 10),
+            "f_1_2": focal_length(1, 2),
+            "f_3_4": focal_length(3, 4),
+            "f_5_6": focal_length(5, 6),
+            "f_7_8": focal_length(7, 8),
+            "dist": 100 * (IMAGE_HEIGHT / (scale * math.tan(angle)) - 1),
+            "zemax_f": abs(fod.efl),
+            "zemax_bf": fod.bfl,
+            "zemax_ih": largest,
+        }
+    )
+)

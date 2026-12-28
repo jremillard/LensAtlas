@@ -15,18 +15,18 @@ STOP = 7
 EPD = 10 / 2
 HALF_FIELD = 77.5
 
-ROWS = [  # radius (0 is flat), thickness, index
-    (59.61733, 5.11843, 1.863632),  # 1
+ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+    (59.61733, 5.11843, (1.863632, 40.766)),  # 1
     (19.67182, 5.46183, None),
-    (38.11564, 4.98634, 1.863632),
+    (38.11564, 4.98634, (1.863632, 40.766)),
     (12.86968, 9.39515, None),
-    (42.74427, 14.83475, 1.904013),  # 5
+    (42.74427, 14.83475, (1.904013, 17.984)),  # 5
     (-105.04955, 4.90516, None),
     (0.0, 0.42654, None),  # 7: stop
-    (554.40139, 3.83882, 1.904013),
-    (14.33586, 14.92874, 1.757942),
+    (554.40139, 3.83882, (1.904013, 17.984)),
+    (14.33586, 14.92874, (1.757942, 49.599)),
     (-28.51705, 0.42654, None),  # 10
-    (34.708, 9.70419, 1.88704),
+    (34.708, 9.70419, (1.88704, 20.881)),
     (-577.5101, 21.11575, None),
 ]
 
@@ -41,7 +41,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
+    sm.add_surface([radius, thickness, *(glass or ())])
     if number == STOP:
         sm.set_stop()
 opm.update_model()

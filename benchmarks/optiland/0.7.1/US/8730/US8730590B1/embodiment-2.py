@@ -1,4 +1,4 @@
-"""US8730590B1/embodiment-2: miniature camera lens, 4 elements, 2.46 mm, f/2.15. Optiland 0.7.1.
+"""US8730590B1/embodiment-2: infrared lens, 4 elements, 2.46 mm, f/2.15. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,23 +6,23 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial, IdealMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.83  # um
 STOP = 1
 EPD = 2.46 / 2.15
 
-ROWS = [  # radius, thickness, (index, Abbe number) or index
+ROWS = [  # radius, thickness, index at the wavelength
     (INF, 0.057, None),  # 1: stop
-    (1.43, 0.586, (1.528, 3.17)),
+    (1.43, 0.586, 1.528),
     (8.445, 0.405, None),
-    (75.274, 0.255, (1.616, 22.79)),
+    (75.274, 0.255, 1.616),
     (-17.225, 0.139, None),  # 5
-    (-1.198, 0.593, (1.528, 88.51)),
+    (-1.198, 0.593, 1.528),
     (-1.367, 0.03, None),
-    (1.038, 0.708, (1.528, 32.96)),
+    (1.038, 0.708, 1.528),
     (0.844, 0.522, None),
     (INF, 0.2, 1.51),  # 10
     (INF, 0.129, None),
@@ -39,40 +39,47 @@ ASPHERES = {  # surface: K, A4, A6, ... A16
     9: (-2.42, -1.7675e-01, 2.6299e-02, 6.53e-02, -6.2332e-02, 2.6272e-02, -5.7117e-03, 5.2166e-04),
 }  # fmt: skip
 
+ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
+
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US8730590B1/embodiment-2")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    extra = {}
-    if i in ASPHERES:
-        conic, *terms = ASPHERES[i]
-        extra = {
-            "surface_type": "even_asphere",
-            "conic": conic,
-            "coefficients": [0.0, *terms],  # starts with r^2
-        }
-    if isinstance(glass, tuple):
-        glass = AbbeMaterial(*glass, model="buchdahl")
-    elif glass:
-        glass = IdealMaterial(glass)
-    lens.surfaces.add(
-        index=i,
-        radius=radius,
-        thickness=thickness,
-        material=glass or "air",
-        is_stop=i == STOP,
-        **extra,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.wavelengths.add(WAVELENGTH, is_primary=True)
+def build(table, epd, first=1, stop=STOP):
+    """Surfaces of the lens from number `first` on."""
+    lens = Optic("US8730590B1/embodiment-2")
+    lens.surfaces.add(index=0, thickness=INF)
+    for i, (radius, thickness, glass) in enumerate(table, start=1):
+        extra = {}
+        number = first + i - 1  # in the lens
+        if number in ASPHERES:
+            conic, *terms = ASPHERES[number]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(glass) if glass else "air",
+            is_stop=i == stop,
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", epd)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
 
 
+lens = build(ROWS, EPD)
 out = {"f": value(lens.paraxial.f2())}
+for number, front in ELEMENTS.items():
+    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
+    pair = [ROWS[front - 1], (radius, thickness, None)]
+    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
 print(json.dumps(out))

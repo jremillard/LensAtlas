@@ -1,4 +1,4 @@
-"""US12313823B2/embodiment-2: camera lens, 5 elements, 0.916 mm, f/2.05. Optiland 0.7.1.
+"""US12313823B2/embodiment-2: wide-angle lens, 5 elements, 0.916 mm, f/2.05. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """

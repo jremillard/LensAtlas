@@ -84,8 +84,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 41.3 deg, position 1 | 1.58 | mm | 0.0316 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 4.78 | mm | 0.0191 | printed | TABLE-US-00003 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1.4 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 18.9 deg, position 2 | 1.58 | mm | 0.0316 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 9.08 | mm | 0.0363 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1.4 | mm | 0.051 | printed | TABLE-US-00003 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 9.9 deg, position 3 | 1.58 | mm | 0.0316 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,3 +98,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: image height.
+- The focus on the axis is not sharp at position 3 with the printed numbers and F-number. It gets
+  sharp with A10 of surface 14 a tenth as large, so that term may be misprinted. The table has it as
+  printed.

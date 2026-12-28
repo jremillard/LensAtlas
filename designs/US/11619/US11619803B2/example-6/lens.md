@@ -45,13 +45,13 @@ degrees.
 | 2 | 13.555 | 0.026 | air | asphere |
 | 3 | 4.707 | 0.24 | 1.6707 / 19.2 | element 2, asphere |
 | 4 | 3.246 | 0.359 | air | asphere |
-| 5 | -8.974 | 0.283 | 1.6707 / 9.21 | element 3, asphere |
+| 5 | -8.974 | 0.283 | 1.6707 / 19.2 | element 3, asphere |
 | 6 | -12.118 | 0.162 | air | asphere |
 | 7 | 10.056 | 0.421 | 1.5443 / 55.9 | element 4, asphere |
 | 8 | -33.109 | 0.061 | air | asphere |
 | 9 | -60.783 | 0.296 | 1.6142 / 25.6 | element 5, asphere |
 | 10 | -21.331 | 0.364 | air | asphere |
-| 11 | -4.202 | 0.35 | 1.5443 / 65.9 | element 6, asphere |
+| 11 | -4.202 | 0.35 | 1.5443 / 55.9 | element 6, asphere |
 | 12 | -4.687 | 0.15 | air | asphere |
 | 13 | -2.877 | 0.402 | 1.6707 / 19.2 | element 7, asphere |
 | 14 | -3.174 | 0.03 | air | asphere |
@@ -109,3 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: Abbe numbers.

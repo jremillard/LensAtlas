@@ -1,25 +1,26 @@
-# Miniature camera lens, 5 elements, 9.7 mm, f/2.95
+# Zoom lens, 5 elements, 9.7 to 14.49 mm, f/2.95 to 4.23
 
 - lens: US12210143B2/embodiment-5
 - source: US12210143B2
 - example: Embodiment 5, TABLE-US-00013 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 9.7
-- f_number: 2.95
-- half_field_deg: 15.2
+- focal_length_mm: 9.7 to 14.49
+- f_number: 2.95 to 4.23
+- half_field_deg: 15.2 to 9.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly,
-image capturing unit and electronic device". It has 5 elements and 8 aspheric surfaces. The focal
-length is 9.7 mm at f/2.95, with a half field of 15.2 degrees.
+A zoom lens by LARGAN PRECISION CO., LTD. from the patent "Image system lens assembly, image
+capturing unit and electronic device". It has 5 elements and 8 aspheric surfaces. The focal length
+is 9.7 to 14.49 mm at f/2.95 to 4.23, with a half field of 15.2 to 9.8 degrees. The table gives 2
+positions.
 
 ## Conventions
 
@@ -34,8 +35,15 @@ length is 9.7 mm at f/2.95, with a half field of 15.2 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.2 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d7 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 9.7 | 2.95 | 15.2 | 3.167 | 4.458 | 1.09 |
+| 2 | 14.49 | 4.23 | 9.8 | 1.075 | 0.05 | 7.59 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,14 +52,14 @@ length is 9.7 mm at f/2.95, with a half field of 15.2 degrees.
 | 1 | 12.7693 | 1.8 | 1.545 / 56.1 | element 1, asphere |
 | 2 | -211.4165 | 0.643 | air | asphere |
 | 3 | 8.9657 | 1 | 1.614 / 25.6 | element 2, asphere |
-| 4 | 4.2422 | 3.167 | air | asphere |
+| 4 | 4.2422 | d4 | air | asphere |
 | 5 | infinity | 0.286 | air | stop |
 | 6 | 11.9174 | 1.849 | 1.804 / 46.5 | element 3 |
-| 7 | -11.9174 | 4.458 | air |  |
+| 7 | -11.9174 | d7 | air |  |
 | 8 | 6.4529 | 1.5 | 1.669 / 19.5 | element 4, asphere |
 | 9 | 3.609 | 0.176 | air | asphere |
 | 10 | 3.6029 | 0.72 | 1.534 / 56 | element 5, asphere |
-| 11 | 3.3972 | 1.09 | air | asphere |
+| 11 | 3.3972 | d11 | air | asphere |
 | 12 | infinity | 0.21 | 1.517 / 64.2 |  |
 | 13 | infinity | 0.6 | air | to the image |
 
@@ -83,12 +91,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.7 | mm | 0.051 | printed | TABLE-US-00013 or the text next to it |
+| f_1 | focal length | position 1 | 9.7 | mm | 0.051 | printed | TABLE-US-00013 or the text next to it |
 | f_element1 | focal length of element 1 in air |  | 22.16 | mm | 0.177 | printed | TABLE-US-00013 or the text next to it |
 | f_element2 | focal length of element 2 in air |  | -14.26 | mm | 0.114 | printed | TABLE-US-00013 or the text next to it |
 | f_element3 | focal length of element 3 in air |  | 7.67 | mm | 0.0614 | printed | TABLE-US-00013 or the text next to it |
 | f_element4 | focal length of element 4 in air |  | -15.52 | mm | 0.124 | printed | TABLE-US-00013 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 508.78 | mm | 4.07 | printed | TABLE-US-00013 or the text next to it |
+| f_2 | focal length | position 2 | 14.49 | mm | 0.058 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,3 +108,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: positions,
+  thicknesses.
+- Zoom lens; the states with the object at infinity are given.

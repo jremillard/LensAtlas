@@ -1,4 +1,4 @@
-"""US10852514B2/embodiment-10: miniature camera lens, 4 elements, 3.74 mm, f/1.8. RayOptics 0.9.12.
+"""US10852514B2/embodiment-10: miniature camera lens, 5 elements, 3.74 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -43,7 +43,7 @@ ASPHERES = {  # surface: K, A4, A6, ... A20
     12: (-0.094579, -1.5607e-01, 8.3411e-02, -3.8499e-02, 1.3222e-02, -3.1476e-03, 4.8844e-04, -4.658e-05, 2.4704e-06, -5.5817e-08),
 }  # fmt: skip
 
-ELEMENTS = {1: 2, 2: 4, 3: 9, 4: 11}  # number: front surface
+ELEMENTS = {1: 2, 2: 4, 4: 9, 5: 11}  # number: front surface
 
 
 def build(table, epd, distance=1e10, first=1):

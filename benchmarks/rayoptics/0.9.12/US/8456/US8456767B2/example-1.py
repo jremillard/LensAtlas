@@ -10,14 +10,14 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 546.074  # nm
 STOP = 7
 
-POSITIONS = {  # focal length, F-number, d4, d6, d19
-    1: (1.72, 8.11, 0.34, 1.04, -0.164792),
-    2: (1.64, 8.12, 0.98, 0.4, -0.441367),
+POSITIONS = {  # focal length, F-number, object distance, d4, d6
+    1: (1.72, 8.11, 18.5, 0.34, 1.04),
+    2: (1.64, 8.12, 5.6, 0.98, 0.4),
 }
 
 
-def rows(d4, d6, d19):
-    """Surfaces 1 to 19: radius (0 is flat), thickness, index at the e line."""
+def rows(d4, d6):
+    """Surfaces 1 to 18: radius (0 is flat), thickness, index at the e line."""
     return [
         (0.0, 0.38, 1.88815),  # 1
         (1.182, 0.85, None),
@@ -37,7 +37,6 @@ def rows(d4, d6, d19):
         (0.0, 0.3, None),
         (0.0, 1.0, 1.51825),
         (0.0, 0.65, 1.50801),
-        (0.0, d19, None),
     ]
 
 
@@ -49,7 +48,7 @@ def build(table, epd):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = OBJECT_DISTANCE
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
@@ -62,9 +61,10 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
+# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
+for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
     lens = build(table, focal / f_number)
-    out[f"f_{position}"] = first_order(lens).efl
+    out[f"f_{position}"] = first_order(lens).efl / 1.50801
 print(json.dumps(out))

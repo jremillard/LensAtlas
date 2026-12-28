@@ -31,7 +31,7 @@ A miniature camera lens by Apple, Inc. from the patent "Imaging lens system". It
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ A miniature camera lens by Apple, Inc. from the patent "Imaging lens system". It
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.15 | air | stop |
-| 2 | infinity | -0.15 | air |  |
+| 1 | infinity | 0.15 | air |  |
+| 2 | infinity | -0.15 | air | stop |
 | 3 | 2.1748 | 0.445 | 1.545 / 56 | element 1, asphere |
 | 4 | 5.78 | 0.3013 | air | asphere |
 | 5 | 3.8696 | 0.254 | 1.64 / 23.5 | element 2, asphere |
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: stop.

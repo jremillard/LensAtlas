@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 22.71 to 39.97 mm
+# Zoom lens, 18 elements, 22.71 to 39.97 mm, f/2.4
 
 - lens: US10216072B2/example-3
 - source: US10216072B2
@@ -8,18 +8,18 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 22.71 to 39.97
-- f_number: not given
-- half_field_deg: 0.04
+- f_number: 2.4
+- half_field_deg: 30.7 to 18.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image projection apparatus". It
-has 18 elements and 2 aspheric surfaces. The focal length is 22.71 to 39.97 mm, with a half field of
-0.04 degrees. The table gives 2 positions.
+has 18 elements and 2 aspheric surfaces. The focal length is 22.71 to 39.97 mm at f/2.4, with a half
+field of 30.7 to 18.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ has 18 elements and 2 aspheric surfaces. The focal length is 22.71 to 39.97 mm, 
 
 ## System
 
-- Object at infinity.
-- Stop: surface 17.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Object at a distance of 2050 from surface 1.
+- Stop: surface 18.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d12 | d15 | d17 | d18 | d22 | d28 | d32 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 22.71 | not given | not given | 48.28 | 1.5 | 2.99 | 38.79 | 2.91 | 13.02 | 0.5 | 2 |
-| 2 | 39.97 | not given | 0.044 | 3.6 | 33.91 | 13.04 | 2.96 | 13.32 | 0.5 | 25.7 | 16.96 |
+| 1 | 22.71 | 2.4 | 30.7 | 48.28 | 1.5 | 2.99 | 38.79 | 2.91 | 13.02 | 0.5 | 2 |
+| 2 | 39.97 | 2.4 | 18.7 | 3.6 | 33.91 | 13.04 | 2.96 | 13.32 | 0.5 | 25.7 | 16.96 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,8 +64,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -89.87 | 1.9 | 1.805 / 25.46 | element 8 |
 | 15 | 67.11 | d15 | air |  |
 | 16 | 161.42 | 1.8 | 1.717 / 47.93 | element 9 |
-| 17 | 42.26 | d17 | air | stop |
-| 18 | infinity | d18 | air |  |
+| 17 | 42.26 | d17 | air |  |
+| 18 | infinity | d18 | air | stop |
 | 19 | -44.03 | 1.8 | 1.606 / 43.71 | element 10 |
 | 20 | -131.54 | 1 | air |  |
 | 21 | 183.3 | 4.15 | 1.808 / 22.76 | element 11 |
@@ -111,5 +111,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
-- **Doubtful values:** two independent ray tracers agree with each other but not with these: `bf_2`
-  (calculated 73.7378). The patent means something else, or the number was misread.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
+  stop, object distance.
+- The zoom spacings are printed for a projection distance of 2050 mm (entered here as measured from
+  surface 1). The printed BF is the fixed sum of the distances behind surface 34.
+- **Doubtful value** `bf_2` (calculated 73.7378): printed BF 74.1 is the fixed table sum (74.12);
+  the value compared is the infinity back focus at tele (73.74), while at 2050 mm the focus stays
+  put over the zoom.

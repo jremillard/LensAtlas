@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.865 mm
+# Miniature camera lens, 6 elements, 5.865 mm, f/1.6
 
 - lens: US9784990B2/embodiment-6
 - source: US9784990B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.865
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 5.865 mm.
+image capturing system". It has 6 elements and 12 aspheric surfaces. The focal length is 5.865 mm at
+f/1.6, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 6 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,3 +96,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Doubtful value** `f_element5` (calculated 8.10371): element of n=1.642 gives 8.104 vs printed
+  8.031 (0.9%); fits an index at 555 nm, not the listed one.

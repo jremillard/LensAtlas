@@ -16,17 +16,17 @@ STOP = 23
 
 POSITIONS = {  # focal length, F-number, half field, d7, d15, d26, d31, d34, d38, d40
     1: (206.0, 5.6, 5.87, 29.369, 73.022, 4.115, 2.5, 21.782, 6.656, 60.545),
-    2: (349.178, 5.667, None, 54.807, 45.442, 5.698, 2.5, 25.652, 3.524, 60.366),
-    3: (679.0, 7.7, None, 61.392, 1.0, 4.2, 8.85, 61.893, 0.2, 60.455),
+    2: (349.178, 5.667, 3.45, 54.807, 45.442, 5.698, 2.5, 25.652, 3.524, 60.366),
+    3: (679.0, 7.7, 1.79, 61.392, 1.0, 4.2, 8.85, 61.893, 0.2, 60.455),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    35: (1.0, 6.23272e-07, 4.5742e-10, -8.07994e-13, 1.79217e-15),
+    35: (0.0, 6.23272e-07, 4.5742e-10, -8.07994e-13, 1.79217e-15),
 }  # fmt: skip
 
 
 def rows(d7, d15, d26, d31, d34, d38, d40):
-    """Surfaces 1 to 41: radius (0 is flat), thickness, (index, Abbe number)."""
+    """Surfaces 1 to 42: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (199.65699, 5.5, (1.48749, 70.32)),  # 1
         (870.00053, 0.2, None),
@@ -69,6 +69,7 @@ def rows(d7, d15, d26, d31, d34, d38, d40):
         (0.0, 1.5, (1.5168, 63.88)),
         (150.0, d40, None),  # 40
         (0.0, 1.6, (1.5168, 63.88)),
+        (0.0, 0.5, None),
     ]
 
 
@@ -113,16 +114,14 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
-    out[f"f_{position}"] = first_order(lens).efl / 1.5168
+    lens = build(table, focal / f_number, angle)
+    out[f"f_{position}"] = first_order(lens).efl
     # From surface 40, the last one with power.
     out[f"bf_{position}"] = first_order(lens).bfl + (
         sum(thickness for _, thickness, _ in table[39:-1])
     )
-    if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+    out[f"ih_{position}"] = chief_ray_height(lens)
 print(json.dumps(out))

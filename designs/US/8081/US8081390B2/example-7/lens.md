@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 82.4 to 388.2 mm
+# Zoom lens, 16 elements, 82.4 to 388.2 mm, f/4.6 to 5.8
 
 - lens: US8081390B2/example-7
 - source: US8081390B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 82.4 to 388.2
-- f_number: not given
-- half_field_deg: 0.01
+- f_number: 4.6 to 5.8
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by Nikon Corporation from the patent "Variable magnification optical system, optical
 apparatus provided with the variable magnification optical system and method for manufacturing
 variable magnification optical system". It has 16 elements with spherical surfaces only. The focal
-length is 82.4 to 388.2 mm, with a half field of 0.01 degrees. The table gives 3 positions.
+length is 82.4 to 388.2 mm at f/4.6 to 5.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ length is 82.4 to 388.2 mm, with a half field of 0.01 degrees. The table gives 3
 
 - Object at infinity.
 - Stop: not marked. Surface 18 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d20 | d25 | d28 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 82.4 | not given | not given | 4.7 | 20.1 | 10.67 | 49.33 | 29.01 | 42.308839 |
-| 2 | 200 | not given | 0.01 | 46.24 | 12.05 | 18.72 | 36.64 | 17.69 | 66.32236 |
-| 3 | 388.2 | not given | 0.01 | 65.78 | 2.1 | 28.66 | 40.26 | 3.74 | 76.677391 |
+| 1 | 82.4 | 4.6 | not given | 4.7 | 20.1 | 10.67 | 49.33 | 29.01 | 42.308839 |
+| 2 | 200 | 5.4 | not given | 46.24 | 12.05 | 18.72 | 36.64 | 17.69 | 66.32236 |
+| 3 | 388.2 | 5.8 | not given | 65.78 | 2.1 | 28.66 | 40.26 | 3.74 | 76.677391 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.

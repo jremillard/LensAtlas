@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 34 to 255
 - f_number: 2.7
-- half_field_deg: not given
+- half_field_deg: 24.58 to 3.49
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 27 elements and 2 aspheric surfaces. The focal length is 34 to 255 mm at
-f/2.7. The table gives 3 positions.
+f/2.7, with a half field of 24.58 to 3.49 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ f/2.7. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 34.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d20 | d26 | d30 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 34 | 2.7 | not given | 0.46 | 19.41 | 83.16 | 2 |
-| 2 | 102.2 | 2.7 | not given | 65.27 | 7.72 | 21.94 | 10.09 |
-| 3 | 255 | 2.7 | not given | 97.03 | 1.99 | 4.17 | 1.83 |
+| 1 | 34 | 2.7 | 24.58 | 0.46 | 19.41 | 83.16 | 2 |
+| 2 | 102.2 | 2.7 | 8.65 | 65.27 | 7.72 | 21.94 | 10.09 |
+| 3 | 255 | 2.7 | 3.49 | 97.03 | 1.99 | 4.17 | 1.83 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,8 +107,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 21 | 20.592 | -7.46493E-07 | -3.81583E-07 | -1.14152E-08 | -9.77038E-11 | 2.66135E-11 | -1.57108E-12 | -4.88691E-15 |
-| 30 | -21213.7 | -1.03485E-06 | -1.66067E-07 | -2.96554E-08 | 9.63198E-10 | 1.12857E-11 | 1.15647E-12 | -1.56984E-13 |
+| 21 | 21.592 | -7.46493E-07 | -3.81583E-07 | -1.14152E-08 | -9.77038E-11 | 2.66135E-11 | -1.57108E-12 | -4.88691E-15 |
+| 30 | -21212.7 | -1.03485E-06 | -1.66067E-07 | -2.96554E-08 | 9.63198E-10 | 1.12857E-11 | 1.15647E-12 | -1.56984E-13 |
 
 | surface | A10 | A11 | A12 |
 |---|---|---|---|
@@ -122,10 +121,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 34 | mm | 0.136 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 24.58 deg, position 1 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 102.2 | mm | 0.409 | printed | TABLE-US-00004 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 8.65 deg, position 2 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 255 | mm | 1.02 | printed | TABLE-US-00004 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 48.98 | mm | 0.196 | printed | TABLE-US-00004 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 3.49 deg, position 3 | 15.55 | mm | 0.311 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -136,3 +138,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, image
+  height, conic constants.
+- **Doubtful value** `ih_2` (calculated 15.9122): the printed height is that without distortion.

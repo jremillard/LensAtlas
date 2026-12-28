@@ -1,4 +1,4 @@
-"""US11966011B2/embodiment-7: camera lens, 5 elements, 1 mm. RayOptics 0.9.12.
+"""US11966011B2/embodiment-7: wide-angle lens, 5 elements, 1 mm, f/1.96. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,8 +9,9 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
+OBJECT_DISTANCE = 80.0
 STOP = 7
-EPD = 1 / 4  # the F-number is not given, and no result depends on it
+EPD = 1 / 1.96
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (10.0, 1.0, (1.84, 42.9)),  # 1
@@ -40,7 +41,7 @@ ASPHERES = {  # surface: K, A4, A6, A8
 ELEMENTS = {1: 1, 2: 3, 3: 5, 4: 8, 5: 10}  # number: front surface
 
 
-def build(table, epd, first=1):
+def build(table, epd, distance=1e10, first=1):
     """Surfaces of the lens from number `first` on."""
     opm = OpticalModel()
     opm.radius_mode = True
@@ -49,7 +50,7 @@ def build(table, epd, first=1):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=first):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == STOP:
@@ -69,7 +70,7 @@ def first_order(opm):
     return opm["analysis_results"]["parax_data"].fod
 
 
-lens = build(ROWS, EPD)
+lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
 out = {"f": first_order(lens).efl}
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it

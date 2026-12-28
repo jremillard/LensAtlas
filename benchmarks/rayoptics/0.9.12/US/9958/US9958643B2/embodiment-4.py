@@ -1,4 +1,4 @@
-"""US9958643B2/embodiment-4: miniature camera lens, 4 elements, 1.329 mm. RayOptics 0.9.12.
+"""US9958643B2/embodiment-4: miniature camera lens, 4 elements, 1.329 mm, f/2. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 3
-EPD = 1.329 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.329 / 2
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.796358327, 0.175, (1.584, 29.88)),  # 1

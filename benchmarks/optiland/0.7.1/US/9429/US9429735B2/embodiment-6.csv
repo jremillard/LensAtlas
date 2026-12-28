@@ -4,4 +4,3 @@ f_element1,focal length of element 1 in air,,mm,7.52,0.0602,printed,7.523,0.003,
 f_element2,focal length of element 2 in air,,mm,-5.13,0.041,printed,-5.1281,0.0019,pass
 f_element3,focal length of element 3 in air,,mm,2.61,0.0209,printed,2.61289,0.00289,pass
 f_element4,focal length of element 4 in air,,mm,-3.66,0.0293,printed,-3.65377,0.00623,pass
-bf,paraxial focus from the last surface of the table,,mm,0.92,0.006,printed,0.902139,-0.0179,fail

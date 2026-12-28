@@ -1,25 +1,25 @@
-# Camera lens, 6 elements, 2.415 mm
+# Wide-angle lens, 6 elements, 2.415 mm, f/2.4
 
 - lens: US11314043B2/embodiment-1
 - source: US11314043B2
 - example: Embodiment 1, TABLE-US-00003 in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.415
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 52.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly including six
-lenses of −−++−+ refractive powers". It has 6 elements with spherical surfaces only. The focal
-length is 2.415 mm.
+A wide-angle lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly including
+six lenses of −−++−+ refractive powers". It has 6 elements with spherical surfaces only. The focal
+length is 2.415 mm at f/2.4, with a half field of 52.9 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ length is 2.415 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 52.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,3 +78,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- The sentence before Table 3 gives the focal length as 2.4517 mm, but the table itself gives 2.4147
+  mm, which is used.
+- **Doubtful value** `f_element5` (calculated -6.14068): table values agree with the text, but
+  S29-S210 give -6.14 against the printed -6.07, more than rounding of the data explains.

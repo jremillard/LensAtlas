@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens, imaging apparatus and
-portable terminal device". It has 5 elements and 11 aspheric surfaces. The focal length is 3.53 mm
+portable terminal device". It has 5 elements and 10 aspheric surfaces. The focal length is 3.53 mm
 at f/2.
 
 ## Conventions
@@ -41,7 +41,7 @@ at f/2.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.09 | air | stop, asphere |
+| 1 | infinity | -0.09 | air | stop |
 | 2 | 2.2947 | 0.5789 | 1.53339 / 55.9 | element 1, asphere |
 | 3 | -6.9045 | 0.1 | air | asphere |
 | 4 | 7.3628 | 0.4 | 1.63351 / 23.6 | element 2, asphere |
@@ -59,7 +59,6 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1.5548927 | -2.6414855E-02 | 1.5433541E-01 | -7.0735809E-01 | 9.7539518E-01 | 4.5496631E-01 | -3.0386546E+00 | 3.284629E+00 |
 | 2 | 1.7767865 | -2.4416632E-02 | 1.4819985E-01 | -7.0869942E-01 | 9.6978791E-01 | 4.5378014E-01 | -3.0401584E+00 | 3.2907514E+00 |
 | 3 | 0 | 4.2259936E-02 | -4.5590664E-01 | 1.1424874E+00 | -1.9195059E+00 | 2.6129863E+00 | -2.8010698E+00 | 1.7586789E+00 |
 | 4 | 0 | 4.8640823E-02 | -5.2372723E-01 | 1.1964125E+00 | -2.0659644E+00 | 3.6122435E+00 | -4.4636475E+00 | 2.8853499E+00 |
@@ -73,7 +72,6 @@ Materials are index / Abbe number.
 
 | surface | A10 |
 |---|---|
-| 1 | -1.1975096E+00 |
 | 2 | -1.2077217E+00 |
 | 3 | -4.6641827E-01 |
 | 4 | -7.1994537E-01 |
@@ -104,3 +102,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
+- A second AI compared the numbers with the text of the patent and corrected: conic constants,
+  aspheric terms.
