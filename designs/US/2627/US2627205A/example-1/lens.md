@@ -1,8 +1,8 @@
 # Camera lens, 6 elements, 1 mm, f/2.3
 
-- lens: US2627205A/example-3
+- lens: US2627205A/example-1
 - source: US2627205A
-- example: Example 3, page 5 of the PDF
+- example: Example 1, page 5 of the PDF
 - type: camera lens
 - elements: 6
 - surfaces: sphere
@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 2.3
 - half_field_deg: 25
-- wavelength_um: 0.5876
+- wavelength_um: 0.4861
 - reading: AI
 
 ## Description
@@ -25,7 +25,7 @@ systems enclosing thediaphragm". It has 6 elements with spherical surfaces only.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the F line (486.1 nm).
 
 ## System
 
@@ -57,8 +57,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Example 3 |
-| bf | paraxial focus from the last surface of the table |  | 0.698 | mm | 0.006 | printed | the lens table of Example 3 |
+| f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.698 | mm | 0.006 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -74,3 +74,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 3: 1.66758 here, 1.6583 there; index of
   surface 5: 1.63245 here, 1.62495 or 1.63636 there; index of surface 7: 1.66045 here, 1.64831
   there.
+- The patent prints the indices for the blue F line only.

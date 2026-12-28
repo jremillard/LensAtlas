@@ -1,0 +1,38 @@
+# Photographic objective consisting of five lens elements
+
+Text of US2826116A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Description
+
+(1) [I°1. 2aa-48°, F.
+(2) 2,826,116
+PHOTOGRAPHIC OBJECTIVE CONSISTING OF
+(3) F.IVE LENS ELEMENTS Jiro Mukai, Musashino City, Tokyo, Japan, assignor to Canon Camera Company, Inc., Otakn, Tokyo, Japan, a corporation of Japan Application May 23, 1956, Serial No. 586,'145 Claims priority, application Japan May 24, 1955 2 Claims. (CL 88-57) This invention relates to a modified embodiment of a iauss-type lens which is generally used for photographic objectives. The object and characteristics of the inven- ion are to substantially minimize coma, which is a defect of the Gauss-type lens, and effectively to correct other aberrations.
+(4) A clearer concept of the scope and purpose of this 'nvention may be obtained from the following descrip- ion, taken in connection with the attached drawing, in N'hich:
+(5) Fig. 1 is a sectional view of a photographic objective 'or an embodiment according to this invention which has to image field of 46° and a relative aperture of F:2
+nd
+(6) Figs. 2 to 4 show curves for spherical aberration, astigmatism and distortion aberration of the said lens.
+(7) This invention offers a photographic objective consisting of five lens elements that effectively utilizes air spaced enses, or more particularly comprises each lens element icing a single air-spaced meniscus type lens. The construction is such that inner lenses L3 and L4 are thin negative meniscus lenses positioned on either side of the liaphragm and are arranged with their strong concave surfaces towards the diaphragm, while the outer lenses L1 and L5 are positive meniscus type lenses, arranged towards the object and image sides respectively with their convex surfaces, and the second lens element L2~ is a positive meniscus lens 'arranged towards the object with its convex surface similarly as in the first lens element Ll so as to be adjacent the first lens. And the following are the requirements which must be met by objectives of the instant invention, where f is the focal length:
+(8) (1) The refractive index on the d-line of the spectrum of the all lens elements is in the range between 1.63 and .85;
+(9) 2) 3) 4) 5) 5) 7) 0.23 f<r3<0.40 f, 0.14 f~cre<0.26 f 0.005 f<4<0.035 f, 0.16 f <d5<0.2 f 0.228 f<Ir7l<0.35 f, 0.32 f<IreI<0.45 f 0.014 f<dz<0.05 f, 0.07 1<d4<0.13 f 0.4 f<r4<0.8 f, 0.5 f<r5<l.2 f 0.024 f<dl<0.07 f where dsubsc1.xpt is the distance along the optical axis, and rsubscript is the radius of cuIrvature of the successive lens surfaces an the direction fromi the object to the image side of the affay.
+(10) An ea,,bodianent according to this invention is given be- low, where Nd is the refractive index on the d-line; V is Abbe's dispersion ratio and Lsnbecript is the nn ..ber of the lens fromi the object side of the objective.
+(11) Lens
+L---------
+(12) La----. - ------ ------ Radius Ti =0.448 r, = 1.42b asa= 0.314 r = 0.638 ra 0.849 re = 0.201 r7 =-0.239 f8 =-0.388 re =-3.5581 rio= -0.328 Distance di =0. 040 d,=0. 003 da=0. 074 di=0. 028 da=0. 027 de=0. 181 dr=0. 019 de=0. 003 de =0.00 Na 1. 6584 1.8678 1.7400 1. 6648 1. 035
+V
+(13) 50. 8 41.9 28. 2 35. 9 53.51 When the above conditions are satisfied, each aberration is markedly corrected. Particulariy comatic aberration which is a common defect in objectives of this type is considerably minimized so that a photographic objective to take a sharp image of picture can be constructed. That is, by utilizing the instant array of air-spaced lenses of which lenses the refractive index lies in the range between 1.63 and 1.85, and spacing La from L3, spherical aberration and zonal aberration are corrected as shown in Fig. 2. Graph A is the spherical aberration of objectives of the instant invention on the spectrum d- line, graph B the deviation from the sine condition of the d-line, graph C the spherical aberration on the spectrum g-line, and graph D the deviation of the g-line from the sine condition, the ordinates representing relative apertures and the abscissa distances compared to the focal length, as customary in such graphs. Furthermore the image surface can be made remarkably flat by making the curvatures of the rear surface of lens L2 and of the front surface of lens L3 respectively 0.23 f<r3<0,40 f and 0.14 f <re.K0.26 f and also shaping the lens element L4 so that 0.014 f<d7<0.05 f, 0.228 f< r7i<0.35 f, 0.32 f<IrsI<0.45 f, as illustrated in Fig. 3 in which graph E shows the sagittal image curvature and graph F the meridional image curvature. It should be noted also 4that remakably effective correction of comatic aberration can be attained by making 0.16 f<de<0.2 f as the airspace containing the diaphragm. The distortion in objectives according to the instant invention is shown by graph G of Figure 4.
+(14) What Iclaim is:
+(15) 1. Photographic objectives of the modified Gauss type comprising five air spaced meniscus lenses of optical glass having d-line refractive indices of from 1.63 to 1.85, the lenses have radii of curvature raubsc'.lpt and being spaced 66 distances d~ncit the individual subscripts increasing from the object to the image side of the objective, which meet the following requirements:
+(16) 0.23 f <r3<0.4 f, 0.14 f <re<O.26 f 0.005 I<d4<0.035 f, 0.16 f<d6<0.2 f 0.228 K< r7I<0.35 f, 0.32 f< rs<0.45 f 0.014 f.<d7<0.05 f, 0.07 f<d9<0.13 f 0.4 f<r4<0.8 f, 0.5 f<rs<1.2 f 0.024 f<dl<0.07 f the object, the third lens Ls a negative lens with its surface of the greater concavity facing the diaphragm, the fourth lens L4 a thin negative lens with its surface of the greater concavity facing the diaphragm, and the fifth lens L5 being a thick positive lens with its strong convex surface facing the image.
+(17) 2. A photographic objective the objective of the modified Gauss type comprising five meniscus lenses air spaced from each other of which the first lens Ll and the second lens La are each a positive meniscus lens with their convex surfaces toward the object side of the objective, the third lens L3 is a negative lens with its more concave surface towards the diaphragm, the fourth lens L4 is a negative lens with its stronger concave surfaces towards the diaphragm, and the fifth lens IL5 is a thick lens with its more convex surface toward the image side of the ob- jective, of which lenses the radii of curvature of the sur- faces, r y~t the thickness of each lens at the optical axis and the air spacing between the successive lenses at such axis, dsubsrint. the subscripts increasing in the direction from the object to the image side of the objective, the indices of refraction at the d-line of the material of the lenses, Nd, and the Abbe's number, V, being as follows:
+(18) Lens Li- - - - ° - La-- - - - - - Ã I ~ - - - - - - - Radius r1 = 0.448 ra = 1.42b ri = 0.314 r4 = 0.038 ra = 0.849 re 0.201 rr =-0.239 re =-0.388 ro = -3. 551 rio= -0.328 Distance di=0.040'
+(19) da=0. 003 da=0. 074 d4=0. 026 di=0. 027 da=0. 181 d7=0. 019 d,=0. 003 do=0. 096 Retractive Index Na 1.6s584 1. 6576 1.7400 i. 6646 1. 6935 Abbe's Number b0.
+(20) 41.
+(21) 28.
+(22) b3.
+(23) 20'
+(24) References Cited in the file of this patent
+UNITED STATES PATENTS
+(25) 2,649,023 Tronnier-------------__Aug. 18, 195 252,677,989 Tronnier-------------__May 11, 1954 252,683,398 Klemt et al.-----------__July 13, 1954 2,720,139 Tronnier------------__Oct. 11, 195 2,724,994 Lange--------------__Nov. 29, 195

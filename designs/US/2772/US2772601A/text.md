@@ -1,0 +1,56 @@
+# Wide angle photographic objective comprising three air spaced components
+
+Text of US2772601A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Description
+
+(1) 2,772,601
+WIDE ANGLE PHOTOGRAPHIC OBJECTIVE COM-
+(2) PRISING THREE AIRt SPACED COMPONENTS Ludwig Jakob Bertele, St. Gall, Switzerland Application June 13, 1955, Serial No. 515,151 Claims priority, application Switzerland June 18, 1954 8 Claims. (Cl. 88-57) The invention relates to a wide-angle objective and is directed to the problem of increasing the back focus, that is the distance between the image plane and the rear lens surface. Such objectives are required for example for single lens reflex cameras, in which space must be provided for the swinging mirror, or for cameras with built-in sector shutters. The increase of back focus is usually attained by fitting a diverging meniscus convex towards the object at a certain distance in front of a converging lens group. The latter consists, so far as has been proposed up to the present, of three or four components separated by air.
+(3) Investigations have, however, shown that by the use of the present invention it is possible to construct such an objective providing a good image with only two converging components. The objective according to the invention comprises only three components separated by air, the first component being a diverging meniscus convex towards the object and the second and third components having converging power and being separated by an air space to accommodate the diaphragm and having the form of a converging lens, the third component having its more strongly curved outer surface convex towards the image.
+(4) The objective is described as for photography of the usual kind, in which the object is in front of the camera and occupies the position of the more distant conjugate plane, the film being placed at the nearer conjugate plane.
+(5) The components are reckoned from the front or object side towards the film at the rear. If the objective is used for projection, the passage of light will, of course, be in the reverse direction.
+(6) The two outer surfaces of the converging components away from the diaphragm are convex and have a distance between them which in the preferred form is greater than 0.25 f and less than 1.40 f, where f is the focal length of the complete objective. For smaller apertures values towards the lower limit should be adopted and for larger apertures those towards the upper limit.
+(7) For the purpose of keeping distortion within narrow limits the diverging component is preferably made up of a converging lens of high refractive index and a diverging lens of low refractive index. Advantageously the difference between the refractive indices for the d-line is at least 0.060.
+(8) The second component is advantageously made up of at least two lenses, namely a converging lens facing the first component with high refractive index and a diverging lens with lower refractive index. tphis measure also proiiiotes correction of distortion, especialy if the said lenses are cemented together.
+(9) In order to have equal image sizes for different parts of the spectrum , the third com ponent is made up of at least two lenses cemented together, namely a diverging lens with higher dispersion and a converging lens with less dispersion. If, in this case, the individual lenses are so shaped that a cem~ented surface convex towards the object ensues with a lower refractive index on the convex side thereof than on the concave side, this has a favourable influence on the correction of coma.
+(10) Since glass surfaces in contact with air may be made to a great extent free from reflection by treatment, the ce- 6 menting of the lens surfaces may be completely or partly dispensed with in so far as no total internal reflection of the image-forming rays is likely to occur, as in the third or rear component. In such a case within the individual lens components there may be thin air layers with slight differences of curvature at the adjacent surfaces. A lens component subdivided in this way is to be regarded in the sense of the invention as a single component. An air layer introduced into a component on any grounds with plane or curved boundary surfaces falls into this manner of con- 16 sideration.
+(11) The accompanying drawing shows in the usual conventional form objectives in accordance with the invention.
+(12) 'Three examples are given by means of the tables of data.
+(13) 20In the drawing 20 Figure 1 shows the first two examples, in which the differences in dimensions are not sufficient to be evident in the figure, and Figure 2 shows the third example, which has a thin air space introduced into the second component.
+(14) 26 All the examples have an angle of field of about 630° and a relative aperture of f/3.5 with a focal length of 100.
+(15) The three components are marked A, B and C. Component A is a meniscus of diverging power convex towards the object. Component B is a meniscus with converging power convex towards the front component A.
+(16) Component C is also of converging power. The air space between components B and C provides space for a diaphragm D.
+(17) In Example 1 (Figure 1) the distance betwen the two 3 convex surfaces of the components B and C away from the diaphragm is 0.533 f. Component A is made up of a converging lens Li and diverging lens La The refractive index of lens Li is 0.1708 greater than that of lens Lz.
+(18) Component B is made up of a converging lens L3 which is 0.1296 greater than that of lens La. Component C is made up of a diverging lens Le of higher dispersion and a converging lens Ls of lower dispersion cemented together.
+(19) In Example 2 (Figure 2) the axial separation between 4the two convex surfaces of components B and C away from the diaphragm is 0.54 f. Component A consists of a converging lens Li and a diverging lens Lz, the refractive index of lens Li being 0.2156 greater than that of lens L2. Component B is made up of a converging lens Ls and a diverging lens L4. The refractive index of lens Ls is 0.1275 greater than that of lens La. The component C is made up of a diverging lens Le and a converging lens Ls, the individual lenses being of such shapes that a ce- 55mented surface ra convex towards the diaphragm is formed with a refractive index on the convex side 0.0675 less than that on the concave side.
+(20) In Example 3 (Figure 2) the axial separation of the two convex surfaces of components B and C away from the diaphragm is 0.5384 f. Component A is made up of a converging lens Li and a diverging lens L2, the refractive index of the forriier being 0.21413 greater than that of the latter. Coiiiponent B is miade up of a converging lens T.3 and a diverging lens La, the refractive index of the former being 0.10315 greater than that of the latter. In this case the two lenses are separated by a thin air space having slight but differing curvatnsres of its boundary surfaces. 'I his air space is substantially less than the space hi between components A and B. 'ihe component C consists of a diverging lens L5 and a converging lens Ls, the two having between ther,' a ce- 'i'ented surface re convex towards the diaphra8ni with Lenses L 1.----- °--- L0----------- L s------ .--- L + - -- - - .- - - U .---- -- --- -.
+(21) Radii rT=-I 68. 45 ra= ra=-+ 27.34 ra=-+ 44.94 ra=- 99.21 re=+{ 39.33 rr= -476.21 re=+ 44.91 ro=- 47.78 Thicknesses
+and
+(22) Separations d1= 9.9 da= 3.0 11= 19.85 da=11.9 d4=10.9 lz= 9.9 da= 5.0 da=15. 6 Example 2 [Focal length 100 mm. Back focus9 Thicknesses Lenses Radii and Separations rs=+- 73.79 ------ ---- --- ---ds= 9.0 ra=-I+583. 30 .a- ---- -- ° ds= 2.50 ns-+ 28.97 1i=18.38 r =-{ 49.650 4 --------- da=10.0 K---------- d1=21.40 r,=-+ 41.20 l,= 8.0 V7=-490.0 LT --------- dc= 2.50 ra=-+ 37.0 La__________ da=12.10 o=- 46.55 Example 3 [Focal length 100 mm. Back focus 97 Lenses In................
+(23) La ..............
+(24) Radll TI =--73.81 T5 +5 -91.1 r, _-- 28.74 r- _ ; 48.9b tr- =395.68 p = 370.97 ,r = - 39.26 i ==b93.19 p_ - 38.41 rfs== =4.39 e image side thereof than on the oh- the airspace reckoned on the axis be- second components is within the range f, the airspace between the second nts has the form of a converging lens receive a diaphragm, and the axial the outer surfaces of the second and -emote from the diaphragm space lies f0.25 fand 1.4 f.
+(25) is defined in claim 1, in which the d the diverging lens of the first com- .ed together with the converging lens t and the converging lens having a ldex than the diverging lens.
+(26) as defined in claim 1, in which the nd the diverging lens of the second mented together, the converging lens fractive index than the diverging lens.
+(27) as defined in claim 1, in which the 4the divern ,lens of the second prtd an airspace reckoned on abetween tfifi ols Ql cgl.
+(28) rich i"! erence between the recipro- >f curvature of the surfaces bounding n the second component is not greater 0.5
+f
+(29) as defined in claim 1, in which the on the axis between the first and sec- ;greater than that between the second e objective having substantially the data in relation to a focal length of presents the lenses, r the radii, d the l the air spaces measured on the axis, ndex of the glass for the d-line, and rsion number, the suffixes denoting the nom the object side:
+(30) Thicknesses
+and
+(31) Separations dz- 9.89 do= 2.40 1a=18.li ds.. 9.0d h= b.ee d =11.45 1a= 7.9] din- 2.4( de=17.35 r3=+ 68.43 ra2= ra=+I 27.34 r 1 ; 44.94 rs=- 99.21 ra= ; 39.33 rr=-476. 21 r=i44.91 r=- 47.78 d1= 9.9 da= 3.0 1i=19.8 da=11. 9 d4=10.9 la= 9.9 da= 5.0 da=15.6 1. 6583 1.4875 1. 6910 1.56614 1. 6545 1.6583
+D
+(32) b7.3 70.0 54.8 45.3 33.8 57.3 e objective having substantially the fol- ta in relation to a focal length of 100, rt=-}- 73.79 L--------- dti- 9.0 ra=+1-83. 30 La---------- de= 250 rai+ 28.97 i-s1. 36 rt=4+ 49.50 La- --------- dr.=10.0 re=m0 L 4---------- dt=21.40 re=-f- 41.20 b=- 8.0 rim-490.0 Ls°--°----------de: 2.50 ------ e~ 37.0 Le_----- de=1210 re=- 45.65 8. A wide-angle objective having subst lowing optical data in relation to a foca where L represents the lenses, r the ra thicknesses, l the air spaces measured on refractive index of the glass for the d- Abbe dispersion number, the suffixes numerical order from the objet side:
+(33) La---- ----------.-. °.
+(34) 48.0 10 58.6 L4_--°-.---.°-.....
+(35) 50.2 La -------- - 3b.4 15 41.3 58.1 le fol- uf 100, .axial n the 26 v the
+t the
+(36) ra=m+ 28.74 re=-} 48.9b re=-3958 3 re=-370. 97 rim+ 39.26 re=-693. 19 re=-+ 38.41 rto=- 44.39 11=18. 16 dim 9.04 la= 5.65 de -11.47 ia= 7.91 de= 2.40) a,-17. 37 1.7198!
+(37) 1. 6165 1.57b4:
+(38) 1.84311 References Cited in the file of this paten
+UNITED STATES PATENTS
+(39) 560,460 Aldis---------------___May 19, 896 1,955,590 Lee----------------___Apr. 7, 1934 2,247,068 Richter-------------___June 24, 1941 2,341,385 Kingslake et al.--------__Feb. 8, 1944 2,725,789 Schlegel-------------___Dec. 6,
+FOREIGN PATENTS
+(40) 724,698 Great Britain---------__Feb. 28, 677,592 Germany------------__Juae 29 1939 y --------------------

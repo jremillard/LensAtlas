@@ -14406,13 +14406,42 @@ US/2601/US2601593A/example-1,ok,,"matches Example I, f/4, semi-angle 36"
 US/2601/US2601594A/example-1,ok,,"table, f/4.0, semi-angle 25 match; text puts diaphragm about midway between R6 and R7"
 US/2601/US2601805A/example-1,ok,,"table, f/1.4, field angle 29, back focus 54.71 match"
 US/2604/US2604013A/example-1,corrected,distance to the image; half field,"text prints image plane 6.6 mm behind R13 when focused at magnification 1/16 (finite object, distance not printed), not infinity focus 0.4345; field of view up to about +/-7 deg is a general statement (page 2, + partly broken in print). Table numbers match"
+US/2622/US2622478A/example-1,ok,,"table, f/2 and 50 deg (half 25) match"
+US/2622/US2622479A/example-1,ok,,table matches (n7 printed 1.6979); no field stated for the examples (only coma remark about +-15 deg); diaphragm drawn behind r6
+US/2622/US2622480A/example-1,ok,,"table, f/2.8, +-31 deg match; text/figure put the iris in the air space 5-6, just before surface 6"
+US/2623/US2623434A/example-1,ok,,"table matches; stop 3.43 behind surface 5 (B1), 3.43+2.06=5.49; F/2.7, 60 deg"
+US/2627/US2627204A/example-2,ok,,"table II matches; 1:2.0, field 55 deg, stop b1 0.09393 behind 6, p0' 0.6972"
+US/2627/US2627205A/example-1,corrected,name of the example,"Numbers, f/2.3, half field 25 match. But the patent says (col. 4) the indices are for the blue F line 486.1 nm, not the d line as our file states: the index wavelength must be F (Abbe numbers printed as given). Also the patent has only one unnumbered 'Numerical example' (shown in Fig. 3); it is not 'Example 3'."
+US/2641/US2641966A/example-1,ok,,"table matches; 1:1.8, field 55 deg"
+US/2645/US2645157A/example-1,ok,,"table matches; F:3, 28 deg half angle, back focus 84.3"
 US/2645/US2645973A/embodiment-1,corrected,half field,text gives an including field of 30 degrees
 US/2645/US2645974A/example-1,corrected,half field,text gives including field 75 degrees
 US/2645/US2645975A/example-1,corrected,half field,text gives including angle 64 degrees; d1 is printed 0.0735
+US/2646/US2646721A/example-1,ok,,"all radii, thicknesses, n, V match the printed table (d line); 1:1.5; no field stated"
+US/2662/US2662447A/example-1,ok,,"table matches; 1:1.5, p0' 66.602, stop b1 11.45 behind our surface 9; no field stated"
+US/2670/US2670659A/example-2,corrected,half field,table II matches; col. 3-4 text on Example II: 'the image field of which amounts to 85 deg' (full angle)
+US/2671/US2671380A/example-1,ok,,table matches (R13 printed -3.7296); f/3.5; S6 0.6060 is back focus; no field stated for this lens
+US/2673/US2673491A/example-1,corrected,half field,table matches; col. 2 says the Fig. 2 objective (the example) at 1:2 covers a field of 60 deg
+US/2676/US2676517A/example-1,ok,,"table I matches; F/3.5, semi-field 25 deg, diaphragm about midway between R7 and R8"
+US/2677/US2677989A/example-1,ok,,"table matches (R2 103.826, n4 1.5625); 1:2.3, back focus 69.66; no field angle printed"
+US/2682/US2682198A/example-1,ok,,"table matches; f/2.0, BF 71.8; text gives only a range for the field, '±15 to 20 degrees', so no single value"
+US/2683/US2683396A/example-1,ok,,table matches; 1:2; no field stated
+US/2687/US2687063A/example-2,corrected,stop,"table II, F/1.9, semi-field 12, BFL .8136 match; col. 4 places the stop for Example II adjacent to surface R3, not in the space behind surface 4 (the file says only the whole space is known)"
+US/2687/US2687064A/example-1,ok,,"table matches; 1:2, image angle 50 deg; iris between 4th and 5th lenses"
+US/2696/US2696758A/example-1,ok,,"table matches, back focus 135.08; no F-number or field angle printed"
+US/2701/US2701982A/example-1,ok,,"table matches; 1:1, back focus 56; no field stated"
+US/2718/US2718174A/example-1,ok,,table f'=0.95 matches; this is the F:1.3 example; no field stated for it
+US/2720/US2720139A/example-1,ok,,"table matches; 1:2.1, image field about 50 deg (col. 4)"
 US/2720/US2720140A/example-3,corrected,half field,text gives image angle +-14 degrees for Example III; radius 6 is printed 3.50314
+US/2720/US2720814A/example-1,ok,,"table matches; f/2.5, field 35 deg, stop immediately behind r6"
+US/2720/US2720816A/example-1,ok,,table of Example 1 matches; f/2.8; no field stated
 US/2721/US2721499A/example-2,corrected,half field,page 2: all three examples have image angle about 90 degrees
 US/2721/US2721499A/example-3,ok,,
+US/2721/US2721501A/example-1,ok,,"table matches except r2, printed -181.91; file's +181.91 is right since the text's sum 1/r1+1/r3-1/r2 = 5.14/f needs +; misprint already noted in file. No field stated (only coma remark +-15 deg)"
+US/2724/US2724992A/example-1,ok,,"table 1 matches; 1:2.8; text gives only a general field range 45-50 deg, no single value for the example"
 US/2724/US2724994A/example-2,ok,,
+US/2730/US2730015A/example-1,ok,,"table matches; 1:4.7, field 85 deg"
+US/2730/US2730017A/example-1,ok,,"table 1 matches; 1:4.5, p0' 37.203; no field stated"
 US/2779/US2779239A/example-1,corrected,half field,text gives including angle 72 degrees
 US/2838/US2838978A/example-1,ok,,
 US/2854/US2854890A/example-1,ok,,

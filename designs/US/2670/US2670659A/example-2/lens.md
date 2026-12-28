@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 5.5
-- half_field_deg: not given
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A camera lens from the patent "Modified gauss-type photographic objective formed of four components
 arranged in twogroups". It has 5 elements with spherical surfaces only. The focal length is 1 mm at
-f/5.5.
+f/5.5, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ f/5.5.
 - Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
   stop 0.07302 behind surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -30,8 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
-  stop 0.1518 behind surface 4.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 12 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -42,7 +41,7 @@ degrees.
 |---|---|---|---|---|
 | 1 | 0.7751 | 0.1192 | 1.623 / 56.2 | element 1 |
 | 2 | 2.6375 | 0.002 | air |  |
-| 3 | 0.6182 | 0.2735 | 1.653 / 33.5 | element 2 |
+| 3 | 0.6182 | 0.2735 | 1.653 / 33.5 | element 2, stop |
 | 4 | 0.3048 | 0.3016 | air |  |
 | 5 | -0.3227 | 0.0755 | 1.62 / 36.2 | element 3 |
 | 6 | 0.3957 | 0.2095 | 1.623 / 60.3 | element 4 |

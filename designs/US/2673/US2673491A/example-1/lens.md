@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A camera lens from the patent "Photographic objective comprising four lens members separated by air
 spaces and enclosing the diaphragm". It has 6 elements with spherical surfaces only. The focal
-length is 1 mm at f/2.
+length is 1 mm at f/2, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 1 mm at f/2.
 - Object at infinity.
 - Stop: 0.10931 behind surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
