@@ -36,6 +36,9 @@ A title, then a list of `- key: value` lines. Needed: `source`, `kind` (patent o
 `language`, `text`, `rights`. Patents also have `country`, `number`, `inventor`, `owner` and, if
 known, `filed`. Links, figures and a list of the lenses follow.
 
+If values come from a video, a section Video has its link, title, channel and upload date, the program and
+version it shows, the time of every value and the day it was read. The video itself is not copied.
+
 ## lens.md
 
 ### Header
@@ -93,7 +96,7 @@ One table with every number that a simulation should reproduce.
 | quantity | what it is, exact enough to calculate it |
 | conditions | field, wavelength, zoom position |
 | value, unit, tolerance | the value of the source and the largest difference that counts as a match |
-| evidence | `printed` for a number in the text or a table, `plot` for a value read from a curve, `zemax` for a value from a Zemax report of the LensLibrary |
+| evidence | `printed` for a number in the text or a table, `plot` for a value read from a curve, `zemax` for a value from a Zemax report of the LensLibrary, or from a Zemax screen in a video that the notes link to |
 | where | where the source has it |
 
 The tolerance is set before any package is run:

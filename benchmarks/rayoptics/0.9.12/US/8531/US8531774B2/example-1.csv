@@ -1,0 +1,13 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_minus1,focal length of the whole system,position minus1,mm,25.6333,0.103,printed,25.6333,4.6e-05,pass
+f_plus1,focal length of the whole system,position plus1,mm,25.2998,0.101,printed,25.2998,-6.52e-06,pass
+f_minus3,focal length of the whole system,position minus3,mm,25.9212,0.104,printed,25.9212,3.82e-05,pass
+f_element1,focal length of element 1 in air,,mm,34.105,0.273,printed,34.1052,0.000191,pass
+f_element2,focal length of element 2 in air,,mm,-22.7077,0.182,printed,-22.7077,3.83e-05,pass
+f_element3,focal length of element 3 in air,,mm,16.3533,0.131,printed,16.3533,2.22e-05,pass
+dioptre_minus1,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position minus1,1/m,-1,0.1,printed,-0.995082,0.00492,pass
+dioptre_plus1,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position plus1,1/m,1,0.1,printed,0.971702,-0.0283,pass
+dioptre_minus3,"1000 / distance in mm from the stop to the paraxial image of the display, negative if the image is on the side of the display",position minus3,1/m,-3,0.1,printed,-2.96845,0.0316,pass
+angle_minus1,"twice the angle to the axis, at the stop, of the real ray from object height 6 through the center of the stop","position minus1, 0.5876 um",degrees,26.32,0.526,printed,26.3221,0.00208,pass
+angle_plus1,"twice the angle to the axis, at the stop, of the real ray from object height 6 through the center of the stop","position plus1, 0.5876 um",degrees,26.64,0.533,printed,26.6406,0.000634,pass
+angle_minus3,"twice the angle to the axis, at the stop, of the real ray from object height 6 through the center of the stop","position minus3, 0.5876 um",degrees,26.02,0.52,printed,26.021,0.000969,pass

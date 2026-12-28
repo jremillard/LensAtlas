@@ -112,6 +112,11 @@ US/12411/US12411316B2/embodiment-2,ih,package,"The chief ray gets a wrong crossi
 US/12656/US12656581B2/embodiment-6,f_element5,source,The lens maker formula with the printed row gives -3.064 +- 0.014. The printed value does not follow from the row.
 US/12782/US12782691B2/embodiment-1,ih,package,"The chief ray gets a wrong crossing of surface 12 and lands at a wrong height without a warning. A separate ray trace that follows the ray from the axis outwards gives 2.29, which matches the patent."
 US/2117/US2117252A/library-a,f,source,The table gives 100.59 in both packages and in the Zemax report.
+US/3942/US3942876A/table-1,f,source,"The table gives 298.54, also in a separate calculation. The indices have only three decimals and the patent rounds to 300."
+US/3942/US3942876A/table-1,bf,source,"The table gives 92.58, also in a separate calculation. The indices have only three decimals."
+US/3942/US3942876A/table-4,f,source,"The table gives 183.36, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
+US/3942/US3942876A/table-4,bf,source,"The table gives 67.39, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
+US/3942/US3942876A/table-4,f_corrector,source,"The table gives -249.4, also in a separate calculation. Zemax gives the same lens in the video. The patent has a misprint somewhere."
 US/4286/US4286844A/table-1,astig45,source,"The eye relief is only given as ""approximately 1.4F"", and the value depends strongly on it."
 US/4286/US4286844A/table-1,petzval,source,Three-digit radii. The rounding moves this value by about 1.2 either way.
 US/4342/US4342503A/table-1,d80_axis,source,The patent does not say for which image plane or wavelength weights its 24 arc seconds hold.
@@ -146,6 +151,15 @@ US/8004/US8004772B2/table-11,ih_1,package,"The aiming finds no ray through the c
 US/8023/US8023199B2/example-1,ih_1,package,"The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.84, which matches the patent."
 US/8023/US8023199B2/example-7,ih_1,package,"The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.84, which matches the patent."
 US/8390/US8390938B2/example-2,ih_1,package,"The aiming ends at another ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.839, which matches the patent."
+US/8531/US8531774B2/example-5,f_element1,source,"The patent repeats the focal lengths of the whole system here. The table gives 38.08, which also fits the patent's own list of conditions."
+US/8531/US8531774B2/example-5,f_element2,source,"The patent repeats the focal lengths of the whole system here. The table gives -20.38, which also fits the patent's own list of conditions."
+US/8531/US8531774B2/example-5,f_element3,source,"The patent repeats the focal lengths of the whole system here. The table gives 14.97, which also fits the patent's own list of conditions."
+US/8531/US8531774B2/example-5,angle_minus1,source,With the printed K of 30.5132 surface 4 ends 2.46 mm from the axis. A separate ray trace does not get through either.
+US/8531/US8531774B2/example-5,angle_plus1,source,With the printed K of 30.5132 surface 4 ends 2.46 mm from the axis. A separate ray trace does not get through either.
+US/8531/US8531774B2/example-5,angle_minus3,source,With the printed K of 30.5132 surface 4 ends 2.46 mm from the axis. A separate ray trace does not get through either.
+US/8531/US8531774B2/example-6,angle_minus1,source,A separate ray trace from the eye at the printed angle meets the display at 6.24 and not at 6.6. The sign of an aspheric term may be misprinted.
+US/8531/US8531774B2/example-6,angle_plus1,source,A separate ray trace from the eye at the printed angle meets the display at 6.21 and not at 6.6. The sign of an aspheric term may be misprinted.
+US/8531/US8531774B2/example-6,angle_minus3,source,A separate ray trace from the eye at the printed angle meets the display at 6.26 and not at 6.6. The sign of an aspheric term may be misprinted.
 US/8587/US8587876B2/example-6,ih_1,package,"The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 3.945, which matches the patent."
 US/8587/US8587876B2/example-7,ih_1,package,"The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 4.032, which matches the patent."
 US/8587/US8587876B2/example-8,ih_1,package,"The aiming finds no ray through the center of the stop. A separate ray trace that follows the ray from the axis outwards gives 4.03, which matches the patent."

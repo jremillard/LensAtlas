@@ -1,16 +1,27 @@
 """US9354426B2/embodiment-1: miniature camera lens, 6 elements, 3.33 mm, f/2.35. RayOptics 0.9.12.
 
-Written by a program from lens.md, not by hand.
+Written by a program from lens.md. The spot sizes, image heights and working F-number were added by hand.
 """
 
 import json
 
+import numpy as np
+from opticalglass.opticalmedium import InterpolatedMedium
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr.trace import aim_chief_ray, trace_base
 
 WAVELENGTH = 587.5618  # nm
+SPOT_WAVELENGTHS = [486.133, 587.562, 656.273]  # nm
+SPOT_INDICES = {  # at these wavelengths, from lens.md
+    (1.544, 55.9): (1.55079, 1.544, 1.54105),
+    (1.64, 23.3): (1.65961, 1.64, 1.63216),
+    (1.535, 56.3): (1.54163, 1.535, 1.53212),
+    (1.517, 64.2): (1.52261, 1.517, 1.51454),
+}
 STOP = 1
 EPD = 3.33 / 2.35
+ZEMAX_EPD = 1.41636  # of the model in the video
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, -0.118, None),  # 1: stop
@@ -83,4 +94,47 @@ for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]
     out[f"f_element{number}"] = first_order(build(pair, 0.1, first=front)).efl
+
+# Real rays: the chief ray, and 6 rings of 6, 12, ... 36 rays
+rings = [(i / 6, 2 * np.pi * k / (6 * i)) for i in range(1, 7) for k in range(6 * i)]
+pupil = [(0.0, 0.0)] + [(r * np.sin(a), r * np.cos(a)) for r, a in rings]
+table = []
+for radius, thickness, glass in ROWS:
+    if glass:
+        glass = (
+            InterpolatedMedium(
+                str(glass), pairs=list(zip(SPOT_WAVELENGTHS, SPOT_INDICES[glass], strict=True))
+            ),
+        )
+    table.append((radius, thickness, glass))
+lens = build(table, ZEMAX_EPD)
+osp = lens["optical_spec"]
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=39.4, flds=[0.0, 28 / 39.4, 1.0], is_relative=True
+)
+osp["wvls"] = WvlSpec([(w, 1.0) for w in SPOT_WAVELENGTHS], ref_wl=1)
+lens.update_model()
+
+
+def image_ray(field, x, y, wavelength):
+    """Point on the image plane and direction in front of it."""
+    ray = trace_base(lens, [x, y], field, wavelength)[0]
+    return ray[-1][0], ray[-2][1]
+
+
+for field, angle in zip(osp["fov"].fields, (0, 28, 39.4), strict=True):
+    field.aim_info = aim_chief_ray(lens, field, SPOT_WAVELENGTHS[1])
+    center = image_ray(field, 0.0, 0.0, SPOT_WAVELENGTHS[1])[0]
+    if angle:
+        out[f"image_height_{angle}"] = abs(float(center[1]))
+    else:
+        edge = image_ray(field, 0.0, 1.0, SPOT_WAVELENGTHS[1])[1]
+        out["working_f_number"] = 1 / (2 * abs(float(edge[1])))
+    distances = []
+    for w in SPOT_WAVELENGTHS:
+        for x, y in pupil:
+            point = image_ray(field, x, y, w)[0]
+            distances.append(np.hypot(point[0] - center[0], point[1] - center[1]) * 1000)  # um
+    out[f"spot_rms_{angle}"] = float(np.sqrt(np.mean(np.square(distances))))
+    out[f"spot_max_{angle}"] = float(np.max(distances))
 print(json.dumps(out))

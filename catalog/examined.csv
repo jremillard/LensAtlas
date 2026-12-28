@@ -78,7 +78,7 @@ US3938884A,1976-02-17,"Olympus Optical Co., Ltd.",Large aperture photographic le
 US3941457A,1976-03-02,Nippon Kogaku Kabushiki Kaisha,Symmetrical type four-component lens system,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US3942874A,1976-03-09,Vockenhuber; Karl,Pancratic wide-angle objective,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US3942875A,1976-03-09,"Ponder Best, Inc.",Wide aperture long focal length lens,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
-US3942876A,1976-03-09,"Ponder Best, Inc.",Telephoto lens,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
+US3942876A,1976-03-09,"Ponder Best, Inc.",Telephoto lens,used,4,table V does not give the printed focal length; the text table was read by AI and compared with the PDF,no,,AI,2026-12-27
 US3944337A,1976-03-16,Eastman Kodak Company,"Three element objective lens with ellipsoidal, hyperbolic, and parabolic surfaces",unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US3944339A,1976-03-16,Canon Kabushiki Kaisha,Large aperture photographic objective,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US3947084A,1976-03-30,Hughes Aircraft Company,Long-wave infrared afocal zoom telescope,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
@@ -5414,7 +5414,7 @@ US8526128B2,2013-09-03,"Ricoh Company, Ltd.","Image-forming lens, and camera dev
 US8531578B2,2013-09-10,"Konica Minolta Opto, Inc.","Wide angle optical system, imaging lens device, monitor camera, and digital apparatus",used,7,example-4 is the same as US8576501B2/example-4; other lens tables: 10: real rays do not focus on the axis,"only the other tables, by AI or person",,program,2026-12-27
 US8531767B2,2013-09-10,"Tamron Co., Ltd.",Zoom lens,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US8531768B2,2013-09-10,Hoya Corporation,Zoom lens system,used,5,,no,,program,2026-12-27
-US8531774B2,2013-09-10,Olympus Imaging Corp.,Eyepiece optical system having a reflective surface and electronic view finder incorporating the same,unread,0,lens tables: 7: the distances of the zoom positions could not be read,"read by AI or person, the program may have misread it",,program,2026-12-27
+US8531774B2,2013-09-10,Olympus Imaging Corp.,Eyepiece optical system having a reflective surface and electronic view finder incorporating the same,used,5,"examples 3, 4 and 7: the printed focal lengths do not follow from the tables",no,,AI,2026-12-27
 US8531776B2,2013-09-10,"Hong Fu Jin Precision Industry (ShenZhen) Co., Ltd.",Zoom lens system,unread,0,lens tables: 2: the distances of the zoom positions could not be read,"read by AI or person, the program may have misread it",,program,2026-12-27
 US8531777B2,2013-09-10,"Tamron Co., Ltd.",Zoom lens,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,,program,2026-12-27
 US8531778B2,2013-09-10,"Samsung Techwin Co., Ltd.",Zoom lens and photographing apparatus including the same,unread,0,lens tables: 6: no printed focal length found,"read by AI or person, the program may have misread it",,program,2026-12-27

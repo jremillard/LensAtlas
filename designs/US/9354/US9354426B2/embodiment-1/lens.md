@@ -35,6 +35,17 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.33 mm at f/2.35, 
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.4 degrees.
+- For the values from Zemax: entrance pupil diameter 1.41636 mm (3.32845 / 2.35), as in that model.
+- For the spot sizes: wavelengths 0.486133, 0.587562 and 0.656273 um with equal weight. The rays are
+  the center of the pupil and 6 rings of 6, 12, ... 36 rays, equally spaced in radius and angle.
+  Use these indices (see Notes):
+
+  | material | 0.486133 um | 0.587562 um | 0.656273 um |
+  |---|---|---|---|
+  | 1.544 / 55.9 | 1.55079 | 1.544 | 1.54105 |
+  | 1.64 / 23.3 | 1.65961 | 1.64 | 1.63216 |
+  | 1.535 / 56.3 | 1.54163 | 1.535 | 1.53212 |
+  | 1.517 / 64.2 | 1.52261 | 1.517 | 1.51454 |
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,6 +96,15 @@ Materials are index / Abbe number.
 | f_element4 | focal length of element 4 in air |  | -3.31 | mm | 0.0265 | printed | TABLE-US-00001 or the text next to it |
 | f_element5 | focal length of element 5 in air |  | 1.42 | mm | 0.0114 | printed | TABLE-US-00001 or the text next to it |
 | f_element6 | focal length of element 6 in air |  | -1.39 | mm | 0.0111 | printed | TABLE-US-00001 or the text next to it |
+| working_f_number | working F-number: 1 / (2 sin u) of the real ray at the pupil edge | axis, 0.5876 um | 2.36092 |  | 0.0024 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| image_height_28 | height of the chief ray on the image plane | 28 degrees, 0.5876 um | 1.806 | mm | 0.0181 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| image_height_39.4 | height of the chief ray on the image plane | 39.4 degrees, 0.5876 um | 2.801 | mm | 0.028 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_rms_0 | RMS spot radius about the chief ray at 0.5876 um | axis, three wavelengths | 1.789 | um | 0.018 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_max_0 | largest spot radius about the chief ray at 0.5876 um | axis, three wavelengths | 3.665 | um | 0.037 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_rms_28 | RMS spot radius about the chief ray at 0.5876 um | 28 degrees, three wavelengths | 11.166 | um | 0.112 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_max_28 | largest spot radius about the chief ray at 0.5876 um | 28 degrees, three wavelengths | 36.297 | um | 0.363 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_rms_39.4 | RMS spot radius about the chief ray at 0.5876 um | 39.4 degrees, three wavelengths | 12.106 | um | 0.121 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
+| spot_max_39.4 | largest spot radius about the chief ray at 0.5876 um | 39.4 degrees, three wavelengths | 45.023 | um | 0.45 | zemax | Zemax OpticStudio 21.3.2 in the video, 18:22 |
 
 ## Printed but not compared
 
@@ -92,6 +112,19 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The values with evidence `zemax` are not from the patent. Stephen Remillard entered this lens in
+  Zemax OpticStudio and shows the results in the video "Smartphone Camera Lens Design: A Patent Study",
+  https://www.youtube.com/watch?v=1aCXMBP8_3I. An AI read them from the screen at the time given;
+  [source.md](../source.md) has the channel and the dates. The video uses
+  the later patent US 11,561,375 of the same family, whose first embodiment has the same table. Only
+  results for the index and Abbe number of the patent are used, not those for other plastics or
+  after his optimization.
+- Zemax does not say which dispersion curve it uses for an index and an Abbe number, and the spot sizes
+  depend on it. With a two-term Cauchy curve a separate ray trace gave spots up to 4% smaller off the
+  axis and 11% smaller on the axis. With the Buchdahl curve all six agree with the video within 0.4%,
+  so the indices in the System section are from that curve. They are a choice, not a value of the
+  patent or the video. The tolerance is 1%. This was settled after a first run of the packages with
+  their own curves.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
