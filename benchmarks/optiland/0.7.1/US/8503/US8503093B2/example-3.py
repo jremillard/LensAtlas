@@ -85,6 +85,5 @@ for number, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
     # Cut after surface 12, the paraxial focus is the back focus without the plates, in air.
     y, u = build(rows(*spaces)[:12], focal / f_number, (0,)).paraxial.marginal_ray()
     out[f"bf_{number}"] = -value(y[-2]) / value(u[-2])
-    if number == 1:
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    out[f"ih_{number}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

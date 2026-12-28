@@ -76,7 +76,10 @@ def chief_ray_height(opm):
 
 lens = build(ROWS, EPD, HALF_FIELD, distance=OBJECT_DISTANCE)
 out = {"f": first_order(lens).efl}
-out["ih"] = chief_ray_height(lens)
+# The half field is the angle of the chief ray. The same ray is traced with the object at
+# infinity. A close object point would be placed with the paraxial entrance pupil, and its
+# chief ray has another angle.
+out["ih"] = chief_ray_height(build(ROWS, EPD, HALF_FIELD))
 for number, front in ELEMENTS.items():
     radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
     pair = [ROWS[front - 1], (radius, thickness, None)]

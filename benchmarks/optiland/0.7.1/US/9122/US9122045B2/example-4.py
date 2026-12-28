@@ -9,19 +9,20 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5876
 
-POSITIONS = [  # d4, d9, d12, d14, d23, d27
-    (1.138, 0.658, 0.515, 0.18, 0.018, -0.006573),
-    (0.579, 0.544, 0.396, 0.591, 0.397, -0.009346),
-    (0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
+# Only position 1 has an F-number and a field in the patent. The others use F/4.
+POSITIONS = [  # focal length, F-number, half field, d4, d9, d12, d14, d23, d27
+    (1.0, 1.6, 26.0, 1.138, 0.658, 0.515, 0.18, 0.018, -0.006573),
+    (1.37, 4.0, 0.0, 0.579, 0.544, 0.396, 0.591, 0.397, -0.009346),
+    (1.7, 4.0, 0.0, 0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
 ]
 
 ASPHERES = {  # K, then A3 to A16
     1: (
-        -0.53673, 0.0, 3.0573e-01, 5.093e-01, -1.70481e00, 1.22061e00, 2.49676e00, -6.89944e00, 5.02017e00,
+        -1.53673, 0.0, 3.0573e-01, 5.093e-01, -1.70481e00, 1.22061e00, 2.49676e00, -6.89944e00, 5.02017e00,
         5.0587e00, -1.14835e01, 4.99802e00, 4.12709e00, -4.7236e00, 1.31406e00,
     ),
     2: (
-        171.33557, 0.0, 2.9874e-01, 5.2741e-01, -1.69981e00, -5.2628e-01, 1.41323e01, -3.68391e01, 3.38722e01,
+        170.33557, 0.0, 2.9874e-01, 5.2741e-01, -1.69981e00, -5.2628e-01, 1.41323e01, -3.68391e01, 3.38722e01,
         1.99925e01, -5.8689e01, 7.87608e00, 6.36347e01, -5.911e01, 1.68383e01,
     ),
 }  # fmt: skip
@@ -64,7 +65,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table):
+def build(table, epd, angle):
     lens = Optic("US9122045B2/example-4")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -82,14 +83,16 @@ def build(table):
             **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
-    lens.set_aperture("EPD", 0.1)  # only paraxial focal lengths
+    lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    if angle:
+        lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
-for n, spaces in enumerate(POSITIONS, start=1):
-    out[f"f_{n}"] = value(build(rows(*spaces)).paraxial.f2())
+for n, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
+    out[f"f_{n}"] = value(build(rows(*spaces), focal / f_number, angle).paraxial.f2())
 print(json.dumps(out))

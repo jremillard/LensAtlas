@@ -1,7 +1,6 @@
 """US8964304B2/example-6: seven-element zoom with odd aspheres at four positions. Optiland 0.7.1."""
 
 import json
-import math
 
 import numpy as np
 from optiland.materials import AbbeMaterial
@@ -19,12 +18,12 @@ POSITIONS = {  # focal length, F-number, half field, d3, d7, d12, d14
 
 ASPHERES = {  # K, A3, A4, A5, A6, A8, A10, A12
     3: (5.45871, 0, 6.38273e-07, 0, 1.74801e-09, 0, 0, 0),
-    4: (0, 0, 0, 0, 1.3514e-06, 8.36127e-10, 0, 0),
+    4: (0, 0, 0, 0, 1.3514e-06, 8.36127e-10, -2.32185e-10, 0),
     5: (-0.50547, -3.87527e-05, -7.27741e-05, -2.11132e-07, 3.73182e-06, -2.45799e-07, 1.76529e-08, -3.51746e-10),
     7: (-0.0469102, 0, 1.74746e-05, 0, -5.42923e-09, -1.60151e-08, 0, 0),
     8: (-1.18954, 0, -7.91658e-06, 0, 6.32232e-06, 8.48089e-09, -1.47795e-06, 0),
     9: (0, 0, -2.93614e-04, 0, 5.36578e-05, -1.59915e-05, 0, 0),
-    13: (0.718687, 0, -2.42564e-04, 0, 1.56748e-05, -1.10692e-06, 6.15634e-08, -1.35784e-09),
+    13: (0.718687, -8.55082e-05, -2.42564e-04, 0, 1.56748e-05, -1.10692e-06, 6.15634e-08, -1.35784e-09),
     14: (0, 0, -2.29158e-04, 0, 5.37351e-06, 0, 0, 0),
 }  # fmt: skip
 
@@ -95,8 +94,5 @@ for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
     out[f"bf_{name}"] = -value(y[-2]) / value(u[-2])
     if name == 1:
         lens.ray_tracer.set_aiming("robust")
-        try:
-            out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
-        except ValueError:  # the aimer finds no chief ray through the stop center
-            out["ih_1"] = math.nan
+        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

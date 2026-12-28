@@ -11,8 +11,8 @@ D = 0.5875618
 
 POSITIONS = [  # focal length, F-number, half field, d8, d13, d20, d27
     (17.51, 4.1, 52, 22.26, 1, 14.53, 41.984388),
-    (24, 4.1, 52, 11.66, 5.59, 9.95, 49.149638),
-    (38.8, 4.1, 26, 1.59, 12.67, 2.87, 67.872597),
+    (24, 4.1, 42, 11.66, 5.59, 9.95, 49.149638),
+    (38.8, 4.1, 28.75, 1.59, 12.67, 2.87, 67.872597),
 ]
 
 ASPHERES = {  # K, A3 to A10, A11, A12
@@ -96,6 +96,5 @@ for number, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
     out[f"f_{number}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()
     out[f"bf_{number}"] = -value(y[-2]) / value(u[-2])
-    if number == 1:
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    out[f"ih_{number}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

@@ -8,12 +8,11 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5876
-HALF_FIELD_1 = 35.8414
 
-POSITIONS = {  # focal length, F-number, d4, d6, d13
-    1: (17.033, 5.23582, 5.3449, 18.071, 28.112467),
-    2: (23.4947, 6.02823, 6.0298, 9.4848, 34.361808),
-    3: (32.6451, 7.26223, 5.6617, 3.1421, 43.209784),
+POSITIONS = {  # focal length, F-number, half field, d4, d6, d13
+    1: (17.033, 5.23582, 35.8414, 5.3449, 18.071, 28.112467),
+    2: (23.4947, 6.02823, 25.9297, 6.0298, 9.4848, 34.361808),
+    3: (32.6451, 7.26223, 18.7032, 5.6617, 3.1421, 43.209784),
 }
 
 ASPHERES = {  # K, A4, A6, A8, A10
@@ -47,7 +46,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle=0.0):
+def build(table, epd, angle):
     lens = Optic("US8576493B2/embodiment-2")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -71,19 +70,17 @@ def build(table, epd, angle=0.0):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
-    if angle:
-        lens.fields.add(y=angle)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
-for p, (focal, f_number, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number, HALF_FIELD_1 if p == 1 else 0.0)
+for p, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{p}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()
     out[f"bf_{p}"] = -value(y[-2]) / value(u[-2])
-    if p == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{p}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

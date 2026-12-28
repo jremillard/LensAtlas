@@ -4,6 +4,7 @@ import json
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
 
 D_NM = 587.5618
 
@@ -51,7 +52,14 @@ for number, (radius, thickness, glass, *shape) in enumerate(ROWS, start=1):
     if shape:
         conic, *terms = shape
         sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+            r=radius,
+            cc=conic,
+            coefs=[0.0, *terms],  # starts with r^2
         )
 opm.update_model()
-print(json.dumps({"f": opm["analysis_results"]["parax_data"].fod.efl}))
+
+fld = osp["fov"].fields[1]
+fld.aim_info = trace.aim_chief_ray(opm, fld, D_NM)
+ray, _, _ = trace.trace_base(opm, [0.0, 0.0], fld, D_NM)
+out = {"f": opm["analysis_results"]["parax_data"].fod.efl, "ih": abs(float(ray[-1][0][1]))}
+print(json.dumps(out))

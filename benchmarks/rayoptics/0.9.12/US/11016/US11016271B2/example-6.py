@@ -30,7 +30,7 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A18
     (-4.337, 0.331, A, -4.4446, -1.248e-01, -2.09e-02, 6.44e-02, -3.01e-02, 7e-03, -9e-04, 6e-05, -2e-06),
     (1.7397, 0.1457, None, -8.7431, -1.165e-01, 5.2e-02, -1.61e-02, 3.5e-03, -6e-04, 7e-05, -4e-06, 1e-07),
     (0.0, 0.11, (1.519, 64.166)),
-    (0.0, 0.5893, None),
+    (0.0, 0.5993, None),
 ]  # fmt: skip
 
 
@@ -50,7 +50,9 @@ def build(rows, epd, angle, stop):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm

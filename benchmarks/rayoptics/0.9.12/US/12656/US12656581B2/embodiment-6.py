@@ -4,8 +4,10 @@ import json
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
 
 D_NM = 587.5618
+HALF_FIELD = 85.0
 
 L1 = (1.62, 60.3)
 L2 = L4 = L6 = (1.545, 56.0)
@@ -34,12 +36,14 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A22
 ]  # fmt: skip
 
 
-def build(rows, stop, epd):
+def build(rows, stop, epd, angle=1.0):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=angle > 45
+    )
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -50,7 +54,9 @@ def build(rows, stop, epd):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -60,7 +66,12 @@ def focal_length(opm):
     return opm["analysis_results"]["parax_data"].fod.efl
 
 
-out = {"f": focal_length(build(ROWS, 7, 1.74 / 2.32))}
+lens = build(ROWS, 7, 1.74 / 2.32, HALF_FIELD)
+out = {"f": focal_length(lens)}
 for number, first in enumerate((0, 2, 4, 7, 9, 11, 13), start=1):  # position in ROWS
     out[f"f_element{number}"] = focal_length(build(ROWS[first : first + 2], 1, 0.1))
+fld = lens["optical_spec"]["fov"].fields[1]
+fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+out["ih"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

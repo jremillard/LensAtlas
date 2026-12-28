@@ -121,7 +121,3 @@ Materials are index / Abbe number.
   64.5807): the spacings give the printed 64.17 but the paraxial focus is at about 64.6 and the
   group focal lengths differ from the printed ones by up to 1.3%, so a printed prescription number
   is probably wrong.
-- **Doubtful values** `ih_1` (no ray gets through), `ih_2` (no ray gets through), `ih_3` (no ray
-  gets through): the calculator returns no chief ray with a finite screen (the zero-thickness
-  surface 1 stops its solver); traced in small steps the ray lands at 11.22/11.17/11.15 for printed
-  11.35 (distortion).

@@ -65,7 +65,9 @@ def build(table, epd, angle):
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -78,12 +80,11 @@ for position, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1)
     # Cut after surface 12, the last with power: the back focus with the plates taken out.
     cut = build(rows(*spaces)[:12], focal / f_number, angle)
     out[f"bf_{position}"] = cut["analysis_results"]["parax_data"].fod.bfl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        try:
-            ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-            out["ih_1"] = abs(float(ray[-1][0][1]))
-        except TraceError:  # the chief ray is lost
-            out["ih_1"] = float("nan")
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    try:
+        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+        out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
+    except TraceError:  # the chief ray is lost
+        out[f"ih_{position}"] = float("nan")
 print(json.dumps(out))

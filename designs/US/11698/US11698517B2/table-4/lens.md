@@ -130,5 +130,7 @@ Materials are index / Abbe number.
   value compared (34.01) is for an infinite object.
 - **Doubtful value** `bf_5` (calculated 32.7797): printed air BF 51.04 is the close-range value; the
   value compared (32.78) is for an infinite object.
+- **Doubtful value** `ih_6` (calculated 22.1209): the printed height may be that of the image
+  sensor, or a rounded field angle.
 - **Doubtful value** `bf_6` (calculated 15.1955): printed air BF 63.67 is the close-range value; the
   value compared (15.20) is for an infinite object.

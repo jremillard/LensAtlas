@@ -1,4 +1,4 @@
-"""US8625207B2/data-4: three-element imaging lens. RayOptics 0.9.12."""
+"""US8625207B2/data-4: three-element miniature camera lens. RayOptics 0.9.12."""
 
 import json
 
@@ -7,7 +7,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 
 D_NM = 587.5618
-HALF_FIELD = -39.0
+HALF_FIELD = 39.0
 
 L1 = L3 = (1.52559, 56.45)
 L2 = (1.58393, 30.21)
@@ -31,7 +31,7 @@ def build(rows):
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=3.47 / 2.8)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=abs(HALF_FIELD), flds=[0.0, HALF_FIELD])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -42,7 +42,9 @@ def build(rows):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm

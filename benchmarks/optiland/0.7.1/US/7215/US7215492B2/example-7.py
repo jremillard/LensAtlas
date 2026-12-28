@@ -8,7 +8,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5875618
-EPD = 4.72 / 4.0  # F-number not given
+EPD = 4.72 / 3.6
 
 L1 = (1.6935, 53.2)
 L2 = L4 = (1.583, 30.0)

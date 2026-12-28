@@ -74,7 +74,6 @@ for n, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
     # Cut after surface 19, the last with power: back focus with the plate as air.
     y, u = build(rows(*spaces)[:19], focal / f_number, angle).paraxial.marginal_ray()
     out[f"bf_{n}"] = -value(y[-2]) / value(u[-2])
-    if n == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{n}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

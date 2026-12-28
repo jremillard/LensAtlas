@@ -1,4 +1,4 @@
-"""US10459195B2/example-4: six-element miniature lens with odd aspheres. Optiland 0.7.1."""
+"""US10459195B2/example-4: six-element wide-angle lens with odd aspheres. Optiland 0.7.1."""
 
 import json
 
@@ -83,5 +83,6 @@ lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", 2.4 / 2.3)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=56.2)
 lens.wavelengths.add(D, is_primary=True)
 print(json.dumps({"f": float(np.ravel(lens.paraxial.f2())[0])}))

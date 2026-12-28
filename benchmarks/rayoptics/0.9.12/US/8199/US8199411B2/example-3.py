@@ -11,8 +11,8 @@ D_NM = 587.5618
 
 POSITIONS = [  # focal length, half field, d8, d13, d20, d27
     (17.51, 52.0, 22.26, 1.0, 14.53, 41.984388),
-    (24.0, 52.0, 11.66, 5.59, 9.95, 49.149638),
-    (38.8, 26.0, 1.59, 12.67, 2.87, 67.872597),
+    (24.0, 42.0, 11.66, 5.59, 9.95, 49.149638),
+    (38.8, 28.75, 1.59, 12.67, 2.87, 67.872597),
 ]
 F_NUMBER = 4.1
 
@@ -74,7 +74,9 @@ def build(table, epd, angle):
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
-                r=radius, cc=conic, coefs=[0.0, 0.0, *terms]  # starts with r^1
+                r=radius,
+                cc=conic,
+                coefs=[0.0, 0.0, *terms],  # starts with r^1
             )
     opm.update_model()
     return opm
@@ -86,12 +88,11 @@ for position, (focal, angle, *spaces) in enumerate(POSITIONS, start=1):
     fod = lens["analysis_results"]["parax_data"].fod
     out[f"f_{position}"] = fod.efl
     out[f"bf_{position}"] = fod.bfl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        try:
-            ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-            out["ih_1"] = abs(float(ray[-1][0][1]))
-        except TraceError:  # the chief ray is lost
-            out["ih_1"] = float("nan")
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    try:
+        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+        out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
+    except TraceError:  # the chief ray is lost
+        out[f"ih_{position}"] = float("nan")
 print(json.dumps(out))

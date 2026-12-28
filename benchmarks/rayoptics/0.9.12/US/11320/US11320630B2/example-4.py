@@ -8,7 +8,7 @@ from rayoptics.raytr import trace
 
 NM = 10000.0
 HALF_FIELD = 66.0
-EPD = 3.948 / 8.31
+EPD = 3.948 / 1.0185
 
 ROWS = [  # radius (0 is flat), thickness, index at 10 um, then K and A4 to A12
     (20.05, 3.0, 2.585),
@@ -26,7 +26,9 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True)
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True
+)
 osp["wvls"] = WvlSpec([(NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
@@ -37,7 +39,9 @@ for i, (radius, thickness, index, *shape) in enumerate(ROWS, start=1):
     if shape:
         conic, *terms = shape
         sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+            r=radius,
+            cc=conic,
+            coefs=[0.0, *terms],  # starts with r^2
         )
 opm.update_model()
 

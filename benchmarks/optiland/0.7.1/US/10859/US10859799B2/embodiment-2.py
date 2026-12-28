@@ -1,4 +1,4 @@
-"""US10859799B2/embodiment-2: three-element camera lens. Optiland 0.7.1."""
+"""US10859799B2/embodiment-2: three-element f/1.4 camera lens. Optiland 0.7.1."""
 
 import json
 
@@ -8,7 +8,8 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5875618
-EPD = 11.066 / 4.0  # no F-number is given; only paraxial values are asked
+EPD = 11.066 / 1.4
+HALF_FIELD = 15.0001
 
 L1 = L2 = (1.544, 55.96)
 L3 = (1.643, 22.47)
@@ -30,28 +31,37 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(rows, epd):
+def build(rows, epd, angle=0.0):
     lens = Optic("US10859799B2/embodiment-2")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass, *shape) in enumerate(rows, start=1):
         extra = {}
         if shape:
             conic, *terms = shape
-            extra = {"surface_type": "even_asphere", "conic": conic,
-                     "coefficients": [0.0, *terms]}  # starts with r^2
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],
+            }  # starts with r^2
         lens.surfaces.add(
-            index=i, radius=radius, thickness=thickness, is_stop=i == 1,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air", **extra,
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            is_stop=i == 1,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            **extra,
         )
     lens.surfaces.add(index=len(rows) + 1)
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    if angle:
+        lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
-out = {"f": value(build(ROWS, EPD).paraxial.f2())}
+out = {"f": value(build(ROWS, EPD, HALF_FIELD).paraxial.f2())}
 for number in (1, 2, 3):
     first = 2 * number - 1  # position in ROWS
     out[f"f_element{number}"] = value(build(ROWS[first : first + 2], 0.1).paraxial.f2())

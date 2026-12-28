@@ -86,5 +86,5 @@ Materials are index / Abbe number.
   image height.
 - **Doubtful value** `f_element7` (calculated -6.50789): element focal lengths are computed at the
   555 nm reference wavelength, not with the listed d-line index 1.946/17.94.
-- **Doubtful value** `ih` (calculated 3.27617): the printed height may be that of the image sensor,
+- **Doubtful value** `ih` (calculated 3.27609): the printed height may be that of the image sensor,
   or a rounded field angle.

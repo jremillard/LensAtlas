@@ -1,4 +1,4 @@
-"""US9170408B2/example-2: seventeen-element lens of unit focal length. RayOptics 0.9.12."""
+"""US9170408B2/example-2: seventeen-element camera lens of unit focal length. RayOptics 0.9.12."""
 
 import json
 
@@ -55,8 +55,8 @@ ASPHERES = {  # K, then A3 to A16
 opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
-osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=1.0 / 2.52)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=6.8, flds=[0.0, 6.8])
+osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=1.0 / 1.66)
+osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=38.2, flds=[0.0, 38.2])
 osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
@@ -67,7 +67,9 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     if number in ASPHERES:
         conic, *terms = ASPHERES[number]
         sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
-            r=radius, cc=conic, coefs=[0.0, 0.0, *terms]  # starts with r^1
+            r=radius,
+            cc=conic,
+            coefs=[0.0, 0.0, *terms],  # starts with r^1
         )
 opm.update_model()
 

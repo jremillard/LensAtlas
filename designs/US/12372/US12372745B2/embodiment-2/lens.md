@@ -105,5 +105,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: object distance.
-- **Doubtful value** `ih` (calculated 2.51529): stored coefficients match Table 4; rays give 2.19 at
+- **Doubtful value** `ih` (calculated 2.51486): stored coefficients match Table 4; rays give 2.19 at
   47.6 deg (trend reaches about 2.42 at 52.6), the trace fails near the edge.

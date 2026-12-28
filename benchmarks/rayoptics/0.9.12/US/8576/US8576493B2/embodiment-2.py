@@ -10,8 +10,8 @@ D_NM = 587.5618
 
 POSITIONS = [  # focal length, F-number, half field, d4, d6, d13
     (17.033, 5.23582, 35.8414, 5.3449, 18.071, 28.112467),
-    (23.4947, 6.02823, 17.9207, 6.0298, 9.4848, 34.361808),
-    (32.6451, 7.26223, 17.9207, 5.6617, 3.1421, 43.209784),
+    (23.4947, 6.02823, 25.9297, 6.0298, 9.4848, 34.361808),
+    (32.6451, 7.26223, 18.7032, 5.6617, 3.1421, 43.209784),
 ]
 
 ASPHERES = {  # K, A4, A6, A8, A10
@@ -57,7 +57,9 @@ def build(table, epd, angle):
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -69,9 +71,8 @@ for i, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
     fod = lens["analysis_results"]["parax_data"].fod
     out[f"f_{i}"] = fod.efl
     out[f"bf_{i}"] = fod.bfl
-    if i == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{i}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

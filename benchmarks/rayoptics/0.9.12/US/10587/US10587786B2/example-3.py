@@ -28,6 +28,7 @@ def build(rows):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == 1:
             sm.set_stop()
+    sm.ifcs[-1].profile.r = -10.0  # curved image
     opm.update_model()
     return opm["analysis_results"]["parax_data"].fod
 

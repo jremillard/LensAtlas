@@ -85,5 +85,8 @@ out = {"f": first_order(lens).efl}
 out["bf"] = first_order(build(0.0)).bfl + (
     sum(t / (glass if glass else 1) for _, t, glass in ROWS[8:-1])
 )
-out["ih"] = chief_ray_height(lens)
+# The half field is the angle of the chief ray. The same ray is traced with the object at
+# infinity. A close object point would be placed with the paraxial entrance pupil, and its
+# chief ray has another angle.
+out["ih"] = chief_ray_height(build(HALF_FIELD))
 print(json.dumps(out))

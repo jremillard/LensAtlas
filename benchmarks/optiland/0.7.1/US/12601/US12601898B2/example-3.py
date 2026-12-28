@@ -36,7 +36,7 @@ ROWS = [  # radius, thickness, glass
     (-22.6381, 1.1042, (1.94595, 17.98)),
     (-48.726, 22.314, None),
     (INF, 3.2, (1.5168, 64.2)),
-    (INF, 0.030512, None),
+    (INF, 0.0, None),
 ]
 
 lens = Optic("US12601898B2/example-3")

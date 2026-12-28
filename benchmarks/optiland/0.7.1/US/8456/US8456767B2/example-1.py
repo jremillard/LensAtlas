@@ -47,9 +47,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, distance=INF):
     lens = Optic("US8456767B2/example-1")
-    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -69,6 +69,6 @@ def build(table, epd):
 out = {}
 for position, (focal, f_number, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / f_number, distance=distance)
     out[f"f_{position}"] = value(lens.paraxial.f2())
 print(json.dumps(out))

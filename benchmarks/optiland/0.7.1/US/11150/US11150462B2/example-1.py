@@ -1,4 +1,4 @@
-"""US11150462B2/example-1: seven-element objective at two focus positions. Optiland 0.7.1."""
+"""US11150462B2/example-1: endoscope objective at two focus positions. Optiland 0.7.1."""
 
 import json
 
@@ -9,9 +9,9 @@ from optiland.optic import Optic
 INF = np.inf
 E = 0.546074
 
-POSITIONS = {  # focal length, F-number, half field, d10, d12, d17
-    1: (1.044, 2.99, 68.4, 0.28, 1.131, -0.039586),
-    2: (1.063, 3.07, 64.0, 0.855, 0.556, -0.111874),
+POSITIONS = {  # focal length, F-number, half field, object distance, d10, d12, d17
+    1: (1.044, 2.99, 68.4, 26.5, 0.28, 1.131, -0.000253),
+    2: (1.063, 3.07, 64.0, 8.95, 0.855, 0.556, -0.000236),
 }
 
 
@@ -42,9 +42,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance):
     lens = Optic("US11150462B2/example-1")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -63,10 +63,15 @@ def build(table, epd, angle):
 
 
 out = {}
-for number, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number, angle)
+for number, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle, distance)
     out[f"f_{number}"] = value(lens.paraxial.f2())
     if number == 1:
+        # The chief ray leaves the object at the half field angle. Optiland places the point of a
+        # near object with the paraxial entrance pupil, and the real chief ray from there has
+        # another angle. So the ray is traced with the object at infinity: at this angle only one
+        # ray meets the center of the stop.
+        lens = build(rows(*spaces), focal / f_number, angle, INF)
         lens.ray_tracer.set_aiming("robust")
         out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, E).y))
 print(json.dumps(out))

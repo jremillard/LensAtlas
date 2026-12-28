@@ -76,9 +76,8 @@ out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{position}"] = lens["analysis_results"]["parax_data"].fod.efl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

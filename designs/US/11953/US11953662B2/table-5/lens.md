@@ -133,7 +133,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `bf_5` (calculated 34.1688): the printed BF at short distance is the distance
   to the image of the close object; the calculated 34.1688 mm is the paraxial back focus for an
   object at infinity.
-- **Doubtful value** `ih_6` (calculated 22.1699): Y 21.64 is the sensor half diagonal for every
+- **Doubtful value** `ih_6` (calculated 22.333): Y 21.64 is the sensor half diagonal for every
   state; the trace at the printed W (rounded to 0.1 deg) gives 22.1699 mm (distortion).
 - **Doubtful value** `bf_6` (calculated 15.4786): the printed BF at short distance is the distance
   to the image of the close object; the calculated 15.4786 mm is the paraxial back focus for an

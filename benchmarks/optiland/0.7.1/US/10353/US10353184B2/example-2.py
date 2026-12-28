@@ -11,8 +11,8 @@ D = 0.5876
 
 POSITIONS = [  # f, F-number, half field, d2, d4, d8, d9, d17, d19, d23
     (9.1916, 1.47835, 40.7514, 1.2064, 14.0381, 9.4153, 1.28, 8.4534, 1.2649, 1.389714),
-    (15.2294, 2.90263, 20.3757, 9.1203, 8.0399, 4.7055, 1.06, 9.3286, 4.5656, 1.420159),
-    (25.2334, 2.93935, 20.3757, 20.6916, 5.6507, 1.04, 1.06, 11.9184, 7.5743, 1.392935),
+    (15.2294, 2.90263, 27.4565, 9.1203, 8.0399, 4.7055, 1.06, 9.3286, 4.5656, 1.420159),
+    (25.2334, 2.93935, 17.4227, 20.6916, 5.6507, 1.04, 1.06, 11.9184, 7.5743, 1.392935),
 ]
 
 ASPHERES = {  # K, A4, A6, A8, A10, A12
@@ -97,7 +97,6 @@ for n, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
     out[f"f_{n}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()
     out[f"bf_{n}"] = -value(y[-2]) / value(u[-2])
-    if n == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{n}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

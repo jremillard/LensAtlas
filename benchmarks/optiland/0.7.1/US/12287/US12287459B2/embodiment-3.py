@@ -1,4 +1,4 @@
-"""US12287459B2/embodiment-3: seven-element spherical camera lens. Optiland 0.7.1."""
+"""US12287459B2/embodiment-3: seven-element wide-angle lens, object at 5 m. Optiland 0.7.1."""
 
 import json
 
@@ -9,7 +9,8 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5875618
 OBJECT = 5000.0
-EPD = 3.155 / 4.0  # F-number not given
+EPD = 3.155 / 1.64
+HALF_FIELD = 56.0
 
 L1 = (1.755, 52.32)
 L2 = L5 = (1.946, 17.94)
@@ -26,8 +27,7 @@ ROWS = [  # radius, thickness, glass
     (-5.319766826, 0.12, None),
     (16.21585425, 3.876, L4),
     (-14.60378116, 1.594, None),
-    (11.36053902, 1.0, L5),
-    (4.371465224, 0.001, None),
+    (11.36053902, 1.001, L5),  # cemented to the next element
     (4.371465224, 2.846, L6),
     (50.0, 0.05, None),
     (9.627529247, 1.61, L7),
@@ -41,7 +41,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(rows, stop, epd, distance=INF):
+def build(rows, stop, epd, distance=INF, angle=0.0):
     lens = Optic("US12287459B2/embodiment-3")
     lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(rows, start=1):
@@ -56,12 +56,15 @@ def build(rows, stop, epd, distance=INF):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    if angle:
+        lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
-out = {"f": value(build(ROWS, 5, EPD, OBJECT).paraxial.f2())}
-for number, first in enumerate((0, 2, 5, 7, 9, 11, 13), start=1):  # position in ROWS
-    element = build(ROWS[first : first + 2], 1, 0.1)
+out = {"f": value(build(ROWS, 5, EPD, OBJECT, HALF_FIELD).paraxial.f2())}
+for number, first in enumerate((0, 2, 5, 7, 9, 10, 12), start=1):  # position in ROWS
+    (front, thickness, glass), (back, *_) = ROWS[first : first + 2]
+    element = build([(front, thickness, glass), (back, 0.0, None)], 1, 0.1)  # alone in air
     out[f"f_element{number}"] = value(element.paraxial.f2())
 print(json.dumps(out))

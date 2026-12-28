@@ -1,4 +1,4 @@
-"""US8625207B2/data-4: three-element wide-angle camera lens. Optiland 0.7.1."""
+"""US8625207B2/data-4: three-element miniature camera lens. Optiland 0.7.1."""
 
 import json
 
@@ -8,7 +8,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5875618
-HALF_FIELD = 39.0  # printed as -39; the image height is a magnitude
+HALF_FIELD = 39.0
 EPD = 3.47 / 2.8
 
 L1 = L3 = (1.52559, 56.45)

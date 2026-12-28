@@ -49,9 +49,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=INF):
     lens = Optic("US11150462B2/example-2")
-    lens.surfaces.add(index=0, thickness=OBJECT_DISTANCE)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -80,8 +80,11 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / f_number, angle or 0.0, distance=distance)
     out[f"f_{position}"] = value(lens.paraxial.f2())
+    # The half field is the angle of the chief ray. The same ray is traced with the object at
+    # infinity. A close object point would be placed with the paraxial entrance pupil, and its
+    # chief ray has another angle.
     if angle:
-        out[f"ih_{position}"] = chief_ray_height(lens)
+        out[f"ih_{position}"] = chief_ray_height(build(table, focal / f_number, angle))
 print(json.dumps(out))

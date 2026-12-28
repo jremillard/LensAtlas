@@ -1,4 +1,4 @@
-"""US9519121B2/example-2: five-element miniature camera lens. Optiland 0.7.1."""
+"""US9519121B2/example-2: five-element wide-angle lens with odd aspheres. Optiland 0.7.1."""
 
 import json
 
@@ -9,6 +9,7 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5875618
 EPD = 1.432 / 2.39
+HALF_FIELD = 107.5
 
 L1 = (1.7725, 49.6)
 L2 = L5 = (1.53391, 55.89)
@@ -40,16 +41,24 @@ for i, (radius, thickness, glass, *shape) in enumerate(ROWS, start=1):
     extra = {}
     if shape:
         conic, *terms = shape
-        extra = {"surface_type": "odd_asphere", "conic": conic,
-                 "coefficients": [0.0, 0.0, 0.0, *terms]}  # starts with r^1
+        extra = {
+            "surface_type": "odd_asphere",
+            "conic": conic,
+            "coefficients": [0.0, 0.0, 0.0, *terms],
+        }  # starts with r^1
     lens.surfaces.add(
-        index=i, radius=radius, thickness=thickness, is_stop=i == 7,
-        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air", **extra,
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        is_stop=i == 7,
+        material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+        **extra,
     )
 lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=HALF_FIELD)
 lens.wavelengths.add(D, is_primary=True)
 
 print(json.dumps({"f": value(lens.paraxial.f2())}))

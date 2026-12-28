@@ -10,9 +10,9 @@ INF = np.inf
 D = 0.5876
 
 POSITIONS = {  # focal length, F-number, half field, d7, d9, d17, d21
-    1: (5.14, 2.8, 46.898, 3, 22.715, 10.612, 0.530339),
-    2: (10, 3.7, 23.449, 1.442, 7.586, 17.692, 0.530854),
-    3: (14.8, 4.6, 23.449, 1.242, 2.431, 24.185, 0.529922),
+    1: (5.14, 2.8, 47.1, 3, 22.715, 10.612, 0.530339),
+    2: (10, 3.7, 25.8, 1.442, 7.586, 17.692, 0.530854),
+    3: (14.8, 4.6, 17.7, 1.242, 2.431, 24.185, 0.529922),
 }
 
 ASPHERES = {  # K, A4, A6, A8
@@ -90,7 +90,6 @@ for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
     out[f"f_{name}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()  # y[-2], u[-2]: at and after surface 21
     out[f"bf_{name}"] = -value(y[-2]) / value(u[-2])
-    if name == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{name}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

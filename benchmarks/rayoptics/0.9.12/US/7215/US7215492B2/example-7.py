@@ -28,8 +28,7 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A12
 opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
-# No F-number in the lens table; the pupil does not change any expected value.
-osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=4.72 / 4)
+osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=4.72 / 3.6)
 osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
 osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
@@ -41,7 +40,9 @@ for i, (radius, thickness, glass, *shape) in enumerate(ROWS, start=1):
     if shape:
         conic, *terms = shape
         sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+            r=radius,
+            cc=conic,
+            coefs=[0.0, *terms],  # starts with r^2
         )
 opm.update_model()
 

@@ -1,4 +1,4 @@
-"""US10859799B2/embodiment-2: three-element camera lens. RayOptics 0.9.12."""
+"""US10859799B2/embodiment-2: three-element f/1.4 camera lens. RayOptics 0.9.12."""
 
 import json
 
@@ -6,7 +6,8 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
-EPD = 11.066 / 4.0  # no F-number is given; only paraxial values are asked
+EPD = 11.066 / 1.4
+HALF_FIELD = 15.0001
 
 L1 = L2 = (1.544, 55.96)
 L3 = (1.643, 22.47)
@@ -24,13 +25,13 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A16
 ]  # fmt: skip
 
 
-def build(rows):
+def build(rows, epd, angle=1.0):
     """The stop is the first surface."""
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
-    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -41,7 +42,9 @@ def build(rows):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -51,8 +54,8 @@ def focal_length(opm):
     return opm["analysis_results"]["parax_data"].fod.efl
 
 
-out = {"f": focal_length(build(ROWS))}
+out = {"f": focal_length(build(ROWS, EPD, HALF_FIELD))}
 for number in (1, 2, 3):
     first = 2 * number - 1  # position in ROWS
-    out[f"f_element{number}"] = focal_length(build(ROWS[first : first + 2]))
+    out[f"f_element{number}"] = focal_length(build(ROWS[first : first + 2], 0.1))
 print(json.dumps(out))

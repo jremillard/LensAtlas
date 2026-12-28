@@ -89,6 +89,3 @@ Materials are index / Abbe number.
   height, distance to the image, object distance.
 - The object distances are not printed; they are computed so that the paraxial magnifications match
   the printed ones.
-- **Doubtful value** `ih_2` (calculated 1.34265): the real chief ray at the close tele position
-  lands at 1.343 against the printed 1.28; the patent does not say from which point the half angle
-  is measured.

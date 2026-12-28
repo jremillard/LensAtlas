@@ -1,4 +1,4 @@
-"""US11460676B2/example-7: eight-element endoscope wide-angle lens. Optiland 0.7.1."""
+"""US11460676B2/example-7: eight-element endoscope wide-angle lens, object at 18 mm. Optiland 0.7.1."""
 
 import json
 
@@ -10,6 +10,7 @@ INF = np.inf
 E = 0.546074
 HALF_FIELD = 70.5
 EPD = 1.174 / 4.32
+OBJECT = 18.0
 
 ROWS = [  # radius, thickness, (ne, Ve)
     (INF, 0.4, (1.88815, 40.76)),
@@ -33,7 +34,7 @@ ROWS = [  # radius, thickness, (ne, Ve)
     (INF, 0.22, None),
     (INF, 7.041, (1.64129, 55.38)),
     (INF, 0.3194, (1.507, 63.26)),
-    (INF, -0.070886, None),
+    (INF, 0.000173, None),
 ]
 ASPHERE_14 = (237.0218, -1.49e-02, 1.4311e-03, -6.0966e-04)  # K, A4 to A8
 
@@ -42,25 +43,41 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-lens = Optic("US11460676B2/example-7")
-lens.surfaces.add(index=0, thickness=INF)
-for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    extra = {}
-    if i == 14:
-        conic, *terms = ASPHERE_14
-        extra = {"surface_type": "even_asphere", "conic": conic,
-                 "coefficients": [0.0, *terms]}  # starts with r^2
-    lens.surfaces.add(
-        index=i, radius=radius, thickness=thickness, is_stop=i == 10,
-        material=AbbeMaterialE(*glass) if glass else "air", **extra,
-    )
-lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", EPD)
-lens.fields.set_type("angle")
-lens.fields.add(y=0)
-lens.fields.add(y=HALF_FIELD)
-lens.wavelengths.add(E, is_primary=True)
-lens.ray_tracer.set_aiming("robust")
+def build(distance):
+    lens = Optic("US11460676B2/example-7")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
+        extra = {}
+        if i == 14:
+            conic, *terms = ASPHERE_14
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=AbbeMaterialE(*glass) if glass else "air",
+            is_stop=i == 10,
+            **extra,
+        )
+    lens.surfaces.add(index=len(ROWS) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.fields.add(y=HALF_FIELD)
+    lens.wavelengths.add(E, is_primary=True)
+    return lens
 
-out = {"f": value(lens.paraxial.f2()), "ih": abs(value(lens.trace_generic(0, 1, 0, 0, E).y))}
+
+out = {"f": value(build(OBJECT).paraxial.f2())}
+
+# The chief ray leaves the object at the half field angle. Optiland places the point of a near object
+# with the paraxial entrance pupil, and the real chief ray from there has another angle. So the ray
+# is traced with the object at infinity: at this angle only one ray meets the center of the stop.
+lens = build(INF)
+lens.ray_tracer.set_aiming("robust")
+out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, E).y))
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-"""US12085693B2/example-4: six-element wide-angle phone lens. Optiland 0.7.1."""
+"""US12085693B2/example-4: six-element wide-angle lens. Optiland 0.7.1."""
 
 import json
 
@@ -8,6 +8,8 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5876
+EPD = 0.93 / 4  # F-number not given: F/4, no expected value depends on it
+HALF_FIELD = 82.5
 
 A = (1.55, 56.1)
 ROWS = [  # radius, thickness, glass, K, A4 to A12
@@ -54,15 +56,19 @@ def build(rows, stop):
             **extra,
         )
     lens.surfaces.add(index=len(rows) + 1)
-    lens.set_aperture("EPD", 0.93 / 4)  # F-number not given; only paraxial focal lengths
+    lens.set_aperture("EPD", EPD)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=HALF_FIELD)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
-out = {"f": value(build(ROWS, 7).paraxial.f2())}
+lens = build(ROWS, 7)
+lens.ray_tracer.set_aiming("robust")
+out = {"f": value(lens.paraxial.f2())}
 for number, first in enumerate((1, 3, 5, 8, 10, 12), start=1):  # front surface
     element = build(ROWS[first - 1 : first + 1], 1)
     out[f"f_element{number}"] = value(element.paraxial.f2())
+out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

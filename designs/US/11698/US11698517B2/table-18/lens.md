@@ -134,11 +134,9 @@ Materials are index / Abbe number.
   the lens length L (with the plate's true thickness). The data table heads them 'Object-to-image
   distance 0.9 m', but the text gives 1.5 m for this example, and only 1.5 m brings the image to the
   image plane.
-- **Doubtful value** `ih_4` (calculated 21.1468): printed Y 21.64; the chief ray at the printed half
-  angle lands at 21.15.
 - **Doubtful value** `bf_4` (calculated 35.9594): printed air BF 50.52 is the close-range value; the
   value compared (35.96) is for an infinite object.
-- **Doubtful value** `ih_5` (calculated 22.2009): printed Y 21.64; the chief ray at the printed half
+- **Doubtful value** `ih_5` (calculated 22.4106): printed Y 21.64; the chief ray at the printed half
   angle lands at 22.20.
 - **Doubtful value** `bf_5` (calculated 28.7422): printed air BF 57.89 is the close-range value; the
   value compared (28.74) is for an infinite object.

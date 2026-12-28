@@ -134,7 +134,7 @@ Materials are index / Abbe number.
   value compared (42.53) is for an infinite object.
 - **Doubtful value** `bf_5` (calculated 22.0421): printed air BF 55.31 is the close-range value; the
   value compared (22.04) is for an infinite object.
-- **Doubtful value** `ih_6` (calculated 20.7146): printed Y 21.64; the chief ray at the printed half
+- **Doubtful value** `ih_6` (calculated 20.8917): printed Y 21.64; the chief ray at the printed half
   angle lands at 20.71.
 - **Doubtful value** `bf_6` (calculated -1.7686): printed air BF 55.31 is the close-range value; the
   value compared (-1.77) is for an infinite object.

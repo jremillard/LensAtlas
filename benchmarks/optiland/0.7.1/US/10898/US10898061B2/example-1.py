@@ -9,9 +9,9 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5876
 
-POSITIONS = [  # f, F-number, half field, d6, d14, d19
-    (1.29, 9, 70.7, 1.658, 0.765, -0.115663),
-    (1.77, 11.2, 40.6, 0.218, 2.205, -0.960131),
+POSITIONS = [  # f, F-number, half field, object distance, d6, d14, d19
+    (1.29, 9, 70.7, 13.08, 1.658, 0.765, 0.00004),
+    (1.77, 11.2, 40.6, 2.43, 0.218, 2.205, 0.000072),
 ]
 
 
@@ -44,9 +44,9 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance):
     lens = Optic("US10898061B2/example-1")
-    lens.surfaces.add(index=0, thickness=INF)
+    lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
@@ -65,10 +65,14 @@ def build(table, epd, angle):
 
 
 out = {}
-for n, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
-    lens = build(rows(*spaces), focal / f_number, angle)
+for n, (focal, f_number, angle, distance, *spaces) in enumerate(POSITIONS, start=1):
+    lens = build(rows(*spaces), focal / f_number, angle, distance)
     out[f"f_{n}"] = value(lens.paraxial.f2())
-    if n == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    # The chief ray leaves the object at the half field angle. Optiland places the point of a near
+    # object with the paraxial entrance pupil, and the real chief ray from there has another angle.
+    # So the ray is traced with the object at infinity: at this angle only one ray meets the center
+    # of the stop.
+    lens = build(rows(*spaces), focal / f_number, angle, INF)
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{n}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

@@ -49,7 +49,7 @@ def rows(d8, d14):
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance=1e10):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -57,7 +57,7 @@ def build(table, epd, angle):
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = OBJECT_DISTANCE
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
@@ -86,7 +86,10 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle)
+    lens = build(table, focal / f_number, angle, distance=distance)
     out[f"f_{position}"] = first_order(lens).efl
-    out[f"ih_{position}"] = chief_ray_height(lens)
+    # The half field is the angle of the chief ray. The same ray is traced with the object at
+    # infinity. A close object point would be placed with the paraxial entrance pupil, and its
+    # chief ray has another angle.
+    out[f"ih_{position}"] = chief_ray_height(build(table, focal / f_number, angle))
 print(json.dumps(out))

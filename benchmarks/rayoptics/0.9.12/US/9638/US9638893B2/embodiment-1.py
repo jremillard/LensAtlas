@@ -15,18 +15,18 @@ ROWS = [  # radius (0 is flat), thickness, glass, then K and A4 to A16; surfaces
     (-2.08494476, 0.214, None, 0.448992, -1.6931, 5.85139, -1.67037e+01, 2.77661e+01, -5.4662, -2.59816e+01, 1.43091e+01),
     (1.177958479, 0.57, (1.544, 56.09), -14.4104, -7.9092e-01, 4.9829e-01, 2.9354e-01, -3.15288e-01, -9.6693e-02, 1.67006e-01, -4.43712e-02),
     (1.410696843, 0.114, None, -3.6109, -5.19895e-01, 4.24519e-01, -3.12444e-01, 1.42703e-01, -2.76209e-02, -3.11872e-03, 1.34499e-03),
-    (0.0, 0.21, None),
+    (0.0, 0.21, (1.5168, 64.17)),
     (0.0, 0.55, None),
 ]  # fmt: skip
 
 
-def focal_length(rows, distance, epd, stop):
+def focal_length(rows, distance, epd, stop, angle=1.0):
     """Stop is the position in rows, counted from 1."""
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = distance
@@ -37,14 +37,15 @@ def focal_length(rows, distance, epd, stop):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm["analysis_results"]["parax_data"].fod.efl
 
 
-# No F-number is given; F/4 only sets the pupil.
-out = {"f": focal_length(ROWS, 600.0, 2.43 / 4, stop=3)}
+out = {"f": focal_length(ROWS, 600.0, 2.42952 / 2.02, stop=3, angle=35.87)}
 for element, first in enumerate((0, 3, 5), start=1):  # position in ROWS
     out[f"f_element{element}"] = focal_length(ROWS[first : first + 2], 1e10, 0.1, stop=1)
 print(json.dumps(out))

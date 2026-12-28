@@ -98,6 +98,6 @@ Materials are index / Abbe number.
   surface 1) is not printed and follows from the printed spacings, BF 91.79 and that magnification.
 - **Doubtful value** `bf_2` (calculated 57.0576): 91.79 is the back distance of the close-up (finite
   object); the calculated 57.06 is the back focus for an infinite object.
-- **Doubtful value** `ih_2` (calculated 44.2264): the printed image height is 33.63 mm in the
+- **Doubtful value** `ih_2` (calculated 44.6949): the printed image height is 33.63 mm in the
   close-up too; a height calculated from the half field of view does not apply at this
   magnification.

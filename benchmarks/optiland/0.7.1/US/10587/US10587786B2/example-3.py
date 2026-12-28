@@ -33,7 +33,7 @@ def build(table):
             material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
             is_stop=i == 1,
         )
-    lens.surfaces.add(index=len(table) + 1)
+    lens.surfaces.add(index=len(table) + 1, radius=-10.0)  # curved image
     lens.set_aperture("EPD", 5.0 / 10.0)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)

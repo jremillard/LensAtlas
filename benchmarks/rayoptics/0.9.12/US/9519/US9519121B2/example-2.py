@@ -1,4 +1,4 @@
-"""US9519121B2/example-2: five-element miniature lens with odd aspheres. RayOptics 0.9.12."""
+"""US9519121B2/example-2: five-element wide-angle lens with odd aspheres. RayOptics 0.9.12."""
 
 import json
 
@@ -7,6 +7,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
 EPD = 1.432 / 2.39
+HALF_FIELD = 107.5
 
 L1 = (1.7725, 49.6)
 L2 = L5 = (1.53391, 55.89)
@@ -31,7 +32,9 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True
+)
 osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
@@ -42,7 +45,9 @@ for i, (radius, thickness, glass, *shape) in enumerate(ROWS, start=1):
     if shape:
         conic, *terms = shape
         sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
-            r=radius, cc=conic, coefs=[0.0, 0.0, 0.0, *terms]  # starts with r^1
+            r=radius,
+            cc=conic,
+            coefs=[0.0, 0.0, 0.0, *terms],  # starts with r^1
         )
 opm.update_model()
 

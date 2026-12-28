@@ -9,10 +9,10 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5875618
 
-POSITIONS = {  # focal length, F-number, d21, d24, d26
-    1: (32.49, 1.38, 7.71, 4.52, 10.02),
-    2: (32.31, 1.37, 5.41, 6.82, 9.9),
-    3: (32.67, 1.38, 9.96, 2.27, 10.11),
+POSITIONS = {  # focal length, F-number, half field, d21, d24, d26
+    1: (32.49, 1.38, 33.66, 7.71, 4.52, 10.02),
+    2: (32.31, 1.37, 33.81, 5.41, 6.82, 9.9),
+    3: (32.67, 1.38, 33.52, 9.96, 2.27, 10.11),
 }
 
 ASPHERE_15 = (4.82454, 1.27386e-05, 2.4658e-09, -1.63965e-11, 1.16481e-14)  # K, A4 to A10
@@ -54,31 +54,41 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US11036044B2/embodiment-9")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
         extra = {}
         if i == 15:
             conic, *terms = ASPHERE_15
-            extra = {"surface_type": "even_asphere", "conic": conic,
-                     "coefficients": [0.0, *terms]}  # starts with r^2
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],
+            }  # starts with r^2
         lens.surfaces.add(
-            index=i, radius=radius, thickness=thickness, is_stop=i == 12,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air", **extra,
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            is_stop=i == 12,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
-for name, (focal, f_number, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number)
+for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{name}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()
     out[f"bf_{name}"] = -value(y[-2]) / value(u[-2])
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{name}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

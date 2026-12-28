@@ -85,7 +85,6 @@ out = {}
 for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
     lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{name}"] = value(lens.paraxial.f2())
-    if name == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{name}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

@@ -1,4 +1,4 @@
-"""US7554748B2/embodiment-8: four-element zoom lens at two positions. Optiland 0.7.1."""
+"""US7554748B2/embodiment-8: four-element zoom lens at three positions. Optiland 0.7.1."""
 
 import json
 
@@ -9,7 +9,11 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5876
 
-POSITIONS = [(4.5, 3.2, 4.76, 4.84), (6.75, 4.1, 2.05, 6.37)]  # f, F-number, d4, d9
+POSITIONS = {  # focal length, F-number, half field, d4, d9
+    1: (4.5, 3.2, 32.0, 4.76, 4.84),
+    2: (6.75, 4.1, 22.5, 2.05, 6.37),
+    3: (9.0, 5.0, 17.5, 0.7, 7.9),
+}
 
 ASPHERES = {  # K, A4, A6, A8, A10
     1: (0, 1.15675e-02, -1.16425e-04, -3.24721e-05, 0),
@@ -44,7 +48,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US7554748B2/embodiment-8")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -68,11 +72,12 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
-for n, (focal, f_number, *spaces) in enumerate(POSITIONS, start=1):
-    out[f"f_{n}"] = value(build(rows(*spaces), focal / f_number).paraxial.f2())
+for n, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    out[f"f_{n}"] = value(build(rows(*spaces), focal / f_number, angle).paraxial.f2())
 print(json.dumps(out))

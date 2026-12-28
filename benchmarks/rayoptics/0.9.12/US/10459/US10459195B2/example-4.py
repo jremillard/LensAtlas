@@ -1,4 +1,4 @@
-"""US10459195B2/example-4: six-element miniature camera lens. RayOptics 0.9.12."""
+"""US10459195B2/example-4: six-element wide-angle lens. RayOptics 0.9.12."""
 
 import json
 
@@ -67,7 +67,9 @@ opm = OpticalModel()
 opm.radius_mode = True
 sm, osp = opm["seq_model"], opm["optical_spec"]
 osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=2.4 / 2.3)
-osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+osp["fov"] = FieldSpec(
+    osp, key=["object", "angle"], value=56.2, flds=[0.0, 56.2], is_wide_angle=True
+)
 osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
@@ -78,7 +80,9 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
     if number in ASPHERES:
         conic, *terms = ASPHERES[number]
         sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
-            r=radius, cc=conic, coefs=[0.0, 0.0, *terms]  # starts with r^1
+            r=radius,
+            cc=conic,
+            coefs=[0.0, 0.0, *terms],  # starts with r^1
         )
 opm.update_model()
 

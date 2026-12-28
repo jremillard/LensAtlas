@@ -9,7 +9,7 @@ from optiland.optic import Optic
 INF = np.inf
 W = 10.0
 HALF_FIELD = 66.0
-EPD = 3.948 / 8.31
+EPD = 3.948 / 1.0185
 
 ROWS = [  # radius, thickness, index at 10 um, K, A4 to A12
     (20.05, 3, 2.585),
@@ -34,11 +34,18 @@ for i, (radius, thickness, index, *shape) in enumerate(ROWS, start=1):
     extra = {}
     if shape:
         conic, *terms = shape
-        extra = {"surface_type": "even_asphere", "conic": conic,
-                 "coefficients": [0.0, *terms]}  # starts with r^2
+        extra = {
+            "surface_type": "even_asphere",
+            "conic": conic,
+            "coefficients": [0.0, *terms],
+        }  # starts with r^2
     lens.surfaces.add(
-        index=i, radius=radius, thickness=thickness, is_stop=i == 5,
-        material=IdealMaterial(index) if index else "air", **extra,
+        index=i,
+        radius=radius,
+        thickness=thickness,
+        is_stop=i == 5,
+        material=IdealMaterial(index) if index else "air",
+        **extra,
     )
 lens.surfaces.add(index=len(ROWS) + 1)
 lens.set_aperture("EPD", EPD)

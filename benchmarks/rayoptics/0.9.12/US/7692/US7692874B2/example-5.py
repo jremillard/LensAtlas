@@ -7,7 +7,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 
 D_NM = 587.5618
-HALF_FIELD = -37.3
+HALF_FIELD = 37.3
 EPD = 3.71 / 2.8
 
 L1 = L3 = (1.53071, 55.69)
@@ -43,7 +43,9 @@ def build(rows):
         if shape:
             conic, *terms = shape
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm

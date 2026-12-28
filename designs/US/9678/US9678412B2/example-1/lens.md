@@ -117,7 +117,3 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height, object
   distance.
 - The spacings are for projection onto a screen 10260 mm from surface 1.
-- **Doubtful values** `ih_1` (no ray gets through), `ih_2` (no ray gets through), `ih_3` (no ray
-  gets through): the calculator returns no chief ray with a finite screen (the zero-thickness
-  surface 1 stops its solver); traced in small steps the ray lands at 11.22/11.19/11.17 for printed
-  11.35 (distortion).

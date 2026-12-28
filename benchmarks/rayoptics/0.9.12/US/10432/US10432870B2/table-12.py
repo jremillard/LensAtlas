@@ -6,12 +6,11 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 
 D_NM = 587.5618
-HALF_FIELD = 3.954
 
-POSITIONS = [  # focal length, F-number, d5, d10, d17, d21, d24
-    (308.675, 5.768, 68.235, 37.096, 21.564, 11.33, 14.666),
-    (424.019, 6.129, 85.837, 19.426, 21.633, 9.457, 16.539),
-    (582.642, 6.489, 97.738, 1.0, 28.158, 2.067, 23.929),
+POSITIONS = [  # focal length, F-number, half field, d5, d10, d17, d21, d24
+    (308.675, 5.768, 3.954, 68.235, 37.096, 21.564, 11.33, 14.666),
+    (424.019, 6.129, 2.87, 85.837, 19.426, 21.633, 9.457, 16.539),
+    (582.642, 6.489, 2.084, 97.738, 1.0, 28.158, 2.067, 23.929),
 ]
 
 
@@ -62,12 +61,12 @@ def rows(d5, d10, d17, d21, d24):
     ]
 
 
-def build(table, epd):
+def build(table, epd, angle):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -80,12 +79,11 @@ def build(table, epd):
 
 
 out = {}
-for i, (focal, f_number, *spaces) in enumerate(POSITIONS, start=1):
-    lens = build(rows(*spaces), focal / f_number)
+for i, (focal, f_number, angle, *spaces) in enumerate(POSITIONS, start=1):
+    lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{i}"] = lens["analysis_results"]["parax_data"].fod.efl
-    if i == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{i}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

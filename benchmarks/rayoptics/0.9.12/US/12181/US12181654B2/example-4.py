@@ -1,4 +1,4 @@
-"""US12181654B2/example-4: five-element endoscope zoom at two positions. RayOptics 0.9.12."""
+"""US12181654B2/example-4: five-element endoscope lens at two object distances. RayOptics 0.9.12."""
 
 import json
 
@@ -7,13 +7,13 @@ from rayoptics.raytr import trace
 
 E_NM = 546.074
 STOP = 7
-POSITIONS = {  # focal length, F-number, half field, d4, d6, d15
-    1: (0.557, 3.53, 63.55, 0.842, 0.4636, -0.024689),
-    2: (0.543, 3.52, 65.65, 0.952, 0.3535, -0.05641),
+POSITIONS = {  # focal length, F-number, half field, object distance, d4, d6
+    1: (0.557, 3.53, 63.55, 12.0, 0.842, 0.4636),
+    2: (0.543, 3.52, 65.65, 4.67, 0.952, 0.3535),
 }
 
 
-def rows(d4, d6, d15):
+def rows(d4, d6):
     """Surface: radius (0 is flat), thickness, index at the e line."""
     return [
         (0.0, 0.17, 1.88815),
@@ -30,11 +30,10 @@ def rows(d4, d6, d15):
         (-2.1041, 0.61, None),
         (0.0, 0.65, 1.51825),
         (0.0, 0.38, 1.507),
-        (0.0, d15, None),
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
@@ -44,7 +43,7 @@ def build(table, epd, angle):
     )
     osp["wvls"] = WvlSpec([(E_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, index) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, index] if index else [radius, thickness])
         if number == STOP:
@@ -53,10 +52,11 @@ def build(table, epd, angle):
     return opm
 
 
+# RayOptics gives the rear focal length. The image is in glass: divide by its index to get 1 / power.
 out = {}
-for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number, angle)
-    out[f"f_{name}"] = lens["analysis_results"]["parax_data"].fod.efl
+for name, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle, distance)
+    out[f"f_{name}"] = lens["analysis_results"]["parax_data"].fod.efl / 1.507
     if name == 1:
         fld = lens["optical_spec"]["fov"].fields[1]
         fld.aim_info = trace.aim_chief_ray(lens, fld, E_NM)

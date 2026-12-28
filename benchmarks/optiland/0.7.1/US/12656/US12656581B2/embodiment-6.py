@@ -42,7 +42,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(rows, stop, epd):
+def build(rows, stop, epd, angle=0.0):
     lens = Optic("US12656581B2/embodiment-6")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass, *shape) in enumerate(rows, start=1):
@@ -66,12 +66,17 @@ def build(rows, stop, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    if angle:
+        lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
-out = {"f": value(build(ROWS, 7, EPD).paraxial.f2())}
+lens = build(ROWS, 7, EPD, HALF_FIELD)
+out = {"f": value(lens.paraxial.f2())}
 for number, first in enumerate((0, 2, 4, 7, 9, 11, 13), start=1):  # position in ROWS
     element = build(ROWS[first : first + 2], 1, 0.1)
     out[f"f_element{number}"] = value(element.paraxial.f2())
+lens.ray_tracer.set_aiming("robust")
+out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

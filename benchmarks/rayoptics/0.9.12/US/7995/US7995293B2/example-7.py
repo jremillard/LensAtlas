@@ -2,7 +2,7 @@
 
 import json
 
-from rayoptics.elem.profiles import Conic, EvenPolynomial
+from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
@@ -20,10 +20,11 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (0.0, -0.050033, None),
 ]
 
-CONICS = {1: -0.59157, 4: -1.0621}  # K; all their polynomial terms are zero
 ASPHERES = {  # K, then A4 to A14
-    5: (-26.623, -2.0813e-01, 5.0024, -4.3352e+01, 2.1352e+02, -5.5557e+02, 5.9112e+02),
-    8: (6.2791, 3.5505e-01, -6.8457, 5.4226e+01, -1.5241e+02, -1.151836049e+02, 8.600178172e+02),
+    1: (-0.59157, -2.0813e-01, 5.0024e00, -4.3352e01, 2.1352e02, -5.5557e02, 5.9112e02),
+    4: (-1.0621, 3.5505e-01, -6.8457e00, 5.4226e01, -1.5241e02, -1.151836049e02, 8.600178172e02),
+    5: (-26.623, -7.5482e-01, 4.3037e00, -4.1606e01, 2.1062e02, -5.7411e02, 5.8406e02),
+    8: (6.2791, -3.3335e-02, 1.5084e-02, -6.5061e-02, 3.2347e-02, -5.190423e-03, 0),
 }
 
 
@@ -31,8 +32,7 @@ def first_order(table):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
-    # No F-number is given; F/4 only sets the pupil.
-    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=2.54 / 4)
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=2.54 / 2.88)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
@@ -41,12 +41,12 @@ def first_order(table):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == 2:
             sm.set_stop()
-        if number in CONICS:
-            sm.ifcs[sm.cur_surface].profile = Conic(r=radius, cc=CONICS[number])
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm["analysis_results"]["parax_data"].fod

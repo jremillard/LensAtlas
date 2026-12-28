@@ -9,9 +9,9 @@ from rayoptics.raytr import trace
 D_NM = 587.5618
 
 POSITIONS = {  # focal length, F-number, half field, d7, d9, d17, d21
-    1: (5.14, 2.8, 46.898, 3.0, 22.715, 10.612, 0.530339),
-    2: (10.0, 3.7, 23.449, 1.442, 7.586, 17.692, 0.530854),
-    3: (14.8, 4.6, 23.449, 1.242, 2.431, 24.185, 0.529922),
+    1: (5.14, 2.8, 47.1, 3.0, 22.715, 10.612, 0.530339),
+    2: (10.0, 3.7, 25.8, 1.442, 7.586, 17.692, 0.530854),
+    3: (14.8, 4.6, 17.7, 1.242, 2.431, 24.185, 0.529922),
 }
 
 ASPHERES = {  # K = 0; A4, A6, A8
@@ -65,7 +65,9 @@ def build(table, epd, angle):
             sm.set_stop()
         if number in ASPHERES:
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=0.0, coefs=[0.0, *ASPHERES[number]]  # starts with r^2
+                r=radius,
+                cc=0.0,
+                coefs=[0.0, *ASPHERES[number]],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -77,9 +79,8 @@ for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     fod = lens["analysis_results"]["parax_data"].fod
     out[f"f_{position}"] = fod.efl
     out[f"bf_{position}"] = fod.bfl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

@@ -1,9 +1,10 @@
-"""US11036044B2/embodiment-9: fourteen-element f/1.38 lens at three focus positions. RayOptics 0.9.12."""
+"""US11036044B2/embodiment-9: 14-element f/1.38 lens at three focus positions. RayOptics 0.9.12."""
 
 import json
 
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+from rayoptics.raytr import trace
 
 D_NM = 587.5618
 STOP = 12
@@ -63,7 +64,9 @@ def build(table, epd, angle):
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm
@@ -71,7 +74,12 @@ def build(table, epd, angle):
 
 out = {}
 for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    fod = build(rows(*spaces), focal / f_number, angle)["analysis_results"]["parax_data"].fod
+    lens = build(rows(*spaces), focal / f_number, angle)
+    fod = lens["analysis_results"]["parax_data"].fod
     out[f"f_{name}"] = fod.efl
     out[f"bf_{name}"] = fod.bfl
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{name}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

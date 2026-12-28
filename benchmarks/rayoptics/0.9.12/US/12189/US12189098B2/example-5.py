@@ -68,9 +68,8 @@ for position, (focal, angle, *spaces) in POSITIONS.items():
     out[f"f_{position}"] = first_order(lens).efl
     # Without the plate, the paraxial focus is the back focus in air.
     out[f"bf_{position}"] = first_order(build(rows(*spaces)[:19], focal / 4.12, angle)).bfl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    fld = lens["optical_spec"]["fov"].fields[1]
+    fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
+    ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
+    out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

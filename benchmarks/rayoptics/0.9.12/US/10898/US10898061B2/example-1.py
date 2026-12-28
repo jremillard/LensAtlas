@@ -3,13 +3,13 @@
 import json
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
-from rayoptics.raytr import trace
+from rayoptics.raytr.wideangle import find_real_enp
 
 D_NM = 587.5618
 
-POSITIONS = {  # focal length, F-number, half field, d6, d14, d19
-    1: (1.29, 9, 70.7, 1.658, 0.765, -0.115663),
-    2: (1.77, 11.2, 40.6, 0.218, 2.205, -0.960131),
+POSITIONS = {  # focal length, F-number, half field, object distance, d6, d14, d19
+    1: (1.29, 9, 70.7, 13.08, 1.658, 0.765, 0.00004),
+    2: (1.77, 11.2, 40.6, 2.43, 0.218, 2.205, 0.000072),
 }
 
 
@@ -38,17 +38,17 @@ def rows(d6, d14, d19):
     ]
 
 
-def build(table, epd, angle):
+def build(table, epd, angle, distance):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
     osp["fov"] = FieldSpec(
-        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=angle > 45
+        osp, key=["object", "angle"], value=angle, flds=[0.0, angle], is_wide_angle=True
     )
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
+    sm.gaps[0].thi = distance
     for number, (radius, thickness, glass) in enumerate(table, start=1):
         sm.add_surface([radius, thickness, *(glass or ())])
         if number == 7:
@@ -58,12 +58,14 @@ def build(table, epd, angle):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number, angle)
+for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle, distance)
     out[f"f_{position}"] = lens["analysis_results"]["parax_data"].fod.efl
-    if position == 1:
-        fld = lens["optical_spec"]["fov"].fields[1]
-        fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
-        ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        out["ih_1"] = abs(float(ray[-1][0][1]))
+    # find_real_enp traces the chief ray that leaves the object at the half field angle.
+    # trace_base would start at a point of the near object that belongs to the paraxial entrance
+    # pupil: another angle.
+    fld = lens["optical_spec"]["fov"].fields[1]
+    _, result = find_real_enp(lens, lens["seq_model"].stop_surface, fld, D_NM)
+    ray = result.pkg.ray
+    out[f"ih_{position}"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

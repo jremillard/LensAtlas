@@ -8,7 +8,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5875618
-HALF_FIELD = 37.3  # printed as -37.3; only the magnitude of the image height is asked
+HALF_FIELD = 37.3
 EPD = 3.71 / 2.8
 
 L1 = L3 = (1.53071, 55.69)
@@ -38,11 +38,18 @@ def build(rows):
         extra = {}
         if shape:
             conic, *terms = shape
-            extra = {"surface_type": "even_asphere", "conic": conic,
-                     "coefficients": [0.0, *terms]}  # starts with r^2
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],
+            }  # starts with r^2
         lens.surfaces.add(
-            index=i, radius=radius, thickness=thickness, is_stop=i == 1,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air", **extra,
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            is_stop=i == 1,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            **extra,
         )
     lens.surfaces.add(index=len(rows) + 1)
     lens.set_aperture("EPD", EPD)

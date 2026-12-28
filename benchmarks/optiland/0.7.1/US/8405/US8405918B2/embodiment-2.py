@@ -9,19 +9,19 @@ from optiland.optic import Optic
 INF = np.inf
 D = 0.5875618
 
-POSITIONS = {  # focal length, F-number, d4, d10, d12
-    1: (5.15, 3.03, 15.331, 4.096, 2.991),
-    2: (10.47, 4.32, 5.77, 9.719, 2.383),
-    3: (21.3, 6.83, 0.7, 19.557, 2.161),
+POSITIONS = {  # focal length, F-number, half field, d4, d10, d12
+    1: (5.15, 3.03, 39.24, 15.331, 4.096, 2.991),
+    2: (10.47, 4.32, 20.49, 5.77, 9.719, 2.383),
+    3: (21.3, 6.83, 10.24, 0.7, 19.557, 2.161),
 }
 
 ASPHERES = {  # K, A4, A6, A8, A10
-    3: (-1, -2.47446e-04, -6e-06, 1.077737e-07, -6.25208e-09),
-    4: (-1, -5.13693e-04, -7e-06, 2.075475e-08, -6.430719e-09),
-    9: (-1, -6.36161e-03, -6.21333e-04, 5.5e-05, -5e-06),
-    10: (-1, -2.74547e-03, -3.86644e-04, 5.9e-05, -1e-06),
-    11: (-1, 6.09391e-04, -1.41841e-04, 1e-05, -1.990406e-07),
-    12: (-1, 1.32434e-03, -2.00129e-04, 1.3e-05, -2.541522e-07),
+    3: (0, -2.47446e-04, -6e-06, 1.077737e-07, -6.25208e-09),
+    4: (0, -5.13693e-04, -7e-06, 2.075475e-08, -6.430719e-09),
+    9: (0, -6.36161e-03, -6.21333e-04, 5.5e-05, -5e-06),
+    10: (0, -2.74547e-03, -3.86644e-04, 5.9e-05, -1e-06),
+    11: (0, 6.09391e-04, -1.41841e-04, 1e-05, -1.990406e-07),
+    12: (0, 1.32434e-03, -2.00129e-04, 1.3e-05, -2.541522e-07),
 }
 
 
@@ -51,7 +51,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd):
+def build(table, epd, angle):
     lens = Optic("US8405918B2/embodiment-2")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -75,12 +75,13 @@ def build(table, epd):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
-for number, (focal, f_number, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number)
+for number, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{number}"] = value(lens.paraxial.f2())
 print(json.dumps(out))

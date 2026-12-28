@@ -105,5 +105,8 @@ for position, (focal, f_number, angle, distance, *spaces) in POSITIONS.items():
     out[f"bf_{position}"] = first_order(build(table, focal / f_number, 0.0)).bfl + (
         sum(thickness for _, thickness, _ in table[12:-1])
     )
-    out[f"ih_{position}"] = chief_ray_height(lens)
+    # The half field is the angle of the chief ray. The same ray is traced with the object at
+    # infinity. A close object point would be placed with the paraxial entrance pupil, and its
+    # chief ray has another angle.
+    out[f"ih_{position}"] = chief_ray_height(build(table, focal / f_number, angle))
 print(json.dumps(out))

@@ -11,8 +11,8 @@ D = 0.5875618
 
 POSITIONS = {  # focal length, F-number, half field, d5, d10, d19, d21, d23, d25
     1: (46.3498, 4.12039, 13.293, 1.314, 26.7846, 2.6023, 24.263, 1.5, 15.04967),
-    2: (88.7103, 4.94458, 6.6465, 14.9096, 13.189, 6.1759, 17.7843, 4.4051, 15.049166),
-    3: (169.7501, 5.7685, 3.32325, 27.0551, 1.0435, 2.6, 16.9458, 8.8195, 15.047525),
+    2: (88.7103, 4.94458, 6.8442, 14.9096, 13.189, 6.1759, 17.7843, 4.4051, 15.049166),
+    3: (169.7501, 5.7685, 3.5698, 27.0551, 1.0435, 2.6, 16.9458, 8.8195, 15.047525),
 }
 
 ASPHERES = {  # K, A4 to A10
@@ -64,11 +64,18 @@ def build(table, epd, angle):
         extra = {}
         if i in ASPHERES:
             conic, *terms = ASPHERES[i]
-            extra = {"surface_type": "even_asphere", "conic": conic,
-                     "coefficients": [0.0, *terms]}  # starts with r^2
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],
+            }  # starts with r^2
         lens.surfaces.add(
-            index=i, radius=radius, thickness=thickness, is_stop=i == 13,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air", **extra,
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            is_stop=i == 13,
+            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
     lens.set_aperture("EPD", epd)
@@ -85,7 +92,6 @@ for name, (focal, f_number, angle, *spaces) in POSITIONS.items():
     out[f"f_{name}"] = value(lens.paraxial.f2())
     y, u = lens.paraxial.marginal_ray()
     out[f"bf_{name}"] = -value(y[-2]) / value(u[-2])
-    if name == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{name}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

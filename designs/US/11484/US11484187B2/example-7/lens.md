@@ -95,5 +95,3 @@ Materials are index / Abbe number.
 - Normal and magnified observation are for the printed object distances OBJ 11.5 and 2.9; the image
   plane follows the last plate directly. The printed ω values are full angles of view, so half of
   each is used.
-- **Doubtful value** `ih_2` (calculated 0.770071): printed IH 0.75; the ray at half the printed
-  angle lands at 0.770 from the 2.9 object distance.

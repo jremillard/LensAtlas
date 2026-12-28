@@ -29,17 +29,17 @@ ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-24.5965, 0.1, None),
     (22.9169, 2.5, (1.518601, 69.97)),
     (-20.0347, 0.8, (1.84666, 23.78)),
-    (-37.9415, 0.855, None),
+    (-37.9415, 0.801, None),
     (-31.8905, 0.8, (1.834807, 42.72)),
     (31.4348, 1.419, None),
     (-16.4154, 0.8, (1.834807, 42.72)),
     (39.1141, 1.8, (1.84666, 23.78)),
-    (-18.0688, 17.875, None),
+    (-18.0688, 17.93, None),
     (67.892, 4.0, (1.49782, 82.51)),
     (-20.3825, 4.416, None),
     (32.0419, 4.0, (1.49782, 82.51)),
     (-17.2951, 1.0, (1.85026, 32.35)),
-    (-184.446, 27.361752, None),
+    (-184.446, 27.465, None),
 ]
 
 # surface 6: K, A4, A6, A8, A10
@@ -59,7 +59,9 @@ for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
         sm.set_stop()
     if number == 6:
         sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius, cc=CONIC, coefs=[0.0, *TERMS]  # starts with r^2
+            r=radius,
+            cc=CONIC,
+            coefs=[0.0, *TERMS],  # starts with r^2
         )
 opm.update_model()
 

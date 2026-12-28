@@ -84,4 +84,3 @@ Materials are index / Abbe number.
   constants.
 - **Doubtful value** `bf` (calculated 0.611894): printed BF is the image distance for the finite
   object (14.36); the calculated value is the infinity back focus.
-- **Doubtful value** `ih` (no ray gets through): compared at 43.6 deg; IH 1.14 belongs to 87.2 deg.

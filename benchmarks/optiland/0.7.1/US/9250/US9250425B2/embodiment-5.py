@@ -11,8 +11,8 @@ D = 0.5875618
 
 POSITIONS = {  # focal length, F-number, half field, d6, d11, d14, d17
     1: (18.55, 3.54, 39.0, 32.393, 4.492, 2.414, 1.837),
-    2: (31.497, 4.55, 39.0, 16.516, 3.046, 1.5, 20.075),
-    3: (53.4, 5.72, 39.0, 1.2, 3.427, 3.606, 32.903),
+    2: (31.497, 4.55, 24.58, 16.516, 3.046, 1.5, 20.075),
+    3: (53.4, 5.72, 14.86, 1.2, 3.427, 3.606, 32.903),
 }
 
 ASPHERES = {  # K, A4, A6, A8
@@ -56,7 +56,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle=0.0):
+def build(table, epd, angle):
     lens = Optic("US9250425B2/embodiment-5")
     lens.surfaces.add(index=0, thickness=INF)
     for i, (radius, thickness, glass) in enumerate(table, start=1):
@@ -80,17 +80,15 @@ def build(table, epd, angle=0.0):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
-    if angle:
-        lens.fields.add(y=angle)
+    lens.fields.add(y=angle)
     lens.wavelengths.add(D, is_primary=True)
     return lens
 
 
 out = {}
 for number, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), focal / f_number, angle if number == 1 else 0.0)
+    lens = build(rows(*spaces), focal / f_number, angle)
     out[f"f_{number}"] = value(lens.paraxial.f2())
-    if number == 1:
-        lens.ray_tracer.set_aiming("robust")
-        out["ih_1"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+    lens.ray_tracer.set_aiming("robust")
+    out[f"ih_{number}"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
 print(json.dumps(out))

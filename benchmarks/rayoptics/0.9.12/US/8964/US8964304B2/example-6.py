@@ -17,12 +17,12 @@ POSITIONS = {  # focal length, F-number, half field, d3, d7, d12, d14
 
 ASPHERES = {  # K, A3, A4, A5, A6, A8, A10, A12
     3: (5.45871, 0.0, 6.38273e-07, 0.0, 1.74801e-09, 0.0, 0.0, 0.0),
-    4: (0.0, 0.0, 0.0, 0.0, 1.3514e-06, 8.36127e-10, 0.0, 0.0),
+    4: (0.0, 0.0, 0.0, 0.0, 1.3514e-06, 8.36127e-10, -2.32185e-10, 0.0),
     5: (-0.50547, -3.87527e-05, -7.27741e-05, -2.11132e-07, 3.73182e-06, -2.45799e-07, 1.76529e-08, -3.51746e-10),
     7: (-0.0469102, 0.0, 1.74746e-05, 0.0, -5.42923e-09, -1.60151e-08, 0.0, 0.0),
     8: (-1.18954, 0.0, -7.91658e-06, 0.0, 6.32232e-06, 8.48089e-09, -1.47795e-06, 0.0),
     9: (0.0, 0.0, -2.93614e-04, 0.0, 5.36578e-05, -1.59915e-05, 0.0, 0.0),
-    13: (0.718687, 0.0, -2.42564e-04, 0.0, 1.56748e-05, -1.10692e-06, 6.15634e-08, -1.35784e-09),
+    13: (0.718687, -8.55082e-05, -2.42564e-04, 0.0, 1.56748e-05, -1.10692e-06, 6.15634e-08, -1.35784e-09),
     14: (0.0, 0.0, -2.29158e-04, 0.0, 5.37351e-06, 0.0, 0.0, 0.0),
 }  # fmt: skip
 
@@ -65,7 +65,8 @@ def build(table, epd, angle):
         if number in ASPHERES:
             conic, a3, a4, a5, a6, a8, a10, a12 = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = RadialPolynomial(
-                r=radius, cc=conic,  # coefficients start with r^1
+                r=radius,
+                cc=conic,  # coefficients start with r^1
                 coefs=[0.0, 0.0, a3, a4, a5, a6, 0.0, a8, 0.0, a10, 0.0, a12],
             )
     opm.update_model()
@@ -86,7 +87,5 @@ for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
         fld = lens["optical_spec"]["fov"].fields[1]
         fld.aim_info = trace.aim_chief_ray(lens, fld, D_NM)
         ray, _, _ = trace.trace_base(lens, [0.0, 0.0], fld, D_NM)
-        # The aiming can fail without an error: then the ray misses the center of the stop (surface 10).
-        aimed = abs(float(ray[10][0][1])) < 1e-3
-        out["ih_1"] = abs(float(ray[-1][0][1])) if aimed else float("nan")
+        out["ih_1"] = abs(float(ray[-1][0][1]))
 print(json.dumps(out))

@@ -124,7 +124,6 @@ Materials are index / Abbe number.
   would not reach the printed BF.
 - **Doubtful value** `bf_1` (calculated 0.835518): printed BF 1.00963 is for the 4000 mm focus
   (object at 4000 mm reproduces it to 0.0005); the value compared is for an infinite object.
-- **Doubtful value** `ih_1` (no ray gets through): no ray gets through at this field.
 - **Doubtful value** `bf_2` (calculated 0.778696): printed BF 1.01451 is for the 4000 mm focus
   (object at 4000 mm reproduces it to 0.0005); the value compared is for an infinite object.
 - **Doubtful value** `bf_3` (calculated 0.675872): printed BF 1.00075 is for the 4000 mm focus

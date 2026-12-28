@@ -1,24 +1,25 @@
-"""US10466442B2/embodiment-4: four-element telephoto lens behind two glass plates. Optiland 0.7.1."""
+"""US10466442B2/embodiment-4: four-element infrared lens at 940 nm behind two plates. Optiland 0.7.1."""
 
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-D = 0.5875618
+W = 0.94
 OBJECT = 720.0
 EPD = 3.24 / 2.27
+HALF_FIELD = 10.1
 
-L1 = L3 = L4 = (1.616, 23.3)
-L2 = (1.634, 20.4)
+L1 = L3 = L4 = 1.616  # index at 940 nm
+L2 = 1.634
 
-ROWS = [  # radius, thickness, glass, k, A4 to A12
+ROWS = [  # radius, thickness, index, k, A4 to A12
     (INF, 0.018, None),
-    (INF, 0.312, (1.451, 67.8)),
+    (INF, 0.312, 1.451),
     (INF, 0.018, None),
-    (INF, 0.396, (1.508, 64.2)),
+    (INF, 0.396, 1.508),
     (INF, 0.096, None),
     (1.158, 0.74, L1, -0.98211, 4.6021e-02, -9.2945e-03, 1.8658e-02, 0, 0),
     (-1.008, 0.096, None, -13.406, 2.7576e-01, -1.1648e-01, 4.8126e-02, 0, 0),
@@ -38,7 +39,7 @@ def value(x):
 def build(rows, stop, epd, distance=INF):
     lens = Optic("US10466442B2/embodiment-4")
     lens.surfaces.add(index=0, thickness=distance)
-    for i, (radius, thickness, glass, *shape) in enumerate(rows, start=1):
+    for i, (radius, thickness, index, *shape) in enumerate(rows, start=1):
         extra = {}
         if shape:
             conic, *terms = shape
@@ -51,7 +52,7 @@ def build(rows, stop, epd, distance=INF):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(index) if index else "air",
             is_stop=i == stop,
             **extra,
         )
@@ -59,7 +60,8 @@ def build(rows, stop, epd, distance=INF):
     lens.set_aperture("EPD", epd)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
-    lens.wavelengths.add(D, is_primary=True)
+    lens.fields.add(y=HALF_FIELD)
+    lens.wavelengths.add(W, is_primary=True)
     return lens
 
 

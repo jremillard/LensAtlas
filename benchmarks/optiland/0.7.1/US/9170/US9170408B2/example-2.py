@@ -1,4 +1,4 @@
-"""US9170408B2/example-2: 17-element telephoto lens with two odd aspheres. Optiland 0.7.1."""
+"""US9170408B2/example-2: 17-element camera lens with two odd aspheres. Optiland 0.7.1."""
 
 import json
 
@@ -74,8 +74,9 @@ for i, (radius, thickness, glass) in enumerate(ROWS, start=1):
         **extra,
     )
 lens.surfaces.add(index=len(ROWS) + 1)
-lens.set_aperture("EPD", 1 / 2.52)
+lens.set_aperture("EPD", 1 / 1.66)
 lens.fields.set_type("angle")
 lens.fields.add(y=0)
+lens.fields.add(y=38.2)
 lens.wavelengths.add(D, is_primary=True)
 print(json.dumps({"f": float(np.ravel(lens.paraxial.f2())[0])}))

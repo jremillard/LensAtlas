@@ -1,4 +1,4 @@
-"""US7554748B2/embodiment-8: four-element zoom at two positions. RayOptics 0.9.12."""
+"""US7554748B2/embodiment-8: four-element zoom at three positions. RayOptics 0.9.12."""
 
 import json
 
@@ -7,7 +7,11 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
 
-POSITIONS = {1: (4.5, 3.2, 4.76, 4.84), 2: (6.75, 4.1, 2.05, 6.37)}  # f, F-number, d4, d9
+POSITIONS = {  # focal length, F-number, half field, d4, d9
+    1: (4.5, 3.2, 32.0, 4.76, 4.84),
+    2: (6.75, 4.1, 22.5, 2.05, 6.37),
+    3: (9.0, 5.0, 17.5, 0.7, 7.9),
+}
 
 ASPHERES = {  # K, A4, A6, A8, A10
     1: (0, 1.15675e-02, -1.16425e-04, -3.24721e-05, 0),
@@ -38,12 +42,12 @@ def rows(d4, d9):
     ]
 
 
-def focal_length(table, epd):
+def focal_length(table, epd, angle):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
@@ -54,13 +58,15 @@ def focal_length(table, epd):
         if number in ASPHERES:
             conic, *terms = ASPHERES[number]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-                r=radius, cc=conic, coefs=[0.0, *terms]  # starts with r^2
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
             )
     opm.update_model()
     return opm["analysis_results"]["parax_data"].fod.efl
 
 
 out = {}
-for position, (focal, f_number, *spaces) in POSITIONS.items():
-    out[f"f_{position}"] = focal_length(rows(*spaces), focal / f_number)
+for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
+    out[f"f_{position}"] = focal_length(rows(*spaces), focal / f_number, angle)
 print(json.dumps(out))
