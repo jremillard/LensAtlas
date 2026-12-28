@@ -26,7 +26,7 @@ LETTERS = {"A": 4, "B": 6, "C": 8, "D": 10, "AD": 4, "AE": 6}
 # The words of the "surfaces" line in lens.md. None: the tables of terms say more than the word.
 WORDS = {
     "sphere": None, "plane": None, "tilted plane": None, "conic": None, "even asphere": None,
-    "odd asphere": None, "Forbes asphere": None, "Qcon asphere": None, "Forbes Qcon": None,
+    "odd asphere": None, "Forbes asphere": None, "Qcon asphere": None, "Forbes Qcon": None, "Forbes Qbfs": None,
     "freeform XY polynomial": None, "XY polynomial": None, "freeform Zernike": None, "Zernike": None,
     "mirror": None, "tilted and decentered": None, "curved image": None,
     "ideal lens": "ideal lens",
@@ -47,7 +47,7 @@ WORDS = {
 # From the most to the least unusual. A lens counts in the first group that one of its forms is in.
 GROUPS = [
     ("freeform", ["XY polynomial", "Zernike", "off-axis conic"]),
-    ("Forbes Q", ["Forbes Qcon"]),
+    ("Forbes Q", ["Forbes Qcon", "Forbes Qbfs"]),
     ("other", ["cubic spline", "superconic", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
     ("odd asphere", ["odd asphere"]),
     ("even asphere", ["even asphere"]),
@@ -61,6 +61,7 @@ FORMS = [
     ("even asphere", "Even powers of r"),
     ("odd asphere", "Odd powers of r"),
     ("Forbes Qcon", "Forbes Qcon"),
+    ("Forbes Qbfs", "Forbes Qbfs"),
     ("XY polynomial", "XY polynomial"),
     ("Zernike", "Zernike polynomials"),
     ("off-axis conic", "Off-axis conic, with its origin at the used part"),
@@ -98,6 +99,8 @@ def term(name):
         return "even asphere", LETTERS[name]
     if match := re.fullmatch(r"Q(\d+)", name):
         return "Forbes Qcon", 2 * int(match[1]) + 4
+    if match := re.fullmatch(r"Qbfs(\d+)", name):
+        return "Forbes Qbfs", 2 * int(match[1]) + 4
     if match := re.fullmatch(r"[xX]\^?(\d+)(?: ?[yY]\^?(\d+))?|[yY]\^?(\d+)", name):
         return "XY polynomial", sum(int(g) for g in match.groups() if g)
     if match := re.fullmatch(r"Z(\d+)", name):

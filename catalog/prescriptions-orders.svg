@@ -18,10 +18,10 @@
 <rect x="284.7" y="66" width="393.8" height="21" fill="#84b9f3"><title>1990 to 1994, r^10: 12 of 17</title></rect>
 <text x="688" y="81">17</text>
 <text x="110" y="111" text-anchor="end">1995 to 1999</text>
-<rect x="120.0" y="96" width="68.5" height="21" fill="#b6d5f8"><title>1995 to 1999, up to r^8: 2 of 16</title></rect>
-<rect x="190.0" y="96" width="348.5" height="21" fill="#84b9f3"><title>1995 to 1999, r^10: 10 of 16</title></rect>
-<rect x="540.0" y="96" width="138.5" height="21" fill="#519ced"><title>1995 to 1999, r^12, r^14: 4 of 16</title></rect>
-<text x="688" y="111">16</text>
+<rect x="120.0" y="96" width="158.5" height="21" fill="#b6d5f8"><title>1995 to 1999, up to r^8: 6 of 21</title></rect>
+<rect x="280.0" y="96" width="291.8" height="21" fill="#84b9f3"><title>1995 to 1999, r^10: 11 of 21</title></rect>
+<rect x="573.3" y="96" width="105.2" height="21" fill="#519ced"><title>1995 to 1999, r^12, r^14: 4 of 21</title></rect>
+<text x="688" y="111">21</text>
 <text x="110" y="141" text-anchor="end">2000 to 2004</text>
 <rect x="120.0" y="126" width="278.5" height="21" fill="#b6d5f8"><title>2000 to 2004, up to r^8: 24 of 48</title></rect>
 <rect x="400.0" y="126" width="243.5" height="21" fill="#84b9f3"><title>2000 to 2004, r^10: 21 of 48</title></rect>

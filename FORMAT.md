@@ -104,6 +104,12 @@ keep all printed digits.
 - **Forbes Qcon**: one row for each surface, with `surface`, `K`, `r_norm`, `Q0`, `Q1` and so on. `r_norm` is the
   normalization radius. Q0 belongs to the 4th order, Q1 to the 6th: many patents name them that way. Without a printed
   normalization radius the surface is not defined.
+- **Forbes Qbfs**: the same with `Qbfs0`, `Qbfs1` and so on, and without `K`. The radius is the one of the best-fit
+  sphere.
+- **Gradient index**: the material of the surface is `gradient`, or `gradient 1`, `gradient 2` if there are several. A
+  table has the columns `gradient`, `wavelength (um)`, `N0`, `N1`, `N2` and so on, with one row per wavelength.
+  n(r) = N0 + N1 r² + N2 r⁴ + …, with r the distance from the axis. A stop inside such a lens splits it into two
+  surfaces with the same gradient.
 - **XY polynomials and Zernike terms**: one row for each term and one column for each surface: `term`, `surface 13`,
   `surface 14`. The first rows are `K` and, if there is one, `r_norm`. The terms are `x^2 y^1` or, for Zernike, `Z5`.
   Zernike tables also have a row `order` with `noll`, `fringe` or `codev` (the numbering of the program Code V), because the numbering differs. An empty cell means that
