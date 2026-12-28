@@ -20,8 +20,8 @@ polarization, with the phase. This is for simulating lenses, mirrors, splitters 
 [examined.csv](examined.csv) lists what was looked at and why it was left out,
 [checked.csv](checked.csv) the second check of every file.
 
-All values are calculated from the layers. The printed values are design values too: no
-source prints a measured curve of the fresh coating next to its layers.
+All values are calculated from the layers. The printed values they were compared with
+are design values too, not measurements of coatings that were made.
 
 ## Does the coating matter?
 
