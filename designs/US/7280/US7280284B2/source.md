@@ -1,0 +1,20 @@
+# Zoom lens
+
+- source: US7280284B2
+- kind: patent
+- country: US
+- number: 7280284
+- inventor: Atsujiro Ishii
+- owner: Olympus Corporation
+- published: 2007-10-09
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7280284)
+
+## Lenses in this file
+
+- [example-3](example-3/lens.md)

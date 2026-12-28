@@ -14329,6 +14329,7 @@ US/3994/US3994576A/example-1-b,corrected,Abbe numbers,"The table prints no Abbe 
 US/3994/US3994576A/example-1,corrected,Abbe numbers,The table prints no Abbe number for surface 8; the 24 looks like the paragraph number (24) before Example 2.
 US/4045/US4045128A/table-1,ok,,
 US/4046/US4046459A/table-2,corrected,half field,Table 3 prints omega = 38 deg; ours has 37.
+US/4057/US4057330A/example-2,corrected,F-number,Text gives relative aperture 1:2.8 for the examples.
 US/4062/US4062630A/example-5,corrected,distance to the image,Minor: back focus B.f. 29.22 is printed in the summary table; ours says not printed and uses 29.2152.
 US/4074/US4074931A/example-1,corrected,spaces,"Zoom F = 36 to 68.5: d6 is printed as 45.989 - 0.782, ours has only the 36 position. Needs two positions (f 36 and 68.5); the paraxial image distance then is 44.845 and 66.241."
 US/4094/US4094588A/embodiment-1,corrected,distance to the image,Minor: f_B = 0.7430 is printed; ours says not printed and uses 0.7432.
@@ -14354,6 +14355,7 @@ US/4303/US4303312A/example-1,corrected,spaces; F-number,"Zoom (70 to 210 mm); ou
 US/4303/US4303314A/embodiment-1,ok,,
 US/4303/US4303314A/embodiment-3,ok,,
 US/4331/US4331389A/example-1,ok,,
+US/4333/US4333714A/table-1,ok,,
 US/4338/US4338001A/embodiment-2,ok,,
 US/4364/US4364644A/example-1,corrected,aspheric terms; conic constant,"Surface 3 is aspheric (X = sphere + A H^2 + B H^4 + C H^6 + D H^8 + E H^10, A = 0); our file has no asphere at all. The dashes after the printed values are separators."
 US/4380/US4380374A/example-1,corrected,spaces; distance to the image; focal length,"Thicknesses T1=3, T2=13, T3=12 were replaced by index/Abbe-like numbers. 285 is the stage size (285x285 mm), not a back focus; no back focus is printed, 274.11 is the paraxial focus with S3=1 (f=356.41)."
@@ -14399,6 +14401,7 @@ US/4690/US4690517A/embodiment-1,ok,,
 US/4699/US4699475A/embodiment-7,corrected,notes,"text prints d9 = 1.0, file has 3.5 without saying so. Keep 3.5 (likely misprint: 1.0 gives negative edge thickness, and paraxial f is 37.39 with 1.0 vs 36.33 with 3.5, printed 36.2) but add a note; the 'all numbers are the printed ones' note is not true for d9"
 US/4708/US4708445A/embodiment-6,ok,,
 US/4709/US4709998A/embodiment-1,ok,,
+US/4720/US4720183A/table-1,corrected,name of the example,"this is Table I (FIG. 1 embodiment, f = 15.938), not Embodiment 2 (also the 'where' of f); numbers match"
 US/4720/US4720183A/table-2,ok,,"printed length 17 = 18.0903 is the eye relief, not a back focus"
 US/4728/US4728179A/master-lens,corrected,name of the example,"The table is the master lens of FIG. 3, used in front of the rear conversion lenses; it is not Embodiment 2."
 US/4732/US4732459A/embodiment-4,ok,,
@@ -14562,6 +14565,7 @@ US/7633/US7633690B2/embodiment-1,corrected,spaces; distance to the image,Last sp
 US/7639/US7639430B2/embodiment-1,corrected,F-number,"7.463068 is the 12th-order coefficient of surface 1, not an F-number; printed FNo 1:2.9."
 US/7643/US7643225B1/embodiment-1,corrected,stop,"Patent gives the stop: 'Aperture, thickness -0.079' before lens 1, i.e. the stop plane lies 0.079 behind the vertex of our surface 1 (toward the image). Our file says stop not given."
 US/7656/US7656591B2/example-1,ok,,
+US/7672/US7672063B2/embodiment-1,corrected,spaces; distance to the image,Bf is printed in Table 3.
 US/7688/US7688520B2/example-1,corrected,spaces; half field,d22 is variable (ours fixed at the middle value 10.26); d24 is printed 0.60 at all positions (ours -4.09/0.59/-0.69). 'Viewing Angle' is the half angle (matches image height 4.65).
 US/7715/US7715116B2/embodiment-7,corrected,focal length,Focal length is printed f = 291.00; our file says 292.2 (header and expected value). Everything else matches.
 US/7715/US7715118B2/embodiment-1,ok,,
@@ -14596,13 +14600,13 @@ US/8427/US8427757B2/example-1,corrected,half field; spaces,2 omega is printed. d
 US/8427/US8427762B2/example-1,ok,,
 US/8427/US8427762B2/example-6,ok,,
 US/8493/US8493664B2/example-1,ok,,
+US/8493/US8493664B2/example-6,corrected,Abbe numbers,"Abbe numbers missing or wrong (12, 13, 16...). Patent prints f = 59.99, not 60.09 (our rows trace to 59.99), so focal length and expected f must be 59.99. Patent prints Bf = 35.07, but the printed rows focus at 39.90 (our last thickness); the printed Bf disagrees with its own table. The note in our file listing d13 = 56.782... is garbled: D13 = 12.82448, 8.90640, 2.37224 and D14 = 21.64645, 12.66373, 3.44637."
 US/8503/US8503089B2/example-1,ok,,
 US/8503/US8503097B2/example-1,corrected,conic constant,Printed kappa 3.3063 and 5.2049 (1+K); ours rounded K to 2.306 and 4.205. Everything else matches.
 US/8547/US8547645B2/embodiment-1,ok,,"The last distance 1.0 is not in the excerpt table, but it equals the paraxial focus."
 US/8625/US8625209B2/example-1,ok,,
 US/8654/US8654449B2/embodiment-1,corrected,Abbe numbers; aspheric terms,"Surface 4 lacks the 12th-order term 3.649E-16. Abbe of element 2: our 32.1 is the diameter column of the next row; the text prints 9.38, evidently 59.38 with a digit lost (glass LBAL42, 59.38 in embodiment 2). Note: printed BF 45.74 in air implies a last air space of about 7.56, against paraxial 7.22."
 US/8670/US8670193B2/example-1,ok,,Printed last space 42.30 agrees with our 42.2906.
-US/8681/US8681435B2/embodiment-1,ok,,
 US/8699/US8699151B2/embodiment-1,corrected,radius; spaces,r13 is printed as '406. 606' = 406.606 (ours 406). Last space d38 = 1.000 is printed (ours 1.1329).
 US/8773/US8773783B2/example-1,corrected,aspheric terms,"The asphere is on surface 3 (marked 3*, 'third surface'), not surface 4, and lacks the 8th and 10th order terms. Surface 4 is spherical."
 US/8773/US8773783B2/example-2,ok,,
