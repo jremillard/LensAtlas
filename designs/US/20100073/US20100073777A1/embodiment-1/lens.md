@@ -76,3 +76,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- The patent also has a cover glass 2.00 thick, 37.41 behind surface 17, without its index. It is
+  left out here, so the image is at the paraxial focus of the lens alone.

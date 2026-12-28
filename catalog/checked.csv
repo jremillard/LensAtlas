@@ -14279,6 +14279,7 @@ US/20060023/US20060023317A1/embodiment-1,ok,,Middle F-number and field not print
 US/20060245/US20060245079A1/example-5,ok,,Middle F-number and field not printed.
 US/20070229/US20070229969A1/example-1,ok,,"zoom, only one position (wide f=16.4); F/3.61 belongs to it. No field in excerpt."
 US/20080198/US20080198475A1/embodiment-3,corrected,F-number,"zoom, only one position (wide f=24.7); FNO 2.88 and half field 41.9 belong to it."
+US/20100073/US20100073777A1/embodiment-1,corrected,spaces,"Table 1 goes on after surface 17 (d=37.41 air): cover glass surfaces 18-19, plane, d18=2.00, no index printed, then image with fB=0.0. Our file drops the cover glass and gives 38.7303 to the image, saying the distance is not printed."
 US/20100149/US20100149663A1/embodiment-1,ok,,
 US/20100220/US20100220400A1/example-1,ok,,
 US/20100220/US20100220400A1/example-4,ok,,
@@ -14870,20 +14871,26 @@ US/7933/US7933072B2/example-1,ok,,
 US/7944/US7944625B2/example-3,corrected,spaces; distance to the image,Numerical Example 3 prints last space / BF 38.48; 38.47 is example 2's value.
 US/7961/US7961406B2/embodiment-1,ok,,
 US/7969/US7969658B2/example-1,corrected,focal length,"Focal length 24.951549 is Example 2's 'angle of field' value. Example 1 prints focal lengths 24.521073 / 24.174984 / 24.915539; with our D1 11.36153, D2 0.7139 the paraxial value is 24.915539. Patent also has a virtual stop (eyepoint) 10.63 behind the last plate surface, absent from our table."
+US/7969/US7969664B2/embodiment-1,ok,,"All rows, F/2.8, half field 31.2, stop and all conics/coefficients match Tables 1, 2A, 2B; surface 5 A14 printed -1.43405E+00."
 US/7990/US7990621B2/example-1,corrected,F-number; half field,text: projection lenses of examples 1 to 3 have F number 2.20 and 2w=69.6 deg; spaces are the 242.7x position
 US/7995/US7995283B2/embodiment-3,corrected,half field,Half field angle is printed.
 US/8000/US8000031B1/embodiment-1,corrected,stop,"Stop is printed (our file says 'not given'): Ape. Stop row with thickness -0.038 before lens 1, i.e. the stop plane is 0.038 behind the vertex of our surface 1. Table, all aspheres, conics, f/2.8 and half field 34.0 match."
+US/8014/US8014080B1/embodiment-1,ok,,Table 1 and Table 2 agree with the file.
 US/8031/US8031409B2/table-1,corrected,notes,"Stop is printed: our surface 12 space splits as d12=17.38925 (to stop) + d13=16.18097 (stop to surface 13) at infinity. Ours puts stop 2.104 behind surface 12, which is the close-up (-1.0x) value, and says only the whole space is printed."
 US/8040/US8040614B2/embodiment-1,corrected,F-number,"Table 3 Fno is 1.850, 2.797, 3.499; ours has 2.797 at the tele position and none in the middle."
 US/8049/US8049968B2/embodiment-5,corrected,F-number,Middle F-number is printed.
+US/8068/US8068290B1/embodiment-1,corrected,notes,"Table 1 marks an aperture stop (patent surface 1, plano) in front of the first lens: stop surface, thickness 0.201 mm before our surface 1. File says stop not given. All other numbers and aspheres agree."
 US/8081/US8081391B1/table-1,corrected,spaces,"D1 column order is '1.8 m | inf': 26.73 is for 1.8 m, 26.25 for infinity (with 26.25 paraxial f = 19.30 vs printed 19.28; paraxial image distance then about 0.013, not -0.187). Also a zoom: tele position (D1 19.37, D2 5.59, D3 4.79, F/2.2, 2w 48.4, f 23.14) is missing."
 US/8081/US8081392B2/example-3,corrected,spaces; F-number; half field,"Zoom, only one position (f=22.08 = middle, infinity). Our d6, d14, d18, d30 were taken from wrong numbers. Zooming data for ST(inf): d6 9.28, d14 6.20, d18 11.81, d36 41.71, F 2.04, 2w 53.63; d30 is printed 0.17."
+US/8102/US8102607B2/example-1,ok,,Tables 1 and 2 agree; no field angle printed (only image circle diameter 4.5 mm); printed back focus 1.19 matches 0.092+0.3+0.795.
 US/8107/US8107174B2/example-2,corrected,F-number,FNO is printed.
 US/8107/US8107174B2/example-4,corrected,F-number,FNO is printed.
 US/8111/US8111467B2/embodiment-1,corrected,focal length,"Expected focal lengths 4.62/7.78/13.46 are the second embodiment's; this table prints f = 4.65, 7.81, 13.52. Lens data, F-numbers and field are right."
+US/8116/US8116013B2/embodiment-2,corrected,spaces,"Table (FIG. 10) prints the last space (plate to image, its row 12) as 0.975; our file says not printed and uses 0.9817. Text also gives back focus 3.265 from last lens surface to image (rows sum 3.260). All other rows, F/2.4, half field 95, conics and coefficients match; surface 1 A4 printed 1.14E-04."
 US/8134/US8134787B2/embodiment-1,corrected,conic constant,"Conics printed with more digits than ours (-0.7172, -5.3752)."
 US/8144/US8144401B2/table-1,ok,,wide position matches; last space 26 is to a cover glass of unstated thickness
 US/8159/US8159756B2/embodiment-1,corrected,conic constant; F-number; half field,Conic K=-0.78071 belongs to surface 8 (with its A4..A10); surface 7 is a sphere. Table 3 prints Fno and half angle.
+US/8164/US8164678B2/embodiment-1,corrected,spaces; stop; conic constant,"Table 1 prints the last space (filter to image) as 0.551; our file says not printed and uses 0.5601. Aperture stop is printed: thickness -0.035 to lens 1, so it lies 0.035 behind our surface 1 vertex (our file says not given). Surface 4 k printed -7.64345E-02 (ours rounded to -0.076435). All coefficients match: surface 2 A5 printed -2.79850E-02, surface 6 A10 printed -3.12314E-02."
 US/8179/US8179617B2/example-1,corrected,spaces; conic constant,At infinite object distance d14 = 5.98; our 5.57 is the value for distance 850. K of surface 4 is printed -0.604712 (ours rounded).
 US/8203/US8203795B2/table-1,ok,,
 US/8203/US8203795B2/table-10,ok,,

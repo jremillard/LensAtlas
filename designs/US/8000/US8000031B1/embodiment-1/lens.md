@@ -87,7 +87,7 @@ Materials are index / Abbe number.
   `US08000031-1.ZMX` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
-- An aspheric term differs between the Zemax file and the patent: surface 6, power 12: 0.000276733
+- An aspheric term differs between the Zemax file and the patent: surface 6, power 12: -0.000276733
   here, 0.000279733 there (size only). The printed one is used.
 - The Zemax file differs from the patent: index of surface 3: 1.65 here, 1.63193 there; index of
   surface 9: 1.544 here, 1.53373 there.
