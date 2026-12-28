@@ -271,8 +271,9 @@ coefficients each. The light grazes 8 of the mirrors and meets the other 3 nearl
   vertex. Growing the cone in small steps, with the last crossing as the start of the next search,
   finds it.
 - The patent prints this system twice, for figures 2 and 3. The tables for figure 3 leave out the
-  coefficients of mirrors 4, 5 and 6 (in the text the columns are missing). They are taken from
-  table 3 for figure 2, where all other numbers are the same with one exception: there C220, C222,
-  C226, C228 and C230 of mirror 8 have the opposite sign. With the signs for figure 3, used here,
-  the picture is sharp. With those for figure 2, the rays miss by up to 0.3 mm at the edge of the
-  field.
+  coefficients of mirrors 4, 5 and 6 (the columns are missing in the text and on the printed page).
+  They are taken from table 3 for figure 2, where all other numbers are the same with one exception:
+  there C220, C222, C226, C228 and C230 of mirror 8 have the opposite sign. With the signs for
+  figure 3, used here, the picture is sharp. With those for figure 2, the rays miss by up to 0.3 mm
+  at the edge of the field. The certificate of correction of July 25, 2023 changes the five signs in
+  the table for figure 2 too.

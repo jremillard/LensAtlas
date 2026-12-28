@@ -139,7 +139,7 @@ coefficients each. The light grazes 4 of the mirrors and meets the other 4 nearl
 | x^4 y^9 | 5.8773515569e-34 | -8.9252509799e-32 | -1.4496732657e-33 | -7.6137250748e-31 | -5.9424699182e-34 | -1.8449970893e-30 | -2.4387105227e-30 | 1.4839886827e-36 |
 | x^2 y^11 | -8.7981147593e-33 | -2.9466362793e-32 | -7.3492934464e-33 | -3.2002943660e-29 | 7.9564560348e-33 | 9.8812238419e-30 | 3.1121030442e-30 | 1.1417700815e-36 |
 | x^0 y^13 | -1.2594286105e-32 | -5.8669520062e-31 | -7.9728511719e-33 | 8.2090777235e-28 | 3.3344255315e-34 | 1.8002408143e-30 | 3.6596456192e-29 | 1.4364846567e-37 |
-| x^14 y^0 | -8.4393719325e-40 | 5.14322764346e-38 | 2.7577535721e-39 | -2.6566237284e-42 | -1.5699792115e-38 | 4.6956714102e-35 | 1.8798457813e-37 | -2.3403572809e-40 |
+| x^14 y^0 | -8.4393719325e-40 | 5.1432276434e-38 | 2.7577535721e-39 | -2.6566237284e-42 | -1.5699792115e-38 | 4.6956714102e-35 | 1.8798457813e-37 | -2.3403572809e-40 |
 | x^12 y^2 | -2.1012297674e-38 | 7.9130876077e-37 | 2.6635252673e-39 | -3.0324452347e-40 | 2.8617723291e-38 | -3.8112969264e-33 | 3.5510225875e-36 | -2.8319402014e-39 |
 | x^10 y^4 | -2.2258898555e-37 | 3.0239359920e-36 | 1.2378864306e-37 | -4.1083977309e-38 | -6.9182652380e-37 | 5.1840527908e-33 | 2.0761548716e-35 | -1.6607663249e-38 |
 | x^8 y^6 | -1.6138803853e-36 | 3.5625413524e-35 | 1.1439391533e-36 | -1.6360154891e-36 | 4.1327718620e-37 | 3.6458688204e-32 | 1.2715375844e-34 | -4.2855856990e-38 |
@@ -278,4 +278,7 @@ coefficients each. The light grazes 4 of the mirrors and meets the other 4 nearl
   at the edge of the cone the right crossing can lie more than 500 mm away from the plane of the
   vertex. Growing the cone in small steps, with the last crossing as the start of the next search,
   finds it.
-- FIVE
+- The patent has a certificate of correction from July 25, 2023. It corrects two numbers of mirror 2
+  in table 19 that have one digit too many: C105 is 5.1432276434e-38 (first printed as
+  5.14322764346e-38), and C179 is 4.2437954657e-45 (first printed as 4.24379546576-45, without the
+  "e"). The corrected numbers are used here.

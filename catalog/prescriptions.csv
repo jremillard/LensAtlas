@@ -13404,6 +13404,8 @@ US/9459/US9459433B2/example-3,2016-10-04,even asphere,"conic, even asphere",4,10
 US/9459/US9459433B2/example-4,2016-10-04,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-0.7171
 US/9459/US9459433B2/example-5,2016-10-04,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-0.738
 US/9459/US9459433B2/example-6,2016-10-04,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-0.8952
+US/9459/US9459539B2/figure-2,2016-10-04,freeform,"conic, XY polynomial",8,13,54,2 3 4 5 6 7 8 9 10 11 12 13,2.03196
+US/9459/US9459539B2/figure-3,2016-10-04,freeform,"conic, XY polynomial",8,14,62,2 3 4 5 6 7 8 9 10 11 12 13 14,3e-06
 US/9465/US9465202B2/example-1,2016-10-11,odd asphere,"conic, even asphere, odd asphere",4,20,18,3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,-1
 US/9465/US9465202B2/example-2,2016-10-11,odd asphere,"conic, even asphere, odd asphere",4,20,18,3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,-1
 US/9465/US9465202B2/example-3,2016-10-11,odd asphere,"conic, even asphere, odd asphere",4,20,18,3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,-1
@@ -13457,6 +13459,9 @@ US/9482/US9482848B2/embodiment-3,2016-11-01,even asphere,"conic, even asphere",1
 US/9482/US9482848B2/embodiment-4,2016-11-01,even asphere,"conic, even asphere",10,14,6,4 6 8 10 12 14,-50
 US/9482/US9482848B2/embodiment-5,2016-11-01,even asphere,"conic, even asphere",10,14,6,4 6 8 10 12 14,-50
 US/9482/US9482849B2/embodiment-8,2016-11-01,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-30
+US/9482/US9482961B2/figure-10,2016-11-01,freeform,"conic, XY polynomial",6,10,35,1 2 3 4 5 6 7 8 9 10,-7.79098
+US/9482/US9482961B2/figure-11,2016-11-01,freeform,"conic, XY polynomial",6,7,19,1 2 3 4 5 6 7,3.34055
+US/9482/US9482961B2/figure-12,2016-11-01,freeform,"conic, XY polynomial",6,3,5,1 2 3,3.35329
 US/9488/US9488799B2/example-1,2016-11-08,odd asphere,"conic, even asphere, odd asphere",12,16,13,4 5 6 7 8 9 10 11 12 13 14 15 16,-398.348
 US/9488/US9488799B2/example-2,2016-11-08,odd asphere,"conic, even asphere, odd asphere",12,16,13,4 5 6 7 8 9 10 11 12 13 14 15 16,-289.552
 US/9488/US9488799B2/example-3,2016-11-08,odd asphere,"conic, even asphere, odd asphere",12,16,13,4 5 6 7 8 9 10 11 12 13 14 15 16,-2209.19

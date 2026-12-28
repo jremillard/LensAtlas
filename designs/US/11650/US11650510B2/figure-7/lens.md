@@ -221,4 +221,5 @@ coefficients each. The light grazes 7 of the mirrors and meets the other 3 nearl
 - The middle ray meets every mirror at its vertex, within 1e-06 mm. That tests the places and tilts
   of all mirrors.
 - The value `cra` stays as printed. The printed places and tilts give 5.00 deg.
-- In table 28 the formula beside C33 says "x^2 y". That is a slip: by its number it is x^2 y^5.
+- In table 29 the formula beside C33 says "x^2 y". That is a slip: by its number and by the
+  certificate of correction it is x^2 y^5.

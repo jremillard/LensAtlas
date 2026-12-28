@@ -229,4 +229,5 @@ coefficients each. The light grazes 4 of the mirrors and meets the other 4 nearl
   1/8.000 in y, the angle of the middle ray at the mask as 5.350 deg.
 - The middle ray meets every mirror at its vertex, within 1e-06 mm. That tests the places and tilts
   of all mirrors.
-- In table 33 the formula beside C33 says "x^2 y". That is a slip: by its number it is x^2 y^5.
+- In table 34 the formula beside C33 says "x^2 y". That is a slip: by its number and by the
+  certificate of correction it is x^2 y^5.
