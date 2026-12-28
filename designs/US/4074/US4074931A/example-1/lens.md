@@ -1,0 +1,75 @@
+# Camera lens, 7 elements, 36 mm
+
+- lens: US4074931A/example-1
+- source: US4074931A
+- example: Example 1 in text.md
+- type: camera lens
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 36
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Variable focal length lens
+system". It has 7 elements with spherical surfaces only. The focal length is 36 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 9, as in the Zemax file.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 61.498 | 1.98 | 1.816 / 46.8 | element 1 |
+| 2 | 28.292 | 10.19 | air |  |
+| 3 | -115.896 | 1.4 | 1.6968 / 56.5 | element 2 |
+| 4 | 77.925 | 3.3 | air |  |
+| 5 | 54.58 | 5.01 | 1.77551 / 37.8 | element 3 |
+| 6 | -1879.35 | 45.989 | air |  |
+| 7 | 54.2 | 4.99 | 1.6968 / 56.5 | element 4 |
+| 8 | -159.222 | 1 | air |  |
+| 9 | infinity | 1 | air | stop |
+| 10 | 35.335 | 6.49 | 1.816 / 46.8 | element 5 |
+| 11 | 81.154 | 2.6 | air |  |
+| 12 | -131.435 | 13.24 | 1.80518 / 25.4 | element 6 |
+| 13 | 26.491 | 4.19 | air |  |
+| 14 | 99.329 | 3.8 | 1.757 / 47.9 | element 7 |
+| 15 | -48.129 | 44.8451 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 36 | mm | 0.144 | printed | the lens table of Example 1 |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- A program found the lens in the text of the patent with the help of the Zemax file
+  `US004074931_Example01P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
+  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
+  focal length follows from them.

@@ -1,0 +1,20 @@
+# Wide-field eyepiece with inside focus
+
+- source: US5612823A
+- kind: patent
+- country: US
+- number: 5612823
+- inventor: Noboru Koizumi
+- owner: Fuji Photo Optical Co., Ltd.
+- published: 1997-03-18
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5612823)
+
+## Lenses in this file
+
+- [embodiment-4](embodiment-4/lens.md)

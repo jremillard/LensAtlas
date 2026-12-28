@@ -1,0 +1,88 @@
+# Camera lens, 15 elements, 200 mm, f/4
+
+- lens: US4452513A/embodiment-3
+- source: US4452513A
+- example: Embodiment 3 in text.md
+- type: camera lens
+- elements: 15
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 200
+- f_number: 4
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Nippon Kogaku K.K. from the patent "Zoom lens capable of close range photography
+and method of focusing the same to a short distance". It has 15 elements with spherical surfaces
+only. The focal length is 200 mm at f/4.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
+  stop 13.96 behind surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 239.867 | 3.3 | 1.75692 / 31.7 | element 1 |
+| 2 | 140.839 | 14 | 1.49782 / 82.3 | element 2 |
+| 3 | -430 | 0.2 | air |  |
+| 4 | 155 | 7 | 1.49782 / 82.3 | element 3 |
+| 5 | 240.871 | 50.635 | air |  |
+| 6 | -366.2 | 2.5 | 1.78797 / 47.5 | element 4 |
+| 7 | 143.2 | 8 | 1.7552 / 27.6 | element 5 |
+| 8 | -110.916 | 2.2 | 1.5168 / 64.1 | element 6 |
+| 9 | 100.127 | 7.5 | air |  |
+| 10 | -117.97 | 2.5 | 1.80218 / 44.7 | element 7 |
+| 11 | -5626.023 | 56.297 | air |  |
+| 12 | 184.117 | 10 | 1.49782 / 82.3 | element 8 |
+| 13 | -68.32 | 1.9 | 1.75692 / 31.7 | element 9 |
+| 14 | -123.6 | 15.464 | air |  |
+| 15 | 70.18 | 11 | 1.49782 / 82.3 | element 10 |
+| 16 | -130.821 | 10 | air |  |
+| 17 | -96.159 | 3 | 1.78797 / 47.5 | element 11 |
+| 18 | -900.35 | 0.6 | air |  |
+| 19 | 37 | 6.5 | 1.5168 / 64.1 | element 12 |
+| 20 | 41.623 | 66 | air |  |
+| 21 | -26.71 | 2.5 | 1.77279 / 49.4 | element 13 |
+| 22 | -81.538 | 0.1 | air |  |
+| 23 | 168 | 2 | 1.7335 / 51.1 | element 14 |
+| 24 | 72 | 6.5 | 1.58144 / 40.8 | element 15 |
+| 25 | -55.442 | 69.828 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 200 | mm | 0.8 | printed | the lens table of Embodiment 3 |
+| bf | paraxial focus from the last surface of the table |  | 69.828 | mm | 0.279 | printed | the lens table of Embodiment 3 |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- A program found the lens in the text of the patent with the help of the Zemax file
+  `US004452513_Example03P.zmx` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
+  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
+  focal length follows from them.

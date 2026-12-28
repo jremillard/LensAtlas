@@ -1,0 +1,20 @@
+# Telephoto lens system capable of closeup shooting
+
+- source: US4770516A
+- kind: patent
+- country: US
+- number: 4770516
+- inventor: Masakazu Yamagata
+- owner: Asahi Kogaku Kogyo Kabushiki Kaisha
+- published: 1988-09-13
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4770516)
+
+## Lenses in this file
+
+- [example-5](example-5/lens.md)

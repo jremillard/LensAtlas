@@ -1,0 +1,20 @@
+# Zoom lens system
+
+- source: US4192577A
+- kind: patent
+- country: US
+- number: 4192577
+- inventor: Shuji Ogino
+- owner: Minolta Camera Kabushiki Kaisha
+- published: 1980-03-11
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4192577)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)

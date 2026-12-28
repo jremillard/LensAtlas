@@ -1,0 +1,20 @@
+# Zoom lens system
+
+- source: US7508592B2
+- kind: patent
+- country: US
+- number: 7508592
+- inventor: Hiroki Harada
+- owner: Nikon Corporation
+- published: 2009-03-24
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7508592)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)

@@ -1,0 +1,20 @@
+# Long focal length macrolens system
+
+- source: US5909319A
+- kind: patent
+- country: US
+- number: 5909319
+- inventor: Sei Matsui
+- owner: Nikon Corporation
+- published: 1999-06-01
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5909319)
+
+## Lenses in this file
+
+- [embodiment-3](embodiment-3/lens.md)

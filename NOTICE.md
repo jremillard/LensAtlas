@@ -16,6 +16,33 @@ names. All of them have `reading: LensLibrary` in their header:
 
 All other lens files were written from their sources.
 
+## lens-designs.com
+
+Zemax files of [lens-designs.com](https://www.lens-designs.com/) by Daniel J. Reiley helped to find and to
+check lenses in patents. The notes of each `lens.md` name the file, its page, the day it was downloaded and,
+if the file says so, who prepared it. Many were prepared by Bill Claff of
+[PhotonsToPhotos](https://www.photonstophotos.net/). The numbers in the lens files are those of the patents.
+The files are published [under the MIT license](https://www.lens-designs.com/note-on-ip):
+
+> The MIT License (MIT)
+>
+> Copyright (c) 2014, Daniel J. Reiley
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+> associated documentation files (the "Software"), to deal in the Software without restriction, including
+> without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+> following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial
+> portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+> LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+> EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+> IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+> THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 ## What the MIT license covers
 
 It covers the `lens.md` and `source.md` files, the curves read from plots, the models, the results
