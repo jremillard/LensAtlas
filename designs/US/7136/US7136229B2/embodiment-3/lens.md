@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The printed f of 78.2 does not follow from the table, which gives 78.852.
+- **Doubtful value** `f` (calculated 78.852): The table itself gives 78.852, 0.83% from the printed
+  value. The printed distance to the specimen agrees with the table.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.

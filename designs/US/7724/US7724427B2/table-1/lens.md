@@ -77,7 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The printed m_1 of 4 does not follow from the table, which gives 3.9379.
+- **Doubtful value** `m_1` (calculated 3.9379): The table itself gives 3.9379, 1.55% from the
+  printed value. The magnification of 4 is a nominal value.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.

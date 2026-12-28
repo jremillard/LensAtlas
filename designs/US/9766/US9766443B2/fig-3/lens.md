@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent prints glass names. The indices are those of the makers' catalogs.
-- The printed bf_2 of 316.77 does not follow from the table, which gives 314.31.
+- **Doubtful value** `bf_2` (calculated 314.31): The table itself gives 314.31, 0.78% from the
+  printed value. The other position agrees with the table.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.

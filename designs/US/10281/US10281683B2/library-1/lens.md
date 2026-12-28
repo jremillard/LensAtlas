@@ -112,10 +112,11 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - **Corrected** after the patent: the last radius is 1.7799, not 1.799, and four aspheres have terms
   in r^18 and r^20. The Zemax report of the library has the values before the correction, so it is
   not used here.
-- The library uses a half field of 20 degrees and an entrance pupil of 2.75. The patent has 40.5 degrees and
-  f/1.68 with an aperture of about 2.68, which are used here. The printed focal length of 4.51
-  does not follow from the table, which gives 4.707. The printed f/f1 and f/f3 fit 4.707.
+- The library uses a half field of 20 degrees and an entrance pupil of 2.75. The patent has 40.5
+  degrees and f/1.68 with an aperture of about 2.68, which are used here. The printed focal length
+  of 4.51 does not follow from the table, which gives 4.707. The printed f/f1 and f/f3 fit 4.707.
 - The patent prints an Abbe number of 20.4 for lenses 2 and 4 in table 1 and 20.5 in table 3.
 - The patent allows a second stop at surface 11, but prints no size for it.
 - The plate in front of the image is a filter and does not count as an element.
-- A second AI compared the numbers with the source and corrected: number of elements; f-number; entrance pupil; half field; r^6 term of surface 4; f/f3 added.
+- A second AI compared the numbers with the source and corrected: number of elements; f-number;
+  entrance pupil; half field; r^6 term of surface 4; f/f3 added.

@@ -97,7 +97,8 @@ Materials are given by their index.
 
 - The patent names the materials and prints no index at this wavelength. The indices follow from the
   usual dispersion formulas of fused silica and calcium fluoride.
-- The printed f of 3.174603 does not follow from the table, which gives 3.1919.
+- **Doubtful value** `f` (calculated 3.1919): The table itself gives 3.1919, 0.55% from the printed
+  value. The magnification of 63 is a nominal value.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.

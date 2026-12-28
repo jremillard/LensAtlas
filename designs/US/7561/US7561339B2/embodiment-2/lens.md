@@ -70,7 +70,9 @@ Materials are index / Abbe number.
   table.
 - The focal length is printed as 100 mm. The table gives 80 mm, and the distance to the specimen
   agrees with that. So the 100 seems to be a misprint.
-- The printed f of 100 does not follow from the table, which gives 80.
+- **Doubtful value** `f` (calculated 80): The table itself gives 80, 20.00% from the printed value.
+  The printed distance to the specimen agrees with the table, so the 100 mm seem to be a misprint
+  for 80.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.

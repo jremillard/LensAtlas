@@ -72,8 +72,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - The focal length of the first group is printed without a sign. The group is negative.
-- The printed fg4 of 121.079 does not follow from the table, which gives 116.09.
-- The printed fg5 of 51.385 does not follow from the table, which gives 52.254.
+- **Doubtful value** `fg4` (calculated 116.09): The table itself gives 116.09, 4.12% from the
+  printed value. The indices are printed with three decimals only.
+- **Doubtful value** `fg5` (calculated 52.254): The table itself gives 52.254, 1.69% from the
+  printed value. The indices are printed with three decimals only.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.

@@ -94,6 +94,7 @@ Materials are index / Abbe number.
   is the distance from the aperture plane to the first surface. The sum of all distances then gives
   the printed overall length of 218.7 mm within 0.3 mm.
 - The materials are listed without gaps. They are given here to the lenses in the same order.
-- The printed f_1 of 822.5 does not follow from the table, which gives 836.67.
+- **Doubtful value** `f_1` (calculated 836.67): The table itself gives 836.67, 1.72% from the
+  printed value. The magnification is a rounded value.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
