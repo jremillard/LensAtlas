@@ -93,6 +93,9 @@ of each file says. A second AI then compared every lens with its source and corr
 them. [catalog/checked.csv](catalog/checked.csv) has the result for each one; a lens that is not in it still
 waits for this check.
 
+[PRESCRIPTIONS.md](PRESCRIPTIONS.md) shows which surface formulas the lenses use, how that changed over time, and
+which lenses have rare ones.
+
 Ten lenses to look at first, each of a different kind:
 [wide-angle eyepiece](designs/US/4286/US4286844A/table-1/lens.md),
 [phone lens](designs/US/9678/US9678314B2/embodiment-1/lens.md),
@@ -158,6 +161,7 @@ python tools/examined.py US9128273      # was this patent looked at before?
 python tools/coatings.py                # calculates the coatings, compares them with their sources
 python benchmarks/run.py optiland 0.7.1
 python tools/update_readme.py           # the numbers on this page
+python tools/update_prescriptions.py    # the numbers and charts in PRESCRIPTIONS.md
 ```
 
 The patent texts make the repository large. To get only the lens files, use a sparse checkout:
