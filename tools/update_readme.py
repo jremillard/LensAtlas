@@ -94,7 +94,7 @@ USES = [
     ("Telescopes", ["telescope, mirrors", "telescope, mirrors and lenses"], None),
     ("Freeform off-axis cameras", ["off-axis camera, mirrors"], None),
     ("Projection, with anamorphic",
-     ["projection lens", "zoom projection lens", "anamorphic projection lens"], None),
+     ["projection lens", "zoom projection lens", "anamorphic projection lens", "anamorphic converter"], None),
     ("Lithography", ["lithography, mirrors", "lithography, lenses"], None),
     ("Spectrometers", ["spectrometer"], None),
     ("Eyepieces and headset displays", ["eyepiece", "headset eyepiece"], None),

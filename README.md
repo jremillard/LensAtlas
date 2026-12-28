@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **15,233 lenses** from 3,964 sources.
+There are **15,237 lenses** from 3,966 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -60,32 +60,32 @@ There are **15,233 lenses** from 3,964 sources.
 | **Endoscopes** | 26 | 20 | 6 | 2 to 8 | 0.59 to 1.5 |
 | **Telescopes** | 9 | 1 | 8 | 2 to 4 | 10 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 54 | 13 | 41 | 2 to 29 | 1 to 525 |
-| **Lithography** | 8 | 1 | 7 | 2 to 31 | 5,198 |
+| **Projection, with anamorphic** | 60 | 19 | 41 | 2 to 29 | 1 to 525 |
+| **Lithography** | 11 | 1 | 10 | 2 to 31 | 5,198 |
 | **Spectrometers** | 13 | 13 | 0 | 1 to 7 | 160 |
 | **Eyepieces and headset displays** | 85 | 55 | 30 | 1 to 11 | 1 to 100 |
 | **Laser scanning** | 3 | 2 | 1 | 5 to 9 | 300 to 330 |
-| **Other** | 11 | 11 | 0 | 1 to 6 | 20 to 200 |
+| **Other** | 6 | 5 | 1 | 1 to 23 | 20 to 200 |
 
 | what they have | lenses |
 |---|---:|
 | even aspheres | 11,173 |
 | odd aspheres | 1,179 |
-| conics | 136 |
+| conics | 138 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 159 |
+| freeform polynomials | 161 |
 | cylinders and toroids | 18 |
 | diffractive surfaces or gratings | 51 |
 | splines and superconics | 2 |
 | gradient index | 34 |
-| mirrors | 102 |
-| tilted or decentered parts | 75 |
+| mirrors | 105 |
+| tilted or decentered parts | 78 |
 | several zoom or focus positions | 4,453 |
-| object at a finite distance | 634 |
+| object at a finite distance | 638 |
 | infrared, beyond 2 um | 20 |
-| extreme ultraviolet | 6 |
+| extreme ultraviolet | 9 |
 
-How they were read: 14,463 by a program from patent tables, 77 from the LensLibrary, 693 by an AI from the source.
+How they were read: 14,463 by a program from patent tables, 77 from the LensLibrary, 697 by an AI from the source.
 
 <!-- end of lenses -->
 
@@ -112,7 +112,7 @@ Ten lenses to look at first, each of a different kind:
 
 ## Results
 
-Every lens has a model in each package, except the newest 247 with freeform, Forbes and other rare surfaces. The model calculates
+Every lens has a model in each package, except the newest 251 with freeform, Forbes and other rare surfaces. The model calculates
 the numbers that the source prints, and they are compared.
 
 <!-- results -->

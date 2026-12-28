@@ -38,6 +38,7 @@ WORDS = {
     "toroid": "cylinder or toroid",
     "anamorphic asphere": "anamorphic asphere",
     "toroid with asphere": "cylinder or toroid",
+    "biconic with XY polynomial": "biconic",
     "asphere": None,
     "off-axis conic with XY polynomial": "off-axis conic",
     "cubic spline": "cubic spline",
@@ -47,7 +48,7 @@ WORDS = {
 
 # From the most to the least unusual. A lens counts in the first group that one of its forms is in.
 GROUPS = [
-    ("freeform", ["XY polynomial", "Zernike", "off-axis conic"]),
+    ("freeform", ["XY polynomial", "Zernike", "biconic", "off-axis conic"]),
     ("Forbes Q", ["Forbes Qcon", "Forbes Qbfs"]),
     ("other", ["cubic spline", "superconic", "anamorphic asphere", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
     ("odd asphere", ["odd asphere"]),
@@ -65,6 +66,7 @@ FORMS = [
     ("Forbes Qbfs", "Forbes Qbfs"),
     ("XY polynomial", "XY polynomial"),
     ("Zernike", "Zernike polynomials"),
+    ("biconic", "Biconic, two radii in one square root"),
     ("off-axis conic", "Off-axis conic, with its origin at the used part"),
     ("cubic spline", "Cubic spline, given point by point"),
     ("superconic", "Superconic"),
