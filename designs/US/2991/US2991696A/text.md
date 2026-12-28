@@ -1,0 +1,33 @@
+# High-speed optical objective
+
+Text of US2991696A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Description
+
+(1) JeI.LUiS.
+(2) It is an object of this invention to provide an objective of this character having a large aperture ratio, preferably of 1:1.4 or greater, which is satisfactorily corrected for spherical aberation, field curvature and other types of distortion. Such correction has heretofore necessitated the use of a relatively large number of components or individual lens elements. My invention, therefore, aims more specifically at achieving the foregoing object' with a minimum of component parts.
+(3) Where an objective is to be used for projection pur- poses, the presence of a cemented member next to the plane of the film is disadvantageous because the intense heat of the projection lamp may affect the bond at the cemented surfaces. It is, therefore a still more particular object of this invention to realize the aforementioned advantages in an objective whose rearmost component is a simple lens.
+(4) I have found that, in accordance with the present in- vention, the foregoing objects can be achieved by an objective system consisting of four lenses assembled into three components, i.e. a front component in the form of a single positive lens on the side of the longer light rays (hereinafter termed the object side), an intermediate component consisting of two cemented or closely spaced lenses of opposite refractivity, and a rear component in the form of another single positive lens on the side of the shorter light rays (hereinafter termed the image side). More particularly, the intermediate component is in the shape of a dispersive meniscus composed of an object-side positive lens of biconvex configuration and an image-side negative lens of biconcave configuration, the outer surfaces of this meniscus being thus convex toward the object side. The axial thickness of the biconvex lens of the intermediate component, which will generally be more than twice the axial thickness of the associated biconcave lens, has been found to be critical, as has been the axial spacing of the second and third components; thus, the sum of this axial spacing and of the thickness of said biconvex lens should be neither less than about 0.5 nor more than about 0.7 times the overall focal length of the objective system.
+(5) According to another feature of my invention, which further contributes to a suppression of aberrations, the mean of the radii of curvature of the external surfaces of the meniscus-shaped intermediate component should range between approximately 0.3 and 0.5 times the overall focal length, hence the sum of these radii should have a maximum substantially equal to this focal length and a mini- sssu[cl substantially equal to three-fifths thereof.
+(6) 't he invention will be described in greater detail with reference to the accompanying drawing in which FIGS.
+(7) 1 and 2 schematically illustrate two representative esn- bodissients.
+(8) t1he objective system of F'IG. 1 consists ,of a front comsponent I, an intermsediate com ponent II and a rear component III. Cosimponent I is a single positive lens L1 having radii of curvature rl, r2 and thickness dl; it is separated by a susall air space d2 froiss the biconvex forward Fle>=uent 1.3 (radii r3, r4 and thickness d3) of comsponent 2II-____ It wil tem of forth in 3compon r3 and r
+The r
+(9) that of constitul d7'). B by a sn panion space be Repre tem of.
+(10) of relati b0 I'--- III'_,- Hlere of lens tl stated li;
+(11) rs' and perfoiuii I clai'
+(12) 1. An couipone ponenta ponent t ate col= ;
+(13) Radii r,=+ 1. 04000 r,=+Fll. 02800 rs=+-0.582034 r=-l. 34230 rs=-+0. 36840 s=-+-. 89876 rr=1. 70742 'Thicknesses and Air Spacings d,=. 10000 ds=0. 00200 ds.=0. 24000 d9=0. 08000 ds=0. 38000 d,-0. 10000 1. 74400 air space 1.63854 1. 76182 air space 1. 74400 44.0 55. 48 44. 90 n from the foregoing table that the sys- satisfies the requirements previously set ;sum of lens thickness ds and of inter- ng d5 equals 0.62 while the mean of radii oximately equal to 0.44.
+(14) system of FIG. 2 is generaly similar to the three components I', II', III' being >ur lenses Li' (radii r1', r2' and thickness r3', r4 and thickness d3'), Ls' (radii r5', d5') and L4' (radii r7 , r8' and thickness lens 12' is separated from front lens L1'
+(15) space d2' and from its biconcave cam- by a similar air space d4 . A large air nises L3' and L4 has been designated d18'.
+(16) values of the parameters of the sys- are given below for an objective system Lire 1:1.3.
+(17) Table II Thicknesses Radii and Air fel v Spacings ri'=+-1. 03060 di =0. 12000 1.78443 43. 77 rs'=-14. 68020 d9'=0. 00300 air space rs'=+-0. b1855 ds'=0. 35000 1.53900 50.66 re'=-1. 10030 ds'=0. 00300 air space re'=-1. 10030 de'=0.05000 1.78470 26.10 re'=+I0. 38335 de'=0. 22500 air space 7'=+f0. 9070 dr'=0. 08000 1.78443 43.77 re'=1. 35005 in the preceding euibodisent, the susss d3 and spacing d8' falls within the afore- equaling 0.575, the mnean of the radii satisfying the requireusent for optial arisounting to approxisnately 0.45.
+(18) objective system consisting of a front lte;-suediate comnponent and a rear cons- d from one another, said front cous - ;ingie positive first lens, said intesi,,edi- sing in the shapc, of a dispersive usienis- lracuve anuwccxn d nUU aUp C w uuu iag substantialy as given in the following Thicknesses Lens Radii and Air Spacings ___ r=+1.04000 La---___-------------dz-0. 10000 - da=0. 00200 ra=+0. 52034 L_------- ds=0. 24000 r+=-1.384230 L_---- d.=0. 08000 ----ra=+10. 36840 da=0. 38000 re=+}0. 89876 L-------- de=0. 10000 77=-1. 70742 ;An optical objective system cons.
+(19) component, an intermediate component ponent air-spaced from one another, said being a single positive first lens, said v ponent being in the shape of a dispersi'
+(20) posed of a biconvex second lens adj component and a biconcave third lens Radii T'=+11. 03060 ra'=+-4. 68920 ra'=-0. 51885 ra'=-1. 10030 is'=-1. 10030 T'=+0.900790 re'=-1.36005 Thicknesses and Air Spacings da'=0. 12000 da'=0. 00300 da'=0. 35000 d,'=0. 00300 da'=0. 05000 da'=0. 22500 da'=0. 08000
+a
+(21) 1.78443 air space 1.b53990 air space 1.78470 air space 1.78443 43.77 59.66 20.10 43.77 :es Cited in the file of this patent fITED STATES PATENTS 3ertele--------------__Dec. 23, 1952 3ertele---------------_Oct. 25, 1955 Asutenbacher-----------_Oct. 6, 1959
+FOREIGN PATENTS
+(22) sreat Britain----------_June ii, 193 v

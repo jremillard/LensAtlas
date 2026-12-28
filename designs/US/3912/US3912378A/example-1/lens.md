@@ -1,0 +1,79 @@
+# Microscope objective, 10 elements, 1.753 mm
+
+- lens: US3912378A/example-1
+- source: US3912378A
+- example: Example 1, page 5 of the PDF
+- type: microscope objective
+- elements: 10
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 1.753
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A microscope objective by Olympus Optical Co., Ltd. from the patent "Oil immersion apochromatic
+microscope objective". It has 10 elements with spherical surfaces only. The focal length is 1.753
+mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.82 | 1.52542 / 64.55 | element 1 |
+| 2 | -0.785 | 0.025 | air |  |
+| 3 | -2.249 | 0.98 | 1.43389 / 95.2 | element 2 |
+| 4 | -1.415 | 0.13 | air |  |
+| 5 | -180.954 | 0.51 | 1.58904 / 53.33 | element 3 |
+| 6 | 4.75 | 2.57 | 1.43389 / 95.2 | element 4 |
+| 7 | -3.2 | 0.32 | air |  |
+| 8 | 59.153 | 0.5 | 1.6134 / 43.84 | element 5 |
+| 9 | 4.68 | 2.75 | 1.43389 / 95.2 | element 6 |
+| 10 | -3.518 | 0.5 | 1.6134 / 45.84 | element 7 |
+| 11 | -6.645 | 0.62 | air |  |
+| 12 | 6.435 | 2.29 | 1.57957 / 53.75 | element 8 |
+| 13 | -7.852 | 0.98 | 1.45609 / 58.4 | element 9 |
+| 14 | 7.328 | 1.47 | 1.56444 / 43.78 | element 10 |
+| 15 | 4.239 | -5.9333 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.753 | mm | 0.00701 | printed | the lens table of Example 1 |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- An AI read the table from the image of page 5 of the PDF, because the text of the patent office
+  has reading errors there (see text.md). A program compared the numbers with the Zemax file
+  `US03912378-1.zmx` from the page [microscopes](https://www.lens-designs.com/microscopes) of
+  lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
+  (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
+  focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `f` (calculated 1.76118). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
