@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "PHOTOGRAPHIC OBJECTIVE WITH A REAR STOP". It has 4 elements with
-spherical surfaces only. The focal length is 1 mm at f/2.8.
+spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -29,10 +29,10 @@ spherical surfaces only. The focal length is 1 mm at f/2.8.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 30 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -44,7 +44,7 @@ spherical surfaces only. The focal length is 1 mm at f/2.8.
 | 4 | 0.3074 | 0.042 | air |  |
 | 5 | 1.2015 | 0.025 | 1.72825 / 28.3 | element 3 |
 | 6 | 0.3308 | 0.1 | 1.8306 / 36.5 | element 4 |
-| 7 | -0.9269 | 0.7903 | air | to the image |
+| 7 | -0.9269 | 0.7658 | air | stop, to the image |
 
 Materials are index / Abbe number.
 
@@ -53,6 +53,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | the lens table of Embodiment 1 |
+| bf | paraxial focus from the last surface of the table |  | 0.7658 | mm | 0.006 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -66,3 +67,6 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- **Doubtful values:** the table gives other values than these: `bf` (calculated 0.790298). A number
+  in the table or the printed value may be misprinted, or it is rounded differently.
+- The text puts the stop 0.058 behind the last surface.

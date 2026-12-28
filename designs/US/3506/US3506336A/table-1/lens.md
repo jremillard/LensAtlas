@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 100 mm
+# Camera lens, 8 elements, 100 mm, f/2
 
 - lens: US3506336A/table-1
 - source: US3506336A
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "WIDE ANGLE LENS SYSTEM". It has 8 elements with spherical surfaces
-only. The focal length is 100 mm.
+only. The focal length is 100 mm at f/2, with a half field of 32 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ only. The focal length is 100 mm.
 - Object at infinity.
 - Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
   stop 11.43 behind surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

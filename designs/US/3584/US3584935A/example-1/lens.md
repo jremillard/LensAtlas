@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 35.992
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A camera lens by Konishiroku Photo Industry Co., Ltd. from the patent "IMPROVED WIDE ANGLE ZOOM
 OBJECTIVE LENS SYSTEM". It has 15 elements with spherical surfaces only. The focal length is 35.992
-mm at f/2.8.
+mm at f/2.8, with a half field of 31 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ mm at f/2.8.
 - Stop: in the space behind surface 17. The lens table prints only the whole space. The Zemax file has the
   stop 1.194 behind surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 31 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -86,3 +86,7 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
+  the spaces of the others.
+- The other two positions: f 50.991 with d5 = 16.246, d12 = 28.854, d17 = 6.462, and f 100 with
+  42.246, 0.903 and 8.413.

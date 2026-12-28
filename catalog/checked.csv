@@ -14333,9 +14333,31 @@ US/2721/US2721499A/example-2,corrected,half field,page 2: all three examples hav
 US/2721/US2721499A/example-3,ok,,
 US/2724/US2724994A/example-2,ok,,
 US/2779/US2779239A/example-1,corrected,half field,text gives including angle 72 degrees
+US/2838/US2838978A/example-1,ok,,
+US/2854/US2854890A/example-1,ok,,
+US/2896/US2896506A/example-1,ok,,
+US/2995/US2995980A/example-1,corrected,radius; spaces,"Page prints r1 twice: 44.65 in the description table, 44.05 in the claim table. 44.05 gives f=100.12 (44.65 gives 101.88), so use 44.05. Update the notes on Zemax difference and doubtful f. New last thickness is the calculated paraxial focus."
+US/3038/US3038380A/example-1,ok,,
+US/3108/US3108152A/table-2,ok,,Patent prints a1 as 0.5000; our 0.05 is right (gives f=1.001 and the printed bf 0.4812). The file note saying all numbers are the printed ones should mention this misprint.
+US/3376/US3376091A/table-1,corrected,distance to the image; spaces,Text on page 3 prints back focal length s'=68.46 for Table I; our file has the calculated 67.8273 and says no distance is printed. Calculated focus differs from printed by 0.63.
+US/3410/US3410632A/table-2,ok,,"Table matches. Text prints back focal length 113.4, but the printed table gives f=100.00 and focus 130.35, so 113.4 looks misprinted; keep 130.35 and mention it in the notes."
+US/3490/US3490825A/example-1,ok,,
+US/3502/US3502393A/table-1,corrected,half field,"Figures 2b, 2c (page 1) print a half field of 4.1 degrees."
+US/3502/US3502394A/table-1,ok,,
+US/3506/US3506336A/table-1,corrected,F-number; half field,Figure 2 (page 1) prints 1:2.0 and a field up to 32 degrees.
+US/3506/US3506339A/table-1,corrected,F-number; half field,"Text prints 1:35, a misprint: figure 2 (page 1) prints 1:3.5. Astigmatism plot goes to 37.15 degrees."
+US/3507/US3507558A/example-1,ok,,
+US/3524/US3524697A/embodiment-1,ok,,
+US/3524/US3524697A/embodiment-2,ok,,
+US/3536/US3536379A/example-1,ok,,
 US/3552/US3552833A/example-1,corrected,half field; spaces,"field +-18 deg. d3: description table prints 0.0339, claim table prints 0.0331; only 0.0331 gives the printed sum of d+a = 0.5871"
 US/3560/US3560079A/example-1,corrected,half field,text gives angular field +-23 degrees for Example 1
+US/3576/US3576360A/embodiment-1,ok,,
+US/3584/US3584935A/example-1,corrected,F-number; half field; spaces,"It is a zoom with 3 positions, f = 35.992, 50.991, 100.000 (table under the lens table, page 9); our file has only the first. Half fields are printed in figures 3 and 4. Calculated back focus is 48.482 at all three."
+US/3615/US3615126A/embodiment-1,corrected,stop; half field; distance to the image; spaces,"Text and figure put a rear stop behind surface 7 (text: stop 0.058 behind the last surface). Table header prints back focal length fB=0.7658 (calculated from the table: 0.790, f=1.008). Figure 4 field goes to 30 degrees."
 US/3622/US3622227A/example-1,corrected,half field; Abbe numbers,"2 omega is printed as 84 degrees. The patent prints no Abbe number for surface 10; our 11 is not from the patent (the Zemax file has 26.1, as for the other 1.7847 glass)."
+US/3731/US3731989A/example-1,ok,,
+US/3736/US3736049A/example-1,corrected,distance to the image; spaces,"Page 5 prints B.F.=136.1 under the table; our file says none is printed and uses the calculated 133.432. The table itself matches but gives f=99.32 and focus 133.43, so the patent has a misprint somewhere; note this."
 US/3738/US3738736A/example-3,ok,,
 US/3740/US3740120A/table-3,corrected,notes,"Numbers match, but the table heads index and Abbe number as n_e and nu_e (e line, 546.1 nm); our file says they are at the d line."
 US/3741/US3741630A/embodiment-1,ok,,Table 1 of the description prints nu4 57.3 (ours); the claim prints 57.8. No F-number; the text speaks of a 180 degree field for this fish-eye lens in general.

@@ -1,0 +1,24 @@
+# Photographic objective
+
+Text of US2297452A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Description
+
+(1) Patented Sept. 29, 1942 2,297,452
+UNITED STATES PATENT OFFICE
+(2) 2,297,452 PHOTOGRAPHfIC OBJECTIVE Max Berek, Otto Zinimermann, and Gustav Kieineberg, Wetzlar, Germany; vested in the Alien Property Custodian Application April 22, 1941, Serial No. 389,796 In Germany May 6, 1940 1 Claima. (Cl. 88--57) This invention relates to improvements Inl photographic objectives of the triplet type in which the first collective member is split up into two collective members each of which contains a cemented surface. The second member is a sim- If plc dispersive lens. The third member is a simple collective lens. The system therefore includes four lens elements. The distance between the third and the fourth lens element is greater than half the distance between the second and the third lens element. This type may be used with advantage for objectives with large apertures and moderate angles of view. Under these conditions corrections for aperture errors and color errors may be made quite easily. 16 The object of this invention is to provide an improved photographic objective of the type set forth in which chromatic corrections to a very great extent may be made for very large apertures. In accordance with the invention this ob- 519 ject is accomplished by making the simple dispersive (third) lens element cf a glass having a dispersion ratio or Abbe number or v-value at least thirty per cent greater than the v-values of the glass bodies of the dispersive lens elements in "L the fir~st two collective elements. The v-value of the simple dispersive (third) lens element must at the same time be at the most twenty percent less than the v-value of the last (fourth) collective lens element.
+(3) In the accompanying drawing illustrating the invention the several lenses are marked AI to AS inclusive. The radii of curvatures are marked r I to rIG0 inclusive. The spaces between the lenses are marked LI, L2 and L3. The axial dimensions are marked d I to d6 inclusive. Fig. 1 of the drawing is a sectional view through a lens system embodying the invention. Fig. 2 is a diagram of the spherical and chromatical correction curves.
+(4) The following example gives the data in ac- 4 0 cordance with the invention for a lens system having f=100 and aperture 1:1.3.
+(5) Radii r1= ;78.90 r'1==167.68 r3= -1183. 62 r4= 1-50.80 r5= -986.34 r6 1 98.64 r7= m r8= -28.60 r9=-1 47.34 riO- -108. 60 Lens thick.
+(6) nesses d1=17.76 d2=3. 94 d3=18. 74 d4 =3. 94 d5=5.92 d6=13.32 Air spaces Li =2.96 L2=12.82 L3=12. 82 Retractive powers and r-values A 1=1.5338/55.4 A2=1. 7283/28.3 A3 =1.6230/58. 1 A4=1. 7283/28.3 A5=1.60073/49.2 A6=1.60074/56.7 The diagram in Figure 2 is lowing values:
+(7) based upon the fol-
+D C F
+(8) Bk 8r B 'k 8r 0 34. 875 33000 34. 731 19.7 34.652 34712 34.572 29.0 34. 580 34645 34.593 38 34. 998 35005 35. 167 38.5 35.055 In the last table of values hz represents the height above the optical axis of the system at which a particular ray strikes the object side of the first lens. s'k represents the distance, projected upon the optical axis, between the point at which the ray emerges from the last lens surface and the point at which such ray intersects the optical axis. s in general represents such distance along the optical axis from the apexc of the last lens surface to the plane where the image is formed. kc represents the general value for the lens surface under consideration and in the particular example kc has the value of 10. D, C and F are the Fraunhofer lines of the spectrum.
+(9) The refractive indices of the glass are calculated with respect to the particular Fraunhofer lines.
+(10) the glass having different refractive powers for the different colors of the spectrum.
+
+## Claims
+
+An objective lens system of the character described comprising four lens members axially alined and air spaced apart, namely a first collective member and a second collective member, each of which contains a dispersive cemented surface, a third simple dispersive lens member and a fourth simple collective lens member, the distance between the third and the fourth lens member being greater than half the distance between the second and the third lens member, characterized by that the v-value of the glass in the third lens member is at least thirty percent greater than the v-value of the glasses in the dispersive elements of the collective lens rem -bers and at the sarrie time at the maost twenty percent lower than the v-value of the glass in the fourth lent miember, said v-values being the dig-pe.rsion ratio or Abbe numrber of the respective Sglasses used in the lens mnembers. MAX }ii~r"NK, QO""1'[ 7IMiM1N:fA1NN.

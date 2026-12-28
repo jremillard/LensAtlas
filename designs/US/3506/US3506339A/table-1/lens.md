@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 100 mm, f/35
+# Camera lens, 7 elements, 100 mm, f/3.5
 
 - lens: US3506339A/table-1
 - source: US3506339A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 35
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 37.15
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "COMPACT RETROFOCUS WIDE ANGLE OBJECTIVE LENS SYSTEM". It has 7
-elements with spherical surfaces only. The focal length is 100 mm at f/35.
+elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of
+37.15 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/35.
 - Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
   stop 9.746 behind surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

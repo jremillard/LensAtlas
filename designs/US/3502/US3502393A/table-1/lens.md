@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 4.1
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens from the patent "LENS SYSTEM WITH LARGE TELEPHOTO RATIO". It has 6 elements with
-spherical surfaces only. The focal length is 100 mm at f/4.
+spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 4.1 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 100 mm at f/4.
 - Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
   stop 10 behind surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 4.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

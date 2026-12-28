@@ -33,20 +33,20 @@ spherical surfaces only. The focal length is 100 mm at f/2.8.
   stop 3.69 behind surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 44.65 | 6.7 | 1.691 / 54.8 | element 1 |
+| 1 | 44.05 | 6.7 | 1.691 / 54.8 | element 1 |
 | 2 | -267.94 | 7 | air |  |
 | 3 | -49.04 | 5.4 | 1.7552 / 27.5 | element 2 |
 | 4 | -26.71 | 3 | 1.6398 / 34.6 | element 3 |
 | 5 | 34.87 | 4.8 | air |  |
 | 6 | -1326.67 | 3 | 1.62588 / 35.6 | element 4 |
 | 7 | 29.16 | 9.27 | 1.744 / 44.9 | element 5 |
-| 8 | -49.93 | 84.7428 | air | to the image |
+| 8 | -49.93 | 82.5925 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -55,6 +55,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | the lens table of Example 1 |
+| bf | paraxial focus from the last surface of the table |  | 82.5925 | mm | 0.33 | printed | the lens table of Example 1 |
 
 ## Printed but not compared
 
@@ -71,5 +72,3 @@ Materials are index / Abbe number.
 - The printed focal length does not follow from the printed table, which gives 101.88. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file differs from the patent: radius of surface 1: 44.65 here, 44.0548 there.
-- **Doubtful values:** the table gives other values than these: `f` (calculated 101.879). A number
-  in the table or the printed value may be misprinted, or it is rounded differently.

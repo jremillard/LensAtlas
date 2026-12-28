@@ -1,0 +1,20 @@
+# Optical objective
+
+- source: US2418001A
+- kind: patent
+- country: US
+- number: 2418001
+- inventor: 
+- owner: none named
+- published: 1947-03-25
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2418001)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)

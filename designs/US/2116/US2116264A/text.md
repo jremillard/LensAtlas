@@ -1,0 +1,25 @@
+# Objective suitable for photographic purposes
+
+Text of US2116264A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Description
+
+(1) Patented May 3, 1938 2,116,264
+UNITED STATES PATENT OFFICE
+(2) 2,116,284 OBJECTIVE SUITABLE FOR PHIOTOGRAPmIC
+PURPOSES
+(3) John William Hasselkas and George Arthur Rich- mond, Clapham, London, England Application June 8, 1937, Serial No. 147,102 In Great Britain June %, 1936 1 Claim. (CL 88-57) The invention relates to objectives suitable for photographic purposes and especially to wide-angle objectives of the kind in which a pair of meniscal lenses, one of which is negative and the other positive, are disposed on one side of a diaphragm, and another pair consisting of a negative and positive meniscal lens on the other side, the concave sides of all the lenses being disposed towards the diaphragm while each neg- o ative lens is closer to the diaphragm than its associated positive lens.
+(4) Such an objective is described in British patent specification, No. 423,156 with the addition according to one proposed form of at least one exterior lens having radii of curvature greater than the focal length of the objective.
+(5) The main object of the present invention is to obtain a field of view of approximately 1000 with a relative aperture of about F/5.6 in an objective of the above type, with good correction for spherical aberration, distortion and astigmatism.
+(6) The present invention consists in an objective lens system as set forth in the claim appended hereto.
+(7) In carrying the invention Into effect according to one form, as shown In the accompanying figure, the combination of lenses on the left- hand side of the diaphragm comprises in order from left to right a positive meniscal lens, I, with its concavity disposed towards the dia- phragm, A, and a negative meniscal lens, II, with its convex surface in proximity to the con- 35cave surface of the positive lens. On the right- hand side of the diaphragm, continuing from left to right, are disposed first a negative meniscal lens, III, with its concavity towards the diaphragm and two positive meniscal lenses, IV and V, with their concavities towards the diaphragm.
+(8) All the lenses have a comm on axis of symn- ii'etry.
+(9) -rne negative lenses, 11 and 311, on the two sides of the diaphragm have approximnately the samie radii of curvature while the power of the single positive lens, I, on the left-hand side of the diaphragm 1s greater than that of either of the two positive elemients, 1V, V, on the right- hand side of the diaphragz".
+(10) All radii of curvature of the different le- atr faces are less than the focal length of the combination.
+(11) The following numerical values in millimeters for the radii of curvature of the different lenses are appended, by way of example only, for an objective having a focal length of 194.5:- Lens Radii of surfaces II R2 5 5m m -- ---- II{ separations dl= 14.33 rn/rn sl= 0.06 rn/rn R3=29.45 rn/rn-------d2= 1.61 rn/rn R4=23.75 m/rn-"f --"- s2==40.56 rn/rn III{ R5=23.75 n/rn}------------ d3'= 1.61 rn/rn ~ rn/rns3= 0.06 rn/rn {~ R7=55.65 m/ml -----d4= 6.20 rn/rn rn/rn' s4= 0.06 rn/rn VR9=47.9 m/m _-- _-----d5=10.70 rn/r Glasses Nd Ng a I, IV, v------------------ 1.6202 1.6329 60.4 11,11 I ------------------ -- 1.7174 1.7492 20.5 The addition of a deep positive meniscal lens to the four-lens system enables an objective to be provided corrected as a unit for all the aberrations including distortion and astigmatism, while at the same time not only can the lens system be more fully corrected for spherical aberration and coma, but by virtue of its power, the aperture can be increased to F/5.6.
+
+## Claims
+
+An objective lens system comprising two groups of positive and negative meniscal lenses axially spaced apart syxsnuetrically on each side of the diaphragm, the concave surfaces of each lens elemrent facing toward the diaphragm, the positive meniscal lenses being positioned on the outside of the two negative reniscal lenses positioned adjacent the daphragmr, the pair of 4 lenses facing the incident light comprising a positive nieniscal lens and a negative ineniscal lens axially spaced apart a small fraction of the focal length of the objective as a whole, the group of lenses on the in-age side of the diaphragm comprising a negative meniscal lens and two positive meniscal lens elements spaced apart a small fraction of the focal length of the objective as a whole, and the two groups of lenses being axially spaced apart on each side of the diaphragm a distance such that the exterior positive meniscal lenses are substantially portions of a bounding spherical surface or are formed from substantially the same centre of curvature, 'whereby the desired corrections and wide angle of field may be obtained. JOHN WILLIAM HASSELKUS. GEORGE ARTHUR RICHMOND.
