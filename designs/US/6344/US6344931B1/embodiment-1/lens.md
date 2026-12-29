@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 8.5 to 25 mm, f/2.8 to 4.4
+# Zoom lens, 8 elements, 8.5 to 25 mm, f/2.6 to 4
 
 - lens: US6344931B1/embodiment-1
 - source: US6344931B1
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.5 to 25
-- f_number: 2.8 to 4.4
-- half_field_deg: 35.1 to 12.4
+- f_number: 2.6 to 4
+- half_field_deg: 34.4 to 12.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 8
-elements and one aspheric surface. The focal length is 8.5 to 25 mm at f/2.8 to 4.4, with a half
-field of 35.1 to 12.4 degrees. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 8.5 to 25 mm at f/2.6 to 4, with a half field
+of 34.4 to 12.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ field of 35.1 to 12.4 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.5 | 2.8 | 35.1 | 2.4 | 23.39 | 5.44 | -0.002853 |
-| 2 | 14.5 | 3.8 | 21 | 9.77 | 11.41 | 10.06 | -0.005186 |
-| 3 | 25 | 4.4 | 12.4 | 9.11 | 2.9 | 19.22 | 0.004574 |
+| 1 | 8.5 | 2.6 | 34.4 | 2 | 22.51 | 4.94 | -0.011629 |
+| 2 | 14.5 | 3.1 | 20.8 | 9.06 | 10.81 | 9.57 | 0.001688 |
+| 3 | 25 | 4 | 12.4 | 8.18 | 2 | 19.27 | 0.003603 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,22 +49,22 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 62.395 | 3.17 | 1.48749 / 70.2 | element 1 |
+| 1 | 47.94 | 3.58 | 1.48749 / 70.2 | element 1 |
 | 2 | infinity | d2 | air |  |
-| 3 | 23.741 | 1.2 | 1.83481 / 42.7 | element 2 |
-| 4 | 8.548 | 5.94 | air |  |
-| 5 | -26.772 | 1.2 | 1.804 / 46.6 | element 3 |
-| 6 | 42.456 | 0.2 | air |  |
-| 7 | 20.447 | 2.44 | 1.84666 / 23.8 | element 4 |
-| 8 | 856.748 | d8 | air |  |
+| 3 | 32.564 | 1.7 | 1.7725 / 49.6 | element 2 |
+| 4 | 8.816 | 4.66 | air |  |
+| 5 | -48.057 | 1.2 | 1.7725 / 49.6 | element 3 |
+| 6 | 26.292 | 1.87 | air |  |
+| 7 | 19.503 | 2.22 | 1.84666 / 23.8 | element 4 |
+| 8 | 65.791 | d8 | air |  |
 | 9 | infinity | 1 | air | stop in the patent, stop |
-| 10 | 13.191 | 2.41 | 1.6968 / 55.5 | 9 in the patent, element 5, asphere |
-| 11 | -62.733 | 0.71 | air | 10 in the patent |
-| 12 | 13.459 | 2.46 | 1.48749 / 70.2 | 11 in the patent, element 6 |
-| 13 | 35.595 | 2.12 | 1.80518 / 25.4 | 12 in the patent, element 7 |
-| 14 | 8.241 | 1.4 | air | 13 in the patent |
-| 15 | 25.118 | 2.01 | 1.48749 / 70.2 | 14 in the patent, element 8 |
-| 16 | -22.632 | d16 | air | 15 in the patent |
+| 10 | 17.55 | 2.28 | 1.6968 / 55.5 | 9 in the patent, element 5 |
+| 11 | -144.569 | 0.87 | air | 10 in the patent |
+| 12 | 10.563 | 3.97 | 1.48749 / 70.2 | 11 in the patent, element 6 |
+| 13 | 8301.901 | 1 | 1.84666 / 23.8 | 12 in the patent, element 7 |
+| 14 | 14.491 | 3.68 | air | 13 in the patent |
+| 15 | 31.587 | 1.58 | 1.58913 / 61.2 | 14 in the patent, element 8, asphere |
+| 16 | -72.123 | d16 | air | 15 in the patent |
 | 17 | infinity | 15 | 1.51633 / 64.1 | 16 in the patent |
 | 18 | infinity | d18 | air | 17 in the patent, to the image |
 
@@ -72,18 +72,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 10 | 0 | -7.645E-05 | 5.543E-09 | -3.871E-09 |
+| 15 | 0 | -2.245E-04 | -1.212E-06 | -3.709E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.5 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 15.33 | mm | 0.0613 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 14.83 | mm | 0.0593 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 14.5 | mm | 0.058 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 19.95 | mm | 0.0798 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 19.46 | mm | 0.0778 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 25 | mm | 0.1 | printed | lens table of Embodiment 1 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 29.11 | mm | 0.116 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 29.16 | mm | 0.117 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

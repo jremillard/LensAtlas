@@ -42,9 +42,9 @@ with a half field of 32.2 to 17.6 degrees. The table gives 5 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 5.2 | 2.8 | 32.2 | 7.89 | 4.85 | 2.21 | 1.000915 |
 | 2 | 7.7 | not given | not given | 4.6 | 9.05 | 1.2 | 1.001282 |
-| 3 | 10.35 | not given | not given | 2.13 | 11.63 | 1.81 | 0.998262 |
+| 3 | 10.35 | 4 | 17.6 | 2.13 | 11.63 | 1.81 | 0.998262 |
 | 4 | 6.36 | not given | not given | 6.21 | 7.15 | 1.5 | 1.003001 |
-| 5 | 9.06 | 4 | 17.6 | 3.26 | 10.55 | 1.3 | 0.992124 |
+| 5 | 9.06 | not given | not given | 3.26 | 10.55 | 1.3 | 0.992124 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

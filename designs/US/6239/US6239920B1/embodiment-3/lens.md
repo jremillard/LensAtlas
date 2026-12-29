@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 4.8 to 8.9 mm, f/5
+# Zoom lens, 9 elements, 4.8 to 13 mm, f/5
 
 - lens: US6239920B1/embodiment-3
 - source: US6239920B1
@@ -7,9 +7,9 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.8 to 8.9
+- focal_length_mm: 4.8 to 13
 - f_number: 5
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 9 elements with
-spherical surfaces only. The focal length is 4.8 to 8.9 mm at f/5. The table gives 2 positions.
+spherical surfaces only. The focal length is 4.8 to 13 mm at f/5. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,13 +31,14 @@ spherical surfaces only. The focal length is 4.8 to 8.9 mm at f/5. The table giv
 - Object at infinity.
 - Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d17 | d19 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.8 | 5 | not given | 1.462 | 9.322 | 4.506 | 1 | 7.720944 |
 | 2 | 8.9 | 5 | not given | 6.682 | 4.102 | 2.71 | 2.795 | 7.701394 |
+| 3 | 13 | 5 | not given | 9.239 | 1.545 | 1.398 | 4.108 | 7.668562 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 8.9 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 13 | mm | 0.052 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 13.0871). The
+  printed spaces are rounded, and the values change quickly with them.

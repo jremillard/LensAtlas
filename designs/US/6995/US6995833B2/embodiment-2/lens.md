@@ -159,3 +159,5 @@ Materials: the indices are CaF2 1.56 at 157.6 nm.
 - US7053986B2 has the same table.
 - The patent prints the numerical aperture at the wafer, 0.86. At the reticle it is 4 times smaller.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the patent gives the numerical aperture at the image, 0.86. At the object it is
+  smaller by the magnification.

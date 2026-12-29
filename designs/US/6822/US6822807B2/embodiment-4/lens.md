@@ -30,16 +30,16 @@ spherical surfaces only. The focal length is 29.01 to 86.85 mm at f/4 to 6, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d10 | d14 | d20 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d15 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 29.01 | 4 | 37.8 | 2.81 | 16.47 | 3.72 | 37.979228 |
-| 2 | 50 | 5 | 23.2 | 14.66 | 7.64 | 3.11 | 51.427863 |
-| 3 | 86.85 | 6 | 13.7 | 33.88 | 2.19 | 2.54 | 63.940813 |
+| 1 | 29.01 | 4 | 37.8 | 2.81 | 15.47 | 3.72 | 37.979228 |
+| 2 | 50 | 5 | 23.2 | 14.66 | 6.64 | 3.11 | 51.427863 |
+| 3 | 86.85 | 6 | 13.7 | 33.88 | 1.19 | 2.54 | 63.940813 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,16 +57,17 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | 29.327 | 0.37 | air |  |
 | 9 | 23.437 | 3.01 | 1.80518 / 25.4 | element 5 |
 | 10 | 211.349 | d10 | air |  |
-| 11 | 14.977 | 3.55 | 1.651 / 56.2 | element 6 |
-| 12 | -267.84 | 1.59 | air |  |
-| 13 | -16.323 | 1.5 | 1.80518 / 25.4 | element 7 |
-| 14 | -82.655 | d14 | air |  |
-| 15 | -168.186 | 4 | 1.60717 / 40.3 | element 8 |
-| 16 | -15.887 | 0.62 | air |  |
-| 17 | 43.236 | 4.92 | 1.48749 / 70.2 | element 9 |
-| 18 | -39.963 | 2.83 | air |  |
-| 19 | -11.847 | 1.6 | 1.834 / 37.2 | element 10 |
-| 20 | -24.372 | d20 | air | to the image |
+| 11 | infinity | 1 | air | stop |
+| 12 | 14.977 | 3.55 | 1.651 / 56.2 | element 6 |
+| 13 | -267.84 | 1.59 | air |  |
+| 14 | -16.323 | 1.5 | 1.80518 / 25.4 | element 7 |
+| 15 | -82.655 | d15 | air |  |
+| 16 | -168.186 | 4 | 1.60717 / 40.3 | element 8 |
+| 17 | -15.887 | 0.62 | air |  |
+| 18 | 43.236 | 4.92 | 1.48749 / 70.2 | element 9 |
+| 19 | -39.963 | 2.83 | air |  |
+| 20 | -11.847 | 1.6 | 1.834 / 37.2 | element 10 |
+| 21 | -24.372 | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -90,3 +91,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 1 mm in front of surface 11 of the patent. It has its own row here, surface
+  11, and the numbers of the surfaces behind it are one higher than in the patent. The space in
+  front of it, d10, is 1 mm shorter than printed.

@@ -42,8 +42,8 @@ degrees. The table gives 4 positions.
 |---|---|---|---|---|---|
 | 1 | 28.97 | 5.6 | 36.75 | 12.02 | 6.327711 |
 | 2 | 33.84 | not given | not given | 9.69 | 11.220521 |
-| 3 | 68 | not given | not given | 2.74 | 45.467893 |
-| 4 | 42.63 | 8.6 | 17.65 | 6.84 | 20.025774 |
+| 3 | 68 | 8.6 | 17.65 | 2.74 | 45.467893 |
+| 4 | 42.63 | not given | not given | 6.84 | 20.025774 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

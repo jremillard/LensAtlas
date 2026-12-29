@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: 58.1
+- magnification: -0.1087
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 An endoscope objective by Fuji Photo Optical Co., Ltd. from the patent "Objective lens for
 endoscope". It has 5 elements with spherical surfaces only. The focal length is 1 mm, with a half
-field of 58.1 degrees.
+field of 58.1 degrees. It is used at a magnification of -0.1087.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ field of 58.1 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 8.5126 from surface 1.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 58.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +51,7 @@ field of 58.1 degrees.
 | 9 | -1.1038 | 0.4966 | 1.84666 / 23.8 | element 5 |
 | 10 | -2.6322 | 0.7106 | air |  |
 | 11 | infinity | 4.6169 | 1.5592 / 53.9 |  |
-| 12 | infinity | -0.108721 | air | to the image |
+| 12 | infinity | -0.00003437532 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,3 +71,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

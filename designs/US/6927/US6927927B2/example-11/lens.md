@@ -5,7 +5,7 @@
 - example: Example 11, in text.md
 - type: miniature camera lens
 - elements: 3
-- surfaces: odd asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -53,14 +53,14 @@ and 6 aspheric surfaces. The focal length is 3.467 mm at f/2.8.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A13 |
-|---|---|---|---|---|---|---|
-| 1 | 0 | 1.505E-02 | 1.7624E-03 | -2.8942E-04 | 1.5435E-04 | -1.0085E-02 |
-| 2 | 0 | 1.2063E-01 | 5.3318E-02 | -3.4519E-02 | 1.536E-01 | -1.0085E-02 |
-| 4 | 0 | 2.1812E-02 | 1.3669E-02 | 8.9058E-03 | -5.1378E-03 | -1.0085E-02 |
-| 5 | -0.89031 | 1.3179E-01 | -8.7983E-02 | 3.9597E-02 | -5.1378E-03 | 0 |
-| 6 | 0 | -9.8804E-02 | 2.5381E-02 | -4.1254E-03 | -7.4291E-04 | 0 |
-| 7 | -6 | -6.9548E-02 | 2.7279E-02 | -7.6305E-03 | 7.3965E-04 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 1.505E-02 | 1.7624E-03 | -2.8942E-04 | 1.5435E-04 |
+| 2 | 0 | 1.2063E-01 | 5.3318E-02 | -3.4519E-02 | 1.536E-01 |
+| 4 | 0 | 2.1812E-02 | 1.3669E-02 | 8.9058E-03 | -1.0085E-02 |
+| 5 | -0.89031 | 1.3179E-01 | -8.7983E-02 | 3.9597E-02 | -5.1378E-03 |
+| 6 | 0 | -9.8804E-02 | 2.5381E-02 | -4.1254E-03 | -7.4291E-04 |
+| 7 | -6 | -6.9548E-02 | 2.7279E-02 | -7.6305E-03 | 7.3965E-04 |
 
 ## Expected results
 
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: for surface 4 the text prints "A13 = -0.10085 x 10^-1" where the other surfaces have A10.
+  It is taken as A10.

@@ -1,25 +1,26 @@
-# Zoom lens, 9 elements, 123.03 to 104.87 mm, f/4 to 6
+# Lens with several focus positions, 9 elements, 123.03 to 104.87 mm, f/4 to 6
 
 - lens: US6091903A/embodiment-1
 - source: US6091903A
 - example: Embodiment 1, in text.md
-- type: zoom lens
+- type: lens with several focus positions
 - elements: 9
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 123.03 to 104.87
 - f_number: 4 to 6
 - half_field_deg: not given
+- magnification: 0 to -1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kabushiki Kaisha from the patent "Macro lens system". It has 9 elements
-with spherical surfaces only. The focal length is 123.03 to 104.87 mm at f/4 to 6. The table gives 2
-positions.
+A lens with several focus positions by Asahi Kogaku Kabushiki Kaisha from the patent "Macro lens
+system". It has 9 elements with spherical surfaces only. The focal length is 123.03 to 104.87 mm at
+f/4 to 6. It is used at a magnification of 0 to -1. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +30,16 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d11 | d17 |
-|---|---|---|---|---|---|
-| 1 | 123.03 | 4 | not given | 2.5 | 76.035174 |
-| 2 | 104.87 | 6 | not given | 49.75 | -13.095423 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d11 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 123.03 | 4 | not given | infinity | 0 | 2.5 | 76.03517 |
+| 2 | 104.87 | 6 | not given | 169.4631 | -1 | 49.75 | 91.78272 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,5 +85,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification 0 and -1 but no object distance. The object distance and the
+  last thickness are calculated from it.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated -13.0954). The
-  patent means something else, or the number was misread.
+  patent prints spaces for this position that do not give them.

@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 8.79 to 16.26
 - f_number: 3.3 to 4.3
@@ -19,7 +19,7 @@
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Three-group zoom lens". It has 5
 elements and 4 aspheric surfaces. The focal length is 8.79 to 16.26 mm at f/3.3 to 4.3, with a half
-field of 28.65 to 16.45 degrees. The table gives 2 positions.
+field of 28.65 to 16.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,17 @@ field of 28.65 to 16.45 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: surface 5.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d13 |
 |---|---|---|---|---|---|---|
-| 1 | 8.79 | 3.3 | 28.65 | 12.277 | 9.413 | 0.000178 |
-| 2 | 16.26 | 4.3 | 16.45 | 2.74 | 14.781 | 0.000083 |
+| 1 | 8.79 | 3.3 | 28.65 | 12.277 | 9.413 | 0.0001777842 |
+| 2 | 11.95 | not given | not given | 6.782 | 11.687 | 0.000004263872 |
+| 3 | 16.26 | 4.3 | 16.45 | 2.74 | 14.781 | 0.00008336492 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +79,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.79 | mm | 0.0352 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 16.26 | mm | 0.065 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 11.95 | mm | 0.0478 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 16.26 | mm | 0.065 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
