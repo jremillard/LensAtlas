@@ -70,3 +70,5 @@ Materials are index / Abbe number.
   that of the Zemax file, the printed focal length follows.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 100.499). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Stop: the pupil is at the observer's eye, 68.6 behind surface 8 as printed in the patent. The
+  lens is traced towards the eye with parallel light, so this place is not used.

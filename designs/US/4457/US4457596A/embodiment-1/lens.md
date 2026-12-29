@@ -74,3 +74,5 @@ Materials are index / Abbe number.
   2.57712 there; thickness of surface 6: 4.2937 here, 4.29425 there; thickness of surface 7: 8.5875
   here, 8.58849 there; thickness of surface 8: 2.29 here, 2.29141 there.
 - The Zemax file is 0.35 times as large as the lens in the patent.
+- Stop: the drawing shows it close behind the last lens, but the patent does not print its
+  distance.

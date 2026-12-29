@@ -68,3 +68,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d2 = 8.403, 1; d5 = 3.64, 11.043.
+- Stop: the pupil is at the observer's eye, 23 behind surface 9 as printed in the patent. The lens
+  is traced towards the eye with parallel light, so this place is not used.

@@ -32,7 +32,7 @@ elements and 16 aspheric surfaces. The focal length is 6.796 mm at f/1.95, with 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1.
+- Stop: -0.744 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.635 degrees.
 - Image plane at the printed distance, the last thickness.

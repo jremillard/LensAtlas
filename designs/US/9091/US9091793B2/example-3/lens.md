@@ -31,7 +31,7 @@ A miniature camera lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +40,7 @@ A miniature camera lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.06 | air |  |
+| 1 | infinity | -0.06 | air | stop |
 | 2 | 1.091 | 0.472 | 1.5351 / 56.1 | element 1, asphere |
 | 3 | 10.865 | 0.421 | air | asphere |
 | 4 | -1.217 | 0.28 | 1.5837 / 30.1 | element 2, asphere |

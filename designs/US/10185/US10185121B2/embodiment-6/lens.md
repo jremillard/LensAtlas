@@ -32,7 +32,7 @@ f/2.04, with a half field of 44 degrees.
 ## System
 
 - Object at a distance of 600 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 44.0016 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ f/2.04, with a half field of 44 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.213383203 | 0.287 | 1.535 / 56.27 | element 1, asphere |
+| 1 | 1.213383203 | 0.287 | 1.535 / 56.27 | element 1, asphere, stop |
 | 2 | 10 | 0.217 | air | asphere |
 | 3 | -2.85559673 | 0.346 | 1.535 / 56.27 | element 2, asphere |
 | 4 | -0.998172253 | 0.186 | air | asphere |

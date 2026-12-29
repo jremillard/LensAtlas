@@ -73,3 +73,5 @@ Materials are index / Abbe number.
   `US04786152-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Stop: the drawing shows it just in front of surface 9, but the patent does not print its
+  distance.

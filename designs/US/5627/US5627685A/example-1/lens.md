@@ -29,7 +29,7 @@ elements with spherical surfaces only. The focal length is 295.4 mm at f/2.91.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 3.1279 behind surface 19, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

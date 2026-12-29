@@ -31,7 +31,7 @@ has 6 elements and 11 aspheric surfaces. The focal length is 4.44 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +40,7 @@ has 6 elements and 11 aspheric surfaces. The focal length is 4.44 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.03 | air |  |
+| 1 | infinity | 0.03 | air | stop |
 | 2 | 2.9776 | 0.653 | 1.547 / 56.1 | element 1, asphere |
 | 3 | -6.7918 | 0.155 | air | asphere |
 | 4 | -9.4028 | 0.398 | 1.547 / 56.1 | element 2, asphere |

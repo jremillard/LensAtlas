@@ -78,3 +78,5 @@ Materials are index / Abbe number.
 - The eyepiece is listed from the display to the eye. The exit pupil is 2.5 inches behind surface 11
   and the display 0.500547 in front of surface 1.
 - Converted from inches.
+- Stop: the pupil is at the observer's eye, 2.5 inches (63.5 mm) behind surface 11 as printed in
+  the patent. The lens is traced towards the eye with parallel light, so this place is not used.

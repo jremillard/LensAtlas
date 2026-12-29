@@ -67,3 +67,5 @@ Materials are index / Abbe number.
   `US05751495-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Stop: the drawing shows the eye in front of surface 1, but the patent does not print its
+  distance.

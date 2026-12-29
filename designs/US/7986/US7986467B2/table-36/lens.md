@@ -32,7 +32,7 @@ and 7 aspheric surfaces. The focal length is 4 to 11.44 mm at f/2.87 to 5.57, wi
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 7. The patent says that the rim of this lens on the object side is the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -55,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | -14.529 | d4 | air | asphere |
 | 5 | -5.426 | 0.5 | 1.53 / 55.8 | element 3, asphere |
 | 6 | -17.386 | d6 | air |  |
-| 7 | 3.407 | 1.72 | 1.743 / 49.3 | element 4, asphere |
+| 7 | 3.407 | 1.72 | 1.743 / 49.3 | element 4, asphere, stop |
 | 8 | -6.164 | 0.39 | air | asphere |
 | 9 | -760.084 | 1.4 | 1.821 / 24.1 | element 5 |
 | 10 | 2.202 | d10 | air | asphere |

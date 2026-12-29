@@ -67,3 +67,5 @@ Materials are index / Abbe number.
   `US04497546-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Stop: the pupil is at the observer's eye, 19.44 behind surface 10 as printed in the patent. The
+  lens is traced towards the eye with parallel light, so this place is not used.

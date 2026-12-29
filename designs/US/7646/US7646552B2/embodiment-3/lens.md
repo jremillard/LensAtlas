@@ -31,7 +31,7 @@ optical system". It has 4 elements and 8 aspheric surfaces. The focal length is 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +40,7 @@ optical system". It has 4 elements and 8 aspheric surfaces. The focal length is 
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.68 | 0.747 | 1.571 / 63.1 | element 1, asphere |
+| 1 | 1.68 | 0.747 | 1.571 / 63.1 | element 1, asphere, stop |
 | 2 | -9.36 | 0.08 | air | asphere |
 | 3 | -10.978 | 0.38 | 1.614 / 25.6 | element 2, asphere |
 | 4 | 4.397 | 0.774 | air | asphere |

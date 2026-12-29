@@ -77,3 +77,5 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 15.9379). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Stop: the pupil is at the observer's eye, about 16.4 behind surface 15 as printed in the patent.
+  The lens is traced towards the eye with parallel light, so this place is not used.

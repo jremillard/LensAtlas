@@ -30,7 +30,7 @@ is 200 mm at f/5.71.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1. It is the exit pupil of the microscope objective in front of the lens.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -39,7 +39,7 @@ is 200 mm at f/5.71.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 130 | air |  |
+| 1 | infinity | 130 | air | stop |
 | 2 | 1828.1 | 14 | 1.4978 / 82.57 | element 1 |
 | 3 | -66.7 | 18 | 1.67 / 47.14 | element 2 |
 | 4 | -1762.8 | 14 | air |  |

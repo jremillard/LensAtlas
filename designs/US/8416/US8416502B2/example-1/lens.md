@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 55.5 mm at f/2, with a half field o
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 15. The drawing marks element 9, the lens with the smallest diameter, as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 13.4181 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -52,7 +52,7 @@ spherical surfaces only. The focal length is 55.5 mm at f/2, with a half field o
 | 12 | 978.174 | 2.24 | air |  |
 | 13 | -74.906 | 1.7 | 1.57171 / 42.3 | element 8 |
 | 14 | 210.908 | 60.72 | air |  |
-| 15 | -41.246 | 1.7 | 1.72416 / 37.1 | element 9 |
+| 15 | -41.246 | 1.7 | 1.72416 / 37.1 | element 9, stop |
 | 16 | 86.206 | 1.85 | air |  |
 | 17 | -539.073 | 3.65 | 1.70795 / 54.5 | element 10 |
 | 18 | -67.957 | 0.53 | air |  |

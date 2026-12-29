@@ -82,3 +82,5 @@ Materials are index / Abbe number.
   there.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d9 = 4.51604, 11.92342; d14 = 11.67843, 4.27105.
+- Stop: the drawing shows it behind the last lens group, but the patent does not print its
+  distance.

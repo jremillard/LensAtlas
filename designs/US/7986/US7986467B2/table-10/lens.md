@@ -32,7 +32,7 @@ of 32.45 to 12 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 9. The patent says that the rim of this lens on the object side is the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -57,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -7.974 | d6 | air | asphere |
 | 7 | -5.572 | 0.5 | 1.53 / 55.8 | element 3, asphere |
 | 8 | 36.961 | d8 | air |  |
-| 9 | 3.088 | 1.71 | 1.583 / 59.5 | element 4, asphere |
+| 9 | 3.088 | 1.71 | 1.583 / 59.5 | element 4, asphere, stop |
 | 10 | -4.841 | 0.4 | air | asphere |
 | 11 | 13.115 | 1.4 | 1.821 / 24.1 | element 5 |
 | 12 | 2.218 | d12 | air | asphere |

@@ -72,3 +72,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The conic number of surface 3 is printed as 1; the Zemax file has another sign or value.
+- Stop: the pupil is at the observer's eye, 13 behind surface 8 as printed in the patent. The lens
+  is traced towards the eye with parallel light, so this place is not used.

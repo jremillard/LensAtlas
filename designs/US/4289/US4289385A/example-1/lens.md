@@ -75,3 +75,4 @@ Materials are index / Abbe number.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d5 = 3.591, 1.80518, 25.4.
 - The Zemax file is 0.50001 times as large as the lens in the patent.
+- Stop: the drawing shows it behind the last lens, but the patent does not print its distance.

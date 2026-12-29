@@ -31,7 +31,7 @@ An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Eyepiece opt
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 11.7 in front of surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 25.0 degrees.
 - Image plane at the printed distance, the last thickness.

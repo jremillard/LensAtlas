@@ -70,3 +70,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The formula for the aspheric surfaces is a picture, so the text does not show it. The conic
   constant is read the usual way, 0 for a sphere.
+- Stop: the drawing shows the eye in front of surface 1, but the patent does not print its
+  distance.
