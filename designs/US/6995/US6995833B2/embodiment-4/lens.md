@@ -34,7 +34,7 @@ The field lies beside the axis.
 
 - Object at a distance of 59.03313 from surface 1.
 - Stop: surface 56.
-- Numerical aperture at the image 0.85.
+- Numerical aperture at the object 0.2125.
 - Field: image heights up to 15.5.
 - Image: surface 73, plane.
 
@@ -158,3 +158,5 @@ Materials: the indices are CaF2 1.56 at 157.6 nm.
   least 26 x 7 mm.
 - US7053986B2 has the same table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the patent gives the numerical aperture at the image, 0.85. At the object it is
+  smaller by the magnification.

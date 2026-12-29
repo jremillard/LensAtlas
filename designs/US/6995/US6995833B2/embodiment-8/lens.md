@@ -34,7 +34,7 @@ The field lies beside the axis. Water fills the gap between the last lens and th
 
 - Object at a distance of 145.94546 from surface 1.
 - Stop: surface 52.
-- Numerical aperture at the image 1.3.
+- Numerical aperture at the object 0.216667.
 - Field: image heights up to 13.75.
 - Image: surface 61, plane.
 
@@ -143,3 +143,5 @@ Materials: the indices are SiO2 1.5609, CaF2 1.5018, water 1.437 at 193.0 nm.
   least 17 x 8 mm.
 - US7053986B2 has the same tables, but its text lost half of the aspheric terms.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the patent gives the numerical aperture at the image, 1.3. At the object it is
+  smaller by the magnification.
