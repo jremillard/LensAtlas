@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 1 mm
+# Optical disc lens or collimator, 4 elements, 1 mm
 
 - lens: US4472034A/embodiment-1
 - source: US4472034A
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: optical disc lens or collimator
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -12,27 +12,28 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.45
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.78
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Optical read-out lens system for
-optically recorded disks". It has 4 elements with spherical surfaces only. The focal length is 1 mm.
+An optical disc lens or collimator by Olympus Optical Co., Ltd. from the patent "Optical read-out
+lens system for optically recorded disks". It has 4 elements with spherical surfaces only. The focal
+length is 1 mm, with a numerical aperture of 0.45.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.78 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.9. The patent prints the
   numerical aperture, 0.45, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -45,7 +46,7 @@ optically recorded disks". It has 4 elements with spherical surfaces only. The f
 | 4 | -2.0628 | 0.0222 | air |  |
 | 5 | 2.0628 | 0.3578 | 1.74404 / 26.52 | element 3 |
 | 6 | infinity | 0.0222 | air |  |
-| 7 | 0.8949 | 0.34 | 1.76587 | element 4 |
+| 7 | 0.8949 | 0.34 | 1.76587 / 25.68 | element 4 |
 | 8 | 1.3536 | 0.815673 | air | to the image |
 
 Materials are index / Abbe number.
@@ -55,9 +56,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.816 | mm | 0.00326 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
+- The cover glass, t = 0.2667 thick with an index of 1.4886 at 780 nm. The printed working distance
+  is the focus without it.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

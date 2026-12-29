@@ -30,9 +30,9 @@ elements with spherical surfaces only. The focal length is 195 to 77.2 mm at f/4
 ## System
 
 - Object at infinity.
-- Stop: surface 17.
+- Stop: 1.4 behind surface 17, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d28 |
@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -58.573 | 0.12 | air |  |
 | 15 | 62.726 | 3.3 | 1.51763 / 53.47 | element 9 |
 | 16 | -65.386 | 1.95 | 1.80518 / 25.43 | element 10 |
-| 17 | 290.458 | 2.8 | air | stop |
+| 17 | 290.458 | 2.8 | air |  |
 | 18 | 40.612 | 5.828 | 1.48749 / 70.15 | element 11 |
 | 19 | -55.165 | 1.523 | 1.72342 / 37.99 | element 12 |
 | 20 | 44.16 | 0.351 | air |  |
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the table names it beside the space after surface 17. The middle of the space is taken.

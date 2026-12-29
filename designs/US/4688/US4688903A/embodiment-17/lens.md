@@ -5,7 +5,7 @@
 - example: Embodiment 17, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -52,10 +52,10 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A1 | A2 | A3 | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | 0.0333543 | -3.14012E-07 | -2.05342E-08 | 4.07069E-09 | -9.67727E-12 | 2.64024E-12 | -1.43852E-14 | 1.09407E-15 |
-| 8 | -0.437028 | -4.06839E-06 | 6.51751E-08 | -3.94972E-08 | -2.19889E-11 | 1.23884E-10 | 1.95126E-14 | -3.19975E-13 |
+| 4 | 0.0333543 | -3.14012E-07 | -2.05342E-08 | 4.07069E-09 | -9.67727E-12 | 2.64024E-12 | -1.43852E-14 | 1.0940700000000002E-15 |
+| 8 | -0.437028 | -4.06839E-06 | 6.517509999999999E-08 | -3.9497200000000004E-08 | -2.1988899999999998E-11 | 1.23884E-10 | 1.95126E-14 | -3.19975E-13 |
 
 ## Expected results
 

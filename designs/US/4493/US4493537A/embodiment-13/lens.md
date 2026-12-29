@@ -8,18 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: 59
 - wavelength_um: 0.5876
 - reading: program
+- numerical_aperture: 0.0129
 
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system for
-endoscopes". It has 5 elements with spherical surfaces only. The focal length is 1 mm, with a half
-field of 59 degrees.
+endoscopes". It has 5 elements with spherical surfaces only. The focal length is 1 mm, with a
+numerical aperture of 0.0129, with a half field of 59 degrees.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ field of 59 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 15 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.0129.
 - Half field: 59.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +49,7 @@ field of 59 degrees.
 | 7 | -2.934 | 0.099 | air |  |
 | 8 | 2.852 | 1.825 | 1.618 / 63.38 | element 4 |
 | 9 | -1.638 | 0.434 | 1.84666 / 23.9 | element 5 |
-| 10 | -22.031 | 0.910581 | air | to the image |
+| 10 | -22.031 | 0.974 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The image height IH = 0.89 at the edge of the field.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

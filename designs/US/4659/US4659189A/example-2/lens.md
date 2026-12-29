@@ -30,17 +30,16 @@ of 12.2 to 4.12 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 100 | 5.6 | 12.2 | 5.5063 | 38.4072 | 10.0201 | 80.035833 |
-| 2 | 200 | not given | not given | 47.4063 | 20.8317 | 6.6455 | 80.031152 |
-| 3 | 300 | not given | 4.125 | 61.2863 | 3.3863 | 17.1509 | 80.021823 |
+| 2 | 200 | 5.6 | not given | 47.4063 | 20.8317 | 6.6455 | 80.031152 |
+| 3 | 300 | 5.6 | 4.125 | 61.2863 | 3.3863 | 17.1509 | 80.021823 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

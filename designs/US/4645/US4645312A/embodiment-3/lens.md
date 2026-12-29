@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic lens system". It has 6
-elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
+elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of 35
+degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,3 +69,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Field: the text gives a full angle of about 70 degrees for the lenses of this invention, not for
+  this table alone.

@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 100 mm
+# Camera lens, 5 elements, 100 mm, f/3.5
 
 - lens: US4576448A/embodiment-8
 - source: US4576448A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic lens system for compact
-cameras". It has 5 elements with spherical surfaces only. The focal length is 100 mm.
+cameras". It has 5 elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with
+a half field of 35 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ cameras". It has 5 elements with spherical surfaces only. The focal length is 10
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 3.9025 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,3 +66,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Field: the text gives F/3.5 and a full angle of about 70 degrees for the lenses of this invention,
+  not for this table alone.
+- Stop: the text says that it is in front of the fourth lens. The middle of the space is taken.

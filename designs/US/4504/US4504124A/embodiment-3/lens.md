@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 36.22 to 101.35 mm
+# Zoom lens, 15 elements, 36.22 to 101.35 mm, f/4
 
 - lens: US4504124A/embodiment-3
 - source: US4504124A
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36.22 to 101.35
-- f_number: not given
-- half_field_deg: 1.72
+- f_number: 4
+- half_field_deg: 32 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 15 elements with
-spherical surfaces only. The focal length is 36.22 to 101.35 mm, with a half field of 1.72 degrees.
-The table gives 3 positions.
+spherical surfaces only. The focal length is 36.22 to 101.35 mm at f/4, with a half field of 32 to
+12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d20 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36.22 | not given | 1.72 | 0.63 | 15.2 | 10.43 | 49.64535 |
-| 2 | 60.588 | not given | not given | 12.09 | 8.02 | 6.84 | 60.334074 |
-| 3 | 101.35 | not given | not given | 20.78 | 1.64 | 3.39 | 73.069022 |
+| 1 | 36.22 | 4 | 32 | 0.63 | 15.2 | 10.43 | 49.64535 |
+| 2 | 60.588 | 4 | not given | 12.09 | 8.02 | 6.84 | 60.334074 |
+| 3 | 101.35 | 4 | 12 | 20.78 | 1.64 | 3.39 | 73.069022 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the text gives F/4 for the lenses of this invention, not for this table alone.
+- Field: the text gives full angles of 64 to 24 degrees for the zoom range of the lenses of this
+  invention, not for this table alone.
+- Stop: the text says that it is just in front of the third lens group. Its distance is not printed.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 77.85 to 192.34
 - f_number: 4.5
-- half_field_deg: 17.25 to 38.92
+- half_field_deg: 17.25 to 7.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Telephoto zoom lens". It has 10 elements with
 spherical surfaces only. The focal length is 77.85 to 192.34 mm at f/4.5, with a half field of 17.25
-to 38.92 degrees. The table gives 3 positions.
+to 7.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ to 38.92 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 77.85 | 4.5 | 17.25 | 1.562 | 14.8 | 50.011696 |
 | 2 | 139.43 | 4.5 | not given | 44.622 | 7.74 | 50.011766 |
-| 3 | 192.34 | 4.5 | 38.925 | 59.598 | 1.674 | 50.007983 |
+| 3 | 192.34 | 4.5 | 7.15 | 59.598 | 1.674 | 50.007983 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

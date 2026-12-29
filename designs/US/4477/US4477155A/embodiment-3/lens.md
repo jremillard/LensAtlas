@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -32,7 +32,7 @@ field of 29.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 29.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -53,7 +53,7 @@ field of 29.5 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 |
+| surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 8 | 0 | 1.244E-06 | 5.194E-09 | 3.326E-12 |
 
@@ -72,3 +72,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent numbers the even coefficients a1 to a5 for the powers 2 to 10: a2 belongs to r^4.

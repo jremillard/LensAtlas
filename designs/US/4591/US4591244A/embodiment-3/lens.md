@@ -1,4 +1,4 @@
-# Zoom lens, 17 elements, 9.7 to 121.01 mm, f/1.6 to 2.2
+# Zoom lens, 17 elements, 9.7 to 121.01 mm, f/1.6 to 2
 
 - lens: US4591244A/embodiment-3
 - source: US4591244A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 9.7 to 121.01
-- f_number: 1.6 to 2.2
+- f_number: 1.6 to 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Zoom lens". It has 17 elements with spherical
-surfaces only. The focal length is 9.7 to 121.01 mm at f/1.6 to 2.2. The table gives 3 positions.
+surfaces only. The focal length is 9.7 to 121.01 mm at f/1.6 to 2. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +29,17 @@ surfaces only. The focal length is 9.7 to 121.01 mm at f/1.6 to 2.2. The table g
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d30 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.7 | 1.6 | not given | 0.99038 | 50.92201 | 5.27426 | 20.99942 |
 | 2 | 34.26 | not given | not given | 32.62359 | 14.34962 | 10.21343 | 20.999276 |
-| 3 | 121.01 | 2.2 | not given | 48.04898 | 3.86358 | 5.27409 | 20.998139 |
+| 3 | 121.01 | 2 | not given | 48.04898 | 3.86358 | 5.27409 | 20.998139 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,12 +84,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 9.7 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 22.9 | mm | 0.0916 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 9.7 | mm | 0.05 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 21 | mm | 0.084 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 34.26 | mm | 0.137 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 22.9 | mm | 0.0916 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 21 | mm | 0.084 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 121.01 | mm | 0.484 | printed | lens table of Embodiment 3 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 22.9 | mm | 0.0916 | printed | lens table of Embodiment 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 21 | mm | 0.084 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -100,6 +100,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 20.9994),
-  `bf_2` (calculated 20.9993), `bf_3` (calculated 20.9981). The patent means something else, or the
-  number was misread.

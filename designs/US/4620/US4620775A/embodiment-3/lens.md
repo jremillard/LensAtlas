@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 100 mm
+# Camera lens, 3 elements, 100 mm, f/8
 
 - lens: US4620775A/embodiment-3
 - source: US4620775A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 8
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ricoh Company, Ltd. from the patent "Front-diaphragm wide angle lens". It has 3
-elements with spherical surfaces only. The focal length is 100 mm.
+elements with spherical surfaces only. The focal length is 100 mm at f/8, with a half field of 35
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 6.44 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

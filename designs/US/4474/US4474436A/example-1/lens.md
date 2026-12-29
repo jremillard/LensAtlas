@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 32.1 to 50.2 mm
+# Zoom lens, 8 elements, 32.1 to 50.2 mm, f/4.8 to 4.5
 
 - lens: US4474436A/example-1
 - source: US4474436A
@@ -8,18 +8,20 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 32.1 to 50.2
-- f_number: not given
+- f_number: 4.8 to 4.5
 - half_field_deg: 22.6 to 13.8
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.096 to -0.158
 
 ## Description
 
 A zoom lens by Asahi Kogakukogyo Kabushiki Kaisha from the patent "Finite distance zoom lens
-system". It has 8 elements with spherical surfaces only. The focal length is 32.1 to 50.2 mm, with a
-half field of 22.6 to 13.8 degrees. The table gives 2 positions.
+system". It has 8 elements with spherical surfaces only. The focal length is 32.1 to 50.2 mm at
+f/4.8 to 4.5, with a half field of 22.6 to 13.8 degrees, at a magnification of -0.096 to -0.158. The
+table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +31,17 @@ half field of 22.6 to 13.8 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d16 |
-|---|---|---|---|---|---|
-| 1 | 32.1 | not given | 22.6 | 50.33 | 35.802549 |
-| 2 | 50.2 | not given | 13.8 | 3 | 42.351814 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d6 | d16 |
+|---|---|---|---|---|---|---|---|
+| 1 | 32.1 | 4.8 | 22.6 | 305.539 | -0.096 | 50.33 | 38.901068 |
+| 2 | 50.2 | 4.5 | 13.8 | 341.51 | -0.158 | 3 | 50.260433 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,10 +73,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 32.1 | mm | 0.128 | printed | lens table of Example 1 in text.md |
+| m_1 | magnification, absolute value, object at the given distance | position 1 | 0.096 |  | 0.00096 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 50.2 | mm | 0.201 | printed | lens table of Example 1 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 0.158 |  | 0.00158 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
+- A numerical aperture of 0.1.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -81,3 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent does not print the object distances. They were calculated from the printed distance
+  from object to image, L = 436.8. The printed magnifications then follow.

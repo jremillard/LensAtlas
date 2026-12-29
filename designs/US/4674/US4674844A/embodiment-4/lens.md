@@ -1,9 +1,9 @@
-# Wide-angle lens, 6 elements, 1 mm, f/3.78
+# Endoscope objective, 6 elements, 1 mm, f/3.78
 
 - lens: US4674844A/embodiment-4
 - source: US4674844A
 - example: Embodiment 4, in text.md
-- type: wide-angle lens
+- type: endoscope objective
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A wide-angle lens by Olympus Optical Co., Ltd. from the patent "Objective lens system for an
+An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system for an
 endscope". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.78, with
 a half field of 57.5 degrees.
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24.5 to 49.1
 - f_number: 4
-- half_field_deg: 42 to 32
+- half_field_deg: 42 to 23.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 12
 elements with spherical surfaces only. The focal length is 24.5 to 49.1 mm at f/4, with a half field
-of 42 to 32 degrees. The table gives 3 positions.
+of 42 to 23.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ of 42 to 32 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d19 | d22 |
 |---|---|---|---|---|---|---|
 | 1 | 24.5 | 4 | 42 | 24.13 | 1 | 36.838466 |
-| 2 | 35 | 4 | not given | 10.24 | 6.02 | 43.346329 |
-| 3 | 49.1 | 4 | 32 | 1 | 14.3 | 51.920988 |
+| 2 | 35 | 4 | 32 | 10.24 | 6.02 | 43.346329 |
+| 3 | 49.1 | 4 | 23.5 | 1 | 14.3 | 51.920988 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

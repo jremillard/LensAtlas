@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.8 to 82.5
 - f_number: 3.6 to 4.6
-- half_field_deg: not given
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 13
-elements with spherical surfaces only. The focal length is 28.8 to 82.5 mm at f/3.6 to 4.6. The
-table gives 3 positions.
+elements with spherical surfaces only. The focal length is 28.8 to 82.5 mm at f/3.6 to 4.6, with a
+half field of 38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,14 +30,14 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d17 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.6 | not given | 30.69 | 3.9 | 20.79 | 41.28903 |
+| 1 | 28.8 | 3.6 | 38 | 30.69 | 3.9 | 20.79 | 41.28903 |
 | 2 | 50 | 4 | not given | 10.42 | 12.29 | 12.4 | 49.678838 |
 | 3 | 82.5 | 4.6 | not given | 0.8 | 23.19 | 1.5 | 60.569539 |
 
@@ -90,3 +90,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of about 76 degrees at the wide end for the lenses of this
+  invention, not for this table alone.
+- Stop: the text recommends a place at the third lens group, without a distance.

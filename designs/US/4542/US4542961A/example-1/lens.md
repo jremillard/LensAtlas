@@ -31,7 +31,7 @@ and one aspheric surface. The focal length is 100 mm at f/3.5, with a half field
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.53 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -49,9 +49,9 @@ and one aspheric surface. The focal length is 100 mm at f/3.5, with a half field
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 3 | 0.000000000000002 | 1.05E-10 |
+| surface | K | A6 | A8 | A10 |
+|---|---|---|---|---|
+| 3 | 0 | 1.05E-10 | 4.57E-13 | 2E-15 |
 
 ## Expected results
 
@@ -68,3 +68,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The space D6 behind the last lens goes to the diaphragm.

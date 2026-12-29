@@ -7,19 +7,20 @@
 - elements: 7
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 1
 - f_number: 2.8
 - half_field_deg: 23
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.5
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Large relative aperture objective lens". It
 has 7 elements with spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of
-23 degrees.
+23 degrees, at a magnification of -0.5. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +30,20 @@ has 7 elements with spherical surfaces only. The focal length is 1 mm at f/2.8, 
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d6 | d11 | d13 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 2.8 | 23 | infinity | 0 | 0.1406 | 0.0685 | 0.711426 |
+| 2 | not given | not given | not given | 2.7282 | -0.5 | 0.2009 | 0.0081 | 1.260479 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,14 +54,14 @@ has 7 elements with spherical surfaces only. The focal length is 1 mm at f/2.8, 
 | 3 | 0.3508 | 0.0711 | 1.6968 / 55.5 | element 2 |
 | 4 | 0.5912 | 0.0198 | air |  |
 | 5 | 5.4263 | 0.0212 | 1.59551 / 39.2 | element 3 |
-| 6 | 0.3022 | 0.1406 | air |  |
+| 6 | 0.3022 | d6 | air |  |
 | 7 | -0.2784 | 0.0156 | 1.59551 / 39.2 | element 4 |
 | 8 | 1627.089 | 0.056 | 1.6968 / 55.5 | element 5 |
 | 9 | -0.3224 | 0.0029 | air |  |
 | 10 | -5.1237 | 0.0399 | 1.7725 / 49.6 | element 6 |
-| 11 | -1.0743 | 0.0685 | air |  |
+| 11 | -1.0743 | d11 | air |  |
 | 12 | 4.0213 | 0.031 | 1.51633 / 64.1 | element 7 |
-| 13 | infinity | 0.711426 | air | to the image |
+| 13 | infinity | d13 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,7 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Example 3 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 0.5 |  | 0.05 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -69,3 +80,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is in the variable space between the first and the second lens
+  component.
+- Position 2 is the setting for a magnification of 1/2. Its object distance is not printed; 2.7282
+  was calculated from the magnification.

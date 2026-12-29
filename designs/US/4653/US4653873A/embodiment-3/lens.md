@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 24.8 to 72.8 mm, f/4 to 85.4
+# Zoom lens, 15 elements, 24.8 to 72.8 mm, f/4
 
 - lens: US4653873A/embodiment-3
 - source: US4653873A
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 24.8 to 72.8
-- f_number: 4 to 85.4
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 42.7 to 16.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 24.8 to 72.8 mm at f/4 to 85.4. The table gives 3 positions.
+surfaces only. The focal length is 24.8 to 72.8 mm at f/4, with a half field of 42.7 to 16.1
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +30,16 @@ surfaces only. The focal length is 24.8 to 72.8 mm at f/4 to 85.4. The table giv
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d16 | d21 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 24.8 | 4 | not given | 31.949 | 3.708 | 9.259 | 41.583794 |
-| 2 | 42.49 | not given | not given | 12.018 | 9.876 | 5.946 | 49.006085 |
-| 3 | 72.8 | 85.4 | not given | 1.433 | 19.311 | 1.457 | 59.788575 |
+| 1 | 24.8 | 4 | 42.7 | 31.949 | 3.708 | 9.259 | 41.583794 |
+| 2 | 42.49 | 4 | not given | 12.018 | 9.876 | 5.946 | 49.006085 |
+| 3 | 72.8 | 4 | 16.1 | 1.433 | 19.311 | 1.457 | 59.788575 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 35.025 | 7.6 | air |  |
 | 3 | 188.753 | 4.5 | 1.6968 / 55.46 | element 2 |
 | 4 | -147.207 | 0.1 | air |  |
-| 5 | 105.648 | 1.4 | 1.62041 / 60 | element 3 |
+| 5 | 105.648 | 1.4 | 1.62041 / 60.34 | element 3 |
 | 6 | 40.548 | 5.1 | air |  |
 | 7 | -191.182 | 1.3 | 1.755 / 52.33 | element 4 |
 | 8 | 24.566 | 5.5 | 1.84666 / 23.83 | element 5 |
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group. The space is variable
+  and no distance is printed.

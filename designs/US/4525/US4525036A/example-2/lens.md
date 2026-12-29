@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 5.95 mm
+# Zoom lens, 14 elements, 1 to 5.95 mm, f/1.45
 
 - lens: US4525036A/example-2
 - source: US4525036A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 5.95
-- f_number: not given
+- f_number: 1.45
 - half_field_deg: 26 to 4.7
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Tokyo Shibaura Denki Kabushiki Kaisha from the patent "Zoom lens". It has 14 elements
-with spherical surfaces only. The focal length is 1 to 5.95 mm, with a half field of 26 to 4.7
-degrees. The table gives 3 positions.
+with spherical surfaces only. The focal length is 1 to 5.95 mm at f/1.45, with a half field of 26 to
+4.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: behind surface 12, at the distance s12 in the table, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d28 |
-|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 26 | 0.112 | 3.008 | 0.391 | 0.040084 |
-| 2 | 2.848 | not given | not given | 2.066 | 0.771 | 0.674 | 0.040685 |
-| 3 | 5.95 | not given | 4.7 | 2.9 | 0.263 | 0.348 | 0.042474 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | s12 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.45 | 26 | 0.112 | 3.008 | 0.391 | 0.276 | 0.040084 |
+| 2 | 2.848 | 1.45 | not given | 2.066 | 0.771 | 0.674 | 0.559 | 0.040685 |
+| 3 | 5.95 | 1.45 | 4.7 | 2.9 | 0.263 | 0.348 | 0.233 | 0.042474 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

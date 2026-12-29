@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 29 to 82.2
 - f_number: 4
-- half_field_deg: 36.8 to 14.5
+- half_field_deg: 36.8 to 14.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of the rear focusing type". It has
 13 elements with spherical surfaces only. The focal length is 29 to 82.2 mm at f/4, with a half
-field of 36.8 to 14.5 degrees. The table gives 3 positions.
+field of 36.8 to 14.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ field of 36.8 to 14.5 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d20 | d25 |
 |---|---|---|---|---|---|---|
 | 1 | 29 | 4 | 36.8 | 41.82 | 1.477 | 35.849895 |
-| 2 | 56 | 4 | 14.7 | 11.321 | 5.397 | 51.539246 |
-| 3 | 82.2 | 4 | 14.5 | 0.733 | 9.077 | 66.270356 |
+| 2 | 56 | 4 | not given | 11.321 | 5.397 | 51.539246 |
+| 3 | 82.2 | 4 | 14.7 | 0.733 | 9.077 | 66.270356 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

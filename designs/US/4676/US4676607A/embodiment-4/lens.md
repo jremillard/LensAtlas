@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 100 mm
+# Camera lens, 4 elements, 100 mm, f/2.8
 
 - lens: US4676607A/embodiment-4
 - source: US4676607A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 31.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Nippon Kogaku K. K. from the patent "Behind stop lens". It has 4 elements with
-spherical surfaces only. The focal length is 100 mm, with a half field of 31.4 degrees.
+spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of 31.4 degrees.
 
 ## Conventions
 
@@ -29,8 +29,8 @@ spherical surfaces only. The focal length is 100 mm, with a half field of 31.4 d
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -55,11 +55,11 @@ Materials are index / Abbe number.
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 4 in text.md |
 | f_element1 | focal length of element 1 in air |  | 70.7 | mm | 0.566 | printed | lens table of Embodiment 4 in text.md |
 | f_element2 | focal length of element 2 in air |  | -36 | mm | 0.288 | printed | lens table of Embodiment 4 in text.md |
-| f_element3 | focal length of element 3 in air |  | 47 | mm | 0.376 | printed | lens table of Embodiment 4 in text.md |
 | bf | paraxial focus from the last surface of the table |  | 77.285 | mm | 0.309 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
+- The focal length of the cemented third component, surfaces 5 to 7: 47.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -67,5 +67,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated
-  31.0108). The patent means something else, or the number was misread.
+- Stop: the text says that it is behind the last lens. The distance is not printed.

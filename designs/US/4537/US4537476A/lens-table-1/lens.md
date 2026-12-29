@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 1 mm
+# Camera lens, 7 elements, 1 mm, f/1.6
 
 - lens: US4537476A/lens-table-1
 - source: US4537476A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Sony Corporation from the patent "Retro-focus type wide angle lens". It has 7
-elements with spherical surfaces only. The focal length is 1 mm.
+elements with spherical surfaces only. The focal length is 1 mm at f/1.6, with a half field of 33
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 33 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
