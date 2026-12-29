@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 71.8 to 196.8
 - f_number: 4.5
-- half_field_deg: 6.3 to 35.9
+- half_field_deg: 16.7 to 6.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 71.8 to 196.8 mm at f/4.5, with a half field of 6.3 to 35.9
+surfaces only. The focal length is 71.8 to 196.8 mm at f/4.5, with a half field of 16.7 to 6.3
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -32,14 +32,14 @@ degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d14 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 71.8 | 4.5 | 6.3 | 0.42 | 34.272 | 20.613 | 16.365 | 36.733 | 49.478522 |
-| 2 | 136.7 | 4.5 | 16.7 | 34.752 | 17.652 | 2.902 | 8.537 | 44.561 | 49.472084 |
-| 3 | 196.8 | 4.5 | 35.9 | 42.675 | 2.258 | 10.373 | 6.73 | 46.367 | 49.459472 |
+| 1 | 71.8 | 4.5 | 16.7 | 0.42 | 34.272 | 20.613 | 16.365 | 36.733 | 49.478522 |
+| 2 | 136.7 | 4.5 | not given | 34.752 | 17.652 | 2.902 | 8.537 | 44.561 | 49.472084 |
+| 3 | 196.8 | 4.5 | 6.3 | 42.675 | 2.258 | 10.373 | 6.73 | 46.367 | 49.459472 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints the range from the small to the large angle, 12.6° first. The large angle
+  belongs to the short focal length.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100 to 283
 - f_number: 4
-- half_field_deg: 36.8 to 50
+- half_field_deg: 36.8 to 14.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "High variable magnification wide angle zoom
 lens". It has 13 elements with spherical surfaces only. The focal length is 100 to 283 mm at f/4,
-with a half field of 36.8 to 50 degrees. The table gives 3 positions.
+with a half field of 36.8 to 14.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ with a half field of 36.8 to 50 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d20 | d25 |
 |---|---|---|---|---|---|---|
 | 1 | 100 | 4 | 36.8 | 145.27 | 4.04 | 126.919992 |
 | 2 | 193 | 4 | not given | 38.93 | 26.25 | 170.00983 |
-| 3 | 283 | 4 | 50 | 2.23 | 46.91 | 210.094076 |
+| 3 | 283 | 4 | 14.7 | 2.23 | 46.91 | 210.094076 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says only that it is in the second lens group.

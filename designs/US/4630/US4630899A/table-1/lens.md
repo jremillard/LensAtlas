@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 72 to 145.14
 - f_number: 4.5
-- half_field_deg: 18.58 to 36
+- half_field_deg: 18.58 to 9.42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens having movable diaphragm". It has
 12 elements with spherical surfaces only. The focal length is 72 to 145.14 mm at f/4.5, with a half
-field of 18.58 to 36 degrees. The table gives 3 positions.
+field of 18.58 to 9.42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ field of 18.58 to 36 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d14 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 72 | 4.5 | 18.58 | 5.012 | 29.575 | 1 | 82.278172 |
 | 2 | 108.06 | 4.5 | not given | 20.568 | 14.019 | 16.556 | 82.244846 |
-| 3 | 145.14 | 4.5 | 36 | 31.598 | 2.989 | 27.586 | 82.232223 |
+| 3 | 145.14 | 4.5 | 9.42 | 31.598 | 2.989 | 27.586 | 82.232223 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

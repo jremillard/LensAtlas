@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 5.56 mm
+# Zoom lens, 14 elements, 1 to 5.56 mm, f/1.6 to 2.4
 
 - lens: US4846563A/example-2
 - source: US4846563A
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 1 to 5.56
-- f_number: not given
-- half_field_deg: 23.8
+- f_number: 1.6 to 2.4
+- half_field_deg: 23.8 to 4.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens of large aperture ratio".
-It has 14 elements with spherical surfaces only. The focal length is 1 to 5.56 mm, with a half field
-of 23.8 degrees. The table gives 2 positions.
+It has 14 elements with spherical surfaces only. The focal length is 1 to 5.56 mm at f/1.6 to 2.4,
+with a half field of 23.8 to 4.5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,14 +31,14 @@ of 23.8 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 23.8 | 0.0907 | 1.5412 | 0.2329 | 1.189995 |
-| 2 | 5.56 | not given | not given | 1.5128 | 0.2586 | 0.0934 | 1.190221 |
+| 1 | 1 | 1.6 | 23.8 | 0.0907 | 1.5412 | 0.2329 | 1.189995 |
+| 2 | 5.56 | 2.4 | 4.5 | 1.5128 | 0.2586 | 0.0934 | 1.190221 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

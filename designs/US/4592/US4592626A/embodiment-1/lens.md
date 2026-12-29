@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 61.5 to 175.5 mm
+# Zoom lens, 14 elements, 61.5 to 175.5 mm, f/4
 
 - lens: US4592626A/embodiment-1
 - source: US4592626A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 61.5 to 175.5
-- f_number: not given
+- f_number: 4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 14
-elements with spherical surfaces only. The focal length is 61.5 to 175.5 mm. The table gives 3
-positions.
+elements with spherical surfaces only. The focal length is 61.5 to 175.5 mm at f/4. The table gives
+3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d24 | d28 |
-|---|---|---|---|---|---|---|---|
-| 1 | 61.5 | not given | not given | 4.091 | 34.895 | 5.43 | 54.388876 |
-| 2 | 103.9 | not given | not given | 28.48 | 20.671 | 8.158 | 54.38588 |
-| 3 | 175.5 | not given | not given | 38.591 | 0.654 | 18.064 | 54.373624 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | s14 | d24 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 61.5 | 4 | not given | 4.091 | 34.895 | 34.695 | 5.43 | 54.388876 |
+| 2 | 103.9 | 4 | not given | 28.48 | 20.671 | 20.471 | 8.158 | 54.38588 |
+| 3 | 175.5 | 4 | not given | 38.591 | 0.654 | 0.454 | 18.064 | 54.373624 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

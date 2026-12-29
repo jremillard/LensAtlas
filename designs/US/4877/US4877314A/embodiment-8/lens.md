@@ -18,7 +18,7 @@
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system for
-endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm at f/3.17, with a
+endoscopes". It has 6 elements and one aspheric surface. The focal length is 1 mm at f/3.17, with a
 half field of 4.97 degrees.
 
 ## Conventions
@@ -50,7 +50,7 @@ half field of 4.97 degrees.
 | 7 | infinity | 0.0386 | 1.883 / 40.78 |  |
 | 8 | infinity | 0.2171 | air |  |
 | 9 | infinity | 0.1249 | 1.72916 / 54.68 | element 3 |
-| 10 | -0.2093 | 0.0409 | 1.84666 / 23.78 | element 4, asphere |
+| 10 | -0.2093 | 0.0409 | 1.84666 / 23.78 | element 4 |
 | 11 | -0.3084 | 0.0116 | air |  |
 | 12 | 0.4202 | 0.1534 | 1.58913 / 60.97 | element 5 |
 | 13 | -0.2367 | 0.0478 | 1.84666 / 23.78 | element 6 |
@@ -62,19 +62,17 @@ Materials are index / Abbe number.
 
 | surface | K | A2 | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 1.0137E-02 | -1.0189E-01 | 1.1959E-01 | -3.974E-01 | 0 | 0 | 0 |
-| 10 | 0 | 0 | 0 | 0 | 0 | 6.9975E-04 | -1.3322E-04 | -1.5945E-05 |
+| 1 | 0 | 1.0137E-02 | -1.0189E-01 | 1.1959E+00 | -3.974E+00 | 6.9975E-04 | -1.3322E-04 | -1.5945E-05 |
 
 | surface | A16 | A18 | A20 |
 |---|---|---|---|
-| 1 | 0 | 0 | 0 |
-| 10 | 8.5493E-08 | -1.655E-07 | 1.6233E-09 |
+| 1 | 8.5493E-08 | -1.655E-07 | 1.6233E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 8 in text.md |
+| f | focal length |  | 1 | mm | 0.004 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 

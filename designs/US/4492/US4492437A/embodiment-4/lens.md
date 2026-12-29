@@ -30,9 +30,9 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 13.
+- Stop: not given in the text. Use surface 14. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d22 |
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 156.528 | d10 | air |  |
 | 11 | 204.337 | 5 | 1.58913 / 61.11 | element 7 |
 | 12 | -30.676 | 1.3 | 1.8075 / 35.45 | element 8 |
-| 13 | -58.282 | d13 | air | stop |
+| 13 | -58.282 | d13 | air |  |
 | 14 | 175.703 | 3.827 | 1.5168 / 64.12 | element 9 |
 | 15 | -67.854 | 1.562 | 1.80518 / 25.43 | element 10 |
 | 16 | -107.607 | 43.081 | air |  |
@@ -89,3 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the table names it beside the variable space after surface 13, without its place there.

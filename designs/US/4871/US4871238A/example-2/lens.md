@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 50 mm, f/5.6
+# Camera lens, 6 elements, 50 mm, f/3.5
 
 - lens: US4871238A/example-2
 - source: US4871238A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 50
-- f_number: 5.6
-- half_field_deg: 15.1
+- f_number: 3.5
+- half_field_deg: 23.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Photographic optical device with variable
-magnification". It has 6 elements with spherical surfaces only. The focal length is 50 mm at f/5.6,
-with a half field of 15.1 degrees.
+magnification". It has 6 elements with spherical surfaces only. The focal length is 50 mm at f/3.5,
+with a half field of 23.4 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ with a half field of 15.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.1 degrees.
+- Half field: 23.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,9 +62,11 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The master unit alone: focal length 80, F/5.6, half field 15.1 degrees.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- This is the master lens unit, surfaces 1 to 6, with the first auxiliary unit behind it.

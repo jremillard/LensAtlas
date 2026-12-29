@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.36 to 40.82
 - f_number: 1.6
-- half_field_deg: 7.65 to 20.95
+- half_field_deg: 20.95 to 7.65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Rear focus zoom lens". It has 12 elements
 with spherical surfaces only. The focal length is 14.36 to 40.82 mm at f/1.6, with a half field of
-7.65 to 20.95 degrees. The table gives 3 positions.
+20.95 to 7.65 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ with spherical surfaces only. The focal length is 14.36 to 40.82 mm at f/1.6, wi
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d27 |
 |---|---|---|---|---|---|---|
-| 1 | 14.36 | 1.6 | 7.65 | 1.54 | 14.78 | 5.404571 |
+| 1 | 14.36 | 1.6 | 20.95 | 1.54 | 14.78 | 5.404571 |
 | 2 | 24.21 | 1.6 | not given | 10.21 | 9.64 | 5.403642 |
-| 3 | 40.82 | 1.6 | 20.95 | 15.34 | 0.98 | 5.407358 |
+| 3 | 40.82 | 1.6 | 7.65 | 15.34 | 0.98 | 5.407358 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints the range from the small to the large angle, 15.3° first. The large angle
+  belongs to the short focal length.

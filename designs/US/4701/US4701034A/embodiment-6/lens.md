@@ -31,8 +31,8 @@ positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d25 |
@@ -80,14 +80,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14 | mm | 0.056 | printed | lens table of Embodiment 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.95 | mm | 0.007 | printed | lens table of Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 24.25 | mm | 0.097 | printed | lens table of Embodiment 6 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.95 | mm | 0.0121 | printed | lens table of Embodiment 6 in text.md |
 | f_3 | focal length | position 3 | 42 | mm | 0.168 | printed | lens table of Embodiment 6 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.95 | mm | 0.021 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
+- The back focus as 0.95 fS, where fS is the focal length of the rear part of the fourth lens unit.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -95,6 +93,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 23.3111),
-  `bf_2` (calculated 23.2733), `bf_3` (calculated 23.3272). The patent means something else, or the
-  number was misread.

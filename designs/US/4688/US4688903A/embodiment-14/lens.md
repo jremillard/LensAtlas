@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 100 mm
+# Camera lens, 4 elements, 100 mm, f/3.5
 
 - lens: US4606615A/embodiment-3
 - source: US4606615A
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nippon Kogaku K.K. from the patent "Behind stop lens". It has 4 elements with
-spherical surfaces only. The focal length is 100 mm.
+spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ spherical surfaces only. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,3 +64,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of 60 degrees or more for the lenses of this invention, not for
+  this table alone.
+- Stop: the stop is behind the lens. The text prints no distance.

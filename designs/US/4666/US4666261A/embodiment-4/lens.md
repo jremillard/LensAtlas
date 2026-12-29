@@ -8,18 +8,19 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 160
 - f_number: 1.25
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.14
 
 ## Description
 
 A projection lens by Konishiroku Photo Industry Co., Ltd. from the patent "Projection lens for a
 television projector". It has 4 elements and 3 aspheric surfaces. The focal length is 160 mm at
-f/1.25.
+f/1.25, at a magnification of -0.14.
 
 ## Conventions
 
@@ -31,11 +32,12 @@ f/1.25.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 1333.95721 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -50,7 +52,7 @@ f/1.25.
 | 7 | -78.626 | 4 | 1.492 / 58.3 | element 4, asphere |
 | 8 | infinity | 4.03 | air |  |
 | 9 | infinity | 10 | 1.51633 / 64.1 |  |
-| 10 | infinity | -22.402938 | air | to the image |
+| 10 | infinity | -0.002826 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,6 +67,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 160 | mm | 0.64 | printed | lens table of Embodiment 4 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 0.14 |  | 0.005 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -75,3 +78,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance, the distance to the screen, is calculated from the printed magnification. The
+  phosphor is then at the inner face of the face plate, the last surface.

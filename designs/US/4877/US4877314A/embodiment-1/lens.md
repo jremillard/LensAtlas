@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.86
 - half_field_deg: 4.83
@@ -29,11 +29,12 @@ with a half field of 4.83 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 6.0111 from surface 1.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.831 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -54,7 +55,7 @@ with a half field of 4.83 degrees.
 | 13 | -0.2807 | 0.0361 | 1.78472 / 25.71 | element 6 |
 | 14 | -1.0095 | 0.1982 | air |  |
 | 15 | infinity | 0.0842 | 1.51633 / 64.15 |  |
-| 16 | infinity | -0.139665 | air | to the image |
+| 16 | infinity | 0.003852 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,3 +75,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Object: the patent prints S, the object distance, with a minus sign. The image of that object
+  falls on the last surface.

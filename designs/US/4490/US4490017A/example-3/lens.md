@@ -1,9 +1,9 @@
-# Camera lens, 13 elements, 14.3 mm, f/1.6
+# Zoom lens, 13 elements, 14.3 mm, f/1.6
 
 - lens: US4490017A/example-3
 - source: US4490017A
 - example: Example 3, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 13
 - surfaces: sphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "High-speed zoom lens". It has
-13 elements with spherical surfaces only. The focal length is 14.3 mm at f/1.6.
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "High-speed zoom lens". It has 13
+elements with spherical surfaces only. The focal length is 14.3 mm at f/1.6.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "High-speed
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- This is the shortest focal length of a zoom lens that goes to 84. The patent prints the spaces for
+  this setting only.

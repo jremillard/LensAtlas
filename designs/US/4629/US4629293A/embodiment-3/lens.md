@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 8 to 64
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 26.5 to 3.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 16 elements with
-spherical surfaces only. The focal length is 8 to 64 mm. The table gives 3 positions.
+spherical surfaces only. The focal length is 8 to 64 mm, with a half field of 26.5 to 3.5 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +31,15 @@ spherical surfaces only. The focal length is 8 to 64 mm. The table gives 3 posit
 
 - Object at infinity.
 - Stop: surface 17.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8 | not given | not given | 1.0304 | 26.721 | 3.8445 | 19.998963 |
+| 1 | 8 | not given | 26.5 | 1.0304 | 26.721 | 3.8445 | 19.998963 |
 | 2 | 22.63 | not given | not given | 18.366 | 7.724 | 5.504 | 20.000934 |
-| 3 | 64 | not given | not given | 27.789 | 3.3 | 0.518 | 19.993522 |
+| 3 | 64 | not given | 3.5 | 27.789 | 3.3 | 0.518 | 19.993522 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,14 +85,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.88 | mm | 0.006 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 22.63 | mm | 0.0905 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.88 | mm | 0.0113 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 64 | mm | 0.256 | printed | lens table of Embodiment 3 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.88 | mm | 0.032 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
+- The back focus fB = 0.88 fS. With fS = 22.63, the middle focal length, this is 19.91.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -99,6 +98,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 19.999),
-  `bf_2` (calculated 20.0009), `bf_3` (calculated 19.9935). The patent means something else, or the
-  number was misread.
+- Aperture: the text gives F/1.2 to F/1.4 for the lenses of this invention, not for this table
+  alone.
+- Field: the text gives full angles of 7 to 53 degrees for the lenses of this invention, not for
+  this table alone.

@@ -30,9 +30,9 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d18 | d21 |
@@ -67,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | 86.952 | d18 | air |  |
 | 19 | 80.41 | 1.2 | 1.834 / 37.05 | element 12 |
 | 20 | 15.056 | 5 | 1.6 / 64.38 | element 13 |
-| 21 | -52.90013 | d21 | air | to the image |
+| 21 | -52.9 | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says only that the iris is at the third lens group.
+- Field: the text gives a full angle of up to about 76 degrees for the lenses of this invention, not
+  for this table.

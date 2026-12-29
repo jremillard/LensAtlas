@@ -5,7 +5,7 @@
 - example: Embodiment 16, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -28,12 +28,11 @@ degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -53,10 +52,10 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 |
-|---|---|---|---|---|---|
-| 4 | 0 | 1.48313E-07 | 3.48878E-09 | -1.74313E-11 | -2.31416E-14 |
-| 8 | -1.0396294 | -7.92407E-08 | -2.31692E-09 | 2.42945E-11 | -4.86672E-14 |
+| surface | K | A4 | A5 | A6 | A8 | A10 |
+|---|---|---|---|---|---|---|
+| 4 | -0.242739 | 5.90104E-06 | 1.4831299999999999E-07 | 3.4887800000000004E-09 | -1.74313E-11 | -2.3141600000000002E-14 |
+| 8 | -0.0396294 | 1.48153E-06 | -7.924070000000001E-08 | -2.3169200000000003E-09 | 2.42945E-11 | -4.86672E-14 |
 
 ## Expected results
 

@@ -67,6 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The back focal length, with the glass plate at the end counted as the same path in air: 23.69.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

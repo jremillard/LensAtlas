@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 144.75 to 76.852 mm, f/2.9 to 105.45
+# Zoom lens, 14 elements, 144.75 to 76.852 mm, f/2.9
 
 - lens: US4693566A/embodiment-1
 - source: US4693566A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 144.75 to 76.852
-- f_number: 2.9 to 105.45
+- f_number: 2.9
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 14 elements with
-spherical surfaces only. The focal length is 144.75 to 76.852 mm at f/2.9 to 105.45. The table gives
-3 positions.
+spherical surfaces only. The focal length is 144.75 to 76.852 mm at f/2.9. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,17 +30,16 @@ spherical surfaces only. The focal length is 144.75 to 76.852 mm at f/2.9 to 105
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d24 |
 |---|---|---|---|---|---|---|---|
 | 1 | 144.75 | 2.9 | not given | 35.274 | 1.543 | 11.035 | 41.739622 |
-| 2 | 105.454 | not given | not given | 23.785 | 19.93 | 4.137 | 41.789908 |
-| 3 | 76.852 | 105.454 | not given | 8.458 | 32.757 | 6.637 | 41.817227 |
+| 2 | 105.454 | 2.9 | not given | 23.785 | 19.93 | 4.137 | 41.789908 |
+| 3 | 76.852 | 2.9 | not given | 8.458 | 32.757 | 6.637 | 41.817227 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

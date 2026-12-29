@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.59
 - half_field_deg: 17.5
@@ -29,11 +29,12 @@ with a half field of 17.5 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10.543 from surface 1.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -54,7 +55,7 @@ with a half field of 17.5 degrees.
 | 13 | -0.8092 | 0.1634 | 1.84666 / 23.78 | element 6 |
 | 14 | -1.8187 | 0.4302 | air |  |
 | 15 | infinity | 0.1845 | 1.51633 / 64.15 |  |
-| 16 | infinity | -0.073135 | air | to the image |
+| 16 | infinity | 0.00793 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,5 +75,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.30637). The
-  patent means something else, or the number was misread.
+- Object: the patent prints S, the object distance, with a minus sign. The image of that object
+  falls on the last surface.
+- **Doubtful values:** a paraxial calculation gives another value than this: `ih` (calculated
+  0.3087). The difference of 3% can be distortion.

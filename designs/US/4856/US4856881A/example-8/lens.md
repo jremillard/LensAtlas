@@ -64,10 +64,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 13.4 | mm | 0.0536 | printed | lens table of Example 8 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 23.69 | mm | 0.0948 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
 
+- The back focal length, with the glass plate at the end counted as the same path in air: 26.36.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -75,5 +75,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 26.373). The
-  patent means something else, or the number was misread.

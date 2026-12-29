@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 72.36 to 192.74 mm, f/3.71 to 4.6
+# Zoom lens, 12 elements, 72.36 to 192.74 mm, f/3.86 to 4.77
 
 - lens: US4815829A/embodiment-7
 - source: US4815829A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 72.36 to 192.74
-- f_number: 3.71 to 4.6
+- f_number: 3.86 to 4.77
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Telephoto zoom lens system". It has 12
-elements with spherical surfaces only. The focal length is 72.36 to 192.74 mm at f/3.71 to 4.6. The
+elements with spherical surfaces only. The focal length is 72.36 to 192.74 mm at f/3.86 to 4.77. The
 table gives 3 positions.
 
 ## Conventions
@@ -30,17 +30,17 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 11. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d10 | d21 |
 |---|---|---|---|---|---|---|
-| 1 | 72.36 | 3.71 | not given | 1.68 | 26.13 | 45.936367 |
+| 1 | 72.36 | 3.86 | not given | 1.68 | 26.13 | 45.936367 |
 | 2 | 118.03 | not given | not given | 30.39 | 15.79 | 48.900793 |
-| 3 | 192.74 | 4.6 | not given | 42.12 | 2.47 | 63.356362 |
+| 3 | 192.74 | 4.77 | not given | 42.12 | 2.47 | 63.356362 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,3 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is in the third lens group, which begins with surface 11.

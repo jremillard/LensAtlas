@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 5.52 mm
+# Zoom lens, 14 elements, 1 to 5.52 mm, f/1.25 to 1.75
 
 - lens: US4763998A/example-1
 - source: US4763998A
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 5.52
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.25 to 1.75
+- half_field_deg: 28.5 to 5.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 14 elements with
-spherical surfaces only. The focal length is 1 to 5.52 mm. The table gives 3 positions.
+spherical surfaces only. The focal length is 1 to 5.52 mm at f/1.25 to 1.75, with a half field of
+28.5 to 5.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +31,16 @@ spherical surfaces only. The focal length is 1 to 5.52 mm. The table gives 3 pos
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d16 | d28 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 0.153 | 2.1992 | 1.6231 | 0.4302 | 0.590197 |
+| 1 | 1 | 1.25 | 28.5 | 0.153 | 2.1992 | 1.6231 | 0.4302 | 0.590197 |
 | 2 | 3.1 | not given | not given | 1.588 | 0.7642 | 0.8344 | 1.2189 | 0.590227 |
-| 3 | 5.52 | not given | not given | 2.04 | 0.3126 | 0.2552 | 1.7981 | 0.589805 |
+| 3 | 5.52 | 1.75 | 5.5 | 2.04 | 0.3126 | 0.2552 | 1.7981 | 0.589805 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

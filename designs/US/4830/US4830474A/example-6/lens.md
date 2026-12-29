@@ -5,7 +5,7 @@
 - example: Example 6, in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -53,13 +53,13 @@ has 6 elements and one aspheric surface. The focal length is 35.35 mm at f/4, wi
 | 10 | -24.35 | 1.46 | 1.72825 / 28.5 | element 5 |
 | 11 | 30.29 | 2.01 | air |  |
 | 12 | -18.02 | 3.01 | 1.7725 / 49.6 | element 6 |
-| 13 | -12.85 | 25.893817 | air | asphere, to the image |
+| 13 | -12.85 | 25.805364 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 |
-|---|---|---|---|---|---|
-| 13 | 0 | 2.309E-05 | -2.831E-07 | 8.669E-09 | -5.575E-11 |
+| surface | K | A2 | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|---|
+| 13 | 0 | -6.259E-05 | 2.309E-05 | -2.831E-07 | 8.669E-09 | -5.575E-11 |
 
 ## Expected results
 

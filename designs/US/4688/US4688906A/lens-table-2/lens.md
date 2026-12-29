@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4.5
-- half_field_deg: 13.25
+- half_field_deg: 26.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Capitol Records from the patent "Three dimensional reflex lens systems". It has 4
 elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with a half field of
-13.25 degrees.
+26.5 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.56 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 13.25 degrees.
+- Half field: 26.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

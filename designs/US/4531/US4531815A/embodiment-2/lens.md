@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 1 mm
+# Optical disc lens or collimator, 3 elements, 1 mm
 
 - lens: US4531815A/embodiment-2
 - source: US4531815A
 - example: Embodiment 2, in text.md
-- type: camera lens
+- type: optical disc lens or collimator
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -12,27 +12,27 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.5
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.78
 - reading: program
 
 ## Description
 
-A camera lens by Nippon Kogaku K. K. from the patent "Objective lens". It has 3 elements with
-spherical surfaces only. The focal length is 1 mm.
+An optical disc lens or collimator by Nippon Kogaku K. K. from the patent "Objective lens". It has 3
+elements with spherical surfaces only. The focal length is 1 mm, with a numerical aperture of 0.5.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.78 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1. The patent prints the
   numerical aperture, 0.5, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -56,6 +56,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The working distance w = 0.484 and the cover glass, t = 0.253 thick with an index of 1.4855. They
+  agree with the table.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

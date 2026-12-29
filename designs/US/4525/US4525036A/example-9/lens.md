@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 5.952 mm
+# Zoom lens, 14 elements, 1 to 5.952 mm, f/1
 
 - lens: US4525036A/example-9
 - source: US4525036A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 5.952
-- f_number: not given
+- f_number: 1
 - half_field_deg: 25.95 to 4.7
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Tokyo Shibaura Denki Kabushiki Kaisha from the patent "Zoom lens". It has 14 elements
-with spherical surfaces only. The focal length is 1 to 5.952 mm, with a half field of 25.95 to 4.7
-degrees. The table gives 3 positions.
+with spherical surfaces only. The focal length is 1 to 5.952 mm at f/1, with a half field of 25.95
+to 4.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 25.95 | 0.129 | 4.122 | 0.426 | 0.090927 |
-| 2 | 2.849 | not given | not given | 2.808 | 1.054 | 0.815 | 0.090936 |
-| 3 | 5.952 | not given | 4.7 | 3.952 | 0.355 | 0.37 | 0.089546 |
+| 1 | 1 | 1 | 25.95 | 0.129 | 4.122 | 0.426 | 0.090927 |
+| 2 | 2.849 | 1 | not given | 2.808 | 1.054 | 0.815 | 0.090936 |
+| 3 | 5.952 | 1 | 4.7 | 3.952 | 0.355 | 0.37 | 0.089546 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

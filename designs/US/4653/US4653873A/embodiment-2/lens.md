@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 24.8 to 41.666 mm, f/4 to 85.4
+# Zoom lens, 15 elements, 24.8 to 70 mm, f/4
 
 - lens: US4653873A/embodiment-2
 - source: US4653873A
@@ -7,18 +7,19 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 24.8 to 41.666
-- f_number: 4 to 85.4
-- half_field_deg: not given
+- focal_length_mm: 24.8 to 70
+- f_number: 4
+- half_field_deg: 42.7 to 16.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 24.8 to 41.666 mm at f/4 to 85.4. The table gives 2 positions.
+surfaces only. The focal length is 24.8 to 70 mm at f/4, with a half field of 42.7 to 16.6 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -29,15 +30,16 @@ surfaces only. The focal length is 24.8 to 41.666 mm at f/4 to 85.4. The table g
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d16 | d21 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 24.8 | 4 | not given | 30.884 | 4.002 | 9.33 | 40.672617 |
-| 2 | 41.6657 | 85.4 | not given | 11.715 | 10.287 | 6.092 | 46.603459 |
+| 1 | 24.8 | 4 | 42.7 | 30.884 | 4.002 | 9.33 | 40.672617 |
+| 2 | 41.665 | 4 | not given | 11.715 | 10.287 | 6.092 | 46.603459 |
+| 3 | 70 | 4 | 16.6 | 1.208 | 19.613 | 1.525 | 55.169168 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +81,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.8 | mm | 0.0992 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 41.6657 | mm | 0.167 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 41.665 | mm | 0.167 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 70 | mm | 0.5 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group. The space is variable
+  and no distance is printed.

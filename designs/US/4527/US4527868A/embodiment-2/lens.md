@@ -1,4 +1,4 @@
-# Telephoto lens, 9 elements, 100 mm
+# Telephoto lens, 9 elements, 100 mm, f/2
 
 - lens: US4527868A/embodiment-2
 - source: US4527868A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2
 - half_field_deg: 5.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A telephoto lens by Olympus Optical Co., Ltd. from the patent "Large-aperture ratio telephoto lens
-system". It has 9 elements with spherical surfaces only. The focal length is 100 mm, with a half
-field of 5.1 degrees.
+system". It has 9 elements with spherical surfaces only. The focal length is 100 mm at f/2, with a
+half field of 5.1 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ field of 5.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 5.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -72,3 +72,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the text gives F/2 for the lenses of this invention, not for this table alone.

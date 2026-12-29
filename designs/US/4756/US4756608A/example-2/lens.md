@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 36.13 to 117.8 mm
+# Zoom lens, 15 elements, 36.13 to 117.8 mm, f/4.7 to 6.4
 
 - lens: US4756608A/example-2
 - source: US4756608A
@@ -8,18 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 36.13 to 117.8
-- f_number: not given
+- f_number: 4.7 to 6.4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.081 to -0.323
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "High zoom-ratio finite-distance
-zoom lens". It has 15 elements with spherical surfaces only. The focal length is 36.13 to 117.8 mm.
-The table gives 2 positions.
+zoom lens". It has 15 elements with spherical surfaces only. The focal length is 36.13 to 117.8 mm
+at f/4.7 to 6.4, at a magnification of -0.081 to -0.323. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +30,16 @@ The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d9 | d15 | d17 | d28 |
-|---|---|---|---|---|---|---|---|
-| 1 | 36.13 | not given | not given | 2.3 | 21.349 | 10.976 | 52.985608 |
-| 2 | 117.8 | not given | not given | 28.63 | 2.5 | 3.5 | 44.222627 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d9 | d15 | d17 | d28 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 36.13 | 4.7 | not given | 406.901 | -0.0806 | 2.3 | 21.349 | 10.976 | 55.9 |
+| 2 | 117.8 | 6.4 | not given | 380.566 | -0.3226 | 28.63 | 2.5 | 3.5 | 82.23 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,12 +83,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.13 | mm | 0.145 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 55.9 | mm | 0.224 | printed | lens table of Example 2 in text.md |
+| m_1 | magnification, absolute value, object at the given distance | position 1 | 0.0806 |  | 0.000806 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 117.8 | mm | 0.471 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 82.23 | mm | 0.329 | printed | lens table of Example 2 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 0.3226 |  | 0.00323 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
+- An image height or object height Y from 9 to 21.6, not defined further.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -95,5 +97,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 52.9856),
-  `bf_2` (calculated 44.2226). The patent means something else, or the number was misread.
+- Object: the distance is the printed distance from object to image, U = 575, less the lens and the
+  printed back focus fB.
+- Aperture: the patent prints 4.7 and 6.4 as Fe. This is probably the effective F-number, on the
+  image side for the near object; the patent does not define it.
+- The magnifications are printed as 1/12.4 and 1/3.1.

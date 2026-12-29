@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 36 to 130.76
 - f_number: 4
-- half_field_deg: 9.4 to 18
+- half_field_deg: 31 to 9.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 36 to 130.76 mm at f/4, with a half field of 9.4 to 18 degrees.
+surfaces only. The focal length is 36 to 130.76 mm at f/4, with a half field of 31 to 9.4 degrees.
 The table gives 3 positions.
 
 ## Conventions
@@ -32,14 +32,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d27 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36 | 4 | 9.4 | 3.03 | 29.34 | 2 | 48.071515 |
+| 1 | 36 | 4 | 31 | 3.03 | 29.34 | 2 | 48.071515 |
 | 2 | 63.51 | 4 | not given | 16.49 | 16.07 | 15.27 | 48.07235 |
-| 3 | 130.76 | 4 | 18 | 31.3 | 0.28 | 31.06 | 48.072486 |
+| 3 | 130.76 | 4 | 9.4 | 31.3 | 0.28 | 31.06 | 48.072486 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints 2ω = 18.8°-62.0°, in the wrong order.

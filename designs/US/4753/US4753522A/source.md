@@ -18,7 +18,7 @@
 ## Lenses in this file
 
 - [example-1](example-1/lens.md)
-- [lens-table-2](lens-table-2/lens.md)
-- [lens-table-3](lens-table-3/lens.md)
+- [example-1-hot](example-1-hot/lens.md)
+- [example-1-cold](example-1-cold/lens.md)
 - [example-2](example-2/lens.md)
-- [lens-table-5](lens-table-5/lens.md)
+- [example-2-hot](example-2-hot/lens.md)

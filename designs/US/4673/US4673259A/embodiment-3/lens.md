@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 100 mm
+# Camera lens, 5 elements, 100 mm, f/2.88
 
 - lens: US4673259A/embodiment-3
 - source: US4673259A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.88
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ricoh Company, Ltd. from the patent "Wide angle lens system having short overall
-length". It has 5 elements with spherical surfaces only. The focal length is 100 mm.
+length". It has 5 elements with spherical surfaces only. The focal length is 100 mm at f/2.88, with
+a half field of 31 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ length". It has 5 elements with spherical surfaces only. The focal length is 100
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
