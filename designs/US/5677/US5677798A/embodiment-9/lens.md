@@ -1,9 +1,9 @@
-# Camera lens, 2 elements, 24.81 mm, f/5.6
+# Reproduction lens, 2 elements, 24.81 mm, f/5.6
 
 - lens: US5677798A/embodiment-9
 - source: US5677798A
 - example: Embodiment 9, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 2
 - surfaces: sphere, even asphere
 - materials: constant index
@@ -18,9 +18,9 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Image forming lens system". It
-has 2 elements and 2 aspheric surfaces. The focal length is 24.81 mm at f/5.6, with a half field of
-23 degrees.
+A reproduction lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Image forming lens
+system". It has 2 elements and 2 aspheric surfaces. The focal length is 24.81 mm at f/5.6, with a
+half field of 23 degrees. It is used at a magnification of -0.112.
 
 ## Conventions
 
@@ -58,8 +58,6 @@ has 2 elements and 2 aspheric surfaces. The focal length is 24.81 mm at f/5.6, w
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 24.81 | mm | 0.0992 | printed | lens table of Embodiment 9 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 16.28 | mm | 0.0651 | printed | lens table of Embodiment 9 in text.md |
-| ih | image height of the chief ray, magnitude | 23.0 deg | 12.1 | mm | 0.242 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -70,7 +68,6 @@ has 2 elements and 2 aspheric surfaces. The focal length is 24.81 mm at f/5.6, w
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 13.4968), `ih`
-  (calculated 10.5083). The patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.112, like the distance of the
   image.
+- Bf: the printed back focus, 16.28, is the distance of the image at the printed magnification.

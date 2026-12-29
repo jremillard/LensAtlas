@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 7.73 to 19.65
 - f_number: 2.59 to 2.58
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 8 elements and 2
 aspheric surfaces. The focal length is 7.73 to 19.65 mm at f/2.59 to 2.58, with a half field of 22.2
-to 8.8 degrees. The table gives 2 positions.
+to 8.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,8 @@ to 8.8 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d4 | d8 | d10 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 7.73 | 2.59 | 22.2 | 0.763 | 0.8 | 8.88 | 1.160296 |
-| 2 | 19.65 | 2.58 | 8.8 | 8.74 | 0.804 | 0.9 | 1.159786 |
+| 2 | 12.3 | 2.59 | 14.3 | 5.233 | 2.05 | 3.161 | 1.159988 |
+| 3 | 19.65 | 2.58 | 8.8 | 8.74 | 0.804 | 0.9 | 1.159786 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,7 +84,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.73 | mm | 0.0309 | printed | lens table of Example 9 in text.md |
-| f_2 | focal length | position 2 | 19.65 | mm | 0.0786 | printed | lens table of Example 9 in text.md |
+| f_2 | focal length | position 2 | 12.3 | mm | 0.051 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 19.65 | mm | 0.0786 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -94,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 12.4531). The
+  printed focal length of the middle position is probably rounded or nominal.

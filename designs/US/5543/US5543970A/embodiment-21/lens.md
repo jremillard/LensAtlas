@@ -5,7 +5,7 @@
 - example: Embodiment 21, in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 9 elements
-with spherical surfaces only. The focal length is 52.5 to 9.24 mm at f/2.33 to 1.63. The table gives
-3 positions.
+and one aspheric surface. The focal length is 52.5 to 9.24 mm at f/2.33 to 1.63. The table gives 3
+positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -65,11 +68,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | -224.829 | 2.8 | 1.80518 / 25.43 | element 8 |
 | 17 | 9.422 | 1.5 | air |  |
 | 18 | 21.115 | 3.1 | 1.7725 / 49.77 | element 9 |
-| 19 | -31.457 | d19 | air |  |
+| 19 | -31.457 | d19 | air | asphere |
 | 20 | infinity | 4 | 1.5168 / 64.2 |  |
 | 21 | infinity | d21 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 19 | 0 | 9.9482E-06 | 3.5011E-07 | -2.573E-08 |
 
 ## Expected results
 
@@ -88,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the text prints A4 as 0.99482 x 10^5. It is read as 0.99482 x 10^-5, which gives a sharp
+  focus at all positions.

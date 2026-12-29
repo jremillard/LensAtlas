@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.2 to 67.74
 - f_number: 3.6 to 7
-- half_field_deg: 30.85
+- half_field_deg: 30.85 to 17.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact varifocal lens". It has 3 elements
 and 3 aspheric surfaces. The focal length is 36.2 to 67.74 mm at f/3.6 to 7, with a half field of
-30.85 degrees. The table gives 2 positions.
+30.85 to 17.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ and 3 aspheric surfaces. The focal length is 36.2 to 67.74 mm at f/3.6 to 7, wit
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d5 | d7 |
 |---|---|---|---|---|---|---|
 | 1 | 36.2 | 3.6 | 30.85 | 5.71 | 25.48 | 5.497312 |
-| 2 | 67.74 | 7 | not given | 6.29 | 14.85 | 36.238669 |
+| 2 | 67.74 | 7 | 17.7 | 6.29 | 14.85 | 36.238669 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -28,6 +28,7 @@ degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -35,13 +36,13 @@ degrees. The table gives 3 positions.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d16 |
-|---|---|---|---|---|---|
-| 1 | 24.7 | 4.1 | 42.25 | 22.0776 | 40.081694 |
-| 2 | 35 | 4.1 | not given | 9.496 | 50.069167 |
-| 3 | 48.5 | 4.1 | 24 | 1.0978 | 63.15962 |
+| position | focal length | F-number | half field (deg) | d7 | d16 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 24.7 | 4.1 | 42.25 | 22.0776 | -0.0952 | 40.1791 |
+| 2 | 35 | 4.1 | not given | 9.496 | 5.1324 | 44.9393 |
+| 3 | 48.5 | 4.1 | 24 | 1.0978 | 9.1324 | 54.0301 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,13 +65,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 20.303 | 1.1 | air |  |
 | 14 | 52.134 | 1 | 1.84042 / 43.3 | element 8 |
 | 15 | 19.29 | 5.35 | 1.60342 / 38 | element 9 |
-| 16 | -22.094 | d16 | air | to the image |
+| 16 | -22.094 | d16 | air |  |
+| 17 | infinity | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A2 | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|---|
-| 3 | 0.8 | 5.4982E-03 | 2.2741E-06 | -2.013E-08 | 1.1281E-10 | -7.0654E-13 |
+| 3 | -0.2 | 5.4982E-03 | 2.2741E-06 | -2.013E-08 | 1.1281E-10 | -7.0654E-13 |
 
 ## Expected results
 
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 17 is the fixed diameter stop behind the second lens group, which only takes away marginal
+  rays. The aperture stop is drawn, but its place is not told.

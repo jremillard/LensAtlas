@@ -20,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Reading lens for scanner". It has 6
 elements and one aspheric surface. The focal length is 43 mm at f/3, with a half field of 20
-degrees.
+degrees. It is used at a magnification of -0.1102.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ degrees.
 ## System
 
 - Object at a distance of 410.569 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 5.157 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object distance: calculated from the printed magnification, -0.1102, like the distance of the
   image.
+- Stop: the text puts the aperture stop between the third and the fourth lens, that is between
+  surfaces 5 and 6.

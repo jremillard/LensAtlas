@@ -89,5 +89,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 11.2805),
-  `bf_2` (calculated 25.7433), `bf_3` (calculated 68.3161). The patent means something else, or the
-  number was misread.
+  `bf_2` (calculated 25.7433), `bf_3` (calculated 68.3161). The printed back focus is 2 mm too short
+  in all embodiments of this patent.

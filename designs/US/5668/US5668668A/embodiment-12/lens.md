@@ -5,7 +5,7 @@
 - example: Embodiment 12, in text.md
 - type: zoom lens
 - elements: 10
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,17 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with five lens groups". It has 10
-elements with spherical surfaces only. The focal length is 36 to 68 mm at f/3.61 to 4.61, with a
-half field of 32.05 to 18.49 degrees. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 36 to 68 mm at f/3.61 to 4.61, with a half
+field of 32.05 to 18.49 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -65,10 +68,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | 19.517 | 2.331 | air |  |
 | 17 | 65.4577 | 4 | 1.77279 / 49.5 | element 9 |
 | 18 | -46.2966 | d18 | air |  |
-| 19 | 174.5061 | 3 | 1.64 / 60 | element 10 |
+| 19 | 174.5061 | 3 | 1.64 / 60 | element 10, asphere |
 | 20 | -1067.7624 | d20 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 19 | 0 | 3.1795E-06 | 2.0784E-09 | -3.4864E-12 |
 
 ## Expected results
 

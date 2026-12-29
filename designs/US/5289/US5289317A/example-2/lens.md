@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 36.26 to 76.19 mm, f/3.6 to 8.1
+# Zoom lens, 11 elements, 36.26 to 133 mm, f/3.6 to 8.1
 
 - lens: US5289317A/example-2
 - source: US5289317A
@@ -7,9 +7,9 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36.26 to 76.19
+- focal_length_mm: 36.26 to 133
 - f_number: 3.6 to 8.1
 - half_field_deg: 30.8 to 9.25
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 11 elements and
-one aspheric surface. The focal length is 36.26 to 76.19 mm at f/3.6 to 8.1, with a half field of
-30.8 to 9.25 degrees. The table gives 2 positions.
+one aspheric surface. The focal length is 36.26 to 133 mm at f/3.6 to 8.1, with a half field of 30.8
+to 9.25 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ one aspheric surface. The focal length is 36.26 to 76.19 mm at f/3.6 to 8.1, wit
 
 - Object at infinity.
 - Stop: surface 13.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d17 | d23 |
 |---|---|---|---|---|---|---|
-| 1 | 36.26 | 3.6 | 30.8 | 26.91 | 8.53 | 13.817249 |
-| 2 | 76.19 | 8.1 | 9.25 | 9.2 | 3.85 | 41.599292 |
+| 1 | 36.26 | 3.6 | 30.8 | 26.91 | 8.53 | 13.81725 |
+| 2 | 76.19 | not given | not given | 9.2 | 3.85 | 41.59929 |
+| 3 | 133 | 8.1 | 9.25 | 2.23 | 0.86 | 80.87202 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,6 +86,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.26 | mm | 0.145 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 76.19 | mm | 0.305 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 133 | mm | 0.532 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

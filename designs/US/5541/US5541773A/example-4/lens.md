@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 39.3 to 87.3
 - f_number: 3.6 to 8
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Two-unit zoom lens system". It has 5
 elements and 2 aspheric surfaces. The focal length is 39.3 to 87.3 mm at f/3.6 to 8, with a half
-field of 28.03 to 13.89 degrees. The table gives 2 positions.
+field of 28.03 to 13.89 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,8 @@ field of 28.03 to 13.89 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
 | 1 | 39.3 | 3.6 | 28.03 | 17.4323 | 8.636979 |
-| 2 | 87.3 | 8 | 13.89 | 2.6627 | 57.765986 |
+| 2 | 58.6 | 5.3 | 19.96 | 8.5296 | 28.60678 |
+| 3 | 87.3 | 8 | 13.89 | 2.6627 | 57.76599 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,9 +73,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.3 | mm | 0.157 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 58.6 | mm | 0.234 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 87.3 | mm | 0.349 | printed | lens table of Example 4 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8.63 | mm | 0.0345 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 87.3 | mm | 0.349 | printed | lens table of Example 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 57.76 | mm | 0.231 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 28.6 | mm | 0.114 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 57.76 | mm | 0.231 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 

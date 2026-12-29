@@ -32,7 +32,7 @@ of 30.9 to 12 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.05 behind surface 4, the middle of the space.
+- Stop: not given. Use surface 6. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts the stop on the image side of the second lens group; it moves with that group
+  It does not say at what distance, so surface 6 next to it is used.

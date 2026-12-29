@@ -5,21 +5,21 @@
 - example: Example 4, in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
 - focal_length_mm: 36.2 to 67.9
 - f_number: 3.7 to 6.4
-- half_field_deg: 30.85
+- half_field_deg: 30.85 to 17.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 9 elements and one
-aspheric surface. The focal length is 36.2 to 67.9 mm at f/3.7 to 6.4, with a half field of 30.85
-degrees. The table gives 2 positions.
+aspheric surface. The focal length is 36.2 to 67.9 mm at f/3.7 to 6.4, with a half field of 30.85 to
+17.65 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d13 | d19 |
 |---|---|---|---|---|---|---|
 | 1 | 36.2 | 3.7 | 30.85 | 6.41 | 8.84 | 9.930363 |
-| 2 | 67.9 | 6.4 | not given | 1.52 | 2.31 | 37.00819 |
+| 2 | 67.9 | 6.4 | 17.65 | 1.52 | 2.31 | 37.00819 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,9 +70,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 3 | 0 | -1.44E-05 | -1.93E-07 | 2.39E-10 | -4.74E-12 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 3 | 0 | -1.04E-05 | -1.44E-05 | 5.8E-07 | -1.93E-07 | 3.8E-09 | 2.39E-10 | 3.3E-11 |
+
+| surface | A10 |
+|---|---|
+| 3 | -4.74E-12 |
 
 ## Expected results
 
@@ -90,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the patent prints A', B', C', D' without saying what they are. They are read as the terms
+  of r^3, r^5, r^7 and r^9: with these the lens has a sharp focus.

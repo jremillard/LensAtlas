@@ -38,11 +38,11 @@ half field of 42.65 to 11.9 degrees. The table gives 3 positions.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d1 | d5 | d12 | d18 | d21 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 24.6964 | 3.67 | 42.65 | 2 | 52.2024 | 1 | 14.9309 | 38.089122 |
-| 2 | 48.9891 | not given | not given | 1 | 16.9518 | 5.1699 | 7.5126 | 56.584603 |
-| 3 | 101.8551 | 5.99 | 11.9 | 5.1699 | 1 | 9.0763 | 1 | 97.552536 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 24.6964 | 3.67 | 42.65 | 52.2024 | 1 | 14.9309 | 38.08912 |
+| 2 | 48.9891 | not given | not given | 16.9518 | 5.1699 | 7.5126 | 56.58425 |
+| 3 | 101.8551 | 5.99 | 11.9 | 1 | 9.0763 | 1 | 97.55738 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -1605.42 | d1 | 1.835 / 42.97 | element 1, asphere |
+| 1 | -1605.42 | 2 | 1.835 / 42.97 | element 1, asphere |
 | 2 | 32.9109 | 6.7004 | air |  |
 | 3 | 143.971 | 2 | 1.48749 / 70.45 | element 2 |
 | 4 | 29.5201 | 5.9264 | 1.84666 / 23.83 | element 3 |
@@ -84,10 +84,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.6964 | mm | 0.0988 | printed | lens table of Embodiment 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.0891 | mm | 0.152 | printed | lens table of Embodiment 5 in text.md |
 | f_2 | focal length | position 2 | 48.9891 | mm | 0.196 | printed | lens table of Embodiment 5 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 56.5842 | mm | 0.226 | printed | lens table of Embodiment 5 in text.md |
 | f_3 | focal length | position 3 | 101.8551 | mm | 0.407 | printed | lens table of Embodiment 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.0891 | mm | 0.152 | printed | lens table of Embodiment 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 56.5842 | mm | 0.226 | printed | lens table of Embodiment 5 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 97.5573 | mm | 0.39 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
@@ -99,3 +99,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: with C10 of surface 19 ten times smaller (-3.629E-13) the spots of positions 2 and 3 are
+  ten to seventy times smaller, so the printed exponent is probably a misprint. It is left as
+  printed.

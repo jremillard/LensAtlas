@@ -1,25 +1,26 @@
-# Zoom lens, 11 elements, 90 to 34.9 mm, f/11 to 4.3
+# Zoom projection lens, 11 elements, 90 to 34.9 mm, f/11 to 4.3
 
 - lens: US5602680A/embodiment-6
 - source: US5602680A
 - example: Embodiment 6, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 90 to 34.9
 - f_number: 11 to 4.3
 - half_field_deg: not given
+- magnification: -0.1111 to -0.037
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Finite conjugate distance zoom lens system". It
-has 11 elements with spherical surfaces only. The focal length is 90 to 34.9 mm at f/11 to 4.3. The
-table gives 3 positions.
+A zoom projection lens by Minolta Co., Ltd. from the patent "Finite conjugate distance zoom lens
+system". It has 11 elements with spherical surfaces only. The focal length is 90 to 34.9 mm at f/11
+to 4.3. It is used at a magnification of -0.1111 to -0.037. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +30,17 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d1 | d4 | d20 | d22 |
-|---|---|---|---|---|---|---|---|
-| 1 | 90 | 11 | not given | 1 | 1.45 | 34.65 | -10.050014 |
-| 2 | 57.5 | 7 | not given | 10.26 | 12.15 | 14.68 | -3.703514 |
-| 3 | 34.9 | 4.3 | not given | 2.98 | 31.33 | 2.79 | -1.294829 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d1 | d4 | d20 | d22 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 90 | 11 | not given | 958.2453 | -0.1111 | 1 | 1.45 | 34.65 | -0.06231177 |
+| 2 | 57.5 | 7 | not given | 982.2581 | -0.0625 | 10.26 | 12.15 | 14.68 | -0.1119294 |
+| 3 | 34.9 | 4.3 | not given | 958.6812 | -0.03704 | 2.98 | 31.33 | 2.79 | -0.00224292 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,3 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnifications 1/9, 1/16 and 1/27 of the three positions but no object
+  distance. The table starts at the screen, so the object of the table is the screen and the image
+  is the microfilm. The object distance and the last thickness are calculated from the
+  magnification.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24.7 to 116.995
 - f_number: 3.53 to 5.69
-- half_field_deg: 2.09
+- half_field_deg: 42.95 to 10.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with high zoom ratio". It has 13
 elements and 2 aspheric surfaces. The focal length is 24.7 to 116.995 mm at f/3.53 to 5.69, with a
-half field of 2.09 degrees. The table gives 3 positions.
+half field of 42.95 to 10.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,9 +40,9 @@ half field of 2.09 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 24.6997 | 3.53 | 2.086 | 47.8052 | 1 | 20.9948 | 38.09689 |
+| 1 | 24.6997 | 3.53 | 42.95 | 47.8052 | 1 | 20.9948 | 38.09689 |
 | 2 | 48.9995 | not given | not given | 16.5638 | 9.0924 | 11.0192 | 56.57708 |
-| 3 | 116.9947 | 5.69 | not given | 1 | 27.4128 | 1 | 95.473171 |
+| 3 | 116.9947 | 5.69 | 10.3 | 1 | 27.4128 | 1 | 95.473171 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

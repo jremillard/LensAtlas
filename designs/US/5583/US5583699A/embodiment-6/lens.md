@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 1 to 11.41 mm, f/1.66 to 1.76
+# Zoom lens, 12 elements, 1 to 11.4 mm, f/1.66 to 1.76
 
 - lens: US5583699A/embodiment-6
 - source: US5583699A
@@ -7,19 +7,19 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 11.41
+- focal_length_mm: 1 to 11.4
 - f_number: 1.66 to 1.76
-- half_field_deg: 33.15
+- half_field_deg: 33.15 to 3.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Rear-focus zoom lens system". It has 12
-elements with spherical surfaces only. The focal length is 1 to 11.41 mm at f/1.66 to 1.76, with a
-half field of 33.15 degrees. The table gives 2 positions.
+elements with spherical surfaces only. The focal length is 1 to 11.4 mm at f/1.66 to 1.76, with a
+half field of 33.15 to 3.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ half field of 33.15 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d18 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.66 | 33.15 | 0.17 | 5.8 | 1.99 | 1.02 | 0.8944 |
-| 2 | 11.41 | 1.76 | not given | 5.68 | 0.29 | 1.73 | 1.28 | 0.892615 |
+| 1 | 1 | 1.66 | 33.15 | 0.17 | 5.8 | 1.99 | 1.02 | 0.8944002 |
+| 2 | 3.14 | not given | not given | 3.48 | 2.49 | 1.36 | 1.66 | 0.8893496 |
+| 3 | 11.4 | 1.76 | 3.3 | 5.68 | 0.29 | 1.73 | 1.28 | 0.8926148 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +81,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
-| f_2 | focal length | position 2 | 11.41 | mm | 0.0456 | printed | lens table of Embodiment 6 in text.md |
+| f_2 | focal length | position 2 | 3.14 | mm | 0.0126 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 11.4 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 

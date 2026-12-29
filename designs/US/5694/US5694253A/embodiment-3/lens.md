@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 28.8 to 70.01 mm, f/3.37 to 4.63
+# Zoom lens, 16 elements, 28.8 to 194.05 mm, f/3.37 to 5.89
 
 - lens: US5694253A/embodiment-3
 - source: US5694253A
@@ -7,19 +7,19 @@
 - elements: 16
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 28.8 to 70.01
-- f_number: 3.37 to 4.63
-- half_field_deg: 38.3 to 16.57
+- focal_length_mm: 28.8 to 194.05
+- f_number: 3.37 to 5.89
+- half_field_deg: 38.3 to 6.13
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "High zoom ratio zoom lens". It has 16 elements and
-2 aspheric surfaces. The focal length is 28.8 to 70.01 mm at f/3.37 to 4.63, with a half field of
-38.3 to 16.57 degrees. The table gives 2 positions.
+2 aspheric surfaces. The focal length is 28.8 to 194.05 mm at f/3.37 to 5.89, with a half field of
+38.3 to 6.13 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,6 +28,7 @@ A zoom lens by Nikon Corporation from the patent "High zoom ratio zoom lens". It
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -39,8 +40,9 @@ A zoom lens by Nikon Corporation from the patent "High zoom ratio zoom lens". It
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d21 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.37 | 38.3 | 2.02 | 20.4 | 6.39 | 39.215825 |
-| 2 | 70.01 | 4.63 | 16.565 | 19.52 | 10.92 | 2.68 | 60.457896 |
+| 1 | 28.8 | 3.37 | 38.3 | 2.02 | 20.4 | 6.39 | 39.21583 |
+| 2 | 70.01 | 4.63 | 16.565 | 19.52 | 10.92 | 2.68 | 60.4579 |
+| 3 | 194.05 | 5.89 | 6.135 | 37.4 | 1.8 | 1.1 | 78.71741 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,6 +94,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 70.01 | mm | 0.28 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 194.05 | mm | 0.776 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

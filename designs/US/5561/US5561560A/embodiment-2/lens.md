@@ -7,7 +7,7 @@
 - elements: 20
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 6
 - object: infinity
 - focal_length_mm: 14.01 to 168.1
 - f_number: 1.59 to 1.74
@@ -19,7 +19,7 @@
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens system". It has 20 elements
 with spherical surfaces only. The focal length is 14.01 to 168.1 mm at f/1.59 to 1.74. The table
-gives 2 positions.
+gives 6 positions.
 
 ## Conventions
 
@@ -31,14 +31,19 @@ gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 25.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d15 | d24 | d37 |
-|---|---|---|---|---|---|---|---|
-| 1 | 14.01 | 1.59 | not given | 4.514 | 114.725 | 3.494 | 49.967282 |
-| 2 | 168.1 | 1.74 | not given | 70.888 | 4.087 | 47.757 | 49.995241 |
+| position | focal length | F-number | half field (deg) | d8 | d15 | d22 | d24 | d37 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 14.01 | 1.59 | not given | 4.514 | 114.725 | 2.5 | 3.494 | 49.96728 |
+| 2 | 21.031 | not given | not given | 21.087 | 91.306 | 5.283 | 7.557 | 49.96988 |
+| 3 | 42.042 | not given | not given | 42.752 | 57.455 | 6.573 | 18.453 | 49.97958 |
+| 4 | 99.415 | not given | not given | 63.494 | 24.882 | 2.5 | 34.357 | 49.9905 |
+| 5 | 139.976 | not given | not given | 68.574 | 11.398 | 2.5 | 42.761 | 49.99305 |
+| 6 | 168.1 | 1.74 | not given | 70.888 | 4.087 | 2.5 | 47.757 | 49.99524 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,7 +72,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | 62.132 | 10.5 | 1.62299 / 58.1 | element 11 |
 | 20 | -137.14 | 0.2 | air |  |
 | 21 | 99.771 | 7.5 | 1.62299 / 58.1 | element 12 |
-| 22 | -819.17 | 2.5 | air |  |
+| 22 | -819.17 | d22 | air |  |
 | 23 | 275.45 | 6.3 | 1.5924 / 68.3 | element 13 |
 | 24 | -151.64 | d24 | air |  |
 | 25 | infinity | 6.5 | air | stop |
@@ -91,9 +96,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.01 | mm | 0.056 | printed | lens table of Embodiment 2 in text.md |
+| f_6 | focal length | position 6 | 168.1 | mm | 0.672 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 49.95 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 168.1 | mm | 0.672 | printed | lens table of Embodiment 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 49.95 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
+| bf_6 | paraxial focus from the last surface of the table | position 6 | 49.95 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -104,3 +109,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length of positions 2 to 5 is not printed (the patent gives the zoom ratios 1.5, 3, 7.1
+  and 10). It is calculated here.

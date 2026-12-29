@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 29.3 to 131.221 mm, f/4
+# Zoom lens, 18 elements, 29.3 to 131.221 mm, f/4.65 to 5.8
 
 - lens: US5442485A/embodiment-1
 - source: US5442485A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 29.3 to 131.221
-- f_number: 4
+- f_number: 4.65 to 5.8
 - half_field_deg: 36.44 to 9.36
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 18 elements and
-2 aspheric surfaces. The focal length is 29.3 to 131.221 mm at f/4, with a half field of 36.44 to
-9.36 degrees. The table gives 3 positions.
+2 aspheric surfaces. The focal length is 29.3 to 131.221 mm at f/4.65 to 5.8, with a half field of
+36.44 to 9.36 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d17 | d23 | d32 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 29.3 | 4 | 36.44 | 0.904 | 17.636 | 12.958 | 4.254 | 0.85 | 38.573428 |
-| 2 | 60.494 | 4 | 19.67 | 9.993 | 8.859 | 6.709 | 2.808 | 23.058 | 38.567637 |
-| 3 | 131.221 | 4 | 9.36 | 25.421 | 3.62 | 1 | 1 | 40.881 | 38.551383 |
+| 1 | 29.3 | 4.65 | 36.44 | 0.904 | 17.636 | 12.958 | 4.254 | 0.85 | 38.573428 |
+| 2 | 60.494 | 5.1 | 19.67 | 9.993 | 8.859 | 6.709 | 2.808 | 23.058 | 38.567637 |
+| 3 | 131.221 | 5.8 | 9.36 | 25.421 | 3.62 | 1 | 1 | 40.881 | 38.551383 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

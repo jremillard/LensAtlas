@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 24.696 to 48.989 mm, f/3.6 to 5.75
+# Zoom lens, 12 elements, 24.696 to 101.857 mm, f/3.6 to 5.75
 
 - lens: US5585970A/embodiment-6
 - source: US5585970A
@@ -7,9 +7,9 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 24.696 to 48.989
+- focal_length_mm: 24.696 to 101.857
 - f_number: 3.6 to 5.75
 - half_field_deg: 42.6 to 11.9
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with high zoom ratio". It has 12
-elements and 2 aspheric surfaces. The focal length is 24.696 to 48.989 mm at f/3.6 to 5.75, with a
-half field of 42.6 to 11.9 degrees. The table gives 2 positions.
+elements and 2 aspheric surfaces. The focal length is 24.696 to 101.857 mm at f/3.6 to 5.75, with a
+half field of 42.6 to 11.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ half field of 42.6 to 11.9 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d1 | d5 | d12 | d18 | d21 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 24.6961 | 3.6 | 42.6 | 2 | 54.1778 | 2.5 | 14.9439 | 38.09011 |
-| 2 | 48.9889 | 5.75 | 11.9 | 2.5 | 18.164 | 7.3623 | 8.3828 | 55.791989 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 24.6961 | 3.6 | 42.6 | 54.1778 | 2.5 | 14.9439 | 38.09011 |
+| 2 | 48.9889 | not given | not given | 18.164 | 7.3623 | 8.3828 | 55.79674 |
+| 3 | 101.8571 | 5.75 | 11.9 | 2 | 10.5888 | 2 | 100.0877 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -48,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 309.7833 | d1 | 1.835 / 42.97 | element 1 |
+| 1 | 309.7833 | 2 | 1.835 / 42.97 | element 1 |
 | 2 | 26.6425 | 6.7487 | air |  |
 | 3 | 71.7975 | 2 | 1.48749 / 70.45 | element 2, asphere |
 | 4 | 27.583 | 6.9066 | 1.84666 / 23.83 | element 3 |
@@ -82,9 +84,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.6961 | mm | 0.0988 | printed | lens table of Embodiment 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.0902 | mm | 0.152 | printed | lens table of Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 48.9889 | mm | 0.196 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 101.8571 | mm | 0.407 | printed | lens table of Embodiment 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.0902 | mm | 0.152 | printed | lens table of Embodiment 6 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 55.7969 | mm | 0.223 | printed | lens table of Embodiment 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 100.088 | mm | 0.4 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 

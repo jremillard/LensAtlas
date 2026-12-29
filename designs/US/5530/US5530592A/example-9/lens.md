@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 12.65
 - f_number: 1.6 to 1.9
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of rear focus type". It has 14
 elements with spherical surfaces only. The focal length is 1 to 12.65 mm at f/1.6 to 1.9, with a
-half field of 33.1 to 2.95 degrees. The table gives 2 positions.
+half field of 33.1 to 2.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ half field of 33.1 to 2.95 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d12 | d30 |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 1.6 | 33.1 | 0.31 | 6.38 | 0.971462 |
-| 2 | 12.65 | 1.9 | 2.95 | 6.37 | 0.33 | 0.967365 |
+| position | focal length | F-number | half field (deg) | d6 | d12 | d20 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.6 | 33.1 | 0.31 | 6.38 | 1.84 | 0.9714621 |
+| 2 | 3.45 | not given | not given | 3.95 | 1.96 | 1.77 | 1.841634 |
+| 3 | 12.65 | 1.9 | 2.95 | 6.37 | 0.33 | 1.84 | 0.9673651 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -4.592 | 0.652 | air |  |
 | 18 | 4.592 | 0.239 | 1.60342 / 38 | element 9 |
 | 19 | -2.721 | 0.195 | 1.7859 / 44.2 | element 10 |
-| 20 | -51.472 | 1.84 | air |  |
+| 20 | -51.472 | d20 | air |  |
 | 21 | 47.709 | 0.652 | 1.51633 / 64.2 | element 11 |
 | 22 | -4.925 | 0.032 | air |  |
 | 23 | 11.157 | 0.195 | 1.80518 / 25.4 | element 12 |
@@ -84,7 +86,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 9 in text.md |
-| f_2 | focal length | position 2 | 12.65 | mm | 0.0506 | printed | lens table of Example 9 in text.md |
+| f_2 | focal length | position 2 | 3.45 | mm | 0.0138 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 12.65 | mm | 0.0506 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -95,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 3.52144). The
+  patent prints spaces for this position that do not give them.
