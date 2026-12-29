@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 29 to 106.1
 - f_number: 4.6 to 5.84
-- half_field_deg: 35
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide-angle zoom lens system having a high
 vari-focal ratio". It has 10 elements and 3 aspheric surfaces. The focal length is 29 to 106.1 mm at
-f/4.6 to 5.84, with a half field of 35 degrees. The table gives 3 positions.
+f/4.6 to 5.84. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,12 +34,12 @@ f/4.6 to 5.84, with a half field of 35 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d11 | d15 | d19 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 29 | 4.6 | 35 | 12.3789 | 39.8722 | 2 | 18.2567 | 38.500448 |
+| 1 | 29 | 4.6 | not given | 12.3789 | 39.8722 | 2 | 18.2567 | 38.500448 |
 | 2 | 55.5 | 5.2 | not given | 5 | 14.7054 | 4.9906 | 9.4364 | 59.415191 |
 | 3 | 106.1 | 5.84 | not given | 1.3 | 1.38 | 10.4578 | 1.8 | 87.480728 |
 
@@ -71,11 +71,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -0.0000026135 | -5.8787E-09 | -4.199E-12 | -1.3049E-15 |
-| 17 | 0.000015037 | -9.2992E-10 | -3.8455E-11 | -7.3023E-13 |
-| 19 | 0.00000072172 | 3.0418E-08 | 6.0296E-11 | 3.202E-13 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0 | -2.6135E-06 | -5.8787E-09 | -4.199E-12 | -1.3049E-15 |
+| 17 | 0 | 1.5037E-05 | -9.2992E-10 | -3.8455E-11 | -7.3023E-13 |
+| 19 | 0 | 7.2172E-07 | 3.0418E-08 | 6.0296E-11 | 3.202E-13 |
 
 ## Expected results
 

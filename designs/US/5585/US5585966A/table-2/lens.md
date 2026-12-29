@@ -33,7 +33,7 @@ field of 32.26 to 4.51 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -71,10 +71,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 12 | 2.9673 | -3.6411E-04 |
-| 17 | -0.1215 | -3.139E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 12 | 2.9673 | -3.6411E-04 | -3.6187E-06 | -1.6171E-07 | 1.9847E-09 |
+| 17 | -0.1215 | -3.139E-05 | -5.1471E-06 | -2.5317E-07 | -6.9516E-10 |
 
 ## Expected results
 
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: it stands between the second and the third lens group, near the third. It does not say at
+  what distance, so surface 12 next to it is used.

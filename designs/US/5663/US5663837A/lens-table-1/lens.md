@@ -1,24 +1,25 @@
-# Camera lens, 5 elements, 39 mm, f/4.1
+# Zoom lens, 5 elements, 39 to 78 mm, f/4.1 to 8.2
 
 - lens: US5663837A/lens-table-1
 - source: US5663837A
 - example: Lens table 1, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 39
-- f_number: 4.1
-- half_field_deg: 25.6
+- focal_length_mm: 39 to 78
+- f_number: 4.1 to 8.2
+- half_field_deg: 25.6 to 15.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Lens system". It has 5 elements and 3 aspheric
-surfaces. The focal length is 39 mm at f/4.1, with a half field of 25.6 degrees.
+A zoom lens by Nikon Corporation from the patent "Lens system". It has 5 elements and 3 aspheric
+surfaces. The focal length is 39 to 78 mm at f/4.1 to 8.2, with a half field of 25.6 to 15.5
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +35,16 @@ surfaces. The focal length is 39 mm at f/4.1, with a half field of 25.6 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 25.6 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d11 |
+|---|---|---|---|---|---|
+| 1 | 39 | 4.1 | 25.6 | 11.65 | 11.14863 |
+| 2 | 50 | 5.3 | 23.3 | 7.35 | 22.48219 |
+| 3 | 78 | 8.2 | 15.5 | 1.89 | 51.2495 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,11 +56,11 @@ surfaces. The focal length is 39 mm at f/4.1, with a half field of 25.6 degrees.
 | 4 | 20.606 | 1.7 | air |  |
 | 5 | 24.337 | 3.4 | 1.5168 / 64.1 | element 3 |
 | 6 | -11.353 | 2.2 | air |  |
-| 7 | infinity | 11.65 | air | stop |
+| 7 | infinity | d7 | air | stop |
 | 8 | -24.65 | 2.3 | 1.58518 / 30.2 | element 4, asphere |
 | 9 | -16.799 | 4.1 | air |  |
 | 10 | -10.402 | 1.5 | 1.77279 / 49.5 | element 5 |
-| 11 | -31.885 | 11.148631 | air | to the image |
+| 11 | -31.885 | d11 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,7 +74,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 39 | mm | 0.156 | printed | lens table of Lens table 1 in text.md |
+| f_1 | focal length | position 1 | 39 | mm | 0.156 | printed | lens table of Lens table 1 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Lens table 1 in text.md |
+| f_3 | focal length | position 3 | 78 | mm | 0.312 | printed | lens table of Lens table 1 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +87,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 7 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

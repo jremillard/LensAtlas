@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 29 to 101.53 mm, f/3.5 to 2
+# Zoom lens, 15 elements, 29 to 101.53 mm, f/3.5 to 4.6
 
 - lens: US5528427A/embodiment-1
 - source: US5528427A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 29 to 101.53
-- f_number: 3.5 to 2
+- f_number: 3.5 to 4.6
 - half_field_deg: 36.7 to 12.05
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 29 to 101.53 mm at f/3.5 to 2, with a half field of 36.7 to 12.05
-degrees. The table gives 3 positions.
+surfaces only. The focal length is 29 to 101.53 mm at f/3.5 to 4.6, with a half field of 36.7 to
+12.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 29 | 3.5 | 36.7 | 1.91 | 15.46 | 2.2 | 6.97 | 38.029648 |
 | 2 | 50 | not given | not given | 14.12 | 8.85 | 5.15 | 4.02 | 43.947648 |
-| 3 | 101.53 | 2 | 12.05 | 29.26 | 2.13 | 7.88 | 1.29 | 50.809413 |
+| 3 | 101.53 | 4.6 | 12.05 | 29.26 | 2.13 | 7.88 | 1.29 | 50.809413 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

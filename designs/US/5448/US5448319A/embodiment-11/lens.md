@@ -55,10 +55,10 @@ with a half field of 31 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | 0 | 4.6297E-06 | 4.0011E-07 |
-| 8 | 0 | -2.8453E-05 | -6.9306E-06 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 9.5419E-04 | 4.6297E-06 | 4.0011E-07 |
+| 8 | 0 | 1.617E-04 | -2.8453E-05 | -6.9306E-06 |
 
 ## Expected results
 

@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 100 mm, f/4
+# Camera lens, 7 elements, 100 mm, f/4
 
 - lens: US5548447A/table-i
 - source: US5548447A
 - example: Table I, in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: 1
+- half_field_deg: 29.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens system". It has
-7 elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 1
+A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens system". It has 7
+elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 29.6
 degrees.
 
 ## Conventions
@@ -30,9 +30,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 5.74 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.0 degrees.
+- Half field: 29.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -70,3 +70,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: a fixed diaphragm stands between the front and the rear lens group.

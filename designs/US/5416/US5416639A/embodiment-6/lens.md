@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 40.2 to 59.8
 - f_number: 2.2 to 2.1
-- half_field_deg: 28.3 to 20.1
+- half_field_deg: 28.3 to 14.85
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 17 elements with
 spherical surfaces only. The focal length is 40.2 to 59.8 mm at f/2.2 to 2.1, with a half field of
-28.3 to 20.1 degrees. The table gives 3 positions.
+28.3 to 14.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ spherical surfaces only. The focal length is 40.2 to 59.8 mm at f/2.2 to 2.1, wi
 |---|---|---|---|---|---|---|---|
 | 1 | 40.2 | 2.2 | 28.3 | 17.698 | 2.031 | 7.034 | 39.703089 |
 | 2 | 50.1 | not given | not given | 8.738 | 10.66 | 5.254 | 41.557635 |
-| 3 | 59.8 | 2.1 | 20.1 | 2.261 | 17.707 | 2.087 | 45.005894 |
+| 3 | 59.8 | 2.1 | 14.85 | 2.261 | 17.707 | 2.087 | 45.005894 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints 2ω = 29.7 degrees for position 3. It does not fit the focal length and
+  may be a misprint.

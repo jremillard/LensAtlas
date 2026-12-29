@@ -30,7 +30,7 @@ half field of 14.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -73,3 +73,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 2, 6 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.
+- Stop: the text puts it in front of the first lens of the third lens unit. It does not say at what
+  distance, so surface 7 next to it is used.

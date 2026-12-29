@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 7.64 mm, f/3.44
+# Camera lens, 5 elements, 7.63 mm, f/3.43
 
 - lens: US5657170A/example-1
 - source: US5657170A
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.64
-- f_number: 3.44
+- focal_length_mm: 7.63
+- f_number: 3.43
 - half_field_deg: 22.3
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens apparatus". It has
-5 elements with spherical surfaces only. The focal length is 7.64 mm at f/3.44, with a half field of
+5 elements with spherical surfaces only. The focal length is 7.63 mm at f/3.43, with a half field of
 22.3 degrees.
 
 ## Conventions
@@ -30,7 +30,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -39,8 +39,8 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1.3 | air |  |
-| 2 | infinity | 0.4 | air | stop |
+| 1 | infinity | 1.3 | air | stop |
+| 2 | infinity | 0.4 | air |  |
 | 3 | 8.2 | 1.37 | 1.8061 / 40.7 | element 1 |
 | 4 | -11.3 | 0.92 | air |  |
 | 5 | -6.3 | 0.6 | 1.80518 / 25.5 | element 2 |
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.64 | mm | 0.0306 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 7.63 | mm | 0.0306 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

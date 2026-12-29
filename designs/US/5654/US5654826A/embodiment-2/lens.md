@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 81.42 to 196
 - f_number: 2.88 to 2.9
-- half_field_deg: 15.17
+- half_field_deg: 15.17 to 6.07
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system having a vibration reduction
 function". It has 19 elements with spherical surfaces only. The focal length is 81.42 to 196 mm at
-f/2.88 to 2.9, with a half field of 15.17 degrees. The table gives 2 positions.
+f/2.88 to 2.9, with a half field of 15.17 to 6.07 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,15 +30,15 @@ f/2.88 to 2.9, with a half field of 15.17 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 21. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d15 | d20 | d34 |
 |---|---|---|---|---|---|---|---|
 | 1 | 81.42 | 2.88 | 15.17 | 1.92399 | 27.22503 | 18.32023 | 55.999687 |
-| 2 | 196 | 2.9 | not given | 38.14386 | 2.30801 | 7.01739 | 55.999789 |
+| 2 | 196 | 2.9 | 6.07 | 38.14386 | 2.30801 | 7.01739 | 55.999789 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: it stands in front of the last lens group. It does not say at what distance, so surface 21
+  next to it is used.

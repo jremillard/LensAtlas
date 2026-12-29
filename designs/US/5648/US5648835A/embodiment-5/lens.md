@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Optical system for monitor cameras to be
-mounted on vehicles". It has 5 elements with spherical surfaces only. The focal length is 7 mm at
-f/4, with a half field of 31 degrees.
+mounted on vehicles". It has 5 elements and one aspheric surface. The focal length is 7 mm at f/4,
+with a half field of 31 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -39,7 +41,7 @@ f/4, with a half field of 31 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 7.0174 | 1 | 1.51633 / 64.15 | element 1 |
+| 1 | 7.0174 | 1 | 1.51633 / 64.15 | element 1, asphere |
 | 2 | 2.6323 | 1.2006 | air |  |
 | 3 | infinity | 6.7 | 1.8061 / 40.95 |  |
 | 4 | infinity | 0.55 | air | stop |
@@ -57,6 +59,10 @@ f/4, with a half field of 31 degrees.
 | 16 | infinity | 0.999673 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 1.1857E-03 | 2.7076E-05 | 1.0215E-06 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Table 6, in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 7 elements and one
-aspheric surface. The focal length is 36 to 101.8 mm at f/4.1 to 8.2. The table gives 3 positions.
+A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 7 elements and 3
+aspheric surfaces. The focal length is 36 to 101.8 mm at f/4.1 to 8.2. The table gives 3 positions.
 
 ## Conventions
 
@@ -54,13 +54,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 3 | 18.328 | 4 | 1.70055 / 30.11 | element 2 |
 | 4 | 42.144 | d4 | air |  |
 | 5 | infinity | 0.6 | air | stop |
-| 6 | 14.075 | 4.5 | 1.60311 / 60.74 | element 3, conic |
-| 7 | -2575.2561 | 0.5 | air | conic |
+| 6 | 14.075 | 4.5 | 1.60311 / 60.74 | element 3, asphere |
+| 7 | -2575.2561 | 0.5 | air | asphere |
 | 8 | -79.004 | 4 | 1.84666 / 23.82 | element 4 |
 | 9 | 18.259 | 1.3 | air |  |
-| 10 | 33.82 | 3.65 | 1.66446 / 35.84 | element 5, asphere |
+| 10 | 33.82 | 3.65 | 1.66446 / 35.84 | element 5 |
 | 11 | -19.939 | d11 | air |  |
-| 12 | -61.107 | 3.75 | 1.5834 / 30.23 | element 6, conic |
+| 12 | -61.107 | 3.75 | 1.5834 / 30.23 | element 6, asphere |
 | 13 | -17.994 | 2.6 | air |  |
 | 14 | -12.421 | 1 | 1.7725 / 49.77 | element 7 |
 | 15 | -175.424 | d15 | air | to the image |
@@ -69,10 +69,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 6 | -0.9 | 0 | 0 | 0 | 0 | 0 |
-| 7 | -0.9 | 0 | 0 | 0 | 0 | 0 |
-| 10 | 0 | -9.7191E-06 | 7.1675E-07 | -2.8744E-08 | 5.7159E-10 | -4.1336E-12 |
-| 12 | -0.9 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 0 | -9.7191E-06 | 7.1675E-07 | -2.8744E-08 | 5.7159E-10 | -4.1336E-12 |
+| 7 | 0 | 5.1121E-05 | 5.9017E-07 | -2.651E-08 | 6.6516E-10 | -5.8622E-12 |
+| 12 | 0 | 3.8379E-05 | -3.4412E-07 | 1.2398E-08 | -1.5708E-10 | 8.3494E-13 |
 
 ## Expected results
 

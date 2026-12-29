@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 36 to 77.6 mm
+# Zoom lens, 7 elements, 36 to 77.6 mm, f/4.1 to 5.9
 
 - lens: US5539581A/example-6
 - source: US5539581A
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 77.6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1 to 5.9
+- half_field_deg: 32 to 15.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corp. from the patent "Zoom lens system". It has 7 elements with spherical
-surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
+surfaces only. The focal length is 36 to 77.6 mm at f/4.1 to 5.9, with a half field of 32 to 15.5
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +30,17 @@ surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.55 behind surface 9, the middle of the space.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | not given | 24.3228 | 42.9869 |
+| 1 | 36 | 4.1 | 32 | 24.3228 | 42.9869 |
 | 2 | 50 | not given | not given | 12.0723 | 53.875 |
-| 3 | 77.6 | not given | not given | 0.8687 | 75.3392 |
+| 3 | 77.6 | 5.9 | 15.5 | 0.8687 | 75.3392 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +54,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 52.055 | 1.3 | air |  |
 | 5 | 31.34 | 3.8 | 1.79504 / 28.6 | element 3 |
 | 6 | 264.001 | d6 | air |  |
-| 7 | infinity | 0 | air | stop |
+| 7 | infinity | 0 | air |  |
 | 8 | 24.089 | 3.3 | 1.6228 / 57 | element 4 |
 | 9 | -91.328 | 1.1 | air |  |
 | 10 | 18.442 | 3.8 | 1.58913 / 61 | element 5 |
@@ -82,3 +84,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the lenses L4 and L5 of the second lens unit. Surface 7 is a fixed
+  stop.
+- Stop: the last plane surface is a fixed stop.

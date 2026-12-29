@@ -84,11 +84,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0 | -1.726E-09 | 2.2527E-12 | -1.9554E-15 |
-| 10 | 0 | 3.8063E-09 | -1.2553E-11 | 2.6607E-14 |
-| 17 | 0 | 1.6898E-09 | -3.0787E-11 | 9.7607E-14 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 4.0108E-07 | -1.726E-09 | 2.2527E-12 | -1.9554E-15 |
+| 10 | 0 | 8.0578E-07 | 3.8063E-09 | -1.2553E-11 | 2.6607E-14 |
+| 17 | 0 | 1.8796E-06 | 1.6898E-09 | -3.0787E-11 | 9.7607E-14 |
 
 ## Expected results
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints 35.12 degrees at the short end; this does not fit the other examples.

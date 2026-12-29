@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2.12 behind surface 4, the middle of the space.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -65,11 +65,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 4 | 0 | 1.323E-04 | 7.779E-07 |
-| 9 | -0.00000000001494 | -1.096E-06 | 5.505E-07 |
-| 10 | -0.00000000002895 | -3.377E-05 | 1.094E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 4 | 0 | 1.323E-04 | 7.779E-07 | 2.058E-08 | 0 |
+| 9 | 0 | -1.096E-06 | 5.505E-07 | -1.631E-09 | -1.494E-11 |
+| 10 | 0 | -3.377E-05 | 1.094E-07 | 1.079E-09 | -2.895E-11 |
 
 ## Expected results
 
@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts the stop between the front and the rear part of the first lens group, that is
+  between surfaces 4 and 5

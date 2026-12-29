@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 5
 - half_field_deg: 23.5
+- magnification: -0.112
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A reproduction lens by Mahk Co., Ltd. from the patent "Lens system for reading image". It has 2
 elements and 3 aspheric surfaces. The focal length is 100 mm at f/5, with a half field of 23.5
-degrees.
+degrees. It is used at a magnification of -0.112.
 
 ## Conventions
 
@@ -31,11 +32,11 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1012.874 from surface 1.
 - Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -45,7 +46,7 @@ degrees.
 | 2 | 21.691 | 4.603 | air | asphere |
 | 3 | infinity | 10.964 | air | stop |
 | 4 | 118.509 | 17.048 | 1.49974 / 57.2 | element 2, asphere |
-| 5 | 4435.954 | 44.465983 | air | asphere, to the image |
+| 5 | 4435.954 | 55.66605 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -70,3 +71,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification -0.112 but no object distance. The object distance and the
+  last thickness are calculated from it.

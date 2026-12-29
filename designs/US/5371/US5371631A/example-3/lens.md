@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 20.99 to 34.98
 - f_number: 3.5 to 4.5
-- half_field_deg: 46.1 to 39.71
+- half_field_deg: 46.1 to 32.32
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide angle zoom lens system". It has 9
 elements and 2 aspheric surfaces. The focal length is 20.99 to 34.98 mm at f/3.5 to 4.5, with a half
-field of 46.1 to 39.71 degrees. The table gives 3 positions.
+field of 46.1 to 32.32 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ field of 46.1 to 39.71 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 20.99 | 3.5 | 46.1 | 1 | 10.814 | 4.116617 |
 | 2 | 27.11 | 4 | 39.71 | 2.267 | 4.996 | 14.318973 |
-| 3 | 34.98 | 4.5 | not given | 1.415 | 1 | 26.273248 |
+| 3 | 34.98 | 4.5 | 32.32 | 1.415 | 1 | 26.273248 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints 6464 degrees for the third 2ω. It is read as 64.64 degrees.

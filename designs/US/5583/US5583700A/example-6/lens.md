@@ -5,7 +5,7 @@
 - example: Example 6, in text.md
 - type: zoom lens
 - elements: 21
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
@@ -17,15 +17,17 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 21 elements with spherical
-surfaces only. The focal length is 10 to 110 mm at f/1.7, with a half field of 28.8 to 2.86 degrees.
-The table gives 5 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 21 elements and one
+aspheric surface. The focal length is 10 to 110 mm at f/1.7, with a half field of 28.8 to 2.86
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -61,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 18.15 | 3.48 | air |  |
 | 11 | -84.71 | 0.8 | 1.80811 / 46.6 | element 6 |
 | 12 | 163.6 | 3.21 | air |  |
-| 13 | -17.68 | 0.8 | 1.77621 / 49.6 | element 7 |
+| 13 | -17.68 | 0.8 | 1.77621 / 49.6 | element 7, asphere |
 | 14 | 33.42 | 5.17 | 1.85501 / 23.9 | element 8 |
 | 15 | -38.4 | d15 | air |  |
 | 16 | -30.83 | 0.9 | 1.77621 / 49.6 | element 9 |
@@ -90,6 +92,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 39 | infinity | d39 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A8 | A10 |
+|---|---|---|---|
+| 13 | 0 | -4.468E-10 | 1.526E-12 |
 
 ## Expected results
 

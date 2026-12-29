@@ -8,17 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 31.81
 - f_number: not given
 - half_field_deg: 19.48
+- magnification: -0.98
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Imaging lens system". It has 4 elements
-with spherical surfaces only. The focal length is 31.81 mm, with a half field of 19.48 degrees.
+with spherical surfaces only. The focal length is 31.81 mm, with a half field of 19.48 degrees. It
+is used at a magnification of -0.98.
 
 ## Conventions
 
@@ -28,11 +30,11 @@ with spherical surfaces only. The focal length is 31.81 mm, with a half field of
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 54.85704 from surface 1.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 19.48 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -46,7 +48,7 @@ with spherical surfaces only. The focal length is 31.81 mm, with a half field of
 | 6 | -144.7681 | 0.957 | 1.78472 / 25.68 | element 3 |
 | 7 | 8.5811 | 14.0804 | air |  |
 | 8 | 56.5472 | 2.5 | 1.8061 / 40.95 | element 4 |
-| 9 | -51.9329 | 1.36621 | air | to the image |
+| 9 | -51.9329 | 32.53495 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,3 +69,5 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.36621). The
   patent means something else, or the number was misread.
+- The patent prints the magnification -0.98 but no object distance. The object distance and the last
+  thickness are calculated from it.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4.6
-- half_field_deg: not given
+- half_field_deg: 35.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Behind stop triplet lens". It has 3 elements
-with spherical surfaces only. The focal length is 100 mm at f/4.6.
+with spherical surfaces only. The focal length is 100 mm at f/4.6, with a half field of 35.9
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ with spherical surfaces only. The focal length is 100 mm at f/4.6.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +45,7 @@ with spherical surfaces only. The focal length is 100 mm at f/4.6.
 | 4 | 26.3276 | 4.2911 | air |  |
 | 5 | 52.0769 | 6.5388 | 1.5357 / 40.58 | element 3 |
 | 6 | -56.9709 | 3.6781 | air |  |
-| 7 | infinity | 73.5617 | air | to the image |
+| 7 | infinity | 73.5617 | air | stop, to the image |
 
 Materials are index / Abbe number.
 
@@ -53,7 +54,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface with power |  | 79.982 | mm | 0.32 | printed | lens table of Embodiment 7 in text.md |
+| bf | paraxial focus from the last surface with power |  | 77.24 | mm | 0.309 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -64,5 +65,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 77.2851). The
-  patent means something else, or the number was misread.

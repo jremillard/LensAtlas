@@ -5,7 +5,7 @@
 - example: Table 9, in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 7 elements and 2
+A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 7 elements and 3
 aspheric surfaces. The focal length is 40.2 to 116.4 mm at f/4.1 to 8.2. The table gives 3
 positions.
 
@@ -55,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 3 | 20.192 | 4.457 | 1.68893 / 31.16 | element 2 |
 | 4 | 46.835 | d4 | air |  |
 | 5 | infinity | d5 | air |  |
-| 6 | 15.757 | 5.014 | 1.60311 / 60.74 | element 3, conic |
+| 6 | 15.757 | 5.014 | 1.60311 / 60.74 | element 3, asphere |
 | 7 | -1556.274 | 0.557 | air | asphere |
 | 8 | -92.764 | 4.457 | 1.84666 / 23.82 | element 4 |
 | 9 | 20.204 | 1.449 | air |  |
@@ -71,9 +71,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 6 | -0.9 | 0 | 0 | 0 | 0 | 0 |
-| 7 | -0.9 | -1.1865E-05 | 7.0485E-07 | -2.3732E-08 | 3.4975E-10 | -1.8569E-12 |
-| 13 | -0.9 | 3.8286E-05 | -3.2483E-07 | 1.0535E-08 | -1.1131E-10 | 5.0736E-13 |
+| 6 | 0 | -1.1865E-05 | 7.0485E-07 | -2.3732E-08 | 3.4975E-10 | -1.8569E-12 |
+| 7 | 0 | 3.0289E-05 | 5.4341E-07 | -2.1916E-08 | 3.9067E-10 | -2.4155E-12 |
+| 13 | 0 | 3.8286E-05 | -3.2483E-07 | 1.0535E-08 | -1.1131E-10 | 5.0736E-13 |
 
 ## Expected results
 

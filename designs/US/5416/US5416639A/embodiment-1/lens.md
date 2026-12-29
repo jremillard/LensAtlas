@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36 to 101.6
 - f_number: 4.6 to 5.8
-- half_field_deg: 30.95 to 18
+- half_field_deg: 30.95 to 12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 18 elements with
 spherical surfaces only. The focal length is 36 to 101.6 mm at f/4.6 to 5.8, with a half field of
-30.95 to 18 degrees. The table gives 3 positions.
+30.95 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ spherical surfaces only. The focal length is 36 to 101.6 mm at f/4.6 to 5.8, wit
 |---|---|---|---|---|---|---|---|---|
 | 1 | 36 | 4.6 | 30.95 | 36 | 2.6 | 3.18 | 1.7 | 38.409235 |
 | 2 | 65.7 | not given | not given | 14.81 | 7.56 | 7.86 | 13.37 | 38.390074 |
-| 3 | 101.6 | 5.8 | 18 | 1.85 | 18.81 | 3.07 | 19.67 | 38.38775 |
+| 3 | 101.6 | 5.8 | 12 | 1.85 | 18.81 | 3.07 | 19.67 | 38.38775 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

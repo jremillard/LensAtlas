@@ -5,7 +5,7 @@
 - example: Example 8, in text.md
 - type: zoom lens
 - elements: 20
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
@@ -17,15 +17,17 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements with spherical
-surfaces only. The focal length is 10 to 170 mm at f/1.8, with a half field of 28.8 to 1.85 degrees.
-The table gives 5 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements and one
+aspheric surface. The focal length is 10 to 170 mm at f/1.8, with a half field of 28.8 to 1.85
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -63,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -362.12 | 4.31 | air |  |
 | 13 | -35.76 | 0.8 | 1.77621 / 49.6 | element 7 |
 | 14 | 32.31 | 6.57 | 1.85501 / 23.9 | element 8 |
-| 15 | -198.2 | d15 | air |  |
+| 15 | -198.2 | d15 | air | asphere |
 | 16 | -45.72 | 0.9 | 1.77621 / 49.6 | element 9 |
 | 17 | 34.09 | 4.66 | 1.81265 / 25.4 | element 10 |
 | 18 | 1107.18 | d18 | air |  |
@@ -90,6 +92,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A8 | A10 |
+|---|---|---|---|
+| 15 | 0 | 1.034E-11 | -3.98E-14 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -109,3 +115,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: D and E are the terms in h^8 and h^10. The printed depth at 10.84 mm (1.08 um) confirms
+  this.

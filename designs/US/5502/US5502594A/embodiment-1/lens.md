@@ -30,7 +30,7 @@ f/4.6 to 5.7, with a half field of 14.83 to 6.08 degrees. The table gives 3 posi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 10. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: it is in the fourth lens group. It does not say at what distance, so surface 10 next to it
+  is used.

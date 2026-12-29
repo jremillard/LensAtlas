@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | -3.6806E-05 | 3.4409E-07 | -1.4305E-09 | -1.1082E-11 |
 | 2 | 0 | 2.2806E-05 | 7.268E-07 | 9.4648E-10 | -1.2305E-11 |
-| 7 | -0.9 | 4.4567E-05 | 1.4847E-07 | 3.8848E-09 | -2.364E-11 |
+| 7 | 0 | 4.4567E-05 | 1.4847E-07 | 3.8848E-09 | -2.364E-11 |
 
 ## Expected results
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the patent prints P = 0.10000 for surface 7. It is read as 0.10000 x 10, which gives a
+  sharper image.

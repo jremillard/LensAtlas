@@ -1,25 +1,26 @@
-# Zoom lens, 8 elements, 143 to 134.1 mm, f/10.8 to 10.1
+# Reproduction lens, 8 elements, 143 to 134.1 mm, f/10.8 to 10.1
 
 - lens: US5731911A/embodiment-4
 - source: US5731911A
 - example: Embodiment 4, in text.md
-- type: zoom lens
+- type: reproduction lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 143 to 134.1
 - f_number: 10.8 to 10.1
 - half_field_deg: not given
+- magnification: -0.1471 to -0.1333
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 8 elements with
-spherical surfaces only. The focal length is 143 to 134.1 mm at f/10.8 to 10.1. The table gives 2
-positions.
+A reproduction lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 8 elements with
+spherical surfaces only. The focal length is 143 to 134.1 mm at f/10.8 to 10.1. It is used at a
+magnification of -0.1471 to -0.1333. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +30,16 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d4 | d7 | d14 | d16 |
-|---|---|---|---|---|---|---|---|
-| 1 | 143 | 10.8 | not given | 2.3 | 8.56 | 40 | -18.034618 |
-| 2 | 134.1 | 10.1 | not given | 7.6 | 8.38 | 34.9 | -14.859743 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d4 | d7 | d14 | d16 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 143 | 10.8 | not given | 1255.248 | -0.1471 | 2.3 | 8.56 | 40 | 2.990288 |
+| 2 | 134.1 | 10.1 | not given | 1256.026 | -0.1333 | 7.6 | 8.38 | 34.9 | 3.029379 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,3 +82,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification -0.14705882352941177 and -0.13333333333333333 but no object
+  distance. The object distance and the last thickness are calculated from it.

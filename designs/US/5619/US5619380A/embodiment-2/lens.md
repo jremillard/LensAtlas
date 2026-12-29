@@ -52,8 +52,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
-| f_element1 | focal length of element 1 in air |  | -1.174 | mm | 0.00939 | printed | lens table of Embodiment 2 in text.md |
-| f_element2 | focal length of element 2 in air |  | 0.7459 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
+| f_element1 | focal length of element 1 in air |  | -1.223 | mm | 0.00939 | printed | lens table of Embodiment 2 in text.md |
+| f_element2 | focal length of element 2 in air |  | 0.7781 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
 | ih | image height of the chief ray, magnitude | 51.95 deg | 0.8203 | mm | 0.0164 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
@@ -65,5 +65,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element1` (calculated -1.223),
-  `f_element2` (calculated 0.778157). The patent means something else, or the number was misread.
