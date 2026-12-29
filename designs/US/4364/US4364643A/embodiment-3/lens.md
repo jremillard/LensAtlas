@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 1.2
 - half_field_deg: 23
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ has 7 elements with spherical surfaces only. The focal length is 1 mm at f/1.2, 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.155945 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,3 +69,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the two hollow surfaces. The middle of the space is taken.

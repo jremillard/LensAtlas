@@ -30,7 +30,7 @@ a half field of 42 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 18.23 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The setting for use under water: the space after surface 11 is then 10.00.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -76,5 +77,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The lens is given for use in air. Under water the patent changes the space after surface 11 from
+  18.21 to 10.00.
+- Stop: the table puts the pupil into the space after surface 8, without a distance. The middle of
+  the space is taken.

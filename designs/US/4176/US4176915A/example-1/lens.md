@@ -29,9 +29,9 @@ spherical surfaces only. The focal length is 100 mm at f/4.5.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.82 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,3 +68,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third component. The middle of the space
+  is taken.

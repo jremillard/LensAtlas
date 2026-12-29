@@ -1,8 +1,8 @@
 # Camera lens, 15 elements, 1 mm, f/2
 
-- lens: US4348085A/claim-2
+- lens: US4348085A/embodiment-1
 - source: US4348085A
-- example: Claim 2, in text.md
+- example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 15
 - surfaces: sphere
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 47
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nippon Kogaku K.K. from the patent "Inverted telephoto type wide angle lens". It
-has 15 elements with spherical surfaces only. The focal length is 1 mm at f/2.
+has 15 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a half field of
+47 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ has 15 elements with spherical surfaces only. The focal length is 1 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.0905 behind surface 18, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 47 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,7 +59,7 @@ has 15 elements with spherical surfaces only. The focal length is 1 mm at f/2.
 | 18 | -1.843 | 0.181 | air |  |
 | 19 | -3.824 | 0.157 | 1.72342 / 47 | element 11 |
 | 20 | -1.172 | 0.075 | air |  |
-| 21 | -0.877 | 0.346 | 1.713 | element 12 |
+| 21 | -0.877 | 0.346 | 1.713 / 53.9 | element 12 |
 | 22 | -0.809 | 0.228 | 1.79504 / 28.4 | element 13 |
 | 23 | 2.76 | 0.076 | air |  |
 | 24 | -8.761 | 0.186 | 1.79668 / 45.4 | element 14 |
@@ -72,8 +73,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.844 | mm | 0.00738 | printed | lens table of Claim 2 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.844 | mm | 0.00738 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group. The middle of the
+  space is taken.

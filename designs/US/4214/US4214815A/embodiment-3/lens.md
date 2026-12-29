@@ -1,8 +1,8 @@
-# Camera lens, 6 elements, 1 mm, f/1.84
+# Camera lens, 6 elements, 1 mm, f/2
 
-- lens: US4214815A/claim-1-lens-table-8
+- lens: US4214815A/embodiment-3
 - source: US4214815A
-- example: Claim 1 lens table 8, in text.md
+- example: Embodiment 3, in text.md
 - type: camera lens
 - elements: 6
 - surfaces: sphere
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 1.84
+- f_number: 2
 - half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Konishiroku Photo Industry Co., Ltd. from the patent "Semi-wide angle objective
-lens". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/1.84, with a
-half field of 28 degrees.
+lens". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a half
+field of 28 degrees.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ half field of 28 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.091 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -57,8 +57,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 1 lens table 8 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.8518 | mm | 0.006 | printed | lens table of Claim 1 lens table 8 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.8518 | mm | 0.006 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

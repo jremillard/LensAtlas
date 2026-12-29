@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 36 to 68
 - f_number: not given
-- half_field_deg: 0.71
+- half_field_deg: 31 to 17.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide angle zoom lens system". It has 7
-elements with spherical surfaces only. The focal length is 36 to 68 mm, with a half field of 0.71
-degrees. The table gives 2 positions.
+elements with spherical surfaces only. The focal length is 36 to 68 mm, with a half field of 31 to
+17.5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,15 +30,15 @@ degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | 0.713 | 36.911 | 47.110012 |
-| 2 | 68 | not given | not given | 0.767 | 68.686923 |
+| 1 | 36 | not given | 31 | 36.911 | 47.110012 |
+| 2 | 68 | not given | 17.5 | 0.767 | 68.686923 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,3 +79,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives full angles of 62 to 35 degrees for the zoom range of the lenses of this
+  invention, not for this table alone.

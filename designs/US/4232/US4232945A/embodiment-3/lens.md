@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 1 mm
+# Camera lens, 5 elements, 1 mm, f/2.8
 
 - lens: US4232945A/embodiment-3
 - source: US4232945A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic camera lens system having a
-short total length". It has 5 elements with spherical surfaces only. The focal length is 1 mm, with
-a half field of 30 degrees.
+short total length". It has 5 elements with spherical surfaces only. The focal length is 1 mm at
+f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ a half field of 30 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 9. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -65,3 +65,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the text gives F/2.8 for the lenses of this invention, not for this table alone.
+- Stop: the patent is about lenses with the stop behind the last surface. Its distance is not
+  printed.

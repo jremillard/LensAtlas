@@ -1,25 +1,25 @@
-# Camera lens, 10 elements, 100 mm, f/4.5
+# Zoom lens, 10 elements, 100 to 195 mm, f/4.5
 
-- lens: US4168110A/claim-1
+- lens: US4168110A/example-1
 - source: US4168110A
-- example: Claim 1, in text.md
-- type: camera lens
+- example: Example 1, in text.md
+- type: zoom lens
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 100
+- focal_length_mm: 100 to 195
 - f_number: 4.5
-- half_field_deg: 24.1
+- half_field_deg: 24.1 to 12.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens having small
-distortion". It has 10 elements with spherical surfaces only. The focal length is 100 mm at f/4.5,
-with a half field of 24.1 degrees.
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens having small
+distortion". It has 10 elements with spherical surfaces only. The focal length is 100 to 195 mm at
+f/4.5, with a half field of 24.1 to 12.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,10 +30,18 @@ with a half field of 24.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 8.29 behind surface 12, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 24.1 degrees.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d20 |
+|---|---|---|---|---|---|
+| 1 | 100 | 4.5 | 24.1 | 78.43 | 87.499577 |
+| 2 | 150 | 4.5 | not given | 25.06 | 115.645262 |
+| 3 | 195 | 4.5 | 12.6 | 0.43 | 140.97569 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,7 +52,7 @@ with a half field of 24.1 degrees.
 | 3 | -393.706 | 3.05 | 1.50048 / 65.9 | element 2 |
 | 4 | 390.567 | 1.78 | air |  |
 | 5 | 78.629 | 7.56 | 1.80518 / 25.4 | element 3 |
-| 6 | 164.075 | 78.43 | air |  |
+| 6 | 164.075 | d6 | air |  |
 | 7 | 72.444 | 6.95 | 1.67 / 57.4 | element 4 |
 | 8 | 1026.876 | 0.12 | air |  |
 | 9 | 42.68 | 10.84 | 1.7725 / 49.6 | element 5 |
@@ -58,7 +66,7 @@ with a half field of 24.1 degrees.
 | 17 | -44.294 | 2.44 | 1.6968 / 55.5 | element 9 |
 | 18 | 43.651 | 1.44 | air |  |
 | 19 | 50.073 | 5.49 | 1.62041 / 60.3 | element 10 |
-| 20 | -170.978 | 87.499577 | air | to the image |
+| 20 | -170.978 | d20 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,10 +74,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 1 in text.md |
+| f_1 | focal length | position 1 | 100 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 150 | mm | 0.6 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 195 | mm | 0.78 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
+- A second, fixed diaphragm behind the last surface that moves with the zoom.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

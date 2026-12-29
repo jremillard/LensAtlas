@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 100 mm
+# Camera lens, 8 elements, 100 mm, f/2.5
 
 - lens: US4217034A/example-2
 - source: US4217034A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.5
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Retrofocus type wide angle
-photographic lens". It has 8 elements with spherical surfaces only. The focal length is 100 mm.
+photographic lens". It has 8 elements with spherical surfaces only. The focal length is 100 mm at
+f/2.5, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ photographic lens". It has 8 elements with spherical surfaces only. The focal le
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 5.585 behind surface 8, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,6 +63,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 163.389 | mm | 0.654 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -71,3 +73,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the fourth and the fifth lens. The middle of the space is
+  taken.

@@ -1,25 +1,26 @@
 # Projection lens, 6 elements, 1 mm, f/5
 
-- lens: US4441792A/lens-table-13
+- lens: US4441792A/example-14
 - source: US4441792A
-- example: Lens table 13, in text.md
+- example: Example 14, in text.md
 - type: projection lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 5
 - half_field_deg: 12.6
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.12343
 
 ## Description
 
 A projection lens by Canon Kabushiki Kaisha from the patent "Telecentric projection lenses". It has
 6 elements with spherical surfaces only. The focal length is 1 mm at f/5, with a half field of 12.6
-degrees.
+degrees, at a magnification of -0.12343.
 
 ## Conventions
 
@@ -29,11 +30,12 @@ degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 8.10985 from surface 1.
+- Stop: 0.0069 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 12.6 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -49,7 +51,7 @@ degrees.
 | 8 | -0.7865 | 0.1423 | 1.72825 / 28.5 | element 5 |
 | 9 | -1.5704 | 0.0168 | air |  |
 | 10 | 0.8342 | 0.1341 | 1.7725 / 49.6 | element 6 |
-| 11 | 1.4571 | 0.372747 | air | to the image |
+| 11 | 1.4571 | 0.496193 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,7 +59,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 13 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 14 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 0.12343 |  | 0.00123 | printed | lens table of Example 14 in text.md |
 
 ## Printed but not compared
 
@@ -67,3 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent does not print the object distance. It was calculated from the printed magnification of
+  -0.12343.

@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 247.5 mm
+# Laser scanning lens, 7 elements, 247.5 mm
 
 - lens: US4396254A/embodiment-1
 - source: US4396254A
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: laser scanning lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -12,26 +12,26 @@
 - focal_length_mm: 247.5
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5461
+- wavelength_um: 1.064
 - reading: program
 
 ## Description
 
-A camera lens by Nippon Kogaku K.K. from the patent "f.multidot..theta. Lens". It has 7 elements
-with spherical surfaces only. The focal length is 247.5 mm.
+A laser scanning lens by Nippon Kogaku K.K. from the patent "f.multidot..theta. Lens". It has 7
+elements with spherical surfaces only. The focal length is 247.5 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- The index is at 1.064 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 90 in front of surface 1, as printed in the patent.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

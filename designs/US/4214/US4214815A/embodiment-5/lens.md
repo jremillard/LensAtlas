@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1 mm
+# Camera lens, 6 elements, 1 mm, f/2
 
 - lens: US4214815A/embodiment-5
 - source: US4214815A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 2
 - half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Konishiroku Photo Industry Co., Ltd. from the patent "Semi-wide angle objective
-lens". It has 6 elements with spherical surfaces only. The focal length is 1 mm, with a half field
-of 28 degrees.
+lens". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a half
+field of 28 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ of 28 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.092 behind surface 6, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 1 mm
+# Camera lens, 5 elements, 1 mm, f/2
 
 - lens: US4264138A/embodiment-1
 - source: US4264138A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic lens system". It has 5
-elements with spherical surfaces only. The focal length is 1 mm.
+elements with spherical surfaces only. The focal length is 1 mm at f/2.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.108 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,3 +67,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the text gives F/2 for the lenses of this invention, not for this table alone.
+- Stop: the text says that it is in front of the last two lenses. The middle of the space is taken.

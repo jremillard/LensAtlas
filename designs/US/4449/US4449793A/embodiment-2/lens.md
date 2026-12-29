@@ -30,7 +30,7 @@ with a half field of 42 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 8.
+- Stop: 5 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -46,7 +46,7 @@ with a half field of 42 degrees.
 | 5 | 130.46 | 8.65 | 1.618 / 63.4 | element 3 |
 | 6 | 58.01 | 17.34 | air |  |
 | 7 | 1046.19 | 48.04 | 1.8052 / 25.4 | element 4 |
-| 8 | -298.52 | 10 | air | stop |
+| 8 | -298.52 | 10 | air |  |
 | 9 | 160.59 | 8.88 | 1.8052 / 25.4 | element 5 |
 | 10 | 316.29 | 8.5 | air |  |
 | 11 | 912.95 | 20.16 | 1.7725 / 49.8 | element 6 |
@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The spaces for close focusing: d10 from 8.5 to 4.314, d12 from 1.02 to 5.206, d17 from 20 to
+  3.256, d19 from 0.6 to 17.344. The object distance that belongs to them is not printed.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -78,5 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 10, 12, 17, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- Stop: the table names the aperture stop beside the space after surface 8. The middle of the space
+  is taken.

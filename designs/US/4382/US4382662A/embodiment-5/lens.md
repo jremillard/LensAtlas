@@ -30,7 +30,7 @@ half field of 42 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 5.25 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -71,9 +71,12 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- For focusing, d10 = 10.61 and d11 = 1.85 at a magnification of 0.025, d10 = 6.20 and d11 = 6.26 at
+  0.157 (in the table of the patent these are the spaces around the biconvex lens).
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the surfaces r8 and r9. The middle of the space is taken.

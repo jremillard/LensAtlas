@@ -8,31 +8,34 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 4
 - half_field_deg: 21
-- wavelength_um: 0.5876
+- wavelength_um: 0.546074
 - reading: program
+- magnification: -0.0893
 
 ## Description
 
 A projection lens by Canon Kabushiki Kaisha from the patent "Projection lens". It has 4 elements
-with spherical surfaces only. The focal length is 1 mm at f/4, with a half field of 21 degrees.
+with spherical surfaces only. The focal length is 1 mm at f/4, with a half field of 21 degrees, at a
+magnification of -0.0893.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.546074 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 11.961002 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -44,7 +47,7 @@ with spherical surfaces only. The focal length is 1 mm at f/4, with a half field
 | 4 | 0.41 | 0.0418 | air |  |
 | 5 | -4.5772 | 0.0294 | 1.70443 / 30.1 | element 3 |
 | 6 | 0.3298 | 0.1482 | 1.81077 / 40.9 | element 4 |
-| 7 | -0.4875 | 0.843646 | air | to the image |
+| 7 | -0.4875 | 0.932943 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -53,6 +56,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 7 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 0.0893 |  | 0.000893 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -62,3 +66,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent does not print the object distance. It was calculated from the printed magnification of
+  -0.0893.
+- The Abbe numbers are those of the d line: the indices are those of common glasses at the e line,
+  and their Abbe numbers at the d line are the printed ones.

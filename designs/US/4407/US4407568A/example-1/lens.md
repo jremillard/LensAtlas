@@ -30,7 +30,7 @@ with a half field of 27.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 27.45 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -66,3 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the patent is about lenses with the stop behind the last surface. Its distance is not
+  printed.

@@ -1,4 +1,4 @@
-# Laser scanning lens, 5 elements, 1 mm
+# Laser scanning lens, 5 elements, 1 mm, f/23.7
 
 - lens: US4269478A/embodiment-5
 - source: US4269478A
@@ -10,28 +10,28 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 23.7
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6328
 - reading: program
 
 ## Description
 
 A laser scanning lens by Olympus Optical Co., Ltd. from the patent "Constant-speed scanning lens
-system". It has 5 elements with spherical surfaces only. The focal length is 1 mm.
+system". It has 5 elements with spherical surfaces only. The focal length is 1 mm at f/23.7.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.6328 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 0.555.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

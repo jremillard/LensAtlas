@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 100 mm
+# Camera lens, 6 elements, 100 mm, f/2.8
 
 - lens: US4377326A/embodiment-2
 - source: US4377326A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Macro lens system". It has 6 elements
-with spherical surfaces only. The focal length is 100 mm.
+with spherical surfaces only. The focal length is 100 mm at f/2.8.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ with spherical surfaces only. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,9 +59,11 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The range of magnification of 1.7 to 8 for the lenses of this invention.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the text gives F/2.8 for the lenses of this invention, not for this table alone.

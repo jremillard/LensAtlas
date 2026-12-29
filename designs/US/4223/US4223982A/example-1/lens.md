@@ -30,7 +30,7 @@ is 100 mm at f/2.8, with a half field of 24 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -58,6 +58,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 95.967 | mm | 0.384 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

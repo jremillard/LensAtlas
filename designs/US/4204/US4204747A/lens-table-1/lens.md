@@ -29,9 +29,9 @@ lens system". It has 6 elements with spherical surfaces only. The focal length i
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The rule for focusing: d4 = 4.94 + 29 β and d7 = 15.89 - 29 β for the magnification β.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

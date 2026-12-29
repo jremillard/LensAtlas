@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 100 mm, f/8
+# Reproduction lens, 3 elements, 100 mm, f/8
 
 - lens: US4234243A/embodiment-1
 - source: US4234243A
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Reducing lens system". It has 3 elements
-with spherical surfaces only. The focal length is 100 mm at f/8.
+A reproduction lens by Olympus Optical Co., Ltd. from the patent "Reducing lens system". It has 3
+elements with spherical surfaces only. The focal length is 100 mm at f/8.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ with spherical surfaces only. The focal length is 100 mm at f/8.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,6 +58,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The reduction ratio of 1/10 that the text gives for these lenses. The object distance is not
+  printed.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

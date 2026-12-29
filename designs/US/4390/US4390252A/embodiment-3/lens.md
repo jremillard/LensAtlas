@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 12.94 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 13.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -63,6 +63,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- For focusing at a magnification of -1/40, d8 = 7.16.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -70,3 +71,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group. The middle of the
+  space is taken.

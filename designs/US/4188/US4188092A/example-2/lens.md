@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 1 mm
+# Camera lens, 10 elements, 1 mm, f/2
 
 - lens: US4188092A/example-2
 - source: US4188092A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Retrofocus type wide-angle objective lens".
-It has 10 elements with spherical surfaces only. The focal length is 1 mm.
+It has 10 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a half field
+of 37.5 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ It has 10 elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.0386 behind surface 11, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -74,3 +75,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Field: the text gives F/2 and a full angle of about 75 degrees for the lenses of this invention,
+  not for this table alone.
+- Stop: the text says that it is between the second and the third lens group. The middle of the
+  space is taken.

@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [claim-2](claim-2/lens.md)
+- [embodiment-1](embodiment-1/lens.md)

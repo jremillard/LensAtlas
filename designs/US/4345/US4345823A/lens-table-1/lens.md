@@ -1,4 +1,4 @@
-# Reproduction lens, 6 elements, 100 mm, f/1
+# Reproduction lens, 6 elements, 100 mm, f/4.5
 
 - lens: US4345823A/lens-table-1
 - source: US4345823A
@@ -8,18 +8,20 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
-- f_number: 1
+- f_number: 4.5
 - half_field_deg: 22.4
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -1
 
 ## Description
 
 A reproduction lens by Kabushiki Kaisha Ricoh from the patent "Reproduction lens having a six group
 six element composition a large vignetting factor and a compact size". It has 6 elements with
-spherical surfaces only. The focal length is 100 mm at f/1, with a half field of 22.4 degrees.
+spherical surfaces only. The focal length is 100 mm at f/4.5, with a half field of 22.4 degrees, at
+a magnification of -1.
 
 ## Conventions
 
@@ -29,11 +31,12 @@ spherical surfaces only. The focal length is 100 mm at f/1, with a half field of
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 184.471334 from surface 1.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -51,7 +54,7 @@ spherical surfaces only. The focal length is 100 mm at f/1, with a half field of
 | 10 | -20.733 | 3.56 | 1.64769 / 33.8 | element 5 |
 | 11 | -129.506 | 0.064 | air |  |
 | 12 | -119.987 | 5.519 | 1.72 / 43.7 | element 6 |
-| 13 | -26.997 | 84.470725 | air | to the image |
+| 13 | -26.997 | 184.471334 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +63,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Lens table 1 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 1 |  | 0.5 | printed | lens table of Lens table 1 in text.md |
 
 ## Printed but not compared
 
@@ -69,3 +73,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent does not print the object distance. It was calculated from the printed magnification of
+  1.

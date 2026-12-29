@@ -1,4 +1,4 @@
-# Telephoto lens, 6 elements, 100 mm
+# Telephoto lens, 6 elements, 100 mm, f/2.8
 
 - lens: US4206976A/table-1
 - source: US4206976A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 9.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A telephoto lens by Canon Kabushiki Kaisha from the patent "Compact telephoto lens". It has 6
-elements with spherical surfaces only. The focal length is 100 mm, with a half field of 9.1 degrees.
+elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of 9.1
+degrees.
 
 ## Conventions
 
@@ -29,8 +30,8 @@ elements with spherical surfaces only. The focal length is 100 mm, with a half f
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 9.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

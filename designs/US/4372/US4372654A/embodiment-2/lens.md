@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 71.4 to 147 mm, f/4 to 1
+# Zoom lens, 13 elements, 71.4 to 147 mm, f/4
 
 - lens: US4372654A/embodiment-2
 - source: US4372654A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 71.4 to 147
-- f_number: 4 to 1
+- f_number: 4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,7 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Telephoto zoom lens". It has 13 elements with
-spherical surfaces only. The focal length is 71.4 to 147 mm at f/4 to 1. The table gives 3
-positions.
+spherical surfaces only. The focal length is 71.4 to 147 mm at f/4. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,17 +29,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 71.4 | 4 | not given | 2.629 | 25.14 | 8.796 | 50.857285 |
-| 2 | 102.449 | not given | not given | 18.843 | 15.498 | 2.224 | 50.857784 |
-| 3 | 147 | 1 | not given | 30.143 | 1.664 | 4.758 | 50.857525 |
+| 2 | 102.449 | 4 | not given | 18.843 | 15.498 | 2.224 | 50.857784 |
+| 3 | 147 | 4 | not given | 30.143 | 1.664 | 4.758 | 50.857525 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

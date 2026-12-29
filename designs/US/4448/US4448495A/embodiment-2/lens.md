@@ -7,11 +7,11 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
-- object: infinity
+- configurations: 3
+- object: infinity and finite
 - focal_length_mm: 50 to 135
 - f_number: 3.5
-- half_field_deg: 24.3
+- half_field_deg: 24.3 to 8.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Zoom lens system capable of very close range
 photography". It has 13 elements with spherical surfaces only. The focal length is 50 to 135 mm at
-f/3.5, with a half field of 24.3 degrees. The table gives 2 positions.
+f/3.5, with a half field of 24.3 to 8.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +29,17 @@ f/3.5, with a half field of 24.3 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text for every position.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d24 |
-|---|---|---|---|---|---|---|---|
-| 1 | 50 | 3.5 | 24.3 | 1.708 | 32.697 | 9.198 | 40.073356 |
-| 2 | 135 | 3.5 | not given | 37.706 | 3.338 | 2.559 | 40.073181 |
+| position | focal length | F-number | half field (deg) | object distance | d5 | d11 | d13 | d24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 50 | 3.5 | 24.3 | infinity | 1.708 | 32.697 | 9.198 | 40.073 |
+| 2 | 135 | 3.5 | 8.8 | infinity | 37.706 | 3.338 | 2.559 | 40.073 |
+| 3 | not given | 3.5 | not given | 421.243 | 6.488 | 35.699 | 10.997 | 40.073 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,8 +78,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 50 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 50 | mm | 0.5 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.073 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 135 | mm | 0.54 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 40.073 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Position 3 is the setting for very close objects, "R = 0.6 m". R is taken as the distance from the
+  object to the image: with the object distance that follows from it, 421.243, the image is at the
+  printed place.

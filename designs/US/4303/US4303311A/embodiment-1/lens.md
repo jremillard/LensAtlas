@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 52.9 to 80.1
 - f_number: not given
 - half_field_deg: not given
@@ -29,17 +29,17 @@ positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d16 | d19 |
-|---|---|---|---|---|---|---|
-| 1 | 52.9 | not given | not given | 34.6194 | 29.5067 | 32.053749 |
-| 2 | 65.3 | not given | not given | 20.15 | 10.9499 | 61.153611 |
-| 3 | 80.1 | not given | not given | 4.9468 | 10.0795 | 70.796832 |
+| position | focal length | F-number | half field (deg) | object distance | d8 | d16 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 52.9 | not given | not given | 403.8934 | 34.6194 | 29.5067 | 38.7 |
+| 2 | 65.3 | not given | not given | 403.8934 | 20.15 | 10.9499 | 71.7 |
+| 3 | 80.1 | not given | not given | 403.8934 | 4.9468 | 10.0795 | 87.8 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,14 +74,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 52.9 | mm | 0.212 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.7 | mm | 0.155 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 65.3 | mm | 0.261 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 71.7 | mm | 0.287 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 80.1 | mm | 0.32 | printed | lens table of Embodiment 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 87.8 | mm | 0.351 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
+- The magnification from -1/8 to -1/5 and the F-number from 5.6 to 8.4 along the zoom range, for
+  both examples. The end that belongs to each is not said; -1/8 fits the first position.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -89,6 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 32.0537),
-  `bf_2` (calculated 61.1536), `bf_3` (calculated 70.7968). The patent means something else, or the
-  number was misread.
+- The printed Bf is the distance to the image of the near object, d0 = 403.8934 in front of surface
+  1.

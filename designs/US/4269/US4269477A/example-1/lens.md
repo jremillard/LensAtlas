@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1 mm
+# Camera lens, 6 elements, 1 mm, f/9
 
 - lens: US4269477A/example-1
 - source: US4269477A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 9
 - half_field_deg: 36
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Konishiroku Photo Industry Co., Ltd. from the patent "Symmetrical objective". It
-has 6 elements with spherical surfaces only. The focal length is 1 mm, with a half field of 36
-degrees.
+has 6 elements with spherical surfaces only. The focal length is 1 mm at f/9, with a half field of
+36 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.0459 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -68,3 +68,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the two symmetrical halves. The middle of the space is
+  taken.

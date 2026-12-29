@@ -1,8 +1,8 @@
-# Zoom lens, 15 elements, 1 to 7.609 mm, f/14
+# Zoom lens, 15 elements, 1 to 7.609 mm, f/1.4
 
-- lens: US4240698A/lens-table-2
+- lens: US4240698A/embodiment-2
 - source: US4240698A
-- example: Lens table 2, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 15
 - surfaces: sphere
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 7.609
-- f_number: 14
+- f_number: 1.4
 - half_field_deg: 25 to 3.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Large aperture zoom lens". It has 15 elements
-with spherical surfaces only. The focal length is 1 to 7.609 mm at f/14, with a half field of 25 to
+with spherical surfaces only. The focal length is 1 to 7.609 mm at f/1.4, with a half field of 25 to
 3.5 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -30,16 +30,16 @@ with spherical surfaces only. The focal length is 1 to 7.609 mm at f/14, with a 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 14 | 25 | 0.252 | 5.068 | 0.283 | 1.234143 |
-| 2 | 3.444 | 14 | not given | 3.683 | 1.207 | 0.712 | 1.234622 |
-| 3 | 7.609 | 14 | 3.5 | 4.927 | 0.393 | 0.283 | 1.234712 |
+| 1 | 1 | 1.4 | 25 | 0.252 | 5.068 | 0.283 | 1.234143 |
+| 2 | 3.444 | 1.4 | not given | 3.683 | 1.207 | 0.712 | 1.234622 |
+| 3 | 7.609 | 1.4 | 3.5 | 4.927 | 0.393 | 0.283 | 1.234712 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,9 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Lens table 2 in text.md |
-| f_2 | focal length | position 2 | 3.444 | mm | 0.0138 | printed | lens table of Lens table 2 in text.md |
-| f_3 | focal length | position 3 | 7.609 | mm | 0.0304 | printed | lens table of Lens table 2 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 3.444 | mm | 0.0138 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 7.609 | mm | 0.0304 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The F-number is printed as "1:14", a misprint of 1:1.4.

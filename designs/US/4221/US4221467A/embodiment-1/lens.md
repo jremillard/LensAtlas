@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1 mm
+# Camera lens, 6 elements, 1 mm, f/2.8
 
 - lens: US4221467A/embodiment-1
 - source: US4221467A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 27.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Company Limited from the patent "Wide-angle photographic camera
-lens system". It has 6 elements with spherical surfaces only. The focal length is 1 mm.
+lens system". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/2.8,
+with a half field of 27.5 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ lens system". It has 6 elements with spherical surfaces only. The focal length i
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 27.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,3 +70,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives F/2.8 and a full angle of about 55 degrees for the lenses of this invention,
+  not for this table alone.

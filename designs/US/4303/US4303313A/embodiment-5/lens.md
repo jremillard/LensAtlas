@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 100 mm
+# Camera lens, 4 elements, 100 mm, f/3.5
 
 - lens: US4303313A/embodiment-5
 - source: US4303313A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic lens system". It has 4
-elements with spherical surfaces only. The focal length is 100 mm.
+elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of 30
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 7.035 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,3 +64,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Field: the text gives F/3.5 and a full angle of about 60 degrees for the lenses of this invention,
+  not for this table alone.
+- Stop: the text says that it is in front of the last lens. The middle of the space is taken.

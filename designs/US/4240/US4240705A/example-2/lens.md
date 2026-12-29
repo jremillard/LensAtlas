@@ -1,8 +1,8 @@
 # Camera lens, 5 elements, 100 mm, f/2.5
 
-- lens: US4240705A/claim-3
+- lens: US4240705A/example-2
 - source: US4240705A
-- example: Claim 3, in text.md
+- example: Example 2, in text.md
 - type: camera lens
 - elements: 5
 - surfaces: sphere
@@ -30,7 +30,7 @@ of 25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -55,7 +55,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 3 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 87.37 | mm | 0.349 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

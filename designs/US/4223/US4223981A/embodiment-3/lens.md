@@ -29,9 +29,9 @@ spherical surfaces only. The focal length is 80 to 196.785 mm at f/4.5. The tabl
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d21 |
@@ -57,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 41.07 | 3.2 | 1.76182 / 26.5 | element 6 |
 | 10 | 290.359 | d10 | air |  |
 | 11 | 164.56 | 4.5 | 1.62041 / 60.3 | element 7 |
-| 12 | -26 | 1.25 | 1.62004 | element 8 |
+| 12 | -26 | 1.25 | 1.62004 / 36.3 | element 8 |
 | 13 | -116.319 | d13 | air |  |
 | 14 | 43 | 5.3 | 1.56384 / 60.8 | element 9 |
 | 15 | 942.715 | 1 | air |  |
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe number of surface 12 is printed as 3.63, a misprint of 36.3 (the index is that of the
+  glass F2).

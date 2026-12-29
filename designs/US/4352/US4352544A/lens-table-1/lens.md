@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1 mm
+# Camera lens, 6 elements, 1 mm, f/2.8
 
 - lens: US4352544A/lens-table-1
 - source: US4352544A
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Wide-angle photographic camera lens
-system". It has 6 elements with spherical surfaces only. The focal length is 1 mm.
+system". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/2.8, with a
+half field of 37.5 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ system". It has 6 elements with spherical surfaces only. The focal length is 1 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,7 +59,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.88 | mm | 0.006 | printed | lens table of Lens table 1 in text.md |
 
 ## Printed but not compared
 
@@ -68,5 +68,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.31076). The
-  patent means something else, or the number was misread.

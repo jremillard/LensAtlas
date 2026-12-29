@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The image height Y = 160. It is not said for which object distance.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

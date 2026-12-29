@@ -30,16 +30,16 @@ spherical surfaces only. The focal length is 50 to 297.267 mm at f/4.5, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 15, at the distance s15 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d23 |
-|---|---|---|---|---|---|---|---|
-| 1 | 50 | 4.5 | 24.3 | 1.107 | 104.031 | 4.512 | 40.070488 |
-| 2 | 122.505 | 4.5 | not given | 41.977 | 48.89 | 18.783 | 40.069602 |
-| 3 | 297.267 | 4.5 | 4 | 67.285 | 2.247 | 40.116 | 40.073511 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d15 | s15 | d23 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 50 | 4.5 | 24.3 | 1.107 | 104.031 | 4.512 | 2.512 | 40.070488 |
+| 2 | 122.505 | 4.5 | not given | 41.977 | 48.89 | 18.783 | 16.783 | 40.069602 |
+| 3 | 297.267 | 4.5 | 4 | 67.285 | 2.247 | 40.116 | 38.116 | 40.073511 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -30,7 +30,7 @@ A camera lens by Canon Kabushiki Kaisha from the patent "Photographic small size
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 10.1485 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.75 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -66,3 +66,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the surfaces R6 and R7. The middle of the space is taken.

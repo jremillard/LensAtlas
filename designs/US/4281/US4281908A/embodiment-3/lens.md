@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 100 mm
+# Camera lens, 4 elements, 100 mm, f/2.8
 
 - lens: US4281908A/embodiment-3
 - source: US4281908A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Tesser type objective lens system
 having a rear aperture stop". It has 4 elements with spherical surfaces only. The focal length is
-100 mm, with a half field of 30 degrees.
+100 mm at f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ having a rear aperture stop". It has 4 elements with spherical surfaces only. Th
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

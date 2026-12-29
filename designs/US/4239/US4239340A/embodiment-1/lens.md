@@ -1,4 +1,4 @@
-# Converter lens, 7 elements, -100 mm, f/2.8
+# Converter lens, 7 elements, -100 mm
 
 - lens: US4239340A/embodiment-1
 - source: US4239340A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: -100
-- f_number: 2.8
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A converter lens by Minolta Camera Kabushiki Kaisha from the patent "Conversion lens system". It has
-7 elements with spherical surfaces only. The focal length is -100 mm at f/2.8.
+7 elements with spherical surfaces only. The focal length is -100 mm.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ A converter lens by Minolta Camera Kabushiki Kaisha from the patent "Conversion 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,3 +68,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the patent prints 2.8 as the effective F-number. That is the one of the camera lens
+  together with the converter, not of the converter alone.

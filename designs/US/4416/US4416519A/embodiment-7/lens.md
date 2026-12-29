@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.83
 - reading: program
 
 ## Description
@@ -24,14 +24,14 @@ disks". It has 3 elements with spherical surfaces only. The focal length is 1 mm
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.83 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,6 +55,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The working distance s = 0.24 and the cover glass, t = 0.3349 thick, without its index.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

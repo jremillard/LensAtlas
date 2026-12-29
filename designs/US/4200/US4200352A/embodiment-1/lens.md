@@ -1,9 +1,9 @@
-# Camera lens, 10 elements, 1 mm
+# Reproduction lens, 10 elements, 1 mm
 
 - lens: US4200352A/embodiment-1
 - source: US4200352A
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 10
 - surfaces: sphere
 - materials: model glass
@@ -12,27 +12,28 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.3
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.365
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Lens system for micro film". It has 10
-elements with spherical surfaces only. The focal length is 1 mm.
+A reproduction lens by Olympus Optical Co., Ltd. from the patent "Lens system for micro film". It
+has 10 elements with spherical surfaces only. The focal length is 1 mm, with a numerical aperture of
+0.3.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.365 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.6. The patent prints the
   numerical aperture, 0.3, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The magnification of 1/10. The object distance is not printed. The numerical aperture is probably
+  that of the image side.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

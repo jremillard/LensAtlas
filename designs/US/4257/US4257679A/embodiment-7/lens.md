@@ -12,27 +12,29 @@
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6328
 - reading: program
+- numerical_aperture: 0.45
 
 ## Description
 
 An optical disc lens or collimator by Olympus Optical Co., Ltd. from the patent "Reproducing
 objective for video disks". It has 4 elements with spherical surfaces only. The focal length is 1
-mm.
+mm, with a numerical aperture of 0.45.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.6328 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 0.9. The patent prints the
+  numerical aperture, 0.45, and no F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,6 +64,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The magnification of -1/14, the working distance W.D. = 0.4535 and the cover glass, t = 0.15 thick
+  with an index of 1.51. They agree with the table.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -69,3 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the numerical aperture is printed for the side of the disk, with a magnification of
+  -1/14.

@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 12.695 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,3 +70,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of about 46 degrees for the lenses of this invention, not for
+  this table alone.
+- Stop: as in every Gauss type lens it is between the two hollow surfaces. The middle of the space
+  is taken.

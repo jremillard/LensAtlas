@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 52.01 to 194 mm, f/2.9 to 70
+# Zoom lens, 15 elements, 52.01 to 194 mm, f/2.9 to 5.8
 
 - lens: US4330181A/example-3
 - source: US4330181A
@@ -10,7 +10,7 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 52.01 to 194
-- f_number: 2.9 to 70
+- f_number: 2.9 to 5.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Compact zoom lens". It has 15
-elements with spherical surfaces only. The focal length is 52.01 to 194 mm at f/2.9 to 70. The table
-gives 4 positions.
+elements with spherical surfaces only. The focal length is 52.01 to 194 mm at f/2.9 to 5.8. The
+table gives 4 positions.
 
 ## Conventions
 
@@ -30,17 +30,18 @@ gives 4 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d27 |
 |---|---|---|---|---|---|---|
 | 1 | 52.01 | 2.9 | not given | 1.77 | 27.44 | 36.915392 |
-| 2 | 70 | 5.8 | not given | 9.06 | 20.14 | 44.284068 |
-| 3 | 130 | 52.01 | not given | 21.36 | 7.84 | 66.282109 |
-| 4 | 194 | 70 | not given | 27.68 | 1.52 | 87.4186 |
+| 2 | 70 | not given | not given | 9.06 | 20.14 | 44.284068 |
+| 3 | 130 | not given | not given | 21.36 | 7.84 | 66.282109 |
+| 4 | 194 | 5.8 | not given | 27.68 | 1.52 | 87.4186 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

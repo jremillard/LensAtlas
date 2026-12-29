@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.45
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6328
 - reading: program
 
 ## Description
@@ -24,15 +24,15 @@ disks". It has 3 elements with spherical surfaces only. The focal length is 1 mm
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.6328 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.9. The patent prints the
   numerical aperture, 0.45, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,6 +55,8 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The working distance s = 0.5581 and the thickness t = 0.2558 of the protective layer of the disk.
+  Its index is 1.51 at 632.8 nm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
