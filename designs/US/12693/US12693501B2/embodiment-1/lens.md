@@ -137,3 +137,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `bf` (calculated 1.75726): printed BFL is just the sum of the printed gaps
   behind the last lens; the paraxial focus with the d-line indices is about 0.015 longer.
 - Field: the patent prints this height with the tables.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 35.3 degrees are totally reflected at surface 17, and the largest
+  image height reached is 6.91 mm. No single misprint was found that explains it, so the table
+  stays as printed.

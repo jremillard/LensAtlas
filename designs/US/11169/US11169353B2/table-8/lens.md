@@ -111,3 +111,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `f` (calculated 3.78299): printed 3.82, the table gives 3.78; the indices are
   rounded to two decimals.
 - Field: the patent prints this height for this embodiment (Table 7).
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 36.5 degrees are totally reflected at surface 13, and the largest
+  image height reached is 3.01 mm. No single misprint was found that explains it, so the table
+  stays as printed.

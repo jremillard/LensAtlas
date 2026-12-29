@@ -98,3 +98,7 @@ Materials are index / Abbe number.
   of 4.00 mm at f = 4.728 mm; it looks like a misprint of a value near 80 degrees, but the right
   digits are not certain, so no field angle is given.
 - Field: the text prints this height.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 37.5 degrees are totally reflected at surface 15, and the largest
+  image height reached is 3.71 mm. No single misprint was found that explains it, so the table
+  stays as printed.

@@ -125,3 +125,7 @@ Materials are index / Abbe number.
 - Field: the plots of the patent are labelled up to this height.
 - Aperture: the patent prints 6.23 for the focal length times the length from the first lens to the
   image, divided by the entrance pupil diameter. The length is 4.704 here.
+- Edge of the field: with the printed numbers light gets to this image height only with very large
+  aberrations. A14 of surface 9 (9.7886E+00) probably has the wrong sign: with a minus most of the
+  light gets through and the image is sharp. The numbers were compared with the text and stay as
+  printed.

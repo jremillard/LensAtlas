@@ -76,7 +76,12 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: object distance.
 - The object surface is curved (radius 20 mm, 20 mm in front of surface 1). The patent prints a half
-  angle of view of 179°, not entered as a field angle.
+  angle of view of 179°.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
 - Field: the text prints this angle.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 114.4 degrees miss surface 6. The image is not sharp on the axis
+  either, so a number of the table is probably misprinted. Which one is not known. The half field
+  of 179 degrees itself is meant so: the lens looks almost straight back. The numbers were
+  compared with the text and stay as printed.

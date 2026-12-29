@@ -127,3 +127,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element2` (calculated 9.17506): 9.25 vs 9.175; index printed rounded to
   1.49.
 - Field: the text prints this height.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 36.2 degrees are totally reflected at surface 15, and the largest
+  image height reached is 2.46 mm. No single misprint was found that explains it, so the table
+  stays as printed.

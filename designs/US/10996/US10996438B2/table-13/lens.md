@@ -105,3 +105,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, focal lengths of the elements.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 14.3 degrees miss surface 10. A16 of surface 10 (4.6549E-01)
+  probably has the wrong sign: with a minus the light gets through almost to the edge and the
+  image is sharp. The numbers were compared with the text and stay as printed.

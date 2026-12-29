@@ -83,3 +83,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: F-number, image
   height, stop.
 - Field: half of the image diagonal that the text prints.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 39.7 degrees miss surface 5, and the largest image height reached
+  is 1.54 mm. A8 of surface 5 (0.81061E+01) may be ten times too large: with 0.81061E+00 the image
+  is sharp to about 29 degrees. The numbers were compared with the text and stay as printed.

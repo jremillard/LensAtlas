@@ -110,3 +110,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: F-number, image
   height, number of surfaces.
 - Field: the text prints this height.
+- Edge of the field: with the printed numbers light gets to this image height only with very large
+  aberrations. A14 of surface 11 (-6.3067E-03) is probably ten times too small: with -6.3067E-02
+  the light gets through to about 37 degrees and the image is sharper. The numbers were compared
+  with the text and stay as printed.

@@ -120,3 +120,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element5` (calculated -71.071): printed −69.99 disagrees with the printed
   radii, thickness and index, which give −71.07.
 - Field: the plots of the patent are labelled up to this height.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 39.8 degrees are totally reflected at surface 15, and the largest
+  image height reached is 4.61 mm. No single misprint was found that explains it, so the table
+  stays as printed.

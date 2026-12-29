@@ -103,3 +103,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: conic constants.
 - Field: the plots of the patent are labelled up to this angle.
 - Aperture: the plots of the patent are labelled with this F-number.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 23.0 degrees are totally reflected at surface 9. A12 of surface 9
+  (-7.7848923E-03) is probably ten times too small: with -7.7848923E-02 the light gets through to
+  the edge and the image is sharp. The numbers were compared with the text and stay as printed.

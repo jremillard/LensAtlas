@@ -104,3 +104,6 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, aspheric terms.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 37.8 degrees miss surface 8. No single misprint was found that
+  explains it, so the table stays as printed.

@@ -127,3 +127,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element6` (calculated 305.765): near-afocal element (300.00 vs 305.8),
   sensitive to printed rounding.
 - Field: the text prints this height.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 29.5 degrees are totally reflected at surface 17, and the largest
+  image height reached is 2.63 mm. No single misprint was found that explains it, so the table
+  stays as printed.

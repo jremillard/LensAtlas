@@ -118,3 +118,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height, back
   focus, aspheric terms.
 - Field: the patent prints this height with the tables.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 32.7 degrees are totally reflected at surface 17, and the largest
+  image height reached is 5.66 mm. No single misprint was found that explains it, so the table
+  stays as printed.

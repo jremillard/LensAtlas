@@ -118,3 +118,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height, back
   focus, aspheric terms.
 - Field: the patent prints this height with the tables.
+- Edge of the field: with the printed numbers light gets to this image height only with very large
+  aberrations. No single misprint was found that explains it, so the table stays as printed.

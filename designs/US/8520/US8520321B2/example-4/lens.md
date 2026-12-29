@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element2` (calculated -3.28179): table 11 f2 matches an index of 1.62 for
   lens 2, while the prescription prints 1.614, which gives -3.282.
 - Field: the patent prints this height with the tables.
+- Edge of the field: with the printed numbers light gets to this image height only with very large
+  aberrations. No single misprint was found that explains it, so the table stays as printed.

@@ -125,3 +125,6 @@ Materials are index / Abbe number.
   85.4063), `f_element7` (calculated -7.68841): focal lengths were computed with more exact indices
   than the two-decimal ones printed (about 1% off).
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 26.8 degrees are totally reflected at surface 15. No single
+  misprint was found that explains it, so the table stays as printed.

@@ -127,3 +127,8 @@ Materials are index / Abbe number.
   numbers can only be degrees.
 - Aperture: the patent prints the length from the first lens to the image divided by the entrance
   pupil diameter, 2.24, and this length, 8.61.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 31.4 degrees miss surface 12. A16 of surface 12 (1.3280E-05)
+  probably has the wrong sign: with a minus the image is sharp to about 37 degrees. The edge of
+  the field is still not reached then. The numbers were compared with the text and stay as
+  printed.

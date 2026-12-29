@@ -98,3 +98,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - Field: the text prints this height.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 36.4 degrees are totally reflected at surface 9, and the largest
+  image height reached is 2.14 mm. No single misprint was found that explains it, so the table
+  stays as printed.

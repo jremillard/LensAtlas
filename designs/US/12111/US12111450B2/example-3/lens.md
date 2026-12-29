@@ -117,3 +117,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 32.9 degrees are totally reflected at surface 15. No single
+  misprint was found that explains it, so the table stays as printed.

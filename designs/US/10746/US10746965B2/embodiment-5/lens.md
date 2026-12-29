@@ -106,3 +106,8 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
   image height.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 21.4 degrees are totally reflected at surface 14. A9 of surface 14
+  (-1.9037E-03) is probably misprinted: embodiment 3, almost the same lens, prints -1.9037E-02,
+  and with that the light gets through to about 37 degrees and the image is sharp. The numbers
+  were compared with the text and stay as printed.

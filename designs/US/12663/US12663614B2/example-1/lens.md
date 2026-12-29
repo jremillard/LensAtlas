@@ -121,3 +121,6 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (no ray gets through): printed 5.12; the 4-digit coefficients do not carry
   the chief ray at 50.014 degrees (at 45 degrees it reaches 4.43).
 - Aperture: the text prints this F-number.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 43.8 degrees miss surface 12. No single misprint was found that
+  explains it, so the table stays as printed.

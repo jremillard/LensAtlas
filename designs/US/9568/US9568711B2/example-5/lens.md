@@ -102,3 +102,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - Field: the plots of the patent are labelled up to this angle.
 - Aperture: the plots of the patent are labelled with this F-number.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 18.6 degrees are totally reflected at surface 11. A11 of surface 8
+  (-1.0135944E+02) probably has the wrong sign: with a plus the light gets through to the edge and
+  the image is sharp. The numbers were compared with the text and stay as printed.

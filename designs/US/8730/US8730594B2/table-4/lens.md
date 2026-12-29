@@ -86,3 +86,6 @@ Materials are index / Abbe number.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
 - Field: the text prints this angle.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
+  Rays that enter at more than 30.7 degrees are totally reflected at surface 8. No single misprint
+  was found that explains it, so the table stays as printed.
