@@ -144,7 +144,6 @@ Materials: the indices are SiO2 1.5609, CaF2 1.5018, water 1.437 at 193.0 nm.
 - The printed field at the wafer lies between 3 and 14 mm from the axis, a rectangle of at least 17
   x 8.1 mm.
 - US7053986B2 has the same tables, but its text lost half of the aspheric terms.
-- The patent prints the numerical aperture at the wafer, 1.3. At the reticle it is 4 times smaller.
 - The table was read by an AI from the text of the patent and traced before it was taken.
 - Aperture: the patent gives the numerical aperture at the image, 1.3. At the object it is
   smaller by the magnification.

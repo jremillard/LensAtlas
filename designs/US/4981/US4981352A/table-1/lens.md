@@ -16,9 +16,9 @@
 ## Description
 
 A lens for a video projector with three small liquid crystal panels, for red, green and blue, by
-Seiko Epson. A color prism joins the three pictures. Its side towards the lens is slightly hollow,
-so that reflections do not come back as ghost pictures. The table runs from the screen to the
-panels, for a focal length of 1 mm.
+Asahi (Pentax). A color prism joins the three pictures. Its side towards the lens is slightly
+hollow, so that reflections do not come back as ghost pictures. The table runs from the screen to
+the panels, for a focal length of 1 mm.
 
 ## Conventions
 

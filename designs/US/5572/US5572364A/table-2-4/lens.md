@@ -15,11 +15,11 @@
 
 ## Description
 
-A lens for a projection television, by Toshiba. It throws the picture of a small, very bright
-picture tube onto a large screen; a set has three of them, for red, green and blue. Two of the
-lenses are plastic with aspheric surfaces, the strong ones are glass, so warmth hardly shifts the
-focus. The space between the last lens and the tube is filled with a cooling liquid. The inside of
-the tube is curved. The table runs from the screen to the tube.
+A lens for a projection television, by Mitsubishi Electric. It throws the picture of a small, very
+bright picture tube onto a large screen; a set has three of them, for red, green and blue. Two of
+the lenses are plastic with aspheric surfaces, the strong ones are glass, so warmth hardly shifts
+the focus. The space between the last lens and the tube is filled with a cooling liquid. The inside
+of the tube is curved. The table runs from the screen to the tube.
 
 ## Conventions
 

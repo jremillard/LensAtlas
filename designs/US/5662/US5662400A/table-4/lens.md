@@ -16,10 +16,10 @@
 
 ## Description
 
-A single thick lens with two aspheric surfaces, by Matsushita. It collects a very wide cone of light
-from the arc of a discharge lamp and sends it out as a parallel beam, to light the liquid crystal
-panels of a video projector. The table runs against the light: parallel light comes from the left
-and is focused on the arc.
+A single thick lens with two aspheric surfaces, by Mitsubishi Electric. It collects a very wide cone
+of light from the arc of a discharge lamp and sends it out as a parallel beam, to light the liquid
+crystal panels of a video projector. The table runs against the light: parallel light comes from the
+left and is focused on the arc.
 
 ## Conventions
 
