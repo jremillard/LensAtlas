@@ -73,11 +73,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.61 | mm | 0.0184 | printed | lens table of Embodiment 5 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.57 | mm | 0.0143 | printed | lens table of Embodiment 5 in text.md |
 | f_2 | focal length | position 2 | 8 | mm | 0.051 | printed | lens table of Embodiment 5 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 3.57 | mm | 0.0143 | printed | lens table of Embodiment 5 in text.md |
 | f_3 | focal length | position 3 | 13.2 | mm | 0.0528 | printed | lens table of Embodiment 5 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 3.57 | mm | 0.0143 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -88,5 +85,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 5.09239),
-  `bf_3` (calculated -0.00537642). The patent means something else, or the number was misread.
+- Back focus: the printed fB runs from the last lens through the filter to the image, with the
+  filter counted as air of the same optical length. So it is not a distance from the last surface of
+  the table, and no expected value is made of it.

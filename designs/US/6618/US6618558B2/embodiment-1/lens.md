@@ -32,16 +32,16 @@ aspheric surfaces. The focal length is 39 to 120 mm at f/5.6 to 13.2, with a hal
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
-| 1 | 39 | 5.6 | 28.2 | 15.7 | 10.441306 |
-| 2 | 70 | 9.8 | 17 | 7.93 | 38.434737 |
-| 3 | 120 | 13.2 | 10.2 | 3.85 | 83.737047 |
+| 1 | 39 | 5.6 | 28.2 | 15.43 | 10.642037 |
+| 2 | 70 | 9.8 | 17 | 7.74 | 38.561628 |
+| 3 | 120 | 13.2 | 10.2 | 3.71 | 83.578385 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,34 +49,34 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -18.684 | 1.4 | 1.80518 / 25.4 | element 1 |
-| 2 | -30.782 | 0.5 | air |  |
-| 3 | 22.158 | 1.8 | 1.58547 / 29.9 | element 2, asphere |
-| 4 | 23.291 | 3.19 | air |  |
-| 5 | 37.346 | 3.8 | 1.48749 / 70.2 | element 3 |
-| 6 | -14.291 | d6 | air |  |
-| 7 | -50.155 | 3.03 | 1.58547 / 29.9 | element 4, asphere |
-| 8 | -19.499 | 3.74 | air |  |
-| 9 | -10.122 | 1.4 | 1.83481 / 42.7 | element 5 |
-| 10 | -43.362 | d10 | air | to the image |
+| 1 | -19.112 | 1.4 | 1.84666 / 23.8 | element 1 |
+| 2 | -28.968 | 0.5 | air |  |
+| 3 | 22.951 | 1.8 | 1.58547 / 29.9 | element 2, asphere |
+| 4 | 23.404 | 3.66 | air |  |
+| 5 | 39.008 | 3.8 | 1.48749 / 70.2 | element 3 |
+| 6 | -14.441 | d6 | air |  |
+| 7 | -56.667 | 3.03 | 1.58547 / 29.9 | element 4, asphere |
+| 8 | -19.864 | 3.66 | air |  |
+| 9 | -10.271 | 1.4 | 1.83481 / 42.7 | element 5 |
+| 10 | -49.266 | d10 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | 0 | -8.1129E-05 | -5.7276E-07 | 0 |
-| 7 | 0 | 5.9482E-05 | 5.8776E-07 | 1.1987E-09 |
+| 3 | 0 | -7.8817E-05 | -7.2157E-07 | 0 |
+| 7 | 0 | 5.9323E-05 | 4.8076E-07 | 1.6706E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39 | mm | 0.156 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 10.43 | mm | 0.0417 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 10.65 | mm | 0.0426 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 38.4 | mm | 0.154 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 38.58 | mm | 0.154 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 120 | mm | 0.48 | printed | lens table of Embodiment 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 83.53 | mm | 0.334 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 83.61 | mm | 0.334 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

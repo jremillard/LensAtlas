@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 16.26
 - f_number: 1.65 to 2.65
-- half_field_deg: 28.6
+- half_field_deg: 28.6 to 1.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of rear focus type and image pickup
 apparatus". It has 11 elements and 2 aspheric surfaces. The focal length is 1 to 16.26 mm at f/1.65
-to 2.65, with a half field of 28.6 degrees. The table gives 3 positions.
+to 2.65, with a half field of 28.6 to 1.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -42,7 +42,7 @@ to 2.65, with a half field of 28.6 degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.65 | 28.6 | 0.17 | 6.91 | 2.84 | 0.36 | 0.26016 |
 | 2 | 7.45 | not given | not given | 5.71 | 1.37 | 1.81 | 1.4 | 0.253637 |
-| 3 | 16.26 | 2.65 | not given | 6.77 | 0.31 | 2.84 | 0.36 | 0.261007 |
+| 3 | 16.26 | 2.65 | 1.9 | 6.77 | 0.31 | 2.84 | 0.36 | 0.261007 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

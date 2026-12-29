@@ -1,4 +1,4 @@
-# Zoom lens, 27 elements, 9.35 to 902.28 mm
+# Zoom lens, 27 elements, 9.35 to 902.28 mm, f/1.85 to 5
 
 - lens: US6940656B2/embodiment-2
 - source: US6940656B2
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 9.35 to 902.28
-- f_number: not given
-- half_field_deg: 4
+- f_number: 1.85 to 5
+- half_field_deg: 30.46 to 0.35
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Large zoom ratio, four-group zoom lens". It has
-27 elements with spherical surfaces only. The focal length is 9.35 to 902.28 mm, with a half field
-of 4 degrees. The table gives 2 positions.
+27 elements with spherical surfaces only. The focal length is 9.35 to 902.28 mm at f/1.85 to 5, with
+a half field of 30.46 to 0.35 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,14 +31,14 @@ of 4 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 30.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d20 | d29 | d51 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9.35 | not given | 4 | 18.722 | 313.655 | 4.66 | 20.092308 |
-| 2 | 902.28 | not given | not given | 214.43 | 6.303 | 116.304 | 20.040081 |
+| 1 | 9.35 | 1.85 | 30.46 | 18.722 | 313.655 | 4.66 | 20.092308 |
+| 2 | 902.28 | 5 | 0.35 | 214.43 | 6.303 | 116.304 | 20.040081 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -116,3 +116,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number: the f-numbers of the aberration figures at the wide-angle and telephoto ends.
+- Half field: calculated from the image size of 11 mm and the focal length; the patent prints no
+  angle.

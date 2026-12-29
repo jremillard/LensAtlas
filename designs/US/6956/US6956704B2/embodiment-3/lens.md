@@ -1,4 +1,4 @@
-# Zoom lens, 26 elements, 9.35 to 897.6 mm
+# Zoom lens, 26 elements, 9.35 to 897.6 mm, f/1.85 to 5
 
 - lens: US6956704B2/embodiment-3
 - source: US6956704B2
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 9.35 to 897.6
-- f_number: not given
-- half_field_deg: 6
+- f_number: 1.85 to 5
+- half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "High magnification, four-group zoom lens". It
-has 26 elements with spherical surfaces only. The focal length is 9.35 to 897.6 mm, with a half
-field of 6 degrees. The table gives 2 positions.
+has 26 elements with spherical surfaces only. The focal length is 9.35 to 897.6 mm at f/1.85 to 5.
+The table gives 2 positions.
 
 ## Conventions
 
@@ -31,14 +31,14 @@ field of 6 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 28.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d18 | d27 | d49 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9.35 | not given | 6 | 3.861 | 312.319 | 3.017 | 20.01547 |
-| 2 | 897.6 | not given | not given | 195.538 | 7.753 | 115.906 | 19.887311 |
+| 1 | 9.35 | 1.85 | not given | 3.861 | 312.319 | 3.017 | 20.01547 |
+| 2 | 897.6 | 5 | not given | 195.538 | 7.753 | 115.906 | 19.887311 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -114,3 +114,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number: the f-numbers of the aberration figures at the wide-angle and telephoto ends.

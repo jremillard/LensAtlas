@@ -14,36 +14,37 @@
 <rect x="358.0" y="36" width="12" height="12" rx="2" fill="#e76624"/>
 <text x="375.0" y="46">above r²⁰</text>
 <text x="110" y="81" text-anchor="end">1980 to 1989</text>
-<rect x="120.0" y="66" width="203.4" height="21" fill="#b6d5f8"><title>1980 to 1989, up to r^8: 30 of 82</title></rect>
-<rect x="324.9" y="66" width="326.3" height="21" fill="#84b9f3"><title>1980 to 1989, r^10: 48 of 82</title></rect>
-<rect x="652.7" y="66" width="19.0" height="21" fill="#519ced"><title>1980 to 1989, r^12, r^14: 3 of 82</title></rect>
-<rect x="673.2" y="66" width="5.3" height="21" fill="#0f4a96"><title>1980 to 1989, r^18, r^20: 1 of 82</title></rect>
-<text x="688" y="81">82</text>
+<rect x="120.0" y="66" width="102.2" height="21" fill="#b6d5f8"><title>1980 to 1989, up to r^8: 30 of 162</title></rect>
+<rect x="223.7" y="66" width="354.5" height="21" fill="#84b9f3"><title>1980 to 1989, r^10: 103 of 162</title></rect>
+<rect x="579.8" y="66" width="91.8" height="21" fill="#519ced"><title>1980 to 1989, r^12, r^14: 27 of 162</title></rect>
+<rect x="673.1" y="66" width="2.0" height="21" fill="#2370cd"><title>1980 to 1989, r^16: 1 of 162</title></rect>
+<rect x="676.5" y="66" width="2.0" height="21" fill="#0f4a96"><title>1980 to 1989, r^18, r^20: 1 of 162</title></rect>
+<text x="688" y="81">162</text>
 <text x="110" y="111" text-anchor="end">1990 to 1994</text>
-<rect x="120.0" y="96" width="210.2" height="21" fill="#b6d5f8"><title>1990 to 1994, up to r^8: 144 of 381</title></rect>
-<rect x="331.7" y="96" width="254.2" height="21" fill="#84b9f3"><title>1990 to 1994, r^10: 174 of 381</title></rect>
-<rect x="587.4" y="96" width="88.2" height="21" fill="#519ced"><title>1990 to 1994, r^12, r^14: 61 of 381</title></rect>
-<rect x="677.1" y="96" width="1.4" height="21" fill="#2370cd"><title>1990 to 1994, r^16: 2 of 381</title></rect>
-<text x="688" y="111">381</text>
+<rect x="120.0" y="96" width="215.9" height="21" fill="#b6d5f8"><title>1990 to 1994, up to r^8: 158 of 407</title></rect>
+<rect x="337.4" y="96" width="254.4" height="21" fill="#84b9f3"><title>1990 to 1994, r^10: 186 of 407</title></rect>
+<rect x="593.3" y="96" width="82.4" height="21" fill="#519ced"><title>1990 to 1994, r^12, r^14: 61 of 407</title></rect>
+<rect x="677.2" y="96" width="1.3" height="21" fill="#2370cd"><title>1990 to 1994, r^16: 2 of 407</title></rect>
+<text x="688" y="111">407</text>
 <text x="110" y="141" text-anchor="end">1995 to 1999</text>
-<rect x="120.0" y="126" width="176.0" height="21" fill="#b6d5f8"><title>1995 to 1999, up to r^8: 180 of 568</title></rect>
-<rect x="297.5" y="126" width="279.5" height="21" fill="#84b9f3"><title>1995 to 1999, r^10: 285 of 568</title></rect>
-<rect x="578.5" y="126" width="87.2" height="21" fill="#519ced"><title>1995 to 1999, r^12, r^14: 90 of 568</title></rect>
-<rect x="667.2" y="126" width="11.3" height="21" fill="#2370cd"><title>1995 to 1999, r^16: 13 of 568</title></rect>
-<text x="688" y="141">568</text>
+<rect x="120.0" y="126" width="159.9" height="21" fill="#b6d5f8"><title>1995 to 1999, up to r^8: 183 of 635</title></rect>
+<rect x="281.4" y="126" width="287.8" height="21" fill="#84b9f3"><title>1995 to 1999, r^10: 328 of 635</title></rect>
+<rect x="570.6" y="126" width="96.4" height="21" fill="#519ced"><title>1995 to 1999, r^12, r^14: 111 of 635</title></rect>
+<rect x="668.5" y="126" width="10.0" height="21" fill="#2370cd"><title>1995 to 1999, r^16: 13 of 635</title></rect>
+<text x="688" y="141">635</text>
 <text x="110" y="171" text-anchor="end">2000 to 2004</text>
-<rect x="120.0" y="156" width="188.0" height="21" fill="#b6d5f8"><title>2000 to 2004, up to r^8: 225 of 665</title></rect>
-<rect x="309.5" y="156" width="291.6" height="21" fill="#84b9f3"><title>2000 to 2004, r^10: 348 of 665</title></rect>
-<rect x="602.5" y="156" width="72.6" height="21" fill="#519ced"><title>2000 to 2004, r^12, r^14: 88 of 665</title></rect>
-<rect x="676.6" y="156" width="1.9" height="21" fill="#2370cd"><title>2000 to 2004, r^16: 4 of 665</title></rect>
-<text x="688" y="171">665</text>
+<rect x="120.0" y="156" width="177.2" height="21" fill="#b6d5f8"><title>2000 to 2004, up to r^8: 238 of 746</title></rect>
+<rect x="298.7" y="156" width="301.8" height="21" fill="#84b9f3"><title>2000 to 2004, r^10: 404 of 746</title></rect>
+<rect x="601.9" y="156" width="72.8" height="21" fill="#519ced"><title>2000 to 2004, r^12, r^14: 99 of 746</title></rect>
+<rect x="676.2" y="156" width="2.3" height="21" fill="#2370cd"><title>2000 to 2004, r^16: 5 of 746</title></rect>
+<text x="688" y="171">746</text>
 <text x="110" y="201" text-anchor="end">2005 to 2009</text>
-<rect x="120.0" y="186" width="106.9" height="21" fill="#b6d5f8"><title>2005 to 2009, up to r^8: 96 of 496</title></rect>
-<rect x="228.4" y="186" width="331.6" height="21" fill="#84b9f3"><title>2005 to 2009, r^10: 295 of 496</title></rect>
-<rect x="561.5" y="186" width="103.5" height="21" fill="#519ced"><title>2005 to 2009, r^12, r^14: 93 of 496</title></rect>
-<rect x="666.5" y="186" width="1.9" height="21" fill="#2370cd"><title>2005 to 2009, r^16: 3 of 496</title></rect>
-<rect x="669.8" y="186" width="8.7" height="21" fill="#0f4a96"><title>2005 to 2009, r^18, r^20: 9 of 496</title></rect>
-<text x="688" y="201">496</text>
+<rect x="120.0" y="186" width="106.4" height="21" fill="#b6d5f8"><title>2005 to 2009, up to r^8: 100 of 519</title></rect>
+<rect x="227.9" y="186" width="326.5" height="21" fill="#84b9f3"><title>2005 to 2009, r^10: 304 of 519</title></rect>
+<rect x="555.9" y="186" width="97.8" height="21" fill="#519ced"><title>2005 to 2009, r^12, r^14: 92 of 519</title></rect>
+<rect x="655.2" y="186" width="13.6" height="21" fill="#2370cd"><title>2005 to 2009, r^16: 14 of 519</title></rect>
+<rect x="670.3" y="186" width="8.2" height="21" fill="#0f4a96"><title>2005 to 2009, r^18, r^20: 9 of 519</title></rect>
+<text x="688" y="201">519</text>
 <text x="110" y="231" text-anchor="end">2010 to 2014</text>
 <rect x="120.0" y="216" width="67.6" height="21" fill="#b6d5f8"><title>2010 to 2014, up to r^8: 326 of 2,643</title></rect>
 <rect x="189.1" y="216" width="205.3" height="21" fill="#84b9f3"><title>2010 to 2014, r^10: 976 of 2,643</title></rect>

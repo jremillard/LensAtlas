@@ -7,7 +7,7 @@
 - elements: 25
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 10 to 440
 - f_number: 1.75 to 3
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and photographing system". It has
 25 elements and one aspheric surface. The focal length is 10 to 440 mm at f/1.75 to 3, with a half
-field of 28.8 to 0.7 degrees. The table gives 2 positions.
+field of 28.8 to 0.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ field of 28.8 to 0.7 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 26.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d25 | d46 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10 | 1.75 | 28.8 | 4.88 | 178.94 | 3.3 | 7.997849 |
-| 2 | 440 | 3 | 0.7 | 123.88 | 2.98 | 60.26 | 7.987832 |
+| 2 | 65.04 | not given | not given | 93.03 | 72.57 | 21.52 | 7.991877 |
+| 3 | 440 | 3 | 0.7 | 123.88 | 2.98 | 60.26 | 7.987832 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,7 +108,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
-| f_2 | focal length | position 2 | 440 | mm | 1.76 | printed | lens table of Embodiment 6 in text.md |
+| f_2 | focal length | position 2 | 65.04 | mm | 0.26 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 440 | mm | 1.76 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 

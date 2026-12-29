@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 4.71
 - f_number: 2.47 to 4
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and camera having the same".
 It has 14 elements and 2 aspheric surfaces. The focal length is 1 to 4.71 mm at f/2.47 to 4, with a
-half field of 37.05 to 9.1 degrees. The table gives 2 positions.
+half field of 37.05 to 9.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ half field of 37.05 to 9.1 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d22 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.47 | 37.05 | 0.13 | 2.55 | 0.82 | 0.666979 |
-| 2 | 4.71 | 4 | 9.1 | 4.24 | 0.3 | 3.08 | 0.526095 |
+| 1 | 1 | 2.47 | 37.05 | 0.13 | 2.55 | 0.82 | 0.6669786 |
+| 2 | 1.88 | not given | not given | 1.71 | 1.32 | 1.89 | 0.5872895 |
+| 3 | 4.71 | 4 | 9.1 | 4.24 | 0.3 | 3.08 | 0.5260953 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +90,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 4.71 | mm | 0.0188 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 1.88 | mm | 0.00752 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 4.71 | mm | 0.0188 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 

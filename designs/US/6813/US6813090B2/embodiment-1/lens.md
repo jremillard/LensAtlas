@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 38.5 to 135 mm at f/5.4 to 12.8, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.3 behind surface 10, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

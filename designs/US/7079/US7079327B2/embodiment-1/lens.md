@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 12.81 to 762.07 mm
+# Zoom lens, 15 elements, 12.81 to 762.07 mm, f/3.84 to 7.73
 
 - lens: US7079327B2/embodiment-1
 - source: US7079327B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.81 to 762.07
-- f_number: not given
-- half_field_deg: 5
+- f_number: 3.84 to 7.73
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Large zoom ratio zoom lens". It has 15 elements
-with spherical surfaces only. The focal length is 12.81 to 762.07 mm, with a half field of 5
-degrees. The table gives 3 positions.
+with spherical surfaces only. The focal length is 12.81 to 762.07 mm at f/3.84 to 7.73. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 16.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 12.81 | not given | 5 | 5.97 | 205.76 | 2.32 |
-| 2 | 128.08 | not given | not given | 112.5 | 75.21 | 26.33 |
-| 3 | 762.07 | not given | not given | 137.5 | 9.68 | 66.87 |
+| 1 | 12.81 | 3.84 | not given | 5.97 | 205.76 | 2.32 |
+| 2 | 128.08 | 3.9 | not given | 112.5 | 75.21 | 26.33 |
+| 3 | 762.07 | 7.73 | not given | 137.5 | 9.68 | 66.87 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

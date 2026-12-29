@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 68.1
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 17.6
 - magnification: -0.1653
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,8 @@
 ## Description
 
 A camera lens by Ricoh Company, Ltd from the patent "Gauss lens". It has 6 elements with spherical
-surfaces only. The focal length is 68.1 mm at f/4.
+surfaces only. The focal length is 68.1 mm at f/4, with a half field of 17.6 degrees. It is used at
+a magnification of -0.1653.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ surfaces only. The focal length is 68.1 mm at f/4.
 - Object at a distance of 447.003 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 17.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

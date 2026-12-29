@@ -1,9 +1,9 @@
-# Telephoto lens, 6 elements, 26.9 mm, f/1.44
+# Camera lens, 6 elements, 26.9 mm, f/1.44
 
 - lens: US6449104B2/embodiment-2
 - source: US6449104B2
 - example: Embodiment 2, in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 26.9
 - f_number: 1.44
-- half_field_deg: 1
+- half_field_deg: 12.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Fuji Photo Optical Co., LTD from the patent "Gaussian lens". It has 6 elements
-with spherical surfaces only. The focal length is 26.9 mm at f/1.44, with a half field of 1 degrees.
+A camera lens by Fuji Photo Optical Co., LTD from the patent "Gaussian lens". It has 6 elements with
+spherical surfaces only. The focal length is 26.9 mm at f/1.44, with a half field of 12.4 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ with spherical surfaces only. The focal length is 26.9 mm at f/1.44, with a half
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.0 degrees.
+- Half field: 12.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

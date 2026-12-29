@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.6
 - f_number: 2.55
-- half_field_deg: 28.4
+- half_field_deg: 29
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It has 5 elements with
-spherical surfaces only. The focal length is 4.6 mm at f/2.55, with a half field of 28.4 degrees.
+spherical surfaces only. The focal length is 4.6 mm at f/2.55, with a half field of 29 degrees.
 
 ## Conventions
 
@@ -31,26 +31,26 @@ spherical surfaces only. The focal length is 4.6 mm at f/2.55, with a half field
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 28.4 degrees.
+- Half field: 29.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.7 | 1.62286 / 60.1 | element 1 |
-| 2 | 3.5 | 0.4 | air |  |
-| 3 | 8.853 | 2 | 1.83962 / 42.8 | element 2 |
-| 4 | -7.229 | 1.2 | air |  |
+| 1 | -87.415 | 0.7 | 1.62286 / 60.1 | element 1 |
+| 2 | 3.5 | 0.5 | air |  |
+| 3 | 9.973 | 2 | 1.83962 / 42.8 | element 2 |
+| 4 | -6.987 | 1.3 | air |  |
 | 5 | infinity | 1.3 | air | stop |
-| 6 | -4.444 | 1.8 | 1.83962 / 42.8 | element 3 |
-| 7 | -3.846 | 0.1 | air |  |
-| 8 | 10.985 | 1 | 1.85504 / 23.6 | element 4 |
-| 9 | 4.216 | 0.2 | air |  |
-| 10 | 5.494 | 2.3 | 1.77621 / 49.4 | element 5 |
-| 11 | -8.521 | 2 | air |  |
-| 12 | infinity | 1.9 | 1.51825 |  |
-| 13 | infinity | 0.600083 | air | to the image |
+| 6 | -4.519 | 1.8 | 1.83962 / 42.8 | element 3 |
+| 7 | -4.085 | 0.1 | air |  |
+| 8 | 11.295 | 1 | 1.85504 / 23.6 | element 4 |
+| 9 | 4.271 | 0.2 | air |  |
+| 10 | 5.419 | 2.3 | 1.77621 / 49.4 | element 5 |
+| 11 | -8.344 | 2 | air |  |
+| 12 | infinity | 1.9 | 1.51825 / 63.8 |  |
+| 13 | infinity | 1.044871 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.6 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 3.85 | mm | 0.0154 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 4.3 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

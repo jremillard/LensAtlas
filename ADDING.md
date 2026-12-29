@@ -79,7 +79,7 @@ python tools/import_patents.py             # writes designs/ and catalog/examine
 Nothing in the repository changes before the last step. Everything until then is in `downloads/`, which
 git ignores.
 
-- The search so far covers granted US patents in CPC classes G02B 9, 13 and 15 with the words "focal
+- The program's own search covers granted US patents in CPC classes G02B 9, 13 and 15 with the words "focal
   length" and "abbe". `download.py --query` can search for something else, such as mirror systems in
   G02B 17. Patents in `examined.csv` are skipped in any case.
 - A lens is accepted if the printed focal length follows from its table at every position, at least one

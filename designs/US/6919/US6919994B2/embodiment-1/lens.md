@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 8 mm, f/2.89
+# Zoom lens, 7 elements, 8 to 22.01 mm, f/2.89 to 5.06
 
 - lens: US6919994B2/embodiment-1
 - source: US6919994B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 8
-- f_number: 2.89
-- half_field_deg: 31.95
+- focal_length_mm: 8 to 22.01
+- f_number: 2.89 to 5.06
+- half_field_deg: 31.95 to 12.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Zoom lens including at least four aspheric
-surfaces". It has 7 elements and 6 aspheric surfaces. The focal length is 8 mm at f/2.89, with a
-half field of 31.95 degrees.
+surfaces". It has 7 elements and 6 aspheric surfaces. The focal length is 8 to 22.01 mm at f/2.89 to
+5.06, with a half field of 31.95 to 12.35 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,8 +34,15 @@ half field of 31.95 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 31.95 degrees.
-- Image plane at the printed distance, the last thickness.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d12 | d16 |
+|---|---|---|---|---|---|---|
+| 1 | 8 | 2.89 | 31.95 | 17.03 | 8.56 | 1.017656 |
+| 2 | 22.01 | 5.06 | 12.35 | 2.6 | 23 | 1.034988 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,7 +51,7 @@ half field of 31.95 degrees.
 | 1 | 79.214 | 1.2 | 1.8061 / 40.7 | element 1, asphere |
 | 2 | 6.467 | 3.59 | air | asphere |
 | 3 | 12.634 | 1.91 | 1.92285 / 20.9 | element 2 |
-| 4 | 24.05 | 17.03 | air |  |
+| 4 | 24.05 | d4 | air |  |
 | 5 | infinity | 0.4 | air | stop |
 | 6 | 6.617 | 2.28 | 1.6935 / 53.2 | element 3, asphere |
 | 7 | 41.418 | 0.65 | air | asphere |
@@ -52,11 +59,11 @@ half field of 31.95 degrees.
 | 9 | -14 | 0.55 | 1.84665 / 23.9 | element 5 |
 | 10 | 49.614 | 0.53 | air |  |
 | 11 | 857.306 | 1 | 1.72249 / 29.2 | element 6, asphere |
-| 12 | 25.755 | 8.56 | air | asphere |
+| 12 | 25.755 | d12 | air | asphere |
 | 13 | 91.393 | 1.92 | 1.48749 / 70.4 | element 7 |
 | 14 | -26.397 | 3.53 | air |  |
 | 15 | infinity | 1.08 | 1.5168 / 64.2 |  |
-| 16 | infinity | 1 | air | to the image |
+| 16 | infinity | d16 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,7 +80,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 22.01 | mm | 0.088 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -84,5 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 12, 14 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

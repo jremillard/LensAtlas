@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | 1 | 0 | 3.144E-04 | 4.0741E-06 | -1.3254E-07 | 8.8372E-10 |
 | 2 | 0 | -1.4549E-04 | -9.0366E-06 | 2.3593E-07 | -6.859E-09 |
 | 8 | 0 | 6.0518E-04 | 2.2274E-05 | -5.4357E-06 | 2.4817E-07 |
-| 9 | 0 | 1.3444E-03 | 6.8972E-05 | -9.4129E-06 | -1.6001E-07 |
+| 9 | 0 | 1.3444E-03 | 6.8972E-05 | -9.4129E-06 | -5.3475E-07 |
 | 15 | 0 | 1.2639E-03 | -1.1077E-05 | 4.8956E-06 | -1.6001E-07 |
 
 ## Expected results
@@ -94,3 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the patent prints the A10 of surface 9 as "-0.53475E=06". It is copied with the minus
+  sign. With a plus sign all three positions focus about ten times sharper, so the sign is probably
+  a misprint.
