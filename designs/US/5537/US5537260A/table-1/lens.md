@@ -118,6 +118,4 @@ front of it.
   diameter of 188.065 mm.
 - A concave mirror behind a beam splitter cube: the light passes the cube twice and is turned to the
   side the second time. The table is drawn straight, without the angles.
-- The patent has a third example for 365 nm with seven special glasses of Ohara. It prints no index
-  for them, and no table with their index at 365 nm was at hand, so it is left out.
 - The table was read by an AI from the text of the patent and traced before it was taken.
