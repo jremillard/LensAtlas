@@ -239,6 +239,8 @@ keep all printed digits.
 - **Superconics and splines**: a table of their own with one column for each surface. The Conventions give the formula.
 - **Zoom positions of folded lenses**: the table of the positions can also have columns for the place, the shift or the
   tilt of a surface, for the diameter of the stop, and for values of the whole lens such as `focal length`.
+  For a mirror that changes its shape, the table of the XY terms has the name of a column, such as `C4`, in place of a
+  number.
 
 ### Expected results
 
