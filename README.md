@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **20,563 lenses** from 5,255 sources.
+There are **20,664 lenses** from 5,272 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -59,33 +59,33 @@ There are **20,563 lenses** from 5,255 sources.
 | **Endoscopes** | 202 | 157 | 45 | 2 to 9 | 0.5 to 19 |
 | **Telescopes** | 30 | 19 | 11 | 2 to 11 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 798 | 184 | 614 | 2 to 29 | 1 to 525 |
+| **Projection, with anamorphic** | 801 | 184 | 617 | 2 to 29 | 1 to 525 |
 | **Lithography** | 155 | 53 | 102 | 2 to 36 | 5,198 |
 | **Inspection and measuring** | 13 | 13 | 0 | 8 to 34 | 25 |
 | **Spectrometers** | 18 | 13 | 5 | 1 to 7 | 160 |
-| **Eyepieces and headset displays** | 136 | 65 | 71 | 1 to 11 | 1 to 100 |
+| **Eyepieces and headset displays** | 159 | 65 | 94 | 1 to 11 | 1 to 100 |
 | **Laser scanning** | 46 | 36 | 10 | 1 to 9 | 1 to 380 |
-| **Other** | 525 | 330 | 195 | 1 to 15 | 1 to 700 |
+| **Other** | 600 | 330 | 270 | 1 to 15 | 1 to 700 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 13,719 |
+| even aspheres | 13,745 |
 | odd aspheres | 1,215 |
 | conics | 217 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 241 |
+| freeform polynomials | 342 |
 | cylinders and toroids | 33 |
 | diffractive surfaces or gratings | 76 |
 | splines and superconics | 2 |
 | gradient index | 34 |
-| mirrors | 364 |
-| tilted or decentered parts | 198 |
+| mirrors | 465 |
+| tilted or decentered parts | 299 |
 | several zoom or focus positions | 7,300 |
-| object at a finite distance | 1,865 |
+| object at a finite distance | 1,891 |
 | infrared, beyond 2 um | 23 |
 | extreme ultraviolet | 72 |
 
-How they were read: 18,661 by a program from patent tables, 77 from the LensLibrary, 1825 by an AI from the source.
+How they were read: 18,661 by a program from patent tables, 77 from the LensLibrary, 1926 by an AI from the source.
 
 <!-- end of lenses -->
 
