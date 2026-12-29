@@ -1,4 +1,4 @@
-# Camera lens, 23 elements, 22 mm, f/3
+# Camera lens, 23 elements, 22 mm, f/2.2
 
 - lens: US6122111A/table-1
 - source: US6122111A
@@ -10,14 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 22
-- f_number: 3
+- f_number: 2.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Panavision, Inc. from the patent "High performance zoom lens system". It has 23
-elements and 2 aspheric surfaces. The focal length is 22 mm at f/3.
+elements and 2 aspheric surfaces. The focal length is 22 mm at f/2.2.
 
 ## Conventions
 
@@ -125,3 +125,6 @@ Materials are index / Abbe number.
   (calculated 50.9534). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
 - Field: the text prints this maximum image height.
+- Aperture: the text prints f/2.2 for every position.
+- The text does not print a focal length of 22. For an object at infinity it prints 15.3, 23.9, 42.5
+  and 49.2 for the four zoom positions.

@@ -31,8 +31,8 @@ finder incorporating the same". It has 3 elements and 4 aspheric surfaces. The f
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter 8.
-- Field: image heights up to 6.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -79,6 +79,8 @@ Materials are index / Abbe number.
   are 24.521, 24.175 and 24.916, depending on the setting.
 - The patent also prints this space for other eye settings. Only the second column is used here: d4
   = 9.8474, 11.36153, 8.47821.
-- Field: the patent prints 6 as the largest height on the display. The eyepiece is traced from the
-  eye here, so the display is the image.
-- Aperture: the patent prints this pupil diameter, at the eye.
+- Field: the patent prints 6 as the largest height on the display, for light from the display to the
+  eye. The light comes from infinity on the side of the display here, so this height is not a field
+  of this setup.
+- Aperture: the patent prints a pupil diameter of 8 at the eye, behind the last surface. For the
+  same reason it is not the entrance pupil of this setup.

@@ -10,7 +10,6 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 1 to 25
-- half_field_deg: 10.2 to 0.41
 - f_number: 21.29 to 71.45
 - wavelength_um: 0.5876
 - reading: AI
@@ -34,13 +33,13 @@ table gives 2 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: image heights up to 0.18.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
-| position | focal length | F-number | half field (deg) | d1 | d2 | d3 |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 21.29 | 10.2 | 0.09893 | 1.74488 | 0.13188 |
-| 2 | 25 | 71.45 | 0.41 | 1.27111 | 0.07839 | 0.62619 |
+| position | focal length | F-number | d1 | d2 | d3 |
+|---|---|---|---|---|---|
+| 1 | 1 | 21.29 | 0.09893 | 1.74488 | 0.13188 |
+| 2 | 25 | 71.45 | 1.27111 | 0.07839 | 0.62619 |
 
 The other spaces are the same at every position.
 
@@ -93,6 +92,6 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
-- Field: the patent prints an image height of 0.18 for every focal length, and the angles follow
-  from it.
+- Field: the plots of the patent are labelled up to an image height of 0.18 for every focal length,
+  in the scale of this table.
 - Aperture: the plots of the patent are labelled with these F-numbers.
