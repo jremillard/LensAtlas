@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It has 5 elements and
-one aspheric surface. The focal length is 6.19 mm at f/2.8, with a half field of 30.2 degrees.
+2 aspheric surfaces. The focal length is 6.19 mm at f/2.8, with a half field of 30.2 degrees.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ one aspheric surface. The focal length is 6.19 mm at f/2.8, with a half field of
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 16.3581 | 2.21428 | 1.713 / 53.9 | element 1 |
+| 1 | 16.3581 | 2.21428 | 1.713 / 53.9 | element 1, asphere |
 | 2 | 4.4127 | 3.5 | air | asphere |
 | 3 | 8.535 | 2.2869 | 1.84666 / 23.8 | element 2 |
 | 4 | 21.4017 | 5.34537 | air |  |
@@ -56,7 +56,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | 8.638107E-04 | -1.227603E-05 | 1.150956E-07 | 3.479994E-10 |
+| 1 | 0 | 8.638107E-04 | -1.227603E-05 | 1.150956E-07 | 3.479994E-10 |
+| 2 | 0 | 1.276096E-03 | 6.582005E-06 | -1.39486E-09 | -5.924202E-12 |
 
 ## Expected results
 

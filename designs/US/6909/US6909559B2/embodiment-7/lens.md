@@ -29,7 +29,6 @@ surface. The focal length is 84.285 mm at f/4.95, with a half field of 19.1 degr
 - Index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -59,7 +58,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | -9.35253 | 5.89609E-06 | 1.95474E-08 | -4.66956E-11 | 1.51034E-13 |
+| 8 | -8.35253 | 5.89609E-06 | 1.95474E-08 | -4.66956E-11 | 1.51034E-13 |
 
 ## Expected results
 

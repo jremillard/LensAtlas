@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 4 | 0 | 1.5748E-05 | 6.9817E-07 | -2.9765E-10 | 3.2969E-11 |
 | 5 | -44.205 | -2.1628E-05 | 4.1061E-07 | -1.4205E-08 | 1.9793E-10 |
 | 9 | 4.056 | 1.1554E-04 | 9.2151E-07 | -8.6869E-09 | 8.9755E-11 |
-| 10 | 343.06 | -1.569E-05 | 1.9788E-06 | -2.3551E-08 | 0 |
+| 10 | 343.06 | -1.569E-05 | 1.9788E-06 | -2.3551E-08 | 1.5734E-10 |
 
 ## Expected results
 
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 10: the patent prints A10 as "1.5734 x 1010^-10", read as 1.5734E-10.

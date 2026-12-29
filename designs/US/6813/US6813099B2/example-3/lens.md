@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Konica Corporation from the patent "Image pickup lens, image pickup unit
-and portable terminal". It has 4 elements and 5 aspheric surfaces. The focal length is 5.309 mm at
+and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal length is 5.309 mm at
 f/2.88.
 
 ## Conventions
@@ -48,7 +48,7 @@ f/2.88.
 | 5 | -1.021 | 0.9 | 1.583 / 30 | element 3, asphere |
 | 6 | -2.147 | 0.1 | air | asphere |
 | 7 | 2.462 | 1.1 | 1.525 / 56 | element 4, asphere |
-| 8 | 2.283 | 1 | air |  |
+| 8 | 2.283 | 1 | air | asphere |
 | 9 | infinity | 0.3 | 1.51633 / 64.1 |  |
 | 10 | infinity | 0.508379 | air | to the image |
 
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 | 5 | -0.81056 | 6.3171E-02 | 4.1453E-04 | 4.3047E-03 | -2.3821E-03 | 3.813E-04 |
 | 6 | -0.46969 | 1.5016E-02 | 9.944E-03 | -2.3305E-03 | 3.9258E-04 | -2.8634E-05 |
 | 7 | -8.06986 | -1.22203E-02 | -1.10253E-03 | 2.97022E-04 | -1.61617E-05 | -1.33104E-06 |
+| 8 | -4.9542 | -1.49047E-02 | 7.29589E-04 | -2.84963E-04 | 4.02284E-05 | -2.14994E-06 |
 
 ## Expected results
 

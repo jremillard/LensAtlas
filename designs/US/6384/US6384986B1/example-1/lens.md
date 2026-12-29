@@ -66,10 +66,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 6 | 0 | 1.36525E-04 | 1.27898E-06 |
-| 10 | -0.000000000106576 | 7.88879E-05 | 2.34579E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 1.36525E-04 | 1.27898E-06 | 2.77586E-08 | 0 |
+| 10 | 0 | 7.88879E-05 | 2.34579E-07 | 1.75997E-08 | -1.06576E-10 |
 
 ## Expected results
 
