@@ -5,7 +5,7 @@
 - example: Example 6, in text.md
 - type: zoom lens
 - elements: 26
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -39,9 +39,9 @@ positions.
 
 | position | focal length | F-number | half field (deg) | d18 | d25 | d28 | d48 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.72 | 1.65 | not given | 1.04 | 37.87 | 3.76 | 8.509872 |
-| 2 | 22.88 | 1.65 | not given | 28.92 | 6.81 | 6.94 | 8.508244 |
-| 3 | 45.77 | 1.65 | not given | 36.41 | 2.49 | 3.76 | 8.515937 |
+| 1 | 5.72 | 1.65 | not given | 1.04 | 37.87 | 3.76 | 8.509812 |
+| 2 | 22.88 | 1.65 | not given | 28.92 | 6.81 | 6.94 | 8.507293 |
+| 3 | 45.77 | 1.65 | not given | 36.41 | 2.49 | 3.76 | 8.51213 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,10 +100,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A4 | A7 |
-|---|---|---|---|---|
-| 11 | 0 | 2.0797E-08 | 3.237E-13 | 2.0739E-18 |
-| 18 | 0 | 4.53343E-07 | 1.04984E-10 | 1.14652E-16 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | 0 | 2.20797E-07 | 4.03237E-11 | -1.12248E-13 | 7.20739E-17 |
+| 18 | 0 | 4.53343E-07 | 1.04984E-10 | -1.46159E-13 | 1.14652E-16 |
 
 ## Expected results
 

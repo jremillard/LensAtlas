@@ -5,7 +5,7 @@
 - example: Example 21, in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -40,9 +40,9 @@ aspheric surface. The focal length is 1 to 12.38 mm at f/1.85 to 2.6, with a hal
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d17 | d24 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.85 | 34.75 | 0.17 | 4.42 | 2.1 | 1.010778 |
-| 2 | 3.68 | not given | not given | 2.9 | 1.38 | 1.31 | 2.107099 |
-| 3 | 12.38 | 2.6 | 3.2 | 4.72 | 0.25 | 1.8 | 0.935063 |
+| 1 | 1 | 1.85 | 34.75 | 0.17 | 4.42 | 2.1 | 1.010573 |
+| 2 | 3.68 | not given | not given | 2.9 | 1.38 | 1.31 | 2.106758 |
+| 3 | 12.38 | 2.6 | 3.2 | 4.72 | 0.25 | 1.8 | 0.934866 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 18 | -0.00000005554 | -1.037E-05 | -1.381E-07 | -2.999E-07 | 4.809E-06 |
 

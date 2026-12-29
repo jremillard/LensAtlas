@@ -49,11 +49,11 @@ has 4 elements and one aspheric surface. The focal length is 100 mm at f/3.5, wi
 | 6 | -66.72 | 0.51 | air |  |
 | 7 | infinity | 14.23 | air | stop |
 | 8 | -21.66 | 2.54 | 1.49171 / 57.4 | element 4, asphere |
-| 9 | -33.53 | 52.449663 | air | to the image |
+| 9 | -33.53 | 52.458035 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 8 | 0 | 3.0483E-06 | -3.2473E-08 | 2.0886E-10 | 3.9298E-14 |
 

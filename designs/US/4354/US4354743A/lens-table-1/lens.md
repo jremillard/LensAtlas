@@ -5,7 +5,7 @@
 - example: Lens table 1, in text.md
 - type: converter lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A converter lens by Olympus Optical Co., Ltd. from the patent "Attachment lens system". It has 5
-elements and one aspheric surface. The focal length is 1 mm at f/5.6, with a half field of 9.2
+elements with spherical surfaces only. The focal length is 1 mm at f/5.6, with a half field of 9.2
 degrees.
 
 ## Conventions
@@ -26,8 +26,6 @@ degrees.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
-- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
-  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -41,7 +39,7 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 0.38449 | 0.03916 | 1.64 / 60.09 | element 1, asphere |
+| 1 | 0.38449 | 0.03916 | 1.64 / 60.09 | element 1 |
 | 2 | 1.49949 | 0.0007459 | air |  |
 | 3 | 0.3463 | 0.0317 | 1.61375 / 56.36 | element 2 |
 | 4 | 0.59655 | 0.002461 | air |  |
@@ -53,10 +51,6 @@ degrees.
 | 10 | 1.86616 | 0.436323 | air | to the image |
 
 Materials are index / Abbe number.
-
-| surface | K | A4 |
-|---|---|---|
-| 1 | 0 | 2.8E+00 |
 
 ## Expected results
 
@@ -71,5 +65,4 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+  length follows from it. No other printed number was compared by the program.

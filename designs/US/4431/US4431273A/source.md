@@ -19,5 +19,4 @@
 
 - [embodiment-1](embodiment-1/lens.md)
 - [embodiment-3](embodiment-3/lens.md)
-- [embodiment-4](embodiment-4/lens.md)
 - [claim-12](claim-12/lens.md)
