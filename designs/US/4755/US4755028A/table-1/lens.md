@@ -33,7 +33,7 @@ warmth hardly shifts the focus. The table runs from the screen to the tube.
 ## System
 
 - Object at infinity.
-- Stop: 30.23 behind surface after, as printed in the patent.
+- Stop: 30.23 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.24 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
