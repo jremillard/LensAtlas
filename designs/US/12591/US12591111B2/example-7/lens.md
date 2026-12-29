@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.84
-- f_number: not given
+- f_number: 1.8
 - half_field_deg: 37.75
 - wavelength_um: 0.5876
 - reading: program
@@ -32,8 +32,8 @@ of 37.75 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -123,7 +123,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -136,3 +136,4 @@ Materials are index / Abbe number.
   order, lose all accuracy beyond about 1.6 mm from the axis, so the full aperture and the outermost
   field cannot be traced; a smaller aperture is used. Some neighbouring conic constants are printed
   identical; kept as printed.
+- Aperture: the text prints this F-number.

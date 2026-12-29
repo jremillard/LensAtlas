@@ -32,7 +32,7 @@ A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera len
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
 - Half field: 46.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -110,7 +110,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

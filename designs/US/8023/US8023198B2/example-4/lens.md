@@ -35,7 +35,7 @@ system". It has 7 elements and 3 aspheric surfaces. The focal length is 6.87 to 
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 4.05.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
@@ -88,7 +88,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- Field: the plots of the patent are labelled up to this height.

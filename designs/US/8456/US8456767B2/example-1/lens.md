@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 1.72 to 1.64
 - f_number: 8.11 to 8.12
-- half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
 
@@ -32,13 +31,13 @@ table gives 2 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 1.72.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | object distance | d4 | d6 |
-|---|---|---|---|---|---|---|
-| 1 | 1.72 | 8.11 | not given | 18.5 | 0.34 | 1.04 |
-| 2 | 1.64 | 8.12 | not given | 5.6 | 0.98 | 0.4 |
+| position | focal length | F-number | object distance | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 1.72 | 8.11 | 18.5 | 0.34 | 1.04 |
+| 2 | 1.64 | 8.12 | 5.6 | 0.98 | 0.4 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +77,7 @@ Materials are index / Abbe number.
 
 - Image height 1.72 mm at position 1: no field angle is given for it.
 - Image height 1.72 mm at position 2: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -89,3 +88,4 @@ Materials are index / Abbe number.
   of surfaces, object distance.
 - The two states are ordinary and near observation, with object point distances 18.5 and 5.6 mm,
   taken from surface 1.
+- Field: the text prints this height.

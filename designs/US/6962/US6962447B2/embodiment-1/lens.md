@@ -30,9 +30,9 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d8 |
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -76,3 +76,6 @@ Materials are index / Abbe number.
   `US06962447-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Aperture: the plots of the patent are labelled with a pupil diameter of 8 and an image height of
+  10.94. It is the pupil at the observer's eye. The lens is traced towards the eye with parallel
+  light, so this value is not used.

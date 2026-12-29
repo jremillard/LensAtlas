@@ -33,15 +33,14 @@ surfaces. The focal length is 18.467 to 193.797 mm at f/3.58 to 6.47, with a hal
 
 - Object at infinity.
 - Stop: surface 15, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 14.2.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d25 | d29 | d33 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 18.4671 | 3.58 | 39.235 | 1 | 25.4255 | 1.4 | 9.5946 | 18.3076 |
-| 2 | 69.9995 | not given | not given | 34.0712 | 6.345 | 4.7187 | 6.2759 | 40.0562 |
+| 2 | 69.9995 | 5.6 | not given | 34.0712 | 6.345 | 4.7187 | 6.2759 | 40.0562 |
 | 3 | 193.7966 | 6.47 | 4.1 | 64.3105 | 1.7 | 1.4999 | 9.4947 | 53.5093 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -107,7 +106,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -116,3 +115,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with these F-numbers.

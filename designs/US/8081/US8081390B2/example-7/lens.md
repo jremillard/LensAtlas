@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 82.4 to 388.2
 - f_number: 4.6 to 5.8
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,14 +32,14 @@ length is 82.4 to 388.2 mm at f/4.6 to 5.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 18 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d20 | d25 | d28 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 82.4 | 4.6 | not given | 4.7 | 20.1 | 10.67 | 49.33 | 29.01 | 42.308839 |
-| 2 | 200 | 5.4 | not given | 46.24 | 12.05 | 18.72 | 36.64 | 17.69 | 66.32236 |
-| 3 | 388.2 | 5.8 | not given | 65.78 | 2.1 | 28.66 | 40.26 | 3.74 | 76.677391 |
+| position | focal length | F-number | d5 | d12 | d18 | d20 | d25 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 82.4 | 4.6 | 4.7 | 20.1 | 10.67 | 49.33 | 29.01 | 42.308839 |
+| 2 | 200 | 5.4 | 46.24 | 12.05 | 18.72 | 36.64 | 17.69 | 66.32236 |
+| 3 | 388.2 | 5.8 | 65.78 | 2.1 | 28.66 | 40.26 | 3.74 | 76.677391 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,7 +91,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -100,3 +99,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- Field: the plots of the patent are labelled up to this height.

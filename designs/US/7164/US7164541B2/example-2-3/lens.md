@@ -33,15 +33,14 @@ f/2.97 to 4.13, with a half field of 44.45 to 17.07 degrees. The table gives 3 p
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.95 | 2.97 | 44.45 | 1.2 | 14.83 | 6.5 | 2 | 0.98463 |
-| 2 | 9.9 | not given | not given | 11.64 | 4.39 | 3.76 | 4.74 | 0.997123 |
+| 2 | 9.9 | 3.48 | not given | 11.64 | 4.39 | 3.76 | 4.74 | 0.997123 |
 | 3 | 14.85 | 4.13 | 17.07 | 15.03 | 1 | 1 | 7.49 | 1.022479 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -93,7 +92,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -102,3 +101,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
   aspheric terms.
+- Aperture: the plots of the patent are labelled with these F-numbers.

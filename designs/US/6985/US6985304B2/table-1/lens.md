@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 4.98 to 9.96
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,15 +29,15 @@ spherical surfaces only. The focal length is 4.98 to 9.96 mm. The table gives 3 
 
 - Object at infinity.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 2.84.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d12 | d14 |
+| position | focal length | image height | F-number | d5 | d12 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 4.98 | not given | not given | 18.4 | 1.5 | 5.022032 |
-| 2 | 7.04 | not given | not given | 8.48 | 3.81 | 5.016028 |
-| 3 | 9.96 | not given | not given | 1.5 | 7.12 | 4.981312 |
+| 1 | 4.98 | 2.84 | not given | 18.4 | 1.5 | 5.022032 |
+| 2 | 7.04 | 2.83 | not given | 8.48 | 3.81 | 5.016028 |
+| 3 | 9.96 | 2.83 | not given | 1.5 | 7.12 | 4.981312 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +75,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -84,3 +83,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this height.

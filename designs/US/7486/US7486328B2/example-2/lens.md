@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 4.6
 - f_number: 4.12
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ pick-up unit and hand-held device". It has 3 elements and 6 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.8.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -71,8 +70,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 2.8 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -81,3 +79,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: F-number, image
   height.
+- Field: half of the image diagonal that the text prints.

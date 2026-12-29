@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 11.965
 - f_number: not given
-- half_field_deg: 33
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,9 +30,9 @@ mm, with a half field of 33 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 33.0 degrees.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -72,3 +72,8 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - Stop: the pupil is at the observer's eye, 15 behind surface 12 as printed in the patent. The
   lens is traced towards the eye with parallel light, so this place is not used.
+- Aperture: the plots of the patent are labelled with a pupil diameter of 3.3. It is the pupil at
+  the observer's eye. The lens is traced towards the eye with parallel light, so this value is not
+  used.
+- Field: the patent gives a half angle of 33 degrees. It is the apparent field at the observer's
+  eye. The lens is traced towards the eye with parallel light, so this value is not used.

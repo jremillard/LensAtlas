@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10
 - f_number: 5
-- half_field_deg: not given
+- half_field_deg: 27.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,9 +29,9 @@ It has 6 elements with spherical surfaces only. The focal length is 10 mm at f/5
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 27.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -67,3 +67,4 @@ Materials are index / Abbe number.
   `US05612823-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: the text prints this angle.

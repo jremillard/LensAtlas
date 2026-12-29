@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 85
 - f_number: 1.24
-- half_field_deg: not given
+- half_field_deg: 14.28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ at f/1.24.
 - Object at infinity.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 14.28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -82,3 +82,4 @@ Materials are index / Abbe number.
   `US08427762-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this angle.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 15.06
 - f_number: not given
-- half_field_deg: 24
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ one aspheric surface. The focal length is 15.06 mm, with a half field of 24 degr
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 24.0 degrees.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -74,3 +74,5 @@ Materials are index / Abbe number.
 - The conic number of surface 3 is printed as 1; the Zemax file has another sign or value.
 - Stop: the pupil is at the observer's eye, 13 behind surface 8 as printed in the patent. The lens
   is traced towards the eye with parallel light, so this place is not used.
+- Field: the patent gives a half angle of 24 degrees. It is the apparent field at the observer's
+  eye. The lens is traced towards the eye with parallel light, so this value is not used.

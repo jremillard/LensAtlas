@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 6.737
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +31,8 @@ and 16 aspheric surfaces. The focal length is 6.737 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -109,8 +108,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 6 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -119,3 +117,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height, back
   focus, aspheric terms.
+- Field: the patent prints this height with the tables.

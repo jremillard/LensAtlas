@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 12
-- f_number: not given
+- f_number: 4.8
 - half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 12 mm, with a half field of 40 degr
 
 - Object at infinity.
 - Stop: 15.1 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -69,3 +69,4 @@ Materials are index / Abbe number.
   `US05638213-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Aperture: the plots of the patent are labelled with this F-number.

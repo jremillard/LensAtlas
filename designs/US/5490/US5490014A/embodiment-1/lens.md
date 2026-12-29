@@ -31,7 +31,7 @@ It has 12 elements with spherical surfaces only. The focal length is 195 mm at f
 - Object at infinity.
 - Stop: surface 17, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

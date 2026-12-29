@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 392
 - f_number: 4.08
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ elements with spherical surfaces only. The focal length is 392 mm at f/4.08.
 - Object at infinity.
 - Stop: surface 10, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -74,3 +73,4 @@ Materials are index / Abbe number.
   that of the Zemax file, the printed focal length follows.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d6 = 66.53923, 87.74327; d9 = 24.72125, 3.51721.
+- Field: the plots of the patent are labelled up to this height.

@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.31
-- f_number: not given
+- f_number: 1.57
 - half_field_deg: 38.25
 - wavelength_um: 0.5876
 - reading: program
@@ -32,8 +32,8 @@ is 4.31 mm, with a half field of 38.25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.25 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -108,7 +108,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -119,3 +119,4 @@ Materials are index / Abbe number.
   constants, aspheric terms.
 - All 14 lens faces are aspheric. The patent gives Fno 1.57, but with coefficients printed to only
   three decimals the outer rays can't be traced at that aperture, so no F-number is set.
+- Aperture: the text prints this F-number.

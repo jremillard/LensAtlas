@@ -32,8 +32,8 @@ pixelized panels". It has 11 elements and 4 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

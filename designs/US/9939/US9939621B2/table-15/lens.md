@@ -33,14 +33,14 @@ manufacturing the zoom lens". It has 9 elements and 4 aspheric surfaces. The foc
 
 - Object at infinity.
 - Stop: surface 12.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- F-number: not given for every position. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 8.2.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10.2 | 3.6 | 38.8 | 17.84 | 1.61 | 6.5 | 12.589244 |
-| 2 | 19.99 | 3.6 | not given | 5.24 | 7.63 | 9.11 | 12.575102 |
+| 2 | 19.99 | not given | not given | 5.24 | 7.63 | 9.11 | 12.575102 |
 | 3 | 29.4 | 6.35 | 15.6 | 1.15 | 12.53 | 12.31 | 12.588219 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Image height 8.2 mm at position 2: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
   image height.
 - **Doubtful values** `ih_1` (calculated 7.85192), `ih_3` (calculated 8.39208): the printed height
   is that without distortion.
+- Field: the patent prints this height for every position.

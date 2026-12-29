@@ -32,7 +32,7 @@ of 37.75 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: 1.81 is printed, but use F/4, see the notes. No expected value depends on it.
 - Half field: 37.75 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -123,7 +123,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

@@ -10,7 +10,6 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 0.43
-- f_number: not given
 - half_field_deg: 52.5
 - wavelength_um: 0.5876
 - reading: program
@@ -31,7 +30,7 @@ degrees.
 
 - Object at a distance of 10 from surface 1.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.0042.
 - Half field: 52.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -60,7 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -70,3 +69,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, stop, object distance.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Aperture: the patent prints a numerical aperture of 0.1 at the image and a magnification of
+  -0.042.

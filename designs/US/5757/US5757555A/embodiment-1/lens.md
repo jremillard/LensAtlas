@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 294
 - f_number: 4.08
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ A camera lens by Nikon Corporation from the patent "Internal focusing type telep
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -78,3 +77,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d6 = 29.37081, 36.64968; d11 = 12.24393, 4.96507.
+- Field: the plots of the patent are labelled up to this height.

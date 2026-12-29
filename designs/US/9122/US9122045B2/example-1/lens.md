@@ -33,17 +33,16 @@ f/1.6, with a half field of 25.7 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d16 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.6 | 25.7 | 1.027 | 1.172 | 0.205 | 0.162 | 0.018 | -0.00551 |
-| 2 | 1.37 | not given | not given | 0.416 | 0.95 | 0.137 | 0.723 | 0.355 | -0.007979 |
-| 3 | 1.7 | not given | not given | 0.165 | 0.447 | 0.297 | 1.117 | 0.554 | -0.010427 |
+| 2 | 1.37 | 1.72 | 19.3 | 0.416 | 0.95 | 0.137 | 0.723 | 0.355 | -0.007979 |
+| 3 | 1.7 | 1.99 | 15.7 | 0.165 | 0.447 | 0.297 | 1.117 | 0.554 | -0.010427 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,7 +102,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -112,3 +111,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
   conic constants.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

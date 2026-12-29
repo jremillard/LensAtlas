@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 8.901 to 8.687
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,15 +30,15 @@ The focal length is 8.901 to 8.687 mm. The table gives 3 positions.
 
 - Object at a distance of 21 from surface 1.
 - Stop: surface 10.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 10.81.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d9 | d26 |
-|---|---|---|---|---|---|
-| 1 | 8.9012 | not given | not given | 25 | 72.766672 |
-| 2 | 8.7928 | not given | not given | 15 | 72.774308 |
-| 3 | 8.687 | not given | not given | 5 | 72.78196 |
+| position | focal length | F-number | d9 | d26 |
+|---|---|---|---|---|
+| 1 | 8.9012 | not given | 25 | 72.766672 |
+| 2 | 8.7928 | not given | 15 | 72.774308 |
+| 3 | 8.687 | not given | 5 | 72.78196 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,7 +88,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -101,3 +100,4 @@ Materials are index / Abbe number.
 - **Doubtful values** `bf_1` (calculated -16.4788), `bf_2` (calculated -15.4785), `bf_3` (calculated
   -14.5023): printed BF is the image distance for an object 21 mm before surface 1, not for
   infinity.
+- Field: the plots of the patent are labelled up to this height.

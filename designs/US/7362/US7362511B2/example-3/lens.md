@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 160 to 400
 - f_number: 10 to 25
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,14 +31,14 @@ to 400 mm at f/10 to 25. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 5.5.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d12 | d17 |
-|---|---|---|---|---|---|---|
-| 1 | 160 | 10 | not given | 7.93531 | 26.78329 | 23.30197 |
-| 2 | 250 | 15.625 | not given | 31.71283 | 18.89774 | 7.41 |
-| 3 | 400 | 25 | not given | 47.12635 | 5.88585 | 5.00838 |
+| position | focal length | F-number | d7 | d12 | d17 |
+|---|---|---|---|---|---|
+| 1 | 160 | 10 | 7.93531 | 26.78329 | 23.30197 |
+| 2 | 250 | 15.625 | 31.71283 | 18.89774 | 7.41 |
+| 3 | 400 | 25 | 47.12635 | 5.88585 | 5.00838 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +91,4 @@ Materials are index / Abbe number.
   thicknesses, stop.
 - The middle F-number follows from the constant 16 mm entrance pupil; only the F-numbers of the two
   ends are printed.
+- Field: the plots of the patent are labelled up to this height.

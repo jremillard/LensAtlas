@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 20.6 to 38.6
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 28.8 to 15.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,14 +32,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
 |---|---|---|---|---|---|
-| 1 | 20.6 | 2.8 | not given | 31.27 | 23.2228 |
-| 2 | 28 | 2.8 | not given | 14.16 | 27.3675 |
-| 3 | 38.6 | 2.8 | not given | 1.08 | 33.3053 |
+| 1 | 20.6 | 2.8 | 28.8 | 31.27 | 23.2228 |
+| 2 | 28 | 2.8 | 21.3 | 14.16 | 27.3675 |
+| 3 | 38.6 | 2.8 | 15.5 | 1.08 | 33.3053 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.

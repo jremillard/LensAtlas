@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.76
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,9 +29,9 @@ surfaces only. The focal length is 10 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -69,3 +69,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - Stop: the drawing shows the eye in front of surface 1, but the patent does not print its
   distance.
+- Field: the plots of the patent are labelled up to this angle.
+- Aperture: the plots of the patent are labelled with this F-number.

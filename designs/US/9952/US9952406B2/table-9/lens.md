@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 4.4
 - f_number: 2.256
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +30,9 @@ has 7 elements and 13 aspheric surfaces. The focal length is 4.4 mm at f/2.26.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.428.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,7 +83,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -97,3 +96,4 @@ Materials are index / Abbe number.
   diagonal, but with f about 4.4 mm it is probably the half diagonal, so no image height is taken.
 - **Doubtful value** `bf` (calculated 1.124): the printed BFL differs from the sum of the table's
   own spaces from surface 14 to the image.
+- Field: the text prints this height.

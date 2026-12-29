@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 6.45
 - f_number: 3.67
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ has 12 elements and 5 aspheric surfaces. The focal length is 6.45 mm at f/3.67.
 - Object at infinity.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.78.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -97,3 +96,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
   the spaces of the others.
+- Field: the plots of the patent are labelled up to this height.

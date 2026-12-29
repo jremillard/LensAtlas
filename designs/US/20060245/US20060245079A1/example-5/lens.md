@@ -31,15 +31,14 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d23 |
 |---|---|---|---|---|---|---|
 | 1 | 56.6 | 4.12 | 14.45 | 3.6 | 18 | 41.04 |
-| 2 | 134.9 | not given | not given | 33 | 7.1 | 49.6 |
+| 2 | 134.9 | 5.06 | 5.79 | 33 | 7.1 | 49.6 |
 | 3 | 194 | 5.77 | 4.16 | 38.3 | 1.5 | 58.88 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -87,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -96,3 +95,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

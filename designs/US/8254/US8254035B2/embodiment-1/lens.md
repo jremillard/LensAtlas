@@ -33,15 +33,14 @@ half field of 38.28 to 8.65 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 17, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given for every position. No expected value depends on it. Use F/4 for drawings.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d17 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.79 | 3.78 | 38.28 | 0.458 | 12.634 | 5.828 | 0.532 |
-| 2 | 10.87 | not given | not given | 8.149 | 4.953 | 3.443 | 2.811 |
+| 2 | 10.87 | not given | 17.68 | 8.149 | 4.953 | 3.443 | 2.811 |
 | 3 | 22.71 | 4.52 | 8.65 | 12.874 | 0.5 | 1 | 5.065 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -104,7 +103,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -114,3 +113,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `f_3` (calculated 22.8143). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the plots of the patent are labelled up to these angles.

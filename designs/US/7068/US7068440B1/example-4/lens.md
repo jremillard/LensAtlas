@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 7.91
 - f_number: 2.8
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ system". It has 10 elements and 4 aspheric surfaces. The focal length is 7.91 mm
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 4.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -95,3 +94,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this height.

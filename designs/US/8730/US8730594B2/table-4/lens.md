@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.254
 - f_number: 2.39
-- half_field_deg: not given
+- half_field_deg: 34.7062
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ f/2.39.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 34.7062 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
   constants.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
+- Field: the text prints this angle.

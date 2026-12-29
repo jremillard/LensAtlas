@@ -35,13 +35,13 @@ elements and 5 aspheric surfaces. The focal length is 12.3 to 23.3 mm at f/4.1, 
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
 |---|---|---|---|---|---|
 | 1 | 12.3 | 4.1 | 51.2 | 25.95663 | 37.99664 |
-| 2 | 18 | 4.1 | not given | 9.88203 | 48.43207 |
+| 2 | 18 | 4.1 | 39.48 | 9.88203 | 48.43207 |
 | 3 | 23.3 | 4.1 | 32.45 | 1.99178 | 58.13521 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -94,7 +94,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.

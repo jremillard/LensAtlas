@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.06 to 17.4
 - f_number: 3.57 to 5.1
-- half_field_deg: not given
+- half_field_deg: 40.64 to 12.24
 - wavelength_um: 0.5876
 - reading: program
 
@@ -35,14 +35,14 @@ positions.
 - Object at infinity.
 - Stop: surface 12, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d12 | d19 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.06 | 3.57 | not given | 0.5 | 5.96 | 8.05 | 3 | 3.5 |
-| 2 | 9.39 | 4.48 | not given | 3.94 | 2.51 | 5.47 | 5.26 | 3.82 |
-| 3 | 17.4 | 5.1 | not given | 6.36 | 0.1 | 1.9 | 9.15 | 3.5 |
+| 1 | 5.06 | 3.57 | 40.64 | 0.5 | 5.96 | 8.05 | 3 | 3.5 |
+| 2 | 9.39 | 4.48 | 21.81 | 3.94 | 2.51 | 5.47 | 5.26 | 3.82 |
+| 3 | 17.4 | 5.1 | 12.24 | 6.36 | 0.1 | 1.9 | 9.15 | 3.5 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,7 +101,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -112,3 +112,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `bf_1` (calculated 0.404368), `bf_2`
   (calculated 0.417021), `bf_3` (calculated 0.419684). A number in the table or the printed value
   may be misprinted, or it is rounded differently.
+- Field: the plots of the patent are labelled up to these angles.

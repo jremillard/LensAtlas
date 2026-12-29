@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 294
 - f_number: 4
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,9 +28,9 @@ position". It has 11 elements with spherical surfaces only. The focal length is 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +69,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -84,3 +83,4 @@ Materials are index / Abbe number.
   is used here: d9 = 4.51604, 11.92342; d14 = 11.67843, 4.27105.
 - Stop: the drawing shows it behind the last lens group, but the patent does not print its
   distance.
+- Field: the plots of the patent are labelled up to this height.

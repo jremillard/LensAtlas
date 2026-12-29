@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 4.966
 - f_number: 1.55
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ surfaces. The focal length is 4.966 mm at f/1.55.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 4.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,8 +85,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 4 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -99,3 +97,4 @@ Materials are index / Abbe number.
 - The text prints a diagonal FOV of 64.86 degrees, which does not fit the printed image height of
   4.00 mm at f = 4.966 mm (it gives only about 3.2 mm, while the other embodiments print about 77
   degrees), so it is taken as a misprint and no field angle is given.
+- Field: the text prints this height.

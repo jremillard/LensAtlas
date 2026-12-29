@@ -34,13 +34,13 @@ varying focal length". It has 12 elements and one aspheric surface. The focal le
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d12 | d16 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 18.54 | 3.62 | 39.1 | 29.917 | 3.487 | 12.74 | 38.943929 |
-| 2 | 34.97 | 3.62 | not given | 9.045 | 9.501 | 6.725 | 51.586479 |
+| 2 | 34.97 | 3.62 | 22.24 | 9.045 | 9.501 | 6.725 | 51.586479 |
 | 3 | 53.4 | 5.78 | 14.85 | 2.222 | 14.075 | 2.151 | 66.280478 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- Field: the plots of the patent are labelled up to these angles.

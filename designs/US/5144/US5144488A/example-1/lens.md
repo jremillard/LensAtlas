@@ -33,15 +33,14 @@ aspheric surface. The focal length is 36.3 to 131.7 mm at f/4 to 5.6, with a hal
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d24 | d27 |
 |---|---|---|---|---|---|---|---|
 | 1 | 36.3 | 4 | 30.8 | 2.49 | 19.4 | 4.46 | 47.0884 |
-| 2 | 70.58 | not given | not given | 14.47 | 9.77 | 15.62 | 47.079 |
+| 2 | 70.58 | 4.9 | 17 | 14.47 | 9.77 | 15.62 | 47.079 |
 | 3 | 131.7 | 5.6 | 9.35 | 24.51 | 1.86 | 25.77 | 47.1643 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -94,7 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +103,5 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

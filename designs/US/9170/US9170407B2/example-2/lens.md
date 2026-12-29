@@ -34,12 +34,12 @@ at f/3.67 to 7.19, with a half field of 8.41 to 4.21 degrees. The table gives 3 
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.41 | 3.67 | not given | 0.33 | 15.4 | 3.55 | 2.6 |
+| 1 | 4.41 | 3.67 | 35.44 | 0.33 | 15.4 | 3.55 | 2.6 |
 | 2 | 26.2 | 5.5 | 8.41 | 13.24 | 2.61 | 5.32 | 7.77 |
 | 3 | 52.65 | 7.19 | 4.21 | 16.41 | 0.55 | 15.7 | 3.1 |
 
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -103,3 +103,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
 - **Doubtful value** `bf_3` (calculated 4.69373): printed BF is the table's own distance to the
   image (spaces plus filter t/n), not exactly the paraxial focus.
+- Field: the table prints 5.44 for the first angle, which must be 35.44: this fits the focal length
+  and the image height of the other positions.

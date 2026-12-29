@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 18
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +30,9 @@ elements and 8 aspheric surfaces. The focal length is 18 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 2.1.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,8 +92,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 2.1 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -103,3 +101,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
   terms.
+- Field: the patent prints this height with the tables.

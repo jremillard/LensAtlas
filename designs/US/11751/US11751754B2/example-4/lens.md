@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 0.98 to 1.17
 - f_number: 4.43 to 5.03
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,13 +31,13 @@ focal length is 0.98 to 1.17 mm at f/4.43 to 5.03. The table gives 2 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 1.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | object distance | d8 | d12 |
-|---|---|---|---|---|---|---|
-| 1 | 0.98 | 4.433 | not given | 17.3 | 1.57194 | 0.2103 |
-| 2 | 1.17 | 5.034 | not given | 1.75 | 0.2573 | 1.52494 |
+| position | focal length | F-number | object distance | d8 | d12 |
+|---|---|---|---|---|---|
+| 1 | 0.98 | 4.433 | 17.3 | 1.57194 | 0.2103 |
+| 2 | 1.17 | 5.034 | 1.75 | 0.2573 | 1.52494 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +80,7 @@ Materials are index / Abbe number.
 
 - Image height 1 mm at position 1: no field angle is given for it.
 - Image height 1 mm at position 2: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +91,4 @@ Materials are index / Abbe number.
   thicknesses, distance to the image, object distance.
 - The two positions are the zoom states WE and TE, each focused at its printed object distance d0
   (17.3 and 1.75); the image lies on the back face of the last block.
+- Field: the patent prints this height for every position.

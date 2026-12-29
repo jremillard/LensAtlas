@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 71.5 to 196
 - f_number: 2.9
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,14 +31,14 @@ spherical surfaces only. The focal length is 71.5 to 196 mm at f/2.9. The table 
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d25 | d30 |
-|---|---|---|---|---|---|---|---|
-| 1 | 71.5 | 2.9 | not given | 3.014 | 50.598 | 16.922 | 1.903 |
-| 2 | 135 | 2.9 | not given | 34.034 | 19.577 | 14.105 | 4.72 |
-| 3 | 196 | 2.9 | not given | 50.952 | 2.66 | 16.921 | 1.903 |
+| position | focal length | F-number | d5 | d13 | d25 | d30 |
+|---|---|---|---|---|---|---|
+| 1 | 71.5 | 2.9 | 3.014 | 50.598 | 16.922 | 1.903 |
+| 2 | 135 | 2.9 | 34.034 | 19.577 | 14.105 | 4.72 |
+| 3 | 196 | 2.9 | 50.952 | 2.66 | 16.921 | 1.903 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,7 +106,7 @@ Materials are index / Abbe number.
 - Image height 21.6 mm at position 1: no field angle is given for it.
 - Image height 21.6 mm at position 2: no field angle is given for it.
 - Image height 21.6 mm at position 3: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -119,3 +118,4 @@ Materials are index / Abbe number.
 - The printed field angles (2ω 22.4, 41.1, 57.9 at wide, middle and tele) are wrong: with an image
   height of 21.6 mm the half angles would be about 16.8, 9.1 and 6.3 degrees (calculated from the
   focal lengths, not printed).
+- Field: the patent prints this height for every position.

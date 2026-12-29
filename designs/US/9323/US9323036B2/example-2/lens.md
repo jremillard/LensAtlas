@@ -10,8 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.8
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,9 +31,9 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 6.12.
+- Field: image heights up to 0.11.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -81,7 +79,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +90,6 @@ Materials are index / Abbe number.
   focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d9 = 0.5, 0.59456; d13 = 0.55, 0.45544.
+- Aperture: the patent prints a numerical aperture of 1.7.
+- Field: the plots of the patent are labelled up to an image height of 11, at a magnification of
+  100, and the light is traced backwards here.

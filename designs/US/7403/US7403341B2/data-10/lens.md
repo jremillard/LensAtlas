@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 5.62 to 16.279
 - f_number: 3.38 to 5.69
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,14 +33,14 @@ apparatus using the same". It has 4 elements and 3 aspheric surfaces. The focal 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 4.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d4 | d8 |
-|---|---|---|---|---|---|
-| 1 | 5.62 | 3.38 | not given | 12.68 | 7.83 |
-| 2 | 9.998 | 4.32 | not given | 5.2 | 11.24 |
-| 3 | 16.279 | 5.69 | not given | 1.5 | 16.18 |
+| position | focal length | F-number | d4 | d8 |
+|---|---|---|---|---|
+| 1 | 5.62 | 3.38 | 12.68 | 7.83 |
+| 2 | 9.998 | 4.32 | 5.2 | 11.24 |
+| 3 | 16.279 | 5.69 | 1.5 | 16.18 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +79,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -88,3 +87,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: stop.
+- Field: the text prints this height.

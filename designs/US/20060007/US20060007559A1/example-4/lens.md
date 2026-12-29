@@ -34,15 +34,14 @@ aspheric surface. The focal length is 18.5 to 53.5 mm at f/3.56 to 5.9, with a h
 
 - Object at infinity.
 - Stop: surface 8, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 |
 |---|---|---|---|---|---|
 | 1 | 18.5 | 3.56 | 38.9 | 44.09357 | 41.8429 |
-| 2 | 35 | not given | not given | 13.18951 | 62.0096 |
+| 2 | 35 | 4.65 | 22.3 | 13.18951 | 62.0096 |
 | 3 | 53.5 | 5.9 | 14.93 | 1.20774 | 84.6208 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -82,7 +81,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -91,3 +90,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

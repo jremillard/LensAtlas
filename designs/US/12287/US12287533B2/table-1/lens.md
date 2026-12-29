@@ -33,7 +33,7 @@ half field of 99 degrees.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
 - Half field: 99 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

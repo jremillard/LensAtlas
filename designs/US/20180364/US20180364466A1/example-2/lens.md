@@ -10,8 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.628
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +30,9 @@ spherical surfaces only. The focal length is 3.628 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 4.354.
+- Field: image heights up to 0.18.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -70,7 +68,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -83,3 +81,5 @@ Materials are index / Abbe number.
 - The patent prints the indices for the h line (404.7 nm) only. The indices here are those of the
   glasses at the d line, not printed ones. The patent prints a working distance of 5.593, the same
   as the last thickness here.
+- Field: the patent prints this height on the specimen, which is the image here.
+- Aperture: the patent prints a numerical aperture of 0.6.

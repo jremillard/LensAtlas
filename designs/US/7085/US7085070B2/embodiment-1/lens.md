@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3.249 to 9.744
 - f_number: 2.72 to 4.86
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,14 +33,14 @@ f/2.72 to 4.86. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 10, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 1.98.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d9 | d15 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 3.2488 | 2.7241 | not given | 0.898 | 9.70505 | 1.70893 | 1 |
-| 2 | 5.63959 | 3.4516 | not given | 3.28004 | 4.27059 | 4.75924 | 1 |
-| 3 | 9.74406 | 4.8572 | not given | 0.90004 | 0.89565 | 10.5163 | 1 |
+| position | focal length | F-number | d6 | d9 | d15 | d20 |
+|---|---|---|---|---|---|---|
+| 1 | 3.2488 | 2.7241 | 0.898 | 9.70505 | 1.70893 | 1 |
+| 2 | 5.63959 | 3.4516 | 3.28004 | 4.27059 | 4.75924 | 1 |
+| 3 | 9.74406 | 4.8572 | 0.90004 | 0.89565 | 10.5163 | 1 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,7 +91,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -100,3 +99,4 @@ Materials are index / Abbe number.
   `US07085070-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.

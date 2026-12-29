@@ -10,8 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 50
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +32,8 @@ aspheric surfaces. The focal length is 50 mm.
 
 - Object at infinity.
 - Stop: surface 15, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -86,7 +85,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -97,3 +96,5 @@ Materials are index / Abbe number.
   this file are the printed ones. The printed focal length follows from them.
 - The patent also prints the spaces of the other zoom positions: d5 = 9.21209, 38.15808; d14 =
   12.10583, 0.80311; d21 = 1.46943, 4.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with this F-number.

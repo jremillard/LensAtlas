@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 8.807
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ and 18 aspheric surfaces. The focal length is 8.807 mm.
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 8.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -124,8 +123,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 8 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -138,3 +136,4 @@ Materials are index / Abbe number.
   patent's aberration wavelength); the table's indices are d-line values.
 - **Doubtful value** `bf` (calculated 1.63554): printed BFL is just the sum of the printed gaps
   behind the last lens; the paraxial focus with the d-line indices is about 0.015 longer.
+- Field: the patent prints this height with the tables.

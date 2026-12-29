@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 10.64
 - f_number: 3.54
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +32,7 @@ A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-takin
 - Object at infinity.
 - Stop: surface 5, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -76,7 +75,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -88,3 +87,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.53048 here, 1.53373 there; index of
   surface 9: 1.53048 here, 1.53373 there; index of surface 11: 1.53048 here, 1.53373 there;
   thickness of surface 12: 3.106 here, 4.15089 there.
+- Field: the plots of the patent are labelled up to this height.

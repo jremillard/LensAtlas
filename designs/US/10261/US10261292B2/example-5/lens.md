@@ -36,13 +36,13 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 14.25.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d13 | d18 | d33 |
 |---|---|---|---|---|---|---|
 | 1 | 51.6 | 4.5 | 15.95 | 3.13 | 34.86 | 38.578826 |
-| 2 | 75 | 4.5 | not given | 11.86 | 19.77 | 44.950323 |
+| 2 | 75 | 4.95 | not given | 11.86 | 19.77 | 44.950323 |
 | 3 | 120 | 5.68 | 6.885 | 20.49 | 0.98 | 55.137838 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -109,7 +109,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Image height 14.25 mm at position 2: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -121,3 +121,4 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih_1` (calculated 14.7623): Y=14.25 is the sensor height; f*tan(15.95) = 14.75
   at wide, the difference is barrel distortion.
 - **Doubtful value** `ih_3` (calculated 14.762): the printed height is that without distortion.
+- Field: the plots of the patent are labelled up to this height for every position.

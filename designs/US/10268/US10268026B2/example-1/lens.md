@@ -35,7 +35,7 @@ to 1.011 mm at f/2.06 to 2.21, with a half field of 38.62 degrees. The table giv
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 0.783.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | object distance | d7 | d16 | d18 |
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -103,3 +103,5 @@ Materials are index / Abbe number.
 - Positions 2 and 3 are close focus: their object distances (from surface 1) are not printed and
   were calculated so that the image falls at BF 0.0378; the printed ω there is the object height and
   the printed FNO the object-side numerical aperture.
+- Field: the patent prints this height for every position. The table has the angle for the distant
+  object only, for the near ones the patent prints the height of the object there.

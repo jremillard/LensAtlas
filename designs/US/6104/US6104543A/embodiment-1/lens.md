@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10.68
-- f_number: not given
 - half_field_deg: 25
 - wavelength_um: 0.5876
 - reading: program
@@ -32,7 +31,7 @@ An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Eyepiece opt
 
 - Object at infinity.
 - Stop: 11.7 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 3.
 - Half field: 25.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -64,7 +63,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -74,3 +73,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated -2.89987). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Aperture: the plots of the patent are labelled with this pupil diameter.

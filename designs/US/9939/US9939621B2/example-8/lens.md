@@ -34,14 +34,14 @@ positions.
 
 - Object at infinity.
 - Stop: surface 10.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- F-number: not given for every position. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 8.19.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10.3 | 3.56 | 38.5 | 19.18 | 1.002 | 2.53 | 12.861043 |
-| 2 | 19.073 | 3.56 | not given | 7.156 | 4.723 | 7.777 | 12.84864 |
+| 2 | 19.073 | not given | not given | 7.156 | 4.723 | 7.777 | 12.84864 |
 | 3 | 29.1 | 5.66 | 15.7 | 1.819 | 8.893 | 11.898 | 12.857949 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -97,7 +97,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Image height 8.19 mm at position 2: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -110,3 +110,4 @@ Materials are index / Abbe number.
   12.8579): printed BF 13.800 contradicts the table, whose paraxial focus is 12.85-12.86 at all
   positions while f matches.
 - **Doubtful value** `ih_1` (calculated 7.69035): the printed height is that without distortion.
+- Field: the patent prints this height for every position.

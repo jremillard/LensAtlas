@@ -32,7 +32,7 @@ apparatus, and endoscope". It has 10 elements with spherical surfaces only. The 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 1.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | object distance | d7 | d9 | d10 | d13 |
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, number of
   surfaces, object distance.
+- Field: the patent prints this height for every position, and the full angle for the distant object
+  only.

@@ -32,14 +32,14 @@ mm at f/2.5, with a half field of 28 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 24, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d15 | d21 | d23 | d36 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 2.5 | 28 | 1.1881 | 1.9621 | 0.7264 | 1.1611 | 0.0752 | -0.0002 |
-| 2 | 1.301 | 2.5 | not given | 0.9041 | 1.8072 | 0.2638 | 0.827 | 1.3107 | -0.0001 |
-| 3 | 1.55 | 2.5 | not given | 0.6675 | 1.7481 | 0.3094 | 0.1576 | 2.2303 | -0.0002 |
+| 2 | 1.301 | 2.5 | 22.2 | 0.9041 | 1.8072 | 0.2638 | 0.827 | 1.3107 | -0.0001 |
+| 3 | 1.55 | 2.5 | 18.8 | 0.6675 | 1.7481 | 0.3094 | 0.1576 | 2.2303 | -0.0002 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,7 +96,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -106,3 +106,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
 - The Zemax file is 24.5 times as large as the lens in the patent.
+- Field: the plots of the patent are labelled up to these angles.

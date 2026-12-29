@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.09 to 19.51
 - f_number: 3.6 to 5.78
-- half_field_deg: not given
+- half_field_deg: 36.2 to 8.74
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,14 +34,14 @@ to 5.78. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d18 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.09 | 3.6 | not given | 0.1 | 3.94 | 4.5 | 2.96 | 1.98 |
-| 2 | 9.22 | 4.84 | not given | 2.23 | 1.82 | 2.2 | 2.35 | 4.88 |
-| 3 | 19.51 | 5.78 | not given | 4.36 | 0.1 | 0.1 | 1.17 | 7.75 |
+| 1 | 4.09 | 3.6 | 36.2 | 0.1 | 3.94 | 4.5 | 2.96 | 1.98 |
+| 2 | 9.22 | 4.84 | 18 | 2.23 | 1.82 | 2.2 | 2.35 | 4.88 |
+| 3 | 19.51 | 5.78 | 8.74 | 4.36 | 0.1 | 0.1 | 1.17 | 7.75 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to these angles.

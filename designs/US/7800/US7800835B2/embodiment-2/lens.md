@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 18.5 to 53.5
 - f_number: 3.59 to 5.77
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,14 +33,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 14.2.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d17 |
-|---|---|---|---|---|---|
-| 1 | 18.5 | 3.59 | not given | 43.1912 | 38.734855 |
-| 2 | 31.52 | 4.56 | not given | 18.6359 | 52.939131 |
-| 3 | 53.5 | 5.77 | not given | 4.2964 | 76.931439 |
+| position | focal length | F-number | d6 | d17 |
+|---|---|---|---|---|
+| 1 | 18.5 | 3.59 | 43.1912 | 38.734855 |
+| 2 | 31.52 | 4.56 | 18.6359 | 52.939131 |
+| 3 | 53.5 | 5.77 | 4.2964 | 76.931439 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +84,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -93,3 +92,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this height.

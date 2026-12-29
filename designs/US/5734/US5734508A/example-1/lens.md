@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 24.7 to 116.5 mm, f/2.6 to 5.9
+# Zoom lens, 16 elements, 24.7 to 116.5 mm, f/3.6 to 5.9
 
 - lens: US5734508A/example-1
 - source: US5734508A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 24.7 to 116.5
-- f_number: 2.6 to 5.9
+- f_number: 3.6 to 5.9
 - half_field_deg: 42.1 to 10.15
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "High-magnification wide-angle zoom lens". It has
-16 elements and 2 aspheric surfaces. The focal length is 24.7 to 116.5 mm at f/2.6 to 5.9, with a
+16 elements and 2 aspheric surfaces. The focal length is 24.7 to 116.5 mm at f/3.6 to 5.9, with a
 half field of 42.1 to 10.15 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -33,15 +33,14 @@ half field of 42.1 to 10.15 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 16, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d15 | d21 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 24.7 | 2.6 | 42.1 | 1.967 | 14.0919 | 5.7066 | 39.3381 |
-| 2 | 50 | not given | not given | 17.5864 | 6.7887 | 2.2679 | 56.9369 |
+| 1 | 24.7 | 3.6 | 42.1 | 1.967 | 14.0919 | 5.7066 | 39.3381 |
+| 2 | 50 | 4.68 | not given | 17.5864 | 6.7887 | 2.2679 | 56.9369 |
 | 3 | 116.5 | 5.9 | 10.15 | 36.3302 | 0.9512 | 0.7991 | 76.0792 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -99,7 +98,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -109,3 +108,6 @@ Materials are index / Abbe number.
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with these F-numbers. The table prints 2.6 for the
+  first one, a misprint: the plots and the other examples have 3.6.

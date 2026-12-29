@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.618
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.29
+- half_field_deg: 27.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ using the same". It has 4 elements and 6 aspheric surfaces. The focal length is 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 27.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   constants, distance to the image, aspheric terms, stop.
 - R of surface 6 is printed as 48.845; it is read as 46.845, which matches the printed curvature
   0.021347, f, f3 and Bf.
+- Field: the plots of the patent are labelled up to this angle.
+- Aperture: the plots of the patent are labelled with this F-number.

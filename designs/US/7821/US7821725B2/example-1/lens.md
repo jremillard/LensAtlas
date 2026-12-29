@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 2.9
 - f_number: 2.88
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ mm at f/2.88.
 - Object at infinity.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 1.75.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,8 +69,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 1.75 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -82,3 +80,4 @@ Materials are index / Abbe number.
   height.
 - **Doubtful value** `bf` (calculated 0.217557): printed fB 0.23; the paraxial focus of the printed
   data is 0.218.
+- Field: half of the image diagonal that the text prints.

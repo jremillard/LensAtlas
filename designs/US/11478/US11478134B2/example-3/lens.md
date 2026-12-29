@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3
 - f_number: 5.1
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ at f/5.1.
 - Object at infinity.
 - Stop: surface 76.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.08.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -153,8 +152,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 2.08 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -162,3 +160,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
+- Field: the text prints this height.

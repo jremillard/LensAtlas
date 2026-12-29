@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.89 to 131.14
 - f_number: 3.6 to 5.75
-- half_field_deg: not given
+- half_field_deg: 36.9 to 9.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,16 +33,15 @@ positions.
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d17 | d20 | d23 | d29 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 28.89 | 3.6 | not given | 2 | 11.4 | 8.9 | 0.8 | 1.8 | 12.5 | 40.0657 |
-| 2 | 50 | not given | not given | 13.78 | 6.97 | 6.29 | 3.41 | 3.74 | 7.95 | 48.0326 |
-| 3 | 131.14 | 5.75 | not given | 33.5 | 1.4 | 2.34 | 7.36 | 5.9 | 1.84 | 55.9337 |
+| 1 | 28.89 | 3.6 | 36.9 | 2 | 11.4 | 8.9 | 0.8 | 1.8 | 12.5 | 40.0657 |
+| 2 | 50 | 4.36 | 23.4 | 13.78 | 6.97 | 6.29 | 3.41 | 3.74 | 7.95 | 48.0326 |
+| 3 | 131.14 | 5.75 | 9.3 | 33.5 | 1.4 | 2.34 | 7.36 | 5.9 | 1.84 | 55.9337 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,7 +95,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -105,3 +104,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

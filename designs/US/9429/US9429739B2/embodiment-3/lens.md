@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.402
-- f_number: not given
 - half_field_deg: 75
 - wavelength_um: 0.5876
 - reading: program
@@ -31,7 +30,7 @@ It has 6 elements with spherical surfaces only. The focal length is 2.402 mm, wi
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 0.726.
 - Half field: 75 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -65,7 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -75,3 +74,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, stop.
 - The patent has two stops (surfaces 7 and 8); the first stop ST31 on surface 7 is taken as the
   aperture stop.
+- Aperture: the plots of the patent are labelled with half of this pupil diameter.

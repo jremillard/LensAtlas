@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3.657
 - f_number: 2.46
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 3.657 mm at f/2.46.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.921.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,8 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 2.921 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -99,3 +97,4 @@ Materials are index / Abbe number.
   terms.
 - **Doubtful value** `f_element2` (calculated -2.99987): table 11 f2 matches an index of 1.62 for
   lens 2, while the prescription prints 1.614, which gives -3.000.
+- Field: the patent prints this height with the tables.

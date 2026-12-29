@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.2
 - f_number: 5.6
-- half_field_deg: not given
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +31,7 @@ focal length is 6.2 mm at f/5.6.
 - Object at infinity.
 - Stop: surface 8, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -70,3 +70,4 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The
   printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 5: 3.86 here, 3.96 there.
+- Field: the plots of the patent are labelled up to this angle.

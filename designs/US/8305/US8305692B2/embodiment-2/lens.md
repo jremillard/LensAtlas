@@ -32,7 +32,7 @@ degrees. The table gives 2 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: not marked. Surface 18 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 14.5.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | object distance | d9 | d17 | d18 | d25 | d28 |
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The positions after the first are close-up focus positions at about 1:1. Their object distances
   are not printed; they are computed so that the image stays at the infinity back focus, giving from
   surface 1 110.9 (m = -0.997). The close-up F-numbers are effective values.
+- Field: the plots of the patent are labelled up to this height.

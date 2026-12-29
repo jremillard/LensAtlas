@@ -10,8 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.4
-- f_number: not given
-- half_field_deg: not given
+- half_field_deg: 46
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +31,8 @@ has 8 elements and 16 aspheric surfaces. The focal length is 7.4 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter 3.85.
+- Half field: 46 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -116,7 +115,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -127,3 +126,7 @@ Materials are index / Abbe number.
 - Two printed signs were restored: A10 of surface 13 is printed as −5.6352E04 and read as
   −5.6352E−04; A14 of surface 12 is printed as +1.1768E−04 and read as −1.1768E−04, because with the
   plus sign the surface is off by metres near its edge.
+- Field: the plots of the patent run up to this value. Their axis is headed "image height", but the
+  numbers can only be degrees.
+- Aperture: the patent prints the length from the first lens to the image divided by the entrance
+  pupil diameter, 2.28, and this length, 8.77.

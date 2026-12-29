@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5
 - f_number: 5
-- half_field_deg: not given
+- half_field_deg: 11.59
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +32,7 @@ only. The focal length is 5 mm at f/5.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 11.59 degrees.
 - Image plane at the printed distance, the last thickness.
 - The image surface is a sphere with a radius of -5, not a plane.
 
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -67,3 +67,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: curved image surface.
 - Printed image heights: YO = 1 mm for the imaging optical system, YM = 4.05 mm for the image pickup
   surface (the lens is shifted across it); no field angle is printed.
+- Field: the plots of the patent are labelled up to this angle.

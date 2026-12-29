@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 36.493
 - f_number: 1.521
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,9 +28,9 @@ elements with spherical surfaces only. The focal length is 36.493 mm at f/1.52.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 4.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,8 +84,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 2 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -98,3 +96,5 @@ Materials are index / Abbe number.
 - **Doubtful values** `f_element3` (calculated -24.4444), `f_element7` (calculated 39.8377): printed
   element focal length fits the e line (546 nm, the design's middle wavelength); the table's indices
   are d-line values.
+- Field: the patent prints a full field image height of 4.0. The plots show that it is the height
+  from the axis: it belongs to an angle of about 6.4 degrees.

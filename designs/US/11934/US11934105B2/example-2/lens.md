@@ -37,7 +37,7 @@ Forbes Qbfs polynomials.
 
 - Object at a distance of 335.85771 from surface 1.
 - Numerical aperture at the object 0.4.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Fields, object height in mm as (x, y): (0, 0), (0, 2.5).
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: surface 3, sphere with the radius -473.6304092.

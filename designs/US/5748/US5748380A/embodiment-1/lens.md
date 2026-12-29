@@ -29,9 +29,9 @@ elements with spherical surfaces only. The focal length is 10.5 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -72,3 +72,8 @@ Materials are index / Abbe number.
   focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 5: 0.2 here, 0.26 there; thickness of
   surface 8: 0.2 here, 0.29 there.
+- Field: the plots of the patent are labelled up to a half angle of 34 degrees. It is the apparent
+  field at the observer's eye. The lens is traced towards the eye with parallel light, so this value
+  is not used.
+- Aperture: the plots of the patent are labelled up to F-number 3.5. It is the pupil at the
+  observer's eye, so it is not used either.

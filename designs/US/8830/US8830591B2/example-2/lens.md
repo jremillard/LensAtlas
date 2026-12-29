@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 1
 - f_number: 2
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +31,9 @@ display apparatus". It has 4 elements and 7 aspheric surfaces. The focal length 
 ## System
 
 - Object at a distance of 103.282 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 0.56.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,8 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 0.56 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -103,3 +101,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
+- Field: the patent prints this height with the tables.

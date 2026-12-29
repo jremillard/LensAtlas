@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
@@ -32,9 +31,9 @@ elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 1.4.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -71,7 +70,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -80,3 +79,4 @@ Materials are index / Abbe number.
   [microscopes](https://www.lens-designs.com/microscopes) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Aperture: the plots of the patent are labelled with a numerical aperture of 0.7.

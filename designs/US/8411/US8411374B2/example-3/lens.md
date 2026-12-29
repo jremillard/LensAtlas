@@ -10,8 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.84
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +32,8 @@ is 4.84 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.74.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -86,3 +85,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with this F-number.

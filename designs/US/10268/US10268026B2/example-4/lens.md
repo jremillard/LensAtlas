@@ -36,7 +36,7 @@ gives 3 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 0.783.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | object distance | d16 | d18 |
@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -113,3 +113,5 @@ Materials are index / Abbe number.
 - **Doubtful values** `bf_2` (calculated 0.0286311), `bf_3` (calculated 0.00241887): printed BF
   0.378 is a misprint of 0.0378 (total length 3.820 and the paraxial image); value compared is the
   infinity back focus.
+- Field: the patent prints this height for every position. The table has the angle for the distant
+  object only, for the near ones the patent prints the height of the object there.

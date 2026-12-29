@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 5.41
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +32,8 @@ elements and 14 aspheric surfaces. The focal length is 5.41 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 4.8.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -110,7 +109,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -120,3 +119,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - **Doubtful value** `f_element5` (calculated -71.071): printed −69.99 disagrees with the printed
   radii, thickness and index, which give −71.07.
+- Field: the plots of the patent are labelled up to this height.

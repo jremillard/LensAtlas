@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 20.6 to 38.798
 - f_number: 2.91
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,14 +32,14 @@ A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and image device". It
 - Object at infinity.
 - Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.633.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d12 | d18 | d20 | d26 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 20.6 | 2.91 | not given | 18.15 | 9.826 | 2.485 | 5.891 | 13 |
-| 2 | 28.299 | 2.91 | not given | 8.523 | 5.577 | 2.201 | 6.176 | 20.613 |
-| 3 | 38.798 | 2.91 | not given | 1.167 | 1.656 | 3.055 | 5.322 | 28.33 |
+| position | focal length | F-number | d8 | d12 | d18 | d20 | d26 |
+|---|---|---|---|---|---|---|---|
+| 1 | 20.6 | 2.91 | 18.15 | 9.826 | 2.485 | 5.891 | 13 |
+| 2 | 28.299 | 2.91 | 8.523 | 5.577 | 2.201 | 6.176 | 20.613 |
+| 3 | 38.798 | 2.91 | 1.167 | 1.656 | 3.055 | 5.322 | 28.33 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,7 +100,7 @@ Materials are index / Abbe number.
 - Image height 21.633 mm at position 1: no field angle is given for it.
 - Image height 21.633 mm at position 2: no field angle is given for it.
 - Image height 21.633 mm at position 3: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -109,3 +108,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
+- Field: the patent prints this height for every position.

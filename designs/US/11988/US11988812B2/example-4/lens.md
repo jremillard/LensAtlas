@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3.67
 - f_number: 1.56
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ group". It has 8 elements and 16 aspheric surfaces. The focal length is 3.67 mm 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.56.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -116,8 +115,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 3.56 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -128,3 +126,4 @@ Materials are index / Abbe number.
   height.
 - **Doubtful value** `f_element6` (calculated 305.765): near-afocal element (300.00 vs 305.8),
   sensitive to printed rounding.
+- Field: the text prints this height.

@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 5.6
 - f_number: 2.95
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +32,7 @@ aspheric surfaces. The focal length is 5.6 mm at f/2.95.
 - Object at infinity.
 - Stop: surface 5, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -75,7 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -87,3 +86,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.4931 here, 1.49782 there; index of
   surface 3: 1.72375 here, 1.726 there; index of surface 7: 1.77436 here, 1.7725 there; thickness of
   surface 8: 0.8 here, 0.606657 there.
+- Field: the plots of the patent are labelled up to this height.

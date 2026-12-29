@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 11.34
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.14
+- half_field_deg: 17.78
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ aspheric surfaces. The focal length is 11.34 mm.
 
 - Object at infinity.
 - Stop: surface 5, as in the Zemax file.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 17.78 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -81,3 +81,5 @@ Materials are index / Abbe number.
   `US07106522-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: half of the full angle in the text for this zoom position.
+- Aperture: the text prints this F-number for this zoom position.

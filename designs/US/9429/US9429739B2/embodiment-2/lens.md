@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.036
-- f_number: not given
 - half_field_deg: 82.5
 - wavelength_um: 0.5876
 - reading: program
@@ -33,7 +32,7 @@ degrees.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 0.8326.
 - Half field: 82.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -73,7 +72,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -84,3 +83,4 @@ Materials are index / Abbe number.
   constants, stop.
 - The patent has two stops (surfaces 7 and 8); the first stop ST21 on surface 8 is taken as the
   aperture stop.
+- Aperture: the plots of the patent are labelled with half of this pupil diameter.

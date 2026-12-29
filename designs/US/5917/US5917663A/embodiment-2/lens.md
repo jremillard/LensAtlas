@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 28.61
 - f_number: 2.89
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ function". It has 8 elements with spherical surfaces only. The focal length is 2
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +66,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -75,3 +74,4 @@ Materials are index / Abbe number.
   `US05917663-2.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.

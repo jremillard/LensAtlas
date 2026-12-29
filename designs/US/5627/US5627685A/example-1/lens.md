@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 295.4
 - f_number: 2.91
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ elements with spherical surfaces only. The focal length is 295.4 mm at f/2.91.
 - Object at infinity.
 - Stop: 3.1279 behind surface 19, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.63.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -77,3 +76,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The patent ends the table with a plane stop 3.1279 behind surface 19.
+- Field: the plots of the patent are labelled up to this height.

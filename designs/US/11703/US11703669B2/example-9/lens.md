@@ -34,7 +34,7 @@ half field of 34.9 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: image heights up to 3.3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d17 | d22 | d24 | d27 | d29 |
@@ -104,7 +104,7 @@ Materials are index / Abbe number.
 
 - Image height 3.3 mm at position 2: no field angle is given for it.
 - Image height 3.3 mm at position 3: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -116,3 +116,4 @@ Materials are index / Abbe number.
 - The printed half angles of the middle and telephoto positions (34.9°, 51.33°) cannot be right and
   are left out.
 - **Doubtful value** `ih_1` (calculated 3.122): the printed height is that without distortion.
+- Field: the patent prints this height for every position.

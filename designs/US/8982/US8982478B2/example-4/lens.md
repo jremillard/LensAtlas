@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.24
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 35.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,8 +34,8 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
   (printed 3.79532E-02) as 8.79532E-02.
 - **Doubtful value** `bf` (calculated 1.3439): paraxial focus of the printed rounded data is 1.344
   against printed Bf 1.35.
+- Field: the plots of the patent are labelled up to this angle.
+- Aperture: the plots of the patent are labelled with this F-number.

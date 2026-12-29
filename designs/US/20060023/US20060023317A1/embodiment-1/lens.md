@@ -33,15 +33,14 @@ at f/4 to 5.77, with a half field of 37.85 to 9.4 degrees. The table gives 3 pos
 
 - Object at infinity.
 - Stop: surface 14, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 13.65.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d20 | d25 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 17.55 | 4 | 37.85 | 2.15 | 14.25 | 4.28 | 0.8 | 8.51 | 38.0836 |
-| 2 | 35 | not given | not given | 14.6 | 8.92 | 1.72 | 5.17 | 4.14 | 45.2694 |
+| 2 | 35 | 4.45 | not given | 14.6 | 8.92 | 1.72 | 5.17 | 4.14 | 45.2694 |
 | 3 | 82.48 | 5.77 | 9.4 | 29.74 | 2.92 | 1.74 | 8.72 | 0.59 | 50.867 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -98,7 +97,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -107,3 +106,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with these F-numbers.

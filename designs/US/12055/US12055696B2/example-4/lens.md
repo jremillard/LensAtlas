@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 0.188
 - f_number: 3.06
-- half_field_deg: not given
+- half_field_deg: 179
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +32,7 @@ surfaces only. The focal length is 0.188 mm at f/3.06.
 - Object at a distance of 20 from surface 1.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 179 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
   angle of view of 179°, not entered as a field angle.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
+- Field: the text prints this angle.

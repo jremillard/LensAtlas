@@ -34,7 +34,7 @@ f/1.85 to 2.37, with a half field of 38.97 to 29.7 degrees. The table gives 5 po
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d19 | d21 |
@@ -43,7 +43,7 @@ f/1.85 to 2.37, with a half field of 38.97 to 29.7 degrees. The table gives 5 po
 | 2 | 12.74 | 2.18 | 19.875 | 7.65 | 6.47 | 6.34 | 6.79 |
 | 3 | 23.52 | 2.53 | 10.905 | 15.93 | 1.1 | 11.96 | 6.04 |
 | 4 | 8.23 | 1.98 | 29.695 | 3.02 | 13.93 | 4.32 | 5.78 |
-| 5 | 18.77 | 2.37 | not given | 13 | 2.52 | 9.12 | 6.9 |
+| 5 | 18.77 | 2.37 | 13.665 | 13 | 2.52 | 9.12 | 6.9 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,7 +100,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -108,3 +108,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
+- Field: half of the printed full angles. The table prints 7.33 for the last one, which must be
+  27.33, close to the 27.65 of the example before.

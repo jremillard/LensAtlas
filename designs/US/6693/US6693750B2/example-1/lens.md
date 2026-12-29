@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 71.4
 - f_number: 2.9
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ spherical surfaces only. The focal length is 71.4 mm at f/2.9.
 - Object at infinity.
 - Stop: surface 22, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,7 +88,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -101,3 +100,4 @@ Materials are index / Abbe number.
 - The patent also prints the spaces of the other zoom positions: d5 = 14.1595, 14.1595, 14.1595; d9
   = 2.52314, 17.06549, 31.15139; d16 = 34.06279, 25.29743, 1.96176; d21 = 7.92945, 2.15247,
   11.40223.
+- Field: the plots of the patent are labelled up to this height.

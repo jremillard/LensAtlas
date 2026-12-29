@@ -35,13 +35,13 @@ of 57.35 to 41.9 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d11 | d27 |
 |---|---|---|---|---|---|
 | 1 | 14.4 | 2.88 | 57.35 | 31.93 | 38.7 |
-| 2 | 18 | 2.88 | not given | 16.37 | 44.55 |
+| 2 | 18 | 2.88 | 50.29 | 16.37 | 44.55 |
 | 3 | 23.8 | 2.88 | 41.9 | 1.2 | 53.97 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -108,3 +108,4 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.

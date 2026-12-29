@@ -31,15 +31,14 @@ including the same". It has 14 elements with spherical surfaces only. The focal 
 
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d15 | d20 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 103.35 | 4.65 | 11.8 | 3.18 | 25.9 | 3.28 | 26.73 | 44.5079 |
-| 2 | 173.68 | not given | not given | 29.07 | 10.05 | 19.13 | 17.28 | 53.9639 |
+| 2 | 173.68 | 5.21 | 7.1 | 29.07 | 10.05 | 19.13 | 17.28 | 53.9639 |
 | 3 | 291.85 | 5.81 | 4.25 | 51.68 | 2.66 | 26.53 | 1.73 | 69.4988 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -86,7 +85,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -95,3 +94,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

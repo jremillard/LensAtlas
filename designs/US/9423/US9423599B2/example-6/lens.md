@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 1 to 1.64
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,16 +32,17 @@ table gives 3 positions.
 ## System
 
 - Object at a distance of 120.472 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: image heights up to 0.553.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d4 | d6 | d8 | d20 | d22 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 1.411 | 1.054 | 0.083 | 1.49 | 0.000147 |
-| 2 | 1.34 | not given | not given | 0.653 | 0.968 | 0.212 | 1.718 | 0.000738 |
-| 3 | 1.64 | not given | not given | 0.307 | 0.753 | 0.35 | 1.86 | 0.000508 |
+| position | focal length | F-number | d4 | d6 | d8 | d20 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | not given | 1.411 | 1.054 | 0.083 | 1.49 | 0.000147 |
+| 2 | 1.34 | 2.65 | 0.653 | 0.968 | 0.212 | 1.718 | 0.000738 |
+| 3 | 1.64 | 2.81 | 0.307 | 0.753 | 0.35 | 1.86 | 0.000508 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,7 +98,7 @@ Materials are index / Abbe number.
 - Image height 0.553 mm at position 1: no field angle is given for it.
 - Image height 0.553 mm at position 2: no field angle is given for it.
 - Image height 0.553 mm at position 3: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height, conic
   constants, distance to the image, object distance.
+- Field: the patent prints this height for every position.
+- Aperture: the plots of the patent are labelled with these F-numbers.

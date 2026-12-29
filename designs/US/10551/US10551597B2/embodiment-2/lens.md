@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.08
 - f_number: 1.67
-- half_field_deg: not given
+- half_field_deg: 30.262
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +33,7 @@ has 6 elements and 2 aspheric surfaces. The focal length is 6.08 mm at f/1.67.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.262 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this angle.

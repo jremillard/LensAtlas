@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.742
-- f_number: not given
+- f_number: 6.71
 - half_field_deg: 67.02
 - wavelength_um: 0.5876
 - reading: program
@@ -31,7 +31,7 @@ has 6 elements with spherical surfaces only. The focal length is 1.742 mm, with 
 
 - Object at a distance of 15 from surface 1.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 67.015 degrees.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, distance to the image, object distance.
+- Aperture: the plots of the patent are labelled with this F-number.

@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 6.34
 - f_number: 1.8
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 4.
 - Image plane at the printed distance, the last thickness.
 - The image surface is a sphere with a radius of -7.96, not a plane.
 
@@ -80,8 +79,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Image height 4 mm: no field angle is given for it.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +90,4 @@ Materials are index / Abbe number.
   height, curved image surface.
 - The image surface is curved (radius -7.96). The image height is half of the printed 2Y = 8 mm,
   which the patent measures as an arc along that surface.
+- Field: half of the image diagonal that the text prints.

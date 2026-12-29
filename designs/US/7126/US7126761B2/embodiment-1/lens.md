@@ -30,8 +30,8 @@ spherical surfaces only. The focal length is 74 to 111 mm. The table gives 5 pos
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 - The image surface is a sphere with a radius of -240, not a plane.
 
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
