@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The formula of the asphere is printed with "D h^7"; this is taken as a misprint of h^8, since all
+  its other powers are even.
