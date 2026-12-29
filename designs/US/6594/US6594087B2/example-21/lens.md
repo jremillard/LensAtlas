@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.146 to 50.05
 - f_number: 2 to 2.85
-- half_field_deg: not given
+- half_field_deg: 38.44 to 6.16
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens". It has 16 elements and 3
-aspheric surfaces. The focal length is 7.146 to 50.05 mm at f/2 to 2.85. The table gives 3
-positions.
+aspheric surfaces. The focal length is 7.146 to 50.05 mm at f/2 to 2.85, with a half field of 38.44
+to 6.16 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d16 | d21 | d24 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.14571 | 2.0047 | not given | 1.375 | 50.65754 | 21.3352 | 2.74731 | 7.02907 | 2.75 |
-| 2 | 18.85522 | 2.3661 | not given | 21.94583 | 14.25486 | 12.38223 | 5.18781 | 7.05019 | 9.0105 |
-| 3 | 50.04974 | 2.8509 | not given | 42.47373 | 5.45806 | 5.88901 | 10.57 | 6.86418 | 10.53508 |
+| 1 | 7.14571 | 2.0047 | 38.44 | 1.375 | 50.65754 | 21.3352 | 2.74731 | 7.02907 | 2.75 |
+| 2 | 18.85522 | 2.3661 | 15.98 | 21.94583 | 14.25486 | 12.38223 | 5.18781 | 7.05019 | 9.0105 |
+| 3 | 50.04974 | 2.8509 | 6.16 | 42.47373 | 5.45806 | 5.88901 | 10.57 | 6.86418 | 10.53508 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

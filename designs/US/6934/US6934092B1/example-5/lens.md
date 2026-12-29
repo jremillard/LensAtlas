@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 2.94
 - f_number: 2.85 to 5.45
-- half_field_deg: not given
+- half_field_deg: 33.1 to 12.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and photographing apparatus having
 the same". It has 6 elements and 2 aspheric surfaces. The focal length is 1 to 2.94 mm at f/2.85 to
-5.45. The table gives 3 positions.
+5.45, with a half field of 33.1 to 12.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ the same". It has 6 elements and 2 aspheric surfaces. The focal length is 1 to 2
 - Stop: surface 7.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d13 | d15 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.85 | not given | 2.49 | 1.98 | 0.53 | 0.943057 |
+| 1 | 1 | 2.85 | 33.1 | 2.49 | 1.98 | 0.53 | 0.943057 |
 | 2 | 2.51 | not given | not given | 0.43 | 0.57 | 1.85 | 0.943872 |
-| 3 | 2.94 | 5.45 | not given | 0.38 | 0.29 | 2.22 | 0.942512 |
+| 3 | 2.94 | 5.45 | 12.5 | 0.38 | 0.29 | 2.22 | 0.942512 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

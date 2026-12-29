@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.006 to 17.999 mm, f/2.81 to 4.07
+# Zoom lens, 8 elements, 6.007 to 17.998 mm, f/2.75 to 4.03
 
 - lens: US6771432B2/lens-table-3
 - source: US6771432B2
@@ -9,23 +9,23 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.006 to 17.999
-- f_number: 2.81 to 4.07
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- focal_length_mm: 6.007 to 17.998
+- f_number: 2.75 to 4.03
+- half_field_deg: 32.4 to 11
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and electronic imaging system using
-the same". It has 8 elements and 4 aspheric surfaces. The focal length is 6.006 to 17.999 mm at
-f/2.81 to 4.07. The table gives 3 positions.
+the same". It has 8 elements and 4 aspheric surfaces. The focal length is 6.007 to 17.998 mm at
+f/2.75 to 4.03, with a half field of 32.4 to 11 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,14 +34,14 @@ f/2.81 to 4.07. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d11 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.00633 | 2.8069 | not given | 0.79769 | 13.61214 | 7.70485 | 1.69969 | 3.74084 |
-| 2 | 10.39946 | 3.3441 | not given | 7.29414 | 7.11013 | 4.37777 | 5.42936 | 3.33843 |
-| 3 | 17.99885 | 4.0747 | not given | 13.01239 | 1.39751 | 1.19903 | 10.44566 | 1.50064 |
+| 1 | 6.00728 | 2.7463 | 32.4 | 0.79769 | 13.61214 | 7.70485 | 1.69969 | 3.74084 |
+| 2 | 10.39935 | 3.3017 | 18.9 | 7.29414 | 7.11013 | 4.37777 | 5.42936 | 3.33843 |
+| 3 | 17.9983 | 4.0273 | 11 | 13.01239 | 1.39751 | 1.19903 | 10.44566 | 1.50064 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,9 +85,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.00633 | mm | 0.024 | printed | lens table of Lens table 3 in text.md |
-| f_2 | focal length | position 2 | 10.39946 | mm | 0.0416 | printed | lens table of Lens table 3 in text.md |
-| f_3 | focal length | position 3 | 17.99885 | mm | 0.072 | printed | lens table of Lens table 3 in text.md |
+| f_1 | focal length | position 1 | 6.00728 | mm | 0.024 | printed | lens table of Lens table 3 in text.md |
+| f_2 | focal length | position 2 | 10.39935 | mm | 0.0416 | printed | lens table of Lens table 3 in text.md |
+| f_3 | focal length | position 3 | 17.9983 | mm | 0.072 | printed | lens table of Lens table 3 in text.md |
 
 ## Printed but not compared
 

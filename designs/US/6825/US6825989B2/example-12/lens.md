@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.353 to 74.688
 - f_number: 2.8 to 3.5
-- half_field_deg: not given
+- half_field_deg: 38.09 to 4.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 16 elements and 3 aspheric
-surfaces. The focal length is 7.353 to 74.688 mm at f/2.8 to 3.5. The table gives 5 positions.
+surfaces. The focal length is 7.353 to 74.688 mm at f/2.8 to 3.5, with a half field of 38.09 to 4.1
+degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -33,16 +34,16 @@ surfaces. The focal length is 7.353 to 74.688 mm at f/2.8 to 3.5. The table give
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 | d31 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.35253 | 2.8 | not given | 1.36006 | 52.40573 | 17.47445 | 1.5 | 6.18879 | 1.19155 | 24.210095 |
+| 1 | 7.35253 | 2.8 | 38.09 | 1.36006 | 52.40573 | 17.47445 | 1.5 | 6.18879 | 1.19155 | 24.210095 |
 | 2 | 13.14155 | 3.1943 | not given | 12.88245 | 25.29926 | 12.09215 | 3.82243 | 6.989 | 7.72421 | 17.720077 |
-| 3 | 23.30044 | 3.5 | not given | 31.00495 | 11.47801 | 9.07829 | 6.29079 | 5.58223 | 5.356 | 24.210854 |
+| 3 | 23.30044 | 3.5 | 13.06 | 31.00495 | 11.47801 | 9.07829 | 6.29079 | 5.58223 | 5.356 | 24.210854 |
 | 4 | 40.5897 | 3.5 | not given | 49.05687 | 5.29211 | 6.89688 | 8.7222 | 5.3426 | 9.5272 | 17.862218 |
-| 5 | 74.68803 | 3.5 | not given | 59.99418 | 1.70314 | 1.02608 | 16.22424 | 5.88322 | 3.221 | 24.21029 |
+| 5 | 74.68803 | 3.5 | 4.1 | 59.99418 | 1.70314 | 1.02608 | 16.22424 | 5.88322 | 3.221 | 24.21029 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

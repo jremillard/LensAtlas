@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.007 to 17.998 mm, f/2.75 to 4.03
+# Zoom lens, 8 elements, 6.008 to 17.998 mm, f/2.77 to 4.04
 
 - lens: US6771432B2/lens-table-4
 - source: US6771432B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.007 to 17.998
-- f_number: 2.75 to 4.03
-- half_field_deg: not given
+- focal_length_mm: 6.008 to 17.998
+- f_number: 2.77 to 4.04
+- half_field_deg: 32.6 to 11.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and electronic imaging system using
-the same". It has 8 elements and 5 aspheric surfaces. The focal length is 6.007 to 17.998 mm at
-f/2.75 to 4.03. The table gives 3 positions.
+the same". It has 8 elements and 5 aspheric surfaces. The focal length is 6.008 to 17.998 mm at
+f/2.77 to 4.04, with a half field of 32.6 to 11.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/2.75 to 4.03. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d11 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.00728 | 2.7463 | not given | 0.80018 | 12.67757 | 6.26991 | 1.70036 | 4.14771 |
-| 2 | 10.39935 | 3.3017 | not given | 8.47206 | 5.00686 | 5.19965 | 2.60388 | 4.30945 |
-| 3 | 17.9983 | 4.0273 | not given | 12.0793 | 1.39837 | 1.19782 | 9.42234 | 1.49796 |
+| 1 | 6.00844 | 2.7659 | 32.6 | 0.80018 | 12.67757 | 6.26991 | 1.70036 | 4.14771 |
+| 2 | 10.40337 | 2.9849 | 19.2 | 8.47206 | 5.00686 | 5.19965 | 2.60388 | 4.30945 |
+| 3 | 17.9981 | 4.0444 | 11.3 | 12.0793 | 1.39837 | 1.19782 | 9.42234 | 1.49796 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,9 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.00728 | mm | 0.024 | printed | lens table of Lens table 4 in text.md |
-| f_2 | focal length | position 2 | 10.39935 | mm | 0.0416 | printed | lens table of Lens table 4 in text.md |
-| f_3 | focal length | position 3 | 17.9983 | mm | 0.072 | printed | lens table of Lens table 4 in text.md |
+| f_1 | focal length | position 1 | 6.00844 | mm | 0.024 | printed | lens table of Lens table 4 in text.md |
+| f_2 | focal length | position 2 | 10.40337 | mm | 0.0416 | printed | lens table of Lens table 4 in text.md |
+| f_3 | focal length | position 3 | 17.9981 | mm | 0.072 | printed | lens table of Lens table 4 in text.md |
 
 ## Printed but not compared
 
