@@ -32,7 +32,7 @@ and 3 aspheric surfaces. The focal length is 36.22 to 67.54 mm at f/5.8 to 11, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 5. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts the stop on the image side of the second lens group; it moves with that group
+  It does not say at what distance, so surface 5 next to it is used.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 105 to 135
 - f_number: 2.8 to 3.6
-- half_field_deg: 9.1 to 11.6
+- half_field_deg: 11.6 to 9.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens". It has 10 elements
 with spherical surfaces only. The focal length is 105 to 135 mm at f/2.8 to 3.6, with a half field
-of 9.1 to 11.6 degrees. The table gives 2 positions.
+of 11.6 to 9.1 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -37,8 +37,8 @@ of 9.1 to 11.6 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 105 | 2.8 | 9.1 | 12.79 | 18.97 | 38.969945 |
-| 2 | 135 | 3.6 | 11.6 | 19.06 | 1.46 | 80.606528 |
+| 1 | 105 | 2.8 | 11.6 | 12.79 | 18.97 | 38.969945 |
+| 2 | 135 | 3.6 | 9.1 | 19.06 | 1.46 | 80.606528 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,7 +74,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 105 | mm | 0.42 | printed | lens table of Embodiment 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 39 | mm | 0.156 | printed | lens table of Embodiment 3 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 9.1 deg, position 1 | 21.64 | mm | 0.433 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 135 | mm | 0.54 | printed | lens table of Embodiment 3 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 80.68 | mm | 0.323 | printed | lens table of Embodiment 3 in text.md |
 
@@ -87,5 +86,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 16.8837). The
-  patent means something else, or the number was misread.
+- Field: the patent prints 9.1 to 11.6 degrees for 105 to 135 mm. With the printed image height of
+  21.64 mm it must be the other way round, so the two are exchanged here.

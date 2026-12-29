@@ -1,4 +1,4 @@
-# Zoom projection lens, 9 elements, 104.92 mm, f/3.6
+# Zoom projection lens, 9 elements, 104.93 to 167.77 mm, f/3.6 to 4.6
 
 - lens: US5550679A/example-1
 - source: US5550679A
@@ -7,11 +7,11 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 104.92
-- f_number: 3.6
-- half_field_deg: 28.35
+- focal_length_mm: 104.93 to 167.77
+- f_number: 3.6 to 4.6
+- half_field_deg: 28.35 to 16.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom projection lens by Canon Kabushiki Kaisha from the patent "Projection lens apparatus having a
 plurality of lens groups to perform zooming". It has 9 elements with spherical surfaces only. The
-focal length is 104.92 mm at f/3.6, with a half field of 28.35 degrees.
+focal length is 104.93 to 167.77 mm at f/3.6 to 4.6, with a half field of 28.35 to 16.75 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -31,9 +32,18 @@ focal length is 104.92 mm at f/3.6, with a half field of 28.35 degrees.
 
 - Object at infinity.
 - Stop: surface 17.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 28.35 degrees.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d16 | d17 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 104.93 | 3.6 | 28.35 | 47.89 | 0 | 201.5 | 14.66956 |
+| 2 | 131.29 | not given | not given | 25.99 | 36.31 | 201.5 | 14.75913 |
+| 3 | 167.77 | 4.6 | 16.75 | 7.01 | 86.45 | 201.5 | 15.08713 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,7 +54,7 @@ focal length is 104.92 mm at f/3.6, with a half field of 28.35 degrees.
 | 3 | 734.76 | 3.2 | 1.62299 / 58.2 | element 2 |
 | 4 | 69.13 | 17.22 | air |  |
 | 5 | 76.39 | 6.9 | 1.80518 / 25.4 | element 3 |
-| 6 | 121.92 | 47.89 | air |  |
+| 6 | 121.92 | d6 | air |  |
 | 7 | 132.71 | 8.2 | 1.65844 / 50.9 | element 4 |
 | 8 | -197.75 | 35.03 | air |  |
 | 9 | -58.77 | 2.8 | 1.74077 / 27.8 | element 5 |
@@ -54,10 +64,10 @@ focal length is 104.92 mm at f/3.6, with a half field of 28.35 degrees.
 | 13 | -1548.2 | 9.65 | 1.62299 / 58.2 | element 7 |
 | 14 | -70.36 | 0.2 | air |  |
 | 15 | 553.57 | 8.9 | 1.51633 / 64.2 | element 8 |
-| 16 | -100.82 | 0 | air |  |
-| 17 | infinity | 201.5 | air | stop |
+| 16 | -100.82 | d16 | air |  |
+| 17 | infinity | d17 | air | stop |
 | 18 | 140.07 | 13.5 | 1.51633 / 64.2 | element 9 |
-| 19 | 96193.09 | 14.669563 | air | to the image |
+| 19 | 96193.09 | d19 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,7 +75,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 104.92 | mm | 0.42 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 104.93 | mm | 0.42 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 131.29 | mm | 0.525 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 167.77 | mm | 0.671 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +88,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 6, 16, 17 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36 to 68
 - f_number: 3.62 to 5.63
-- half_field_deg: 32.56
+- half_field_deg: 32.56 to 17.57
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with five lens groups". It has 9
 elements with spherical surfaces only. The focal length is 36 to 68 mm at f/3.62 to 5.63, with a
-half field of 32.56 degrees. The table gives 3 positions.
+half field of 32.56 to 17.57 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ half field of 32.56 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 36 | 3.62 | 32.565 | 27.81068 | 9.12937 | 44.776155 |
-| 2 | 50 | 4.5 | not given | 12.47948 | 13.42177 | 55.81934 |
-| 3 | 68 | 5.63 | not given | 2.00008 | 9.64957 | 70.062637 |
+| 2 | 50 | 4.5 | 23.57 | 12.47948 | 13.42177 | 55.81934 |
+| 3 | 68 | 5.63 | 17.575 | 2.00008 | 9.64957 | 70.062637 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 1 to 3.22 mm, f/1.85 to 2.85
+# Zoom lens, 13 elements, 1 to 12.39 mm, f/1.85 to 2.85
 
 - lens: US5739961A/example-15
 - source: US5739961A
@@ -7,9 +7,9 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 3.22
+- focal_length_mm: 1 to 12.39
 - f_number: 1.85 to 2.85
 - half_field_deg: 34.8 to 3.21
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 13 elements with spherical
-surfaces only. The focal length is 1 to 3.22 mm at f/1.85 to 2.85, with a half field of 34.8 to 3.21
-degrees. The table gives 2 positions.
+surfaces only. The focal length is 1 to 12.39 mm at f/1.85 to 2.85, with a half field of 34.8 to
+3.21 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d20 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.85 | 34.8 | 0.17 | 4.62 | 2.26 | 0.905591 |
-| 2 | 3.22 | 2.85 | 3.21 | 2.75 | 2.04 | 1.09 | 2.075064 |
+| 1 | 1 | 1.85 | 34.8 | 0.17 | 4.62 | 2.26 | 0.9055905 |
+| 2 | 3.22 | not given | not given | 2.75 | 2.04 | 1.09 | 2.075064 |
+| 3 | 12.39 | 2.85 | 3.21 | 4.47 | 0.33 | 1.83 | 1.337687 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 15 in text.md |
 | f_2 | focal length | position 2 | 3.22 | mm | 0.0129 | printed | lens table of Example 15 in text.md |
+| f_3 | focal length | position 3 | 12.39 | mm | 0.0496 | printed | lens table of Example 15 in text.md |
 
 ## Printed but not compared
 

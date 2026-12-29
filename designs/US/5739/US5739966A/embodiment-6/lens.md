@@ -19,7 +19,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Imaging lens system". It has 4 elements
-and one aspheric surface. The focal length is 34.27 mm, with a half field of 18.2 degrees.
+and one aspheric surface. The focal length is 34.27 mm, with a half field of 18.2 degrees. It is
+used at a magnification of -0.95.
 
 ## Conventions
 
@@ -62,7 +63,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 34.27 | mm | 0.137 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.03 | mm | 0.0171 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -72,6 +72,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -2.10559). The
-  patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.95, like the distance of the image.

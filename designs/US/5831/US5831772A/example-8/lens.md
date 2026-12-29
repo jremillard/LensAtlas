@@ -5,7 +5,7 @@
 - example: Example 8, in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,15 +17,17 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 9 elements with
-spherical surfaces only. The focal length is 39.3 to 104.29 mm at f/3.9 to 8.2, with a half field of
-28.8 to 11.7 degrees. The table gives 3 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 9 elements and one
+aspheric surface. The focal length is 39.3 to 104.29 mm at f/3.9 to 8.2, with a half field of 28.8
+to 11.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -39,8 +41,8 @@ spherical surfaces only. The focal length is 39.3 to 104.29 mm at f/3.9 to 8.2, 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d17 |
 |---|---|---|---|---|---|---|
 | 1 | 39.3 | 3.9 | 28.8 | 3 | 11.92 | 7.103958 |
-| 2 | 65.06 | not given | not given | 8.21 | 5.53 | 25.468061 |
-| 3 | 104.29 | 8.2 | 11.7 | 16.9 | 1.14 | 47.810495 |
+| 2 | 65.06 | not given | not given | 8.21 | 5.53 | 25.46806 |
+| 3 | 104.29 | 8.2 | 11.7 | 16.9 | 1.14 | 47.8105 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -56,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -16.41 | 1.2 | 1.51633 / 64.2 | element 3 |
 | 7 | 62.12 | 6.4 | 1.6398 / 34.5 | element 4 |
 | 8 | -25.54 | 4 | air |  |
-| 9 | 90.74 | 6 | 1.58313 / 59.4 | element 5 |
+| 9 | 90.74 | 6 | 1.58313 / 59.4 | element 5, asphere |
 | 10 | -10.7 | 1.1 | 1.84666 / 23.9 | element 6 |
 | 11 | -17.62 | d11 | air |  |
 | 12 | -34.36 | 2.3 | 1.84666 / 23.8 | element 7 |
@@ -67,6 +69,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -90.19 | d17 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 9 | 0 | -1.364E-05 | 4.224E-08 |
 
 ## Expected results
 
@@ -85,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the text prints B = -1.364e5 for surface 9. The minus sign of the exponent is missing, as
+  example 7 and the spots show.

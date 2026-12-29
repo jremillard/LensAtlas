@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: with the printed numbers the spot on the axis is larger than without them, so one of them
+  is probably a misprint. They are left as printed.

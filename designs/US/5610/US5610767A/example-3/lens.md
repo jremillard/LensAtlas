@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 29 to 35 mm, f/4.7 to 5.6
+# Zoom lens, 6 elements, 29 to 48.5 mm, f/4.7 to 8.5
 
 - lens: US5610767A/example-3
 - source: US5610767A
@@ -7,11 +7,11 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 29 to 35
-- f_number: 4.7 to 5.6
-- half_field_deg: 35.9 to 31.3
+- focal_length_mm: 29 to 48.5
+- f_number: 4.7 to 8.5
+- half_field_deg: 35.9 to 21.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system with small
 numbers of lenses and wide viewing angle". It has 6 elements and 2 aspheric surfaces. The focal
-length is 29 to 35 mm at f/4.7 to 5.6, with a half field of 35.9 to 31.3 degrees. The table gives 2
-positions.
+length is 29 to 48.5 mm at f/4.7 to 8.5, with a half field of 35.9 to 21.8 degrees. The table gives
+3 positions.
 
 ## Conventions
 
@@ -40,8 +40,9 @@ positions.
 
 | position | focal length | F-number | half field (deg) | d7 | d11 |
 |---|---|---|---|---|---|
-| 1 | 29 | 4.7 | 35.9 | 6.75 | 11.464874 |
-| 2 | 35 | 5.6 | 31.3 | 5.3 | 16.878661 |
+| 1 | 29 | 4.7 | 35.9 | 6.75 | 11.46487 |
+| 2 | 35 | 5.6 | 31.3 | 5.3 | 16.87866 |
+| 3 | 48.5 | 8.5 | 21.8 | 2.79 | 34.30176 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,9 +74,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Example 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 11.48 | mm | 0.0459 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 11.48 | mm | 0.0459 | printed | lens table of Example 3 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 16.92 | mm | 0.0677 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 34.31 | mm | 0.137 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -86,3 +89,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 53.9768). The
+  half field of 21.8 degrees belongs to about 54 mm, so the printed 48.5 mm is a misprint, probably
+  copied from the example before.

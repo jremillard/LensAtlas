@@ -7,19 +7,19 @@
 - elements: 25
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 7.64 to 146.7
 - f_number: 2.27 to 3.24
-- half_field_deg: not given
+- half_field_deg: 37.8 to 1.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens". It has 25 elements with
-spherical surfaces only. The focal length is 7.64 to 146.7 mm at f/2.27 to 3.24. The table gives 2
-positions.
+spherical surfaces only. The focal length is 7.64 to 146.7 mm at f/2.27 to 3.24, with a half field
+of 37.8 to 1.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ positions.
 
 - Object at infinity.
 - Stop: surface 30.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d18 | d24 | d26 | d29 | d50 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.64 | 2.27 | not given | 2.24 | 4.23 | 56.13 | 11.22 | 9.837701 |
-| 2 | 146.7 | 3.24 | not given | 61.99 | 3.91 | 5.81 | 2.11 | 9.860537 |
+| 1 | 7.64 | 2.27 | 37.8 | 2.24 | 4.23 | 56.13 | 11.22 | 9.837701 |
+| 2 | 30.6 | not given | not given | 43.13 | 3.66 | 12.35 | 14.68 | 9.848464 |
+| 3 | 146.7 | 3.24 | 1.9 | 61.99 | 3.91 | 5.81 | 2.11 | 9.860537 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,7 +106,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.64 | mm | 0.0306 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 146.7 | mm | 0.587 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 30.6 | mm | 0.122 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 146.7 | mm | 0.587 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
 
@@ -115,3 +118,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the spaces of the middle position but not its focal length. The 30.6 mm are
+  calculated from the table.

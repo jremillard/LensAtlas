@@ -7,7 +7,7 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 6.69 to 50.47
 - f_number: 1.4 to 2.13
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 11 elements and
 2 aspheric surfaces. The focal length is 6.69 to 50.47 mm at f/1.4 to 2.13, with a half field of
-25.21 to 3.57 degrees. The table gives 2 positions.
+25.21 to 3.57 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d17 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.69 | 1.4 | 25.21 | 1 | 11.812 | 2.466 | 2.128 | 0.099831 |
-| 2 | 50.47 | 2.13 | 3.57 | 14.35 | 1 | 14.406 | 1 | 0.100465 |
+| 1 | 6.69 | 1.4 | 25.21 | 1 | 11.812 | 2.466 | 2.128 | 0.09983067 |
+| 2 | 18.78 | 1.49 | 9.53 | 9.638 | 6.168 | 6.715 | 3.523 | 0.1081469 |
+| 3 | 50.47 | 2.13 | 3.57 | 14.35 | 1 | 14.406 | 1 | 0.1004654 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +86,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.69 | mm | 0.0268 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 50.47 | mm | 0.202 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 18.78 | mm | 0.0751 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 50.47 | mm | 0.202 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 18.4115). The
+  patent prints spaces for this position that do not give them.

@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 10.3 to 26.2
 - f_number: 2.7
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 8 elements and 2
 aspheric surfaces. The focal length is 10.3 to 26.2 mm at f/2.7, with a half field of 22.2 to 9.1
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,10 +37,11 @@ degrees. The table gives 2 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d10 | d22 |
-|---|---|---|---|---|---|---|
-| 1 | 10.3 | 2.7 | 22.2 | 1.017 | 9.836 | 1.16006 |
-| 2 | 26.2 | 2.7 | 9.1 | 9.853 | 1 | 1.160289 |
+| position | focal length | F-number | half field (deg) | d4 | d8 | d10 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 10.3 | 2.7 | 22.2 | 1.017 | 0.8 | 9.836 | 1.16006 |
+| 2 | 16.5 | 2.7 | 14.3 | 5.988 | 1.906 | 3.759 | 1.160077 |
+| 3 | 26.2 | 2.7 | 9.1 | 9.853 | 0.8 | 1 | 1.160289 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -55,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | 288.8612 | 0.7 | 1.6968 / 56.49 | element 3 |
 | 6 | 10.9586 | 1.4672 | air |  |
 | 7 | -19.1585 | 0.7 | 1.617 / 62.79 | element 4 |
-| 8 | 13.4611 | 0.8 | air |  |
+| 8 | 13.4611 | d8 | air |  |
 | 9 | 21.4719 | 1.6 | 1.84666 / 23.78 | element 5 |
 | 10 | 105.6096 | d10 | air |  |
 | 11 | infinity | 0.9 | air | stop |
@@ -83,7 +84,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | lens table of Example 8 in text.md |
-| f_2 | focal length | position 2 | 26.2 | mm | 0.105 | printed | lens table of Example 8 in text.md |
+| f_2 | focal length | position 2 | 16.5 | mm | 0.066 | printed | lens table of Example 8 in text.md |
+| f_3 | focal length | position 3 | 26.2 | mm | 0.105 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
 
@@ -94,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 16.5947). The
+  printed focal length of the middle position is probably rounded or nominal.

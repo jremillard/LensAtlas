@@ -30,7 +30,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -39,8 +39,8 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1.3 | air |  |
-| 2 | infinity | 0.4 | air | stop |
+| 1 | infinity | 1.3 | air | stop |
+| 2 | infinity | 0.4 | air |  |
 | 3 | 8.268 | 1.45 | 1.8061 / 40.7 | element 1 |
 | 4 | -11.839 | 0.94 | air |  |
 | 5 | -6.334 | 0.6 | 1.80518 / 25.5 | element 2 |

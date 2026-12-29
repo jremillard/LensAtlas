@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 28.12 to 41.25 mm, f/4 to 8.01
+# Zoom lens, 6 elements, 28.12 to 56.29 mm, f/4 to 8.01
 
 - lens: US5757556A/example-1
 - source: US5757556A
@@ -7,9 +7,9 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 28.12 to 41.25
+- focal_length_mm: 28.12 to 56.29
 - f_number: 4 to 8.01
 - half_field_deg: 37.55 to 21
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 6 elements and 2 aspheric
-surfaces. The focal length is 28.12 to 41.25 mm at f/4 to 8.01, with a half field of 37.55 to 21
-degrees. The table gives 2 positions.
+surfaces. The focal length is 28.12 to 56.29 mm at f/4 to 8.01, with a half field of 37.55 to 21
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: 1.52 behind surface 4, the middle of the space.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d12 |
 |---|---|---|---|---|---|
 | 1 | 28.12 | 4 | 37.55 | 9.39 | 6.858179 |
-| 2 | 41.25 | 8.01 | 21 | 4.24 | 20.294184 |
+| 2 | 41.25 | not given | not given | 4.24 | 20.29418 |
+| 3 | 56.29 | 8.01 | 21 | 1.3 | 35.61193 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,7 +67,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | 0 | 1.749E-04 | 2.909E-06 | -1.368E-08 | 2.506E-11 |
+| 4 | 0 | 1.749E-04 | 2.909E-06 | -1.368E-08 | 0 |
 | 10 | 0 | -5.095E-05 | 2.568E-07 | -9.24E-09 | 2.506E-11 |
 
 ## Expected results
@@ -74,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.12 | mm | 0.112 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 41.25 | mm | 0.165 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 56.29 | mm | 0.225 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

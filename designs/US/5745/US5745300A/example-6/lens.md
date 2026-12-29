@@ -1,4 +1,4 @@
-# Zoom lens, 25 elements, 5.82 to 16.47 mm, f/1.64
+# Zoom lens, 25 elements, 5.82 to 46.58 mm, f/1.64
 
 - lens: US5745300A/example-6
 - source: US5745300A
@@ -7,9 +7,9 @@
 - elements: 25
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.82 to 16.47
+- focal_length_mm: 5.82 to 46.58
 - f_number: 1.64
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of the inner focus type". It has 25
-elements and one aspheric surface. The focal length is 5.82 to 16.47 mm at f/1.64. The table gives 2
+elements and 2 aspheric surfaces. The focal length is 5.82 to 46.58 mm at f/1.64. The table gives 3
 positions.
 
 ## Conventions
@@ -41,6 +41,7 @@ positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 5.82 | 1.64 | not given | 1.35 | 37.46 | 3.76 | 3.527004 |
 | 2 | 16.47 | 1.64 | not given | 24.14 | 11.57 | 6.85 | 3.54058 |
+| 3 | 46.58 | 1.64 | not given | 36.72 | 2.08 | 3.76 | 3.72002 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 35.32 | 22.24 | air |  |
 | 3 | 119.38 | 2 | 1.73234 / 54.7 | element 2 |
 | 4 | 49.27 | 16.55 | air |  |
-| 5 | -106.69 | 2 | 1.60548 / 60.7 | element 3 |
+| 5 | -106.69 | 2 | 1.60548 / 60.7 | element 3, asphere |
 | 6 | 174.14 | 0.2 | air |  |
 | 7 | 80.08 | 6.2 | 1.81265 / 25.4 | element 4 |
 | 8 | 253.23 | 1.7 | air |  |
@@ -100,6 +101,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
+| 5 | 0 | 8.735E-07 | 8.551E-11 | -4.159E-13 |
 | 10 | 0 | 3.079E-07 | -1.455E-10 | -1.538E-13 |
 
 ## Expected results
@@ -108,6 +110,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.82 | mm | 0.0233 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 16.47 | mm | 0.0659 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 46.58 | mm | 0.186 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -118,3 +121,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints an image diagonal of 11.0 mm and no angles.

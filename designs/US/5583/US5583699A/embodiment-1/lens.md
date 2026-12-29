@@ -7,11 +7,11 @@
 - elements: 11
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 11.41
 - f_number: 1.85 to 1.93
-- half_field_deg: 33.15
+- half_field_deg: 33.15 to 3.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Rear-focus zoom lens system". It has 11
 elements with spherical surfaces only. The focal length is 1 to 11.41 mm at f/1.85 to 1.93, with a
-half field of 33.15 degrees. The table gives 2 positions.
+half field of 33.15 to 3.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ half field of 33.15 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d16 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.85 | 33.15 | 0.21 | 6.73 | 1.94 | 1.02 | 0.874829 |
-| 2 | 11.41 | 1.93 | not given | 6.42 | 0.52 | 1.37 | 1.59 | 0.873984 |
+| 1 | 1 | 1.85 | 33.15 | 0.21 | 6.73 | 1.94 | 1.02 | 0.8748294 |
+| 2 | 1.81 | not given | not given | 2.44 | 4.49 | 1.58 | 1.38 | 0.8734666 |
+| 3 | 11.41 | 1.93 | 3.3 | 6.42 | 0.52 | 1.37 | 1.59 | 0.873984 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +79,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 11.41 | mm | 0.0456 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 1.81 | mm | 0.00724 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 11.41 | mm | 0.0456 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

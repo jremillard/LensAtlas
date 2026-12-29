@@ -31,7 +31,7 @@ and 2 aspheric surfaces. The focal length is 100 mm at f/2.9, with a half field 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,3 +72,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 78.0819). The
   patent means something else, or the number was misread.
+- Stop: the stop is behind the last surface. It does not say at what distance, so surface 6 next to
+  it is used.

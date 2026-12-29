@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 83.72 to 99.62 mm
+# Zoom lens, 10 elements, 83.72 to 131.65 mm
 
 - lens: US5319495A/table-i
 - source: US5319495A
@@ -7,19 +7,18 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 83.72 to 99.62
+- focal_length_mm: 83.72 to 131.65
 - f_number: not given
-- half_field_deg: 2.64
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Company, Ltd. from the patent "Zoom lens". It has 10 elements with
-spherical surfaces only. The focal length is 83.72 to 99.62 mm, with a half field of 2.64 degrees.
-The table gives 2 positions.
+spherical surfaces only. The focal length is 83.72 to 131.65 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +31,14 @@ The table gives 2 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d19 |
 |---|---|---|---|---|---|
-| 1 | 83.72 | not given | 2.64 | 122.85 | 216.043277 |
-| 2 | 99.62 | not given | not given | 87.48 | 232.507335 |
+| 1 | 83.72 | not given | not given | 122.85 | 216.0433 |
+| 2 | 99.62 | not given | not given | 87.48 | 232.5073 |
+| 3 | 131.65 | not given | not given | 44.65 | 263.4047 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 83.72 | mm | 0.335 | printed | lens table of Table I in text.md |
 | f_2 | focal length | position 2 | 99.62 | mm | 0.398 | printed | lens table of Table I in text.md |
+| f_3 | focal length | position 3 | 131.65 | mm | 0.527 | printed | lens table of Table I in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 129.882). The
+  patent prints spaces for this position that do not give them.

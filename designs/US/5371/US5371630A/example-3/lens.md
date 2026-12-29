@@ -30,7 +30,7 @@ with spherical surfaces only. The focal length is 5.5 to 42 mm at f/1.2 to 1.3, 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -66,7 +66,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -78.142 | 1.39 | air |  |
 | 18 | -17.347 | 1 | 1.84666 / 23.8 | element 10 |
 | 19 | -58.098 | 1.2 | air |  |
-| 20 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 20 | infinity | 0.5 | 1.51633 / 64.1 | stop |
 | 21 | infinity | 5.88 | air |  |
 | 22 | 14.395 | 2.25 | 1.5648 / 49.5 | element 11 |
 | 23 | -32.877 | 0.1 | air |  |
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the two parts of the fourth lens group, where the flat plate
+  stands.

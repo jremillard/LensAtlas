@@ -7,11 +7,11 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 12.01
 - f_number: 1.7 to 1.83
-- half_field_deg: 32.9
+- half_field_deg: 32.9 to 3.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Rear-focus zoom lens system". It has 12
 elements with spherical surfaces only. The focal length is 1 to 12.01 mm at f/1.7 to 1.83, with a
-half field of 32.9 degrees. The table gives 2 positions.
+half field of 32.9 to 3.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ half field of 32.9 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d18 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.7 | 32.9 | 0.16 | 5.81 | 1.94 | 1.01 | 0.867497 |
-| 2 | 12.01 | 1.83 | not given | 5.69 | 0.27 | 1.73 | 1.22 | 0.87049 |
+| 1 | 1 | 1.7 | 32.9 | 0.16 | 5.81 | 1.94 | 1.01 | 0.8674974 |
+| 2 | 3.11 | not given | not given | 3.48 | 2.49 | 1.26 | 1.69 | 0.8610981 |
+| 3 | 12.01 | 1.83 | 3.1 | 5.69 | 0.27 | 1.73 | 1.22 | 0.8704902 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +81,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 12.01 | mm | 0.048 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 3.11 | mm | 0.0124 | printed | lens table of Embodiment 7 in text.md |
+| f_3 | focal length | position 3 | 12.01 | mm | 0.048 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +93,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 3.19868). The
+  focal length 3.11 is probably copied from the example before.
+- The table of spaces prints 11.41 as the longest focal length, the heading 12.01. The heading fits.

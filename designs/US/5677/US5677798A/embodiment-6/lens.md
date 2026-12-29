@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 24.85 mm, f/4.1
+# Reproduction lens, 3 elements, 24.85 mm, f/4.1
 
 - lens: US5677798A/embodiment-6
 - source: US5677798A
 - example: Embodiment 6, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: constant index
@@ -18,8 +18,9 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Image forming lens system". It
-has 3 elements and 2 aspheric surfaces. The focal length is 24.85 mm at f/4.1.
+A reproduction lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Image forming lens
+system". It has 3 elements and 2 aspheric surfaces. The focal length is 24.85 mm at f/4.1. It is
+used at a magnification of -0.112.
 
 ## Conventions
 
@@ -58,7 +59,6 @@ has 3 elements and 2 aspheric surfaces. The focal length is 24.85 mm at f/4.1.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 24.85 | mm | 0.0994 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 12.06 | mm | 0.0482 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -69,7 +69,7 @@ has 3 elements and 2 aspheric surfaces. The focal length is 24.85 mm at f/4.1.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 10.7346). The
-  patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.112, like the distance of the
   image.
+- Bf: the printed back focus, 12.06, fits neither an object at infinity (10.73) nor the printed
+  magnification (13.52). The text does not explain it.

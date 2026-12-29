@@ -28,6 +28,7 @@ gives 2 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -55,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | -162.344 | 0.1 | air |  |
 | 6 | 37.7114 | 5.3 | 1.620409 / 60.14 | element 3 |
 | 7 | 74.1044 | d7 | air |  |
-| 8 | 71.9757 | 0.03 | 1.49712 / 56.34 | element 4 |
+| 8 | 71.9757 | 0.03 | 1.49712 / 56.34 | element 4, asphere |
 | 9 | 71.9757 | 1.47 | 1.772789 / 49.45 | element 5 |
 | 10 | 15.0513 | 5.8 | air |  |
 | 11 | -25.8491 | 2.7 | 1.804581 / 25.5 | element 6 |
@@ -63,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 70.403 | 0.5 | air |  |
 | 14 | 38.5886 | 2.8 | 1.860741 / 23.01 | element 8 |
 | 15 | 419.4661 | d15 | air |  |
-| 16 | infinity | 1.3 | air | stop, asphere |
+| 16 | infinity | 1.3 | air | stop |
 | 17 | 87.1471 | 2.9 | 1.5168 / 64.1 | element 9 |
 | 18 | -61.073 | 0.1 | air |  |
 | 19 | 27.3255 | 6.3 | 1.51835 / 60.23 | element 10 |
@@ -79,9 +80,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 16 | 0 | -4.962E-06 | -8.283E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | 0 | -4.2831E-06 | -3.653E-08 | 1.6545E-10 | -4.7535E-13 |
 
 ## Expected results
 

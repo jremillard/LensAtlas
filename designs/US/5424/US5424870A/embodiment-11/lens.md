@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|
 | 2 | 0 | 2.3954E-06 | 1.2366E-08 | 3.5834E-11 |
 | 4 | 0 | -4.8116E-06 | -5.9468E-09 | -1.3985E-10 |
-| 5 | 0 | -3.1945E-04 | 1.2201E-06 | 1.2981E-08 |
+| 5 | 0 | -3.1945E-04 | 1.2201E-06 | 3.2705E-09 |
 | 6 | 0 | -2.0535E-04 | 1.6195E-06 | 1.2981E-08 |
 | 8 | 0 | 6.0593E-05 | 4.1365E-07 | -4.7138E-09 |
 | 9 | 0 | 3.4683E-05 | 3.68E-08 | 7.4374E-10 |
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: for surface 5 the text prints a second "A6"; it is read as A8.

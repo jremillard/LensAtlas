@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 24.7 to 35 mm, f/4.08 to 7.82
+# Zoom lens, 7 elements, 24.7 to 47 mm, f/4.08 to 7.82
 
 - lens: US5353163A/embodiment-18
 - source: US5353163A
@@ -7,9 +7,9 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 24.7 to 35
+- focal_length_mm: 24.7 to 47
 - f_number: 4.08 to 7.82
 - half_field_deg: 40.6 to 24.85
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Wide-angle zoom lens". It has 7 elements and one
-aspheric surface. The focal length is 24.7 to 35 mm at f/4.08 to 7.82, with a half field of 40.6 to
-24.85 degrees. The table gives 2 positions.
+aspheric surface. The focal length is 24.7 to 47 mm at f/4.08 to 7.82, with a half field of 40.6 to
+24.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,17 @@ aspheric surface. The focal length is 24.7 to 35 mm at f/4.08 to 7.82, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: not given. Use surface 9. No expected value depends on it.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d13 |
 |---|---|---|---|---|---|
 | 1 | 24.7 | 4.08 | 40.6 | 13.1481 | 5.668492 |
-| 2 | 35 | 7.82 | 24.85 | 7.3266 | 18.936451 |
+| 2 | 35 | not given | not given | 7.3266 | 18.93645 |
+| 3 | 47 | 7.82 | 24.85 | 3.7623 | 34.32323 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,6 +76,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.7 | mm | 0.0988 | printed | lens table of Embodiment 18 in text.md |
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Embodiment 18 in text.md |
+| f_3 | focal length | position 3 | 47 | mm | 0.188 | printed | lens table of Embodiment 18 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 5.6707 | mm | 0.0227 | printed | lens table of Embodiment 18 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 18.9887 | mm | 0.076 | printed | lens table of Embodiment 18 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 34.5049 | mm | 0.138 | printed | lens table of Embodiment 18 in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it at the image side in the first lens group; it moves with that group It does
+  not say at what distance, so surface 9 next to it is used.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 46.7472),
+  `bf_3` (calculated 34.3232). The patent prints spaces for this position that do not give them.

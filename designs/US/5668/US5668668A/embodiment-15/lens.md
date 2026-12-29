@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 29.02 to 53.93 mm, f/3.97 to 4.88
+# Zoom lens, 9 elements, 29.02 to 53.93 mm, f/3.97 to 5.76
 
 - lens: US5668668A/embodiment-15
 - source: US5668668A
@@ -7,19 +7,19 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 29.02 to 53.93
-- f_number: 3.97 to 4.88
-- half_field_deg: 38.16
+- f_number: 3.97 to 5.76
+- half_field_deg: 38.16 to 21.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with five lens groups". It has 9
-elements with spherical surfaces only. The focal length is 29.02 to 53.93 mm at f/3.97 to 4.88, with
-a half field of 38.16 degrees. The table gives 2 positions.
+elements with spherical surfaces only. The focal length is 29.02 to 53.93 mm at f/3.97 to 5.76, with
+a half field of 38.16 to 21.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,14 @@ a half field of 38.16 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 29.02 | 3.97 | 38.16 | 23.69493 | 6.76153 | 38.57567 |
-| 2 | 53.93 | 4.88 | not given | 0.99703 | 5.20253 | 58.673978 |
+| 2 | 35 | 4.88 | 28.005 | 9.80393 | 6.89333 | 47.78906 |
+| 3 | 53.93 | 5.76 | 21.455 | 0.99703 | 5.20253 | 58.67398 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,7 +73,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29.02 | mm | 0.116 | printed | lens table of Embodiment 15 in text.md |
-| f_2 | focal length | position 2 | 53.93 | mm | 0.216 | printed | lens table of Embodiment 15 in text.md |
+| f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Embodiment 15 in text.md |
+| f_3 | focal length | position 3 | 53.93 | mm | 0.216 | printed | lens table of Embodiment 15 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 40.3093). The
+  half field of position 2 belongs to about 40 mm, so the printed 35 mm is probably a misprint.
