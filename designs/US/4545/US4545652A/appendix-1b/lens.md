@@ -1,24 +1,24 @@
-# Camera lens, 5 elements, 1 mm, f/2.8
+# Wide-angle lens, 4 elements, 1 mm, f/6.3
 
-- lens: US4545652A/lens-table-3
+- lens: US4545652A/appendix-1b
 - source: US4545652A
-- example: Lens table 3, in text.md
-- type: camera lens
-- elements: 5
+- example: Appendix 1B, in text.md
+- type: wide-angle lens
+- elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 2.8
-- half_field_deg: not given
+- f_number: 6.3
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens from the patent "Flat field lenses". It has 5 elements with spherical surfaces only.
-The focal length is 1 mm at f/2.8.
+A wide-angle lens from the patent "Flat field lenses". It has 4 elements with spherical surfaces
+only. The focal length is 1 mm at f/6.3, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -31,24 +31,22 @@ The focal length is 1 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.5546 | 0.07 | 1.5203 / 58.7 | element 1 |
-| 2 | 0.4066 | 0.3966 | air |  |
-| 3 | 0.6884 | 0.3717 | 1.7162 / 53.6 | element 2 |
-| 4 | -1.116 | 0.0619 | air |  |
-| 5 | infinity | 0.11 | air | stop |
-| 6 | -0.4995 | 0.036 | 1.7231 / 29.3 | element 3 |
-| 7 | 1.3178 | 0.036 | air |  |
-| 8 | -1.3877 | 0.07 | 1.7468 / 47.9 | element 4 |
-| 9 | -0.4716 | 0.003 | air |  |
-| 10 | 3.247 | 0.07 | 1.6229 / 60.1 | element 5 |
-| 11 | -1.8467 | 1.084383 | air | to the image |
+| 1 | 0.1707 | 0.0674 | 1.6229 / 60.1 | element 1 |
+| 2 | 0.2511 | 0.0003 | air |  |
+| 3 | 0.138 | 0.0076 | 1.7231 / 29.3 | element 2 |
+| 4 | 0.1115 | 0.0985 | air |  |
+| 5 | infinity | 0.0985 | air | stop |
+| 6 | -0.1115 | 0.0076 | 1.7231 / 29.3 | element 3 |
+| 7 | -0.138 | 0.0003 | air |  |
+| 8 | -0.2511 | 0.0674 | 1.6229 / 60.1 | element 4 |
+| 9 | -0.1707 | 0.787752 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,8 +54,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.0844 | mm | 0.006 | printed | lens table of Lens table 3 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Appendix 1B in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.786 | mm | 0.006 | printed | lens table of Appendix 1B in text.md |
 
 ## Printed but not compared
 
@@ -68,3 +66,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints this lens as prior art: Richter Topogon.

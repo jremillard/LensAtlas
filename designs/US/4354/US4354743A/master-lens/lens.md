@@ -1,24 +1,24 @@
-# Converter lens, 5 elements, 1 mm, f/5.6
+# Camera lens, 5 elements, 1 mm, f/2.8
 
-- lens: US4354743A/lens-table-1
+- lens: US4354743A/master-lens
 - source: US4354743A
-- example: Lens table 1, in text.md
-- type: converter lens
+- example: Master lens, in text.md
+- type: camera lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 5.6
-- half_field_deg: 9.2
+- f_number: 2.8
+- half_field_deg: 18.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A converter lens by Olympus Optical Co., Ltd. from the patent "Attachment lens system". It has 5
-elements with spherical surfaces only. The focal length is 1 mm at f/5.6, with a half field of 9.2
+A camera lens by Olympus Optical Co., Ltd. from the patent "Attachment lens system". It has 5
+elements with spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 18.4
 degrees.
 
 ## Conventions
@@ -30,9 +30,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 9.2 degrees.
+- Half field: 18.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 1 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Master lens in text.md |
 
 ## Printed but not compared
 

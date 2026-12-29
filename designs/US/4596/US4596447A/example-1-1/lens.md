@@ -1,11 +1,11 @@
 # Zoom lens, 4 elements, 100 mm, f/3.5
 
-- lens: US4596447A/example-1
+- lens: US4596447A/example-1-1
 - source: US4596447A
-- example: Example 1, in text.md
+- example: Specific Example 1-1, in text.md
 - type: zoom lens
 - elements: 4
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -53,16 +53,20 @@ has 4 elements and one aspheric surface. The focal length is 100 mm at f/3.5, wi
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 8 | 0 | 3.0483E-06 | -3.2473E-08 | 2.0886E-10 | 3.9298E-14 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+|---|---|---|---|---|---|---|---|---|
+| 8 | 0 | -1.8634E-05 | 3.0483E-06 | 3.9056E-07 | -3.2473E-08 | -1.0389E-09 | 2.0886E-10 | -7.6774E-12 |
+
+| surface | A10 |
+|---|---|
+| 8 | 3.9298E-14 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 52.392 | mm | 0.21 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Specific Example 1-1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 52.392 | mm | 0.21 | printed | lens table of Specific Example 1-1 in text.md |
 
 ## Printed but not compared
 

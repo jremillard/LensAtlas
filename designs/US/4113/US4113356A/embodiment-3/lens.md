@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 16 mm
+# Zoom lens, 19 elements, 16 to 192 mm
 
 - lens: US4113356A/embodiment-3
 - source: US4113356A
@@ -7,9 +7,9 @@
 - elements: 19
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 16
+- focal_length_mm: 16 to 192
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system with high zooming ratio".
-It has 19 elements with spherical surfaces only. The focal length is 16 mm.
+It has 19 elements with spherical surfaces only. The focal length is 16 to 192 mm. The table gives 3
+positions.
 
 ## Conventions
 
@@ -29,10 +30,18 @@ It has 19 elements with spherical surfaces only. The focal length is 16 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d8 | d16 | d19 | d34 |
+|---|---|---|---|---|---|---|---|
+| 1 | 16 | not given | not given | 0.23 | 72.79 | 1.82 | 24.99885 |
+| 2 | 55.43 | not given | not given | 44.28 | 17.48 | 13.09 | 25.015424 |
+| 3 | 192 | not given | not given | 65.96 | 7.07 | 1.82 | 25.088081 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,7 +54,7 @@ It has 19 elements with spherical surfaces only. The focal length is 16 mm.
 | 5 | 106.493 | 12 | 1.60311 / 60.7 | element 3 |
 | 6 | 570.408 | 0.2 | air |  |
 | 7 | 96.66 | 10.2 | 1.60311 / 60.7 | element 4 |
-| 8 | 430.98 | 0.23 | air |  |
+| 8 | 430.98 | d8 | air |  |
 | 9 | 204.944 | 6.2 | 1.80518 / 25.43 | element 5 |
 | 10 | -71.74 | 1.5 | 1.6516 / 58.67 | element 6 |
 | 11 | 36.157 | 5 | air |  |
@@ -53,10 +62,10 @@ It has 19 elements with spherical surfaces only. The focal length is 16 mm.
 | 13 | -60.792 | 1.2 | 1.6516 / 58.67 | element 8 |
 | 14 | 59.571 | 4.5 | air |  |
 | 15 | -33.54 | 1.2 | 1.62041 / 60.27 | element 9 |
-| 16 | infinity | 72.79 | air |  |
+| 16 | infinity | d16 | air |  |
 | 17 | -38.929 | 0.8 | 1.55963 / 61.14 | element 10 |
 | 18 | 39.004 | 2.4 | 1.54814 / 45.78 | element 11 |
-| 19 | -302.206 | 1.82 | air |  |
+| 19 | -302.206 | d19 | air |  |
 | 20 | 165.358 | 2.8 | 1.51633 / 64.15 | element 12 |
 | 21 | -65.321 | 0.2 | air |  |
 | 22 | 75.611 | 2.5 | 1.51633 / 64.15 | element 13 |
@@ -71,7 +80,7 @@ It has 19 elements with spherical surfaces only. The focal length is 16 mm.
 | 31 | 69.605 | 3 | 1.54814 / 45.78 | element 18 |
 | 32 | -346.516 | 0.2 | air |  |
 | 33 | 28.706 | 5 | 1.54814 / 45.78 | element 19 |
-| 34 | -87.603 | 24.99885 | air | to the image |
+| 34 | -87.603 | d34 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,7 +88,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 16 | mm | 0.064 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 16 | mm | 0.5 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 55.43 | mm | 0.222 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 192 | mm | 0.768 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -89,5 +100,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 8, 16, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The patent prints the third focal length of the table of spaces as 19.2, a misprint for 192.

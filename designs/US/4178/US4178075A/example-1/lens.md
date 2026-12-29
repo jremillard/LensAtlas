@@ -33,7 +33,7 @@ degrees.
 - Stop: 13.66 behind surface 5, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,7 +53,7 @@ degrees.
 | 12 | -79.802 | 5.4 | 1.698951 / 30.07 | element 8 |
 | 13 | 202.9 | 11.047 | air |  |
 | 14 | -66.238 | 4.356 | 1.805182 / 25.43 | element 9 |
-| 15 | infinity | 2.974548 | air | to the image |
+| 15 | infinity | 2.792 | air | to the image |
 
 Materials are index / Abbe number.
 

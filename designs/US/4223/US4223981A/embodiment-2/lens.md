@@ -1,8 +1,8 @@
 # Zoom lens, 12 elements, 80 to 200 mm, f/2.8
 
-- lens: US4223981A/claim-10
+- lens: US4223981A/embodiment-2
 - source: US4223981A
-- example: Claim 10, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 12
 - surfaces: sphere
@@ -29,9 +29,9 @@ spherical surfaces only. The focal length is 80 to 200 mm at f/2.8. The table gi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d21 |
@@ -74,12 +74,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Claim 10 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.058 | mm | 0.16 | printed | lens table of Claim 10 in text.md |
-| f_2 | focal length | position 2 | 140 | mm | 0.56 | printed | lens table of Claim 10 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 40.058 | mm | 0.16 | printed | lens table of Claim 10 in text.md |
-| f_3 | focal length | position 3 | 200 | mm | 0.8 | printed | lens table of Claim 10 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 40.058 | mm | 0.16 | printed | lens table of Claim 10 in text.md |
+| f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.058 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 140 | mm | 0.56 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 40.058 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 200 | mm | 0.8 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 40.058 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

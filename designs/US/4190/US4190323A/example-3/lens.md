@@ -7,7 +7,7 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 2.71
 - f_number: 4.5
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide angle zoom lens with high
 zoom ratio". It has 10 elements with spherical surfaces only. The focal length is 1 to 2.71 mm at
-f/4.5, with a half field of 38 to 15.5 degrees. The table gives 2 positions.
+f/4.5, with a half field of 38 to 15.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ f/4.5, with a half field of 38 to 15.5 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 10, at the distance s10 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d10 | d20 |
-|---|---|---|---|---|---|
-| 1 | 1 | 4.5 | 38 | 1.5647 | 1.595043 |
-| 2 | 2.71 | 4.5 | 15.5 | 0.1193 | 3.087667 |
+| position | focal length | F-number | half field (deg) | d10 | s10 | d20 |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 4.5 | 38 | 1.5647 | 1.53 | 1.595043 |
+| 2 | 1.62 | 4.5 | not given | 0.6893 | 0.6546 | 2.135539 |
+| 3 | 2.71 | 4.5 | 15.5 | 0.1193 | 0.0846 | 3.087667 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,8 +74,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 2.71 | mm | 0.0108 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 1.62 | mm | 0.00648 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 2.71 | mm | 0.0108 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +87,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A second, fixed diaphragm with an opening of 0.281 stands 0.0521 behind the last surface at the
+  wide end and moves with the second group in a ratio of 0.628.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 1.62657). The
+  printed number is rounded.

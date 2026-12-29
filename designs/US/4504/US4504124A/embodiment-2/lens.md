@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 36.22 to 60.588 mm
+# Zoom lens, 15 elements, 36.22 to 101.35 mm, f/4
 
 - lens: US4504124A/embodiment-2
 - source: US4504124A
@@ -7,19 +7,19 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36.22 to 60.588
-- f_number: not given
-- half_field_deg: 1.87
+- focal_length_mm: 36.22 to 101.35
+- f_number: 4
+- half_field_deg: 31 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 15 elements with
-spherical surfaces only. The focal length is 36.22 to 60.588 mm, with a half field of 1.87 degrees.
-The table gives 2 positions.
+spherical surfaces only. The focal length is 36.22 to 101.35 mm at f/4, with a half field of 31 to
+12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d20 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36.22 | not given | 1.874 | 0.69 | 14.77 | 10.8 | 51.104574 |
-| 2 | 60.588 | not given | not given | 12.16 | 8.45 | 6.3 | 60.823173 |
+| 1 | 36.22 | 4 | 31 | 0.69 | 14.77 | 10.8 | 51.104574 |
+| 2 | 60.588 | 4 | not given | 12.16 | 8.45 | 6.3 | 60.823173 |
+| 3 | 101.35 | 4 | 12 | 20.85 | 2 | 2.23 | 73.17945 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.22 | mm | 0.145 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 60.588 | mm | 0.242 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 101.35 | mm | 0.405 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +95,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is just in front of the third lens group, which begins with surface
+  15, and moves with it.
+- Aperture and field: the text gives F/4 and 24 to 62 degrees for the lenses of this invention
+  together.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 105.099). With
+  2.50 instead of the printed 2.00 for d14 the focal length would be right, so this is probably a
+  misprint.

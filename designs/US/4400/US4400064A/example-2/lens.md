@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100 to 197.96
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 42 to 23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 8 elements and one
-aspheric surface. The focal length is 100 to 197.96 mm. The table gives 3 positions.
+aspheric surface. The focal length is 100 to 197.96 mm, with a half field of 42 to 23 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ aspheric surface. The focal length is 100 to 197.96 mm. The table gives 3 positi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
 |---|---|---|---|---|---|
-| 1 | 100 | not given | not given | 130.15 | 148.590914 |
+| 1 | 100 | not given | 42 | 130.15 | 148.590914 |
 | 2 | 122.45 | not given | not given | 84.12 | 165.302282 |
-| 3 | 197.96 | not given | not given | 5.91 | 221.516219 |
+| 3 | 197.96 | not given | 23 | 5.91 | 221.516219 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives 84 to 46 degrees for Examples 1 to 5 together.

@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 11.275 to 64.35 mm at f/1.4, with a
 - Object at infinity.
 - Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d25 |

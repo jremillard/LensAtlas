@@ -17,8 +17,8 @@
 
 ## Lenses in this file
 
-- [lens-table-1](lens-table-1/lens.md)
-- [lens-table-2](lens-table-2/lens.md)
-- [lens-table-3](lens-table-3/lens.md)
-- [lens-table-4](lens-table-4/lens.md)
-- [lens-table-5](lens-table-5/lens.md)
+- [appendix-1a](appendix-1a/lens.md)
+- [appendix-1b](appendix-1b/lens.md)
+- [appendix-1c](appendix-1c/lens.md)
+- [appendix-1d](appendix-1d/lens.md)
+- [appendix-1e](appendix-1e/lens.md)

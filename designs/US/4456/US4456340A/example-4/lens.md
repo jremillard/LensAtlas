@@ -29,9 +29,9 @@ conversion". It has 6 elements with spherical surfaces only. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,6 +58,9 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Behind the master lens (focal length 1160) the focal length grows 1.41 times. Distance between the
+  principal points -26.18, principal point distance to the master lens 1096.24, space between the
+  master lens and this lens 96.95.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

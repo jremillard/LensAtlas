@@ -1,8 +1,8 @@
 # Zoom lens, 14 elements, 35.9 to 102.7 mm, f/4.1
 
-- lens: US4636040A/claim-15
+- lens: US4636040A/embodiment-3
 - source: US4636040A
-- example: Claim 15, in text.md
+- example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 14
 - surfaces: sphere
@@ -30,16 +30,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 35.9 | 4.1 | not given | 1 | 17.679 | 11.781 | 50.275231 |
-| 2 | 70 | 4.1 | not given | 17.474 | 7.212 | 3.891 | 65.537665 |
-| 3 | 102.7 | 4.1 | not given | 21.529 | 1.5 | 1 | 82.247644 |
+| 1 | 35.9 | 4.1 | not given | 1 | 17.679 | 11.781 | 50.272632 |
+| 2 | 70 | 4.1 | not given | 17.474 | 7.212 | 3.891 | 65.52777 |
+| 3 | 102.7 | 4.1 | not given | 21.529 | 1.5 | 1 | 82.226346 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -47,7 +47,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -421.934 | 1 | 1.80518 / 25.43 | element 1 |
+| 1 | -421.934 | 2 | 1.80518 / 25.43 | element 1 |
 | 2 | 95.238 | 6 | 1.691 / 54.75 | element 2 |
 | 3 | -125.494 | 0.15 | air |  |
 | 4 | 44.007 | 3.8 | 1.78831 / 47.32 | element 3 |
@@ -80,9 +80,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 35.9 | mm | 0.144 | printed | lens table of Claim 15 in text.md |
-| f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | lens table of Claim 15 in text.md |
-| f_3 | focal length | position 3 | 102.7 | mm | 0.411 | printed | lens table of Claim 15 in text.md |
+| f_1 | focal length | position 1 | 35.9 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 102.7 | mm | 0.411 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The numbers are those of claim 15, which repeats Embodiment 3 (Table 6). The claim prints 1.000
+  for the thickness of surface 1; Table 6 prints 2.000, which also fits the printed sum of the
+  thicknesses, 91.226.

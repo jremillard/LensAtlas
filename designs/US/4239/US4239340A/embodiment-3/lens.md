@@ -29,9 +29,9 @@ A converter lens by Minolta Camera Kabushiki Kaisha from the patent "Conversion 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -61,9 +61,12 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The conversion lens multiplies the focal length of the original objective by 2.0.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the patent calls 2.8 the effective F-number, that of the original objective with this
+  conversion lens behind it.

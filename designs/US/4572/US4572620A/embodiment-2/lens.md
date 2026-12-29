@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 12.42 to 69.46 mm
+# Zoom lens, 15 elements, 12.42 to 69.46 mm, f/1.4
 
 - lens: US4572620A/embodiment-2
 - source: US4572620A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.42 to 69.46
-- f_number: not given
+- f_number: 1.4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 15 elements with
-spherical surfaces only. The focal length is 12.42 to 69.46 mm. The table gives 3 positions.
+spherical surfaces only. The focal length is 12.42 to 69.46 mm at f/1.4. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,15 +31,15 @@ spherical surfaces only. The focal length is 12.42 to 69.46 mm. The table gives 
 
 - Object at infinity.
 - Stop: 0.05 behind surface 15, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 12.42 | not given | not given | 1.353 | 28.431 | 2.797 | 2.383251 |
-| 2 | 30 | not given | not given | 17.74 | 8.774 | 6.067 | 2.383051 |
-| 3 | 69.46 | not given | not given | 27.135 | 4.242 | 1.203 | 2.384338 |
+| 1 | 12.42 | 1.4 | not given | 1.353 | 28.431 | 2.797 | 2.383251 |
+| 2 | 30 | 1.4 | not given | 17.74 | 8.774 | 6.067 | 2.383051 |
+| 3 | 69.46 | 1.4 | not given | 27.135 | 4.242 | 1.203 | 2.384338 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +100,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture and image height: the text gives F/1.4 and 5.5 for the lenses of this invention together.

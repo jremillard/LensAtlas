@@ -7,7 +7,7 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 70.08 to 204.45
 - f_number: 4
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 13 elements with
-spherical surfaces only. The focal length is 70.08 to 204.45 mm at f/4. The table gives 2 positions.
+spherical surfaces only. The focal length is 70.08 to 204.45 mm at f/4. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,15 +29,16 @@ spherical surfaces only. The focal length is 70.08 to 204.45 mm at f/4. The tabl
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 70.08 | 4 | not given | 0.59 | 34.13 | 18.83 | 42.46384 |
-| 2 | 204.45 | 4 | not given | 44.24 | 0.77 | 8.55 | 42.438078 |
+| 2 | 136.57 | 4 | not given | 32.92 | 17.63 | 3.01 | 42.447372 |
+| 3 | 204.45 | 4 | not given | 44.24 | 0.77 | 8.55 | 42.438078 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +77,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 70.08 | mm | 0.28 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 204.45 | mm | 0.818 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 136.57 | mm | 0.546 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 204.45 | mm | 0.818 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
