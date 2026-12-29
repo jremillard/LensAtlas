@@ -32,16 +32,16 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d2 | d8 | d13 | d19 |
+| position | focal length | F-number | half field (deg) | d2 | d8 | d14 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8 | 2.8 | 31.5 | 0.6 | 25.87 | 5.22 | 0.805185 |
-| 2 | 18 | 3.5 | 14.3 | 8.06 | 12.85 | 11.09 | 0.807039 |
-| 3 | 38 | 4.9 | 6.9 | 11.43 | 2.91 | 22.34 | 0.809825 |
+| 1 | 8 | 2.8 | 31.5 | 0.6 | 24.9 | 5.22 | 0.805185 |
+| 2 | 18 | 3.5 | 14.3 | 8.06 | 11.88 | 11.09 | 0.807039 |
+| 3 | 38 | 4.9 | 6.9 | 11.43 | 1.94 | 22.34 | 0.809825 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,25 +57,26 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 59.19 | 0.62 | air |  |
 | 7 | 21.371 | 2.59 | 1.76182 / 26.5 | element 4 |
 | 8 | -44.775 | d8 | air |  |
-| 9 | 10.661 | 2.97 | 1.497 / 81.6 | element 5, asphere |
-| 10 | -24.72 | 0.1 | air | asphere |
-| 11 | 7.605 | 2.8 | 1.497 / 81.6 | element 6 |
-| 12 | 10.736 | 1.44 | 1.84666 / 23.8 | element 7 |
-| 13 | 5.307 | d13 | air |  |
-| 14 | 19.733 | 2.8 | 1.6968 / 55.5 | element 8 |
-| 15 | infinity | 5.64 | air |  |
-| 16 | infinity | 1.6 | 1.51633 / 64.1 |  |
-| 17 | infinity | 0.5 | air |  |
-| 18 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 19 | infinity | d19 | air | to the image |
+| 9 | infinity | 0.97 | air | stop |
+| 10 | 10.661 | 2.97 | 1.497 / 81.6 | element 5, asphere |
+| 11 | -24.72 | 0.1 | air | asphere |
+| 12 | 7.605 | 2.8 | 1.497 / 81.6 | element 6 |
+| 13 | 10.736 | 1.44 | 1.84666 / 23.8 | element 7 |
+| 14 | 5.307 | d14 | air |  |
+| 15 | 19.733 | 2.8 | 1.6968 / 55.5 | element 8 |
+| 16 | infinity | 5.64 | air |  |
+| 17 | infinity | 1.6 | 1.51633 / 64.1 |  |
+| 18 | infinity | 0.5 | air |  |
+| 19 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 20 | infinity | d20 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 1 | 0 | -4.4325E-06 | -2.5463E-08 | 0 |
-| 9 | 0 | -1.4676E-04 | -2.946E-07 | -1.391E-07 |
-| 10 | 0 | 7.6053E-06 | -6.2878E-07 | -1.1514E-07 |
+| 10 | 0 | -1.4676E-04 | -2.946E-07 | -1.391E-07 |
+| 11 | 0 | 7.6053E-06 | -6.2878E-07 | -1.1514E-07 |
 
 ## Expected results
 
@@ -94,3 +95,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 0.97 mm in front of surface 9 of the patent. It has its own row here,
+  surface 9, and the numbers of the surfaces behind it are one higher than in the patent. The space
+  in front of it, d8, is 0.97 mm shorter than printed.

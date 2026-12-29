@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 5 to 14.3 mm, f/2.7 to 5.1
+# Zoom lens, 6 elements, 5 to 14.3 mm, f/2.7 to 5
 
 - lens: US6781768B2/embodiment-3
 - source: US6781768B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5 to 14.3
-- f_number: 2.7 to 5.1
-- half_field_deg: 32.4 to 11.9
+- f_number: 2.7 to 5
+- half_field_deg: 32.3 to 11.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by PENTAX Corporation from the patent "Zoom len system". It has 6 elements and one
-aspheric surface. The focal length is 5 to 14.3 mm at f/2.7 to 5.1, with a half field of 32.4 to
-11.9 degrees. The table gives 3 positions.
+aspheric surface. The focal length is 5 to 14.3 mm at f/2.7 to 5, with a half field of 32.3 to 11.9
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ aspheric surface. The focal length is 5 to 14.3 mm at f/2.7 to 5.1, with a half 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 5 | 2.7 | 32.4 | 17.85 | 2 | 0.007775 |
-| 2 | 8.5 | 3.6 | 19.7 | 8.45 | 6.01 | 0.011036 |
-| 3 | 14.3 | 5.1 | 11.9 | 3 | 12.65 | 0.021959 |
+| 1 | 5 | 2.7 | 32.3 | 16.7 | 2 | 0.010022 |
+| 2 | 8.5 | 3.6 | 19.5 | 7.61 | 5.61 | 0.014448 |
+| 3 | 14.3 | 5 | 11.9 | 2.35 | 11.58 | 0.024965 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,36 +49,37 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 292.695 | 0.8 | 1.804 / 46.6 | element 1 |
-| 2 | 6.432 | 2.6 | air |  |
-| 3 | 46.69 | 2 | 1.68893 / 31.1 | element 2 |
-| 4 | -23.098 | d4 | air | asphere |
-| 5 | 15.974 | 2.21 | 1.804 / 46.6 | element 3 |
-| 6 | -25.29 | 0.2 | air |  |
-| 7 | 6.185 | 2.43 | 1.70154 / 41.2 | element 4 |
-| 8 | -9.06 | 2.6 | 1.80518 / 25.4 | element 5 |
-| 9 | 3.612 | d9 | air |  |
-| 10 | 10.694 | 2.3 | 1.64 / 60.1 | element 6 |
-| 11 | -22.597 | 2.4 | air |  |
-| 12 | infinity | 2 | 1.51633 / 64.1 |  |
-| 13 | infinity | d13 | air | to the image |
+| 1 | 116.215 | 0.8 | 1.804 / 46.6 | element 1 |
+| 2 | 6.434 | 2.15 | air |  |
+| 3 | 19.472 | 2 | 1.58547 / 29.9 | element 2 |
+| 4 | -41.563 | d4 | air | asphere |
+| 5 | infinity | 0.6 | air | stop |
+| 6 | 13.94 | 2.32 | 1.72916 / 54.7 | element 3 |
+| 7 | -17.597 | 0.2 | air |  |
+| 8 | 4.73 | 2.51 | 1.48749 / 70.2 | element 4 |
+| 9 | -7.89 | 2.01 | 1.65446 / 33.6 | element 5 |
+| 10 | 3.261 | d10 | air |  |
+| 11 | 11.202 | 2 | 1.58913 / 61.2 | element 6 |
+| 12 | -16.561 | 2.2 | air |  |
+| 13 | infinity | 2 | 1.51633 / 64.1 |  |
+| 14 | infinity | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 4 | 0 | -3.06948E-04 | 1.23092E-06 | -2.26782E-07 |
+| 4 | 0 | -3.52213E-04 | 1.84945E-06 | -2.63058E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.72 | mm | 0.0149 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.52 | mm | 0.0141 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 8.5 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 3.72 | mm | 0.0149 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 3.52 | mm | 0.0141 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 14.3 | mm | 0.0572 | printed | lens table of Embodiment 3 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 3.72 | mm | 0.0149 | printed | lens table of Embodiment 3 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 3.52 | mm | 0.0141 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -89,5 +90,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 3.74093). The
+- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 3.54394). The
   patent means something else, or the number was misread.
+- Stop: the text puts it 0.6 mm in front of surface 5 of the patent. It has its own row here,
+  surface 5, and the numbers of the surfaces behind it are one higher than in the patent. The space
+  in front of it, d4, is 0.6 mm shorter than printed.

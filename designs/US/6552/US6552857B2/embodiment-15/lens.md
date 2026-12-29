@@ -1,25 +1,25 @@
-# Lens with several focus positions, 8 elements, 85.29 to 84.98 mm, f/2.9
+# Zoom lens, 8 elements, 123.31 to 119.04 mm, f/2.9 to 3
 
 - lens: US6552857B2/embodiment-15
 - source: US6552857B2
 - example: Embodiment 15, in text.md
-- type: lens with several focus positions
+- type: zoom lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 85.29 to 84.98
-- f_number: 2.9
-- half_field_deg: 14.04 to 13.95
+- focal_length_mm: 123.31 to 119.04
+- f_number: 2.9 to 3
+- half_field_deg: 15.58 to 16.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A lens with several focus positions by PENTAX Corporation from the patent "Soft-focus lens system".
-It has 8 elements with spherical surfaces only. The focal length is 85.29 to 84.98 mm at f/2.9, with
-a half field of 14.04 to 13.95 degrees. The table gives 3 positions.
+A zoom lens by PENTAX Corporation from the patent "Soft-focus lens system". It has 8 elements with
+spherical surfaces only. The focal length is 123.31 to 119.04 mm at f/2.9 to 3, with a half field of
+15.58 to 16.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ a half field of 14.04 to 13.95 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d12 | d14 | d16 |
+| position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 85.29 | 2.9 | 14.04 | 9.24 | 16.69 | 1.91 | 39.006957 |
-| 2 | 84.83 | 2.9 | 14.19 | 9.24 | 4.3 | 3.57 | 49.727561 |
-| 3 | 84.98 | 2.9 | 13.95 | 3.1 | 16.69 | 1.91 | 39.016473 |
+| 1 | 123.31 | 2.9 | 15.58 | 19.83 | 20.5 | 2.74 | 59.118991 |
+| 2 | 122.56 | 2.9 | 15.76 | 19.83 | 3.61 | 5.04 | 73.726776 |
+| 3 | 119.04 | 3 | 16.1 | 11.83 | 23.39 | 2.74 | 59.106224 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -47,22 +47,23 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 61.471 | 6.85 | 1.5924 / 68.3 | element 1 |
-| 2 | -199.032 | 0.64 | air |  |
-| 3 | 45.274 | 5 | 1.497 / 81.6 | element 2 |
-| 4 | 74.061 | 6.26 | air |  |
-| 5 | -54.503 | 2.2 | 1.62588 / 35.7 | element 3 |
-| 6 | 60.762 | d6 | air |  |
-| 7 | -391.546 | 1 | 1.53172 / 48.9 | element 4 |
-| 8 | 69.575 | 3.11 | air |  |
-| 9 | -43.41 | 2.92 | 1.7725 / 49.6 | element 5 |
-| 10 | -32.903 | 0.1 | air |  |
-| 11 | 52.896 | 4.63 | 1.5924 / 68.3 | element 6 |
-| 12 | -71.126 | d12 | air |  |
-| 13 | -129.102 | 4.22 | 1.7725 / 49.6 | element 7 |
-| 14 | -31.271 | d14 | air |  |
-| 15 | -27.022 | 1.7 | 1.67003 / 47.3 | element 8 |
-| 16 | 619.349 | d16 | air | to the image |
+| 1 | 83.484 | 7.7 | 1.618 / 63.4 | element 1 |
+| 2 | -1080.03 | 0.1 | air |  |
+| 3 | 59.633 | 5.78 | 1.618 / 63.4 | element 2 |
+| 4 | 132.321 | 1.84 | air |  |
+| 5 | 1123.68 | 2.04 | 1.6398 / 34.5 | element 3 |
+| 6 | 67 | d6 | air |  |
+| 7 | infinity | 4.87 | air | stop |
+| 8 | -44.744 | 1.5 | 1.54072 / 47.2 | element 4 |
+| 9 | 72 | 4.37 | air |  |
+| 10 | -72.95 | 2.82 | 1.7725 / 49.6 | element 5 |
+| 11 | -49.229 | 0.1 | air |  |
+| 12 | 75 | 7.98 | 1.5924 / 68.3 | element 6 |
+| 13 | -60 | d13 | air |  |
+| 14 | -144 | 5.46 | 1.7725 / 49.6 | element 7 |
+| 15 | -43.709 | d15 | air |  |
+| 16 | -37.98 | 1.7 | 1.66672 / 48.3 | element 8 |
+| 17 | -1020.662 | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,12 +71,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 85.29 | mm | 0.341 | printed | lens table of Embodiment 15 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 39 | mm | 0.156 | printed | lens table of Embodiment 15 in text.md |
-| f_2 | focal length | position 2 | 84.83 | mm | 0.339 | printed | lens table of Embodiment 15 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 49.7 | mm | 0.199 | printed | lens table of Embodiment 15 in text.md |
-| f_3 | focal length | position 3 | 84.98 | mm | 0.34 | printed | lens table of Embodiment 15 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 39.01 | mm | 0.156 | printed | lens table of Embodiment 15 in text.md |
+| f_1 | focal length | position 1 | 123.31 | mm | 0.493 | printed | lens table of Embodiment 15 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 59.13 | mm | 0.237 | printed | lens table of Embodiment 15 in text.md |
+| f_2 | focal length | position 2 | 122.56 | mm | 0.49 | printed | lens table of Embodiment 15 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 73.71 | mm | 0.295 | printed | lens table of Embodiment 15 in text.md |
+| f_3 | focal length | position 3 | 119.04 | mm | 0.476 | printed | lens table of Embodiment 15 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 59.11 | mm | 0.236 | printed | lens table of Embodiment 15 in text.md |
 
 ## Printed but not compared
 
@@ -86,3 +87,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 4.87 mm in front of surface 7 of the patent. It has its own row here,
+  surface 7, and the numbers of the surfaces behind it are one higher than in the patent. The space
+  in front of it, d6, is 4.87 mm shorter than printed.

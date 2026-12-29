@@ -7,7 +7,7 @@
 - elements: 24
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 44
 - f_number: 1.75 to 3
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 24 elements and one
 aspheric surface. The focal length is 1 to 44 mm at f/1.75 to 3, with a half field of 27.3 to 0.7
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 26.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d25 | d44 |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.75 | 27.3 | 0.31 | 17.47 | 0.33 | 1.051779 |
-| 2 | 44 | 3 | 0.7 | 11.48 | 0.3 | 6.34 | 1.037415 |
+| 2 | 6.64 | not given | not given | 8.66 | 7.16 | 2.3 | 1.046776 |
+| 3 | 44 | 3 | 0.7 | 11.48 | 0.3 | 6.34 | 1.037415 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,7 +106,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 44 | mm | 0.176 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 6.64 | mm | 0.0266 | printed | lens table of Embodiment 7 in text.md |
+| f_3 | focal length | position 3 | 44 | mm | 0.176 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 

@@ -30,16 +30,16 @@ to 17.6 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d2 | d7 | d11 |
+| position | focal length | F-number | half field (deg) | d2 | d8 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 5.9 | 3.1 | 32.1 | 20.66 | 2.4 | 0.013797 |
-| 2 | 8 | 3.7 | 23.8 | 15.22 | 4.46 | 0.017227 |
-| 3 | 11 | 4.5 | 17.6 | 11.05 | 7.4 | 0.024533 |
+| 1 | 5.9 | 3.1 | 32.1 | 19.16 | 2.4 | 0.013797 |
+| 2 | 8 | 3.7 | 23.8 | 13.72 | 4.46 | 0.017227 |
+| 3 | 11 | 4.5 | 17.6 | 9.55 | 7.4 | 0.024533 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,15 +49,16 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 38.407 | 0.8 | 1.6779 / 55.3 | element 1 |
 | 2 | 9.228 | d2 | air |  |
-| 3 | 8.44 | 1.67 | 1.863 / 41.5 | element 2 |
-| 4 | -926.22 | 1.95 | air |  |
-| 5 | 6.494 | 2.33 | 1.70154 / 41.2 | element 3 |
-| 6 | -3.799 | 0.9 | 1.80518 / 25.4 | element 4 |
-| 7 | 4.022 | d7 | air |  |
-| 8 | 15.274 | 2.04 | 1.834 / 37.2 | element 5 |
-| 9 | -23.522 | 3.01 | air |  |
-| 10 | infinity | 1 | 1.51633 / 64.1 |  |
-| 11 | infinity | d11 | air | to the image |
+| 3 | infinity | 1.5 | air | stop |
+| 4 | 8.44 | 1.67 | 1.863 / 41.5 | element 2 |
+| 5 | -926.22 | 1.95 | air |  |
+| 6 | 6.494 | 2.33 | 1.70154 / 41.2 | element 3 |
+| 7 | -3.799 | 0.9 | 1.80518 / 25.4 | element 4 |
+| 8 | 4.022 | d8 | air |  |
+| 9 | 15.274 | 2.04 | 1.834 / 37.2 | element 5 |
+| 10 | -23.522 | 3.01 | air |  |
+| 11 | infinity | 1 | 1.51633 / 64.1 |  |
+| 12 | infinity | d12 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,3 +79,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 1.5 mm in front of surface 3 of the patent. It has its own row here,
+  surface 3, and the numbers of the surfaces behind it are one higher than in the patent. The space
+  in front of it, d2, is 1.5 mm shorter than printed.

@@ -32,7 +32,7 @@ to 6.9. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 10.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -58,8 +58,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 21.988 | 2.033 | 1.7552 / 27.51 | element 5 |
 | 8 | 36.559 | 2.619 | air | asphere |
 | 9 | 41.898 | 1.877 | 1.618 / 63.39 | element 6, asphere |
-| 10 | -157.007 | d10 | air | stop |
-| 11 | infinity | 1.407 | air |  |
+| 10 | -157.007 | d10 | air |  |
+| 11 | infinity | 1.407 | air | stop |
 | 12 | -923.532 | 1.173 | 1.84666 / 23.83 | element 7 |
 | 13 | 38.53 | 2.111 | air |  |
 | 14 | 189.888 | 2.346 | 1.5927 / 35.45 | element 8 |
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 8 | 0 | -6.1121E-06 | 9.5248E-09 | -5.1197E-11 | -4.8524E-13 | 3.8472E-15 |
+| 8 | 0 | -6.1121E-06 | 0 | 0 | 0 | 0 |
 | 9 | 0 | -6.9911E-06 | 9.5248E-09 | -5.1197E-11 | -4.8524E-13 | 3.8472E-15 |
 
 ## Expected results

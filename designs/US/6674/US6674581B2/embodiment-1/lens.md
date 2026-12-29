@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 16.5 to 330
 - f_number: 2.4 to 5.18
-- half_field_deg: not given
+- half_field_deg: 26.3 to 1.3
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens". It has 16 elements with
-spherical surfaces only. The focal length is 16.5 to 330 mm at f/2.4 to 5.18. The table gives 2
-positions.
+spherical surfaces only. The focal length is 16.5 to 330 mm at f/2.4 to 5.18, with a half field of
+26.3 to 1.3 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d31 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16.5 | 2.4 | not given | 0.976 | 72.15 | 17.195 | 0.000295 |
-| 2 | 330 | 5.18 | not given | 75.701 | 10.509 | 4.112 | -0.000624 |
+| 1 | 16.5 | 2.4 | 26.3 | 0.976 | 72.15 | 17.195 | 0.000295 |
+| 2 | 330 | 5.18 | 1.3 | 75.701 | 10.509 | 4.112 | -0.000624 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,9 +85,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 16.5 | mm | 0.066 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 4 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 330 | mm | 1.32 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 4 | mm | 0.165 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -100,3 +98,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 0.000295168),
   `bf_2` (calculated -0.000623943). The patent means something else, or the number was misread.
+- Half field: the largest field angles in the aberration figures at the wide-angle and telephoto
+  ends; the patent has no other number.

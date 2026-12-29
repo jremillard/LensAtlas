@@ -40,7 +40,7 @@ half field of 31.45 to 11.6 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d4 | d11 | d13 | d15 |
 |---|---|---|---|---|---|---|---|
 | 1 | 7.05 | 3.51 | 31.45 | 16.19 | 3.69 | 2 | 1.678802 |
-| 2 | 19.74 | 5.62 | 11.6 | 2.09 | 1.62 | 15.05 | -0.408814 |
+| 2 | 19.74 | 5.62 | 11.6 | 2.09 | 3.69 | 12.98 | 1.660683 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

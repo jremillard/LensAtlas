@@ -32,16 +32,16 @@ aspheric surfaces. The focal length is 5.8 to 16.5 mm at f/2.7 to 5.1, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 5.8 | 2.7 | 32.6 | 20.8 | 2.8 | 0.004393 |
-| 2 | 9 | 3.4 | 21.7 | 11.64 | 6.88 | 0.005929 |
-| 3 | 16.5 | 5.1 | 12.1 | 4.09 | 16.43 | 0.018008 |
+| 1 | 5.8 | 2.7 | 32.6 | 18.71 | 2.8 | 0.004393 |
+| 2 | 9 | 3.4 | 21.7 | 9.55 | 6.88 | 0.005929 |
+| 3 | 16.5 | 5.1 | 12.1 | 2 | 16.43 | 0.018008 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,15 +53,16 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 7 | 3.23 | air |  |
 | 3 | 71.672 | 2.3 | 1.58547 / 29.9 | element 2, asphere |
 | 4 | -22.499 | d4 | air | asphere |
-| 5 | 11.535 | 3.51 | 1.6968 / 55.5 | element 3 |
-| 6 | -27.648 | 0.2 | air |  |
-| 7 | 7.156 | 3.03 | 1.48749 / 70.2 | element 4 |
-| 8 | -7.156 | 2.23 | 1.64769 / 33.8 | element 5 |
-| 9 | 4.626 | d9 | air |  |
-| 10 | 12.44 | 2.5 | 1.6968 / 55.5 | element 6 |
-| 11 | -40.971 | 3 | air |  |
-| 12 | infinity | 2.4 | 1.51633 / 64.1 |  |
-| 13 | infinity | d13 | air | to the image |
+| 5 | infinity | 2.09 | air | stop |
+| 6 | 11.535 | 3.51 | 1.6968 / 55.5 | element 3 |
+| 7 | -27.648 | 0.2 | air |  |
+| 8 | 7.156 | 3.03 | 1.48749 / 70.2 | element 4 |
+| 9 | -7.156 | 2.23 | 1.64769 / 33.8 | element 5 |
+| 10 | 4.626 | d10 | air |  |
+| 11 | 12.44 | 2.5 | 1.6968 / 55.5 | element 6 |
+| 12 | -40.971 | 3 | air |  |
+| 13 | infinity | 2.4 | 1.51633 / 64.1 |  |
+| 14 | infinity | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,3 +93,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 4.60078). The
   patent means something else, or the number was misread.
+- Stop: the text puts it 2.09 mm in front of surface 5 of the patent. It has its own row here,
+  surface 5, and the numbers of the surfaces behind it are one higher than in the patent. The space
+  in front of it, d4, is 2.09 mm shorter than printed.
