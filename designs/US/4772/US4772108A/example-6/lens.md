@@ -1,25 +1,26 @@
-# Camera lens, 8 elements, 100 mm, f/2.8
+# Macro lens, 8 elements, 100 mm, f/2.8
 
 - lens: US4772108A/example-6
 - source: US4772108A
 - example: Example 6, in text.md
-- type: camera lens
+- type: macro lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 100
 - f_number: 2.8
 - half_field_deg: 23.1
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -1
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 8
+A macro lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 8
 elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of
-23.1 degrees.
+23.1 degrees, at a magnification of -1. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +30,20 @@ elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d11 | d15 |
+|---|---|---|---|---|---|---|---|
+| 1 | 100 | 2.8 | 23.1 | infinity | 0 | 4.604 | 80.893888 |
+| 2 | not given | not given | not given | 117.375961 | -1 | 48.094 | 116.475682 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,11 +59,11 @@ elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with
 | 8 | 72.78 | 9.193 | 1.72916 / 54.7 | element 5 |
 | 9 | -52.946 | 0.462 | air |  |
 | 10 | 106.167 | 5.251 | 1.72916 / 54.7 | element 6 |
-| 11 | -233.65 | 4.604 | air |  |
+| 11 | -233.65 | d11 | air |  |
 | 12 | -276.552 | 2.925 | 1.79952 / 42.2 | element 7 |
 | 13 | 83.797 | 18.704 | air |  |
 | 14 | 173.549 | 10.327 | 1.717 / 47.9 | element 8 |
-| 15 | -114.597 | 80.893888 | air | to the image |
+| 15 | -114.597 | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,7 +71,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 6 in text.md |
+| f_1 | focal length | position 1 | 100 | mm | 0.5 | printed | lens table of Example 6 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 1 |  | 0.5 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -71,3 +82,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Position 2 is the setting for a magnification of 1. Its object distance is not printed; it is
+  calculated from the magnification.

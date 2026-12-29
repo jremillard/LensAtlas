@@ -30,7 +30,7 @@ A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic l
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.29 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

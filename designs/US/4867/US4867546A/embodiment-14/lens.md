@@ -33,7 +33,7 @@ of 52.98 degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
 - Half field: 52.985 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -54,10 +54,10 @@ of 52.98 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 2 | 0 | -9.8299E-02 |
-| 10 | 0 | -6.3525E-02 |
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 2 | 0 | -6.762E-02 | -9.8299E-02 |
+| 10 | 0 | 2.8784E-01 | -6.3525E-02 |
 
 ## Expected results
 

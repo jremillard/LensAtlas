@@ -1,8 +1,8 @@
-# Zoom lens, 12 elements, 72.45 to 192 mm, f/3.76 to 72.45
+# Zoom lens, 12 elements, 72.45 to 192 mm, f/3.76 to 4.77
 
-- lens: US4815829A/claim-15
+- lens: US4815829A/embodiment-9
 - source: US4815829A
-- example: Claim 15, in text.md
+- example: Embodiment 9, in text.md
 - type: zoom lens
 - elements: 12
 - surfaces: sphere
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 72.45 to 192
-- f_number: 3.76 to 72.45
+- f_number: 3.76 to 4.77
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Telephoto zoom lens system". It has 12
-elements with spherical surfaces only. The focal length is 72.45 to 192 mm at f/3.76 to 72.45. The
+elements with spherical surfaces only. The focal length is 72.45 to 192 mm at f/3.76 to 4.77. The
 table gives 3 positions.
 
 ## Conventions
@@ -30,16 +30,17 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d11 | d22 |
 |---|---|---|---|---|---|---|
 | 1 | 72.45 | 3.76 | not given | 1.86 | 18.52 | 44.558303 |
-| 2 | 118.25 | 4.77 | not given | 25.26 | 10.42 | 54.779356 |
-| 3 | 192 | 72.45 | not given | 37.66 | 1.93 | 74.144787 |
+| 2 | 118.25 | not given | not given | 25.26 | 10.42 | 54.779356 |
+| 3 | 192 | 4.77 | not given | 37.66 | 1.93 | 74.144787 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,9 +77,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 72.45 | mm | 0.29 | printed | lens table of Claim 15 in text.md |
-| f_2 | focal length | position 2 | 118.25 | mm | 0.473 | printed | lens table of Claim 15 in text.md |
-| f_3 | focal length | position 3 | 192 | mm | 0.768 | printed | lens table of Claim 15 in text.md |
+| f_1 | focal length | position 1 | 72.45 | mm | 0.29 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 118.25 | mm | 0.473 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 192 | mm | 0.768 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is in the third lens group, which begins with surface 12.
+- The numbers are those of claim 15, which repeats Embodiment 9.

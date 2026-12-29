@@ -30,7 +30,7 @@ field of 27.71 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.57 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 27.71 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -54,15 +54,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 75.26 | mm | 0.301 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
+- The back focus from the stop: 75.26.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 78.812). The
-  patent means something else, or the number was misread.

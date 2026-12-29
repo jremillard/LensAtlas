@@ -1,8 +1,8 @@
 # Camera lens, 7 elements, 200 mm, f/5.6
 
-- lens: US4840466A/lens-table-2
+- lens: US4840466A/example-1-with-auxiliary
 - source: US4840466A
-- example: Lens table 2, in text.md
+- example: Numerical Example 1 with auxiliary unit, in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere
@@ -60,8 +60,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 200 | mm | 0.8 | printed | lens table of Lens table 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 75.26 | mm | 0.301 | printed | lens table of Lens table 2 in text.md |
+| f | focal length |  | 200 | mm | 0.8 | printed | lens table of Numerical Example 1 with auxiliary unit in text.md |
+| bf | paraxial focus from the last surface of the table |  | 117.5 | mm | 0.47 | printed | lens table of Numerical Example 1 with auxiliary unit in text.md |
 
 ## Printed but not compared
 
@@ -72,5 +72,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 117.361). The
-  patent means something else, or the number was misread.
+- This is the master unit of Numerical Example 1 with its auxiliary unit behind it.

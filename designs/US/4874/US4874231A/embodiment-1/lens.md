@@ -5,36 +5,33 @@
 - example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 21
-- surfaces: sphere, odd asphere
+- surfaces: sphere
 - materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 12.8 to 67.5
 - f_number: 1.5
 - half_field_deg: 33.05 to 6.7
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Zoom lens". It has 21 elements and one aspheric
-surface. The focal length is 12.8 to 67.5 mm at f/1.5, with a half field of 33.05 to 6.7 degrees.
-The table gives 3 positions.
+A zoom lens by Nikon Corporation from the patent "Zoom lens". It has 21 elements. The focal length
+is 12.8 to 67.5 mm at f/1.5, with a half field of 33.05 to 6.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
-- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
-  distance from the axis. K is the usual conic constant (0 is a sphere).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 25. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d13 | d20 | d22 | d24 |
@@ -75,7 +72,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | -47.715 | d24 | air |  |
 | 25 | 63.154 | 12.5 | 1.60718 / 38.03 | element 14 |
 | 26 | -39.449 | 2 | 1.80824 / 46.54 | element 15 |
-| 27 | -143.65 | 10 | air | asphere |
+| 27 | -143.65 | 10 | air |  |
 | 28 | -52.49 | 2 | 1.69978 / 55.6 | element 16 |
 | 29 | 142.269 | 11 | air |  |
 | 30 | 215.187 | 10 | 1.51872 / 64.1 | element 17 |
@@ -92,10 +89,6 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 41 | infinity | 11.89 | air | to the image |
 
 Materials are index / Abbe number.
-
-| surface | K | A2 | A3 | A4 |
-|---|---|---|---|---|
-| 27 | 0 | 1.6906E-07 | -2.3358E-10 | 1.7495E-13 |
 
 ## Expected results
 
@@ -114,3 +107,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the claims put it between the fourth and the fifth lens unit.

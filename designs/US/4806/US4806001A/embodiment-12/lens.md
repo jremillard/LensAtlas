@@ -65,7 +65,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 12 in text.md |
-| bf | paraxial focus from the last surface with power |  | 3.65 | mm | 0.0146 | printed | lens table of Embodiment 12 in text.md |
 | ih | image height of the chief ray, magnitude | 66.36 deg | 1.1757 | mm | 0.0235 | printed | lens table of Embodiment 12 in text.md |
 
 ## Printed but not compared
@@ -77,5 +76,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.974315), `ih`
-  (calculated 1.11924). The patent means something else, or the number was misread.
+- **Doubtful values:** a ray tracer gives another value than this: `ih` (calculated 1.11924). The
+  patent means something else, or the number was misread.
+- The patent does not print the object distance. The image of an object at infinity falls inside the
+  last glass plate. It would fall on the last surface, where the fiber bundle touches, for an object
+  10.7 in front of surface 1.

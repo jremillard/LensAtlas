@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 5.56 mm
+# Zoom lens, 14 elements, 1 to 5.56 mm, f/1.6 to 2.4
 
 - lens: US4846563A/example-4
 - source: US4846563A
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 1 to 5.56
-- f_number: not given
-- half_field_deg: 23.8
+- f_number: 1.6 to 2.4
+- half_field_deg: 23.8 to 4.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens of large aperture ratio".
-It has 14 elements with spherical surfaces only. The focal length is 1 to 5.56 mm, with a half field
-of 23.8 degrees. The table gives 2 positions.
+It has 14 elements with spherical surfaces only. The focal length is 1 to 5.56 mm at f/1.6 to 2.4,
+with a half field of 23.8 to 4.5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,14 +31,14 @@ of 23.8 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 23.8 | 0.0885 | 1.5393 | 0.2326 | 1.145887 |
-| 2 | 5.56 | not given | not given | 1.5088 | 0.2583 | 0.0933 | 1.145752 |
+| 1 | 1 | 1.6 | 23.8 | 0.0885 | 1.5393 | 0.2326 | 1.145887 |
+| 2 | 5.56 | 2.4 | 4.5 | 1.5088 | 0.2583 | 0.0933 | 1.145752 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 3 | -10.2094 | 0.0118 | air |  |
 | 4 | 2.1229 | 0.362 | 1.60311 / 60.7 | element 3 |
 | 5 | 11.9548 | d5 | air |  |
-| 6 | 5.5715 | 0.063 | 1.6968 | element 4 |
+| 6 | 5.5715 | 0.063 | 1.6968 / 5.5 | element 4 |
 | 7 | 0.9186 | 0.2718 | air |  |
 | 8 | -1.1836 | 0.063 | 1.6968 / 55.5 | element 5 |
 | 9 | 1.1841 | 0.2282 | 1.84666 / 23.9 | element 6 |
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the Abbe number of surface 6 as 5.5. Surface 8 has the same index and 55.5, so
+  this is probably a misprint.

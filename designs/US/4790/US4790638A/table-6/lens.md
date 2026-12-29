@@ -30,7 +30,7 @@ f/4, with a half field of 15 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 15.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,3 +68,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the stop may be on the front side of the third lens component. Surface 5
+  is the plane there.
+- The table ends with a glass plate, 0.075 thick (index 1.5168, Abbe number 64.12), between surface
+  11 and the image. The distance to it is not printed, so it is left out here.

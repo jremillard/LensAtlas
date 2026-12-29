@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 35 mm, f/5.6
+# Camera lens, 7 elements, 35 mm, f/2.8
 
 - lens: US4871238A/example-1
 - source: US4871238A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 35
-- f_number: 5.6
-- half_field_deg: 17.2
+- f_number: 2.8
+- half_field_deg: 31.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Photographic optical device with variable
-magnification". It has 7 elements with spherical surfaces only. The focal length is 35 mm at f/5.6,
-with a half field of 17.2 degrees.
+magnification". It has 7 elements with spherical surfaces only. The focal length is 35 mm at f/2.8,
+with a half field of 31.7 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ with a half field of 17.2 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 17.2 degrees.
+- Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,9 +63,11 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The master unit alone: focal length 70, F/5.6, half field 17.2 degrees.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- This is the master lens unit, surfaces 1 to 7, with the first auxiliary unit behind it.
