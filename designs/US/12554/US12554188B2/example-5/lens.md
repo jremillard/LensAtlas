@@ -5,7 +5,7 @@
 - example: Working Example 5, tables 21 to 25
 - type: camera lens
 - elements: 8
-- surfaces: XY polynomial, even asphere, spherical, plane mirror, tilted and decentered
+- surfaces: XY polynomial, even asphere, sphere, mirror, tilted and decentered
 - materials: index and Abbe number
 - configurations: 1
 - object: finite

@@ -5335,6 +5335,9 @@ US/12181/US12181647B2/example-3,2024-12-31,freeform,"even asphere, XY polynomial
 US/12181/US12181654B2/example-1,2024-12-31,spheres only,sphere,0,,,,
 US/12181/US12181654B2/example-3,2024-12-31,spheres only,sphere,0,,,,
 US/12181/US12181654B2/example-4,2024-12-31,spheres only,sphere,0,,,,
+US/12181/US12181673B2/example-3,2024-12-31,other,"conic, even asphere, cylinder or toroid",12,10,4,4 6 8 10,-70
+US/12181/US12181673B2/example-7,2024-12-31,other,"conic, even asphere, anamorphic asphere",16,10,4,4 6 8 10,-0.579
+US/12181/US12181673B2/example-8,2024-12-31,other,"conic, even asphere, anamorphic asphere",16,10,4,4 6 8 10,-0.575
 US/12181/US12181730B2/embodiment-1,2024-12-31,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-90
 US/12181/US12181730B2/embodiment-10,2024-12-31,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,89.998
 US/12181/US12181730B2/embodiment-3,2024-12-31,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-90
@@ -6226,6 +6229,10 @@ US/12554/US12554178B2/example-5,2026-02-17,even asphere,even asphere,6,10,4,4 6 
 US/12554/US12554178B2/example-6,2026-02-17,even asphere,even asphere,6,10,4,4 6 8 10,
 US/12554/US12554178B2/example-7,2026-02-17,even asphere,even asphere,2,10,4,4 6 8 10,
 US/12554/US12554178B2/example-8,2026-02-17,even asphere,even asphere,2,10,4,4 6 8 10,
+US/12554/US12554188B2/example-1,2026-02-17,freeform,"conic, XY polynomial",3,6,9,2 4 6,-0.9081
+US/12554/US12554188B2/example-2,2026-02-17,freeform,"conic, XY polynomial",3,6,9,2 4 6,-0.8992
+US/12554/US12554188B2/example-3,2026-02-17,freeform,"conic, XY polynomial",3,6,9,2 4 6,-0.9807
+US/12554/US12554188B2/example-5,2026-02-17,freeform,"even asphere, XY polynomial",4,10,19,2 4 6 8 10,
 US/12560/US12560782B2/embodiment-1,2026-02-24,even asphere,"conic, even asphere",6,10,4,4 6 8 10,-58.7526
 US/12560/US12560782B2/embodiment-2,2026-02-24,even asphere,"conic, even asphere",6,10,4,4 6 8 10,-78.0509
 US/12560/US12560782B2/embodiment-3,2026-02-24,even asphere,"conic, even asphere",6,10,4,4 6 8 10,-55.8542
