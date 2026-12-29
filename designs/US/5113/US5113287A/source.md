@@ -1,0 +1,22 @@
+# Compact zoom lens with positive power front lens group and negative power rear lens group
+
+- source: US5113287A
+- kind: patent
+- country: US
+- number: 5113287
+- inventor: Hiroki Nakayama
+- owner: Canon Kabushiki Kaisha
+- published: 1992-05-12
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5113287)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)
+- [example-3](example-3/lens.md)
+- [example-6](example-6/lens.md)

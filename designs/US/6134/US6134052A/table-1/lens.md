@@ -1,0 +1,86 @@
+# Eyepiece, 4 elements, 11.34 to 5.82 mm
+
+- lens: US6134052A/table-1
+- source: US6134052A
+- example: Table 1, in text.md
+- type: eyepiece
+- elements: 4
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 11.34 to 5.82
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Variable-power type
+observational optical system and a variable-power type eyepiece lens system". It has 4 elements and
+2 aspheric surfaces. The focal length is 11.34 to 5.82 mm. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d3 | d5 | d7 |
+|---|---|---|---|---|---|---|
+| 1 | 11.34 | not given | not given | 8.145 | 6.048 | -2.267051 |
+| 2 | 7.7 | not given | not given | 4.939 | 12.084 | -5.167465 |
+| 3 | 5.82 | not given | not given | 1.634 | 16.844 | -6.649354 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 14.128 | 1.5 | 1.78472 / 25.7 | element 1 |
+| 2 | 8.873 | 4.7 | 1.51633 / 64.1 | element 2 |
+| 3 | -26.65 | d3 | air |  |
+| 4 | 12.889 | 4.4 | 1.49176 / 57.4 | element 3 |
+| 5 | -12.889 | d5 | air | asphere |
+| 6 | -30.141 | 1.35 | 1.49176 / 57.4 | element 4, asphere |
+| 7 | 9.584 | d7 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 5 | -1 | 4.902E-04 | -3.651E-06 | 2.94E-07 |
+| 6 | 0 | 3.348E-04 | -6.854E-06 | 2.94E-07 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 11.34 | mm | 0.0454 | printed | lens table of Table 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | -2.27 | mm | 0.00908 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 7.7 | mm | 0.051 | printed | lens table of Table 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | -5.17 | mm | 0.0207 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 5.82 | mm | 0.0233 | printed | lens table of Table 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | -6.65 | mm | 0.0266 | printed | lens table of Table 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

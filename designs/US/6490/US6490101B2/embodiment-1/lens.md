@@ -1,0 +1,101 @@
+# Zoom lens, 11 elements, 36 to 36.94 mm, f/3.6 to 4
+
+- lens: US6490101B2/embodiment-1
+- source: US6490101B2
+- example: Embodiment 1, in text.md
+- type: zoom lens
+- elements: 11
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 36 to 36.94
+- f_number: 3.6 to 4
+- half_field_deg: 44.8
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle lens system". It has
+11 elements and 2 aspheric surfaces. The focal length is 36 to 36.94 mm at f/3.6 to 4, with a half
+field of 44.8 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 16.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d12 | d20 |
+|---|---|---|---|---|---|
+| 1 | 36 | 3.6 | 44.8 | 11.274 | 57.800198 |
+| 2 | 36.11 | 3.65 | 44.8 | 10.321 | 57.850476 |
+| 3 | 36.94 | 4 | 44.8 | 3.464 | 58.221691 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 53.064 | 2.2 | 1.7725 / 49.6 | element 1 |
+| 2 | 23.194 | 10.016 | air |  |
+| 3 | 59.563 | 2 | 1.72916 / 54.7 | element 2 |
+| 4 | 24.124 | 0.4 | 1.527 / 43.7 | element 3 |
+| 5 | 20.3 | 12.107 | air | asphere |
+| 6 | 53.743 | 5.485 | 1.7552 / 27.5 | element 4 |
+| 7 | -1193.312 | 2.137 | air |  |
+| 8 | -192.777 | 11 | 1.51742 / 52.4 | element 5 |
+| 9 | -24.211 | 2 | 1.804 / 46.6 | element 6 |
+| 10 | -760.091 | 0.165 | air |  |
+| 11 | -440.523 | 8.739 | 1.51823 / 59 | element 7 |
+| 12 | -29.12 | d12 | air |  |
+| 13 | 35.438 | 5.24 | 1.48749 / 70.2 | element 8 |
+| 14 | -61.231 | 1.5 | 1.84666 / 23.8 | element 9 |
+| 15 | -132.245 | 9.424 | air |  |
+| 16 | infinity | 12.318 | air | stop in the patent, stop |
+| 17 | 97.265 | 1.492 | 1.84666 / 23.8 | 16 in the patent, element 10 |
+| 18 | 47.378 | 0.949 | air | 17 in the patent |
+| 19 | 182.535 | 2.752 | 1.58636 / 60.9 | 18 in the patent, element 11 |
+| 20 | -97.141 | d20 | air | 19 in the patent, asphere, to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 5 | -1 | 3.06E-06 | 2.868E-09 | -1.268E-11 |
+| 20 | 0 | 7.658E-06 | 9.964E-09 | 2.314E-11 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 57.8 | mm | 0.231 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 36.11 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 58.75 | mm | 0.235 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 36.94 | mm | 0.148 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 65.61 | mm | 0.262 | printed | lens table of Embodiment 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 57.8505),
+  `bf_3` (calculated 58.2217). The patent means something else, or the number was misread.

@@ -1,0 +1,21 @@
+# Variable focal length optical system
+
+- source: US5999329A
+- kind: patent
+- country: US
+- number: 5999329
+- inventor: Motoyuki Ohtake
+- owner: Nikon Corporation
+- published: 1999-12-07
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5999329)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [table-7](table-7/lens.md)

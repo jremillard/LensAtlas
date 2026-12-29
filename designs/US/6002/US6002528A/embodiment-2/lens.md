@@ -1,0 +1,108 @@
+# Zoom lens, 20 elements, 1 to 12.6 mm, f/1.85 to 2
+
+- lens: US6002528A/embodiment-2
+- source: US6002528A
+- example: Embodiment 2, in text.md
+- type: zoom lens
+- elements: 20
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 1 to 12.6
+- f_number: 1.85 to 2
+- half_field_deg: 30.05
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements with spherical
+surfaces only. The focal length is 1 to 12.6 mm at f/1.85 to 2, with a half field of 30.05 degrees.
+The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 18.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d14 | d17 | d38 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.85 | 30.05 | 0.07 | 4.85 | 0.21 | 0.5872 |
+| 2 | 3.25 | not given | not given | 3.1 | 1.39 | 0.64 | 0.585128 |
+| 3 | 12.6 | 2 | not given | 4.81 | 0.16 | 0.15 | 0.590399 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 56.973 | 0.23 | 1.76168 / 27.5 | element 1 |
+| 2 | 8.329 | 1.2 | 1.49845 / 81.5 | element 2 |
+| 3 | -73.454 | 0.68 | air |  |
+| 4 | 10.984 | 0.96 | 1.62032 / 63.4 | element 3 |
+| 5 | -35.892 | 0.02 | air |  |
+| 6 | 5.815 | 0.65 | 1.69979 / 55.5 | element 4 |
+| 7 | 12.668 | d7 | air |  |
+| 8 | 10.568 | 0.11 | 1.88814 / 40.8 | element 5 |
+| 9 | 2.047 | 0.39 | air |  |
+| 10 | 12.973 | 0.08 | 1.80811 / 46.6 | element 6 |
+| 11 | 4.987 | 0.46 | air |  |
+| 12 | -1.98 | 0.08 | 1.77621 / 49.6 | element 7 |
+| 13 | 4.859 | 0.34 | 1.93306 / 21.3 | element 8 |
+| 14 | -5.305 | d14 | air |  |
+| 15 | -2.759 | 0.09 | 1.77621 / 49.6 | element 9 |
+| 16 | 3.082 | 0.36 | 1.81265 / 25.4 | element 10 |
+| 17 | -82.751 | d17 | air |  |
+| 18 | infinity | 0.24 | air | stop |
+| 19 | 23.259 | 0.36 | 1.72793 / 38 | element 11 |
+| 20 | -4.749 | 0.02 | air |  |
+| 21 | 6.47 | 0.36 | 1.62032 / 63.4 | element 12 |
+| 22 | -11.349 | 0.02 | air |  |
+| 23 | 4.663 | 0.61 | 1.48915 / 70.2 | element 13 |
+| 24 | -3.565 | 0.17 | 1.83932 / 37.2 | element 14 |
+| 25 | 12.185 | 1.58 | air |  |
+| 26 | -112.08 | 0.36 | 1.50349 / 56.4 | element 15 |
+| 27 | -4.73 | 0.02 | air |  |
+| 28 | 21.834 | 0.15 | 1.83932 / 37.2 | element 16 |
+| 29 | 1.785 | 0.77 | 1.50349 / 56.4 | element 17 |
+| 30 | -8.612 | 0.02 | air |  |
+| 31 | 5.602 | 0.84 | 1.51825 / 64.2 | element 18 |
+| 32 | -2.021 | 0.15 | 1.80811 / 46.6 | element 19 |
+| 33 | -107.805 | 0.03 | air |  |
+| 34 | 7.611 | 0.79 | 1.50349 / 56.4 | element 20 |
+| 35 | -2.495 | 0.53 | air |  |
+| 36 | infinity | 3.16 | 1.60718 / 38 |  |
+| 37 | infinity | 1.71 | 1.51825 / 64.2 |  |
+| 38 | infinity | d38 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 3.25 | mm | 0.013 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 12.6 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

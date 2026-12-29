@@ -1,0 +1,20 @@
+# Zoom lens system
+
+- source: US4572620A
+- kind: patent
+- country: US
+- number: 4572620
+- inventor: Juro Kikuchi
+- owner: Olympus Optical Co., Ltd.
+- published: 1986-02-25
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4572620)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)

@@ -1,0 +1,45 @@
+# Compact size zoom lens system
+
+- source: US5327290A
+- kind: patent
+- country: US
+- number: 5327290
+- inventor: Akira Fukushima and others
+- owner: Minolta Camera Kabushiki Kaisha
+- published: 1994-07-05
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5327290)
+
+## Lenses in this file
+
+- [example-5](example-5/lens.md)
+- [example-6](example-6/lens.md)
+- [example-7](example-7/lens.md)
+- [example-8](example-8/lens.md)
+- [example-9](example-9/lens.md)
+- [example-10](example-10/lens.md)
+- [example-12](example-12/lens.md)
+- [example-13](example-13/lens.md)
+- [example-14](example-14/lens.md)
+- [example-15](example-15/lens.md)
+- [example-28](example-28/lens.md)
+- [example-29](example-29/lens.md)
+- [example-30](example-30/lens.md)
+- [example-31](example-31/lens.md)
+- [example-32](example-32/lens.md)
+- [example-33](example-33/lens.md)
+- [example-34](example-34/lens.md)
+- [example-35](example-35/lens.md)
+- [example-36](example-36/lens.md)
+- [example-37](example-37/lens.md)
+- [example-38](example-38/lens.md)
+- [example-39](example-39/lens.md)
+- [example-40](example-40/lens.md)
+- [example-41](example-41/lens.md)
+- [example-42](example-42/lens.md)
+- [example-43](example-43/lens.md)

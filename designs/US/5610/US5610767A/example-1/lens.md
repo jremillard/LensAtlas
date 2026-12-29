@@ -1,0 +1,91 @@
+# Zoom lens, 6 elements, 29 to 48.5 mm, f/4.7 to 7.8
+
+- lens: US5610767A/example-1
+- source: US5610767A
+- example: Example 1, in text.md
+- type: zoom lens
+- elements: 6
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 29 to 48.5
+- f_number: 4.7 to 7.8
+- half_field_deg: 36 to 24.1
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system with small
+numbers of lenses and wide viewing angle". It has 6 elements and 2 aspheric surfaces. The focal
+length is 29 to 48.5 mm at f/4.7 to 7.8, with a half field of 36 to 24.1 degrees. The table gives 3
+positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d11 |
+|---|---|---|---|---|---|
+| 1 | 29 | 4.7 | 36 | 6.42 | 11.978834 |
+| 2 | 35 | 5.6 | 31.4 | 5.08 | 17.539149 |
+| 3 | 48.5 | 7.8 | 24.1 | 3.28 | 30.012586 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -17.714 | 1.68 | 1.8061 / 40.9 | element 1 |
+| 2 | -39.104 | 1 | air |  |
+| 3 | -34.131 | 2.5 | 1.58547 / 29.9 | element 2, asphere |
+| 4 | -23.32 | 0.3 | air |  |
+| 5 | 18.714 | 3.29 | 1.53172 / 48.9 | element 3 |
+| 6 | -5.33 | 2.86 | 1.80518 / 25.4 | element 4 |
+| 7 | -9.149 | d7 | air |  |
+| 8 | -33.357 | 2.09 | 1.58547 / 29.9 | element 5, asphere |
+| 9 | -15.058 | 3.17 | air |  |
+| 10 | -6.719 | 1.5 | 1.8061 / 40.9 | element 6 |
+| 11 | -35.809 | d11 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | 0 | -1.4087376E-04 | 3.2574759E-06 | -2.6532592E-08 |
+| 8 | 0 | 1.6400036E-04 | 2.1033652E-06 | 4.4907553E-08 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 12 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 17.57 | mm | 0.0703 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 30.11 | mm | 0.12 | printed | lens table of Example 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

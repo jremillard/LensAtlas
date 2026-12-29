@@ -1,0 +1,21 @@
+# Zoom lens and camera system
+
+- source: US6545818B2
+- kind: patent
+- country: US
+- number: 6545818
+- inventor: Fumiaki Usui and others
+- owner: Canon Kabushiki Kaisha
+- published: 2003-04-08
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6545818)
+
+## Lenses in this file
+
+- [example-5](example-5/lens.md)
+- [example-6](example-6/lens.md)

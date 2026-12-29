@@ -1,0 +1,71 @@
+# Reproduction lens, 3 elements, 180 mm, f/10
+
+- lens: US5204780A/table-2
+- source: US5204780A
+- example: Table 2, in text.md
+- type: reproduction lens
+- elements: 3
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 180
+- f_number: 10
+- half_field_deg: 22.6
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A reproduction lens by Minolta Camera Kabushiki Kaisha from the patent "Lens system for a copying
+machine". It has 3 elements and one aspheric surface. The focal length is 180 mm at f/10, with a
+half field of 22.6 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 22.6 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 30.63 | 6 | 1.762 / 40.4 | element 1 |
+| 2 | 60.85 | 1.99 | air |  |
+| 3 | -314.28 | 1.59 | 1.584 / 31 | element 2, asphere |
+| 4 | 31.6 | 6.48 | air |  |
+| 5 | 150.13 | 3.71 | 1.6783 / 49 | element 3 |
+| 6 | -104.14 | 163.143699 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 3 | 0 | 3.1706E-07 | -3.3081E-09 | 3.8113E-11 | -3.4801E-13 | 1.6932E-15 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Table 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

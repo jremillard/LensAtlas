@@ -1,0 +1,20 @@
+# Zoom lens and photographing system
+
+- source: US6965481B2
+- kind: patent
+- country: US
+- number: 6965481
+- inventor: Yasuyuki Tomita and others
+- owner: Canon Kabushiki Kaisha
+- published: 2005-11-15
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6965481)
+
+## Lenses in this file
+
+- [embodiment-6](embodiment-6/lens.md)

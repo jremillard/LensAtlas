@@ -1,0 +1,87 @@
+# Zoom lens, 13 elements, 1 mm, f/1.85
+
+- lens: US5739961A/example-10
+- source: US5739961A
+- example: Example 10, in text.md
+- type: zoom lens
+- elements: 13
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 1
+- f_number: 1.85
+- half_field_deg: 34.9
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 13 elements with spherical
+surfaces only. The focal length is 1 mm at f/1.85, with a half field of 34.9 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 34.9 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -22.354 | 0.26 | 1.84666 / 23.8 | element 1 |
+| 2 | 5.376 | 1.23 | 1.51742 / 52.4 | element 2 |
+| 3 | -12.734 | 0.04 | air |  |
+| 4 | 15.398 | 0.65 | 1.60342 / 38 | element 3 |
+| 5 | -18.466 | 0.04 | air |  |
+| 6 | 4.777 | 0.87 | 1.60342 / 38 | element 4 |
+| 7 | -977.699 | 0.17 | air |  |
+| 8 | 6.447 | 0.17 | 1.7725 / 49.6 | element 5 |
+| 9 | 1.112 | 0.62 | air |  |
+| 10 | -2.134 | 0.15 | 1.6968 / 55.5 | element 6 |
+| 11 | 2.771 | 0.04 | air |  |
+| 12 | 2.435 | 0.44 | 1.84666 / 23.8 | element 7 |
+| 13 | -16.915 | 4.48 | air |  |
+| 14 | infinity | 0.33 | air | stop |
+| 15 | 5.693 | 0.65 | 1.63854 / 55.4 | element 8 |
+| 16 | -5.861 | 0.03 | air |  |
+| 17 | 3.664 | 0.7 | 1.56732 / 42.8 | element 9 |
+| 18 | -41.762 | 0.13 | air |  |
+| 19 | -4.724 | 0.17 | 1.69895 / 30.1 | element 10 |
+| 20 | 6.276 | 1.73 | air |  |
+| 21 | 3.722 | 0.17 | 1.84666 / 23.8 | element 11 |
+| 22 | 1.871 | 0.85 | 1.51633 / 64.2 | element 12 |
+| 23 | -5.448 | 0.03 | air |  |
+| 24 | 6.399 | 0.54 | 1.51633 / 64.2 | element 13 |
+| 25 | -9.08 | 1.09 | air |  |
+| 26 | infinity | 1.09 | 1.51633 / 64.2 |  |
+| 27 | infinity | 0.907683 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 10 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
+- The space after surface 7, 13, 20 of the patent is variable. The lens is given at one setting
+  only, the first that the patent prints.
