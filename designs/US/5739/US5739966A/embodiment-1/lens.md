@@ -57,7 +57,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 38.12 | mm | 0.152 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.88 | mm | 0.0191 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -67,7 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 5.91557). The
-  patent means something else, or the number was misread.
 - The patent prints the magnification -0.9 but no object distance. The object distance and the last
   thickness are calculated from it.

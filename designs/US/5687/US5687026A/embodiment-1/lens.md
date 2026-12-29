@@ -101,3 +101,6 @@ Materials are index / Abbe number.
   `bf_3` (calculated 320.568). The patent means something else, or the number was misread.
 - Stop: the text puts it between the first and the second lens group; surface 15 is the plane
   surface there and moves with the second group.
+- Bf: the patent prints the same back focus for all focal lengths. It fits only the shortest one.
+  The first group is fixed and the third one moves, and with the calculated back focus the total
+  length is the same at every position, so the printed value for the other positions is a misprint.
