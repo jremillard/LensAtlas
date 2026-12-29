@@ -7,7 +7,7 @@
 - elements: 19
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 6
 - object: finite
 - focal_length_mm: 14.9 to 101.8
 - f_number: 2 to 3.8
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Zoom lens". It has 19 elements with spherical
 surfaces only. The focal length is 14.9 to 101.8 mm at f/2 to 3.8, with a half field of 20.25 to
-3.33 degrees. The table gives 2 positions.
+3.33 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -38,7 +38,11 @@ surfaces only. The focal length is 14.9 to 101.8 mm at f/2 to 3.8, with a half f
 | position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d25 | d34 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 14.9 | 2 | 20.25 | 0.244 | 43.831 | 1.598 | 10.295 | 39.671 |
-| 2 | 101.8 | 3.8 | 3.33 | 17.07 | 6.66 | 30.152 | 2.086 | 39.671 |
+| 2 | not given | not given | not given | 3.118 | 38.671 | 4.685 | 9.495 | 39.671 |
+| 3 | not given | not given | not given | 8.655 | 28.133 | 11.262 | 7.919 | 39.671 |
+| 4 | not given | not given | not given | 10.766 | 23.51 | 14.727 | 6.964 | 39.671 |
+| 5 | not given | not given | not given | 14.717 | 13.925 | 22.432 | 4.894 | 39.671 |
+| 6 | 101.8 | 3.8 | 3.33 | 17.07 | 6.66 | 30.152 | 2.086 | 39.671 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +92,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 101.8 | mm | 0.407 | printed | lens table of Embodiment 7 in text.md |
+| f_6 | focal length | position 6 | 101.8 | mm | 0.407 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -102,3 +106,4 @@ Materials are index / Abbe number.
   only, the first that the patent prints.
 - The patent prints the spaces also for some magnifications in between. Their focal lengths are not
   printed, so only the two ends are given here.
+- The patent prints no focal length for position 2 and 3 and 4 and 5.

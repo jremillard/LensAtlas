@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 4 to 7.6
 - f_number: 2.33 to 3.17
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking lens device". It has 5 elements and 4
-aspheric surfaces. The focal length is 4 to 7.6 mm at f/2.33 to 3.17. The table gives 2 positions.
+aspheric surfaces. The focal length is 4 to 7.6 mm at f/2.33 to 3.17. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,6 +40,7 @@ aspheric surfaces. The focal length is 4 to 7.6 mm at f/2.33 to 3.17. The table 
 |---|---|---|---|---|---|---|
 | 1 | 4 | 2.33 | not given | 9.395 | 2.61 | 1.655793 |
 | 2 | 7.6 | 3.17 | not given | 3.158 | 6.724 | 1.659881 |
+| 3 | 11.5 | 4.1 | not given | 0.8 | 11.204 | 1.665325 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4 | mm | 0.051 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 7.6 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 11.5 | mm | 0.051 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 

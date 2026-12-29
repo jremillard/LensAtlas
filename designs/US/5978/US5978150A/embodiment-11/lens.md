@@ -7,7 +7,7 @@
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 6
 - object: finite
 - focal_length_mm: 14.9 to 84.6
 - f_number: 2 to 3.3
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Zoom lens". It has 17 elements with spherical
 surfaces only. The focal length is 14.9 to 84.6 mm at f/2 to 3.3, with a half field of 20.25 to 3.92
-degrees. The table gives 2 positions.
+degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -38,7 +38,11 @@ degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d24 | d31 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 14.9 | 2 | 20.25 | 0.668 | 47.038 | 2.969 | 10.892 | 36.436 |
-| 2 | 84.6 | 3.3 | 3.92 | 18.794 | 10.498 | 25.959 | 6.315 | 36.436 |
+| 2 | not given | not given | not given | 4.082 | 41.533 | 5.625 | 10.327 | 36.436 |
+| 3 | not given | not given | not given | 10.156 | 30.65 | 11.733 | 9.029 | 36.436 |
+| 4 | not given | not given | not given | 12.582 | 25.725 | 14.906 | 8.354 | 36.436 |
+| 5 | not given | not given | not given | 16.897 | 15.624 | 22.254 | 6.792 | 36.436 |
+| 6 | 84.6 | 3.3 | 3.92 | 18.794 | 10.498 | 25.959 | 6.315 | 36.436 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +89,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 11 in text.md |
-| f_2 | focal length | position 2 | 84.6 | mm | 0.338 | printed | lens table of Embodiment 11 in text.md |
+| f_6 | focal length | position 6 | 84.6 | mm | 0.338 | printed | lens table of Embodiment 11 in text.md |
 
 ## Printed but not compared
 
@@ -99,5 +103,6 @@ Materials are index / Abbe number.
   only, the first that the patent prints.
 - The patent prints the spaces also for some magnifications in between. Their focal lengths are not
   printed, so only the two ends are given here.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 85.1723). The
+- **Doubtful values:** a ray tracer gives other values than these: `f_6` (calculated 85.1723). The
   patent means something else, or the number was misread.
+- The patent prints no focal length for position 2 and 3 and 4 and 5.

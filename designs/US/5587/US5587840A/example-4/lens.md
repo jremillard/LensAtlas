@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 29 to 101.45
 - f_number: 5.7 to 9.7
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 5 elements and 3 aspheric
 surfaces. The focal length is 29 to 101.45 mm at f/5.7 to 9.7, with a half field of 36.75 to 12.05
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,8 @@ degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d2 | d4 | d9 | d11 |
 |---|---|---|---|---|---|---|---|
 | 1 | 29 | 5.7 | 36.75 | 0.5 | 3.35 | 12.62 | 5.867111 |
-| 2 | 101.45 | 9.7 | 12.05 | 13.59 | 15.31 | 2 | 58.238661 |
+| 2 | not given | not given | not given | 9.16 | 11.63 | 5.52 | 26.642262 |
+| 3 | 101.45 | 9.7 | 12.05 | 13.59 | 15.31 | 2 | 58.238661 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 101.45 | mm | 0.406 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 101.45 | mm | 0.406 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints no focal length for position 2.

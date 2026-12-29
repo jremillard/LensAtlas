@@ -7,7 +7,7 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 77.6
 - f_number: 4.1 to 5.75
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens of two-unit construction". It has 6
 elements and one aspheric surface. The focal length is 36 to 77.6 mm at f/4.1 to 5.75, with a half
-field of 32.1 to 15.4 degrees. The table gives 2 positions.
+field of 32.1 to 15.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,8 @@ field of 32.1 to 15.4 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d4 | d12 |
 |---|---|---|---|---|---|
 | 1 | 36 | 4.1 | 32.1 | 24.2859 | 45.29822 |
-| 2 | 77.6 | 5.75 | 15.4 | 0.99581 | 76.04566 |
+| 2 | not given | not given | not given | 12.12124 | 55.645997 |
+| 3 | 77.6 | 5.75 | 15.4 | 0.99581 | 76.04566 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,9 +74,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 77.6 | mm | 0.31 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 77.6 | mm | 0.31 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 45.29808 | mm | 0.181 | printed | lens table of Embodiment 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 76.04525 | mm | 0.304 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 76.04525 | mm | 0.304 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +90,4 @@ Materials are index / Abbe number.
 - Stop: the text puts it 0.3 in front of the fourth lens.
 - The patent also prints spaces for a medium position without its focal length: d4 = 12.12124, back
   focus 55.64578. They give a focal length of 50.0 mm.
+- The patent prints no focal length for position 2.
