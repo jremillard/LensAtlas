@@ -1,4 +1,4 @@
-# Zoom lens with a folding prism, 3.33 to 12.4 mm
+# Zoom lens with a folding prism, 4.1 to 12.4 mm
 
 - lens: US7123425B2/embodiment-4
 - source: US7123425B2
