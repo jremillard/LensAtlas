@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.2 to 67.95
 - f_number: 4.6 to 5.7
-- half_field_deg: 16.2 to 8.5
+- half_field_deg: 32.4 to 17
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Small three-unit zoom lens". It has 9
 elements with spherical surfaces only. The focal length is 36.2 to 67.95 mm at f/4.6 to 5.7, with a
-half field of 16.2 to 8.5 degrees. The table gives 3 positions.
+half field of 32.4 to 17 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,9 +37,9 @@ half field of 16.2 to 8.5 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 36.2 | 4.6 | 16.2 | 1.8 | 18.6 | 23.666388 |
-| 2 | 49.58 | 5.2 | 11.75 | 7.67 | 9.92 | 26.494961 |
-| 3 | 67.95 | 5.7 | 8.5 | 13.54 | 1.39 | 29.007652 |
+| 1 | 36.2 | 4.6 | 32.4 | 1.8 | 18.6 | 23.666388 |
+| 2 | 49.58 | 5.2 | 23.5 | 7.67 | 9.92 | 26.494961 |
+| 3 | 67.95 | 5.7 | 17 | 13.54 | 1.39 | 29.007652 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints "2ω = 32.4 ~ 23.5 ~ 17.0" for this example only. With the same focal
+  lengths the other examples print these numbers as ω, so they are taken as half fields.

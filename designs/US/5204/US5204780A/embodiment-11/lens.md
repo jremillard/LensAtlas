@@ -39,12 +39,12 @@ half field of 22.6 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 36.68 | 7.7 | 1.7859 / 43.9 | element 1 |
-| 2 | 168.75 | 3.8 | air |  |
-| 3 | -629.34 | 2 | 1.584 / 31 | element 2 |
-| 4 | 30.36 | 18.16 | air |  |
-| 5 | 194.91 | 5 | 1.4914 / 57.8 | element 3 |
-| 6 | -136.29 | 144.482187 | air | to the image |
+| 1 | 38.19 | 7.7 | 1.8205 / 43 | element 1 |
+| 2 | 152.57 | 3.8 | air |  |
+| 3 | -909.8 | 2 | 1.584 / 31 | element 2 |
+| 4 | 31.56 | 18.44 | air |  |
+| 5 | 198.1 | 5 | 1.4914 / 47.8 | element 3 |
+| 6 | -142.54 | 144.537903 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,4 +61,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

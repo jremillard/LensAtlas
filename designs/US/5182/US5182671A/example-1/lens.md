@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 35.7 to 77.1
 - f_number: 3.5 to 6
-- half_field_deg: 15.65 to 31.2
+- half_field_deg: 31.2 to 15.65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Variable magnification optical system having
 a capability of stabilizing the image". It has 9 elements with spherical surfaces only. The focal
-length is 35.7 to 77.1 mm at f/3.5 to 6, with a half field of 15.65 to 31.2 degrees. The table gives
+length is 35.7 to 77.1 mm at f/3.5 to 6, with a half field of 31.2 to 15.65 degrees. The table gives
 3 positions.
 
 ## Conventions
@@ -39,9 +39,9 @@ length is 35.7 to 77.1 mm at f/3.5 to 6, with a half field of 15.65 to 31.2 degr
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d18 |
 |---|---|---|---|---|---|---|
-| 1 | 35.7 | 3.5 | 15.65 | 25.99 | 7.7 | 22.522707 |
+| 1 | 35.7 | 3.5 | 31.2 | 25.99 | 7.7 | 22.522707 |
 | 2 | 49.6 | not given | not given | 15.99 | 4.62 | 35.571087 |
-| 3 | 77.1 | 6 | 31.2 | 0.8 | 3.72 | 51.60068 |
+| 3 | 77.1 | 6 | 15.65 | 0.8 | 3.72 | 51.60068 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints the two values in the opposite order to the focal lengths.

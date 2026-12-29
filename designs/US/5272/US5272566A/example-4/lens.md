@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Varifocal lens system". It has 8 elements
-and 3 aspheric surfaces. The focal length is 36 to 102 mm at f/3.5 to 5.5, with a half field of
+and 2 aspheric surfaces. The focal length is 36 to 102 mm at f/3.5 to 5.5, with a half field of
 30.17 to 11.83 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -168.4099 | 1 | air |  |
 | 8 | infinity | 1.9091 | air | stop |
 | 9 | 17.1643 | 2.195 | 1.80518 / 25.43 | element 5 |
-| 10 | 10.0237 | 6.141 | 1.617 / 62.79 | element 6, asphere |
+| 10 | 10.0237 | 6.141 | 1.617 / 62.79 | element 6 |
 | 11 | -21.3724 | d11 | air | asphere |
 | 12 | -20.9178 | 3 | 1.84666 / 23.78 | element 7 |
 | 13 | -15.4328 | 2 | air |  |
@@ -69,7 +69,6 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 10 | 0 | 6.5545E-05 | 6.5835E-08 | -2.1976E-09 | 2.9368E-11 |
 | 11 | 0 | 5.6732E-05 | -6.5198E-08 | 2.9621E-09 | -1.7515E-11 |
 | 15 | 0 | -1.8266E-05 | 6.1242E-08 | 1.2954E-10 | 1.2953E-13 |
 

@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 10 to 19.055
 - f_number: 4.91
 - half_field_deg: not given
+- magnification: -0.0226 to -0.0452
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Imaging optical system for
 endoscopes". It has 7 elements with spherical surfaces only. The focal length is 10 to 19.055 mm at
-f/4.91. The table gives 2 positions.
+f/4.91. It is used at a magnification of -0.0226 to -0.0452. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +30,16 @@ f/4.91. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 443.5377 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d5 | d8 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 10 | 4.913 | not given | 1.356 | 2.979 | 5.806718 |
-| 2 | 19.055 | 4.913 | not given | 3.847 | 0.488 | 5.171687 |
+| 1 | 10 | 4.913 | not given | 1.356 | 2.979 | 6.032843 |
+| 2 | 19.055 | 4.913 | not given | 3.847 | 0.488 | 6.033433 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,3 +81,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

@@ -8,17 +8,19 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.65
 - half_field_deg: not given
+- magnification: -0.0683
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system for
-endoscopes". It has 3 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.65.
+endoscopes". It has 3 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.65. It is
+used at a magnification of -0.0683.
 
 ## Conventions
 
@@ -30,11 +32,11 @@ endoscopes". It has 3 elements and 2 aspheric surfaces. The focal length is 1 mm
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 13.7931 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -46,14 +48,14 @@ endoscopes". It has 3 elements and 2 aspheric surfaces. The focal length is 1 mm
 | 4 | 4.2005 | 2.0518 | 1.72916 / 54.68 | element 2 |
 | 5 | -1.7829 | 0.2586 | air |  |
 | 6 | 1.6724 | 2.7953 | 1.51633 / 64.15 | element 3, asphere |
-| 7 | infinity | -0.060699 | air | to the image |
+| 7 | infinity | 0.007597012 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | 0 | -2.9785E-03 | -1.9872E-03 |
-| 6 | 0 | -5.7663E-03 | -8.8319E-04 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 3.9785E-02 | -2.9785E-03 | -1.9872E-03 |
+| 6 | 0 | -5.6047E-02 | -5.7663E-03 | -8.8319E-04 |
 
 ## Expected results
 
@@ -70,3 +72,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

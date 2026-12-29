@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo K.K. from the patent "Imaging lens system". It has 2 elements
-and 2 aspheric surfaces. The focal length is 3.61 mm at f/4, with a half field of 39.6 degrees.
+and 3 aspheric surfaces. The focal length is 3.61 mm at f/4, with a half field of 39.6 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ and 2 aspheric surfaces. The focal length is 3.61 mm at f/4, with a half field o
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 4. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,7 +41,7 @@ and 2 aspheric surfaces. The focal length is 3.61 mm at f/4, with a half field o
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -4.444 | 1.007 | 1.5451 / 54.3 | element 1 |
+| 1 | -4.444 | 1.007 | 1.5451 / 54.3 | element 1, asphere |
 | 2 | 4.415 | 3.168 | air | asphere |
 | 3 | 1.941 | 4.612 | 1.5451 / 54.3 | element 2, asphere |
 | 4 | -265.553 | 1.8 | air |  |
@@ -52,8 +52,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | -1.1032 | 1.02554E-02 | -3.70471E-04 | 9.67851E-06 |
-| 3 | -1.1132 | 1.30254E-03 | 8.63731E-04 | 0 |
+| 1 | -0.1032 | 1.02554E-02 | -3.70471E-04 | 9.67851E-06 |
+| 2 | 0.6487 | -8.4268E-03 | 1.84347E-03 | -1.10813E-04 |
+| 3 | -1.132 | 1.30254E-03 | 8.63731E-04 | 0 |
 
 ## Expected results
 
@@ -70,3 +71,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts the stop diaphragm on a plane on the image side of the lens. It does not say
+  at what distance, so surface 4 next to it is used.

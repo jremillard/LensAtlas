@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 4.5
 - half_field_deg: 19.4
+- magnification: -0.2205
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Scanner lens for reading". It has 6
 elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with a half field of
-19.4 degrees.
+19.4 degrees. It is used at a magnification of -0.2205.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 504.7772 from surface 1.
+- Stop: 12.82 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -48,7 +49,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with
 | 7 | -119.305 | 6.38 | 1.755 / 52.3 | element 5 |
 | 8 | -30.28 | 3.83 | air |  |
 | 9 | -195.866 | 6.64 | 1.7725 / 49.6 | element 6 |
-| 10 | -53.767 | 64.496517 | air | to the image |
+| 10 | -53.767 | 86.55003 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,3 +69,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification as m = 0.2205 without a sign, and no object distance. The
+  object distance and the last thickness are calculated from it. The image is upside down, so it is
+  negative here.
+- Stop: the text puts the diaphragm between the second and the third lens group.
