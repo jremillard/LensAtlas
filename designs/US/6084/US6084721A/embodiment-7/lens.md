@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 9 to 359.67
 - f_number: 1.75 to 2.9
-- half_field_deg: 31.45 to 90.61
-- wavelength_um: 0.5876
+- half_field_deg: 31.45
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 24 elements with spherical
-surfaces only. The focal length is 9 to 359.67 mm at f/1.75 to 2.9, with a half field of 31.45 to
-90.61 degrees. The table gives 5 positions.
+surfaces only. The focal length is 9 to 359.67 mm at f/1.75 to 2.9, with a half field of 31.45
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
@@ -33,7 +33,7 @@ surfaces only. The focal length is 9 to 359.67 mm at f/1.75 to 2.9, with a half 
 - Stop: surface 26.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d18 | d25 | d44 |
@@ -42,7 +42,7 @@ surfaces only. The focal length is 9 to 359.67 mm at f/1.75 to 2.9, with a half 
 | 2 | 23.99 | not given | not given | 67.5 | 33.07 | 79.08 | 3.69 | 10.449354 |
 | 3 | 57.31 | not given | not given | 103.5 | 24.18 | 45.84 | 9.81 | 10.456363 |
 | 4 | 181.22 | not given | not given | 123 | 1.73 | 25.01 | 33.59 | 10.451982 |
-| 5 | 359.67 | 2.9 | 90.61 | 129.35 | 0.12 | 0.49 | 53.38 | 10.422774 |
+| 5 | 359.67 | 2.9 | not given | 129.35 | 0.12 | 0.49 | 53.38 | 10.422774 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

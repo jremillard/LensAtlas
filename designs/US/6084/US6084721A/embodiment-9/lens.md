@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 9 to 378.14
 - f_number: 1.75 to 2.9
-- half_field_deg: 31.45 to 90.39
-- wavelength_um: 0.5876
+- half_field_deg: 31.45
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 24 elements and one
-aspheric surface. The focal length is 9 to 378.14 mm at f/1.75 to 2.9, with a half field of 31.45 to
-90.39 degrees. The table gives 5 positions.
+aspheric surface. The focal length is 9 to 378.14 mm at f/1.75 to 2.9, with a half field of 31.45
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -35,7 +35,7 @@ aspheric surface. The focal length is 9 to 378.14 mm at f/1.75 to 2.9, with a ha
 - Stop: surface 26.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d18 | d25 | d44 |
@@ -44,7 +44,7 @@ aspheric surface. The focal length is 9 to 378.14 mm at f/1.75 to 2.9, with a ha
 | 2 | 22.9 | not given | not given | 60.36 | 20.71 | 94.99 | 7.72 | 10.450108 |
 | 3 | 58.59 | not given | not given | 98.36 | 18.16 | 51.93 | 15.33 | 10.448457 |
 | 4 | 180.78 | not given | not given | 120.16 | 1.96 | 25.89 | 35.76 | 10.455353 |
-| 5 | 378.14 | 2.9 | 90.39 | 127.8 | 0.26 | 0.36 | 55.36 | 10.429123 |
+| 5 | 378.14 | 2.9 | not given | 127.8 | 0.26 | 0.36 | 55.36 | 10.429123 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

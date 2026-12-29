@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 23.83 to 87.05
 - f_number: 5.7 to 9.9
-- half_field_deg: 35
+- half_field_deg: 36.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Three-group zoom lens". It has 9
 elements and 4 aspheric surfaces. The focal length is 23.83 to 87.05 mm at f/5.7 to 9.9, with a half
-field of 35 degrees. The table gives 2 positions.
+field of 36.8 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -35,12 +35,12 @@ field of 35 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 23.83 | 5.7 | 35 | 3 | 6.61 | 5.160678 |
+| 1 | 23.83 | 5.7 | 36.8 | 3 | 6.61 | 5.160678 |
 | 2 | 87.05 | 9.9 | not given | 10.1 | 1.6 | 51.425937 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

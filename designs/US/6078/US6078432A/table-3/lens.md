@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 23.26 to 86.84
 - f_number: 5.7 to 9.9
-- half_field_deg: 1
+- half_field_deg: 36.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens". It has 9 elements and 4
-aspheric surfaces. The focal length is 23.26 to 86.84 mm at f/5.7 to 9.9, with a half field of 1
+aspheric surfaces. The focal length is 23.26 to 86.84 mm at f/5.7 to 9.9, with a half field of 36.9
 degrees. The table gives 2 positions.
 
 ## Conventions
@@ -28,18 +28,19 @@ degrees. The table gives 2 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d15 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 23.26 | 5.7 | 1 | 3 | 1.3 | 7.11 | 4.24915 |
+| 1 | 23.26 | 5.7 | 36.9 | 3 | 1.3 | 7.11 | 4.24915 |
 | 2 | 86.84 | 9.9 | not given | 4.61 | 6.81 | 1.6 | 45.19878 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -72,10 +73,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 14 | 0.992637 | -1.145335E-04 | -6.579069E-07 | -8.636244E-09 | -5.264167E-11 |
-| 15 | 0.3608904 | 1.014806E-04 | 5.977515E-07 | 1.170074E-08 | 8.86074E-11 |
-| 16 | -0.9675773 | 5.422718E-05 | 7.209337E-07 | -1.660916E-09 | -1.584739E-10 |
-| 17 | 1.3265417 | -4.460307E-06 | -4.084715E-07 | -2.025643E-09 | 3.211308E-11 |
+| 14 | -0.007363 | -1.145335E-04 | -6.579069E-07 | -8.636244E-09 | -5.264167E-11 |
+| 15 | -0.6391096 | 1.014806E-04 | 5.977515E-07 | 1.170074E-08 | 8.86074E-11 |
+| 16 | -1.9675773 | 5.422718E-05 | 7.209337E-07 | -1.660916E-09 | -1.584739E-10 |
+| 17 | 0.3265417 | -4.460307E-06 | -4.084715E-07 | -2.025643E-09 | 3.211308E-11 |
 
 ## Expected results
 

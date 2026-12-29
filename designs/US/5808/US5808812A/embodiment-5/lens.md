@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39.33 to 101.33
 - f_number: 4.66 to 9.21
-- half_field_deg: 28.18 to 8
+- half_field_deg: 28.18 to 11.96
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements and 3
 aspheric surfaces. The focal length is 39.33 to 101.33 mm at f/4.66 to 9.21, with a half field of
-28.18 to 8 degrees. The table gives 3 positions.
+28.18 to 11.96 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ aspheric surfaces. The focal length is 39.33 to 101.33 mm at f/4.66 to 9.21, wit
 | position | focal length | F-number | half field (deg) | d8 | d12 |
 |---|---|---|---|---|---|
 | 1 | 39.33 | 4.66 | 28.18 | 16.94933 | 7.020862 |
-| 2 | 63.13 | 6.63 | 18.4 | 8.17692 | 28.123042 |
-| 3 | 101.33 | 9.21 | 8 | 2.7119 | 61.992799 |
+| 2 | 63.13 | 6.63 | 18.48 | 8.17692 | 28.123042 |
+| 3 | 101.33 | 9.21 | 11.96 | 2.7119 | 61.992799 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,9 +77,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 39.33 | mm | 0.157 | printed | lens table of Embodiment 5 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 7.02 | mm | 0.0281 | printed | lens table of Embodiment 5 in text.md |
 | f_2 | focal length | position 2 | 63.13 | mm | 0.253 | printed | lens table of Embodiment 5 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.02 | mm | 0.0316 | printed | lens table of Embodiment 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 28.12 | mm | 0.112 | printed | lens table of Embodiment 5 in text.md |
 | f_3 | focal length | position 3 | 101.33 | mm | 0.405 | printed | lens table of Embodiment 5 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 7.02 | mm | 0.0507 | printed | lens table of Embodiment 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 61.99 | mm | 0.248 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +90,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 28.123),
-  `bf_3` (calculated 61.9928). The patent means something else, or the number was misread.

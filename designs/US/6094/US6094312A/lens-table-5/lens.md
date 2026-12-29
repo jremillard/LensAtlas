@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 19.48
 - f_number: 1.65 to 3.65
-- half_field_deg: not given
+- half_field_deg: 31 to 1.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Rear focusing zoom lens". It has 14 elements
-with spherical surfaces only. The focal length is 1 to 19.48 mm at f/1.65 to 3.65. The table gives 3
-positions.
+with spherical surfaces only. The focal length is 1 to 19.48 mm at f/1.65 to 3.65, with a half field
+of 31 to 1.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,14 @@ positions.
 - Stop: surface 13.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d18 | d21 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.65 | not given | 0.22 | 6.66 | 0.55 | 2.12 | 0.961005 |
+| 1 | 1 | 1.65 | 31 | 0.22 | 6.66 | 0.55 | 2.12 | 0.961005 |
 | 2 | 8.08 | not given | not given | 5.2 | 1.68 | 1.94 | 0.73 | 0.954886 |
-| 3 | 19.48 | 3.65 | not given | 6.6 | 0.28 | 0.01 | 2.67 | 0.96224 |
+| 3 | 19.48 | 3.65 | 1.75 | 6.6 | 0.28 | 0.01 | 2.67 | 0.96224 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

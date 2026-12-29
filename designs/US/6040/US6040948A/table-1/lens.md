@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100 to 153.8
 - f_number: 4.63 to 7.13
-- half_field_deg: 2.51
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Three-group zoom lens having a first
 positive refracting lens group, a second positive refracting lens group and a third negative
 refracting lens group". It has 10 elements with spherical surfaces only. The focal length is 100 to
-153.8 mm at f/4.63 to 7.13, with a half field of 2.51 degrees. The table gives 2 positions.
+153.8 mm at f/4.63 to 7.13. The table gives 2 positions.
 
 ## Conventions
 
@@ -33,12 +33,12 @@ refracting lens group". It has 10 elements with spherical surfaces only. The foc
 - Object at infinity.
 - Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d13 | d21 |
 |---|---|---|---|---|---|---|
-| 1 | 100 | 4.63 | 2.51 | 3.1 | 22.26 | 19.109662 |
+| 1 | 100 | 4.63 | not given | 3.1 | 22.26 | 19.109662 |
 | 2 | 153.8 | 7.13 | not given | 5.31 | 2.19 | 72.424624 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

@@ -12,7 +12,7 @@
 - focal_length_mm: 10 to 440
 - f_number: 1.75 to 3
 - half_field_deg: 28.81 to 0.71
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ degrees. The table gives 5 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: surface 16.
+- Stop: surface 27.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -67.492 | 1.8 | 1.77621 / 49.6 | element 7 |
 | 14 | 44.337 | 7.69 | 1.93306 / 21.3 | element 8 |
 | 15 | -488.583 | d15 | air |  |
-| 16 | infinity | d16 | air | stop |
+| 16 | infinity | d16 | air | plane that cuts the rim rays |
 | 17 | 226.274 | 8.27 | 1.49845 / 81.6 | element 9 |
 | 18 | -115.326 | 0.3 | air |  |
 | 19 | 191.88 | 2.5 | 1.67766 / 32.1 | element 10 |
@@ -75,7 +75,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | -273.984 | 0.2 | air |  |
 | 25 | 95.09 | 6 | 1.49845 / 81.6 | element 14 |
 | 26 | 270.414 | d26 | air |  |
-| 27 | infinity | 3.15 | air |  |
+| 27 | infinity | 3.15 | air | stop |
 | 28 | -54.007 | 1.8 | 1.79013 / 44.2 | element 15 |
 | 29 | 27.869 | 4.48 | 1.81265 / 25.4 | element 16 |
 | 30 | 100.309 | 5.99 | air |  |
@@ -116,3 +116,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent does not say that the indices are at the e line, it names the d line. But its glasses,
+  for example 1.49845 / 81.6, have the catalog values of the e line with the Abbe number of the d
+  line.
+- Stop: the patent calls surface 16 "Stop" and surface 27 "Iris". The text explains that the first
+  only cuts rim rays, so the iris is taken.

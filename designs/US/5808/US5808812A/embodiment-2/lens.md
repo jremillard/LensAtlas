@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39.33 to 101.34
 - f_number: 4.66 to 9.21
-- half_field_deg: 28.22 to 5
+- half_field_deg: 28.22 to 12.01
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements and 3
 aspheric surfaces. The focal length is 39.33 to 101.34 mm at f/4.66 to 9.21, with a half field of
-28.22 to 5 degrees. The table gives 3 positions.
+28.22 to 12.01 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,7 +28,6 @@ aspheric surfaces. The focal length is 39.33 to 101.34 mm at f/4.66 to 9.21, wit
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -41,8 +40,8 @@ aspheric surfaces. The focal length is 39.33 to 101.34 mm at f/4.66 to 9.21, wit
 | position | focal length | F-number | half field (deg) | d8 | d12 |
 |---|---|---|---|---|---|
 | 1 | 39.33 | 4.66 | 28.22 | 16.7794 | 6.782024 |
-| 2 | 63.13 | 6.63 | 18.6 | 8.11182 | 28.7004 |
-| 3 | 101.34 | 9.21 | 5 | 2.7119 | 63.883161 |
+| 2 | 63.13 | 6.63 | 18.65 | 8.11182 | 28.7004 |
+| 3 | 101.34 | 9.21 | 12.01 | 2.7119 | 63.883161 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1.1667 | -8.9113E-05 | -4.2061E-07 | 1.794E-09 | -8.7827E-12 |
+| 3 | -0.1667 | -8.9113E-05 | -4.2061E-07 | 1.794E-09 | -8.7827E-12 |
 | 4 | 0 | -5.2036E-05 | -5.5691E-08 | 0 | 0 |
 | 9 | 0 | 4.8932E-05 | -2.5441E-08 | 7.0566E-09 | -3.0351E-11 |
 
@@ -78,9 +77,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 39.33 | mm | 0.157 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 6.78 | mm | 0.0271 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 63.13 | mm | 0.253 | printed | lens table of Embodiment 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 6.78 | mm | 0.0316 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 28.7 | mm | 0.115 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 101.34 | mm | 0.405 | printed | lens table of Embodiment 2 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 6.78 | mm | 0.0507 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 63.89 | mm | 0.256 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -91,5 +90,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 28.7004),
-  `bf_3` (calculated 63.8832). The patent means something else, or the number was misread.

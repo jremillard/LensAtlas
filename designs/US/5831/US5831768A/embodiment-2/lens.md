@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 38.805 to 146.931 mm, f/3.96
+# Zoom lens, 13 elements, 38.805 to 146.931 mm, f/3.96 to 9.7
 
 - lens: US5831768A/embodiment-2
 - source: US5831768A
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 38.805 to 146.931
-- f_number: 3.96
-- half_field_deg: 29.06
+- f_number: 3.96 to 9.7
+- half_field_deg: 29.06 to 8.13
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens capable of shifting an image". It has 13
-elements and one aspheric surface. The focal length is 38.805 to 146.931 mm at f/3.96, with a half
-field of 29.06 degrees. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 38.805 to 146.931 mm at f/3.96 to 9.7, with a
+half field of 29.06 to 8.13 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ field of 29.06 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d19 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 38.8046 | 3.96 | 29.06 | 2.1349 | 4.3337 | 2.5733 | 13.6225 | 9.416531 |
-| 2 | 84.7678 | 3.96 | not given | 17.6333 | 2.8045 | 4.1025 | 5.1508 | 33.432093 |
-| 3 | 146.9311 | 3.96 | not given | 24.5778 | 1.2553 | 5.6517 | 1.0735 | 62.009177 |
+| 2 | 84.7678 | not given | not given | 17.6333 | 2.8045 | 4.1025 | 5.1508 | 33.432093 |
+| 3 | 146.9311 | 9.7 | 8.13 | 24.5778 | 1.2553 | 5.6517 | 1.0735 | 62.009177 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +87,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 38.8046 | mm | 0.155 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 9.4187 | mm | 0.0377 | printed | lens table of Embodiment 2 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 29.06 deg, position 1 | 15 | mm | 0.3 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 84.7678 | mm | 0.339 | printed | lens table of Embodiment 2 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 33.437 | mm | 0.134 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 146.9311 | mm | 0.588 | printed | lens table of Embodiment 2 in text.md |
@@ -102,5 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 21.5437). The
-  patent means something else, or the number was misread.
+- The head of the table prints f = 75.31 with F-number 6.38 and 2w = 30.96 degrees for the middle
+  position, its table of spaces has f = 84.7678. The spaces belong to 84.7678.

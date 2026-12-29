@@ -11,28 +11,28 @@
 - object: infinity
 - focal_length_mm: 8.5 to 127.5
 - f_number: 1.7
-- half_field_deg: 32.9 to 51.42
-- wavelength_um: 0.5876
+- half_field_deg: 32.9
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 22 elements with spherical
-surfaces only. The focal length is 8.5 to 127.5 mm at f/1.7, with a half field of 32.9 to 51.42
-degrees. The table gives 5 positions.
+surfaces only. The focal length is 8.5 to 127.5 mm at f/1.7, with a half field of 32.9 degrees. The
+table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
 - Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d19 | d22 | d43 |
@@ -41,7 +41,7 @@ degrees. The table gives 5 positions.
 | 2 | 17 | 1.7 | not given | 19.32 | 21.84 | 8.83 | 7.814039 |
 | 3 | 34 | 1.7 | not given | 31.98 | 7.76 | 10.25 | 7.81708 |
 | 4 | 102.85 | 1.7 | not given | 43.76 | 2.75 | 3.48 | 7.820572 |
-| 5 | 127.5 | 1.7 | 51.425 | 45.04 | 4.62 | 0.33 | 7.820257 |
+| 5 | 127.5 | 1.7 | not given | 45.04 | 4.62 | 0.33 | 7.820257 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -114,3 +114,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent does not say that the indices are at the e line, it names the d line. But its glasses,
+  for example 1.49845 / 81.6, have the catalog values of the e line with the Abbe number of the d
+  line.

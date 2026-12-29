@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 5.5 to 15.95 mm, f/2.79
+# Zoom lens, 8 elements, 5.5 to 15.95 mm, f/2.79 to 3.97
 
 - lens: US6185048B1/example-4
 - source: US6185048B1
@@ -10,22 +10,22 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.5 to 15.95
-- f_number: 2.79
+- f_number: 2.79 to 3.97
 - half_field_deg: 31.7 to 12.05
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 8 elements and 2
-aspheric surfaces. The focal length is 5.5 to 15.95 mm at f/2.79, with a half field of 31.7 to 12.05
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 5.5 to 15.95 mm at f/2.79 to 3.97, with a half field of 31.7
+to 12.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -40,8 +40,8 @@ degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d15 | d17 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 5.5 | 2.79 | 31.7 | 1.089 | 8.404 | 5.452 | 2.363 | 6.292571 |
-| 2 | 9.53 | 2.79 | 19.65 | 5.514 | 3.979 | 3.557 | 2.908 | 7.641792 |
-| 3 | 15.95 | 2.79 | 12.05 | 8.193 | 1.3 | 0.936 | 3.253 | 9.918686 |
+| 2 | 9.53 | 3.14 | 19.65 | 5.514 | 3.979 | 3.557 | 2.908 | 7.641792 |
+| 3 | 15.95 | 3.97 | 12.05 | 8.193 | 1.3 | 0.936 | 3.253 | 9.918686 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

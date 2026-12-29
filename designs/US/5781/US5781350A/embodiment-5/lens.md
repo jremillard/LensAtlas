@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.63
 - f_number: 5.6
 - half_field_deg: 53.3
+- magnification: -0.134
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,11 +30,12 @@ with a half field of 53.3 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 12.0253 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 53.3 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -51,7 +53,7 @@ with a half field of 53.3 degrees.
 | 10 | 1.333 | 0.78 | air | 9 in the patent |
 | 11 | infinity | 0.5 | 1.524 / 69 | 10 in the patent |
 | 12 | infinity | 1 | 1.53996 / 59.5 | 11 in the patent |
-| 13 | infinity | -0.214564 | air | 12 in the patent, to the image |
+| 13 | infinity | 0.003961 | air | 12 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -71,5 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 1.53544). The
-  patent means something else, or the number was misread.
+- The patent prints the magnification, -0.134, and no object distance. The object distance was
+  calculated from it.

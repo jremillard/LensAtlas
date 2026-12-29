@@ -8,11 +8,12 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 5
 - half_field_deg: 18.7
-- wavelength_um: 0.5876
+- magnification: -0.124
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,15 +25,16 @@ spherical surfaces only. The focal length is 100 mm at f/5, with a half field of
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 920.357 from surface 1.
+- Stop: 1.96 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 18.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -45,7 +47,7 @@ spherical surfaces only. The focal length is 100 mm at f/5, with a half field of
 | 5 | 48.243 | 13.74 | 1.72794 / 38 | element 3 |
 | 6 | -48.243 | 10.38 | air |  |
 | 7 | -22.344 | 6.19 | 1.59262 / 41 | element 4 |
-| 8 | -49.732 | 52.816533 | air | to the image |
+| 8 | -49.732 | 65.217579 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,3 +65,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the second and the third lens.
+- The patent prints the magnification of the image reading, -0.124, and no object distance. The
+  object distance was calculated from it.

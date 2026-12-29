@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 9 to 145.11
 - f_number: 1.8 to 2.7
-- half_field_deg: 31.45 to 48.1
-- wavelength_um: 0.5876
+- half_field_deg: 31.45
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 21 elements with spherical
-surfaces only. The focal length is 9 to 145.11 mm at f/1.8 to 2.7, with a half field of 31.45 to
-48.1 degrees. The table gives 5 positions.
+surfaces only. The focal length is 9 to 145.11 mm at f/1.8 to 2.7, with a half field of 31.45
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
@@ -33,7 +33,7 @@ surfaces only. The focal length is 9 to 145.11 mm at f/1.8 to 2.7, with a half f
 - Stop: surface 21.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d15 | d17 | d20 | d40 |
@@ -42,7 +42,7 @@ surfaces only. The focal length is 9 to 145.11 mm at f/1.8 to 2.7, with a half f
 | 2 | 18.22 | not given | not given | 18.73 | 7.31 | 20.61 | 4.03 | 4.658796 |
 | 3 | 35.37 | not given | not given | 30.73 | 11.48 | 4.32 | 4.14 | 4.672657 |
 | 4 | 96.2 | not given | not given | 41.03 | 3.35 | 2.48 | 3.81 | 4.674867 |
-| 5 | 145.11 | 2.7 | 48.1 | 43.43 | 0.35 | 5.31 | 1.59 | 4.673956 |
+| 5 | 145.11 | 2.7 | not given | 43.43 | 0.35 | 5.31 | 1.59 | 4.673956 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

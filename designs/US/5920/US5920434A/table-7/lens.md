@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 54.08
 - f_number: not given
-- half_field_deg: 1
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A reproduction lens by Fuji Photo Optical Co., Ltd. from the patent "Color-image-reading Gaussian
-lens". It has 6 elements with spherical surfaces only. The focal length is 54.08 mm, with a half
-field of 1 degrees.
+lens". It has 6 elements with spherical surfaces only. The focal length is 54.08 mm.
 
 ## Conventions
 
@@ -30,9 +29,9 @@ field of 1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.2 behind surface 5, the middle of the space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 1.0 degrees.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -66,3 +65,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the third and the fourth lens.

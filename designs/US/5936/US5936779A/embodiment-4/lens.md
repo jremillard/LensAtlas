@@ -12,7 +12,7 @@
 - focal_length_mm: 45.1
 - f_number: 2.8
 - half_field_deg: 15.34
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ spherical surfaces only. The focal length is 45.1 mm at f/2.8, with a half field
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 

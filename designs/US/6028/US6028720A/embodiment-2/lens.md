@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 151.4
 - f_number: 5.6
-- half_field_deg: 5
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Jos. Schneider Optische Werke Kreuznach GmbH Co. KG from the patent "High
 resolution objective for large-format photography". It has 6 elements with spherical surfaces only.
-The focal length is 151.4 mm at f/5.6, with a half field of 5 degrees.
+The focal length is 151.4 mm at f/5.6.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ The focal length is 151.4 mm at f/5.6, with a half field of 5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 8.68 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,3 +68,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the third and the fourth lens.

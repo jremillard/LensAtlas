@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 4.8 to 8.98 mm, f/2.8 to 3.17
+# Zoom lens, 8 elements, 4.8 to 16.8 mm, f/2.8 to 4.88
 
 - lens: US5798872A/embodiment-3
 - source: US5798872A
@@ -7,19 +7,19 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.8 to 8.98
-- f_number: 2.8 to 3.17
-- half_field_deg: 34.7 to 18.3
+- focal_length_mm: 4.8 to 16.8
+- f_number: 2.8 to 4.88
+- half_field_deg: 34.7 to 10.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 8 elements and 2
-aspheric surfaces. The focal length is 4.8 to 8.98 mm at f/2.8 to 3.17, with a half field of 34.7 to
-18.3 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 4.8 to 16.8 mm at f/2.8 to 4.88, with a half field of 34.7 to
+10.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,6 +41,7 @@ aspheric surfaces. The focal length is 4.8 to 8.98 mm at f/2.8 to 3.17, with a h
 |---|---|---|---|---|---|---|---|
 | 1 | 4.8 | 2.8 | 34.7 | 1.56985 | 11.96776 | 9.36708 | 1 |
 | 2 | 8.98 | 3.17 | 18.3 | 9.09074 | 4.44687 | 6.84144 | 3.52565 |
+| 3 | 16.8 | 4.88 | 10.4 | 11.53549 | 2.00212 | 1.5 | 8.86708 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 8.98 | mm | 0.0359 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 16.8 | mm | 0.0672 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

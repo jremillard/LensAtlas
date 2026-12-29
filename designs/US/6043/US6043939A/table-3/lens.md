@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 23.81 to 87.4
 - f_number: 5.7 to 9.6
-- half_field_deg: not given
+- half_field_deg: 35.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Three-group zoom lens". It has 9
-elements and 4 aspheric surfaces. The focal length is 23.81 to 87.4 mm at f/5.7 to 9.6. The table
-gives 2 positions.
+elements and 4 aspheric surfaces. The focal length is 23.81 to 87.4 mm at f/5.7 to 9.6, with a half
+field of 35.8 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -28,18 +28,19 @@ gives 2 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 23.81 | 5.7 | not given | 3 | 8.91 | 4.832538 |
+| 1 | 23.81 | 5.7 | 35.8 | 3 | 8.91 | 4.832538 |
 | 2 | 87.4 | 9.6 | not given | 11.94 | 1.75 | 52.987845 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -72,10 +73,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 14 | 1.0055163 | -7.40082E-05 | -1.82828E-07 | -3.529491E-09 | -2.186553E-11 |
-| 15 | 0.7306247 | 5.001755E-05 | 3.144153E-07 | 6.444481E-09 | 4.768616E-11 |
-| 16 | -0.4029744 | 3.190526E-05 | 7.977442E-08 | -5.269055E-09 | -1.078765E-10 |
-| 17 | 1.297336 | -3.196388E-05 | -2.699297E-07 | -9.708231E-10 | -3.817359E-11 |
+| 14 | 0.0055163 | -7.40082E-05 | -1.82828E-07 | -3.529491E-09 | -2.186553E-11 |
+| 15 | -0.2693753 | 5.001755E-05 | 3.144153E-07 | 6.444481E-09 | 4.768616E-11 |
+| 16 | -1.4029744 | 3.190526E-05 | 7.977442E-08 | -5.269055E-09 | -1.078765E-10 |
+| 17 | 0.297336 | -3.196388E-05 | -2.699297E-07 | -9.708231E-10 | -3.817359E-11 |
 
 ## Expected results
 

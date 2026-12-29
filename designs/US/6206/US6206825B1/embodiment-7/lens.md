@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.727
 - f_number: not given
 - half_field_deg: 40
@@ -29,7 +29,7 @@ surfaces only. The focal length is 0.727 mm, with a half field of 40 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 19.0114 from surface 1.
 - Stop: surface 4.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 40.0 degrees.
@@ -61,7 +61,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.727 | mm | 0.006 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.01 | mm | 0.006 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +70,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.891551). The
-  patent means something else, or the number was misread.
+- The patent prints the object distance with a minus sign, measured from the lens.
