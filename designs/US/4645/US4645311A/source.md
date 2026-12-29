@@ -1,0 +1,92 @@
+# Scanning objective
+
+- source: US4645311A
+- kind: patent
+- country: US
+- number: 4645311
+- inventor: Ernst Rothe
+- owner: Optische Werke G. Rodenstock
+- published: 1987-02-24
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4645311)
+
+## Lenses in this file
+
+- [table-1-example-1](table-1-example-1/lens.md)
+- [table-1-example-2](table-1-example-2/lens.md)
+- [table-1-example-3](table-1-example-3/lens.md)
+- [table-1-example-4](table-1-example-4/lens.md)
+- [table-1-example-5](table-1-example-5/lens.md)
+- [table-1-example-6](table-1-example-6/lens.md)
+- [table-1-example-7](table-1-example-7/lens.md)
+- [table-1-example-8](table-1-example-8/lens.md)
+- [table-1-example-9](table-1-example-9/lens.md)
+- [table-1-example-10](table-1-example-10/lens.md)
+- [table-1-example-11](table-1-example-11/lens.md)
+- [table-1-example-12](table-1-example-12/lens.md)
+- [table-1-example-13](table-1-example-13/lens.md)
+- [table-1-example-14](table-1-example-14/lens.md)
+- [table-1-example-15](table-1-example-15/lens.md)
+- [table-1-example-16](table-1-example-16/lens.md)
+- [table-1-example-17](table-1-example-17/lens.md)
+- [table-1-example-18](table-1-example-18/lens.md)
+- [table-1-example-19](table-1-example-19/lens.md)
+- [table-1-example-20](table-1-example-20/lens.md)
+- [table-1-example-21](table-1-example-21/lens.md)
+- [table-1-example-22](table-1-example-22/lens.md)
+- [table-1-example-23](table-1-example-23/lens.md)
+- [table-2-example-1](table-2-example-1/lens.md)
+- [table-2-example-2](table-2-example-2/lens.md)
+- [table-2-example-3](table-2-example-3/lens.md)
+- [table-2-example-4](table-2-example-4/lens.md)
+- [table-2-example-5](table-2-example-5/lens.md)
+- [table-2-example-6](table-2-example-6/lens.md)
+- [table-2-example-7](table-2-example-7/lens.md)
+- [table-2-example-8](table-2-example-8/lens.md)
+- [table-2-example-9](table-2-example-9/lens.md)
+- [table-2-example-10](table-2-example-10/lens.md)
+- [table-2-example-11](table-2-example-11/lens.md)
+- [table-2-example-12](table-2-example-12/lens.md)
+- [table-2-example-14](table-2-example-14/lens.md)
+- [table-2-example-15](table-2-example-15/lens.md)
+- [table-2-example-16](table-2-example-16/lens.md)
+- [table-2-example-17](table-2-example-17/lens.md)
+- [table-2-example-18](table-2-example-18/lens.md)
+- [table-2-example-19](table-2-example-19/lens.md)
+- [table-2-example-20](table-2-example-20/lens.md)
+- [table-2-example-21](table-2-example-21/lens.md)
+- [table-2-example-22](table-2-example-22/lens.md)
+- [table-2-example-23](table-2-example-23/lens.md)
+- [table-2-example-24](table-2-example-24/lens.md)
+- [table-2-example-25](table-2-example-25/lens.md)
+- [table-2-example-26](table-2-example-26/lens.md)
+- [table-2-example-27](table-2-example-27/lens.md)
+- [table-2-example-28](table-2-example-28/lens.md)
+- [table-2-example-29](table-2-example-29/lens.md)
+- [table-2-example-30](table-2-example-30/lens.md)
+- [table-2-example-31](table-2-example-31/lens.md)
+- [table-2-example-33](table-2-example-33/lens.md)
+- [table-2-example-34](table-2-example-34/lens.md)
+- [table-2-example-35](table-2-example-35/lens.md)
+- [table-2-example-36](table-2-example-36/lens.md)
+- [table-2-example-37](table-2-example-37/lens.md)
+- [table-2-example-39](table-2-example-39/lens.md)
+- [table-2-example-40](table-2-example-40/lens.md)
+- [table-2-example-41](table-2-example-41/lens.md)
+- [table-2-example-42](table-2-example-42/lens.md)
+- [table-3-example-1](table-3-example-1/lens.md)
+- [table-3-example-2](table-3-example-2/lens.md)
+- [table-3-example-3](table-3-example-3/lens.md)
+- [table-3-example-4](table-3-example-4/lens.md)
+- [table-3-example-5](table-3-example-5/lens.md)
+- [table-3-example-6](table-3-example-6/lens.md)
+- [table-3-example-7](table-3-example-7/lens.md)
+- [table-3-example-8](table-3-example-8/lens.md)
+- [table-3-example-10](table-3-example-10/lens.md)
+- [table-3-example-11](table-3-example-11/lens.md)
+- [table-3-example-12](table-3-example-12/lens.md)
