@@ -71,6 +71,7 @@ Materials are index / Abbe number; a number alone is the index.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| image | paraxial image behind the last surface | object at the distance above | 0 | mm | 1 | printed | the table ends at the face of the tube |
 
 ## Printed but not compared
 

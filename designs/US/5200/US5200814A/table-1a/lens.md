@@ -85,4 +85,6 @@ Materials are index / Abbe number; a number alone is the index.
 - The columns with index and Abbe number are pictures in the text file. They were read from the page
   of the PDF; the calculated focal length confirms them.
 - The patent speaks of a magnification of 8.4 on the screen; the table gives 8.15.
+- The table holds up to about F/1.05 (a path difference of about 4 wavelengths on the axis). At the
+  printed F/0.93 the outermost ray goes far astray, for a reason that is not known.
 - The table was read by an AI from the text of the patent and traced before it was taken.
