@@ -223,6 +223,9 @@ keep all printed digits.
   image. Tilts and shifts are rows of the type `coordinate break` and have a table of their own. If the light passes a
   face more than once, the face has a row for each pass.
 
+- **Fresnel lenses**: a row with the radius (and aspheric terms) of the curve that gives the slopes, and "Fresnel surface" in
+  the remarks. The surface itself is flat: light meets it at the vertex plane and is bent as if it had the slope of the
+  curve at that height. The notes say so too.
 - **Anamorphic aspheres**: the radius cell says both radii like for a toroid. One row for each surface with `Kx`, `Ky`,
   `AR`, `BR`, `CR`, `DR` for the size of the terms and `AP`, `BP`, `CP`, `DP` for how much they differ in x and y.
 - **Biconics**: the radius cell says both radii like for a toroid. XY terms are in the table of the XY terms. If the two
