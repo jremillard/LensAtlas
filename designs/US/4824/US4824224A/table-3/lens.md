@@ -33,7 +33,7 @@ too. The table runs from the screen to the tube.
 - Object at a distance of 701 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: object heights up to 571.5.
 - Image: surface 10, sphere with the radius -500.
 
 ## Prescription
@@ -72,6 +72,8 @@ Materials are the refractive index.
 
 ## Notes
 
+- Field: the screen has a diagonal of 45 inches (1143 mm), so the largest object height is 571.5 mm.
+  The patent rounds it to 600 mm in the table (aperture radius of the screen).
 - The paraxial image lies about 0.7 to 0.9 mm behind the phosphor. Rays at larger apertures come
   together in front of it, as usual for such a fast lens with spherical aberration.
 - The image surface P1 has aspheric terms besides its radius of -500 mm: A4 -1.2329e-6, A6

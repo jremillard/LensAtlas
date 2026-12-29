@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 100.584
 - f_number: 1.2
+- half_field_deg: 5.2
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +34,7 @@ twice or three times has a row for each pass.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 5.2 degrees.
 - Image: surface 13, plane.
 
 ## Prescription
@@ -69,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives a half field of 5.2 degrees for Example 1 and says that the aberrations of
+  Examples 2 to 5 are about the same, so it is used here too.
 - Surface 9: both patents print the radius 44.617. With it the focal length is 101.98 mm and the
   back focus 6.68 mm. With 41.449 mm both printed values follow (100.588 and 6.480 mm) and the rays
   focus as well as in the other examples, so 44.617 is a misprint. The table here has the calculated

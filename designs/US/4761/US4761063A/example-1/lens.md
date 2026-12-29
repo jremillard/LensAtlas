@@ -11,7 +11,8 @@
 - object: finite
 - focal_length_mm: 86.17
 - f_number: 1.0
-- wavelength_um: 0.5876
+- half_field_deg: 31.5
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -26,7 +27,7 @@ the screen to the tube.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -35,7 +36,7 @@ the screen to the tube.
 - Object at a distance of 800.38 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 31.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +81,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives a half angle of view of 31.5 degrees for the invention.
 - The second asphere of the fourth lens is labelled r_6 in the table. It is surface 8, as in the
   other examples.
 - The same lens is example 5 of US4792217A.

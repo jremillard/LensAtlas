@@ -31,7 +31,7 @@ wall. The table runs from the cell to the sensors.
 - Object at a distance of 0.125 from surface 1, in a medium 1.333 / 42.53.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.94.
-- Field: not given in the text.
+- Field: object heights up to 0.07.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the table prints an aperture of 0.14 mm for the object. The apertures are diameters: that
+  of surface 2 is just as wide as the cone of light there.
 - The object lies in water, 0.125 mm in front of the wall.
 - The image is far away and the object very close, so a change of the object distance by 0.005 mm
   moves the image by about 1 mm. The printed numbers allow no better check.

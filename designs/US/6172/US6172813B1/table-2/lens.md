@@ -31,7 +31,7 @@ liquid crystal imager, the image is on a screen of 529 mm diagonal.
 ## System
 
 - Object at a distance of 1.1 from surface 1, in a medium 1.50847 / 61.19.
-- Stop: surface 18.
+- Stop: surface 18, diameter 16.
 - Numerical aperture at the object 0.1786.
 - Field: object heights up to 10.3.
 - Image plane at the printed distance, the last thickness.

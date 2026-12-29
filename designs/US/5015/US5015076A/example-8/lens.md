@@ -12,7 +12,7 @@
 - focal_length_mm: 136.01
 - f_number: 1.2
 - half_field_deg: 20.9
-- magnification: -0.15748031496062992
+- magnification: -0.1575
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 136.01 | mm | 0.544 | printed | example 8 in text.md |
-| magnification | magnification |  | -0.157480315 |  | 0.00063 | printed | example 8 in text.md |
+| magnification | magnification |  | -0.1575 |  | 0.00063 | printed | example 8 in text.md |
 | bf | paraxial image, from the phosphor (last surface) |  | 0 | mm | 0.05 | printed | example 8 in text.md |
 
 ## Printed but not compared
@@ -85,5 +85,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The magnification is printed from the tube to the screen, 6.35 times.
 - The distance of the screen is not printed. It is calculated from the printed magnification.
 - The table was read by an AI from the text of the patent and traced before it was taken.

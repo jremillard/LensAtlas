@@ -1,4 +1,4 @@
-# Projection television lens, 0 lenses, F/1, f = 86.82 mm
+# Projection television lens, 5 lenses, F/1, f = 86.82 mm
 
 - lens: US4792217A/example-3
 - source: US4792217A
@@ -11,8 +11,9 @@
 - object: finite
 - focal_length_mm: 86.82
 - f_number: 1.0
+- half_field_deg: 31.5
 - magnification: -0.1298
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -27,7 +28,7 @@ the screen to the tube.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -36,7 +37,7 @@ the screen to the tube.
 - Object at a distance of 799.84 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 31.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives a half angle of view of 31.5 degrees for the invention.
 - The conic constant of surface 1 is garbled in the text ("-0.1006 x 10.000"). It is -1.006: with
   this value all rays meet within about 1 mm, with -0.1006 they spread over several mm.
 - The distance of the screen is not printed. It is calculated from the printed magnification.

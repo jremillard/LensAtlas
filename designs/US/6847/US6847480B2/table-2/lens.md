@@ -33,7 +33,7 @@ other, a likely error of molding.
 - Object at a distance of -250 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter 1.25.
-- Field: not given in the text.
+- Field: image heights up to 0.35.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,6 +66,8 @@ number.
 
 ## Notes
 
+- Field: the lens data print a maximum field of 0.35 mm, as real image height, which is the height
+  at the specimen.
 - The table runs from the eye to the specimen. The object is the enlarged virtual image that the eye
   sees, 250 mm away on the side of the specimen, so its distance has a minus sign.
 - Index: the patent only names acrylic (ACR). The index 1.4936 gives the printed focal length
