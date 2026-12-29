@@ -1,0 +1,115 @@
+# Camera lens with a mirror that changes its shape, 1.4x zoom, middle position, mirror plane
+
+- lens: US6950245B2/example-9
+- source: US6950245B2
+- example: example 9, in text.md
+- type: zoom lens
+- elements: 8
+- surfaces: sphere, asphere, mirror, tilted and decentered
+- materials: model glass
+- configurations: 1
+- object: infinity
+- half_field_deg: 20.1
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A small zoom lens for digital cameras and phones, by Olympus. A thin mirror folds the light by about
+90 degrees. Voltages bend it, and this keeps the picture sharp while zooming and focuses, so fewer
+lens groups have to move. This file has the lens at the middle position, mirror plane.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface along z.
+- After a mirror the light runs the other way. The material after a mirror is the one before it.
+- Index and Abbe number are at the d line (587.6 nm).
+- XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of C x^m y^n, with r² = x² + y².
+- A coordinate break moves and turns the axes for everything after it: first by the decenters, then
+  about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
+  about x turns the z axis towards -y, a positive tilt about y turns it towards +x. Its thickness
+  follows the new z axis.
+
+## System
+
+- Object at infinity.
+- Stop: surface 10.
+- Entrance pupil diameter 1.218.
+- Fields, field angle in deg as (x, y): (0, 0), (20.1, 0), (0, 15.4), (0, -15.4).
+- Wavelengths: 0.5876 um. The main one is 0.5876 um.
+- Image: surface 23, plane.
+
+## Prescription
+
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | sphere | -38.5523 | 2.045 | 1.744 / 44.78 | surface 1 in the patent |
+| 2 | asphere | 8.641 | 3.1074 | air | surface 2 in the patent |
+| 3 | sphere | 63.3299 | 3.3731 | 1.51633 / 64.14 | surface 3 in the patent |
+| 4 | sphere | -55.7768 | 10.5953 | air | surface 4 in the patent |
+| 5 | coordinate break |  | 0 |  |  |
+| 6 | sphere | infinity | 0 | mirror | surface 5 in the patent, variable mirror |
+| 7 | coordinate break |  | -4.5963 |  |  |
+| 8 | sphere | -106.8041 | -2.0514 | 1.92286 / 18.9 | surface 6 in the patent |
+| 9 | sphere | -4240.8114 | -4.23488 | air | surface 7 in the patent |
+| 10 | sphere | infinity | -0.0787 | air | surface 8 in the patent, stop |
+| 11 | asphere | -9.4088 | -6.2388 | 1.5725 / 57.74 | surface 9 in the patent |
+| 12 | sphere | 23.4652 | -1.2298 | air | surface 10 in the patent |
+| 13 | sphere | -8.3423 | -2.3156 | 1.52249 / 59.84 | surface 11 in the patent |
+| 14 | sphere | 11.2443 | -0.8167 | air | surface 12 in the patent |
+| 15 | sphere | 10.9717 | -1.0734 | 1.84666 / 23.78 | surface 13 in the patent |
+| 16 | sphere | -4.447 | -3.25628 | air | surface 14 in the patent |
+| 17 | sphere | -9.0599 | -3.7612 | 1.5725 / 57.74 | surface 15 in the patent |
+| 18 | asphere | 9.0075 | -1.5817 | air | surface 16 in the patent |
+| 19 | sphere | infinity | -1.44 | 1.54771 / 62.84 | surface 17 in the patent |
+| 20 | sphere | infinity | -0.8 | air | surface 18 in the patent |
+| 21 | sphere | infinity | -0.6 | 1.51633 / 64.14 | surface 19 in the patent |
+| 22 | sphere | infinity | -0.5 | air | surface 20 in the patent |
+| 23 | sphere | infinity |  |  | image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0 | -4.5614E-04 | 2.966E-06 | -1.3571E-07 | 1.5429E-09 |
+| 11 | 0 | 2.6088E-04 | 5.8088E-06 | -2.4412E-07 | 2.0243E-08 |
+| 18 | 0 | -1.3159E-03 | 6.5552E-05 | -5.2821E-06 | 2.0025E-07 |
+
+| coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
+|---|---|---|---|---|---|---|
+| 5 | 0 | 0 | -45 | 0 | 0 | decenter first |
+| 7 | 0 | 0 | -45 | 0 | 0 | decenter first |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 5.453 | mm | 0.0218 | printed | table of the conditions (537) and of example 9 in text.md |
+| focus | distance from the printed image plane to the place where rays close to the axis meet, mean of x and y | middle of the picture | 0 | mm | 0.03 | printed | image plane of the table of example 9 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The spots are 2 um rms in the middle and 2 um or less at the middle of the four sides of the
+  picture, for the full pupil. This tests the whole table together with the shape of the mirror.
+- The mirror changes its shape. A lens file has room for one shape, so every shape that is used has
+  a file of its own: example-9, example-9-wide, example-9-tele. They are the same lens. The patent
+  also prints shapes for an object at 300 mm.
+- The printed focal length is the one of the lens without the power of the mirror (text.md says so).
+  Here the mirror is plane, so it is the focal length of the whole lens.
+- The patent lets the light always run along +z and turns the axes by twice the mirror tilt plus 180
+  degrees. Here the axes turn by twice the tilt only, as in most programs. So all thicknesses, radii
+  and aspheric terms behind the mirror have the opposite sign of the print, and shifts in y too.
+- A positive tilt alpha of the patent turns the z axis towards +y; the sign is reversed here. The
+  coefficients C_4, C_6, C_8, C_10, C_11, C_13, C_15, C_17, C_19, C_21 belong to x^2, y^2, x^2 y,
+  y^3, x^4, x^2 y^2, y^4, x^4 y, x^2 y^3, y^5.
+- Example 10 of the patent is the same lens with the mirror tilted by 40 degrees and has no table of
+  its own.
+- The half field is calculated from the printed size of the picture sensor and the focal length.
+- The entrance pupil diameter is the focal length 5.453 divided by F/4.477.
+- The table was read by an AI from the text of the patent and traced with a 3D ray tracer of its own
+  before it was taken.

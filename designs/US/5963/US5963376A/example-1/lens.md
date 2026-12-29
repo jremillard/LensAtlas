@@ -140,10 +140,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The printed image plane is not in the focus: the rays near the axis meet 0.9 to 1.0 mm (in x) and
-  0.6 mm (in y) behind it, by the same amount in all three positions, while the focal lengths agree.
-  So one distance behind the prism seems to be too short, or a plate is missing. Nothing in the text
-  shows which one, and the values are kept as printed. For a sharp picture move the image by 0.8 mm.
+- The printed image plane is not in the focus: the rays near the axis meet 1.6 to 1.75 mm behind it,
+  in x and in y and in all three positions, while the focal lengths agree. So one distance behind
+  the prism seems to be printed about 1.7 mm too short, or a plate is missing. Nothing in the text
+  shows which one, and the values are kept as printed. For a sharp picture move the image by 1.7 mm.
 - The text gives field angles of 27.2 to 14.4 degrees and entrance pupils of 7.1 to 12.2 mm. These
   are the numbers of Example 2, which is a lens of 42 to 71 mm, and cannot belong to this lens. The
   half field in the table is calculated from the printed half width of the picture, 2.52 mm. For the

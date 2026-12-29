@@ -107,7 +107,7 @@ Materials are index / Abbe number.
 - **Doubtful values:** the printed focal lengths do not follow from the table. Printed: Fx 36.35
   (calculated 38.14); Fx 60.61 (calculated 63.58); Fx 89.69 (calculated 94.05); Fy 35.55 (calculated
   38.61); Fy 59 (calculated 64.38); Fy 87.03 (calculated 95.23). All the same the light on the axis
-  meets on the printed image plane within 0.02 mm rms in all three positions. A wrong number in the
+  meets on the printed image plane within 0.03 mm rms in all three positions. A wrong number in the
   table would show there, so the table is taken as right.
 - The middle position has no printed pupil and field. The pupil is interpolated with the focal
   length, the half field is calculated from the picture width.
