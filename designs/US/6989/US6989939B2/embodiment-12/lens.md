@@ -1,0 +1,98 @@
+# Zoom projector lens 15.11 to 17.97 mm F/1.95, embodiment 12
+
+- lens: US6989939B2/embodiment-12
+- source: US6989939B2
+- example: Numerical embodiment 12, in text.md
+- type: zoom projection lens
+- elements: 16
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 15.11 to 17.97
+- f_number: 1.95
+- half_field_deg: 29.05
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A zoom lens for a projector with liquid crystal displays, by Canon. The first group is negative and
+stays in place, so there is much room behind the lens for the prisms that join the three colors.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at infinity.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 29.05 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | d6 | d12 | d21 | d24 | focal length | F-number | half field (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | 18.15 | 2.8 | 2.37 | 0.5 | 15.11 | 1.95 | 29.05 |
+| 2 | 11.65 | 4.61 | 3.01 | 4.56 | 16.4 | not given | not given |
+| 3 | 5.14 | 7.12 | 2.94 | 8.62 | 17.97 | 2 | 25.05 |
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 147.162 | 4 | 1.81185/25.4 |  |
+| 2 | 628.24 | 0.1 | air |  |
+| 3 | 75.405 | 2.5 | 1.48898/70.2 |  |
+| 4 | 30.076 | 7.07 | air |  |
+| 5 | 127.881 | 2.5 | 1.48898/70.2 |  |
+| 6 | 37.514 | d6 | air |  |
+| 7 | 91.075 | 2 | 1.77582/49.6 |  |
+| 8 | 42.131 | 30.9 | air |  |
+| 9 | 726.724 | 2.5 | 1.81028/40.9 |  |
+| 10 | -837.17 | 11.14 | air |  |
+| 11 | 51.105 | 2.5 | 1.70384/30.1 |  |
+| 12 | -166.299 | d12 | air |  |
+| 13 | 82.296 | 1.5 | 1.78968/44.2 |  |
+| 14 | 17.67 | 4.28 | air |  |
+| 15 | 54.339 | 2.5 | 1.81028/40.9 | stop at this surface |
+| 16 | 1381.022 | 20.06 | air |  |
+| 17 | -1313.376 | 4.54 | 1.78968/44.2 |  |
+| 18 | -29.086 | 0.15 | air |  |
+| 19 | -67.76 | 1.5 | 1.81028/40.9 |  |
+| 20 | 26.243 | 4.6 | 1.72305/50.2 |  |
+| 21 | 141.343 | d21 | air |  |
+| 22 | -232.677 | 1.4 | 1.70384/30.1 |  |
+| 23 | 36.413 | 6.5 | 1.48898/70.2 |  |
+| 24 | -35.531 | d24 | air |  |
+| 25 | 54.29 | 4 | 1.72305/50.2 |  |
+| 26 | -208.648 | 2 | air |  |
+| 27 | infinity | 40 | 1.74753/44.8 | prism block |
+| 28 | infinity | 25 | 1.74753/44.8 | prism block |
+| 29 | infinity | 6.980843 | air |  |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 15.11 | mm | 0.0604 | printed | zoom table |
+| f_2 | focal length | position 2 | 16.4 | mm | 0.0656 | printed | zoom table |
+| f_3 | focal length | position 3 | 17.97 | mm | 0.0719 | printed | zoom table |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The F-number is printed only for the two ends of the zoom range.
+- The aberration plots are for a screen 2.1 m in front of the lens; the table holds the spacings for
+  a far screen, for which the image stays at one place over the zoom range.
+- The last thickness, from the prism block to the display, is not printed; it is calculated for a
+  far screen.
+- The table was read by an AI from the text of the patent and traced before it was taken.
