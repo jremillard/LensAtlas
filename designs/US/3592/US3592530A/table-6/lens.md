@@ -34,9 +34,9 @@ magnification is 24.84.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 6.9875.
-- Field: not read here.
+- Field: not given.
 - Specimen: at the last surface, the front of the cover glass.
 
 ## Prescription

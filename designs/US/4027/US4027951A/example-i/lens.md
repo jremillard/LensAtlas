@@ -34,7 +34,7 @@ mm, the numerical aperture on the side of the specimen 0.08. The printed magnifi
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 10.878.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription

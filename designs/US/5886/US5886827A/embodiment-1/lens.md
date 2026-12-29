@@ -32,9 +32,9 @@ magnification is 100.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.9999.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The Abbe number of element 4 is printed as -38.8. 38.8 is meant.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Stop: the drawing has it between the lens groups I and II.

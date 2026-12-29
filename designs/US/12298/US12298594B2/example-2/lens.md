@@ -30,8 +30,8 @@ elements with spherical surfaces only. The focal length is 3 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Entrance pupil diameter 5.4.
+- Field: image heights up to 0.09.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +84,5 @@ Materials are given by their index.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: it is 2 × focal length × numerical aperture, with the printed numerical aperture of 0.9.
+- Field: the patent prints a field of view with the diameter 0.18.

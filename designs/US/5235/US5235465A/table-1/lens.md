@@ -33,9 +33,9 @@ the numerical aperture on the side of the specimen 0.41667. The printed magnific
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.9968.
-- Field: not read here.
+- Field: image heights up to 0.106.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription
@@ -86,3 +86,5 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Field: the patent prints an image size of 10.6, and the tube lens of 300 mm gives a magnification
+  of 50.

@@ -30,15 +30,15 @@ patent the focal length is 63 to 1000 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: see the table.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
-| position | focal length | d5 | d10 | d11 | d16 |
-|---|---|---|---|---|---|
-| 1 | 63 | 2.5379 | 41.4895 | 45.8266 | 2.9876 |
-| 2 | 320 | 32.1031 | 11.9243 | 26.2442 | 22.57 |
-| 3 | 1000 | 41.0906 | 2.9368 | 2.5168 | 46.2974 |
+| position | focal length | F-number | d5 | d10 | d11 | d16 |
+|---|---|---|---|---|---|---|
+| 1 | 63 | 17.74 | 2.5379 | 41.4895 | 45.8266 | 2.9876 |
+| 2 | 320 | 25.57 | 32.1031 | 11.9243 | 26.2442 | 22.57 |
+| 3 | 1000 | 47.28 | 41.0906 | 2.9368 | 2.5168 | 46.2974 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

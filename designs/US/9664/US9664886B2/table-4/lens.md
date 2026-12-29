@@ -30,8 +30,8 @@ focal length is 180 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Entrance pupil diameter 25.2.
+- Field: image heights up to 15.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,3 +71,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: it follows from the numerical aperture of 0.07 on the side of the image.
+- Field: the patent prints a field number of 30.

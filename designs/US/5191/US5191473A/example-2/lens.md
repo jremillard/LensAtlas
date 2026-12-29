@@ -34,7 +34,7 @@ specimen 0.3. The printed magnification is 10.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 9.6.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription

@@ -29,9 +29,9 @@ is 200 mm.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: image heights up to 5.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,3 +63,4 @@ Materials are given by their index.
   usual dispersion formulas of fused silica and calcium fluoride.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Field: the patent prints a field number of 11.

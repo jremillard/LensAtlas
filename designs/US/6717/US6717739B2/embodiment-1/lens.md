@@ -32,8 +32,8 @@ length is 100 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: an entrance pupil diameter of 56.18 at the strongest magnification.
+- Half field: 10.76 degrees at the weakest magnification.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -71,3 +71,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: a stereo microscope has two such pupils side by side, 59.9 mm apart.

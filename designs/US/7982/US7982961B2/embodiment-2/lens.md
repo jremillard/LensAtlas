@@ -34,7 +34,7 @@ on the side of the specimen 0.95. The printed magnification is 20.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 17.081.
-- Field: not read here.
+- Field: image heights up to 0.625.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,3 +81,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent prints a field number of 25 and a magnification of 20.

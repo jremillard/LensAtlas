@@ -30,15 +30,15 @@ is 54 to 648 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: see the table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d5 | d10 | d13 | d18 |
-|---|---|---|---|---|---|
-| 1 | 54 | 0.4 | 36.291 | 17.386 | 0.282 |
-| 2 | 360 | 26.062 | 4.634 | 11.982 | 11.38 |
-| 3 | 648 | 29.523 | 0.999 | 3.57 | 20.267 |
+| position | focal length | entrance pupil diameter | d5 | d10 | d13 | d18 |
+|---|---|---|---|---|---|---|
+| 1 | 54 | 3.456 | 0.4 | 36.291 | 17.386 | 0.282 |
+| 2 | 360 | 18 | 26.062 | 4.634 | 11.982 | 11.38 |
+| 3 | 648 | 24 | 29.523 | 0.999 | 3.57 | 20.267 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
   effect on the focal length, because the light is parallel there.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: the patent prints the numerical aperture on the side of the image: 0.032, 0.025,
+  0.01852.

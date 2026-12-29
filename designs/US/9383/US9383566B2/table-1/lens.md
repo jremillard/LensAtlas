@@ -30,8 +30,8 @@ microscope equipped therewith". It has 19 elements with spherical surfaces only.
 
 - Object at infinity.
 - Stop: surface 18.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: an entrance pupil diameter of 15 at the strongest magnification.
+- Field: image heights up to 5.5.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
 | position | focal length | d14 | d17 | d18 | d21 |
@@ -101,3 +101,4 @@ Materials are index / Abbe number.
 - The aperture stop of the patent is close to surface 18, which is flat and has no power.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: the patent prints a stop diameter of 5.54 for it.

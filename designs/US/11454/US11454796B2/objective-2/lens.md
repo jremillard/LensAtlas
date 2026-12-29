@@ -35,7 +35,7 @@ the side of the specimen 1.44. The printed magnification is 100. It is an immers
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 5.184.
-- Field: not read here.
+- Field: image heights up to 0.1325.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription

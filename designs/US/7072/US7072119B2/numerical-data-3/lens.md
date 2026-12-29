@@ -30,15 +30,15 @@ is 45 to 1250 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: see the table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d5 | d10 | d12 | d13 | d18 |
-|---|---|---|---|---|---|---|
-| 1 | 45 | 0.392 | 26.206 | 15.901 | 25.007 | 1.187 |
-| 2 | 360 | 33.819 | 2.041 | 6.638 | 23.71 | 2.484 |
-| 3 | 1250 | 36.692 | 4.789 | 1.018 | 0.925 | 25.269 |
+| position | focal length | entrance pupil diameter | d5 | d10 | d12 | d13 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 45 | 2.88 | 0.392 | 26.206 | 15.901 | 25.007 | 1.187 |
+| 2 | 360 | 18 | 33.819 | 2.041 | 6.638 | 23.71 | 2.484 |
+| 3 | 1250 | 24 | 36.692 | 4.789 | 1.018 | 0.925 | 25.269 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +101,6 @@ Materials are index / Abbe number.
   effect on the focal length, because the light is parallel there.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: the patent prints the numerical aperture on the side of the image: 0.032, 0.025, 0.0096.
+  The last one is printed as 0.00096, taken as a misprint because only 0.0096 gives a pupil like
+  those of the other zoom lenses.

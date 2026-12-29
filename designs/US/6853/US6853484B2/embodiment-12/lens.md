@@ -29,8 +29,8 @@ elements with spherical surfaces only. The focal length is 75.355 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

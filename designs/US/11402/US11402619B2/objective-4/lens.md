@@ -35,7 +35,7 @@ objective.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 8.4272.
-- Field: not read here.
+- Field: image heights up to 0.22.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription
@@ -89,3 +89,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 1.405 gives an RMS wavefront error of
   0.018 waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent prints that an object height of 0.13 is 0.6 of the largest one.

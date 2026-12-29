@@ -115,6 +115,9 @@ There is one line for the object, one for the stop, one for the aperture, one fo
 The line then says what to use, for example "Use surface 1. No expected value depends on it." Such a number is a
 choice of LensAtlas and not a value of the source. Never put an estimate there without saying so.
 
+If a number was calculated from other printed ones, for example an image height from a field number and a
+magnification, the Notes say so with an item that starts with `Field:`, `Aperture:` or `Stop:`.
+
 **Object**
 
 - `Object at infinity.`

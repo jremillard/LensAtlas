@@ -31,9 +31,9 @@ numerical aperture on the side of the specimen 1.25. It is an immersion objectiv
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 5.0121.
-- Field: not read here.
+- Field: image heights up to 0.1.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Field: the patent prints a field with the diameter 0.2.

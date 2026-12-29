@@ -31,8 +31,8 @@ magnification". It has 5 elements with spherical surfaces only. The focal length
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Entrance pupil diameter 15.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,3 +69,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: it is 2 × focal length × numerical aperture, with the printed numerical aperture of
+  0.075.

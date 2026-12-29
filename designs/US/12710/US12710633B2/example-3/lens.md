@@ -35,7 +35,7 @@ is 12. It is an immersion objective.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 33.34.
-- Field: not read here.
+- Field: image heights up to 1.042.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 1 gives an RMS wavefront error of 0.084
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent shows the coma up to an image height of 12.5 at a magnification of 12.

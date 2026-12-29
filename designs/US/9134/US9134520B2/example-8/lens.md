@@ -42,7 +42,7 @@ printed magnification is 100. One surface between two thin resin layers is diffr
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 2.8042.
-- Field: not read here.
+- Field: image heights up to 0.125.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -102,3 +102,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent shows the coma up to an image height of 12.5 at a magnification of 100.

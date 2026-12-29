@@ -34,7 +34,7 @@ of the specimen 0.9. The printed magnification is 20.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 16.2.
-- Field: not read here.
+- Field: image heights up to 0.75.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.9 gives an RMS wavefront error of 0.009
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent prints a field number of 30 and a magnification of 20.

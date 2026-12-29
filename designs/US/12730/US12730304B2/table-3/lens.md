@@ -34,7 +34,7 @@ is 20. It is an immersion objective.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 16.45.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 1 gives an RMS wavefront error of 0.121
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent only says that the objectives with up to nine lenses have object heights of more
+  than 0.3.

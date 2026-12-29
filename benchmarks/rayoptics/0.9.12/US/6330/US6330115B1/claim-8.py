@@ -8,19 +8,20 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 546.074  # nm
-STOP = 1  # not given here
+STOP = 1
 EPD = 1.249
 
 ROWS = [  # radius (0 is flat), thickness, index
-    (197.204, 2.3, 1.812653),  # 1
+    (0.0, 21.3813, None),  # 1: stop
+    (197.204, 2.3, 1.812653),
     (36.763, 7.4, 1.776855),
     (-24.107, 0.25, None),
-    (34.532, 3.7, 1.808207),
-    (0.0, 2.7, None),  # 5
+    (34.532, 3.7, 1.808207),  # 5
+    (0.0, 2.7, None),
     (-30.176, 6.0, 1.812653),
     (-360.785, 33.7931, None),
     (31.101, 7.3, 1.812653),
-    (34.196, -21.45996, None),
+    (34.196, -21.45996, None),  # 10
 ]
 
 

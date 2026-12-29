@@ -29,9 +29,9 @@ not printed).
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: 126 in front of surface 1, as printed in the patent.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,3 +61,4 @@ Materials are index / Abbe number.
 - The patent prints glass names. The indices are those of the makers' catalogs.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Stop: it is the exit pupil of the objective.

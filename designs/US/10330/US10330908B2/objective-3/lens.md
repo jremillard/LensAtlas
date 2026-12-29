@@ -35,7 +35,7 @@ side of the specimen 0.6.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 21.596.
-- Field: not read here.
+- Field: image heights up to 1.1.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription

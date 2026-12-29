@@ -29,8 +29,8 @@ lens". It has 4 elements with spherical surfaces only. The focal length is 200 m
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription

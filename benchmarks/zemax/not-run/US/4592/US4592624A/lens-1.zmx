@@ -4,13 +4,12 @@ NAME Microscope objective, 5 elements, 100 mm
 NOTE 0 US4592624A, Lens table 1 of the patent
 NOTE 0 Lens data from LensAtlas, designs/US/4592/US4592624A/lens-1/lens.md, github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 12.5 0
+ENPD 15 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -71,33 +70,33 @@ SURF 1
   CURV 3.6144142841652509E-02 0 0 0 0 ""
   DISZ 4.027
   GLAS ___BLANK 1 0 1.49782 82.3 0 0 0 0 0 0
-  DIAM 6.25 0 0 0 1 ""
+  DIAM 7.5 0 0 0 1 ""
 SURF 2
   COMM element 2, patent surface 7
   TYPE STANDARD
   CURV -4.1390728476821195E-02 0 0 0 0 ""
   DISZ 1.342
   GLAS ___BLANK 1 0 1.75692 31.7 0 0 0 0 0 0
-  DIAM 6.05533 0 0 0 1 ""
+  DIAM 7.32806 0 0 0 1 ""
 SURF 3
   COMM patent surface 6
   TYPE STANDARD
   CURV -8.1872589875635528E-03 0 0 0 0 ""
   DISZ 0.067
-  DIAM 6.00344 0 0 0 1 ""
+  DIAM 7.25824 0 0 0 1 ""
 SURF 4
   COMM element 3, patent surface 5
   TYPE STANDARD
   CURV 6.7732321863993500E-02 0 0 0 0 ""
   DISZ 2.684
   GLAS ___BLANK 1 0 1.54739 53.6 0 0 0 0 0 0
-  DIAM 5.88263 0 0 0 1 ""
+  DIAM 7.05083 0 0 0 1 ""
 SURF 5
   COMM patent surface 4
   TYPE STANDARD
   CURV 1.9867681242922139E-02 0 0 0 0 ""
   DISZ 19.194
-  DIAM 5.52226 0 0 0 1 ""
+  DIAM 6.71602 0 0 0 1 ""
 SURF 6
   COMM element 4, patent surface 3
   TYPE STANDARD
