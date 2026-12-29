@@ -66,3 +66,7 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - Object distance: calculated from the printed magnification, -0.126, like the distance of the
   image.
+- Asphere: The text has no aspheric coefficients for this example: where Table 16 should be, the
+  lens table is printed a second time. The PDF could not be loaded (the servers refused the
+  request). The surfaces marked with an asterisk are therefore given as spheres, and the lens does
+  not focus as designed.

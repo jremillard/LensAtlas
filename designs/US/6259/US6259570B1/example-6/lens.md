@@ -68,3 +68,7 @@ Materials are index / Abbe number.
   image.
 - The patent prints the magnification without its minus sign and the wavelength with one. Both are
   misprints.
+- Asphere: The text has no aspheric coefficients for this example: where Table 12 should be, the
+  lens table is printed a second time. The PDF could not be loaded (the servers refused the
+  request). The surfaces marked with an asterisk are therefore given as spheres, and the lens does
+  not focus as designed.

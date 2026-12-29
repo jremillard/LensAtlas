@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 6
-- half_field_deg: 23
+- half_field_deg: 23.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A laser scanning lens by Fujinon Corporation from the patent "Image scanning lens and image scanning
 device that uses same". It has 4 elements with spherical surfaces only. The focal length is 100 mm
-at f/6, with a half field of 23 degrees.
+at f/6, with a half field of 23.05 degrees.
 
 ## Conventions
 
@@ -32,22 +32,22 @@ at f/6, with a half field of 23 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.0 degrees.
+- Half field: 23.05 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 28.8 | 13.07 | 1.603 / 65.5 | element 1 |
-| 2 | 54.01 | 1.78 | air |  |
-| 3 | -97.7 | 4.82 | 1.6398 / 34.5 | element 2 |
-| 4 | 31.92 | 1.9 | air |  |
-| 5 | infinity | 0 | air | stop |
-| 6 | 50.27 | 15.23 | 1.816 / 46.6 | element 3 |
-| 7 | -29.72 | 0.76 | air |  |
-| 8 | -25.75 | 2.28 | 1.6134 / 44.3 | element 4 |
-| 9 | -149.92 | 74.789377 | air | to the image |
+| 1 | 29.01 | 14.38 | 1.618 / 63.4 | element 1 |
+| 2 | 67.94 | 1.77 | air |  |
+| 3 | -119.11 | 2.03 | 1.72047 / 34.7 | element 2 |
+| 4 | 34.21 | 1.86 | air |  |
+| 5 | infinity | 1.27 | air | stop |
+| 6 | 64.73 | 15.2 | 1.816 / 46.6 | element 3 |
+| 7 | -28.56 | 0.6 | air |  |
+| 8 | -24.57 | 2.28 | 1.56732 / 42.8 | element 4 |
+| 9 | -169.08 | 74.768714 | air | to the image |
 
 Materials are index / Abbe number.
 
