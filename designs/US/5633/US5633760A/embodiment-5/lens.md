@@ -28,6 +28,7 @@ degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -69,8 +70,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0.6554 | 2.429E-05 | -1.231E-07 | 2.4E-09 | -1.356E-11 |
-| 11 | 0.2522 | 3.224E-05 | 1.738E-07 | -1.907E-09 | 3.314E-11 |
+| 2 | 5.554 | 2.429E-05 | -1.231E-07 | 2.4E-09 | -1.356E-11 |
+| 11 | 1.522 | 3.224E-05 | 1.738E-07 | -1.907E-09 | 3.314E-11 |
 
 ## Expected results
 

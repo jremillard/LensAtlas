@@ -12,7 +12,7 @@
 - focal_length_mm: 85
 - f_number: 1.43
 - half_field_deg: 14.2
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ half field of 14.2 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.8 behind surface 11, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -76,3 +76,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 3, 7 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.
+- Stop: the text puts it behind the biconcave lens of the third lens unit.

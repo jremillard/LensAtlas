@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 9.1 to 71.7 mm, f/2 to 24
+# Zoom lens, 15 elements, 9.1 to 71.7 mm, f/2
 
 - lens: US5627682A/embodiment-2
 - source: US5627682A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 9.1 to 71.7
-- f_number: 2 to 24
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 15 elements and
-4 aspheric surfaces. The focal length is 9.1 to 71.7 mm at f/2 to 24. The table gives 3 positions.
+4 aspheric surfaces. The focal length is 9.1 to 71.7 mm at f/2. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,8 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d17 | d29 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.1 | 2 | not given | 1.5 | 18.3861 | 17.8087 | 13.895534 |
-| 2 | 24 | 9.1 | not given | 19.9393 | 2.298 | 15.4575 | 13.895545 |
-| 3 | 71.7 | 24 | not given | 29.8404 | 6.7145 | 1.2 | 13.859672 |
+| 2 | 24 | 2 | not given | 19.9393 | 2.298 | 15.4575 | 13.895545 |
+| 3 | 71.7 | 2 | not given | 29.8404 | 6.7145 | 1.2 | 13.859672 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

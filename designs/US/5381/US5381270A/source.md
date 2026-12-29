@@ -27,5 +27,5 @@
 - [example-12](example-12/lens.md)
 - [example-13](example-13/lens.md)
 - [example-14](example-14/lens.md)
-- [lens-table-15](lens-table-15/lens.md)
-- [lens-table-16](lens-table-16/lens.md)
+- [prior-art-1](prior-art-1/lens.md)
+- [prior-art-2](prior-art-2/lens.md)

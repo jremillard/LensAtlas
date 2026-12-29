@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 36 to 77.6 mm
+# Zoom lens, 8 elements, 36 to 77.6 mm, f/4.1 to 5.9
 
 - lens: US5539581A/example-3
 - source: US5539581A
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 77.6
-- f_number: not given
-- half_field_deg: 0.15
+- f_number: 4.1 to 5.9
+- half_field_deg: 32.5 to 15.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corp. from the patent "Zoom lens system". It has 8 elements with spherical
-surfaces only. The focal length is 36 to 77.6 mm, with a half field of 0.15 degrees. The table gives
-3 positions.
+surfaces only. The focal length is 36 to 77.6 mm at f/4.1 to 5.9, with a half field of 32.5 to 15.6
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,17 @@ surfaces only. The focal length is 36 to 77.6 mm, with a half field of 0.15 degr
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given. Use surface 7. No expected value depends on it.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | 0.15 | 26.3978 | 48.0732 |
+| 1 | 36 | 4.1 | 32.5 | 26.3978 | 48.0732 |
 | 2 | 50 | not given | not given | 13.8897 | 60.2499 |
-| 3 | 77.6 | not given | not given | 2.45 | 84.2554 |
+| 3 | 77.6 | 5.9 | 15.6 | 2.45 | 84.2554 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,3 +84,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it immediately in front of the second lens unit. It does not say at what
+  distance, so surface 7 next to it is used.
+- Stop: the last plane surface is a fixed stop.

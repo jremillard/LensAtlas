@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 8.24 mm
+# Camera lens, 6 elements, 8.24 mm, f/1.24
 
 - lens: US5513046A/embodiment-4
 - source: US5513046A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.24
-- f_number: not given
+- f_number: 1.24
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Large aperture retrofocus lens". It
-has 6 elements with spherical surfaces only. The focal length is 8.24 mm.
+has 6 elements with spherical surfaces only. The focal length is 8.24 mm at f/1.24.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ has 6 elements with spherical surfaces only. The focal length is 8.24 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -68,3 +68,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the F-number is printed in the text, not in the lens table.

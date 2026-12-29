@@ -1,15 +1,15 @@
-# Zoom lens, 20 elements, 10 to 170 mm, f/1.8 to 2.5
+# Zoom lens, 20 elements, 10 to 250 mm, f/1.8 to 2.5
 
 - lens: US5583700A/example-4
 - source: US5583700A
 - example: Example 4, in text.md
 - type: zoom lens
 - elements: 20
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 4
+- configurations: 5
 - object: infinity
-- focal_length_mm: 10 to 170
+- focal_length_mm: 10 to 250
 - f_number: 1.8 to 2.5
 - half_field_deg: 28.8 to 1.26
 - wavelength_um: 0.5876
@@ -17,15 +17,17 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements with spherical
-surfaces only. The focal length is 10 to 170 mm at f/1.8 to 2.5, with a half field of 28.8 to 1.26
-degrees. The table gives 4 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements and one
+aspheric surface. The focal length is 10 to 250 mm at f/1.8 to 2.5, with a half field of 28.8 to
+1.26 degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -41,7 +43,8 @@ degrees. The table gives 4 positions.
 | 1 | 10 | 1.8 | 28.8 | 2.48 | 117.72 | 8 | 10.018219 |
 | 2 | 16 | not given | not given | 35.02 | 82.39 | 10.79 | 10.019332 |
 | 3 | 31.62 | not given | not given | 69.69 | 43.74 | 14.77 | 10.016641 |
-| 4 | 170 | 2.5 | 1.26 | 116.37 | 1.73 | 10.1 | 10.018981 |
+| 4 | 170 | not given | not given | 116.37 | 1.73 | 10.1 | 10.018981 |
+| 5 | 250 | 2.5 | 1.26 | 121.55 | 5.07 | 1.58 | 10.00835 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,7 +66,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -293.88 | 4.55 | air |  |
 | 13 | -36.26 | 0.8 | 1.77621 / 49.6 | element 7 |
 | 14 | 34.15 | 6.98 | 1.85501 / 23.9 | element 8 |
-| 15 | -163.75 | d15 | air |  |
+| 15 | -163.75 | d15 | air | asphere |
 | 16 | -45.1 | 0.9 | 1.77621 / 49.6 | element 9 |
 | 17 | 34.51 | 4.75 | 1.81265 / 25.4 | element 10 |
 | 18 | 1631.97 | d18 | air |  |
@@ -90,6 +93,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A8 | A10 |
+|---|---|---|---|
+| 15 | 0 | -5.784E-12 | 1.859E-14 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -98,6 +105,7 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 16 | mm | 0.064 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 31.62 | mm | 0.126 | printed | lens table of Example 4 in text.md |
 | f_4 | focal length | position 4 | 170 | mm | 0.68 | printed | lens table of Example 4 in text.md |
+| f_5 | focal length | position 5 | 250 | mm | 1 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 

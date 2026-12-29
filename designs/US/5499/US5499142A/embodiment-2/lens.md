@@ -29,7 +29,7 @@ system". It has 4 elements with spherical surfaces only. The focal length is 38 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -42,7 +42,7 @@ system". It has 4 elements with spherical surfaces only. The focal length is 38 
 | 2 | 52.6276 | 1.5 | air |  |
 | 3 | -54.2093 | 1.4 | 1.73038 / 25.48 | element 2 |
 | 4 | 23.6858 | 2.6 | air |  |
-| 5 | infinity | 1 | air |  |
+| 5 | infinity | 1 | air | stop |
 | 6 | 30.9467 | 7.8 | 1.84042 / 43.34 | element 3 |
 | 7 | -43.7106 | 2.2 | air |  |
 | 8 | infinity | 7.4 | air |  |
@@ -67,3 +67,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: surface 8 is a second, fixed stop.

@@ -8,37 +8,38 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 3.79 to 14.3
 - f_number: 2.68 to 5.67
 - half_field_deg: not given
-- wavelength_um: 0.5461
+- magnification: -0.0953 to -0.3793
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Film Co., Ltd. from the patent "Zoom lens system". It has 9 elements with
-spherical surfaces only. The focal length is 3.79 to 14.3 mm at f/2.68 to 5.67. The table gives 2
-positions.
+spherical surfaces only. The focal length is 3.79 to 14.3 mm at f/2.68 to 5.67. It is used at a
+magnification of -0.0953 to -0.3793. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 18.6 from surface 1.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d2 | d10 | d17 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.79 | 2.68 | not given | 7.301 | 21.956 | 1.049 | -0.297385 |
-| 2 | 14.3 | 5.67 | not given | 3.398 | 6.763 | 20.145 | -5.409763 |
+| 1 | 3.79 | 2.68 | not given | 7.301 | 21.956 | 1.049 | 0.0640188 |
+| 2 | 14.3 | 5.67 | not given | 3.398 | 6.763 | 20.145 | 0.01085502 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.
+- Stop: the text puts it between the second and the third lens group; surface 11 is the plane
+  surface there.

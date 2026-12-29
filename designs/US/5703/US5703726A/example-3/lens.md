@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 6.83
 - f_number: 2.84
-- half_field_deg: 29.5
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Eastman Kodak Company from the patent "Reverse telephoto lens". It has 5 elements
-with spherical surfaces only. The focal length is 6.83 mm at f/2.84, with a half field of 29.5
+with spherical surfaces only. The focal length is 6.83 mm at f/2.84, with a half field of 32
 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ degrees.
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 29.5 degrees.
+- Half field: 32 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

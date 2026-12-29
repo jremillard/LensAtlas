@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: A10 of surface 9 and A4 of surface 10 are printed with the same digits, 0.10698. This
+  looks like a copying mistake of the patent. The values are kept as printed.

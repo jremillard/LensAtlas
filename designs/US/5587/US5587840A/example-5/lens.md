@@ -28,7 +28,6 @@ surfaces. The focal length is 31.1 to 89.16 mm at f/3.91 to 8.87, with a half fi
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -67,10 +66,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 11 | -1.00000000027 | 1.0266E-04 | -2.28136E-07 |
-| 12 | -50.3741 | 5.5037E-05 | 4.3806E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | 0 | 1.0266E-04 | -2.28136E-07 | 2.60121E-08 | -2.72152E-10 |
+| 12 | -49.3741 | 5.5037E-05 | 4.3806E-07 | -4.16066E-09 | 1.24369E-11 |
 
 ## Expected results
 
@@ -89,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: with these terms the image on the axis stays less sharp than in the other examples. One
+  of them may be a misprint.

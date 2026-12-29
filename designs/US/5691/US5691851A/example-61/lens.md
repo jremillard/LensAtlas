@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 6 elements and 3 aspheric
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 6 elements and 7 aspheric
 surfaces. The focal length is 30 to 94.65 mm at f/3.27 to 10, with a half field of 35.8 to 12.9
 degrees. The table gives 3 positions.
 
@@ -28,7 +28,6 @@ degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -52,13 +51,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 68.48 | 1.6 | 1.53171 / 48.9 | element 1 |
-| 2 | 26.02 | d2 | air |  |
-| 3 | 22.41 | 3.5 | 1.603 / 65.5 | element 2 |
+| 2 | 26.02 | d2 | air | asphere |
+| 3 | 22.41 | 3.5 | 1.603 / 65.5 | element 2, asphere |
 | 4 | -166.95 | d4 | air |  |
-| 5 | 35.84 | 2.5 | 1.51822 / 59 | element 3 |
+| 5 | 35.84 | 2.5 | 1.51822 / 59 | element 3, asphere |
 | 6 | 23.94 | d6 | air |  |
 | 7 | infinity | 3.9 | air | stop |
-| 8 | -35.74 | 2 | 1.76182 / 26.5 | element 4 |
+| 8 | -35.74 | 2 | 1.76182 / 26.5 | element 4, asphere |
 | 9 | -77.77 | d9 | air |  |
 | 10 | 58.7 | 4.5 | 1.72915 / 54.7 | element 5, asphere |
 | 11 | -21.35 | d11 | air | asphere |
@@ -67,11 +66,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 10 | -17.05 | -1.283E-06 | -3.407E-07 |
-| 11 | -8.763 | -4.113E-05 | -1.022E-08 |
-| 12 | -2.626 | 4.315E-05 | -3.382E-07 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 2 | -2.125 | 2.249E-05 | 2.949E-08 | 6.979E-10 |
+| 3 | 0.8158 | -8.155E-06 | 3.714E-09 | 6.233E-10 |
+| 5 | -4.506 | -3.222E-06 | 2.563E-07 | -1.031E-08 |
+| 8 | 34.52 | 1.358E-04 | 1.63E-07 | 7.988E-08 |
+| 10 | -16.05 | -1.283E-06 | -3.407E-07 | 2.543E-10 |
+| 11 | -7.763 | -4.113E-05 | -1.022E-08 | -1.826E-09 |
+| 12 | -1.626 | 4.315E-05 | -3.382E-07 | 6.583E-10 |
 
 ## Expected results
 

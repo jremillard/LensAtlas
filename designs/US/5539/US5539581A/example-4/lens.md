@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 36 to 77.6 mm
+# Zoom lens, 7 elements, 36 to 77.6 mm, f/4.1 to 5.9
 
 - lens: US5539581A/example-4
 - source: US5539581A
@@ -10,35 +10,37 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 77.6
-- f_number: not given
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- f_number: 4.1 to 5.9
+- half_field_deg: 32.2 to 15.55
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corp. from the patent "Zoom lens system". It has 7 elements with spherical
-surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
+surfaces only. The focal length is 36 to 77.6 mm at f/4.1 to 5.9, with a half field of 32.2 to 15.55
+degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 1 behind surface 8, the middle of the space.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | not given | 31.1548 | 48.2356 |
+| 1 | 36 | 4.1 | 32.2 | 31.1548 | 48.2356 |
 | 2 | 50 | not given | not given | 15.4265 | 59.313 |
-| 3 | 77.6 | not given | not given | 1.0417 | 81.1517 |
+| 3 | 77.6 | 5.9 | 15.55 | 1.0417 | 81.1517 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,3 +82,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the lenses L4 and L5 of the second lens unit.

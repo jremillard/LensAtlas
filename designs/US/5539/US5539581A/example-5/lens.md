@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 36 to 77.6 mm
+# Zoom lens, 7 elements, 36 to 77.6 mm, f/4.1 to 5.94
 
 - lens: US5539581A/example-5
 - source: US5539581A
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 77.6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1 to 5.94
+- half_field_deg: 32.15 to 15.55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corp. from the patent "Zoom lens system". It has 7 elements with spherical
-surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
+surfaces only. The focal length is 36 to 77.6 mm at f/4.1 to 5.94, with a half field of 32.15 to
+15.55 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +30,17 @@ surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.9 behind surface 8, the middle of the space.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | not given | 25.7478 | 48.3308 |
+| 1 | 36 | 4.1 | 32.15 | 25.7478 | 48.3308 |
 | 2 | 50 | not given | not given | 12.7973 | 59.8423 |
-| 3 | 77.6 | not given | not given | 0.9535 | 82.536 |
+| 3 | 77.6 | 5.94 | 15.55 | 0.9535 | 82.536 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,3 +82,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the lenses L4 and L5 of the second lens unit.

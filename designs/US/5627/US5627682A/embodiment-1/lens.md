@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 8.2 to 47.6 mm, f/2 to 19.9
+# Zoom lens, 13 elements, 8.2 to 47.6 mm, f/2
 
 - lens: US5627682A/embodiment-1
 - source: US5627682A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.2 to 47.6
-- f_number: 2 to 19.9
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 13 elements and
-3 aspheric surfaces. The focal length is 8.2 to 47.6 mm at f/2 to 19.9. The table gives 3 positions.
+3 aspheric surfaces. The focal length is 8.2 to 47.6 mm at f/2. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,8 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d15 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.2 | 2 | not given | 1.5 | 12.6089 | 13.7773 | 12.970921 |
-| 2 | 19.9 | 8.2 | not given | 14.3594 | 2.0003 | 11.5265 | 12.970658 |
-| 3 | 47.6 | 19.9 | not given | 20.9764 | 5.7098 | 1.2 | 12.971096 |
+| 2 | 19.9 | 2 | not given | 14.3594 | 2.0003 | 11.5265 | 12.970658 |
+| 3 | 47.6 | 2 | not given | 20.9764 | 5.7098 | 1.2 | 12.971096 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

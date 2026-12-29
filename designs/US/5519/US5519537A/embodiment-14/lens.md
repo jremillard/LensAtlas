@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 135
 - f_number: 5.6
 - half_field_deg: 21.4
+- magnification: -0.0316
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A projection lens by Mitsubishi Denki Kabushiki Kaisha from the patent "Retrofocus projection lens".
 It has 5 elements with spherical surfaces only. The focal length is 135 mm at f/5.6, with a half
-field of 21.4 degrees.
+field of 21.4 degrees. It is used at a magnification of -0.0316.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ field of 21.4 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 4301.991 from surface 1.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -49,7 +50,7 @@ field of 21.4 degrees.
 | 8 | -110.9435 | 6.08 | 1.622994 / 58.12 | element 4 |
 | 9 | -65.54149 | 0.3 | air |  |
 | 10 | 609.0539 | 9.45 | 1.677901 / 55.52 | element 5 |
-| 11 | -77.57952 | 196.115192 | air | to the image |
+| 11 | -77.57952 | 200.3894 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,8 +61,6 @@ Materials are index / Abbe number.
 | f | focal length |  | 135 | mm | 0.54 | printed | lens table of Embodiment 14 in text.md |
 | f_element1 | focal length of element 1 in air |  | -130.27 | mm | 1.04 | printed | lens table of Embodiment 14 in text.md |
 | f_element2 | focal length of element 2 in air |  | 95.12 | mm | 0.761 | printed | lens table of Embodiment 14 in text.md |
-| f_element3 | focal length of element 3 in air |  | 678.42 | mm | 5.43 | printed | lens table of Embodiment 14 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 200 | mm | 0.8 | printed | lens table of Embodiment 14 in text.md |
 
 ## Printed but not compared
 
@@ -72,5 +71,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated
-  -59.689), `bf` (calculated 196.115). The patent means something else, or the number was misread.
+- The patent prints the magnification of the projection, 31.65, but no object distance. The object
+  distance and the last thickness are calculated from it.

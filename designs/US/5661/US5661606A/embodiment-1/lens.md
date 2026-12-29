@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 1 to 2.773 mm
+# Zoom lens, 8 elements, 1 to 2.773 mm, f/3.61 to 5.67
 
 - lens: US5661606A/embodiment-1
 - source: US5661606A
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 2.773
-- f_number: not given
-- half_field_deg: 36.05
+- f_number: 3.61 to 5.67
+- half_field_deg: 36.05 to 14.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with high zoom ratio and including two
-lens units". It has 8 elements and one aspheric surface. The focal length is 1 to 2.773 mm, with a
-half field of 36.05 degrees. The table gives 3 positions.
+lens units". It has 8 elements and one aspheric surface. The focal length is 1 to 2.773 mm at f/3.61
+to 5.67, with a half field of 36.05 to 14.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,16 @@ half field of 36.05 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d7 | d16 |
-|---|---|---|---|---|---|
-| 1 | 1 | not given | 36.05 | 1.4747 | 1.56968 |
-| 2 | 2.0243 | not given | not given | 0.3334 | 0.2148 |
-| 3 | 2.7733 | not given | not given | 0.0325 | 0.3719 |
+| position | focal length | F-number | half field (deg) | d7 | d16 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 3.61 | 36.05 | 1.4747 | 0 | 1.56968 |
+| 2 | 2.0243 | not given | not given | 0.3334 | 0.2148 | 2.214735 |
+| 3 | 2.7733 | 5.67 | 14.05 | 0.0325 | 0.3719 | 2.686564 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +65,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -2.7268 | 0.2389 | 1.79504 / 28.6 | element 7 |
 | 14 | 0.6045 | 0.0445 | air |  |
 | 15 | 1.3878 | 0.1498 | 1.60342 / 38 | element 8 |
-| 16 | -1.3877 | d16 | air | to the image |
+| 16 | -1.3877 | d16 | air |  |
+| 17 | infinity | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,6 +81,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 2.0243 | mm | 0.0081 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 2.7733 | mm | 0.0111 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.5695 | mm | 0.00628 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 2.214 | mm | 0.00886 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 2.6852 | mm | 0.0107 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +94,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: surface 17 is a flare stop.

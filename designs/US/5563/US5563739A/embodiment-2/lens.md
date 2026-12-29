@@ -28,11 +28,12 @@ aspheric surface. The focal length is 28.8 to 77.6 mm at f/4.1 to 5.9, with a ha
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 12. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -71,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -9.3 | 6.3775E-06 | 4.0743E-10 | 1.2946E-11 | -2.5797E-15 |
+| 3 | -10.3 | 6.3775E-06 | 4.0743E-10 | 1.2946E-11 | -2.5797E-15 |
 
 ## Expected results
 
@@ -90,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the lens components L4 and L5 of the second lens unit. It does not
+  say at what distance, so surface 12 next to it is used.

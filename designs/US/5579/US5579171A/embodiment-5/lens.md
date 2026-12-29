@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: zoom lens
 - elements: 14
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens equipped with the image stabilizing
-function". It has 14 elements with spherical surfaces only. The focal length is 36 to 103 mm at
-f/3.5 to 4.5. The table gives 2 positions.
+function". It has 14 elements and one aspheric surface. The focal length is 36 to 103 mm at f/3.5 to
+4.5. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -53,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | -131.9844 | 0.1 | air |  |
 | 6 | 33.7652 | 3.8 | 1.651599 / 58.5 | element 3 |
 | 7 | 56.511 | d7 | air |  |
-| 8 | 52.5915 | 0.03 | 1.49712 / 56.34 | element 4 |
+| 8 | 52.5915 | 0.03 | 1.49712 / 56.34 | element 4, asphere |
 | 9 | 53.989 | 1.47 | 1.670249 / 57.53 | element 5 |
 | 10 | 12.7492 | 5.1 | air |  |
 | 11 | -25.4131 | 1.1 | 1.748099 / 52.3 | element 6 |
@@ -76,6 +78,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | -219.1863 | d28 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | 0 | -4.962E-06 | -8.283E-08 | 4.416E-10 | -1.612E-12 |
 
 ## Expected results
 

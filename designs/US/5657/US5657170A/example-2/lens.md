@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 7.64 mm, f/3.43
+# Camera lens, 5 elements, 7.64 mm, f/3.44
 
 - lens: US5657170A/example-2
 - source: US5657170A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.64
-- f_number: 3.43
-- half_field_deg: 22.2
+- f_number: 3.44
+- half_field_deg: 22.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens apparatus". It has
-5 elements with spherical surfaces only. The focal length is 7.64 mm at f/3.43, with a half field of
-22.2 degrees.
+5 elements with spherical surfaces only. The focal length is 7.64 mm at f/3.44, with a half field of
+22.3 degrees.
 
 ## Conventions
 
@@ -30,17 +30,17 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 22.2 degrees.
+- Half field: 22.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1.3 | air |  |
-| 2 | infinity | 0.4 | air | stop |
+| 1 | infinity | 1.3 | air | stop |
+| 2 | infinity | 0.4 | air |  |
 | 3 | 7.89 | 1.14 | 1.8061 / 40.7 | element 1 |
 | 4 | -11.3 | 0.87 | air |  |
 | 5 | -6.3 | 0.6 | 1.80518 / 25.5 | element 2 |

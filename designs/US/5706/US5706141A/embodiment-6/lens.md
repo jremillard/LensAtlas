@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.26
 - f_number: 2.8
-- half_field_deg: 25
+- half_field_deg: 24.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Photographing lens". It has 5
-elements with spherical surfaces only. The focal length is 5.26 mm at f/2.8, with a half field of 25
-degrees.
+elements with spherical surfaces only. The focal length is 5.26 mm at f/2.8, with a half field of
+24.6 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 25.0 degrees.
+- Half field: 24.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

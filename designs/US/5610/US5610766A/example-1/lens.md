@@ -12,7 +12,7 @@
 - focal_length_mm: 29.338 to 103.831
 - f_number: 3.55 to 4.55
 - half_field_deg: 37.98 to 11.42
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ half field of 37.98 to 11.42 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 

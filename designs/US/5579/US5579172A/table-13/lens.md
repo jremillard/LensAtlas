@@ -5,7 +5,7 @@
 - example: Table 13, in text.md
 - type: zoom lens
 - elements: 23
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 23 elements and one
-aspheric surface. The focal length is 8.27 to 159.5 mm at f/1.82 to 2.47. The table gives 3
+A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 23 elements and 2
+aspheric surfaces. The focal length is 8.27 to 159.5 mm at f/1.82 to 2.47. The table gives 3
 positions.
 
 ## Conventions
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -83.378 | 4.8 | 1.86074 / 23 | element 7 |
 | 13 | -15.865 | 0.81 | 1.80411 / 46.4 | element 8 |
 | 14 | 29.559 | 0.18 | 1.49521 / 56.3 | element 9 |
-| 15 | 29.559 | 0.1 | air | conic |
+| 15 | 29.559 | 0.1 | air | asphere |
 | 16 | 21.07 | 5.5 | 1.6175 / 30.8 | element 10 |
 | 17 | -17.717 | 0.81 | 1.86994 / 39.8 | element 11 |
 | 18 | -365.556 | d18 | air |  |
@@ -94,10 +94,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | -3.9187 | 2.3628E-11 | -2.7906E-14 |
-| 15 | -0.000012873 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -3.9187 | -1.6634E-07 | 2.3628E-11 | -2.7906E-14 | 8.0568E-18 |
+| 15 | 0 | -1.2873E-05 | 0 | 0 | 0 |
 
 ## Expected results
 

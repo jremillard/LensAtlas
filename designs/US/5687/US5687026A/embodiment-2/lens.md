@@ -30,7 +30,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -99,3 +99,8 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 264.272),
   `bf_3` (calculated 310.986). The patent means something else, or the number was misread.
+- Stop: the text puts it between the first and the second lens group; surface 15 is the plane
+  surface there and moves with the second group.
+- Bf: the patent prints the same back focus for all focal lengths. It fits only the shortest one.
+  The first group is fixed and the third one moves, and with the calculated back focus the total
+  length is the same at every position, so the printed value for the other positions is a misprint.

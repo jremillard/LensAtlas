@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 100 mm, f/4.6
+# Camera lens, 3 elements, 100 mm, f/4
 
 - lens: US5606461A/embodiment-6
 - source: US5606461A
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 4.6
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Behind stop triplet lens". It has 3 elements
-with spherical surfaces only. The focal length is 100 mm at f/4.6.
+with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 31.5 degrees.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ with spherical surfaces only. The focal length is 100 mm at f/4.6.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 31.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +44,7 @@ with spherical surfaces only. The focal length is 100 mm at f/4.6.
 | 4 | 27.4562 | 5.2083 | air |  |
 | 5 | 59.3839 | 6.25 | 1.5357 / 40.58 | element 3 |
 | 6 | -55.6817 | 3.125 | air |  |
-| 7 | infinity | 77.3818 | air | to the image |
+| 7 | infinity | 77.3818 | air | stop, to the image |
 
 Materials are index / Abbe number.
 
@@ -53,7 +53,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 77.24 | mm | 0.309 | printed | lens table of Embodiment 6 in text.md |
+| bf | paraxial focus from the last surface with power |  | 80.507 | mm | 0.322 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
