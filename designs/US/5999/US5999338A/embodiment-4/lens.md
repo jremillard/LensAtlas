@@ -31,7 +31,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2.6 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the third and the fourth lens.

@@ -1,8 +1,8 @@
 # Zoom lens, 16 elements, 97 to 41 mm, f/3
 
-- lens: US6028715A/table-2
+- lens: US6028715A/embodiment-2
 - source: US6028715A
-- example: Table 2, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 16
 - surfaces: sphere
@@ -87,12 +87,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 97 | mm | 0.388 | printed | lens table of Table 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.931 | mm | 0.0485 | printed | lens table of Table 2 in text.md |
-| f_2 | focal length | position 2 | 60.5 | mm | 0.242 | printed | lens table of Table 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.931 | mm | 0.0317 | printed | lens table of Table 2 in text.md |
-| f_3 | focal length | position 3 | 41 | mm | 0.164 | printed | lens table of Table 2 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 7.931 | mm | 0.0317 | printed | lens table of Table 2 in text.md |
+| f_1 | focal length | position 1 | 97 | mm | 0.388 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.931 | mm | 0.0485 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 60.5 | mm | 0.242 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.931 | mm | 0.0317 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 41 | mm | 0.164 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 7.931 | mm | 0.0317 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

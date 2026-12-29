@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 47.63 to 76.42
 - f_number: 2.57 to 3.6
-- half_field_deg: 24.3
+- half_field_deg: 24.3 to 15.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of retrofocus type". It has 11
 elements and one aspheric surface. The focal length is 47.63 to 76.42 mm at f/2.57 to 3.6, with a
-half field of 24.3 degrees. The table gives 3 positions.
+half field of 24.3 to 15.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -36,14 +36,14 @@ half field of 24.3 degrees. The table gives 3 positions.
 - Stop: surface 8.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d20 | d24 |
 |---|---|---|---|---|---|---|
 | 1 | 47.63 | 2.57 | 24.3 | 16.84 | 34 | 10.67817 |
 | 2 | 63.13 | not given | not given | 6.56 | 61.78 | 10.433497 |
-| 3 | 76.42 | 3.6 | not given | 1.07 | 85.6 | 10.184199 |
+| 3 | 76.42 | 3.6 | 15.75 | 1.07 | 85.6 | 10.184199 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

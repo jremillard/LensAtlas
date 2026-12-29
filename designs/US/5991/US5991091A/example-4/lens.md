@@ -1,15 +1,15 @@
-# Zoom lens, 10 elements, 28.96 to 77.29 mm, f/3.4 to 5.8
+# Zoom lens, 10 elements, 29.06 to 77.23 mm, f/3.4 to 5.8
 
-- lens: US5991091A/lens-table-4
+- lens: US5991091A/example-4
 - source: US5991091A
-- example: Lens table 4, in text.md
+- example: Example 4, in text.md
 - type: zoom lens
 - elements: 10
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 28.96 to 77.29
+- focal_length_mm: 29.06 to 77.23
 - f_number: 3.4 to 5.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens having vibration compensating
-function". It has 10 elements with spherical surfaces only. The focal length is 28.96 to 77.29 mm at
+function". It has 10 elements and 2 aspheric surfaces. The focal length is 29.06 to 77.23 mm at
 f/3.4 to 5.8. The table gives 3 positions.
 
 ## Conventions
@@ -26,6 +26,8 @@ f/3.4 to 5.8. The table gives 3 positions.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -38,9 +40,9 @@ f/3.4 to 5.8. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 | d17 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.96 | 3.4 | not given | 34.93 | 0.5 | 3 | 38.114181 |
+| 1 | 29.06 | 3.4 | not given | 34.93 | 0.5 | 3 | 38.114181 |
 | 2 | 50 | not given | not given | 12.18 | 7.85 | 13.25 | 38.129546 |
-| 3 | 77.29 | 5.8 | not given | 1.05 | 20.98 | 23 | 38.16749 |
+| 3 | 77.23 | 5.8 | not given | 1.05 | 20.98 | 23 | 38.16749 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,13 +73,18 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 4 | 0 | -0.000003672 | -0.000000006692 | 0.00000000001665 | -0.00000000000009108 |
+| 20 | 0 | 0.000005944 | -0.000000005897 | 0.00000000009551 | -0.0000000000001921 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.96 | mm | 0.116 | printed | lens table of Lens table 4 in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Lens table 4 in text.md |
-| f_3 | focal length | position 3 | 77.29 | mm | 0.309 | printed | lens table of Lens table 4 in text.md |
+| f_1 | focal length | position 1 | 29.06 | mm | 0.116 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 77.23 | mm | 0.309 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -88,3 +95,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent marks surfaces 4, 15 and 20 as aspheric and prints coefficients only for 4 and 20.

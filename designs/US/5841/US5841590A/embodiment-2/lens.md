@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 85 mm, f/2.85
+# Camera lens, 8 elements, 85.02 to 90 mm, f/2.85
 
 - lens: US5841590A/embodiment-2
 - source: US5841590A
@@ -7,9 +7,9 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 85
+- focal_length_mm: 85.02 to 90
 - f_number: 2.85
 - half_field_deg: 21.75
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Aberration controllable optical system". It has
-8 elements with spherical surfaces only. The focal length is 85 mm at f/2.85, with a half field of
-21.75 degrees.
+8 elements with spherical surfaces only. The focal length is 85.02 to 90 mm at f/2.85, with a half
+field of 21.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,8 +32,16 @@ A camera lens by Nikon Corporation from the patent "Aberration controllable opti
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 21.75 degrees.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d14 | d16 |
+|---|---|---|---|---|---|
+| 1 | 85.02 | 2.85 | 21.75 | 2.63421 | 55.736339 |
+| 2 | 73 | not given | not given | 7.07075 | 39.935082 |
+| 3 | 90 | not given | not given | 1.1523 | 62.243434 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -52,9 +60,9 @@ A camera lens by Nikon Corporation from the patent "Aberration controllable opti
 | 11 | 334.0512 | 3.5 | 1.6968 / 55.6 | element 6 |
 | 12 | -73.685 | 1.96096 | air |  |
 | 13 | 2514.2791 | 7 | 1.64831 / 33.75 | element 7 |
-| 14 | -49.2645 | 2.63421 | air |  |
+| 14 | -49.2645 | d14 | air |  |
 | 15 | -45.2184 | 2 | 1.79631 / 40.9 | element 8 |
-| 16 | 1264.399 | 55.736339 | air | to the image |
+| 16 | 1264.399 | d16 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -62,8 +70,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 85 | mm | 0.34 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 55.73839 | mm | 0.223 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 85.02 | mm | 0.34 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 55.73839 | mm | 0.223 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 73 | mm | 0.292 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 39.9366 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 90 | mm | 0.36 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 62.24573 | mm | 0.249 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -76,3 +88,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 6, 12, 14 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- Position 1 is the normal one, the other two are the zoom positions of the table "during soft
+  focusing and zooming".

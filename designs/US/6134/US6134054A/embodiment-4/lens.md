@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3000
 - f_number: 20
-- half_field_deg: not given
+- half_field_deg: 0.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Monochromatic image forming
 optical system and monochromatic filtering optical system". It has 4 elements with spherical
-surfaces only. The focal length is 3000 mm at f/20.
+surfaces only. The focal length is 3000 mm at f/20, with a half field of 0.1 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ surfaces only. The focal length is 3000 mm at f/20.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 0.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

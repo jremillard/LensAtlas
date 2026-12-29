@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 23.053
 - f_number: 3.32
 - half_field_deg: 38.1
@@ -31,8 +31,8 @@ projection systems comprising same". It has 5 elements and 4 aspheric surfaces. 
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 847 from surface 1.
+- Stop: 43.3159 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -74,3 +74,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the patent prints its distance behind the first lens as D.

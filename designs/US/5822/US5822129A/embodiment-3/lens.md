@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 22.93
 - f_number: 3.71
 - half_field_deg: 38.7
@@ -30,11 +30,11 @@ and 4 aspheric surfaces. The focal length is 22.93 mm at f/3.71, with a half fie
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 847 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ and 4 aspheric surfaces. The focal length is 22.93 mm at f/3.71, with a half fie
 | 8 | -31.7573 | 10 | air |  |
 | 9 | 48.9228 | 1.5 | 1.860741 / 23.01 | element 5 |
 | 10 | 21.5651 | 18 | 1.6968 / 55.6 | element 6 |
-| 11 | 82.2723 | 31.664568 | air | to the image |
+| 11 | 82.2723 | 32.2606 | air | to the image |
 
 Materials are index / Abbe number.
 

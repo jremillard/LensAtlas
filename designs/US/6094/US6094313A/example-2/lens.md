@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 36.55 mm, f/3.52
+# Camera lens, 11 elements, 36.55 to 176.179 mm, f/3.52 to 11.18
 
 - lens: US6094313A/example-2
 - source: US6094313A
@@ -7,10 +7,10 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36.55
-- f_number: 3.52
+- focal_length_mm: 36.55 to 176.179
+- f_number: 3.52 to 11.18
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 11 elements
-and 4 aspheric surfaces. The focal length is 36.55 mm at f/3.52.
+and 4 aspheric surfaces. The focal length is 36.55 to 176.179 mm at f/3.52 to 11.18. The table gives
+3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ and 4 aspheric surfaces. The focal length is 36.55 mm at f/3.52.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d10 | d18 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 36.55 | 3.52 | not given | 1.41703 | 4.93941 | 19.04854 | 8.577019 |
+| 2 | 85.7945 | 6.17 | not given | 17.22 | 3.85795 | 7.96233 | 38.041131 |
+| 3 | 176.1791 | 11.18 | not given | 22.77715 | 3.28381 | 2.124 | 93.493237 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,11 +54,11 @@ and 4 aspheric surfaces. The focal length is 36.55 mm at f/3.52.
 | 3 | 1366.43229 | 3.6 | 1.497 / 81.6 | element 2 |
 | 4 | -42.87094 | 0.1 | air |  |
 | 5 | 26.03176 | 3.5 | 1.497 / 81.6 | element 3 |
-| 6 | 54.32586 | 1.41703 | air |  |
+| 6 | 54.32586 | d6 | air |  |
 | 7 | -40.33227 | 1.2 | 1.744 / 44.8 | element 4 |
 | 8 | 16.97173 | 1.05 | air |  |
 | 9 | 26.07554 | 2.65 | 1.84666 / 23.8 | element 5 |
-| 10 | -43.90229 | 4.93941 | air | asphere |
+| 10 | -43.90229 | d10 | air | asphere |
 | 11 | infinity | 0.75 | air | stop |
 | 12 | 204.25358 | 3.45 | 1.48749 / 70.2 | element 6 |
 | 13 | -11.38989 | 0.1 | air | asphere |
@@ -57,11 +66,11 @@ and 4 aspheric surfaces. The focal length is 36.55 mm at f/3.52.
 | 15 | 11.29168 | 7.5 | 1.6516 / 58.5 | element 8 |
 | 16 | -93.46173 | 1.534 | air | asphere |
 | 17 | 344.96551 | 3.5 | 1.6779 / 55.3 | element 9 |
-| 18 | -15.82079 | 19.04854 | air |  |
+| 18 | -15.82079 | d18 | air |  |
 | 19 | -42.07497 | 3.6 | 1.84666 / 23.8 | element 10 |
 | 20 | -19.64084 | 1.128 | air |  |
 | 21 | -15.40855 | 1.6 | 1.7725 / 49.6 | element 11, asphere |
-| 22 | 56.68411 | 8.577019 | air | to the image |
+| 22 | 56.68411 | d22 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,7 +85,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 36.55 | mm | 0.146 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 36.55 | mm | 0.146 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 85.7945 | mm | 0.343 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 176.1791 | mm | 0.705 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +100,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 6, 10, 18 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The patent also prints f = 38.9 and, beyond the long end, 200.15 mm.

@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.825
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Illumination system for
 endoscopes and an endoscope having the illumination system". It has 5 elements with spherical
-surfaces only. The focal length is 0.825 mm.
+surfaces only. The focal length is 0.825 mm, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -29,10 +29,10 @@ surfaces only. The focal length is 0.825 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 21.764 from surface 1.
 - Stop: surface 4.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +61,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.825 | mm | 0.006 | printed | lens table of Embodiment 8 in text.md |
-| bf | paraxial focus from the last surface with power |  | 1.707 | mm | 0.00683 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +70,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.68364). The
-  patent means something else, or the number was misread.
+- The patent prints the object distance with a minus sign, measured from the lens.

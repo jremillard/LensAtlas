@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [lens-table-4](lens-table-4/lens.md)
+- [example-4](example-4/lens.md)

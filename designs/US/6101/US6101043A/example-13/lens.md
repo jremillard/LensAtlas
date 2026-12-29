@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 5.1 mm, f/2.88
+# Camera lens, 11 elements, 5.1 to 48.8 mm, f/2.88 to 4.1
 
 - lens: US6101043A/example-13
 - source: US6101043A
@@ -7,10 +7,10 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.1
-- f_number: 2.88
+- focal_length_mm: 5.1 to 48.8
+- f_number: 2.88 to 4.1
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 11 elements and 6
-aspheric surfaces. The focal length is 5.1 mm at f/2.88.
+aspheric surfaces. The focal length is 5.1 to 48.8 mm at f/2.88 to 4.1. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +33,16 @@ aspheric surfaces. The focal length is 5.1 mm at f/2.88.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d20 | d22 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5.1 | 2.88 | not given | 0.5 | 12.44 | 5.822 | 1 | 5.931529 |
+| 2 | 16 | 3.74 | not given | 13.388 | 4.98 | 1.575 | 5.247 | 5.942315 |
+| 3 | 48.8 | 4.1 | not given | 23.79 | 0.5 | 0.2 | 6.622 | 5.963455 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,24 +52,24 @@ aspheric surfaces. The focal length is 5.1 mm at f/2.88.
 | 2 | 22.689 | 3.368 | 1.48749 / 70.44 | element 2 |
 | 3 | -268.849 | 0.1 | air |  |
 | 4 | 20.608 | 2.606 | 1.4931 / 83.58 | element 3 |
-| 5 | 103.926 | 0.5 | air |  |
+| 5 | 103.926 | d5 | air |  |
 | 6 | 18.124 | 0.65 | 1.7725 / 49.77 | element 4 |
 | 7 | 6.084 | 4.87 | air |  |
 | 8 | -6.916 | 0.7 | 1.7725 / 49.77 | element 5, asphere |
 | 9 | 13.205 | 1.411 | 1.84666 / 23.82 | element 6 |
-| 10 | -21.602 | 12.44 | air | asphere |
+| 10 | -21.602 | d10 | air | asphere |
 | 11 | infinity | 0.5 | air | stop |
 | 12 | 15.792 | 1.575 | 1.7545 / 51.57 | element 7, asphere |
 | 13 | -23.111 | 0.6 | 1.84666 / 23.82 | element 8 |
-| 14 | 213.351 | 5.822 | air | asphere |
+| 14 | 213.351 | d14 | air | asphere |
 | 15 | 5.73 | 2.725 | 1.48749 / 70.44 | element 9 |
 | 16 | 141.739 | 0.1 | air |  |
 | 17 | 14.74 | 1.783 | 1.48749 / 70.44 | element 10 |
 | 18 | -16.22 | 0.1 | air |  |
 | 19 | 318.459 | 1 | 1.84889 / 32.66 | element 11, asphere |
-| 20 | 8.319 | 1 | air | asphere |
+| 20 | 8.319 | d20 | air | asphere |
 | 21 | infinity | 3.4 | 1.5168 / 64.2 |  |
-| 22 | infinity | 5.931529 | air | to the image |
+| 22 | infinity | d22 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,7 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.1 | mm | 0.051 | printed | lens table of Example 13 in text.md |
+| f_1 | focal length | position 1 | 5.1 | mm | 0.051 | printed | lens table of Example 13 in text.md |
+| f_2 | focal length | position 2 | 16 | mm | 0.064 | printed | lens table of Example 13 in text.md |
+| f_3 | focal length | position 3 | 48.8 | mm | 0.195 | printed | lens table of Example 13 in text.md |
 
 ## Printed but not compared
 

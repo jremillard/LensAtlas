@@ -1,8 +1,8 @@
 # Camera lens, 6 elements, 100 mm, f/4
 
-- lens: US6181487B1/table-1
+- lens: US6181487B1/embodiment-1
 - source: US6181487B1
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 6
 - surfaces: sphere
@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 9.3 behind surface 5, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -56,8 +56,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Table 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 77.45 | mm | 0.31 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 77.45 | mm | 0.31 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -68,3 +68,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is 4.00 mm in front of the fourth lens.

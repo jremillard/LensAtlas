@@ -1,4 +1,4 @@
-# Camera lens, 19 elements, 14.9 mm, f/2
+# Camera lens, 19 elements, 14.9 to 101.8 mm, f/2 to 3.8
 
 - lens: US5978150A/embodiment-7
 - source: US5978150A
@@ -7,18 +7,19 @@
 - elements: 19
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 14.9
-- f_number: 2
-- half_field_deg: 20.25
+- configurations: 2
+- object: finite
+- focal_length_mm: 14.9 to 101.8
+- f_number: 2 to 3.8
+- half_field_deg: 20.25 to 3.33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Zoom lens". It has 19 elements with spherical
-surfaces only. The focal length is 14.9 mm at f/2, with a half field of 20.25 degrees.
+surfaces only. The focal length is 14.9 to 101.8 mm at f/2 to 3.8, with a half field of 20.25 to
+3.33 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -28,11 +29,18 @@ surfaces only. The focal length is 14.9 mm at f/2, with a half field of 20.25 de
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 693.295 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.25 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d25 | d34 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 14.9 | 2 | 20.25 | 0.244 | 43.831 | 1.598 | 10.295 | 39.671 |
+| 2 | 101.8 | 3.8 | 3.33 | 17.07 | 6.66 | 30.152 | 2.086 | 39.671 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,25 +52,25 @@ surfaces only. The focal length is 14.9 mm at f/2, with a half field of 20.25 de
 | 4 | 30 | 8 | 1.62374 / 47.1 | element 2 |
 | 5 | 448.606 | 0.2 | air |  |
 | 6 | 39.234 | 4 | 1.65128 / 38.2 | element 3 |
-| 7 | 81.032 | 0.244 | air |  |
+| 7 | 81.032 | d7 | air |  |
 | 8 | 46.818 | 1.2 | 1.717 / 48.1 | element 4 |
 | 9 | 18.714 | 4 | air |  |
 | 10 | 226.333 | 1.2 | 1.76684 / 46.8 | element 5 |
 | 11 | 54.379 | 3 | air |  |
 | 12 | -43.849 | 2.8 | 1.79668 / 45.4 | element 6 |
 | 13 | -25 | 1.1 | 1.6968 / 55.6 | element 7 |
-| 14 | -982.24 | 43.831 | air |  |
+| 14 | -982.24 | d14 | air |  |
 | 15 | 81.859 | 2.7 | 1.49782 / 82.6 | element 8 |
 | 16 | -26.5 | 1 | 1.80518 / 25.4 | element 9 |
 | 17 | -35.246 | 0.2 | air |  |
 | 18 | 29.453 | 2 | 1.49782 / 82.6 | element 10 |
-| 19 | 125.3891 | 1.598 | air |  |
+| 19 | 125.3891 | d19 | air |  |
 | 20 | -335.75 | 2 | 1.80518 / 25.4 | element 11 |
 | 21 | -20 | 1 | 1.62041 / 60.1 | element 12 |
 | 22 | 48.402 | 3.4 | air |  |
 | 23 | -15.325 | 1 | 1.62041 / 60.1 | element 13 |
 | 24 | 18.102 | 2.5 | 1.7552 / 27.6 | element 14 |
-| 25 | 78.39 | 10.295 | air |  |
+| 25 | 78.39 | d25 | air |  |
 | 26 | -38.823 | 2 | 1.76684 / 46.8 | element 15 |
 | 27 | -25.492 | 0.2 | air |  |
 | 28 | -75.372 | 1 | 1.80518 / 25.4 | element 16 |
@@ -71,7 +79,7 @@ surfaces only. The focal length is 14.9 mm at f/2, with a half field of 20.25 de
 | 31 | 76.558 | 3.8 | 1.49782 / 82.6 | element 18 |
 | 32 | -58.196 | 0.2 | air |  |
 | 33 | 40.937 | 5.8 | 1.49782 / 82.6 | element 19 |
-| 34 | -40.425 | 39.373753 | air | to the image |
+| 34 | -40.425 | d34 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,8 +87,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 39.671 | mm | 0.159 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 101.8 | mm | 0.407 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -90,7 +98,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 39.3738). The
-  patent means something else, or the number was misread.
 - The space after surface 7, 14, 19, 25 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The patent prints the spaces also for some magnifications in between. Their focal lengths are not
+  printed, so only the two ends are given here.

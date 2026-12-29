@@ -1,8 +1,8 @@
 # Zoom lens, 8 elements, 28.81 to 80.44 mm, f/3.6 to 7
 
-- lens: US5867325A/table-9
+- lens: US5867325A/embodiment-9
 - source: US5867325A
-- example: Table 9, in text.md
+- example: Embodiment 9, in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
@@ -32,7 +32,7 @@ field of 37.62 to 14.76 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -55,11 +55,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 62.4446 | d4 | air |  |
 | 5 | 18.0979 | 5.122 | 1.48749 / 70.45 | element 3 |
 | 6 | -188.8233 | 1.5367 | air |  |
-| 7 | infinity | 1.9208 | air | stop |
+| 7 | infinity | 1.9208 | air |  |
 | 8 | 21.6259 | 5.4332 | 1.56384 / 60.82 | element 4, asphere |
 | 9 | -22.477 | 1.2806 | 1.86074 / 23.01 | element 5 |
 | 10 | -67.7695 | 0.6403 | air |  |
-| 11 | infinity | 3.6173 | air |  |
+| 11 | infinity | 3.6173 | air | stop |
 | 12 | 82.0148 | 1.2806 | 1.84042 / 43.35 | element 6 |
 | 13 | 24.1626 | d13 | air |  |
 | 14 | 79.024 | 4.9942 | 1.6727 / 32.17 | element 7 |
@@ -78,12 +78,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.81 | mm | 0.115 | printed | lens table of Table 9 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 13.3078 | mm | 0.0532 | printed | lens table of Table 9 in text.md |
-| f_2 | focal length | position 2 | 44.74 | mm | 0.179 | printed | lens table of Table 9 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 25.3383 | mm | 0.101 | printed | lens table of Table 9 in text.md |
-| f_3 | focal length | position 3 | 80.44 | mm | 0.322 | printed | lens table of Table 9 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 49.491 | mm | 0.198 | printed | lens table of Table 9 in text.md |
+| f_1 | focal length | position 1 | 28.81 | mm | 0.115 | printed | lens table of Embodiment 9 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 13.3078 | mm | 0.0532 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 44.74 | mm | 0.179 | printed | lens table of Embodiment 9 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 25.3383 | mm | 0.101 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 80.44 | mm | 0.322 | printed | lens table of Embodiment 9 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 49.491 | mm | 0.198 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 

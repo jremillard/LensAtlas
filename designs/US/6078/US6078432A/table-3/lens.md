@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 23.26 to 86.84
 - f_number: 5.7 to 9.9
-- half_field_deg: 1
+- half_field_deg: 36.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens". It has 9 elements and 4
-aspheric surfaces. The focal length is 23.26 to 86.84 mm at f/5.7 to 9.9, with a half field of 1
+aspheric surfaces. The focal length is 23.26 to 86.84 mm at f/5.7 to 9.9, with a half field of 36.9
 degrees. The table gives 2 positions.
 
 ## Conventions
@@ -35,12 +35,12 @@ degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d15 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 23.26 | 5.7 | 1 | 3 | 1.3 | 7.11 | 4.24915 |
+| 1 | 23.26 | 5.7 | 36.9 | 3 | 1.3 | 7.11 | 4.24915 |
 | 2 | 86.84 | 9.9 | not given | 4.61 | 6.81 | 1.6 | 45.19878 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

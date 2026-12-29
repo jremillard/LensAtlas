@@ -1,8 +1,8 @@
 # Wide-angle lens, 12 elements, 100 mm, f/3.5
 
-- lens: US5844729A/table-3
+- lens: US5844729A/embodiment-3
 - source: US5844729A
-- example: Table 3, in text.md
+- example: Embodiment 3, in text.md
 - type: wide-angle lens
 - elements: 12
 - surfaces: sphere, conic
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Nikon Corporation from the patent "Wide angle photographic lens". It has 12
-elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of 55
+elements and 1 aspheric surface. The focal length is 100 mm at f/3.5, with a half field of 55
 degrees.
 
 ## Conventions
@@ -42,9 +42,9 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 981.73 | 11.76 | 1.694 / 56.3 | element 1, conic |
+| 1 | 981.73 | 11.76 | 1.694 / 56.3 | element 1 |
 | 2 | 61.66 | 60.13 | air | conic |
-| 3 | 208.92 | 124.19 | 1.6727 / 32.2 | element 2, conic |
+| 3 | 208.92 | 124.19 | 1.6727 / 32.2 | element 2 |
 | 4 | -186.82 | 6.53 | 1.84042 / 43.3 | element 3 |
 | 5 | 42.28 | 37.9 | 1.86994 / 39.8 | element 4 |
 | 6 | 38376 | 0.65 | air |  |
@@ -66,16 +66,14 @@ Materials are index / Abbe number.
 
 | surface | K |
 |---|---|
-| 1 | -0.95 |
 | 2 | -0.95 |
-| 3 | -0.95 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Table 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 245.9 | mm | 0.984 | printed | lens table of Table 3 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 245.9 | mm | 0.984 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
