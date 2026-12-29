@@ -1,9 +1,9 @@
-# Telephoto lens, 3 elements, 6 mm, f/4.8
+# Miniature camera lens, 3 elements, 6 mm, f/4.8
 
 - lens: US6961191B2/embodiment-2
 - source: US6961191B2
 - example: Embodiment 2, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6
 - f_number: 4.8
-- half_field_deg: 4
+- half_field_deg: 28.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Fujinon Corporation from the patent "Single focus lens". It has 3 elements and 4
-aspheric surfaces. The focal length is 6 mm at f/4.8, with a half field of 4 degrees.
+A miniature camera lens by Fujinon Corporation from the patent "Single focus lens". It has 3
+elements and 4 aspheric surfaces. The focal length is 6 mm at f/4.8, with a half field of 28.8
+degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ aspheric surfaces. The focal length is 6 mm at f/4.8, with a half field of 4 deg
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.87 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.0 degrees.
+- Half field: 28.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the first and the second lens.

@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 4.2 mm, f/2.88
+# Miniature camera lens, 4 elements, 4.2 mm, f/2.88
 
 - lens: US6813099B2/example-2
 - source: US6813099B2
 - example: Example 2, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Corporation from the patent "Image pickup lens, image
-pickup unit and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal length is
-4.2 mm at f/2.88.
+A miniature camera lens by Konica Corporation from the patent "Image pickup lens, image pickup unit
+and portable terminal". It has 4 elements and 6 aspheric surfaces. The focal length is 4.2 mm at
+f/2.88.
 
 ## Conventions
 

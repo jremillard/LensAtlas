@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 5.64 to 16.51 mm, f/3.82
+# Zoom lens, 8 elements, 5.64 to 16.51 mm
 
 - lens: US6862143B2/example-11
 - source: US6862143B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.64 to 16.51
-- f_number: 3.82
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus having the
-same". It has 8 elements and 2 aspheric surfaces. The focal length is 5.64 to 16.51 mm at f/3.82.
-The table gives 3 positions.
+same". It has 8 elements and 2 aspheric surfaces. The focal length is 5.64 to 16.51 mm. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.64 | 3.81774 | not given | 18.32 | 3.11 | 4.42 | 1.188269 |
-| 2 | 10.99 | 3.81774 | not given | 6.1 | 9.75 | 4.42 | 1.18183 |
-| 3 | 16.51 | 3.81774 | not given | 2.69 | 18.27 | 2.54 | 1.168294 |
+| 1 | 5.64 | not given | not given | 18.32 | 3.11 | 4.42 | 1.188269 |
+| 2 | 10.99 | not given | not given | 6.1 | 9.75 | 4.42 | 1.18183 |
+| 3 | 16.51 | not given | not given | 2.69 | 18.27 | 2.54 | 1.168294 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

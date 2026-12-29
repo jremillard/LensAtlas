@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 6.79
 - f_number: 5.6
-- half_field_deg: 5
+- half_field_deg: 18.55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Fujinon Corporation from the patent "Single focus telescopic lens". It has 2
-elements and 4 aspheric surfaces. The focal length is 6.79 mm at f/5.6, with a half field of 5
+elements and 4 aspheric surfaces. The focal length is 6.79 mm at f/5.6, with a half field of 18.55
 degrees.
 
 ## Conventions
@@ -33,9 +33,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.1 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Half field: 18.55 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -35,15 +35,15 @@ degrees. The table gives 5 positions.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 | d31 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.26 | 2.8 | 38.45 | 1.68869 | 44.76569 | 19.00232 | 1.5 | 8.26323 | 4.69246 | 24.210176 |
-| 2 | 12.99999 | 3.3795 | not given | 10.56701 | 23.28314 | 11.35026 | 7.83915 | 8.96815 | 5.30046 | 24.210126 |
-| 3 | 23.29997 | 3.5 | 13.04 | 29.85764 | 12.25974 | 8.661 | 11.97947 | 6.46694 | 6.3506 | 24.210059 |
-| 4 | 41.72984 | 3.5 | not given | 47.13961 | 6.30842 | 6.27017 | 16.0405 | 5.08222 | 6.06512 | 24.209968 |
-| 5 | 74.74939 | 3.5 | 4.12 | 57.82811 | 2.57394 | 0.99971 | 22.86634 | 5.08574 | 4.50622 | 24.209807 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 7.26 | 2.8 | 38.45 | 1.68869 | 44.76569 | 19.00232 | 1.5 | 8.26323 | 4.69246 |
+| 2 | 12.99999 | 3.3795 | not given | 10.56701 | 23.28314 | 11.35026 | 7.83915 | 8.96815 | 5.30046 |
+| 3 | 23.29997 | 3.5 | 13.04 | 29.85764 | 12.25974 | 8.661 | 11.97947 | 6.46694 | 6.3506 |
+| 4 | 41.72984 | 3.5 | not given | 47.13961 | 6.30842 | 6.27017 | 16.0405 | 5.08222 | 6.06512 |
+| 5 | 74.74939 | 3.5 | 4.12 | 57.82811 | 2.57394 | 0.99971 | 22.86634 | 5.08574 | 4.50622 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +81,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | 279.7814 | 4.1538 | 1.618 / 63.33 | element 16 |
 | 29 | -15.8089 | 1 | 1.84666 / 23.78 | element 17 |
 | 30 | -57.4983 | d30 | air |  |
-| 31 | infinity | d31 | 1.51633 / 64.14 | to the image |
+| 31 | infinity | 16 | 1.51633 / 64.14 |  |
+| 32 | infinity | 1 | air |  |
+| 33 | infinity | 2.6 | 1.54771 / 62.84 |  |
+| 34 | infinity | 1 | air |  |
+| 35 | infinity | 0.75 | 1.51633 / 64.14 |  |
+| 36 | infinity | 1.24 | air | to the image |
 
 Materials are index / Abbe number.
 

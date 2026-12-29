@@ -35,13 +35,13 @@ degrees. The table gives 3 positions.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d23 | d26 | d31 | d32 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.27212 | 2.8 | 38.44 | 1.36006 | 52.32231 | 17.20275 | 1.5 | 6.17485 | 2.4 | 24.206977 |
-| 2 | 23.29915 | 3.5 | 13.06 | 31.23645 | 11.30384 | 8.82296 | 6.6171 | 5.37142 | 6.464 | 24.210712 |
-| 3 | 74.6994 | 3.5 | 4.09 | 59.54246 | 1.70314 | 1.02608 | 16.48589 | 6.3923 | 3.369 | 24.209588 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d23 | d26 | d31 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 7.27212 | 2.8 | 38.44 | 1.36006 | 52.32231 | 17.20275 | 1.5 | 6.17485 | 2.4 |
+| 2 | 23.29915 | 3.5 | 13.06 | 31.23645 | 11.30384 | 8.82296 | 6.6171 | 5.37142 | 6.464 |
+| 3 | 74.6994 | 3.5 | 4.09 | 59.54246 | 1.70314 | 1.02608 | 16.48589 | 6.3923 | 3.369 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +80,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 29 | 48.3454 | 5.3103 | 1.60311 / 60.64 | element 16 |
 | 30 | -12.9112 | 0.85 | 1.84666 / 23.78 | element 17 |
 | 31 | -36.0617 | d31 | air |  |
-| 32 | infinity | d32 | 1.51633 / 64.14 | to the image |
+| 32 | infinity | 16 | 1.51633 / 64.14 |  |
+| 33 | infinity | 1 | air |  |
+| 34 | infinity | 2.6 | 1.54771 / 62.84 |  |
+| 35 | infinity | 1 | air |  |
+| 36 | infinity | 0.75 | 1.51633 / 64.14 |  |
+| 37 | infinity | 1.24 | air | to the image |
 
 Materials are index / Abbe number.
 

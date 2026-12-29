@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 52.495 to 202.528
 - f_number: 2.85 to 3.55
-- half_field_deg: not given
+- half_field_deg: 12.2 to 3.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Large-aperture telephoto zoom lens". It has 16
-elements with spherical surfaces only. The focal length is 52.495 to 202.528 mm at f/2.85 to 3.55.
-The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 52.495 to 202.528 mm at f/2.85 to 3.55,
+with a half field of 12.2 to 3.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d17 | d23 | d32 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 52.495 | 2.85 | not given | 12.271 | 1.08 | 31.006 | 1 | 31.646 |
-| 2 | 101.313 | 2.92 | not given | 54.838 | 5.365 | 18.87 | 9.958 | 35.294 |
-| 3 | 202.528 | 3.55 | not given | 90.856 | 1.494 | 1 | 1 | 51.02 |
+| 1 | 52.495 | 2.85 | 12.2 | 12.271 | 1.08 | 31.006 | 1 | 31.646 |
+| 2 | 101.313 | 2.92 | 6.25 | 54.838 | 5.365 | 18.87 | 9.958 | 35.294 |
+| 3 | 202.528 | 3.55 | 3.1 | 90.856 | 1.494 | 1 | 1 | 51.02 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
