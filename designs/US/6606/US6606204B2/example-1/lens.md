@@ -30,7 +30,7 @@ has 14 elements with spherical surfaces only. The focal length is 51.63 to 108.4
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

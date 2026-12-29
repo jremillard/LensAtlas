@@ -38,12 +38,12 @@ has 3 elements with spherical surfaces only. The focal length is 1000.02 mm at f
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 445.888 | 8 | 1.48749 / 70.2 | element 1 |
-| 2 | 199.386 | 3 | air |  |
-| 3 | 202.781 | 14 | 1.456 / 90.3 | element 2 |
-| 4 | -478.062 | 3 | air |  |
-| 5 | -499.834 | 8.5 | 1.51742 / 52.4 | element 3 |
-| 6 | -3025.729 | 979.213443 | air | to the image |
+| 1 | 505.76 | 8 | 1.51874 / 64.5 | element 1 |
+| 2 | 167.59 | 3 | air |  |
+| 3 | 169.91 | 14 | 1.497 / 81.6 | element 2 |
+| 4 | -553.832 | 3 | air |  |
+| 5 | -642.543 | 8.5 | 1.65844 / 50.9 | element 3 |
+| 6 | -2625.925 | 983.433389 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -52,7 +52,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1000.02 | mm | 4 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 979.22 | mm | 3.92 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 983.44 | mm | 3.93 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

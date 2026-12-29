@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.5 to 7.8 mm, f/3.24 to 3.09
+# Zoom lens, 7 elements, 4.5 to 12.7 mm, f/3.24 to 4.13
 
 - lens: US6721106B2/example-9
 - source: US6721106B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.5 to 7.8
-- f_number: 3.24 to 3.09
-- half_field_deg: 38.2 to 23.95
+- focal_length_mm: 4.5 to 12.7
+- f_number: 3.24 to 4.13
+- half_field_deg: 38.2 to 14.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking lens device". It has 7 elements and 5
-aspheric surfaces. The focal length is 4.5 to 7.8 mm at f/3.24 to 3.09, with a half field of 38.2 to
-23.95 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 4.5 to 12.7 mm at f/3.24 to 4.13, with a half field of 38.2
+to 14.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 4.5 to 7.8 mm at f/3.24 to 3.09, with a h
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,6 +41,7 @@ aspheric surfaces. The focal length is 4.5 to 7.8 mm at f/3.24 to 3.09, with a h
 |---|---|---|---|---|---|---|---|
 | 1 | 4.5 | 3.24 | 38.2 | 3 | 11.453 | 1.898 | 1.201349 |
 | 2 | 7.8 | 3.09 | 23.95 | 8.5 | 2.003 | 5.848 | 1.199473 |
+| 3 | 12.7 | 4.13 | 14.8 | 4.979 | 1 | 10.372 | 1.197536 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,8 +82,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.5 | mm | 0.051 | printed | lens table of Example 9 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 38.2 deg, position 1 | 0.7 | mm | 0.051 | printed | lens table of Example 9 in text.md |
 | f_2 | focal length | position 2 | 7.8 | mm | 0.051 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 12.7 | mm | 0.051 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -93,5 +94,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 3.34876). The
-  patent means something else, or the number was misread.

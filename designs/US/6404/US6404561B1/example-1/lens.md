@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 7.17 to 19.39 mm
+# Zoom lens, 11 elements, 7.17 to 27.44 mm, f/2.98 to 3.69
 
 - lens: US6404561B1/example-1
 - source: US6404561B1
@@ -7,10 +7,10 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 7.17 to 19.39
-- f_number: not given
+- focal_length_mm: 7.17 to 27.44
+- f_number: 2.98 to 3.69
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking lens apparatus". It has 11 elements and 4
-aspheric surfaces. The focal length is 7.17 to 19.39 mm. The table gives 2 positions.
+aspheric surfaces. The focal length is 7.17 to 27.44 mm at f/2.98 to 3.69. The table gives 3
+positions.
 
 ## Conventions
 
@@ -31,15 +32,16 @@ aspheric surfaces. The focal length is 7.17 to 19.39 mm. The table gives 2 posit
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d15 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.17 | not given | not given | 0.9 | 10.832 | 2.298 | 5.406 | 2.442314 |
-| 2 | 19.39 | not given | not given | 10.875 | 3.527 | 0.3 | 9.036 | 2.411448 |
+| 1 | 7.17 | 2.98 | not given | 0.9 | 10.832 | 2.298 | 5.406 | 2.442314 |
+| 2 | 19.39 | 3.58 | not given | 10.875 | 3.527 | 0.3 | 9.036 | 2.411448 |
+| 3 | 27.44 | 3.69 | not given | 14.065 | 1.5 | 0.3 | 9.816 | 2.402182 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +88,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.17 | mm | 0.0287 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 19.39 | mm | 0.0776 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 27.44 | mm | 0.11 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

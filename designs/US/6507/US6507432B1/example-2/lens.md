@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: infrared lens
 - elements: 3
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -18,13 +18,16 @@
 ## Description
 
 An infrared lens by Fuji Photo Optical Co., Ltd. from the patent "Bright wide-angle infrared lens".
-It has 3 elements with spherical surfaces only. The focal length is 100 mm.
+It has 3 elements and 1 aspheric surface. The focal length is 100 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Materials are the refractive index at 10 um (assumed, the table does not give one).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -39,11 +42,15 @@ It has 3 elements with spherical surfaces only. The focal length is 100 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 104.34 | 27.12 | 4.00318 | element 1 |
-| 2 | 199.77 | 6.24 | air |  |
+| 2 | 199.77 | 6.24 | air | asphere |
 | 3 | 135.51 | 12 | 4.00318 | element 2 |
 | 4 | 66.483 | 68.82 | air |  |
 | 5 | 91.599 | 14.58 | 4.00318 | element 3 |
 | 6 | 178.7 | 21.62 | air | to the image |
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0.1603 | 0.00000008578 | -0.0000000000037878 | 0.00000000000000034736 | -0.0000000000000000000096493 |
 
 ## Expected results
 

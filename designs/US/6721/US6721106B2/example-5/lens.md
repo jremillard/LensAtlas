@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 4.8 to 9.7 mm, f/2.83 to 2.85
+# Zoom lens, 11 elements, 4.8 to 15.5 mm, f/2.83 to 3.01
 
 - lens: US6721106B2/example-5
 - source: US6721106B2
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.8 to 9.7
-- f_number: 2.83 to 2.85
-- half_field_deg: 36.3 to 18.4
+- focal_length_mm: 4.8 to 15.5
+- f_number: 2.83 to 3.01
+- half_field_deg: 36.3 to 11.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking lens device". It has 11 elements and 5
-aspheric surfaces. The focal length is 4.8 to 9.7 mm at f/2.83 to 2.85, with a half field of 36.3 to
-18.4 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 4.8 to 15.5 mm at f/2.83 to 3.01, with a half field of 36.3
+to 11.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 4.8 to 9.7 mm at f/2.83 to 2.85, with a h
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,6 +41,7 @@ aspheric surfaces. The focal length is 4.8 to 9.7 mm at f/2.83 to 2.85, with a h
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.8 | 2.83 | 36.3 | 2.43 | 11.584 | 1.18 | 1.609 | 1.197373 |
 | 2 | 9.7 | 2.85 | 18.4 | 5.01 | 3.183 | 7.784 | 0.825 | 1.195097 |
+| 3 | 15.5 | 3.01 | 11.75 | 4.866 | 1 | 13.237 | 0.7 | 0.331597 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,6 +89,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.8 | mm | 0.051 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 9.7 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 15.5 | mm | 0.062 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -98,3 +100,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 14.3621). The
+  patent means something else, or the number was misread.

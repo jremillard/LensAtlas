@@ -94,9 +94,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 28.978 | mm | 0.116 | printed | lens table of Embodiment 10 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 37.188 | mm | 0.149 | printed | lens table of Embodiment 10 in text.md |
 | f_2 | focal length | position 2 | 90.761 | mm | 0.363 | printed | lens table of Embodiment 10 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 37.188 | mm | 0.149 | printed | lens table of Embodiment 10 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 75.798 | mm | 0.303 | printed | lens table of Embodiment 10 in text.md |
 | f_3 | focal length | position 3 | 290.521 | mm | 1.16 | printed | lens table of Embodiment 10 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 37.188 | mm | 0.149 | printed | lens table of Embodiment 10 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 129.896 | mm | 0.52 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 
@@ -107,6 +107,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 37.4526),
-  `bf_2` (calculated 76.0288), `bf_3` (calculated 130.172). The patent means something else, or the
-  number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 37.4526). The
+  patent means something else, or the number was misread.

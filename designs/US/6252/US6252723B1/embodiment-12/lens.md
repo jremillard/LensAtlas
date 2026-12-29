@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 1.21 mm, f/6.8
+# Camera lens, 5 elements, 1.21 to 1.48 mm, f/6.8 to 9.7
 
 - lens: US6252723B1/embodiment-12
 - source: US6252723B1
@@ -7,19 +7,19 @@
 - elements: 5
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 1.21
-- f_number: 6.8
-- half_field_deg: 37.4
+- configurations: 2
+- object: finite
+- focal_length_mm: 1.21 to 1.48
+- f_number: 6.8 to 9.7
+- half_field_deg: 74.8 to 43.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Objective optical system". It has 5
-elements with spherical surfaces only. The focal length is 1.21 mm at f/6.8, with a half field of
-37.4 degrees.
+elements with spherical surfaces only. The focal length is 1.21 to 1.48 mm at f/6.8 to 9.7, with a
+half field of 74.8 to 43.15 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +29,19 @@ elements with spherical surfaces only. The focal length is 1.21 mm at f/6.8, wit
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 37.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
+
+| position | focal length | F-number | half field (deg) | object distance | d7 | d9 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.21 | 6.8 | 74.8 | 12 | 0.1 | 1.40581 | 0.039658 |
+| 2 | 1.48 | 9.7 | 43.15 | 1.9 | 1.35581 | 0.15 | 0.088882 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,9 +53,9 @@ elements with spherical surfaces only. The focal length is 1.21 mm at f/6.8, wit
 | 4 | infinity | 0.05 | air |  |
 | 5 | 2.1275 | 1.7387 | 1.68893 / 31.07 | element 2 |
 | 6 | -1.3323 | 0.05 | air |  |
-| 7 | infinity | 0.1 | air | stop |
+| 7 | infinity | d7 | air | stop |
 | 8 | 282.6298 | 0.2 | 1.84666 / 23.78 | element 3 |
-| 9 | 2.6319 | 1.40581 | air |  |
+| 9 | 2.6319 | d9 | air |  |
 | 10 | 4.5636 | 0.8674 | 1.883 / 40.76 | element 4 |
 | 11 | -1.756 | 0.2 | 1.84666 / 23.78 | element 5 |
 | 12 | -4.2149 | 0.1 | air |  |
@@ -55,7 +63,7 @@ elements with spherical surfaces only. The focal length is 1.21 mm at f/6.8, wit
 | 14 | infinity | 1.212 | air |  |
 | 15 | infinity | 1 | 1.51633 / 64.14 |  |
 | 16 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 17 | infinity | -0.07587 | air | to the image |
+| 17 | infinity | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,8 +71,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.21 | mm | 0.006 | printed | lens table of Embodiment 12 in text.md |
-| ih | image height of the chief ray, magnitude | 37.4 deg | 1.1 | mm | 0.051 | printed | lens table of Embodiment 12 in text.md |
+| f_1 | focal length | position 1 | 1.21 | mm | 0.006 | printed | lens table of Embodiment 12 in text.md |
+| f_2 | focal length | position 2 | 1.48 | mm | 0.006 | printed | lens table of Embodiment 12 in text.md |
+| ih_1 | image height of the chief ray, magnitude | position 1, 74.8 deg | 1.1 | mm | 0.022000000000000002 | printed | lens table of Embodiment 12 in text.md |
 
 ## Printed but not compared
 
@@ -75,7 +84,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.72109). The
-  patent means something else, or the number was misread.
-- The space after surface 7, 9 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The patent prints an image height of 1.1 mm for both positions.
+- At position 2 a ray tracer gives an image height of 1.25 mm for the printed field, not 1.1 mm. The
+  number for this position is therefore not in the table of expected results.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.56
 - f_number: 4.8
-- half_field_deg: not given
+- half_field_deg: 27.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Single focus lens having short
-overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 6.56 mm at f/4.8.
+overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 6.56 mm at f/4.8,
+with a half field of 27.05 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 27.05 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

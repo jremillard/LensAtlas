@@ -1,4 +1,4 @@
-# Eyepiece, 5 elements, 20 to 10.15 mm, f/5
+# Eyepiece, 5 elements, 20 to 10.15 mm
 
 - lens: US6735019B2/embodiment-2
 - source: US6735019B2
@@ -8,9 +8,9 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 20 to 10.15
-- f_number: 5
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by PENTAX Corporation from the patent "Zoom eyepiece optical system". It has 5 elements
-and one aspheric surface. The focal length is 20 to 10.15 mm at f/5. The table gives 3 positions.
+and one aspheric surface. The focal length is 20 to 10.15 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,17 +30,18 @@ and one aspheric surface. The focal length is 20 to 10.15 mm at f/5. The table g
 
 ## System
 
-- Object at infinity.
+- Object at a distance of -38.26 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- No image: the light leaves at -1 diopter, as if from a point 1 m in front of the eye. The last
+  thickness is the distance to the eye.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 | d6 | d9 |
 |---|---|---|---|---|---|---|---|
-| 1 | 20 | 5 | not given | 12.75 | 11.31 | 13.9 | 12.130865 |
-| 2 | 13.23 | 5 | not given | 8.56 | 21.83 | 7.58 | 10.223802 |
-| 3 | 10.15 | 5 | not given | 6.58 | 29.21 | 2.18 | 10.395906 |
+| 1 | 20 | not given | not given | 12.75 | 11.31 | 13.9 | 14 |
+| 2 | 13.23 | not given | not given | 8.56 | 21.83 | 7.58 | 12 |
+| 3 | 10.15 | not given | not given | 6.58 | 29.21 | 2.18 | 12 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -56,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -23.004 | d6 | air |  |
 | 7 | 16.218 | 8.31 | 1.51633 / 64.1 | element 4 |
 | 8 | -13.202 | 1.92 | 1.78472 / 25.7 | element 5 |
-| 9 | -42.941 | d9 | air | to the image |
+| 9 | -42.941 | d9 | air | to the eye |
 
 Materials are index / Abbe number.
 
@@ -81,3 +82,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Eyepiece. The patent prints an object distance of 38.26. The light leaves at the printed -1
+  diopter only if this point, the image of the objective, lies behind surface 1. So the object
+  distance is negative here.

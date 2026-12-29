@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 52.02
 - f_number: 1.83
-- half_field_deg: not given
+- half_field_deg: 6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Modified gaussian lens". It has 5
-elements with spherical surfaces only. The focal length is 52.02 mm at f/1.83.
+elements with spherical surfaces only. The focal length is 52.02 mm at f/1.83, with a half field of
+6 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ elements with spherical surfaces only. The focal length is 52.02 mm at f/1.83.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

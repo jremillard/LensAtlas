@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5.1 to 29.5 mm
+# Zoom lens, 11 elements, 5.1 to 29.5 mm, f/2.95 to 3.88
 
 - lens: US6400515B1/example-7
 - source: US6400515B1
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.1 to 29.5
-- f_number: not given
+- f_number: 2.95 to 3.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking optical system, image taking apparatus, and
 method for converting frame-format in a taking optical system". It has 11 elements and 4 aspheric
-surfaces. The focal length is 5.1 to 29.5 mm. The table gives 3 positions.
+surfaces. The focal length is 5.1 to 29.5 mm at f/2.95 to 3.88. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ surfaces. The focal length is 5.1 to 29.5 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d20 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.1 | not given | not given | 0.5 | 11.422 | 5.358 | 1 | 2.321818 |
-| 2 | 12 | not given | not given | 6.767 | 5.155 | 2.714 | 3.644 | 2.310187 |
-| 3 | 29.5 | not given | not given | 11.422 | 0.5 | 0.2 | 6.158 | 2.310349 |
+| 1 | 5.1 | 2.95 | not given | 0.5 | 11.422 | 5.358 | 1 | 2.321818 |
+| 2 | 12 | 3.33 | not given | 6.767 | 5.155 | 2.714 | 3.644 | 2.310187 |
+| 3 | 29.5 | 3.88 | not given | 11.422 | 0.5 | 0.2 | 6.158 | 2.310349 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

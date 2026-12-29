@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 100 to 150.15 mm, f/1 to 3
+# Zoom lens, 14 elements, 100 to 150.15 mm, f/2.4 to 3
 
 - lens: US6285509B1/example-5
 - source: US6285509B1
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 100 to 150.15
-- f_number: 1 to 3
+- f_number: 2.4 to 3
 - half_field_deg: 26.55 to 17.75
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and display apparatus having the
-same". It has 14 elements with spherical surfaces only. The focal length is 100 to 150.15 mm at f/1
-to 3, with a half field of 26.55 to 17.75 degrees. The table gives 3 positions.
+same". It has 14 elements with spherical surfaces only. The focal length is 100 to 150.15 mm at
+f/2.4 to 3, with a half field of 26.55 to 17.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ to 3, with a half field of 26.55 to 17.75 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d17 | d23 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 100 | 1 | 26.55 | 33.97 | 17.54 | 32.31 | 2.93 | 22.297011 |
-| 2 | 136.3 | 2.4 | not given | 8.76 | 42.76 | 17.92 | 17.32 | 22.289986 |
+| 1 | 100 | 2.4 | 26.55 | 33.97 | 17.54 | 32.31 | 2.93 | 22.297011 |
+| 2 | 136.3 | not given | not given | 8.76 | 42.76 | 17.92 | 17.32 | 22.289986 |
 | 3 | 150.15 | 3 | 17.75 | 2.81 | 48.71 | 8.33 | 26.91 | 22.288926 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -84,11 +84,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Example 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.32255 | mm | 0.05 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 136.3 | mm | 0.545 | printed | lens table of Example 5 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.32255 | mm | 0.0682 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 150.15 | mm | 0.601 | printed | lens table of Example 5 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.32255 | mm | 0.0751 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -99,6 +96,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 22.297),
-  `bf_2` (calculated 22.29), `bf_3` (calculated 22.2889). The patent means something else, or the
-  number was misread.

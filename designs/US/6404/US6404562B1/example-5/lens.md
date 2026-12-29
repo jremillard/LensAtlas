@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.7 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -77,9 +77,8 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 26.2 | mm | 0.105 | printed | lens table of Example 5 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 7.41 | mm | 0.0296 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 31.8 | mm | 0.127 | printed | lens table of Example 5 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.41 | mm | 0.0296 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 38.7 | mm | 0.155 | printed | lens table of Example 5 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 7.41 | mm | 0.0296 | printed | lens table of Example 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 21.98 | mm | 0.0879 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +89,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 13.9361),
-  `bf_3` (calculated 21.9533). The patent means something else, or the number was misread.

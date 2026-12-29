@@ -33,7 +33,7 @@ elements and 2 aspheric surfaces. The focal length is 4.1 mm at f/5.6.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -108,3 +108,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints this lens also as Embodiments 6 (Table 7) and 16 (Table 20). Both have A6 =
+  -1.0299E-07 at surface 29. In Embodiment 6 A10 is negative, and its exponents have lost their
+  minus signs.
