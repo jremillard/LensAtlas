@@ -1,0 +1,22 @@
+# Zoom lens
+
+- source: US4991942A
+- kind: patent
+- country: US
+- number: 4991942
+- inventor: Kazuo Fujibayashi and others
+- owner: Canon Kabushiki Kaisha
+- published: 1991-02-12
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4991942)
+
+## Lenses in this file
+
+- [example-5](example-5/lens.md)
+- [example-6](example-6/lens.md)
+- [example-7](example-7/lens.md)

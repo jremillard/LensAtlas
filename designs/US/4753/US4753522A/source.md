@@ -1,0 +1,24 @@
+# Plastic lens assembly for use in copying machines
+
+- source: US4753522A
+- kind: patent
+- country: US
+- number: 4753522
+- inventor: Kiichiro Nishina and others
+- owner: Ricoh Company, Ltd.
+- published: 1988-06-28
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4753522)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)
+- [lens-table-2](lens-table-2/lens.md)
+- [lens-table-3](lens-table-3/lens.md)
+- [example-2](example-2/lens.md)
+- [lens-table-5](lens-table-5/lens.md)

@@ -1,0 +1,24 @@
+# Zoom lens
+
+- source: US5978150A
+- kind: patent
+- country: US
+- number: 5978150
+- inventor: Yoshinari Hamanishi and others
+- owner: Nikon Corporation
+- published: 1999-11-02
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5978150)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-5](embodiment-5/lens.md)
+- [embodiment-7](embodiment-7/lens.md)
+- [embodiment-11](embodiment-11/lens.md)
+- [table-17](table-17/lens.md)

@@ -1,0 +1,21 @@
+# Gauss type near focus lens
+
+- source: US4812027A
+- kind: patent
+- country: US
+- number: 4812027
+- inventor: Masaaki Yanagisawa
+- owner: Nikon Corporation
+- published: 1989-03-14
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4812027)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-3](embodiment-3/lens.md)

@@ -1,0 +1,23 @@
+# Zoom lens having small distortion
+
+- source: US4168110A
+- kind: patent
+- country: US
+- number: 4168110
+- inventor: Takayuki Itoh
+- owner: Asahi Kogaku Kogyo Kabushiki Kaisha
+- published: 1979-09-18
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4168110)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)
+- [example-3](example-3/lens.md)
+- [example-4](example-4/lens.md)
+- [claim-1](claim-1/lens.md)

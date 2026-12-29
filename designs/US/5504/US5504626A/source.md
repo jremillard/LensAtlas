@@ -1,0 +1,20 @@
+# Wide-angle zoom lens system having a high vari-focal ratio
+
+- source: US5504626A
+- kind: patent
+- country: US
+- number: 5504626
+- inventor: Minoru Oshikiri
+- owner: Olympus Optical Co., Ltd.
+- published: 1996-04-02
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5504626)
+
+## Lenses in this file
+
+- [embodiment-8](embodiment-8/lens.md)

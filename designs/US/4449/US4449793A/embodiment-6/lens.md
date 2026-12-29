@@ -1,0 +1,77 @@
+# Camera lens, 8 elements, 100 mm, f/2.8
+
+- lens: US4449793A/embodiment-6
+- source: US4449793A
+- example: Embodiment 6, in text.md
+- type: camera lens
+- elements: 8
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 100
+- f_number: 2.8
+- half_field_deg: 42
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Inverted telephoto type wide angle
+lens system". It has 8 elements with spherical surfaces only. The focal length is 100 mm at f/2.8,
+with a half field of 42 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 8.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42.0 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 398.86 | 12.02 | 1.6935 / 53.4 | element 1 |
+| 2 | 1750.85 | 0.49 | air |  |
+| 3 | 106.27 | 4.51 | 1.4875 / 70.1 | element 2 |
+| 4 | 47.47 | 20.03 | air |  |
+| 5 | 130.94 | 4.51 | 1.5038 / 66.8 | element 3 |
+| 6 | 48.41 | 30.05 | air |  |
+| 7 | 179.88 | 39.26 | 1.762 / 40.4 | element 4 |
+| 8 | -475.91 | 17.78 | air | stop |
+| 9 | 639.02 | 9.41 | 1.7425 / 52.5 | element 5 |
+| 10 | -114.65 | 5.5 | air |  |
+| 11 | -346.53 | 9.52 | 1.8052 / 25.4 | element 6 |
+| 12 | 123.5 | 8.5 | air |  |
+| 13 | -217.3 | 8.01 | 1.6 / 64.4 | element 7 |
+| 14 | -86.97 | 13 | air |  |
+| 15 | 782.8 | 9.9 | 1.6 / 64.4 | element 8 |
+| 16 | -141.4 | 148.74721 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 6 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
+- The space after surface 12, 14 of the patent is variable. The lens is given at one setting only,
+  the first that the patent prints.

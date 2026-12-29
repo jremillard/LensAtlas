@@ -1,0 +1,82 @@
+# Zoom lens, 7 elements, 36 to 77.6 mm
+
+- lens: US5539581A/example-4
+- source: US5539581A
+- example: Example 4, in text.md
+- type: zoom lens
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 36 to 77.6
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5461
+- reading: program
+
+## Description
+
+A zoom lens by Nikon Corp. from the patent "Zoom lens system". It has 7 elements with spherical
+surfaces only. The focal length is 36 to 77.6 mm. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the e line (546.1 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d6 | d14 |
+|---|---|---|---|---|---|
+| 1 | 36 | not given | not given | 31.1548 | 48.2356 |
+| 2 | 50 | not given | not given | 15.4265 | 59.313 |
+| 3 | 77.6 | not given | not given | 1.0417 | 81.1517 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 54.504 | 1.6 | 1.79668 / 45.4 | element 1 |
+| 2 | 20.584 | 6 | air |  |
+| 3 | -225.853 | 1.5 | 1.79668 / 45.4 | element 2 |
+| 4 | 55.514 | 2.5 | air |  |
+| 5 | 36.116 | 3.5 | 1.79504 / 28.6 | element 3 |
+| 6 | 296.584 | d6 | air |  |
+| 7 | 27.379 | 3.1 | 1.62041 / 60.1 | element 4 |
+| 8 | -94.233 | 2 | air |  |
+| 9 | 20.546 | 3.3 | 1.58913 / 61 | element 5 |
+| 10 | 628.497 | 0.6 | air |  |
+| 11 | -79.405 | 5 | 1.80384 / 33.9 | element 6 |
+| 12 | 16.613 | 6.9 | air |  |
+| 13 | -330.303 | 2 | 1.62041 / 60.1 | element 7 |
+| 14 | -31.289 | d14 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 77.6 | mm | 0.31 | printed | lens table of Example 4 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

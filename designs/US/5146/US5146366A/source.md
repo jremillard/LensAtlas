@@ -1,0 +1,20 @@
+# Four-group zoom lens
+
+- source: US5146366A
+- kind: patent
+- country: US
+- number: 5146366
+- inventor: Hitoshi Mukaiya
+- owner: Canon Kabushiki Kaisha
+- published: 1992-09-08
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5146366)
+
+## Lenses in this file
+
+- [example-3](example-3/lens.md)

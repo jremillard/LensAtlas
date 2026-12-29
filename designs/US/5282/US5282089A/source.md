@@ -1,0 +1,20 @@
+# Zoom lens system
+
+- source: US5282089A
+- kind: patent
+- country: US
+- number: 5282089
+- inventor: Tetsuya Abe
+- owner: Asahi Kogaku Kogyo K.K.
+- published: 1994-01-25
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5282089)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)

@@ -1,0 +1,21 @@
+# Zoom lens of rear focus type
+
+- source: US5712733A
+- kind: patent
+- country: US
+- number: 5712733
+- inventor: Hitoshi Mukaiya
+- owner: Canon Kabushiki Kaisha
+- published: 1998-01-27
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5712733)
+
+## Lenses in this file
+
+- [example-4](example-4/lens.md)
+- [example-5](example-5/lens.md)

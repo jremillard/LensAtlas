@@ -1,0 +1,25 @@
+# Telephoto zoom lens system
+
+- source: US4815829A
+- kind: patent
+- country: US
+- number: 4815829
+- inventor: Takanori Yamanashi and others
+- owner: Olympus Optical Co., Ltd.
+- published: 1989-03-28
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4815829)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
+- [embodiment-7](embodiment-7/lens.md)
+- [claim-14](claim-14/lens.md)
+- [claim-15](claim-15/lens.md)

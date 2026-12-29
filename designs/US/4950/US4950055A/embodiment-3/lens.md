@@ -1,0 +1,71 @@
+# Camera lens, 6 elements, 100 mm, f/2
+
+- lens: US4950055A/embodiment-3
+- source: US4950055A
+- example: Embodiment 3, in text.md
+- type: camera lens
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 100
+- f_number: 2
+- half_field_deg: 31
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Nikon Corporation from the patent "Retrofocus type wide angle lens". It has 6
+elements with spherical surfaces only. The focal length is 100 mm at f/2, with a half field of 31
+degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31.0 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 80.955 | 4.17 | 1.5168 / 64.1 | element 1 |
+| 2 | 42.532 | 44.44 | air |  |
+| 3 | 92.894 | 22.22 | 1.79668 / 45.4 | element 2 |
+| 4 | -68.16 | 5.56 | 1.53172 / 49 | element 3 |
+| 5 | -3713.6 | 16.67 | air |  |
+| 6 | -75.481 | 5.28 | 1.80518 / 25.4 | element 4 |
+| 7 | 138.401 | 6.11 | air |  |
+| 8 | -176.882 | 11.11 | 1.7481 / 52.3 | element 5 |
+| 9 | -61.969 | 0.28 | air |  |
+| 10 | 366.252 | 10 | 1.6968 / 55.6 | element 6 |
+| 11 | -132.623 | 105.26837 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 105.269 | mm | 0.421 | printed | lens table of Embodiment 3 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

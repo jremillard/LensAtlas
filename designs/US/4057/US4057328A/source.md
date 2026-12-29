@@ -1,0 +1,20 @@
+# Enlarging lens system
+
+- source: US4057328A
+- kind: patent
+- country: US
+- number: 4057328
+- inventor: Masaki Matsubara
+- owner: Olympus Optical Co., Ltd.
+- published: 1977-11-08
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4057328)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)

@@ -1,0 +1,26 @@
+# Optical system for monitor cameras to be mounted on vehicles
+
+- source: US5448319A
+- kind: patent
+- country: US
+- number: 5448319
+- inventor: Tsutomu Iuzawa
+- owner: Olympus Optical Co., Ltd.
+- published: 1995-09-05
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5448319)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-4](embodiment-4/lens.md)
+- [embodiment-6](embodiment-6/lens.md)
+- [embodiment-9](embodiment-9/lens.md)
+- [embodiment-11](embodiment-11/lens.md)
+- [embodiment-12](embodiment-12/lens.md)

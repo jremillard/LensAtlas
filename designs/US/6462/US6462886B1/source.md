@@ -1,0 +1,21 @@
+# Taking lens device
+
+- source: US6462886B1
+- kind: patent
+- country: US
+- number: 6462886
+- inventor: Hitoshi Hagimori
+- owner: Minolta Co., Ltd.
+- published: 2002-10-08
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6462886)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)
+- [example-3](example-3/lens.md)

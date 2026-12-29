@@ -1,0 +1,70 @@
+# Camera lens, 4 elements, 521.67 mm, f/7
+
+- lens: US6134054A/embodiment-1
+- source: US6134054A
+- example: Embodiment 1, in text.md
+- type: camera lens
+- elements: 4
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 521.67
+- f_number: 7
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Monochromatic image forming
+optical system and monochromatic filtering optical system". It has 4 elements with spherical
+surfaces only. The focal length is 521.67 mm at f/7.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 320.5 | 11 | 1.56883 / 56.3 | element 1 |
+| 2 | -231.634 | 0.2 | air |  |
+| 3 | -231 | 7.5 | 1.69895 / 30.1 | element 2 |
+| 4 | -873.165 | 341.88 | air |  |
+| 5 | infinity | 1.5 | 1.51633 / 64.1 | element 3 |
+| 6 | 82.63 | 65.7 | air |  |
+| 7 | infinity | 25 | 1.51633 / 64.1 |  |
+| 8 | infinity | 10 | air |  |
+| 9 | 94.5 | 4 | 1.51633 / 64.1 | element 4 |
+| 10 | -623.44 | 144.276567 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 521.67 | mm | 2.09 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 144.59 | mm | 0.578 | printed | lens table of Embodiment 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

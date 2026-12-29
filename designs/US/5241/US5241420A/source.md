@@ -1,0 +1,23 @@
+# Zoom lens system
+
+- source: US5241420A
+- kind: patent
+- country: US
+- number: 5241420
+- inventor: Takanori Yamanashi
+- owner: Olympus Optical Co., Ltd.
+- published: 1993-08-31
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5241420)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-6](embodiment-6/lens.md)
+- [embodiment-7](embodiment-7/lens.md)

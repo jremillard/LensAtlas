@@ -1,0 +1,22 @@
+# Imaging optical system for endoscopes
+
+- source: US5245475A
+- kind: patent
+- country: US
+- number: 5245475
+- inventor: Yoshiharu Takasugi
+- owner: Olympus Optical Co., Ltd.
+- published: 1993-09-14
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5245475)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-3](embodiment-3/lens.md)

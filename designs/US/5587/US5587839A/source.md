@@ -1,0 +1,20 @@
+# Objective lens system for endoscope
+
+- source: US5587839A
+- kind: patent
+- country: US
+- number: 5587839
+- inventor: Hitoshi Miyano and others
+- owner: Fuji Photo Optical Co., Ltd.
+- published: 1996-12-24
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5587839)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)

@@ -1,0 +1,89 @@
+# Zoom lens, 6 elements, 30.5 to 87 mm, f/4.5 to 11.13
+
+- lens: US6014265A/embodiment-2
+- source: US6014265A
+- example: Embodiment 2, in text.md
+- type: zoom lens
+- elements: 6
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 30.5 to 87
+- f_number: 4.5 to 11.13
+- half_field_deg: 28.8 to 11.4
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom optical system". It has 6 elements
+and 2 aspheric surfaces. The focal length is 30.5 to 87 mm at f/4.5 to 11.13, with a half field of
+28.8 to 11.4 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d7 | d11 | d13 |
+|---|---|---|---|---|---|---|---|
+| 1 | 30.5 | 4.5 | 28.8 | 4.567 | 1.923 | 12.092 | 6.998 |
+| 2 | 50 | 6.93 | 19.3 | 11.092 | 2.929 | 6.087 | 21.281 |
+| 3 | 87 | 11.13 | 11.4 | 18.709 | 4.238 | 1 | 45.864 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -24.11 | 2 | 1.84666 / 23.78 | element 1 |
+| 2 | -47.573 | 0.1 | air |  |
+| 3 | 24.424 | 2.68 | 1.58913 / 61.14 | element 2 |
+| 4 | -1958.075 | d4 | air |  |
+| 5 | 39.944 | 2.298 | 1.84666 / 23.78 | element 3 |
+| 6 | -46.11 | 0.2 | air |  |
+| 7 | infinity | d7 | air | stop |
+| 8 | -15.35 | 1.5 | 1.84666 / 23.78 | element 4 |
+| 9 | 663.553 | 2.19 | air |  |
+| 10 | 41.169 | 4.256 | 1.51633 / 64.14 | element 5 |
+| 11 | -11.673 | d11 | air | asphere |
+| 12 | -12.077 | 1.5 | 1.51633 / 64.14 | element 6, asphere |
+| 13 | 55.236 | d13 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 11 | 0 | 2.93708E-07 | 3.56719E-09 | -2.3916E-11 |
+| 12 | -0.56706 | 5.8993E-07 | -1.60795E-08 | 6.92449E-11 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 30.5 | mm | 0.122 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 87 | mm | 0.348 | printed | lens table of Embodiment 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

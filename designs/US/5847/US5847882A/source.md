@@ -1,0 +1,23 @@
+# Rear focusing zoom lens
+
+- source: US5847882A
+- kind: patent
+- country: US
+- number: 5847882
+- inventor: Hiroki Nakayama
+- owner: Canon Kabushiki Kaisha
+- published: 1998-12-08
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5847882)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)
+- [example-6](example-6/lens.md)
+- [example-10](example-10/lens.md)
+- [example-27](example-27/lens.md)

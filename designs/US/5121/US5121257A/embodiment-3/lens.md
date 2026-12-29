@@ -1,0 +1,71 @@
+# Reproduction lens, 7 elements, 100 mm, f/4.5
+
+- lens: US5121257A/embodiment-3
+- source: US5121257A
+- example: Embodiment 3, in text.md
+- type: reproduction lens
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 100
+- f_number: 4.5
+- half_field_deg: 19.4
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A reproduction lens by Ricoh Company, Ltd. from the patent "Lens for reading original". It has 7
+elements with spherical surfaces only. The focal length is 100 mm at f/4.5, with a half field of
+19.4 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 19.4 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 32.649 | 13.28 | 1.83945 / 42.5 | element 1 |
+| 2 | 80.119 | 4.56 | 1.65803 / 39.5 | element 2 |
+| 3 | 25.382 | 1.39 | air |  |
+| 4 | 41.454 | 1.92 | 1.61673 / 43.6 | element 3 |
+| 5 | 16.008 | 5.84 | 1.49845 / 81.2 | element 4 |
+| 6 | 104.852 | 10.28 | air |  |
+| 7 | -65.482 | 3.7 | 1.49845 / 81.2 | element 5 |
+| 8 | -25.526 | 1 | air |  |
+| 9 | -19.493 | 3.5 | 1.72538 / 34.5 | element 6 |
+| 10 | -211.659 | 15.33 | 1.88814 / 40.5 | element 7 |
+| 11 | -32.649 | 89.29 | air |  |
+| 12 | infinity | 1 | 1.51825 / 63.9 |  |
+| 13 | infinity | -22.044537 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it. No other printed number was compared by the program.

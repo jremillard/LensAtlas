@@ -1,0 +1,23 @@
+# Objective lens system for an endoscope
+
+- source: US4867546A
+- kind: patent
+- country: US
+- number: 4867546
+- inventor: Kimihiko Nishioka and others
+- owner: Olympus Optical Co., Ltd.
+- published: 1989-09-19
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4867546)
+
+## Lenses in this file
+
+- [embodiment-4](embodiment-4/lens.md)
+- [embodiment-10](embodiment-10/lens.md)
+- [embodiment-11](embodiment-11/lens.md)
+- [embodiment-14](embodiment-14/lens.md)

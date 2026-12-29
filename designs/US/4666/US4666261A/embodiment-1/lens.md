@@ -1,0 +1,75 @@
+# Projection lens, 4 elements, 160.08 mm, f/1.25
+
+- lens: US4666261A/embodiment-1
+- source: US4666261A
+- example: Embodiment 1, in text.md
+- type: projection lens
+- elements: 4
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 160.08
+- f_number: 1.25
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A projection lens by Konishiroku Photo Industry Co., Ltd. from the patent "Projection lens for a
+television projector". It has 4 elements and one aspheric surface. The focal length is 160.08 mm at
+f/1.25.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 850 | 7 | 1.492 | element 1, asphere |
+| 2 | infinity | 134 | air |  |
+| 3 | -2000 | 18 | 1.51633 / 64.1 | element 2 |
+| 4 | -190.638 | 1 | air |  |
+| 5 | 150.533 | 20 | 1.51633 / 64.1 | element 3 |
+| 6 | infinity | 149 | air |  |
+| 7 | -92.211 | 4 | 1.51633 / 64.1 | element 4 |
+| 8 | infinity | 4.76 | air |  |
+| 9 | infinity | 10 | 1.51633 / 64.1 |  |
+| 10 | infinity | -22.410542 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -8.30067 | -6.7716E-08 | 1.86209E-12 | -6.03623E-16 | -7.61888E-21 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 160.08 | mm | 0.64 | printed | lens table of Embodiment 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

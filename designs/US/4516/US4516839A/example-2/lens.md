@@ -1,0 +1,90 @@
+# Zoom lens, 13 elements, 28.7 to 83 mm, f/4.1
+
+- lens: US4516839A/example-2
+- source: US4516839A
+- example: Example 2, in text.md
+- type: zoom lens
+- elements: 13
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 28.7 to 83
+- f_number: 4.1
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 13
+elements with spherical surfaces only. The focal length is 28.7 to 83 mm at f/4.1. The table gives 3
+positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d13 | d18 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 28.7 | 4.1 | not given | 59 | 4 | 9.834 | 37.952233 |
+| 2 | 50 | 4.1 | not given | 21.696 | 7.156 | 6.678 | 49.2688 |
+| 3 | 83 | 4.1 | not given | 1 | 12.334 | 1.5 | 63.290166 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -707.864 | 4 | 1.5168 / 64.12 | element 1 |
+| 2 | -161.313 | 0.15 | air |  |
+| 3 | 1950.952 | 2.5 | 1.80741 / 31.59 | element 2 |
+| 4 | 32.35 | 8.6 | air |  |
+| 5 | -1704.971 | 2.1 | 1.6172 / 54 | element 3 |
+| 6 | 31.516 | 7.5 | 1.80518 / 25.43 | element 4 |
+| 7 | 183.409 | d7 | air |  |
+| 8 | 49.814 | 2.5 | 1.6968 / 55.43 | element 5 |
+| 9 | 106.016 | 1.5 | 1.80518 / 25.43 | element 6 |
+| 10 | 27.316 | 6.5 | 1.6935 / 50.29 | element 7 |
+| 11 | -72.798 | 0.15 | air |  |
+| 12 | 27.605 | 4 | 1.67 / 57.07 | element 8 |
+| 13 | 77.232 | d13 | air |  |
+| 14 | -240.154 | 3 | 1.80518 / 25.43 | element 9 |
+| 15 | -39.239 | 1.3 | 1.67 / 57.07 | element 10 |
+| 16 | 60.219 | 1.709 | air |  |
+| 17 | -122.343 | 1.2 | 1.6968 / 55.43 | element 11 |
+| 18 | 86.952 | d18 | air |  |
+| 19 | 80.41 | 1.2 | 1.834 / 37.05 | element 12 |
+| 20 | 15.056 | 5 | 1.6 / 64.38 | element 13 |
+| 21 | -52.90013 | d21 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 28.7 | mm | 0.115 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 83 | mm | 0.332 | printed | lens table of Example 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
