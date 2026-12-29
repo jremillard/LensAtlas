@@ -24,7 +24,7 @@ of the plastic objective when it gets warm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at about 650 nm, see the notes. The patent prints no Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints curvatures, here changed to radii (1 / curvature). Its aspheres are z = a2 r² +
@@ -36,7 +36,7 @@ of the plastic objective when it gets warm.
 
 - Object at a distance of 27.7849 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Numerical aperture at the object 0.09.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
   6); the text prints 22.0 and 3.3.
 - Wavelength: not printed for the table. 0.65 is taken from the indices (SF11 has 1.7767 there).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the text names 0.6 as an example for such an objective. The value at the laser is this
+  times the magnification.

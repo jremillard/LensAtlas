@@ -9,6 +9,7 @@
 - materials: F2, LLF6, SiO2
 - configurations: 1
 - object: finite
+- numerical_aperture: 0.14
 - magnification: 1.0
 - wavelength_um: 0.405
 - reading: AI
@@ -35,7 +36,7 @@ ultraviolet light of a mercury lamp.
 
 - Object at a distance of 33.02 from surface 1.
 - Stop: surface 11.
-- Aperture: not given in the text.
+- Numerical aperture at the object 0.14.
 - Field: image heights up to 42.4.
 - Image: surface 24, plane.
 
@@ -91,8 +92,8 @@ Index at 405 nm: SiO2 1.46958, LLF6 1.55042, F2 1.65053. A mirror sends the ligh
   formulas: SiO2 from Malitson, the others from the data of Schott (F2, FK3), Hikari (LLF6) and
   Ohara (PBM8) in the database refractiveindex.info.
 - With these numbers the image lies 0.028 mm from the printed place, on a light path of about 4 m.
-- Aperture: the text gives no number. With a numerical aperture of 0.1 the light on the axis meets
-  far within a tenth of a wavelength.
+- Aperture: the text says that the stop can be changed for numerical apertures between, for example,
+  0.14 and 0.07. The larger one is used.
 - Field: the patent speaks of a square of 60 mm x 60 mm. Half of its diagonal is 42.4 mm.
 - The table prints the thick prisms as plates, with the light drawn straight.
 - The printed shifts across the axis (-2.2772 inch and 2.2772 inch) are left out. They only move the

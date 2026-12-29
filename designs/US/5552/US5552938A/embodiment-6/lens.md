@@ -1,4 +1,4 @@
-# Projection lens, 9 elements, 75.11 mm, f/2
+# Projection lens, 9 elements, 75.11 mm
 
 - lens: US5552938A/embodiment-6
 - source: US5552938A
@@ -10,29 +10,28 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 75.11
-- f_number: 2
-- half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.535
 - reading: program
 
 ## Description
 
 A projection lens by Canon Kabushiki Kaisha from the patent "Projection device for projecting an
 original image onto a screen". It has 9 elements with spherical surfaces only. The focal length is
-75.11 mm at f/2.
+75.11 mm. A block of glass with a slanted face stands between the front group and the rest, so that
+the lamp light can enter there and go through the rear group to the liquid crystal panels.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index is at about 535 nm (green), see the notes. The Abbe number is that of the d line.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 6.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -79,3 +78,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Wavelength: not printed. The glasses are those of embodiments 1 to 4 (1.51633, 1.60311, 1.77250),
+  whose indices are at the d line. The numbers here are higher, as they are for green light of about
+  535 nm.
+- F-number and field: the patent leaves both places empty for this embodiment. Embodiments 1 to 4
+  have F/2.

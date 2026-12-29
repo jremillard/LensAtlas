@@ -1,38 +1,39 @@
-# Camera lens, 10 elements, 100 mm
+# Lithography lens, 1:1, 100 mm
 
-- lens: US5159496A/table-8
+- lens: US5159496A/embodiment-8
 - source: US5159496A
-- example: Table 8, in text.md
-- type: camera lens
+- example: Embodiment 8, Table 8, in text.md
+- type: lithography, lenses
 - elements: 10
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- half_field_deg: 8.4
+- magnification: -1
+- wavelength_um: 0.4047
 - reading: program
 
 ## Description
 
-A camera lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Lens system with four meniscus
-lenses made of anomalous dispersion glass". It has 10 elements with spherical surfaces only. The
-focal length is 100 mm.
+A lens by Dainippon Screen that copies the pattern of a mask at the same size with light of three
+colors (435.8, 404.7 and 365.0 nm). Four bent lenses of special glass around the stop keep the
+colors together.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- The index is at the h line (404.7 nm). The table also gives it at the g line (435.8 nm) and the i
+  line (365.0 nm), see text.md.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 108.867 from surface 1.
 - Stop: 10.4 behind surface 10, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Numerical aperture at the object 0.0625.
+- Half field: 8.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,7 +59,7 @@ focal length is 100 mm.
 | 17 | 390 | 7 | 1.5072 | element 9 |
 | 18 | -37.5 | 0.5 | air |  |
 | 19 | -37 | 1.3 | 1.54695 | element 10 |
-| 20 | -110 | 8.865049 | air | to the image |
+| 20 | -110 | 108.867 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,7 +67,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Table 8 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | text after Table 8 |
 
 ## Printed but not compared
 
@@ -76,3 +77,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the patent prints an effective F-number of 8. That is the cone at the image, so the
+  numerical aperture is 1 / (2 x 8) there.
+- Object distance: calculated from the printed magnification, like the distance of the image.

@@ -1,9 +1,9 @@
-# Telephoto lens, 8 elements, 100 mm, f/4
+# Lithography lens, two times smaller, 100 mm
 
 - lens: US5103342A/embodiment-2
 - source: US5103342A
-- example: Embodiment 2, in text.md
-- type: telephoto lens
+- example: Embodiment 2, Table 3A, in text.md
+- type: lithography, lenses
 - elements: 8
 - surfaces: sphere
 - materials: model glass
@@ -18,9 +18,10 @@
 
 ## Description
 
-A telephoto lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Apochromatic lens system". It
-has 8 elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of
-11.1 degrees.
+A lens by Dainippon Screen that copies the pattern of a mask onto a wafer, at half the size. One
+plane plate in the middle is swapped: with a cemented pair of glasses the lens is sharp in the light
+that is used to line up the mask, with a single plate in the light of the exposure. The table has
+the cemented pair (first structure).
 
 ## Conventions
 
@@ -62,7 +63,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | Table 3A in text.md |
 
 ## Printed but not compared
 
@@ -72,4 +73,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- Object distance: calculated from the printed magnification, -0.5, like the distance of the image.
+- Object distance: calculated from the printed magnification 0.5, like the distance of the image.
+  The patent prints it without a sign; the image is real, so it is upside down.
+- The second structure (Table 3B) has a plane plate of one glass instead of the cemented pair and is
+  the same for the d line otherwise.
