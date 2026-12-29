@@ -7,11 +7,11 @@
 - elements: 4
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 4
+- object: infinity and finite
 - focal_length_mm: 1.506
 - f_number: 2.5
-- half_field_deg: 27.5
+- half_field_deg: 27.69
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by Olympus Optical Co., Inc. from the patent "Retrofocus-type objective for
 endoscopes". It has 4 elements with spherical surfaces only. The focal length is 1.506 mm at f/2.5,
-with a half field of 27.5 degrees.
+with a half field of 27.69 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -29,11 +29,20 @@ with a half field of 27.5 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 27.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text for every position.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | d6 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 1.506 | 2.5 | 27.69165 | infinity | 1.424 | 3.331 |
+| 2 | not given | 2.5 | not given | 15 | 1.2 | 3.555 |
+| 3 | not given | 2.5 | not given | 7 | 0.912 | 3.843 |
+| 4 | not given | 2.5 | not given | 5 | 0.62 | 4.135 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,12 +53,12 @@ with a half field of 27.5 degrees.
 | 3 | infinity | 2.4 | 1.8061 / 40.8 |  |
 | 4 | infinity | 0.1 | air |  |
 | 5 | infinity | 2.2 | 1.8061 / 40.8 |  |
-| 6 | infinity | 1.424 | air |  |
+| 6 | infinity | d6 | air | stop |
 | 7 | infinity | 1 | 1.6968 / 55.7 | element 2 |
 | 8 | -4.09 | 0.2 | air |  |
 | 9 | 3.902 | 1.5 | 1.62041 / 60.3 | element 3 |
 | 10 | -2.19 | 0.5 | 1.78472 / 25.7 | element 4 |
-| 11 | -6.541 | 3.330814 | air | to the image |
+| 11 | -6.541 | d11 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,18 +66,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.506 | mm | 0.00602 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 2.901 | mm | 0.0116 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 1.506 | mm | 0.00602 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
+- fB = 2.901, which does not follow from the table.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 3.33081). The
-  patent means something else, or the number was misread.
-- The space after surface 6 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- Stop: the patent says that t1, which is the thickness d6, is measured from the stop.

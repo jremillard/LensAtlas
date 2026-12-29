@@ -1,8 +1,8 @@
 # Camera lens, 5 elements, 100 mm, f/2.8
 
-- lens: US4114992A/claim-3
+- lens: US4114992A/embodiment-1
 - source: US4114992A
-- example: Claim 3, in text.md
+- example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 5
 - surfaces: sphere
@@ -29,25 +29,25 @@ system". It has 5 elements with spherical surfaces only. The focal length is 100
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 35.296 | 4.542 | 1.63854 / 55.38 | element 1 |
-| 2 | 154.848 | 0.1 | air |  |
-| 3 | 34.994 | 3.126 | 1.63854 / 55.38 | element 2 |
-| 4 | 45.962 | 0.078 | air |  |
-| 5 | 31.878 | 5.625 | 1.6935 / 50.81 | element 3 |
-| 6 | 43.434 | 2.46 | air |  |
-| 7 | 94.159 | 3.62 | 1.76182 / 26.55 | element 4 |
-| 8 | 18.722 | 28.912 | air |  |
-| 9 | 52.671 | 2.876 | 1.72151 / 29.24 | element 5 |
-| 10 | 125.503 | 42.484923 | air | to the image |
+| 1 | 35.69 | 4.539 | 1.66672 / 48.32 | element 1 |
+| 2 | 133.29 | 0.069 | air |  |
+| 3 | 34.416 | 3.191 | 1.62299 / 58.14 | element 2 |
+| 4 | 52.578 | 0.056 | air |  |
+| 5 | 30.924 | 5.152 | 1.60311 / 60.7 | element 3 |
+| 6 | 38.925 | 2.5 | air |  |
+| 7 | 84.143 | 3.827 | 1.78472 / 25.71 | element 4 |
+| 8 | 18.793 | 28.747 | air |  |
+| 9 | 52.057 | 3.039 | 1.76182 / 26.55 | element 5 |
+| 10 | 114.604 | 42.712692 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -55,8 +55,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 42.489 | mm | 0.17 | printed | lens table of Claim 3 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 42.713 | mm | 0.171 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A reproduction lens by Olympus Optical Co., Ltd. from the patent "Enlarging lens system". It has 7
-elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
+elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of 25
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 11.271 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -60,7 +61,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | -61.7 | mm | 0.247 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -70,5 +70,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 49.7206). The
-  patent means something else, or the number was misread.
+- Stop: the text says that it is between the two negative meniscus lenses. The middle of the space
+  is taken.
+- The numbers are for the design magnification of 4 (enlarging). The object distance is not printed.
+  The printed fb is the focal length of a meniscus lens, not the back focus.

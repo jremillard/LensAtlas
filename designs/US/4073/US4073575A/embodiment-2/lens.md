@@ -8,31 +8,33 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.4416
 - reading: program
+- magnification: 0.025
 
 ## Description
 
 An optical disc lens or collimator by Olympus Optical Co., Ltd. from the patent "Objective for video
-disks". It has 6 elements with spherical surfaces only. The focal length is 1 mm.
+disks". It has 6 elements with spherical surfaces only. The focal length is 1 mm, at a magnification
+of 0.025.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.4416 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 38.956 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -49,7 +51,7 @@ disks". It has 6 elements with spherical surfaces only. The focal length is 1 mm
 | 9 | 0.9092 | 0.3113 | 1.49549 / 70.1 | element 5 |
 | 10 | 2.1511 | 0.1135 | air |  |
 | 11 | 0.4547 | 0.2985 | 1.52564 / 64.1 | element 6 |
-| 12 | 1.1978 | 0.247643 | air | to the image |
+| 12 | 1.1978 | 0.273 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -58,6 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 0.025 |  | 0.0005 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

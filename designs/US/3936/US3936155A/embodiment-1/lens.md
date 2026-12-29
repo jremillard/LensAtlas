@@ -1,8 +1,8 @@
 # Projection lens, 3 elements, 100 mm
 
-- lens: US3936155A/embodiment-2
+- lens: US3936155A/embodiment-1
 - source: US3936155A
-- example: Embodiment 2, in text.md
+- example: Embodiment 1 (Fig. 1), in text.md
 - type: projection lens
 - elements: 3
 - surfaces: sphere
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: not given
-- half_field_deg: 13
+- half_field_deg: 21.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Heinrich Reichmann from the patent "Three-element projection lenses". It has 3
-elements with spherical surfaces only. The focal length is 100 mm, with a half field of 13 degrees.
+elements with spherical surfaces only. The focal length is 100 mm, with a half field of 21.5
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm, with a half f
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 13.0 degrees.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Half field: 21.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -51,8 +52,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 86.06 | mm | 0.344 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 1 (Fig. 1) in text.md |
+| bf | paraxial focus from the last surface of the table |  | 92.69 | mm | 0.371 | printed | lens table of Embodiment 1 (Fig. 1) in text.md |
 
 ## Printed but not compared
 
@@ -62,5 +63,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 92.6736). The
-  patent means something else, or the number was misread.

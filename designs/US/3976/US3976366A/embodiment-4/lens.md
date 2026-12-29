@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 100 mm
+# Camera lens, 11 elements, 100 mm, f/3.5
 
 - lens: US3976366A/embodiment-4
 - source: US3976366A
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Olympus optical Co., Ltd. from the patent "Retrofocus-type ultra-wide angle
 photographic lens system". It has 11 elements with spherical surfaces only. The focal length is 100
-mm.
+mm at f/3.5, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives F/3.5 and a full angle of about 100 degrees for the lenses of this
+  invention, not for this table alone.

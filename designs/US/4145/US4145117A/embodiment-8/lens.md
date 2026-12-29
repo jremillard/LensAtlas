@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 100 mm
+# Camera lens, 7 elements, 100 mm, f/2.8
 
 - lens: US4145117A/embodiment-8
 - source: US4145117A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 37.65
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Retrofocus type wide angle lens system".
-It has 7 elements with spherical surfaces only. The focal length is 100 mm, with a half field of
-37.65 degrees.
+It has 7 elements with spherical surfaces only. The focal length is 100 mm at f/2.8, with a half
+field of 37.65 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ It has 7 elements with spherical surfaces only. The focal length is 100 mm, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.65 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

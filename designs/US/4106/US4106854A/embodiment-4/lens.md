@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 100 mm
+# Camera lens, 6 elements, 100 mm, f/1.8
 
 - lens: US4106854A/embodiment-4
 - source: US4106854A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 1.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Photographic lens system having a large
-aperture ratio". It has 6 elements with spherical surfaces only. The focal length is 100 mm.
+aperture ratio". It has 6 elements with spherical surfaces only. The focal length is 100 mm at
+f/1.8.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ aperture ratio". It has 6 elements with spherical surfaces only. The focal lengt
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 11.9115 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -66,3 +67,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Aperture: the text gives F/1.8 for the lenses of this invention, not for this table alone.
+- Stop: the text says that it is between the two negative meniscus components. The middle of the
+  space is taken.

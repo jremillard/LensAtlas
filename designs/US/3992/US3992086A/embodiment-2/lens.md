@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Compact retrofocus-type wide-angle
 photographic lens system". It has 7 elements with spherical surfaces only. The focal length is 100
-mm.
+mm, with a half field of 38 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Half field: 38 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,3 +72,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of about 76 degrees for the lenses of this invention, not for
+  this table alone.

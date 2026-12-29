@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 1.4
-- half_field_deg: not given
+- half_field_deg: 22.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Compact lens system having a long back
 focal length and a large relative aperture". It has 7 elements with spherical surfaces only. The
-focal length is 1 mm at f/1.4.
+focal length is 1 mm at f/1.4, with a half field of 22.5 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ focal length is 1 mm at f/1.4.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.17235 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 22.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.7388 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.7391 | mm | 0.00296 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -71,3 +71,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of about 45 degrees for the lenses of this invention, not for
+  this table alone.
+- Stop: the text calls surface 7 the one immediately after the stop. The middle of the space is
+  taken.

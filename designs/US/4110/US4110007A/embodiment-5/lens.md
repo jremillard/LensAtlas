@@ -1,8 +1,8 @@
 # Camera lens, 7 elements, 100 mm, f/1.2
 
-- lens: US4110007A/claim-5
+- lens: US4110007A/embodiment-5
 - source: US4110007A
-- example: Claim 5, in text.md
+- example: Embodiment 5, in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere
@@ -30,7 +30,7 @@ half field of 21.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 16.96 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,8 +59,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 5 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 69.71 | mm | 0.279 | printed | lens table of Claim 5 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 5 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 69.71 | mm | 0.279 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -71,3 +71,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between surfaces r6 and r7. The middle of the space is taken.

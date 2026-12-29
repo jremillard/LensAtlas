@@ -30,7 +30,7 @@ wide-angle photographing lens". It has 11 elements with spherical surfaces only.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 7.28 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 178.5 | mm | 0.714 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -77,3 +78,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the fifth and the sixth lens component. The middle of the
+  space is taken.

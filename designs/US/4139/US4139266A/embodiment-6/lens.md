@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.45
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6328
 - reading: program
 
 ## Description
@@ -25,15 +25,15 @@ length is 1 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.6328 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.9. The patent prints the
   numerical aperture, 0.45, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,11 +55,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
+| f | focal length |  | 1 | mm | 0.004 | printed | lens table of Embodiment 6 in text.md |
 | f_element2 | focal length of element 2 in air |  | -2.743 | mm | 0.0219 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
+- The magnification of 20 and the distance S = 0.344 to the disk, see the notes.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -67,3 +68,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** `f` (calculated 0.957). The light has no real focus behind the last surface,
+  and the patent prints a distance of 0.344 to the disk. A number of the table must be misprinted.

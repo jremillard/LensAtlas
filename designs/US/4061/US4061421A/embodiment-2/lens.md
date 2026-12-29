@@ -30,9 +30,9 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.05405 behind surface 13, the middle of the space.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -82,3 +82,9 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 2.00015). The
   patent means something else, or the number was misread.
+- The back focus is printed with the same number as for embodiment 1, probably a mistake of the
+  patent.
+- Stop: the text says that it is between the sixth and the seventh lens component. The middle of the
+  space is taken.
+- The back focus is printed with the same number as for embodiment 1, probably a mistake of the
+  patent.

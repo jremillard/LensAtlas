@@ -29,9 +29,9 @@ It has 7 elements with spherical surfaces only. The focal length is 100 mm at f/
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.24 | mm | 0.05 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 124 | mm | 0.496 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -70,5 +70,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 124.183). The
-  patent means something else, or the number was misread.

@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 1 mm
+# Camera lens, 10 elements, 1 mm, f/2
 
 - lens: US3976365A/embodiment-2
 - source: US3976365A
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 46
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Large-aperture, ultra wide angle
-photographic lens system". It has 10 elements with spherical surfaces only. The focal length is 1
-mm.
+photographic lens system". It has 10 elements with spherical surfaces only. The focal length is 1 mm
+at f/2, with a half field of 46 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.03955 behind surface 11, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 46 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -76,3 +76,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full angle of about 92 degrees for the lenses of this invention, not for
+  this table alone.
+- Stop: the text says that it is behind the thick cemented component. The middle of the space is
+  taken.

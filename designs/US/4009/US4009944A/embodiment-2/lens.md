@@ -1,8 +1,8 @@
-# Camera lens, 10 elements, 100 mm
+# Camera lens, 10 elements, 100 mm, f/2
 
-- lens: US4009944A/embodiment-1-lens-table-2
+- lens: US4009944A/embodiment-2
 - source: US4009944A
-- example: Embodiment 1 lens table 2, in text.md
+- example: Second example (Table II), in text.md
 - type: camera lens
 - elements: 10
 - surfaces: sphere
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Miniature and large aperture
 retrofocus wide-angle lens". It has 10 elements with spherical surfaces only. The focal length is
-100 mm.
+100 mm at f/2, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ retrofocus wide-angle lens". It has 10 elements with spherical surfaces only. Th
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,8 +64,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 1 lens table 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.598 | mm | 0.05 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Second example (Table II) in text.md |
+| bf | paraxial focus from the last surface of the table |  | 159.8 | mm | 0.639 | printed | lens table of Second example (Table II) in text.md |
 
 ## Printed but not compared
 
@@ -75,5 +75,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 159.736). The
-  patent means something else, or the number was misread.
+- Field: the text gives F/2 and a full angle of about 80 degrees for the lenses of this invention,
+  not for this table alone.

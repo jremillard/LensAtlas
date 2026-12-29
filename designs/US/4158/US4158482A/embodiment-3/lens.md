@@ -1,8 +1,8 @@
-# Camera lens, 9 elements, 1 mm
+# Camera lens, 9 elements, 1 mm, f/2.8
 
-- lens: US4158482A/claim-4
+- lens: US4158482A/embodiment-3
 - source: US4158482A
-- example: Claim 4, in text.md
+- example: Third embodiment (Table III), in text.md
 - type: camera lens
 - elements: 9
 - surfaces: sphere
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Inverted telephoto type super-wide
-angle lens". It has 9 elements with spherical surfaces only. The focal length is 1 mm.
+angle lens". It has 9 elements with spherical surfaces only. The focal length is 1 mm at f/2.8, with
+a half field of 42 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ angle lens". It has 9 elements with spherical surfaces only. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 42 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,7 +63,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 4 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Third embodiment (Table III) in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.528 | mm | 0.00611 | printed | lens table of Third embodiment (Table III) in text.md |
 
 ## Printed but not compared
 

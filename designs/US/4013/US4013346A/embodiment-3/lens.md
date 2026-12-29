@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 12.136 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -62,7 +62,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | -33 | mm | 0.132 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -72,5 +71,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 55.0559). The
-  patent means something else, or the number was misread.
+- Stop: the text says that it is between the two negative meniscus lenses. The middle of the space
+  is taken.
+- The numbers are for the design magnification of 4 (enlarging). The object distance is not printed.
+  The printed fb is the focal length of a meniscus lens, not the back focus.

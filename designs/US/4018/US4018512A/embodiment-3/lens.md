@@ -1,8 +1,8 @@
-# Camera lens, 8 elements, 1 mm
+# Camera lens, 8 elements, 1 mm, f/1.9
 
 - lens: US4018512A/embodiment-3
 - source: US4018512A
-- example: Embodiment 3, in text.md
+- example: Third embodiment (Table IV), in text.md
 - type: camera lens
 - elements: 8
 - surfaces: sphere
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.9
+- half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Retrofocus type lens". It has 8
-elements with spherical surfaces only. The focal length is 1 mm.
+elements with spherical surfaces only. The focal length is 1 mm at f/1.9, with a half field of 31.5
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,7 +60,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Third embodiment (Table IV) in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.07 | mm | 0.00428 | printed | lens table of Third embodiment (Table IV) in text.md |
 
 ## Printed but not compared
 
