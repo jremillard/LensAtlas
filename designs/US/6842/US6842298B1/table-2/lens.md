@@ -33,9 +33,9 @@ The focal length is 9.3749 mm (calculated, not printed).
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: 25 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 15.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,7 +95,7 @@ Materials are given by their index.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +104,5 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The first row of the patent's table, STO, is the stop. Surface 1 here is surface 2 there.
+- Aperture: the text prints a pupil with this diameter.

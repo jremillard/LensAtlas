@@ -32,7 +32,7 @@ using the same".
 - Object at infinity.
 - Stop: surface 5.
 - Aperture: see the table.
-- Fields: 0, 0.7 and 1 times the half field in the table, in y.
+- Half field: see the table. The fields are 0, 0.7 and 1 times it, in y.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Image: surface 18, plane.
 

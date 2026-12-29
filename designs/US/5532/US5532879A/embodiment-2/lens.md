@@ -35,7 +35,7 @@ of the specimen 0.13.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.26.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 - Distance of 0.43 after the last surface: the paraxial focus is at 0.19052. The specimen of the
   patent need not be in the focal plane, because the image can be at a finite distance, and rays far
   from the axis can focus at another place.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

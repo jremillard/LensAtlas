@@ -32,9 +32,9 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: not read here.
+- Field: image heights up to 0.055.
 - Specimen at the printed distance, the last thickness.
 
 | position | focal length | d5 | d8 | d15 | d26 | d27 |
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The patent prints a field of view Y of 0.055, read as the height on the specimen in mm.

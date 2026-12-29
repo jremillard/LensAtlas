@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 300
 - f_number: 2
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,10 +28,9 @@ spherical surfaces only. The focal length is 300 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 13. The lens table prints only the whole space. The Zemax file has the
-  stop 27.39 behind surface 13.
+- Stop: 27.388 behind surface 13, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +68,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -79,3 +77,4 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.

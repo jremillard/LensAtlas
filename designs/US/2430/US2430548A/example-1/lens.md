@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,10 +29,9 @@ only. The focal length is 100 mm at f/4.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 2.236 behind surface 5.
+- Stop: 2.236 behind surface 5, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +60,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -78,3 +77,6 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 99.3296), `bf`
   (calculated 78.4035). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
+- The space around the stop is a little different in the Zemax file. The stop is put at the same
+  fraction of the printed space.
+- Field: the text says that the lens covers a field of ±28 degrees.

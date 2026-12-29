@@ -28,9 +28,10 @@ elements with spherical surfaces only. Object and image are both at finite dista
 ## System
 
 - Object at a distance of 197 from surface 1.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 9.85 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 9.85 mm for
+  drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

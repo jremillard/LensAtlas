@@ -38,11 +38,12 @@ eyepiece, to the left of the last surface.
 
 ## System
 
-- Object at infinity. Field angles are half angles at the eye: 0, 35 and 45 degrees.
-- Stop: the eye pupil, surface 1. The patent gives the eye relief as "approximately 1.4F",
-  so 14.0 mm is used.
-- Pupil diameter: not given. No expected value below depends on it. Use 2.0 mm.
-- Image plane: not given. Use the paraxial focus.
+- Object at infinity.
+- Stop: surface 1, the eye pupil. The patent gives the eye relief as "approximately 1.4F", so 14 is
+  used.
+- Entrance pupil diameter: not given. Use 2. No expected value depends on it.
+- Fields, field angle in deg, in y: 0, 35, 45.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
@@ -59,7 +60,7 @@ eyepiece, to the left of the last surface.
 | 9 | 75.6 | 40.5 | air | R8; l3 + l4 = 10.9 + 29.6, field stop between them |
 | 10 | -23.5 | 1.5 | 1.620 / 60.3 | R9, LIV |
 | 11 | 14.0 | 3.8 | 1.717 / 29.5 | R10 |
-| 12 | 37.6 | paraxial focus | air | R11; negative, not printed |
+| 12 | 37.6 | -15.596 | air | R11; to the image, not printed |
 
 Materials are index / Abbe number.
 
@@ -84,3 +85,4 @@ Materials are index / Abbe number.
 - `petzval` is a small difference of large terms. Rounding the radii to three digits alone moves it
   by about 1.2 either way, more than the tolerance.
 - A second AI compared the numbers with the source and found no mistake.
+- Aperture: the text only says that the picture is sharp up to F/4.

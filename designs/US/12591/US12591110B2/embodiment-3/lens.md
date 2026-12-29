@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 115.8
 - numerical_aperture: 0.048
+- half_field_deg: 2.965
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +34,7 @@ numerical aperture on the side of the specimen 0.048.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 11.117.
-- Field: not read here.
+- Half field: 2.965 degrees.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,3 +70,4 @@ Materials are index / Abbe number.
   the fourth, and that copy is complete.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent prints a field of view of 5.93 degrees in the diagonal and an image height of 6.

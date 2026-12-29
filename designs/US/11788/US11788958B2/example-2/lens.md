@@ -59,12 +59,6 @@ fourth forms the picture on the sensor.
 - Image: the last surface, plane. The sensor measures 7.2 in x and 5.4 in y, and its middle is at y
   = 41.900.
 
-Grating:
-
-| surface | C1 | C2 | C3 |
-|---|---|---|---|
-| 14 | 6.330E-02 | 9.0157E-06 | -1.3134E-05 |
-
 ## Prescription
 
 | surface | type | radius | thickness | material | remarks |
@@ -120,6 +114,10 @@ Grating:
 | 15 | 0 | -59.684 | -107.49 | 0 | 0 | tilts first |
 | 16 | 0 | 42.054 | -30.40 | 0 | 0 | decenter first |
 | 18 | 0 | -42.054 | 30.40 | 0 | 0 | tilts first |
+
+| surface | C1 | C2 | C3 |
+|---|---|---|---|
+| 14 | 6.330E-02 | 9.0157E-06 | -1.3134E-05 |
 
 ## Expected results
 

@@ -35,7 +35,7 @@ numerical aperture on the side of the specimen 0.95. The printed magnification i
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1.9.
-- Field: not read here.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 - Magnification 60: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

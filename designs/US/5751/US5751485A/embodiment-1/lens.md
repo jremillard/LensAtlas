@@ -30,8 +30,7 @@ is 60 mm at f/2.82, with a half field of 19.7 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 13.64 behind surface 6.
+- Stop: 3.76963 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -78,3 +77,5 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d6 = 6.04963, 10.97933, 15.9179; d11 = 1.23344, 21.7738, 44.1392.
+- The Zemax file has the stop at this distance for an object at infinity. It lies elsewhere in the
+  close-focus position.

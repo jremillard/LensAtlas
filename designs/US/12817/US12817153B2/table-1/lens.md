@@ -34,9 +34,9 @@ the side of the specimen 0.85.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: -2.8162 in front of surface 1. The patent has a plane there. That it is the stop is a guess.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 3.4013.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +89,6 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The table of the patent starts with two planes: surface 1, and surface 2 at 2.8162 behind it. From
+  there it goes back by the same distance to the first lens. Optical programs write a pupil inside
+  the lens that way. The patent does not name the plane.

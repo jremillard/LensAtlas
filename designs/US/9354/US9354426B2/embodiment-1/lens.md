@@ -35,18 +35,19 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.33 mm at f/2.35, 
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.4 degrees.
-- For the values from Zemax: entrance pupil diameter 1.41636 mm (3.32845 / 2.35), as in that model.
-- For the spot sizes: wavelengths 0.486133, 0.587562 and 0.656273 um with equal weight. The rays are
-  the center of the pupil and 6 rings of 6, 12, ... 36 rays, equally spaced in radius and angle.
-  Use these indices (see Notes):
-
-  | material | 0.486133 um | 0.587562 um | 0.656273 um |
-  |---|---|---|---|
-  | 1.544 / 55.9 | 1.55079 | 1.544 | 1.54105 |
-  | 1.64 / 23.3 | 1.65961 | 1.64 | 1.63216 |
-  | 1.535 / 56.3 | 1.54163 | 1.535 | 1.53212 |
-  | 1.517 / 64.2 | 1.52261 | 1.517 | 1.51454 |
 - Image plane at the printed distance, the last thickness.
+
+For the values from Zemax the entrance pupil diameter is 1.41636 mm (3.32845 / 2.35), as in that
+model. For the spot sizes, use the wavelengths 0.486133, 0.587562 and 0.656273 um with equal weight.
+The rays are the center of the pupil and 6 rings of 6, 12, ... 36 rays, equally spaced in radius and
+angle. Use these indices (see Notes):
+
+| material | 0.486133 um | 0.587562 um | 0.656273 um |
+|---|---|---|---|
+| 1.544 / 55.9 | 1.55079 | 1.544 | 1.54105 |
+| 1.64 / 23.3 | 1.65961 | 1.64 | 1.63216 |
+| 1.535 / 56.3 | 1.54163 | 1.535 | 1.53212 |
+| 1.517 / 64.2 | 1.52261 | 1.517 | 1.51454 |
 
 ## Prescription
 

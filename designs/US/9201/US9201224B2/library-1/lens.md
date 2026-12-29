@@ -32,7 +32,7 @@ A zoom lens for a projector, from the patent "Projector zoom lens and projector"
 - Object at a distance of 2000 from surface 1.
 - Stop: surface 5.
 - Aperture: see the table.
-- Fields: 0, 0.7 and 1 times the half field in the table, in y.
+- Half field: see the table. The fields are 0, 0.7 and 1 times it, in y.
 - Wavelengths: 0.55 um. The main one is 0.55 um.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 15, plane.

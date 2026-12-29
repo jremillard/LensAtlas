@@ -29,10 +29,9 @@ length is 100 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
-  stop 7.063 behind surface 4.
+- Stop: 7.063 behind surface 4, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -57,7 +56,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -68,3 +67,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 2: 5.52 here, 5.40983 there; index of
   surface 3: 1.575 here, 1.58144 there.
+- The distance is longer than the space because the stop of the Zemax file is a plane 0.183 behind
+  the vertex of surface 5. A real diaphragm stands in the air space.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 46
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,10 +29,9 @@ has 7 elements with spherical surfaces only. The focal length is 1 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 0.01057 behind surface 8.
+- Stop: 0.01057 behind surface 8, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 46 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -75,3 +74,4 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 21 times as large as the lens in the patent.
+- Field: the plots of the patent are labelled up to this angle.

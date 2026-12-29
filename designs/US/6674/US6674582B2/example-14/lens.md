@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - magnification: 0.02 to 0.1
+- numerical_aperture: 0.25 to 0.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,17 +35,16 @@ table gives 3 positions.
 ## System
 
 - Object at a distance of 157.0442 from surface 1, the printed distance to the image.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Stop: surface 24. The patent only says that the stop is in this air space.
+- Aperture: numerical aperture at the specimen, see the table.
+- Field: object heights up to 11.
 - Specimen: at the last surface, where the paraxial focus is.
 
-| position | magnification | d15 | d21 | d26 | d32 |
-|---|---|---|---|---|---|
-| 1 | 0.1 | 0.09132 | 13.379 | 0.1 | 31.79069 |
-| 2 | 0.05 | 6.20702 | 7.64936 | 11.87463 | 19.63 |
-| 3 | 0.02 | 17.25153 | 0.35 | 6.19564 | 21.56384 |
+| position | magnification | d15 | d21 | d26 | d32 | numerical aperture | stop diameter |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.1 | 0.09132 | 13.379 | 0.1 | 31.79069 | 0.25 | 3.7736 |
+| 2 | 0.05 | 6.20702 | 7.64936 | 11.87463 | 19.63 | 0.4 | 6.0648 |
+| 3 | 0.02 | 17.25153 | 0.35 | 6.19564 | 21.56384 | 0.7 | 10.7856 |
 
 The spaces d change between the positions. Their numbers are those of the patent.
 
@@ -114,3 +114,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent prints IH = 11 for the image height, 22 fields and the diameter of the stop for every
+  position. The numerical aperture is at the specimen, the side the light goes to here.
+- The patent does not print where the stop stands. It has it between the first two lens groups of
+  its own count, near the back focus of the first, and says that it need not move. This space
+  shrinks to a fraction of a millimeter, so the stop is put on its fixed side, surface 24.

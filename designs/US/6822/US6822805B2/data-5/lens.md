@@ -31,9 +31,9 @@ specimen 0.95.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 3.4175.
-- Field: not read here.
+- Field: image heights up to 0.0275.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,7 +88,7 @@ Materials are given by their index.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -97,3 +97,4 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Field: the patent prints a field number of 5.5 and a magnification of 100.

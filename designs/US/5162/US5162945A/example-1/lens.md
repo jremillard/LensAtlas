@@ -31,7 +31,7 @@ one aspheric surface. The focal length is 1 mm at f/4, with a half field of 28 d
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 28.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

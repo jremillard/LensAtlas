@@ -31,8 +31,8 @@ A stereo microscope objective by Olympus Optical Co., Ltd from the patent "Stere
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

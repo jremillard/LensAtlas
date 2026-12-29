@@ -11,12 +11,12 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 24
 
-POSITIONS = {  # entrance pupil diameter, object distance, d15, d21, d26, d32
-    1: (1.0, 157.0424, 0.5, 12.98785, 0.23856, 31.06254),
-    2: (1.0, 157.0424, 7.49119, 6.8839, 10.28993, 20.12393),
-    3: (1.0, 157.0424, 16.44147, 0.7617, 4.10423, 23.48155),
+POSITIONS = {  # numerical aperture at the object, object distance, d15, d21, d26, d32
+    1: (0.025, 157.0424, 0.5, 12.98785, 0.23856, 31.06254),
+    2: (0.02, 157.0424, 7.49119, 6.8839, 10.28993, 20.12393),
+    3: (0.01625, 157.0424, 16.44147, 0.7617, 4.10423, 23.48155),
 }
 
 
@@ -69,7 +69,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, distance):
+def build(table, na, distance):
     lens = Optic("US6674582B2/example-12")
     lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, index) in enumerate(table, start=1):
@@ -81,7 +81,7 @@ def build(table, epd, distance):
             is_stop=i == STOP,
         )
     lens.surfaces.add(index=len(table) + 1)
-    lens.set_aperture("EPD", epd)
+    lens.set_aperture("objectNA", na)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
@@ -89,7 +89,7 @@ def build(table, epd, distance):
 
 
 out = {}
-for position, (epd, distance, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), epd, distance)
+for position, (na, distance, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), na, distance)
     out[f"m_{position}"] = abs(value(lens.paraxial.magnification()))
 print(json.dumps(out))

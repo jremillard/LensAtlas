@@ -30,8 +30,8 @@ the patent the focal length is 63 to 828 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: image heights up to 11.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | d5 | d10 | d15 |
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
   the table.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: the imaging lens has a printed numerical aperture of 0.032 on the side of the image.

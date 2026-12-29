@@ -46,7 +46,7 @@ one.
 - Numerical aperture at the object 0.5.
 - Fields, object height in mm as (x, y): (0, 0), (13, 0), (0, -1), (0, 1).
 - The middle of the light cone at the wafer is at a right angle to it.
-- Stop: its size is not given.
+- Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 

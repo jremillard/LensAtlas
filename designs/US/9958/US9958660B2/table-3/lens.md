@@ -31,11 +31,10 @@ again, larger or smaller. The table gives 3 positions.
 
 ## System
 
-- Object distance: see the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1 mm for drawings.
+- Field: object heights up to 10.
 - Specimen: at the last surface, where the paraxial focus is.
 
 | position | magnification | object distance | d12 | d17 | d19 |
@@ -88,9 +87,14 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to this height on the camera, but only up to 5.5 at
+  position 1. The light is traced from there here, as in the plots of the patent, so the camera is
+  the object.
+- Aperture: the plots of the patent are labelled with a numerical aperture of 0.040, without saying
+  on which side.

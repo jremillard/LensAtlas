@@ -29,7 +29,7 @@ only. The focal length is 100 mm at f/8, with a half field of 90 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 110.28 behind surface 2.
+- Stop: 110.28 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 90.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -30,7 +30,7 @@ mm at f/2 to 2.63, with a half field of 39 to 31.9 degrees. The table gives 3 po
 ## System
 
 - Object at a distance of 124.553 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the last thickness is the calculated paraxial image of the object.

@@ -28,8 +28,9 @@ lens group, from the patent "Ultrawide angle flat field eyepiece".
 ## System
 
 - Object at infinity.
-- Stop: surface 1, the eye pupil. The patent gives the eye relief as "approximately 1.4F", so 14 is used.
-- Entrance pupil diameter 2. The patent gives none, and no expected value depends on it.
+- Stop: surface 1, the eye pupil. The patent gives the eye relief as "approximately 1.4F", so 14 is
+  used.
+- Entrance pupil diameter: not given. Use 2. No expected value depends on it.
 - Fields, field angle in deg, in y: 0, 35, 45.
 - Wavelengths: 0.4861327, 0.5875618, 0.6562725 um. The main one is 0.5875618 um.
 - Image: surface 15, plane. Its distance is not printed. It is near the paraxial focus (-15.236).
@@ -75,3 +76,4 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   focal length, and the astigmatism at 45 degrees changes very fast with it.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
 - A second AI compared the numbers with the source and corrected: F-number, which the patent does not give.
+- Aperture: the text only says that the picture is sharp up to F/4.

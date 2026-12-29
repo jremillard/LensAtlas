@@ -32,7 +32,7 @@ half field of 39.09 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1.
+- Stop: not given in the text. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.0948 degrees.
 - Image plane at the printed distance, the last thickness.

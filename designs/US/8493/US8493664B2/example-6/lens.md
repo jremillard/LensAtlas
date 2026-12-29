@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 59.99
 - f_number: 2.88
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,10 +29,9 @@ mm at f/2.88.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 13. The lens table prints only the whole space. The Zemax file has the
-  stop 12.82 behind surface 13.
+- Stop: 12.82448 behind surface 13, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.63.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -76,7 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -85,3 +83,6 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- In the patent the stop is a surface of its own. It prints both parts of the space: 12.82448 to the
+  stop and 21.64645 from there.
+- Field: the plots of the patent are labelled up to this height.

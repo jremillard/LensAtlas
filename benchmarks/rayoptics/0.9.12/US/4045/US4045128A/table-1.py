@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 7
-EPD = 100 / 4  # the F-number is not given, and no result depends on it
+EPD = 100 / 4.5
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (68.8306, 3.625, (1.48749, 70.1)),  # 1

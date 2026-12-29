@@ -29,9 +29,9 @@ length is 200 mm.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,7 +56,7 @@ Materials are given by their index.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

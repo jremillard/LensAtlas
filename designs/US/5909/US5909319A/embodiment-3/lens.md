@@ -30,8 +30,7 @@ A telephoto lens by Nikon Corporation from the patent "Long focal length macrole
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 15. The lens table prints only the whole space. The Zemax file has the
-  stop 2 behind surface 15.
+- Stop: 2 behind surface 15, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

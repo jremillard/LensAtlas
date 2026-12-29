@@ -5,20 +5,20 @@ NOTE 0 US6816321B2, Table 2
 NOTE 0 Lens data from LensAtlas, designs/US/6816/US6816321B2/table-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
+NOTE 0 The pupil diameter is printed for the strongest magnification only. It is used for every position.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 The field is not given for every position. Those positions have only the axis.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 1 0
+ENPD 27 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 0 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -72,31 +72,31 @@ SURF 1
   CURV 1.0460251046025106E-02 0 0 0 0 ""
   DISZ 9.17
   GLAS ___BLANK 1 0 1.497 81.6 0 0 0 0 0 0
-  DIAM 0.5 0 0 0 1 ""
+  DIAM 13.5 0 0 0 1 ""
 SURF 2
   COMM element 2
   TYPE STANDARD
   CURV -2.4630541871921180E-02 0 0 0 0 ""
   DISZ 2
   GLAS ___BLANK 1 0 1.744 44.8 0 0 0 0 0 0
-  DIAM 0.484084 0 0 0 1 ""
+  DIAM 13.9625 0 0 0 1 ""
 SURF 3
   TYPE STANDARD
   CURV -3.2430679422733905E-03 0 0 0 0 ""
   DISZ 0.1
-  DIAM 0.484482 0 0 0 1 ""
+  DIAM 14.4594 0 0 0 1 ""
 SURF 4
   COMM element 3
   TYPE STANDARD
   CURV 1.3829345871940256E-02 0 0 0 0 ""
   DISZ 4.09
   GLAS ___BLANK 1 0 1.497 81.6 0 0 0 0 0 0
-  DIAM 0.484398 0 0 0 1 ""
+  DIAM 14.8056 0 0 0 1 ""
 SURF 5
   TYPE STANDARD
   CURV -1.0163634515702815E-02 0 0 0 0 ""
   DISZ 43.98
-  DIAM 0.47306 0 0 0 1 ""
+  DIAM 14.8687 0 0 0 1 ""
 SURF 6
   COMM element 4
   TYPE STANDARD
@@ -187,6 +187,10 @@ SURF 19
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 2 1
+YFIE   2   1 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   2 7.798 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   1 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   2 11.14 0 0 0 1 1 1 0 0 "" 0
 THIC   5   1 43.98 0 0 0 1 1 1 0 0 "" 0
 THIC   5   2 7.94 0 0 0 1 1 1 0 0 "" 0
 THIC  10   1 5.12 0 0 0 1 1 1 0 0 "" 0

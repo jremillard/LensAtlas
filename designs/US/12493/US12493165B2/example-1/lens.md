@@ -34,7 +34,7 @@ numerical aperture on the side of the specimen 0.08. The printed magnification i
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 11.514.
-- Field: not read here.
+- Field: image heights up to 5.3.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 - Working distance 12.539 and magnification 2.5: not a property of the lens alone, because it
   depends on the tube length or tube lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.08 gives an RMS wavefront error of 0.006
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent prints that an image height of 9.27 is 70% of the largest one, and a
+  magnification of 2.5.

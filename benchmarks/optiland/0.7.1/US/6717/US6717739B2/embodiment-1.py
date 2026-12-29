@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 12.5009
+EPD = 56.18  # printed for the strongest magnification
 
 ROWS = [  # radius, thickness, index
     (240.91, 28.09, 1.497),  # 1

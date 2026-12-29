@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 9.4112
+- numerical_aperture: 0.85
 - wavelength_um: 0.157
 - reading: AI
 
@@ -33,9 +34,9 @@ The focal length is 9.4112 mm (calculated, not printed).
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: 25 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 15.999.
+- Field: image heights up to 0.132.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -100,3 +101,6 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The first row of the patent's table, STO, is the stop. Surface 1 here is surface 2 there.
+- The patent prints a field of 0.264 mm diameter for the numerical aperture of 0.85, and 0.58 mm for
+  0.386.

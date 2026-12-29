@@ -30,15 +30,15 @@ patent the focal length is 50.4 to 1260 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: see the table.
+- Field: image heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
-| position | focal length | d5 | d11 | d12 | d17 |
-|---|---|---|---|---|---|
-| 1 | 50.4 | 2.4981 | 57.5693 | 66.314 | 2.999 |
-| 2 | 320 | 45.3527 | 14.7147 | 39.6074 | 29.7057 |
-| 3 | 1260 | 57.1127 | 2.9547 | 2.9856 | 66.3274 |
+| position | focal length | F-number | d5 | d11 | d12 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 50.4 | 16.61 | 2.4981 | 57.5693 | 66.314 | 2.999 |
+| 2 | 320 | 23.73 | 45.3527 | 14.7147 | 39.6074 | 29.7057 |
+| 3 | 1260 | 50.06 | 57.1127 | 2.9547 | 2.9856 | 66.3274 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
   are the imaging lens.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to this height.

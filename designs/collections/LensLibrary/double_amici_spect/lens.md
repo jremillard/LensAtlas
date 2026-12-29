@@ -23,6 +23,7 @@ A direct-vision spectrometer with a double Amici prism.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z.
+- The prism faces are tilted planes: z = the coefficient of x^0 y^1 times y.
 - Semi-diameters are those of the Zemax file. They only limit rays where the remarks say so.
 
 ## System
@@ -39,15 +40,20 @@ A direct-vision spectrometer with a double Amici prism.
 | surface | type | radius | thickness | material | semi-diameter | remarks |
 |---|---|---|---|---|---|---|
 | 1 | sphere | infinity | 16 | air | 24.09 |  |
-| 2 | tilted plane | infinity | 18.48 | BK7 | 16 | z = 0.3153 y |
-| 3 | tilted plane | infinity | 9.24 | N-SF57 | 16 | z = -0.4557 y |
+| 2 | XY polynomial | infinity | 18.48 | BK7 | 16 | z = 0.3153 y |
+| 3 | XY polynomial | infinity | 9.24 | N-SF57 | 16 | z = -0.4557 y |
 | 4 | sphere | infinity | 9.24 | N-SF57 | 16 |  |
-| 5 | tilted plane | infinity | 18.48 | BK7 | 16 | z = 0.4557 y |
-| 6 | tilted plane | infinity | 47.62030473 | air | 16 | z = -0.3153 y |
+| 5 | XY polynomial | infinity | 18.48 | BK7 | 16 | z = 0.4557 y |
+| 6 | XY polynomial | infinity | 47.62030473 | air | 16 | z = -0.3153 y |
 | 7 | sphere | 604.72 | 8.24 | SF10 | 20 | stop |
 | 8 | sphere | 69.04 | 12.88 | BAFN10 | 20 |  |
 | 9 | sphere | -112.88 | 155.3984816 | air | 20 | 45408 |
 | 10 | sphere | infinity |  |  | 26.88 | image |
+
+| term | surface 2 | surface 3 | surface 5 | surface 6 |
+|---|---|---|---|---|
+| K | 0 | 0 | 0 | 0 |
+| x^0 y^1 | 0.3153 | -0.4557 | 0.4557 | -0.3153 |
 
 | material | 0.4 um | 0.5 um | 0.7 um |
 |---|---|---|---|

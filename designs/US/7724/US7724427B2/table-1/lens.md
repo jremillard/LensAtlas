@@ -28,9 +28,9 @@ afocal: parallel light enters and parallel light leaves. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 1 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: an entrance pupil diameter of 23 at the strongest magnification.
+- Field: not given.
 - Image plane: none, the light leaves parallel. The last thickness is the printed distance to the
   next part of the microscope.
 
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The patent gives the entrance pupil a diameter of 23 mm at the strongest magnification. The two
+  channels of the stereo microscope are 14.8 mm apart, so each pupil is cut to a circle segment.

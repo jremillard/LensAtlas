@@ -27,10 +27,11 @@ distances. The table gives 9 positions.
 
 ## System
 
-- Object distance: see the table.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 0.935 mm for drawings.
-- Field: not read here.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 0.935 mm for
+  drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 | position | zoom factor | object distance | d6 | S2 |
@@ -77,7 +78,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - The zoom factors 1 to 5 are relative. The table gives magnifications of 0.732 times these numbers.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

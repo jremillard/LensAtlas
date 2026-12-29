@@ -29,8 +29,7 @@ surfaces only. The focal length is 35.76 mm at f/3.6, with a half field of 44.35
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 12. The lens table prints only the whole space. The Zemax file has the
-  stop 3.25 behind surface 12.
+- Stop: 3.25 behind surface 12, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 44.35 degrees.
 - Image plane at the printed distance, the last thickness.

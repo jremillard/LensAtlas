@@ -28,9 +28,9 @@ leaves.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 1 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1 mm for drawings.
+- Field: not given.
 - Image plane: none, the light leaves parallel. The last thickness is chosen freely.
 
 ## Prescription
@@ -56,10 +56,12 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Field: the plots of the patent show image heights of 11 and 4.5, but for the whole microscope of
+  the third embodiment, not for this lens group.

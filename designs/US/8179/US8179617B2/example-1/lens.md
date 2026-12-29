@@ -95,4 +95,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d12 = 0.6, 1.09; d14 = 5.57, 4.15.
+  is used here: d12 = 0.60, 0.60, 1.09; d14 = 5.98, 5.57, 4.15.

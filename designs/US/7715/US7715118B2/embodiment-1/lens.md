@@ -29,8 +29,7 @@ spherical surfaces only. The focal length is 34.41 mm at f/2.88, with a half fie
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 4.005 behind surface 7.
+- Stop: 4.005 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.4 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -79,3 +78,4 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d13 = 1, 29.593, 3.2, 1.80518, 25.4, 2, 51.8, 0.44.
+- The patent has the diaphragm 4.425 in front of surface 8.

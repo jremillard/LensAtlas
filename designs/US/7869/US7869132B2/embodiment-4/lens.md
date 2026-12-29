@@ -35,7 +35,7 @@ magnification is 25. It is an immersion objective.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 14.981.
-- Field: not read here.
+- Field: image heights up to 0.36.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
   from the axis can focus at another place.
 - Magnification 25: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -84,3 +84,6 @@ Materials are index / Abbe number.
   here.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to an image height of 9. The focal lengths of the
+  imaging lens and of the objective give a magnification of 25, and the light is traced backwards
+  here. The plots of embodiment 6 have the height of 0.36 itself.

@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 39.65
+- half_field_deg: 19.3
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,9 +32,9 @@ magnification is 6.3.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: 18.6 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 2.56.
+- Half field: 19.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,3 +70,6 @@ Materials are index / Abbe number.
 
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Stop: it is the exit pupil of the eyepiece: the eye relief is 0.47 times the focal length.
+- Aperture: it is the largest exit pupil of the eyepiece.
+- Field: the patent prints an apparent field of view of 38.6 degrees.

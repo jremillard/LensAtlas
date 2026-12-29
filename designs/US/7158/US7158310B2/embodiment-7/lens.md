@@ -34,7 +34,7 @@ numerical aperture on the side of the specimen 0.9. The printed magnification is
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 8.1.
-- Field: not read here.
+- Field: image heights up to 0.3312.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 - Working distance 0.4 and magnification 40: not a property of the lens alone, because it depends on
   the tube length or tube lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.9 gives an RMS wavefront error of 0.005
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent prints a field number of 26.5 and a magnification of 40.

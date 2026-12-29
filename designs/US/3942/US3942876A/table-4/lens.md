@@ -38,13 +38,15 @@ calculations and of a finite object.
 
 ## System
 
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7. The patent only says that the stop is in this air space. Zemax used the middle of
   it, see the notes.
-- Aperture: f/3.0 at infinity. In the video position the radius of the stop is 18.3.
-- Field: the patent gives the 24 x 36 mm frame, so the image height goes up to 21.6 mm. The Seidel
-  coefficients are for an object point 258.072 mm from the axis. Its paraxial chief ray meets the
-  image plane 21.22 mm from the axis.
-- Wavelength: 0.5876 um.
+- Entrance pupil diameter: 66.667. It is the focal length divided by the F-number, at infinity. In
+  the video position the radius of the stop is 18.3.
+- Field: image heights up to 21.6. The patent gives the 24 x 36 mm frame. The Seidel coefficients
+  are for an object point 258.072 mm from the axis. Its paraxial chief ray meets the image plane
+  21.22 mm from the axis.
+- Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image plane at the printed distance, the last thickness. In the video position it is 64.1 mm from
   the last surface.
 

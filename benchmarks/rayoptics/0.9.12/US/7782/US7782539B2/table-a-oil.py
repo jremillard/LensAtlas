@@ -8,7 +8,7 @@ import json
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 546.074  # nm
-STOP = 1  # not given here
+STOP = 1
 
 POSITIONS = {  # entrance pupil diameter, A0, A1, A2, CG
     1: (10.469, 0.769, 0.616, 4.91, 0.0),
@@ -19,21 +19,22 @@ POSITIONS = {  # entrance pupil diameter, A0, A1, A2, CG
 def rows(A0, A1, A2, CG):
     """Radius (0 is flat), thickness, index."""
     return [
-        (7.3918, 2.83, 1.597),  # 1
+        (0.0, 0.15, None),  # 1: stop
+        (7.3918, 2.83, 1.597),
         (6.5879, 4.2, None),
         (-6.8786, 7.0, 1.82),
-        (-10.145, 0.356, None),
-        (175.29, 1.1, 1.617),  # 5
+        (-10.145, 0.356, None),  # 5
+        (175.29, 1.1, 1.617),
         (7.6076, 5.8, 1.53),
         (-24.057, 0.1, None),
         (14.227, 5.0, 1.53),
-        (-8.9125, 1.1, 1.641),
-        (34.475, 2.3, None),  # 10
+        (-8.9125, 1.1, 1.641),  # 10
+        (34.475, 2.3, None),
         (-10.292, 4.5, 1.551),
         (-10.145, A2, None),
         (10.984, 2.0, 1.53),
-        (-43.401, A1, None),
-        (5.233, 4.99, 1.888),  # 15
+        (-43.401, A1, None),  # 15
+        (5.233, 4.99, 1.888),
         (1.3725, 0.5, 1.489),
         (0.0, A0, 1.518),
         (0.0, CG, 1.525),

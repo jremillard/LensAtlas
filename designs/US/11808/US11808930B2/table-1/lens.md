@@ -31,9 +31,9 @@ side of the specimen 0.26.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 12.599.
-- Field: not read here.
+- Field: image heights up to 1.2.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Field: the patent prints a field of view of at least 2.4.

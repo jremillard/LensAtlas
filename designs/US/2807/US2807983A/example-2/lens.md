@@ -29,10 +29,9 @@ has 6 elements with spherical surfaces only. The focal length is 100 mm at f/1.9
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 13.47 behind surface 6.
+- Stop: 13.47 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -73,3 +72,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: radius of surface 8: -28.35 here, -30.7 there.
+- Field: the text only says that lenses of this kind have a full angle of 42 to 48 degrees.

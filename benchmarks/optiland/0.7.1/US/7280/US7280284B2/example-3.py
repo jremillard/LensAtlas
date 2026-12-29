@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 19
 
-POSITIONS = {  # focal length, F-number, d18, d30
-    1: (7.1, 4, 19.9, 33.6),
-    2: (9.6, 4, 10.2, 40.4),
-    3: (13.7, 4, 1.7, 51.8),
+POSITIONS = {  # focal length, F-number, d18, s18, d30
+    1: (7.1, 4, 19.9, 16.7, 33.6),
+    2: (9.6, 4, 10.2, 8.6, 40.4),
+    3: (13.7, 4, 1.7, 1.1, 51.8),
 }
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10, A12
@@ -27,7 +27,7 @@ ASPHERES = {  # surface: conic constant, A4, A6, A8, A10, A12
 }
 
 
-def rows(d18, d30):
+def rows(d18, s18, d30):
     """Surfaces 1 to 31: radius, thickness, (index, Abbe number)."""
     return [
         (42.38, 4.0, (1.7859, 44.2)),  # 1
@@ -47,8 +47,8 @@ def rows(d18, d30):
         (-52.67, 6.8, None),  # 15
         (-37.33, 1.2, (1.71628, 54.33)),
         (20.49, 2.4, (1.87753, 35.66)),
-        (109.36, 16.7, None),
-        (INF, d18 - 16.7, None),  # 19: stop
+        (109.36, s18, None),
+        (INF, d18 - s18, None),  # 19: stop
         (13.86, 3.6, (1.51742, 52.43)),  # 20
         (60.31, 1.0, (1.883, 40.76)),
         (9.91, 4.9, (1.62004, 36.26)),

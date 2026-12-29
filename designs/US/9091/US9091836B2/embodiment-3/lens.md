@@ -32,7 +32,7 @@ A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.85 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -33,7 +33,7 @@ numerical aperture on the side of the specimen 0.85.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 15.3.
-- Field: not read here.
+- Field: image heights up to 0.65.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription

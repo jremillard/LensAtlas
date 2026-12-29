@@ -30,8 +30,7 @@ A telephoto lens by Nikon Corporation from the patent "Vibration-isolating optic
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 12. The lens table prints only the whole space. The Zemax file has the
-  stop 4 behind surface 12.
+- Stop: 4 behind surface 12, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.15 degrees.
 - Image plane at the printed distance, the last thickness.

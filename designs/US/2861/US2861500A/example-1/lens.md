@@ -29,10 +29,9 @@ elements with spherical surfaces only. The focal length is 100 mm at f/1.2.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 10. The lens table prints only the whole space. The Zemax file has the
-  stop -0.5469 behind surface 10.
+- Stop: -0.5469 behind surface 10, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -71,3 +70,5 @@ Materials are index / Abbe number.
   `US02861500-1.zmx` from the page [primes](https://www.lens-designs.com/photographic-primes) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- The distance is negative because the stop of the Zemax file is a plane 0.5469 in front of the
+  vertex of surface 10. A real diaphragm stands in the air space.

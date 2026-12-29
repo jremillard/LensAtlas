@@ -9,7 +9,7 @@
 - materials: catalog glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 10 units
+- focal_length_mm: 10
 - f_number: 2.5
 - half_field_deg: 1.5
 - wavelength_um: 0.365 to 1.014
@@ -38,33 +38,22 @@ with glass in front of them and a central obscuration.
 
 ## System
 
-- Object at infinity. Half field 1.5 degrees (3 degree field).
-- Focal length: not printed as a number. "System length only 36% of the focal length" gives
-  about 10 units.
-- F-number 2.5. Entrance pupil diameter 4.04 (the focal length of the table, 10.10, over 2.5).
-- Stop: the first surface, marked in FIG. 7.
-- Obscuration: 25% of the area, centered, so half the pupil diameter.
-- Wavelengths 0.3650 to 1.014 um. For the spots use 0.365, 0.450, 0.5876, 0.750 and 1.014 um
-  with equal weight.
+- Object at infinity.
+- Stop: surface 1, marked in FIG. 7.
+- Entrance pupil diameter 4.04. It is the focal length of the table, 10.10, divided by the F-number,
+  2.5.
+- Obscuration: a centered disk with half the diameter of the entrance pupil. The patent gives 25% of
+  the area.
+- Half field: 1.5 degrees.
+- Wavelengths: 0.365, 0.45, 0.5876, 0.75, 1.014 um. The main one is 0.5876 um. The patent gives the
+  range from 0.3650 to 1.014 um. For the spots use the five with equal weight.
 - Image plane: see `image`. For the spots and the distortion, use the plane where the diameter
   that holds 80% of the rays is smallest on the axis. The patent does not say which plane or
   which wavelength weights it used.
 
 ## Prescription
 
-As printed, the two elements and their distance:
-
-| surface in the patent | radius | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 36, front of element 34 | -5.9726 | -2.9920E-03 | 6.7279E-04 | -1.4995E-04 | 1.1729E-05 |
-| 38, back of element 34 | -10.2851 |  |  |  |  |
-| 42, front of element 40 | -15.5658 |  |  |  |  |
-| 44, back of element 40 | -10.1143 | -1.4761E-04 | 1.0064E-05 | -1.4115E-06 | 8.2068E-08 |
-
-Element 34 is 0.1244 thick and element 40 is 0.2489 thick. They are 3.2261 apart. Both are
-Schott BK-7.
-
-The path of the light, which follows from this:
+The path of the light:
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
@@ -76,6 +65,24 @@ The path of the light, which follows from this:
 | 6 | -10.2851 | -0.1244 | BK7 | surface 38 |
 | 7 | -5.9726 | 0.1244 | mirror | surface 36, asphere |
 | 8 | -10.2851 | 3.4809 | air | surface 38; to the image, 3.2261 + 0.2489 + 0.0059, through the hole |
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | -2.9920E-03 | 6.7279E-04 | -1.4995E-04 | 1.1729E-05 |
+| 4 | 0 | -1.4761E-04 | 1.0064E-05 | -1.4115E-06 | 8.2068E-08 |
+| 7 | 0 | -2.9920E-03 | 6.7279E-04 | -1.4995E-04 | 1.1729E-05 |
+
+It follows from what is printed, the two elements and their distance:
+
+| surface in the patent | radius | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 36, front of element 34 | -5.9726 | -2.9920E-03 | 6.7279E-04 | -1.4995E-04 | 1.1729E-05 |
+| 38, back of element 34 | -10.2851 |  |  |  |  |
+| 42, front of element 40 | -15.5658 |  |  |  |  |
+| 44, back of element 40 | -10.1143 | -1.4761E-04 | 1.0064E-05 | -1.4115E-06 | 8.2068E-08 |
+
+Element 34 is 0.1244 thick and element 40 is 0.2489 thick. They are 3.2261 apart. Both are
+Schott BK-7.
 
 ## Expected results
 
@@ -93,6 +100,8 @@ The path of the light, which follows from this:
 
 ## Notes
 
+- The patent does not print the focal length as a number. "System length only 36% of the focal
+  length" gives about 10 units.
 - The patent speaks of energy, which may include diffraction. Counting rays leaves that out.
 - **Likely mistake in the source:** the table brings the light to a focus about 0.12 units short
   of the printed back focus. That is the thickness of the front element, 0.1244. The author may

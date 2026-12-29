@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 169.987
 - f_number: 2.5
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,9 +29,9 @@ manufacturing imaging lens". It has 15 elements with spherical surfaces only. Th
 ## System
 
 - Object at infinity.
-- Stop: 46.5661 behind surface 16.
+- Stop: 46.5661 behind surface 16, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -88,3 +87,4 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The
   printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 23: 2.8101 here, 2.7101 there.
+- Field: the plots of the patent are labelled up to this height.

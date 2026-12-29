@@ -30,7 +30,7 @@ of 2.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 30 behind surface 17, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -79,6 +79,6 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 205.512). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
 - The last thickness is the sum of two printed spaces, 30 to a plane aperture stop and 177.25 from
-  there. Use that place for the stop.
+  there.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d9 = 68.84, 82.77; d14 = 20.09, 6.16.

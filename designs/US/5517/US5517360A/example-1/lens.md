@@ -34,7 +34,7 @@ aperture on the side of the specimen 1.4. It is an immersion objective.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 8.4.
-- Field: not read here.
+- Field: image heights up to 0.15.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,9 +75,11 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to an image height of 9, at a magnification of 60,
+  and the light is traced backwards here.

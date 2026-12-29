@@ -49,7 +49,8 @@ has a hole for the light, so the middle of the light cone is blocked.
   13 mm in x and 2 mm in y.
 - The middle of the light cone at the mask is tilted, so that it meets the wafer at a right angle:
   its slope angle in y is -6.036 deg.
-- Stop: the patent divides it: mirror 8 limits the light in y and mirror 3 in x. No size is given.
+- Stop: not given as one surface. Mirror 8 limits the light in y and mirror 3 in x. No size is
+  given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 

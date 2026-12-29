@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.1934  # um
 STOP = 1  # not given in the patent
-EPD = 0.375001
+EPD = 5.1
 
 ROWS = [  # radius, thickness, index
     (INF, 17.61258, None),  # 1

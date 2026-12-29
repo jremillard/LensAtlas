@@ -6,12 +6,11 @@ NOTE 0 Lens data from LensAtlas, designs/US/2827/US2827835A/example-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
 NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 25 0
+ENPD 62.5 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -71,52 +70,52 @@ SURF 1
   CURV 7.2886297376093300E-03 0 0 0 0 ""
   DISZ 15.6
   GLAS ___BLANK 1 0 1.5256 54.6 0 0 0 0 0 0
-  DIAM 12.5 0 0 0 1 ""
+  DIAM 31.25 0 0 0 1 ""
 SURF 2
   COMM element 2
   TYPE STANDARD
   CURV -1.4990256333383302E-02 0 0 0 0 ""
   DISZ 3.9
   GLAS ___BLANK 1 0 1.72 29.3 0 0 0 0 0 0
-  DIAM 12.0613 0 0 0 1 ""
+  DIAM 30.897 0 0 0 1 ""
 SURF 3
   TYPE STANDARD
   CURV -6.2073246430788334E-03 0 0 0 0 ""
   DISZ 73.4
-  DIAM 12.0292 0 0 0 1 ""
+  DIAM 30.8093 0 0 0 1 ""
 SURF 4
   STOP
   COMM stop, 73.4 behind surface 3
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
-  DISZ 22.39999999999999
-  DIAM 7.12793 0 0 0 1 ""
+  DISZ 22.4
+  DIAM 18.3893 0 0 0 1 ""
 SURF 5
   COMM element 3
   TYPE STANDARD
   CURV 1.8932222642938281E-02 0 0 0 0 ""
   DISZ 13.2
   GLAS ___BLANK 1 0 1.6968 56.2 0 0 0 0 0 0
-  DIAM 5.62138 0 0 0 1 ""
+  DIAM 14.4202 0 0 0 1 ""
 SURF 6
   TYPE STANDARD
   CURV -2.0362451639177356E-03 0 0 0 0 ""
   DISZ 6.5
-  DIAM 4.55194 0 0 0 1 ""
+  DIAM 12.0816 0 0 0 1 ""
 SURF 7
   COMM element 4
   TYPE STANDARD
   CURV 3.8476337052712585E-03 0 0 0 0 ""
   DISZ 5.2
   GLAS ___BLANK 1 0 1.72 29.3 0 0 0 0 0 0
-  DIAM 3.57968 0 0 0 1 ""
+  DIAM 9.37082 0 0 0 1 ""
 SURF 8
   COMM element 5
   TYPE STANDARD
   CURV 4.2826552462526764E-02 0 0 0 0 ""
   DISZ 13
   GLAS ___BLANK 1 0 1.5725 42.5 0 0 0 0 0 0
-  DIAM 3.08687 0 0 0 1 ""
+  DIAM 7.85706 0 0 0 1 ""
 SURF 9
   TYPE STANDARD
   CURV -6.3011972274732205E-03 0 0 0 0 ""

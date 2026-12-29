@@ -5,8 +5,7 @@ NOTE 0 US7646533B2, Table 5
 NOTE 0 Lens data from LensAtlas, designs/US/7646/US7646533B2/table-5/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A plane is added for the stop, so surface numbers are one higher than in lens.md.
 NOTE 0 Needs the glass catalog US7646533B2.agf, which lies next to this file. Copy it to the
 NOTE 0 glass catalog folder.
 PFIL 0 0 0
@@ -19,11 +18,11 @@ GCAT US7646533B2
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 1 0 0 0
+FTYP 2 0 3 1 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0.14 0.2 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -68,195 +67,201 @@ SURF 0
   DIAM 0 0 0 0 1 ""
 SURF 1
   STOP
+  COMM stop, 30.49 before surface 1
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 30.49
+  DIAM 3.4753 0 0 0 1 ""
+SURF 2
   COMM element 1, patent surface 29, fu
   TYPE STANDARD
   CURV 9.3850889706434404E-03 0 0 0 0 ""
   DISZ 3.5
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 3.4753 0 0 0 1 ""
-SURF 2
+SURF 3
   COMM patent surface 28
   TYPE STANDARD
   CURV -5.3222630262387563E-02 0 0 0 0 ""
   DISZ 57.934
   DIAM 3.44132 0 0 0 1 ""
-SURF 3
+SURF 4
   COMM element 2, patent surface 27, fu
   TYPE STANDARD
   CURV 1.5320739685312007E-02 0 0 0 0 ""
   DISZ 4
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 3.04445 0 0 0 1 ""
-SURF 4
+SURF 5
   COMM patent surface 26
   TYPE STANDARD
   CURV -5.9105148058395882E-02 0 0 0 0 ""
   DISZ 10.02
   DIAM 3.25446 0 0 0 1 ""
-SURF 5
+SURF 6
   COMM element 3, patent surface 25, fu
   TYPE STANDARD
   CURV 6.4102564102564111E-02 0 0 0 0 ""
   DISZ 3.2
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 3.14322 0 0 0 1 ""
-SURF 6
+SURF 7
   COMM patent surface 24
   TYPE STANDARD
   CURV 1.7658484901995408E-01 0 0 0 0 ""
   DISZ 2
   DIAM 2.8682 0 0 0 1 ""
-SURF 7
+SURF 8
   COMM element 4, patent surface 23, fu
   TYPE STANDARD
   CURV 5.2971713105201823E-02 0 0 0 0 ""
   DISZ 4
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 3.15452 0 0 0 1 ""
-SURF 8
+SURF 9
   COMM patent surface 22
   TYPE STANDARD
   CURV -2.0888601090384977E-02 0 0 0 0 ""
   DISZ 16.949
   DIAM 3.40116 0 0 0 1 ""
-SURF 9
+SURF 10
   COMM element 5, patent surface 21, fu
   TYPE STANDARD
   CURV 2.3165844279194756E-02 0 0 0 0 ""
   DISZ 5
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 4.55698 0 0 0 1 ""
-SURF 10
+SURF 11
   COMM patent surface 20
   TYPE STANDARD
   CURV -1.3740038472107724E-01 0 0 0 0 ""
   DISZ 1.555
   DIAM 4.58486 0 0 0 1 ""
-SURF 11
+SURF 12
   COMM element 6, patent surface 19, fu
   TYPE STANDARD
   CURV 1.3873473917869034E-01 0 0 0 0 ""
   DISZ 11.03
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
-  DIAM 2.69566 0 0 0 1 ""
-SURF 12
+  DIAM 2.48666 0 0 0 1 ""
+SURF 13
   COMM patent surface 18
   TYPE STANDARD
   CURV -1.3344008540165467E-01 0 0 0 0 ""
   DISZ 1.144
   DIAM 2.61472 0 0 0 1 ""
-SURF 13
+SURF 14
   COMM patent surface 17
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 11
   DIAM 3.54532 0 0 0 1 ""
-SURF 14
+SURF 15
   COMM element 7, patent surface 16, fu
   TYPE STANDARD
   CURV -2.1760417800021761E-02 0 0 0 0 ""
   DISZ 9.963
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 9.3322 0 0 0 1 ""
-SURF 15
+SURF 16
   COMM patent surface 15
   TYPE STANDARD
   CURV -2.4922118380062305E-02 0 0 0 0 ""
   DISZ 9.573
   DIAM 13.1623 0 0 0 1 ""
-SURF 16
+SURF 17
   COMM element 9, patent surface 14
   TYPE STANDARD
   CURV -6.6233499579417283E-03 0 0 0 0 ""
   DISZ -9.573
   GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
   DIAM 18.3835 0 0 0 1 ""
-SURF 17
+SURF 18
   COMM element 7, patent surface 13, fu
   TYPE STANDARD
   CURV -2.4922118380062305E-02 0 0 0 0 ""
   DISZ -9.963
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 21.5352 0 0 0 1 ""
-SURF 18
+SURF 19
   COMM patent surface 12
   TYPE STANDARD
   CURV -2.1760417800021761E-02 0 0 0 0 ""
   DISZ -11
   DIAM 20.8404 0 0 0 1 ""
-SURF 19
+SURF 20
   COMM element 10, patent surface 11
   TYPE STANDARD
   CURV 2.1064161435733246E-02 0 0 0 0 ""
   DISZ 11
   GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
   DIAM 20.9938 0 0 0 1 ""
-SURF 20
+SURF 21
   COMM element 7, patent surface 10, fu
   TYPE STANDARD
   CURV -2.1760417800021761E-02 0 0 0 0 ""
   DISZ 9.963
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 19.0485 0 0 0 1 ""
-SURF 21
+SURF 22
   COMM patent surface 9
   TYPE STANDARD
   CURV -2.4922118380062305E-02 0 0 0 0 ""
   DISZ 9.573
   DIAM 16.3992 0 0 0 1 ""
-SURF 22
+SURF 23
   COMM patent surface 8
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 3.735
-  DIAM 4.07807 0 0 0 1 ""
-SURF 23
+  DIAM 3.85701 0 0 0 1 ""
+SURF 24
   COMM patent surface 7
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 16.129
-  DIAM 1.49336 0 0 0 1 ""
-SURF 24
+  DIAM 0.274818 0 0 0 1 ""
+SURF 25
   COMM element 8, patent surface 6, fus
   TYPE STANDARD
   CURV -3.7339486880771286E-03 0 0 0 0 ""
   DISZ 3.968
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 14.8017 0 0 0 1 ""
-SURF 25
+SURF 26
   COMM element 8, patent surface 5, fus
   TYPE STANDARD
   CURV -1.4551296229468121E-03 0 0 0 0 ""
   DISZ -3.968
   GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
   DIAM 17.1012 0 0 0 1 ""
-SURF 26
+SURF 27
   COMM patent surface 4
   TYPE STANDARD
   CURV -3.7339486880771286E-03 0 0 0 0 ""
   DISZ -16.129
   DIAM 19.2768 0 0 0 1 ""
-SURF 27
+SURF 28
   COMM element 11, patent surface 3
   TYPE STANDARD
   CURV 4.1012180617643439E-02 0 0 0 0 ""
   DISZ 16.129
   GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
   DIAM 21.6085 0 0 0 1 ""
-SURF 28
+SURF 29
   COMM element 8, patent surface 2, fus
   TYPE STANDARD
   CURV -3.7339486880771286E-03 0 0 0 0 ""
   DISZ 3.968
   GLAS F_SILICA 0 0 1.45846 67.821 0 0 0 0 0 0
   DIAM 4.58686 0 0 0 1 ""
-SURF 29
+SURF 30
   COMM patent surface 1
   TYPE STANDARD
   CURV -1.4551296229468121E-03 0 0 0 0 ""
   DISZ 0.3
   DIAM 1.20032 0 0 0 1 ""
-SURF 30
+SURF 31
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0

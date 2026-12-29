@@ -29,8 +29,8 @@ It has 6 elements with spherical surfaces only. The focal length is 90.5 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription
@@ -61,9 +61,13 @@ Materials are index / Abbe number.
   lens, or on the cover glass and the immersion.
 - The patent uses this lens with an object 15 in front of the first surface, at a magnification of
   -2, with a numerical aperture of 0.04.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to a height of 21.6 on the film, for an
+  intermediate image as the object.
+- Aperture: the plots of the patent are labelled with a numerical aperture of 0.04, for an
+  intermediate image as the object.

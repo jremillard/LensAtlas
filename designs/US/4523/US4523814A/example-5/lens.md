@@ -10,8 +10,8 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 28.82 to 132.448
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.1
+- half_field_deg: 38.4 to 8.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,20 +29,21 @@ with spherical surfaces only. The focal length is 28.82 to 132.448 mm. The table
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 17.92 behind surface 14.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: behind surface 14, at the distance s14 in the table, from the Zemax file. The patent
+  prints only the whole space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d33 |
-|---|---|---|---|---|---|---|---|
-| 1 | 28.82 | not given | not given | 1.187 | 18.624 | 17.831 | 37.7453 |
-| 2 | 50.02 | not given | not given | 13.367 | 11.032 | 9.59 | 52.1469 |
-| 3 | 103.075 | not given | not given | 35.417 | 5.3 | 2.63 | 63.6905 |
-| 4 | 132.448 | not given | not given | 44.753 | 3.207 | 0.781 | 59.9858 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | s14 | d18 | d33 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 28.82 | 4.1 | 38.4 | 1.187 | 18.624 | 17.924 | 17.831 | 37.7453 |
+| 2 | 50.02 | 4.1 | 23 | 13.367 | 11.032 | 10.332 | 9.59 | 52.1469 |
+| 3 | 103.075 | 4.1 | 11.5 | 35.417 | 5.3 | 4.6 | 2.63 | 63.6905 |
+| 4 | 132.448 | 4.1 | 8.9 | 44.753 | 3.207 | 2.507 | 0.781 | 59.9858 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s14 is
+the part of d14 in front of the stop.
 
 ## Prescription
 
@@ -95,7 +96,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +105,5 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with this F-number.

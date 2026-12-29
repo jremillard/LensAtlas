@@ -29,8 +29,7 @@ surfaces only. The focal length is 100 mm at f/2.5, with a half field of 32.5 de
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 2.268 behind surface 8.
+- Stop: 2.268 behind surface 8, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -73,3 +72,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 8: 11.3 here, 10.3 there.
+- The space around the stop is a little different in the Zemax file. The stop is put at the same
+  fraction of the printed space.

@@ -32,7 +32,7 @@ half field of 37.4 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.201 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.4 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -86,4 +86,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.544 here, 1.53373 there.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 0.193756). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
-- The patent lists a plane aperture stop 0.201 in front of surface 1. Use that place for the stop.
+- The patent lists a plane aperture stop 0.201 in front of surface 1.

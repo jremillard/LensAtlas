@@ -5,7 +5,6 @@ NOTE 0 US12591110B2, Embodiment 1
 NOTE 0 Lens data from LensAtlas, designs/US/12591/US12591110B2/embodiment-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -16,11 +15,11 @@ GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 0 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 2.401 3.43 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -75,36 +74,36 @@ SURF 2
   CURV 4.4901441336266890E-02 0 0 0 0 ""
   DISZ 2.86
   GLAS ___BLANK 1 0 1.4378 94.52 0 0 0 0 0 0
-  DIAM 5.4995 0 0 0 1 ""
+  DIAM 5.54209 0 0 0 1 ""
 SURF 3
   TYPE STANDARD
   CURV -4.4901441336266890E-02 0 0 0 0 ""
   DISZ 1.15
-  DIAM 5.38313 0 0 0 1 ""
+  DIAM 5.48791 0 0 0 1 ""
 SURF 4
   COMM element 2
   TYPE STANDARD
   CURV -4.9183553019870152E-02 0 0 0 0 ""
   DISZ 3
   GLAS ___BLANK 1 0 1.6921 54.54 0 0 0 0 0 0
-  DIAM 5.11635 0 0 0 1 ""
+  DIAM 5.29501 0 0 0 1 ""
 SURF 5
   TYPE STANDARD
   CURV -2.3360119603812370E-02 0 0 0 0 ""
   DISZ 21.09
-  DIAM 5.04024 0 0 0 1 ""
+  DIAM 5.34065 0 0 0 1 ""
 SURF 6
   COMM element 3
   TYPE STANDARD
   CURV -1.6247481640345746E-02 0 0 0 0 ""
   DISZ 4.47
   GLAS ___BLANK 1 0 1.5182 58.95 0 0 0 0 0 0
-  DIAM 2.43378 0 0 0 1 ""
+  DIAM 3.96767 0 0 0 1 ""
 SURF 7
   TYPE STANDARD
   CURV 7.5855268148372901E-02 0 0 0 0 ""
   DISZ 27.85
-  DIAM 2.1224 0 0 0 1 ""
+  DIAM 3.8628 0 0 0 1 ""
 SURF 8
   COMM element 4
   TYPE STANDARD

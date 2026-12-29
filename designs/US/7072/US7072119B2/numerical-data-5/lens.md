@@ -30,15 +30,15 @@ is 54 to 864 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Aperture: see the table.
+- Field: image heights up to 11.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d5 | d10 | d14 | d19 |
-|---|---|---|---|---|---|
-| 1 | 54 | 0.404 | 23.819 | 40.413 | 0.483 |
-| 2 | 360 | 19.61 | 4.614 | 22.512 | 18.385 |
-| 3 | 864 | 23.433 | 0.791 | 4.303 | 36.593 |
+| position | focal length | entrance pupil diameter | d5 | d10 | d14 | d19 |
+|---|---|---|---|---|---|---|
+| 1 | 54 | 3.456 | 0.404 | 23.819 | 40.413 | 0.483 |
+| 2 | 360 | 18 | 19.61 | 4.614 | 22.512 | 18.385 |
+| 3 | 864 | 22 | 23.433 | 0.791 | 4.303 | 36.593 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -102,3 +102,6 @@ Materials are index / Abbe number.
   effect on the focal length, because the light is parallel there.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: the patent prints the numerical aperture on the side of the image: 0.032, 0.025,
+  0.01273.
+- Field: the plots of the patent are labelled up to this height.

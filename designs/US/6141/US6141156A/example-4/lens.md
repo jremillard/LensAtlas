@@ -30,20 +30,20 @@ spherical surfaces only. The focal length is 81.976 to 390 mm at f/4.6 to 5.7, w
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 18. The lens table prints only the whole space. The Zemax file has the
-  stop 2.996 behind surface 18.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: behind surface 18, at the distance s18 in the table, from the Zemax file. The patent
+  prints only the whole space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d20 | d25 | d28 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 81.976 | 4.6 | 15.335 | 3.28216 | 29.41049 | 4.99631 | 36.32903 | 27.49313 | 40.9778 |
-| 2 | 200 | not given | not given | 42.32542 | 16.32822 | 18.07858 | 25.55992 | 18.06029 | 61.17974 |
-| 3 | 390 | 5.701 | 3.075 | 60.55287 | 3.11555 | 31.29125 | 29.88582 | 3.54032 | 71.37383 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d18 | s18 | d20 | d25 | d28 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 81.976 | 4.6 | 15.335 | 3.28216 | 29.41049 | 4.99631 | 2.99631 | 36.32903 | 27.49313 | 40.9778 |
+| 2 | 200 | 5.29 | 6.06 | 42.32542 | 16.32822 | 18.07858 | 16.07858 | 25.55992 | 18.06029 | 61.17974 |
+| 3 | 390 | 5.701 | 3.075 | 60.55287 | 3.11555 | 31.29125 | 29.29125 | 29.88582 | 3.54032 | 71.37383 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s18 is
+the part of d18 in front of the stop.
 
 ## Prescription
 
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +104,5 @@ Materials are index / Abbe number.
   this file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 8: 3.9836 here, 3.984 there;
   thickness of surface 11: 5.2156 here, 5.216 there.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with these F-numbers.

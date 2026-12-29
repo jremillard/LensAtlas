@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 24
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,10 +30,9 @@ cemented triplet therebehind". It has 6 elements with spherical surfaces only. T
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 5.417 behind surface 6.
+- Stop: 5.417 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 24 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -73,3 +72,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 6: 10.51 here, 16.51 there; index of
   surface 8: 1.804 here, 1.79952 there.
+- The space around the stop is a little different in the Zemax file. The stop is put at the same
+  fraction of the printed space.
+- Field: the plots of the patent are labelled up to this angle.

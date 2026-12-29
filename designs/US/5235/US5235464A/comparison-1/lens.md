@@ -23,6 +23,7 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z.
+- Gradient index: n(r) = N0 + N1 r² + N2 r⁴ at the d line, with r the distance from the axis.
 
 ## System
 
@@ -38,11 +39,13 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
 | 1 | sphere | infinity | 0 | air | stop |
-| 2 | gradient index | infinity | 10 | gradient |  |
+| 2 | sphere | infinity | 10 | gradient 1 |  |
 | 3 | sphere | infinity | 17.0193 | air | to the image |
 | 4 | sphere | infinity |  |  | image |
 
-Gradient: n(r) = 1.72151 -2.6321E-03 r² + 1.9674E-06 r⁴ at the d line, with r the distance from the axis.
+| gradient | wavelength (um) | N0 | N1 | N2 |
+|---|---|---|---|---|
+| 1 | 0.5875618 | 1.72151 | -2.6321E-03 | 1.9674E-06 |
 
 ## Expected results
 

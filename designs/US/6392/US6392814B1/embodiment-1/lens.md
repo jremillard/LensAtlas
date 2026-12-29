@@ -33,9 +33,9 @@ side of the specimen 0.55. The printed magnification is 50.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.421.
-- Field: not read here.
+- Field: image heights up to 0.15.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,9 +91,11 @@ Materials are given by their index.
 
 - Magnification 50: not a property of the lens alone, because it depends on the tube length or tube
   lens.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Field: the plots of the patent are labelled up to an image height of 7.5, at a magnification of
+  50, and the light is traced backwards here.

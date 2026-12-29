@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3.79
 - f_number: 2.8
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,9 +30,9 @@ device". It has 4 elements and 8 aspheric surfaces. The focal length is 3.79 mm 
 ## System
 
 - Object at infinity.
-- Stop: 0.018 behind surface 2.
+- Stop: 0.018 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.24.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,7 +72,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -85,3 +84,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 9: 1.523 here, 1.53117 there.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 0.778141). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the plots of the patent end at this height, and the text prints an image circle of 4.5.

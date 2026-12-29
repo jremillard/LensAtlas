@@ -10,10 +10,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 18
 
-POSITIONS = {  # entrance pupil diameter, object distance, d19, d25, d30
-    1: (1.0, 157.0375, 0.99814, 15.19042, 82.13944),
-    2: (1.0, 157.0375, 28.9972, 10.29361, 59.03719),
-    3: (1.0, 157.0375, 42.9967, 0.5, 54.8313),
+POSITIONS = {  # numerical aperture at the object, object distance, d19, d25, d30
+    1: (0.025, 157.0375, 0.99814, 15.19042, 82.13944),
+    2: (0.02, 157.0375, 28.9972, 10.29361, 59.03719),
+    3: (0.015, 157.0375, 42.9967, 0.5, 54.8313),
 }
 
 
@@ -59,11 +59,11 @@ def rows(d19, d25, d30):
     ]
 
 
-def build(table, epd, distance):
+def build(table, na, distance):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
-    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["pupil"] = PupilSpec(osp, key=["object", "NA"], value=na)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
@@ -77,6 +77,6 @@ def build(table, epd, distance):
 
 
 out = {}
-for position, (epd, distance, *spaces) in POSITIONS.items():
-    out[f"m_{position}"] = abs(float(build(rows(*spaces), epd, distance).m))
+for position, (na, distance, *spaces) in POSITIONS.items():
+    out[f"m_{position}"] = abs(float(build(rows(*spaces), na, distance).m))
 print(json.dumps(out))

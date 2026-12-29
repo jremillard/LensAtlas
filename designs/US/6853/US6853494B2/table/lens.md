@@ -28,9 +28,9 @@ leaves. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 1 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1 mm for drawings.
+- Field: not given.
 - Image plane: none, the light leaves parallel. The last thickness is chosen freely.
 
 | position | angular magnification | d3 | d6 | d9 |

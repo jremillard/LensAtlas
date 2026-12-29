@@ -28,9 +28,9 @@ It has 8 elements with spherical surfaces only. The focal length is 41.67 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Stop: 25 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 15.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription
@@ -62,9 +62,11 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Stop: it is the exit pupil of the eyepiece, at the eye relief.
+- Aperture: it is the exit pupil of the eyepiece.

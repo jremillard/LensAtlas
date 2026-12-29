@@ -34,7 +34,7 @@ numerical aperture on the side of the specimen 0.85. The printed magnification i
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 5.661.
-- Field: not read here.
+- Field: image heights up to 0.21.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
   from the axis can focus at another place.
 - Magnification 60: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
   used here.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to an image height of 12.6, at a magnification of
+  60, and the light is traced backwards here.

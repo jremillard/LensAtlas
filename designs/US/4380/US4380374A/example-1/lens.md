@@ -30,9 +30,9 @@ only. The focal length is 356.41 mm.
 ## System
 
 - Object at infinity.
-- Stop: the lens table does not say where it is.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 45.5 behind surface 4, the middle of the space. The patent says about half way between the four lenses.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -69,5 +69,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 274.11). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
-- The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d1 = 1.5225, 59.48; d3 = 1.5168, 64.17; d5 = 4, 191.81; d6 = 1, 105; d7 = 3, 90.
+- The patent moves the last lens: d6 = 1, 20 and 40 give focal lengths of 356.4, 312.9 and 277.3 mm.
+  Only the first is used here.
+- The stop is not a part of the lens. The lamp makes its image there.

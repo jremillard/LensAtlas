@@ -30,10 +30,9 @@ f/1.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 0.1293 behind surface 7.
+- Stop: 0.1293 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -76,3 +75,5 @@ Materials are index / Abbe number.
   of surface 5: 0.01495 here, 0.0146 there; thickness of surface 6: 0.04859 here, 0.0186 there;
   thickness of surface 7: 0.23362 here, 0.224 there; index of surface 11: 1.70315 here, 1.70154
   there.
+- The space around the stop is a little different in the Zemax file. The stop is put at the same
+  fraction of the printed space.

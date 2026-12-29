@@ -31,8 +31,8 @@ magnification". It has 5 elements with spherical surfaces only. The focal length
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Entrance pupil diameter 15.
+- Field: image heights up to 4.666.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,9 +63,14 @@ Materials are index / Abbe number.
   from the axis can focus at another place.
 - Magnification 2.5 with the image 262.846 behind the lens. The patent uses the objective without a
   tube lens.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: it is 2 × focal length × numerical aperture, with the printed numerical aperture of
+  0.075.
+- Field: the plots of the patent are labelled up to an image height of 9, at a magnification of 2.5
+  and for a lens of which specimen and image are 254 apart. They are 329.2 apart in the scale of
+  this table, so the height is larger in the same ratio.

@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 102.5 to 390.1
 - f_number: 4.6 to 6.62
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,19 +29,20 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 9. The lens table prints only the whole space. The Zemax file has the
-  stop 54.57 behind surface 9.
+- Stop: behind surface 9, at the distance s9 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d9 | d20 | d25 |
-|---|---|---|---|---|---|---|---|
-| 1 | 102.5 | 4.6 | not given | 3.863 | 56.87 | 25.573 | 37.7499 |
-| 2 | 200 | 6.3 | not given | 42.578 | 28.353 | 15.355 | 65.1204 |
-| 3 | 390.1 | 6.62 | not given | 80.664 | 4.6 | 0.999 | 102.7467 |
+| position | focal length | F-number | half field (deg) | d5 | d9 | s9 | d20 | d25 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 102.5 | 4.6 | not given | 3.863 | 56.87 | 54.57 | 25.573 | 37.7499 |
+| 2 | 200 | 6.3 | not given | 42.578 | 28.353 | 26.053 | 15.355 | 65.1204 |
+| 3 | 390.1 | 6.62 | not given | 80.664 | 4.6 | 2.3 | 0.999 | 102.7467 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s9 is
+the part of d9 in front of the stop.
 
 ## Prescription
 
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -95,3 +95,4 @@ Materials are index / Abbe number.
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.

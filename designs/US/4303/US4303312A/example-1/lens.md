@@ -30,10 +30,9 @@ mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 21. The lens table prints only the whole space. The Zemax file has the
-  stop 2.4 behind surface 21.
+- Stop: 2.4 behind surface 21, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,7 +78,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -90,3 +89,4 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
   the spaces of the others.
+- Field: the patent only gives the size of the picture.

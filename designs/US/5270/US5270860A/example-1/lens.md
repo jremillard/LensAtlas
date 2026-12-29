@@ -35,7 +35,7 @@ thickness of the cover glass. The table gives 3 settings.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: not read here.
+- Field: image heights up to 0.3312.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1. It is the focus
   in air, without a cover glass, which the table does not have.
 
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   length has no setting next to it. It is compared at position 1, the setting for the usual glass.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to an image height of 13.25, at a magnification of
+  40, and the light is traced backwards here.

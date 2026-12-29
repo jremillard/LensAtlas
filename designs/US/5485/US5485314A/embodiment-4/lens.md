@@ -33,11 +33,9 @@ aspheric surface. The focal length is 28.8 to 77.6 mm at f/3.4 to 5.8, with a ha
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 0.73 behind surface 7.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: 0.73 behind surface 7, from the Zemax file. The patent prints only the whole space.
+- F-number: not given for every position. No expected value depends on it. Use F/4 for drawings.
+- Field: not given for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 |
@@ -82,7 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

@@ -29,9 +29,9 @@ length is 359.78 mm.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: surface 1.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: image heights up to 12.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,10 +63,12 @@ Materials are index / Abbe number.
 
 - Distance of 153.63 after the last surface: the paraxial focus is at 149.86. The patent does not
   say where its image plane is relative to the paraxial focus.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Stop: it is the lens stop of the objective.
+- Field: the patent prints a diagonal of 25 for the image sensor.

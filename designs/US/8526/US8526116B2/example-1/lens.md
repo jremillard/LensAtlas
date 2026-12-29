@@ -33,19 +33,19 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 13.17 behind surface 14.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d14 | d19 | d21 |
-|---|---|---|---|---|---|---|---|
-| 1 | 4.94 | 3.99 | 40.88 | 0.5 | 19.47 | 9.68 | 1.11 |
-| 2 | 14.32 | 6.39 | 15.36 | 5.92 | 8.95 | 12.49 | 3.41 |
-| 3 | 47.75 | 6.8 | 4.74 | 12.9 | 1.7 | 5.33 | 10.83 |
+| position | focal length | F-number | half field (deg) | d8 | d14 | s14 | d19 | d21 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 4.94 | 3.99 | 40.88 | 0.5 | 19.47 | 13.17 | 9.68 | 1.11 |
+| 2 | 14.32 | 6.39 | 15.36 | 5.92 | 8.95 | 7.75 | 12.49 | 3.41 |
+| 3 | 47.75 | 6.8 | 4.74 | 12.9 | 1.7 | 0.78 | 5.33 | 10.83 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s14 is
+the part of d14 in front of the stop.
 
 ## Prescription
 
@@ -119,4 +119,4 @@ Materials are index / Abbe number.
   (calculated 0.318857). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
 - The patent has the stop as a surface of its own in the space behind surface 14: 13.17, 7.75 and
-  0.78 behind surface 14 at the three positions. Use these places.
+  0.78 behind surface 14 at the three positions.

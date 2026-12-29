@@ -34,7 +34,7 @@ of the specimen 0.4.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 14.4.
-- Field: not read here.
+- Field: image heights up to 1.1.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

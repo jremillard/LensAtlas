@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 18
 
-POSITIONS = {  # entrance pupil diameter, object distance, d17, d23, d28
-    1: (1.0, 157.0436, 0.99158, 29.48771, 7.26951),
-    2: (1.0, 157.0436, 3.64313, 19.82495, 14.28073),
-    3: (1.0, 157.0436, 4.96891, 0.49977, 32.28012),
+POSITIONS = {  # numerical aperture at the object, object distance, d17, d23, d28
+    1: (0.025, 157.0436, 0.99158, 29.48771, 7.26951),
+    2: (0.02, 157.0436, 3.64313, 19.82495, 14.28073),
+    3: (0.0175, 157.0436, 4.96891, 0.49977, 32.28012),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
@@ -70,7 +70,7 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, distance):
+def build(table, na, distance):
     lens = Optic("US6674582B2/example-9")
     lens.surfaces.add(index=0, thickness=distance)
     for i, (radius, thickness, index) in enumerate(table, start=1):
@@ -91,7 +91,7 @@ def build(table, epd, distance):
             **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
-    lens.set_aperture("EPD", epd)
+    lens.set_aperture("objectNA", na)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
@@ -99,7 +99,7 @@ def build(table, epd, distance):
 
 
 out = {}
-for position, (epd, distance, *spaces) in POSITIONS.items():
-    lens = build(rows(*spaces), epd, distance)
+for position, (na, distance, *spaces) in POSITIONS.items():
+    lens = build(rows(*spaces), na, distance)
     out[f"m_{position}"] = abs(value(lens.paraxial.magnification()))
 print(json.dumps(out))

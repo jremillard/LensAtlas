@@ -34,7 +34,7 @@ of the specimen 1.35. The printed magnification is 20. It is an immersion object
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 24.3.
-- Field: not read here.
+- Field: image heights up to 0.75.
 - Specimen: at the last surface, where the paraxial focus is.
 
 ## Prescription
@@ -96,7 +96,7 @@ Materials are index / Abbe number.
 
 - Magnification 20: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 1.35 gives an RMS wavefront error of 0.004
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the patent prints a field number of 30 and a magnification of 20.

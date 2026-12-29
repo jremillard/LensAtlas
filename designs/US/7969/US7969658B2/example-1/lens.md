@@ -10,8 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 24.916
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +31,8 @@ finder incorporating the same". It has 3 elements and 4 aspheric surfaces. The f
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -79,5 +77,10 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The patent also has an eye point 10.63 behind the last surface. Its focal lengths for Example 1
   are 24.521, 24.175 and 24.916, depending on the setting.
-- The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d4 = 9.8474, 11.36153, 8.47821.
+- The patent also prints this space for other eye settings. Only the second column is used here: d4
+  = 9.8474, 11.36153, 8.47821.
+- Field: the patent prints 6 as the largest height on the display, for light from the display to the
+  eye. The light comes from infinity on the side of the display here, so this height is not a field
+  of this setup.
+- Aperture: the patent prints a pupil diameter of 8 at the eye, behind the last surface. For the
+  same reason it is not the entrance pupil of this setup.

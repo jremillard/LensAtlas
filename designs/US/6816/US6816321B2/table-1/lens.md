@@ -28,9 +28,9 @@ enters and parallel light leaves. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 1 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: an entrance pupil diameter of 22.5 at the strongest magnification.
+- Half field: 11.3 degrees at the weakest magnification.
 - Image plane: none, the light leaves parallel. The last thickness is chosen freely.
 
 | position | angular magnification | D1 | D2 | D3 |
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The patent prints ENP = 22.5 for the largest entrance pupil, at the strongest magnification.
+- The patent prints the entrance angle as tan(w1) = 0.20 for this zoom. That gives 11.3 degrees.

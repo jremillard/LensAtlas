@@ -31,7 +31,7 @@ A miniature camera lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.6 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -30,7 +30,7 @@ more cylinder surfaces near the film, from the patent "Anastigmatic anamorphic l
 ## System
 
 - Object at infinity.
-- Stop: surface 12.
+- Stop: not given. Use surface 12. No expected value depends on it.
 - F-number 2 in both directions. The entrance pupil is an ellipse, 24.15 wide in x and 49.55 high in
   y.
 - Fields, field angle in deg as (x, y): (0, 0), (12.43, 0), (0, 5.25), (12.43, 5.25).

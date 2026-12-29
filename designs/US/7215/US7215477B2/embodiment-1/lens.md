@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 32
 - f_number: 2.3
-- half_field_deg: not given
+- half_field_deg: 23
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,9 +32,9 @@ f/2.3.
 ## System
 
 - Object at infinity.
-- Stop: 17.874 behind surface 12.
+- Stop: 17.874 behind surface 12, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: thickness of surface 8: 0.92 here, 0 there.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 8.90527). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the plots of the patent are labelled with a full angle of 46 degrees for this focal length,
+  the longest one.

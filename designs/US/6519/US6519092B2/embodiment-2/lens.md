@@ -34,7 +34,7 @@ the side of the specimen 1.4. The printed magnification is 100. It is an immersi
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 5.6.
-- Field: not read here.
+- Field: image heights up to 0.125.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,9 +78,10 @@ Materials are index / Abbe number.
 
 - Magnification 100: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent prints a field number of 25 and a magnification of 100.

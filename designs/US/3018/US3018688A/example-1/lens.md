@@ -29,8 +29,7 @@ only. The focal length is 100 mm at f/2.5, with a half field of 17.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop -0.9437 behind surface 6.
+- Stop: -0.9437 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -71,3 +70,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: thickness of surface 2: 0.047 here, 0.469995 there.
 - The page prints .047 for the space behind surface 2. Its own formula (.004F to .005F) and the
   printed back focus 60.61 need 0.47, so 0.47 is used here.
+- The distance is negative because the stop of the Zemax file is a plane 0.9437 in front of the
+  vertex of surface 6. A real diaphragm stands in the air space.

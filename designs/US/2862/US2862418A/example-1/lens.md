@@ -29,8 +29,7 @@ surfaces only. The focal length is 1 mm at f/3.5, with a half field of 10 degree
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
-  stop 1.067 behind surface 4.
+- Stop: 1.067 behind surface 4, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 10.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -76,3 +75,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 6: 1.7 here, 1.7 there; index of surface
   5: 1.7 here, 1.7 there.
 - The patent claims a reversed telephoto lens (negative front member).
+- The distance is longer than the space because the stop of the Zemax file is a plane 0.13 behind
+  the vertex of surface 5. A real diaphragm stands in the air space.

@@ -34,9 +34,9 @@ magnification is 25.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: 0.15 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: not read here.
+- Field: image heights up to 0.36.
 - Specimen at the printed distance, the last thickness.
 
 | position | focal length | A0 | A1 | A2 | CG |
@@ -92,3 +92,7 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The rear diaphragm of the patent closes the objective behind the space A7 = 0.150. The light goes
+  the other way here, so it stands in front of surface 1.
+- The patent prints a field number of 18 and an imaging scale of 25.0, so the field on the specimen
+  has a radius of 9 / 25.0 = 0.36 mm.

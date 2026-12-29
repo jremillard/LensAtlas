@@ -38,7 +38,7 @@ Its printed data has doubtful aspheres, see the notes.
 - Stop: surface 11, the virtual stop where the pupil of the eye is. It is the last surface.
 - Aperture: 8 mm diameter at the stop.
 - Field: object heights up to 6. The patent prints the full angle at the eye.
-- Wavelength: 0.5876 um.
+- Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image: virtual. The light leaves nearly parallel. There is no image plane.
 
 | position | dioptre | d4 | d6 | focal length | full angle at the eye (deg) |

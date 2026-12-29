@@ -29,8 +29,8 @@ A microscope relay lens by Olympus Optical Co., Ltd. from the patent "Relay opti
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -67,3 +67,7 @@ Materials are index / Abbe number.
   parallel light from the other side, which is how the lens is traced here.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent prints 10 as the height of the intermediate image, which is the object of this
+  lens in the microscope. Here the light comes parallel from that side, so it is no field height.
+- Aperture: the patent prints a numerical aperture of 0.04 on the side of the intermediate image.
+  Here the light comes parallel from that side, so it gives no entrance pupil.

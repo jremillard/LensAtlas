@@ -26,8 +26,7 @@ A miniature objective for a confocal microendoscope, after C. Liang and others, 
 ## System
 
 - Object at a distance of 5.63 from surface 1, in a medium 1.48 / 100.
-- Stop: surface 9.
-- The stop, surface 9, has a fixed semi-diameter of 1.8 and sets the beam.
+- Stop: surface 9, diameter 3.6. It is fixed and sets the beam.
 - Rays are aimed at the stop, so it is filled for every field.
 - Fields, object height in mm, in y: 0, 0.25, 0.5.
 - Wavelengths: 1.064 um. The main one is 1.064 um.

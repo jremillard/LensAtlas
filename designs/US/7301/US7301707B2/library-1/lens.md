@@ -31,11 +31,11 @@ optical system and method".
 
 - Object at a distance of 40 from surface 1.
 - Stop: surface 55.
-- Numerical aperture at the object 0.275.
+- Numerical aperture at the object 0.275. It is the sine of the real edge ray from the axial object
+  point. The height of that ray at surface 55 is the radius of the stop, about 121.0, and rays of
+  the other fields are aimed at that stop.
 - Fields, object height in mm, in y: 0, 37.5, 53.
 - Wavelengths: 0.193 um. The main one is 0.193 um.
-- The aperture is that of the real edge ray: from the axial object point, sine 0.275. Its height at
-  surface 55 is the stop radius (about 121.0), and rays of the other fields are aimed at that stop.
 - Image: surface 64, plane.
 
 ## Prescription

@@ -36,7 +36,7 @@ immersion objective. The liquid is not in the lens table here.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: not read here.
+- Field: image heights up to 0.175.
 - Image plane: the last thickness is calculated, the paraxial focus at position 2. It is the focus
   in air, without a cover glass, which the table does not have.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   and the specimen. They are not part of the lens table, so the last thickness is the focus in air.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- The patent prints an image height of 10.5. It belongs to a tube lens that is not in this table.
+  With its magnification of 60 the field on the specimen has a radius of 0.175 mm.

@@ -5,24 +5,22 @@ NOTE 0 US10989906B2, Example 2
 NOTE 0 Lens data from LensAtlas, designs/US/10989/US10989906B2/example-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 22.5 0
+ENPD 13.5 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 2 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 7.7 11 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -72,48 +70,48 @@ SURF 1
   CURV 2.8552502341305189E-02 0 0 0 0 ""
   DISZ 5.5
   GLAS ___BLANK 1 0 1.497 81.55 0 0 0 0 0 0
-  DIAM 11.25 0 0 0 1 ""
+  DIAM 6.75 0 0 0 1 ""
 SURF 2
   TYPE STANDARD
   CURV -1.5414305708842264E-02 0 0 0 0 ""
   DISZ 4.5
-  DIAM 10.9482 0 0 0 1 ""
+  DIAM 6.45642 0 0 0 1 ""
 SURF 3
   COMM element 2
   TYPE STANDARD
   CURV -1.9795081318194054E-02 0 0 0 0 ""
   DISZ 2
   GLAS ___BLANK 1 0 1.801 34.97 0 0 0 0 0 0
-  DIAM 9.76941 0 0 0 1 ""
+  DIAM 5.78696 0 0 0 1 ""
 SURF 4
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 41.989
-  DIAM 9.62047 0 0 0 1 ""
+  DIAM 5.71705 0 0 0 1 ""
 SURF 5
   COMM element 3
   TYPE STANDARD
   CURV 1.5963271704462375E-02 0 0 0 0 ""
   DISZ 3
   GLAS ___BLANK 1 0 1.80518 25.43 0 0 0 0 0 0
-  DIAM 5.77187 0 0 0 1 ""
+  DIAM 3.44316 0 0 0 1 ""
 SURF 6
   TYPE STANDARD
   CURV -1.2915407952533292E-02 0 0 0 0 ""
   DISZ 8.3202
-  DIAM 5.53933 0 0 0 1 ""
+  DIAM 3.28867 0 0 0 1 ""
 SURF 7
   COMM element 4
   TYPE STANDARD
   CURV -3.7087861143047879E-02 0 0 0 0 ""
   DISZ 2
   GLAS ___BLANK 1 0 1.801 34.97 0 0 0 0 0 0
-  DIAM 3.63878 0 0 0 1 ""
+  DIAM 2.17714 0 0 0 1 ""
 SURF 8
   TYPE STANDARD
   CURV 2.4512807942149772E-02 0 0 0 0 ""
   DISZ 38.5908
-  DIAM 3.48968 0 0 0 1 ""
+  DIAM 2.09717 0 0 0 1 ""
 SURF 9
   COMM element 5
   TYPE STANDARD

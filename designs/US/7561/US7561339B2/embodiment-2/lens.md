@@ -31,9 +31,9 @@ stereomicroscopes". It has 6 elements with spherical surfaces only. The focal le
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter 47.
+- Half field: 10.2 degrees at the weakest magnification.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Aperture: it is the exit pupil of the objective and covers the beams for both eyes.
+- Field: the patent prints a tangent of 0.18.

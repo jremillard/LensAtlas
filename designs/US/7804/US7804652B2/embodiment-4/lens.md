@@ -31,8 +31,7 @@ aspheric surfaces. The focal length is 17.5 mm at f/4.1, with a half field of 40
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 22. The lens table prints only the whole space. The Zemax file has the
-  stop 1.41 behind surface 22.
+- Stop: 1.41 behind surface 22, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.3 degrees.
 - Image plane at the printed distance, the last thickness.

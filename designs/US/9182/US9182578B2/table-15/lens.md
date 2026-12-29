@@ -42,7 +42,7 @@ x too.
   its place in y is not printed.
 - The middle of the light cone at the object is tilted, so that it meets the image at a right angle:
   its slope angle in y is about 11.34 deg.
-- Stop: its size is not given.
+- Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 

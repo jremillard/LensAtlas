@@ -30,8 +30,8 @@ spherical surfaces only. The focal length is 180 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use F/8 for drawings.
-- Field: not read here.
+- Entrance pupil diameter 13.5.
+- Field: image heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial focus.
 
 ## Prescription
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -70,3 +70,5 @@ Materials are index / Abbe number.
   array, which is many small lenses side by side.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Aperture: it follows from the numerical aperture of 0.75 and the magnification of 20 of the
+  objective.

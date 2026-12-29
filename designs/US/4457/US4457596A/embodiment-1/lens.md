@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.15 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -35,7 +35,7 @@ of the specimen 0.9.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1.8.
-- Field: not read here.
+- Field: image heights up to 0.0667.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -82,3 +82,7 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.9 gives an RMS wavefront error of 0.202
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the plots of the patent are labelled up to an image height of 13.5, at a magnification of
+  100. The table is scaled to a focal length of 1. The patent does not print the real focal length.
+  It follows as 2.024 from the 245 mm between specimen and image that the text gives for the plots.
+  The height here is 13.5 divided by both.

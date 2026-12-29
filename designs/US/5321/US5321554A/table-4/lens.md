@@ -33,8 +33,7 @@ A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide 
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 12. The lens table prints only the whole space. The Zemax file has the
-  stop 12.17 behind surface 12.
+- Stop: 12.17 behind surface 12, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 55.0 degrees.
 - Image plane at the printed distance, the last thickness.

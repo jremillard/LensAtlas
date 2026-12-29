@@ -35,7 +35,7 @@ side of the specimen 1.1. The printed magnification is 10.6. It is an immersion 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 12.54.
-- Field: not read here.
+- Field: image heights up to 0.75.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Magnification 10.6: not compared, only the focal length is.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -108,3 +108,5 @@ Materials are index / Abbe number.
 - A separate ray trace of the table at numerical aperture 1.1 gives an RMS wavefront error of 0.008
   waves on the axis, at the best focus, with the specimen at the printed working distance and the
   image at a finite distance. This is a check of the reading, not a printed value.
+- Field: the patent prints an image height of 7.95 and a magnification of 10.6, and the light is
+  traced backwards here.

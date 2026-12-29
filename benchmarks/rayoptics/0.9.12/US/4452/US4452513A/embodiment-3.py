@@ -10,13 +10,13 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 15
 
-POSITIONS = {  # focal length, F-number, d5, d11, d14, d25
-    1: (200, 4, 50.635, 56.297, 15.464, 69.8286),
-    2: (400, 4, 111.267, 3.155, 7.975, 69.8279),
+POSITIONS = {  # focal length, F-number, d5, d11, d14, s14, d25
+    1: (200, 4, 50.635, 56.297, 15.464, 13.964, 69.8286),
+    2: (400, 4, 111.267, 3.155, 7.975, 6.475, 69.8279),
 }
 
 
-def rows(d5, d11, d14, d25):
+def rows(d5, d11, d14, s14, d25):
     """Surfaces 1 to 26: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (239.867, 3.3, (1.75692, 31.7)),  # 1
@@ -32,8 +32,8 @@ def rows(d5, d11, d14, d25):
         (-5626.023, d11, None),
         (184.117, 10.0, (1.49782, 82.3)),
         (-68.32, 1.9, (1.75692, 31.7)),
-        (-123.6, 13.96, None),
-        (0.0, d14 - 13.96, None),  # 15: stop
+        (-123.6, s14, None),
+        (0.0, d14 - s14, None),  # 15: stop
         (70.18, 11.0, (1.49782, 82.3)),
         (-130.821, 10.0, None),
         (-96.159, 3.0, (1.78797, 47.5)),
