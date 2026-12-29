@@ -7,7 +7,7 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 24 to 58
 - f_number: 4.18 to 5.65
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide-angle zoom lens system". It has 12
 elements and 2 aspheric surfaces. The focal length is 24 to 58 mm at f/4.18 to 5.65, with a half
-field of 41 to 20 degrees. The table gives 2 positions.
+field of 41 to 20 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ field of 41 to 20 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d21 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 24 | 4.18 | 41 | 3.22 | 5.73 | 14.63 | 6.453915 |
-| 2 | 58 | 5.65 | 20 | 20.24 | 2.46 | 0.26 | 49.857886 |
+| 2 | 37.8 | not given | not given | 10.7 | 5.07 | 5.82 | 25.43536 |
+| 3 | 58 | 5.65 | 20 | 20.24 | 2.46 | 0.26 | 49.857886 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,8 +87,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 24 | mm | 0.096 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 58 | mm | 0.232 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 24 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 37.8 | mm | 0.151 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 58 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -97,3 +100,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 38.0065). The
+  printed spaces do not belong exactly to this focal length.

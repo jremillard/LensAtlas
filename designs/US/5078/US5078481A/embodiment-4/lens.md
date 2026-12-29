@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 36.19 to 66.37 mm, f/2.8 to 6.8
+# Zoom lens, 11 elements, 36.19 to 109 mm, f/2.8 to 6.8
 
 - lens: US5078481A/embodiment-4
 - source: US5078481A
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36.19 to 66.37
+- focal_length_mm: 36.19 to 109
 - f_number: 2.8 to 6.8
-- half_field_deg: 30.85
+- half_field_deg: 30.85 to 11.12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Magnification changing lens". It has 11
-elements with spherical surfaces only. The focal length is 36.19 to 66.37 mm at f/2.8 to 6.8, with a
-half field of 30.85 degrees. The table gives 2 positions.
+elements with spherical surfaces only. The focal length is 36.19 to 109 mm at f/2.8 to 6.8, with a
+half field of 30.85 to 11.12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ half field of 30.85 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 10.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d14 | d20 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 36.19 | 2.8 | 30.85 | 21.9 | 12.74 | 2.33 | 8.976393 |
-| 2 | 66.37 | 6.8 | not given | 10.06 | 3.54 | 13.98 | 24.121377 |
+| 2 | 66.37 | not given | not given | 10.06 | 3.54 | 13.98 | 24.121377 |
+| 3 | 109 | 6.8 | 11.125 | 0.96 | 0.48 | 20.72 | 46.847212 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,6 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.19 | mm | 0.145 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 66.37 | mm | 0.265 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 109 | mm | 0.5 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 109.989). The
+  patent means something else, or the number was misread.

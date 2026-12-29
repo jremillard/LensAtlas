@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 141 to 202.29 mm, f/4.2 to 4.5
+# Zoom lens, 12 elements, 141 to 266.99 mm, f/4.2 to 4.5
 
 - lens: US5227919A/example-3
 - source: US5227919A
@@ -7,9 +7,9 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 141 to 202.29
+- focal_length_mm: 141 to 266.99
 - f_number: 4.2 to 4.5
 - half_field_deg: 21.3 to 11.6
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 12 elements with spherical
-surfaces only. The focal length is 141 to 202.29 mm at f/4.2 to 4.5, with a half field of 21.3 to
-11.6 degrees. The table gives 2 positions.
+surfaces only. The focal length is 141 to 266.99 mm at f/4.2 to 4.5, with a half field of 21.3 to
+11.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,17 @@ surfaces only. The focal length is 141 to 202.29 mm at f/4.2 to 4.5, with a half
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d22 |
 |---|---|---|---|---|---|---|
 | 1 | 141 | 4.2 | 21.3 | 3.48 | 28.36 | 175.27738 |
-| 2 | 202.29 | 4.5 | 11.6 | 31.23 | 15.68 | 178.251763 |
+| 2 | 202.29 | not given | not given | 31.23 | 15.68 | 178.251763 |
+| 3 | 266.99 | 4.5 | 11.6 | 47.77 | 3 | 178.438095 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,6 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 141 | mm | 0.564 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 202.29 | mm | 0.809 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 266.99 | mm | 1.07 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 265.471). The
+  patent means something else, or the number was misread.

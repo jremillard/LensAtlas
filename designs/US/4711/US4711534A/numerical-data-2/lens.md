@@ -1,8 +1,8 @@
 # Zoom lens, 10 elements, 24.9 to 53.8 mm, f/3.5 to 4.5
 
-- lens: US4711534A/lens-table-2
+- lens: US4711534A/numerical-data-2
 - source: US4711534A
-- example: Lens table 2, in text.md
+- example: Numerical Data 2, in text.md
 - type: zoom lens
 - elements: 10
 - surfaces: sphere
@@ -31,9 +31,9 @@ the zooming range". It has 10 elements with spherical surfaces only. The focal l
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d19 | d21 |
@@ -76,9 +76,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 24.9 | mm | 0.0996 | printed | lens table of Lens table 2 in text.md |
-| f_2 | focal length | position 2 | 29 | mm | 0.116 | printed | lens table of Lens table 2 in text.md |
-| f_3 | focal length | position 3 | 53.8 | mm | 0.215 | printed | lens table of Lens table 2 in text.md |
+| f_1 | focal length | position 1 | 24.9 | mm | 0.0996 | printed | lens table of Numerical Data 2 in text.md |
+| f_2 | focal length | position 2 | 29 | mm | 0.116 | printed | lens table of Numerical Data 2 in text.md |
+| f_3 | focal length | position 3 | 53.8 | mm | 0.215 | printed | lens table of Numerical Data 2 in text.md |
 
 ## Printed but not compared
 

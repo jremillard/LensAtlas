@@ -7,7 +7,7 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 9 to 45
 - f_number: 2.8
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Vari-focal lens system". It has 6 elements
 and 3 aspheric surfaces. The focal length is 9 to 45 mm at f/2.8, with a half field of 25 to 5.35
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d8 | d13 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9 | 2.8 | 25 | 3.243 | 6.089 | 32.358 | 23.508918 |
-| 2 | 45 | 2.8 | 5.35 | 35.638 | 3.45 | 2.601 | 23.50905 |
+| 2 | 20 | 2.8 | not given | 23.018 | 6.968 | 11.704 | 23.509139 |
+| 3 | 45 | 2.8 | 5.35 | 35.638 | 3.45 | 2.601 | 23.50905 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,8 +75,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 9 | mm | 0.051 | printed | lens table of Embodiment 10 in text.md |
-| f_2 | focal length | position 2 | 45 | mm | 0.18 | printed | lens table of Embodiment 10 in text.md |
+| f_1 | focal length | position 1 | 9 | mm | 0.5 | printed | lens table of Embodiment 10 in text.md |
+| f_2 | focal length | position 2 | 20 | mm | 0.5 | printed | lens table of Embodiment 10 in text.md |
+| f_3 | focal length | position 3 | 45 | mm | 0.5 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 

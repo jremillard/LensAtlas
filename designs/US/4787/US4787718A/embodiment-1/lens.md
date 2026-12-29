@@ -1,8 +1,8 @@
 # Zoom lens, 8 elements, 36.01 to 68.02 mm, f/2.88 to 5.26
 
-- lens: US4787718A/table-i
+- lens: US4787718A/embodiment-1
 - source: US4787718A
-- example: Table I, in text.md
+- example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere
@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.01 to 68.02
 - f_number: 2.88 to 5.26
-- half_field_deg: 35.28
+- half_field_deg: 30.99 to 17.64
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fuji Photo Film Co., Ltd. from the patent "Zoom lens system". It has 8 elements with
 spherical surfaces only. The focal length is 36.01 to 68.02 mm at f/2.88 to 5.26, with a half field
-of 35.28 degrees. The table gives 3 positions.
+of 30.99 to 17.64 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,17 +30,17 @@ of 35.28 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36.01 | 2.88 | 35.28 | 6.4 | 0.1 | 13.96 | 7.094407 |
+| 1 | 36.01 | 2.88 | 30.99 | 6.4 | 0.1 | 13.96 | 7.094407 |
 | 2 | 50 | not given | not given | 4.8 | 1.7 | 6.72 | 20.84622 |
-| 3 | 68.02 | 5.26 | not given | 3.5 | 3 | 1.55 | 38.032691 |
+| 3 | 68.02 | 5.26 | 17.64 | 3.5 | 3 | 1.55 | 38.032691 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,12 +71,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36.01 | mm | 0.144 | printed | lens table of Table I in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 36.01 | mm | 0.144 | printed | lens table of Table I in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Table I in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 6.4 | mm | 0.051 | printed | lens table of Table I in text.md |
-| f_3 | focal length | position 3 | 68.02 | mm | 0.272 | printed | lens table of Table I in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.1 | mm | 0.051 | printed | lens table of Table I in text.md |
+| f_1 | focal length | position 1 | 36.01 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.09 | mm | 0.0284 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 20.82 | mm | 0.0833 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 68.02 | mm | 0.272 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 38.01 | mm | 0.152 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 7.09441),
-  `bf_2` (calculated 20.8462), `bf_3` (calculated 38.0327). The patent means something else, or the
-  number was misread.
+- The patent prints the field in Table I in the wrong order, 35.28 to 61.98 degrees.

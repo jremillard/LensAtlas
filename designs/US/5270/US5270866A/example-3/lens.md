@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100 to 188.9
 - f_number: 3.6 to 4.6
-- half_field_deg: 3.1 to 17.65
+- half_field_deg: 31 to 17.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 8 elements and 3
-aspheric surfaces. The focal length is 100 to 188.9 mm at f/3.6 to 4.6, with a half field of 3.1 to
+aspheric surfaces. The focal length is 100 to 188.9 mm at f/3.6 to 4.6, with a half field of 31 to
 17.65 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -32,15 +32,15 @@ aspheric surfaces. The focal length is 100 to 188.9 mm at f/3.6 to 4.6, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d16 |
 |---|---|---|---|---|---|---|
-| 1 | 100 | 3.6 | 3.1 | 44.65 | 37.12 | 28.275093 |
+| 1 | 100 | 3.6 | 31 | 44.65 | 37.12 | 28.275093 |
 | 2 | 138.9 | not given | not given | 24.72 | 25.67 | 59.639874 |
 | 3 | 188.9 | 4.6 | 17.65 | 2.22 | 24.36 | 83.406008 |
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text prints a full angle of 6.20 degrees for the short end, a misprint of 62.0: the other
+  examples with the same focal length have 62.0.

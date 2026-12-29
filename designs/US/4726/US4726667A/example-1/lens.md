@@ -7,7 +7,7 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 68.5
 - f_number: 4
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Focusing method in optical lens
 system with variable focal length". It has 9 elements with spherical surfaces only. The focal length
-is 36 to 68.5 mm at f/4. The table gives 2 positions.
+is 36 to 68.5 mm at f/4. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ is 36 to 68.5 mm at f/4. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
 |---|---|---|---|---|---|
 | 1 | 36 | 4 | not given | 41.2 | 44.560604 |
-| 2 | 68.5 | 4 | not given | 3.7 | 65.744045 |
+| 2 | 50 | 4 | not given | 19.07 | 53.686755 |
+| 3 | 68.5 | 4 | not given | 3.7 | 65.744045 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,8 +70,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 68.5 | mm | 0.274 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 68.5 | mm | 0.274 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -81,3 +83,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 30 for the second focal length in the table of spaces, a misprint for 50.

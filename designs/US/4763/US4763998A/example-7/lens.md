@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.3 to 45.84
 - f_number: 1.2 to 1.7
-- half_field_deg: 25.75
+- half_field_deg: 25.75 to 5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 13 elements with
 spherical surfaces only. The focal length is 8.3 to 45.84 mm at f/1.2 to 1.7, with a half field of
-25.75 degrees. The table gives 2 positions.
+25.75 to 5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ spherical surfaces only. The focal length is 8.3 to 45.84 mm at f/1.2 to 1.7, wi
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d16 | d26 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 8.3 | 1.2 | 25.75 | 2.114 | 22.838 | 13.701 | 3.8 | 4.135492 |
-| 2 | 45.84 | 1.7 | not given | 20.039 | 4.914 | 1.068 | 16.433 | 4.137835 |
+| 2 | 45.84 | 1.7 | 5 | 20.039 | 4.914 | 1.068 | 16.433 | 4.137835 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

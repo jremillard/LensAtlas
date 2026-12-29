@@ -1,24 +1,26 @@
 # Reproduction lens, 3 elements, 180 mm, f/10
 
-- lens: US5204780A/embodiment-3-lens-table-3
+- lens: US5204780A/embodiment-14
 - source: US5204780A
-- example: Embodiment 3 lens table 3, in text.md
+- example: Embodiment 14, in text.md
 - type: reproduction lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 180
 - f_number: 10
-- half_field_deg: not given
+- half_field_deg: 22.6
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -1
 
 ## Description
 
 A reproduction lens by Minolta Camera Kabushiki Kaisha from the patent "Lens system for a copying
-machine". It has 3 elements and one aspheric surface. The focal length is 180 mm at f/10.
+machine". It has 3 elements and one aspheric surface. The focal length is 180 mm at f/10, with a
+half field of 22.6 degrees, at a magnification of -1.
 
 ## Conventions
 
@@ -30,34 +32,36 @@ machine". It has 3 elements and one aspheric surface. The focal length is 180 mm
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 364.854 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 22.6 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 31.02 | 6 | 1.781 / 44.6 | element 1 |
-| 2 | 59.43 | 1.99 | air |  |
-| 3 | -347.36 | 1.6 | 1.584 / 31 | element 2, asphere |
-| 4 | 32.24 | 6.7 | air |  |
-| 5 | 158.04 | 3.7 | 1.6689 / 45 | element 3 |
-| 6 | -101.74 | 163.091226 | air | to the image |
+| 1 | 30.21 | 5 | 1.762 / 40.4 | element 1 |
+| 2 | 110.81 | 1.8 | air |  |
+| 3 | 926.84 | 3.7 | 1.584 / 31 | element 2 |
+| 4 | 25.95 | 13.37 | air | asphere |
+| 5 | 110.96 | 5.3 | 1.4914 / 57.8 | element 3 |
+| 6 | -269.12 | 329.754115 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 3 | 0 | 1.9315E-07 | -3.3084E-09 | 3.0302E-11 | -3.6069E-13 | 2.3325E-15 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 4 | 0 | 9.0539E-08 | 8.9903E-10 | 1.2844E-15 | -1.1284E-16 | -3.3922E-19 | -1.072E-17 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Embodiment 3 lens table 3 in text.md |
+| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Embodiment 14 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 1 |  | 0.5 | printed | lens table of Embodiment 14 in text.md |
 
 ## Printed but not compared
 
@@ -68,3 +72,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text says that the lens is used at -1x and that its half angle of view is then 22.6 degrees.
+  The object distance is not printed; it is calculated from that magnification.

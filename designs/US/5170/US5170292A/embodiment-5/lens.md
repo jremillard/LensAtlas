@@ -7,7 +7,7 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 28.5 to 82
 - f_number: 4.6 to 6.2
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide-angle zoom lens system". It has 13
 elements and 2 aspheric surfaces. The focal length is 28.5 to 82 mm at f/4.6 to 6.2, with a half
-field of 36 to 14 degrees. The table gives 2 positions.
+field of 36 to 14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ field of 36 to 14 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d23 | d27 |
 |---|---|---|---|---|---|---|---|
 | 1 | 28.5 | 4.6 | 36 | 2.52 | 4.77 | 14.6 | 8.803994 |
-| 2 | 82 | 6.2 | 14 | 19.54 | 0.99 | 0.5 | 62.780198 |
+| 2 | 48.3 | not given | not given | 10 | 3.82 | 6.44 | 29.523536 |
+| 3 | 82 | 6.2 | 14 | 19.54 | 0.99 | 0.5 | 62.780198 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +90,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.5 | mm | 0.114 | printed | lens table of Embodiment 5 in text.md |
-| f_2 | focal length | position 2 | 82 | mm | 0.328 | printed | lens table of Embodiment 5 in text.md |
+| f_2 | focal length | position 2 | 48.3 | mm | 0.193 | printed | lens table of Embodiment 5 in text.md |
+| f_3 | focal length | position 3 | 82 | mm | 0.5 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -99,3 +102,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 47.4963). The
+  printed middle focal length is the geometric mean of the two others, not that of the printed
+  spaces.

@@ -1,8 +1,8 @@
 # Zoom lens, 4 elements, 36 to 49 mm, f/5.6 to 7.62
 
-- lens: US5071235A/lens-table-1
+- lens: US5071235A/embodiment-2
 - source: US5071235A
-- example: Lens table 1, in text.md
+- example: Second Embodiment, in text.md
 - type: zoom lens
 - elements: 4
 - surfaces: sphere, even asphere
@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36 to 49
 - f_number: 5.6 to 7.62
-- half_field_deg: 31
+- half_field_deg: 31 to 23.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Corporation from the patent "Small type variable focal length lens". It has 4
 elements and 3 aspheric surfaces. The focal length is 36 to 49 mm at f/5.6 to 7.62, with a half
-field of 31 degrees. The table gives 2 positions.
+field of 31 to 23.4 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ field of 31 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d8 |
 |---|---|---|---|---|---|
 | 1 | 36 | 5.6 | 31 | 21.5 | 10.349912 |
-| 2 | 49 | 7.62 | not given | 14.8 | 26.319696 |
+| 2 | 49 | 7.62 | 23.4 | 14.8 | 26.319696 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Lens table 1 in text.md |
-| f_2 | focal length | position 2 | 49 | mm | 0.196 | printed | lens table of Lens table 1 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Second Embodiment in text.md |
+| f_2 | focal length | position 2 | 49 | mm | 0.196 | printed | lens table of Second Embodiment in text.md |
 
 ## Printed but not compared
 
@@ -81,3 +81,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is between the two positive meniscus lenses, so between
+  surfaces 4 and 5, without a distance. The middle of the space is taken.

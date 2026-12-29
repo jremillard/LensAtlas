@@ -32,17 +32,17 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d11 | d18 |
-|---|---|---|---|---|---|
-| 1 | 36 | 3.5 | 30.6 | 12.176 | 0.770683 |
-| 2 | 60.597 | not given | not given | 4.998 | 22.002119 |
-| 3 | 102 | 9.92 | 12 | 0.734 | 57.776311 |
+| position | focal length | F-number | half field (deg) | d4 | d11 | d18 |
+|---|---|---|---|---|---|---|
+| 1 | 36 | 3.5 | 30.6 | 4.258 | 12.176 | 0.752959 |
+| 2 | 60.597 | not given | not given | 4.404 | 4.952 | 22.085427 |
+| 3 | 102 | 9.92 | 12 | 3.998 | 0.797 | 57.233461 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,8 +52,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 28.226 | 2.22 | 1.80518 / 25.5 | element 1 |
 | 2 | 59.249 | 3.14 | air |  |
-| 3 | -30.273 | 3.82 | 1.83543 | element 2, asphere |
-| 4 | 223.875 | 4.258 | air |  |
+| 3 | -30.273 | 3.82 | 1.835 / 43 | element 2, asphere |
+| 4 | 223.875 | d4 | air |  |
 | 5 | 32.631 | 2.5 | 1.58913 / 61.3 | element 3, asphere |
 | 6 | -16.103 | 1 | 1.834 / 37.3 | element 4 |
 | 7 | -98.744 | 0.3 | air |  |
@@ -81,12 +81,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 60.597 | mm | 0.242 | printed | lens table of Example 5 in text.md |
-| f_3 | focal length | position 3 | 102 | mm | 0.408 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 102 | mm | 0.5 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
+- The same lens with d4 fixed at 4.258: d11 is 12.176, 4.998 and 0.734 for the same focal lengths.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

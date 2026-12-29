@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: -124.214 to 3.767
 - f_number: not given
 - half_field_deg: not given
@@ -29,17 +29,18 @@ length is -124.214 to 3.767 mm. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 0.2764 from surface 1.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: image heights up to 3.2713.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
-| position | focal length | F-number | half field (deg) | d15 | d18 | d21 | d36 |
-|---|---|---|---|---|---|---|---|
-| 1 | -124.214 | not given | not given | 2.975 | 1.641 | 13.085 | 959.906433 |
-| 2 | 12.231 | not given | not given | 0.535 | 8.132 | 9.034 | -151.353295 |
-| 3 | 3.767 | not given | not given | 3.036 | 12.178 | 2.487 | -74.422638 |
+| position | focal length | F-number | half field (deg) | object distance | d15 | d18 | d21 | d36 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -124.214 | not given | not given | 0.2764 | 2.975 | 1.641 | 13.085 | 0.929852 |
+| 2 | 12.231 | not given | not given | 0.2764 | 0.535 | 8.132 | 9.034 | 0.934269 |
+| 3 | 3.767 | not given | not given | 0.2764 | 3.036 | 12.178 | 2.487 | 0.94605 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,9 +97,16 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Magnifications of the lens groups: beta12 = -7.3713, -7.4110, -7.3908; beta3 = -0.62332, -1.00198,
+  -1.61416; beta4 = -1.7795. Their products are 4 to 10 percent larger than the magnifications
+  traced from the table.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Object: the end of an optical fiber bundle. The patent prints "object point 0.2764"; this is read
+  as its distance in front of surface 1. The image then stays 0.9 behind the last surface at all
+  positions.
+- The printed range of image heights is 1.4237 to 3.2713. The largest is given above.

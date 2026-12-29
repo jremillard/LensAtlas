@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop: the text says that it is in or at the third lens group, which begins with surface 15.
 - Field: the text gives about 76 degrees at the wide end for the lenses of this invention together.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 82.0049). The
+  patent means something else, or the number was misread.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.23 to 145.03
 - f_number: 3.6 to 9
-- half_field_deg: 30.85
+- half_field_deg: 30.85 to 8.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Magnification changing lens". It has 11
 elements with spherical surfaces only. The focal length is 36.23 to 145.03 mm at f/3.6 to 9, with a
-half field of 30.85 degrees. The table gives 3 positions.
+half field of 30.85 to 8.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ half field of 30.85 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d14 | d20 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 36.23 | 3.6 | 30.85 | 24.48 | 8.65 | 0.7 | 9.842683 |
 | 2 | 80.14 | not given | not given | 10.9 | 1.76 | 37.46 | 7.719509 |
-| 3 | 145.03 | 9 | not given | 1.75 | 0.41 | 80.05 | 4.783174 |
+| 3 | 145.03 | 9 | 8.5 | 1.75 | 0.41 | 80.05 | 4.783174 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

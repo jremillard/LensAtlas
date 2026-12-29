@@ -7,7 +7,7 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 10 to 20
 - f_number: 4.8 to 9.6
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements and
 one aspheric surface. The focal length is 10 to 20 mm at f/4.8 to 9.6, with a half field of 23 to 12
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,17 @@ degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: surface 5.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10 | 4.8 | 23 | 8.919 | 1.44 | 8.162 | 1.15987 |
-| 2 | 20 | 9.6 | 12 | 1 | 1.522 | 16.029 | 1.159778 |
+| 2 | not given | not given | not given | 4.819 | 3.349 | 10.353 | 1.159938 |
+| 3 | 20 | 9.6 | 12 | 1 | 1.522 | 16.029 | 1.159778 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,8 +75,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | lens table of Embodiment 5 in text.md |
-| f_2 | focal length | position 2 | 20 | mm | 0.08 | printed | lens table of Embodiment 5 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.5 | printed | lens table of Embodiment 5 in text.md |
+| f_3 | focal length | position 3 | 20 | mm | 0.5 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the table does not mark it. The text says that it stands still together with the first lens
+  group, and the table has a plane surface in air just behind that group.

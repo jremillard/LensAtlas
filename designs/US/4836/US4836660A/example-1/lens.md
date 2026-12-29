@@ -32,7 +32,7 @@ camera". It has 7 elements and one aspheric surface. The focal length is 36 to 6
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -90,4 +90,4 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 25.2871). The
-  patent means something else, or the number was misread.
+  printed 25.59 is probably a misprint for 25.29.

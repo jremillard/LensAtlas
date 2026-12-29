@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system". It has 6
-elements and 10 aspheric surfaces. The focal length is 28.8 to 82.5 mm at f/4.6 to 5.83. The table
+elements and 9 aspheric surfaces. The focal length is 28.8 to 82.5 mm at f/4.6 to 5.83. The table
 gives 3 positions.
 
 ## Conventions
@@ -34,7 +34,7 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d13 |
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 405.408 | 2 | 1.77551 / 37.9 | element 1, asphere |
+| 1 | 405.408 | 2 | 1.77551 / 37.9 | element 1 |
 | 2 | 50.266 | 1.2 | air | asphere |
 | 3 | 30.026 | 8 | 1.6425 / 58.04 | element 2, asphere |
 | 4 | -715.584 | d4 | air | asphere |
@@ -67,11 +67,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -6.0242E-05 | 1.0352E-07 | -1.1022E-09 | -2.6664E-12 |
-| 2 | 0 | 1.4308E-08 | -7.844E-09 | -2.0536E-12 | 7.7077E-12 |
-| 3 | 0 | -1.664E-06 | -8.8888E-09 | 3.0593E-11 | 7.7077E-12 |
-| 4 | 0 | 9.0826E-07 | 1.1064E-08 | 1.7615E-11 | 7.7077E-12 |
-| 5 | 0 | 1.5776E-05 | -1.2957E-07 | 2.4863E-10 | 7.7077E-12 |
+| 2 | 0 | 1.4308E-08 | -7.844E-09 | -2.0536E-12 | 0 |
+| 3 | 0 | -1.664E-06 | -8.8888E-09 | 3.0593E-11 | 0 |
+| 4 | 0 | 9.0826E-07 | 1.1064E-08 | 1.7615E-11 | 0 |
+| 5 | 0 | 1.5776E-05 | -1.2957E-07 | 2.4863E-10 | 0 |
 | 7 | 0 | -4.3133E-05 | 1.3659E-07 | 1.0589E-09 | 7.7077E-12 |
 | 8 | 0 | -6.0242E-05 | 1.0352E-07 | -1.1022E-09 | -2.6664E-12 |
 | 10 | 0 | -1.1383E-05 | 5.8691E-08 | -2.9413E-09 | 2.5035E-11 |

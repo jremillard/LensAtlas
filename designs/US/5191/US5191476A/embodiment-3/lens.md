@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 35.996 to 102 mm
+# Zoom lens, 13 elements, 35.996 to 102 mm, f/2.9
 
 - lens: US5191476A/embodiment-3
 - source: US5191476A
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 35.996 to 102
-- f_number: not given
-- half_field_deg: 0
+- f_number: 2.9
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Great relative aperture zoom lens". It has 13
-elements and 2 aspheric surfaces. The focal length is 35.996 to 102 mm, with a half field of 0
-degrees. The table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 35.996 to 102 mm at f/2.9. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 13. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d17 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 35.9965 | not given | 0.00197 | 3.8115 | 19.5387 | 21.0986 | 38.118158 |
-| 2 | 59.9998 | not given | not given | 15.897 | 11.6067 | 18.2634 | 47.786112 |
-| 3 | 101.9998 | not given | not given | 26.6032 | 4.0902 | 16.2417 | 56.349997 |
+| 1 | 35.9965 | 2.9 | not given | 3.8115 | 19.5387 | 21.0986 | 38.118158 |
+| 2 | 59.9998 | 2.9 | not given | 15.897 | 11.6067 | 18.2634 | 47.786112 |
+| 3 | 101.9998 | 2.9 | not given | 26.6032 | 4.0902 | 16.2417 | 56.349997 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,3 +100,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is on the object side of the third lens group, which begins with
+  surface 13.
+- The text says that the F-number of the embodiments is 2.9. It prints no field for this embodiment,
+  only "a wide angle of view exceeding a maximum of 60 degrees" (full angle) for the invention.

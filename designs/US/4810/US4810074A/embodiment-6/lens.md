@@ -5,7 +5,7 @@
 - example: Embodiment 6, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,19 +18,21 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic lens system". It has
-4 elements with spherical surfaces only. The focal length is 100 mm at f/2.88, with a half field of
-31.7 degrees.
+4 elements and one aspheric surface. The focal length is 100 mm at f/2.88, with a half field of 31.7
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.714 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -46,9 +48,13 @@ A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic l
 | 5 | 57.538 | 9.143 | 1.805 / 40.97 | element 3 |
 | 6 | -57.538 | 0.571 | air |  |
 | 7 | -108.05 | 3.714 | 1.4914 / 57.82 | element 4 |
-| 8 | -1428.571 | 75.572643 | air | to the image |
+| 8 | -1428.571 | 75.572643 | air | asphere, to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | 0 | -1.6233E-08 | -3.5475E-09 | -8.4636E-12 | 5.839E-17 |
 
 ## Expected results
 

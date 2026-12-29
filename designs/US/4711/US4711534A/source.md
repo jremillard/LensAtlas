@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [lens-table-2](lens-table-2/lens.md)
+- [numerical-data-2](numerical-data-2/lens.md)

@@ -7,11 +7,11 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 5.5 to 11
 - f_number: 2.8 to 2.94
-- half_field_deg: 36.05 to 18.02
+- half_field_deg: 36.05 to 20
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Vari-focal lens system". It has 5 elements
 and 2 aspheric surfaces. The focal length is 5.5 to 11 mm at f/2.8 to 2.94, with a half field of
-36.05 to 18.02 degrees. The table gives 2 positions.
+36.05 to 20 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ and 2 aspheric surfaces. The focal length is 5.5 to 11 mm at f/2.8 to 2.94, with
 
 - Object at infinity.
 - Stop: surface 5.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 | d5 | d11 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.5 | 2.8 | 36.05 | 37.671 | 3.164 | 4.457 | 12.684413 |
-| 2 | 11 | 2.94 | 18.025 | 4.634 | 1.319 | 1.332 | 15.810379 |
+| 2 | 7.8 | not given | not given | 19.149 | 2.633 | 3.179 | 13.962625 |
+| 3 | 11 | 2.94 | 20 | 4.634 | 1.319 | 1.332 | 15.810379 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,8 +73,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.5 | mm | 0.051 | printed | lens table of Embodiment 10 in text.md |
-| f_2 | focal length | position 2 | 11 | mm | 0.051 | printed | lens table of Embodiment 10 in text.md |
+| f_1 | focal length | position 1 | 5.5 | mm | 0.05 | printed | lens table of Embodiment 10 in text.md |
+| f_2 | focal length | position 2 | 7.8 | mm | 0.05 | printed | lens table of Embodiment 10 in text.md |
+| f_3 | focal length | position 3 | 11 | mm | 0.5 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +86,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 7.49995). The
+  printed middle focal length is the geometric mean of the two others, not that of the printed
+  spaces.

@@ -31,9 +31,9 @@ It has 21 elements with spherical surfaces only. The focal length is 36.29 to 34
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d21 | d24 | d32 | d38 |

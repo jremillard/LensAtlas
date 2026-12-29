@@ -1,24 +1,26 @@
 # Reproduction lens, 3 elements, 180 mm, f/10
 
-- lens: US5204780A/table-16
+- lens: US5204780A/embodiment-13
 - source: US5204780A
-- example: Table 16, in text.md
+- example: Embodiment 13, in text.md
 - type: reproduction lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 180
 - f_number: 10
-- half_field_deg: not given
+- half_field_deg: 22.6
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -1
 
 ## Description
 
 A reproduction lens by Minolta Camera Kabushiki Kaisha from the patent "Lens system for a copying
-machine". It has 3 elements and one aspheric surface. The focal length is 180 mm at f/10.
+machine". It has 3 elements and one aspheric surface. The focal length is 180 mm at f/10, with a
+half field of 22.6 degrees, at a magnification of -1.
 
 ## Conventions
 
@@ -30,11 +32,12 @@ machine". It has 3 elements and one aspheric surface. The focal length is 180 mm
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 362.467 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 22.6 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -45,7 +48,7 @@ machine". It has 3 elements and one aspheric surface. The focal length is 180 mm
 | 3 | -7768.19 | 3.7 | 1.584 / 31 | element 2 |
 | 4 | 29.05 | 18.36 | air | asphere |
 | 5 | 182.24 | 5.3 | 1.4914 / 57.8 | element 3 |
-| 6 | -179.8 | 144.086779 | air | to the image |
+| 6 | -179.8 | 324.084109 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,7 +60,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Table 16 in text.md |
+| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Embodiment 13 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 1 |  | 0.5 | printed | lens table of Embodiment 13 in text.md |
 
 ## Printed but not compared
 
@@ -68,3 +72,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text says that the lens is used at -1x and that its half angle of view is then 22.6 degrees.
+  The object distance is not printed; it is calculated from that magnification.

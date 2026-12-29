@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 77.9 to 194 mm, f/4.6 to 6.5
+# Zoom lens, 14 elements, 77.9 to 194 mm, f/4.6
 
 - lens: US4865434A/example-1
 - source: US4865434A
@@ -10,8 +10,8 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 77.9 to 194
-- f_number: 4.6 to 6.5
-- half_field_deg: 15.5 to 3.6
+- f_number: 4.6
+- half_field_deg: 15.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens capable of selecting a focal length
 beyond a standard focal length range". It has 14 elements with spherical surfaces only. The focal
-length is 77.9 to 194 mm at f/4.6 to 6.5, with a half field of 15.5 to 3.6 degrees. The table gives
-2 positions.
+length is 77.9 to 194 mm at f/4.6, with a half field of 15.5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,14 +31,15 @@ length is 77.9 to 194 mm at f/4.6 to 6.5, with a half field of 15.5 to 3.6 degre
 
 - Object at infinity.
 - Stop: surface 11.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d25 |
 |---|---|---|---|---|---|---|
 | 1 | 77.9 | 4.6 | 15.5 | 0.9 | 31.56 | 80.15912 |
-| 2 | 194 | 6.5 | 3.6 | 59.16 | 18.31 | 80.17056 |
+| 2 | 194 | not given | not given | 59.16 | 18.31 | 80.17056 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent has a third position, f = 342 with F/6.5 and a half field of 3.6 degrees. It is left
+  out: its d10 is printed as 45.09 (the page was checked), which gives a focal length of 136. With
+  d5 = 76.21 the focal length of 342 needs about 1.3.

@@ -1,13 +1,13 @@
 # Zoom lens, 16 elements, 36 to 131 mm, f/4
 
-- lens: US4705363A/lens-table-2
+- lens: US4705363A/lens-data-2
 - source: US4705363A
-- example: Lens table 2, in text.md
+- example: Lens Data 2, in text.md
 - type: zoom lens
 - elements: 16
 - surfaces: sphere
 - materials: model glass
-- configurations: 3
+- configurations: 4
 - object: infinity
 - focal_length_mm: 36 to 131
 - f_number: 4
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Aberrational deterioration prevented zoom
 lens". It has 16 elements with spherical surfaces only. The focal length is 36 to 131 mm at f/4,
-with a half field of 31 to 9.38 degrees. The table gives 3 positions.
+with a half field of 31 to 9.38 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -32,14 +32,15 @@ with a half field of 31 to 9.38 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d25 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 36 | 4 | 31 | 1.251 | 25.8496 | 4.1221 | 1.3912 | 4.2 | 45.476028 |
-| 2 | 102 | 4 | not given | 22.416 | 4.6846 | 3.62 | 8.2583 | 19 | 45.419865 |
-| 3 | 131 | 4 | 9.38 | 26.151 | 0.9496 | 1.8277 | 13.7856 | 19 | 45.400038 |
+| 2 | 70 | 4 | not given | 15.693 | 11.4076 | 4.4405 | 0.7147 | 19 | 45.442886 |
+| 3 | 102 | 4 | not given | 22.416 | 4.6846 | 3.62 | 8.2583 | 19 | 45.419865 |
+| 4 | 131 | 4 | 9.38 | 26.151 | 0.9496 | 1.8277 | 13.7856 | 19 | 45.400038 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,12 +86,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Lens table 2 in text.md |
-| f_2 | focal length | position 2 | 102 | mm | 0.408 | printed | lens table of Lens table 2 in text.md |
-| f_3 | focal length | position 3 | 131 | mm | 0.524 | printed | lens table of Lens table 2 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Lens Data 2 in text.md |
+| f_2 | focal length | position 2 | 70 | mm | 0.5 | printed | lens table of Lens Data 2 in text.md |
+| f_3 | focal length | position 3 | 102 | mm | 0.5 | printed | lens table of Lens Data 2 in text.md |
+| f_4 | focal length | position 4 | 131 | mm | 0.524 | printed | lens table of Lens Data 2 in text.md |
 
 ## Printed but not compared
 
+- Diameter of the stop, surface 14: 17.32, 20.26, 22.27 and 24.37. Surface 26 is a second stop with
+  a fixed diameter of 17.42.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 6.08
 - half_field_deg: 35.01
@@ -31,11 +31,12 @@ half field of 35.01 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 28.8184 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.01 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -53,7 +54,7 @@ half field of 35.01 degrees.
 | 10 | -2.1708 | 2.0402 | air |  |
 | 11 | -0.9691 | 0.5764 | 1.64769 / 33.8 | element 5 |
 | 12 | infinity | 0.5648 | 1.788 / 47.38 | element 6 |
-| 13 | -1.6391 | 1.119012 | air | to the image |
+| 13 | -1.6391 | 1.152718 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,10 +67,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 12 in text.md |
-| ih | image height of the chief ray, magnitude | 35.01 deg | 0.6686 | mm | 0.0134 | printed | lens table of Embodiment 12 in text.md |
 
 ## Printed but not compared
 
+- Image height at the edge of the field: 0.6686.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

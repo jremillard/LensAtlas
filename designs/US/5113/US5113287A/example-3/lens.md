@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39 to 88
 - f_number: 3.1 to 7
-- half_field_deg: 29
+- half_field_deg: 29 to 13.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens with positive power front
 lens group and negative power rear lens group". It has 8 elements and one aspheric surface. The
-focal length is 39 to 88 mm at f/3.1 to 7, with a half field of 29 degrees. The table gives 2
-positions.
+focal length is 39 to 88 mm at f/3.1 to 7, with a half field of 29 to 13.8 degrees. The table gives
+2 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
 | 1 | 39 | 3.1 | 29 | 14.35 | 7.770224 |
-| 2 | 88 | 7 | not given | 3.94 | 51.740798 |
+| 2 | 88 | 7 | 13.8 | 3.94 | 51.740798 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

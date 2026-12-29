@@ -33,7 +33,7 @@ and 3 aspheric surfaces. The focal length is 10 to 40 mm at f/2.8. The table giv
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d13 |
@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The space behind the last surface, D4: 14.480, 15.475 and 14.111.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -87,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints a space D4 behind the last lens, but not what follows it. The paraxial image
+  lies 12.401 behind the end of D4 at every position. Filters or prisms, which the text mentions,
+  probably stand there.

@@ -90,3 +90,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints the field as 12.6 to 45.4 degrees, in the wrong order for the focal lengths.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 98.9855). The
+  patent means something else, or the number was misread.

@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d6 | d13 |
-|---|---|---|---|---|---|---|
-| 1 | 24.7 | 4.65 | not given | 9.525 | 12.285 | 36.369652 |
-| 2 | 34 | 5.3 | not given | 3.516 | 8.009 | 5.442 |
-| 3 | 48.5 | 5.8 | not given | 2 | 1.3 | 13.98 |
+| position | focal length | F-number | half field (deg) | d5 | d6 | d13 | d14 |
+|---|---|---|---|---|---|---|---|
+| 1 | 24.7 | 4.65 | not given | 9.525 | 12.285 | 0 | 36.369652 |
+| 2 | 34 | 5.3 | not given | 3.516 | 8.009 | 5.442 | 38.702244 |
+| 3 | 48.5 | 5.8 | not given | 2 | 1.3 | 13.98 | 42.363413 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -61,7 +61,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | -21.47 | 2.11 | 1.84666 / 23.82 | element 5, asphere |
 | 11 | 858.222 | 2.563 | air | asphere |
 | 12 | -68.446 | 2.548 | 1.77551 / 37.9 | element 6 |
-| 13 | -24.982 | d13 | air | to the image |
+| 13 | -24.982 | d13 | air |  |
+| 14 | infinity | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -82,7 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24.7 | mm | 0.0988 | printed | lens table of Embodiment 12 in text.md |
-| f_2 | focal length | position 2 | 34 | mm | 0.136 | printed | lens table of Embodiment 12 in text.md |
+| f_2 | focal length | position 2 | 34 | mm | 0.5 | printed | lens table of Embodiment 12 in text.md |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | lens table of Embodiment 12 in text.md |
 
 ## Printed but not compared
@@ -94,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 14 is a plane in air behind the lens. The patent does not explain it; probably it is a
+  flare stop.

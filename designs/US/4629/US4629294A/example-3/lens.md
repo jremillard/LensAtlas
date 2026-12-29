@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 101.597), `f_3`
+  (calculated 151.07). The patent probably names the positions by rounded focal lengths.

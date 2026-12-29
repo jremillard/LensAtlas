@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 10 to 25
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 23 to 8.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Variable focal length lens system". It has
-6 elements and one aspheric surface. The focal length is 10 to 25 mm at f/1.8. The table gives 2
-positions.
+6 elements and one aspheric surface. The focal length is 10 to 25 mm at f/1.8, with a half field of
+23 to 8.5 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ positions.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d5 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 10 | 1.8 | not given | 1.7 | 22.507 | 7.128911 |
-| 2 | 25 | 1.8 | not given | 23.81 | 0.4 | 7.120057 |
+| 1 | 10 | 1.8 | 23 | 1.7 | 22.507 | 7.128911 |
+| 2 | 25 | 1.8 | 8.5 | 23.81 | 0.4 | 7.120057 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

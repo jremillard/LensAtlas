@@ -1,17 +1,17 @@
-# Zoom lens, 9 elements, 36 to 50 mm, f/2.8 to 3.2
+# Zoom lens, 9 elements, 36 to 68 mm, f/2.8 to 3.6
 
-- lens: US4844599A/claim-6
+- lens: US4844599A/example-1
 - source: US4844599A
-- example: Claim 6, in text.md
+- example: Example 1, in text.md
 - type: zoom lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 50
-- f_number: 2.8 to 3.2
-- half_field_deg: 32 to 23.3
+- focal_length_mm: 36 to 68
+- f_number: 2.8 to 3.6
+- half_field_deg: 32 to 17.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Compact and high-speed
 wide-angle zoom lens system". It has 9 elements and one aspheric surface. The focal length is 36 to
-50 mm at f/2.8 to 3.2, with a half field of 32 to 23.3 degrees. The table gives 2 positions.
+68 mm at f/2.8 to 3.6, with a half field of 32 to 17.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ wide-angle zoom lens system". It has 9 elements and one aspheric surface. The fo
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,6 +41,7 @@ wide-angle zoom lens system". It has 9 elements and one aspheric surface. The fo
 |---|---|---|---|---|---|---|
 | 1 | 36 | 2.8 | 32 | 41 | 1 | 37.849185 |
 | 2 | 50 | 3.2 | 23.3 | 17.67 | 8.34 | 37.905204 |
+| 3 | 68 | 3.6 | 17.4 | 1.8 | 17.77 | 37.996138 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,10 +77,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Claim 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.73 | mm | 0.151 | printed | lens table of Claim 6 in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Claim 6 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 37.73 | mm | 0.151 | printed | lens table of Claim 6 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.73 | mm | 0.151 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 37.73 | mm | 0.151 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 37.73 | mm | 0.151 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +93,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 37.9052). The
-  patent means something else, or the number was misread.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 37.9052),
+  `bf_3` (calculated 37.9961). The printed 37.73 is one number for all positions.
+- Stop: the text says that it is between the second and the third lens group, in front of surface
+  16, and moves on its own when zooming. Its place is not printed.

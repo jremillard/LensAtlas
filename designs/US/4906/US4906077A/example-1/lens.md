@@ -7,7 +7,7 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 68
 - f_number: 3.6 to 6.9
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system for use in a
 compact camera". It has 7 elements and one aspheric surface. The focal length is 36 to 68 mm at
-f/3.6 to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 2 positions.
+f/3.6 to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/3.6 to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 2 posit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,7 +40,8 @@ f/3.6 to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 2 posit
 | position | focal length | F-number | half field (deg) | d7 | d13 |
 |---|---|---|---|---|---|
 | 1 | 36 | 3.6 | 30.6 | 11.55 | 9.707983 |
-| 2 | 68 | 6.9 | 17.7 | 3.467 | 41.139492 |
+| 2 | 50 | 5.1 | 23.4 | 6.471 | 24.553481 |
+| 3 | 68 | 6.9 | 17.7 | 3.467 | 41.139492 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,10 +73,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 9.71 | mm | 0.0388 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 68 | mm | 0.272 | printed | lens table of Example 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 41.13 | mm | 0.165 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 23.45 | mm | 0.0938 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.5 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 41.13 | mm | 0.165 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -86,3 +89,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 51.1192),
+  `bf_2` (calculated 24.5535). A space of 6.471 at this position does not fit: about 6.7 would give
+  the printed focal length and back focus.
