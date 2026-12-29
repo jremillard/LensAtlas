@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 41 to 68
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Compact standard zoom lens". It
-has 9 elements with spherical surfaces only. The focal length is 41 to 68 mm. The table gives 2
-positions.
+has 9 elements with spherical surfaces only. The focal length is 41 to 68 mm, with a half field of
+28 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,14 +30,14 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d18 |
 |---|---|---|---|---|---|
-| 1 | 41 | not given | not given | 30.46 | 37.162983 |
+| 1 | 41 | not given | 28 | 30.46 | 37.162983 |
 | 2 | 68 | not given | not given | 3.17 | 51.220572 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field and aperture: the text gives a full angle of about 56 degrees at the wide end and F-numbers
+  of 2.8 to 3.5 for the lenses of this invention, not for this table alone.

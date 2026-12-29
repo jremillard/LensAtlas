@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.4
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6328
 - reading: program
 
 ## Description
@@ -25,15 +25,15 @@ mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at 0.6328 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.8. The patent prints the
   numerical aperture, 0.4, and no F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,6 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- The magnification of -1/20 and the working distance W.D. = 0.245 to the cover glass of the disk.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
