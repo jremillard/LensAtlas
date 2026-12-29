@@ -1,4 +1,4 @@
-# Projection lens for a television tube, wide angle, 45 degrees
+# Projection lens for a television tube, wide angle, F/1
 
 - lens: US5029993A/table-1
 - source: US5029993A
@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
+- f_number: 1.0
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,8 +32,7 @@ phosphor of the tube is curved. In the table the light goes from the screen to t
 
 - Object at a distance of 701 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil of 60 mm
-  for drawings.
+- Numerical aperture at the object 0.045.
 - Field: object heights up to 600.
 - Image: surface 10, sphere with the radius -119.63.
 
@@ -81,4 +81,8 @@ Materials are the index alone, the patent gives no Abbe numbers. The cooling liq
   from the phosphor, and the rays of the middle of the aperture meet on it.
 - The aspheres have the usual conic constant (CC in the patent) and AD, AE, AF, AG for r to the
   power 4, 6, 8 and 10. The equation itself is a picture.
+- Aperture: F-number 1.0 at the tube is printed for these lenses. With the magnification of 0.1 it
+  gives the numerical aperture at the screen of about 0.045.
+- Field: 600 mm is the printed clear radius of the screen. Seen from the lens that is a half angle of
+  about 40 degrees; the text speaks of 45 degrees for the invention.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -84,4 +84,6 @@ Materials are the index alone, the patent gives no Abbe numbers. The cooling liq
   is negative.
 - Aperture: F-number 1.0 at the tube is printed for these lenses. With the magnification of 0.1 it
   gives the numerical aperture at the screen of about 0.045.
+- Field: 600 mm is the printed clear radius of the screen. It fits the printed picture angle (half
+  field) of 40 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.
