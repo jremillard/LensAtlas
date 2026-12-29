@@ -40,8 +40,9 @@ lenses show the picture to the eye at a distance of 1 m.
 
 - Object: the display. It touches surface 1 (distance 0). It measures 4.992 in x and 3.12 in y.
 - Stop: surface 9. The patent gives no diameter.
+- Aperture: not given.
 - Fields, object height in mm as (x, y): (0, 0), (0, 1.56), (2.496, 0), (2.496, 1.56).
-- Wavelength: 0.5876 um. The patent names no other.
+- Wavelengths: 0.5876 um. The main one is 0.5876 um. The patent names no other.
 - Image: a virtual picture at a distance of 1 m, seen from behind surface 21. The eye is 15 mm
   behind surface 21 in examples 1 to 4. For this one the patent does not repeat it.
 

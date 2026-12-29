@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5461  # um
-STOP = 1  # not given here
+STOP = 15
 
 POSITIONS = {  # entrance pupil diameter, a1, a2, a3, a4, a5
     1: (41.219, 104.97, 26.74, 15.21, 9.72, 32.45),

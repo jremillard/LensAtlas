@@ -30,7 +30,7 @@ the patent the focal length is 63 to 828 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
+- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
 - Field: not read here.
 - Image plane at the printed distance, the last thickness.
 

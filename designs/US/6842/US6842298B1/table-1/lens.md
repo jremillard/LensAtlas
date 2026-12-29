@@ -35,9 +35,9 @@ specimen 0.8.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: 15.188841 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 15.001.
-- Field: not read here.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,3 +94,4 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The first row of the patent's table, STO, is the stop. Surface 1 here is surface 2 there.

@@ -27,18 +27,19 @@ the outer rays at seven field angles, so it tests real ray tracing in detail.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Asphere: Z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + A r⁴ + B r⁶ + C r⁸ + D r¹⁰.
+- Asphere: Z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + A4 r⁴ + A6 r⁶ + A8 r⁸ + A10 r¹⁰.
 - The chief ray enters through the center of the paraxial entrance pupil. Rim rays enter through
   its edge, at +X and -X or at +Y and -Y. The pupil lies in a plane across the axis. The paper
   defines its rays by the entrance pupil, not by the stop.
 
 ## System
 
-- Object at infinity. Field angles 0, 5, 10, 15, 20, 25 and 32 degrees along Y.
+- Object at infinity.
 - Stop: surface 3, diameter 0.56611. It only sets the position of the entrance pupil.
-- F-number 2.7, so the entrance pupil diameter is 0.7348.
-- Wavelength 0.58756 um.
-- Image surface at the printed distance, with the printed radius.
+- Entrance pupil diameter 0.7348. It is the focal length divided by the F-number, 2.7.
+- Fields, field angle in deg, in y: 0, 5, 10, 15, 20, 25, 32.
+- Wavelengths: 0.58756 um. The main one is 0.58756 um.
+- Image: surface 8, sphere with the radius -3.72562.
 
 ## Prescription
 
@@ -51,11 +52,11 @@ the outer rays at seven field angles, so it tests real ray tracing in detail.
 | 5 | 1.48313 | 0.42407 | air | asphere |
 | 6 | 2.22951 | 0.26284 | 1.68893 / 31.250 | P-SF8, asphere |
 | 7 | 1.50771 | 0.5 | air | asphere |
-| image | -3.72562 | 0 |  | curved |
+| 8 | -3.72562 |  |  | image, curved |
 
 Materials are index / Abbe number at the d line, from the glass codes in Table 1.
 
-| surface | K | A | B | C | D |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -5.0530E-01 | 1.5254E-01 | 1.44297 | -4.21545 | 1.3683E+01 |
 | 2 | 3.18955 | 1.7895E-03 | 1.2202E-01 | -9.9545E-01 | -5.2982E-01 |

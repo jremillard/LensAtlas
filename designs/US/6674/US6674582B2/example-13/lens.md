@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - magnification: 0.0125 to 0.05
+- numerical_aperture: 0.4 to 0.77
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,17 +35,16 @@ table gives 3 positions.
 ## System
 
 - Object at a distance of 157.037 from surface 1, the printed distance to the image.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Stop: surface 23. The patent only says that the stop is in this air space.
+- Aperture: numerical aperture at the specimen, see the table.
+- Field: object heights up to 11.
 - Specimen: at the last surface, where the paraxial focus is.
 
-| position | magnification | d13 | d18 | d23 | d29 |
-|---|---|---|---|---|---|
-| 1 | 0.05 | 0.3 | 13.14247 | 5.38548 | 19.20194 |
-| 2 | 0.025 | 8.99223 | 9.1427 | 1.06496 | 18.83 |
-| 3 | 0.0125 | 12.8866 | 0.5094 | 0.1 | 24.53389 |
+| position | magnification | d13 | d18 | d23 | d29 | numerical aperture | stop diameter |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.05 | 0.3 | 13.14247 | 5.38548 | 19.20194 | 0.4 | 5.8654 |
+| 2 | 0.025 | 8.99223 | 9.1427 | 1.06496 | 18.83 | 0.65 | 9.5918 |
+| 3 | 0.0125 | 12.8866 | 0.5094 | 0.1 | 24.53389 | 0.77 | 11.4132 |
 
 The spaces d change between the positions. Their numbers are those of the patent.
 
@@ -113,3 +113,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent prints IH = 11 for the image height, 22 fields and the diameter of the stop for every
+  position. The numerical aperture is at the specimen, the side the light goes to here.
+- The patent does not print where the stop stands. It has it between the first two lens groups of
+  its own count, near the back focus of the first, and says that it need not move. This space
+  shrinks to a fraction of a millimeter, so the stop is put on its fixed side, surface 23.

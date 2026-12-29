@@ -5,7 +5,7 @@ NOTE 0 US4380374A, Example 1
 NOTE 0 Lens data from LensAtlas, designs/US/4380/US4380374A/example-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The source does not say where the stop is. It is put on the first surface.
+NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
 NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
@@ -66,7 +66,6 @@ SURF 0
   DISZ INFINITY
   DIAM 0 0 0 0 1 ""
 SURF 1
-  STOP
   COMM element 1
   TYPE STANDARD
   CURV -5.6497175141242938E-03 0 0 0 0 ""
@@ -88,33 +87,40 @@ SURF 3
 SURF 4
   TYPE STANDARD
   CURV 4.6869141357330335E-04 0 0 0 0 ""
-  DISZ 91
+  DISZ 45.5
   DIAM 45.5619 0 0 0 1 ""
 SURF 5
+  STOP
+  COMM stop, 45.5 behind surface 4
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 45.5
+  DIAM 40.8753 0 0 0 1 ""
+SURF 6
   COMM element 3
   TYPE STANDARD
   CURV 8.3333333333333339E-04 0 0 0 0 ""
   DISZ 12
   GLAS ___BLANK 1 0 1.5225 59.48 0 0 0 0 0 0
   DIAM 36.0816 0 0 0 1 ""
-SURF 6
+SURF 7
   TYPE STANDARD
   CURV -7.8740157480314960E-03 0 0 0 0 ""
   DISZ 1
   DIAM 35.5808 0 0 0 1 ""
-SURF 7
+SURF 8
   COMM element 4
   TYPE STANDARD
   CURV -5.4288816503800224E-03 0 0 0 0 ""
   DISZ 3
   GLAS ___BLANK 1 0 1.5168 64.17 0 0 0 0 0 0
   DIAM 34.764 0 0 0 1 ""
-SURF 8
+SURF 9
   TYPE STANDARD
   CURV 1.6217969510217321E-03 0 0 0 0 ""
   DISZ 285
   DIAM 33.9122 0 0 0 1 ""
-SURF 9
+SURF 10
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0

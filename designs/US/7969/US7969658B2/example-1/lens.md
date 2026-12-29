@@ -79,5 +79,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The patent also has an eye point 10.63 behind the last surface. Its focal lengths for Example 1
   are 24.521, 24.175 and 24.916, depending on the setting.
-- The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d4 = 9.8474, 11.36153, 8.47821.
+- The patent also prints this space for other eye settings. Only the second column is used here: d4
+  = 9.8474, 11.36153, 8.47821.

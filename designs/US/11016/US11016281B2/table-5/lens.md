@@ -34,7 +34,7 @@ specimen to the image. The printed magnification is 60. It is an immersion objec
 - Object at a distance of 156.927 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: numerical aperture 1.41 on the side of the specimen. No expected value depends on it.
-- Field: not read here.
+- Field: object heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent plots coma at 0.6 of the image height, which is 6.60 mm, so the image height is 11 mm.
+  It is the object here, because the light goes the other way.

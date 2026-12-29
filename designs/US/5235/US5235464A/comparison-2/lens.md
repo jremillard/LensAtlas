@@ -35,30 +35,31 @@ well corrected except for color, which the invention then removes with diffracti
 
 ## System
 
-- Object at infinity. Half field 23.4 degrees.
+- Object at infinity.
 - Stop: surface 3.
-- F-number 1.8, so the entrance pupil diameter is 27.78.
-- Wavelengths: d (0.5876), C (0.6563) and F (0.4861 um).
-- Image plane: not given. Use the paraxial focus at the d line.
+- Entrance pupil diameter 27.78. It is the focal length divided by the F-number, 1.8.
+- Half field: 23.4 degrees.
+- Wavelengths: 0.5876, 0.6563, 0.4861 um. The main one is 0.5876 um.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 75.1095 | 10.656 | gradient A |  |
+| 1 | 75.1095 | 10.656 | gradient 1 |  |
 | 2 | 25.062 | 3.6 | air |  |
 | 3 | infinity | 7.0298 | air | stop |
-| 4 | -41.0685 | 9.4642 | gradient B |  |
-| 5 | -45.7069 | paraxial focus | air | not printed |
+| 4 | -41.0685 | 9.4642 | gradient 2 |  |
+| 5 | -45.7069 | 37.009 | air | to the image, not printed |
 
-| material | line | N0 | N1 | N2 | N3 |
+| gradient | wavelength (um) | N0 | N1 | N2 | N3 |
 |---|---|---|---|---|---|
-| gradient A | d | 1.72151 | -0.12526E-02 | 0.10905E-05 | -0.43448E-09 |
-| gradient A | C | 1.71436 | -0.12317E-02 | 0.10905E-05 | -0.43448E-09 |
-| gradient A | F | 1.73904 | -0.13013E-02 | 0.10905E-05 | -0.43448E-09 |
-| gradient B | d | 1.72151 | -0.81124E-03 | 0.43705E-07 | 0.40694E-10 |
-| gradient B | C | 1.71436 | -0.79772E-03 | 0.43705E-07 | 0.40694E-10 |
-| gradient B | F | 1.73904 | -0.84279E-03 | 0.43705E-07 | 0.40694E-10 |
+| 1 | 0.5876 | 1.72151 | -0.12526E-02 | 0.10905E-05 | -0.43448E-09 |
+| 1 | 0.6563 | 1.71436 | -0.12317E-02 | 0.10905E-05 | -0.43448E-09 |
+| 1 | 0.4861 | 1.73904 | -0.13013E-02 | 0.10905E-05 | -0.43448E-09 |
+| 2 | 0.5876 | 1.72151 | -0.81124E-03 | 0.43705E-07 | 0.40694E-10 |
+| 2 | 0.6563 | 1.71436 | -0.79772E-03 | 0.43705E-07 | 0.40694E-10 |
+| 2 | 0.4861 | 1.73904 | -0.84279E-03 | 0.43705E-07 | 0.40694E-10 |
 
 ## Expected results
 

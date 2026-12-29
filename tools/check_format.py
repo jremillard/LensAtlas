@@ -9,6 +9,7 @@ import csv
 import sys
 
 import coating_format
+import section_format
 from atlas import ROOT, expected, header, lens_files, lens_id, section, tables
 
 LENS_KEYS = [
@@ -51,6 +52,7 @@ def check_lens(path):
         return
     if not tables(section(text, "Prescription")):
         yield "no prescription table"
+    yield from section_format.problems(text)
 
     rows = expected(text)
     if list(rows[0]) != COLUMNS:

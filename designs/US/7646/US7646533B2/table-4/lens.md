@@ -36,9 +36,9 @@ mm (calculated, not printed), the numerical aperture on the side of the specimen
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
+- Stop: 5.623 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 9.0281.
-- Field: not read here.
+- Field: image heights up to 0.4.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +91,5 @@ Materials are given by their index.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- The patent gives a field of about 0.8 mm diameter on the specimen.
+- The last row STO of the patent's table is the stop.

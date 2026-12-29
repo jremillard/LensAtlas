@@ -31,9 +31,9 @@ the specimen is 0.71. Object and image are both at finite distances.
 ## System
 
 - Object at a distance of 185.12 from surface 1.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 9.26 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: numerical aperture 0.71 on the side of the specimen. No expected value depends on it.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

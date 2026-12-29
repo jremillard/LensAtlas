@@ -43,8 +43,9 @@ is aspheric. The wide end has strong barrel distortion, which the camera correct
 - Stop: surface 10. It lies 0.40 behind the vertex of surface 11, and its thickness of -0.40
   is printed that way. Surface 13 is a second stop and surface 16 a flare cutter; neither has a
   printed diameter, so both are only planes here.
-- Entrance pupil diameter: focal length divided by F-number, for each position.
-- Image plane at the printed distance, 1.0 behind surface 20.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|

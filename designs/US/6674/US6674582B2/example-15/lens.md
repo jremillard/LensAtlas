@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - magnification: 0.025 to 0.1
+- numerical_aperture: 0.25 to 0.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,17 +35,16 @@ table gives 3 positions.
 ## System
 
 - Object at a distance of 157.0429 from surface 1, the printed distance to the image.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Stop: surface 24. The patent only says that the stop is in this air space.
+- Aperture: numerical aperture at the specimen, see the table.
+- Field: object heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial image at position 1.
 
-| position | magnification | d15 | d21 | d26 | d32 |
-|---|---|---|---|---|---|
-| 1 | 0.1 | 0.11998 | 14.4233 | 0.30176 | 27.13454 |
-| 2 | 0.05 | 6.42908 | 5.29924 | 10.23431 | 20.01694 |
-| 3 | 0.025 | 22.58975 | 0.29994 | 0.29994 | 18.79004 |
+| position | magnification | d15 | d21 | d26 | d32 | numerical aperture | stop diameter |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.1 | 0.11998 | 14.4233 | 0.30176 | 27.13454 | 0.25 | 4.39788 |
+| 2 | 0.05 | 6.42908 | 5.29924 | 10.23431 | 20.01694 | 0.4 | 7.08146 |
+| 3 | 0.025 | 22.58975 | 0.29994 | 0.29994 | 18.79004 | 0.8 | 14.62196 |
 
 The spaces d change between the positions. Their numbers are those of the patent.
 
@@ -116,3 +116,8 @@ Materials are index / Abbe number.
   lens with -37.5679, so this can be a misprint.
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent prints IH = 11 for the image height, 22 fields and the diameter of the stop for every
+  position. The numerical aperture is at the specimen, the side the light goes to here.
+- The patent does not print where the stop stands. It has it between the first two lens groups of
+  its own count, near the back focus of the first, and says that it need not move. This space
+  shrinks to a fraction of a millimeter, so the stop is put on its fixed side, surface 24.

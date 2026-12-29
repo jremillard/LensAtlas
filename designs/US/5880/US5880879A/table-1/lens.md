@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 45.04
-- f_number: 2.25 (assumed)
+- f_number: not given
 - half_field_deg: 11.13
 - wavelength_um: 3 to 5
 - reading: AI
@@ -31,36 +31,37 @@ color error of the germanium.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Asphere: z = curv Y² / (1 + sqrt(1 - (1+K) curv² Y²)) + A Y⁴ + B Y⁶ + C Y⁸ + D Y¹⁰.
-- Diffractive surface: φ(R) = C1 R² + C2 R⁴ + C3 R⁶ + C4 R⁸ + C5 R¹⁰. The patent does not state
-  the unit. It is read as the optical path added in mm at the design wavelength of 4 um, first
-  order. A negative C1 focuses. In radians it is 2π φ / 0.004.
+- Asphere: z = curv Y² / (1 + sqrt(1 - (1+K) curv² Y²)) + A4 Y⁴ + A6 Y⁶ + A8 Y⁸ + A10 Y¹⁰.
+- Diffractive surface: φ(R) = C2 R² + C4 R⁴ + C6 R⁶ + C8 R⁸ + C10 R¹⁰. The patent names them C1 to
+  C5 and does not state the unit. It is read as the optical path added in mm at the design wavelength of 4 um, first
+  order. A negative C2 focuses. In radians it is 2π φ / 0.004.
 
 ## System
 
-- Object at infinity. Field angles 0, 5.619, 7.843, 9.476 and 11.13 degrees (FIG. 5).
+- Object at infinity.
 - Stop: surface 3.
-- Aperture: not given. An entrance pupil diameter of 20 is used. No expected value depends on it.
-- Wavelengths 4 (primary), 3 and 5 um.
-- Image plane at the printed distance.
+- Entrance pupil diameter: not given. Use 20. No expected value depends on it.
+- Fields, field angle in deg, in y: 0, 5.619, 7.843, 9.476, 11.13. They are the ones of FIG. 5.
+- Wavelengths: 4, 3, 5 um. The main one is 4 um.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 46.694 | 4.0 | germanium |  |
-| 2 | 1/0.02180425 = 45.863 | 32.4129 | air | asphere |
+| 2 | 45.862618 | 32.4129 | air | asphere; the patent prints the curvature 0.02180425 |
 | 3 | infinity | 9.7375 | air | stop |
 | 4 | 130.85 | 6.0 | germanium |  |
 | 5 | infinity | 10.9476 | air | diffractive |
 | 6 | infinity | 3.0 | silicon | window |
 | 7 | infinity | 23.0 | air | to the image |
 
-| surface | K | A | B | C | D |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | 0 | 4.84182E-07 | 1.65762E-10 | 5.06262E-13 | 0 |
 
-| surface | C1 | C2 | C3 | C4 | C5 |
+| surface | C2 | C4 | C6 | C8 | C10 |
 |---|---|---|---|---|---|
 | 5 | -3.3364E-04 | 2.2959E-07 | 9.4152E-10 | -8.7409E-12 | 1.4345E-14 |
 

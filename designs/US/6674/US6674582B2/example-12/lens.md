@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - magnification: 0.025 to 0.1
+- numerical_aperture: 0.25 to 0.65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,17 +33,16 @@ The table gives 3 positions.
 ## System
 
 - Object at a distance of 157.0424 from surface 1, the printed distance to the image.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Stop: surface 24. The patent only says that the stop is in this air space.
+- Aperture: numerical aperture at the specimen, see the table.
+- Field: object heights up to 11.
 - Specimen: at the last surface, where the paraxial focus is.
 
-| position | magnification | d15 | d21 | d26 | d32 |
-|---|---|---|---|---|---|
-| 1 | 0.1 | 0.5 | 12.98785 | 0.23856 | 31.06254 |
-| 2 | 0.05 | 7.49119 | 6.8839 | 10.28993 | 20.12393 |
-| 3 | 0.025 | 16.44147 | 0.7617 | 4.10423 | 23.48155 |
+| position | magnification | d15 | d21 | d26 | d32 | numerical aperture | stop diameter |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.1 | 0.5 | 12.98785 | 0.23856 | 31.06254 | 0.25 | 3.7602 |
+| 2 | 0.05 | 7.49119 | 6.8839 | 10.28993 | 20.12393 | 0.4 | 6.0472 |
+| 3 | 0.025 | 16.44147 | 0.7617 | 4.10423 | 23.48155 | 0.65 | 9.9794 |
 
 The spaces d change between the positions. Their numbers are those of the patent.
 
@@ -108,3 +108,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent prints IH = 11 for the image height, 22 fields and the diameter of the stop for every
+  position. The numerical aperture is at the specimen, the side the light goes to here.
+- The patent does not print where the stop stands. It has it between the first two lens groups of
+  its own count, near the back focus of the first, and says that it need not move. This space
+  shrinks to a fraction of a millimeter, so the stop is put on its fixed side, surface 24.

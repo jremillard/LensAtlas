@@ -29,9 +29,9 @@ distances.
 ## System
 
 - Object at a distance of 95.819 from surface 1.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 4.79 mm for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.79 mm for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

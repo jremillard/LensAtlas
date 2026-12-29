@@ -29,11 +29,12 @@ front of the film. The corrector is a weak negative meniscus.
 
 ## System
 
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7. The patent only says that the stop is in this air space. The middle is a choice.
   It changes no value that is compared.
-- Aperture: f/2.3 at infinity.
-- Field: the patent gives the 24 x 36 mm frame, so the image height goes up to 21.6 mm.
-- Wavelength: 0.5876 um.
+- Entrance pupil diameter: 58.696. It is the focal length divided by the F-number, at infinity.
+- Field: image heights up to 21.6. The patent gives the 24 x 36 mm frame.
+- Wavelengths: 0.5876 um. The main one is 0.5876 um.
 - Image plane at the printed distance, the last thickness.
 
 | position | object distance | d11 |

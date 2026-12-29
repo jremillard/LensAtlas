@@ -33,9 +33,8 @@ again, larger or smaller. The table gives 3 positions.
 
 - Object at a distance of 70.114 from surface 1, the printed distance to the image.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1 mm for drawings.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial image at position 1.
 
 | position | magnification | d10 | d15 | d18 |

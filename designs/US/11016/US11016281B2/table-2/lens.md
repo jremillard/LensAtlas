@@ -34,7 +34,7 @@ specimen to the image. The printed magnification is 20.
 - Object at a distance of 156.927 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: numerical aperture 0.8 on the side of the specimen. No expected value depends on it.
-- Field: not read here.
+- Field: object heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
@@ -85,3 +85,5 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.8 gives an RMS wavefront error of 0.020
   waves on the axis. This is a check of the reading, not a printed value.
+- The patent plots coma at 0.6 of the image height, which is 6.60 mm, so the image height is 11 mm.
+  It is the object here, because the light goes the other way.

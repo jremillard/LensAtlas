@@ -27,10 +27,10 @@ distances. The table gives 9 positions.
 
 ## System
 
-- Object distance: see the table.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: no expected value depends on it. Use an entrance pupil of 0.935 mm for drawings.
-- Field: not read here.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 0.935 mm for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 | position | zoom factor | object distance | d6 | S2 |

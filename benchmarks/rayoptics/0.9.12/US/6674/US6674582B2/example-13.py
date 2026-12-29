@@ -9,7 +9,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
+STOP = 23
 
 POSITIONS = {  # entrance pupil diameter, object distance, d13, d18, d23, d29
     1: (1.0, 157.037, 0.3, 13.14247, 5.38548, 19.20194),

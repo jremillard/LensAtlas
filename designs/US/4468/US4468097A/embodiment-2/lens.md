@@ -86,4 +86,5 @@ Materials are index / Abbe number.
   downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All numbers in
   this file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d5 = 4.2245, 51.0442, 69.772; d14 = 25.317, 3.279, 9.3328.
+  is used here: d5 = 4.2245, 51.0442, 69.772; d11 = 50.425, 25.6435, 0.8618; d14 = 25.318, 3.280,
+  9.334.

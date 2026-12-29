@@ -32,7 +32,7 @@ distances.
 - Object at a distance of 32.55 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: numerical aperture 0.08. No expected value depends on it.
-- Field: not read here.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

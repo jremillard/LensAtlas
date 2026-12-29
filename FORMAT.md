@@ -85,8 +85,8 @@ If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 
 1. **Description**: what the lens is, in plain words, and what makes it a good test.
 2. **Conventions**: units, signs, the formula of every special surface.
-3. **System**: object, stop, aperture, field, wavelengths, image plane. If the source leaves
-   something out, this says so and says what to use instead.
+3. **System**: object, stop, aperture, field, wavelengths, image plane, one line for each. If the source
+   leaves something out, the line says so and says what to use instead. See "Lines of the System section".
 4. **Prescription**: tables. The first has surface, radius, thickness, material and remarks.
    "Thickness" is the distance to the next surface. If the object distance or a space changes, the
    System section has a table with one row per position. A curved image surface is given in the System
@@ -94,6 +94,97 @@ If they apply: `focal_length_mm`, `f_number`, `half_field_deg`, `magnification`,
 5. **Expected results**: see below.
 6. **Printed but not compared**: other numbers and plots of the source, and why they are not used.
 7. **Notes**: doubts and mistakes in the source, and choices that were made. Optional.
+
+### Lines of the System section
+
+A program and a person both have to understand these lines, so each case has one wording. The line starts with one
+of the forms below, and more sentences can follow. `tools/section_format.py` has the full list, and
+`check_format.py` rejects every other wording. If a new lens needs a new form, add it there and here. N stands for
+a number, which is always in mm, degrees or um.
+
+There is one line for the object, one for the stop, one for the aperture, one for the field and one for the image.
+
+**When the source does not say it**
+
+| words | meaning |
+|---|---|
+| not given | Neither the tables nor the text of the source have it. A drawing may still show it. |
+| not given in the lens table | The table does not have it. The text was not searched. |
+| not read here | Nobody has looked for it yet. The source may have it. |
+
+The line then says what to use, for example "Use surface 1. No expected value depends on it." Such a number is a
+choice of LensAtlas and not a value of the source. Never put an estimate there without saying so.
+
+**Object**
+
+- `Object at infinity.`
+- `Object at a distance of N from surface 1.` If it lies in a material: `, in a medium BK7.`
+- `The object distance from surface 1 changes: see the table.` The column is `object distance`.
+- `Object: …` for a display that touches the lens and similar cases.
+
+**Stop**
+
+- `Stop: surface 5.` The stop is a row of the table. If the source prints its size: `Stop: surface 5, diameter N.`
+- `Stop: N behind surface 5, as printed in the patent.` The stop is not a row of the table but lies in the space
+  behind surface 5, at this distance from the vertex of surface 5. If the distance comes from somewhere else, the line
+  says that instead: `from the Zemax file` (of the LensLibrary or of lens-designs.com) or `the middle of the space`, when
+  the source only says that the stop is about there. The distance can be longer than the space, if the stop
+  lies inside the hollow of the next surface.
+- `Stop: behind surface 5, at the distance s5 in the table, as printed in the patent.` The same, if the distance is
+  different at each position. `s5` is a column after `d5`. It is the part of d5 in front of the stop.
+- `Stop: N in front of surface 1.` The stop is in front of the lens. A negative number means that it is behind the
+  vertex of surface 1.
+- `Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.`
+- `Stop: not given. Use surface 1. No expected value depends on it.`, or `not read here`.
+- `Stop in x: surface 11, …` and `Stop in y: surface 2, …`, if there are two.
+
+**Aperture**
+
+- `Entrance pupil diameter: focal length divided by F-number.` Both are in the header or, for a zoom lens, in the table.
+- `Entrance pupil diameter: 2 × focal length × numerical aperture = N.`
+- `Entrance pupil diameter N.`
+- `F-number N (focal length divided by entrance pupil diameter).`
+- `Numerical aperture at the object N.`
+- `Aperture: numerical aperture at the specimen, see the table.` The column is `numerical aperture`.
+- `Aperture: see the table.` The column is `F-number`, `entrance pupil diameter` or `stop diameter`.
+- `Aperture: an entrance pupil diameter of N at the strongest magnification.` For zoom microscopes.
+- `Aperture: N mm diameter at the stop.`
+- `F-number: not given in the lens table. No expected value depends on it. Use F/20 for drawings.` The same with
+  `Aperture:`, with `not given` or `not read here`, and with `Use an entrance pupil of N mm for drawings.`
+- No line, if the line of the stop has its diameter and nothing else is known.
+
+**Field**
+
+- `Half field: N degrees.`, `Half field: see the table.` or `Half field: N degrees at the weakest magnification.`
+- `Field: image heights up to N.` or `Field: object heights up to N.` They are measured from the axis.
+- `Fields, field angle in deg, in y: 0, 14, 20.` In the same way `object height in mm` and `real image height in mm`.
+- `Fields, field angle in deg as (x, y): (0, 0), (5, 10).`, for lenses that are not symmetric.
+- `Field: not given.`, `Field: not given in the lens table.` or `Field: not read here.`
+
+**Image**
+
+- `Image plane at the printed distance, the last thickness.`
+- `Image plane: the patent does not print its distance. The last thickness is the paraxial focus.`
+- `Image: surface 12, plane.` The image is a row of the table. For a curved one: `Image: surface 12, sphere with the
+  radius N.`
+- `Specimen at the printed distance, the last thickness.`, for microscope objectives that are traced backwards.
+- `Image plane: none, the light leaves parallel.` or `No image: …`
+
+**Other lines**
+
+- `Wavelengths: 0.4861, 0.5876 um. The main one is 0.5876 um.`, if the lens is used at more than the one of the header.
+- `Rays are aimed at the stop, …`, `Vignetting factors as in Zemax …`, `The middle of the light cone at the object is …`,
+  `Obscuration: …` and the few others that the script knows.
+
+After the lines comes the table of the positions, if there are several. Its first column is `position`. The columns `d5`,
+`d12` and so on are the thicknesses of the surfaces 5 and 12.
+
+### Prescription tables
+
+The rows are numbered 1, 2, 3 without gaps, and the image, if it is a row, is the last one. A thickness is a number,
+`infinity`, or the name of a column in the table of positions. A material is `air`, `mirror`, index / Abbe number, an
+index alone, the name of a glass or `gradient 1`. The optional column `semi-diameter` is before the remarks. A
+table that starts with `material` has the index of each material at several wavelengths.
 
 ### Tables of special surfaces
 
@@ -116,6 +207,11 @@ keep all printed digits.
   the surface does not have the term.
 - A surface can be in the table of the aspheres and in the one for XY terms. Then both are added, and K is only in the
   first.
+- **Diffractive surfaces**: one row for each surface with `C2`, `C4` and so on, the coefficients of r², r⁴ and so on in
+  the optical path that the surface adds. The Conventions give the formula, the unit and the design wavelength. If the
+  lines run along x, the coefficients are `C1`, `C2`, `C3` for y, y² and y³.
+- **Gratings with equal lines**: the type is `grating`, and the remarks have `400 lines/mm, order 1`.
+- **Ideal lenses**: the type is `ideal lens`, and the remarks have `focal length 100`.
 - **Mirrors, tilts and freeform surfaces**: the first table has a column `type` after `surface` and a last row for the
   image. Tilts and shifts are rows of the type `coordinate break` and have a table of their own. If the light passes a
   face more than once, the face has a row for each pass.

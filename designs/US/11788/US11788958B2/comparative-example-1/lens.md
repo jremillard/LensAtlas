@@ -61,12 +61,6 @@ sharpness changes more with the color.
 - Image: the last surface, plane. The sensor measures 9.22 in x and 5.76 in y, and its middle is at
   y = 38.280.
 
-Grating:
-
-| surface | C1 | C2 | C3 |
-|---|---|---|---|
-| 14 | 5.299E-02 | 0 | 0 |
-
 ## Prescription
 
 | surface | type | radius | thickness | material | remarks |
@@ -122,6 +116,10 @@ Grating:
 | 15 | 0 | -58.346 | -109.03 | 0 | 0 | tilts first |
 | 16 | 0 | 38.106 | -29.35 | 0 | 0 | decenter first |
 | 18 | 0 | -38.106 | 29.35 | 0 | 0 | tilts first |
+
+| surface | C1 | C2 | C3 |
+|---|---|---|---|
+| 14 | 5.299E-02 | 0 | 0 |
 
 ## Expected results
 

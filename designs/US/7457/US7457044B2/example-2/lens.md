@@ -41,8 +41,7 @@ sensing apparatus".
 
 - Object at infinity.
 - Stop: surface 11.
-- Entrance pupil diameter 0.289.
-- The number above is for y. In x it is 0.589.
+- Entrance pupil diameter 0.289. This is in y. In x it is 0.589.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, 40), (0, 60), (0, 86), (20, 0), (40,
   0).
 - Wavelengths: 0.58756, 0.65628, 0.43584 um. The main one is 0.58756 um.

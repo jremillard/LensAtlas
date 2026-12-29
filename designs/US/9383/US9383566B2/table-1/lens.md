@@ -30,7 +30,7 @@ microscope equipped therewith". It has 19 elements with spherical surfaces only.
 
 - Object at infinity.
 - Stop: surface 18.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
+- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
 - Field: not read here.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 

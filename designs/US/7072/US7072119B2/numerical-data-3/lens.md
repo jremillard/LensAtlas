@@ -30,7 +30,7 @@ is 45 to 1250 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
+- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
 - Field: not read here.
 - Image plane at the printed distance, the last thickness.
 

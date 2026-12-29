@@ -35,16 +35,17 @@ that the light really reaches, which makes this lens a good test of ray and asph
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
-- Asphere: z = (x²/R) / (1 + sqrt(1 - (k+1) x²/R²)) + A4 x⁴ + ... + A16 x¹⁶, where x is the
-  distance from the axis. k is the usual conic constant (0 is a sphere).
+- Asphere: z = (x²/R) / (1 + sqrt(1 - (1+K) x²/R²)) + A4 x⁴ + ... + A16 x¹⁶, where x is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
-- Object at infinity. Half field 40.25 degrees (2ω = 80.5).
-- Stop: surface 1, which lies 0.300 behind the vertex of the first lens. The thickness of
-  -0.300 is printed that way.
-- F-number 2.00, so the entrance pupil diameter is 3.362 / 2.00 = 1.681.
-- Image plane at the printed distance.
+- Object at infinity.
+- Stop: surface 1. It lies 0.300 behind the vertex of the first lens. The thickness of -0.300 is
+  printed that way.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.25 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -68,7 +69,7 @@ that the light really reaches, which makes this lens a good test of ray and asph
 
 Materials are index / Abbe number.
 
-| surface | k | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | -0.29068 | 1.7847E-02 | 3.5337E-02 | -3.2663E-02 | 9.4685E-04 | 5.4841E-02 | 6.4451E-02 | -1.5483E-01 |
 | 3 | 0 | 2.3349E-02 | -4.8761E-03 | 5.6790E-02 | 3.6658E-03 | -1.0053E-01 | -1.6407E-01 | 2.7579E-02 |

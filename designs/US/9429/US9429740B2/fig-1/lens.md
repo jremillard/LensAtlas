@@ -29,9 +29,9 @@ The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: surface 15.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | a1 | a2 | a3 | a4 | a5 |
@@ -92,3 +92,6 @@ Materials are index / Abbe number.
   printed value. The magnification is a rounded value.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
+- Surface 15 is the movable aperture BL of the patent, whose diameter changes. The other plane,
+  surface 7, is the inner image ZB. An image of the stop lies 40.50 in front of surface 1, in the
+  plane BLE.

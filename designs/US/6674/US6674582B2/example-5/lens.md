@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - magnification: 0.0333333 to 0.1
+- numerical_aperture: 0.25 to 0.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,16 +34,15 @@ The table gives 3 positions.
 
 - Object at a distance of 157.0375 from surface 1, the printed distance to the image.
 - Stop: surface 20.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Aperture: numerical aperture at the specimen, see the table.
+- Field: object heights up to 11.
 - Specimen: at the last surface, where the paraxial focus is.
 
-| position | magnification | d18 | d25 | d31 |
-|---|---|---|---|---|
-| 1 | 0.1 | 3.0614 | 14.7575 | 56.8364 |
-| 2 | 0.05 | 6.83529 | 7.8804 | 59.93961 |
-| 3 | 0.0333333 | 8.0932 | 1.0034 | 65.5587 |
+| position | magnification | d18 | d25 | d31 | numerical aperture | stop diameter |
+|---|---|---|---|---|---|---|
+| 1 | 0.1 | 3.0614 | 14.7575 | 56.8364 | 0.25 | 4.7882 |
+| 2 | 0.05 | 6.83529 | 7.8804 | 59.93961 | 0.4 | 7.6802 |
+| 3 | 0.0333333 | 8.0932 | 1.0034 | 65.5587 | 0.55 | 10.596 |
 
 The spaces d change between the positions. Their numbers are those of the patent.
 
@@ -109,3 +109,5 @@ Materials are index / Abbe number.
   here has them the right way.
 - The table was read by a program. The lens was only taken if the printed magnification follows from
   it, within 0.6 %.
+- The patent prints IH = 11 for the image height, 22 fields and the diameter of the stop for every
+  position. The numerical aperture is at the specimen, the side the light goes to here.

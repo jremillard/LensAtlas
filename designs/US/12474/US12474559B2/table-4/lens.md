@@ -36,7 +36,7 @@ objective. The liquid is not in the lens table here.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: not read here.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus at position 2. It is the focus
   in air, without a cover glass, which the table does not have.
 

@@ -50,7 +50,7 @@ the light by 90 degrees, so the camera sits beside the field.
   0), f4 (0.758, -2.688).
 - Object points in mm that belong to them, computed backwards from the image, |x| and y: f1 (0.000,
   -0.978), f2 (0.000, -20.985), f3 (7.575, -1.486), f4 (7.515, -21.757).
-- Wavelength: 0.5876 um. The patent names no other.
+- Wavelengths: 0.5876 um. The main one is 0.5876 um. The patent names no other.
 
 ## Prescription
 

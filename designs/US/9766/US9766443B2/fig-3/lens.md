@@ -30,9 +30,9 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: not given.
 - Specimen at the printed distance, the last thickness.
 
 | position | focal length | d5 | d8 |

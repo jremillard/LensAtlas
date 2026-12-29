@@ -44,7 +44,7 @@ light, so the middle of the light cone is blocked.
 - Fields, object height in mm as (x, y): (0, 104.03), (52, 104.03), (0, 100.03), (0, 108.03).
 - The middle of the light cone at the object is tilted, so that it meets the image at a right angle:
   its slope angle in y is about 5.9 deg.
-- Stop: the patent puts it at mirror 3, surface 8. Its size is not given.
+- Stop: surface 8, mirror 3, as the patent says. Its size is not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 

@@ -36,10 +36,11 @@ and 60.6 along its height, and both directions must focus on the same film.
 
 ## System
 
-- The screen is far away. Object at infinity.
-- Stop: not given. Use surface 12, in the middle of the objective. No expected value depends on it.
-- F-number 2 (aperture ratio 1:2) in both directions. The field is not given.
-- Film plane at the printed intercept length of 43.3.
+- Object at infinity. The screen is far away.
+- Stop: not given. Use surface 12. No expected value depends on it.
+- F-number 2 in both directions.
+- Field: not given.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,7 +57,7 @@ and 60.6 along its height, and both directions must focus on the same film.
 | 9 | 35.9 | 3.8 | 1.758 / 52.3 |  |
 | 10 | 55.5 | 2.2 | air |  |
 | 11 | -575.3 | 9.2 | 1.624 / 36.4 |  |
-| 12 | 18.8 | 6.1 | air | stop, assumed |
+| 12 | 18.8 | 6.1 | air | stop, assumed, in the middle of the objective |
 | 13 | -18.5 | 1.5 | 1.704 / 30.1 |  |
 | 14 | 70.7 | 1.7 | air |  |
 | 15 | 99.6 | 4.4 | 1.792 / 47.5 |  |

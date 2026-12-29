@@ -48,10 +48,10 @@ There are **15,308 lenses** from 3,986 sources.
 | **Microscopes and stereo microscopes** | 708 | 656 | 52 | 2 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 78 | 71 | 7 | 2 to 18 | 0.84 to 190 |
 | &emsp;objectives, NA 0.2 to 0.5 | 97 | 82 | 15 | 2 to 15 | 0.78 to 57 |
-| &emsp;objectives, NA 0.5 to 0.8 | 92 | 82 | 10 | 2 to 24 | 0.37 to 20 |
-| &emsp;objectives, NA 0.8 to 1 | 100 | 94 | 6 | 4 to 21 | 0.38 to 20 |
+| &emsp;objectives, NA 0.5 to 0.8 | 96 | 86 | 10 | 2 to 24 | 0.37 to 20 |
+| &emsp;objectives, NA 0.8 to 1 | 101 | 95 | 6 | 4 to 21 | 0.38 to 20 |
 | &emsp;objectives, NA 1 or more (immersion) | 116 | 107 | 9 | 4 to 27 | 1 to 17 |
-| &emsp;objectives, NA not given | 46 | 46 | 0 | 5 to 22 | 1 to 100 |
+| &emsp;objectives, NA not given | 41 | 41 | 0 | 5 to 20 | 1 to 100 |
 | &emsp;stereo microscope objectives | 34 | 34 | 0 | 4 to 12 | 30 to 300 |
 | &emsp;tube lenses | 43 | 43 | 0 | 2 to 8 | 100 to 360 |
 | &emsp;whole microscopes, objective with tube lens | 8 | 8 | 0 | 9 to 28 | 1.6 to 7.3 |

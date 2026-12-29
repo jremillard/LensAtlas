@@ -30,9 +30,9 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
-- Field: not read here.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
 | position | focal length | d1 | d2 | d3 |

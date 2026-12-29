@@ -31,16 +31,17 @@ of wavefront calculations.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Asphere: z = (r²/R) / (1 + sqrt(1 - (1+CC) r²/R²)) + AD r⁴ + AE r⁶.
+- Asphere: z = (r²/R) / (1 + sqrt(1 - (1+K) r²/R²)) + A4 r⁴ + A6 r⁶.
 
 ## System
 
-- Object at infinity. Field angles 0, 1.980 and 2.828 degrees. The patent calls them FOB 0, 0.7
-  and 1.
-- Stop: the front lens (surface 2 in the patent, surface 1 here).
-- Entrance pupil diameter 51.153538 (aperture radius 25.576769).
-- Wavelengths 4.3 (primary), 3.4 and 5.2 um, with weights 1, 0.5 and 0.5 for the MTF.
-- Image plane at the printed distance.
+- Object at infinity.
+- Stop: surface 1. It is surface 2 of the patent, the front lens.
+- Entrance pupil diameter 51.153538. The patent prints the radius, 25.576769.
+- Fields, field angle in deg, in y: 0, 1.98, 2.828. The patent calls them FOB 0, 0.7 and 1.
+- Wavelengths: 4.3, 3.4, 5.2 um. The main one is 4.3 um. For the MTF their weights are 1, 0.5 and
+  0.5.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -53,7 +54,7 @@ of wavefront calculations.
 | 5 | 39.525 | 5.0 | silicon | asphere |
 | 6 | 40.973 | 41.47915 | air | to the image |
 
-| surface | CC | AD | AE |
+| surface | K | A4 | A6 |
 |---|---|---|---|
 | 1 | -1.260288 | -2.10940E-08 | -4.82038E-11 |
 | 3 | -12.095072 | 2.05607E-07 | -3.62017E-11 |

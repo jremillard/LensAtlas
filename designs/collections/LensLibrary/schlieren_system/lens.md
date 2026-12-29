@@ -31,8 +31,7 @@ A schlieren imaging system with two concave mirrors.
 ## System
 
 - Object at a distance of 1524 from surface 1.
-- Stop: surface 2.
-- The stop, surface 2, has a fixed semi-diameter of 152 and sets the beam.
+- Stop: surface 2, diameter 304. It is fixed and sets the beam.
 - Fields, field angle in deg, in y: 0.
 - Wavelengths: 0.45, 0.55, 0.65 um. The main one is 0.55 um.
 - Image: surface 8, plane.

@@ -32,7 +32,7 @@ printed magnification is 15.5.
 
 - Object at infinity.
 - Stop: not read here. Use surface 1. No expected value depends on it.
-- Aperture: not read from the patent. No expected value depends on it. Use F/20 for drawings.
+- Aperture: not read here. No expected value depends on it. Use F/20 for drawings.
 - Field: not read here.
 - Image plane at the printed distance, the last thickness.
 

@@ -31,11 +31,10 @@ again, larger or smaller. The table gives 3 positions.
 
 ## System
 
-- Object distance: see the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not read here. No expected value depends on it. Use an entrance pupil of 1 mm for
-  drawings.
-- Field: not read here.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1 mm for drawings.
+- Field: not given.
 - Image plane: the last thickness is calculated, the paraxial image at position 1.
 
 | position | magnification | object distance | d12 | d17 | d19 |

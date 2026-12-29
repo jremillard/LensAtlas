@@ -125,12 +125,3 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 21.4406), `bf`
   (calculated 50.9534). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
-- The patent also prints these spaces for other positions, mostly close focus. Only the first column
-  is used here: d1 = 5, 218.818; d2 = 23.534, 38.506; d3 = 3.8, 222.116; d5 = 15.592, 51.336; d6 =
-  0.1, 77.033; d7 = 7.697, 43.19; d10 = 5.181, 129.546; d11 = 2.2, 318.127; d12 = 3.871, 97.742; d13
-  = 2.17, 515.815; d14 = 0.7, 86.505; d16 = 2, 56.665; d17 = 1.38, 38.814; d18 = 3.799, 47.058; d20
-  = 5.284, 73.576; d21 = 1.3, 467.06; d23 = 4.599, 64.719; d24 = 6.476, 280.545; d25 = 2.15, 44.031;
-  d26 = 0.1, 77.033; d27 = 11.912, 104.569; d28 = 0.1, 77.033; d29 = 2.2, 318.127; d30 = 4.979,
-  63.152; d31 = 2.25, 14624; d32 = 9.972, 84.356; d33 = 0.1, 77.033; d34 = 2.55, 88.905; d36 = 0.1,
-  77.033; d37 = 6.824, 84.019; d41 = 0.1, 77.033; d42 = 1.8, 220.862; d43 = 0.911, 72.073; d44 =
-  3.169, 128.877.
