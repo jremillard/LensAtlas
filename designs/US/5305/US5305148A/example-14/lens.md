@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact varifocal lens". It has 4 elements
-and 4 aspheric surfaces. The focal length is 39.33 to 67.8 mm at f/5.8 to 9.7, with a half field of
+and 2 aspheric surfaces. The focal length is 39.33 to 67.8 mm at f/5.8 to 9.7, with a half field of
 28.8 to 17.7 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -57,8 +57,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | infinity | 7.73 | air | stop |
 | 6 | -83.82 | 3 | 1.49171 / 57.4 | element 3 |
 | 7 | -34.7 | d7 | air | asphere |
-| 8 | -42.4 | 2 | 1.7859 / 44.2 | element 4, asphere |
-| 9 | 59.99 | d9 | air | asphere, to the image |
+| 8 | -42.4 | 2 | 1.7859 / 44.2 | element 4 |
+| 9 | 59.99 | d9 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,8 +66,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|
 | 1 | 0 | -2.079E-05 | -2.835E-08 | -4.861E-11 |
 | 7 | 0 | 2.627E-05 | 9.85E-08 | 3.187E-10 |
-| 8 | 0 | 2.672E-05 | 1.021E-07 | 3.187E-10 |
-| 9 | 0 | 2.704E-05 | 9.656E-08 | 4.303E-10 |
 
 ## Expected results
 
