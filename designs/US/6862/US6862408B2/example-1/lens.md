@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 3.76 to 6.512 mm, f/2.55 to 3.11
+# Zoom lens, 9 elements, 3.76 to 10.834 mm, f/2.55 to 4
 
 - lens: US6862408B2/example-1
 - source: US6862408B2
@@ -7,19 +7,19 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 3.76 to 6.512
-- f_number: 2.55 to 3.11
-- half_field_deg: not given
+- focal_length_mm: 3.76 to 10.834
+- f_number: 2.55 to 4
+- half_field_deg: 43.1 to 16.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 9 elements and 3
-aspheric surfaces. The focal length is 3.76 to 6.512 mm at f/2.55 to 3.11. The table gives 2
-positions.
+aspheric surfaces. The focal length is 3.76 to 10.834 mm at f/2.55 to 4, with a half field of 43.1
+to 16.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d16 |
 |---|---|---|---|---|---|---|
-| 1 | 3.76 | 2.55 | not given | 18.8 | 0.8 | 2.64 |
-| 2 | 6.512 | 3.11 | not given | 7.81 | 6.85 | 1.2 |
+| 1 | 3.76 | 2.55 | 43.1 | 18.8 | 0.8 | 2.64 |
+| 2 | 6.512 | 3.11 | 26.9 | 7.81 | 6.85 | 1.2 |
+| 3 | 10.834 | 4 | 16.5 | 1.8 | 14.09 | 0.75 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.76 | mm | 0.015 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 6.512 | mm | 0.026 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 10.834 | mm | 0.0433 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 10.7289). The
+  patent means something else, or the number was misread.

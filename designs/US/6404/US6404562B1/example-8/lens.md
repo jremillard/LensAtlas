@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.8 behind surface 8, as printed in the patent.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8.44 | mm | 0.0338 | printed | lens table of Example 8 in text.md |
 | f_2 | focal length | position 2 | 66.3 | mm | 0.265 | printed | lens table of Example 8 in text.md |
 | f_3 | focal length | position 3 | 110.6 | mm | 0.442 | printed | lens table of Example 8 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 75.68 | mm | 0.303 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
 

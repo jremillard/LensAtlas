@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 9.21 to 25.386 mm, f/2
+# Zoom lens, 12 elements, 9.21 to 71.921 mm, f/2
 
 - lens: US5870231A/embodiment-4
 - source: US5870231A
@@ -7,19 +7,19 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 9.21 to 25.386
+- focal_length_mm: 9.21 to 71.921
 - f_number: 2
-- half_field_deg: 24.91 to 8.93
+- half_field_deg: 24.91 to 3.12
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 12 elements with
-spherical surfaces only. The focal length is 9.21 to 25.386 mm at f/2, with a half field of 24.91 to
-8.93 degrees. The table gives 2 positions.
+spherical surfaces only. The focal length is 9.21 to 71.921 mm at f/2, with a half field of 24.91 to
+3.12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,8 +37,9 @@ spherical surfaces only. The focal length is 9.21 to 25.386 mm at f/2, with a ha
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9.2105 | 2 | 24.91 | 1.5 | 35.271 | 5.3885 | 6.600074 |
-| 2 | 25.3861 | 2 | 8.93 | 21.7937 | 14.9705 | 2.2668 | 9.228354 |
+| 1 | 9.2105 | 2 | 24.91 | 1.5 | 35.271 | 5.4748 | 6.59565 |
+| 2 | 25.3861 | 2 | 8.93 | 21.7937 | 14.9705 | 2.8561 | 9.218545 |
+| 3 | 71.9205 | 2 | 3.125 | 35.271 | 1.5 | 7.0388 | 5.032033 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,6 +82,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.2105 | mm | 0.0368 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 25.3861 | mm | 0.102 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 71.9205 | mm | 0.288 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +93,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints a second row for the space after surface 18, D3' = 5.3885, 2.2668 and 2.7842. It
+  is for a close object, whose distance is not in the table.
+- The patent prints D1 = 35.3710 for the longest focal length. This is a misprint for 35.2710: the
+  sum of D1 and D2 is constant.

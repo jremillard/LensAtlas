@@ -32,7 +32,7 @@ elements and one aspheric surface. The focal length is 100.006 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.6864 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -71,5 +71,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints this distance as the "position of focus" behind surface 6. The focus is not
+  there, so it is read as the place of the stop.
+- The back focus of 59.306 is a misprint for 54.306: the patent also prints the length of 100.067
+  from surface 1 to the image, and the table adds up to 45.761.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 54.3042). The
   patent means something else, or the number was misread.

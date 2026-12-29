@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 2.9 to 5.899 mm
+# Zoom lens, 5 elements, 2.9 to 5.899 mm, f/2.9 to 5.9
 
 - lens: US6088169A/embodiment-3
 - source: US6088169A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.9 to 5.899
-- f_number: not given
+- f_number: 2.9 to 5.9
 - half_field_deg: 34.6 to 18.7
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Wide-angle zoom lens". It has 5
-elements and 2 aspheric surfaces. The focal length is 2.9 to 5.899 mm, with a half field of 34.6 to
-18.7 degrees. The table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 2.9 to 5.899 mm at f/2.9 to 5.9, with a half
+field of 34.6 to 18.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ elements and 2 aspheric surfaces. The focal length is 2.9 to 5.899 mm, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 4.0712 behind surface 2, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 | d6 | d11 |
 |---|---|---|---|---|---|---|---|
-| 1 | 2.9 | not given | 34.6 | 9.4185 | 1.05 | 1.275 | 0.539133 |
-| 2 | 4.466 | not given | 22.1 | 6.366 | 3.5349 | 1.8426 | 0.539003 |
-| 3 | 5.899 | not given | 18.7 | 4.5862 | 3.2677 | 3.8896 | 0.538579 |
+| 1 | 2.9 | 2.9 | 34.6 | 9.4185 | 1.05 | 1.275 | 0.539133 |
+| 2 | 4.466 | 4.94 | 22.1 | 6.366 | 3.5349 | 1.8426 | 0.539003 |
+| 3 | 5.899 | 5.9 | 18.7 | 4.5862 | 3.2677 | 3.8896 | 0.538579 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints one distance from surface 2 to the stop, 4.0712, and does not say for which
+  position.

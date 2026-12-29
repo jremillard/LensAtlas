@@ -1,9 +1,9 @@
-# Zoom lens, 12 elements, 48.508 to 62.24 mm, f/1.8 to 2.2
+# Zoom projection lens, 12 elements, 48.508 to 62.24 mm, f/1.8 to 2.2
 
 - lens: US6285509B1/example-12
 - source: US6285509B1
 - example: Example 12, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and display apparatus having the
-same". It has 12 elements and 2 aspheric surfaces. The focal length is 48.508 to 62.24 mm at f/1.8
-to 2.2, with a half field of 13.05 to 10.45 degrees. The table gives 3 positions.
+A zoom projection lens by Canon Kabushiki Kaisha from the patent "Zoom lens and display apparatus
+having the same". It has 12 elements and 2 aspheric surfaces. The focal length is 48.508 to 62.24 mm
+at f/1.8 to 2.2, with a half field of 13.05 to 10.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -99,6 +99,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints no focal length for position 2.
+- The table of the spaces prints other focal lengths, 48.33, 56.32 and 62.80. They are the same as
+  for example 11, so they seem to be copied from there.
 - **Doubtful values:** a ray tracer gives other values than these: `f_1` (calculated 48.2777), `f_3`
   (calculated 61.8959). The patent means something else, or the number was misread.
-- The patent prints no focal length for position 2.

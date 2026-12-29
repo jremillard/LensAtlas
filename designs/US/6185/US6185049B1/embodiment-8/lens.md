@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 22.7 to 42.6 mm, f/5.9 to 9
+# Zoom lens, 5 elements, 22.7 to 63.7 mm, f/5.9 to 11.5
 
 - lens: US6185049B1/embodiment-8
 - source: US6185049B1
@@ -7,10 +7,10 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 22.7 to 42.6
-- f_number: 5.9 to 9
+- focal_length_mm: 22.7 to 63.7
+- f_number: 5.9 to 11.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 5 elements and 4
-aspheric surfaces. The focal length is 22.7 to 42.6 mm at f/5.9 to 9. The table gives 2 positions.
+aspheric surfaces. The focal length is 22.7 to 63.7 mm at f/5.9 to 11.5. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,13 +35,14 @@ aspheric surfaces. The focal length is 22.7 to 42.6 mm at f/5.9 to 9. The table 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 |
 |---|---|---|---|---|---|---|
 | 1 | 22.7 | 5.9 | not given | 2.116 | 7.799 | 6.999927 |
 | 2 | 42.6 | 9 | not given | 6.392 | 3.522 | 22.365983 |
+| 3 | 63.7 | 11.5 | not given | 8.235 | 1.68 | 38.383092 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 22.7 | mm | 0.0908 | printed | lens table of Embodiment 8 in text.md |
 | f_2 | focal length | position 2 | 42.6 | mm | 0.17 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 63.7 | mm | 0.255 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +88,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 6.370 for the third focal length, with the decimal point in the wrong place.

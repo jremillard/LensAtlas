@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: projection lens
 - elements: 4
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
@@ -48,19 +48,16 @@ It has 4 elements and 2 aspheric surfaces. The focal length is 100 mm at f/1.05.
 | 5 | 95 | 19.02 | 1.62 / 60.3 | element 3 |
 | 6 | -99.04 | 48.06 | air |  |
 | 7 | -42.09 | 3.45 | 1.491 / 57.8 | element 4, asphere |
-| 8 | infinity | 13.7195 | air | to the image |
+| 8 | infinity | 6.5 | air |  |
+| 9 | infinity | 10.35 | 1.536 / 50.7 | face plate |
+| 10 | infinity | 0.481212 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 | A6 | A7 | A8 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 0 | 0 | -4.5362E-07 | 0 | -1.2461E-10 | 0 | 9.068E-15 |
+| 1 | 0 | -4.5362E-07 | -1.2461E-10 | 9.068E-15 | 2.5549E-18 | -2.1343E-21 | 0 | 0 |
 | 7 | 0 | 3.0306E-06 | -7.3998E-09 | 1.1411E-11 | -7.5355E-15 | 1.9755E-18 | 4.1446E-27 | 2.3725E-31 |
-
-| surface | A10 | A12 |
-|---|---|---|
-| 1 | 2.5549E-18 | -2.1343E-21 |
-| 7 | 0 | 0 |
 
 ## Expected results
 

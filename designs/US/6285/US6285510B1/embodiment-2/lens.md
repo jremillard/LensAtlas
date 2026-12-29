@@ -31,13 +31,13 @@ spherical surfaces only. The focal length is 8.3 to 120.2 mm. The table gives 3 
 - Object at infinity.
 - Stop: surface 24.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d20 | d23 |
 |---|---|---|---|---|---|---|
 | 1 | 8.3 | not given | not given | 0.48 | 50.01 | 4.18 |
-| 2 | not given | not given | not given | 34.78 | 10.65 | 7.8 |
+| 2 | 33.2 | not given | not given | 34.78 | 12.09 | 7.8 |
 | 3 | 120.2 | not given | not given | 48.63 | 4.93 | 1.11 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.3 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 33.2 | mm | 0.133 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 120.2 | mm | 0.481 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
@@ -109,4 +110,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- The table prints two values for the space after surface 20 at the middle position, 10.65 (D20) and
+  12.09 (Dz). The second one is used: with it the length of the zoom part is the same at all
+  positions.

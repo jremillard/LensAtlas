@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 14.9 to 80.6 mm, f/2 to 3.5
+# Zoom lens, 18 elements, 14.861 to 80.593 mm, f/2 to 3.5
 
 - lens: US5978150A/embodiment-3
 - source: US5978150A
@@ -8,18 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 6
-- object: infinity
-- focal_length_mm: 14.9 to 80.6
+- object: finite
+- focal_length_mm: 14.861 to 80.593
 - f_number: 2 to 3.5
 - half_field_deg: 20.25 to 3.94
+- magnification: -0.02 to -0.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens". It has 18 elements with spherical
-surfaces only. The focal length is 14.9 to 80.6 mm at f/2 to 3.5, with a half field of 20.25 to 3.94
-degrees. The table gives 6 positions.
+surfaces only. The focal length is 14.861 to 80.593 mm at f/2 to 3.5, with a half field of 20.25 to
+3.94 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -29,21 +30,21 @@ degrees. The table gives 6 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 692.474 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d24 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.9 | 2 | 20.25 | 0.433 | 46.886 | 1.025 | 7.021 | 37.140046 |
-| 2 | not given | not given | not given | 3.79 | 41.511 | 3.588 | 6.476 | 36.96628 |
-| 3 | not given | not given | not given | 9.062 | 31.854 | 10.024 | 4.424 | 36.200051 |
-| 4 | not given | not given | not given | 13.681 | 22.718 | 15.348 | 3.618 | 34.565006 |
-| 5 | not given | not given | not given | 15.915 | 16.937 | 20.107 | 2.405 | 32.264255 |
-| 6 | 80.6 | 3.5 | 3.94 | 17.29 | 13.015 | 24.089 | 0.971 | 29.377726 |
+| 1 | 14.861 | 2 | 20.25 | 0.433 | 46.886 | 1.025 | 7.021 | 37.435 |
+| 2 | not given | not given | not given | 3.79 | 41.511 | 3.588 | 6.476 | 37.435 |
+| 3 | not given | not given | not given | 9.062 | 31.854 | 10.024 | 4.424 | 37.435 |
+| 4 | not given | not given | not given | 13.681 | 22.718 | 15.348 | 3.618 | 37.435 |
+| 5 | not given | not given | not given | 15.915 | 16.937 | 20.107 | 2.405 | 37.435 |
+| 6 | 80.593 | 3.5 | 3.94 | 17.29 | 13.015 | 24.089 | 0.971 | 37.435 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,8 +92,14 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 3 in text.md |
-| f_6 | focal length | position 6 | 80.6 | mm | 0.322 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 14.861 | mm | 0.0594 | printed | lens table of Embodiment 3 in text.md |
+| f_6 | focal length | position 6 | 80.593 | mm | 0.322 | printed | lens table of Embodiment 3 in text.md |
+| m_1 | magnification, absolute value, object at the given distance | position 1 | 0.02 |  | 0.0002 | printed | lens table of Embodiment 3 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 0.025 |  | 0.00025 | printed | lens table of Embodiment 3 in text.md |
+| m_3 | magnification, absolute value, object at the given distance | position 3 | 0.04 |  | 0.0004 | printed | lens table of Embodiment 3 in text.md |
+| m_4 | magnification, absolute value, object at the given distance | position 4 | 0.06 |  | 0.0006 | printed | lens table of Embodiment 3 in text.md |
+| m_5 | magnification, absolute value, object at the given distance | position 5 | 0.08 |  | 0.0008 | printed | lens table of Embodiment 3 in text.md |
+| m_6 | magnification, absolute value, object at the given distance | position 6 | 0.1 |  | 0.001 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -104,3 +111,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2 and 3 and 4 and 5.
+- The magnifications are printed for all six positions, the focal lengths only for the first and the
+  last.

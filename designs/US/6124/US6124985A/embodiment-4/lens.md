@@ -1,31 +1,33 @@
-# Zoom lens, 8 elements, 60.6 to 25.7 mm, f/3.8 to 1.6
+# Zoom lens, 8 elements, 60.69 to 25.69 mm, f/3 to 1.4
 
 - lens: US6124985A/embodiment-4
 - source: US6124985A
 - example: Embodiment 4, in text.md
 - type: zoom lens
 - elements: 8
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
-- focal_length_mm: 60.6 to 25.7
-- f_number: 3.8 to 1.6
-- half_field_deg: 14 to 14.4
+- focal_length_mm: 60.69 to 25.69
+- f_number: 3 to 1.4
+- half_field_deg: 14.1 to 15.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom magnifier". It has 8
-elements with spherical surfaces only. The focal length is 60.6 to 25.7 mm at f/3.8 to 1.6, with a
-half field of 14 to 14.4 degrees. The table gives 2 positions.
+elements and 2 aspheric surfaces. The focal length is 60.69 to 25.69 mm at f/3 to 1.4, with a half
+field of 14.1 to 15.4 degrees. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -37,8 +39,8 @@ half field of 14 to 14.4 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d2 | d6 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 60.6 | 3.8 | 14 | 22.76 | 2 | 35.929259 |
-| 2 | 25.7 | 1.6 | 14.4 | 4.72 | 20.04 | 33.546572 |
+| 1 | 60.69 | 3 | 14.1 | 22.87 | 2.56 | 35.612444 |
+| 2 | 25.69 | 1.4 | 15.4 | 10.09 | 15.34 | 32.965625 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,32 +48,37 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 35.662 | 3.7 | 1.60311 / 60.7 | element 1 |
-| 2 | 379.4 | d2 | air |  |
-| 3 | -238.662 | 1.5 | 1.804 / 46.6 | element 2 |
-| 4 | 35.885 | 3.72 | air |  |
-| 5 | -23.956 | 1.5 | 1.49176 / 57.4 | element 3 |
-| 6 | infinity | d6 | air |  |
-| 7 | 132.519 | 3.5 | 1.49176 / 57.4 | element 4 |
-| 8 | -92.684 | 0.2 | air |  |
-| 9 | 96.933 | 7 | 1.6516 / 58.5 | element 5 |
-| 10 | -80.683 | 0.2 | air |  |
-| 11 | 524.14 | 3.5 | 1.80518 / 25.4 | element 6 |
-| 12 | 46.07 | 11 | 1.6516 / 58.5 | element 7 |
-| 13 | -53.018 | 0.2 | air |  |
-| 14 | 102.35 | 6 | 1.48749 / 70.2 | element 8 |
-| 15 | -87.1 | d15 | air | to the image |
+| 1 | 43.45 | 3.5 | 1.51633 / 64.1 | element 1 |
+| 2 | -65.106 | d2 | air |  |
+| 3 | -16.5 | 1.5 | 1.744 / 44.8 | element 2 |
+| 4 | 84.318 | 0.9 | air |  |
+| 5 | -65.806 | 1.5 | 1.49176 / 57.4 | element 3, asphere |
+| 6 | 90 | d6 | air |  |
+| 7 | infinity | 4 | 1.49176 / 57.4 | element 4 |
+| 8 | -48.357 | 0.1 | air | asphere |
+| 9 | 216.203 | 8 | 1.51633 / 64.1 | element 5 |
+| 10 | -42.6 | 0.1 | air |  |
+| 11 | 197.685 | 3.5 | 1.78472 / 25.7 | element 6 |
+| 12 | 45 | 12.9 | 1.62041 / 60.3 | element 7 |
+| 13 | -45 | 0.1 | air |  |
+| 14 | 45 | 6.5 | 1.51633 / 64.1 | element 8 |
+| 15 | 360 | d15 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 5 | 0 | 4.377E-05 | 2.15E-08 |
+| 8 | 0 | 9.887E-06 | 4.83E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 60.6 | mm | 0.242 | printed | lens table of Embodiment 4 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 35.92 | mm | 0.144 | printed | lens table of Embodiment 4 in text.md |
-| f_2 | focal length | position 2 | 25.7 | mm | 0.103 | printed | lens table of Embodiment 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 33.54 | mm | 0.134 | printed | lens table of Embodiment 4 in text.md |
+| f_1 | focal length | position 1 | 60.69 | mm | 0.243 | printed | lens table of Embodiment 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 35.61 | mm | 0.142 | printed | lens table of Embodiment 4 in text.md |
+| f_2 | focal length | position 2 | 25.69 | mm | 0.103 | printed | lens table of Embodiment 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 32.97 | mm | 0.132 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 

@@ -1,9 +1,9 @@
-# Zoom lens, 12 elements, 100 to 158.97 mm, f/2.3 to 3
+# Zoom projection lens, 12 elements, 100 to 158.97 mm, f/2.3 to 3
 
 - lens: US6285509B1/example-2
 - source: US6285509B1
 - example: Example 2, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and display apparatus having the
-same". It has 12 elements with spherical surfaces only. The focal length is 100 to 158.97 mm at
-f/2.3 to 3, with a half field of 25.25 to 16.15 degrees. The table gives 3 positions.
+A zoom projection lens by Canon Kabushiki Kaisha from the patent "Zoom lens and display apparatus
+having the same". It has 12 elements with spherical surfaces only. The focal length is 100 to 158.97
+mm at f/2.3 to 3, with a half field of 25.25 to 16.15 degrees. The table gives 3 positions.
 
 ## Conventions
 

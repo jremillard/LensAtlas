@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.57 to 147.7
 - f_number: 2.23 to 2.84
-- half_field_deg: not given
+- half_field_deg: 37.9 to 1.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens for television camera". It
-has 25 elements and one aspheric surface. The focal length is 7.57 to 147.7 mm at f/2.23 to 2.84.
-The table gives 3 positions.
+has 25 elements and one aspheric surface. The focal length is 7.57 to 147.7 mm at f/2.23 to 2.84,
+with a half field of 37.9 to 1.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -36,14 +36,14 @@ The table gives 3 positions.
 - Stop: surface 30.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d18 | d24 | d26 | d29 | d50 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.57 | 2.23 | not given | 1.63 | 3.66 | 65.09 | 10.05 | 10.842272 |
+| 1 | 7.57 | 2.23 | 37.9 | 1.63 | 3.66 | 65.09 | 10.05 | 10.842272 |
 | 2 | not given | not given | not given | 46.72 | 3.46 | 14.93 | 15.32 | 10.847604 |
-| 3 | 147.7 | 2.84 | not given | 67.91 | 3.25 | 7.35 | 1.92 | 10.873639 |
+| 3 | 147.7 | 2.84 | 1.9 | 67.91 | 3.25 | 7.35 | 1.92 | 10.873639 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

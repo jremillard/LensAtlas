@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24 to 32
 - f_number: 9.6 to 11.04
-- half_field_deg: 42.05
+- half_field_deg: 42.05 to 34.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens system". It has 2 elements
 and 2 aspheric surfaces. The focal length is 24 to 32 mm at f/9.6 to 11.04, with a half field of
-42.05 degrees. The table gives 3 positions.
+42.05 to 34.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,17 +32,16 @@ and 2 aspheric surfaces. The focal length is 24 to 32 mm at f/9.6 to 11.04, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: 0.7 behind surface 4, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 |
 |---|---|---|---|---|---|
 | 1 | 24 | 9.6 | 42.05 | 5.648 | 22.260108 |
-| 2 | not given | not given | not given | 3.473 | 24.149663 |
-| 3 | 32 | 11.04 | not given | 1.5 | 26.435054 |
+| 2 | 37.62 | 11.08 | 38.05 | 3.473 | 24.149663 |
+| 3 | 32 | 11.04 | 34.05 | 1.5 | 26.435054 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,6 +67,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 24 | mm | 0.096 | printed | lens table of Table III in text.md |
 | f_3 | focal length | position 3 | 32 | mm | 0.128 | printed | lens table of Table III in text.md |
+| f_2 | focal length | position 2 | 37.62 | mm | 0.15 | printed | lens table of Table III in text.md |
+| bf_1 | paraxial focus from the last surface with power | position 1 | 22.27 | mm | 0.0891 | printed | lens table of Table III in text.md |
+| bf_2 | paraxial focus from the last surface with power | position 2 | 24.16 | mm | 0.0966 | printed | lens table of Table III in text.md |
+| bf_3 | paraxial focus from the last surface with power | position 3 | 26.44 | mm | 0.106 | printed | lens table of Table III in text.md |
 
 ## Printed but not compared
 
@@ -78,4 +81,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- The patent says that the stop is approximately 0.7 mm behind surface 4.
+- The focal length of position 2 is a misprint in the patent, 37.62 for about 27.62.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 27.6125). The
+  patent means something else, or the number was misread.

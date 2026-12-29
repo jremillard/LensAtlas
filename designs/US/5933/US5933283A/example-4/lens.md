@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 10
 - f_number: 1.84 to 2.64
-- half_field_deg: 30.8
+- half_field_deg: 30.8 to 3.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 10 elements and 3 aspheric
-surfaces. The focal length is 1 to 10 mm at f/1.84 to 2.64, with a half field of 30.8 degrees. The
-table gives 3 positions.
+surfaces. The focal length is 1 to 10 mm at f/1.84 to 2.64, with a half field of 30.8 to 3.4
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ table gives 3 positions.
 - Stop: surface 13.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.84 | 30.8 | 0.17 | 2.45 | 1.48 | 0.794886 |
-| 2 | 5.04 | not given | not given | 2.01 | 0.62 | 0.55 | 1.743666 |
-| 3 | 10 | 2.64 | not given | 2.53 | 0.1 | 1.48 | 0.837558 |
+| 1 | 1 | 1.84 | 30.8 | 0.17 | 2.45 | 1.48 | 0.794607 |
+| 2 | 5.04 | not given | not given | 2.01 | 0.62 | 0.55 | 1.736594 |
+| 3 | 10 | 2.64 | 3.4 | 2.53 | 0.1 | 1.48 | 0.809781 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 11.98 | 0.17 | 1.92286 / 20.9 | element 1 |
 | 2 | 4.18 | 1.1 | 1.78589 / 44.2 | element 2 |
-| 3 | -19.421 | 0 | air |  |
+| 3 | -19.421 | 0.04 | air |  |
 | 4 | 3 | 0.55 | 1.77249 / 49.6 | element 3 |
 | 5 | 6.278 | d5 | air |  |
 | 6 | 5.431 | 0.12 | 1.88299 / 40.8 | element 4 |
@@ -96,5 +96,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 5.01691), `f_3`
-  (calculated 9.93117). The patent means something else, or the number was misread.

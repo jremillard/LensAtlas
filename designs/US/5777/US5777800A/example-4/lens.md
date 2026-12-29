@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -64,8 +64,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | -0.91062 | -5.7532E-05 | -8.7331E-07 | -6.7835E-09 | -3.7412E-11 | 3.0056E-13 |
-| 4 | 0.30423 | 1.2343E-05 | -5.7869E-07 | -2.8616E-09 | -3.7412E-11 | 3.0056E-13 |
+| 3 | -0.91062 | -5.7532E-05 | -8.7331E-07 | -6.7835E-09 | 0 | 0 |
+| 4 | 0.30423 | 1.2343E-05 | -5.7869E-07 | -2.8616E-09 | 0 | 0 |
 | 7 | -0.93419 | 5.2532E-05 | 2.1826E-07 | -4.2841E-10 | -3.7412E-11 | 3.0056E-13 |
 | 8 | 0.00041989 | -1.9871E-06 | 3.3377E-08 | -1.9432E-09 | -1.2764E-11 | -6.3404E-14 |
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the aperture stop is on the image side of the first lens group and moves
+  with it, but prints no distance.

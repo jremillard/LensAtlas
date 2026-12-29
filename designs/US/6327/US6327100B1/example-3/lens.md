@@ -83,6 +83,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 38.9 | mm | 0.156 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 68 | mm | 0.272 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 131 | mm | 0.524 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.56 | mm | 0.0302 | printed | lens table of Example 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 23.19 | mm | 0.0928 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 55.88 | mm | 0.224 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 3.19 for the second image distance and 8.0 for the second focal length in the
+  heading. The first digits are missing: the table of the spaces has 68.0.

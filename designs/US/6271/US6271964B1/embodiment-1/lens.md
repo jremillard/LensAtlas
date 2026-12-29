@@ -68,3 +68,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- In use the object is 156.12 in front of surface 1, as printed. That is the front focus, so the
+  light leaves the lens parallel.
+- Behind the lens are two stops of 16 diameter, one for each side of the binocular, 13.5 beside the
+  axis. The patent does not print their distance from the lens.

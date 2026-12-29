@@ -1,25 +1,25 @@
-# Zoom lens, 6 elements, 5.01 to 10.01 mm, f/2.8 to 3.3
+# Zoom lens, 6 elements, 5.01 to 15 mm, f/2.8 to 3.7
 
 - lens: US6069743A/example-10
 - source: US6069743A
 - example: Example 10, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.01 to 10.01
-- f_number: 2.8 to 3.3
-- half_field_deg: 31.4 to 17
+- focal_length_mm: 5.01 to 15
+- f_number: 2.8 to 3.7
+- half_field_deg: 31.4 to 11.55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements and 5
-aspheric surfaces. The focal length is 5.01 to 10.01 mm at f/2.8 to 3.3, with a half field of 31.4
-to 17 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 5.01 to 15 mm at f/2.8 to 3.7, with a half field of 31.4 to
+11.55 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ to 17 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d8 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 5.01 | 2.8 | 31.4 | 0.61 | 11.061 | 4.658 | 1.076 | 3.73 | 1.01308 |
-| 2 | 10.01 | 3.3 | 17 | 7.58 | 3.944 | 2.48 | 2.361 | 4.72 | 1.049548 |
+| 1 | 5.01 | 2.8 | 31.4 | 0.61 | 11.061 | 4.658 | 1.076 | 3.73 | 1.001681 |
+| 2 | 10.01 | 3.3 | 17 | 7.58 | 3.944 | 2.48 | 2.361 | 4.72 | 1.004268 |
+| 3 | 15 | 3.7 | 11.55 | 10.811 | 0.8 | 0.8 | 3.319 | 5.45 | 0.996624 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -48,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 20.681757 | 0 | air | asphere |
+| 1 | 20.681757 | 0 | 1001 / -3.45 | diffractive layer, asphere |
 | 2 | 20.681952 | 2.9 | 1.694 / 56.29 | element 1, asphere |
 | 3 | 161.088 | d3 | air |  |
 | 4 | 73.4 | 0.75 | 1.7725 / 49.6 | element 2 |
@@ -81,6 +82,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.01 | mm | 0.02 | printed | lens table of Example 10 in text.md |
 | f_2 | focal length | position 2 | 10.01 | mm | 0.04 | printed | lens table of Example 10 in text.md |
+| f_3 | focal length | position 3 | 15 | mm | 0.06 | printed | lens table of Example 10 in text.md |
 
 ## Printed but not compared
 
@@ -91,5 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 9.92718). The
-  patent means something else, or the number was misread.
+- The patent describes the diffractive surface as a thin layer with the index 1001 and the Abbe
+  number -3.45, whose two faces have nearly the same radius. The layer is in the table as printed.

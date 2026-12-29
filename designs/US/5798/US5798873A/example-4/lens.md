@@ -41,7 +41,7 @@ one aspheric surface. The focal length is 39.1 to 74.49 mm at f/4.66 to 8.88, wi
 | position | focal length | F-number | half field (deg) | d9 | d13 |
 |---|---|---|---|---|---|
 | 1 | 39.1 | 4.66 | 28.95 | 9.04 | 11.968121 |
-| 2 | not given | not given | not given | 6.82 | 18.38489 |
+| 2 | 50.23 | not given | not given | 6.82 | 18.38489 |
 | 3 | 74.49 | 8.88 | 16.2 | 2.13 | 44.200703 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.1 | mm | 0.156 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 74.49 | mm | 0.298 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 50.23 | mm | 0.201 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -86,4 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 46.0766). The
+  patent means something else, or the number was misread.
