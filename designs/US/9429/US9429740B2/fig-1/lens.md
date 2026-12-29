@@ -30,8 +30,8 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- Aperture: not given. No expected value depends on it. Use F/20 for drawings.
-- Field: not given.
+- Aperture: an entrance pupil diameter of 20 at the strongest magnification.
+- Field: image heights up to 5.5.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | a1 | a2 | a3 | a4 | a5 |
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Distance to the image: the paraxial focus is at 12.334, 13.765, 15.743, printed is 15.62.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -95,3 +95,6 @@ Materials are index / Abbe number.
 - Surface 15 is the movable aperture BL of the patent, whose diameter changes. The other plane,
   surface 7, is the inner image ZB. An image of the stop lies 40.50 in front of surface 1, in the
   plane BLE.
+- Field: the text says that the image has a diameter of at least 11.
+- Aperture: the text prints 20 as the largest diameter in the plane BLE, where the image of the stop
+  is.

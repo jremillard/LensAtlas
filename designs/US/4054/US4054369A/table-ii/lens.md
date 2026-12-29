@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Distance from the object plane to the first surface: 4.94.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

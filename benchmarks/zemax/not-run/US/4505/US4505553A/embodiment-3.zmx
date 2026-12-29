@@ -5,24 +5,22 @@ NOTE 0 US4505553A, Embodiment 3
 NOTE 0 Lens data from LensAtlas, designs/US/4505/US4505553A/embodiment-3/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 0.125 0
+ENPD 1.86 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 2 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0.05509 0.0787 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -72,34 +70,34 @@ SURF 1
   CURV -4.2887163871853151E-01 0 0 0 0 ""
   DISZ 0.9809
   GLAS ___BLANK 1 0 1.752 45 0 0 0 0 0 0
-  DIAM 0.0625 0 0 0 1 ""
+  DIAM 0.93 0 0 0 1 ""
 SURF 2
   COMM element 2, patent surface 16
   TYPE STANDARD
   CURV 4.6168051708217916E-01 0 0 0 0 ""
   DISZ 1.0563
   GLAS ___BLANK 1 0 1.84666 23.88 0 0 0 0 0 0
-  DIAM 0.0738126 0 0 0 1 ""
+  DIAM 1.21215 0 0 0 1 ""
 SURF 3
   COMM patent surface 15
   TYPE STANDARD
   CURV -6.2137273664980681E-02 0 0 0 0 ""
   DISZ 1.1483
-  DIAM 0.0834847 0 0 0 1 ""
+  DIAM 1.29595 0 0 0 1 ""
 SURF 4
   COMM element 3, patent surface 14
   TYPE STANDARD
   CURV 8.5096533507611032E-03 0 0 0 0 ""
   DISZ 0.4695
   GLAS ___BLANK 1 0 1.71852 33.5 0 0 0 0 0 0
-  DIAM 0.0978887 0 0 0 1 ""
+  DIAM 1.50975 0 0 0 1 ""
 SURF 5
   COMM element 4, patent surface 13
   TYPE STANDARD
   CURV 3.5092644581695676E-01 0 0 0 0 ""
   DISZ 2.6153
   GLAS ___BLANK 1 0 1.43389 95.15 0 0 0 0 0 0
-  DIAM 0.101163 0 0 0 1 ""
+  DIAM 1.6014 0 0 0 1 ""
 SURF 6
   COMM patent surface 12
   TYPE STANDARD

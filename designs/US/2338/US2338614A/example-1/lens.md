@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4.5
-- half_field_deg: not given
+- half_field_deg: 25
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +31,7 @@ length is 100 mm at f/4.5.
 - Object at infinity.
 - Stop: 3.2 behind surface 4, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -74,3 +74,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 100.978), `bf`
   (calculated 90.2219). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
+- Field: the plots of the patent are labelled up to this angle.

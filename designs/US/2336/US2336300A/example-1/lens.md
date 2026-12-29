@@ -31,7 +31,7 @@ length is 100 mm at f/2.7.
 - Object at infinity.
 - Stop: 5.7 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 100.413), `bf`
   (calculated 73.7833). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
+- Field: the text only says that lenses of this kind cover about 25 degrees or more from the axis.

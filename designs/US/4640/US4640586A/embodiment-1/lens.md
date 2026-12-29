@@ -32,8 +32,8 @@ binocular stereomicroscope". It has 4 elements with spherical surfaces only. The
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
-- Field: not given.
+- Entrance pupil diameter 18.
+- Field: image heights up to 16.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,9 +59,13 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to this height. They are traced towards the
+  specimen, as here.
+- Aperture: it is 2 × focal length × numerical aperture, with the numerical aperture of 0.09 at the
+  plots of the patent.

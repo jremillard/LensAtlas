@@ -32,18 +32,17 @@ There are **15,308 lenses** from 3,986 sources.
 | &emsp;6x to 12x | 662 | 2 | 660 | 5 to 34 | 1 to 968 |
 | &emsp;over 12x | 823 | 117 | 706 | 7 to 37 | 1 to 2,945 |
 | **Camera lenses, normal field** | 2,212 | 873 | 1,339 | 2 to 45 | 0.19 to 1,219 |
-| &emsp;F-number not given | 185 | 64 | 121 | 2 to 17 | 0.5 to 125 |
-| &emsp;f/2 or faster | 936 | 370 | 566 | 2 to 32 | 0.95 to 300 |
-| &emsp;f/2 to f/4 | 932 | 322 | 610 | 2 to 37 | 0.19 to 392 |
-| &emsp;slower than f/4 | 159 | 117 | 42 | 2 to 45 | 1 to 1,219 |
+| &emsp;F-number not given | 172 | 51 | 121 | 2 to 17 | 0.5 to 125 |
+| &emsp;f/2 or faster | 942 | 376 | 566 | 2 to 32 | 0.95 to 300 |
+| &emsp;f/2 to f/4 | 938 | 328 | 610 | 2 to 37 | 0.19 to 392 |
+| &emsp;slower than f/4 | 160 | 118 | 42 | 2 to 45 | 1 to 1,219 |
 | **Wide-angle and fisheye** | 2,301 | 200 | 2,101 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,320 | 47 | 1,273 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 981 | 153 | 828 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 502 | 305 | 197 | 2 to 27 | 1 to 1,180 |
-| &emsp;F-number not given | 2 | 2 | 0 | 6 to 7 | 100 |
-| &emsp;f/2 or faster | 50 | 44 | 6 | 3 to 17 | 1 to 295 |
+| &emsp;f/2 or faster | 51 | 45 | 6 | 3 to 17 | 1 to 295 |
 | &emsp;f/2 to f/4 | 293 | 140 | 153 | 3 to 26 | 1 to 588 |
-| &emsp;slower than f/4 | 157 | 119 | 38 | 2 to 27 | 1 to 1,180 |
+| &emsp;slower than f/4 | 158 | 120 | 38 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 209 | 10 | 199 | 2 to 14 | 0.43 to 190 |
 | **Microscopes and stereo microscopes** | 708 | 656 | 52 | 2 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 78 | 71 | 7 | 2 to 18 | 0.84 to 190 |
@@ -129,7 +128,7 @@ Matching values by kind of lens:
 | spheres only | 8173 of 8774 | 8171 of 8774 |
 | aspheres | 59829 of 65450 | 60249 of 65450 |
 | several zoom or focus positions | 27200 of 30196 | 27214 of 30196 |
-| a field of 90 degrees or more | 14770 of 16112 | 14801 of 16112 |
+| a field of 90 degrees or more | 14777 of 16120 | 14808 of 16120 |
 | cylinders or toroids | 13 of 15 | 13 of 15 |
 | diffractive surfaces or gratings | 93 of 95 | 49 of 91 |
 | gradient index | 6 of 8 | not supported |

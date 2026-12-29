@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 22
 - f_number: 3
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ elements and 2 aspheric surfaces. The focal length is 22 mm at f/3.
 - Object at infinity.
 - Stop: surface 22, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 14.45.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -102,7 +101,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -125,3 +124,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 21.4406), `bf`
   (calculated 50.9534). A number in the table or the printed value may be misprinted, or it is
   rounded differently.
+- Field: the text prints this maximum image height.

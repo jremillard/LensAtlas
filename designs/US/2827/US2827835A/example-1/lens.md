@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 1.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
@@ -30,8 +30,8 @@ surface". It has 6 elements with spherical surfaces only. The focal length is 10
 
 - Object at infinity.
 - Stop: 73.4 behind surface 3, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -69,3 +69,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 9: 1.8037 here, 1.79952 there.
+- Aperture: the drawing of the patent is labelled with this F-number.

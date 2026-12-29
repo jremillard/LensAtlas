@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 9.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +31,7 @@ long focus". It has 5 elements with spherical surfaces only. The focal length is
 - Object at infinity.
 - Stop: 5 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 9.05 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -70,3 +70,4 @@ Materials are index / Abbe number.
 - The printed focal length does not follow from the printed table, which gives 100.01. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
 - The Zemax file is 1.35 times as large as the lens in the patent.
+- Field: the plots of the patent are labelled up to this angle.

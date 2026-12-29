@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 100
 - f_number: 5.2
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +30,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/5.2.
 - Object at a distance of 277.72586 from surface 1.
 - Stop: 7.37553 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 35.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,7 +63,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -73,3 +72,4 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The
   printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this height.

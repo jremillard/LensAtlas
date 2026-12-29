@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   and the cover glass has the index 1.49108. So its specimen is not in the focal plane.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to an image height of 9, but the table is scaled to
+  a focal length of 1 and the patent does not print the real one.

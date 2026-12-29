@@ -32,7 +32,7 @@ f/1.51 to 1.72, with a half field of 28.8 to 24.3 degrees. The table gives 3 pos
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the last thickness is the calculated paraxial image of the object.

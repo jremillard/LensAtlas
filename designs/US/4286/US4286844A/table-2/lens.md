@@ -76,3 +76,4 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   focal length, and the astigmatism at 45 degrees changes very fast with it.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.
 - A second AI compared the numbers with the source and corrected: F-number, which the patent does not give.
+- Aperture: the text only says that the picture is sharp up to F/4.

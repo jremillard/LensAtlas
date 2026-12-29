@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 20
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +32,7 @@ f/2.8.
 - Object at infinity.
 - Stop: 11.66 behind surface 2, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 20 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -69,3 +69,4 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 5: 1.60323 here, 1.63775 there.
 - The distance is longer than the space because the stop of the Zemax file is a plane 3.06 behind
   the vertex of surface 3. A real diaphragm stands in the air space.
+- Field: the plots of the patent are labelled up to this angle.

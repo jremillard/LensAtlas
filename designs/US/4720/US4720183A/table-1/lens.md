@@ -30,7 +30,7 @@ with a half field of 45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 45.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

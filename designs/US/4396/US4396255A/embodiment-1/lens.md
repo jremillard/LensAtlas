@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +30,8 @@ has 6 elements with spherical surfaces only. The focal length is 1 mm.
 
 - Object at infinity.
 - Stop: 0.116 behind surface 6, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -71,3 +71,5 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 40 times as large as the lens in the patent.
+- Field: the plots of the patent are labelled up to this angle.
+- Aperture: the plots of the patent are labelled with this F-number.

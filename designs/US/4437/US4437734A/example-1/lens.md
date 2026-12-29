@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 121.168
 - f_number: 4
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ A camera lens by Nippon Kogaku K.K. from the patent "Lenses capable of close-up 
 - Object at infinity.
 - Stop: 34.608 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -77,3 +76,4 @@ Materials are index / Abbe number.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d5 = 0.925, 16.141, 31.167; d8 = 36.408, 21.192, 6.166.
 - The patent has the diaphragm 1.8 in front of surface 9.
+- Field: the plots of the patent are labelled up to this height.

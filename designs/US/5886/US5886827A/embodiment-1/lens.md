@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 2
 - numerical_aperture: 1.25
+- half_field_deg: 1.24
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -34,7 +35,7 @@ magnification is 100.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.9999.
-- Field: not given.
+- Half field: 1.24 degrees.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,7 +74,7 @@ Materials are index / Abbe number.
 
 - Magnification 100: not a property of the lens alone, because it depends on the tube length or tube
   lens.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -85,3 +86,4 @@ Materials are index / Abbe number.
 - The table was read by an AI from the page images of the PDF. The printed values were calculated
   from it with a separate paraxial program. A second AI then compared this file with the patent.
 - Stop: the drawing has it between the lens groups I and II.
+- Field: the plots of the patent are labelled up to this angle.

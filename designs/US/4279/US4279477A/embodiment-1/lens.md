@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 - Magnification 10: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.4 gives an RMS wavefront error of 0.053
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
+- Field: the plots of the patent are labelled up to an image height of 10.5, but the table is scaled
+  to a focal length of 1 and the patent does not print the real one.

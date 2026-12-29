@@ -31,7 +31,7 @@ is 54 to 864 mm. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Aperture: see the table.
-- Field: not given.
+- Field: image heights up to 11.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | entrance pupil diameter | d5 | d10 | d13 | d18 |
@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -102,3 +102,4 @@ Materials are index / Abbe number.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
 - Aperture: the patent prints the numerical aperture on the side of the image: 0.03, 0.025, 0.01273.
+- Field: the plots of the patent are labelled up to this height.

@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 ## Printed but not compared
 
 - Magnification 10.6: not compared, only the focal length is.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

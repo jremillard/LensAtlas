@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 104
 - f_number: 2.88
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +30,7 @@ spherical surfaces only. The focal length is 104 mm at f/2.88.
 - Object at infinity.
 - Stop: 21.449 behind surface 13, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +75,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -86,3 +85,4 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: thickness of surface 6: 0.2601 here, 0.3101 there.
+- Field: the plots of the patent are labelled up to this height.

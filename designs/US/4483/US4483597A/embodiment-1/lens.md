@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 2
 - half_field_deg: 5.1
 - wavelength_um: 0.5876
 - reading: program
@@ -31,7 +31,7 @@ field of 5.1 degrees.
 
 - Object at infinity.
 - Stop: 23.5 behind surface 8, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 5.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 2 times as large as the lens in the patent.
+- Aperture: the plots of the patent are labelled with this F-number.

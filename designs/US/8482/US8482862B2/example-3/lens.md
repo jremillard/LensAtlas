@@ -31,7 +31,7 @@ patent the focal length is 63 to 1000 mm. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Aperture: see the table.
-- Field: not given.
+- Field: image heights up to 11.
 - Image plane: the last thickness is calculated, the paraxial focus at position 1.
 
 | position | focal length | F-number | d5 | d10 | d11 | d16 |
@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -94,3 +94,4 @@ Materials are index / Abbe number.
   are the imaging lens.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent are labelled up to this height.

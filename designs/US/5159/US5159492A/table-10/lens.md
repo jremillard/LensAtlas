@@ -63,7 +63,7 @@ Materials are given by their index.
 
 - Magnification 2: not a property of the lens alone, because it depends on the tube length or tube
   lens.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

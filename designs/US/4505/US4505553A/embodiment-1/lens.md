@@ -33,8 +33,8 @@ A microscope objective by Olympus Optical Co., Ltd. from the patent "Microscope 
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
-- Field: not given.
+- Entrance pupil diameter 1.9.
+- Field: image heights up to 0.0787.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,10 +74,13 @@ Materials are index / Abbe number.
   from the axis can focus at another place.
 - Magnification 100: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
-- Aperture: the patent only says that the numerical aperture is larger than 0.9.
+- Field: the plots of the patent are labelled up to an image height of 7.87 in units of the focal
+  length, at a magnification of 100, and the light is traced backwards here.
+- Aperture: it is 2 × focal length × numerical aperture, with the numerical aperture of 0.95 at the
+  plots of the patent.

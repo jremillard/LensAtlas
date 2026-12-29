@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 167.3 mm at f/4.4, wi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.25 degrees.
 - Image plane at the printed distance, the last thickness.

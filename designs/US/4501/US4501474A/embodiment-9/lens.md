@@ -68,10 +68,12 @@ Materials are index / Abbe number.
 
 - Magnification 2.5: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The patent gives no working distance and no cover glass for this lens.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of the patent end at 0.16, without saying of what. The text only says that image
+  heights of 13 or more are sharp.

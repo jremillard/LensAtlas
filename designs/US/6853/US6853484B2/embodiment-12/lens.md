@@ -61,9 +61,13 @@ Materials are index / Abbe number.
 - Distance of 159.616 after the last surface: the paraxial focus is at 158.8. The specimen of the
   patent need not be in the focal plane, because the image can be at a finite distance, and rays far
   from the axis can focus at another place.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the patent prints 10 as the height of the intermediate image, which is the object of this
+  lens in the microscope. Here the light comes parallel from that side, so it is no field height.
+- Aperture: the patent prints a numerical aperture of 0.04 on the side of the intermediate image.
+  Here the light comes parallel from that side, so it gives no entrance pupil.

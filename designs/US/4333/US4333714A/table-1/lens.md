@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 37.84
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +31,7 @@ with spherical surfaces only. The focal length is 28 mm at f/2.8.
 - Object at infinity.
 - Stop: 0.22 behind surface 8, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.84 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -75,3 +75,4 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The printed focal length does not follow from the printed table, which gives 28.039. The Zemax
   file has the same table, so the number in the patent is doubtful or rounded.
+- Field: the plots of the patent are labelled up to this angle.

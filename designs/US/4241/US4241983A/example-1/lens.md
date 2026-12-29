@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 4.5
 - half_field_deg: 2.48
 - wavelength_um: 0.5876
 - reading: program
@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 100 mm, with a half field of 2.48 d
 
 - Object at infinity.
 - Stop: 9.33 behind surface 6, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.48 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -71,3 +71,4 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The text prints the Abbe number of surface 5 as 8.16. It is 81.6 (glass FK01).
 - The Zemax file is 5 times as large as the lens in the patent.
+- Aperture: the plots of the patent are labelled with this F-number.

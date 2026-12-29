@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 360
 - f_number: 11
-- half_field_deg: not given
+- half_field_deg: 3.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +32,7 @@ focal length is 360 mm at f/11.
 - Object at infinity.
 - Stop: 141.138 behind surface 21, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 3.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The text prints the radius of surface 29, 32 with the other sign. With the sign used here, which
   is that of the Zemax file, the printed focal length follows.
+- Field: the plots of the patent are labelled up to 3.4 degrees at the shortest focal length, which
+  is the one of this table.

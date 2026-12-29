@@ -74,7 +74,7 @@ Materials are index / Abbe number.
   from the axis can focus at another place.
 - Magnification 100: not a property of the lens alone, because it depends on the tube length or tube
   lens, or on the cover glass and the immersion.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
   expected value of the lens itself depends on it.
 - The table was read by a program. The lens was only taken if the printed focal length follows from
   it, within 0.6 %.
+- Field: the plots of this example have no label. Those of the first example have a field number of
+  20.

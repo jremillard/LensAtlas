@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 - Distance of 0.43 after the last surface: the paraxial focus is at 0.19052. The specimen of the
   patent need not be in the focal plane, because the image can be at a finite distance, and rays far
   from the axis can focus at another place.
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

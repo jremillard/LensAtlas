@@ -32,7 +32,7 @@ half field of 40.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1.
+- Stop: not given in the text. Use surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 40.4966 degrees.
 - Image plane at the printed distance, the last thickness.
