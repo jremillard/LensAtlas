@@ -26,24 +26,23 @@ There are **18,063 lenses** from 4,750 sources.
 | &emsp;6 elements | 1,358 | 0 | 1,358 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 727 | 0 | 727 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 448 | 0 | 448 | 8 to 11 | 3.4 to 10 |
-| **Zoom lenses for cameras** | 5,636 | 1,204 | 4,432 | 3 to 37 | 0.47 to 2,945 |
-| &emsp;up to 3x | 2,432 | 758 | 1,674 | 3 to 32 | 0.47 to 775 |
-| &emsp;3x to 6x | 1,546 | 278 | 1,268 | 4 to 30 | 0.99 to 980 |
-| &emsp;6x to 12x | 787 | 25 | 762 | 5 to 34 | 1 to 968 |
-| &emsp;over 12x | 871 | 143 | 728 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 3,044 | 1,590 | 1,454 | 2 to 45 | 0.19 to 3,000 |
-| &emsp;F-number not given | 205 | 169 | 36 | 2 to 17 | 1 to 3,000 |
-| &emsp;f/2 or faster | 1,216 | 553 | 663 | 2 to 32 | 0.8 to 300 |
-| &emsp;f/2 to f/4 | 1,298 | 610 | 688 | 2 to 37 | 0.19 to 392 |
-| &emsp;slower than f/4 | 325 | 258 | 67 | 2 to 45 | 1 to 1,808 |
-| **Wide-angle and fisheye** | 2,358 | 248 | 2,110 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,358 | 76 | 1,282 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field over 120 degrees | 1,000 | 172 | 828 | 2 to 23 | 0.23 to 103 |
-| **Telephoto and other narrow fields** | 601 | 399 | 202 | 2 to 27 | 1 to 1,200 |
-| &emsp;F-number not given | 11 | 11 | 0 | 6 to 14 | 31 to 294 |
-| &emsp;f/2 or faster | 52 | 46 | 6 | 3 to 17 | 1 to 295 |
-| &emsp;f/2 to f/4 | 316 | 162 | 154 | 3 to 26 | 1 to 588 |
-| &emsp;slower than f/4 | 222 | 180 | 42 | 2 to 27 | 1 to 1,200 |
+| **Zoom lenses for cameras** | 5,738 | 1,269 | 4,469 | 3 to 37 | 0.47 to 2,945 |
+| &emsp;up to 3x | 2,511 | 814 | 1,697 | 3 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 1,568 | 293 | 1,275 | 4 to 30 | 0.99 to 980 |
+| &emsp;6x to 12x | 788 | 25 | 763 | 5 to 34 | 1 to 968 |
+| &emsp;over 12x | 871 | 137 | 734 | 7 to 37 | 1 to 2,945 |
+| **Camera lenses, normal field** | 2,867 | 1,430 | 1,437 | 2 to 45 | 0.19 to 3,000 |
+| &emsp;F-number not given | 90 | 54 | 36 | 2 to 17 | 1 to 3,000 |
+| &emsp;f/2 or faster | 1,229 | 566 | 663 | 2 to 32 | 0.8 to 300 |
+| &emsp;f/2 to f/4 | 1,274 | 598 | 676 | 2 to 37 | 0.19 to 392 |
+| &emsp;slower than f/4 | 274 | 212 | 62 | 2 to 45 | 1 to 1,808 |
+| **Wide-angle and fisheye** | 2,358 | 244 | 2,114 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field 90 to 120 degrees | 1,359 | 73 | 1,286 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field over 120 degrees | 999 | 171 | 828 | 2 to 23 | 0.23 to 103 |
+| **Telephoto and other narrow fields** | 597 | 395 | 202 | 2 to 27 | 1 to 1,180 |
+| &emsp;f/2 or faster | 54 | 48 | 6 | 3 to 17 | 1 to 295 |
+| &emsp;f/2 to f/4 | 324 | 170 | 154 | 3 to 26 | 1 to 588 |
+| &emsp;slower than f/4 | 219 | 177 | 42 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 211 | 12 | 199 | 2 to 14 | 0.43 to 190 |
 | **Microscopes and stereo microscopes** | 708 | 656 | 52 | 2 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 78 | 71 | 7 | 2 to 18 | 0.84 to 190 |
@@ -57,21 +56,21 @@ There are **18,063 lenses** from 4,750 sources.
 | &emsp;whole microscopes, objective with tube lens | 8 | 8 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 41 | 41 | 0 | 3 to 16 | 14 to 90 |
 | &emsp;zoom lenses and zoom objectives | 53 | 48 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 154 | 137 | 17 | 2 to 9 | 0.5 to 23 |
+| **Endoscopes** | 160 | 142 | 18 | 2 to 9 | 0.5 to 19 |
 | **Telescopes** | 9 | 1 | 8 | 2 to 4 | 10 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
 | **Projection, with anamorphic** | 189 | 103 | 86 | 2 to 29 | 1 to 525 |
 | **Lithography** | 64 | 2 | 62 | 2 to 31 | 5,198 |
 | **Spectrometers** | 17 | 13 | 4 | 1 to 7 | 160 |
-| **Eyepieces and headset displays** | 94 | 59 | 35 | 1 to 11 | 1 to 100 |
-| **Laser scanning** | 15 | 14 | 1 | 3 to 9 | 1 to 330 |
-| **Other** | 202 | 171 | 31 | 1 to 23 | 1 to 293 |
+| **Eyepieces and headset displays** | 96 | 61 | 35 | 1 to 11 | 1 to 100 |
+| **Laser scanning** | 17 | 16 | 1 | 3 to 9 | 1 to 330 |
+| **Other** | 271 | 234 | 37 | 1 to 23 | 1 to 492 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 12,087 |
-| odd aspheres | 1,208 |
-| conics | 191 |
+| even aspheres | 12,132 |
+| odd aspheres | 1,197 |
+| conics | 173 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 197 |
 | cylinders and toroids | 19 |
@@ -80,8 +79,8 @@ There are **18,063 lenses** from 4,750 sources.
 | gradient index | 34 |
 | mirrors | 173 |
 | tilted or decentered parts | 132 |
-| several zoom or focus positions | 5,763 |
-| object at a finite distance | 709 |
+| several zoom or focus positions | 5,951 |
+| object at a finite distance | 1,003 |
 | infrared, beyond 2 um | 22 |
 | extreme ultraviolet | 65 |
 
