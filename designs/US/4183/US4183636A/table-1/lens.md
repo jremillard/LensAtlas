@@ -14,9 +14,9 @@
 
 ## Description
 
-A zoom lens for a film projector, by Isco Optical Works. The light runs from the screen to the film
-in the table. The front group can be moved sideways to shift the picture on the screen without
-moving the projector. The lengths are in units of the shortest focal length.
+A zoom lens for a film projector, by Karl Vockenhuber and Raimund Hauser. The light runs from the
+screen to the film in the table. The front group can be moved sideways to shift the picture on the
+screen without moving the projector. The lengths are in units of the shortest focal length.
 
 ## Conventions
 

@@ -1,0 +1,88 @@
+# Projection television lens, 0 lenses, F/1, f = 84.62 mm
+
+- lens: US4792217A/example-6
+- source: US4792217A
+- example: example 6, in text.md
+- type: projection lens
+- elements: 6
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 84.62
+- f_number: 1.0
+- magnification: -0.1286
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A lens for a projection television, by Pioneer. It throws the picture of a small, very bright
+picture tube onto a large screen; a set has three of them, for red, green and blue. Five lenses. The
+third lens, or one of the middle lenses, is of glass and carries most of the power. The others are
+plastic with aspheric surfaces, chosen so that warmth does not shift the focus. The table runs from
+the screen to the tube.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 806.7 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 120.118 | 9 | 1.492 | asphere |
+| 2 | 8998.249 | 15.795 | air | asphere |
+| 3 | -58.816 | 5 | 1.492 | asphere |
+| 4 | -84.281 | 7.1 | air | asphere |
+| 5 | 62.391 | 20.278 | 1.519 |  |
+| 6 | -863.923 | 29.434 | air |  |
+| 7 | 391.064 | 10.5 | 1.491 | asphere |
+| 8 | -131.373 | 34 | air | asphere |
+| 9 | -27.116 | 3.2 | 1.491 | asphere |
+| 10 | -40 | 5 | 1.433 | cooling liquid, asphere |
+| 11 | infinity | 10.3 | 1.542 | tube glass |
+| 12 | infinity | 0 | air | inside of the tube, with the phosphor |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -1 | -1.054E-06 | 1.06E-10 | 9.952E-13 | -2.631E-16 |
+| 2 | 0 | -7.342E-07 | 1.375E-09 | 4.902E-13 | -1.054E-16 |
+| 3 | 0 | 9.957E-06 | -4.406E-09 | 1.605E-12 | -2.857E-16 |
+| 4 | 0 | 9.054E-06 | -5.361E-09 | 1.989E-12 | -3.855E-16 |
+| 7 | 0 | -2.554E-06 | 8.177E-10 | -3.676E-12 | 1.637E-15 |
+| 8 | 0 | -1.854E-06 | 2.04E-09 | -4.488E-12 | 2.168E-15 |
+| 9 | -1 | 5.018E-06 | -5.007E-09 | 2.482E-12 | -3.817E-16 |
+| 10 | -0.9 | 0 | 0 | 0 | 0 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 84.62 | mm | 0.338 | printed | example 6 in text.md |
+| magnification | magnification |  | -0.1286 |  | 0.000514 | printed | example 6 in text.md |
+| bf | paraxial image, from the phosphor (last surface) |  | 0 | mm | 0.59 | printed | example 6 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The distance of the screen is not printed. It is calculated from the printed magnification.
+- The paraxial image lies 0.45 mm in front of the phosphor.
+- The table was read by an AI from the text of the patent and traced before it was taken.
