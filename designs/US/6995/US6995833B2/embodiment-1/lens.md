@@ -34,7 +34,7 @@ The field lies beside the axis.
 
 - Object at a distance of 66.66724 from surface 1.
 - Stop: surface 52.
-- Numerical aperture at the image 0.87.
+- Numerical aperture at the object 0.2175.
 - Field: image heights up to 16.63.
 - Image: surface 65, plane.
 
@@ -149,4 +149,5 @@ Materials: the indices are CaF2 1.56 at 157.6 nm.
 - The printed field at the wafer lies between 4.25 and 16.63 mm from the axis, a rectangle of at
   least 26 x 6 mm.
 - US7053986B2 has the same table.
+- The patent prints the numerical aperture at the wafer, 0.87. At the reticle it is 4 times smaller.
 - The table was read by an AI from the text of the patent and traced before it was taken.

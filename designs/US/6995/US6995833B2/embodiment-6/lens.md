@@ -34,7 +34,7 @@ The field lies beside the axis. Water fills the gap between the last lens and th
 
 - Object at a distance of 64.34385 from surface 1.
 - Stop: surface 54.
-- Numerical aperture at the image 1.2.
+- Numerical aperture at the object 0.3.
 - Field: image heights up to 17.
 - Image: surface 63, plane.
 
@@ -144,4 +144,5 @@ Materials: the indices are SiO2 1.5609, water 1.437 at 193.0 nm.
 - The printed field at the wafer lies between 3.38 and 17 mm from the axis, a rectangle of at least
   26 x 7.5 mm.
 - US7053986B2 has the same tables, but its text lost half of the aspheric terms.
+- The patent prints the numerical aperture at the wafer, 1.2. At the reticle it is 4 times smaller.
 - The table was read by an AI from the text of the patent and traced before it was taken.
