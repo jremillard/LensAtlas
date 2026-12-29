@@ -28,7 +28,6 @@ aspheric surfaces. The focal length is 5.3 to 15.6 mm at f/2.8 to 4.1, with a ha
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -76,10 +75,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 5 | -0.09708 | -3.20515E-06 | 2.417E-07 |
-| 8 | -1.60047 | -3.25212E-05 | 3.91974E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | -0.09708 | 1.29148E-04 | -3.20515E-06 | 2.417E-07 | -5.44885E-09 |
+| 8 | -1.60047 | 9.4783E-06 | -3.25212E-05 | 3.91974E-06 | -1.67937E-07 |
 
 ## Expected results
 
@@ -98,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the asphere with "1 - k" under the root, and calls k the conical constant. K is
+  taken as the usual conic constant.

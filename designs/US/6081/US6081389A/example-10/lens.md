@@ -28,7 +28,6 @@ half field of 24.3 to 15.75 degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -78,9 +77,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 | A6 | A8 |
-|---|---|---|---|---|---|---|---|
-| 3 | 2.98722 | 1.08111E-07 | -1.8134E-10 | 3.57909E-06 | -9.41578E-18 | 4.66608E-09 | -1.98234E-17 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 3 | 3.98722 | 3.57909E-06 | 4.66608E-09 | -1.54183E-11 | 3.68607E-14 | -1.98234E-17 |
 
 ## Expected results
 
@@ -99,3 +98,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 3 also carries a diffractive structure, which the table above does not contain. Its phase
+  is (2 pi / wavelength) (C1 h^2 + C2 h^4 + ... + C6 h^12) with C1 = -3.63257E-07, C2 = 1.08111E-07,
+  C3 = -1.8134E-10, C4 = -3.614044E-13, C5 = -9.41578E-18, C6 = 3.42317E-20. Its power is about
+  7E-07 per mm, so the focal lengths hardly change; the higher terms and the color correction
+  matter.

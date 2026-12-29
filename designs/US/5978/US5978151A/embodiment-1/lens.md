@@ -54,7 +54,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | -29.186 | 0.8 | 1.84666 / 23.82 | element 2 |
 | 3 | -108.165 | d3 | air |  |
 | 4 | -34.769 | 0.8 | 1.85 / 40.04 | element 3 |
-| 5 | 11.452 | 0.205 | air | asphere |
+| 5 | 11.452 | 0.205 | air |  |
 | 6 | 12.452 | 2.6 | 1.7985 / 22.6 | element 4 |
 | 7 | 62.752 | 0.8 | air |  |
 | 8 | 11.949 | 2.595 | 1.48749 / 70.44 | element 5 |
@@ -64,17 +64,17 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -6.988 | 0.567 | air | asphere |
 | 13 | -31.784 | 3.774 | 1.58913 / 61.11 | element 7 |
 | 14 | -7.3 | d14 | air |  |
-| 15 | -8.013 | 1.6 | 1.7545 / 51.57 | element 8 |
+| 15 | -8.013 | 1.6 | 1.7545 / 51.57 | element 8, asphere |
 | 16 | infinity | d16 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 5 | -0.4601 | 7.341028E-05 | 4.0176103E-07 | -2.2097144E-09 | 1.0862653E-09 | -8.6080466E-12 |
 | 9 | 0 | 1.9747007E-05 | 7.7154885E-07 | -7.1781195E-08 | 2.8879144E-09 | -3.7463299E-11 |
 | 11 | 0 | -3.359638E-05 | 3.5145739E-07 | -5.6353071E-08 | 5.1675273E-09 | -1.9104404E-11 |
 | 12 | 0 | 5.0181255E-04 | 2.1558155E-09 | -2.4517692E-05 | 1.6685729E-06 | -4.5918002E-08 |
+| 15 | -0.4601 | 7.341028E-05 | 4.0176103E-07 | -2.2097144E-09 | 1.0862653E-09 | -8.6080466E-12 |
 | 16 | 0 | -8.728311E-05 | 6.9193831E-08 | 6.9984864E-09 | -2.5989654E-11 | 0 |
 
 ## Expected results
@@ -94,3 +94,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 15: the heading of its coefficients says "fifth surface (r15)".

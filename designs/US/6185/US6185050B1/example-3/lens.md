@@ -64,12 +64,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|---|---|
-| 3 | -0.43102 | 0 | 0 | -1.468E-04 | 2.4434E-06 | -7.7106E-08 | -2.1967E-10 | 0 |
-| 4 | -0.080506 | 0 | 0 | 7.5166E-05 | 4.9071E-06 | -7.313E-08 | 0 | 0 |
-| 7 | -0.020847 | 3.8347E-06 | -6.081E-08 | 7.6625E-05 | 0 | 0 | 0 | 6.9708E-10 |
-| 8 | 4.8535 | 3.327E-06 | -2.1022E-07 | 1.755E-04 | 0 | 0 | 0 | -2.0421E-11 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 3 | -0.43102 | -1.468E-04 | 2.4434E-06 | -7.7106E-08 | -2.1967E-10 | 0 |
+| 4 | -0.080506 | 7.5166E-05 | 4.9071E-06 | -7.313E-08 | 0 | 0 |
+| 7 | -0.020847 | 7.6625E-05 | 3.8347E-06 | -6.081E-08 | -1.5587E-08 | 6.9708E-10 |
+| 8 | 48.535 | 1.755E-04 | 3.327E-06 | -2.1022E-07 | 3.5096E-09 | -2.0421E-11 |
 
 ## Expected results
 
@@ -90,5 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surfaces 7 and 8: the patent labels the terms A4, A2, A3, A4, A12, but prints their powers 4, 6,
+  8, 10 and 12 beside them. The powers are used.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 34.5649). The
   patent means something else, or the number was misread.

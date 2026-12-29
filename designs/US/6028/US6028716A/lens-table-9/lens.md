@@ -74,11 +74,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | 0.2216 | -1.254E-05 | 2.253E-08 |
-| 11 | 6.26902 | -6.294E-05 | -3.412E-07 |
-| 15 | -2.72205 | -1.51E-04 | 1.387E-07 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | 0.2216 | -1.254E-05 | 2.253E-08 | -5.639E-10 |
+| 11 | 6.26902 | -6.294E-05 | -3.412E-07 | -9.389E-09 |
+| 15 | -2.72205 | -1.51E-04 | 1.387E-07 | -3.214E-09 |
 
 ## Expected results
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 15: the text gives A8 as "-3.214 x 10^9"; the certificate of correction in the PDF has a
+  negative exponent.
