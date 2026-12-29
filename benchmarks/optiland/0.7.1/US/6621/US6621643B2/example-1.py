@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 15
-EPD = 50 / 4  # the F-number is not given, and no result depends on it
+EPD = 50 / 4.6
 
 ASPHERES = {  # surface: conic constant, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12
     6: (5.2788, -1.1851e-06, 1.417e-06, 0.0, -9.0614e-09, 0.0, -8.3202e-11, 0.0, 1.3488e-12, 0.0, -3.8798e-15),

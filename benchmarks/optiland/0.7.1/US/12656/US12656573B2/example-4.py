@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 5  # not given in the patent
+STOP = 5
 EPD = 12.4 / 1.2
 HALF_FIELD = 32.83
 

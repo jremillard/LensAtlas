@@ -7,11 +7,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 D_NM = 587.5618
 
-# Only position 1 has an F-number and a field in the patent. The others use F/4 and 1 degree.
 POSITIONS = {  # focal length, F-number, half field, d4, d9, d12, d14, d23, d27
     1: (1.0, 1.6, 26.0, 1.138, 0.658, 0.515, 0.18, 0.018, -0.006573),
-    2: (1.37, 4.0, 1.0, 0.579, 0.544, 0.396, 0.591, 0.397, -0.009346),
-    3: (1.7, 4.0, 1.0, 0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
+    2: (1.37, 1.73, 19.4, 0.579, 0.544, 0.396, 0.591, 0.397, -0.009346),
+    3: (1.7, 2.0, 15.8, 0.348, 0.072, 0.552, 0.867, 0.665, -0.010459),
 }
 
 ASPHERES = {  # K, then A3 to A16

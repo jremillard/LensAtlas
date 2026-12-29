@@ -11,11 +11,11 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 8  # not given in the patent
+STOP = 8
 
 POSITIONS = {  # focal length, F-number, d4, d8, d11, d13
     1: (4.43, 2.84, 15.1, 0.5, 3.8, 3.011),
-    2: (10.69, 2.84, 4.044, 1.552, 5.939, 5.793),
+    2: (10.69, None, 4.044, 1.552, 5.939, 5.793),
     3: (25.82, 8.52, 0.5, 3.3, 20.322, 4.229),
 }
 
@@ -90,6 +90,6 @@ def build(table, epd):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / (f_number or 4))
     out[f"f_{position}"] = value(lens.paraxial.f2())
 print(json.dumps(out))

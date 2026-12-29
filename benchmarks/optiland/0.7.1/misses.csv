@@ -1227,6 +1227,7 @@ US/11156/US11156811B2/example-5,ih_3,21.64,mm,0.433,22.6544,source,The printed h
 US/11156/US11156811B2/example-6,ih_1,19,mm,0.38,16.949,source,The printed height is that without distortion. A separate ray trace gives 16.95 as well.
 US/11163/US11163138B2/embodiment-3,ih,2.933,mm,0.0587,nan,source,No ray gets through at this field. A separate ray trace loses the ray as well.
 US/11163/US11163140B2/embodiment-2,ih,4,mm,0.08,nan,package,"The chief ray gets a wrong crossing of surface 13, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 4.001, which matches the patent."
+US/11169/US11169353B2/table-8,f,3.82,mm,0.0153,3.783,source,"Printed 3.82, the table gives 3.78; the indices are rounded to two decimals. A separate calculation gives 3.78299 as well."
 US/11169/US11169363B2/example-3,ih,3.28,mm,0.0656,nan,package,"The chief ray gets a wrong crossing of surface 4, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.271, which matches the patent."
 US/11169/US11169363B2/example-4,ih,3.53,mm,0.0706,nan,package,"The chief ray gets a wrong crossing of surface 4, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.503, which matches the patent."
 US/11169/US11169363B2/example-5,ih,3.53,mm,0.0706,nan,package,"The chief ray gets a wrong crossing of surface 15, or none, and is lost. A separate ray trace that follows the ray from the axis outwards gives 3.506, which matches the patent."

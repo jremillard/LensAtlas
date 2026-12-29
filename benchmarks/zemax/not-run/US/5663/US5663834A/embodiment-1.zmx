@@ -5,12 +5,11 @@ NOTE 0 US5663834A, Embodiment 1
 NOTE 0 Lens data from LensAtlas, designs/US/5663/US5663834A/embodiment-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 5.5125 0
+ENPD 4.9 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -71,50 +70,50 @@ SURF 1
   CURV -5.4074514681230730E-03 0 0 0 0 ""
   DISZ 1.7
   GLAS ___BLANK 1 0 1.80518 25.4 0 0 0 0 0 0
-  DIAM 2.75625 0 0 0 1 ""
+  DIAM 2.45 0 0 0 1 ""
 SURF 2
   COMM element 2
   TYPE STANDARD
   CURV 3.2030749519538756E-02 0 0 0 0 ""
   DISZ 7.11
   GLAS ___BLANK 1 0 1.58913 61.2 0 0 0 0 0 0
-  DIAM 3.13227 0 0 0 1 ""
+  DIAM 2.81765 0 0 0 1 ""
 SURF 3
   TYPE STANDARD
   CURV -5.3390282968499729E-02 0 0 0 0 ""
   DISZ 28.84
-  DIAM 4.68565 0 0 0 1 ""
+  DIAM 4.3804 0 0 0 1 ""
 SURF 4
   COMM element 3
   TYPE STANDARD
   CURV 1.3517166801838334E-02 0 0 0 0 ""
   DISZ 5.05
   GLAS ___BLANK 1 0 1.58913 61.2 0 0 0 0 0 0
-  DIAM 11.8626 0 0 0 1 ""
+  DIAM 11.7279 0 0 0 1 ""
 SURF 5
   COMM element 4
   TYPE STANDARD
   CURV -2.6315789473684209E-02 0 0 0 0 ""
   DISZ 2
   GLAS ___BLANK 1 0 1.80518 25.4 0 0 0 0 0 0
-  DIAM 12.0387 0 0 0 1 ""
+  DIAM 11.9188 0 0 0 1 ""
 SURF 6
   TYPE STANDARD
   CURV -2.0833333333333332E-02 0 0 0 0 ""
   DISZ 0.5
-  DIAM 12.3023 0 0 0 1 ""
+  DIAM 12.1893 0 0 0 1 ""
 SURF 7
   COMM element 5
   TYPE STANDARD
   CURV 2.5933609958506222E-02 0 0 0 0 ""
   DISZ 4.94
   GLAS ___BLANK 1 0 1.58913 61.2 0 0 0 0 0 0
-  DIAM 12.2626 0 0 0 1 ""
+  DIAM 12.1839 0 0 0 1 ""
 SURF 8
   TYPE STANDARD
   CURV -3.7995364565523008E-03 0 0 0 0 ""
   DISZ 9.05
-  DIAM 11.919 0 0 0 1 ""
+  DIAM 11.8528 0 0 0 1 ""
 SURF 9
   COMM element 6
   TYPE STANDARD

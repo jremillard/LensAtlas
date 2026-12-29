@@ -11,10 +11,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d6, d11, d14, d16, d25, d29; F/4 is assumed, no result depends on it
+POSITIONS = {  # focal length, F-number, d6, d11, d14, d16, d25, d29
     1: (1.0, 1.6, 1.027, 1.172, 0.205, 0.162, 0.018, -0.00551),
-    2: (1.37, 4.0, 0.416, 0.95, 0.137, 0.723, 0.355, -0.007979),
-    3: (1.7, 4.0, 0.165, 0.447, 0.297, 1.117, 0.554, -0.010427),
+    2: (1.37, 1.72, 0.416, 0.95, 0.137, 0.723, 0.355, -0.007979),
+    3: (1.7, 1.99, 0.165, 0.447, 0.297, 1.117, 0.554, -0.010427),
 }
 
 ASPHERES = {  # surface: K, A4, A5, ... A16

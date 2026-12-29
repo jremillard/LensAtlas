@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 9  # not given in the patent
+STOP = 9
 EPD = 5.7 / 1.8
 
 ROWS = [  # radius, thickness, (index, Abbe number)

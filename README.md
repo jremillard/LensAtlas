@@ -32,10 +32,10 @@ There are **15,308 lenses** from 3,986 sources.
 | &emsp;6x to 12x | 662 | 2 | 660 | 5 to 34 | 1 to 968 |
 | &emsp;over 12x | 823 | 117 | 706 | 7 to 37 | 1 to 2,945 |
 | **Camera lenses, normal field** | 2,211 | 873 | 1,338 | 2 to 45 | 0.19 to 1,219 |
-| &emsp;F-number not given | 172 | 51 | 121 | 2 to 17 | 0.5 to 125 |
-| &emsp;f/2 or faster | 942 | 376 | 566 | 2 to 32 | 0.95 to 300 |
-| &emsp;f/2 to f/4 | 937 | 328 | 609 | 2 to 37 | 0.19 to 392 |
-| &emsp;slower than f/4 | 160 | 118 | 42 | 2 to 45 | 1 to 1,219 |
+| &emsp;F-number not given | 51 | 20 | 31 | 2 to 17 | 1 to 125 |
+| &emsp;f/2 or faster | 1,055 | 401 | 654 | 2 to 32 | 0.8 to 300 |
+| &emsp;f/2 to f/4 | 943 | 333 | 610 | 2 to 37 | 0.19 to 392 |
+| &emsp;slower than f/4 | 162 | 119 | 43 | 2 to 45 | 1 to 1,219 |
 | **Wide-angle and fisheye** | 2,301 | 200 | 2,101 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,320 | 47 | 1,273 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 981 | 153 | 828 | 2 to 23 | 0.23 to 103 |
@@ -118,17 +118,17 @@ the numbers that the source prints, and they are compared.
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14986 | 74316 | 68087 | 6229 | 0 | 812 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14986 | 74316 | 68473 | 5805 | 38 | 403 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14986 | 74316 | 68086 | 6230 | 0 | 812 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14986 | 74316 | 68472 | 5806 | 38 | 403 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
 | spheres only | 8173 of 8774 | 8171 of 8774 |
-| aspheres | 59837 of 65456 | 60257 of 65456 |
+| aspheres | 59836 of 65456 | 60256 of 65456 |
 | several zoom or focus positions | 27208 of 30204 | 27222 of 30204 |
-| a field of 90 degrees or more | 14777 of 16120 | 14808 of 16120 |
+| a field of 90 degrees or more | 14899 of 16248 | 14930 of 16248 |
 | cylinders or toroids | 13 of 15 | 13 of 15 |
 | diffractive surfaces or gratings | 93 of 95 | 49 of 91 |
 | gradient index | 6 of 8 | not supported |

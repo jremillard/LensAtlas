@@ -5,8 +5,7 @@ NOTE 0 US7474478B2, Example 2, TABLE-US-00005
 NOTE 0 Lens data from LensAtlas, designs/US/7474/US7474478B2/example-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A plane is added for the stop, so surface numbers are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -17,11 +16,11 @@ GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 2 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 1.9705 2.815 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -66,6 +65,12 @@ SURF 0
   DIAM 0 0 0 0 1 ""
 SURF 1
   STOP
+  COMM stop, 0.05 before surface 1
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.05
+  DIAM 0.833333 0 0 0 1 ""
+SURF 2
   COMM element 1
   TYPE EVENASPH
   CURV 3.6271309394269130E-01 0 0 0 0 ""
@@ -81,7 +86,7 @@ SURF 1
   GLAS ___BLANK 1 0 1.58913 61.2 0 0 0 0 0 0
   CONI 3.16469
   DIAM 0.833333 0 0 0 1 ""
-SURF 2
+SURF 3
   TYPE EVENASPH
   CURV -1.1523392486748098E-01 0 0 0 0 ""
   PARM 1 0
@@ -95,7 +100,7 @@ SURF 2
   DISZ 0.1
   CONI -28.5101
   DIAM 0.744041 0 0 0 1 ""
-SURF 3
+SURF 4
   COMM element 2
   TYPE EVENASPH
   CURV 1.7262213015708613E-01 0 0 0 0 ""
@@ -111,7 +116,7 @@ SURF 3
   GLAS ___BLANK 1 0 1.583 30 0 0 0 0 0 0
   CONI 4.2398
   DIAM 0.707401 0 0 0 1 ""
-SURF 4
+SURF 5
   TYPE EVENASPH
   CURV 5.2994170641229466E-01 0 0 0 0 ""
   PARM 1 0
@@ -125,7 +130,7 @@ SURF 4
   DISZ 0.7
   CONI -0.31433
   DIAM 0.59838 0 0 0 1 ""
-SURF 5
+SURF 6
   COMM element 3
   TYPE EVENASPH
   CURV -9.8463962189838508E-02 0 0 0 0 ""
@@ -141,7 +146,7 @@ SURF 5
   GLAS ___BLANK 1 0 1.5318 56 0 0 0 0 0 0
   CONI -29.9859
   DIAM 0.5357 0 0 0 1 ""
-SURF 6
+SURF 7
   TYPE EVENASPH
   CURV -7.1530758226037205E-01 0 0 0 0 ""
   PARM 1 0
@@ -155,7 +160,7 @@ SURF 6
   DISZ 0.26
   CONI -3.98791
   DIAM 0.47329 0 0 0 1 ""
-SURF 7
+SURF 8
   COMM element 4
   TYPE EVENASPH
   CURV -8.0727842225505157E-03 0 0 0 0 ""
@@ -170,7 +175,7 @@ SURF 7
   DISZ 0.73
   GLAS ___BLANK 1 0 1.5318 56 0 0 0 0 0 0
   DIAM 0.386099 0 0 0 1 ""
-SURF 8
+SURF 9
   TYPE EVENASPH
   CURV 5.9488399762046396E-01 0 0 0 0 ""
   PARM 1 0
@@ -184,18 +189,18 @@ SURF 8
   DISZ 0.7
   CONI -8.82593
   DIAM 0.263517 0 0 0 1 ""
-SURF 9
+SURF 10
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.3
   GLAS ___BLANK 1 0 1.51633 64.1 0 0 0 0 0 0
-  DIAM 0.151023 0 0 0 1 ""
-SURF 10
+  DIAM 0.144116 0 0 0 1 ""
+SURF 11
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.62041
-  DIAM 0.143028 0 0 0 1 ""
-SURF 11
+  DIAM 0.109699 0 0 0 1 ""
+SURF 12
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0

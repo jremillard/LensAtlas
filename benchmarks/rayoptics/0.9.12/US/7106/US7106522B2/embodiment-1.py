@@ -10,7 +10,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 5
-EPD = 11.34 / 4  # the F-number is not given, and no result depends on it
+EPD = 11.34 / 4.14
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10
     1: (0.0, -0.000149652, 1.1782e-05, -2.6574e-07, 2.27204e-09),

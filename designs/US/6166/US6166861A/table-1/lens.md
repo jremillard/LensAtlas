@@ -18,7 +18,8 @@
 ## Description
 
 An eyepiece by Fuji Photo Optical Co., Ltd. from the patent "Wide-angle eyepiece lens". It has 5
-elements with spherical surfaces only. The focal length is 20 mm, with a half field of 32.5 degrees.
+elements with spherical surfaces only. The focal length is 20 mm, with an apparent half field of
+32.5 degrees.
 
 ## Conventions
 

@@ -15,7 +15,7 @@ STOP = 10
 
 POSITIONS = {  # focal length, F-number, half field, d6, d13, d15, d19
     1: (10.3, 3.56, 38.5, 19.255, 1.6, 3.777, 13.25317),
-    2: (20.356, 3.56, None, 6.343, 6.867, 7.568, 13.213846),
+    2: (20.356, None, None, 6.343, 6.867, 7.568, 13.213846),
     3: (29.1, 5.66, 15.7, 2.342, 10.96, 10.723, 13.172665),
 }
 
@@ -105,7 +105,7 @@ def chief_ray_height(lens):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / (f_number or 4), angle or 0.0)
     out[f"f_{position}"] = value(lens.paraxial.f2())
     out[f"bf_{position}"] = paraxial_focus(lens)
     if angle:

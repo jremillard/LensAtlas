@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d4, d9, d12, d14, d23, d27; F/4 is assumed, no result depends on it
+POSITIONS = {  # focal length, F-number, d4, d9, d12, d14, d23, d27
     1: (1.0, 1.6, 1.189, 0.994, 0.245, 0.18, 0.017, -0.005934),
-    2: (1.37, 4.0, 0.628, 0.675, 0.307, 0.68, 0.333, -0.009726),
-    3: (1.7, 4.0, 0.371, 0.235, 0.438, 1.07, 0.508, -0.012423),
+    2: (1.37, 1.72, 0.628, 0.675, 0.307, 0.68, 0.333, -0.009726),
+    3: (1.7, 2.01, 0.371, 0.235, 0.438, 1.07, 0.508, -0.012423),
 }
 
 ASPHERES = {  # surface: K, A4, A5, ... A16

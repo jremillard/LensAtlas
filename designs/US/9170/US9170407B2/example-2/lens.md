@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 9 elements and 5 aspheric surfaces. The focal length is 4.41 to 52.65 mm
-at f/3.67 to 7.19, with a half field of 8.41 to 4.21 degrees. The table gives 3 positions.
+at f/3.67 to 7.19, with a half field of 41.4 to 4.15 degrees. The table gives 3 positions.
 
 ## Conventions
 

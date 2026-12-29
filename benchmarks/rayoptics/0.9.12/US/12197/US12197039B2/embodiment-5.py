@@ -65,7 +65,7 @@ def focal_length(opm):
     return opm["analysis_results"]["parax_data"].fod.efl
 
 
-out = {"f": focal_length(build(ROWS, 7.3 / 4.0))}
+out = {"f": focal_length(build(ROWS, 3.89))}
 for number in range(1, 9):
     first = 2 * number - 1  # position in ROWS
     out[f"f_element{number}"] = focal_length(build(ROWS[first : first + 2], 0.1))

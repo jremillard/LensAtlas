@@ -18,8 +18,8 @@
 ## Description
 
 An eyepiece by Nikon Vision Co., Ltd. from the patent "Ocular lens and optical apparatus including
-ocular lens". It has 10 elements with spherical surfaces only. The focal length is 12.5 mm, with a
-half field of 50 degrees.
+ocular lens". It has 10 elements with spherical surfaces only. The focal length is 12.5 mm, with an
+apparent half field of 50 degrees.
 
 ## Conventions
 

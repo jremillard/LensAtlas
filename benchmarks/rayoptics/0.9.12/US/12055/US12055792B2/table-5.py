@@ -13,7 +13,7 @@ from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 6.3 / 4  # the F-number is not given, and no result depends on it
+EPD = 6.3 / 2
 HALF_FIELD = 41.55
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Nikon Corporation from the patent "Eyepiece". It has 6 elements with spherical
-surfaces only. The focal length is 10 mm, with a half field of 27 degrees.
+surfaces only. The focal length is 10 mm, with an apparent half field of 27 degrees.
 
 ## Conventions
 

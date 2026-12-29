@@ -13,7 +13,7 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 OBJECT_DISTANCE = 10.0
 STOP = 8
-EPD = 0.43 / 4  # the F-number is not given, and no result depends on it
+EPD = 0.43 / 4  # the patent prints NA 0.0042 at the object. F/4 is used here, no result depends on it
 HALF_FIELD = 52.5
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

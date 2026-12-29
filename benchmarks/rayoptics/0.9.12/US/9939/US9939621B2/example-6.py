@@ -17,7 +17,7 @@ STOP = 10
 
 POSITIONS = {  # focal length, F-number, half field, d6, d15, d17, d19
     1: (10.3, 3.56, 38.5, 19.196, 1.6, 4.618, 13.255682),
-    2: (20.16, 3.56, None, 6.353, 6.308, 8.326, 13.216922),
+    2: (20.16, None, None, 6.353, 6.308, 8.326, 13.216922),
     3: (29.1, 5.66, 15.7, 2.334, 9.827, 12.191, 13.182409),
 }
 
@@ -101,7 +101,7 @@ def chief_ray_height(opm):
 out = {}
 for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number, angle or 0.0)
+    lens = build(table, focal / (f_number or 4), angle or 0.0)
     out[f"f_{position}"] = first_order(lens).efl
     out[f"bf_{position}"] = first_order(lens).bfl
     if angle:

@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece from the patent "Wide-angle eyepiece lens system". It has 6 elements with spherical
-surfaces only. The focal length is 100 mm, with a half field of 45 degrees.
+surfaces only. The focal length is 100 mm, with an apparent half field of 45 degrees.
 
 ## Conventions
 

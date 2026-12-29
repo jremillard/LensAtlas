@@ -34,7 +34,7 @@ def build(rows):
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
-    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=3.37 / 4.0)
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=3.37 / 2.29)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
     sm.do_apertures = False

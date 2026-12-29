@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Canon Kabushiki Kaisha from the patent "Eyepiece lens". It has 6 elements with
-spherical surfaces only. The focal length is 25 mm, with a half field of 27.5 degrees.
+spherical surfaces only. The focal length is 25 mm, with an apparent half field of 27.5 degrees.
 
 ## Conventions
 

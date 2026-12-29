@@ -8,7 +8,6 @@ from optiland.optic import Optic
 
 INF = np.inf
 D = 0.5876
-FOCAL = 7.3
 
 L1 = L3 = L7 = (1.547, 56.1)
 L2 = L5 = (1.68, 20.4)
@@ -71,7 +70,7 @@ def build(rows, epd):
     return lens
 
 
-out = {"f": value(build(ROWS, FOCAL / 4).paraxial.f2())}  # F/4: no F-number given
+out = {"f": value(build(ROWS, 3.89).paraxial.f2())}
 for number in range(1, 9):
     first = 2 * number - 1  # position in ROWS
     element = build(ROWS[first : first + 2], 0.1)

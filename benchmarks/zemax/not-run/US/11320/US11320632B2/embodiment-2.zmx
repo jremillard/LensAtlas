@@ -5,12 +5,11 @@ NOTE 0 US11320632B2, Embodiment 2, TABLE-US-00016
 NOTE 0 Lens data from LensAtlas, designs/US/11320/US11320632B2/embodiment-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 1.0775 0
+ENPD 2.7452229299363053 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -94,7 +93,7 @@ SURF 1
   DISZ 0.7752
   GLAS ___BLANK 1 0 1.544 56.1 0 0 0 0 0 0
   CONI -1.656
-  DIAM 0.53875 0 0 0 1 ""
+  DIAM 1.37261 0 0 0 1 ""
 SURF 2
   TYPE XOSPHERE
   CURV 1.5917483764166560E-01 0 0 0 0 ""

@@ -11,7 +11,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 1  # not given in the patent
+STOP = 1  # the stop is -0.079 in front of it, no result depends on that
 EPD = 3.67 / 2.8
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10, A12, A14, A16

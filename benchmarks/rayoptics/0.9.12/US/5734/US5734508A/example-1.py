@@ -1,4 +1,4 @@
-"""US5734508A/example-1: zoom lens, 16 elements, 24.7 to 116.5 mm, f/2.6 to 5.9. RayOptics 0.9.12.
+"""US5734508A/example-1: zoom lens, 16 elements, 24.7 to 116.5 mm, f/3.6 to 5.9. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,8 +12,8 @@ WAVELENGTH = 587.5618  # nm
 STOP = 16
 
 POSITIONS = {  # focal length, F-number, d5, d15, d21, d28
-    1: (24.7, 2.6, 1.967, 14.0919, 5.7066, 39.3381),
-    2: (50, None, 17.5864, 6.7887, 2.2679, 56.9369),
+    1: (24.7, 3.6, 1.967, 14.0919, 5.7066, 39.3381),
+    2: (50, 4.68, 17.5864, 6.7887, 2.2679, 56.9369),
     3: (116.5, 5.9, 36.3302, 0.9512, 0.7991, 76.0792),
 }
 

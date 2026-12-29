@@ -1,4 +1,4 @@
-"""US5587837A/table-2: eyepiece, 6 elements, 37.084 mm, f/4.64. RayOptics 0.9.12.
+"""US5587837A/table-2: eyepiece, 6 elements, 37.084 mm. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 37.084 / 4.64
+EPD = 37.084 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
     (-21.56765, 7.62, (1.791896, 25.98)),  # 1: stop

@@ -12,7 +12,7 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.5876  # um
-STOP = 12  # not given in the patent
+STOP = 12
 
 POSITIONS = {  # focal length, F-number, half field, d3, d11, d14, d22, d26, d30
     1: (20.6, 4.11, 44.38, 0.8, 21.08, 7.82, 3.35, 5.06, 14.78),

@@ -13,7 +13,7 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 15.0
 STOP = 6
-EPD = 1.217 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.217 / 6.66
 HALF_FIELD = 67.145
 
 ROWS = [  # radius, thickness, (index, Abbe number)

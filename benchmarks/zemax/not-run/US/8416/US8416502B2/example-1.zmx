@@ -5,7 +5,6 @@ NOTE 0 US8416502B2, Numerical Example 1, TABLE-US-00001
 NOTE 0 Lens data from LensAtlas, designs/US/8416/US8416502B2/example-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -64,13 +63,12 @@ SURF 0
   DISZ INFINITY
   DIAM 0 0 0 0 1 ""
 SURF 1
-  STOP
   COMM element 1
   TYPE STANDARD
   CURV 4.4066646396009324E-03 0 0 0 0 ""
   DISZ 1.7
   GLAS ___BLANK 1 0 1.805 25.4 0 0 0 0 0 0
-  DIAM 13.875 0 0 0 1 ""
+  DIAM 51.7863 0 0 0 1 ""
 SURF 2
   COMM element 2
   TYPE STANDARD
@@ -151,6 +149,7 @@ SURF 14
   DISZ 60.72
   DIAM 10.3026 0 0 0 1 ""
 SURF 15
+  STOP
   COMM element 9
   TYPE STANDARD
   CURV -2.4244775250933423E-02 0 0 0 0 ""

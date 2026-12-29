@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Eyepiece". It has 4 elements and
-one aspheric surface. The focal length is 15.06 mm, with a half field of 24 degrees.
+one aspheric surface. The focal length is 15.06 mm, with an apparent half field of 24 degrees.
 
 ## Conventions
 

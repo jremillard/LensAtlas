@@ -18,7 +18,8 @@
 ## Description
 
 An eyepiece by Nikon Corporation from the patent "Eyepiece with wide field of view". It has 5
-elements with spherical surfaces only. The focal length is 25 mm, with a half field of 27.5 degrees.
+elements with spherical surfaces only. The focal length is 25 mm, with an apparent half field of
+27.5 degrees.
 
 ## Conventions
 

@@ -11,7 +11,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 OBJECT_DISTANCE = 600.0
-STOP = 1  # not given in the patent
+STOP = 1
 EPD = 1.756 / 2.037
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

@@ -12,7 +12,7 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 5  # not given in the patent
+STOP = 5
 EPD = 12.4 / 1.3
 HALF_FIELD = 32.83
 

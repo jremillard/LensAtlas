@@ -13,7 +13,7 @@ from rayoptics.raytr.traceerror import TraceError
 WAVELENGTH = 587.5618  # nm
 OBJECT_DISTANCE = 15.0
 STOP = 6
-EPD = 1.742 / 4  # the F-number is not given, and no result depends on it
+EPD = 1.742 / 6.71
 HALF_FIELD = 67.015
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)

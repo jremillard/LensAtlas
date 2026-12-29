@@ -5,23 +5,21 @@ NOTE 0 US8497931B2, Example 4, TABLE-US-00004
 NOTE 0 Lens data from LensAtlas, designs/US/8497/US8497931B2/example-4/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 0.99 0
+ENPD 1.4142857142857144 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 2 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 1.9992 2.856 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -69,7 +67,7 @@ SURF 1
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ -0.15
-  DIAM 0.495 0 0 0 1 ""
+  DIAM 0.707143 0 0 0 1 ""
 SURF 2
   COMM element 1
   TYPE EVENASPH
@@ -85,7 +83,7 @@ SURF 2
   DISZ 0.58
   GLAS ___BLANK 1 0 1.53368 55.9 0 0 0 0 0 0
   CONI -0.3
-  DIAM 0.495 0 0 0 1 ""
+  DIAM 0.707143 0 0 0 1 ""
 SURF 3
   TYPE EVENASPH
   CURV -1.4450867052023122E-01 0 0 0 0 ""
@@ -99,7 +97,7 @@ SURF 3
   PARM 8 0
   DISZ 0.05
   CONI 30.668
-  DIAM 0.44557 0 0 0 1 ""
+  DIAM 0.658878 0 0 0 1 ""
 SURF 4
   COMM element 2
   TYPE EVENASPH
@@ -115,7 +113,7 @@ SURF 4
   DISZ 0.35
   GLAS ___BLANK 1 0 1.61421 25.6 0 0 0 0 0 0
   CONI 0.026
-  DIAM 0.430125 0 0 0 1 ""
+  DIAM 0.625621 0 0 0 1 ""
 SURF 5
   TYPE EVENASPH
   CURV 4.6189376443418012E-01 0 0 0 0 ""
@@ -129,7 +127,7 @@ SURF 5
   PARM 8 0
   DISZ 0.83
   CONI -2.054
-  DIAM 0.37823 0 0 0 1 ""
+  DIAM 0.542469 0 0 0 1 ""
 SURF 6
   COMM element 3
   TYPE EVENASPH
@@ -145,7 +143,7 @@ SURF 6
   DISZ 0.44
   GLAS ___BLANK 1 0 1.53368 55.9 0 0 0 0 0 0
   CONI 0.67
-  DIAM 0.29246 0 0 0 1 ""
+  DIAM 0.428515 0 0 0 1 ""
 SURF 7
   TYPE EVENASPH
   CURV -1.2106537530266344E+00 0 0 0 0 ""
@@ -159,7 +157,7 @@ SURF 7
   PARM 8 0
   DISZ 0.14
   CONI -3.25
-  DIAM 0.282645 0 0 0 1 ""
+  DIAM 0.418377 0 0 0 1 ""
 SURF 8
   COMM element 4
   TYPE EVENASPH
@@ -175,7 +173,7 @@ SURF 8
   DISZ 0.56
   GLAS ___BLANK 1 0 1.53368 55.9 0 0 0 0 0 0
   CONI 0.472
-  DIAM 0.243229 0 0 0 1 ""
+  DIAM 0.347936 0 0 0 1 ""
 SURF 9
   TYPE EVENASPH
   CURV 7.4019245003700962E-01 0 0 0 0 ""
@@ -189,7 +187,7 @@ SURF 9
   PARM 8 0
   DISZ 0.8
   CONI -12.6
-  DIAM 0.172913 0 0 0 1 ""
+  DIAM 0.247312 0 0 0 1 ""
 SURF 10
   TYPE STANDARD
   CURV 0 0 0 0 0 ""

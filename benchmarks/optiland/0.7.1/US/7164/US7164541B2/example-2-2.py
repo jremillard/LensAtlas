@@ -13,9 +13,9 @@ INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 11
 
-POSITIONS = {  # focal length, F-number, d5, d10, d11, d19, d23; F/4 is assumed, no result depends on it
+POSITIONS = {  # focal length, F-number, d5, d10, d11, d19, d23
     1: (5.8, 2.77, 1.2, 18.5, 7.91, 2.0, 0.990197),
-    2: (14.5, 4.0, 14.43, 5.27, 4.12, 5.8, 0.987069),
+    2: (14.5, 3.43, 14.43, 5.27, 4.12, 5.8, 0.987069),
     3: (23.2, 4.17, 18.7, 1.0, 1.0, 8.92, 0.981007),
 }
 

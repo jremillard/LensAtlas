@@ -7,7 +7,6 @@ NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
 NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -18,11 +17,11 @@ GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 0 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 29.75 42.5 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -143,7 +142,7 @@ SURF 2
   XDAT 32 0.0006442 0 0 1 0 0 ""
   DISZ 0.1223
   CONI -37.605
-  DIAM 0.576453 0 0 0 1 ""
+  DIAM 0.864431 0 0 0 1 ""
 SURF 3
   COMM element 2
   TYPE XOSPHERE
@@ -183,7 +182,7 @@ SURF 3
   DISZ 0.22
   GLAS ___BLANK 1 0 1.68 18.2 0 0 0 0 0 0
   CONI 34.794
-  DIAM 0.559739 0 0 0 1 ""
+  DIAM 0.929485 0 0 0 1 ""
 SURF 4
   TYPE XOSPHERE
   CURV 2.1984786527722813E-01 0 0 0 0 ""
@@ -221,7 +220,7 @@ SURF 4
   XDAT 32 -7.743 0 0 1 0 0 ""
   DISZ 0.1554
   CONI 12.329
-  DIAM 0.534663 0 0 0 1 ""
+  DIAM 1.03719 0 0 0 1 ""
 SURF 5
   COMM element 3
   TYPE XOSPHERE
@@ -261,7 +260,7 @@ SURF 5
   DISZ 0.3336
   GLAS ___BLANK 1 0 1.535 55.7 0 0 0 0 0 0
   CONI 6.91
-  DIAM 0.520668 0 0 0 1 ""
+  DIAM 0.872165 0 0 0 1 ""
 SURF 6
   TYPE XOSPHERE
   CURV 5.8540469026237836E-02 0 0 0 0 ""
@@ -299,7 +298,7 @@ SURF 6
   XDAT 32 0.111 0 0 1 0 0 ""
   DISZ 0.403
   CONI 95.604
-  DIAM 0.49188 0 0 0 1 ""
+  DIAM 1.02576 0 0 0 1 ""
 SURF 7
   COMM element 4
   TYPE XOSPHERE
@@ -339,7 +338,7 @@ SURF 7
   DISZ 0.2445
   GLAS ___BLANK 1 0 1.68 18.2 0 0 0 0 0 0
   CONI 38.103
-  DIAM 0.44151 0 0 0 1 ""
+  DIAM 0.98571 0 0 0 1 ""
 SURF 8
   TYPE XOSPHERE
   CURV -6.6650937045523917E-03 0 0 0 0 ""
@@ -377,7 +376,7 @@ SURF 8
   XDAT 32 0.06237 0 0 1 0 0 ""
   DISZ 0.3662
   CONI -99
-  DIAM 0.426624 0 0 0 1 ""
+  DIAM 0.966441 0 0 0 1 ""
 SURF 9
   COMM element 5
   TYPE XOSPHERE
@@ -417,7 +416,7 @@ SURF 9
   DISZ 0.22
   GLAS ___BLANK 1 0 1.635 24 0 0 0 0 0 0
   CONI -44.474
-  DIAM 0.381699 0 0 0 1 ""
+  DIAM 1.95799 0 0 0 1 ""
 SURF 10
   TYPE XOSPHERE
   CURV 1.8587360594795541E-01 0 0 0 0 ""
@@ -455,7 +454,7 @@ SURF 10
   XDAT 32 5.907E-05 0 0 1 0 0 ""
   DISZ 0.3764
   CONI 1.24
-  DIAM 0.363447 0 0 0 1 ""
+  DIAM 0.985016 0 0 0 1 ""
 SURF 11
   COMM element 6
   TYPE XOSPHERE
@@ -495,7 +494,7 @@ SURF 11
   DISZ 0.3298
   GLAS ___BLANK 1 0 1.567 37.4 0 0 0 0 0 0
   CONI 2.208
-  DIAM 0.320765 0 0 0 1 ""
+  DIAM 1.25368 0 0 0 1 ""
 SURF 12
   TYPE XOSPHERE
   CURV -1.1963582853793053E-01 0 0 0 0 ""
@@ -533,7 +532,7 @@ SURF 12
   XDAT 32 -3.921E-09 0 0 1 0 0 ""
   DISZ 0.9144
   CONI 7.014
-  DIAM 0.292729 0 0 0 1 ""
+  DIAM 1.37874 0 0 0 1 ""
 SURF 13
   COMM element 7
   TYPE XOSPHERE
@@ -573,7 +572,7 @@ SURF 13
   DISZ 0.36
   GLAS ___BLANK 1 0 1.535 55.7 0 0 0 0 0 0
   CONI 80.572
-  DIAM 0.146914 0 0 0 1 ""
+  DIAM 1.7332 0 0 0 1 ""
 SURF 14
   TYPE XOSPHERE
   CURV 5.5166326474320071E-01 0 0 0 0 ""

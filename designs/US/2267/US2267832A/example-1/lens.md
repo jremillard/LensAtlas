@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece from the patent "Lens system". It has 4 elements with spherical surfaces only. The focal
-length is 100 mm, with a half field of 28.5 degrees.
+length is 100 mm, with an apparent half field of 28.5 degrees.
 
 ## Conventions
 

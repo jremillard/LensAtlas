@@ -14,7 +14,7 @@ STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d9, d12, d14
     1: (4.43, 2.58, 17.0, 0.7, 3.8, 2.715),
-    2: (10.7, 2.58, 4.984, 1.589, 7.245, 4.754),
+    2: (10.7, None, 4.984, 1.589, 7.245, 4.754),
     3: (25.82, 6.98, 0.411, 3.411, 19.576, 4.6),
 }
 
@@ -86,6 +86,6 @@ def first_order(opm):
 out = {}
 for position, (focal, f_number, *spaces) in POSITIONS.items():
     table = rows(*spaces)
-    lens = build(table, focal / f_number)
+    lens = build(table, focal / (f_number or 4))
     out[f"f_{position}"] = first_order(lens).efl
 print(json.dumps(out))

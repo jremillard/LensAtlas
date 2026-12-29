@@ -14,7 +14,7 @@ WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 21.0
 STOP = 10
 
-POSITIONS = {  # focal length, F-number, d9, d26; F/4 is assumed, no result depends on it
+POSITIONS = {  # focal length, F-number, d9, d26; the patent prints NA 0.42 at the object. F/4 is used here, no result depends on it
     1: (8.9012, 4.0, 25.0, 72.766672),
     2: (8.7928, 4.0, 15.0, 72.774308),
     3: (8.687, 4.0, 5.0, 72.78196),

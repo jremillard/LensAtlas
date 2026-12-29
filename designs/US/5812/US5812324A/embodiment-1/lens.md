@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Nikon Corporation from the patent "Eyepiece with large eye relief". It has 6 elements
-with spherical surfaces only. The focal length is 15 mm, with a half field of 28 degrees.
+with spherical surfaces only. The focal length is 15 mm, with an apparent half field of 28 degrees.
 
 ## Conventions
 

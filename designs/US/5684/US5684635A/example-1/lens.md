@@ -18,7 +18,8 @@
 ## Description
 
 An eyepiece by Canon Kabushiki Kaisha from the patent "Eyepiece lens of wide visual field". It has 8
-elements with spherical surfaces only. The focal length is 16.7 mm, with a half field of 40 degrees.
+elements with spherical surfaces only. The focal length is 16.7 mm, with an apparent half field of
+40 degrees.
 
 ## Conventions
 

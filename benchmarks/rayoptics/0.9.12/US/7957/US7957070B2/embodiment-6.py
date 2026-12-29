@@ -10,7 +10,7 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 5  # not given in the patent
+STOP = 5
 
 POSITIONS = {  # focal length, F-number, d4, d10, d12
     1: (5.1, 2.59, 16.63, 4.6, 2.999),

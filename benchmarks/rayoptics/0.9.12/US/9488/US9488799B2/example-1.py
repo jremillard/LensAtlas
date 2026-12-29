@@ -13,7 +13,7 @@ STOP = 1
 EPD = 4.041 / 2.05
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (1.0, 4.041, None),  # 1: stop
+    (0.0, -0.125, None),  # 1: stop
     (1.88325, 0.574, (1.54488, 54.87)),
     (-20.10153, 0.081, None),
     (4.61352, 0.261, (1.6335, 23.62)),

@@ -19,7 +19,7 @@
 
 An eyepiece by Optical Systems Design, Inc. from the patent "Extreme wide angle eyepiece with
 minimal aberrations". It has 8 elements with spherical surfaces only. The focal length is 15.695 mm,
-with a half field of 45 degrees.
+with an apparent half field of 45 degrees.
 
 ## Conventions
 

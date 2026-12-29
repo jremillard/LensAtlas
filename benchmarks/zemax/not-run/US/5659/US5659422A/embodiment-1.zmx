@@ -7,6 +7,7 @@ NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
 NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -17,11 +18,11 @@ GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 3 3 0 0 0
+FTYP 0 0 1 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 18.9 27 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -76,62 +77,62 @@ SURF 2
   TYPE STANDARD
   CURV 1.3484358144552320E-02 0 0 0 0 ""
   DISZ 0.85
-  DIAM 1.52688 0 0 0 1 ""
+  DIAM 1.27191 0 0 0 1 ""
 SURF 3
   COMM element 2
   TYPE STANDARD
   CURV -1.9735543714229326E-02 0 0 0 0 ""
   DISZ 0.8
   GLAS ___BLANK 1 0 1.755 27.61 0 0 0 0 0 0
-  DIAM 2.0003 0 0 0 1 ""
+  DIAM 1.31493 0 0 0 1 ""
 SURF 4
   COMM element 3
   TYPE STANDARD
   CURV 5.7471264367816098E-02 0 0 0 0 ""
   DISZ 5.07
   GLAS ___BLANK 1 0 1.713 53.93 0 0 0 0 0 0
-  DIAM 2.32469 0 0 0 1 ""
+  DIAM 1.35057 0 0 0 1 ""
 SURF 5
   TYPE STANDARD
   CURV -7.8431372549019607E-02 0 0 0 0 ""
   DISZ 0.11
-  DIAM 3.79472 0 0 0 1 ""
+  DIAM 1.56664 0 0 0 1 ""
 SURF 6
   COMM element 4
   TYPE STANDARD
   CURV 2.4981264051961029E-02 0 0 0 0 ""
   DISZ 3.47
   GLAS ___BLANK 1 0 1.713 53.93 0 0 0 0 0 0
-  DIAM 4.11762 0 0 0 1 ""
+  DIAM 1.56357 0 0 0 1 ""
 SURF 7
   COMM element 5
   TYPE STANDARD
   CURV -7.7700077700077710E-02 0 0 0 0 ""
   DISZ 0.8
   GLAS ___BLANK 1 0 1.805 25.5 0 0 0 0 0 0
-  DIAM 4.49337 0 0 0 1 ""
+  DIAM 1.48367 0 0 0 1 ""
 SURF 8
   TYPE STANDARD
   CURV -2.3315458148752622E-02 0 0 0 0 ""
   DISZ 0.11
-  DIAM 4.71519 0 0 0 1 ""
+  DIAM 1.46932 0 0 0 1 ""
 SURF 9
   COMM element 6
   TYPE STANDARD
   CURV 8.4889643463497463E-02 0 0 0 0 ""
   DISZ 2.67
   GLAS ___BLANK 1 0 1.62 60.14 0 0 0 0 0 0
-  DIAM 5.02694 0 0 0 1 ""
+  DIAM 1.45628 0 0 0 1 ""
 SURF 10
   TYPE STANDARD
   CURV 1.2921566093810569E-02 0 0 0 0 ""
   DISZ 9.9586
-  DIAM 4.9248 0 0 0 1 ""
+  DIAM 1.24056 0 0 0 1 ""
 SURF 11
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 4.44324 0 0 0 1 ""
+  DIAM 0.00785684 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

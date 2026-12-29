@@ -13,7 +13,7 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 17  # not given in the patent
+STOP = 17
 
 POSITIONS = {  # focal length, F-number, half field, d6, d14, d16, d23, d31
     1: (12.3606, 3.59003, 44.6462, 0.4179, 14.8605, 2.9824, 6.851, 14.968672),

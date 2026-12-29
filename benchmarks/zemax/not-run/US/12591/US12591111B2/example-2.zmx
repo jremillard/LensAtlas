@@ -5,12 +5,11 @@ NOTE 0 US12591111B2, Example 2, TABLE-US-00004
 NOTE 0 Lens data from LensAtlas, designs/US/12591/US12591111B2/example-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 1.69475 0
+ENPD 3.787150837988827 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -104,7 +103,7 @@ SURF 1
   DISZ 0.913
   GLAS ___BLANK 1 0 1.546 56 0 0 0 0 0 0
   CONI -1.0245
-  DIAM 0.847375 0 0 0 1 ""
+  DIAM 1.89358 0 0 0 1 ""
 SURF 2
   TYPE XOSPHERE
   CURV 8.2918739635157543E-02 0 0 0 0 ""
@@ -338,7 +337,7 @@ SURF 7
   DISZ 0.309
   GLAS ___BLANK 1 0 1.546 56 0 0 0 0 0 0
   CONI -94.0701
-  DIAM 1.23033 0 0 0 1 ""
+  DIAM 1.13629 0 0 0 1 ""
 SURF 8
   TYPE XOSPHERE
   CURV -1.2108443217455531E-02 0 0 0 0 ""
@@ -376,7 +375,7 @@ SURF 8
   XDAT 32 0.00051056 0 0 1 0 0 ""
   DISZ 0.271
   CONI 94.7821
-  DIAM 1.32649 0 0 0 1 ""
+  DIAM 1.30741 0 0 0 1 ""
 SURF 9
   COMM element 5
   TYPE XOSPHERE
@@ -416,7 +415,7 @@ SURF 9
   DISZ 0.375
   GLAS ___BLANK 1 0 1.667 20.4 0 0 0 0 0 0
   CONI 26.7287
-  DIAM 1.46403 0 0 0 1 ""
+  DIAM 1.01325 0 0 0 1 ""
 SURF 10
   TYPE XOSPHERE
   CURV 6.4036885245901634E-02 0 0 0 0 ""
@@ -454,7 +453,7 @@ SURF 10
   XDAT 32 -1.4778E-06 0 0 1 0 0 ""
   DISZ 0.569
   CONI -10.3246
-  DIAM 1.56881 0 0 0 1 ""
+  DIAM 1.15606 0 0 0 1 ""
 SURF 11
   COMM element 6
   TYPE XOSPHERE
@@ -782,7 +781,7 @@ SURF 21
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 3.45721 0 0 0 1 ""
+  DIAM 3.45072 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

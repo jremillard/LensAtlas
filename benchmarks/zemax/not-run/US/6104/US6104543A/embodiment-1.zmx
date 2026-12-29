@@ -5,12 +5,11 @@ NOTE 0 US6104543A, Embodiment 1
 NOTE 0 Lens data from LensAtlas, designs/US/6104/US6104543A/embodiment-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 The aperture is not given in the lens table. The one here is a choice.
-NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 A plane is added for the stop, so surface numbers are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
-ENPD 2.67 0
+ENPD 3 0
 ENVD 20 1 0
 GFAC 0 0
 GCAT SCHOTT
@@ -66,25 +65,31 @@ SURF 0
   DIAM 0 0 0 0 1 ""
 SURF 1
   STOP
+  COMM stop, 11.7 before surface 1
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 11.7
+  DIAM 1.5 0 0 0 1 ""
+SURF 2
   COMM element 1
   TYPE STANDARD
   CURV 4.2459239130434784E-02 0 0 0 0 ""
   DISZ 1
   GLAS ___BLANK 1 0 1.78472 25.7 0 0 0 0 0 0
-  DIAM 1.335 0 0 0 1 ""
-SURF 2
+  DIAM 7.53266 0 0 0 1 ""
+SURF 3
   COMM element 2
   TYPE STANDARD
   CURV 9.9790440075840731E-02 0 0 0 0 ""
   DISZ 5.9
   GLAS ___BLANK 1 0 1.58913 61.2 0 0 0 0 0 0
-  DIAM 1.56832 0 0 0 1 ""
-SURF 3
+  DIAM 7.78145 0 0 0 1 ""
+SURF 4
   TYPE STANDARD
   CURV -8.6385625431928126E-02 0 0 0 0 ""
   DISZ 0.5
-  DIAM 2.9984 0 0 0 1 ""
-SURF 4
+  DIAM 7.59531 0 0 0 1 ""
+SURF 5
   COMM element 3
   TYPE EVENASPH
   CURV 1.2061271257990591E-01 0 0 0 0 ""
@@ -98,13 +103,13 @@ SURF 4
   PARM 8 0
   DISZ 3
   GLAS ___BLANK 1 0 1.49176 57.4 0 0 0 0 0 0
-  DIAM 3.42528 0 0 0 1 ""
-SURF 5
+  DIAM 7.45644 0 0 0 1 ""
+SURF 6
   TYPE STANDARD
   CURV 1.0323113451016827E-01 0 0 0 0 ""
   DISZ 9.62
-  DIAM 3.4836 0 0 0 1 ""
-SURF 6
+  DIAM 6.72565 0 0 0 1 ""
+SURF 7
   COMM element 4
   TYPE EVENASPH
   CURV 1.0211375472276116E-01 0 0 0 0 ""
@@ -118,17 +123,17 @@ SURF 6
   PARM 8 0
   DISZ 3.2
   GLAS ___BLANK 1 0 1.49176 57.4 0 0 0 0 0 0
-  DIAM 6.41395 0 0 0 1 ""
-SURF 7
+  DIAM 5.3571 0 0 0 1 ""
+SURF 8
   TYPE STANDARD
   CURV 1.3751375137513752E-01 0 0 0 0 ""
   DISZ -3.01
-  DIAM 5.4688 0 0 0 1 ""
-SURF 8
+  DIAM 4.55102 0 0 0 1 ""
+SURF 9
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 6.28886 0 0 0 1 ""
+  DIAM 5.18393 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

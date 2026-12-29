@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle type zoom lens having inner-focus
 lens". It has 15 elements and one aspheric surface. The focal length is 20.6 to 34 mm at f/2.8, with
-a half field of 46.5 to 32.5 degrees. The table gives 3 positions.
+a half field of 46.4 to 32.4 degrees. The table gives 3 positions.
 
 ## Conventions
 

@@ -64,8 +64,8 @@ def build(rows, epd):
     return lens
 
 
-out = {"f": value(build(ROWS, FOCAL / 4).paraxial.f2())}  # F/4: no F-number given
+out = {"f": value(build(ROWS, FOCAL / 2.29).paraxial.f2())}
 # Back focus in air: the lens cut after surface 11, the last one with power.
-y, u = build(ROWS[:11], FOCAL / 4).paraxial.marginal_ray()
+y, u = build(ROWS[:11], FOCAL / 2.29).paraxial.marginal_ray()
 out["bf"] = -value(y[-2]) / value(u[-2])
 print(json.dumps(out))

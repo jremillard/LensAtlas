@@ -1,4 +1,4 @@
-"""US4099842A/example-2: eyepiece, 5 elements, 100 mm, f/3.75. Optiland 0.7.1.
+"""US4099842A/example-2: eyepiece, 5 elements, 100 mm. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,7 +12,7 @@ from optiland.optic import Optic
 INF = np.inf
 WAVELENGTH = 0.5876  # um
 STOP = 1  # not given in the patent
-EPD = 100 / 3.75
+EPD = 100 / 4  # the F-number is not given, and no result depends on it
 
 ROWS = [  # radius, thickness, (index, Abbe number)
     (-120.8, 56.0, (1.62041, 60.3)),  # 1: stop

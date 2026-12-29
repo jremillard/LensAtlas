@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Nikon Corporation from the patent "Wide-field eyepiece lens". It has 6 elements with
-spherical surfaces only. The focal length is 17.5 mm, with a half field of 30 degrees.
+spherical surfaces only. The focal length is 17.5 mm, with an apparent half field of 30 degrees.
 
 ## Conventions
 

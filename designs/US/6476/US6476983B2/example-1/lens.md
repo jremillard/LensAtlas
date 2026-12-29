@@ -19,7 +19,7 @@
 
 An eyepiece by Canon Kabushiki Kaisha from the patent "Eyepiece lens, objective lens, and optical
 apparatus having them". It has 7 elements with spherical surfaces only. The focal length is 11.965
-mm, with a half field of 33 degrees.
+mm, with an apparent half field of 33 degrees.
 
 ## Conventions
 

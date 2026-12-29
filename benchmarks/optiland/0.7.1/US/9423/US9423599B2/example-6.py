@@ -14,10 +14,10 @@ WAVELENGTH = 0.5876  # um
 OBJECT_DISTANCE = 120.472
 STOP = 1  # not given in the patent
 
-POSITIONS = {  # focal length, F-number, d4, d6, d8, d20, d22; F/4 is assumed, no result depends on it
-    1: (1.0, 4.0, 1.411, 1.054, 0.083, 1.49, 0.000147),
-    2: (1.34, 4.0, 0.653, 0.968, 0.212, 1.718, 0.000738),
-    3: (1.64, 4.0, 0.307, 0.753, 0.35, 1.86, 0.000508),
+POSITIONS = {  # focal length, F-number, d4, d6, d8, d20, d22
+    1: (1.0, 2.4, 1.411, 1.054, 0.083, 1.49, 0.000147),
+    2: (1.34, 2.65, 0.653, 0.968, 0.212, 1.718, 0.000738),
+    3: (1.64, 2.81, 0.307, 0.753, 0.35, 1.86, 0.000508),
 }
 
 ASPHERES = {  # surface: K, A4, A5, ... A16

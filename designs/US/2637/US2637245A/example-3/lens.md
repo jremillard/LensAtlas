@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece from the patent "Eyepiece for optical instruments". It has 5 elements with spherical
-surfaces only. The focal length is 100 mm, with a half field of 21 degrees.
+surfaces only. The focal length is 100 mm, with an apparent half field of 21 degrees.
 
 ## Conventions
 

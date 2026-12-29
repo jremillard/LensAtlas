@@ -9,8 +9,8 @@ from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1  # not given in the patent
-EPD = 10.68 / 4  # the F-number is not given, and no result depends on it
+STOP = 1  # the stop is 11.7 in front of it, no result depends on that
+EPD = 3.0
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8
     4: (0.0, -0.0001701, 2.509e-06, -6.733e-08),
