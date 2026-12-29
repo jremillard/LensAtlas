@@ -67,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -79.425 | 1.8 | 1.77621 / 49.6 | element 7 |
 | 14 | 43.67 | 6.75 | 1.93306 / 21.3 | element 8 |
 | 15 | -2838.08 | d15 | air |  |
-| 16 | 73.257 | 1.8 | 1.77621 / 49.6 | element 9 |
+| 16 | 73.257 | 1.8 | 1.77621 / 49.6 | element 9, asphere |
 | 17 | 35.412 | 7.42 | 1.51825 / 64.2 | element 10 |
 | 18 | -292.764 | d18 | air | asphere |
 | 19 | 151.538 | 8.64 | 1.49845 / 81.6 | element 11 |
@@ -99,9 +99,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 18 | 0 | 5.39339E-09 |
+| surface | K | A6 | A8 |
+|---|---|---|---|
+| 16 | 0 | 5.39339E-09 | -4.42113E-12 |
+| 18 | 0 | 4.83785E-09 | -2.15482E-12 |
 
 ## Expected results
 
@@ -122,3 +123,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The coefficients of the surfaces 16 and 18 are printed one below the other without surface
+  numbers; the first of each pair is taken for surface 16.

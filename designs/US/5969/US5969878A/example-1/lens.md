@@ -75,10 +75,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 5 | 1.31712 | -5.24932E-06 | 4.02803E-07 |
-| 8 | -0.73713 | -3.23545E-07 | 4.89215E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 1.31712 | 1.61687E-04 | -5.24932E-06 | 4.02803E-07 | -9.24138E-09 |
+| 8 | -0.73713 | -6.46089E-06 | -3.23545E-07 | 4.89215E-08 | 0 |
 
 ## Expected results
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the asphere with "1 - k" under the root, and calls k the conical constant. K is
+  taken as the usual conic constant.

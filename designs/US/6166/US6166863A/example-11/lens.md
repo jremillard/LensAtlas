@@ -85,8 +85,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 0 | 8.0005E-07 | -4.431E-10 | 1.0014E-12 | -6.3906E-16 |
-| 21 | 0 | -2.9199E-06 | -1.3176E-09 | 3.8082E-13 | -3.2978E-15 |
+| 7 | -10 | 8.0005E-07 | -4.431E-10 | 1.0014E-12 | -6.3906E-16 |
+| 21 | 0.4831 | -2.9199E-06 | -1.3176E-09 | 3.8082E-13 | -3.2978E-15 |
 
 ## Expected results
 
@@ -111,3 +111,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Stop: the text says that it is between the third and the fourth group.
+- In the table of aspheres the patent prints "r" in place of the conical coefficient kappa; the
+  value is taken as kappa = 1 + K.

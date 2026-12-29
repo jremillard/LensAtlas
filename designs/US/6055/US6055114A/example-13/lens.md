@@ -85,8 +85,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 0 | 4.611E-07 | -4.1866E-10 | 1.2514E-12 | -9.731E-16 |
-| 21 | 0 | -3.2424E-06 | -1.7925E-09 | 1.0193E-12 | -4.6187E-15 |
+| 7 | -8.8623 | 4.611E-07 | -4.1866E-10 | 1.2514E-12 | -9.731E-16 |
+| 21 | 1.877 | -3.2424E-06 | -1.7925E-09 | 1.0193E-12 | -4.6187E-15 |
 
 ## Expected results
 
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- In the table of aspheres the patent prints "r" in place of the conical coefficient kappa; the
+  value is taken as kappa = 1 + K.

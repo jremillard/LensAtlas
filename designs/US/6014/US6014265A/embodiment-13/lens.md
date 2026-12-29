@@ -65,10 +65,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 11 | 0.1473 | -7.8672E-08 | 1.1264E-08 | -8.38E-11 |
-| 12 | -1.3386 | -2.1307E-07 | -8.2513E-09 | 7.0584E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | 0.1473 | 1.8652E-04 | -7.8672E-08 | 1.1264E-08 | -8.38E-11 |
+| 12 | -1.3386 | 2.3993E-05 | -2.1307E-07 | -8.2513E-09 | 7.0584E-12 |
 
 ## Expected results
 
@@ -88,5 +88,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 14.8229). The
-  patent means something else, or the number was misread.

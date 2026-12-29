@@ -53,7 +53,7 @@ Materials are index / Abbe number.
 
 | surface | K | A6 |
 |---|---|---|
-| 2 | -1.8 | 0.00000055 |
+| 2 | -1.8 | 5.5E-07 |
 
 ## Expected results
 
