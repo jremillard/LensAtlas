@@ -5,7 +5,6 @@ NOTE 0 US4592624A, Lens table 1 of the patent
 NOTE 0 Lens data from LensAtlas, designs/US/4592/US4592624A/lens-1/lens.md, github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
-NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -16,11 +15,11 @@ GCAT SCHOTT
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
-FTYP 0 0 1 3 0 0 0
+FTYP 2 0 3 3 0 0 0
 ROPD 2
 PICB 1
 XFLN 0 0 0 0 0 0 0 0 0 0 0 0
-YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 3.2662 4.666 0 0 0 0 0 0 0 0 0
 FWGN 1 1 1 1 1 1 1 1 1 1 1 1
 VDXN 0 0 0 0 0 0 0 0 0 0 0 0
 VDYN 0 0 0 0 0 0 0 0 0 0 0 0
@@ -103,25 +102,25 @@ SURF 6
   CURV -1.3070186903672723E-01 0 0 0 0 ""
   DISZ 2.953
   GLAS ___BLANK 1 0 1.90265 35.8 0 0 0 0 0 0
-  DIAM 0.823538 0 0 0 1 ""
+  DIAM 0.815202 0 0 0 1 ""
 SURF 7
   COMM element 5, patent surface 2
   TYPE STANDARD
   CURV 1.9102196752626552E-01 0 0 0 0 ""
   DISZ 22.683
   GLAS ___BLANK 1 0 1.60342 38.1 0 0 0 0 0 0
-  DIAM 0.858441 0 0 0 1 ""
+  DIAM 0.495395 0 0 0 1 ""
 SURF 8
   COMM patent surface 1
   TYPE STANDARD
   CURV -8.2781456953642391E-02 0 0 0 0 ""
   DISZ 13.423
-  DIAM 3.31378 0 0 0 1 ""
+  DIAM 1.93321 0 0 0 1 ""
 SURF 9
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 3.77165 0 0 0 1 ""
+  DIAM 2.95797 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

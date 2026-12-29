@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 12.5008
+EPD = 60.0  # printed for the strongest magnification
 
 ROWS = [  # radius (0 is flat), thickness, index
     (255.98, 17.56, 1.52855),  # 1

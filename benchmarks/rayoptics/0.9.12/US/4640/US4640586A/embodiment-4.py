@@ -9,7 +9,7 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1  # not given in the patent
-EPD = 12.4998
+EPD = 18.0
 
 ROWS = [  # radius (0 is flat), thickness, index
     (65.334, 5.8, 1.48749),  # 1

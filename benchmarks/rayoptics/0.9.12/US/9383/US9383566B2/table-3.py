@@ -10,10 +10,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 18
 
-POSITIONS = {  # entrance pupil diameter, d14, d17, d18, d21
-    1: (31.446, 2.424, 1.0, 1.0, 85.232),
-    2: (5.5229, 43.53, 20.0, 20.45, 5.676),
-    3: (2.3149, 83.838, 1.0, 1.157, 3.66),
+POSITIONS = {  # entrance pupil diameter (printed for the strongest magnification), d14, d17, d18, d21
+    1: (14.0, 2.424, 1.0, 1.0, 85.232),
+    2: (14.0, 43.53, 20.0, 20.45, 5.676),
+    3: (14.0, 83.838, 1.0, 1.157, 3.66),
 }
 
 

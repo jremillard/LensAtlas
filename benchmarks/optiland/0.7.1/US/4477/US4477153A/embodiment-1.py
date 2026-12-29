@@ -14,9 +14,9 @@ WAVELENGTH = 0.5876  # um
 STOP = 11
 
 POSITIONS = {  # focal length, F-number, d8, d22
-    1: (20.5, None, 25.31, 36.4188),
-    2: (27, None, 11.19, 43.3142),
-    3: (34.5, None, 1.51, 51.2696),
+    1: (20.5, 3.5, 25.31, 36.4188),
+    2: (27, 3.5, 11.19, 43.3142),
+    3: (34.5, 3.5, 1.51, 51.2696),
 }
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10

@@ -13,10 +13,10 @@ INF = np.inf
 WAVELENGTH = 0.5461  # um
 STOP = 1  # not given here
 
-POSITIONS = {  # entrance pupil diameter, a1, a2, a3, a4
-    1: (1.0, 68.657, 11.189, 28.039, 0.016),
-    2: (1.0, 39.472, 40.373, 12.818, 15.237),
-    3: (1.0, 2.098, 77.747, 3.104, 24.951),
+POSITIONS = {  # entrance pupil diameter (printed for the strongest magnification), a1, a2, a3, a4
+    1: (23.0, 68.657, 11.189, 28.039, 0.016),
+    2: (23.0, 39.472, 40.373, 12.818, 15.237),
+    3: (23.0, 2.098, 77.747, 3.104, 24.951),
 }
 
 
