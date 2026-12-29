@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.4
+- half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,8 +30,8 @@ photographic lens". It has 10 elements with spherical surfaces only. The focal l
 
 - Object at infinity.
 - Stop: 10.07 behind surface 9, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 31.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to this angle.
+- Aperture: the plots of the patent are labelled with this F-number.

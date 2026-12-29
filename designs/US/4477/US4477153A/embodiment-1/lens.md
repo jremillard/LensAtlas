@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 20.5 to 34.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 46.5 to 32.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,15 +32,15 @@ elements and one aspheric surface. The focal length is 20.5 to 34.5 mm. The tabl
 
 - Object at infinity.
 - Stop: 1.18 behind surface 10, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d22 |
 |---|---|---|---|---|---|
-| 1 | 20.5 | not given | not given | 25.31 | 36.4188 |
-| 2 | 27 | not given | not given | 11.19 | 43.3142 |
-| 3 | 34.5 | not given | not given | 1.51 | 51.2696 |
+| 1 | 20.5 | 3.5 | 46.5 | 25.31 | 36.4188 |
+| 2 | 27 | 3.5 | 38.7 | 11.19 | 43.3142 |
+| 3 | 34.5 | 3.5 | 32.1 | 1.51 | 51.2696 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
+- Field: the plots of the patent are labelled up to these angles.
+- Aperture: the plots of the patent are labelled with this F-number.

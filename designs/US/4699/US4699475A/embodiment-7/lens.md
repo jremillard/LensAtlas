@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 36.2
 - f_number: 3.5
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ has 16 elements with spherical surfaces only. The focal length is 36.2 mm at f/3
 - Object at infinity.
 - Stop: 11.72 behind surface 14, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +77,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -90,3 +89,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 52.6018). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
 - The patent has the stop 0.8 in front of surface 15 at every position.
+- Field: the plots of the patent are labelled up to this height.

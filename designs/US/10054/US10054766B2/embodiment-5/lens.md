@@ -32,7 +32,7 @@ length is 3.926 mm, with a half field of 39.6 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 39.6 degrees.
 - Image plane at the printed distance, the last thickness.

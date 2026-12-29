@@ -33,7 +33,7 @@ gives 2 positions.
 - Stop: behind surface 15, at the distance s15 in the table, from the Zemax file. The patent
   prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 | s15 | d20 | d26 |
@@ -88,7 +88,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 

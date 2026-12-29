@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.5
+- half_field_deg: 50.9
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,8 +30,8 @@ lens system". It has 12 elements with spherical surfaces only. The focal length 
 
 - Object at infinity.
 - Stop: 7.745 behind surface 13, from the Zemax file. The patent prints only the whole space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
   file has the same table, so the number in the patent is doubtful or rounded.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 100.869). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the plots of the patent are labelled up to 50°54'.
+- Aperture: the plots of the patent are labelled with this F-number.

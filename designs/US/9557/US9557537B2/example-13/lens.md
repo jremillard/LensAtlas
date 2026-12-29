@@ -32,7 +32,7 @@ projection-type display apparatus". It has 17 elements and 2 aspheric surfaces. 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 49.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

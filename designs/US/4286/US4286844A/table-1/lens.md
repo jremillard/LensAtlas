@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - `petzval` is a small difference of large terms. Rounding the radii to three digits alone moves it
   by about 1.2 either way, more than the tolerance.
 - A second AI compared the numbers with the source and found no mistake.
+- Aperture: the text only says that the picture is sharp up to F/4.

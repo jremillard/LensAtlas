@@ -108,12 +108,16 @@ There is one line for the object, one for the stop, one for the aperture, one fo
 
 | words | meaning |
 |---|---|
-| not given | Neither the tables nor the text of the source have it. A drawing may still show it. |
+| not given | The source does not have it. The tables and the text were searched, and the pages with the drawings and plots were looked at. |
+| not given in the text | Neither the tables nor the text have it. The drawings and plots were not looked at and may show it. |
 | not given in the lens table | The table does not have it. The text was not searched. |
 | not read here | Nobody has looked for it yet. The source may have it. |
 
 The line then says what to use, for example "Use surface 1. No expected value depends on it." Such a number is a
-choice of LensAtlas and not a value of the source. Never put an estimate there without saying so.
+choice of LensAtlas and not a value of the source. Never put an estimate there without saying so. If the source says
+something that gives no number for this lens, such as a stop that is only drawn or the field of a whole family of
+lenses, the notes say it, in an item that starts with `Stop:`, `Aperture:` or `Field:`. Such an item also says where
+a value comes from, if it was read from a plot or calculated.
 
 **Object**
 

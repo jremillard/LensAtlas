@@ -31,7 +31,7 @@ only. The focal length is 100 mm at f/1.5.
 - Object at infinity.
 - Stop: 10 behind surface 5, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -71,3 +71,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 100.409). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the text only says that lenses of this kind cover over 22 degrees from the axis.

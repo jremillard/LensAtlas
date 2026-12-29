@@ -34,8 +34,8 @@ Minolta, from the patent "Anamorphic converter and image projection system".
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 8. The magnifications are those of the ray through its middle.
-- Entrance pupil diameter: not given. Use 10. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. The magnifications are those of the ray through its middle.
+- Entrance pupil diameter: not given in the text. Use 10. No expected value depends on it.
 - Fields, field angle in deg as (x, y): (0, 0), (8, 0), (16, 0), (22.9, 0), (0, 5), (0, 10).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - No image: the light leaves parallel.

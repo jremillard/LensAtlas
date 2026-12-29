@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 1.46
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 28.3 to 20.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,14 +32,14 @@ at f/2.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: behind surface 20, at the distance s20 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d18 | d20 | s20 | d30 | d34 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.8 | not given | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.1450 | 0.062 | -0.0001 |
-| 2 | 1.255 | 2.8 | not given | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 1.1497 | 0.4944 | -0.0001 |
-| 3 | 1.46 | 2.8 | not given | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 1.8602 | 0.9099 | -0 |
+| 1 | 1 | 2.8 | 28.3 | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.1450 | 0.062 | -0.0001 |
+| 2 | 1.255 | 2.8 | 23.2 | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 1.1497 | 0.4944 | -0.0001 |
+| 3 | 1.46 | 2.8 | 20.1 | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 1.8602 | 0.9099 | -0 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them. s20 is
 the part of d20 in front of the stop.
@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The patent has the stop as a surface of its own in the space behind surface 20: 0.1450, 1.1497 and
   1.8602 behind surface 20 at the three positions.
 - The Zemax file is 16 times as large as the lens in the patent.
+- Field: the plots of the patent are labelled up to these angles.

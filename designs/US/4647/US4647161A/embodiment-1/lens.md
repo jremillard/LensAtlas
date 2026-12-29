@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 15.957
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 77.95
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +30,8 @@ only. The focal length is 15.957 mm.
 
 - Object at infinity.
 - Stop: 8.6 behind surface 6, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 77.95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -72,3 +72,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 10: 1.6727 here, 1.80518 or 1.80518
   there.
 - The patent prints the distance of the diaphragm as dB = 8.6.
+- Field: the patent prints the full angle below the table, 155.9 degrees.
+- Aperture: the plots of the patent reach this F-number.

@@ -32,7 +32,7 @@ focal length is 1.948 mm at f/1.99, with a half field of 50 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1.
+- Stop: not given in the text. Use surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.

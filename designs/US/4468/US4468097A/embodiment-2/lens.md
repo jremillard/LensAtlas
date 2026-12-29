@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 80
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 15.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +31,7 @@ has 15 elements with spherical surfaces only. The focal length is 80 mm at f/2.8
 - Object at infinity.
 - Stop: 22.928 behind surface 14, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 15.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
@@ -88,3 +88,4 @@ Materials are index / Abbe number.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d5 = 4.2245, 51.0442, 69.772; d11 = 50.425, 25.6435, 0.8618; d14 = 25.318, 3.280,
   9.334.
+- Field: the plots of the patent are labelled up to this angle.
