@@ -29,8 +29,7 @@ surfaces only. The focal length is 100 mm at f/5.55.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 1 behind surface 6.
+- Stop: 0.96 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -73,4 +72,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The text of the patent puts the diaphragm 0.94 in front of surface 7, that is 0.96 behind surface
-  6. Use that place.
+  6.

@@ -32,7 +32,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 3.68 mm at f/2.8, wi
 ## System
 
 - Object at infinity.
-- Stop: -0.015 behind surface 2.
+- Stop: -0.015 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.2 degrees.
 - Image plane at the printed distance, the last thickness.

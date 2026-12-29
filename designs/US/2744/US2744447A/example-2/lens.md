@@ -29,8 +29,7 @@ components". It has 5 elements with spherical surfaces only. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 4. The lens table prints only the whole space. The Zemax file has the
-  stop 0.1482 behind surface 4.
+- Stop: 0.1482 behind surface 4, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

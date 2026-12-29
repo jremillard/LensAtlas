@@ -30,18 +30,19 @@ field of 9 to 23.5 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 13. The lens table prints only the whole space. The Zemax file has the
-  stop 1.75 behind surface 13.
+- Stop: behind surface 13, at the distance s13 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d22 |
-|---|---|---|---|---|---|---|---|
-| 1 | 131.5 | 3.6 | 9 | 34.69 | 3.67 | 2.5 | 44.552 |
-| 2 | 51.5 | 3.6 | 23.5 | 1.09 | 30.19 | 9.57 | 44.5739 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d13 | s13 | d22 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 131.5 | 3.6 | 9 | 34.69 | 3.67 | 2.5 | 1.75 | 44.552 |
+| 2 | 51.5 | 3.6 | 23.5 | 1.09 | 30.19 | 9.57 | 8.82 | 44.5739 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s13 is
+the part of d13 in front of the stop.
 
 ## Prescription
 

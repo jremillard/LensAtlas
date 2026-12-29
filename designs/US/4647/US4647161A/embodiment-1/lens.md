@@ -29,8 +29,7 @@ only. The focal length is 15.957 mm.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 8.6 behind surface 6.
+- Stop: 8.6 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -72,3 +71,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 10: 1.6727 here, 1.80518 or 1.80518
   there.
+- The patent prints the distance of the diaphragm as dB = 8.6.

@@ -30,7 +30,7 @@ mm.
 ## System
 
 - Object at infinity.
-- Stop: 7.55 behind surface 7.
+- Stop: 7.55 behind surface 7, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

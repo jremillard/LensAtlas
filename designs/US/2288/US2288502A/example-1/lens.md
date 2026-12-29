@@ -29,8 +29,7 @@ The focal length is 1 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop -0.01497 behind surface 6.
+- Stop: -0.01497 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,3 +68,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The Zemax file differs from the patent: index of surface 3: 1.579 here, 1.58144 there; index of
   surface 5: 1.579 here, 1.58144 there.
+- The distance is negative because the stop of the Zemax file is a plane 0.01497 in front of the
+  vertex of surface 6. A real diaphragm stands in the air space.

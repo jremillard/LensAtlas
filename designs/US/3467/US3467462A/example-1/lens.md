@@ -29,8 +29,7 @@ spherical surfaces only. The focal length is 100 mm at f/4, with a half field of
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 1 behind surface 8.
+- Stop: 1 behind surface 8, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 8 degrees.
 - Image plane at the printed distance, the last thickness.

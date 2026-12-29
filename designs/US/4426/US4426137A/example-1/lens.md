@@ -30,8 +30,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/2.5, with
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 13 behind surface 5.
+- Stop: 13 behind surface 5, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.75 degrees.
 - Image plane at the printed distance, the last thickness.

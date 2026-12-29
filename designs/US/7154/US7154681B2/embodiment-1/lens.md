@@ -32,7 +32,7 @@ It has 4 elements and 4 aspheric surfaces. The focal length is 8 mm at f/2.8, wi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.699894 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -81,4 +81,4 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 0.406916). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
-- The patent also lists a plane stop 0.699894 in front of surface 1. Use that place for the stop.
+- The patent also lists a plane stop 0.699894 in front of surface 1.

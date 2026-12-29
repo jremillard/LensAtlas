@@ -5,8 +5,8 @@ NOTE 0 US3740120A, Table 3
 NOTE 0 Lens data from LensAtlas, designs/US/3740/US3740120A/table-3/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 Needs the glass catalog US3740120A.agf, which lies next to this file. Copy it to the
-NOTE 0 glass catalog folder.
+NOTE 0 Needs the glass catalog US3740120A.agf, which lies next to this file. Copy it to the glass catalog
+NOTE 0 folder.
 NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0

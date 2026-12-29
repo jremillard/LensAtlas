@@ -30,7 +30,7 @@ anastigmatic flattened field". It has 8 elements with spherical surfaces only. T
 ## System
 
 - Object at infinity.
-- Stop: 11.45 behind surface 9.
+- Stop: 11.45 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

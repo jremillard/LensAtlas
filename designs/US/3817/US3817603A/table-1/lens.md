@@ -30,8 +30,7 @@ length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 11.23 behind surface 6.
+- Stop: 11.23 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

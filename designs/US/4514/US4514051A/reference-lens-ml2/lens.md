@@ -29,8 +29,7 @@ spherical surfaces only. The focal length is 51.6 mm at f/1.8.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 7.9 behind surface 6.
+- Stop: 7.9 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

@@ -30,8 +30,7 @@ focal length is 360 mm at f/11.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 21. The lens table prints only the whole space. The Zemax file has the
-  stop 141.1 behind surface 21.
+- Stop: 141.138 behind surface 21, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.66 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.695 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -78,4 +78,4 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
 - The patent has two planes in front of surface 1: the aperture stop 0.66 in front of it, and
-  another one 0.46 in front. Use the first as the stop.
+  another one 0.46 in front.

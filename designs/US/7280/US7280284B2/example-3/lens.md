@@ -32,19 +32,19 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 18. The lens table prints only the whole space. The Zemax file has the
-  stop 16.7 behind surface 18.
+- Stop: behind surface 18, at the distance s18 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d18 | d30 |
-|---|---|---|---|---|---|
-| 1 | 7.1 | 4 | 57.35 | 19.9 | 33.6 |
-| 2 | 9.6 | 4 | 48.95 | 10.2 | 40.4 |
-| 3 | 13.7 | 4 | 39.1 | 1.7 | 51.8 |
+| position | focal length | F-number | half field (deg) | d18 | s18 | d30 |
+|---|---|---|---|---|---|---|
+| 1 | 7.1 | 4 | 57.35 | 19.9 | 16.7 | 33.6 |
+| 2 | 9.6 | 4 | 48.95 | 10.2 | 8.6 | 40.4 |
+| 3 | 13.7 | 4 | 39.1 | 1.7 | 1.1 | 51.8 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s18 is
+the part of d18 in front of the stop.
 
 ## Prescription
 
@@ -114,4 +114,4 @@ Materials are index / Abbe number.
   this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
 - The patent has the stop as a surface of its own in the space behind surface 18: 16.7, 8.6 and 1.1
-  behind surface 18 at the three positions. Use these places.
+  behind surface 18 at the three positions.

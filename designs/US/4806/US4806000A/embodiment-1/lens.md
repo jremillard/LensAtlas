@@ -30,18 +30,19 @@ gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 15. The lens table prints only the whole space. The Zemax file has the
-  stop 1.945 behind surface 15.
+- Stop: behind surface 15, at the distance s15 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d9 | d15 | d20 | d26 |
-|---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.5 | not given | 41.311 | 2.945 | 19.92 | 39.287 |
-| 2 | 83.3 | 4 | not given | 0.835 | 20.744 | 2.12 | 57.087 |
+| position | focal length | F-number | half field (deg) | d9 | d15 | s15 | d20 | d26 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 28.8 | 3.5 | not given | 41.311 | 2.945 | 1.945 | 19.92 | 39.287 |
+| 2 | 83.3 | 4 | not given | 0.835 | 20.744 | 19.744 | 2.12 | 57.087 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s15 is
+the part of d15 in front of the stop.
 
 ## Prescription
 

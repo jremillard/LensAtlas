@@ -29,8 +29,7 @@ length is 100 mm at f/2.7.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 5.7 behind surface 7.
+- Stop: 5.7 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

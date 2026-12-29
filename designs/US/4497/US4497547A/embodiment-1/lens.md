@@ -30,19 +30,20 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 8.846 behind surface 14.
+- Stop: behind surface 14, at the distance s14 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d29 |
-|---|---|---|---|---|---|---|---|
-| 1 | 51.35 | 3.5 | 23.63 | 2.956 | 27.727 | 9.846 | 39.997 |
-| 2 | 90 | 3.5 | not given | 24.277 | 6.833 | 9.418 | 39.997 |
-| 3 | 131.5 | 3.5 | 9.03 | 35.427 | 2.852 | 2.251 | 39.997 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | s14 | d29 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 51.35 | 3.5 | 23.63 | 2.956 | 27.727 | 9.846 | 8.846 | 39.997 |
+| 2 | 90 | 3.5 | not given | 24.277 | 6.833 | 9.418 | 8.418 | 39.997 |
+| 3 | 131.5 | 3.5 | 9.03 | 35.427 | 2.852 | 2.251 | 1.251 | 39.997 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s14 is
+the part of d14 in front of the stop.
 
 ## Prescription
 

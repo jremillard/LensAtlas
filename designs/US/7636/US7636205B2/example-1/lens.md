@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 3.58 mm at f/2.4, wit
 ## System
 
 - Object at infinity.
-- Stop: 0.36 behind surface 4.
+- Stop: 0.36 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 49.85 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

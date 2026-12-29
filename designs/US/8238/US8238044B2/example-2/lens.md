@@ -30,7 +30,7 @@ manufacturing imaging lens". It has 15 elements with spherical surfaces only. Th
 ## System
 
 - Object at infinity.
-- Stop: 46.5661 behind surface 16.
+- Stop: 46.5661 behind surface 16, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

@@ -31,7 +31,7 @@ device". It has 4 elements and 8 aspheric surfaces. The focal length is 3.79 mm 
 ## System
 
 - Object at infinity.
-- Stop: 0.018 behind surface 2.
+- Stop: 0.018 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

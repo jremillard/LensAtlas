@@ -30,8 +30,7 @@ field of 5.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 23.5 behind surface 8.
+- Stop: 23.5 behind surface 8, from the Zemax file. The patent prints only the whole space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 5.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

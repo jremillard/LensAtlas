@@ -30,8 +30,7 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 11. The lens table prints only the whole space. The Zemax file has the
-  stop 1.55 behind surface 11.
+- Stop: 1.55 behind surface 11, from the Zemax file. The patent prints only the whole space.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table.

@@ -29,7 +29,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/5.2.
 ## System
 
 - Object at a distance of 277.72586 from surface 1.
-- Stop: 7.37553 behind surface 7.
+- Stop: 7.37553 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

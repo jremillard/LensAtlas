@@ -11,10 +11,10 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 WAVELENGTH = 587.5618  # nm
 STOP = 15
 
-POSITIONS = {  # focal length, F-number, d8, d14, d19, d21
-    1: (4.94, 3.99, 0.5, 19.47, 9.68, 1.11),
-    2: (14.32, 6.39, 5.92, 8.95, 12.49, 3.41),
-    3: (47.75, 6.8, 12.9, 1.7, 5.33, 10.83),
+POSITIONS = {  # focal length, F-number, d8, d14, s14, d19, d21
+    1: (4.94, 3.99, 0.5, 19.47, 13.17, 9.68, 1.11),
+    2: (14.32, 6.39, 5.92, 8.95, 7.75, 12.49, 3.41),
+    3: (47.75, 6.8, 12.9, 1.7, 0.78, 5.33, 10.83),
 }
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10
@@ -30,7 +30,7 @@ ASPHERES = {  # surface: conic constant, A4, A6, A8, A10
 }  # fmt: skip
 
 
-def rows(d8, d14, d19, d21):
+def rows(d8, d14, s14, d19, d21):
     """Surfaces 1 to 28: radius (0 is flat), thickness, (index, Abbe number)."""
     return [
         (-38.646, 0.6, (1.91082, 35.25)),  # 1
@@ -46,8 +46,8 @@ def rows(d8, d14, d19, d21):
         (-6.136, 0.4, (1.7725, 49.6)),
         (-10.96, 0.2, None),
         (21.168, 1.29, (1.92286, 20.88)),
-        (-33.044, 13.17, None),
-        (0.0, d14 - 13.17, None),  # 15: stop
+        (-33.044, s14, None),
+        (0.0, d14 - s14, None),  # 15: stop
         (6.156, 2.28, (1.58313, 59.38)),
         (-160, 2.2, None),
         (26.793, 0.4, (1.91082, 35.25)),

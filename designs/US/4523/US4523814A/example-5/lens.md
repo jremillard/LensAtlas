@@ -29,20 +29,21 @@ with spherical surfaces only. The focal length is 28.82 to 132.448 mm. The table
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 17.92 behind surface 14.
+- Stop: behind surface 14, at the distance s14 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d18 | d33 |
-|---|---|---|---|---|---|---|---|
-| 1 | 28.82 | not given | not given | 1.187 | 18.624 | 17.831 | 37.7453 |
-| 2 | 50.02 | not given | not given | 13.367 | 11.032 | 9.59 | 52.1469 |
-| 3 | 103.075 | not given | not given | 35.417 | 5.3 | 2.63 | 63.6905 |
-| 4 | 132.448 | not given | not given | 44.753 | 3.207 | 0.781 | 59.9858 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | s14 | d18 | d33 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 28.82 | not given | not given | 1.187 | 18.624 | 17.924 | 17.831 | 37.7453 |
+| 2 | 50.02 | not given | not given | 13.367 | 11.032 | 10.332 | 9.59 | 52.1469 |
+| 3 | 103.075 | not given | not given | 35.417 | 5.3 | 4.6 | 2.63 | 63.6905 |
+| 4 | 132.448 | not given | not given | 44.753 | 3.207 | 2.507 | 0.781 | 59.9858 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s14 is
+the part of d14 in front of the stop.
 
 ## Prescription
 

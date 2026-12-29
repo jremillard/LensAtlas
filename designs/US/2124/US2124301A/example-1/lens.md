@@ -29,7 +29,7 @@ only. The focal length is 100 mm at f/2.8.
 ## System
 
 - Object at infinity.
-- Stop: 3.77 behind surface 4.
+- Stop: 3.77 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

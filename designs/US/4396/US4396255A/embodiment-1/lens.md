@@ -29,8 +29,7 @@ has 6 elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 6. The lens table prints only the whole space. The Zemax file has the
-  stop 0.116 behind surface 6.
+- Stop: 0.116 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

@@ -29,8 +29,7 @@ surfaces only. The focal length is 1 mm at f/4, with a half field of 36 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 0.026 behind surface 5.
+- Stop: 0.026 behind surface 5, the middle of the space. The patent says about midway.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

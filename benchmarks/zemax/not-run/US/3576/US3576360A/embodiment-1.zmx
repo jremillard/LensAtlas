@@ -111,7 +111,7 @@ SURF 8
   COMM stop, 3.839 behind surface 7
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
-  DISZ 18.383000000000003
+  DISZ 18.383
   DIAM 38.4141 0 0 0 1 ""
 SURF 9
   COMM element 5

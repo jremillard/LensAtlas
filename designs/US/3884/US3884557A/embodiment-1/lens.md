@@ -29,8 +29,7 @@ spherical surfaces only. The focal length is 51.78 mm.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 5.25 behind surface 5.
+- Stop: 5.25 behind surface 5, from the Zemax file. The patent prints only the whole space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

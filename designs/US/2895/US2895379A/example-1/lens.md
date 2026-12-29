@@ -29,7 +29,7 @@ The focal length is 1 mm at f/2, with a half field of 15 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.0267 behind surface 5.
+- Stop: 0.0267 behind surface 5, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 15 degrees.
 - Image plane at the printed distance, the last thickness.

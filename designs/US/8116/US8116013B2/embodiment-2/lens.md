@@ -32,7 +32,7 @@ of 95 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.365 behind surface 6.
+- Stop: 0.365 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -30,7 +30,7 @@ length is 1.8 mm at f/2.8, with a half field of 16.8 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 1.7664 behind surface 20.
+- Stop: 1.7664 behind surface 20, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 16.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

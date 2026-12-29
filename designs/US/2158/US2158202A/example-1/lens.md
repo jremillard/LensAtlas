@@ -29,8 +29,7 @@ focal length is 100 mm at f/1.3.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 3. The lens table prints only the whole space. The Zemax file has the
-  stop 38.3 behind surface 3.
+- Stop: 38.3 behind surface 3, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

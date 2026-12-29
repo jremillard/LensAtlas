@@ -30,8 +30,7 @@ f/2.86, with a half field of 10.39 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 13. The lens table prints only the whole space. The Zemax file has the
-  stop 3 behind surface 13.
+- Stop: 13.11 behind surface 13, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 10.39 degrees.
 - Image plane at the printed distance, the last thickness.

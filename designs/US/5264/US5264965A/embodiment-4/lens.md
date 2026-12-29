@@ -30,19 +30,20 @@ field of 38 to 11.9 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 41.4 behind surface 8.
+- Stop: behind surface 8, at the distance s8 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d13 | d18 | d24 |
-|---|---|---|---|---|---|---|---|
-| 1 | 29.02 | 4.1 | 38 | 42.9 | 2.42 | 15.09 | 40.22 |
-| 2 | 57 | 4.9 | 20.7 | 14.11 | 9.18 | 8.33 | 53.04 |
-| 3 | 101.6 | 5.8 | 11.9 | 2.9 | 15.11 | 2.4 | 76.73 |
+| position | focal length | F-number | half field (deg) | d8 | s8 | d13 | d18 | d24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 29.02 | 4.1 | 38 | 42.9 | 41.4 | 2.42 | 15.09 | 40.22 |
+| 2 | 57 | 4.9 | 20.7 | 14.11 | 12.61 | 9.18 | 8.33 | 53.04 |
+| 3 | 101.6 | 5.8 | 11.9 | 2.9 | 1.4 | 15.11 | 2.4 | 76.73 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s8 is
+the part of d8 in front of the stop.
 
 ## Prescription
 

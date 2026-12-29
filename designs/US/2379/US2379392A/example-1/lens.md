@@ -29,8 +29,7 @@ The focal length is 1 mm at f/1.5.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 5. The lens table prints only the whole space. The Zemax file has the
-  stop 0.112 behind surface 5.
+- Stop: 0.112 behind surface 5, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -75,3 +74,5 @@ Materials are index / Abbe number.
 - The Zemax file differs from the patent: index of surface 1: 1.6135 here, 1.6172 there; index of
   surface 4: 1.67605 here, 1.6727 there; thickness of surface 5: 0.2005 here, 0.204 there; index of
   surface 6: 1.608 here, 1.60565 there.
+- The space around the stop is a little different in the Zemax file. The stop is put at the same
+  fraction of the printed space.

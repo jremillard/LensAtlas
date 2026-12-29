@@ -30,18 +30,19 @@ The focal length is 200 to 400 mm at f/4. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 13.96 behind surface 14.
+- Stop: behind surface 14, at the distance s14 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d25 |
-|---|---|---|---|---|---|---|---|
-| 1 | 200 | 4 | not given | 50.635 | 56.297 | 15.464 | 69.8286 |
-| 2 | 400 | 4 | not given | 111.267 | 3.155 | 7.975 | 69.8279 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | s14 | d25 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 200 | 4 | not given | 50.635 | 56.297 | 15.464 | 13.964 | 69.8286 |
+| 2 | 400 | 4 | not given | 111.267 | 3.155 | 7.975 | 6.475 | 69.8279 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s14 is
+the part of d14 in front of the stop.
 
 ## Prescription
 

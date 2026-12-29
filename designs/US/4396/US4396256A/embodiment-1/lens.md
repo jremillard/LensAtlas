@@ -30,8 +30,7 @@ A camera lens by Nippon Kogaku K.K. from the patent "Large aperture ratio, long 
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 0.1388 behind surface 7.
+- Stop: 0.1388 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.25 degrees.
 - Image plane at the printed distance, the last thickness.

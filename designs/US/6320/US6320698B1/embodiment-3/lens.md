@@ -30,18 +30,19 @@ with a half field of 31.75 to 17.1 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 16. The lens table prints only the whole space. The Zemax file has the
-  stop 3.572 behind surface 16.
+- Stop: behind surface 16, at the distance s16 in the table, from the Zemax file. The patent
+  prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d16 | d21 | d27 |
-|---|---|---|---|---|---|---|---|
-| 1 | 36 | 2.85 | 31.75 | 35.90188 | 5.57243 | 17.7571 | 37.8905 |
-| 2 | 68.5 | 2.86 | 17.1 | 2.80378 | 16.43503 | 6.7945 | 48.7527 |
+| position | focal length | F-number | half field (deg) | d8 | d16 | s16 | d21 | d27 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 36 | 2.85 | 31.75 | 35.90188 | 5.57243 | 3.57243 | 17.7571 | 37.8905 |
+| 2 | 68.5 | 2.86 | 17.1 | 2.80378 | 16.43503 | 14.43503 | 6.7945 | 48.7527 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s16 is
+the part of d16 in front of the stop.
 
 ## Prescription
 

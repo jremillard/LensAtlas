@@ -29,8 +29,7 @@ surfaces only. The focal length is 1 mm at f/2, with a half field of 10 degrees.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 7. The lens table prints only the whole space. The Zemax file has the
-  stop 0.1112 behind surface 7.
+- Stop: 0.1112 behind surface 7, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 10.0 degrees.
 - Image plane at the printed distance, the last thickness.

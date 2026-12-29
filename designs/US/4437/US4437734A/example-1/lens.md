@@ -29,8 +29,7 @@ A camera lens by Nippon Kogaku K.K. from the patent "Lenses capable of close-up 
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 8. The lens table prints only the whole space. The Zemax file has the
-  stop 4.366 behind surface 8.
+- Stop: 34.608 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -77,3 +76,4 @@ Materials are index / Abbe number.
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d5 = 0.925, 16.141, 31.167; d8 = 36.408, 21.192, 6.166.
+- The patent has the diaphragm 1.8 in front of surface 9.

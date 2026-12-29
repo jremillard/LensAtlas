@@ -30,8 +30,7 @@ A wide-angle lens by Nippon Kogaku K. K. from the patent "Retrofocus type wide a
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 14. The lens table prints only the whole space. The Zemax file has the
-  stop 2.2 behind surface 14.
+- Stop: 2.2 behind surface 14, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.0 degrees.
 - Image plane at the printed distance, the last thickness.

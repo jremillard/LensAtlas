@@ -30,7 +30,7 @@ systems enclosing thediaphragm". It has 6 elements with spherical surfaces only.
 ## System
 
 - Object at infinity.
-- Stop: 0.08867 behind surface 6.
+- Stop: 0.08867 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.0 degrees.
 - Image plane at the printed distance, the last thickness.

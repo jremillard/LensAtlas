@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 104 mm at f/2.88.
 ## System
 
 - Object at infinity.
-- Stop: 21.449 behind surface 13.
+- Stop: 21.449 behind surface 13, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

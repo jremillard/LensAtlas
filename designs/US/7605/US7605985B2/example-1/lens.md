@@ -30,19 +30,19 @@ at f/2.8. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: in the space behind surface 20. The lens table prints only the whole space. The Zemax file has the
-  stop 1.15 behind surface 20.
+- Stop: behind surface 20, at the distance s20 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d14 | d18 | d20 | d30 | d34 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2.8 | not given | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.062 | -0.0001 |
-| 2 | 1.255 | 2.8 | not given | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 0.4944 | -0.0001 |
-| 3 | 1.46 | 2.8 | not given | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 0.9099 | -0 |
+| position | focal length | F-number | half field (deg) | d8 | d14 | d18 | d20 | s20 | d30 | d34 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 2.8 | not given | 1.0995 | 0.7216 | 2.4685 | 1.062 | 0.1450 | 0.062 | -0.0001 |
+| 2 | 1.255 | 2.8 | not given | 0.8286 | 0.4373 | 1.8915 | 1.7616 | 1.1497 | 0.4944 | -0.0001 |
+| 3 | 1.46 | 2.8 | not given | 0.6929 | 0.5656 | 1.0971 | 2.1479 | 1.8602 | 0.9099 | -0 |
 
-The spaces d change between the positions. Their numbers are those of the surface before them.
+The spaces d change between the positions. Their numbers are those of the surface before them. s20 is
+the part of d20 in front of the stop.
 
 ## Prescription
 
@@ -105,5 +105,5 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
 - The patent has the stop as a surface of its own in the space behind surface 20: 0.1450, 1.1497 and
-  1.8602 behind surface 20 at the three positions. Use these places.
+  1.8602 behind surface 20 at the three positions.
 - The Zemax file is 16 times as large as the lens in the patent.
