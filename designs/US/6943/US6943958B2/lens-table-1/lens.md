@@ -12,7 +12,7 @@
 - focal_length_mm: 11.21 to 21.57
 - f_number: 2.85 to 3.53
 - half_field_deg: 46.9 to 28.45
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ with a half field of 46.9 to 28.45 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

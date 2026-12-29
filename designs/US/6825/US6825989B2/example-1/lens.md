@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.26 to 74.749
 - f_number: 2.8 to 3.5
-- half_field_deg: not given
+- half_field_deg: 38.45 to 4.12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 17 elements and 3 aspheric
-surfaces. The focal length is 7.26 to 74.749 mm at f/2.8 to 3.5. The table gives 5 positions.
+surfaces. The focal length is 7.26 to 74.749 mm at f/2.8 to 3.5, with a half field of 38.45 to 4.12
+degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -33,16 +34,16 @@ surfaces. The focal length is 7.26 to 74.749 mm at f/2.8 to 3.5. The table gives
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 | d31 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.26 | 2.8 | not given | 1.68869 | 44.76569 | 19.00232 | 1.5 | 8.26323 | 4.69246 | 24.210176 |
+| 1 | 7.26 | 2.8 | 38.45 | 1.68869 | 44.76569 | 19.00232 | 1.5 | 8.26323 | 4.69246 | 24.210176 |
 | 2 | 12.99999 | 3.3795 | not given | 10.56701 | 23.28314 | 11.35026 | 7.83915 | 8.96815 | 5.30046 | 24.210126 |
-| 3 | 23.29997 | 3.5 | not given | 29.85764 | 12.25974 | 8.661 | 11.97947 | 6.46694 | 6.3506 | 24.210059 |
+| 3 | 23.29997 | 3.5 | 13.04 | 29.85764 | 12.25974 | 8.661 | 11.97947 | 6.46694 | 6.3506 | 24.210059 |
 | 4 | 41.72984 | 3.5 | not given | 47.13961 | 6.30842 | 6.27017 | 16.0405 | 5.08222 | 6.06512 | 24.209968 |
-| 5 | 74.74939 | 3.5 | not given | 57.82811 | 2.57394 | 0.99971 | 22.86634 | 5.08574 | 4.50622 | 24.209807 |
+| 5 | 74.74939 | 3.5 | 4.12 | 57.82811 | 2.57394 | 0.99971 | 22.86634 | 5.08574 | 4.50622 | 24.209807 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

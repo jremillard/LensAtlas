@@ -1,4 +1,4 @@
-# Laser scanning lens, 3 elements, 100 mm
+# Laser scanning lens, 3 elements, 100 mm, f/51
 
 - lens: US6388817B2/table-5
 - source: US6388817B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
+- f_number: 51
 - half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A laser scanning lens by Fuji Photo Optical Co., Ltd. from the patent "F-theta lens". It has 3
-elements with spherical surfaces only. The focal length is 100 mm, with a half field of 31.5
+elements with spherical surfaces only. The focal length is 100 mm at f/51, with a half field of 31.5
 degrees.
 
 ## Conventions
@@ -31,7 +31,7 @@ degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

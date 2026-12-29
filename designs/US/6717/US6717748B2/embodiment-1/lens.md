@@ -27,6 +27,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Low-cost, single 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -56,8 +57,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | -6.7682 | -1.8077E-03 | -1.5109E-03 | 0 | 0 |
-| 9 | -4.5566 | 3.7295E-03 | -1.8012E-03 | 9.7572E-05 | 2.2157E-06 |
+| 8 | -7.7682 | -1.8077E-03 | -1.5109E-03 | 0 | 0 |
+| 9 | -5.5566 | 3.7295E-03 | -1.8012E-03 | 9.7572E-05 | 2.2157E-06 |
 
 ## Expected results
 

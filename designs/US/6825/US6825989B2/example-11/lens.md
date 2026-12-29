@@ -11,20 +11,21 @@
 - object: infinity
 - focal_length_mm: 7.338 to 74.688
 - f_number: 2.8 to 3.5
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- half_field_deg: 38.12 to 4.08
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens". It has 16 elements and 3 aspheric
-surfaces. The focal length is 7.338 to 74.688 mm at f/2.8 to 3.5. The table gives 5 positions.
+surfaces. The focal length is 7.338 to 74.688 mm at f/2.8 to 3.5, with a half field of 38.12 to 4.08
+degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -33,16 +34,16 @@ surfaces. The focal length is 7.338 to 74.688 mm at f/2.8 to 3.5. The table give
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 | d31 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.33845 | 2.8 | not given | 1.36006 | 54.2637 | 17.41698 | 1.5 | 6.8564 | 4.4602 | 24.210454 |
+| 1 | 7.33845 | 2.8 | 38.12 | 1.36006 | 54.2637 | 17.41698 | 1.5 | 6.8564 | 4.4602 | 24.210454 |
 | 2 | 13.10321 | 3.1859 | not given | 12.6403 | 25.04693 | 12.1421 | 4.1498 | 7.47895 | 7.59229 | 22.69409 |
-| 3 | 23.2894 | 3.5 | not given | 31.07482 | 11.10499 | 8.86214 | 6.85803 | 6.17972 | 8.3831 | 24.210614 |
+| 3 | 23.2894 | 3.5 | 13.01 | 31.07482 | 11.10499 | 8.86214 | 6.85803 | 6.17972 | 8.3831 | 24.210614 |
 | 4 | 38.89145 | 3.5 | not given | 48.17964 | 5.19824 | 6.81538 | 9.34039 | 5.74352 | 9.82468 | 21.84831 |
-| 5 | 74.68837 | 3.5 | not given | 61.33273 | 1.70314 | 1.02608 | 16.90092 | 6.81559 | 5.356 | 24.211016 |
+| 5 | 74.68837 | 3.5 | 4.08 | 61.33273 | 1.70314 | 1.02608 | 16.90092 | 6.81559 | 5.356 | 24.211016 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

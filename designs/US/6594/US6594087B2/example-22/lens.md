@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 7.26 to 74.748
 - f_number: 2.8 to 3.5
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- half_field_deg: 38.5 to 4.16
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens". It has 17 elements and 3
-aspheric surfaces. The focal length is 7.26 to 74.748 mm at f/2.8 to 3.5. The table gives 5
-positions.
+aspheric surfaces. The focal length is 7.26 to 74.748 mm at f/2.8 to 3.5, with a half field of 38.5
+to 4.16 degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,16 +34,16 @@ positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d17 | d22 | d25 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.25994 | 2.8 | not given | 1.61417 | 44.70529 | 17.54504 | 1.5 | 10.82401 | 4.5479 |
+| 1 | 7.25994 | 2.8 | 38.5 | 1.61417 | 44.70529 | 17.54504 | 1.5 | 10.82401 | 4.5479 |
 | 2 | 12.99981 | 3.3689 | not given | 10.64862 | 23.26327 | 10.44417 | 7.82981 | 10.71984 | 5.42312 |
-| 3 | 23.29962 | 3.5 | not given | 30.774 | 13.31755 | 7.81832 | 12.5154 | 7.99123 | 6.092 |
+| 3 | 23.29962 | 3.5 | 13.16 | 30.774 | 13.31755 | 7.81832 | 12.5154 | 7.99123 | 6.092 |
 | 4 | 41.72909 | 3.5 | not given | 47.23205 | 6.20175 | 5.52178 | 16.74044 | 5.55224 | 6.60249 |
-| 5 | 74.74765 | 3.5 | not given | 58.71613 | 2.00079 | 1.09606 | 22.56134 | 4.75986 | 5.99969 |
+| 5 | 74.74765 | 3.5 | 4.16 | 58.71613 | 2.00079 | 1.09606 | 22.56134 | 4.75986 | 5.99969 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
