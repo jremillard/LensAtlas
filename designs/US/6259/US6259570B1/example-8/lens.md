@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 100 mm
+# Reproduction lens, 3 elements, 100 mm
 
 - lens: US6259570B1/example-8
 - source: US6259570B1
 - example: Example 8, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: finite
 - focal_length_mm: 100
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 22.25
 - magnification: -0.126
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Image readout lens". It has 3
-elements with spherical surfaces only. The focal length is 100 mm.
+A reproduction lens by Fuji Photo Optical Co., Ltd. from the patent "Image readout lens". It has 3
+elements with spherical surfaces only. The focal length is 100 mm, with a half field of 22.25
+degrees. It is used at a magnification of -0.126.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ elements with spherical surfaces only. The focal length is 100 mm.
 - Object at a distance of 873.034 from surface 1.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 22.253 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

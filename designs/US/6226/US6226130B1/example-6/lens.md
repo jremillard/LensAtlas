@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 1 to 6 mm, f/1.65 to 2.67
+# Zoom lens, 12 elements, 1 to 16.1 mm, f/1.65 to 2.67
 
 - lens: US6226130B1/example-6
 - source: US6226130B1
@@ -7,18 +7,19 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 6
+- focal_length_mm: 1 to 16.1
 - f_number: 1.65 to 2.67
-- half_field_deg: not given
+- half_field_deg: 29.5 to 2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 12 elements and 2 aspheric
-surfaces. The focal length is 1 to 6 mm at f/1.65 to 2.67. The table gives 2 positions.
+surfaces. The focal length is 1 to 16.1 mm at f/1.65 to 2.67, with a half field of 29.5 to 2
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +33,16 @@ surfaces. The focal length is 1 to 6 mm at f/1.65 to 2.67. The table gives 2 pos
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.65 | not given | 0.17 | 7.05 | 4.03 | 0.469557 |
-| 2 | 6 | 2.67 | not given | 5.4 | 1.81 | 3.03 | 1.471088 |
+| 1 | 1 | 1.65 | 29.5 | 0.17 | 7.05 | 4.03 | 0.4695565 |
+| 2 | 6 | not given | not given | 5.4 | 1.81 | 3.03 | 1.471088 |
+| 3 | 16.1 | 2.67 | 2 | 6.88 | 0.33 | 4.07 | 0.4474246 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,6 +93,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 6 | mm | 0.051 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 16.1 | mm | 0.0644 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -100,3 +104,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 16.0149). The
+  printed spaces are rounded, and the values change quickly with them.

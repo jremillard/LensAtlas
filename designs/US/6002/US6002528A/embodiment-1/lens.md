@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 12.6
 - f_number: 1.85 to 2
-- half_field_deg: 30.05
+- half_field_deg: 30.05 to 2.63
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 20 elements with spherical
-surfaces only. The focal length is 1 to 12.6 mm at f/1.85 to 2, with a half field of 30.05 degrees.
-The table gives 3 positions.
+surfaces only. The focal length is 1 to 12.6 mm at f/1.85 to 2, with a half field of 30.05 to 2.63
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ The table gives 3 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 30.05 | 0.07 | 4.85 | 0.21 | 0.58947 |
 | 2 | 3.25 | not given | not given | 3.1 | 1.39 | 0.64 | 0.589662 |
-| 3 | 12.6 | 2 | not given | 4.81 | 0.16 | 0.15 | 0.600847 |
+| 3 | 12.6 | 2 | 2.63 | 4.81 | 0.16 | 0.15 | 0.600847 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

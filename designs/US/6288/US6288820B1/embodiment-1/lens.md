@@ -1,25 +1,27 @@
-# Laser scanning lens, 4 elements, 100 mm, f/6
+# Reproduction lens, 4 elements, 100 mm, f/6
 
 - lens: US6288820B1/embodiment-1
 - source: US6288820B1
 - example: Embodiment 1, in text.md
-- type: laser scanning lens
+- type: reproduction lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 6
 - half_field_deg: 20
+- magnification: -0.189
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A laser scanning lens by Fuji Photo Optical Co., Ltd. from the patent "Image scanning lens having
-four lens elements and an image scanning unit that uses it". It has 4 elements with spherical
-surfaces only. The focal length is 100 mm at f/6, with a half field of 20 degrees.
+A reproduction lens by Fuji Photo Optical Co., Ltd. from the patent "Image scanning lens having four
+lens elements and an image scanning unit that uses it". It has 4 elements with spherical surfaces
+only. The focal length is 100 mm at f/6, with a half field of 20 degrees. It is used at a
+magnification of -0.189.
 
 ## Conventions
 
@@ -29,11 +31,11 @@ surfaces only. The focal length is 100 mm at f/6, with a half field of 20 degree
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 637.3689 from surface 1.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -47,7 +49,7 @@ surfaces only. The focal length is 100 mm at f/6, with a half field of 20 degree
 | 6 | 57.54 | 11.41 | 1.7056 / 41.1 | element 3 |
 | 7 | -57.54 | 5.54 | air |  |
 | 8 | -19.7 | 9.19 | 1.5926 / 41 | element 4 |
-| 9 | -37.37 | 56.273624 | air | to the image |
+| 9 | -37.37 | 75.18208 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,3 +68,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification -0.18898 but no object distance. The object distance and the
+  last thickness are calculated from it.

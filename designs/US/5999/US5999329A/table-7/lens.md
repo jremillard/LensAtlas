@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.67 to 18.95
 - f_number: 4.12 to 7.05
-- half_field_deg: 25.07
+- half_field_deg: 25.07 to 9.36
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 6
 elements with spherical surfaces only. The focal length is 6.67 to 18.95 mm at f/4.12 to 7.05, with
-a half field of 25.07 degrees. The table gives 3 positions.
+a half field of 25.07 to 9.36 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ a half field of 25.07 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d7 | d11 | d13 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.67 | 4.12 | 25.07 | 9.56 | 1 | 3.49 | 0.4847 |
-| 2 | 13 | 5.7 | not given | 3.5244 | 1.5257 | 7.0904 | 2.4085 |
-| 3 | 18.95 | 7.05 | not given | 1.35 | 2.3298 | 8.6233 | 2.234 |
+| 2 | 13 | 5.7 | 13.38 | 3.5244 | 1.5257 | 7.0904 | 2.4085 |
+| 3 | 18.95 | 7.05 | 9.36 | 1.35 | 2.3298 | 8.6233 | 2.234 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

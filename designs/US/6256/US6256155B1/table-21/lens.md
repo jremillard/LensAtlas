@@ -1,25 +1,26 @@
-# Wide-angle lens, 3 elements, 1.247 mm, f/5.12
+# Endoscope objective, 3 elements, 1.247 mm, f/5.12
 
 - lens: US6256155B1/table-21
 - source: US6256155B1
 - example: Table 21, in text.md
-- type: wide-angle lens
+- type: endoscope objective
 - elements: 3
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.247
 - f_number: 5.12
 - half_field_deg: 50.1
+- magnification: -0.1121
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by Olympus Optical Co., Ltd. from the patent "Objective optical system". It has 3
-elements with spherical surfaces only. The focal length is 1.247 mm at f/5.12, with a half field of
-50.1 degrees.
+An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective optical system". It
+has 3 elements with spherical surfaces only. The focal length is 1.247 mm at f/5.12, with a half
+field of 50.1 degrees. It is used at a magnification of -0.1121.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ elements with spherical surfaces only. The focal length is 1.247 mm at f/5.12, w
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10 from surface 1.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -56,7 +57,7 @@ elements with spherical surfaces only. The focal length is 1.247 mm at f/5.12, w
 | 15 | infinity | 1.9094 | air |  |
 | 16 | infinity | 0.7 | 1.51633 / 64.14 |  |
 | 17 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 18 | infinity | -0.092884 | air | to the image |
+| 18 | infinity | 0.046876 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,3 +77,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.
