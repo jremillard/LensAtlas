@@ -127,6 +127,7 @@ light, so the middle of the light cone is blocked.
 | na | numerical aperture at the wafer |  | 0.7 |  | 0.004 | printed | text |
 | off | object-image shift | distance in y between the middle of the field on the mask and on the wafer | 549 | mm | 1.65 | printed | text |
 | len | distance between mask and wafer | along z | 1700 | mm | 1 | printed | text |
+| cra | angle of the middle ray at the mask | to the normal | 6 | deg | 0.4 | printed | text |
 
 ## Printed but not compared
 

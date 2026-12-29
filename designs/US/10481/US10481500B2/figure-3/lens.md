@@ -30,8 +30,9 @@ in most systems of this kind.
 - After a mirror the light runs the other way, so thicknesses are negative until the next mirror.
   The material after a mirror is the one before it.
 - Surface: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + the sum of the coefficients times x^i y^j. The
-  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors, so it
-  changes nothing.
+  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors here,
+  so x and y stay as they are. For mirror 4 the patent prints 0.000000E+00, which cannot be meant:
+  one cannot divide by it.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.

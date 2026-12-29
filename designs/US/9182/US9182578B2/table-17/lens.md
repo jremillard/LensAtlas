@@ -45,7 +45,8 @@ This is the system in figure 28.
   tie, its place in y is not printed.
 - The middle of the light cone at the object is tilted, so that it meets the image at a right angle:
   its slope angle in y is about -9.18 deg.
-- Stop: not given.
+- Stop: surface 5, mirror 2. The first pupil lies there, and the text says that the mirror can also
+  be the stop. Its size is not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 
@@ -125,8 +126,8 @@ This is the system in figure 28.
 
 ## Printed but not compared
 
-- The size of the spots over the field: only as circles in figures of the patent. The wavefront and
-  the distortion of the last design.
+- The size of the spots over the field: the patent does not give it for this design. The wavefront
+  and the distortion of the last design.
 
 ## Notes
 

@@ -19,9 +19,9 @@
 Eight freeform mirrors that image a mask onto a wafer, six times smaller, with extreme ultraviolet
 light. By Carl Zeiss SMT, from the patent "Imaging optical unit for a projection exposure
 apparatus". The mirrors are XY polynomials up to order 14, symmetric in x, and each is shifted and
-tilted. The light goes up and down between two groups of mirrors, the odd ones near the wafer and
-the even ones near the mask, so it meets most mirrors nearly head-on. The last mirror has a hole for
-the light, so the middle of the light cone is blocked.
+tilted. The light goes up and down between two groups of mirrors, mirrors 1, 3, 5, 7 and 8 near the
+wafer and mirrors 2, 4 and 6 near the mask, so it meets most mirrors nearly head-on. The last mirror
+has a hole for the light, so the middle of the light cone is blocked.
 
 ## Conventions
 
@@ -179,8 +179,7 @@ the light, so the middle of the light cone is blocked.
 
 ## Printed but not compared
 
-- The largest angles of incidence on the mirrors, and the errors of the wavefront and of the
-  distortion: see text.md.
+- The largest angles of incidence on the mirrors: see text.md.
 
 ## Notes
 

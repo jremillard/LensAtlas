@@ -106,8 +106,9 @@ figure 9.
 
 ## Printed but not compared
 
-- The size of the spots over the field: only as circles in figures of the patent. The wavefront and
-  the distortion of the last design.
+- The size of the spots at the wafer: the text prints 0.40011e-4 mm (rms) as the smallest and
+  4.5856e-4 mm as the largest, and the largest lies outside the used field. The rest is only circles
+  in a figure. The wavefront and the distortion of the last design.
 
 ## Notes
 

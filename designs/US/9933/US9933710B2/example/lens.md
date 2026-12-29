@@ -68,7 +68,7 @@ last mirror, M6, has a hole for the light.
 
 | term | surface 3 | surface 6 | surface 9 | surface 12 | surface 15 | surface 18 |
 |---|---|---|---|---|---|---|
-| K | 3.303831E-03 | 2.041437E-02 | -1.056546E-01 | 5.7446686E-01 | -3.325393E+02 | -1.583030E-02 |
+| K | 3.303831E-03 | 2.041437E-02 | -1.056546E-01 | 5.744686E-01 | -3.325393E+02 | -1.583030E-02 |
 | r_norm | 2.899772E+02 | 6.300046E+01 | 2.064580E+02 | 8.132829E+01 | 7.472082E+01 | 1.311311E+02 |
 | x^2 y^0 | 1.106645E+00 | 4.620513E+00 | 1.065419E+00 | 3.551408E-01 | 3.277030E-01 | -2.811984E-02 |
 | x^0 y^2 | 1.316656E+00 | 4.632819E+00 | 2.089523E+00 | 2.123536E+00 | 1.609563E+00 | -4.135835E-01 |
@@ -77,11 +77,11 @@ last mirror, M6, has a hole for the light.
 | x^4 y^0 | 3.297744E-02 | 9.371547E-02 | 7.579352E-02 | 5.478320E-02 | 1.369729E-01 | 1.349339E-03 |
 | x^2 y^2 | 6.476911E-02 | 1.671737E-01 | 8.744751E-02 | 7.482002E-02 | 1.984843E-01 | 3.032808E-03 |
 | x^0 y^4 | 5.431530E-02 | 7.743085E-02 | 2.360575E-01 | 8.327949E-02 | -1.227576E-01 | -2.824781E-03 |
-| x^4 y^1 | -7.040479E-04 | 4.607809E-03 | 3.61681E-03 | -2.048831E-03 | -4.568931E-02 | -4.300195E-04 |
+| x^4 y^1 | -7.040479E-04 | 4.607809E-03 | 3.961681E-03 | -2.048831E-03 | -4.568931E-02 | -4.300195E-04 |
 | x^2 y^3 | -6.159827E-03 | -1.034287E-02 | 9.782459E-03 | -4.029059E-03 | -1.713508E-02 | -6.501645E-04 |
 | x^0 y^5 | -4.061987E-03 | -3.840440E-03 | -1.297054E-01 | -1.415756E-02 | 6.185385E-03 | 3.144628E-03 |
 | x^6 y^0 | 1.398226E-03 | 3.085471E-03 | 6.847894E-03 | 1.998416E-04 | -1.834856E-02 | 6.906841E-05 |
-| x^4 y^2 | 2.977799E-03 | 8.906362E-03 | 6.372742E-03 | -1.979383E-03 | -3.309794E-02 | 5.274081E-05 |
+| x^4 y^2 | 2.977799E-03 | 8.906352E-03 | 6.372742E-03 | -1.979383E-03 | -3.309794E-02 | 5.274081E-05 |
 | x^2 y^4 | 4.433992E-03 | 8.678073E-03 | -2.569810E-02 | -5.943296E-03 | -5.169942E-02 | -1.330272E-03 |
 | x^0 y^6 | 1.255594E-03 | 1.683572E-03 | 9.106731E-02 | 1.246118E-03 | -1.603819E-01 | -1.363317E-02 |
 | x^6 y^1 | 2.969767E-04 | 1.881484E-04 | 1.342374E-03 | 1.584327E-04 | 7.876367E-03 | -2.377257E-05 |
@@ -118,7 +118,7 @@ last mirror, M6, has a hole for the light.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. With an aperture of 0.5 at the wafer the picture is sharp to 0.006 mm RMS at the mask,
+  tracer. With an aperture of 0.5 at the wafer the picture is sharp to 0.005 mm RMS at the mask,
   which is about 0.001 mm at the wafer.
 - The patent gives the shift and the turn of each mirror in the axes of the wafer. So each mirror
   stands between two coordinate breaks, and the second one undoes the first. The signs of the turns
@@ -130,3 +130,8 @@ last mirror, M6, has a hole for the light.
   not matter for the rays.
 - The coefficients have many small numbers. Do not round them.
 - The hole in M6 is not in the tables. The light on its way to M5 is not checked for it here.
+- Three numbers are taken from the later patent US10007187B2 of the same family, whose first design
+  (its FIG. 2) is this one. K of mirror 4 is printed here as 5.7446686E-01 (one digit too many), x^4
+  y^1 of mirror 3 as 3.61681E-03 (one digit too few) and x^4 y^2 of mirror 2 as 8.906362E-03. The
+  later patent prints 5.744686E-01, 3.961681E-03 and 8.906352E-03, and its numbers give a sharper
+  picture: 4.1 um (rms) at the mask in the middle of the field.

@@ -39,8 +39,8 @@ not tilted. There is no picture in between, so the light meets each mirror at sm
 
 - Object at a distance of 726.023335 from surface 1. The object of this table is the wafer.
 - Numerical aperture at the object 0.25.
-- Fields, object height in mm as (x, y): (0, 0), (13, 0), (0, -1), (0, 1). The patent does not print
-  the size of the field, this one is a choice.
+- Fields, object height in mm as (x, y): (0, 0), (13, 0), (0, -1), (0, 1). The patent prints a field
+  of 26 mm in x and 2 mm in y.
 - The middle of the light cone at the wafer is at a right angle to it.
 - Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
@@ -131,7 +131,8 @@ not tilted. There is no picture in between, so the light meets each mirror at sm
   middle ray meets the mask 1114.465 mm beside the middle of the field on the wafer.
 - The text of the patent links these tables to another figure. The length of about 1585 mm and the
   shift of 1114.5 mm between the fields, printed in the text, show that they belong to figure 2.
-- The rays miss in proportion to the numerical aperture, as if the mask were slightly out of place.
-  The printed radii and coefficients are rounded, which may be the reason.
+- The rays miss in proportion to the numerical aperture, and the best pictures in x and y lie about
+  0.2 mm apart (astigmatism). The printed radii and coefficients are rounded, which may be the
+  reason.
 - The heading of the table says "distance from the preceding surface". The numbers only fit as
   distances to the next surface.

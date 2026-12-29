@@ -17,7 +17,8 @@
 
 ## Lenses in this file
 
-- [figure-2](figure-2/lens.md)
 - [figure-4](figure-4/lens.md)
 - [figure-6](figure-6/lens.md)
 - [figure-8](figure-8/lens.md)
+
+The design of figure 2 is left out, it is the same as [US9933710B2/example](../../9933/US9933710B2/example/lens.md).

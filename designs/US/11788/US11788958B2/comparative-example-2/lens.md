@@ -148,7 +148,7 @@ Grating:
   y, at all fields and colors. The coefficients have only four digits. The pixels asked for are
   about 18 um (27.8 line pairs per mm).
 - The place of the object in y is not printed. At y = 0 the middle ray through the middle of the
-  diaphragm has the printed lengths d' to 0.003 mm on every section, hits the slit in its middle,
+  diaphragm has the printed lengths d' to 0.004 mm on every section, hits the slit in its middle,
   and 700 nm falls on the middle of the sensor within 0.02 mm. At y = -1.7, the height of the
   diaphragm, the ray misses the slit.
 - The widths of the sensor image: x from 0 to 3.557 mm for half of the line. The angle of the edge

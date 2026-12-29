@@ -29,8 +29,9 @@ blocked. The table goes from the magnified picture to the wafer.
 - After a mirror the light runs the other way, so thicknesses are negative until the next mirror.
   The material after a mirror is the one before it.
 - Surface: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + the sum of the coefficients times x^i y^j. The
-  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors, so it
-  changes nothing.
+  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors here,
+  so x and y stay as they are. For mirrors 3 and 4 the patent prints 0.000000E+00, which cannot be
+  meant: one cannot divide by it.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
@@ -132,4 +133,6 @@ blocked. The table goes from the magnified picture to the wafer.
 - With the printed sign of the turns there is no picture. With the other sign there is, so the sign
   is certain.
 - Up to a numerical aperture of 0.7 at the wafer the rays meet within 8 um in the magnified picture.
-  Only the rays at the very edge, above 0.75, miss by more. The cause was not found.
+  Only the rays at the very edge, above 0.75, miss by more. They probably lie outside the used
+  mirrors: the printed sizes and largest angles of the mirrors fit a cone of only about 0.76 in x
+  and 0.70 in y, not a round one of 0.8.

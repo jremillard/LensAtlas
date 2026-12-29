@@ -121,7 +121,8 @@ not tilted. There is no picture in between, so the light meets each mirror at sm
   middle ray meets the mask 656.506 mm beside the middle of the field on the wafer.
 - The text of the patent links these tables to another figure. The length of about 1000 mm and the
   shift of 656.5 mm between the fields, printed in the text, show that they belong to figure 3.
-- The rays miss in proportion to the numerical aperture, as if the mask were slightly out of place.
-  The printed radii and coefficients are rounded, which may be the reason.
+- The rays miss in proportion to the numerical aperture, and the best pictures in x and y lie about
+  0.15 mm apart (astigmatism). The printed radii and coefficients are rounded, which may be the
+  reason.
 - The heading of the table says "distance from the preceding surface". The numbers only fit as
   distances to the next surface.

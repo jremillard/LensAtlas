@@ -318,9 +318,8 @@ head-on.
   vertices.
 - Many mirrors have large terms of high order that nearly cancel. A polynomial of this kind grows
   without limit outside the used part, and a ray can meet the formula more than once. For the rays
-  at the edge of the cone the right crossing can lie more than 500 mm away from the plane of the
-  vertex. Growing the cone in small steps, with the last crossing as the start of the next search,
-  finds it.
+  at the edge of the cone the right crossing can lie 255 mm away from the plane of the vertex.
+  Growing the cone in small steps, with the last crossing as the start of the next search, finds it.
 - The coefficient of x^8 y^9 (C162) of mirror 9 is not the printed one. The patent prints
   -5.0393651757e-46 for C162 and exactly the same number again in the next line for C164, so one of
   the two is a copy by mistake. With the printed number the rays miss by several millimeters at the

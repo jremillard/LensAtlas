@@ -275,9 +275,8 @@ coefficients each. The light grazes 4 of the mirrors and meets the other 4 nearl
   of all mirrors.
 - Many mirrors have large terms of high order that nearly cancel. A polynomial of this kind grows
   without limit outside the used part, and a ray can meet the formula more than once. For the rays
-  at the edge of the cone the right crossing can lie more than 500 mm away from the plane of the
-  vertex. Growing the cone in small steps, with the last crossing as the start of the next search,
-  finds it.
+  at the edge of the cone the right crossing can lie 286 mm away from the plane of the vertex.
+  Growing the cone in small steps, with the last crossing as the start of the next search, finds it.
 - The patent has a certificate of correction from July 25, 2023. It corrects two numbers of mirror 2
   in table 19 that have one digit too many: C105 is 5.1432276434e-38 (first printed as
   5.14322764346e-38), and C179 is 4.2437954657e-45 (first printed as 4.24379546576-45, without the

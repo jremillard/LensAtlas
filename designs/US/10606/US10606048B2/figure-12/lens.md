@@ -9,7 +9,7 @@
 - materials: mirrors
 - configurations: 1
 - object: finite
-- numerical_aperture: 0.125 in x, 0.0625 in y
+- numerical_aperture: 0.12 in x, 0.06 in y
 - magnification: 350
 - object_field_mm: 0.2 x 0.2
 - wavelength_um: 0.0135
@@ -35,7 +35,7 @@ so it uses only a part of the first mirror beside the axis.
 ## System
 
 - Object at a distance of 724.7161632 from surface 1.
-- Numerical aperture at the object 0.125 in x and 0.0625 in y.
+- Numerical aperture at the object 0.12 in x and 0.06 in y.
 - Fields, object height in mm as (x, y): (0, 0), (0.1, 0), (0, -0.1), (0, 0.1). The field of the
   patent is 0.2 mm x 0.2 mm.
 - The middle of the light cone at the object is tilted: its slope angle in y is 8 deg.
@@ -72,7 +72,9 @@ so it uses only a part of the first mirror beside the axis.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The rays of the full cone meet in the picture within 7.8 um (rms) in the middle of the
+  tracer. The rays of the full cone meet in the picture within 7.2 um (rms) in the middle of the
   field and within 13 um at its edges and corners. The picture is limited by diffraction: with this
   small aperture and 0.0135 um the spot of light is about 20 um wide or more. The magnification is
   350.11 in x and 350.20 in y.
+- The patent prints no numerical aperture for this design. It says that the stop is the same as in
+  the first one, so 0.12 by 0.06 is used.

@@ -46,8 +46,9 @@ have the same mirrors and only other stops, so they are not repeated.
 - Fields, object height in mm as (x, y): (0, 0), (13, -1.043), (0, 0.5), (0, -0.5). The field of the
   wafer is 26 mm wide in x and 1 mm in y. It is an arc: its middle line is y = -0.0061725 x².
 - The middle of the light cone at the wafer is at a right angle to it.
-- Stop: surface 5. It is the plane "AS" of table 4. The patent gives further stops on mirrors 9 and
-  10.
+- Stop: surface 5. It is the plane "AS" of table 4. The patent gives further stops: "AS2" between
+  mirrors 4 and 5 (at y = 446.29210651, z = 1699.02529226, tilt 269.72437077 deg in the axes of the
+  patent) and others on mirrors 9 and 10.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 
@@ -203,7 +204,7 @@ have the same mirrors and only other stops, so they are not repeated.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | mx | magnification | x | 4 |  | 0.02 | printed | text |
-| my | magnification | y | -8 |  | 0.02 | printed | text |
+| my | magnification | y | -8 |  | 0.02 | printed | text, the minus sign is from tracing |
 | naox | numerical aperture at the mask | x | 0.1375 |  | 0.001 | printed | calculated from the printed values at the wafer |
 | naoy | numerical aperture at the mask | y | 0.06875 |  | 0.001 | printed | calculated from the printed values at the wafer |
 

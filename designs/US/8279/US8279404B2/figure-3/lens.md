@@ -143,8 +143,8 @@ tests every mirror one by one.
 
 ## Printed but not compared
 
-- The path of the light of 4758 mm, the largest angles of incidence, table 3C, and the error of the
-  wavefront of 0.03 wavelengths. Coatings: tables 3D and 3E.
+- The path of the light of 4758 mm (a trace gives 4766 mm), the largest angles of incidence, table
+  3C, and the error of the wavefront of 0.03 wavelengths. Coatings: tables 3D and 3E.
 
 ## Notes
 

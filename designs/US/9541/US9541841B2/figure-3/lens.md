@@ -194,3 +194,5 @@ Printed curvatures, from which the radii of the next table are calculated:
   wafer that is 0.64 um and 0.68 um. The magnification comes out as 1/4.000 in x and 1/4.000 in y.
 - With the printed sign of the turns there is no picture. With the other sign there is, so the sign
   is certain.
+- The table also shifts the mask by -1036.690 mm in y. This is left out here, because it does not
+  change the picture. In the axes used here the picture is at y = -1036.745.

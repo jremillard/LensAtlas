@@ -104,8 +104,8 @@ use only the part beside it.
 
 ## Printed but not compared
 
-- The size of the spots over the field: only as circles in figures of the patent. The wavefront and
-  the distortion of the last design.
+- The size of the spots over the field: the patent does not give it for this design. The wavefront
+  and the distortion of the last design.
 
 ## Notes
 

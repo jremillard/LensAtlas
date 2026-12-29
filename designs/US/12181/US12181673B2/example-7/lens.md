@@ -43,7 +43,7 @@ lenses show the picture to the eye at a distance of 1 m.
 - Fields, object height in mm as (x, y): (0, 0), (0, 1.56), (2.496, 0), (2.496, 1.56).
 - Wavelength: 0.5876 um. The patent names no other.
 - Image: a virtual picture at a distance of 1 m, seen from behind surface 21. The eye is 15 mm
-  behind surface 21 in examples 1 to 5. For this one the patent does not repeat it.
+  behind surface 21 in examples 1 to 4. For this one the patent does not repeat it.
 
 ## Prescription
 
@@ -122,14 +122,18 @@ Materials are index / Abbe number.
   than 0.2 arc minutes (rms).
 - Two misprints were corrected. Table 28 prints A8 of surface 12 as "4.252$SE-06", read as
   4.25285E-06. Table 30 prints the third coefficient of surface 14 as -1.65241E-07, read as
-  +1.65241E-07 as in examples 8 and 9, where the signs alternate. With both changes the angles and
-  the sharpness are right, and without them the rays at the sides are lost.
+  +1.65241E-07 as in examples 8 and 9, where the signs alternate. Example 6 prints a minus too, so
+  the mistake is there twice. With both changes the angles and the sharpness are right, and without
+  them the rays at the sides are lost.
 - `mag_relay` is printed without the minus sign. The inner picture is upside down, so the
   magnification is negative.
 - Table 30 heads the second column "AR_5". It must be AR_6.
 - The virtual distance is very sensitive to rounding. The paraxial rays seem to come from 2.5 m in y
   and 27.7 m in x (in one direction they even meet behind the lens). The patent says 1 m, for the
   whole picture.
-- `pos_1` is negative because the inner picture lies in front of surface 14. The text of the patent
-  describes this sign the other way round, but the printed number fits only like this.
+- `pos_1` is negative because the inner picture lies in front of surface 14. The text for examples 6
+  to 9 (paragraph 239) says so too. An earlier place (paragraph 79) describes the sign the other way
+  round.
 - The real light guide folds the light many times and is unrolled here into one plate.
+- The text (paragraph 266) calls the rear of the middle lens flat. The table prints an aspheric
+  surface 15 with a radius of -55.552 mm, and that is used here.

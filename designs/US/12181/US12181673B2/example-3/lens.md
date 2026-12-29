@@ -114,7 +114,7 @@ Materials are index / Abbe number.
   display point, in a beam about 0.6 to 0.8 mm wide, fan out from their best common point by less
   than 0.7 arc minutes (rms).
 - Table 10 prints A6 of surface 7 as "8.91528E-00". It is read as 8.91528E-06. With the printed
-  value no ray gets through.
+  value the rays from the sides of the display (x = 2.496) are lost.
 - The virtual distance is very sensitive to rounding. The paraxial rays seem to come from 0.6 m in y
   and 0.9 m in x. The patent says 1 m, for the whole picture.
 - `pos_1` is negative because the inner picture lies in front of surface 14. The text of the patent

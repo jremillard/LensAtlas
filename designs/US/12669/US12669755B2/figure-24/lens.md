@@ -266,8 +266,7 @@ head-on.
   of all mirrors.
 - Many mirrors have large terms of high order that nearly cancel. A polynomial of this kind grows
   without limit outside the used part, and a ray can meet the formula more than once. For the rays
-  at the edge of the cone the right crossing can lie more than 500 mm away from the plane of the
-  vertex. Growing the cone in small steps, with the last crossing as the start of the next search,
-  finds it.
+  at the edge of the cone the right crossing can lie 273 mm away from the plane of the vertex.
+  Growing the cone in small steps, with the last crossing as the start of the next search, finds it.
 - The formulas beside C84 and C181 in table 3 are misprinted ("y^6 y^6", "y^8 y^10"). By their
   numbers they are x^6 y^6 and x^8 y^10.

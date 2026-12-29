@@ -108,7 +108,7 @@ tilted.
 | mx | magnification | x | 4 |  | 0.02 | printed | text |
 | my | magnification | y | 8 |  | 0.02 | printed | text |
 | nao | numerical aperture at the mask | x | 0.125 |  | 0.001 | printed | calculated from the printed values at the wafer |
-| len | distance between mask and wafer | along z | 2000 | mm | 1 | printed | text, optical overall length |
+| len | distance between mask and wafer | along z | 2000 | mm | 1 | printed | sum of the printed distances |
 
 ## Printed but not compared
 

@@ -44,7 +44,8 @@ so the middle of the light cone is blocked.
 - Fields, object height in mm as (x, y): (0, 104.62), (52, 104.62), (0, 100.62), (0, 108.62).
 - The middle of the light cone at the object is tilted, so that it meets the image at a right angle:
   its slope angle in y is about 6 deg.
-- Stop: not given.
+- Stop: surface 8, mirror 3. The text calls it the pupil mirror and says that the stop can sit
+  there. Its size is not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 
@@ -111,6 +112,8 @@ so the middle of the light cone is blocked.
 
 - The error of the wavefront, the distortion and the coatings, where the patent gives them: see
   text.md.
+- The entrance pupil, printed as "1000 m" in front of the object. A trace gives about 250 m in x and
+  18 m in y, so the middle rays of all points are nearly parallel at the mask and meters are meant.
 
 ## Notes
 

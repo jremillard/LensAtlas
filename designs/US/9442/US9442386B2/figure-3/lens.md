@@ -28,8 +28,9 @@ so the middle of the light cone is blocked.
 - After a mirror the light runs the other way, so thicknesses are negative until the next mirror.
   The material after a mirror is the one before it.
 - Surface: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + the sum of the coefficients times x^i y^j. The
-  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors, so it
-  changes nothing.
+  patent prints X2Y3 for x^2 y^3. The normalization radius ("N radius") is 1 for all mirrors here,
+  so x and y stay as they are. For mirror 4 the patent prints 0.000000E+00, which cannot be meant:
+  one cannot divide by it.
 - A coordinate break moves and turns the axes for everything after it: first by the decenters, then
   about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
   about x turns the z axis towards -y. Its thickness follows the new z axis.
@@ -41,9 +42,9 @@ so the middle of the light cone is blocked.
 
 - Object at a distance of 947.942 from surface 1.
 - Numerical aperture at the object 0.0875.
-- Fields, object height in mm as (x, y): (0, 111.8), (52, 111.8), (0, 107.8), (0, 115.8).
+- Fields, object height in mm as (x, y): (0, 109.7), (52, 109.7), (0, 105.7), (0, 113.7).
 - The middle of the light cone at the object is tilted, so that it meets the image at a right angle:
-  its slope angle in y is about -5.9 deg.
+  its slope angle in y is about -6 deg.
 - Stop: not given.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
@@ -138,6 +139,8 @@ so the middle of the light cone is blocked.
 
 - The error of the wavefront, the distortion and the coatings, where the patent gives them: see
   text.md.
+- The entrance pupil, printed as 1000 mm in front of the object: a trace gives 1004 mm in x and 1009
+  mm in y.
 
 ## Notes
 

@@ -20,7 +20,7 @@
 A microscope with three mirrors that magnifies 350 times and shows defects of the masks for extreme
 ultraviolet lithography, with light of 13.5 nm. By Carl Zeiss SMT, from the patent "Imaging optical
 unit for a metrology system for examining a lithography mask". The mirrors are conics with one more
-term, turned around one common axis. The object is on the axis but the light leaves it under 8 deg,
+term, turned around one common axis. The object is on the axis but the light leaves it under 5 deg,
 so it uses only a part of the first mirror beside the axis.
 
 ## Conventions
@@ -38,9 +38,9 @@ so it uses only a part of the first mirror beside the axis.
 - Numerical aperture at the object 0.125 in x and 0.0625 in y.
 - Fields, object height in mm as (x, y): (0, 0), (0.1, 0), (0, -0.1), (0, 0.1). The field of the
   patent is 0.2 mm x 0.2 mm.
-- The middle of the light cone at the object is tilted: its slope angle in y is 8 deg.
-- Stop: surface 1, an ellipse beside the axis, twice as wide in x as in y. Its middle is about 100
-  mm beside the axis. Its size follows from the numerical aperture.
+- The middle of the light cone at the object is tilted: its slope angle in y is 5 deg.
+- Stop: surface 1, an ellipse beside the axis, twice as wide in x as in y. Its middle is about 63 mm
+  beside the axis. Its size follows from the numerical aperture.
 - Wavelengths: 0.0135 um. The main one is 0.0135 um.
 - Image: the last surface, plane.
 
@@ -72,7 +72,10 @@ so it uses only a part of the first mirror beside the axis.
 ## Notes
 
 - The numbers were typed in by an AI from the patent's text and tested with an independent ray
-  tracer. The rays of the full cone meet in the picture within 7.3 um (rms) in the middle of the
-  field and within 19 um at its edges and corners. The picture is limited by diffraction: with this
+  tracer. The rays of the full cone meet in the picture within 8.2 um (rms) in the middle of the
+  field and within 23 um at its edges and corners. The picture is limited by diffraction: with this
   small aperture and 0.0135 um the spot of light is about 20 um wide or more. The magnification is
-  350.12 in x and 350.20 in y.
+  350.09 in x and 350.13 in y.
+- The patent prints an angle of 5 deg for this design, 3 deg less than for the other two. It prints
+  no numerical aperture for it. The 0.125 by 0.0625 used here is the value of the general part of
+  the text.
