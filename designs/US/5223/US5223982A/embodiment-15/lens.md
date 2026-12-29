@@ -77,3 +77,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- For an object at infinity the image falls inside the last glass plate. An endoscope works at a
+  close object, whose image lies further back. The patent prints no object distance for this
+  embodiment.

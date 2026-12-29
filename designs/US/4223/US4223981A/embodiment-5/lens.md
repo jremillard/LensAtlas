@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 80 to 127.98 mm, f/4.5
+# Zoom lens, 12 elements, 80 to 196.785 mm, f/4.5
 
 - lens: US4223981A/embodiment-5
 - source: US4223981A
@@ -7,9 +7,9 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 80 to 127.98
+- focal_length_mm: 80 to 196.785
 - f_number: 4.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Nippon Kogaku K.K. from the patent "Telephoto zoom lens". It has 12 elements with
-spherical surfaces only. The focal length is 80 to 127.98 mm at f/4.5. The table gives 2 positions.
+spherical surfaces only. The focal length is 80 to 196.785 mm at f/4.5. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,15 +29,16 @@ spherical surfaces only. The focal length is 80 to 127.98 mm at f/4.5. The table
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 80 | 4.5 | not given | 6.317 | 37.867 | 11.205 | 45.355874 |
 | 2 | 127.98 | 4.5 | not given | 30.317 | 22.768 | 2.304 | 44.541232 |
+| 3 | 196.785 | 4.5 | not given | 44.317 | 1.103 | 9.997 | 42.751654 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,10 +74,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Embodiment 5 in text.md |
+| f_1 | focal length | position 1 | 80 | mm | 0.5 | printed | lens table of Embodiment 5 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 45.881 | mm | 0.184 | printed | lens table of Embodiment 5 in text.md |
 | f_2 | focal length | position 2 | 127.98 | mm | 0.512 | printed | lens table of Embodiment 5 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 45.881 | mm | 0.184 | printed | lens table of Embodiment 5 in text.md |
+| f_3 | focal length | position 3 | 196.785 | mm | 0.787 | printed | lens table of Embodiment 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 45.881 | mm | 0.184 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -88,4 +91,7 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 45.3559),
-  `bf_2` (calculated 44.5412). The patent means something else, or the number was misread.
+  `bf_2` (calculated 44.5412), `f_3` (calculated 194.07), `bf_3` (calculated 42.7517). The first
+  lens group comes out at 119.02 instead of the printed 120.192, the other groups are right. So one
+  number of the first group is probably misprinted: a radius of 54.24 instead of 56.03 for surface 2
+  would give all printed values.

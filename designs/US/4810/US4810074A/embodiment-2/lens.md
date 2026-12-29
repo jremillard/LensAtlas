@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,19 +18,21 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic lens system". It has
-4 elements with spherical surfaces only. The focal length is 100 mm at f/2.6, with a half field of
-31.7 degrees.
+4 elements and one aspheric surface. The focal length is 100 mm at f/2.6, with a half field of 31.7
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.33 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -45,10 +47,14 @@ A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic l
 | 4 | 31.673 | 4.44 | air |  |
 | 5 | 58.7 | 11.39 | 1.7545 / 51.57 | element 3 |
 | 6 | -52.749 | 0.69 | air |  |
-| 7 | -70.918 | 4.44 | 1.4914 / 57.82 | element 4 |
+| 7 | -70.918 | 4.44 | 1.4914 / 57.82 | element 4, asphere |
 | 8 | -5624.9 | 73.159539 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 7 | 0 | -1.3497E-06 | -1.3362E-10 | 4.5618E-12 | 1.0698E-17 | -1.2572E-22 |
 
 ## Expected results
 
@@ -64,3 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Asphere: some exponents of the coefficients stand on a line of their own in the text. They were
+  put back so that the coefficients give the deviations d(h) which the patent prints.

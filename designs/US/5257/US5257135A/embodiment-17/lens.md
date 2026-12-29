@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system". It has 7
-elements and 10 aspheric surfaces. The focal length is 28.8 to 82.5 mm at f/4.6 to 5.83. The table
+elements and 9 aspheric surfaces. The focal length is 28.8 to 82.5 mm at f/4.6 to 5.83. The table
 gives 3 positions.
 
 ## Conventions
@@ -34,7 +34,7 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d14 |
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 76.02 | 2 | 1.77551 / 37.9 | element 1, asphere |
+| 1 | 76.02 | 2 | 1.77551 / 37.9 | element 1 |
 | 2 | 38.391 | 1 | air | asphere |
 | 3 | 27.207 | 5.5 | 1.6425 / 58.04 | element 2, asphere |
 | 4 | 129.682 | d4 | air | asphere |
@@ -68,13 +68,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 4.1021E-05 | -4.1253E-08 | -1.5615E-09 | 0 | 0 |
-| 2 | 0 | 4.0994E-08 | -1.0122E-08 | -9.5172E-12 | -7.7077E-78 | 9.5055E-15 |
-| 3 | 0 | -1.8878E-06 | -1.3878E-08 | 8.3605E-12 | -7.7077E-78 | 9.5055E-15 |
-| 4 | 0 | -6.535E-07 | 4.0395E-09 | 2.1922E-11 | -7.7077E-78 | 9.5055E-15 |
-| 5 | 0 | 1.2076E-05 | -1.0788E-07 | 1.9551E-10 | -7.7077E-78 | 9.5055E-15 |
-| 7 | 0 | -4.2889E-05 | 1.3451E-07 | 9.6534E-10 | -7.7077E-78 | 9.5055E-15 |
-| 8 | 0 | -6.1065E-05 | 1.0665E-07 | -9.8517E-10 | -2.6664E-12 | 9.5055E-15 |
+| 2 | 0 | 4.0994E-08 | -1.0122E-08 | -9.5172E-12 | 0 | 0 |
+| 3 | 0 | -1.8878E-06 | -1.3878E-08 | 8.3605E-12 | 0 | 0 |
+| 4 | 0 | -6.535E-07 | 4.0395E-09 | 2.1922E-11 | 0 | 0 |
+| 5 | 0 | 1.2076E-05 | -1.0788E-07 | 1.9551E-10 | 0 | 0 |
+| 7 | 0 | -4.2889E-05 | 1.3451E-07 | 9.6534E-10 | -7.7077E-78 | 0 |
+| 8 | 0 | -6.1065E-05 | 1.0665E-07 | -9.8517E-10 | -2.6664E-12 | 0 |
 | 10 | 0 | -1.0323E-05 | 8.0193E-08 | -3.0957E-09 | 2.4281E-11 | 9.5055E-15 |
 | 13 | 0 | 4.1021E-05 | -4.1253E-08 | -1.5615E-09 | 0 | 0 |
 | 14 | 0 | 9.9108E-05 | 2.3415E-07 | 2.5357E-09 | 0 | 0 |

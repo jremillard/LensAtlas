@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 5.21
 - half_field_deg: 33.84
@@ -31,11 +31,12 @@ half field of 33.84 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 9.2393 from surface 1.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.835 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -54,7 +55,7 @@ half field of 33.84 degrees.
 | 11 | -3.2067 | 0.8442 | air |  |
 | 12 | -0.7998 | 0.308 | 1.58144 / 40.75 | element 6 |
 | 13 | infinity | 0.7083 | 1.60311 / 60.7 | element 7 |
-| 14 | -1.2141 | 0.815179 | air | to the image |
+| 14 | -1.2141 | 0.91487 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,6 +71,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height at the edge of the field: 0.6714.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

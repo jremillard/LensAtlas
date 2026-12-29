@@ -7,7 +7,7 @@
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 137 to 588
 - f_number: 6.7
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telephoto zoom lens". It has 17
-elements with spherical surfaces only. The focal length is 137 to 588 mm at f/6.7. The table gives 2
+elements with spherical surfaces only. The focal length is 137 to 588 mm at f/6.7. The table gives 3
 positions.
 
 ## Conventions
@@ -30,15 +30,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d22 | d30 |
 |---|---|---|---|---|---|---|---|
 | 1 | 137 | 6.7 | not given | 3.07 | 159.89 | 3.55 | 135.75364 |
-| 2 | 588 | 6.7 | not given | 159.79 | 1.69 | 5.03 | 136.429612 |
+| 2 | 400 | 6.7 | not given | 110.94 | 40.57 | 15.01 | 136.820016 |
+| 3 | 588 | 6.7 | not given | 159.79 | 1.69 | 5.03 | 136.429612 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,7 +85,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 137 | mm | 0.548 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 588 | mm | 2.35 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 400 | mm | 1.6 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 588 | mm | 2.35 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -95,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 401.868). The
+  printed number is rounded.

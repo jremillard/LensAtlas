@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 mm, f/1.2
+# Zoom lens, 14 elements, 1 to 5.7 mm, f/1.2 to 1.4
 
 - lens: US4621905A/example-2
 - source: US4621905A
@@ -7,18 +7,19 @@
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1
-- f_number: 1.2
-- half_field_deg: 24.4
+- focal_length_mm: 1 to 5.7
+- f_number: 1.2 to 1.4
+- half_field_deg: 24.4 to 4.55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Fast compact zoom lens". It has 14 elements
-with spherical surfaces only. The focal length is 1 mm at f/1.2, with a half field of 24.4 degrees.
+with spherical surfaces only. The focal length is 1 to 5.7 mm at f/1.2 to 1.4, with a half field of
+24.4 to 4.55 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,9 +31,18 @@ with spherical surfaces only. The focal length is 1 mm at f/1.2, with a half fie
 
 - Object at infinity.
 - Stop: surface 17.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 24.4 degrees.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d31 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.2 | 24.4 | 0.1815 | 2.5904 | 0.3591 | 0.870859 |
+| 2 | 2.8 | not given | not given | 1.9309 | 0.6226 | 0.5776 | 0.872161 |
+| 3 | 5.7 | 1.4 | 4.55 | 2.6579 | 0.3084 | 0.1648 | 0.875405 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -42,14 +52,14 @@ with spherical surfaces only. The focal length is 1 mm at f/1.2, with a half fie
 | 2 | 4.692 | 0.92 | 1.60311 / 60.7 | element 2 |
 | 3 | -11.615 | 0.02 | air |  |
 | 4 | 3.641 | 0.51 | 1.6968 / 55.5 | element 3 |
-| 5 | 10.977 | 0.1815 | air |  |
+| 5 | 10.977 | d5 | air |  |
 | 6 | 10.296 | 0.11 | 1.7725 / 49.6 | element 4 |
 | 7 | 1.602 | 0.44 | air |  |
 | 8 | -2.011 | 0.11 | 1.735 / 49.8 | element 5 |
 | 9 | 2.012 | 0.36 | 1.84666 / 23.9 | element 6 |
-| 10 | -36.377 | 2.5904 | air |  |
+| 10 | -36.377 | d10 | air |  |
 | 11 | -2.501 | 0.11 | 1.6968 / 55.5 | element 7 |
-| 12 | -31.827 | 0.3591 | air |  |
+| 12 | -31.827 | d12 | air |  |
 | 13 | 7.239 | 0.48 | 1.713 / 53.8 | element 8 |
 | 14 | -2.911 | 0.02 | air |  |
 | 15 | infinity | 0.68 | 1.51633 / 64.1 |  |
@@ -68,7 +78,7 @@ with spherical surfaces only. The focal length is 1 mm at f/1.2, with a half fie
 | 28 | 1.764 | 0.48 | 1.72 / 50.2 | element 14 |
 | 29 | -38.991 | 0.23 | air |  |
 | 30 | infinity | 0.62 | 1.51633 / 64.1 |  |
-| 31 | infinity | 0.870859 | air | to the image |
+| 31 | infinity | d31 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,7 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 2.8 | mm | 0.05 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 5.7 | mm | 0.05 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -87,5 +99,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 10, 12 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

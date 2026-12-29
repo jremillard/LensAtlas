@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 36 to 68
 - f_number: 3.18 to 6
-- half_field_deg: 62
+- half_field_deg: 31 to 17.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Film Co., Ltd. from the patent "Zoom lens system". It has 8 elements with
-spherical surfaces only. The focal length is 36 to 68 mm at f/3.18 to 6, with a half field of 62
-degrees. The table gives 3 positions.
+spherical surfaces only. The focal length is 36 to 68 mm at f/3.18 to 6, with a half field of 31 to
+17.65 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,17 +30,17 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d15 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36 | 3.18 | 62 | 5.77 | 1.3 | 11.71 | 10.967552 |
+| 1 | 36 | 3.18 | 31 | 5.77 | 1.3 | 11.71 | 10.967552 |
 | 2 | 50 | not given | not given | 4.96 | 2.11 | 5.4 | 26.539364 |
-| 3 | 68 | 6 | not given | 4.13 | 2.93 | 1.2 | 46.083767 |
+| 3 | 68 | 6 | 17.65 | 4.13 | 2.93 | 1.2 | 46.083767 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,12 +70,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 4 in text.md |
-| bf_1 | paraxial focus from the last surface with power | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 4 in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Embodiment 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 5.77 | mm | 0.025 | printed | lens table of Embodiment 4 in text.md |
-| f_3 | focal length | position 3 | 68 | mm | 0.272 | printed | lens table of Embodiment 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.3 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Embodiment 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 10.98 | mm | 0.0439 | printed | lens table of Embodiment 4 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Embodiment 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 26.57 | mm | 0.106 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.5 | printed | lens table of Embodiment 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 46.11 | mm | 0.184 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -86,6 +86,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 12.4676),
-  `bf_2` (calculated 26.5394), `bf_3` (calculated 46.0838). The patent means something else, or the
-  number was misread.

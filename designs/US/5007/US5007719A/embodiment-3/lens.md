@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 18.425 to 28.41
 - f_number: 3.45 to 5.12
 - half_field_deg: not given
@@ -31,16 +31,16 @@ to 28.41 mm at f/3.45 to 5.12. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 3.18.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d7 | d11 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 18.425 | 3.45 | not given | 4.892 | 1.425 | 4.068 | 4.199233 |
-| 2 | 28.41 | 5.12 | not given | 3.792 | 6.093 | 0.5 | 5.100959 |
+| position | focal length | F-number | half field (deg) | object distance | d5 | d7 | d11 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 18.425 | 3.45 | not given | -500 | 4.892 | 1.425 | 4.068 | 3.5 |
+| 2 | 28.41 | 5.12 | not given | -500 | 3.792 | 6.093 | 0.5 | 3.5 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,9 +81,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.425 | mm | 0.0737 | printed | lens table of Embodiment 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 3.5 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 28.41 | mm | 0.114 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 3.5 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -94,5 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 4.19923),
-  `bf_2` (calculated 5.10096). The patent means something else, or the number was misread.
+- Object: the patent prints no distance. With an object 500 behind surface 1 (light which comes in
+  slightly convergent, as from the eyepiece of an endoscope) the image falls on the printed distance
+  fB at both positions, so this was taken.
+- The largest image height is 2.2 at position 1 and 3.18 at position 2.

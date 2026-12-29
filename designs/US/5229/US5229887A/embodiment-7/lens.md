@@ -31,9 +31,9 @@ spherical surfaces only. The focal length is 36 to 102 mm at f/3.5 to 10.1, with
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d12 | d18 |
@@ -73,9 +73,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 55 | mm | 0.22 | printed | lens table of Embodiment 7 in text.md |
-| f_3 | focal length | position 3 | 102 | mm | 0.408 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Embodiment 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.012 | mm | 0.00405 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 55 | mm | 0.5 | printed | lens table of Embodiment 7 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 19.092 | mm | 0.0764 | printed | lens table of Embodiment 7 in text.md |
+| f_3 | focal length | position 3 | 102 | mm | 0.5 | printed | lens table of Embodiment 7 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 63.818 | mm | 0.255 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 

@@ -34,7 +34,7 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d16 | d20 |
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 5 | 0 | -8.6073E-08 | -9.6418E-11 | -1.4259E-13 |
-| 6 | 0 | -1.382E-05 | 4.0342E-08 | 1.306E-09 |
+| 6 | 0 | -1.382E-05 | 0 | 0 |
 | 8 | 0 | -2.6718E-05 | 4.0342E-08 | 1.306E-09 |
 | 9 | 0 | -4.5869E-05 | 1.8981E-08 | 1.9735E-09 |
 | 10 | 0 | -2.1466E-05 | 6.4402E-08 | -6.0869E-10 |

@@ -31,9 +31,9 @@ surfaces only. The focal length is 28.95 to 135.89 mm at f/3.6 to 8.1, with a ha
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 | d23 | d29 |

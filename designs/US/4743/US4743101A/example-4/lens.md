@@ -1,4 +1,4 @@
-# Converter lens, 4 elements, -94.295 mm, f/1.7
+# Converter lens, 4 elements, -94.295 mm
 
 - lens: US4743101A/example-4
 - source: US4743101A
@@ -8,17 +8,19 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: -94.295
-- f_number: 1.7
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 1.414
 
 ## Description
 
 A converter lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Rear-attachment lens
-system". It has 4 elements and one aspheric surface. The focal length is -94.295 mm at f/1.7.
+system". It has 4 elements and one aspheric surface. The focal length is -94.295 mm, at a
+magnification of 1.414.
 
 ## Conventions
 
@@ -30,11 +32,12 @@ system". It has 4 elements and one aspheric surface. The focal length is -94.295
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of -35.8 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -46,7 +49,7 @@ system". It has 4 elements and one aspheric surface. The focal length is -94.295
 | 4 | -29.919 | 1.2 | 1.83481 / 42.7 | element 3 |
 | 5 | -273.38 | 0.1 | air |  |
 | 6 | -509.078 | 2.09 | 1.48749 / 70.1 | element 4, asphere |
-| 7 | -193.828 | -95.645761 | air | to the image |
+| 7 | -193.828 | 37.667308 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +62,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | -94.295 | mm | 0.377 | printed | lens table of Example 4 in text.md |
+| m | magnification, absolute value, object at the given distance |  | 1.414 |  | 0.0141 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -68,3 +72,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Object: this lens stands behind a master lens. Its object is the image of the master lens, 35.8
+  behind surface 1, so the distance is negative.
+- Aperture: the patent prints an effective F-number of 1.7 for the master lens. With this lens
+  behind it, it is 1.414 times larger.

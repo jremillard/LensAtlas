@@ -5,7 +5,7 @@
 - example: Embodiment 26, in text.md
 - type: zoom lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -34,7 +34,7 @@ positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 |
@@ -63,14 +63,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A11 | A12 |
-|---|---|---|---|---|---|---|---|
-| 1 | 0 | 2.5961E-05 | -1.526E-07 | 1.4008E-09 | -4.7044E-12 | 4.6781E-14 | 1.083E-14 |
-| 3 | 0 | -8.9656E-05 | 1.8076E-08 | -3.0808E-09 | -1.4042E-11 | 4.6781E-14 | -2.2451E-14 |
-| 4 | 0 | -8.3561E-05 | 2.0055E-07 | -7.596E-09 | 5.7365E-11 | 4.6781E-14 | -2.2853E-13 |
-| 6 | 0 | -8.3804E-06 | -3.1801E-08 | 4.1529E-10 | -5.6527E-12 | 4.6781E-14 | -1.5496E-13 |
-| 8 | 0 | 6.5119E-05 | 9.9479E-08 | -6.0175E-09 | -3.0295E-12 | 0 | -1.5496E-13 |
-| 9 | 0 | 1.425E-04 | 3.2988E-07 | 2.0824E-09 | -1.704E-11 | 0 | -4.0877E-13 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 2.5961E-05 | -1.526E-07 | 1.4008E-09 | -4.7044E-12 | 1.083E-14 |
+| 3 | 0 | -8.9656E-05 | 1.8076E-08 | -3.0808E-09 | -1.4042E-11 | -2.2451E-14 |
+| 4 | 0 | -8.3561E-05 | 2.0055E-07 | -7.596E-09 | 5.7365E-11 | -2.2853E-13 |
+| 6 | 0 | -8.3804E-06 | -3.1801E-08 | 4.1529E-10 | -5.6527E-12 | 4.6781E-14 |
+| 8 | 0 | 6.5119E-05 | 9.9479E-08 | -6.0175E-09 | -3.0295E-12 | -1.5496E-13 |
+| 9 | 0 | 1.425E-04 | 3.2988E-07 | 2.0824E-09 | -1.704E-11 | -4.0877E-13 |
 
 ## Expected results
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- For surface 6 the patent prints A11 = 0.46781E-13 where all other surfaces have A12. It is taken
+  as A12.

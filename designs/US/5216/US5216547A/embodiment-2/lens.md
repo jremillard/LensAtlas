@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.22 to 67.55
 - f_number: 4.7 to 7.3
-- half_field_deg: not given
+- half_field_deg: 30.8 to 17.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Small three-unit variable focal length
 lens system". It has 7 elements and 2 aspheric surfaces. The focal length is 36.22 to 67.55 mm at
-f/4.7 to 7.3. The table gives 3 positions.
+f/4.7 to 7.3, with a half field of 30.8 to 17.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/4.7 to 7.3. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d10 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 36.22 | 4.7 | not given | 3.476 | 9.904 | 9.830253 |
-| 2 | 49.46 | 5.8 | not given | 7.724 | 5.656 | 19.632633 |
-| 3 | 67.55 | 7.3 | not given | 11.235 | 2.145 | 32.642595 |
+| 1 | 36.22 | 4.7 | 30.8 | 3.476 | 9.904 | 9.830253 |
+| 2 | 49.46 | 5.8 | 23.6 | 7.724 | 5.656 | 19.632633 |
+| 3 | 67.55 | 7.3 | 17.75 | 11.235 | 2.145 | 32.642595 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The angles of view are unreadable in text.md. They are taken from the page: 61.6, 47.2 and 35.5
+  degrees, full angle.

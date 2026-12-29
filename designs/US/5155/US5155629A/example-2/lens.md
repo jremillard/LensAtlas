@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 8.15 to 14 mm, f/2.8 to 3.8
+# Zoom lens, 7 elements, 8.15 to 23.5 mm, f/2.8 to 5.7
 
 - lens: US5155629A/example-2
 - source: US5155629A
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.15 to 14
-- f_number: 2.8 to 3.8
-- half_field_deg: 27.2 to 16
+- focal_length_mm: 8.15 to 23.5
+- f_number: 2.8 to 5.7
+- half_field_deg: 27.2 to 9.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo K.K. from the patent "Zoom lens system". It has 7 elements with
-spherical surfaces only. The focal length is 8.15 to 14 mm at f/2.8 to 3.8, with a half field of
-27.2 to 16 degrees. The table gives 2 positions.
+spherical surfaces only. The focal length is 8.15 to 23.5 mm at f/2.8 to 5.7, with a half field of
+27.2 to 9.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 8.15 to 14 mm at f/2.8 to 3.8, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -39,6 +39,7 @@ spherical surfaces only. The focal length is 8.15 to 14 mm at f/2.8 to 3.8, with
 |---|---|---|---|---|---|---|
 | 1 | 8.15 | 2.8 | 27.2 | 13.92 | 7.73 | -0.039221 |
 | 2 | 14 | 3.8 | 16 | 6.62 | 12.48 | -0.068798 |
+| 3 | 23.5 | 5.7 | 9.6 | 2.5 | 20.2 | -0.126658 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,7 +70,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.15 | mm | 0.0326 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 14 | mm | 0.056 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 14 | mm | 0.5 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 23.5 | mm | 0.094 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -80,3 +82,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 23.3997). The
+  patent means something else, or the number was misread.

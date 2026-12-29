@@ -7,7 +7,7 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 9.27 to 26.19
 - f_number: 2.8
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 10 elements with
 spherical surfaces only. The focal length is 9.27 to 26.19 mm at f/2.8, with a half field of 24.35
-to 9.1 degrees. The table gives 2 positions.
+to 9.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,14 @@ to 9.1 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.27 | 2.8 | 24.35 | 0.6 | 0.93 | 13.4 | 0.252791 |
-| 2 | 26.19 | 2.8 | 9.1 | 12.83 | 0.8 | 1.3 | 0.252967 |
+| 2 | 15.58 | 2.8 | not given | 7.416 | 2.414 | 5.1 | 0.253003 |
+| 3 | 26.19 | 2.8 | 9.1 | 12.83 | 0.8 | 1.3 | 0.252967 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +80,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.27 | mm | 0.0371 | printed | lens table of Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 26.19 | mm | 0.105 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 15.58 | mm | 0.0623 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 26.19 | mm | 0.105 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 15.4685). The
+  printed middle focal length is the geometric mean of the two others, not that of the printed
+  spaces.

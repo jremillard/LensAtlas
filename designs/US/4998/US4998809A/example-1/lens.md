@@ -1,25 +1,25 @@
-# Telephoto lens, 14 elements, 8.28 mm, f/1.4
+# Zoom lens, 14 elements, 8.28 to 76.29 mm, f/1.4 to 1.7
 
 - lens: US4998809A/example-1
 - source: US4998809A
 - example: Example 1, in text.md
-- type: telephoto lens
+- type: zoom lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 8.28
-- f_number: 1.4
-- half_field_deg: 10
+- focal_length_mm: 8.28 to 76.29
+- f_number: 1.4 to 1.7
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Canon Kabushiki Kaisha from the patent "Image-stabilizing optical device". It
-has 14 elements with spherical surfaces only. The focal length is 8.28 mm at f/1.4, with a half
-field of 10 degrees.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Image-stabilizing optical device". It has 14
+elements with spherical surfaces only. The focal length is 8.28 to 76.29 mm at f/1.4 to 1.7. The
+table gives 2 positions.
 
 ## Conventions
 
@@ -32,8 +32,15 @@ field of 10 degrees.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 10.0 degrees.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d29 |
+|---|---|---|---|---|---|---|---|
+| 1 | 8.28 | 1.4 | not given | 1.19 | 35.46 | 3.44 | 5.510139 |
+| 2 | 76.29 | 1.7 | not given | 34.54 | 3.65 | 1.89 | 5.51806 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,14 +50,14 @@ field of 10 degrees.
 | 2 | 45.63 | 9.3 | 1.60311 / 60.7 | element 2 |
 | 3 | -163.62 | 0.15 | air |  |
 | 4 | 40.88 | 5 | 1.62299 / 58.1 | element 3 |
-| 5 | 121.42 | 1.19 | air |  |
+| 5 | 121.42 | d5 | air |  |
 | 6 | 163.97 | 1.2 | 1.834 / 37.2 | element 4 |
 | 7 | 14.67 | 4.54 | air |  |
 | 8 | -18.14 | 1 | 1.71299 / 53.8 | element 5 |
 | 9 | 17.54 | 3.5 | 1.84666 / 23.9 | element 6 |
-| 10 | -93.94 | 35.46 | air |  |
+| 10 | -93.94 | d10 | air |  |
 | 11 | -24.06 | 1 | 1.6968 / 55.5 | element 7 |
-| 12 | -134.02 | 3.44 | air |  |
+| 12 | -134.02 | d12 | air |  |
 | 13 | 105.88 | 3.9 | 1.71299 / 53.8 | element 8 |
 | 14 | -27.07 | 1.3 | air |  |
 | 15 | infinity | 2 | air | stop |
@@ -67,7 +74,7 @@ field of 10 degrees.
 | 26 | 15.91 | 3.6 | 1.62299 / 58.1 | element 14 |
 | 27 | infinity | 5 | air |  |
 | 28 | infinity | 6 | 1.51633 / 64.1 |  |
-| 29 | infinity | 5.510139 | air | to the image |
+| 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,7 +82,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8.28 | mm | 0.0331 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 8.28 | mm | 0.0331 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 76.29 | mm | 0.305 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -86,5 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 10, 12 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The patent prints 35.54 for d5 of position 2, a misprint of 34.54: with 34.54 the printed focal
+  length follows, and the image stays where it is.

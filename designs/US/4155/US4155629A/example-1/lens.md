@@ -30,9 +30,9 @@ with spherical surfaces only. The focal length is 36.023 to 68.795 mm at f/3.5, 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
@@ -73,9 +73,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.023 | mm | 0.144 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 43.286 | mm | 0.173 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 49.497 | mm | 0.198 | printed | lens table of Example 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 43.286 | mm | 0.173 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 52.587 | mm | 0.21 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 68.795 | mm | 0.275 | printed | lens table of Example 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 43.286 | mm | 0.173 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 65.909 | mm | 0.264 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -86,5 +86,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 52.5116),
-  `bf_3` (calculated 65.8164). The patent means something else, or the number was misread.

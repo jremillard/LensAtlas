@@ -7,19 +7,21 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 299.02 to 223.51
 - f_number: 16
 - half_field_deg: 25
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -1 to -0.333
 
 ## Description
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Wide angle and variable magnification lens
 system for finite distance". It has 12 elements with spherical surfaces only. The focal length is
-299.02 to 223.51 mm at f/16, with a half field of 25 degrees. The table gives 2 positions.
+299.02 to 223.51 mm at f/16, with a half field of 25 degrees, at a magnification of -1 to -0.333.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +31,18 @@ system for finite distance". It has 12 elements with spherical surfaces only. Th
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 12.6615 behind surface 11, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d16 | d22 |
-|---|---|---|---|---|---|---|
-| 1 | 299.02 | 16 | 25 | 5.378 | 5.378 | 261.317068 |
-| 2 | 223.51 | 16 | not given | 14.978 | 14.978 | 179.393625 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d6 | d16 | d22 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 299.02 | 16 | 25 | 560.505 | -1 | 5.378 | 5.378 | 560.504269 |
+| 2 | not given | 16 | not given | 756.001 | -0.5 | 9.078 | 9.078 | 357.807527 |
+| 3 | 223.51 | 16 | not given | 850.864 | -0.333 | 14.978 | 14.978 | 253.852292 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,7 +80,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 299.02 | mm | 1.2 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 223.51 | mm | 0.894 | printed | lens table of Example 2 in text.md |
+| m_1 | magnification, absolute value, object at the given distance | position 1 | 1 |  | 0.5 | printed | lens table of Example 2 in text.md |
+| m_2 | magnification, absolute value, object at the given distance | position 2 | 0.5 |  | 0.05 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 223.51 | mm | 0.894 | printed | lens table of Example 2 in text.md |
+| m_3 | magnification, absolute value, object at the given distance | position 3 | 0.333 |  | 0.00333 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +94,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distances are not printed. They are calculated from the printed magnifications.

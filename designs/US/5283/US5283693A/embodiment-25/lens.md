@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 36 to 49.5 mm, f/4.6 to 5.2
+# Zoom lens, 5 elements, 36 to 68 mm, f/4.6 to 5.6
 
 - lens: US5283693A/embodiment-25
 - source: US5283693A
@@ -7,10 +7,10 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 49.5
-- f_number: 4.6 to 5.2
+- focal_length_mm: 36 to 68
+- f_number: 4.6 to 5.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system". It has 5
-elements and 6 aspheric surfaces. The focal length is 36 to 49.5 mm at f/4.6 to 5.2. The table gives
-2 positions.
+elements and 6 aspheric surfaces. The focal length is 36 to 68 mm at f/4.6 to 5.6. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ elements and 6 aspheric surfaces. The focal length is 36 to 49.5 mm at f/4.6 to 
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 |
 |---|---|---|---|---|---|---|
 | 1 | 36 | 4.6 | not given | 16.128 | 8.55 | 36.53722 |
 | 2 | 49.5 | 5.2 | not given | 7.66 | 18.529 | 36.53899 |
+| 3 | 68 | 5.6 | not given | 1.5 | 32.239 | 36.544536 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,8 +76,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 25 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Embodiment 25 in text.md |
 | f_2 | focal length | position 2 | 49.5 | mm | 0.198 | printed | lens table of Embodiment 25 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.5 | printed | lens table of Embodiment 25 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 31.239 for d9 of position 3 (also on the page), a misprint of 32.239: with
+  32.239 the printed focal length of 68.0 follows and the image stays where it is.

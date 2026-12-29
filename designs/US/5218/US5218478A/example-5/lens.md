@@ -33,9 +33,9 @@ one aspheric surface. The focal length is 36.2 to 67.73 mm at f/5.79 to 10.87, w
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d7 |
@@ -81,3 +81,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The heading prints F = 39.19 for the short end, the table of spaces 36.20. The spaces give 36.20,
+  and the printed angle belongs to it.

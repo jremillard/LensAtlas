@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: wide-angle lens
 - elements: 14
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Minolta Camera Kabushiki Kaisha from the patent "Inverted telephoto type wide
-angle lens system". It has 14 elements with spherical surfaces only. The focal length is 14.35 mm at
+angle lens system". It has 14 elements and one aspheric surface. The focal length is 14.35 mm at
 f/2.8, with a half field of 57 degrees.
 
 ## Conventions
@@ -26,11 +26,13 @@ f/2.8, with a half field of 57 degrees.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.25 behind surface 17, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 57.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -43,7 +45,7 @@ f/2.8, with a half field of 57 degrees.
 | 2 | 83.78 | 0.15 | air |  |
 | 3 | 42.29 | 3.1 | 1.6975 / 48.3 | element 2 |
 | 4 | 20.9 | 9.7 | air |  |
-| 5 | 38.34 | 1.7 | 1.6968 / 55.5 | element 3 |
+| 5 | 38.34 | 1.7 | 1.6968 / 55.5 | element 3, asphere |
 | 6 | 19.32 | 6.5 | air |  |
 | 7 | 33.72 | 1.3 | 1.6935 / 48.3 | element 4 |
 | 8 | 17.18 | 5.98 | air |  |
@@ -69,6 +71,10 @@ f/2.8, with a half field of 57 degrees.
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 0 | 1.1426E-05 | 3.996E-09 | -1.2456E-11 | 9.6532E-14 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -83,3 +89,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the third lens, L7, and the fourth lens, L8, of the rear
+  group The middle of the space is taken.

@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 36 to 85 mm
+# Zoom lens, 15 elements, 36 to 130 mm, f/3.5 to 4.68
 
 - lens: US4708443A/embodiment-1
 - source: US4708443A
@@ -7,19 +7,19 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 85
-- f_number: not given
-- half_field_deg: 1.15
+- focal_length_mm: 36 to 130
+- f_number: 3.5 to 4.68
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 15 elements with
-spherical surfaces only. The focal length is 36 to 85 mm, with a half field of 1.15 degrees. The
-table gives 2 positions.
+spherical surfaces only. The focal length is 36 to 130 mm at f/3.5 to 4.68. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,15 +30,17 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d28 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36 | not given | 1.148 | 1.5 | 19.71 | 8.99 | 46.44537 |
+| 1 | 36 | 3.5 | not given | 1.5 | 19.71 | 8.99 | 46.44537 |
 | 2 | 85 | not given | not given | 17.51 | 7.18 | 2.79 | 65.026048 |
+| 3 | 130 | 4.68 | not given | 23.8 | 0.8 | 1.65 | 72.494403 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,8 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 85 | mm | 0.34 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 85 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 130 | mm | 0.52 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +96,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is behind the second lens group.
+- Aperture: the text gives F/3.5, and F/4.68 at the long end, for the lenses of this invention
+  together. For the field it says only: more than 60 degrees at the wide and less than 19 degrees at
+  the long end.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 130.654). The
+  patent means something else, or the number was misread.

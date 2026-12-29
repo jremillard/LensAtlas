@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,19 +18,21 @@
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic lens system". It has
-4 elements with spherical surfaces only. The focal length is 100 mm at f/2.6, with a half field of
-31.7 degrees.
+4 elements and one aspheric surface. The focal length is 100 mm at f/2.6, with a half field of 31.7
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.89 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -46,9 +48,13 @@ A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic l
 | 5 | 47.101 | 10.33 | 1.7545 / 51.57 | element 3 |
 | 6 | -59.572 | 0.28 | air |  |
 | 7 | -102.247 | 3.89 | 1.4914 / 57.82 | element 4 |
-| 8 | -258.33 | 75.427401 | air | to the image |
+| 8 | -258.33 | 75.427401 | air | asphere, to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 8 | 0 | 1.1788E-06 | -2.7088E-09 | -9.6487E-12 |
 
 ## Expected results
 
@@ -64,3 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Asphere: some exponents of the coefficients stand on a line of their own in the text. They were
+  put back so that the coefficients give the deviations d(h) which the patent prints.

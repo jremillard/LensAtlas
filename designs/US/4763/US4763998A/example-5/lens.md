@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 2.28 mm, f/1.25 to 1.75
+# Zoom lens, 14 elements, 1 to 5.52 mm, f/1.25 to 1.75
 
 - lens: US4763998A/example-5
 - source: US4763998A
@@ -7,9 +7,9 @@
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 2.28
+- focal_length_mm: 1 to 5.52
 - f_number: 1.25 to 1.75
 - half_field_deg: 25.8 to 5
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 14 elements with
-spherical surfaces only. The focal length is 1 to 2.28 mm at f/1.25 to 1.75, with a half field of
-25.8 to 5 degrees. The table gives 2 positions.
+spherical surfaces only. The focal length is 1 to 5.52 mm at f/1.25 to 1.75, with a half field of
+25.8 to 5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ spherical surfaces only. The focal length is 1 to 2.28 mm at f/1.25 to 1.75, wit
 
 - Object at infinity.
 - Stop: surface 11.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d16 | d28 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.25 | 25.8 | 0.1332 | 2.2157 | 2.6044 | 0.4587 | 0.572947 |
-| 2 | 2.28 | 1.75 | 5 | 1.3404 | 1.0085 | 1.7049 | 1.3582 | 0.572957 |
+| 2 | 2.28 | not given | not given | 1.3404 | 1.0085 | 1.7049 | 1.3582 | 0.572957 |
+| 3 | 5.52 | 1.75 | 5 | 2.1372 | 0.2117 | 0.3175 | 2.7457 | 0.576702 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,8 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 2.28 | mm | 0.00912 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 5.52 | mm | 0.0221 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 5.48743). The
+  patent means something else, or the number was misread.

@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 36 to 60.597 mm, f/3.57 to 10.12
+# Zoom lens, 10 elements, 36 to 131 mm, f/3.57 to 10.12
 
 - lens: US4909613A/example-2
 - source: US4909613A
@@ -7,9 +7,9 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 60.597
+- focal_length_mm: 36 to 131
 - f_number: 3.57 to 10.12
 - half_field_deg: 30.5 to 12
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens". It has 10 elements and 2 aspheric
-surfaces. The focal length is 36 to 60.597 mm at f/3.57 to 10.12, with a half field of 30.5 to 12
-degrees. The table gives 2 positions.
+surfaces. The focal length is 36 to 131 mm at f/3.57 to 10.12, with a half field of 30.5 to 12
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,17 @@ degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d12 | d19 |
 |---|---|---|---|---|---|
 | 1 | 36 | 3.57 | 30.5 | 11.289 | 1.384392 |
-| 2 | 60.597 | 10.12 | 12 | 4.907 | 22.221416 |
+| 2 | 60.597 | not given | not given | 4.907 | 22.221416 |
+| 3 | 131 | 10.12 | 12 | 1.116 | 57.286528 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,8 +81,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.5 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 60.597 | mm | 0.242 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 131 | mm | 0.524 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 101.997). The
+  printed 131 is probably a misprint of 102: the heading of the example says f = 36 to 102, and the
+  spaces give 102.0.

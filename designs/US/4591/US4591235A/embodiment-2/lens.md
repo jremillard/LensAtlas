@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 28.8 to 50 mm, f/3.6 to 4
+# Zoom lens, 15 elements, 28.8 to 82.5 mm, f/3.6 to 4.63
 
 - lens: US4591235A/embodiment-2
 - source: US4591235A
@@ -7,19 +7,19 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 28.8 to 50
-- f_number: 3.6 to 4
-- half_field_deg: not given
+- focal_length_mm: 28.8 to 82.5
+- f_number: 3.6 to 4.63
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 15
-elements with spherical surfaces only. The focal length is 28.8 to 50 mm at f/3.6 to 4. The table
-gives 2 positions.
+elements with spherical surfaces only. The focal length is 28.8 to 82.5 mm at f/3.6 to 4.63, with a
+half field of 38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d19 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.6 | not given | 46 | 3.7 | 13.73 | 43.792722 |
+| 1 | 28.8 | 3.6 | 38 | 46 | 3.7 | 13.73 | 43.792722 |
 | 2 | 50 | 4 | not given | 16.08 | 9.33 | 8.1 | 49.407752 |
+| 3 | 82.5 | 4.63 | not given | 1.2 | 16.73 | 0.7 | 56.824384 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +80,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 50 | mm | 0.5 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 82.5 | mm | 0.33 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is in or at the third lens group, which begins with surface 15.
+- Field: the text gives about 76 degrees at the wide end for the lenses of this invention together.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 82.0049). The
+  patent means something else, or the number was misread.

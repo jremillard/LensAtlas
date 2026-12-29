@@ -31,9 +31,9 @@ f/1.8 to 2.8, with a half field of 37.35 to 15.1 degrees. The table gives 3 posi
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d22 | d27 |
@@ -83,14 +83,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.21 | mm | 0.0288 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 23.88 | mm | 0.0955 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 10.09 | mm | 0.0404 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 23.88 | mm | 0.0955 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 20.38 | mm | 0.0815 | printed | lens table of Example 2 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 23.88 | mm | 0.0955 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
+- The back focus, with the glass plate at the end counted as the same path in air: 23.88.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

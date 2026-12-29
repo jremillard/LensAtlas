@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 3.3
 - numerical_aperture: 0.55
-- half_field_deg: not given
+- half_field_deg: 1.7
 - wavelength_um: 0.78
 - reading: program
 
 ## Description
 
 An optical disc lens or collimator by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Objective
-lens system of optical information recording/reproducing apparatus". It has 3 elements and one
-aspheric surface. The focal length is 3.3 mm.
+lens system of optical information recording/reproducing apparatus". It has 3 elements and 2
+aspheric surfaces. The focal length is 3.3 mm, with a numerical aperture of 0.55, with a half field
+of 1.7 degrees.
 
 ## Conventions
 
@@ -32,10 +33,10 @@ aspheric surface. The focal length is 3.3 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 3.63. The patent prints the
   numerical aperture, 0.55, and no F-number.
-- Field: not given in the lens table.
+- Half field: 1.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -45,12 +46,15 @@ aspheric surface. The focal length is 3.3 mm.
 | 1 | 10.33 | 1.45 | 1.61139 | element 1 |
 | 2 | -2.751 | 0.9 | 1.78565 | element 2 |
 | 3 | -27.147 | 0.05 | air |  |
-| 4 | 2.38 | 2 | 1.48479 | element 3 |
-| 5 | -3.752 | 2.144377 | air | asphere, to the image |
+| 4 | 2.38 | 2 | 1.48479 | element 3, asphere |
+| 5 | -3.752 | 1.35 | air | asphere |
+| 6 | infinity | 1.2 | 1.51072 |  |
+| 7 | infinity | 0.000054 | air | to the image |
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -0.6848 | 1.011E-03 | -1.518E-04 | -2.169E-05 | -5.843E-06 |
+| 4 | -0.6848 | 1.011E-03 | -1.518E-04 | -2.169E-05 | -5.843E-06 |
+| 5 | -1.514 | 1.259E-02 | -2.71E-03 | 3.962E-04 | -3.097E-05 |
 
 ## Expected results
 
@@ -66,3 +70,6 @@ aspheric surface. The focal length is 3.3 mm.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Surfaces 6 and 7 are the cover of the disc. The patent prints its glass (BK7) and the distance to
+  it (1.350), not its thickness and index. With the usual 1.2 and the catalog index 1.51072 the
+  image falls on its back side.
