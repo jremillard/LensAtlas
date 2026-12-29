@@ -30,7 +30,7 @@ with spherical surfaces only. The focal length is 100 mm.
 - Object at infinity.
 - Stop: 18.11 behind surface 6, from the Zemax file. The patent prints only the whole space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 21.6.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,5 +69,7 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - The Zemax file is 4 times as large as the lens in the patent.
-- Field: the plots of the patent are labelled up to this height.
+- Field: the plots of the patent are labelled up to an image height of 21.6, half the diagonal of 35
+  mm film, but the table is scaled to a focal length of 100 and the patent does not print the real
+  one.
 - Aperture: the plots of the patent are labelled with this F-number.

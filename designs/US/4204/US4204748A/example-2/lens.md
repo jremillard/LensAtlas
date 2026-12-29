@@ -30,8 +30,8 @@ distances.
 
 - Object at a distance of 97.726 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Numerical aperture at the object 0.032.
-- Field: object heights up to 15.
+- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.89 mm for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
 - Field: the plots of the patent are labelled with a field number of 30, the diameter of the image
-  that this lens relays.
-- Aperture: the plots of the patent are labelled with this numerical aperture. The magnification is
-  -1, so it is the same on both sides.
+  that this lens relays. That image is 82.206 behind the plane used as the object here, so the
+  number does not hold for this object.
+- Aperture: the plots of the patent are labelled with a numerical aperture of 0.032. It belongs to
+  the same image, not to the object used here.
