@@ -88,5 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 87.2 for the Abbe number of element 1. It is probably a misprint for 37.2, the
+  value of element 4 with the same index. The number is kept as printed.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 1.46353). The
   patent means something else, or the number was misread.

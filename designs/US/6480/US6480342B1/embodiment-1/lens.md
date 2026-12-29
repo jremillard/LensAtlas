@@ -40,7 +40,7 @@ positions.
 | position | focal length | F-number | half field (deg) | d8 | d15 |
 |---|---|---|---|---|---|
 | 1 | 39.3 | 4.76 | not given | 13.16 | 9.208833 |
-| 2 | 70.3 | 7.6 | not given | 5.7 | 36.059711 |
+| 2 | 70.03 | 7.6 | not given | 5.7 | 36.059711 |
 | 3 | 111 | 10.9 | not given | 2.18 | 71.820514 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | 2.016 | -1.09991E-04 | -8.68354E-07 | 6.2532E-09 | -2.59077E-10 | 0 |
+| 3 | 2.016 | -1.09991E-04 | -8.68354E-07 | 6.2532E-09 | -2.59077E-10 | 0.00000000000264658 |
 | 9 | 309.034 | 6.5767E-05 | 1.96727E-07 | 1.15175E-08 | -1.69765E-10 | 1.10705E-12 |
 
 ## Expected results
@@ -77,8 +77,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.3 | mm | 0.157 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 70.3 | mm | 0.281 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 70.03 | mm | 0.28 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 111 | mm | 0.444 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.21 | mm | 0.0368 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 36.08 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 71.9 | mm | 0.288 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -89,5 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 70.0074). The
-  patent means something else, or the number was misread.
+- The heading prints 70.030 for the middle focal length and the table of the spaces 70.300. The
+  first one fits the lens and is used.
+- The exponent of A12 of surface 3 is printed as 100^-12. It is taken as 10^-12.

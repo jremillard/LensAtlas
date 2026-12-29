@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2.3 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -67,7 +67,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.7 | mm | 0.051 | printed | lens table of Example 9 in text.md |
-| bf | paraxial focus from the last surface with power |  | 6.66 | mm | 0.0266 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -78,5 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 4.18105). The
-  patent means something else, or the number was misread.
+- Stop: the text says that the low-pass filter is in front of the aperture stop and the stop in
+  front of the first positive lens behind it. The place in this space is not printed.

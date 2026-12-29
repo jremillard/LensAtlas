@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 5
 - half_field_deg: 17
+- magnification: -0.11024
 - wavelength_um: 0.5461
 - reading: program
 
@@ -31,11 +32,12 @@ a half field of 17 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 928.905 from surface 1.
 - Stop: 17.1255 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -48,14 +50,14 @@ a half field of 17 degrees.
 | 5 | 80.193 | 2.74 | 1.85136 / 22.8 | element 3 |
 | 6 | 16.109 | 34.251 | air |  |
 | 7 | -241.352 | 15.548 | 1.56054 / 66 | element 4, asphere |
-| 8 | -31.706 | 48.817152 | air | asphere, to the image |
+| 8 | -31.706 | 59.840887 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 1.00042 | 6.352721E-09 | -1.346192E-10 | -4.937747E-14 | 1.79863E-17 |
-| 8 | 7.297383 | 7.780146E-09 | 1.064193E-10 | 8.590488E-14 | 2.314242E-18 |
+| 7 | 0.00042 | 6.352721E-09 | -1.346192E-10 | -4.937747E-14 | 1.79863E-17 |
+| 8 | -0.2702617 | 7.780146E-09 | 1.064193E-10 | 8.590488E-14 | 2.314242E-18 |
 
 ## Expected results
 
@@ -72,3 +74,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints K = 7.297383 for surface 8, where 1 is a sphere. With this number the light on
+  the axis does not meet: the blur is 0.2 mm. With 0.7297383, the same digits with another decimal
+  point, it is 0.001 mm at F/5, so K = 0.7297383 - 1 is taken here.
+- The patent prints 1 + K. The table has K.
+- The patent prints the magnification, -0.11024, and no object distance. The object distance was
+  calculated from it.

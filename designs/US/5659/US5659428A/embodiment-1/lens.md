@@ -90,5 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The program could not tell to which surface these aspheric terms belong, so they are missing here:
-  A14 = -0.65974E-18, A16 = -0.10790E-19, A14 = 0.58928E-15, A15 = 0.90229E-16, A16 = 0.10125E-16.
+- The patent also prints A14 = -0.65974E-18 and A16 = -0.10790E-19 below the terms of surfaces 1 and
+  2, and A14 = 0.58928E-15, A15 = 0.90229E-16 and A16 = 0.10125E-16 below the terms of surfaces 5
+  and 6. The text does not show to which of the two surfaces they belong, so they are missing here.
+  They are very small.

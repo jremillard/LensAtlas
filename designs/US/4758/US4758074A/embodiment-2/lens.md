@@ -48,7 +48,9 @@ It has 4 elements and 2 aspheric surfaces. The focal length is 100 mm at f/1.05.
 | 5 | 87.51 | 22.23 | 1.62 / 60.3 | element 3 |
 | 6 | -100 | 49.12 | air |  |
 | 7 | -42.09 | 4.67 | 1.491 / 57.8 | element 4, asphere |
-| 8 | infinity | 15.7397 | air | to the image |
+| 8 | infinity | 0.01 | air |  |
+| 9 | infinity | 22.76 | 1.536 / 50.7 | face plate |
+| 10 | infinity | 0.911960 | air | to the image |
 
 Materials are index / Abbe number.
 

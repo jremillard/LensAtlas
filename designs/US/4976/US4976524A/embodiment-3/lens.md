@@ -18,7 +18,7 @@
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Optical system for endoscopes
-to be used for observing the interior of pipes". It has 7 elements and 3 aspheric surfaces. The
+to be used for observing the interior of pipes". It has 7 elements and 2 aspheric surfaces. The
 focal length is 3.849 mm at f/5.
 
 ## Conventions
@@ -33,7 +33,7 @@ focal length is 3.849 mm at f/5.
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -42,33 +42,31 @@ focal length is 3.849 mm at f/5.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -0.0001 | 4.1 | air | asphere |
-| 2 | 4.6352 | 0.7 | 1.883 / 40.78 | element 1, asphere |
-| 3 | 1.8674 | 3.9106 | air | asphere |
-| 4 | -16.0896 | 2 | 1.697 / 48.51 | element 2 |
-| 5 | 4.0931 | 2 | 1.6727 / 32.1 | element 3 |
-| 6 | -5.3191 | 0.5 | air |  |
-| 7 | infinity | 1 | 1.51633 / 64.15 | stop |
-| 8 | infinity | 1.3 | air |  |
-| 9 | -45.2022 | 1.4 | 1.53256 / 45.91 | element 4 |
-| 10 | -2.7134 | 0.5 | 1.84666 / 23.78 | element 5 |
-| 11 | -4.115 | 0.1 | air |  |
-| 12 | 5.6043 | 1.6 | 1.72916 / 54.68 | element 6 |
-| 13 | -7.054 | 0.5 | 1.72825 / 28.46 | element 7 |
-| 14 | 4.4921 | 1.8 | air |  |
-| 15 | infinity | 3.5 | 1.54869 / 45.55 |  |
-| 16 | infinity | 7.718 | 1.695 / 42.16 |  |
-| 17 | infinity | 0.002 | air |  |
-| 18 | infinity | 1.082 | 1.695 / 42.16 |  |
-| 19 | infinity | -1.211088 | air | to the image |
+| 1 | 4.6352 | 0.7 | 1.883 / 40.78 | element 1, asphere |
+| 2 | 1.8674 | 3.9106 | air | asphere |
+| 3 | -16.0896 | 2 | 1.697 / 48.51 | element 2 |
+| 4 | 4.0931 | 2 | 1.6727 / 32.1 | element 3 |
+| 5 | -5.3191 | 0.5 | air |  |
+| 6 | infinity | 1 | 1.51633 / 64.15 | stop |
+| 7 | infinity | 1.3 | air |  |
+| 8 | -45.2022 | 1.4 | 1.53256 / 45.91 | element 4 |
+| 9 | -2.7134 | 0.5 | 1.84666 / 23.78 | element 5 |
+| 10 | -4.115 | 0.1 | air |  |
+| 11 | 5.6043 | 1.6 | 1.72916 / 54.68 | element 6 |
+| 12 | -7.054 | 0.5 | 1.72825 / 28.46 | element 7 |
+| 13 | 4.4921 | 1.8 | air |  |
+| 14 | infinity | 3.5 | 1.54869 / 45.55 |  |
+| 15 | infinity | 7.718 | 1.695 / 42.16 |  |
+| 16 | infinity | 0.002 | air |  |
+| 17 | infinity | 1.082 | 1.695 / 42.16 |  |
+| 18 | infinity | -1.211088 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A5 | A7 | A9 |
-|---|---|---|---|---|---|
-| 1 | -3.9828 | -3.4712E-04 | 1.085E-05 | -1.3672E-07 | 6.2392E-10 |
-| 2 | -2.6474 | -2.6149E-04 | 8.879E-04 | -1.2935E-05 | 0 |
-| 3 | 0.3418 | 5.1464E-04 | 2.3016E-05 | -2.7431E-05 | 0 |
+| surface | K | A3 | A5 | A7 |
+|---|---|---|---|---|
+| 1 | -2.6474 | -2.6149E-04 | 8.879E-04 | -1.2935E-05 |
+| 2 | 0.3418 | 5.1464E-04 | 2.3016E-05 | -2.7431E-05 |
 
 ## Expected results
 
@@ -85,3 +83,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent also has a conical mirror, its surface 1, 4.1 mm in front of the lens. It is an asphere
+  with the radius -0.0001 mm, K = -3.9828 and A3 = -3.4712E-04, A5 = 1.085E-05, A7 = -1.3672E-07, A9
+  = 6.2392E-10. It is left out here, because the light comes from the side and the printed focal
+  length is the one of the lens without it. So surface 1 here is surface 2 of the patent.

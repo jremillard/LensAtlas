@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 141.1
 - f_number: 1.1
 - half_field_deg: not given
+- magnification: -0.0444247001332741
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,11 +31,12 @@ projectors". It has 8 elements and 8 aspheric surfaces. The focal length is 141.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3347.4 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -58,7 +60,7 @@ projectors". It has 8 elements and 8 aspheric surfaces. The focal length is 141.
 | 16 | infinity | 6.5 | 1.54212 |  |
 | 17 | infinity | 4.81 | 1.43 |  |
 | 18 | infinity | 5.75 | 1.57125 |  |
-| 19 | infinity | -5.948972 | air | to the image |
+| 19 | infinity | 0.322603 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -88,3 +90,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints a projection magnification of 22.51; the light runs here from the screen to the
+  picture tube, so it is, -0.0444247001332741, and no object distance. The object distance was
+  calculated from it.

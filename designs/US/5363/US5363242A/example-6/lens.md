@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 1 to 7.6 mm, f/1.85 to -2.65
+# Zoom lens, 9 elements, 1 to 7.6 mm, f/1.85 to 2.65
 
 - lens: US5363242A/example-6
 - source: US5363242A
@@ -10,16 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 1 to 7.6
-- f_number: 1.85 to -2.65
-- half_field_deg: 27
+- f_number: 1.85 to 2.65
+- half_field_deg: 27 to 3.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of rear focus type". It has 9
-elements and 3 aspheric surfaces. The focal length is 1 to 7.6 mm at f/1.85 to -2.65, with a half
-field of 27 degrees. The table gives 2 positions.
+elements and 3 aspheric surfaces. The focal length is 1 to 7.6 mm at f/1.85 to 2.65, with a half
+field of 27 to 3.85 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ field of 27 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 27 | 0.24 | 2.49 | 0.96 | 1.111484 |
-| 2 | 7.6 | -2.65 | not given | 2.54 | 0.19 | 1.02 | 1.04957 |
+| 2 | 7.6 | 2.65 | 3.85 | 2.54 | 0.19 | 1.02 | 1.04957 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

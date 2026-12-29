@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and optical apparatus having the
-same". It has 6 elements and one aspheric surface. The focal length is 5.05 to 15.03 mm at f/2.85 to
+same". It has 6 elements and 2 aspheric surfaces. The focal length is 5.05 to 15.03 mm at f/2.85 to
 5.45, with a half field of 32.35 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -50,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -30.405 | 1.3 | 1.72874 / 49.2 | element 1 |
+| 1 | -30.405 | 1.3 | 1.72874 / 49.2 | element 1, asphere |
 | 2 | 5.5 | 1.08 | air |  |
 | 3 | 7.258 | 1.8 | 1.847 / 23.8 | element 2 |
 | 4 | 13 | d4 | air |  |
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
+| 1 | 0 | 0.000367661 | -0.00000162836 | 0.0000000429338 | -0.000000000349687 |
 | 11 | 0 | 5.78942E-04 | 6.97475E-05 | -1.16748E-05 | 7.07112E-07 |
 
 ## Expected results

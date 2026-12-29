@@ -5,7 +5,7 @@
 - example: Example 8, in text.md
 - type: zoom lens
 - elements: 5
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of retrofocus type". It has 5
-elements and 4 aspheric surfaces. The focal length is 3.75 to 11 mm at f/2.8, with a half field of
-31.45 degrees. The table gives 3 positions.
+elements and 3 aspheric surfaces. One surface is diffractive. The focal length is 3.75 to 11 mm at
+f/2.8, with a half field of 31.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,6 +28,8 @@ elements and 4 aspheric surfaces. The focal length is 3.75 to 11 mm at f/2.8, wi
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: φ(r) = C2 r² + C4 r⁴ + C6 r⁶ + C8 r⁸ + C10 r¹⁰, the optical path added in mm
+  at 587.6 nm, first order. The patent names them C1 to C5. A negative C2 focuses.
 
 ## System
 
@@ -39,9 +41,9 @@ elements and 4 aspheric surfaces. The focal length is 3.75 to 11 mm at f/2.8, wi
 
 | position | focal length | F-number | half field (deg) | d4 | d5 | d9 | d13 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.75 | 2.8 | 31.45 | 6.71 | 4.5 | 2.2 | 0.997651 |
-| 2 | 7.38 | 2.8 | not given | 1.98 | 2.75 | 5.96 | 0.98501 |
-| 3 | 11 | 2.8 | not given | 1.52 | 1 | 9.71 | 0.986681 |
+| 1 | 3.75 | 2.8 | 31.45 | 6.71 | 4.5 | 2.2 | 0.999061 |
+| 2 | 7.38 | 2.8 | not given | 1.98 | 2.75 | 5.96 | 0.976152 |
+| 3 | 11 | 2.8 | not given | 1.52 | 1 | 9.71 | 0.951798 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -58,19 +60,22 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -7.319 | 0.13 | air |  |
 | 8 | -8.095 | 2 | 1.84666 / 23.8 | element 4 |
 | 9 | 23.672 | d9 | air | asphere |
-| 10 | -23.522 | 1.1 | 1.51633 / 64.1 | element 5, asphere |
+| 10 | -23.522 | 1.1 | 1.51633 / 64.1 | element 5, diffractive |
 | 11 | -10.465 | 1 | air |  |
 | 12 | infinity | 3.1 | 1.51633 / 64.2 |  |
 | 13 | infinity | d13 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|---|---|
-| 2 | -0.213294 | 4.28021E-04 | -2.67732E-05 | -1.66532E-03 | -2.65729E-04 | 2.78451E-05 | -4.22498E-06 |
-| 6 | -0.338936 | 4.28021E-04 | -2.67732E-05 | -1.38841E-04 | 3.51215E-05 | -4.26335E-06 | 0 |
-| 9 | -37.9872 | 4.28021E-04 | -2.67732E-05 | 4.11618E-03 | 4.71814E-04 | -2.22596E-05 | 7.02493E-06 |
-| 10 | 0 | 0 | 0 | 4.28021E-04 | -2.67732E-05 | -1.43091E-06 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.213294 | -1.66532E-03 | -2.65729E-04 | 2.78451E-05 | -4.22498E-06 |
+| 6 | -0.338936 | -1.38841E-04 | 3.51215E-05 | -4.26335E-06 | 0 |
+| 9 | -37.9872 | 4.11618E-03 | 4.71814E-04 | -2.22596E-05 | 7.02493E-06 |
+
+| surface | C2 | C4 | C6 | C8 | C10 |
+|---|---|---|---|---|---|
+| 10 | -4.96638E-04 | 4.28021E-04 | -2.67732E-05 | -1.43091E-06 | 0 |
 
 ## Expected results
 
@@ -89,3 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a paraxial trace without the diffractive surface gives another value than this: `f_1` (calculated 3.7656).
+- The diffractive surface adds a power of -2 C2 to surface 10, 0.00099 per mm. With it the focal
+  lengths are 3.749, 7.365 and 10.975, without it 3.766, 7.397 and 11.023.

@@ -35,7 +35,7 @@ A miniature camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photogr
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -45,7 +45,9 @@ A miniature camera lens by Fuji Photo Optical Co., Ltd. from the patent "Photogr
 | 2 | 4.3883 | 2.74817 | 1.531029 / 55.5 | element 1, asphere |
 | 3 | -1.4487 | 1.05586 | air | asphere |
 | 4 | -0.4913 | 0.88726 | 1.531029 / 55.5 | element 2, asphere |
-| 5 | -0.6961 | 1.184224 | air | asphere, to the image |
+| 5 | -0.6961 | 0 | air | asphere |
+| 6 | infinity | 0.3 | 1.516312 / 64.2 |  |
+| 7 | infinity | 1.00383 | air | to the image |
 
 Materials are index / Abbe number.
 
