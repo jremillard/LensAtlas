@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 5.63
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ elements and 12 aspheric surfaces. The focal length is 5.63 mm.
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: image heights up to 4.7.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -114,3 +113,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this height.

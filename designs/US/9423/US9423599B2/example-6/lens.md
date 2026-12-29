@@ -10,7 +10,7 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 1 to 1.64
-- f_number: not given
+- f_number: 2.4 to 2.81
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,14 +33,13 @@ table gives 3 positions.
 
 - Object at a distance of 120.472 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 0.553.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
 | position | focal length | F-number | d4 | d6 | d8 | d20 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 1.411 | 1.054 | 0.083 | 1.49 | 0.000147 |
+| 1 | 1 | 2.4 | 1.411 | 1.054 | 0.083 | 1.49 | 0.000147 |
 | 2 | 1.34 | 2.65 | 0.653 | 0.968 | 0.212 | 1.718 | 0.000738 |
 | 3 | 1.64 | 2.81 | 0.307 | 0.753 | 0.35 | 1.86 | 0.000508 |
 

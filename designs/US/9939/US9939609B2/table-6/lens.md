@@ -10,8 +10,6 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 3.44 to 3.434
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,15 +29,15 @@ spherical surfaces only. The focal length is 3.44 to 3.434 mm. The table gives 3
 
 - Object at a distance of 20 from surface 1.
 - Stop: surface 1.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Numerical aperture at the object 0.42.
+- Field: image heights up to 10.81.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d9 | d27 |
-|---|---|---|---|---|---|
-| 1 | 3.4403 | not given | not given | 22 | 55.690941 |
-| 2 | 3.4372 | not given | not given | 12 | 55.756792 |
-| 3 | 3.4341 | not given | not given | 2 | 55.822568 |
+| position | focal length | d9 | d27 |
+|---|---|---|---|
+| 1 | 3.4403 | 22 | 55.690941 |
+| 2 | 3.4372 | 12 | 55.756792 |
+| 3 | 3.4341 | 2 | 55.822568 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,3 +100,6 @@ Materials are index / Abbe number.
 - **Doubtful values** `bf_1` (calculated -13.0775), `bf_2` (calculated -12.9107), `bf_3` (calculated
   -12.7442): printed BF is the image distance for an object 20 mm before surface 1, not for
   infinity.
+- Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with this numerical aperture. It is on the side of
+  the object: the lens magnifies about 10 to 20 times.

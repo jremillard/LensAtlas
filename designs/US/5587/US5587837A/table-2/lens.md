@@ -1,4 +1,4 @@
-# Eyepiece, 6 elements, 37.084 mm, f/4.64
+# Eyepiece, 6 elements, 37.084 mm
 
 - lens: US5587837A/table-2
 - source: US5587837A
@@ -10,16 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 37.084
-- f_number: 4.64
-- half_field_deg: 18.8
+- f_number: not given
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 An eyepiece by Hughes Electronics from the patent "Binocular eyepiece with extended eye relief". It
-has 6 elements with spherical surfaces only. The focal length is 37.084 mm at f/4.64, with a half
-field of 18.8 degrees.
+has 6 elements with spherical surfaces only. The focal length is 37.084 mm.
 
 ## Conventions
 
@@ -31,8 +30,8 @@ field of 18.8 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 18.8 degrees.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -80,3 +79,7 @@ Materials are index / Abbe number.
 - Converted from inches.
 - Stop: the pupil is at the observer's eye, 2.5 inches (63.5 mm) behind surface 11 as printed in
   the patent. The lens is traced towards the eye with parallel light, so this place is not used.
+- Field: the patent gives a half angle of 18.8 degrees. It is the apparent field at the observer's
+  eye. The lens is traced towards the eye with parallel light, so this value is not used.
+- Aperture: the patent gives F-number 4.64. It belongs to the pupil at the observer's eye, so it is
+  not used either.

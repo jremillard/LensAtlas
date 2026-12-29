@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.89
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +32,7 @@ system". It has 16 elements with spherical surfaces only. The focal length is 4.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 12.71.
-- Field: not given.
+- Field: image heights up to 0.3075.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -87,3 +86,5 @@ Materials are index / Abbe number.
   downloaded 2026-12-28. See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
 - Aperture: the patent prints a numerical aperture of 1.3.
+- Field: the plots of the patent are labelled up to an image height of 12.3. Divided by the
+  magnification of 40 it is the height at the specimen, where the lens is traced to.

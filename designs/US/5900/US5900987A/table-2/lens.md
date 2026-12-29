@@ -10,8 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 65
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +31,8 @@ pixelized panels". It has 11 elements and 4 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 11, as in the Zemax file.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 11.97.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -100,3 +99,6 @@ Materials are index / Abbe number.
   files of ZemaxGlass, not from the patent.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 9.68359). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: calculated from the printed object height of 1900 and the printed magnification of 0.0063
+  for the zoom position used here.
+- Aperture: the text prints this F-number for the zoom position used here.

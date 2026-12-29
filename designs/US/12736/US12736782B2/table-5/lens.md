@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 2.008
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 94.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -35,7 +35,7 @@ The focal length is 2.008 mm at f/2.2.
 - Object at a distance of 700 from surface 1.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 94.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The object surface is curved (radius 700) at distance 700; only the distance is used here. The
   printed maximum image height 3.992 (Table 26) is not reached by a chief ray through the stop
   centre with these surfaces.
+- Field: the plots of the patent are labelled up to this angle.

@@ -67,3 +67,6 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - Stop: the pupil is at the observer's eye, 67 behind surface 7 as printed in the patent. The lens
   is traced towards the eye with parallel light, so this place is not used.
+- Field: the patent prints a diameter of 115 for the image field diaphragm in the front focal plane,
+  for a focal length of 100. The lens is traced towards the eye with parallel light, so this value
+  is not used.

@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.5
-- f_number: 3.14
+- f_number: 3.11
 - half_field_deg: 59.6
 - wavelength_um: 0.5876
 - reading: program

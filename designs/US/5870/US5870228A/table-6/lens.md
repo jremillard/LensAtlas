@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 16.699
 - f_number: 3
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ focal length to focal length ratios". It has 6 elements and 3 aspheric surfaces.
 - Object at a distance of 1616.6 from surface 1.
 - Stop: surface 6, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: object heights up to 1220.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +86,4 @@ Materials are index / Abbe number.
   of ZemaxGlass, not from the patent.
 - **Doubtful values:** the table gives other values than these: `bf` (calculated 1.11676). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Field: the text prints this height for the screen, which is the object here.

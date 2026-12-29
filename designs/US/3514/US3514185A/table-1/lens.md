@@ -10,8 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.142
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,8 +31,8 @@ elements with spherical surfaces only. The focal length is 8.142 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 6.514.
+- Field: image heights up to 0.5.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -79,3 +77,6 @@ Materials are index / Abbe number.
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. Prepared by Bill Claff
   (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
+- Field: the plots of the patent are labelled up to an image height of 10. Divided by the
+  magnification of 20 it is the height at the specimen, where the lens is traced to.
+- Aperture: the patent prints a numerical aperture of 0.4.

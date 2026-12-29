@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.8
-- f_number: 2
-- half_field_deg: 35.7
+- f_number: 1.6
+- half_field_deg: 34.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ elements and 5 aspheric surfaces. The focal length is 4.8 mm.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.7 degrees.
+- Half field: 34.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

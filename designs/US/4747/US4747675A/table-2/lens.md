@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10
-- f_number: not given
+- f_number: 4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -30,7 +30,7 @@ only. The focal length is 10 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -70,3 +70,4 @@ Materials are index / Abbe number.
   `US04747675-2.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Aperture: the text calls the eyepieces well corrected for beams as fast as F/4.

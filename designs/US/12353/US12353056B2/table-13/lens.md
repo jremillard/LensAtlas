@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.59
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 46.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.59 mm
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Half field: 46.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -124,3 +124,4 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element4` (calculated -16.3752): same, -16.18 vs -16.38.
 - **Doubtful value** `f_element5` (calculated 751.801): same, 737.69 vs 751.8 (nearly zero power
   element).
+- Field: half of the full angle of 92.6 degrees that the text prints.

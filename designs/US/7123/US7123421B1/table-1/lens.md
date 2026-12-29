@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 87
 - f_number: 2.7
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +32,7 @@ system". It has 20 elements and 2 aspheric surfaces. The focal length is 87 mm a
 - Object at infinity.
 - Stop: surface 23, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: image heights up to 13.9.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -118,3 +117,4 @@ Materials are index / Abbe number.
   of surface 2: 20.347 here, 20.3447 there.
 - This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
   the spaces of the others.
+- Field: the text prints a maximum image height of about 13.9.

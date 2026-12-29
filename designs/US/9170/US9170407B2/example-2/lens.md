@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.41 to 52.65
 - f_number: 3.67 to 7.19
-- half_field_deg: 8.41 to 4.21
+- half_field_deg: 41.4 to 4.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -39,9 +39,9 @@ at f/3.67 to 7.19, with a half field of 8.41 to 4.21 degrees. The table gives 3 
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.41 | 3.67 | 35.44 | 0.33 | 15.4 | 3.55 | 2.6 |
-| 2 | 26.2 | 5.5 | 8.41 | 13.24 | 2.61 | 5.32 | 7.77 |
-| 3 | 52.65 | 7.19 | 4.21 | 16.41 | 0.55 | 15.7 | 3.1 |
+| 1 | 4.41 | 3.67 | 41.4 | 0.33 | 15.4 | 3.55 | 2.6 |
+| 2 | 26.2 | 5.5 | 8.32 | 13.24 | 2.61 | 5.32 | 7.77 |
+| 3 | 52.65 | 7.19 | 4.15 | 16.41 | 0.55 | 15.7 | 3.1 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,5 +103,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
 - **Doubtful value** `bf_3` (calculated 4.69373): printed BF is the table's own distance to the
   image (spaces plus filter t/n), not exactly the paraxial focus.
-- Field: the table prints 5.44 for the first angle, which must be 35.44: this fits the focal length
-  and the image height of the other positions.
+- Field: the plots of the patent are labelled up to these angles. The table prints 5.44, 8.41 and
+  4.21, of which the first is evidently a misprint.

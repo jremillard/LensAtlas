@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 66.923 to 194.149
 - f_number: 4.24
-- half_field_deg: not given
+- half_field_deg: 17.9 to 6.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,14 +31,14 @@ spherical surfaces only. The focal length is 66.923 to 194.149 mm. The table giv
 - Object at infinity.
 - Stop: surface 16, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d15 | d26 |
 |---|---|---|---|---|---|---|---|
 | 1 | 66.923 | 4.24 | 17.9 | 2.128 | 36.355 | 10.982 | 43.6564 |
-| 2 | 113.941 | 4.24 | not given | 24.404 | 23.26 | 1.8 | 43.6575 |
-| 3 | 194.149 | 4.24 | not given | 37.471 | 0.976 | 11.017 | 43.6581 |
+| 2 | 113.941 | 4.24 | 10.7 | 24.404 | 23.26 | 1.8 | 43.6575 |
+| 3 | 194.149 | 4.24 | 6.4 | 37.471 | 0.976 | 11.017 | 43.6581 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,5 +94,5 @@ Materials are index / Abbe number.
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
-- Field: the plots of the patent are labelled up to these angles.
 - Aperture: the plots of the patent are labelled with this F-number.
+- Field: the plots of the patent are labelled up to these angles.

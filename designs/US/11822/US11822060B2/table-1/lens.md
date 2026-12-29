@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 17
 - f_number: 3.4
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ terminal". It has 5 elements and 10 aspheric surfaces. The focal length is 17 mm
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: image heights up to 2.62.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +90,4 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: F-number.
 - Equation 1 shows (1+K), but the printed K values only give a corrected lens when read as 1+K, so
   they are kept as converted (K−1).
+- Field: calculated from the printed ratio of the total length to the image height, 6.3023.

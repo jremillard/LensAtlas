@@ -32,7 +32,7 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.34 mm
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 4.
+- Field: image heights up to 3.833.
 - Image plane at the printed distance, the last thickness.
 - The image surface is a sphere with a radius of -7.96, not a plane.
 
@@ -90,4 +90,5 @@ Materials are index / Abbe number.
   height, curved image surface.
 - The image surface is curved (radius -7.96). The image height is half of the printed 2Y = 8 mm,
   which the patent measures as an arc along that surface.
-- Field: half of the image diagonal that the text prints.
+- Field: the patent prints 4, measured as an arc along the curved image surface. The height above
+  the axis is calculated with the image radius of 7.96.

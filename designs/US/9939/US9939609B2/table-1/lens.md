@@ -10,7 +10,6 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 8.901 to 8.687
-- f_number: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,15 +29,15 @@ The focal length is 8.901 to 8.687 mm. The table gives 3 positions.
 
 - Object at a distance of 21 from surface 1.
 - Stop: surface 10.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.42.
 - Field: image heights up to 10.81.
 - Image plane: the last thickness is the calculated paraxial image of the object.
 
-| position | focal length | F-number | d9 | d26 |
-|---|---|---|---|---|
-| 1 | 8.9012 | not given | 25 | 72.766672 |
-| 2 | 8.7928 | not given | 15 | 72.774308 |
-| 3 | 8.687 | not given | 5 | 72.78196 |
+| position | focal length | d9 | d26 |
+|---|---|---|---|
+| 1 | 8.9012 | 25 | 72.766672 |
+| 2 | 8.7928 | 15 | 72.774308 |
+| 3 | 8.687 | 5 | 72.78196 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +100,5 @@ Materials are index / Abbe number.
   -14.5023): printed BF is the image distance for an object 21 mm before surface 1, not for
   infinity.
 - Field: the plots of the patent are labelled up to this height.
+- Aperture: the plots of the patent are labelled with this numerical aperture. It is on the side of
+  the object: the lens magnifies about 10 to 20 times.

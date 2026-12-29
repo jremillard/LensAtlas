@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.107
-- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
@@ -33,7 +32,7 @@ surfaces only. The focal length is 3.107 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 5.902.
 - Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
@@ -78,3 +77,4 @@ Materials are index / Abbe number.
   (photonstophotos.net). See NOTICE.md. All numbers in this file are the printed ones. The printed
   focal length follows from them.
 - The patent prints a working distance of 0.3337, the same as the last thickness here.
+- Aperture: the text prints a numerical aperture of 0.95.

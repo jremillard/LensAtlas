@@ -10,7 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.04
-- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: AI
@@ -33,7 +32,7 @@ surfaces only. The focal length is 5.04 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 6.552.
 - Field: not given.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
@@ -81,3 +80,4 @@ Materials are index / Abbe number.
   that of the Zemax file, the printed focal length follows.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 5.07954). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
+- Aperture: the text prints a numerical aperture of 0.65.

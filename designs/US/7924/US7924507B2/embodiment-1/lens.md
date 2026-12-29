@@ -10,8 +10,6 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 66.08
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +30,9 @@ same". It has 3 elements and 2 aspheric surfaces. The focal length is 66.08 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Stop: 16.6 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 16.
+- Field: image heights up to 13.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -74,3 +72,7 @@ Materials are index / Abbe number.
   file are the printed ones. The printed focal length follows from them.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d2 = 9.7, 9, 5.6; d4 = 0.6, 1.3, 4.7.
+- Field: the plots of the patent are labelled up to this height, half of the printed field number of
+  27.
+- Aperture: the text prints this diameter for the pupil at the observer's eye. The lens is traced
+  from the eye.

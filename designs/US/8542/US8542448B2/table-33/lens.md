@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.63
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 37.383
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ at f/2.2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: 37.383 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the plots of the patent are labelled up to this angle.

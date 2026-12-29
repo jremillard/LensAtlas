@@ -82,3 +82,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Field: the patent prints ImgH = 7.15 and calls it the height of the imaging plane. The rays in its
+  drawings end much closer to the axis, so it is not used as the image height.

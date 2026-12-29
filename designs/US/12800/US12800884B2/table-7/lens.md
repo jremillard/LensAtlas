@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - The patent contradicts itself: the printed spaces (last air space 3.5946, TTL 25.686) end 3.695 mm
   before the paraxial focus. The image is put at the paraxial focus, in an added plane row.
+- Field: the patent prints ImgH = 7.15 and calls it the height of the imaging plane. The rays in its
+  drawings end much closer to the axis, so it is not used as the image height.

@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 74 to 111
 - f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,17 +30,17 @@ spherical surfaces only. The focal length is 74 to 111 mm. The table gives 5 pos
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
 - F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: object heights up to 8.89.
 - Image plane at the printed distance, the last thickness.
 - The image surface is a sphere with a radius of -240, not a plane.
 
-| position | focal length | F-number | half field (deg) | object distance | d4 | d8 | d14 | d16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 74 | not given | not given | 49.43 | 6.1793 | 6.0118 | 16.5857 | 15.4912 |
-| 2 | 83.25 | not given | not given | 46.397 | 3.4688 | 17.8272 | 13.8438 | 12.1612 |
-| 3 | 92.5 | not given | not given | 45.1714 | 1.5004 | 26.411 | 9.246 | 11.3692 |
-| 4 | 101.75 | not given | not given | 45 | 0.1906 | 33.2021 | 4.5385 | 10.7669 |
-| 5 | 111 | not given | not given | 45 | 0.1 | 38.498 | 0.1 | 10 |
+| position | focal length | F-number | object distance | d4 | d8 | d14 | d16 |
+|---|---|---|---|---|---|---|---|
+| 1 | 74 | not given | 49.43 | 6.1793 | 6.0118 | 16.5857 | 15.4912 |
+| 2 | 83.25 | not given | 46.397 | 3.4688 | 17.8272 | 13.8438 | 12.1612 |
+| 3 | 92.5 | not given | 45.1714 | 1.5004 | 26.411 | 9.246 | 11.3692 |
+| 4 | 101.75 | not given | 45 | 0.1906 | 33.2021 | 4.5385 | 10.7669 |
+| 5 | 111 | not given | 45 | 0.1 | 38.498 | 0.1 | 10 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,3 +93,4 @@ Materials are index / Abbe number.
   behind surface 16, image of radius -240 a further 240 on. d8 at f=92.5 is printed as 25.411;
   26.411 is used, because with it the total length matches the other positions and f comes out
   right.
+- Field: the patent prints this maximum height for the panel, which is the object here.

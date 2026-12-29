@@ -1,4 +1,4 @@
-# Eyepiece, 5 elements, 100 mm, f/3.75
+# Eyepiece, 5 elements, 100 mm
 
 - lens: US4099842A/example-2
 - source: US4099842A
@@ -18,8 +18,7 @@
 ## Description
 
 An eyepiece by Nippon Kogaku K.K. from the patent "Wide field eyepiece lens system". It has 5
-elements with spherical surfaces only. The focal length is 100 mm at f/3.75, with a half field of 35
-degrees.
+elements with spherical surfaces only. The focal length is 100 mm.
 
 ## Conventions
 

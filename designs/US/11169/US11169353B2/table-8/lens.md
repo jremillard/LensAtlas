@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.78 mm, f/1.57
+# Miniature camera lens, 7 elements, 3.82 mm, f/1.57
 
 - lens: US11169353B2/table-8
 - source: US11169353B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.78
+- focal_length_mm: 3.82
 - f_number: 1.57
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly".
-It has 7 elements and 13 aspheric surfaces. The focal length is 3.78 mm at f/1.57.
+It has 7 elements and 13 aspheric surfaces. The focal length is 3.82 mm at f/1.57.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 7 elements and 13 aspheric surfaces. The focal length is 3.78 mm at f/1.5
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 3.05.
+- Field: image heights up to 3.1.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.78 | mm | 0.0151 | printed | TABLE-US-00008 or the text next to it |
+| f | focal length |  | 3.82 | mm | 0.0153 | printed | TABLE-US-00007 |
 
 ## Printed but not compared
 
@@ -108,4 +108,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: F-number, image
   height.
-- Field: the patent prints this height with the tables.
+- **Doubtful value** `f` (calculated 3.78299): printed 3.82, the table gives 3.78; the indices are
+  rounded to two decimals.
+- Field: the patent prints this height for this embodiment (Table 7).

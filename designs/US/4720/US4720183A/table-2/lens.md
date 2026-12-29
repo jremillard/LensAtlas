@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 15.695
-- f_number: 7
-- half_field_deg: 45
+- f_number: not given
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +30,8 @@ minimal aberrations". It has 8 elements with spherical surfaces only. The focal 
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 45 degrees.
+- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -72,5 +72,7 @@ Materials are index / Abbe number.
   `US04720183-2.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
-- Field: the text gives a full angle of 90 degrees for these eyepieces.
-- Aperture: the text gives F/7 for these eyepieces.
+- Field: the patent gives a half angle of 45 degrees. It is the apparent field at the observer's
+  eye. The lens is traced towards the eye with parallel light, so this value is not used.
+- Aperture: the patent gives F-number 7. It belongs to the pupil at the observer's eye, so it is not
+  used either.

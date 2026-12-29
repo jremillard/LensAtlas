@@ -35,11 +35,11 @@ positions.
 - Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d9 | s9 | d20 | d25 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 102.5 | 4.6 | not given | 3.863 | 56.87 | 54.57 | 25.573 | 37.7499 |
-| 2 | 200 | 6.3 | not given | 42.578 | 28.353 | 26.053 | 15.355 | 65.1204 |
-| 3 | 390.1 | 6.62 | not given | 80.664 | 4.6 | 2.3 | 0.999 | 102.7467 |
+| position | focal length | F-number | d5 | d9 | s9 | d20 | d25 |
+|---|---|---|---|---|---|---|---|
+| 1 | 102.5 | 4.6 | 3.863 | 56.87 | 54.57 | 25.573 | 37.7499 |
+| 2 | 200 | 6.3 | 42.578 | 28.353 | 26.053 | 15.355 | 65.1204 |
+| 3 | 390.1 | 6.62 | 80.664 | 4.6 | 2.3 | 0.999 | 102.7467 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them. s9 is
 the part of d9 in front of the stop.

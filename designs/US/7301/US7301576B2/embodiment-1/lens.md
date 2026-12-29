@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 3.315 to 9.504
 - f_number: 2.86 to 4.53
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,14 +33,14 @@ positions.
 - Object at infinity.
 - Stop: surface 9, as in the Zemax file.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: image heights up to 1.8.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d14 | d16 | d20 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 3.31484 | 2.8634 | not given | 0.71912 | 4.66118 | 3.98987 | 0.99172 | 0.86249 | 0.64778 |
-| 2 | 5.61627 | 3.5902 | not given | 2.82135 | 2.5535 | 2.38785 | 2.60884 | 0.86226 | 0.63255 |
-| 3 | 9.50358 | 4.5306 | not given | 4.73242 | 0.64782 | 0.7191 | 4.26108 | 0.86394 | 0.64769 |
+| position | focal length | F-number | d4 | d8 | d9 | d14 | d16 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 3.31484 | 2.8634 | 0.71912 | 4.66118 | 3.98987 | 0.99172 | 0.86249 | 0.64778 |
+| 2 | 5.61627 | 3.5902 | 2.82135 | 2.5535 | 2.38785 | 2.60884 | 0.86226 | 0.63255 |
+| 3 | 9.50358 | 4.5306 | 4.73242 | 0.64782 | 0.7191 | 4.26108 | 0.86394 | 0.64769 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,3 +102,4 @@ Materials are index / Abbe number.
   `US07301576-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
+- Field: the text prints this image height.
