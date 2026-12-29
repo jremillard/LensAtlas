@@ -35,7 +35,7 @@ of the specimen 0.7.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1.4.
-- Field: not given.
+- Field: image heights up to 0.0653.
 - Specimen at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,5 +81,7 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.7 gives an RMS wavefront error of 0.088
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
-- Field: the plots of the patent are labelled up to an image height of 13.5, but the table is scaled
-  to a focal length of 1 and the patent does not print the real one for it.
+- Field: the plots of the patent are labelled up to an image height of 13.5, at a magnification of
+  60. The table is scaled to a focal length of 1. The patent does not print the real focal length.
+  It follows as 3.445 from the 245 mm between specimen and image that the text gives for the plots.
+  The height here is 13.5 divided by both.

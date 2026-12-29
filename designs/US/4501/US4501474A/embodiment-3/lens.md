@@ -34,7 +34,7 @@ side of the specimen 0.07. The printed magnification is 2.5.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.12292.
-- Field: not given.
+- Field: image heights up to 0.064.
 - Image plane: the last thickness is calculated, the paraxial focus. The specimen can be at another
   distance, because of the cover glass, the immersion or an image at a finite distance.
 
@@ -77,5 +77,6 @@ Materials are index / Abbe number.
   it, within 0.6 %.
 - A separate ray trace of the table at numerical aperture 0.07 gives an RMS wavefront error of 0.001
   waves on the axis, at the best focus. This is a check of the reading, not a printed value.
-- Field: the plots of the patent end at 0.16, without saying of what. The text only says that image
-  heights of 13 or more are sharp.
+- Field: the plots of the patent end at an image height of 0.16 in the scale of this table. The
+  label has no name, but in that scale 0.16 fits the image height of 13 mm in the text. It is
+  divided by the magnification of 2.5 here, because the light is traced backwards.
