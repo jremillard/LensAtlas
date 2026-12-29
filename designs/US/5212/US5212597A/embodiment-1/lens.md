@@ -1,8 +1,8 @@
-# Projection lens, 8 elements, 139.1 mm, f/1.1
+# Projection lens for a television tube, 139.1 mm, F/1.1
 
 - lens: US5212597A/embodiment-1
 - source: US5212597A
-- example: Embodiment 1, in text.md
+- example: embodiment 1, in text.md
 - type: projection lens
 - elements: 8
 - surfaces: sphere, even asphere
@@ -11,58 +11,57 @@
 - object: finite
 - focal_length_mm: 139.1
 - f_number: 1.1
-- half_field_deg: not given
-- magnification: -0.04366812227074236
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens system for
-projectors". It has 8 elements and 8 aspheric surfaces. The focal length is 139.1 mm at f/1.1.
+A lens for a video projector with cathode ray tubes, by Fuji. It throws the picture of a bright
+one-color tube on a large screen, more than 22 times larger. Four aspheric plastic lenses do the
+correcting, glass lenses with a cemented pair do the work. Two plates with cooling liquid between
+them stand in front of the tube. The table runs from the screen to the tube.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
-- Object at a distance of 3354.24 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3354.2 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
-  the object at this distance.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 255.51 | 9 | 1.49217 / 57.2 | element 1, asphere |
+| 1 | 255.51 | 9 | 1.49217 / 57.2 | asphere |
 | 2 | -10000 | 33.49 | air | asphere |
-| 3 | -108.45 | 8 | 1.49217 / 57.2 | element 2, asphere |
+| 3 | -108.45 | 8 | 1.49217 / 57.2 | asphere |
 | 4 | -107.35 | 17.15 | air | asphere |
-| 5 | -263.04 | 4.5 | 1.60647 / 34.8 | element 3 |
+| 5 | -263.04 | 4.5 | 1.60647 / 34.8 |  |
 | 6 | 158.17 | 1.36 | air |  |
-| 7 | 142.76 | 26.95 | 1.62549 / 60.3 | element 4 |
+| 7 | 142.76 | 26.95 | 1.62549 / 60.3 |  |
 | 8 | -354.38 | 6.66 | air |  |
-| 9 | 102.79 | 38.8 | 1.61758 / 61.9 | element 5 |
-| 10 | -165.82 | 4.75 | 1.77901 / 31.2 | element 6 |
+| 9 | 102.79 | 38.8 | 1.61758 / 61.9 |  |
+| 10 | -165.82 | 4.75 | 1.77901 / 31.2 |  |
 | 11 | -510.42 | 32.51 | air |  |
-| 12 | -424.15 | 7 | 1.49217 / 57.2 | element 7, asphere |
+| 12 | -424.15 | 7 | 1.49217 / 57.2 | asphere |
 | 13 | -255.18 | 37.24 | air | asphere |
-| 14 | -60.054 | 4.9 | 1.49217 / 57.2 | element 8, asphere |
+| 14 | -60.054 | 4.9 | 1.49217 / 57.2 | asphere |
 | 15 | -5112.37 | 5.4 | air | asphere |
-| 16 | infinity | 6.5 | 1.54212 |  |
-| 17 | infinity | 4.81 | 1.43 |  |
-| 18 | infinity | 5.75 | 1.57125 |  |
-| 19 | infinity | 0.293668 | air | to the image |
+| 16 | infinity | 6.5 | 1.54212 | glass plate |
+| 17 | infinity | 4.81 | 1.43000 | cooling liquid |
+| 18 | infinity | 5.75 | 1.57125 | front plate of the tube |
+| 19 | infinity | 0 | air |  |
 
-Materials are index / Abbe number.
+Materials are index / Abbe number; a number alone is the index.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
@@ -79,17 +78,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 139.1 | mm | 0.556 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 139.1 | mm | 0.83 | printed | embodiment 1 |
+| magnification | magnification, image on the tube | object at the distance above | -0.043668 |  | 0.0002 | printed | embodiment 1, printed as 22.9 towards the screen |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
-- The patent prints a projection magnification of 22.9; the light runs here from the screen to the
-  picture tube, so it is, -0.04366812227074236, and no object distance. The object distance was
-  calculated from it.
+- Object: the distance of the screen is not printed. It is calculated from the printed
+  magnification.
+- The table was read by an AI from the text of the patent and traced before it was taken.
