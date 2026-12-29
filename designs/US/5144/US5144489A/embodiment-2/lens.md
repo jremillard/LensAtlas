@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.8 to 58.6
 - f_number: 4.1 to 8.3
-- half_field_deg: 36.15 to 4.5
+- half_field_deg: 36.15 to 20.45
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Compact wide-angle zoom lens". It has 10 elements
 and one aspheric surface. The focal length is 28.8 to 58.6 mm at f/4.1 to 8.3, with a half field of
-36.15 to 4.5 degrees. The table gives 3 positions.
+36.15 to 20.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,17 +32,17 @@ and one aspheric surface. The focal length is 28.8 to 58.6 mm at f/4.1 to 8.3, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.065 behind surface 10, the middle of the space.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d12 | d18 |
 |---|---|---|---|---|---|
 | 1 | 28.8001 | 4.1 | 36.15 | 11.6237 | 3.727121 |
-| 2 | 40.0003 | not given | 20 | 6.2244 | 15.339764 |
-| 3 | 58.6001 | 8.3 | 4.5 | 1.8177 | 34.620848 |
+| 2 | 40.0003 | not given | not given | 6.2244 | 15.339764 |
+| 3 | 58.6001 | 8.3 | 20.45 | 1.8177 | 34.620848 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies between the front and the rear part of the first lens
+  group.

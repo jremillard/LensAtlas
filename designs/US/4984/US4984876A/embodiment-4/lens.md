@@ -1,15 +1,15 @@
-# Camera lens, 8 elements, 17.8 mm, f/1.63
+# Zoom lens, 8 elements, 17.8 to 7.2 mm, f/1.63
 
 - lens: US4984876A/embodiment-4
 - source: US4984876A
 - example: Embodiment 4, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 17.8
+- focal_length_mm: 17.8 to 7.2
 - f_number: 1.63
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -17,8 +17,9 @@
 
 ## Description
 
-A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 8
-elements with spherical surfaces only. The focal length is 17.8 mm at f/1.63.
+A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 8 elements
+with spherical surfaces only. The focal length is 17.8 to 7.2 mm at f/1.63. The table gives 2
+positions.
 
 ## Conventions
 
@@ -34,6 +35,13 @@ elements with spherical surfaces only. The focal length is 17.8 mm at f/1.63.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
+| position | focal length | F-number | half field (deg) | d4 | d8 | d19 |
+|---|---|---|---|---|---|---|
+| 1 | 17.8 | 1.63 | not given | 10.38 | 2.8 | 0.2355849 |
+| 2 | 7.2 | 1.63 | not given | 1 | 14.555 | 0.2352246 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
@@ -41,11 +49,11 @@ elements with spherical surfaces only. The focal length is 17.8 mm at f/1.63.
 | 1 | 25.958 | 1.3 | 1.84666 / 23.8 | element 1 |
 | 2 | 17.704 | 1.2 | air |  |
 | 3 | 21.399 | 5.1 | 1.713 / 53.93 | element 2 |
-| 4 | -111.598 | 10.38 | air |  |
+| 4 | -111.598 | d4 | air |  |
 | 5 | -760.919 | 1 | 1.713 / 53.93 | element 3 |
 | 6 | 8.274 | 1.7 | air |  |
 | 7 | 8.643 | 2.4 | 1.84666 / 23.8 | element 4 |
-| 8 | 10.57 | 2.8 | air |  |
+| 8 | 10.57 | d8 | air |  |
 | 9 | infinity | 1.5 | air | stop |
 | 10 | 9.74 | 3.2 | 1.7725 / 49.77 | element 5 |
 | 11 | -37.466 | 2.1 | air |  |
@@ -56,7 +64,7 @@ elements with spherical surfaces only. The focal length is 17.8 mm at f/1.63.
 | 16 | 10.03 | 3.6 | 1.7725 / 49.77 | element 8 |
 | 17 | 32.993 | 2 | air |  |
 | 18 | infinity | 8.6 | 1.5168 / 64.12 |  |
-| 19 | infinity | 0.235585 | air | to the image |
+| 19 | infinity | d19 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,7 +72,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 17.8 | mm | 0.0712 | printed | lens table of Embodiment 4 in text.md |
+| f_1 | focal length | position 1 | 17.8 | mm | 0.0712 | printed | lens table of Embodiment 4 in text.md |
+| f_2 | focal length | position 2 | 7.2 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -74,3 +83,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent also prints a middle position, 5.53 and 10.728 for the spaces 4 and 8, but not its
+  focal length. It is left out here.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 9.1995).
+  Probably a misprint for 9.2, the value of embodiments 2 and 3.

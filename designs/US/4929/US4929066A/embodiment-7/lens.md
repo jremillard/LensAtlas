@@ -40,15 +40,15 @@ length is 100 mm at f/8.3, with a half field of 11.5 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 4.3 | 1.62 / 60.3 | element 1 |
-| 2 | -98.9 | 30.7 | air |  |
-| 3 | -42.1 | 5 | 1.62 / 60.3 | element 2 |
-| 4 | -19 | 1.8 | 1.613 / 37 | element 3 |
-| 5 | 82.6 | 22.65 | air |  |
-| 6 | infinity | 16 | 1.694 / 53.8 | element 4 |
-| 7 | -60.55 | 0.5 | air |  |
+| 2 | -98.9 | 30.8 | air |  |
+| 3 | -41.15 | 1.8 | 1.595 / 35.5 | element 2 |
+| 4 | 30.2 | 5 | 1.62 / 60.3 | element 3 |
+| 5 | 78.75 | 22.65 | air |  |
+| 6 | -1850 | 16 | 1.694 / 53.8 | element 4 |
+| 7 | -59.35 | 0.5 | air |  |
 | 8 | 144.7 | 12.5 | 1.694 / 53.8 | element 5 |
-| 9 | -120 | 3.5 | 1.651 / 38.2 | element 6 |
-| 10 | -457.4 | 111.983548 | air | to the image |
+| 9 | -120 | 3.5 | 1.648 / 33.8 | element 6 |
+| 10 | -457.4 | 111.199402 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 112.07 | mm | 0.448 | printed | lens table of Embodiment 7 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 111.37 | mm | 0.445 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 

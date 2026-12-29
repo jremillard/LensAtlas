@@ -8,17 +8,19 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 1.1
 - half_field_deg: not given
+- magnification: -0.0441
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens system for
-projectors". It has 7 elements and 6 aspheric surfaces. The focal length is 100 mm at f/1.1.
+projectors". It has 7 elements and 6 aspheric surfaces. The focal length is 100 mm at f/1.1. It is
+used at a magnification of -0.0441.
 
 ## Conventions
 
@@ -27,15 +29,14 @@ projectors". It has 7 elements and 6 aspheric surfaces. The focal length is 100 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2392.01 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -55,18 +56,18 @@ projectors". It has 7 elements and 6 aspheric surfaces. The focal length is 100 
 | 12 | -39.477 | 3 | 1.49217 / 57.2 | element 7, asphere |
 | 13 | infinity | 3.76 | air |  |
 | 14 | infinity | 12.19 | 1.54 |  |
-| 15 | infinity | -3.918337 | air | to the image |
+| 15 | infinity | 0.4862702 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A6 | A8 | A10 |
-|---|---|---|---|---|
-| 1 | -1.217151 | -2.32426E-11 | -6.73328E-15 | -4.10774E-18 |
-| 2 | -0.9997439 | 5.00183E-12 | -4.5628E-15 | -3.63887E-19 |
-| 3 | -0.9973097 | -9.12015E-11 | 5.46568E-14 | -3.68011E-18 |
-| 4 | -0.9805197 | -5.43556E-12 | 9.5048E-15 | 1.27981E-18 |
-| 11 | -1.0135108 | -9.6864E-11 | 3.42831E-13 | -2.38327E-16 |
-| 12 | -1.00758191 | 5E-10 | 1.02137E-12 | -4.45E-16 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -0.217151 | -2.08279E-07 | -2.32426E-11 | -6.73328E-15 | -4.10774E-18 |
+| 2 | 0.0002561 | 1.54313E-07 | 5.00183E-12 | -4.5628E-15 | -3.63887E-19 |
+| 3 | 0.0026903 | 2.38347E-07 | -9.12015E-11 | 5.46568E-14 | -3.68011E-18 |
+| 4 | 0.0194803 | -1.4612E-07 | -5.43556E-12 | 9.5048E-15 | 1.27981E-18 |
+| 11 | -0.0135108 | 8.36018E-07 | -9.6864E-11 | 3.42831E-13 | -2.38327E-16 |
+| 12 | -0.00758191 | 9.41042E-07 | 5E-10 | 1.02137E-12 | -4.45E-16 |
 
 ## Expected results
 
@@ -83,3 +84,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification 22.7, from the tube to the screen, and no object distance. The
+  table starts at the screen, so the magnification here is -1/22.7. The object distance and the last
+  thickness are calculated from it.

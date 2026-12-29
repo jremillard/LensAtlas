@@ -8,32 +8,33 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 27.9
 - f_number: 5.6
 - half_field_deg: 22.3
-- wavelength_um: 0.5461
+- magnification: -0.122
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Taking system for TV image". It has 6
 elements with spherical surfaces only. The focal length is 27.9 mm at f/5.6, with a half field of
-22.3 degrees.
+22.3 degrees. It is used at a magnification of -0.122.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 199.9 from surface 1.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.3 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -53,7 +54,7 @@ elements with spherical surfaces only. The focal length is 27.9 mm at f/5.6, wit
 | 12 | 336.0194 | 2.9341 | 1.62299 / 58.14 | element 5 |
 | 13 | -25.2033 | 0.3546 | air |  |
 | 14 | 109.0885 | 3.8116 | 1.6223 / 53.2 | element 6 |
-| 15 | -24.7665 | 43.132668 | air | to the image |
+| 15 | -24.7665 | 46.53812 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,3 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed (l1). The magnification and the last thickness are calculated from
+  it.

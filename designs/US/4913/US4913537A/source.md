@@ -17,10 +17,10 @@
 
 ## Lenses in this file
 
-- [embodiment-1](embodiment-1/lens.md)
-- [lens-table-2](lens-table-2/lens.md)
-- [embodiment-2](embodiment-2/lens.md)
-- [lens-table-4](lens-table-4/lens.md)
-- [embodiment-3](embodiment-3/lens.md)
-- [lens-table-6](lens-table-6/lens.md)
-- [lens-table-7](lens-table-7/lens.md)
+- [embodiment-1-a](embodiment-1-a/lens.md)
+- [embodiment-1-b](embodiment-1-b/lens.md)
+- [embodiment-2-a](embodiment-2-a/lens.md)
+- [embodiment-2-b](embodiment-2-b/lens.md)
+- [embodiment-3-a](embodiment-3-a/lens.md)
+- [embodiment-3-b](embodiment-3-b/lens.md)
+- [embodiment-3-c](embodiment-3-c/lens.md)

@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 43
 - f_number: 3.5
 - half_field_deg: 19.4
+- magnification: -0.112
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Reading lens system for use in scanner".
 It has 6 elements with spherical surfaces only. The focal length is 43 mm at f/3.5, with a half
-field of 19.4 degrees.
+field of 19.4 degrees. It is used at a magnification of -0.112.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ field of 19.4 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 404.719 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +52,7 @@ field of 19.4 degrees.
 | 10 | 322.136 | 5.741 | 1.816 / 46.62 | element 6 |
 | 11 | -19.524 | 28.003 | air |  |
 | 12 | infinity | 0.7 | 1.51633 / 64.15 |  |
-| 13 | infinity | -3.506228 | air | to the image |
+| 13 | infinity | 1.310064 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,3 +71,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification -0.112 but no object distance. The object distance and the
+  last thickness are calculated from it.

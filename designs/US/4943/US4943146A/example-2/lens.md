@@ -8,31 +8,33 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 3.5
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- magnification: -0.112
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A reproduction lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Reading lens system". It
-has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.5.
+has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.5. It is used at a
+magnification of -0.112.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 9.392875 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -49,7 +51,7 @@ has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.5.
 | 9 | 6.098 | 0.098 | 1.71615 / 53.6 | element 6 |
 | 10 | -0.784 | 0.621 | air |  |
 | 11 | infinity | 0.021 | 1.51825 / 63.9 |  |
-| 12 | infinity | -0.110915 | air | to the image |
+| 12 | infinity | 0.0009489413 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,3 +69,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints the magnification -0.112 but no object distance. The object distance and the
+  last thickness are calculated from it.

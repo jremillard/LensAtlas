@@ -1,24 +1,25 @@
-# Camera lens, 13 elements, 36.03 mm, f/3.6
+# Zoom lens, 13 elements, 36.033 to 103.013 mm, f/3.6 to 4.6
 
 - lens: US5000551A/embodiment-6
 - source: US5000551A
 - example: Embodiment 6, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36.03
-- f_number: 3.6
-- half_field_deg: 32.3
+- focal_length_mm: 36.033 to 103.013
+- f_number: 3.6 to 4.6
+- half_field_deg: 32.3 to 11.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Zoom lens". It has 13 elements and one aspheric
-surface. The focal length is 36.03 mm at f/3.6, with a half field of 32.3 degrees.
+A zoom lens by Nikon Corporation from the patent "Zoom lens". It has 13 elements and one aspheric
+surface. The focal length is 36.033 to 103.013 mm at f/3.6 to 4.6, with a half field of 32.3 to 11.4
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,10 +32,19 @@ surface. The focal length is 36.03 mm at f/3.6, with a half field of 32.3 degree
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 32.3 degrees.
-- Image plane at the printed distance, the last thickness.
+- Stop: not given. Use surface 13. No expected value depends on it.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d12 | d17 | d23 |
+|---|---|---|---|---|---|---|---|
+| 1 | 36.0329 | 3.6 | 32.3 | 1.7902 | 14.2575 | 9.1067 | 41.41519 |
+| 2 | 60.0347 | not given | not given | 12.636 | 8.17 | 7.7378 | 51.26097 |
+| 3 | 103.0125 | 4.6 | 11.4 | 23.3455 | 2.159 | 7.3778 | 59.74878 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,25 +54,25 @@ surface. The focal length is 36.03 mm at f/3.6, with a half field of 32.3 degree
 | 2 | 58.652 | 7.3 | 1.5186 / 69.9 | element 2 |
 | 3 | -122.366 | 0.1 | air |  |
 | 4 | 33.396 | 3.8 | 1.6968 / 55.6 | element 3 |
-| 5 | 52.877 | 1.79 | air |  |
+| 5 | 52.877 | d5 | air |  |
 | 6 | 85.328 | 1.5 | 1.67025 / 57.5 | element 4 |
 | 7 | 13.626 | 5.1 | air |  |
 | 8 | -24.265 | 2.4 | 1.80458 / 25.5 | element 5, asphere |
 | 9 | -13.985 | 1.2 | 1.78797 / 47.5 | element 6 |
 | 10 | -1196.567 | 0.2 | air |  |
 | 11 | 31.517 | 2.3 | 1.80458 / 25.5 | element 7 |
-| 12 | 70.772 | 14.26 | air |  |
+| 12 | 70.772 | d12 | air |  |
 | 13 | 47.033 | 3.5 | 1.5168 / 64.1 | element 8 |
 | 14 | -38.87 | 0.1 | air |  |
 | 15 | 20.876 | 6.2 | 1.50137 / 56.4 | element 9 |
 | 16 | -21.57 | 3 | 1.80384 / 33.9 | element 10 |
-| 17 | 59.933 | 9.11 | air |  |
+| 17 | 59.933 | d17 | air |  |
 | 18 | 356.27 | 4.5 | 1.6172 / 54 | element 11 |
 | 19 | -22.902 | 0.1 | air |  |
 | 20 | 78.513 | 3.3 | 1.6516 / 58.5 | element 12 |
 | 21 | -56.099 | 2.4 | air |  |
 | 22 | -19.489 | 1.2 | 1.79631 / 40.9 | element 13 |
-| 23 | -387.656 | 41.41 | air | to the image |
+| 23 | -387.656 | d23 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,8 +84,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 36.03 | mm | 0.144 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 41.4128 | mm | 0.166 | printed | lens table of Embodiment 6 in text.md |
+| f_1 | focal length | position 1 | 36.0329 | mm | 0.144 | printed | lens table of Embodiment 6 in text.md |
+| f_2 | focal length | position 2 | 60.0347 | mm | 0.24 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 103.0125 | mm | 0.412 | printed | lens table of Embodiment 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 41.4128 | mm | 0.166 | printed | lens table of Embodiment 6 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.2574 | mm | 0.205 | printed | lens table of Embodiment 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 59.7436 | mm | 0.239 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -86,3 +100,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies between the second and the third lens group. It does not
+  say at what distance, so surface 13 next to it is used.

@@ -8,32 +8,34 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 49.86
 - f_number: 2.8
 - half_field_deg: 36.2
-- wavelength_um: 0.5876
+- magnification: -0.0592
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A projection lens by Matsushita Electric Industrial Co., Ltd. from the patent "Projection lens and
 projection television system using the same". It has 11 elements with spherical surfaces only. The
-focal length is 49.86 mm at f/2.8, with a half field of 36.2 degrees.
+focal length is 49.86 mm at f/2.8, with a half field of 36.2 degrees. It is used at a magnification
+of -0.0592.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 799.8196 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -61,7 +63,7 @@ focal length is 49.86 mm at f/2.8, with a half field of 36.2 degrees.
 | 20 | 128.275 | 10.01 | 1.7762 / 49.4 | element 11 |
 | 21 | -276.533 | 4.7 | air |  |
 | 22 | infinity | 41.1 | 1.51825 / 63.8 |  |
-| 23 | infinity | -2.907623 | air | to the image |
+| 23 | infinity | 0.04451767 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,3 +81,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints the projection magnification 16.89 and counts from the screen. Here it is
+  1/-16.89. The object distance and the last thickness are calculated from it.

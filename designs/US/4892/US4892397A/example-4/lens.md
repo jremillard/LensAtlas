@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1 to 7.6
 - f_number: 1.4 to 2.2
-- half_field_deg: not given
+- half_field_deg: 25.4 to 3.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Photographic lens having ghost image
 prevented from appearing". It has 14 elements with spherical surfaces only. The focal length is 1 to
-7.6 mm at f/1.4 to 2.2. The table gives 3 positions.
+7.6 mm at f/1.4 to 2.2, with a half field of 25.4 to 3.55 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,14 @@ prevented from appearing". It has 14 elements with spherical surfaces only. The 
 - Stop: surface 15.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.4 | not given | 0.13 | 2.45 | 0.28 | 0.942575 |
+| 1 | 1 | 1.4 | 25.4 | 0.13 | 2.45 | 0.28 | 0.942575 |
 | 2 | 2.76 | not given | not given | 1.6 | 0.58 | 0.67 | 0.9512 |
-| 3 | 7.6 | 2.2 | not given | 2.4 | 0.37 | 0.08 | 0.965867 |
+| 3 | 7.6 | 2.2 | 3.55 | 2.4 | 0.37 | 0.08 | 0.965867 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

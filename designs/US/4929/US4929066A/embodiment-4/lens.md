@@ -39,16 +39,16 @@ length is 100 mm at f/8.3, with a half field of 11.5 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 4.3 | 1.62 / 60.3 | element 1 |
-| 2 | -98.45 | 30.8 | air |  |
-| 3 | -41 | 5 | 1.62 / 60.3 | element 2 |
-| 4 | -18.45 | 1.8 | 1.613 / 37 | element 3 |
-| 5 | 77.75 | 22.4 | air |  |
-| 6 | -2100 | 3.8 | 1.651 / 38.2 | element 4 |
-| 7 | 144 | 12.3 | 1.694 / 53.8 | element 5 |
-| 8 | -58.45 | 0.6 | air |  |
-| 9 | 144 | 6.8 | 1.694 / 53.8 | element 6 |
-| 10 | -455.3 | 118.27496 | air | to the image |
+| 1 | infinity | 4.4 | 1.62 / 60.3 | element 1 |
+| 2 | -102.6 | 28.8 | air |  |
+| 3 | -42.7 | 7 | 1.62 / 36.3 | element 2 |
+| 4 | 80.9 | 23.4 | air |  |
+| 5 | -1930 | 13 | 1.694 / 53.8 | element 3 |
+| 6 | -37.2 | 3.7 | 1.648 / 33.8 | element 4 |
+| 7 | -60.9 | 0.6 | air |  |
+| 8 | 151.2 | 13 | 1.694 / 53.8 | element 5 |
+| 9 | -132 | 3.7 | 1.689 / 31.1 | element 6 |
+| 10 | -404 | 118.499277 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 4 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 118.38 | mm | 0.474 | printed | lens table of Embodiment 4 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 118.82 | mm | 0.475 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
