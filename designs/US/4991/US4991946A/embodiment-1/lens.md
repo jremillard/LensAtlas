@@ -10,7 +10,7 @@
 - configurations: 2
 - object: finite
 - focal_length_mm: 39.59
-- half_field_deg: 20.3
+- half_field_deg: 20.3 to 19.94
 - magnification: -0.04029
 - wavelength_um: 0.5876
 - reading: AI
@@ -32,13 +32,13 @@ changes a little with the distance between the page and the lens.
 - Object at a distance of 0 from surface 1.
 - Stop: surface 8.
 - Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Half field: 20.3 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | d2 | magnification | d13 |
-|---|---|---|---|
-| 1 | 998.044 | -0.040285 | 24.6343 |
-| 2 | 1018.243 | -0.039476 | 24.60219 |
+| position | d2 | magnification | d13 | half field (deg) |
+|---|---|---|---|---|
+| 1 | 998.044 | -0.040285 | 24.6343 | 20.3 |
+| 2 | 1018.243 | -0.039476 | 24.60219 | 19.94 |
 
 ## Prescription
 

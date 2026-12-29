@@ -31,7 +31,7 @@ computer chips. The patent gives the dimensions for a focal length of 1; they ar
 
 - Object at a distance of 8.677273 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Numerical aperture at the object 0.03.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -80,3 +80,5 @@ The number in the material column is the index at 365 nm.
 - The refractive indices are at 365 nm, the Abbe numbers of the remarks at the d line, as the patent
   says.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the patent prints NA 0.30 and the reduction 1/10. The value at the object is 0.30
+  divided by 10.

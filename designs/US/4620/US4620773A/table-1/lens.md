@@ -8,9 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 117.4
 - f_number: 0.95
+- magnification: -0.114943
 - wavelength_um: 0.545
 - reading: AI
 
@@ -24,17 +25,18 @@ in the middle leaves room for a mirror.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is that of green light, about 545 nm, see the notes. The patent prints no Abbe
+  number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - K is CC and A4 to A10 are AD to AG of the patent.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1114.96 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 63.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -48,7 +50,7 @@ in the middle leaves room for a mirror.
 | 5 | 80.8 | 20 | 1.4934 |  |
 | 6 | 100 | 52 | air | asphere |
 | 7 | -64 | 5 | 1.4934 | asphere |
-| 8 | infinity | 1.410672 | air |  |
+| 8 | infinity | 14.9495 | air |  |
 
 Materials are index / Abbe number.
 
@@ -64,6 +66,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 117.4 | mm | 0.47 | printed | text |
+| magnification | magnification | paraxial | -0.114943 |  | 0.0005 | printed | text, FIGS. 3 and 4: 8.7 times |
 
 ## Printed but not compared
 
@@ -74,6 +77,7 @@ Materials are index / Abbe number.
 - The patent lists the surfaces from the tube. Here the light is traced from the screen to the tube,
   so the order and the signs are turned round. Surface 1 here is S8 of the patent.
 - Wavelength: not printed. The index 1.4936 of acrylic is that of green light, about 545 nm.
-- Last thickness: calculated for a screen at infinity and air behind the lens. The patent prints no
-  distance to the tube for this version.
+- Object distance and last thickness: calculated for the magnification 8.7 of FIGS. 3 and 4, with
+  air behind the lens. The patent prints no distance to the tube for this version.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Field: FIGS. 3 and 4 show the errors for heights up to 63.5 mm on the tube.

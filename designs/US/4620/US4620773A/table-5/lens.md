@@ -24,7 +24,8 @@ plastic.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is that of green light, about 545 nm, see the notes. The patent prints no Abbe
+  number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - K is CC and A4 to A10 are AD to AG of the patent.
@@ -34,7 +35,7 @@ plastic.
 - Object at a distance of 1230.361 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter 133.7.
-- Field: not given in the text.
+- Field: image heights up to 61.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
   right: with them rays up to the full aperture meet within 1.1 mm.
 - Aperture: focal length calculated from the table divided by the printed F-number.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Field: the text names a picture of 4.8 inches on the tube. Half of it is 61 mm.

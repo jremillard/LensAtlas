@@ -1,38 +1,40 @@
-# Camera lens, 5 elements, 100 mm
+# Rear half of a 1:1 lithography lens, 100 mm
 
-- lens: US5159496A/table-2
+- lens: US5159496A/embodiment-2
 - source: US5159496A
-- example: Table 2, in text.md
-- type: camera lens
+- example: Embodiment 2, Table 2, in text.md
+- type: lithography, lenses
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
-- wavelength_um: 0.5461
+- f_number: 6.3
+- half_field_deg: 20.3
+- wavelength_um: 0.4358
 - reading: program
 
 ## Description
 
-A camera lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Lens system with four meniscus
-lenses made of anomalous dispersion glass". It has 5 elements with spherical surfaces only. The
-focal length is 100 mm.
+Half of a lens by Dainippon Screen that copies the pattern of a mask at the same size with light of
+two colors (435.8 and 404.7 nm). The patent prints only the half behind the stop. For the whole
+lens, the same lenses stand in front of the stop as in a mirror. Light from infinity gives a sharp
+picture behind this half.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- The index is at the g line (435.8 nm). The table also gives it at the h line (404.7 nm), see
+  text.md.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 19.25 in front of surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -54,7 +56,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Table 2 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | text after Table 2 |
 
 ## Printed but not compared
 
@@ -64,3 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- F-number: the patent calls 6.3 the effective F-number. For this half alone with parallel light
+  that is the usual one.

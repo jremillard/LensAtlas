@@ -9,6 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: finite
+- f_number: 1.03
+- magnification: -0.05
 - wavelength_um: 0.546
 - reading: AI
 
@@ -31,8 +33,8 @@ the tube.
 
 - Object at a distance of 2873.5 from surface 1.
 - Stop: not given in the text. Use surface 13. No expected value depends on it.
-- Aperture: not given in the text.
-- Field: not given in the text.
+- F-number 1.03 (focal length divided by entrance pupil diameter).
+- Field: object heights up to 1270.
 - Image: surface 17, sphere with the radius -350.
 
 ## Prescription
@@ -72,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial image from the last surface of the table |  | 14.1 | mm | 0.6 | printed | last distance of the table |
+| magnification | magnification | paraxial | -0.05 |  | 0.001 | printed | conditions for all embodiments: 20 times |
 
 ## Printed but not compared
 
@@ -87,3 +90,5 @@ Materials are index / Abbe number.
 - Focal length: not printed. The table gives 135.2 mm.
 - The tube face at the end of the table is curved with a radius of -350 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Magnification, F-number and field: the text gives them for all embodiments together: 20 times,
+  F/1.03 or less, a screen of 254 cm in diagonal.

@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 90.31
 - f_number: 1.02
+- half_field_deg: 36.0
 - wavelength_um: 0.545
 - reading: AI
 
@@ -24,7 +25,8 @@ The last lens touches the liquid that cools the tube, so there is no air between
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is that of green light, about 545 nm, see the notes. The Abbe number is that of
+  the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -33,7 +35,7 @@ The last lens touches the liquid that cools the tube, so there is no air between
 - Object at a distance of 1042.6 from surface 1.
 - Stop: not given in the text. Use surface 5. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 36 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,3 +97,5 @@ Materials are index / Abbe number.
   the printed F-number miss the focus in some of the ten lenses; the patent does not say how large
   the lenses are.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Field: the text gives a half field of 36 degrees for all embodiments, with a picture of 5.33
+  inches on the tube and 60 inches on the screen.

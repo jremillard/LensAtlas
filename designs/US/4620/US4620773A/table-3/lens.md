@@ -24,7 +24,8 @@ large gap in the middle leaves room for a mirror.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is that of green light, about 545 nm, see the notes. The patent prints no Abbe
+  number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - K is CC and A4 to A10 are AD to AG of the patent.
@@ -32,7 +33,7 @@ large gap in the middle leaves room for a mirror.
 ## System
 
 - Object at a distance of 1255.7 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - Entrance pupil diameter 128.6.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -83,3 +84,5 @@ Materials are index / Abbe number.
 - Claims 3 to 5 print the term AD of surface S2 without its minus sign. The sign of Table 4 is used.
 - Aperture: focal length calculated from the table divided by the printed F-number.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Stop: the text says that the values of S6 are those with an aperture diaphragm. S6 is surface 3
+  here.

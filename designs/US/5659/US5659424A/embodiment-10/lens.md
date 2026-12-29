@@ -1,4 +1,4 @@
-# Projection television lens with liquid cooling, 74.1 mm, embodiment 10
+# Projection television lens with liquid cooling, 74.1 mm F/1, embodiment 10
 
 - lens: US5659424A/embodiment-10
 - source: US5659424A
@@ -9,6 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: finite
+- f_number: 1.0
+- half_field_deg: 38.0
 - wavelength_um: 0.545
 - reading: AI
 
@@ -23,7 +25,7 @@ for a set only about 40 cm deep.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 545 nm (green), the design wavelength.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -31,8 +33,8 @@ for a set only about 40 cm deep.
 
 - Object at a distance of 810 from surface 1.
 - Stop: not given in the text. Use surface 5. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- F-number 1 (focal length divided by entrance pupil diameter).
+- Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,9 +88,10 @@ Materials are index / Abbe number.
   lens 2 0.018 and 0.018, lens 3 0.704 and 0.733, lens 4 0.275 and 0.286.
 - The printed powers are all 4 % lower than calculated, as if for a focal length of 71.2 and not
   74.1. Their ratios fit.
-- The patent does not print the focal length; the table gives 74.14. It does not print the F-number
-  either; the calculation used F/1.1.
+- The patent does not print the focal length; the table gives 74.14.
 - Not listed: embodiments 1 and 5. In all patents of the family their aspheres have more than one
   wrong number (for example surface 9 of embodiment 5 repeats surface 1), and the light does not
   come together.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- F-number and field: the text gives F/1.0 and a half field of 38 degrees for all embodiments
+  together.

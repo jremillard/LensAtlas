@@ -1,25 +1,27 @@
-# Telephoto lens, 10 elements, 100 mm, f/5.6
+# Lithography lens, 1:1, 100 mm
 
-- lens: US5103342A/lens-1-lens-table-6
+- lens: US5103342A/embodiment-4
 - source: US5103342A
-- example: Lens 1 lens table 6, in text.md
-- type: telephoto lens
+- example: Embodiment 4, Table 7A, in text.md
+- type: lithography, lenses
 - elements: 10
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 5.6
 - half_field_deg: 9.5
+- magnification: -1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Apochromatic lens system". It
-has 10 elements with spherical surfaces only. The focal length is 100 mm at f/5.6, with a half field
-of 9.5 degrees.
+A lens by Dainippon Screen that copies the pattern of a mask onto a wafer, at the same size. One
+plane plate in the middle is swapped: with a cemented pair of glasses the lens is sharp in the light
+that is used to line up the mask, with a single plate in the light of the exposure. The table has
+the cemented pair (first structure).
 
 ## Conventions
 
@@ -29,7 +31,7 @@ of 9.5 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 176.491 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 9.5 degrees.
@@ -57,7 +59,7 @@ of 9.5 degrees.
 | 16 | -19.39756 | 2.273398 | 1.52944 / 51.7 | element 9 |
 | 17 | 74.96778 | 2.634602 | air |  |
 | 18 | 156.28138 | 5.036366 | 1.62041 / 60.3 | element 10 |
-| 19 | -25.61406 | 76.684522 | air | to the image |
+| 19 | -25.61406 | 176.682 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,7 +67,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Lens 1 lens table 6 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | Table 7A in text.md |
 
 ## Printed but not compared
 
@@ -75,3 +77,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Object distance: calculated from the printed magnification 1, like the distance of the image. The
+  patent prints it without a sign; the image is real, so it is upside down.
+- The second structure (Table 7B) has a plane plate of one glass instead of the cemented pair and is
+  the same for the d line otherwise.
