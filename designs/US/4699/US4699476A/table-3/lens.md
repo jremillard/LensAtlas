@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_lenses | focal length of surfaces 1 to 8, without the face plate |  | 78.4 | mm | 0.314 | printed | table header |
+| f_picture | focal length with the curved picture surface counted as the last refracting surface, air behind it |  | 78.4 | mm | 0.314 | printed | table header |
 | magnification | magnification | screen at the printed throw | -0.11111 |  | 0.0015 | printed | table header |
 
 ## Printed but not compared
@@ -78,8 +78,9 @@ Materials are index / Abbe number.
   the screen.
 - The object is the screen. Its distance is the printed throw. The patent does not say from where it
   is measured; surface 1 is taken.
-- Focal length: 77.86 follows from the table, 0.7 % less than printed. The throw and the
-  magnification fit well.
 - Surface 5: the radius is printed as -400.4 and the curvature as -0.01094, which is the curvature
   of surface 6. The radius is right.
+- Focal length: the printed value counts the curved picture surface (surface 10) as a refracting
+  surface with air behind it, which follows from the table. The light never leaves the glass there.
+  The lens as it is used has a focal length of 77.86 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

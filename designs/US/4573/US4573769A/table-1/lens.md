@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_lenses | focal length of surfaces 1 to 4, without the face plate |  | 140.45 | mm | 0.562 | printed | table of the element values |
+| f_picture | focal length with the curved picture surface counted as the last refracting surface, air behind it |  | 140.45 | mm | 0.562 | printed | table of the element values |
 | magnification | magnification | screen at the printed throw | -0.1111 |  | 0.001 | printed | table |
 
 ## Printed but not compared
@@ -69,11 +69,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Focal length: the printed value belongs to the two lenses without the face plate, and it does not
-  quite follow from the table (3 % too long). The printed throw, magnification and place of the
-  picture do follow, so the table is right and the printed focal length is doubtful.
 - The patent prints the magnification as 9, from the tube to the screen. The table gives 9.0 for the
   printed throw.
 - The object is the screen. Its distance is the printed throw. The patent does not say from where it
   is measured; surface 1 is taken.
+- Focal length: the printed value counts the curved picture surface (surface 6) as a refracting
+  surface with air behind it, which follows from the table. The light never leaves the glass there.
+  The lens as it is used has a focal length of 133.40 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
