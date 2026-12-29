@@ -1,4 +1,4 @@
-# Projection lens, 9 elements, 10.604 mm
+# Projection lens, 9 elements, 10.604 mm, f/3
 
 - lens: US6583940B2/embodiment-1
 - source: US6583940B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10.604
-- f_number: not given
+- f_number: 3
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A projection lens by Minolta Co., Ltd. from the patent "Projection system". It has 9 elements and
-one aspheric surface. The focal length is 10.604 mm.
+one aspheric surface. The focal length is 10.604 mm at f/3.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ one aspheric surface. The focal length is 10.604 mm.
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -77,7 +77,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10.604 | mm | 0.0424 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 3 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -87,5 +86,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.41421). The
-  patent means something else, or the number was misread.

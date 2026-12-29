@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 3.67
-- half_field_deg: 108
+- half_field_deg: 54
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by Olympus Corporation from the patent "Objective lens for endoscope". It has
-5 elements with spherical surfaces only. The focal length is 1 mm at f/3.67, with a half field of
-108 degrees.
+5 elements with spherical surfaces only. The focal length is 1 mm at f/3.67, with a half field of 54
+degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ An endoscope objective by Olympus Corporation from the patent "Objective lens fo
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 108.0 degrees.
+- Half field: 54 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,6 +58,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| ih | image height of the chief ray, magnitude | 54 deg | 0.84 | mm | 0.0168 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

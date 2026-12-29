@@ -1,4 +1,4 @@
-# Wide-angle lens, 12 elements, 18.5 mm, f/3.5
+# Wide-angle lens, 12 elements, 18.5 mm, f/2.8
 
 - lens: US6687061B2/embodiment-3
 - source: US6687061B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 18.5
-- f_number: 3.5
+- f_number: 2.8
 - half_field_deg: 50.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Pentax Corporation from the patent "Wide-angle lens system". It has 12 elements
-and 2 aspheric surfaces. The focal length is 18.5 mm at f/3.5, with a half field of 50.2 degrees.
+and 2 aspheric surfaces. The focal length is 18.5 mm at f/2.8, with a half field of 50.2 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ and 2 aspheric surfaces. The focal length is 18.5 mm at f/3.5, with a half field
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.872 behind surface 14, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,34 +40,34 @@ and 2 aspheric surfaces. The focal length is 18.5 mm at f/3.5, with a half field
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 29.578 | 1.3 | 1.7725 / 49.6 | element 1 |
-| 2 | 13.764 | 4.892 | air |  |
-| 3 | 25.291 | 1.2 | 1.804 / 46.6 | element 2 |
-| 4 | 14.414 | 0.2 | 1.527 / 43.7 | element 3 |
-| 5 | 11.542 | 3.867 | air | asphere |
-| 6 | 27.533 | 3.289 | 1.65632 / 33.1 | element 4 |
-| 7 | -669.297 | 0.2 | air |  |
-| 8 | 69.825 | 1.3 | 1.72916 / 54.7 | element 5 |
-| 9 | 15.016 | 8.969 | air |  |
-| 10 | 27.328 | 7 | 1.62004 / 36.3 | element 6 |
-| 11 | -28.446 | 1.5 | 1.804 / 46.6 | element 7 |
-| 12 | 205.397 | 0.2 | air |  |
-| 13 | 23.242 | 5 | 1.51742 / 52.4 | element 8 |
-| 14 | -33.121 | 2.39 | air |  |
-| 15 | 40.798 | 4.865 | 1.48749 / 70.2 | element 9 |
-| 16 | -16.31 | 1.4 | 1.84666 / 23.8 | element 10 |
-| 17 | -41.713 | 2.906 | air |  |
-| 18 | -408.606 | 1.949 | 1.834 / 37.2 | element 11 |
-| 19 | 22.117 | 0.484 | air |  |
-| 20 | 34.073 | 2.595 | 1.58636 / 60.9 | element 12 |
-| 21 | -27.465 | 36.401666 | air | asphere, to the image |
+| 1 | 30.132 | 1.3 | 1.7725 / 49.6 | element 1 |
+| 2 | 15.858 | 5.666 | air |  |
+| 3 | 30.134 | 1.2 | 1.804 / 46.6 | element 2 |
+| 4 | 16.142 | 0.2 | 1.527 / 43.7 | element 3 |
+| 5 | 13.143 | 5.107 | air | asphere |
+| 6 | 46.067 | 3.989 | 1.64769 / 33.8 | element 4 |
+| 7 | -176.974 | 0.2 | air |  |
+| 8 | 76.359 | 1.3 | 1.72916 / 54.7 | element 5 |
+| 9 | 16.482 | 10.939 | air |  |
+| 10 | 28.649 | 7 | 1.62004 / 36.3 | element 6 |
+| 11 | -31.272 | 1.5 | 1.804 / 46.6 | element 7 |
+| 12 | 157.074 | 0.2 | air |  |
+| 13 | 25.092 | 5 | 1.51742 / 52.4 | element 8 |
+| 14 | -40.407 | 4.902 | air |  |
+| 15 | 38.435 | 4.334 | 1.48749 / 70.2 | element 9 |
+| 16 | -16.753 | 1.4 | 1.84666 / 23.8 | element 10 |
+| 17 | -41.279 | 4.318 | air |  |
+| 18 | -913.378 | 1.3 | 1.834 / 37.2 | element 11 |
+| 19 | 23.412 | 0.407 | air |  |
+| 20 | 29.213 | 2.906 | 1.58636 / 60.9 | element 12 |
+| 21 | -38.108 | 36.401486 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -1 | 1.075E-05 | -1.138E-07 | -5.587E-10 | -2.823E-12 |
-| 21 | 0 | 3.891E-05 | 2.605E-07 | 2.317E-10 | 0 |
+| 5 | -1 | 1.185E-05 | -6.02E-08 | -1.018E-10 | -1.129E-12 |
+| 21 | 0 | 3.628E-05 | 1.797E-07 | 8.524E-11 | 0 |
 
 ## Expected results
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 9, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- Stop: the patent prints it as 3.03 in front of surface 15.

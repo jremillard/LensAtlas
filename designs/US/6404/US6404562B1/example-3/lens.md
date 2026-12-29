@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.8 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -99.9238 | 3.80295E-05 | -1.9372E-06 | 0 | -2.32908E-10 |
+| 1 | -99.9238 | 3.80295E-05 | -1.9372E-06 | 2.70973E-08 | -2.32908E-10 |
 | 4 | 418.123 | -3.50573E-05 | 2.29666E-06 | -2.55234E-08 | 1.76102E-10 |
 | 7 | 52.634 | 9.69222E-05 | 1.24697E-06 | -2.05866E-08 | 3.11881E-10 |
 | 8 | -23.4329 | -2.39101E-06 | 3.61704E-07 | -1.52093E-08 | 1.43974E-10 |
@@ -77,9 +77,8 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.5 | mm | 0.146 | printed | lens table of Example 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8.08 | mm | 0.0323 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 49.6 | mm | 0.198 | printed | lens table of Example 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 8.08 | mm | 0.0323 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 67.5 | mm | 0.27 | printed | lens table of Example 3 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 8.08 | mm | 0.0338 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 39.7 | mm | 0.159 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 21.4428),
-  `bf_3` (calculated 39.7179). The patent means something else, or the number was misread.
+- Surface 1: the patent prints A8 as "2.70.973 x 10^-8", read as 2.70973E-08.

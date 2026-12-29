@@ -56,9 +56,9 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 10 | 0 | 7.337E-04 |
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 10 | 0 | 7.337E-04 | -6.5295E-06 |
 
 ## Expected results
 

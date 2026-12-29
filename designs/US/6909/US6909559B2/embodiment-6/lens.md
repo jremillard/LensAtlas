@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 84.431
 - f_number: 5.06
-- half_field_deg: not given
+- half_field_deg: 19
+- magnification: -0.23622
 - wavelength_um: 0.5461
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Lens for reading an original, method and
 apparatus for reading an original, and image forming apparatus". It has 5 elements and one aspheric
-surface. The focal length is 84.431 mm at f/5.06.
+surface. The focal length is 84.431 mm at f/5.06, with a half field of 19 degrees.
 
 ## Conventions
 
@@ -31,11 +32,12 @@ surface. The focal length is 84.431 mm at f/5.06.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 400.86 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 19 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -50,7 +52,7 @@ surface. The focal length is 84.431 mm at f/5.06.
 | 7 | -34.57 | 4.505 | 1.68893 / 31.16 | element 4 |
 | 8 | -78.859 | 7.608 | air | asphere |
 | 9 | -172.041 | 10 | 1.487 / 70.4 | element 5 |
-| 10 | -22.788 | 57.262387 | air | to the image |
+| 10 | -22.788 | 77.212459 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,3 +75,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification, -0.23622, and no object distance. The object distance was
+  calculated from it.

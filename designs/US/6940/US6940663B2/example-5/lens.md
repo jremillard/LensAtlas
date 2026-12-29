@@ -69,12 +69,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 11 | 11.5856 | 1.89321E-05 | 2.35471E-06 |
-| 12 | -0.414522 | 1.59175E-04 | 4.27353E-06 |
-| 13 | 37.2751 | -2.09291E-05 | 8.79812E-07 |
-| 14 | 1.68201 | -1.00645E-04 | 4.08676E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | 11.5856 | 1.89321E-05 | 2.35471E-06 | -4.82828E-08 | 2.6676E-09 |
+| 12 | -0.414522 | 1.59175E-04 | 4.27353E-06 | -9.32039E-08 | 4.56052E-09 |
+| 13 | 37.2751 | -2.09291E-05 | 8.79812E-07 | -1.23836E-08 | -1.76404E-11 |
+| 14 | 1.68201 | -1.00645E-04 | 4.08676E-07 | -7.88733E-10 | -1.24762E-10 |
 
 ## Expected results
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The formula of the asphere is printed with "D h^7"; this is taken as a misprint of h^8, since all
+  its other powers are even.

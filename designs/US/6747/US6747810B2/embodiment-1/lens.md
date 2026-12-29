@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.56
 - f_number: 4.8
-- half_field_deg: not given
+- half_field_deg: 27.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Single focus lens having short
-overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 6.56 mm at f/4.8.
+overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 6.56 mm at f/4.8,
+with a half field of 27.05 degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.65 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 27.05 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -54,10 +55,10 @@ overall length". It has 4 elements and 2 aspheric surfaces. The focal length is 
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 |
-|---|---|---|---|---|
-| 7 | -5.1004 | -7.4637E-03 | 1.8371E-02 | -3.8733E-03 |
-| 8 | -2.8176024 | -9.873E-03 | 1.7177E-02 | -3.0717E-03 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 7 | -5.1004 | -7.4637E-03 | 1.8371E-02 | -3.8733E-03 | -7.4236E-04 | -6.1612E-04 | 4.452E-04 | -5.2655E-05 | -5.8732E-06 |
+| 8 | -2.8176024 | -9.873E-03 | 1.7177E-02 | -3.0717E-03 | -1.7903E-03 | -9.0337E-04 | 1.0817E-03 | -2.9701E-04 | 2.5117E-05 |
 
 ## Expected results
 
@@ -74,3 +75,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the first and the second lens component.

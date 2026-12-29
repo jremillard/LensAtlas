@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 1.6 to 3 mm, f/2.44 to 3.37
+# Zoom lens, 7 elements, 1.6 to 4.6 mm, f/2.44 to 4.1
 
 - lens: US6721106B2/example-8
 - source: US6721106B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1.6 to 3
-- f_number: 2.44 to 3.37
-- half_field_deg: 38.2 to 21.9
+- focal_length_mm: 1.6 to 4.6
+- f_number: 2.44 to 4.1
+- half_field_deg: 38.2 to 14.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking lens device". It has 7 elements and 4
-aspheric surfaces. The focal length is 1.6 to 3 mm at f/2.44 to 3.37, with a half field of 38.2 to
-21.9 degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 1.6 to 4.6 mm at f/2.44 to 4.1, with a half field of 38.2 to
+14.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 1.6 to 3 mm at f/2.44 to 3.37, with a hal
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,6 +41,7 @@ aspheric surfaces. The focal length is 1.6 to 3 mm at f/2.44 to 3.37, with a hal
 |---|---|---|---|---|---|---|---|
 | 1 | 1.6 | 2.44 | 38.2 | 2.923 | 7.717 | 0.897 | 1.207061 |
 | 2 | 3 | 3.37 | 21.9 | 4.841 | 2.047 | 4.648 | 1.20984 |
+| 3 | 4.6 | 4.1 | 14.4 | 3.019 | 1 | 7.518 | 1.21126 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,6 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1.6 | mm | 0.051 | printed | lens table of Example 8 in text.md |
 | f_2 | focal length | position 2 | 3 | mm | 0.051 | printed | lens table of Example 8 in text.md |
+| f_3 | focal length | position 3 | 4.6 | mm | 0.051 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
 

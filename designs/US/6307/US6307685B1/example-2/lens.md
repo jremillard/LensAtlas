@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 6.7 to 11.3 mm, f/2.8 to 2.96
+# Zoom lens, 10 elements, 6.7 to 18.9 mm, f/2.8 to 3.04
 
 - lens: US6307685B1/example-2
 - source: US6307685B1
@@ -7,19 +7,19 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.7 to 11.3
-- f_number: 2.8 to 2.96
-- half_field_deg: 28.7 to 17.4
+- focal_length_mm: 6.7 to 18.9
+- f_number: 2.8 to 3.04
+- half_field_deg: 28.7 to 10.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Corporation from the patent "Zoom lens". It has 10 elements with spherical
-surfaces only. The focal length is 6.7 to 11.3 mm at f/2.8 to 2.96, with a half field of 28.7 to
-17.4 degrees. The table gives 2 positions.
+surfaces only. The focal length is 6.7 to 18.9 mm at f/2.8 to 3.04, with a half field of 28.7 to
+10.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,6 +39,7 @@ surfaces only. The focal length is 6.7 to 11.3 mm at f/2.8 to 2.96, with a half 
 |---|---|---|---|---|---|---|---|
 | 1 | 6.7 | 2.8 | 28.7 | 1.6 | 14.42 | 4.14 | 4.98164 |
 | 2 | 11.3 | 2.96 | 17.4 | 6.82 | 8.34 | 5 | 4.963589 |
+| 3 | 18.9 | 3.04 | 10.6 | 11.4 | 3.39 | 5.37 | 4.93407 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,6 +81,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.7 | mm | 0.051 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 11.3 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 18.9 | mm | 0.0756 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

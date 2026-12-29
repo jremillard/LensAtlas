@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 6 mm at f/2.87.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | 3 | 0 | 2.9534E-03 | -1.4479E-04 | 5.1131E-06 | 0 | 0 |
 | 4 | 0 | 4.4462E-03 | 2.3604E-06 | -1.6909E-06 | 0 | 0 |
 | 9 | 0 | 5.9406E-04 | 4.3131E-05 | -3.6203E-06 | 2.4261E-07 | 0 |
-| 10 | 0 | 3.2149E-03 | -9.2707E-05 | 5.675E-05 | 0 | 4.4164E-07 |
+| 10 | 0 | 3.2149E-03 | -9.2707E-05 | 5.675E-05 | -7.5308E-06 | 4.4164E-07 |
 
 ## Expected results
 

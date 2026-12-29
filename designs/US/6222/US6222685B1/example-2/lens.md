@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 6.19 mm
+# Camera lens, 5 elements, 6.19 mm, f/2.8
 
 - lens: US6222685B1/example-2
 - source: US6222685B1
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.19
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 30.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It has 5 elements and
-one aspheric surface. The focal length is 6.19 mm.
+one aspheric surface. The focal length is 6.19 mm at f/2.8, with a half field of 30.3 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ one aspheric surface. The focal length is 6.19 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

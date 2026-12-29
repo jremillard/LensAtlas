@@ -35,15 +35,15 @@ degrees. The table gives 5 positions.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d15 | d16 | d21 | d24 | d29 | d30 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.28638 | 2.8 | 38.41 | 1 | 56.60227 | 20.20946 | 2.22975 | 8.05739 | 6.1942 | 24.20972 |
-| 2 | 13.09183 | 3.0933 | not given | 12.01687 | 27.25102 | 14.09927 | 4.07145 | 8.70338 | 9.2233 | 25.104919 |
-| 3 | 23.29942 | 3.5 | 13.04 | 29.52891 | 13.50469 | 10.84298 | 6.73846 | 6.5436 | 12.5533 | 24.209637 |
-| 4 | 41.5511 | 3.5 | not given | 47.09799 | 7.09969 | 7.36903 | 9.29928 | 6.01591 | 8.60639 | 32.38578 |
-| 5 | 74.69787 | 3.5 | 4.13 | 58.40761 | 2.5 | 1.55935 | 14.66227 | 6.08811 | 14.3862 | 24.2097 |
+| position | focal length | F-number | half field (deg) | d6 | d15 | d16 | d21 | d24 | d29 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 7.28638 | 2.8 | 38.41 | 1 | 56.60227 | 20.20946 | 2.22975 | 8.05739 | 6.1942 |
+| 2 | 13.09183 | 3.0933 | not given | 12.01687 | 27.25102 | 14.09927 | 4.07145 | 8.70338 | 9.2233 |
+| 3 | 23.29942 | 3.5 | 13.04 | 29.52891 | 13.50469 | 10.84298 | 6.73846 | 6.5436 | 12.5533 |
+| 4 | 41.5511 | 3.5 | not given | 47.09799 | 7.09969 | 7.36903 | 9.29928 | 6.01591 | 8.60639 |
+| 5 | 74.69787 | 3.5 | 4.13 | 58.40761 | 2.5 | 1.55935 | 14.66227 | 6.08811 | 14.3862 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +80,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 27 | 53.1963 | 1.1524 | 1.84666 / 23.78 | element 15 |
 | 28 | 18.3125 | 3.6734 | 1.497 / 81.54 | element 16 |
 | 29 | -121.7913 | d29 | air |  |
-| 30 | infinity | d30 | 1.51633 / 64.14 | to the image |
+| 30 | infinity | 16 | 1.51633 / 64.14 |  |
+| 31 | infinity | 1 | air |  |
+| 32 | infinity | 2.6 | 1.54771 / 62.84 |  |
+| 33 | infinity | 1 | air |  |
+| 34 | infinity | 0.75 | 1.51633 / 64.14 |  |
+| 35 | infinity | 1.24 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -109,3 +114,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The printed spaces of positions 2 and 4 give the printed focal length, but the image does not lie
+  in the same plane as at positions 1, 3 and 5. The last of these spaces is probably misprinted
+  there.

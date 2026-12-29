@@ -1,4 +1,4 @@
-# Projection lens, 5 elements, 1 mm
+# Projection lens, 5 elements, 1 mm, f/3
 
 - lens: US6295166B1/table-iii
 - source: US6295166B1
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3
+- half_field_deg: 10.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens for projection
-type of television system". It has 5 elements with spherical surfaces only. The focal length is 1
-mm.
+type of television system". It has 5 elements with spherical surfaces only. The focal length is 1 mm
+at f/3, with a half field of 10.9 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 10.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

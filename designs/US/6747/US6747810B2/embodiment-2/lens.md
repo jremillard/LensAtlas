@@ -33,7 +33,7 @@ with a half field of 27.7 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.65 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 27.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -54,10 +54,10 @@ with a half field of 27.7 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 |
-|---|---|---|---|---|
-| 6 | -5.9579 | -7.2378E-03 | 1.8082E-02 | -3.5411E-03 |
-| 7 | -2.6651 | -1.2304E-02 | 1.7313E-02 | -3.442E-03 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 6 | -5.9579 | -7.2378E-03 | 1.8082E-02 | -3.5411E-03 | -9.4281E-04 | -6.0949E-04 | 3.5637E-04 | -5.0158E-06 | -1.3664E-05 |
+| 7 | -2.6651 | -1.2304E-02 | 1.7313E-02 | -3.442E-03 | -1.8666E-03 | -7.682E-04 | 9.9373E-04 | -2.8723E-04 | 2.7178E-05 |
 
 ## Expected results
 
@@ -74,3 +74,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the first and the second lens component.

@@ -28,7 +28,6 @@ positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -71,8 +70,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 10 | -1.311 | -3.27846E-04 | 1.20306E-05 | -1.48707E-06 | 6.31428E-08 |
-| 12 | 0.739 | 2.58469E-04 | 2.95893E-06 | -4.46409E-08 | 9.03587E-10 |
+| 10 | -0.311 | -3.27846E-04 | 1.20306E-05 | -1.48707E-06 | 6.31428E-08 |
+| 12 | 1.739 | 2.58469E-04 | 2.95893E-06 | -4.46409E-08 | 9.03587E-10 |
 
 ## Expected results
 
@@ -91,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The page with the formula of the asphere was not seen. K is taken as the usual conic constant:
+  only then is the spherical aberration small at the long focal length.

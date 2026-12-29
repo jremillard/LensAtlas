@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 30.9 mm, f/1.85
+# Camera lens, 9 elements, 31.81 mm, f/1.86
 
 - lens: US6603610B2/embodiment-1
 - source: US6603610B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 30.9
-- f_number: 1.85
-- half_field_deg: 35.3
+- focal_length_mm: 31.81
+- f_number: 1.86
+- half_field_deg: 34.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Pentax Corporation from the patent "Wide-angle lens system". It has 9 elements and
-one aspheric surface. The focal length is 30.9 mm at f/1.85, with a half field of 35.3 degrees.
+one aspheric surface. The focal length is 31.81 mm at f/1.86, with a half field of 34.8 degrees.
 
 ## Conventions
 
@@ -33,43 +33,43 @@ one aspheric surface. The focal length is 30.9 mm at f/1.85, with a half field o
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.3 degrees.
+- Half field: 34.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 149.592 | 3.8 | 1.7725 / 49.6 | element 1 |
-| 2 | -600.737 | 0.1 | air |  |
-| 3 | 204.372 | 1.67 | 1.62713 / 35.2 | element 2 |
-| 4 | 21.638 | 5.33 | air |  |
-| 5 | 81.276 | 1.5 | 1.618 / 63.4 | element 3 |
-| 6 | 31.87 | 9.15 | air |  |
-| 7 | 36.155 | 4.16 | 1.834 / 37.2 | element 4 |
-| 8 | -205.958 | 8.96 | air |  |
-| 9 | -38.076 | 1.5 | 1.52 / 50.8 | element 5 |
-| 10 | 18 | 9.19 | 1.81 / 47.3 | element 6 |
-| 11 | -55.227 | 0.7 | air |  |
-| 12 | infinity | 4.92 | air | stop in the patent, stop |
-| 13 | -22.345 | 1.5 | 1.81874 / 24.7 | 12 in the patent, element 7 |
-| 14 | 41.606 | 4.09 | 1.7275 / 40.3 | 13 in the patent, element 8 |
-| 15 | -61.973 | 0.1 | air | 14 in the patent, asphere |
-| 16 | -3505.674 | 4.42 | 1.72916 / 54.7 | 15 in the patent, element 9 |
-| 17 | -25.02 | 36.9 | air | 16 in the patent, to the image |
+| 1 | 95.7 | 4.68 | 1.72916 / 54.7 | element 1 |
+| 2 | -5402.519 | 0.1 | air |  |
+| 3 | 195.22 | 1.67 | 1.76182 / 26.5 | element 2 |
+| 4 | 33.385 | 3.13 | air |  |
+| 5 | 93 | 1.3 | 1.618 / 63.4 | element 3 |
+| 6 | 23.44 | 12.29 | air |  |
+| 7 | 38.68 | 5 | 1.801 / 35 | element 4 |
+| 8 | -126.23 | 4.33 | air |  |
+| 9 | -47 | 1.9 | 1.51742 / 52.4 | element 5 |
+| 10 | 17.5 | 9.39 | 1.804 / 46.6 | element 6 |
+| 11 | -88.8 | 1.2 | air |  |
+| 12 | infinity | 7.18 | air | stop in the patent, stop |
+| 13 | -19.92 | 1.6 | 1.84666 / 23.8 | 12 in the patent, element 7 |
+| 14 | 36.65 | 4.74 | 1.7275 / 40.3 | 13 in the patent, element 8 |
+| 15 | -47.732 | 0.1 | air | 14 in the patent, asphere |
+| 16 | 1382.845 | 4.42 | 1.7725 / 49.6 | 15 in the patent, element 9 |
+| 17 | -24.75 | 36.93 | air | 16 in the patent, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 15 | 0 | 2.266E-05 | 3.59E-08 | -6E-11 |
+| 15 | 0 | 2.023E-05 | 3.84E-08 | -5.333E-11 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 30.9 | mm | 0.124 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 36.9 | mm | 0.148 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 31.81 | mm | 0.127 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 36.93 | mm | 0.148 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

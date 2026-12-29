@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.99 to 20.1
 - f_number: 2.88 to 5.5
-- half_field_deg: 37.2 to 3
+- half_field_deg: 37.2 to 12.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image capture apparatus
 having the same". It has 8 elements and 2 aspheric surfaces. The focal length is 5.99 to 20.1 mm at
-f/2.88 to 5.5, with a half field of 37.2 to 3 degrees. The table gives 3 positions.
+f/2.88 to 5.5, with a half field of 37.2 to 12.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ f/2.88 to 5.5, with a half field of 37.2 to 3 degrees. The table gives 3 positio
 - Stop: surface 7.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d14 | d18 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.99 | 2.88 | 37.2 | 24.49 | 4.76 | 5.92 | 0.489308 |
-| 2 | 13.28 | not given | 12.75 | 7.19 | 3.78 | 14.71 | 0.497252 |
-| 3 | 20.1 | 5.5 | 2.995 | 2.55 | 4 | 22.31 | 0.502536 |
+| 2 | 13.28 | not given | not given | 7.19 | 3.78 | 14.71 | 0.497252 |
+| 3 | 20.1 | 5.5 | 12.75 | 2.55 | 4 | 22.31 | 0.502536 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,10 +71,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 2 | -1.09983 | 3.44778E-05 | -1.09453E-06 |
-| 10 | -1.2907 | -1.22161E-04 | -5.18865E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -1.09983 | 3.44778E-05 | -1.09453E-06 | -1.35822E-09 | -5.58071E-11 |
+| 10 | -1.2907 | -1.22161E-04 | -5.18865E-06 | -1.20943E-07 | -6.56441E-10 |
 
 ## Expected results
 

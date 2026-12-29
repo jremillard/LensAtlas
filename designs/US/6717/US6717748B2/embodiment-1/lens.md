@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.41
 - f_number: 5.6
-- half_field_deg: not given
+- half_field_deg: 27.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Low-cost, single focus lens". It has
-4 elements and 2 aspheric surfaces. The focal length is 6.41 mm at f/5.6.
+4 elements and 2 aspheric surfaces. The focal length is 6.41 mm at f/5.6, with a half field of 27.4
+degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Low-cost, single 
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 27.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

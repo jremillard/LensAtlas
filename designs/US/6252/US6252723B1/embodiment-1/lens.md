@@ -1,4 +1,4 @@
-# Wide-angle lens, 9 elements, 1.49 mm, f/6.7
+# Wide-angle lens, 9 elements, 1.49 to 2.94 mm, f/6.7 to 17.6
 
 - lens: US6252723B1/embodiment-1
 - source: US6252723B1
@@ -7,19 +7,19 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 1.49
-- f_number: 6.7
-- half_field_deg: 56.5
+- configurations: 2
+- object: finite
+- focal_length_mm: 1.49 to 2.94
+- f_number: 6.7 to 17.6
+- half_field_deg: 56.5 to 17.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Olympus Optical Co., Ltd. from the patent "Objective optical system". It has 9
-elements with spherical surfaces only. The focal length is 1.49 mm at f/6.7, with a half field of
-56.5 degrees.
+elements with spherical surfaces only. The focal length is 1.49 to 2.94 mm at f/6.7 to 17.6, with a
+half field of 56.5 to 17.85 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +29,19 @@ elements with spherical surfaces only. The focal length is 1.49 mm at f/6.7, wit
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 56.5 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
+
+| position | focal length | F-number | half field (deg) | object distance | d12 | d14 | d24 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.49 | 6.7 | 56.5 | 14 | 0.35 | 2.54649 | -0.048049 |
+| 2 | 2.94 | 17.6 | 17.85 | 2.5 | 2.39649 | 0.5 | 0.027224 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,9 +58,9 @@ elements with spherical surfaces only. The focal length is 1.49 mm at f/6.7, wit
 | 9 | -2.252 | 0.05 | air |  |
 | 10 | 4.0594 | 1.0635 | 1.60342 / 38.03 | element 4 |
 | 11 | -2.5841 | 0.05 | air |  |
-| 12 | infinity | 0.35 | air | stop |
+| 12 | infinity | d12 | air | stop |
 | 13 | -3.5618 | 0.35 | 1.883 / 40.76 | element 5 |
-| 14 | 3.5618 | 2.54649 | air |  |
+| 14 | 3.5618 | d14 | air |  |
 | 15 | -42.9033 | 0.742 | 1.72916 / 54.68 | element 6 |
 | 16 | -3.9283 | 0.05 | air |  |
 | 17 | 3.9283 | 0.742 | 1.72916 / 54.68 | element 7 |
@@ -62,7 +70,7 @@ elements with spherical surfaces only. The focal length is 1.49 mm at f/6.7, wit
 | 21 | -9.199 | 3.9444 | air |  |
 | 22 | infinity | 2.8 | 1.51633 / 64.14 |  |
 | 23 | infinity | 0.7 | 1.51633 / 64.14 |  |
-| 24 | infinity | -0.195161 | air | to the image |
+| 24 | infinity | d24 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,8 +78,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.49 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
-| ih | image height of the chief ray, magnitude | 56.5 deg | 1.205 | mm | 0.0241 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 1.49 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 2.94 | mm | 0.0118 | printed | lens table of Embodiment 1 in text.md |
+| ih_1 | image height of the chief ray, magnitude | position 1, 56.5 deg | 1.205 | mm | 0.024100000000000003 | printed | lens table of Embodiment 1 in text.md |
+| ih_2 | image height of the chief ray, magnitude | position 2, 17.85 deg | 1.205 | mm | 0.024100000000000003 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -82,5 +92,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 12, 14 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The patent prints an image height of 1.205 mm for both positions.

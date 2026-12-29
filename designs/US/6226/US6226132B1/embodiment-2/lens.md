@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 1000.02 mm, f/10
+# Camera lens, 3 elements, 1000.09 mm, f/10
 
 - lens: US6226132B1/embodiment-2
 - source: US6226132B1
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1000.02
+- focal_length_mm: 1000.09
 - f_number: 10
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Achromatic lens system". It
-has 3 elements with spherical surfaces only. The focal length is 1000.02 mm at f/10.
+has 3 elements with spherical surfaces only. The focal length is 1000.09 mm at f/10.
 
 ## Conventions
 
@@ -38,12 +38,10 @@ has 3 elements with spherical surfaces only. The focal length is 1000.02 mm at f
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 505.76 | 8 | 1.51874 / 64.5 | element 1 |
-| 2 | 167.59 | 3 | air |  |
-| 3 | 169.91 | 14 | 1.497 / 81.6 | element 2 |
-| 4 | -553.832 | 3 | air |  |
-| 5 | -642.543 | 8.5 | 1.65844 / 50.9 | element 3 |
-| 6 | -2625.925 | 983.433389 | air | to the image |
+| 1 | 385.528 | 9.5 | 1.48749 / 70.2 | element 1 |
+| 2 | 210.646 | 12.5 | 1.43875 / 95 | element 2 |
+| 3 | -605.256 | 10 | 1.734 / 51.5 | element 3 |
+| 4 | -1618.062 | 979.819235 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -51,8 +49,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1000.02 | mm | 4 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 983.44 | mm | 3.93 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 1000.09 | mm | 4 | printed | lens table of Embodiment 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 979.82 | mm | 3.92 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

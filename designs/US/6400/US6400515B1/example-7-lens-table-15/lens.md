@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 6.7 to 25.9 mm
+# Zoom lens, 11 elements, 6.7 to 25.9 mm, f/3.07 to 3.88
 
 - lens: US6400515B1/example-7-lens-table-15
 - source: US6400515B1
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.7 to 25.9
-- f_number: not given
+- f_number: 3.07 to 3.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Co., Ltd. from the patent "Taking optical system, image taking apparatus, and
 method for converting frame-format in a taking optical system". It has 11 elements and 4 aspheric
-surfaces. The focal length is 6.7 to 25.9 mm. The table gives 3 positions.
+surfaces. The focal length is 6.7 to 25.9 mm at f/3.07 to 3.88. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ surfaces. The focal length is 6.7 to 25.9 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d20 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.7 | not given | not given | 0.7 | 8.116 | 4.156 | 2.202 | 2.312851 |
-| 2 | 16.5 | not given | not given | 6.093 | 2.723 | 1.252 | 5.106 | 2.318936 |
-| 3 | 25.9 | not given | not given | 8.316 | 0.5 | 0.2 | 6.158 | 2.320113 |
+| 1 | 6.7 | 3.07 | not given | 0.7 | 8.116 | 4.156 | 2.202 | 2.312851 |
+| 2 | 16.5 | 3.6 | not given | 6.093 | 2.723 | 1.252 | 5.106 | 2.318936 |
+| 3 | 25.9 | 3.88 | not given | 8.316 | 0.5 | 0.2 | 6.158 | 2.320113 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,10 +77,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 6 | -0.9 | 5.3164E-04 | -4.8611E-06 | 3.858E-08 |
-| 7 | -0.9 | 5.2331E-04 | 1.0727E-05 | 1.0211E-06 |
-| 17 | -0.9 | 0 | -2.2893E-05 | 3.1631E-07 |
-| 18 | -0.9 | 8.1168E-04 | -6.6566E-06 | 1.7258E-06 |
+| 6 | 0 | 5.3164E-04 | -4.8611E-06 | 3.858E-08 |
+| 7 | 0 | 5.2331E-04 | 1.0727E-05 | 1.0211E-06 |
+| 17 | 0 | -3.5095E-04 | -2.2893E-05 | 3.1631E-07 |
+| 18 | 0 | 8.1168E-04 | -6.6566E-06 | 1.7258E-06 |
 
 ## Expected results
 
