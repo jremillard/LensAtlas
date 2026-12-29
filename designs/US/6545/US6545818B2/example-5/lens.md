@@ -100,10 +100,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 10 | 0 | 1.56214E-07 | 3.05113E-11 | -3.74815E-14 |
-| 17 | 0 | -1.58587E-07 | -6.6776E-11 | -1.99034E-13 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | 0 | 1.56214E-07 | 3.05113E-11 | -3.74815E-14 | 2.32871E-17 |
+| 17 | 0 | -1.58587E-07 | -6.6776E-11 | -1.99034E-13 | 3.07794E-17 |
 
 ## Expected results
 
@@ -122,3 +122,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the exponent of the A10 of surface 10 is not readable in the text ("2.32871 x 10 1"). It
+  is taken as -17, like that of surface 17.
