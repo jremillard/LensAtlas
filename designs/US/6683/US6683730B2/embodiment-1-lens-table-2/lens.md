@@ -1,0 +1,88 @@
+# Zoom lens, 9 elements, 1 to 2.11 mm, f/1.4 to 1.8
+
+- lens: US6683730B2/embodiment-1-lens-table-2
+- source: US6683730B2
+- example: Embodiment 1 lens table 2, in text.md
+- type: zoom lens
+- elements: 9
+- surfaces: sphere
+- materials: model glass
+- configurations: 2
+- object: infinity
+- focal_length_mm: 1 to 2.11
+- f_number: 1.4 to 1.8
+- half_field_deg: 59.5 to 25.7
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom lens by Pentax Precision Co., Ltd. from the patent "Variable-focus lens system". It has 9
+elements with spherical surfaces only. The focal length is 1 to 2.11 mm at f/1.4 to 1.8, with a half
+field of 59.5 to 25.7 degrees. The table gives 2 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 6.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d6 | d19 |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 1.4 | 59.5 | 4.606 | 1.792 | 1.437746 |
+| 2 | 2.11 | 1.8 | 25.7 | 0.856 | 0.556 | 2.674238 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 13.646 | 0.278 | 1.834 / 37.2 | element 1 |
+| 2 | 2.204 | 1.261 | air |  |
+| 3 | -6.982 | 0.25 | 1.48749 / 70.2 | element 2 |
+| 4 | 3.271 | 0.667 | 1.84666 / 23.8 | element 3 |
+| 5 | 14.261 | d5 | air |  |
+| 6 | infinity | d6 | air | stop in the patent, stop |
+| 7 | -24.047 | 0.417 | 1.713 / 53.9 | 6 in the patent, element 4 |
+| 8 | -3.749 | 0.028 | air | 7 in the patent |
+| 9 | 3.108 | 0.683 | 1.8061 / 40.9 | 8 in the patent, element 5 |
+| 10 | 13.101 | 0.283 | air | 9 in the patent |
+| 11 | -3.279 | 0.25 | 1.80518 / 25.4 | 10 in the patent, element 6 |
+| 12 | 6.066 | 0.656 | air | 11 in the patent |
+| 13 | 31.476 | 0.642 | 1.801 / 35 | 12 in the patent, element 7 |
+| 14 | -3.25 | 0.028 | air | 13 in the patent |
+| 15 | 3.693 | 0.25 | 1.84666 / 23.8 | 14 in the patent, element 8 |
+| 16 | 1.84 | 1.258 | 1.497 / 81.6 | 15 in the patent, element 9 |
+| 17 | -11.324 | 0 | air | 16 in the patent |
+| 18 | infinity | 0.972 | 1.49782 / 66.8 | 17 in the patent |
+| 19 | infinity | d19 | air | 18 in the patent, to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 2.09 | mm | 0.00836 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| f_2 | focal length | position 2 | 2.11 | mm | 0.00844 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 3.32 | mm | 0.0133 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

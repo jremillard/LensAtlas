@@ -20,3 +20,6 @@
 - [lens-table-4](lens-table-4/lens.md)
 - [lens-table-5](lens-table-5/lens.md)
 - [lens-table-13](lens-table-13/lens.md)
+- [lens-table-12](lens-table-12/lens.md)
+- [lens-table-20](lens-table-20/lens.md)
+- [lens-table-21](lens-table-21/lens.md)
