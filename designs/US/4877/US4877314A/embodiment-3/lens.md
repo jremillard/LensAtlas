@@ -77,3 +77,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object: the patent prints S, the object distance, with a minus sign. The image of that object
   falls on the last surface.
+- **Doubtful values:** a paraxial calculation gives another value than this: `ih` (calculated
+  0.3087). The difference of 3% can be distortion.
