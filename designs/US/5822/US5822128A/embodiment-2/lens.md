@@ -1,4 +1,4 @@
-# Projection lens, 5 elements, 23.053 mm
+# Projection lens, 5 elements, 23.053 mm, f/3.32
 
 - lens: US5822128A/embodiment-2
 - source: US5822128A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 23.053
-- f_number: not given
+- f_number: 3.32
 - half_field_deg: 38.1
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A projection lens by Nikon Corporation from the patent "Projection lenses for display elements and
 projection systems comprising same". It has 5 elements and 4 aspheric surfaces. The focal length is
-23.053 mm, with a half field of 38.1 degrees.
+23.053 mm at f/3.32, with a half field of 38.1 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ projection systems comprising same". It has 5 elements and 4 aspheric surfaces. 
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.1 degrees.
 - Image plane at the printed distance, the last thickness.
 

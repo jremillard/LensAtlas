@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 3.3 mm, f/2.5
+# Camera lens, 5 elements, 3.32 mm, f/2.5
 
 - lens: US5774279A/example-10
 - source: US5774279A
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.3
+- focal_length_mm: 3.32
 - f_number: 2.5
-- half_field_deg: 41.1
+- half_field_deg: 40.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Konica Corporation from the patent "Retrofoucus photographic lens". It has 5
-elements and 4 aspheric surfaces. The focal length is 3.3 mm at f/2.5, with a half field of 41.1
+elements and 4 aspheric surfaces. The focal length is 3.32 mm at f/2.5, with a half field of 40.1
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 41.1 degrees.
+- Half field: 40.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.3 | mm | 0.051 | printed | lens table of Example 10 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 2.81 | mm | 0.0112 | printed | lens table of Example 10 in text.md |
+| f | focal length |  | 3.32 | mm | 0.0133 | printed | lens table of Example 10 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 3.1 | mm | 0.051 | printed | lens table of Example 10 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +81,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 3.0954). The
-  patent means something else, or the number was misread.

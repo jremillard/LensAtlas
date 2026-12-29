@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 6
 - half_field_deg: 23.7
+- magnification: -0.18898
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,11 +30,12 @@ mm at f/6, with a half field of 23.7 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 640.21 from surface 1.
+- Stop: 1.8205 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -46,7 +48,7 @@ mm at f/6, with a half field of 23.7 degrees.
 | 5 | 51.842 | 16.851 | 1.70154 / 41.1 | element 3 |
 | 6 | -51.842 | 10.856 | air |  |
 | 7 | -22.07 | 8.562 | 1.58144 / 40.8 | element 4 |
-| 8 | -45.173 | 51.29028 | air | to the image |
+| 8 | -45.173 | 70.200024 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,3 +66,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is between the second and the third lens.
+- The patent prints the magnification, -0.18898, and no object distance. The object distance was
+  calculated from it.

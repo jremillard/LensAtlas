@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 8.28
-- half_field_deg: not given
+- half_field_deg: 74.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Wide angle lens". It has 3 elements with
-spherical surfaces only. The focal length is 100 mm at f/8.28.
+spherical surfaces only. The focal length is 100 mm at f/8.28, with a half field of 74.65 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ spherical surfaces only. The focal length is 100 mm at f/8.28.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 74.65 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,3 +62,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints it as 2A.

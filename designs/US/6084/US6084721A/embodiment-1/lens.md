@@ -12,7 +12,7 @@
 - focal_length_mm: 9 to 145.11
 - f_number: 1.8 to 2.7
 - half_field_deg: 31.45 to 48.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ surfaces only. The focal length is 9 to 145.11 mm at f/1.8 to 2.7, with a half f
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 

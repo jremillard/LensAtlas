@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 3.8
 - f_number: 2.8
-- half_field_deg: 44.5
+- half_field_deg: 48.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Konica Corporation from the patent "Retrofoucus photographic lens". It has 4
-elements and 3 aspheric surfaces. The focal length is 3.8 mm at f/2.8, with a half field of 44.5
+elements and 3 aspheric surfaces. The focal length is 3.8 mm at f/2.8, with a half field of 48.5
 degrees.
 
 ## Conventions
@@ -28,14 +28,13 @@ degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 44.5 degrees.
+- Half field: 48.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,9 +57,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -1.49333 | -4.4769E-04 | 2.408E-04 | -3.9695E-06 | -1.0249E-06 | 8.5239E-08 |
-| 7 | -3.3478 | 4.3552E-04 | -4.0643E-05 | 1.2147E-05 | -1.1113E-06 | 1.1718E-07 |
-| 9 | -9.0636 | -8.8747E-04 | 9.9794E-05 | -3.3162E-05 | 5.035E-06 | -2.6375E-07 |
+| 2 | -0.49333 | -4.4769E-04 | 2.408E-04 | -3.9695E-06 | -1.0249E-06 | 8.5239E-08 |
+| 7 | -2.3478 | 4.3552E-04 | -4.0643E-05 | 1.2147E-05 | -1.1113E-06 | 1.1718E-07 |
+| 9 | -8.0636 | -8.8747E-04 | 9.9794E-05 | -3.3162E-05 | 5.035E-06 | -2.6375E-07 |
 
 ## Expected results
 

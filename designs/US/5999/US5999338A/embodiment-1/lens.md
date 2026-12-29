@@ -40,33 +40,33 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 2.5 | 1.6966 / 53.1 | element 1, asphere |
-| 2 | -27.695 | 1.2 | air | asphere |
-| 3 | -24.797 | 0.7 | 1.7469 / 49 | element 2 |
-| 4 | 4.5 | 1 | air |  |
-| 5 | 15.104 | 2.5 | 1.85504 / 23.6 | element 3 |
-| 6 | -13.937 | 4.4 | air |  |
-| 7 | -14.063 | 0.7 | 1.85504 / 23.6 | element 4 |
-| 8 | 4.685 | 3.4 | 1.73742 / 50.8 | element 5 |
-| 9 | -6.088 | 0.2 | air |  |
-| 10 | 9.731 | 2.5 | 1.83929 / 37.1 | element 6 |
-| 11 | -88.565 | 2 | air |  |
+| 1 | infinity | 3 | 1.6966 / 53.1 | element 1, asphere |
+| 2 | -26.24 | 0.2 | air | asphere |
+| 3 | -25.771 | 0.9 | 1.77621 / 49.4 | element 2 |
+| 4 | 4.521 | 1.2 | air |  |
+| 5 | 14.142 | 2.6 | 1.85504 / 23.6 | element 3 |
+| 6 | -14.552 | 4.8 | air |  |
+| 7 | -15.033 | 0.7 | 1.85504 / 23.6 | element 4 |
+| 8 | 4.738 | 3.6 | 1.71615 / 53.7 | element 5 |
+| 9 | -6.163 | 0.2 | air |  |
+| 10 | 10.18 | 2.5 | 1.83962 / 42.8 | element 6 |
+| 11 | -102.999 | 2 | air |  |
 | 12 | infinity | 2.3 | 1.51825 / 63.8 |  |
-| 13 | infinity | 2.802711 | air | to the image |
+| 13 | infinity | 3.308396 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | 6.459501E-04 | -8.467281E-06 | 4.608747E-09 | 5.497376E-10 |
-| 2 | 0 | 9.173679E-04 | -3.583341E-05 | 6.4122506E-07 | -4.43929E-09 |
+| 1 | 0 | 7.601767E-04 | -8.094318E-06 | 4.087838E-08 | 8.548601E-10 |
+| 2 | 0 | 1.006182E-03 | -3.737725E-05 | 5.02199E-07 | -2.554661E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.52 | mm | 0.0181 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 6.33 | mm | 0.0253 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 6.81 | mm | 0.0272 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

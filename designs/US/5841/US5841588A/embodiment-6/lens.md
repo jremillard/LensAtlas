@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 71.4 to 292 mm, f/4.2 to 5.64
+# Zoom lens, 15 elements, 71.4 to 292 mm, f/4.2 to 5.61
 
 - lens: US5841588A/embodiment-6
 - source: US5841588A
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 71.4 to 292
-- f_number: 4.2 to 5.64
-- half_field_deg: 16.7 to 4.23
+- f_number: 4.2 to 5.61
+- half_field_deg: 16.83 to 4.23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system with vibration reduction means".
 It has 15 elements with spherical surfaces only. The focal length is 71.4 to 292 mm at f/4.2 to
-5.64, with a half field of 16.7 to 4.23 degrees. The table gives 3 positions.
+5.61, with a half field of 16.83 to 4.23 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,14 @@ It has 15 elements with spherical surfaces only. The focal length is 71.4 to 292
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d9 | d13 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 71.4 | 4.2 | 16.7 | 2.26707 | 3.18533 | 51.70377 | 25.0238 | 42.27122 |
+| 1 | 71.4 | 4.2 | 16.83 | 2.26707 | 3.18533 | 51.70377 | 25.0238 | 42.27122 |
 | 2 | 150 | not given | not given | 29.11073 | 13.05253 | 20.79218 | 19.22452 | 65.86573 |
-| 3 | 292 | 5.64 | 4.23 | 66.78655 | 7.91966 | 5.25307 | 2.22069 | 93.3903 |
+| 3 | 292 | 5.61 | 4.23 | 66.78655 | 7.91966 | 5.25307 | 2.22069 | 93.3903 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

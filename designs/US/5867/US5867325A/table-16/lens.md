@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.789 to 80.168
 - f_number: 3.56 to 7
-- half_field_deg: 37.49
+- half_field_deg: 37.49 to 14.84
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens ranging to wide angles". It has 10
 elements and one aspheric surface. The focal length is 28.789 to 80.168 mm at f/3.56 to 7, with a
-half field of 37.49 degrees. The table gives 3 positions.
+half field of 37.49 to 14.84 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ half field of 37.49 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d17 | d21 |
 |---|---|---|---|---|---|---|
 | 1 | 28.7893 | 3.56 | 37.49 | 18.7085 | 8.5816 | 12.553417 |
-| 2 | 44.6519 | 4.62 | not given | 9.2052 | 6.1733 | 24.802702 |
-| 3 | 80.1676 | 7 | not given | 1.2735 | 4.7419 | 49.056774 |
+| 2 | 44.6519 | 4.62 | 25.455 | 9.2052 | 6.1733 | 24.802702 |
+| 3 | 80.1676 | 7 | 14.84 | 1.2735 | 4.7419 | 49.056774 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

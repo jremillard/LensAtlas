@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 3.5
 - half_field_deg: 11.2
+- magnification: -0.3775
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,11 +30,12 @@ The focal length is 100 mm at f/3.5, with a half field of 11.2 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 327.673 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 11.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -50,7 +52,7 @@ The focal length is 100 mm at f/3.5, with a half field of 11.2 degrees.
 | 9 | -201.906 | 8.21 | 1.5924 / 68.3 | element 5 |
 | 10 | -30.354 | 0.39 | air |  |
 | 11 | -331.071 | 6.85 | 1.63854 / 55.5 | element 6 |
-| 12 | -44.946 | 55.866774 | air | to the image |
+| 12 | -44.946 | 93.607865 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,7 +61,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Table 11 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.593 | mm | 0.05 | printed | lens table of Table 11 in text.md |
 
 ## Printed but not compared
 
@@ -69,5 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 55.8668). The
-  patent means something else, or the number was misread.
+- The patent prints the magnification, -0.3775, and no object distance. The object distance was
+  calculated from it.

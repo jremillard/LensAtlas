@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 71.4 to 292 mm, f/4.09
+# Zoom lens, 13 elements, 71.4 to 292 mm, f/4.09 to 5.53
 
 - lens: US5838499A/table-3
 - source: US5838499A
@@ -10,7 +10,7 @@
 - configurations: 5
 - object: infinity
 - focal_length_mm: 71.4 to 292
-- f_number: 4.09
+- f_number: 4.09 to 5.53
 - half_field_deg: 0.88
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Telephoto zoom lens system". It has 13 elements
-with spherical surfaces only. The focal length is 71.4 to 292 mm at f/4.09, with a half field of
-0.88 degrees. The table gives 5 positions.
+with spherical surfaces only. The focal length is 71.4 to 292 mm at f/4.09 to 5.53, with a half
+field of 0.88 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -42,7 +42,7 @@ with spherical surfaces only. The focal length is 71.4 to 292 mm at f/4.09, with
 | 2 | 92 | not given | not given | 10.6115 | 8.38006 | 40.6127 | 22.61014 | 49.450287 |
 | 3 | 150 | not given | not given | 30.06716 | 14.08602 | 19.3595 | 18.70172 | 64.460951 |
 | 4 | 247 | not given | not given | 58.68274 | 12.52721 | 2.77583 | 8.22863 | 82.184729 |
-| 5 | 292 | not given | not given | 70.04168 | 6.79451 | 3.38298 | 1.99522 | 95.475184 |
+| 5 | 292 | 5.53 | not given | 70.04168 | 6.79451 | 3.38298 | 1.99522 | 95.475184 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

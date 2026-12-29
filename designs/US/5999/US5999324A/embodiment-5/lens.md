@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.1 to 14.1 mm
+# Zoom lens, 12 elements, 4.1 to 14.1 mm, f/4.1 to 5.7
 
 - lens: US5999324A/embodiment-5
 - source: US5999324A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.1 to 14.1
-- f_number: not given
+- f_number: 4.1 to 5.7
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Co., Ltd. from the patent "Optical system for focusing an object up on an
 image surface of a solid-state image device". It has 12 elements and 2 aspheric surfaces. The focal
-length is 4.1 to 14.1 mm. The table gives 3 positions.
+length is 4.1 to 14.1 mm at f/4.1 to 5.7. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ length is 4.1 to 14.1 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d22 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.1 | not given | not given | 0.8 | 4.358 | 1 | 0.88134 |
-| 2 | 7.3 | not given | not given | 2.143 | 1.606 | 3.852 | 0.879324 |
-| 3 | 14.1 | not given | not given | 8.69 | 0.35 | 5.508 | 0.877659 |
+| 1 | 4.1 | 4.1 | not given | 0.8 | 4.358 | 1 | 0.88134 |
+| 2 | 7.3 | 5.2 | not given | 2.143 | 1.606 | 3.852 | 0.879324 |
+| 3 | 14.1 | 5.7 | not given | 8.69 | 0.35 | 5.508 | 0.877659 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

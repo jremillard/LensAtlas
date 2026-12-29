@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.8 to 82
 - f_number: 4.1 to 5.8
-- half_field_deg: not given
+- half_field_deg: 31 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 12 elements and one
-aspheric surface. The focal length is 28.8 to 82 mm at f/4.1 to 5.8. The table gives 3 positions.
+aspheric surface. The focal length is 28.8 to 82 mm at f/4.1 to 5.8, with a half field of 31 to 12
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ aspheric surface. The focal length is 28.8 to 82 mm at f/4.1 to 5.8. The table g
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d20 | d24 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 4.1 | not given | 3.4 | 10.712 | 3.65 | 28.945661 |
+| 1 | 28.8 | 4.1 | 31 | 3.4 | 10.712 | 3.65 | 28.945661 |
 | 2 | 53.5 | 4.9 | not given | 13.522 | 4.278 | 1.55 | 42.478419 |
-| 3 | 82 | 5.8 | not given | 22.329 | 1 | 0.75 | 51.554453 |
+| 3 | 82 | 5.8 | 12 | 22.329 | 1 | 0.75 | 51.554453 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

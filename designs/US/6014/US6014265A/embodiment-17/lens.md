@@ -12,7 +12,7 @@
 - focal_length_mm: 32.31 to 121.27
 - f_number: 4.6 to 10.5
 - half_field_deg: 33 to 10
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,10 +25,9 @@ of 33 to 10 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -68,8 +67,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 11 | -2.1382 | 3.1102E-07 | 1.2324E-09 | -6.0277E-11 | 2.099E-13 |
-| 12 | -1.7202 | 2.0045E-07 | -1.683E-09 | -5.4279E-13 | 2.1107E-14 |
+| 11 | -1.1382 | 3.1102E-07 | 1.2324E-09 | -6.0277E-11 | 2.099E-13 |
+| 12 | -0.7202 | 2.0045E-07 | -1.683E-09 | -5.4279E-13 | 2.1107E-14 |
 
 ## Expected results
 

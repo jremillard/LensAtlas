@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 3000 mm
+# Camera lens, 4 elements, 3000 mm, f/20
 
 - lens: US6134054A/embodiment-4
 - source: US6134054A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3000
-- f_number: not given
+- f_number: 20
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Monochromatic image forming
 optical system and monochromatic filtering optical system". It has 4 elements with spherical
-surfaces only. The focal length is 3000 mm.
+surfaces only. The focal length is 3000 mm at f/20.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ surfaces only. The focal length is 3000 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

@@ -12,7 +12,7 @@
 - focal_length_mm: 14.9
 - f_number: 2
 - half_field_deg: 20.24
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ surfaces only. The focal length is 14.9 mm at f/2, with a half field of 20.24 de
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 39.4237). The
-  patent means something else, or the number was misread.
 - The space after surface 7, 14, 19, 24 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 39.4237). The
+  patent means something else, or the number was misread.

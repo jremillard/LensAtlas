@@ -38,9 +38,9 @@ aspheric surfaces. The focal length is 95 to 150 mm at f/8.8 to 13.89. The table
 
 | position | focal length | F-number | half field (deg) | d5 | d11 |
 |---|---|---|---|---|---|
-| 1 | 95 | 8.8 | not given | 22.723 | 102.630748 |
-| 2 | 119 | 11.02 | not given | 11.05 | 118.603764 |
-| 3 | 150 | 13.89 | not given | 1.5 | 139.2389 |
+| 1 | 95 | 8.8 | not given | 9.117 | 105.588086 |
+| 2 | 119 | 11.02 | not given | 4.927 | 126.482956 |
+| 3 | 150 | 13.89 | not given | 1.5 | 153.468182 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -48,24 +48,24 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -279.518 | 1.058 | 1.58913 / 61.11 | element 1 |
-| 2 | 25.653 | 3.502 | air |  |
-| 3 | 28.452 | 3.91 | 1.5251 / 56.38 | element 2 |
-| 4 | 96.464 | 3.5 | air |  |
+| 1 | -79.016 | 1.034 | 1.58913 / 61.11 | element 1 |
+| 2 | 19.576 | 3.505 | air |  |
+| 3 | 23.7 | 3.963 | 1.5251 / 56.38 | element 2 |
+| 4 | 72.286 | 3.5 | air |  |
 | 5 | infinity | d5 | air | stop |
-| 6 | 33.827 | 6.042 | 1.48749 / 70.44 | element 3 |
-| 7 | 1329.61 | 0.1 | air |  |
-| 8 | 87.396 | 8.07 | 1.5168 / 64.2 | element 4 |
-| 9 | -114.963 | 5.405 | air |  |
-| 10 | 51.597 | 2.91 | 1.5834 / 30.23 | element 5, asphere |
-| 11 | 25.565 | d11 | air | asphere, to the image |
+| 6 | 59.036 | 6.089 | 1.48749 / 70.44 | element 3 |
+| 7 | -42.994 | 0.152 | air |  |
+| 8 | 40.804 | 8.089 | 1.5168 / 64.2 | element 4 |
+| 9 | -620.243 | 5.364 | air |  |
+| 10 | 53.789 | 2.905 | 1.5834 / 30.23 | element 5, asphere |
+| 11 | 21.906 | d11 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 10 | 0 | -2.1166E-05 | -1.4783E-07 | 1.6889E-09 | -9.4046E-12 | 2.391E-14 | -1.9948E-17 | 0 |
-| 11 | 0 | -1.0976E-05 | -1.243E-07 | 1.3886E-09 | -6.2975E-12 | 9.3902E-15 | 1.1875E-17 | -2.7195E-20 |
+| 10 | 0 | -2.1201E-05 | -1.4938E-07 | 1.6926E-09 | -9.3664E-12 | 2.2122E-14 | -1.5424E-17 | 0 |
+| 11 | 0 | -1.0965E-05 | -1.2427E-07 | 1.3872E-09 | -6.3245E-12 | 7.9407E-15 | 1.0563E-17 | -6.8916E-21 |
 
 ## Expected results
 

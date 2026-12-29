@@ -29,7 +29,7 @@ has 5 elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,7 +41,7 @@ has 5 elements with spherical surfaces only. The focal length is 1 mm.
 | 1 | infinity | 0.384 | 1.883 / 40.9 | element 1 |
 | 2 | 0.641 | 1.603 | air |  |
 | 3 | 10.093 | 0.769 | 1.8052 / 25.4 | element 2 |
-| 4 | infinity | 0.038 | air |  |
+| 4 | infinity | 0.038 | air | stop |
 | 5 | infinity | 1.071 | 1.713 / 53.9 | element 3 |
 | 6 | -4.489 | 0.192 | air |  |
 | 7 | 2.274 | 1.279 | 1.6204 / 60.3 | element 4 |
@@ -66,3 +66,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text says that it is on the flat rear face of the second lens.

@@ -12,7 +12,7 @@
 - focal_length_mm: 5.1 to 49
 - f_number: 3 to 4.1
 - half_field_deg: not given
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ aspheric surfaces. The focal length is 5.1 to 49 mm at f/3 to 4.1. The table giv
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

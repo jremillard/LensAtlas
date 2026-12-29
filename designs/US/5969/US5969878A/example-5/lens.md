@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 5.3 to 15.6 mm, f/2.8
+# Zoom lens, 9 elements, 5.3 to 15.6 mm, f/2.8 to 4.1
 
 - lens: US5969878A/example-5
 - source: US5969878A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.3 to 15.6
-- f_number: 2.8
+- f_number: 2.8 to 4.1
 - half_field_deg: 32.7 to 11.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens system". It has 9 elements and 2
-aspheric surfaces. The focal length is 5.3 to 15.6 mm at f/2.8, with a half field of 32.7 to 11.5
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 5.3 to 15.6 mm at f/2.8 to 4.1, with a half field of 32.7 to
+11.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -43,7 +43,7 @@ degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 5.3 | 2.8 | 32.7 | 16.29 | 1.15 | 1 | 5.10122 |
 | 2 | 8.8 | not given | not given | 7.13 | 5.3 | 1.61 | 5.096468 |
-| 3 | 15.6 | not given | 11.5 | 1.6 | 15.64 | 1.23 | 5.106043 |
+| 3 | 15.6 | 4.1 | 11.5 | 1.6 | 15.64 | 1.23 | 5.106043 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

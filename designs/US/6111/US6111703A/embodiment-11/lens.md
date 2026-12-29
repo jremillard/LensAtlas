@@ -27,7 +27,6 @@ elements and 2 aspheric surfaces. The focal length is 100 mm at f/2.8.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -56,8 +55,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | -3.589 | -2.67104E-07 | -1.20449E-09 | 2.95698E-12 | -1.09006E-14 |
-| 10 | 0.583 | 3.16274E-06 | 1.74665E-09 | -6.97917E-13 | 2.83112E-15 |
+| 8 | -2.589 | -2.67104E-07 | -1.20449E-09 | 2.95698E-12 | -1.09006E-14 |
+| 10 | 1.583 | 3.16274E-06 | 1.74665E-09 | -6.97917E-13 | 2.83112E-15 |
 
 ## Expected results
 

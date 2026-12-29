@@ -1,4 +1,4 @@
-# Projection lens, 10 elements, 1 mm
+# Projection lens, 10 elements, 1 mm, f/1
 
 - lens: US6038078A/table-3
 - source: US6038078A
@@ -10,27 +10,27 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 1
 - half_field_deg: not given
-- wavelength_um: 0.5461
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens". It has 10
-elements with spherical surfaces only. The focal length is 1 mm.
+elements with spherical surfaces only. The focal length is 1 mm at f/1.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
