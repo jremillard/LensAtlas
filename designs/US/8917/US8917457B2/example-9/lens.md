@@ -32,7 +32,7 @@ focal length is 4.086 mm at f/2.4, with a half field of 35.88 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.879 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ focal length is 4.086 mm at f/2.4, with a half field of 35.88 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.057 | air |  |
+| 1 | infinity | -0.057 | air | stop |
 | 2 | 1.921 | 0.469 | 1.5447 / 56.15 | element 1, asphere |
 | 3 | -34.673 | 0.05 | air | asphere |
 | 4 | 2.652 | 0.254 | 1.632 / 23.41 | element 2, asphere |

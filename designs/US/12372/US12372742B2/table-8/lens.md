@@ -32,7 +32,7 @@ surfaces. The focal length is 2.46 mm at f/1.8, with a half field of 39 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ surfaces. The focal length is 2.46 mm at f/1.8, with a half field of 39 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.0002372 | air |  |
+| 1 | infinity | -0.0002372 | air | stop |
 | 2 | 9.194 | 0.64 | 1.743 / 49.3 | element 1, asphere |
 | 3 | -7.803 | 0.088 | air | asphere |
 | 4 | 3.742 | 0.299 | 1.671 / 19.25 | element 2, asphere |

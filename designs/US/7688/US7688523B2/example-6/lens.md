@@ -31,7 +31,7 @@ elements and 8 aspheric surfaces. The focal length is 5.78 mm at f/2.88.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,7 +40,7 @@ elements and 8 aspheric surfaces. The focal length is 5.78 mm at f/2.88.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0 | air |  |
+| 1 | infinity | 0 | air | stop |
 | 2 | 3.593 | 1.4 | 1.5318 / 56 | element 1, asphere |
 | 3 | -2.732 | 0.22 | air | asphere |
 | 4 | -5.977 | 0.55 | 1.6147 / 25.6 | element 2, asphere |

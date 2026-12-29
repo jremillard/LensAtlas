@@ -33,7 +33,7 @@ is 9.14 to 168.679 mm at f/2.92 to 4.68, with a half field of 41.17 to 2.69 degr
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

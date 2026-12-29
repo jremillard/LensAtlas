@@ -32,7 +32,7 @@ focal length is 4.514 mm at f/2.81, with a half field of 38.84 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.845 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -30,7 +30,7 @@ aperture and inner-focus type". It has 10 elements with spherical surfaces only.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.2 degrees.
 - Image plane at the printed distance, the last thickness.

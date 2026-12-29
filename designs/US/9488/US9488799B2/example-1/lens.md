@@ -41,7 +41,7 @@ f/2.05, with a half field of 37.4 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 4.041 | air | stop |
+| 1 | infinity | -0.125 | air | stop |
 | 2 | 1.88325 | 0.574 | 1.54488 / 54.87 | element 1, asphere |
 | 3 | -20.10153 | 0.081 | air | asphere |
 | 4 | 4.61352 | 0.261 | 1.6335 / 23.62 | element 2, asphere |
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, stop.
+- Surface 1: the program had read the number of the example and the focal length as its radius and
+  thickness. The patent prints a plane stop with the distance -0.125.

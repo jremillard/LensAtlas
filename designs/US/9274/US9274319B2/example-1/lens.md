@@ -32,7 +32,7 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.2 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 3.767 | air |  |
+| 1 | infinity | -0.262 | air | stop |
 | 2 | 1.43576 | 0.634 | 1.54488 / 54.87 | element 1, asphere |
 | 3 | -12.56934 | 0.092 | air | asphere |
 | 4 | -2.35699 | 0.263 | 1.6335 / 23.62 | element 2, asphere |
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
+- Surface 1: the program had read the number of the example and the focal length as its radius and
+  thickness. The patent prints a plane stop with the distance -0.262.

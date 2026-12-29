@@ -41,7 +41,7 @@ equipped with the imaging lens". It has 5 elements and 10 aspheric surfaces. The
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1 | 3.885 | air | stop |
+| 1 | infinity | -0.15 | air | stop |
 | 2 | 1.55991 | 0.64 | 1.54488 / 54.87 | element 1, asphere |
 | 3 | 8.99307 | 0.162 | air | asphere |
 | 4 | -68.00613 | 0.32 | 1.63351 / 23.63 | element 2, asphere |
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Surface 1: the program had read the number of the example and the focal length as its radius and
+  thickness. The patent prints a plane stop with the distance -0.15.
