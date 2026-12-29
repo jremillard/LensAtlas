@@ -8,37 +8,39 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 20.32 to 30.536
 - f_number: 2.1 to 3.2
 - half_field_deg: 11.4
-- wavelength_um: 0.5461
+- magnification: -0.02 to -0.0303
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Finite distance zoom lens". It has 11
 elements with spherical surfaces only. The focal length is 20.32 to 30.536 mm at f/2.1 to 3.2, with
-a half field of 11.4 degrees. The table gives 2 positions.
+a half field of 11.4 degrees. It is used at a magnification of -0.02 to -0.0303. The table gives 2
+positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d21 |
-|---|---|---|---|---|---|
-| 1 | 20.32 | 2.1 | 11.4 | 18.641 | 14.487851 |
-| 2 | 30.536 | 3.2 | 11.4 | 2.758 | 20.350681 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d6 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 20.32 | 2.1 | 11.4 | 1006.172 | -0.02 | 18.641 | 14.89424 |
+| 2 | 30.536 | 3.2 | 11.4 | 1015.686 | -0.0303 | 2.758 | 21.276 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnifications 50 and 33, from the film to the screen, and no object
+  distance. The table starts at the screen, so the magnifications here are -1/50 and -1/33. The
+  object distance and the last thickness are calculated from them.

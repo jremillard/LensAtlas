@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.5
 - half_field_deg: 60
+- magnification: -0.0449
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective optical system for
 endoscopes". It has 7 elements and one aspheric surface. The focal length is 1 mm at f/2.5, with a
-half field of 60 degrees.
+half field of 60 degrees. It is used at a magnification of -0.0449.
 
 ## Conventions
 
@@ -32,11 +33,11 @@ half field of 60 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 20.6461 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 60.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -54,14 +55,14 @@ half field of 60 degrees.
 | 10 | -1.3976 | 0.3441 | air | conic |
 | 11 | 2.5318 | 2.3399 | 1.51633 / 64.15 | element 6 |
 | 12 | -2.3399 | 0.9635 | 1.84666 / 23.78 | element 7 |
-| 13 | infinity | -0.044976 | air | to the image |
+| 13 | infinity | -0.00004116712 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 1 | 0 | -2.6078E-04 |
-| 10 | -0.7409 | 0 |
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 1 | 0 | 1.2093E-02 | -2.6078E-04 |
+| 10 | -0.7409 | 0 | 0 |
 
 ## Expected results
 
@@ -81,3 +82,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 1.07829). The
   patent means something else, or the number was misread.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

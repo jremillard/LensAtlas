@@ -8,32 +8,33 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 35
 - f_number: 4
 - half_field_deg: 19.2
-- wavelength_um: 0.5876
+- magnification: -0.126
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A reproduction lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Reading lens system". It
 has 6 elements with spherical surfaces only. The focal length is 35 mm at f/4, with a half field of
-19.2 degrees.
+19.2 degrees. It is used at a magnification of -0.126.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 292.78 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -48,7 +49,7 @@ has 6 elements with spherical surfaces only. The focal length is 35 mm at f/4, w
 | 7 | -21.73 | 2.86 | 1.7762 / 49.6 | element 5 |
 | 8 | -11.551 | 0.1 | air |  |
 | 9 | 222.238 | 3.43 | 1.71615 / 53.8 | element 6 |
-| 10 | -30.398 | 18.576712 | air | to the image |
+| 10 | -30.398 | 22.98691 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,3 +67,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints the magnification -0.126 but no object distance. The object distance and the
+  last thickness are calculated from it.
+- Image: the patent prints fB = 22.99 mm. The last thickness calculated from the magnification is
+  the same within 0.01 mm.

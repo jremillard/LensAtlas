@@ -68,7 +68,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 90 | mm | 0.36 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 186 | mm | 0.744 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -79,5 +78,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 183.337). The
-  patent means something else, or the number was misread.
+- Image: the patent prints SK = 186 mm, the distance from the last surface to the near image point.
+  It is longer than the last thickness here, which is for an object at infinity. The patent prints
+  no magnification.

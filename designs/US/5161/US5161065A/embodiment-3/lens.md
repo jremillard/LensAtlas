@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 36.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Behind stop wide angle lens system". It has 4
-elements with spherical surfaces only. The focal length is 100 mm at f/4.
+elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 36.8
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 100 mm at f/4.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 36.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,3 +65,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies behind the last lens. It does not say at what distance, so
+  surface 7 next to it is used.

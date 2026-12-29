@@ -69,19 +69,19 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 11 | 0 | 5.8707E-05 | 9.21E-07 | -3.3567E-08 | 5.4129E-10 |
-| 12 | 0 | 2.1851E-05 | 3.9988E-07 | -4.4141E-09 | 2.7098E-11 |
+| 11 | 0 | 6.5747E-05 | 3.9772E-07 | -1.2752E-08 | 1.9109E-10 |
+| 12 | 0 | 2.789E-05 | 1.1959E-07 | -6.6367E-10 | 7.006E-12 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.2 | mm | 0.145 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 7 | mm | 0.051 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 60.5 | mm | 0.242 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 23.24 | mm | 0.093 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 101.15 | mm | 0.405 | printed | lens table of Example 2 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 52.082 | mm | 0.208 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 23.333 | mm | 0.0933 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 51.732 | mm | 0.207 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -92,5 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 51.7305). The
-  patent means something else, or the number was misread.

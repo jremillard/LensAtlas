@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100
 - f_number: 4
 - half_field_deg: 19.4
+- magnification: -0.2205
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Lens for reading original". It has 7
 elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 19.4
-degrees.
+degrees. It is used at a magnification of -0.2205.
 
 ## Conventions
 
@@ -29,11 +30,11 @@ degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 514.3442 from surface 1.
+- Stop: 4.645 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +52,7 @@ degrees.
 | 10 | -587.561 | 16.6 | 1.88814 / 40.5 | element 7 |
 | 11 | -34.164 | 88.43 | air |  |
 | 12 | infinity | 1 | 1.51825 / 63.9 |  |
-| 13 | infinity | -22.065724 | air | to the image |
+| 13 | infinity | -0.01473035 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -69,3 +70,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints the magnification 0.2205 without a sign and no object distance. The object
+  distance and the last thickness are calculated from it.
+- Stop: the patent only says that it lies between the second and the third lens group.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.263 to 26.218
 - f_number: 2.7
-- half_field_deg: 24.4 to 4.63
+- half_field_deg: 24.4 to 9.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Vari-focal lens system". It has 9 elements
 with spherical surfaces only. The focal length is 9.263 to 26.218 mm at f/2.7, with a half field of
-24.4 to 4.63 degrees. The table gives 3 positions.
+24.4 to 9.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ with spherical surfaces only. The focal length is 9.263 to 26.218 mm at f/2.7, w
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d10 | d27 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.263 | 2.7 | 24.4 | 0.6 | 0.93 | 13.76 | 0.06831 |
-| 2 | 15.192 | 2.7 | 9.1 | 7.25 | 1.47 | 6.57 | 0.146505 |
-| 3 | 26.218 | 2.7 | 4.6315 | 13.19 | 0.8 | 1.3 | 0.152069 |
+| 2 | 15.192 | 2.7 | not given | 7.25 | 1.47 | 6.57 | 0.146505 |
+| 3 | 26.218 | 2.7 | 9.1 | 13.19 | 0.8 | 1.3 | 0.152069 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

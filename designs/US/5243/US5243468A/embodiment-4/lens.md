@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 5.43 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -67,3 +67,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the second and the third lens component.

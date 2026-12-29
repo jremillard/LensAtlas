@@ -64,10 +64,10 @@ It has 7 elements and 2 aspheric surfaces. The focal length is 1 mm at f/3.94, w
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | 0 | 3.8296E-03 | -7.4369E-03 |
-| 17 | 0 | 3.2364E-03 | -8.3863E-05 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 2.725E-02 | 3.8296E-03 | -7.4369E-03 |
+| 17 | 0 | 2.5928E-02 | 3.2364E-03 | -8.3863E-05 |
 
 ## Expected results
 

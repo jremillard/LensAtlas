@@ -1,15 +1,15 @@
-# Zoom lens, 7 elements, 40.1 to 5.3 mm
+# Zoom lens, 9 elements, 52.2 to 5.5 mm
 
 - lens: US5268793A/embodiment-9
 - source: US5268793A
 - example: Embodiment 9, in text.md
 - type: zoom lens
-- elements: 7
-- surfaces: sphere, even asphere, conic
+- elements: 9
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 40.1 to 5.3
+- focal_length_mm: 52.2 to 5.5
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 7 elements
-and 2 aspheric surfaces. The focal length is 40.1 to 5.3 mm. The table gives 3 positions.
+A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 9 elements
+and 2 aspheric surfaces. The focal length is 52.2 to 5.5 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -27,21 +27,20 @@ and 2 aspheric surfaces. The focal length is 40.1 to 5.3 mm. The table gives 3 p
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: surface 9.
+- Stop: surface 12.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d14 | d18 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 40.1 | not given | not given | 23.066 | 1.4 | 6.5 | 1.7 | 1.285421 |
-| 2 | 25 | not given | not given | 18.23 | 6.236 | 2.966 | 5.234 | 1.285127 |
-| 3 | 5.3 | not given | not given | 1.201 | 23.265 | 4.423 | 3.777 | 1.286177 |
+| 1 | 52.2 | not given | not given | 23.002 | 1.5 | 8.7 | 1.5 | 3.26669 |
+| 2 | 33 | not given | not given | 19.218 | 5.283 | 4.156 | 6.044 | 3.266525 |
+| 3 | 5.5 | not given | not given | 1.001 | 23.501 | 5.693 | 4.507 | 3.266416 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,40 +48,41 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 23.091 | 1.2 | 1.8335 / 21 | element 1 |
-| 2 | 15.354 | 1 | air |  |
-| 3 | 16.607 | 3.6 | 1.7725 / 49.77 | element 2 |
-| 4 | 390.485 | d4 | air |  |
-| 5 | -47.413 | 1 | 1.7725 / 49.77 | element 3 |
-| 6 | 5.909 | 2.4 | air |  |
-| 7 | 26.775 | 1.9 | 1.84506 / 23.66 | element 4, conic |
-| 8 | 3820.877 | d8 | air |  |
-| 9 | infinity | d9 | air | stop |
-| 10 | 10.443 | 3.2 | 1.7725 / 49.77 | element 5, asphere |
-| 11 | 29.467 | 3.6 | air |  |
-| 12 | 27.088 | 1.1 | 1.8335 / 21 | element 6 |
-| 13 | 8.329 | 3.2 | 1.7725 / 49.77 | element 7 |
-| 14 | -38.441 | d14 | air | asphere |
-| 15 | infinity | 4.84 | 1.5168 / 64.2 |  |
-| 16 | infinity | 2.6 | air |  |
-| 17 | infinity | 0.59 | 1.5168 / 64.2 |  |
-| 18 | infinity | d18 | air | to the image |
+| 1 | 51.883 | 1.3 | 1.8335 / 21 | element 1 |
+| 2 | 29.25 | 5.5 | 1.6968 / 56.47 | element 2 |
+| 3 | -1422.839 | 0.1 | air |  |
+| 4 | 24.355 | 3 | 1.6968 / 56.47 | element 3 |
+| 5 | 47.58 | d5 | air |  |
+| 6 | 43.604 | 0.9 | 1.7725 / 49.77 | element 4 |
+| 7 | 6.523 | 3 | air |  |
+| 8 | -38.389 | 0.9 | 1.7725 / 49.77 | element 5 |
+| 9 | 28.171 | 1 | air |  |
+| 10 | 12.3 | 2 | 1.8335 / 21 | element 6 |
+| 11 | 23.245 | d11 | air |  |
+| 12 | infinity | d12 | air | stop |
+| 13 | 11.273 | 4 | 1.67 / 57.07 | element 7 |
+| 14 | -45.381 | 4.6 | air | asphere |
+| 15 | 57.525 | 0.9 | 1.84666 / 23.82 | element 8 |
+| 16 | 7.444 | 1 | air |  |
+| 17 | 9.288 | 5 | 1.713 / 53.93 | element 9 |
+| 18 | -21.777 | d18 | air | asphere |
+| 19 | infinity | 3 | 1.5168 / 64.2 |  |
+| 20 | infinity | d20 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 7 | -0.9 | 0 | 0 | 0 | 0 |
-| 10 | -0.9 | 3.3018E-04 | 5.978E-06 | -1.3526E-07 | 9.4977E-09 |
-| 14 | -0.9 | 1.9506E-04 | 2.6452E-06 | -6.0299E-08 | 2.4435E-09 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 14 | 0 | 1.8675E-04 | -4.3673E-06 | 2.7905E-07 | -8.2852E-09 | 8.8209E-11 |
+| 18 | 0 | -2.2193E-05 | 7.1876E-06 | -6.6877E-07 | 3.3669E-08 | -6.0198E-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 40.1 | mm | 0.16 | printed | lens table of Embodiment 9 in text.md |
-| f_2 | focal length | position 2 | 25 | mm | 0.1 | printed | lens table of Embodiment 9 in text.md |
-| f_3 | focal length | position 3 | 5.3 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
+| f_1 | focal length | position 1 | 52.2 | mm | 0.209 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 33 | mm | 0.132 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 5.5 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 

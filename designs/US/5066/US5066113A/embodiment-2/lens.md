@@ -8,33 +8,36 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 171.3
 - f_number: 1.25
 - half_field_deg: 24.8
-- wavelength_um: 0.5876
+- magnification: -0.054
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A projection lens by Nikon Corporation from the patent "Projecting lens". It has 8 elements and 4
-aspheric surfaces. The focal length is 171.3 mm at f/1.25, with a half field of 24.8 degrees.
+aspheric surfaces. The focal length is 171.3 mm at f/1.25, with a half field of 24.8 degrees. It is
+used at a magnification of -0.054.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3413.632 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.8 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -56,16 +59,16 @@ aspheric surfaces. The focal length is 171.3 mm at f/1.25, with a half field of 
 | 14 | -80.551 | 7 | 1.62409 / 36.1 | element 8 |
 | 15 | infinity | 21 | 1.4349 / 56.3 |  |
 | 16 | infinity | 7 | 1.53604 / 51.3 |  |
-| 17 | infinity | -9.254669 | air | to the image |
+| 17 | infinity | 0.001204352 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 0 | -6.881E-08 | 8.922E-12 | -7.087E-15 | 6.228E-19 |
-| 6 | 0.8527 | 3.704E-09 | 1.841E-11 | -8.949E-15 | 1.054E-18 |
-| 12 | -9.9 | -2.981E-08 | -5.99E-12 | -9.702E-15 | 7.785E-20 |
-| 13 | 48.68 | 8.373E-08 | -2.721E-11 | -1.961E-15 | 3.893E-20 |
+| 5 | -1 | -6.881E-08 | 8.922E-12 | -7.087E-15 | 6.228E-19 |
+| 6 | -0.1473 | 3.704E-09 | 1.841E-11 | -8.949E-15 | 1.054E-18 |
+| 12 | -10.9 | -2.981E-08 | -5.99E-12 | -9.702E-15 | 7.785E-20 |
+| 13 | 47.68 | 8.373E-08 | -2.721E-11 | -1.961E-15 | 3.893E-20 |
 
 ## Expected results
 
@@ -82,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the projecting magnification -18.51 and counts from the screen. Here it is
+  1/-18.51. The object distance and the last thickness are calculated from it.

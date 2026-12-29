@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 5.97 to 56.3 mm, f/1 to 1.2
+# Zoom lens, 14 elements, 5.97 to 56.3 mm, f/1.2 to 1.7
 
 - lens: US5282089A/example-2
 - source: US5282089A
@@ -10,7 +10,7 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 5.97 to 56.3
-- f_number: 1 to 1.2
+- f_number: 1.2 to 1.7
 - half_field_deg: 26.6 to 3
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo K.K. from the patent "Zoom lens system". It has 14 elements with
-spherical surfaces only. The focal length is 5.97 to 56.3 mm at f/1 to 1.2, with a half field of
+spherical surfaces only. The focal length is 5.97 to 56.3 mm at f/1.2 to 1.7, with a half field of
 26.6 to 3 degrees. The table gives 2 positions.
 
 ## Conventions
@@ -37,8 +37,8 @@ spherical surfaces only. The focal length is 5.97 to 56.3 mm at f/1 to 1.2, with
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d31 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.97 | 1 | 26.6 | 0.8 | 16.84 | 7.42 | 5.117858 |
-| 2 | 56.3 | 1.2 | 3 | 19.39 | 4.87 | 0.8 | 5.113864 |
+| 1 | 5.97 | 1.2 | 26.6 | 0.8 | 16.84 | 7.42 | 5.117858 |
+| 2 | 56.3 | 1.7 | 3 | 19.39 | 4.87 | 0.8 | 5.113864 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -1,25 +1,26 @@
-# Lens with several focus positions, 4 elements, 29.905 to 30.098 mm, f/5 to 0.11
+# Reproduction lens, 4 elements, 29.905 to 30.098 mm, f/5
 
 - lens: US4974948A/example-2
 - source: US4974948A
 - example: Example 2, in text.md
-- type: lens with several focus positions
+- type: reproduction lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 29.905 to 30.098
-- f_number: 5 to 0.11
+- f_number: 5
 - half_field_deg: not given
+- magnification: -0.112 to -0.224
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A lens with several focus positions by Asahi Kogaku-Kogyo Kabushiki Kaisha from the patent "Optical
-device for varying magification". It has 4 elements with spherical surfaces only. The focal length
-is 29.905 to 30.098 mm at f/5 to 0.11. The table gives 3 positions.
+A reproduction lens by Asahi Kogaku-Kogyo Kabushiki Kaisha from the patent "Optical device for
+varying magification". It has 4 elements with spherical surfaces only. The focal length is 29.905 to
+30.098 mm at f/5. It is used at a magnification of -0.112 to -0.224. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,18 +30,17 @@ is 29.905 to 30.098 mm at f/5 to 0.11. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d6 | d8 |
-|---|---|---|---|---|---|
-| 1 | 29.905 | 5 | not given | 1.12 | 21.661736 |
-| 2 | 30.001 | not given | not given | 2.96 | 19.974772 |
-| 3 | 30.098 | 0.112 | not given | 4.81 | 18.267751 |
+| position | focal length | F-number | half field (deg) | object distance | d6 | d8 |
+|---|---|---|---|---|---|---|
+| 1 | 29.905 | 5 | not given | 295.92 | 1.12 | 25.01237 |
+| 2 | 30.001 | 5 | not given | 207.49 | 2.96 | 25.01642 |
+| 3 | 30.098 | 5 | not given | 163.27 | 4.81 | 25.01149 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distances are printed (lA). The magnifications and the last thickness are calculated
+  from them, and the patent prints 0.112, 0.168 and 0.224.

@@ -1,45 +1,48 @@
-# Zoom lens, 15 elements, 35.999 to 102 mm
+# Zoom lens, 15 elements, 35.999 to 102 mm, f/2.9
 
 - lens: US5191476A/embodiment-5
 - source: US5191476A
 - example: Embodiment 5, in text.md
 - type: zoom lens
 - elements: 15
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 35.999 to 102
-- f_number: not given
-- half_field_deg: 2.44
-- wavelength_um: 0.5461
+- f_number: 2.9
+- half_field_deg: not given
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Great relative aperture zoom lens". It has 15
-elements with spherical surfaces only. The focal length is 35.999 to 102 mm, with a half field of
-2.44 degrees. The table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 35.999 to 102 mm at f/2.9. The table gives 3
+positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: not given. Use surface 15. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d19 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 35.9992 | not given | 2.44 | 2.3114 | 19.3842 | 14.2317 | 42.961505 |
-| 2 | 59.9998 | not given | not given | 17.35 | 12.8622 | 8.3758 | 51.868241 |
-| 3 | 101.9999 | not given | not given | 30.7561 | 6.7919 | 5.3811 | 57.838484 |
+| 1 | 35.9992 | 2.9 | not given | 2.3114 | 19.3842 | 14.2317 | 42.961505 |
+| 2 | 59.9998 | 2.9 | not given | 17.35 | 12.8622 | 8.3758 | 51.868241 |
+| 3 | 101.9999 | 2.9 | not given | 30.7561 | 6.7919 | 5.3811 | 57.838484 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -55,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 325.539 | 2 | 1.6968 / 55.6 | element 4 |
 | 7 | 21.769 | 4.7 | air |  |
 | 8 | 86.499 | 3.3 | 1.6727 / 32.2 | element 5 |
-| 9 | 159.011 | 1.8 | air |  |
+| 9 | 159.011 | 1.8 | air | asphere |
 | 10 | -55.728 | 1.8 | 1.84042 / 43.3 | element 6 |
 | 11 | 42.756 | 1 | air |  |
 | 12 | 34.832 | 8 | 1.73038 / 25.5 | element 7 |
@@ -72,10 +75,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 23 | 94.333 | 3.3 | air |  |
 | 24 | -53.118 | 2 | 1.80384 / 33.9 | element 14 |
 | 25 | 28.578 | 4 | air |  |
-| 26 | -202.206 | 4.5 | 1.51823 / 58.9 | element 15 |
+| 26 | -202.206 | 4.5 | 1.51823 / 58.9 | element 15, asphere |
 | 27 | -42.134 | d27 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 9 | 0 | -4.224E-06 | -3.2E-09 | -7.919E-11 | -1.09E-15 |
+| 26 | 0 | -6.862E-06 | 1.044E-08 | -3.762E-11 | 1.42E-13 |
 
 ## Expected results
 
@@ -97,3 +105,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the F-number is from the text ("the F number amounts to as great as 2.9"), not from the
+  lens table.
+- Stop: the text puts the aperture stop on the object side of the third lens group. It does not say
+  at what distance, so surface 15 next to it is used.

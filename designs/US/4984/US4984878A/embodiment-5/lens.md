@@ -30,7 +30,7 @@ field of 45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.016 behind surface 4, the middle of the space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 45.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -66,3 +66,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies between the second and the third lens.

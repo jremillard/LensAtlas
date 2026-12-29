@@ -32,7 +32,7 @@ to 24 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.255 behind surface 10, the middle of the space.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -41,8 +41,8 @@ to 24 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d12 | d18 |
 |---|---|---|---|---|---|
 | 1 | 28.8 | 4.1 | 36.2 | 10.2529 | 4.827928 |
-| 2 | 35 | not given | 24 | 6.7286 | 11.591584 |
-| 3 | 49.0001 | 7 | not given | 2.0511 | 26.865071 |
+| 2 | 35 | not given | not given | 6.7286 | 11.591584 |
+| 3 | 49.0001 | 7 | 24 | 2.0511 | 26.865071 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies between the front and the rear part of the first lens
+  group.

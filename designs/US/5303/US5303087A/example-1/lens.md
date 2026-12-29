@@ -78,3 +78,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image: the patent prints SK = 186 mm, the distance from the last surface to the near image point.
+  It is longer than the last thickness here, which is for an object at infinity. The patent prints
+  no magnification.

@@ -30,7 +30,7 @@ field of 6.2 to 2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 27. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -101,3 +101,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 22.093 for the space after surface 11 at 200 mm and 23.093 at the other
+  positions. This space does not change with zooming in the other examples, so 23.093 is probably
+  right at 200 mm too. The table above has the printed number.
+- Stop: the patent only says that it lies in the sixth lens group, close to the image. It does not
+  say at what distance, so surface 27 next to it is used.

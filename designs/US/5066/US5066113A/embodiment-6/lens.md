@@ -8,34 +8,36 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 170.05
 - f_number: 1.24
 - half_field_deg: 24.6
-- wavelength_um: 0.5876
+- magnification: -0.0594
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A projection lens by Nikon Corporation from the patent "Projecting lens". It has 7 elements and 4
-aspheric surfaces. The focal length is 170.05 mm at f/1.24, with a half field of 24.6 degrees.
+aspheric surfaces. The focal length is 170.05 mm at f/1.24, with a half field of 24.6 degrees. It is
+used at a magnification of -0.0594.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3115 from surface 1.
+- Stop: 19.5 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.6 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -55,7 +57,7 @@ aspheric surfaces. The focal length is 170.05 mm at f/1.24, with a half field of
 | 12 | -80.551 | 7 | 1.62409 / 36.1 | element 7 |
 | 13 | infinity | 21 | 1.4349 / 56.3 |  |
 | 14 | infinity | 7 | 1.53604 / 51.3 |  |
-| 15 | infinity | -10.102513 | air | to the image |
+| 15 | infinity | -0.0006448313 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -81,3 +83,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints three settings, with the magnifications 15.15, 16.83 and 20.20. The lens is
+  given at the second one, with the printed distance to the screen. The magnification and the last
+  thickness are calculated from it.

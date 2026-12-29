@@ -35,4 +35,4 @@
 - [embodiment-17](embodiment-17/lens.md)
 - [embodiment-18](embodiment-18/lens.md)
 - [embodiment-19](embodiment-19/lens.md)
-- [claim-38](claim-38/lens.md)
+- [embodiment-12](embodiment-12/lens.md)

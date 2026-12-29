@@ -8,17 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 42.03
 - f_number: 7
 - half_field_deg: not given
+- magnification: -0.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Magnifying projecting
-lens". It has 5 elements with spherical surfaces only. The focal length is 42.03 mm at f/7.
+lens". It has 5 elements with spherical surfaces only. The focal length is 42.03 mm at f/7. It is
+used at a magnification of -0.05.
 
 ## Conventions
 
@@ -28,11 +30,11 @@ lens". It has 5 elements with spherical surfaces only. The focal length is 42.03
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 811.4481 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -47,7 +49,7 @@ lens". It has 5 elements with spherical surfaces only. The focal length is 42.03
 | 7 | 102 | 3 | 1.80518 / 25.4 | element 4 |
 | 8 | 39.262 | 0.95 | air |  |
 | 9 | 43.426 | 6.805 | 1.51633 / 64.1 | element 5 |
-| 10 | -38.877 | 117.855178 | air | to the image |
+| 10 | -38.877 | 119.9568 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,7 +58,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 42.03 | mm | 0.168 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 119.96 | mm | 0.48 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -66,5 +67,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 117.855). The
-  patent means something else, or the number was misread.
+- The patent prints the magnification -0.05 but no object distance. The object distance and the last
+  thickness are calculated from it.
+- Image: the patent prints fb = 119.96 mm. The last thickness calculated from the magnification is
+  the same within 0.01 mm.

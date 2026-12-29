@@ -8,17 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 38.915
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 22.66
+- magnification: -0.2902
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Taking system for TV image". It has 6
-elements with spherical surfaces only. The focal length is 38.915 mm.
+elements with spherical surfaces only. The focal length is 38.915 mm, with a half field of 22.66
+degrees. It is used at a magnification of -0.2902.
 
 ## Conventions
 
@@ -28,11 +30,11 @@ elements with spherical surfaces only. The focal length is 38.915 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 122.5 from surface 1.
 - Stop: surface 11.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 22.655 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -56,7 +58,7 @@ elements with spherical surfaces only. The focal length is 38.915 mm.
 | 16 | 182.0581 | 3.46 | 1.61272 / 58.75 | element 6 |
 | 17 | -26.4501 | 12.9 | air |  |
 | 18 | infinity | 2 | 1.51633 / 64.15 |  |
-| 19 | infinity | 35.858997 | air | to the image |
+| 19 | infinity | 47.15015 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,3 +76,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The object distance is printed (l1). The magnification and the last thickness are calculated from
+  it.

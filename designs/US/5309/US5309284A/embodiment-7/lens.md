@@ -1,25 +1,25 @@
-# Camera lens, 17 elements, 82 mm
+# Zoom lens, 17 elements, 82 to 196 mm, f/2.88
 
 - lens: US5309284A/embodiment-7
 - source: US5309284A
 - example: Embodiment 7, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 82
-- f_number: not given
-- half_field_deg: 15.18
+- focal_length_mm: 82 to 196
+- f_number: 2.88
+- half_field_deg: 15.18 to 6.14
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Great relative aperture telephoto zoom lens". It
-has 17 elements with spherical surfaces only. The focal length is 82 mm, with a half field of 15.18
-degrees.
+A zoom lens by Nikon Corporation from the patent "Great relative aperture telephoto zoom lens". It
+has 17 elements with spherical surfaces only. The focal length is 82 to 196 mm at f/2.88, with a
+half field of 15.18 to 6.14 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,10 +30,17 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 15.18 degrees.
-- Image plane at the printed distance, the last thickness.
+- Stop: not given. Use surface 21. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d8 | d15 | d20 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 82 | 2.88 | 15.18 | 3.5748 | 27.4422 | 17.5694 | 54.03066 |
+| 2 | 196 | 2.88 | 6.14 | 40.2333 | 4.7004 | 3.6527 | 54.0305 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,19 +53,19 @@ degrees.
 | 5 | 70.353 | 8 | 1.5168 / 64.1 | element 4 |
 | 6 | 488.183 | 1.5452 | air |  |
 | 7 | 380.326 | 3.5 | 1.6968 / 55.6 | element 5 |
-| 8 | 157.177 | 3.5748 | air |  |
+| 8 | 157.177 | d8 | air |  |
 | 9 | -265.131 | 2 | 1.64 / 60 | element 6 |
 | 10 | 57.108 | 5.2 | air |  |
 | 11 | -98.191 | 2 | 1.64 / 60 | element 7 |
 | 12 | 38.71 | 5.6 | 1.7847 / 26.1 | element 8 |
 | 13 | 1975.11 | 2.5 | air |  |
 | 14 | -82.183 | 2.5 | 1.64 / 60 | element 9 |
-| 15 | 162.906 | 27.4422 | air |  |
+| 15 | 162.906 | d15 | air |  |
 | 16 | 348.643 | 3.8 | 1.51835 / 60.3 | element 10 |
 | 17 | -94.431 | 0.2 | air |  |
 | 18 | 149.791 | 7.8 | 1.51835 / 60.3 | element 11 |
 | 19 | -44.134 | 2.3 | 1.7552 / 27.6 | element 12 |
-| 20 | -114.778 | 17.5694 | air |  |
+| 20 | -114.778 | d20 | air |  |
 | 21 | 33.083 | 7 | 1.49782 / 82.6 | element 13 |
 | 22 | 93.501 | 0.2 | air |  |
 | 23 | 44.457 | 5 | 1.53996 / 59.7 | element 14 |
@@ -68,7 +75,7 @@ degrees.
 | 27 | 66.042 | 5.5 | 1.62588 / 35.6 | element 16 |
 | 28 | -77.523 | 4.45 | air |  |
 | 29 | -30.215 | 3 | 1.79668 / 45.4 | element 17 |
-| 30 | -85.754 | 54.0151 | air | to the image |
+| 30 | -85.754 | d30 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,7 +83,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 82 | mm | 0.328 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 82 | mm | 0.328 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 196 | mm | 0.784 | printed | lens table of Embodiment 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 54.0151 | mm | 0.216 | printed | lens table of Embodiment 7 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 54.0151 | mm | 0.216 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -87,5 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 3, 6, 8, 15, 20, 30 of the patent is variable. The lens is given at one
-  setting only, the first that the patent prints.
+- Stop: the text puts it between the third and the fourth lens group. It does not say at what
+  distance, so surface 21 next to it is used.

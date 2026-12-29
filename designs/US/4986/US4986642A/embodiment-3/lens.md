@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 4.04
 - half_field_deg: not given
+- magnification: -0.1136
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,8 @@
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens system for
 endoscopes and image pickup system equipped with said objective lens system". It has 5 elements with
-spherical surfaces only. The focal length is 1 mm at f/4.04.
+spherical surfaces only. The focal length is 1 mm at f/4.04. It is used at a magnification of
+-0.1136.
 
 ## Conventions
 
@@ -29,11 +31,11 @@ spherical surfaces only. The focal length is 1 mm at f/4.04.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 8.08 from surface 1.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +53,7 @@ spherical surfaces only. The focal length is 1 mm at f/4.04.
 | 10 | -2.0389 | 0.2078 | air |  |
 | 11 | infinity | 0.1215 | 1.51633 / 64.15 | stop |
 | 12 | infinity | 4.4957 | 1.8061 / 40.95 |  |
-| 13 | infinity | 0.443475 | air | to the image |
+| 13 | infinity | 0.5537702 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,3 +76,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   1.85713). The patent means something else, or the number was misread.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

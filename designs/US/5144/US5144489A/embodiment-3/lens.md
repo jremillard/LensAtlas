@@ -32,7 +32,7 @@ and one aspheric surface. The focal length is 28.8 to 63.501 mm at f/4.1 to 9, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.22 behind surface 10, the middle of the space.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -41,8 +41,8 @@ and one aspheric surface. The focal length is 28.8 to 63.501 mm at f/4.1 to 9, w
 | position | focal length | F-number | half field (deg) | d12 | d18 |
 |---|---|---|---|---|---|
 | 1 | 28.8002 | 4.1 | 36.15 | 11.9532 | 3.422641 |
-| 2 | 42.0004 | not given | 19 | 6.0443 | 16.767094 |
-| 3 | 63.5013 | 9 | not given | 1.6792 | 38.498685 |
+| 2 | 42.0004 | not given | not given | 6.0443 | 16.767094 |
+| 3 | 63.5013 | 9 | 19 | 1.6792 | 38.498685 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that it lies between the front and the rear part of the first lens
+  group.

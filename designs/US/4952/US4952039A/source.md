@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [lens-table-1](lens-table-1/lens.md)
+- [master-lens](master-lens/lens.md)

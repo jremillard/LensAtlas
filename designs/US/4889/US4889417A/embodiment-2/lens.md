@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 175.12
 - f_number: 1.36
 - half_field_deg: not given
+- magnification: -0.145
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A projection lens by Konishiroku Photo Industry Co., Ltd. from the patent "Projection lens for
 television projector". It has 4 elements and 3 aspheric surfaces. The focal length is 175.12 mm at
-f/1.36.
+f/1.36. It is used at a magnification of -0.145.
 
 ## Conventions
 
@@ -31,11 +32,11 @@ f/1.36.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1382.327 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +51,7 @@ f/1.36.
 | 7 | -84.141 | 4 | 1.5871 / 30 | element 3, asphere |
 | 8 | -91.5 | 10.21 | 1.4058 | element 4 |
 | 9 | infinity | 10 | 1.54 |  |
-| 10 | infinity | -25.436592 | air | to the image |
+| 10 | infinity | -0.04466422 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,3 +76,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the magnification -0.145 but no object distance. The object distance and the
+  last thickness are calculated from it.

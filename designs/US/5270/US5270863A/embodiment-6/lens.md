@@ -1,24 +1,25 @@
-# Camera lens, 6 elements, 10 mm, f/4
+# Zoom lens, 6 elements, 10 to 20 mm, f/4 to 5.7
 
 - lens: US5270863A/embodiment-6
 - source: US5270863A
 - example: Embodiment 6, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 10
-- f_number: 4
-- half_field_deg: 23
+- focal_length_mm: 10 to 20
+- f_number: 4 to 5.7
+- half_field_deg: 23 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements
-with spherical surfaces only. The focal length is 10 mm at f/4, with a half field of 23 degrees.
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements with
+spherical surfaces only. The focal length is 10 to 20 mm at f/4 to 5.7, with a half field of 23 to
+12 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,10 +30,17 @@ with spherical surfaces only. The focal length is 10 mm at f/4, with a half fiel
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.0 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d11 | d13 | d15 |
+|---|---|---|---|---|---|---|---|
+| 1 | 10 | 4 | 23 | 11.428 | 3.177 | 7.494 | 1.159618 |
+| 2 | 20 | 5.7 | 12 | 1 | 5.757 | 15.372 | 1.159719 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -41,18 +49,18 @@ with spherical surfaces only. The focal length is 10 mm at f/4, with a half fiel
 | 1 | 75.7823 | 1 | 1.7725 / 49.66 | element 1 |
 | 2 | 7.8134 | 3.1161 | air |  |
 | 3 | 9.1395 | 1.9 | 1.80518 / 25.43 | element 2 |
-| 4 | 11.788 | 11.428 | air |  |
+| 4 | 11.788 | d4 | air |  |
 | 5 | infinity | 1 | air | stop |
 | 6 | 20.2183 | 1.6 | 1.7725 / 49.66 | element 3 |
 | 7 | -23.4407 | 0.2 | air |  |
 | 8 | 9.0615 | 2.0513 | 1.7725 / 49.66 | element 4 |
 | 9 | 59.6821 | 0.5 | air |  |
 | 10 | -52.6111 | 3.7641 | 1.80518 / 25.43 | element 5 |
-| 11 | 5.7398 | 3.177 | air |  |
+| 11 | 5.7398 | d11 | air |  |
 | 12 | 17.5525 | 2.3 | 1.51633 / 64.15 | element 6 |
-| 13 | -16.786 | 7.494 | air |  |
+| 13 | -16.786 | d13 | air |  |
 | 14 | infinity | 0.6 | 1.51633 / 64.15 |  |
-| 15 | infinity | 1.159618 | air | to the image |
+| 15 | infinity | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,7 +68,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | lens table of Embodiment 6 in text.md |
+| f_2 | focal length | position 2 | 20 | mm | 0.08 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +80,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 11, 13 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The table has a third setting S between the two, but the patent does not print its focal length.
+  Its spaces are d4 = 6.195, d11 = 5.993, d13 = 9.911 mm.
+- Stop: the patent marks this surface as the pupil.

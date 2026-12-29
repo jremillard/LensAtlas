@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39.4 to 101
 - f_number: 4.63 to 6.3
-- half_field_deg: 28.8 to 19.7
+- half_field_deg: 28.8 to 12.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system of inner focus type". It
 has 11 elements with spherical surfaces only. The focal length is 39.4 to 101 mm at f/4.63 to 6.3,
-with a half field of 28.8 to 19.7 degrees. The table gives 3 positions.
+with a half field of 28.8 to 12.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ with a half field of 28.8 to 19.7 degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|
 | 1 | 39.4 | 4.63 | 28.8 | 3.466 | 18.023 | 10.042656 |
 | 2 | 63.4 | not given | not given | 11.616 | 9.229 | 28.469757 |
-| 3 | 101 | 6.3 | 19.7 | 16.508 | 2.637 | 57.616832 |
+| 3 | 101 | 6.3 | 12.1 | 16.508 | 2.637 | 57.616832 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
