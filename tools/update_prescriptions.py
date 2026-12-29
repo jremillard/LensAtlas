@@ -43,6 +43,7 @@ WORDS = {
     "off-axis conic with XY polynomial": "off-axis conic",
     "cubic spline": "cubic spline",
     "superconic": "superconic",
+    "gradient index": "gradient index",
     "tilted": None, "decentered": None,
 }  # fmt: skip
 
@@ -113,7 +114,7 @@ def term(name):
         return "conic", 2
     if name in ("AR", "BR", "CR", "DR"):
         return "anamorphic asphere", 4 + 2 * "ABCD".index(name[0])
-    if re.fullmatch(r"[A-D]P|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
+    if re.fullmatch(r"[A-D]P|D\d+[se]?|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
         return None
     raise ValueError(f"unknown term {name!r}")
 
