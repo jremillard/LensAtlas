@@ -30,7 +30,7 @@ and a third group focuses it on the wafer.
 ## System
 
 - Object at a distance of 33.7 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 52.
 - Numerical aperture at the object 0.1125.
 - Field: object heights up to 60.
 - Image: surface 64, plane.
@@ -121,8 +121,8 @@ of it.
 
 ## Notes
 
-- Stop: the text says that a stop can be set at the pupils inside the first and the third group and
-  gives no place.
+- Stop: the text puts the stop of the third group near the front of the lens L38, surface 52. It
+  names a second place at the Fourier plane of the first group.
 - The thicknesses are printed with one decimal only. Random changes inside the last digit give the
   same path difference of one to two wavelengths, so the table is right as far as it goes.
 - The patent lists helper planes for the turn of the light. They are left out, and the mirror and

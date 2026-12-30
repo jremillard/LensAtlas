@@ -31,7 +31,7 @@ manufacturing method". 13 lenses, many of them aspheric, so that fewer lenses ar
 ## System
 
 - Object at a distance of 70 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 18. No expected value depends on it.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -96,6 +96,8 @@ The number in the material column is the index at 193 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that both sides are telecentric. With the stop at
+  surface 18 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.65. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints 1316.964 for the radius of surface 9. With 13169.64 the printed

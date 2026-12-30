@@ -19,7 +19,8 @@
 A reduction lens for wafer scanners with ultraviolet light of 193 nm, by the Electronics and
 Telecommunications Research Institute (Korea), from the patent "Catadioptric optical system for
 lithography". A beam splitter cube with wave plates sends the light to a concave mirror and lets it
-through on the way back. All lenses are of quartz.
+through on the way back. The last lens is
+of calcium fluoride, all others are of quartz.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ through on the way back. All lenses are of quartz.
 ## System
 
 - Object at a distance of 23 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 24. No expected value depends on it.
 - Numerical aperture at the object 0.1375.
 - Field: image heights up to 13.24.
 - Image: surface 41, plane.
@@ -97,6 +98,8 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not name one. The rays of a telecentric image cross the axis at the concave
+  mirror, surface 24, and with the stop there the picture is sharp over the whole field.
 - Aperture: the patent gives the numerical aperture at the image, 0.55. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints -305.965 for the radius of the concave mirror. With 306.965 (the sign

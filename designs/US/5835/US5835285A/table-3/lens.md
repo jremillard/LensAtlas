@@ -29,7 +29,7 @@ of lenses, telecentric on both sides.
 ## System
 
 - Object at a distance of 98.09086 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 9.27 behind surface 38, the middle of the space.
 - Numerical aperture at the object 0.114.
 - Field: image heights up to 15.6.
 - Image plane at the printed distance, the last thickness.
@@ -113,12 +113,13 @@ The number in the material column is the index at 365 nm.
 
 ## Notes
 
+- Stop: the text puts it between the positive meniscus lens L45 and the negative lens L46. The table
+  has no row for it. The rays of a telecentric image cross the axis near the front half of this
+  space.
 - Aperture: the patent gives the numerical aperture at the image, 0.57. The one at the object is
   calculated with the magnification.
 - The space behind surface 8 is printed as negative (-0.24598). It is kept: the total length and the
   trace need it.
-- Stop: the text says it lies between a positive meniscus lens and the negative lens behind it, near
-  the sixth group. The table has no row for it.
 - Field: 31.2 mm is the diameter on the wafer. The height is half of it.
 - With NA 0.57 the path difference on the axis is 0.011 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

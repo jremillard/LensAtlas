@@ -30,7 +30,7 @@ lets it through to the wafer on the way back.
 ## System
 
 - Object at a distance of 77.232 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
 - Numerical aperture at the object 0.13.
 - Field: image heights up to 15.
 - Image: surface 27, plane.
@@ -82,6 +82,8 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not name one. The rays of a telecentric image cross the axis at the concave
+  mirror, surface 15.
 - Aperture: the patent gives the numerical aperture at the image, 0.52. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints the radius of surface 3 as -171.143. Only with the other sign the

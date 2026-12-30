@@ -31,7 +31,7 @@ mirror and goes through the last groups. Lenses of quartz.
 ## System
 
 - Object at a distance of 2.2 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 25.
 - Numerical aperture at the object 0.1.
 - Field: object heights up to 26.
 - Image: surface 45, plane.
@@ -101,6 +101,9 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text puts the aperture stop at the Fourier plane inside the third group, between the
+  lenses L34 and L35. The rays of a telecentric image cross the axis just behind that space, so its
+  end, surface 25, is taken.
 - Aperture: the patent gives the numerical aperture at the image, 0.4. The one at the object is
   calculated with the magnification.
 - Field: the object height is printed.

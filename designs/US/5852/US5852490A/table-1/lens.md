@@ -29,7 +29,7 @@ hardly changes with the temperature and the air pressure.
 ## System
 
 - Object at a distance of 89.65 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 45.
 - Numerical aperture at the object 0.124.
 - Field: image heights up to 15.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -118,12 +118,12 @@ The number in the material column is the index at 365 nm.
 
 ## Notes
 
+- Stop: the text puts it in the fifth group behind the second lens, L52. That is the plane of
+  surface 45.
 - Aperture: the patent gives the numerical aperture at the image, 0.62. The one at the object is
   calculated with the magnification.
 - Total length: the patent prints 1200, the table adds up to 1200.46. One thickness may have a small
   misprint that was not found.
-- Stop: the text says it lies in the fifth group, behind its second lens. The table has no row for
-  it.
 - Field: 31.2 mm is the diameter on the wafer. The height is half of it.
 - Last thickness: the patent prints 21.655. The paraxial image of the table lies at 21.348, and the
   last thickness is that.

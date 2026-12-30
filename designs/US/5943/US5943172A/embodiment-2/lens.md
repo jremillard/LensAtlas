@@ -28,7 +28,7 @@ and negative power take turns to make the image flat. All lenses are of fused si
 ## System
 
 - Object at a distance of 104.463 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 30. No expected value depends on it.
 - Numerical aperture at the object 0.1425.
 - Field: image heights up to 13.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -95,7 +95,8 @@ The number in the material column is the index at 248.4 nm.
 
 ## Notes
 
-- Stop: the text only says that the stop lies at the pupil. The drawings may show where.
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 30 the middle rays reach the image nearly straight, so that is the best guess.
 - Correction: the thickness of surface 27 is printed as 1.413 and the one of surface 3 as 35.076.
   With 11.413 and 36.076 the magnification is 0.2500, the whole length is the 1000 mm that follow
   from the printed ratios, and the path difference is a few hundredths of a wavelength.

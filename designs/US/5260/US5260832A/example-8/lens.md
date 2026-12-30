@@ -29,7 +29,7 @@ A reduction lens for wafer steppers with light of 248 nm, by Olympus Optical, fr
 ## System
 
 - Object at a distance of 136.341 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 26. No expected value depends on it.
 - Numerical aperture at the object 0.096.
 - Field: image heights up to 18.1.
 - Image plane at the printed distance, the last thickness.
@@ -99,6 +99,8 @@ The number in the material column is the index at 248 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 26 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.48. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints D25 = 38.227. With 39.227 the printed focal length, magnification and
