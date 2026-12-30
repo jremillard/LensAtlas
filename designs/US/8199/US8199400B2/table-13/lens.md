@@ -1,0 +1,138 @@
+# Immersion lithography system with 2 mirrors in line, 4:1, NA 1.3, eighth example
+
+- lens: US8199400B2/table-13
+- source: US8199400B2
+- example: Tables 13 and 13A, Fig. 13, in text.md
+- type: lithography, mirrors and lenses
+- elements: 27
+- surfaces: sphere, even asphere, mirror
+- materials: model glass
+- configurations: 1
+- object: finite
+- magnification: -0.25
+- numerical_aperture: 1.3
+- wavelength_um: 0.1933
+- reading: AI
+
+## Description
+
+A projection system by Carl Zeiss SMT for printing the finest structures of computer chips with
+light of 193 nm and water between lens and wafer, from the patent "Catadioptric projection
+objective". All lenses and the two concave mirrors stand on one straight axis; the light forms two
+pictures on its way, both between the mirrors.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface along z. It is negative after an odd number of
+  mirrors.
+- Refractive index is at 193 nm.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 35 from surface 1.
+- Stop: surface 45.
+- Aperture: numerical aperture 1.3.
+- Field: object heights up to 65.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | sphere | 186.586828 | 23.414502 | 1.5607857 |  |
+| 2 | even asphere | 597.259215 | 10.26813 | air |  |
+| 3 | sphere | 246.448938 | 35.48684 | 1.5607857 |  |
+| 4 | sphere | -495.470793 | 0.999999 | air |  |
+| 5 | sphere | 174.29392 | 12 | 1.5607857 |  |
+| 6 | sphere | 105.886625 | 42.974925 | air |  |
+| 7 | sphere | 298.014263 | 30.569503 | 1.5607857 |  |
+| 8 | sphere | -362.490174 | 0.999996 | air |  |
+| 9 | sphere | 197.585289 | 26.9647 | 1.5607857 |  |
+| 10 | sphere | 115.191376 | 6.433657 | air |  |
+| 11 | sphere | 87.197031 | 33.092701 | 1.5607857 |  |
+| 12 | even asphere | -21177.81881 | 11.342683 | air |  |
+| 13 | even asphere | 170.163316 | 22.577563 | 1.5607857 |  |
+| 14 | sphere | -397.634502 | 6.245625 | air |  |
+| 15 | sphere | -329.557796 | 25.65494 | 1.5607857 |  |
+| 16 | sphere | -440.379282 | 27.044628 | air |  |
+| 17 | sphere | -57.443645 | 14.999995 | 1.5607857 |  |
+| 18 | sphere | -75.393191 | 18.813359 | air |  |
+| 19 | sphere | -65.427115 | 14.999993 | 1.5607857 |  |
+| 20 | sphere | -85.530419 | 0.099998 | air |  |
+| 21 | even asphere | -227.629071 | 32.632252 | 1.5607857 |  |
+| 22 | sphere | -113.134147 | 273.116577 | air |  |
+| 23 | even asphere | -185.855248 | -233.116577 | mirror |  |
+| 24 | even asphere | 187.338489 | 273.423654 | mirror |  |
+| 25 | sphere | 277.370431 | 23.120389 | 1.5607857 |  |
+| 26 | sphere | 1042.417218 | 0.999997 | air |  |
+| 27 | sphere | 232.607011 | 22.047511 | 1.5607857 |  |
+| 28 | sphere | 681.476699 | 7.231337 | air |  |
+| 29 | sphere | -4285.293249 | 15 | 1.5607857 |  |
+| 30 | even asphere | 110.856061 | 30.36008 | air |  |
+| 31 | sphere | -2955.113107 | 12 | 1.5607857 |  |
+| 32 | sphere | 119.488431 | 40.054646 | air |  |
+| 33 | sphere | -194.926507 | 10 | 1.5607857 |  |
+| 34 | even asphere | -199.009301 | 0.999987 | air |  |
+| 35 | even asphere | 7009.414576 | 51.207677 | 1.5607857 |  |
+| 36 | sphere | -165.020018 | 1 | air |  |
+| 37 | sphere | -367.692901 | 34.170188 | 1.5607857 |  |
+| 38 | sphere | -197.86104 | 1 | air |  |
+| 39 | sphere | -660.167042 | 61.861902 | 1.5607857 |  |
+| 40 | sphere | -205.342177 | 1 | air |  |
+| 41 | even asphere | 465.895739 | 25.776885 | 1.5607857 |  |
+| 42 | sphere | -2628.836635 | 0.099011 | air |  |
+| 43 | sphere | 8527.260833 | 40.948445 | 1.5607857 |  |
+| 44 | even asphere | -271.386413 | 0 | air |  |
+| 45 | sphere | infinity | 0 | air | plane of the aperture stop |
+| 46 | sphere | 243.774903 | 41.095341 | 1.5607857 |  |
+| 47 | even asphere | -3313.940195 | 1 | air |  |
+| 48 | sphere | 83.350349 | 42.069771 | 1.5607857 |  |
+| 49 | sphere | 208.118275 | 1 | air |  |
+| 50 | sphere | 55.435689 | 36.911372 | 1.5607857 |  |
+| 51 | sphere | infinity | 3 | 1.43667693 | water |
+| 52 | sphere | infinity |  |  | image |
+
+Materials with their indices: SIO2V (fused silica) 1.5607857; H2OV193 (water) 1.43667693.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | 0 | 5.14E-08 | -3.8E-14 | -1.94E-18 | 4.21E-21 | -7.98E-25 | 6.31E-29 | -2.12E-34 | -1.42E-37 |
+| 12 | 0 | 2.47E-07 | 3.12E-11 | -4.32E-15 | 1.9E-18 | -1.98E-22 | 2.16E-26 | -3.06E-31 | 4.4E-34 |
+| 13 | 0 | 6.72E-08 | 2.44E-11 | 1.29E-15 | 3.61E-19 | 5.61E-22 | -4.89E-26 | 1.03E-30 | 5.75E-34 |
+| 21 | 0 | -1.49E-08 | 5.94E-13 | -3.47E-17 | -4.54E-22 | -1.73E-25 | 3.64E-29 | -2.29E-33 | 1.51E-37 |
+| 23 | -0.4498 | 0 | -6.07E-16 | -1.49E-19 | 7.27E-24 | -4.02E-28 | 9.03E-33 | -7.65E-38 | -5.25E-43 |
+| 24 | -0.304978 | 0 | -4.92E-15 | 4.31E-20 | -3.35E-23 | 2.63E-27 | -1.39E-31 | 3.83E-36 | -4.49E-41 |
+| 30 | 0 | -2.2E-07 | -1.47E-11 | -6.27E-17 | -7.88E-20 | 3.08E-23 | -5.95E-27 | 6.01E-31 | -2.86E-35 |
+| 34 | 0 | 1.5E-07 | 1.13E-11 | 5.33E-16 | 5.07E-21 | -4.57E-24 | -2.28E-28 | -1.86E-32 | 1.72E-35 |
+| 35 | 0 | -9.41E-08 | -6.32E-13 | -4.1E-17 | -1.21E-20 | -2.81E-24 | 8.14E-29 | 5.3E-33 | -2.48E-36 |
+| 41 | 0 | -6.08E-08 | -6.68E-14 | 9.32E-17 | 1.98E-21 | -8.05E-26 | 9.24E-32 | -1.69E-34 | 6.17E-39 |
+| 44 | 0 | -7.09E-09 | 4.04E-13 | 2.36E-17 | 5.85E-22 | -5.55E-26 | 6.24E-30 | -3.15E-34 | 5.34E-39 |
+| 47 | 0 | -6.42E-08 | 4.46E-12 | -2.33E-16 | 1.6E-20 | -7.22E-25 | 1.37E-29 | 3.59E-34 | -9.82E-39 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| magnification | lateral magnification |  | -0.25 |  | 0.0001 | printed | text, "for example, 4:1" |
+| bf | paraxial image distance from the last surface |  | 3 | mm | 0.002 | printed | Table 13 |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The terms of surfaces 44 and 47 are missing in the text of this patent; they are taken from the
+  sister patent US8908269B2, which prints the same table with them.
+- The patent prints the aspheric terms with three digits only. As printed, the light of the off-axis
+  field comes together within a few waves; changes of the terms inside this rounding bring it to
+  about 0.002 waves rms for the points that could be traced, as good as the 4 to 6 thousandths of a
+  wave the text gives. So the table is right, but a computer model needs the terms optimized again.
+- The field is a rectangle beside the axis, up to 65 mm from it on the mask. On the axis the mirrors
+  stand in the way; the axis is used only to check the table.
+- The patents US8208198B2, US8208199B2, US8416490B2, US8355201B2 and US8908269B2 print the same
+  tables.
+- The table was read by an AI from the text of the patent and traced before it was taken.
