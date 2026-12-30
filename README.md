@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **33,483 lenses** from 8,079 sources.
+There are **33,487 lenses** from 8,079 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -31,11 +31,11 @@ There are **33,483 lenses** from 8,079 sources.
 | &emsp;3x to 6x | 2,687 | 603 | 2,084 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,437 | 151 | 1,286 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,284 | 257 | 1,027 | 7 to 37 | 0.73 to 2,945 |
-| **Camera lenses, normal field** | 4,693 | 2,269 | 2,424 | 1 to 45 | 0.12 to 3,000 |
-| &emsp;F-number not given | 277 | 127 | 150 | 1 to 23 | 0.8 to 250 |
-| &emsp;f/2 or faster | 1,643 | 793 | 850 | 2 to 32 | 0.12 to 300 |
+| **Camera lenses, normal field** | 4,697 | 2,269 | 2,428 | 1 to 45 | 0.12 to 3,000 |
+| &emsp;F-number not given | 278 | 127 | 151 | 1 to 23 | 0.8 to 250 |
+| &emsp;f/2 or faster | 1,644 | 793 | 851 | 2 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 2,205 | 1,011 | 1,194 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 568 | 338 | 230 | 1 to 45 | 1 to 3,000 |
+| &emsp;slower than f/4 | 570 | 338 | 232 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,620 | 330 | 2,290 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,513 | 125 | 1,388 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,107 | 205 | 902 | 2 to 23 | 0.23 to 103 |
@@ -70,7 +70,7 @@ There are **33,483 lenses** from 8,079 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 20,755 |
+| even aspheres | 20,759 |
 | odd aspheres | 1,344 |
 | conics | 588 |
 | Forbes polynomials | 27 |
@@ -86,7 +86,7 @@ There are **33,483 lenses** from 8,079 sources.
 | infrared, beyond 2 um | 148 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,934 by a program from patent tables, 77 from the LensLibrary, 10472 by an AI from the source.
+How they were read: 22,934 by a program from patent tables, 77 from the LensLibrary, 10476 by an AI from the source.
 
 <!-- end of lenses -->
 
