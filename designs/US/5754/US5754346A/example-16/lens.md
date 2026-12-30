@@ -41,7 +41,7 @@ aspheric surface. The focal length is 1 to 12.24 mm at f/1.85 to 2.14, with a ha
 | position | focal length | F-number | half field (deg) | d6 | d12 | d15 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 34.55 | 0.21 | 4.76 | 1.99 | 0.94376 |
-| 2 | not given | not given | not given | 2.92 | 2.05 | 0.17 | 1.774218 |
+| 2 | 3.25 | not given | not given | 2.92 | 2.05 | 1.17 | 1.768993 |
 | 3 | 12.24 | 2.14 | 3.2 | 4.73 | 0.25 | 1.84 | 1.103994 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -95,4 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- Misprint: example 16 prints 0.17 for space d15 at position 2. Example 27, the same lens, prints 1.17.
+  With it the printed focal length 3.25 follows; 0.17 gives 3.196.

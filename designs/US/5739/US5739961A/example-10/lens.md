@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1 to 12.64
 - f_number: 1.85 to 2.85
-- half_field_deg: 34.9 to 1.8
+- half_field_deg: 34.9 to 3.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 13 elements with spherical
-surfaces only. The focal length is 1 to 12.64 mm at f/1.85 to 2.85, with a half field of 34.9 to 1.8
+surfaces only. The focal length is 1 to 12.64 mm at f/1.85 to 2.85, with a half field of 34.9 to 3.15
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -40,7 +40,7 @@ degrees. The table gives 3 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 34.9 | 0.17 | 4.48 | 1.73 | 0.9076826 |
 | 2 | 3.77 | not given | not given | 2.69 | 1.44 | 0.95 | 2.230232 |
-| 3 | 12.64 | 2.85 | 1.8 | 4.37 | 0.28 | 1.92 | 0.7837196 |
+| 3 | 12.64 | 2.85 | 3.15 | 4.37 | 0.28 | 1.92 | 0.7837196 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   examples.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 3.7495) and `f_3` (calculated 12.5211). The
   patent means something else, or the number was misread.
+- Half field at position 3: this text prints 2ω = 3.6°. The twin patent US5754346A prints 6.3° for the
+  same example, which fits the picture size of the other positions. 3.15 is used here.
