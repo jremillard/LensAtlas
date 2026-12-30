@@ -1,0 +1,82 @@
+# Endoscope objective, 7 elements, 1.01 mm, f/12.29
+
+- lens: US6582362B2/embodiment-1
+- source: US6582362B2
+- example: Embodiment 1, in text.md
+- type: endoscope objective
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 1.01
+- f_number: 12.29
+- half_field_deg: 67.34
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+An endoscope objective by Olympus Optical Co., Ltd. from the patent "Endoscope system". It has 7
+elements with spherical surfaces only. The focal length is 1.01 mm at f/12.29, with a half field of
+67.34 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at a distance of 10 from surface 1.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 67.345 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.1621 | 1.883 / 40.78 | element 1 |
+| 2 | 0.4866 | 0.4764 | air |  |
+| 3 | 2.6185 | 1.1178 | 1.72916 / 54.68 | element 2 |
+| 4 | -1.033 | 0.0322 | air |  |
+| 5 | infinity | 0 | air | stop |
+| 6 | infinity | 0.054 | 1.74 / 28.28 |  |
+| 7 | infinity | 0.0178 | 1.62 / 20 | element 3 |
+| 8 | -1.8909 | 0.1351 | 1.56384 / 60.67 | element 4 |
+| 9 | 1.8909 | 0.0178 | 1.62 / 20 | element 5 |
+| 10 | infinity | 0.054 | 1.74 / 28.28 |  |
+| 11 | infinity | 0.0162 | air |  |
+| 12 | infinity | 0.2161 | 1.52287 / 59.89 |  |
+| 13 | infinity | 0.0162 | air |  |
+| 14 | infinity | 0.335 | 1.51399 / 75 |  |
+| 15 | infinity | 0.3241 | air |  |
+| 16 | 4.1441 | 0.7982 | 1.72916 / 54.68 | element 6 |
+| 17 | -0.8104 | 0.1719 | 1.80518 / 25.42 | element 7 |
+| 18 | -116.1002 | 0.0614 | air |  |
+| 19 | infinity | 0.2161 | 1.52287 / 59.89 |  |
+| 20 | infinity | 0.5272 | air |  |
+| 21 | infinity | 0.3782 | 1.51633 / 64.15 |  |
+| 22 | infinity | 0.7675 | 1.52287 / 56.89 |  |
+| 23 | infinity | -0.070962 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.01 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

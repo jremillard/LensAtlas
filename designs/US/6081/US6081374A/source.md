@@ -1,0 +1,21 @@
+# Branch image pickup and view system
+
+- source: US6081374A
+- kind: patent
+- country: US
+- number: 6081374
+- inventor: Tetsuya Abe and others
+- owner: Asahi Kogaku Kogyo Kabushiki Kaisha
+- published: 2000-06-27
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6081374)
+
+## Lenses in this file
+
+- [table-3](table-3/lens.md)
+- [table-5](table-5/lens.md)
