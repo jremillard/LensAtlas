@@ -30,7 +30,7 @@ errors of the plastic lenses.
 ## System
 
 - Object at infinity.
-- Stop: surface 15.
+- Stop: surface 7.
 - Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
@@ -53,7 +53,7 @@ errors of the plastic lenses.
 | 12 | -14.97584 | 35.1536 | air |  |
 | 13 | 17.78 | 4.699 | 1.490 / 57.4 |  |
 | 14 | -20.683982 | 18 | air | asphere |
-| 15 | infinity |  | air | pupil of the eye, stop |
+| 15 | infinity |  | air | pupil of the eye |
 
 Materials are index / Abbe number.
 
@@ -86,4 +86,7 @@ Materials are index / Abbe number.
   1.3840, the number of table 1, it leaves parallel within 0.1. So 1.3840 is taken here.
 - The table was tested by tracing: the light leaves with -0.1 dioptres and the picture is 1.35 times
   as large as with the naked eye. Neither is printed.
+- Stop: the text says that the doublet stands substantially at the aperture stop, between the two
+  erector lenses. So the front surface of the doublet is taken. Surface 15 is only the place of
+  the eye.
 - The table was read by an AI from the text of the patent and traced before it was taken.

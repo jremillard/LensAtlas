@@ -33,16 +33,16 @@ patent, US4934795.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Stop: surface 12.
+- Aperture: see the table.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | A | B | C |
-|---|---|---|---|---|
-| 1 | 9.21 | 1.094 | 16.292 | 14.44 |
-| 2 | 22.18 | 17.352 | 12.384 | 2.092 |
-| 3 | 52.49 | 24.745 | 1.05 | 6.031 |
+| position | focal length | stop diameter | A | B | C |
+|---|---|---|---|---|---|
+| 1 | 9.21 | 15.02 | 1.094 | 16.292 | 14.44 |
+| 2 | 22.18 | 14.97 | 17.352 | 12.384 | 2.092 |
+| 3 | 52.49 | 10.65 | 24.745 | 1.05 | 6.031 |
 
 ## Prescription
 
@@ -100,9 +100,11 @@ Materials are index / Abbe number.
 - C_2 is printed with a plus sign in chart 6 and with a minus sign in chart 3 for the same front
   group. The minus sign is taken. The difference is too small to decide it with the focal lengths;
   the spots at the long end are a little smaller with it.
-- The table prints a diameter of the stop for each position but not the place of the stop.
 - Charts 1 to 5 show the front group and the second group alone. They are parts of a lens without an
   image of their own, and their printed back focus does not follow from the tables, so they are not
   included.
-- Aperture: the printed stop diameters are 15.02, 14.97 and 10.65 at the three positions.
+- Stop: the table prints its diameter for each position but not its place. The text describes such
+  lenses with the stop in front of the fixed rear group, so the front surface of that group is
+  taken. The printed diameters then give F/1.43, F/1.44 and F/2.02, and the text asks for about
+  F/2 or faster.
 - The table was read by an AI from the text of the patent and traced before it was taken.
