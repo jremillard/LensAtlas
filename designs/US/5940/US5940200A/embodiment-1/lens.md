@@ -23,8 +23,7 @@ drum.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- The patent does not name the wavelength of the index. 780 nm is usual for such lasers and only a
-  guess.
+- Refractive index is at 780 nm, as printed in the patent.
 - Gradient index: n(r) = N0 + N1 r², where r is the distance from the axis.
 - Scanning coefficient: distance on the drum per radian of the scan angle.
 

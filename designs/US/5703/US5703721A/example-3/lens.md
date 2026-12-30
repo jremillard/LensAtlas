@@ -35,8 +35,7 @@ which would otherwise need a third lens. The table runs from the eye to the pict
 
 - Object at infinity.
 - Stop: 35 in front of surface 1. This is the pupil of the eye.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 6 mm for drawings.
+- Entrance pupil diameter 6.
 - Half field: 10.33 degrees.
 - Image plane: the paraxial focus for an eye that looks at infinity, calculated.
 
@@ -82,3 +81,5 @@ Diffractive surface:
 - The patent puts a cover plate of 0.93 mm between lens and picture, 1.51 to 1.89 mm from the lens
   in example 2. The table here goes to the picture through air.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The pupil of 6 mm is the one for which the patent draws its contrast curves, with an object 1500
+  mm away.
