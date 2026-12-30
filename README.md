@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **27,286 lenses** from 6,776 sources.
+There are **27,552 lenses** from 6,802 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,22 +26,22 @@ There are **27,286 lenses** from 6,776 sources.
 | &emsp;6 elements | 1,374 | 1 | 1,373 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 733 | 0 | 733 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 449 | 0 | 449 | 8 to 11 | 3.4 to 10 |
-| **Zoom lenses for cameras** | 8,350 | 2,167 | 6,183 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 4,059 | 1,363 | 2,696 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 8,415 | 2,207 | 6,208 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 4,124 | 1,403 | 2,721 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,168 | 477 | 1,691 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,073 | 124 | 949 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,050 | 203 | 847 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 3,612 | 1,852 | 1,760 | 1 to 45 | 0.12 to 3,000 |
-| &emsp;F-number not given | 188 | 97 | 91 | 1 to 17 | 1 to 250 |
-| &emsp;f/2 or faster | 1,427 | 684 | 743 | 2 to 32 | 0.12 to 300 |
+| **Camera lenses, normal field** | 3,635 | 1,884 | 1,751 | 1 to 45 | 0.12 to 3,000 |
+| &emsp;F-number not given | 185 | 103 | 82 | 1 to 17 | 1 to 250 |
+| &emsp;f/2 or faster | 1,452 | 709 | 743 | 2 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 1,577 | 798 | 779 | 1 to 37 | 0.19 to 392 |
-| &emsp;slower than f/4 | 420 | 273 | 147 | 1 to 45 | 1 to 3,000 |
+| &emsp;slower than f/4 | 421 | 274 | 147 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,425 | 279 | 2,146 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,405 | 97 | 1,308 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,020 | 182 | 838 | 2 to 23 | 0.23 to 103 |
-| **Telephoto and other narrow fields** | 684 | 470 | 214 | 2 to 27 | 0.6 to 4,100 |
+| **Telephoto and other narrow fields** | 697 | 483 | 214 | 2 to 27 | 0.6 to 4,100 |
 | &emsp;F-number not given | 4 | 0 | 4 | 3 to 8 | 300 to 4,100 |
-| &emsp;f/2 or faster | 66 | 58 | 8 | 3 to 17 | 1 to 1,000 |
+| &emsp;f/2 or faster | 79 | 71 | 8 | 3 to 17 | 1 to 1,000 |
 | &emsp;f/2 to f/4 | 369 | 211 | 158 | 3 to 26 | 0.6 to 693 |
 | &emsp;slower than f/4 | 245 | 201 | 44 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 263 | 39 | 224 | 2 to 14 | 0.43 to 203 |
@@ -66,27 +66,27 @@ There are **27,286 lenses** from 6,776 sources.
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 529 | 170 | 359 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 724 | 508 | 216 | 1 to 9 | 1 to 1,176 |
-| **Other** | 2,564 | 1,180 | 1,384 | 1 to 40 | 0.2 to 15,602 |
+| **Other** | 2,729 | 1,259 | 1,470 | 1 to 40 | 0.2 to 15,602 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 16,798 |
+| even aspheres | 16,900 |
 | odd aspheres | 1,265 |
 | conics | 480 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 658 |
 | cylinders and toroids | 523 |
-| diffractive surfaces or gratings | 184 |
+| diffractive surfaces or gratings | 249 |
 | splines and superconics | 4 |
-| gradient index | 493 |
+| gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 9,437 |
-| object at a finite distance | 4,247 |
+| several zoom or focus positions | 9,503 |
+| object at a finite distance | 4,302 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6642 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6908 by an AI from the source.
 
 <!-- end of lenses -->
 
