@@ -45,10 +45,10 @@ patent's title is "Optical system and lens element for view finder".
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | 0 | -1.3307E-06 | 2.1154E-08 | -6.3062E-09 |
-| 3 | 0 | 1.0016E-06 | -8.0058E-09 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0 | -1.366E-04 | -1.3307E-06 | 2.1154E-08 | -6.3062E-09 |
+| 3 | 0 | -4.8733E-06 | 1.0016E-06 | -8.0058E-09 | 0 |
 
 ## Expected results
 

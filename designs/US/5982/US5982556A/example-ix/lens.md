@@ -38,7 +38,7 @@ patent's title is "Optical system and lens element for view finder".
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1 | 1.492 / 57.5 | asphere |
+| 1 | infinity | 1 | 1.492 / 57.5 |  |
 | 2 | 9.193 | 15.12 | air | asphere |
 | 3 | 21.497 | 2 | 1.492 / 57.5 | asphere |
 | 4 | -86.732 |  | air |  |
@@ -47,9 +47,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -1.8109E-04 | -6.0616E-06 | 1.4165E-07 | -2.7927E-09 |
 | 2 | 0 | -1.2002E-04 | -7.3636E-07 | 8.7704E-09 | -2.7476E-10 |
-| 3 | 0 | 1.4299E-05 | 9.4688E-07 | -7.6869E-09 | -2.7476E-10 |
+| 3 | 0 | 1.4299E-05 | 9.4688E-07 | -7.6869E-09 | 0 |
 
 ## Expected results
 
