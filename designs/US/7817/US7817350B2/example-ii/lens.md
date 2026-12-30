@@ -32,16 +32,16 @@ with a half field of 38.23 to 12.47 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 4.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d12 | d14 |
-|---|---|---|---|---|---|---|
-| 1 | 4.77 | 2.93 | 38.235 | 14.45 | 2.64 | 6.239756 |
-| 2 | 8.72 | 3.98 | 22.71 | 5.98 | 9.26 | 4.982004 |
-| 3 | 16.22 | 5.87 | 12.475 | 0.96 | 18.74 | 3.274083 |
+| position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.77 | 2.93 | 38.235 | 14.45 | 2.64 | 4.75 | 0.416180 |
+| 2 | 8.72 | 3.98 | 22.71 | 5.98 | 9.26 | 3.5 | 0.408428 |
+| 3 | 16.22 | 5.87 | 12.475 | 0.96 | 18.74 | 1.76 | 0.440507 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,8 +52,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 120 | 1.06 | 1.8047 / 41 | element 1 |
 | 2 | 5.422 | 2.158 | air | asphere |
 | 3 | 13.035 | 1.764 | 1.9972 / 20.6 | element 2, asphere |
-| 4 | 41.661 | d4 | air | stop |
-| 5 | infinity | 0.67 | air |  |
+| 4 | 41.661 | d4 | air |  |
+| 5 | infinity | 0.67 | air | stop |
 | 6 | 4.827 | 1.389 | 1.8047 / 41 | element 3, asphere |
 | 7 | 26.757 | 0.305 | air |  |
 | 8 | 27.097 | 0.916 | 1.72916 / 54.7 | element 4 |
@@ -62,7 +62,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | 15.897 | 0.892 | 1.52996 / 55.8 | element 6, asphere |
 | 12 | -11.144 | d12 | air |  |
 | 13 | 23.104 | 1.52 | 1.66547 / 55.2 | element 7 |
-| 14 | -30.387 | d14 | air | asphere, to the image |
+| 14 | -30.387 | d14 | air | asphere |
+| 15 | infinity | 0.5 | 1.5168 / 64.2 |  |
+| 16 | infinity | 0.5 | air |  |
+| 17 | infinity | 0.37 | 1.5168 / 64.2 |  |
+| 18 | infinity | d18 | air | to the image |
 
 Materials are index / Abbe number.
 

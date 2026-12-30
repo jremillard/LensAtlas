@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 5.76 to 38.02 mm
+# Zoom lens, 8 elements, 5.76 to 38.02 mm, f/3.56 to 5.87
 
 - lens: US8358471B2/lens-table-3
 - source: US8358471B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.76 to 38.02
-- f_number: not given
+- f_number: 3.56 to 5.87
 - half_field_deg: 34.78 to 6.005
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and image pickup device
-including the same". It has 8 elements and 6 aspheric surfaces. The focal length is 5.76 to 38.02
-mm. The table gives 3 positions.
+including the same". It has 8 elements and 6 aspheric surfaces. The focal length is 5.76 to 38.02 mm
+at f/3.56 to 5.87, with a half field of 34.78 to 6.005 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ mm. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d12 | d14 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.76 | not given | 34.78 | 0.9 | 13.51 | 5.51 | 2.07 | 0.433369 |
-| 2 | 14.8 | not given | 15.125 | 7.07 | 4.91 | 7.57 | 4.59 | 0.431884 |
-| 3 | 38.02 | not given | 6.005 | 15.1 | 0.8 | 13.59 | 2 | 0.368655 |
+| 1 | 5.76 | 3.56 | 34.78 | 0.9 | 13.51 | 5.51 | 2.07 | 0.433369 |
+| 2 | 14.8 | 4.68 | 15.125 | 7.07 | 4.91 | 7.57 | 4.59 | 0.431884 |
+| 3 | 38.02 | 5.87 | 6.005 | 15.1 | 0.8 | 13.59 | 2 | 0.368655 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

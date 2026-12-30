@@ -28,7 +28,8 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - Diffractive surface: the table with C2, C4 gives the added path difference C2 r² + C4 r⁴ + … in
-  mm, with r in mm, at the design wavelength. A negative C2 focuses.
+  mm, with r in mm, at the design wavelength of 520 nm, first order. At another wavelength λ the path
+  is that times λ / 520 nm. A negative C2 focuses. The patent numbers the terms B1 to B7.
 
 ## System
 

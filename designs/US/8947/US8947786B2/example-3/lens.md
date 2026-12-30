@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 2.87 to 9.88 mm
+# Zoom lens, 10 elements, 2.87 to 9.88 mm, f/1.61 to 2.89
 
 - lens: US8947786B2/example-3
 - source: US8947786B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.87 to 9.88
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.61 to 2.89
+- half_field_deg: 59.225 to 18.835
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujifilm Corporation from the patent "Variable magnification optical system and
-imaging apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 2.87 to 9.88 mm.
-The table gives 3 positions.
+imaging apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 2.87 to 9.88 mm
+at f/1.61 to 2.89, with a half field of 59.225 to 18.835 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d11 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 2.87 | not given | not given | 22.68 | 9.52 | 5 |
-| 2 | 6.37 | not given | not given | 3.92 | 5.28 | 9.24 |
-| 3 | 9.88 | not given | not given | 1.49 | 1.04 | 13.48 |
+| 1 | 2.87 | 1.61 | 59.225 | 22.68 | 9.52 | 5 |
+| 2 | 6.37 | 2.06 | 28.795 | 3.92 | 5.28 | 9.24 |
+| 3 | 9.88 | 2.89 | 18.835 | 1.49 | 1.04 | 13.48 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | 9 | 4.21284E-10 | 1.95283E-10 | -1.34378E-12 | -4.24662E-13 | -2.04555E-13 | -1.38344E-13 | -8.10365E-15 |
 | 10 | -2.3113E-10 | 2.12494E-11 | 6.5912E-12 | -1.04168E-12 | 2.37935E-13 | 1.2658E-14 | -7.66392E-15 |
-| 12 | -5.83721E-08 | 0 | 0 | -5.29505E-10 | 7.12424E-10 | 3.16203E-11 | -1.02825E-11 |
+| 12 | -5.83721E-08 | -6.92501E-09 | -5.29505E-10 | 7.12424E-10 | 3.16203E-11 | -1.02825E-11 | -3.83181E-12 |
 | 13 | 8.53844E-08 | 1.19681E-08 | -3.20927E-09 | 1.71345E-10 | -1.2627E-10 | 6.72053E-12 | 3.52704E-12 |
 
 | surface | A17 | A18 | A19 | A20 |

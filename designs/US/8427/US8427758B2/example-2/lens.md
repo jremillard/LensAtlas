@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus using the
-same". It has 7 elements and 8 aspheric surfaces. The focal length is 4.08 to 31.3 mm at f/3.21 to
+same". It has 7 elements and 9 aspheric surfaces. The focal length is 4.08 to 31.3 mm at f/3.21 to
 6.67, with a half field of 48.95 to 7.01 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | -39.538 | 0.6 | 1.7432 / 49.34 | element 1, asphere |
 | 2 | 6.071 | 1.3 | air | asphere |
-| 3 | 9.203 | 1.73 | 2.00129 / 20.64 | element 2 |
+| 3 | 9.203 | 1.73 | 2.00129 / 20.64 | element 2, asphere |
 | 4 | 14.389 | d4 | air | asphere |
 | 5 | infinity | 0.1 | air | stop |
 | 6 | 5.623 | 1.56 | 1.8061 / 40.92 | element 3, asphere |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | 2.54412E-04 | -6.0677E-06 | 7.485E-08 | -4.45E-10 |
 | 2 | -1.247 | 4.0885E-05 | 2.11073E-05 | -3.23402E-07 | 0 |
+| 3 | 0 | -2.28624E-04 | 0 | 0 | 0 |
 | 4 | 0 | 1.22707E-05 | -1.73667E-05 | 4.35113E-07 | -4.37631E-09 |
 | 6 | -0.285 | 2.29129E-04 | -1.51407E-05 | 5.51813E-07 | 0 |
 | 9 | -0.954 | -6.73859E-04 | 3.07853E-05 | 0 | 0 |

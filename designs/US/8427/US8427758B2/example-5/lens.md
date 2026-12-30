@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus using the
-same". It has 7 elements and 8 aspheric surfaces. The focal length is 4.1 to 23.7 mm at f/2.52 to
+same". It has 7 elements and 9 aspheric surfaces. The focal length is 4.1 to 23.7 mm at f/2.52 to
 6.73, with a half field of 49.26 to 9.09 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | -40.985 | 0.45 | 1.7432 / 49.34 | element 1, asphere |
 | 2 | 5.175 | 1.3 | air | asphere |
-| 3 | 11.586 | 2 | 1.63493 / 23.9 | element 2 |
+| 3 | 11.586 | 2 | 1.63493 / 23.9 | element 2, asphere |
 | 4 | 389.892 | d4 | air | asphere |
 | 5 | infinity | 0.1 | air | stop |
 | 6 | 4.755 | 1.99 | 1.7432 / 49.34 | element 3, asphere |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | 9.87561E-05 | -8.26858E-06 | 1.28195E-07 | -6.35E-10 |
 | 2 | -0.762 | 3.84815E-04 | -1.0652E-05 | -9.12385E-08 | 0 |
+| 3 | 0 | 4.12216E-04 | 0 | 0 | 0 |
 | 4 | 0 | -5.82024E-05 | 1.30871E-06 | -4.04389E-07 | 1.02861E-08 |
 | 6 | -0.395 | 2.07144E-04 | -7.90379E-06 | 5.78208E-07 | 0 |
 | 9 | -0.674 | -7.57817E-04 | 5.60996E-05 | 0 | 0 |
@@ -102,5 +103,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 3.22184). The
-  patent means something else, or the number was misread.

@@ -59,10 +59,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -1.924 | 3.62E-04 | 2.199E-06 | 8.653E-08 | -1.538E-09 | -1.146E-11 |
+| 2 | -0.924 | 3.62E-04 | 2.199E-06 | 8.653E-08 | -1.538E-09 | -1.146E-11 |
 | 7 | 0 | -2.705E-05 | -5.93E-08 | -1.315E-07 | 4.077E-09 | 0 |
 | 12 | 0 | -7.183E-05 | 4.125E-07 | -4.786E-09 | 4.825E-11 | -3.611E-13 |
-| 13 | -1.244 | 7.724E-05 | 1.766E-07 | 4.445E-09 | -2.416E-11 | 3.417E-13 |
+| 13 | -0.244 | 7.724E-05 | 1.766E-07 | 4.445E-09 | -2.416E-11 | 3.417E-13 |
 
 ## Expected results
 
@@ -76,6 +76,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Not sharp as printed: 0.19 mm blur on the axis, while the patent says that the longitudinal
+  aberration stays within 0.03 mm. The formula has k + 1, so K is the printed k. With K = -0.51
+  instead of -0.244 at surface 13 the blur would be 2 um, so this number or a term of this surface
+  is probably misprinted; no single changed digit gives it, so the printed numbers stay.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

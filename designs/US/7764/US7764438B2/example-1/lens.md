@@ -65,8 +65,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -5.497 | 0.396 | 1.7495 / 35.28 | element 7 |
 | 13 | 3.424 | 0.809 | air |  |
 | 14 | infinity | d14 | air |  |
-| 15 | 23.383 | 1.873 | 1.7433 / 49.33 | element 8 |
-| 16 | -26.955 | d16 | air | asphere |
+| 15 | 23.383 | 1.873 | 1.7433 / 49.33 | element 8, asphere |
+| 16 | -26.955 | d16 | air |  |
 | 17 | infinity | 0.4 | 1.54771 / 62.84 |  |
 | 18 | infinity | 0.5 | air |  |
 | 19 | infinity | 0.5 | 1.51633 / 64.14 |  |
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 | 5 | -0.406 | -1.6514E-04 | 8.136E-05 | -4.7494E-06 | 1.0945E-07 | 0 | 0 | 0 |
 | 9 | -0.227 | -1.2046E-03 | -4.7553E-06 | 1.2824E-05 | -2.2331E-07 | 0 | 0 | 0 |
 | 10 | 0 | 5.6789E-04 | -7.2183E-06 | 1.3519E-05 | 0 | 0 | 0 | 0 |
-| 16 | -1.49 | 1.552E-04 | 1.4121E-06 | -1.0253E-12 | -2.3942E-09 | 1.7531E-11 | 2.0196E-11 | -7.59938E-13 |
+| 15 | -1.49 | 1.552E-04 | 1.4121E-06 | -1.0253E-12 | -2.3942E-09 | 1.7531E-11 | 2.0196E-11 | -7.59938E-13 |
 
 ## Expected results
 
@@ -99,6 +99,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The second asphere table is headed 10 and 16, but prints the radius 23.383, which is surface 15.
+  The terms belong to surface 15; there they give a sharp picture at every position.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

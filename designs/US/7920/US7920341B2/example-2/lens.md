@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 14.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -62,8 +62,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | -33.5773 | 0.1 | air |  |
 | 11 | 21.1854 | 1.8 | 1.51823 / 58.9 | element 7 |
 | 12 | 68.7047 | d12 | air |  |
-| 13 | infinity | 2.9 | air |  |
-| 14 | -28.6176 | 2.75 | 1.883 / 40.8 | element 8, stop |
+| 13 | infinity | 2.9 | air | stop |
+| 14 | -28.6176 | 2.75 | 1.883 / 40.8 | element 8 |
 | 15 | -16.0039 | 0.8 | 1.603 / 65.5 | element 9 |
 | 16 | 60.5383 | 5.5 | air |  |
 | 17 | infinity | d17 | air |  |
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 2.6205E-05 | 5.9408E-08 | -4.881E-11 | 7.6103E-13 |
+| 3 | -1.0 | 2.6205E-05 | 5.9408E-08 | -4.881E-11 | 7.6103E-13 |
 
 ## Expected results
 
@@ -97,8 +97,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 1 for the conical coefficient of surface 3, which would be a sphere by its own
+  formula. With a sphere the lens is far from sharp at every position, even on the axis; with a
+  parabola (conical coefficient 0, K = -1) it is sharp over the whole field at every position, and
+  the image height at the printed field is right. The parabola is used here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 11.199). The
-  patent means something else, or the number was misread.

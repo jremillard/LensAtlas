@@ -5,7 +5,7 @@
 - example: Example 1, in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -32,7 +32,7 @@ f/2.82 to 5.96, with a half field of 46.64 to 15.28 degrees. The table gives 3 p
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 4.639 | 2.79 | air | asphere |
 | 3 | 9.982 | 1.5 | 2.10225 / 16.8 | element 2, asphere |
 | 4 | 15.905 | d4 | air |  |
-| 5 | 5.263 | 1.56 | 1.7725 / 49.6 | element 3, asphere |
+| 5 | 5.263 | 1.56 | 1.7725 / 49.6 | element 3, asphere, stop |
 | 6 | -125.715 | 0.61 | air |  |
 | 7 | -9.506 | 0.8 | 1.84666 / 23.8 | element 4 |
 | 8 | 33.292 | 1 | air |  |
@@ -70,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | -1.16473 | 6.14057E-04 | 1.43063E-05 | -4.22062E-07 | 8.26115E-09 |
 | 3 | -0.81106 | 1.11238E-04 | 5.60552E-06 | -1.86803E-07 | 3.88923E-09 |
@@ -93,6 +93,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that it belongs to the second lens unit. The printed entrance pupil
+  position (6.01, 4.05, 3.37 mm behind the first surface) puts it at surface 5 at all three
+  positions.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

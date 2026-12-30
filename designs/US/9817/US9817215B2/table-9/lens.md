@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 2.07 mm, f/2.05
+# Miniature camera lens, 6 elements, 2.07 mm, f/1.95
 
 - lens: US9817215B2/table-9
 - source: US9817215B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.07
-- f_number: 2.05
-- half_field_deg: not given
+- f_number: 1.95
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens system
 and photographing apparatus including the same". It has 6 elements and 12 aspheric surfaces. The
-focal length is 2.07 mm at f/2.05.
+focal length is 2.07 mm at f/1.95, with a half field of 45 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 2.07 mm at f/2.05.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,7 +55,7 @@ focal length is 2.07 mm at f/2.05.
 | 12 | 11.744 | 0.681 | 1.541 / 49 | element 6, asphere |
 | 13 | 0.973 | 0.263 | air | asphere |
 | 14 | infinity | 0.11 | 1.517 / 64.2 |  |
-| 15 | infinity | 0.29 | air | to the image |
+| 15 | infinity | 0.355 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,7 +79,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.07 | mm | 0.00828 | printed | lens table of Table 9 in text.md |
-| ih | image height of the chief ray, magnitude | None deg | 0.065 | mm | 0.006 | printed | lens table of Table 9 in text.md |
 
 ## Printed but not compared
 
@@ -87,8 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table has a last row "IMG" with 0.065 mm. It belongs to the image space: the picture is sharp
+  at 0.29 + 0.065 mm behind the filter.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 2.10008). The
-  patent means something else, or the number was misread.

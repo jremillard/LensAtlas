@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 11 | -1934000000 | -5.5394E-03 | -1.2191E-03 | 1.2173E-04 | 0 |
 | 12 | -4.7468 | -1.352E-02 | 7.0373E-04 | 0 | 0 |
 | 13 | -9.7335 | -7.2321E-03 | 2.0854E-03 | -1.1702E-04 | 0 |
-| 14 | 854400000 | 2.4465E-03 | -1.7766E-04 | -2.2458E-06 | 0 |
+| 14 | -854400000.0 | 2.4465E-03 | -1.7766E-04 | -2.2458E-06 | 0 |
 
 ## Expected results
 
@@ -100,6 +100,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: K of surface 14 is -8.544E+08, the patent text has 8.544E+08. With the printed
+  plus sign the surface ends 0.3 mm from the axis, with the minus sign all rays pass and the picture
+  is sharp; the similar surfaces of the other embodiments have large negative values.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 5.07 to 9.58 mm, f/3.3 to 4.5
+# Zoom lens, 9 elements, 5.07 to 17.39 mm, f/3.30 to 5.10
 
 - lens: US7791817B2/example-2
 - source: US7791817B2
@@ -7,19 +7,19 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.07 to 9.58
-- f_number: 3.3 to 4.5
-- half_field_deg: not given
+- focal_length_mm: 5.07 to 17.39
+- f_number: 3.30 to 5.10
+- half_field_deg: 40.475 to 12.22
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Electronic image pickup apparatus". It has 9
-elements and 5 aspheric surfaces. The focal length is 5.07 to 9.58 mm at f/3.3 to 4.5. The table
-gives 2 positions.
+elements and 5 aspheric surfaces. The focal length is 5.07 to 17.39 mm at f/3.30 to 5.10, with a
+half field of 40.475 to 12.22 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ gives 2 positions.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 5.07 | 3.3 | not given | 16.56 | 3.25 | 3.91 |
-| 2 | 9.58 | 4.5 | not given | 8.92 | 2.93 | 11.86 |
+| 1 | 5.07 | 3.30 | 40.475 | 16.56 | 3.25 | 3.91 |
+| 2 | 9.58 | 4.50 | 22.01 | 8.92 | 2.93 | 11.86 |
+| 3 | 17.39 | 5.10 | 12.22 | 1.97 | 16.23 | 5.52 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,6 +89,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.07 | mm | 0.0203 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 9.58 | mm | 0.0383 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 17.39 | mm | 0.102 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -95,6 +97,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 3: the table gives a focal length of 17.30 mm, 0.5 % below the printed 17.39.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

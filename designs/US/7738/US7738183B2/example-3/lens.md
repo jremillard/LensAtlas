@@ -94,4 +94,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 4.06381). The
-  patent means something else, or the number was misread.
+  printed number is the sum of the printed spaces; the paraxial focus of a ray tracer lies 0.03 mm
+  in front of that plane.

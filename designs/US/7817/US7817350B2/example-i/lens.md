@@ -32,7 +32,7 @@ with a half field of 33.04 to 12.45 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 4.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -52,8 +52,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 314.449 | 1.1 | 1.8047 / 41 | element 1 |
 | 2 | 5.283 | 1.671 | air | asphere |
 | 3 | 9.276 | 1.972 | 1.9972 / 20.6 | element 2, asphere |
-| 4 | 22.774 | d4 | air | stop |
-| 5 | infinity | 0 | air |  |
+| 4 | 22.774 | d4 | air |  |
+| 5 | infinity | 0 | air | stop |
 | 6 | 4.44 | 2.272 | 1.8047 / 41 | element 3, asphere |
 | 7 | -7.938 | 0.4 | 1.7552 / 27.5 | element 4 |
 | 8 | 3.865 | 0.721 | air |  |
@@ -87,6 +87,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- At position 3 the paraxial focus lies 5.84 mm behind the lens. The printed d12 (2.60) and the
+  plates give about 4.07 there, as in the sister examples. The printed focal length follows from the
+  table, so one of the other numbers of this position is a misprint that cannot be settled.
+- The patent mentions two plane plates in front of the image and gives no dimensions, so the last
+  thickness here is longer than the printed d12 (4.34, 3.92, 2.60).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

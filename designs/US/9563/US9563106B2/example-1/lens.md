@@ -20,7 +20,7 @@
 A zoom lens by OLYMPUS CORPORATION from the patent "Teleconverter mounted on a master lens apparatus
 to obtain a lens system having a focal length longer than that of the master lens apparatus, and
 imaging system comprising the same". It has 17 elements and 4 aspheric surfaces. The focal length is
-40.8 to 147 mm at f/2.88, with a half field of 14.89 degrees. The table gives 2 positions.
+40.8 to 147 mm at f/2.88, with a half field of 14.895 to 4.14 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ imaging system comprising the same". It has 17 elements and 4 aspheric surfaces.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -67,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | -113.3976 | 0.569 | air |  |
 | 17 | -102 | 1.8 | 1.90366 / 31.32 | element 10 |
 | 18 | 33.827 | 4.447 | air |  |
-| 19 | infinity | 1.5 | air |  |
+| 19 | infinity | 1.5 | air | stop |
 | 20 | 53.0521 | 2.282 | 1.7432 / 49.34 | element 11, asphere |
 | 21 | 113.0112 | 0.15 | air | asphere |
 | 22 | 28.9682 | 4.305 | 1.64 / 60.08 | element 12 |

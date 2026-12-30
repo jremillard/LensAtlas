@@ -33,7 +33,7 @@ with a half field of 63 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.29 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 63.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -91,7 +91,8 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 4.7841). The
-  patent means something else, or the number was misread.
+  image distance follows from radii that are printed with two decimals only, and comes out 1 %
+  longer than printed.
 - Focal length: the table gives 2.365 mm and the patent prints 2.35. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.

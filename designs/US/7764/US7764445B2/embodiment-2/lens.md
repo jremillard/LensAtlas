@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +41,7 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 0.9178 | 0.11 | 1.59 / 34 | element 1, asphere |
+| 1 | 0.9178 | 0.11 | 1.59 / 34 | element 1, asphere, stop |
 | 2 | infinity | 0.4 | 1.52 / 54.5 |  |
 | 3 | infinity | 0.15 | 1.48 / 48.5 | element 2 |
 | 4 | 0.6762 | 0.105 | air | asphere |

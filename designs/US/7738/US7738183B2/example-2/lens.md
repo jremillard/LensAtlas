@@ -39,7 +39,7 @@ to 5.97, with a half field of 32.76 to 7.95 degrees. The table gives 3 positions
 
 | position | focal length | F-number | half field (deg) | d4 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.69 | 2.63625 | 32.7568 | 23.7997 | 3.56156 | 4.82378 | -0.038569 |
+| 1 | 4.69 | 2.63625 | 32.7568 | 23.7997 | 3.56156 | 4.28378 | 0.501431 |
 | 2 | 12.63504 | 4.15897 | 13.3905 | 5.9302 | 13.08414 | 3.81077 | 0.510711 |
 | 3 | 21.6 | 5.97401 | 7.9527 | 1.86773 | 23.53292 | 2.41208 | 0.530874 |
 
@@ -91,8 +91,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: d15 at position 1 is 4.28378, the patent text has 4.82378 (two digits
+  exchanged). With 4.28378 the spaces add up to the printed back focus (5.44327) and the image plane
+  is 0.5 mm behind the plate as at the other positions.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 3.60244). The
-  patent means something else, or the number was misread.
+  printed number is the sum of the printed spaces; the paraxial focus of a ray tracer lies 0.03 mm
+  behind that plane.

@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 2.9 to 10 mm
+# Zoom lens, 10 elements, 2.9 to 10 mm, f/1.46 to 2.90
 
 - lens: US8947786B2/example-5
 - source: US8947786B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.9 to 10
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.46 to 2.90
+- half_field_deg: 63.47 to 18.685
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujifilm Corporation from the patent "Variable magnification optical system and
-imaging apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 2.9 to 10 mm.
-The table gives 3 positions.
+imaging apparatus". It has 10 elements and 4 aspheric surfaces. The focal length is 2.9 to 10 mm at
+f/1.46 to 2.90, with a half field of 63.47 to 18.685 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d11 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 2.9 | not given | not given | 14.17 | 10.22 | 5 |
-| 2 | 6.45 | not given | not given | 0.84 | 5.59 | 9.63 |
-| 3 | 10 | not given | not given | 0.27 | 0.96 | 14.26 |
+| 1 | 2.9 | 1.46 | 63.47 | 14.17 | 10.22 | 5 |
+| 2 | 6.45 | 1.94 | 28.775 | 0.84 | 5.59 | 9.63 |
+| 3 | 10 | 2.90 | 18.685 | 0.27 | 0.96 | 14.26 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,9 +99,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 2.9 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 2.9 | mm | 0.0116 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 6.45 | mm | 0.0258 | printed | lens table of Example 5 in text.md |
-| f_3 | focal length | position 3 | 10 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 10 | mm | 0.04 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 

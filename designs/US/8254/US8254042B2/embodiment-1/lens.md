@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.25.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d11 | d16 | d19 | d24 | d30 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 3.48 | 1.65 | not given | 0.52 | 30.5 | 9.06 | 9.94 | 1.176279 |
-| 2 | 35.38 | 2.24 | not given | 23.56 | 7.46 | 3.3 | 15.7 | 1.168971 |
-| 3 | 137.7 | 5.13 | not given | 29.32 | 1.7 | 17.61 | 1.38 | 1.033068 |
+| position | focal length | F-number | d11 | d16 | d19 | d24 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 3.48 | 1.65 | 0.52 | 30.5 | 9.06 | 9.94 | 1.176279 |
+| 2 | 35.38 | 2.24 | 23.56 | 7.46 | 3.3 | 15.7 | 1.168971 |
+| 3 | 137.7 | 5.13 | 29.32 | 1.7 | 17.61 | 1.38 | 1.033068 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

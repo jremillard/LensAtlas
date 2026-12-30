@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 5.14 to 23.02 mm, f/2.31 to 5.35
+# Zoom lens, 7 elements, 5.14 to 41.10 mm, f/2.31 to 8.94
 
 - lens: US9122041B2/embodiment-2
 - source: US9122041B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.14 to 23.02
-- f_number: 2.31 to 5.35
-- half_field_deg: 42.45 to 11.54
+- focal_length_mm: 5.14 to 41.10
+- f_number: 2.31 to 8.94
+- half_field_deg: 42.45 to 6.525
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and photographing apparatus
-including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 5.14 to 23.02 mm
-at f/2.31 to 5.35, with a half field of 42.45 to 11.54 degrees. The table gives 2 positions.
+including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 5.14 to 41.10 mm
+at f/2.31 to 8.94, with a half field of 42.45 to 6.525 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,16 @@ at f/2.31 to 5.35, with a half field of 42.45 to 11.54 degrees. The table gives 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.14 | 2.31 | 42.45 | 18.751 | 5.826 | 1 | 1.262966 |
-| 2 | 23.02 | 5.35 | 11.54 | 1.913 | 27.121 | 0.000233642 | 6.540592 |
+| 1 | 5.14 | 2.31 | 42.45 | 18.751 | 5.826 | 1.605 | 0.6 |
+| 2 | 23.02 | 5.35 | 11.54 | 1.913 | 27.121 | 5.709 | 0.6 |
+| 3 | 41.10 | 8.94 | 6.525 | 0.645 | 50.749 | 3.244 | 0.6 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,6 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.14 | mm | 0.0206 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 23.02 | mm | 0.0921 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 41.10 | mm | 0.779 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -89,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 3: the table gives 40.4 mm and a focus 0.6 mm behind the printed image plane, the text
+  says 41.10 mm. The indices are printed with three decimals only, and at the long end small
+  rounding errors of the moving groups count most. The other positions agree within 0.3 %.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
