@@ -89,4 +89,7 @@ Materials are index / Abbe number.
 
 - The table runs from the eye to the display, as the patent prints it. The first line of the table
   gives the distance and the diameter of the pupil of the eye.
+- Only the middle of the field is sharp with this table: about 10 degrees off the axis the rays no
+  longer meet at the display. The formula of the patent has terms of even powers next to K, but
+  the tables print K only, so terms seem to be missing. The focal length is not touched by this.
 - The table was read by an AI from the text of the patent and traced before it was taken.

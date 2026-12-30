@@ -49,17 +49,18 @@ driver of a car in near infrared light.
 | 5 | -1.328 | 0.06 | air | asphere |
 | 6 | 7.349 | 0.73 | 1.69 / 53.2 | element 3, asphere |
 | 7 | 1.911 | 0.5 | air | asphere |
-| 8 | infinity | 0.36 | air |  |
-| 9 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
-| 10 | infinity | 0.125 | air |  |
+| 8 | infinity | 0.3 | 1.52 / 64.2 | plane plate, filter |
+| 9 | infinity | 0.36 | air |  |
+| 10 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
+| 11 | infinity | 0.125 | air |  |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 4 | -3.524 | -7.9E-02 | 1.3E-02 | -4.1E-02 | 7.7E-02 | -2.4E-02 |
+| 4 | -3.524 | -7.9E-02 | -1.3E-02 | -4.1E-02 | 7.7E-02 | -2.4E-02 |
 | 5 | -3.094 | -8.9E-02 | 2.5E-02 | -4.198E-03 | -1.23E-03 | 1.801E-03 |
-| 6 | -200 | -6E-02 | -1.064E-03 | 1.4E-02 | 7.147E-03 | 1.066E-03 |
+| 6 | -200 | -6E-02 | -1.064E-03 | 1.4E-02 | -7.147E-03 | 1.066E-03 |
 | 7 | -9.802 | -7.1E-02 | 1.8E-02 | -3.954E-03 | 3.537E-04 | -4.087E-06 |
 
 ## Expected results
@@ -67,7 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.61 | mm | 0.108 | printed | Table 13 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.16 | printed | Table 13 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.12 | printed | Table 13 in text.md |
 
 ## Printed but not compared
 
@@ -78,9 +79,12 @@ Materials are index / Abbe number.
 - The index of the glasses is printed with two decimals only, so the focal length is 1 to 3 % off at
   the d line. With full glass values at 940 nm it follows within 0.3 %. The lens is made for 800 to
   1100 nm.
-- The paraxial focus lies 0.1 to 0.2 mm behind the printed image plane. The patent shows a
-  longitudinal aberration of the same size.
+- The paraxial focus lies 0.02 mm behind the last surface with the indices of this table, and 0.09
+  mm with full glass values at 940 nm; the patent prints 0.125 mm.
 - Misprint corrected: the radius of surface 5 (S4) is -1.328 mm, the table prints -1.378. The
   printed ratio of this radius to the thickness of lens 2 is -1.277, which gives -1.328, and only
   then the focal length follows (3.609 mm at 940 nm).
+- Misprint corrected: A6 of surface 4 (S3) is -1.3E-02 and A10 of surface 6 (S5) is -7.147E-03.
+  The text prints both without the minus sign. With both signs the spot at 27 degrees falls from
+  540 to 9 µm, and the image height follows the printed ratio IH/(f tan θ) = 1.043.
 - The table was read by an AI from the text of the patent and traced before it was taken.

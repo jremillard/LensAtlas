@@ -49,9 +49,10 @@ driver of a car in near infrared light.
 | 5 | -0.929 | 0.06 | air | asphere |
 | 6 | 3.684 | 0.5 | 1.69 / 53.2 | element 3, asphere |
 | 7 | 1.103 | 0.5 | air | asphere |
-| 8 | infinity | 0.28 | air |  |
-| 9 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
-| 10 | infinity | 0.125 | air |  |
+| 8 | infinity | 0.3 | 1.52 / 64.2 | plane plate, filter |
+| 9 | infinity | 0.28 | air |  |
+| 10 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
+| 11 | infinity | 0.125 | air |  |
 
 Materials are index / Abbe number.
 
@@ -69,7 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.56 | mm | 0.107 | printed | Table 13 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.16 | printed | Table 13 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.12 | printed | Table 13 in text.md |
 
 ## Printed but not compared
 
@@ -80,6 +81,6 @@ Materials are index / Abbe number.
 - The index of the glasses is printed with two decimals only, so the focal length is 1 to 3 % off at
   the d line. With full glass values at 940 nm it follows within 0.3 %. The lens is made for 800 to
   1100 nm.
-- The paraxial focus lies 0.1 to 0.2 mm behind the printed image plane. The patent shows a
-  longitudinal aberration of the same size.
+- The paraxial focus lies 0.07 mm behind the last surface with the indices of this table, and 0.10
+  mm with full glass values at 940 nm; the patent prints 0.125 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
