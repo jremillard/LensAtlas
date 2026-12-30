@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 28.84 to 87.3 mm
+# Zoom lens, 5 elements, 28.84 to 87.3 mm, f/5 to 15.2
 
 - lens: US6781769B2/embodiment-6
 - source: US6781769B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 28.84 to 87.3
-- f_number: not given
-- half_field_deg: 2.69
+- f_number: 5 to 15.2
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Small-sized three-unit zoom lens". It has 5
-elements and 4 aspheric surfaces. The focal length is 28.84 to 87.3 mm, with a half field of 2.69
-degrees. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 28.84 to 87.3 mm at f/5 to 15.2. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d10 |
 |---|---|---|---|---|---|---|
-| 1 | 28.84 | not given | 2.69 | 3.5 | 17.52 | 6.592719 |
-| 2 | 50.2 | not given | not given | 4 | 12.62 | 24.47913 |
-| 3 | 87.3 | not given | not given | 3.2 | 9.8 | 55.680111 |
+| 1 | 28.84 | 5 | not given | 3.5 | 17.52 | 6.592719 |
+| 2 | 50.2 | 8.7 | not given | 4 | 12.62 | 24.47913 |
+| 3 | 87.3 | 15.2 | not given | 3.2 | 9.8 | 55.680111 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

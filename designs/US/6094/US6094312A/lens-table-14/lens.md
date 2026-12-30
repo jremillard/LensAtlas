@@ -5,7 +5,7 @@
 - example: Lens table 14, in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere, odd asphere
+- surfaces: sphere, odd asphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -33,9 +33,8 @@ and one aspheric surface. The focal length is 1 to 5.98 mm at f/1.85 to 2.17, wi
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d16 | d23 |
@@ -76,9 +75,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 13 | -1.659 | -4.121E-02 | -1.083E-02 | 1.125E-02 | -1.238E-02 |
+| 13 | -1.659 | -0.04121 | -0.01083 | 0.01125 | -0.01238 |
 
 ## Expected results
 

@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 3.35 to 6.43 mm
+# Zoom lens, 5 elements, 3.35 to 6.43 mm, f/2.89 to 4.39
 
 - lens: US6898023B2/table-2
 - source: US6898023B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.35 to 6.43
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.89 to 4.39
+- half_field_deg: 30.65 to 15.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Nidec Copal Corporation from the patent "Zoom lens". It has 5 elements and 2 aspheric
-surfaces. The focal length is 3.35 to 6.43 mm. The table gives 3 positions.
+A zoom lens by Nidec Copal Corporation from the patent "Zoom lens". It has 5 elements and 4 aspheric
+surfaces. The focal length is 3.35 to 6.43 mm at f/2.89 to 4.39, with a half field of 30.65 to 15.95
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ surfaces. The focal length is 3.35 to 6.43 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d13 | d15 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.35 | not given | not given | 1 | 5.7 | 4.655 | 0.99989 |
-| 2 | 4.75 | not given | not given | 2.982 | 1.413 | 6.96 | 0.999771 |
-| 3 | 6.43 | not given | not given | 1.318 | 0.8 | 9.237 | 0.999904 |
+| 1 | 3.35 | 2.89 | 30.65 | 1 | 5.7 | 4.655 | 0.99989 |
+| 2 | 4.75 | 3.6 | 21.55 | 2.982 | 1.413 | 6.96 | 0.999771 |
+| 3 | 6.43 | 4.39 | 15.95 | 1.318 | 0.8 | 9.237 | 0.999904 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -58,18 +59,20 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | 4.8 | 3 | 1.50914 / 56.4 | element 3, asphere |
 | 9 | -8.084 | 0.8 | air |  |
 | 10 | -39.076 | 1.5 | 1.58385 / 30.3 | element 4 |
-| 11 | 20.91 | 0.9 | air |  |
-| 12 | 18.039 | 2 | 1.50914 / 56.4 | element 5 |
+| 11 | 20.91 | 0.9 | air | asphere |
+| 12 | 18.039 | 2 | 1.50914 / 56.4 | element 5, asphere |
 | 13 | -73.116 | d13 | air |  |
 | 14 | infinity | 1.2 | 1.5168 / 64.2 |  |
 | 15 | infinity | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -0.487 | 6.217665E-06 | 1.615279E-06 | -3.138584E-07 |
-| 8 | -2 | 5.066817E-05 | -8.724338E-06 | -1.568151E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.487 | -6.882592E-04 | 6.217665E-06 | 1.615279E-06 | -3.138584E-07 |
+| 8 | -2 | 5.790936E-04 | 5.066817E-05 | -8.724338E-06 | -1.568151E-06 |
+| 11 | -16.6 | 1.230093E-04 | -1.160219E-04 | -1.716015E-05 | -9.113209E-07 |
+| 12 | -28 | -0.00145077 | -2.387584E-04 | -1.219637E-05 | -4.467548E-07 |
 
 ## Expected results
 
