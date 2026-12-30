@@ -71,7 +71,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | 20.1552 | 5.1 | 1.497 / 81.54 | element 9, asphere |
 | 19 | -94.7419 | 0.1774 | air |  |
 | 20 | 36.0051 | 1.141 | 1.8044 / 39.59 | element 10 |
-| 21 | 13.5064 | 5.5328 | 1.60311 / 30.64 | element 11 |
+| 21 | 13.5064 | 5.5328 | 1.60311 / 60.64 | element 11 |
 | 22 | -1129.4923 | d22 | air |  |
 | 23 | -72.5596 | 0.9 | 1.51633 / 64.14 | element 12 |
 | 24 | 11.8049 | 2.9338 | 1.84666 / 23.78 | element 13 |
@@ -118,3 +118,5 @@ Materials are index / Abbe number.
 - The printed spaces of positions 2 and 4 give the printed focal length, but the image does not lie
   in the same plane as at positions 1, 3 and 5. The last of these spaces is probably misprinted
   there.
+- The Abbe number of surface 21 is printed as 30.64. The glass with index 1.60311 has 60.64, and the
+  same lens in US7116487B2 prints 60.64, so this is used.
