@@ -1,24 +1,25 @@
-# Camera lens, 8 elements, 2.907 mm
+# Wide-angle lens, 8 elements, 2.907 mm, f/1.8
 
 - lens: US12800879B2/embodiment-2
 - source: US12800879B2
 - example: Embodiment 2, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.907
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 79.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 8
-elements and 8 aspheric surfaces. The focal length is 2.907 mm.
+A wide-angle lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 8
+elements and 8 aspheric surfaces. The focal length is 2.907 mm at f/1.8, with a half field of 79.6
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 8 aspheric surfaces. The focal length is 2.907 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 1.692 behind surface 7, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 79.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +81,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 3.9686 mm (half of the printed image circle).
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
