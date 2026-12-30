@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 5.033 to 48.558 mm, f/3.3 to 6
+# Zoom lens, 12 elements, 5.03259 to 48.55784 mm, f/3.2977 to 6
 
 - lens: US8149522B2/example-6
 - source: US8149522B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 5.033 to 48.558
-- f_number: 3.3 to 6
-- half_field_deg: 39.2 to 19.6
+- focal_length_mm: 5.03259 to 48.55784
+- f_number: 3.2977 to 6
+- half_field_deg: 39.2 to 4.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Image forming optical system and electronic
 image pickup apparatus using the same". It has 12 elements and 10 aspheric surfaces. The focal
-length is 5.033 to 48.558 mm at f/3.3 to 6, with a half field of 39.2 to 19.6 degrees. The table
-gives 3 positions.
+length is 5.03259 to 48.55784 mm at f/3.2977 to 6, with a half field of 39.2 to 4.4 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -41,8 +41,8 @@ gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d10 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.03259 | 3.2977 | 39.2 | 0.3 | 15.14897 | 2.13488 | 4.837 |
-| 2 | 15.58675 | 5.1712 | 19.6 | 9.31988 | 8.05782 | 11.83358 | 3.67982 |
-| 3 | 48.55784 | 6 | 19.6 | 18.90484 | 1.55825 | 15.38651 | 2.92755 |
+| 2 | 15.58675 | 5.1712 | 13.2 | 9.31988 | 8.05782 | 11.83358 | 3.67982 |
+| 3 | 48.55784 | 6 | 4.4 | 18.90484 | 1.55825 | 15.38651 | 2.92755 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A16 |
 |---|---|---|---|---|---|---|---|
-| 3 | -0.0013 | 7.316E-05 | -3.1268E-07 | 4.3765E-10 | -2.3838E-10 | 0 | 0 |
+| 3 | -0.0013 | 7.316E-05 | -3.1268E-07 | 4.3765E-10 | 0 | 0 | 0 |
 | 4 | 0 | 2.09E-05 | -1.7863E-08 | -5.6099E-10 | 7.6797E-12 | -3.7611E-14 | 0 |
 | 5 | 0 | -1.3615E-04 | -6.3938E-07 | 3.2295E-08 | -2.3838E-10 | 0 | 0 |
 | 6 | 0 | 3.142E-05 | -1.2555E-06 | 2.1634E-07 | -1.6669E-08 | 0 | 0 |

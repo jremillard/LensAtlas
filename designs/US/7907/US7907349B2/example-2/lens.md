@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.1 to 48.86
 - f_number: 3.33 to 6.06
-- half_field_deg: not given
+- half_field_deg: 41.01 to 4.32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus equipped
-with same". It has 10 elements and 7 aspheric surfaces. The focal length is 5.1 to 48.86 mm at
-f/3.33 to 6.06. The table gives 3 positions.
+with same". It has 10 elements and 8 aspheric surfaces. The focal length is 5.1 to 48.86 mm at
+f/3.33 to 6.06, with a half field of 41.01 to 4.32 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/3.33 to 6.06. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.1 | 3.33 | not given | 0.3 | 17.01 | 5.89 | 2.71 |
-| 2 | 15.8 | 5.09 | not given | 9.38 | 8.48 | 15.58 | 2.4 |
-| 3 | 48.86 | 6.06 | not given | 18.91 | 1.9 | 20.81 | 3.29 |
+| 1 | 5.1 | 3.33 | 41.01 | 0.3 | 17.01 | 5.89 | 2.71 |
+| 2 | 15.8 | 5.09 | 12.98 | 9.38 | 8.48 | 15.58 | 2.4 |
+| 3 | 48.86 | 6.06 | 4.32 | 18.91 | 1.9 | 20.81 | 3.29 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,12 +76,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | 0 | 1.03539E-05 | -9.5734E-09 | -1.81668E-11 | 5.24064E-14 | 4.54485E-12 |
+| 3 | 0 | 1.03539E-05 | -9.5734E-09 | -1.81668E-11 | 5.24064E-14 | 0 |
 | 4 | 0 | -4.61876E-04 | 8.74262E-06 | -5.44739E-08 | -2.04947E-10 | 4.54485E-12 |
 | 5 | 0 | -5.83876E-04 | -1.71899E-05 | 1.28991E-06 | -7.68821E-08 | 1.14268E-09 |
 | 8 | 0 | -2.78935E-04 | -8.14486E-07 | -3.16386E-07 | 2.10119E-08 | -5.58487E-10 |
 | 10 | 0 | 8.47519E-05 | -3.87995E-06 | 8.96763E-06 | -8.51231E-07 | 5.42333E-08 |
 | 11 | 0 | 1.13953E-03 | 1.31784E-05 | 1.20834E-05 | -8.57713E-07 | 7.70524E-08 |
+| 17 | 0 | -6.75878E-04 | 3.47904E-05 | -3.62323E-06 | 6.43945E-08 | 0 |
 | 18 | 0 | 1.33179E-03 | -1.05913E-04 | 8.70045E-08 | 3.74188E-08 | 0 |
 
 ## Expected results

@@ -1,17 +1,17 @@
-# Zoom lens, 17 elements, 82.4 to 200 mm, f/4.6 to 5.4
+# Zoom lens, 17 elements, 82.4 to 388.2 mm, f/4.6 to 5.8
 
-- lens: US8081390B2/table-1
+- lens: US8081390B2/example-1
 - source: US8081390B2
-- example: Table 1, in text.md
+- example: Example 1, in text.md
 - type: zoom lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 82.4 to 200
-- f_number: 4.6 to 5.4
-- half_field_deg: 0.03
+- focal_length_mm: 82.4 to 388.2
+- f_number: 4.6 to 5.8
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,8 +20,7 @@
 A zoom lens by Nikon Corporation from the patent "Variable magnification optical system, optical
 apparatus provided with the variable magnification optical system and method for manufacturing
 variable magnification optical system". It has 17 elements with spherical surfaces only. The focal
-length is 82.4 to 200 mm at f/4.6 to 5.4, with a half field of 0.03 degrees. The table gives 2
-positions.
+length is 82.4 to 388.2 mm at f/4.6 to 5.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +33,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 19 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d21 | d26 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 82.4 | 4.6 | 0.03 | 3.2 | 23.31 | 6.3 | 39.57 | 28.48 | 42.244757 |
-| 2 | 200 | 5.4 | not given | 43.54 | 13.87 | 15.73 | 28.61 | 17.65 | 63.327437 |
+| 1 | 82.4 | 4.6 | not given | 3.2 | 23.31 | 4.3 | 41.57 | 28.48 | 42.676388 |
+| 2 | 200 | 5.4 | not given | 43.54 | 13.87 | 13.73 | 30.61 | 17.65 | 64.259463 |
+| 3 | 388.2 | 5.8 | not given | 61.23 | 2.1 | 25.5 | 34.46 | 3.98 | 73.573438 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,10 +84,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 82.4 | mm | 0.33 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 42.85 | mm | 0.171 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 200 | mm | 0.8 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 64.63 | mm | 0.259 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 82.4 | mm | 0.33 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 200 | mm | 0.8 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 388.2 | mm | 1.55 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 42.85 | mm | 0.171 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 64.63 | mm | 0.259 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 74.45 | mm | 0.298 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -98,5 +100,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 42.2448),
-  `bf_2` (calculated 63.3274). The patent means something else, or the number was misread.
+- The patent prints the spaces also for two ways to focus on a near object. This file has the values
+  for infinity.
+- **Doubtful values:** `f_3` (calculated 386.14), `bf_1` (42.68), `bf_2` (64.26), `bf_3` (73.57).
+  The second lens group has a focal length of -33.21, printed -33.17. All other groups agree. One
+  number of surfaces 6 to 13 is a little off: with 1.641 instead of 1.64 for the glass of element 6
+  everything fits.

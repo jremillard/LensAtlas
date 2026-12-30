@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 6.27
 - half_field_deg: 80.89
@@ -29,11 +29,11 @@ with a half field of 80.89 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 7.8 from surface 1.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 80.8907 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,8 +50,7 @@ with a half field of 80.89 degrees.
 | 9 | -1.3127 | 0.369 | 1.93429 / 18.9 | element 5 |
 | 10 | -6.3088 | 0.99 | air |  |
 | 11 | infinity | 1.62 | 1.51825 / 64.14 |  |
-| 12 | infinity | 0 | air |  |
-| 13 | infinity | -0.11604 | air | to the image |
+| 12 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,7 +59,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.00001 | mm | 0.006 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 2.059 | mm | 0.00824 | printed | lens table of Embodiment 7 in text.md |
 | ih | image height of the chief ray, magnitude | 80.8907 deg | 1.142 | mm | 0.0228 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
@@ -72,5 +70,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.94098). The
-  patent means something else, or the number was misread.
+- The printed back focus 2.059 (plates counted as thickness / index) is that of the object at 7.8.
+  It agrees with the table: the image falls on the last surface to 0.02 mm. For an object at
+  infinity it lies about 0.11 mm in front of it.

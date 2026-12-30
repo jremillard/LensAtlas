@@ -1,8 +1,8 @@
 # Zoom lens, 20 elements, 25.68 to 340.96 mm, f/3.5 to 5.8
 
-- lens: US7961402B2/embodiment-1-lens-table-6
+- lens: US7961402B2/embodiment-6
 - source: US7961402B2
-- example: Embodiment 1 lens table 6, in text.md
+- example: Embodiment 6, in text.md
 - type: zoom lens
 - elements: 20
 - surfaces: sphere
@@ -90,13 +90,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 25.68 | mm | 0.103 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 39.01 | mm | 0.156 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 30.3 deg, position 1 | 14.24 | mm | 0.285 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| f_2 | focal length | position 2 | 99.89 | mm | 0.4 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 55.48 | mm | 0.222 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| f_3 | focal length | position 3 | 340.96 | mm | 1.36 | printed | lens table of Embodiment 1 lens table 6 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 73.25 | mm | 0.293 | printed | lens table of Embodiment 1 lens table 6 in text.md |
+| f_1 | focal length | position 1 | 25.68 | mm | 0.103 | printed | lens table of Embodiment 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 39.01 | mm | 0.156 | printed | lens table of Embodiment 6 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 30.3 deg, position 1 | 14.24 | mm | 0.285 | printed | lens table of Embodiment 6 in text.md |
+| f_2 | focal length | position 2 | 99.89 | mm | 0.4 | printed | lens table of Embodiment 6 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 55.48 | mm | 0.222 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 340.96 | mm | 1.36 | printed | lens table of Embodiment 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 73.25 | mm | 0.293 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 

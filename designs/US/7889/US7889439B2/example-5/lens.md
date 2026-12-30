@@ -1,17 +1,17 @@
-# Zoom lens, 14 elements, 30 to 65.5 mm, f/4.11 to 4.72
+# Zoom lens, 14 elements, 30 to 107.09 mm, f/4.11 to 5.63
 
-- lens: US7889439B2/table-14
+- lens: US7889439B2/example-5
 - source: US7889439B2
-- example: Table 14, in text.md
+- example: Example 5, in text.md
 - type: zoom lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 30 to 65.5
-- f_number: 4.11 to 4.72
-- half_field_deg: 15.97 to 7.12
+- focal_length_mm: 30 to 107.09
+- f_number: 4.11 to 5.63
+- half_field_deg: 15.97 to 4.395
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, optical device with zoom lens
 system, and method of manufacturing zoom lens system". It has 14 elements with spherical surfaces
-only. The focal length is 30 to 65.5 mm at f/4.11 to 4.72, with a half field of 15.97 to 7.12
-degrees. The table gives 2 positions.
+only. The focal length is 30 to 107.09 mm at f/4.11 to 5.63, with a half field of 15.97 to 4.395
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,6 +40,7 @@ degrees. The table gives 2 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 30 | 4.11 | 15.97 | 2 | 9.6995 | 15.9954 | 0.51072 |
 | 2 | 65.5 | 4.72 | 7.125 | 20.6855 | 5.0515 | 21.4733 | 0.511572 |
+| 3 | 107.09 | 5.63 | 4.395 | 26.3023 | 1.5 | 28.9089 | 0.512224 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,10 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 30 | mm | 0.12 | printed | lens table of Table 14 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5001 | mm | 0.015 | printed | lens table of Table 14 in text.md |
-| f_2 | focal length | position 2 | 65.5 | mm | 0.262 | printed | lens table of Table 14 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.5002 | mm | 0.0328 | printed | lens table of Table 14 in text.md |
+| f_1 | focal length | position 1 | 30 | mm | 0.12 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 65.5 | mm | 0.262 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 107.09 | mm | 0.428 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected: d5 at position 3.** The patent prints 20.3023. This file has 26.3023: only that gives
+  the printed focal length 107.09 and the printed total length 104.52.

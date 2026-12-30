@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.62 to 32.09
 - f_number: 3.83 to 6
-- half_field_deg: not given
+- half_field_deg: 31.34 to 6.765
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olmpus Imaging Corp. from the patent "Zoom lens system and electronic image pickup
 apparatus using the same". It has 8 elements and 5 aspheric surfaces. The focal length is 6.62 to
-32.09 mm at f/3.83 to 6. The table gives 3 positions.
+32.09 mm at f/3.83 to 6, with a half field of 31.34 to 6.765 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ apparatus using the same". It has 8 elements and 5 aspheric surfaces. The focal 
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.62 | 3.83 | not given | 0.88 | 13.63 | 4.27 | 3.21 |
-| 2 | 14.37 | 5.11 | not given | 5.76 | 6.8 | 9.62 | 3.14 |
-| 3 | 32.09 | 6 | not given | 12.75 | 1.53 | 13.3 | 2.98 |
+| 1 | 6.62 | 3.83 | 31.34 | 0.88 | 13.63 | 4.27 | 3.21 |
+| 2 | 14.37 | 5.11 | 14.825 | 5.76 | 6.8 | 9.62 | 3.14 |
+| 3 | 32.09 | 6 | 6.765 | 12.75 | 1.53 | 13.3 | 2.98 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,13 +72,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 5 | 0.089 | 1.80967E-04 | -1.6228E-07 |
-| 6 | -0.296 | -1.8411E-04 | 1.36361E-07 |
-| 10 | -1.073 | -9.79726E-05 | 1.50579E-06 |
-| 11 | 7.693 | 1.32858E-03 | 3.01907E-05 |
-| 15 | -0.001 | 4.02883E-05 | 5.91976E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 0.089 | 1.80967E-04 | -1.6228E-07 | 3.96691E-08 | -7.98836E-10 |
+| 6 | -0.296 | -1.8411E-04 | 1.36361E-07 | 1.68053E-07 | -1.07186E-09 |
+| 10 | -1.073 | -9.79726E-05 | 1.50579E-06 | 0 | 0 |
+| 11 | 7.693 | 1.32858E-03 | 3.01907E-05 | 2.1665E-08 | 6.5441E-11 |
+| 15 | -0.001 | 4.02883E-05 | 5.91976E-06 | -1.61602E-07 | 2.12392E-09 |
 
 ## Expected results
 
@@ -97,3 +97,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 and A10: the text prints four values for the five aspheric surfaces and does not show which one
+  is blank. They are taken for surfaces 5, 6, 11 and 15. The image is about equally sharp with other
+  choices.

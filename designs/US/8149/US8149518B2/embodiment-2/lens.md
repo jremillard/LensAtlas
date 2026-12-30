@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.3 to 930
 - f_number: 1.85 to 4.9
-- half_field_deg: 30.6 to 15.3
+- half_field_deg: 30.6 to 0.34
 - wavelength_um: 0.4358
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 including the same". It has 26 elements and 3 aspheric surfaces. The focal length is 9.3 to 930 mm
-at f/1.85 to 4.9, with a half field of 30.6 to 15.3 degrees. The table gives 3 positions.
+at f/1.85 to 4.9, with a half field of 30.6 to 0.34 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ at f/1.85 to 4.9, with a half field of 30.6 to 15.3 degrees. The table gives 3 p
 | position | focal length | F-number | half field (deg) | d10 | d17 | d26 | d51 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.3 | 1.85 | 30.6 | 2.59 | 251.05 | 3 | 12.001456 |
-| 2 | 351.12 | 1.85 | 15.3 | 160.94 | 41.38 | 54.32 | 11.999443 |
-| 3 | 930 | 4.9 | 15.3 | 170.04 | 2.05 | 84.55 | 11.85389 |
+| 2 | 351.12 | 1.85 | 0.9 | 160.94 | 41.38 | 54.32 | 11.999443 |
+| 3 | 930 | 4.9 | 0.34 | 170.04 | 2.05 | 84.55 | 11.85389 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,6 +100,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 49 | infinity | 33 | 1.60859 / 46.44 |  |
 | 50 | infinity | 13.2 | 1.51633 / 64.15 |  |
 | 51 | infinity | d51 | air | to the image |
+
+Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|

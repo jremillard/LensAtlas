@@ -1,8 +1,8 @@
 # Miniature camera lens, 4 elements, 4.88 mm, f/2.69
 
-- lens: US7889441B2/lens-table-2
+- lens: US7889441B2/example-2
 - source: US7889441B2
-- example: Lens table 2, in text.md
+- example: Example 2, in text.md
 - type: miniature camera lens
 - elements: 4
 - surfaces: sphere, even asphere
@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.08255 behind surface 2, the middle of the space.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.88 | mm | 0.0195 | printed | lens table of Lens table 2 in text.md |
+| f | focal length |  | 4.88 | mm | 0.0195 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

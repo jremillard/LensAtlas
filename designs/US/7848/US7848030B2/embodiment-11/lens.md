@@ -35,13 +35,13 @@ surfaces. The focal length is 5.963 to 17.92 mm at f/2.83 to 3.72. The table giv
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d10 | d11 | d14 | d17 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 5.963 | 2.83 | not given | 12.07 | 1.65 | 1.43 | 5.7 | 7.703111 |
-| 2 | 13.628 | 3.38 | not given | 3.24 | 10.49 | 2.38 | 6.73 | 5.617038 |
-| 3 | 17.92 | 3.72 | not given | 0.8 | 12.92 | 7.19 | 2.99 | 4.467424 |
+| position | focal length | F-number | half field (deg) | d7 | d10 | d11 | d14 | d17 | d21 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 5.963 | 2.83 | not given | 12.07 | 1.65 | 1.43 | 5.7 | 4.24 | 1.34 |
+| 2 | 13.628 | 3.38 | not given | 3.24 | 10.49 | 2.38 | 6.73 | 2.26 | 1.24 |
+| 3 | 17.92 | 3.72 | not given | 0.8 | 12.92 | 7.19 | 2.99 | 1.19 | 1.15 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,8 +64,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 9.026 | 1.6 | 1.816 / 46.62 | element 7 |
 | 14 | 28.27 | d14 | air |  |
 | 15 | 17.528 | 3.5 | 1.43875 / 94.93 | element 8, asphere |
-| 16 | -6.2 | 0.35 | 1.42001 | element 9 |
-| 17 | -7.105 | d17 | air | asphere, to the image |
+| 16 | -6.2 | 0.35 | 1.42001 / 6.55 | element 9 |
+| 17 | -7.105 | d17 | air | asphere |
+| 18 | infinity | 1.44 | 1.54771 / 62.84 |  |
+| 19 | infinity | 0.8 | air |  |
+| 20 | infinity | 0.6 | 1.51633 / 64.14 |  |
+| 21 | infinity | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -93,3 +97,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe number 6.55 of the thin layer behind surface 16 is as printed.

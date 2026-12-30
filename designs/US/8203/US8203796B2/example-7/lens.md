@@ -1,16 +1,16 @@
-# Miniature camera lens, 5 elements, 5.43 mm, f/2.8
+# Miniature camera lens, 5 elements, 5.43 mm, f/2.89
 
 - lens: US8203796B2/example-7
 - source: US8203796B2
 - example: Example 7, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.43
-- f_number: 2.8
+- f_number: 2.89
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image pickup optical system and
 image pickup apparatus using the same". It has 5 elements and 10 aspheric surfaces. The focal length
-is 5.43 mm at f/2.8.
+is 5.43 mm at f/2.89.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ is 5.43 mm at f/2.8.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -59,14 +59,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.154 | 1.46019E-02 | 8.67027E-04 | -1E-03 | 1.78791E-05 |
-| 3 | -5 | 7.8382E-03 | 2.24308E-04 | -1.09538E-04 | 1.78791E-05 |
-| 4 | 3.593 | -1.9396E-02 | 1.2512E-02 | 5.66178E-04 | 1.78791E-05 |
-| 5 | 1.505 | -3.04522E-02 | 1.15182E-02 | 1.85302E-04 | 1.78791E-05 |
-| 6 | 1.351 | -1E-02 | 1.3E-03 | -4.49331E-04 | 1.78791E-05 |
-| 7 | -1.575 | 2.33107E-02 | -5.69157E-03 | -4.49331E-04 | 1.78791E-05 |
-| 8 | -0.869 | 5.99547E-02 | -6.95207E-03 | -4.49331E-04 | 1.78791E-05 |
-| 9 | -1.259 | 1E-02 | 1E-03 | 0 | 1.78791E-05 |
+| 2 | -1.154 | 1.46019E-02 | 8.67027E-04 | -1E-03 | 0 |
+| 3 | -5 | 7.8382E-03 | 2.24308E-04 | -1.09538E-04 | 0 |
+| 4 | 3.593 | -1.9396E-02 | 1.2512E-02 | 5.66178E-04 | 0 |
+| 5 | 1.505 | -3.04522E-02 | 1.15182E-02 | 1.85302E-04 | 0 |
+| 6 | 1.351 | -1E-02 | 1.3E-03 | 0 | 0 |
+| 7 | -1.575 | 2.33107E-02 | -5.69157E-03 | 0 | 0 |
+| 8 | -0.869 | 5.99547E-02 | -6.95207E-03 | -4.49331E-04 | 0 |
+| 9 | -1.259 | 1E-02 | 1E-03 | 0 | 0 |
 | 10 | -0.818 | 4.38227E-02 | -4.00871E-03 | -2.87456E-05 | 1.78791E-05 |
 | 11 | 15 | -8.66144E-03 | 1.01133E-03 | -1.84966E-04 | 5.56796E-06 |
 

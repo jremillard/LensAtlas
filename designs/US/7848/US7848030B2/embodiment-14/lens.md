@@ -35,13 +35,13 @@ surfaces. The focal length is 6.1 to 17.993 mm at f/3.06 to 3.94. The table give
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d10 | d11 | d14 | d17 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 6.1 | 3.06 | not given | 13.91 | 0.46 | 1.34 | 6.23 | 8.805304 |
-| 2 | 13.42 | 3.21 | not given | 3.96 | 12.72 | 2.96 | 4.96 | 5.7801 |
-| 3 | 17.993 | 3.94 | not given | 0.51 | 14.27 | 8.18 | 3.09 | 4.56471 |
+| position | focal length | F-number | half field (deg) | d7 | d10 | d11 | d14 | d17 | d21 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 6.1 | 3.06 | not given | 13.91 | 0.46 | 1.34 | 6.23 | 5.33 | 1.36 |
+| 2 | 13.42 | 3.21 | not given | 3.96 | 12.72 | 2.96 | 4.96 | 2.26 | 1.36 |
+| 3 | 17.993 | 3.94 | not given | 0.51 | 14.27 | 8.18 | 3.09 | 1.09 | 1.36 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,7 +65,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | 17.305 | d14 | air |  |
 | 15 | 25.754 | 5.67 | 1.56907 / 71.31 | element 8, asphere |
 | 16 | -6.2 | 0.35 | 1.65228 / 12.75 | element 9 |
-| 17 | -8.121 | d17 | air | asphere, to the image |
+| 17 | -8.121 | d17 | air | asphere |
+| 18 | infinity | 1.44 | 1.54771 / 62.84 |  |
+| 19 | infinity | 0.8 | air |  |
+| 20 | infinity | 0.6 | 1.51633 / 64.14 |  |
+| 21 | infinity | d21 | air | to the image |
 
 Materials are index / Abbe number.
 

@@ -30,16 +30,16 @@ half field of 30.1 to 2.4 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d22 | d29 | d35 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 25.75 | 3.6 | 30.1 | 1.5 | 34.04 | 10.06 | 2 | 39.16646 |
-| 2 | 100 | 5.1 | 8 | 52.65 | 14.77 | 5.17 | 5.13 | 65.864562 |
-| 3 | 340 | 5.8 | 2.4 | 86.83 | 3 | 1.86 | 2.54 | 77.047155 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d22 | d29 | s14 | d35 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 25.75 | 3.6 | 30.1 | 1.5 | 34.04 | 10.06 | 2 | 33.04 | 39.16646 |
+| 2 | 100 | 5.1 | 8 | 52.65 | 14.77 | 5.17 | 5.13 | 13.77 | 65.864562 |
+| 3 | 340 | 5.8 | 2.4 | 86.83 | 3 | 1.86 | 2.54 | 2 | 77.047155 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,3 +104,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 100.953). The
   patent means something else, or the number was misread.
+- Stop: the text puts it 1.00 in front of surface 15. The column s14 is d14 less 1.00.
+- **Doubtful: d22 at position 2.** The patent prints 5.17, which gives a focal length of 100.95 and
+  a back focus of 65.86 instead of the printed 100.00 and 65.47. With 5.73 both agree.

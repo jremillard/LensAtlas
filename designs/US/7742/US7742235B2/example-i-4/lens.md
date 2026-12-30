@@ -1,25 +1,25 @@
-# Zoom lens, 6 elements, 4.75 to 16.623 mm, f/2.89 to 6.01
+# Zoom lens, 6 elements, 4.75 to 16.6234 mm, f/2.89092 to 6.01488
 
-- lens: US7742235B2/example-i-lens-table-4
+- lens: US7742235B2/example-i-4
 - source: US7742235B2
-- example: Example I lens table 4, in text.md
+- example: Example I-4, in text.md
 - type: zoom lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.75 to 16.623
-- f_number: 2.89 to 6.01
-- half_field_deg: 38.21 to 19.1
+- focal_length_mm: 4.75 to 16.6234
+- f_number: 2.89092 to 6.01488
+- half_field_deg: 38.2071 to 12.0942
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 6 elements and 5 aspheric surfaces. The focal length is 4.75 to 16.623 mm at f/2.89 to 6.01,
-with a half field of 38.21 to 19.1 degrees. The table gives 3 positions.
+It has 6 elements and 5 aspheric surfaces. The focal length is 4.75 to 16.6234 mm at f/2.89092 to
+6.01488, with a half field of 38.2071 to 12.0942 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ with a half field of 38.21 to 19.1 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.75 | 2.89092 | 38.207 | 13.0581 | 2.7747 | 4.0755 | 0.895776 |
-| 2 | 8.7827 | 3.98676 | 19.1035 | 5.7304 | 8.9965 | 2.8996 | 0.868872 |
-| 3 | 16.6234 | 6.01488 | 19.1035 | 1.356 | 18.0063 | 1.1907 | 0.906162 |
+| 1 | 4.75 | 2.89092 | 38.2071 | 13.0581 | 2.7747 | 4.0755 | 0.895776 |
+| 2 | 8.7827 | 3.98676 | 22.4185 | 5.7304 | 8.9965 | 2.8996 | 0.868872 |
+| 3 | 16.6234 | 6.01488 | 12.0942 | 1.356 | 18.0063 | 1.1907 | 0.906162 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,13 +78,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 4.75 | mm | 0.019 | printed | lens table of Example I lens table 4 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.8958 | mm | 0.006 | printed | lens table of Example I lens table 4 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 38.207 deg, position 1 | 3.6 | mm | 0.072 | printed | lens table of Example I lens table 4 in text.md |
-| f_2 | focal length | position 2 | 8.7827 | mm | 0.0351 | printed | lens table of Example I lens table 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.86891 | mm | 0.006 | printed | lens table of Example I lens table 4 in text.md |
-| f_3 | focal length | position 3 | 16.6234 | mm | 0.0665 | printed | lens table of Example I lens table 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.90625 | mm | 0.00831 | printed | lens table of Example I lens table 4 in text.md |
+| f_1 | focal length | position 1 | 4.75 | mm | 0.019 | printed | lens table of Example I-4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.8958 | mm | 0.006 | printed | lens table of Example I-4 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 38.207 deg, position 1 | 3.6 | mm | 0.072 | printed | lens table of Example I-4 in text.md |
+| f_2 | focal length | position 2 | 8.7827 | mm | 0.0351 | printed | lens table of Example I-4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.86891 | mm | 0.006 | printed | lens table of Example I-4 in text.md |
+| f_3 | focal length | position 3 | 16.6234 | mm | 0.0665 | printed | lens table of Example I-4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.90625 | mm | 0.00831 | printed | lens table of Example I-4 in text.md |
 
 ## Printed but not compared
 
