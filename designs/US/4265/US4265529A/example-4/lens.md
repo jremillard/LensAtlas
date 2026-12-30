@@ -1,0 +1,71 @@
+# Viewfinder eyepiece with pentaprism, 2 elements, f = 62.43 mm
+
+- lens: US4265529A/example-4
+- source: US4265529A
+- example: Example 4
+- type: viewfinder
+- elements: 4
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+The eye part of a single-lens reflex camera viewfinder. The picture of the camera lens lies on the
+focusing screen. A condenser lens and the pentaprism follow, then the eyepiece: a positive lens,
+here of acrylic plastic, and a negative meniscus of dense flint glass. From the patent "Camera
+viewfinder".
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at a distance of 0.3 from surface 1.
+- Stop: 15 behind surface 8, calculated.
+- Aperture: not given in the text. The pupil of the eye is about 3 mm wide.
+- Field: not given in the text. The camera is for 35 mm film in the drawing, so object heights up to
+  21 would fill the picture.
+- Image plane: the lens makes a far virtual image for the eye. The last thickness is the paraxial
+  image of the object.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 3.4 | 1.523 / 58.6 | condenser lens |
+| 2 | -78.32 | 0.2 | air |  |
+| 3 | infinity | 75.22 | 1.51633 / 64.1 | pentaprism, unfolded |
+| 4 | infinity | 5.3 | air |  |
+| 5 | 41.026 | 4.4 | 1.493 / 54.2 |  |
+| 6 | -33.635 | 1 | air |  |
+| 7 | -27.925 | 1.2 | 1.7552 / 27.5 |  |
+| 8 | -46.475 | -928.5045 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| eyepiece | focal length of the eyepiece | surfaces 5 to 8 alone | 62.43 | mm | 0.25 | printed | text after the table of Example 4 |
+| diopter | convergence of the light at the eye |  | -1 | 1/m | 0.1 | printed | text after the table of Example 4 |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The object is the focusing screen.
+- Stop: the pupil of the eye. Its place is not printed; 15 mm behind the last surface is a usual
+  distance and only chosen here.
+- From the table the focal length of the eyepiece is 62.43 mm (printed 62.43), and the light leaves
+  with -1.08 dioptres (printed -1.0). The patent prints "Visible Power" and "Visibility" for it.
+- The table was read by an AI from the text of the patent and traced before it was taken.
