@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the diaphragm stands behind the first lens group (surfaces 1 to 11). Its
+  distance is not printed.
 - The aspheric terms alpha_4, alpha_6 and alpha_8 are of 4th, 6th and 8th order; no conic constant
   is printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

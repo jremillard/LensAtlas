@@ -79,6 +79,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The smallest full field is printed twice as 4.9 degrees. The magnifications ask for about 10
+  degrees at that position, as in the other examples (20.1 and 14.3 degrees at about 1), so 9.9 may
+  be meant; the printed value is kept.
 - The table calls the first space D4. It is the variable space D6.
 - The eyepiece has the eye 16 or 17 mm behind it (last row).
 - With the printed numbers the light leaves with -1.1, -1, -0.68 dioptres for a distant object.

@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- half_field_deg: 26
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,7 +31,7 @@ A viewfinder by Ricoh Company, Ltd. from the patent "Finder of real image type".
 - Object at infinity.
 - Stop: surface 19.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Half field: 26 degrees.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
@@ -86,6 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms are printed with two digits only. The light that leaves 2 mm beside the axis
+  differs by 5.6 dioptres from the light at the axis (0.5 mm: 0.1), so a term may be misprinted; no
+  single change is proven.
+- Field: the text says that the half angle of view can be 26 degrees in embodiments 3 and 4.
 - No magnification is printed; the value is calculated. The eye is put 15 mm behind the last
   surface; the text does not give the distance.
 - Letters K, A, B, C and D are the conic constant and the terms of 4th to 10th order; "E4" in the

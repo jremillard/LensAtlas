@@ -90,6 +90,7 @@ Materials are index / Abbe number.
 
 - A_1 and A_2 are the terms of 4th and 6th order; K is the conic constant.
 - At the longest focal length the spherical aberration is larger than in the other examples (1.6 mm
-  at the edge of the opening). A sign or a power of ten of the terms of surface 15 may be
-  misprinted.
+  at the edge of the opening). With the sixth-order term of surface 15 negative (-1.2382 x 10^-7) it
+  is within 0.16 mm there and smaller at the middle position too, so a minus sign may be lost. This
+  is not proven; the printed value is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.

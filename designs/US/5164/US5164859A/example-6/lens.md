@@ -33,7 +33,7 @@ length is 28.92 to 68 mm at f/3.5 to 8.2, with a half field of 37.7 to 17.9 degr
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 1.015 behind surface 9, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -90,6 +90,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the diaphragm between the front part 1F (surfaces 1 to 9) and the plastic lens
+  1R (surfaces 10 and 11) of the first group. Its distance is not printed; the middle of the space
+  is used.
 - The aspheric terms alpha_4, alpha_6 and alpha_8 are of 4th, 6th and 8th order; no conic constant
   is printed.
 - d of surface 2 is printed as 4.21. With 4.11 the three printed focal lengths and the three printed

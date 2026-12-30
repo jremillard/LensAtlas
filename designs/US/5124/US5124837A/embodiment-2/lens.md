@@ -79,6 +79,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms are printed with two digits only. The light that leaves 2 mm beside the axis
+  differs by 5.4 dioptres from the light at the axis (0.5 mm: 0.1), so a term may be misprinted; no
+  single change is proven.
 - No magnification is printed; the value is calculated. The eye is put 15 mm behind the last
   surface; the text does not give the distance.
 - Letters K, A, B, C and D are the conic constant and the terms of 4th to 10th order; "E4" in the
