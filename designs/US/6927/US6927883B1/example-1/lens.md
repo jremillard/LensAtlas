@@ -32,7 +32,7 @@ The table runs from the turning mirror to the drum.
 
 - Object at infinity.
 - Stop: 25 in front of surface 1.
-- F-number: 40.
+- F-number 40 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
 - Image: surface 7, plane.
 
