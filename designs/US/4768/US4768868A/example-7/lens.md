@@ -66,6 +66,6 @@ Materials are index / Abbe number.
 
 - Object: this lens stands behind a camera lens. Its object is the image of that lens, 27.834 behind
   surface 1, so the distance is negative.
-- The patent uses it with its master lens ML4 (focal length 39, F/3.5), which is in the folder
-  master-lens-4.
+- The patent uses it with its master lens ML4 (focal length 39, F/3.5), the lens of US4676607A,
+  embodiment 5, made smaller from a focal length of 100.
 - The table was read by an AI from the text of the patent and traced before it was taken.

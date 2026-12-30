@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 9 | 5.081 | -2.434E-06 | 6.462E-07 |
+| 9 | 5.081 | 2.434E-06 | 6.462E-07 |
 | 13 | -2.521 | -5.677E-05 | 1.319E-07 |
 | 14 | 0.4719 | 2.78E-05 | 8.034E-08 |
 
@@ -88,6 +88,9 @@ Materials are index / Abbe number.
 
 - The radius of surface 4 is printed as 29.39; with 39.39 all three focal lengths follow within 0.1
   %.
+- A4 of surface 9 is printed as -2.434 x 10^-6. The same lens in the patent US6028716A (example 1)
+  has +2.434 x 10^-6, and with it the light meets better at both ends of the zoom range, so that is
+  used.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.018 mm of the axis, after refocusing.
+  within 0.0055 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

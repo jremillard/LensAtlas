@@ -74,8 +74,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 12 | 4.96 | -6.07E-05 | -3.6E-07 | 3.33E-09 |
-| 16 | -2.66 | -1.12E-04 | 1.63E-07 | 0 |
+| 12 | 4.96 | -6.07E-05 | -3.6E-07 | -3.33E-09 |
+| 16 | -2.66 | -1.12E-04 | 1.63E-07 | -1.37E-09 |
 
 ## Expected results
 
@@ -91,8 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- A6 of surface 12 is printed as +3.60 x 10^-7. With the minus sign, as in the sister examples, the
-  light meets eight times better, so that is used.
+- A6 and A8 of surface 12 are printed as +3.60 x 10^-7 and +3.33 x 10^-9. With both negative the
+  light meets ten times better at both ends of the zoom range; the same lens in the patent
+  US6236517B1 (example 3) has both negative. So these are used.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.016 mm of the axis, after refocusing.
+  within 0.0075 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

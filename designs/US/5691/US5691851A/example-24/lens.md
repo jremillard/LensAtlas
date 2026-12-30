@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 | 10 | 4.6 | -1.07E-04 | -8.17E-07 | -1.35E-08 |
 | 11 | 4.71 | -8.41E-05 | -1.4E-07 | -8.96E-09 |
 | 14 | 1.27 | 1.56E-05 | 1.44E-07 | 1.18E-09 |
-| 15 | -2.63 | -1.15E-04 | 2.26E-07 | 0 |
+| 15 | -2.63 | -1.15E-04 | 2.26E-07 | -1.31E-09 |
 
 ## Expected results
 
@@ -97,5 +97,5 @@ Materials are index / Abbe number.
 - The conic constant of surface 11 is printed as -4.71. With +4.71 the light meets twenty times
   better at both ends of the zoom range, so that is used.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.01 mm of the axis, after refocusing.
+  within 0.0081 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.
