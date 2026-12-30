@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements
+# Miniature camera lens, 8 elements, not given mm, f/2
 
 - lens: US11550130B2/embodiment-5
 - source: US11550130B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
+- f_number: 2
 - half_field_deg: 39.99
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A miniature camera lens by Ability Opto-Electronics Technology Co., Ltd. from the patent "Optical
 image capturing module including six lenses of −+−++−, −+++−+, −++++−, −+++−− or +−+−++ refractive
-powers". It has 8 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 2.948 mm, with a half field
-of 39.99 degrees.
+powers". It has 8 elements and 10 aspheric surfaces. The patent prints no focal length; the table
+gives 2.948 mm, with a half field of 39.99 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ of 39.99 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.05 behind surface 7, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.993 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -48,7 +48,7 @@ of 39.99 degrees.
 | 4 | -56.85251541 | 0.648 | 1.584 / 29.89 | element 2, asphere |
 | 5 | -2.233124039 | 0.025 | air | asphere |
 | 6 | 10000 | 2.7 | 1.773 / 49.62 | element 3 |
-| 7 | 10000 | 0.1 | air |  |
+| 7 | 10000 | 0.1 | air | stop |
 | 8 | 39.98145881 | 0.761 | 1.544 / 56.09 | element 4, asphere |
 | 9 | -4.782707354 | -0.13 | air | asphere |
 | 10 | 6.380979398 | 0.8 | 1.515 / 56.55 | element 5, asphere |
@@ -64,16 +64,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | -32.15077 | 2.149395E-02 | -1.444853E-02 | 7.420117E-02 | -1.221903E-01 | 1.185145E-01 | -5.880356E-02 | 1.184292E-02 |
-| 5 | -0.7636205 | 2.766981E-02 | 2.919632E-02 | -6.423816E-02 | 1.04897E-01 | -9.062776E-02 | 4.322191E-02 | -8.363963E-03 |
-| 8 | 0.00000003878958 | 3.788099E-02 | 3.440809E-02 | -5.403236E-02 | 3.743073E-02 | -1.63912E-02 | 4.358374E-03 | -5.327385E-04 |
-| 9 | 7.124443 | -5.745587E-03 | 3.517147E-01 | -4.710817E-01 | 2.871872E-01 | -9.049588E-02 | 1.355124E-02 | -6.567764E-04 |
-| 10 | -1.227356 | -1.919093E-02 | 1.62843E-01 | -2.061262E-01 | 9.931891E-02 | -1.333106E-02 | -3.859533E-03 | 9.971674E-04 |
-| 11 | -55.64471 | -1.008863E-02 | -2.39942E-01 | 5.312531E-01 | -4.972461E-01 | 2.426116E-01 | -6.158163E-02 | 6.537202E-03 |
-| 12 | 7.106907 | -4.663305E-02 | 2.024395E-01 | -1.49063E-01 | 4.726705E-02 | -1.171891E-02 | 2.908081E-03 | -2.247838E-04 |
-| 13 | 5.276954 | -6.102482E-01 | 1.161389E+00 | -1.073806E+00 | 5.600091E-01 | -1.678632E-01 | 2.639784E-02 | -1.562568E-03 |
-| 14 | -0.2049695 | -4.791887E-01 | 1.189609E+00 | -1.191766E+00 | 6.979163E-01 | -2.433602E-01 | 4.668541E-02 | -3.734914E-03 |
-| 15 | -1.4365 | 6.815756E-02 | 1.686681E-03 | 1.331267E-01 | -1.798626E-01 | 1.148025E-01 | -3.714385E-02 | 4.805747E-03 |
+| 4 | -32.15077 | 0.02149395 | -0.01444853 | 0.07420117 | -0.1221903 | 0.1185145 | -0.05880356 | 0.01184292 |
+| 5 | -0.7636205 | 0.02766981 | 0.02919632 | -0.06423816 | 0.104897 | -0.09062776 | 0.04322191 | -0.008363963 |
+| 8 | 3.878958e-08 | 0.03788099 | 0.03440809 | -0.05403236 | 0.03743073 | -0.0163912 | 0.004358374 | -0.0005327385 |
+| 9 | 7.124443 | -0.005745587 | 0.3517147 | -0.4710817 | 0.2871872 | -0.09049588 | 0.01355124 | -0.0006567764 |
+| 10 | -1.227356 | -0.01919093 | 0.162843 | -0.2061262 | 0.09931891 | -0.01333106 | -0.003859533 | 0.0009971674 |
+| 11 | -55.64471 | -0.01008863 | -0.239942 | 0.5312531 | -0.4972461 | 0.2426116 | -0.06158163 | 0.006537202 |
+| 12 | 7.106907 | -0.04663305 | 0.2024395 | -0.149063 | 0.04726705 | -0.01171891 | 0.002908081 | -0.0002247838 |
+| 13 | 5.276954 | -0.6102482 | 1.161389 | -1.073806 | 0.5600091 | -0.1678632 | 0.02639784 | -0.001562568 |
+| 14 | -0.2049695 | -0.4791887 | 1.189609 | -1.191766 | 0.6979163 | -0.2433602 | 0.04668541 | -0.003734914 |
+| 15 | -1.4365 | 0.06815756 | 0.001686681 | 0.1331267 | -0.1798626 | 0.1148025 | -0.03714385 | 0.004805747 |
 
 ## Expected results
 
@@ -87,5 +87,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The table was read by a program and not by a person. The patent prints no focal length for this
+  example. The lens was taken because real rays focus sharply at the image plane that the printed
+  distances give.
 - Focal length: 2.948 mm follows from the table.
+- The patent prints a focal length of 2.761 mm for this embodiment. It does not follow from the
+  table, which gives 2.948 mm, although the printed image distance does. The cause is not known.

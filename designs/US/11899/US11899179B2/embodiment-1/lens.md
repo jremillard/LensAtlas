@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 4.96 mm
+# Wide-angle lens, 6 elements, 4.96 mm, f/2.99
 
 - lens: US11899179B2/embodiment-1
 - source: US11899179B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.96
-- f_number: not given
+- f_number: 2.99
 - half_field_deg: 77.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.96 mm, with a half
-field of 77.4 degrees.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.96 mm at f/2.99, with a
+half field of 77.4 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ field of 77.4 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.54075 behind surface 4, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 1.1251 behind surface 4, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 77.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -60,24 +60,24 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -68.4083 | 1.7627E-03 | -9.0644E-05 | 3.5165E-06 | -9.0132E-08 | 1.4337E-09 | -1.2773E-11 | 4.858E-14 |
-| 2 | -0.9946 | 8.1412E-03 | -1.9946E-03 | 6.4585E-04 | -1.3181E-04 | 1.6069E-05 | -1.0205E-06 | 2.5169E-08 |
-| 3 | 0.6968 | 1.76E-03 | -4.6687E-04 | 9.466E-04 | -4.517E-04 | 1.2086E-04 | -1.6698E-05 | 8.5005E-07 |
-| 4 | -0.0436 | 1.1632E-02 | 2.4285E-03 | -8.859E-04 | 7.9161E-04 | -2.739E-04 | 4.9264E-05 | -4.1661E-06 |
-| 5 | 18.4619 | 1.9177E-03 | 4.9773E-03 | -7.9627E-03 | 8.1292E-03 | -4.6122E-03 | 1.3696E-03 | -1.6596E-04 |
-| 6 | -0.2363 | -1.0095E-02 | 4.1763E-03 | -7.6622E-04 | -2.6665E-06 | 3.1182E-05 | -5.249E-06 | 2.9934E-07 |
-| 7 | 3.1684 | -1.0993E-02 | 4.0573E-03 | -8.6088E-04 | 1.1678E-04 | -9.7971E-06 | 4.6345E-07 | -9.4976E-09 |
-| 8 | -0.6887 | -9.2625E-03 | 1.0127E-03 | 3.6924E-04 | -1.2373E-04 | 1.5009E-05 | -8.4477E-07 | 1.8419E-08 |
-| 9 | -8.9311 | -3.6922E-03 | -2.9472E-04 | 4.0947E-04 | -1.1635E-04 | 1.3627E-05 | -7.6133E-07 | 1.7037E-08 |
-| 10 | 7.7527 | -2.6639E-03 | 8.4083E-04 | -1.6759E-04 | 1.6617E-05 | -9.0559E-07 | 2.6091E-08 | -3.1352E-10 |
-| 11 | -0.6588 | -1.4028E-02 | 1.2744E-03 | -9.8329E-05 | 5.1154E-06 | -1.5882E-07 | 2.6266E-09 | -1.7766E-11 |
-| 12 | -0.547 | -6.9456E-03 | 3.6444E-04 | -1.6159E-05 | 4.455E-07 | -8.0331E-09 | 9.7327E-11 | -6.4787E-13 |
+| 1 | -68.4083 | 0.0017627 | -9.0644e-05 | 3.5165e-06 | -9.0132e-08 | 1.4337e-09 | -1.2773e-11 | 4.858e-14 |
+| 2 | -0.9946 | 0.0081412 | -0.0019946 | 0.00064585 | -0.00013181 | 1.6069e-05 | -1.0205e-06 | 2.5169e-08 |
+| 3 | 0.6968 | 0.00176 | -0.00046687 | 0.0009466 | -0.0004517 | 0.00012086 | -1.6698e-05 | 8.5005e-07 |
+| 4 | -0.1843 | 0.011632 | 0.0024285 | -0.0008859 | 0.00079161 | -0.0002739 | 4.9264e-05 | -4.1661e-06 |
+| 5 | 18.4619 | 0.0019177 | 0.0049773 | -0.0079627 | 0.0081292 | -0.0046122 | 0.0013696 | -0.00016596 |
+| 6 | -0.2363 | -0.010095 | 0.0041763 | -0.00076622 | -2.6665e-06 | 3.1182e-05 | -5.249e-06 | 2.9934e-07 |
+| 7 | 3.1684 | -0.010993 | 0.0040573 | -0.00086088 | 0.00011678 | -9.7971e-06 | 4.6345e-07 | -9.4976e-09 |
+| 8 | -0.6887 | -0.0092625 | 0.0010127 | 0.00036924 | -0.00012373 | 1.5009e-05 | -8.4477e-07 | 1.8419e-08 |
+| 9 | -8.9311 | -0.0036922 | -0.00029472 | 0.00040947 | -0.00011635 | 1.3627e-05 | -7.6133e-07 | 1.7037e-08 |
+| 10 | 7.7527 | -0.0026639 | 0.00084083 | -0.00016759 | 1.6617e-05 | -9.0559e-07 | 2.6091e-08 | -3.1352e-10 |
+| 11 | -0.6588 | -0.014028 | 0.0012744 | -9.8329e-05 | 5.1154e-06 | -1.5882e-07 | 2.6266e-09 | -1.7766e-11 |
+| 12 | -0.547 | -0.0069456 | 0.00036444 | -1.6159e-05 | 4.455e-07 | -8.0331e-09 | 9.7327e-11 | -6.4787e-13 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.96 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 4.96 | mm | 0.033 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -88,5 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 4.932 mm and the patent prints 4.96. The indices are printed with
-  two decimals only, which explains the difference; real rays focus sharply at the printed image
-  plane. The tolerance of the expected value is wide enough for this.
+  two decimals only, which explains the difference: with indices inside this rounding, the same for
+  all lenses of this maker in the collection part, every printed focal length follows within about
+  0.2 %.

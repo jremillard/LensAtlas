@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 1.79 mm
+# Miniature camera lens, 4 elements, 1.79 mm, f/1.13
 
 - lens: US11971521B2/example-4
 - source: US11971521B2
@@ -8,9 +8,9 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.79
-- f_number: not given
+- f_number: 1.13
 - half_field_deg: 41.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system".
-It has 4 elements and 8 aspheric surfaces. The focal length is 1.79 mm, with a half field of 41.5
-degrees.
+It has 4 elements and 8 aspheric surfaces. The focal length is 1.79 mm at f/1.13, with a half field
+of 41.5 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 700 from surface 1.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -55,33 +55,22 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 2 | -18.901 | 1.6515E-01 | -2.8107E+00 | 2.439E+01 | -1.5718E+02 | 6.0625E+02 | -1.4038E+03 | 1.9013E+03 |
-| 3 | -82.2118 | 1.2627E+00 | -1.4353E+01 | 7.9736E+01 | -2.9989E+02 | 7.2373E+02 | -1.0997E+03 | 1.0176E+03 |
-| 4 | -37.2199 | -6.5812E-01 | -5.3763E-01 | 9.4286E+00 | -3.6454E+01 | 7.9305E+01 | -1.0026E+02 | 7.244E+01 |
-| 5 | -4.2255 | -7.7158E-02 | -8.6768E-02 | -2.3077E+00 | 1.728E+01 | -4.3872E+01 | 5.6516E+01 | -4.0207E+01 |
-| 6 | -93.9814 | 1.0596E+00 | -2.134E+00 | 4.2989E+00 | -7.1771E+00 | 8.7584E+00 | -7.3578E+00 | 4.0315E+00 |
-| 7 | -4.4313 | -1.7835E-01 | -4.3507E-01 | 5.1302E+00 | -1.7392E+01 | 3.4367E+01 | -4.1753E+01 | 3.0527E+01 |
-| 8 | -1.9079 | 2.0745E-01 | 1.2863E-01 | -3.9316E+00 | 1.5041E+01 | -3.1115E+01 | 3.7692E+01 | -2.6559E+01 |
-| 9 | -10.4363 | 7.4256E-01 | -1.5947E+00 | 3.3004E+00 | -6.3527E+00 | 8.04E+00 | -6.1614E+00 | 2.7582E+00 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 2 | -1.388E+03 | 4.234E+02 |
-| 3 | -5.2242E+02 | 1.1385E+02 |
-| 4 | -2.773E+01 | 4.3608E+00 |
-| 5 | 1.5088E+01 | -2.3334E+00 |
-| 6 | -1.3011E+00 | 1.8717E-01 |
-| 7 | -1.2352E+01 | 2.1292E+00 |
-| 8 | 1.0046E+01 | -1.5718E+00 |
-| 9 | -6.6056E-01 | 6.488E-02 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | -18.901 | 0.16515 | -2.8107 | 24.39 | -157.18 | 606.25 | -1403.8 | 1901.3 | -1388 | 423.4 |
+| 3 | -82.2118 | 1.2627 | -14.353 | 79.736 | -299.89 | 723.73 | -1099.7 | 1017.6 | -522.42 | 113.85 |
+| 4 | -37.2199 | -0.65812 | -0.53763 | 9.4286 | -36.454 | 79.305 | -100.26 | 72.44 | -27.73 | 4.3608 |
+| 5 | -4.2255 | -0.077158 | -0.086768 | -2.3077 | 17.28 | -43.872 | 56.516 | -40.207 | 15.088 | -2.3334 |
+| 6 | -93.9814 | 1.0596 | -2.134 | 4.2989 | -7.1771 | 8.7584 | -7.3578 | 4.0315 | -1.3011 | 0.18717 |
+| 7 | -4.4313 | -0.17835 | -0.43507 | 5.1302 | -17.392 | 34.367 | -41.753 | 30.527 | -12.352 | 2.1292 |
+| 8 | -1.9079 | 0.20745 | 0.12863 | -3.9316 | 15.041 | -31.115 | 37.692 | -26.559 | 10.046 | -1.5718 |
+| 9 | -10.4363 | 0.74256 | -1.5947 | 3.3004 | -6.3527 | 8.04 | -6.1614 | 2.7582 | -0.66056 | 0.06488 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.79 | mm | 0.04 | printed | lens table of Example 4 in text.md |
+| f | focal length |  | 1.79 | mm | 0.034 | printed | lens table of Example 4 in text.md |
 | f_element1 | focal length of element 1 in air |  | -77.06 | mm | 0.616 | printed | lens table of Example 4 in text.md |
 | f_element2 | focal length of element 2 in air |  | 1.35 | mm | 0.0108 | printed | lens table of Example 4 in text.md |
 | f_element3 | focal length of element 3 in air |  | -2.35 | mm | 0.0188 | printed | lens table of Example 4 in text.md |
@@ -97,5 +86,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Focal length: the table gives 1.82 mm and the patent prints 1.79. The indices are printed with two
-  decimals only, which explains the difference; real rays focus sharply at the printed image plane.
-  The tolerance of the expected value is wide enough for this.
+  decimals only, which explains the difference: with indices inside this rounding, the same for all
+  lenses of this maker in the collection part, every printed focal length follows within about 0.2
+  %.

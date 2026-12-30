@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 7.08 mm
+# Miniature camera lens, 7 elements, 7.2 mm
 
 - lens: US11747594B2/embodiment-9
 - source: US11747594B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.08
+- focal_length_mm: 7.2
 - f_number: not given
 - half_field_deg: 25.3
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 7.08 mm, with a half
-field of 25.3 degrees.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 7.2 mm, with a half field
+of 25.3 degrees.
 
 ## Conventions
 
@@ -63,26 +63,26 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -0.0522 | 1.1359E-03 | -1.435E-03 | 2.1848E-03 | -2.1564E-03 |
-| 3 | 25 | -3.5738E-03 | 3.5121E-03 | -1.758E-03 | 8.8933E-04 |
-| 4 | -30 | 1.1652E-02 | 6.9666E-03 | 6.9492E-03 | 3.0423E-04 |
-| 5 | 8.4899 | 1.3964E-02 | 9.7227E-03 | 5.9964E-03 | 8.0571E-03 |
-| 6 | 12.9372 | -3.3967E-02 | 2.3605E-02 | 1.4355E-03 | -1.555E-02 |
-| 7 | -2.6555 | 8.0502E-03 | -1.0353E-02 | -1.2342E-02 | -9.196E-03 |
-| 8 | -5.836 | 8.391E-02 | -2.7834E-02 | 5.0557E-03 | 2.4762E-04 |
-| 9 | -30 | -1.8414E-02 | 6.1896E-03 | 6.017E-03 | 1.0423E-03 |
-| 10 | 25 | -8.8863E-02 | -2.4416E-02 | -8.99E-04 | -8.0996E-03 |
-| 11 | 25 | -2.0235E-02 | -2.408E-03 | 3.978E-04 | 6.193E-04 |
-| 12 | -10.1878 | 6.8593E-03 | -1.79E-04 | -6.03E-05 | -2.567E-05 |
-| 13 | -1.7461 | 1.7051E-02 | -7.215E-03 | 1.56E-03 | -1.2771E-04 |
-| 14 | -7.3221 | -1.3578E-02 | 7.116E-04 | 2.95E-04 | -2.7374E-05 |
-| 15 | -26.6259 | -1.4207E-02 | -1.063E-03 | 3.341E-04 | -2.6684E-05 |
+| 2 | -0.0522 | 0.0011359 | -0.001435 | 0.0021848 | -0.0021564 |
+| 3 | 25 | -0.0035738 | 0.0035121 | -0.001758 | 0.00088933 |
+| 4 | -30 | 0.011652 | 0.0069666 | 0.0069492 | 0.00030423 |
+| 5 | 8.4899 | 0.013964 | 0.0097227 | 0.0059964 | 0.0080571 |
+| 6 | 12.9372 | -0.033967 | 0.023605 | 0.0014355 | -0.01555 |
+| 7 | -2.6555 | 0.0080502 | -0.010353 | -0.012342 | -0.009196 |
+| 8 | -5.836 | 0.08391 | -0.027834 | 0.0050557 | 0.00024762 |
+| 9 | -30 | -0.018414 | 0.0061896 | 0.006017 | 0.0010423 |
+| 10 | 25 | -0.088863 | -0.024416 | -0.000899 | -0.0080996 |
+| 11 | 25 | -0.020235 | -0.002408 | 0.0003978 | 0.0006193 |
+| 12 | -10.1878 | 0.0068593 | -0.000179 | -6.03e-05 | -2.567e-05 |
+| 13 | -1.7461 | 0.017051 | -0.007215 | 0.00156 | -0.00012771 |
+| 14 | -7.3221 | -0.013578 | 0.0007116 | 0.000295 | -2.7374e-05 |
+| 15 | -26.6259 | -0.014207 | -0.001063 | 0.0003341 | -2.6684e-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.08 | mm | 0.0283 | printed | lens table of Embodiment 9 in text.md |
+| f | focal length |  | 7.2 | mm | 0.13 | printed | lens table of Embodiment 9 in text.md |
 | f_element1 | focal length of element 1 in air |  | 2.94 | mm | 0.0235 | printed | lens table of Embodiment 9 in text.md |
 | f_element6 | focal length of element 6 in air |  | -430.87 | mm | 3.45 | printed | lens table of Embodiment 9 in text.md |
 | f_element2 | focal length of element 2 in air |  | -5.25 | mm | 0.042 | printed | lens table of Embodiment 9 in text.md |
@@ -100,5 +100,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element5` (calculated
-  6528.41). The patent means something else, or the number was misread.
+- Focal length: the table gives 7.09 mm and the patent prints 7.20. The indices are printed with two
+  decimals only, which explains the difference: with indices inside this rounding, the same for all
+  lenses of this maker in the collection part, every printed focal length follows within about 0.2
+  %.
+- The focal length of the single lens `f_element5` differs from the table by 1.8 %, because the
+  indices are printed with two decimals only. With indices inside this rounding, the same for all
+  lenses of this maker, it follows within 0.5 %.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.49 mm
+# Miniature camera lens, 6 elements, 5.49 mm, f/1.85
 
 - lens: US11733487B2/example-3
 - source: US11733487B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.49
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.85
+- half_field_deg: 39.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.49 mm.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.49 mm at f/1.85, with a
+half field of 39.5 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.49 
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,41 +59,26 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.49 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 2 | 0.4202 | -7.1266E-03 | 5.4169E-03 | -2.1395E-02 | 4.1387E-02 | -5.3293E-02 | 4.3453E-02 | -2.1727E-02 |
-| 3 | -27.9565 | -5.7888E-03 | 1.8303E-02 | -6.0324E-02 | 1.2914E-01 | -1.6524E-01 | 1.2763E-01 | -5.8628E-02 |
-| 4 | 0 | -4.4676E-04 | 2.7343E-02 | -5.8195E-02 | 1.2085E-01 | -1.6391E-01 | 1.3575E-01 | -6.6425E-02 |
-| 5 | 3.9026 | 1.4719E-02 | 7.4621E-03 | 8.4759E-02 | -3.4818E-01 | 7.3571E-01 | -9.0367E-01 | 6.4831E-01 |
-| 6 | -60.589 | -8.139E-02 | 1.4393E-01 | -5.8238E-01 | 1.4194E+00 | -2.2174E+00 | 2.1584E+00 | -1.266E+00 |
-| 7 | 14.6488 | -1.0949E-01 | 5.66E-02 | 6.6144E-02 | -3.676E-01 | 6.2685E-01 | -6.0627E-01 | 3.4579E-01 |
-| 8 | -98.3271 | -1.3199E-01 | 6.8469E-02 | 1.4348E-02 | -8.5944E-02 | 9.8705E-02 | -7.4308E-02 | 3.8118E-02 |
-| 9 | 71.911 | -1.0695E-01 | 4.837E-02 | -2.1864E-02 | 2.0757E-02 | -2.3286E-02 | 1.5934E-02 | -5.891E-03 |
-| 10 | -87.6913 | -1.2933E-02 | -2.611E-02 | 2.5522E-02 | -1.4709E-02 | 5.4561E-03 | -1.3621E-03 | 2.1903E-04 |
-| 11 | -38.73 | -5.3344E-02 | 1.9523E-02 | -6.5036E-03 | 4.1093E-03 | -1.9656E-03 | 5.2045E-04 | -7.5893E-05 |
-| 12 | -22.7427 | -2.469E-01 | 1.2152E-01 | -3.4678E-02 | 6.6223E-03 | -8.6021E-04 | 7.4709E-05 | -4.1449E-06 |
-| 13 | -9.6019 | -9.6744E-02 | 3.9917E-02 | -1.0463E-02 | 1.8208E-03 | -2.1459E-04 | 1.6705E-05 | -8.1636E-07 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 2 | 6.0444E-03 | -7.2347E-04 |
-| 3 | 1.4695E-02 | -1.5424E-03 |
-| 4 | 1.7614E-02 | -1.9292E-03 |
-| 5 | -2.5177E-01 | 4.1051E-02 |
-| 6 | 4.0741E-01 | -5.4816E-02 |
-| 7 | -1.0777E-01 | 1.4217E-02 |
-| 8 | -1.1241E-02 | 1.3826E-03 |
-| 9 | 1.1013E-03 | -8.196E-05 |
-| 10 | -1.9861E-05 | 7.564E-07 |
-| 11 | 5.7605E-06 | -1.78E-07 |
-| 12 | 1.3277E-07 | -1.8685E-09 |
-| 13 | 2.2736E-08 | -2.7687E-10 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 0.4202 | -0.0071266 | 0.0054169 | -0.021395 | 0.041387 | -0.053293 | 0.043453 | -0.021727 | 0.0060444 | -0.00072347 |
+| 3 | -27.9565 | -0.0057888 | 0.018303 | -0.060324 | 0.12914 | -0.16524 | 0.12763 | -0.058628 | 0.014695 | -0.0015424 |
+| 4 | 0 | -0.00044676 | 0.027343 | -0.058195 | 0.12085 | -0.16391 | 0.13575 | -0.066425 | 0.017614 | -0.0019292 |
+| 5 | 3.9026 | 0.014719 | 0.0074621 | 0.084759 | -0.34818 | 0.73571 | -0.90367 | 0.64831 | -0.25177 | 0.041051 |
+| 6 | -60.589 | -0.08139 | 0.14393 | -0.58238 | 1.4194 | -2.2174 | 2.1584 | -1.266 | 0.40741 | -0.054816 |
+| 7 | 14.6488 | -0.10949 | 0.0566 | 0.066144 | -0.3676 | 0.62685 | -0.60627 | 0.34579 | -0.10777 | 0.014217 |
+| 8 | -98.3271 | -0.13199 | 0.068469 | 0.014348 | -0.085944 | 0.098705 | -0.074308 | 0.038118 | -0.011241 | 0.0013826 |
+| 9 | 71.911 | -0.10695 | 0.04837 | -0.021864 | 0.020757 | -0.023286 | 0.015934 | -0.005891 | 0.0011013 | -8.196e-05 |
+| 10 | -87.6913 | -0.012933 | -0.02611 | 0.025522 | -0.014709 | 0.0054561 | -0.0013621 | 0.00021903 | -1.9861e-05 | 7.564e-07 |
+| 11 | -38.73 | -0.053344 | 0.019523 | -0.0065036 | 0.0041093 | -0.0019656 | 0.00052045 | -7.5893e-05 | 5.7605e-06 | -1.78e-07 |
+| 12 | -22.7427 | -0.2469 | 0.12152 | -0.034678 | 0.0066223 | -0.00086021 | 7.4709e-05 | -4.1449e-06 | 1.3277e-07 | -1.8685e-09 |
+| 13 | -9.6019 | -0.096744 | 0.039917 | -0.010463 | 0.0018208 | -0.00021459 | 1.6705e-05 | -8.1636e-07 | 2.2736e-08 | -2.7687e-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.49 | mm | 0.17 | printed | lens table of Example 3 in text.md |
+| f | focal length |  | 5.49 | mm | 0.15 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -103,5 +89,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 5.358 mm and the patent prints 5.49. The indices are printed with
-  two decimals only, which explains the difference; real rays focus sharply at the printed image
-  plane. The tolerance of the expected value is wide enough for this.
+  two decimals only, which explains the difference: with indices inside this rounding, the same for
+  all lenses of this maker in the collection part, every printed focal length follows within about
+  0.2 %.

@@ -106,3 +106,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 5.723 mm and the patent prints 5.88. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The aspheric terms go to the 30th order and are printed with five digits. Real rays focus within
+  0.004 mm in the inner 60 % of the pupil; at its edge the rounding of the terms leaves a larger
+  blur.

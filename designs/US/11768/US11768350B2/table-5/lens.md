@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements
+# Miniature camera lens, 4 elements, 9.7 mm, f/2.8
 
 - lens: US11768350B2/table-5
 - source: US11768350B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 9.7
+- f_number: 2.8
+- half_field_deg: 11.66
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system and portable electronic device". It has 4 elements and 8 aspheric surfaces. The patent prints no focal length; the table gives 9.705 mm.
+system and portable electronic device". It has 4 elements and 8 aspheric surfaces. The patent prints
+no focal length; the table gives 9.705 mm.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ system and portable electronic device". It has 4 elements and 8 aspheric surface
 ## System
 
 - Object at infinity.
-- Stop: 0.5663 behind surface 3, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.23095 behind surface 7, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 11.66 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,32 +57,22 @@ system and portable electronic device". It has 4 elements and 8 aspheric surface
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | -0.107 | 1.54E-03 | -8.33E-04 | 2.21E-03 | -3.24E-03 | 2.22E-03 | -7.45E-04 | 8.06E-05 |
-| 5 | 31 | 1.42E-02 | -3.04E-03 | -7.01E-03 | 1.87E-02 | -1.85E-02 | 1.28E-02 | -6.17E-03 |
-| 6 | 99 | -4.37E-02 | 2.44E-02 | -2.28E-03 | 2.48E-04 | 4.71E-04 | -4.27E-04 | -1.42E-04 |
-| 7 | 0.0935 | -8.61E-02 | 5.72E-02 | -7.78E-03 | 5.85E-03 | -1.38E-03 | 2.82E-03 | -6.57E-03 |
-| 8 | 76.2 | 7.89E-05 | -2.08E-03 | 2.72E-02 | -1.67E-02 | 4.39E-03 | 0 | 0 |
-| 9 | 3.19 | 2.07E-02 | -4.2E-03 | -4.99E-03 | 2.26E-02 | -9.48E-03 | -8.56E-03 | 6.59E-03 |
-| 10 | 1.09 | -1.66E-02 | -9.6E-03 | 4.46E-03 | 6.16E-03 | -5.13E-03 | 1.76E-03 | 3.33E-04 |
-| 11 | 2.43 | -3.46E-02 | -5.09E-03 | 1.43E-02 | -2.07E-02 | 1.58E-02 | -4.42E-03 | 2.48E-12 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 4 | 1.55E-05 | -3.59E-06 |
-| 5 | 1.61E-03 | -1.64E-04 |
-| 6 | -2.62E-05 | 3.81E-05 |
-| 7 | 2.79E-03 | 9.36E-14 |
-| 8 | 0 | 0 |
-| 9 | 2.03E-15 | 1.11E-15 |
-| 10 | 0 | 0 |
-| 11 | -2.91E-15 | 1.77E-15 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | -0.107 | 0.00154 | -0.000833 | 0.00221 | -0.00324 | 0.00222 | -0.000745 | 8.06e-05 | 1.55e-05 | -3.59e-06 |
+| 5 | 31 | 0.0142 | -0.00304 | -0.00701 | 0.0187 | -0.0185 | 0.0128 | -0.00617 | 0.00161 | -0.000164 |
+| 6 | 99 | -0.0437 | 0.0244 | -0.00228 | 0.000248 | 0.000471 | -0.000427 | -0.000142 | -2.62e-05 | 3.81e-05 |
+| 7 | 0.0935 | -0.0861 | 0.0572 | -0.00778 | 0.00585 | -0.00138 | 0.00282 | -0.00657 | 0.00279 | 9.36e-14 |
+| 8 | 76.2 | 7.89e-05 | -0.00208 | 0.0272 | -0.0167 | 0.00439 |  |  |  |  |
+| 9 | 3.19 | 0.0207 | -0.0042 | -0.00499 | 0.0226 | -0.00948 | -0.00856 | 0.00659 | 2.03e-15 | 1.11e-15 |
+| 10 | 1.09 | -0.0166 | -0.0096 | 0.00446 | 0.00616 | -0.00513 | 0.00176 | 0.000333 |  |  |
+| 11 | 2.43 | -0.0346 | -0.00509 | 0.0143 | -0.0207 | 0.0158 | -0.00442 | 2.48e-12 | -2.91e-15 | 1.77e-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 9.7 | mm | 0.039 | printed | last thickness of the lens table in text.md |
 | bf | paraxial focus from the last surface of the table |  | 1.07 | mm | 0.19 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -90,5 +81,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 9.705 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus
+  sharply at the image plane that the printed distances give.
+- The patent says only that the stop is between the second and the third lens. The middle of that
+  space is taken.

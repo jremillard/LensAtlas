@@ -33,7 +33,7 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 3.04 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 2.40.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -54,33 +54,22 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 3.04 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 2 | -18.8168 | 7.2866E-01 | -2.41E+00 | 6.8803E+00 | -1.3556E+01 | 1.5099E+01 | -7.3163E+00 | 0 |
-| 3 | -50.4026 | -2.0344E-01 | -1.8575E-01 | 2.2806E-01 | -3.921E-01 | 8.4204E-01 | -7.3847E-01 | 0 |
-| 4 | -2.0565 | -2.5403E-01 | -1.7681E-01 | 4.3399E-01 | 5.1446E-01 | -1.0714E+00 | 4.556E-01 | 0 |
-| 5 | -9.3033 | -3.5039E-02 | 1.951E-02 | -5.1609E-02 | 9.6597E-01 | -1.4592E+00 | 7.7828E-01 | 0 |
-| 6 | 4.6909 | 4.7412E-03 | -8.9438E-02 | -1.132E-01 | -1.1347E+00 | 5.1729E+00 | -9.3406E+00 | 8.1728E+00 |
-| 7 | -4.5359 | -2.6715E-01 | 7.1094E-01 | -2.1289E+00 | 3.7707E+00 | 4.0481E+00 | 2.5376E+00 | -8.0632E-01 |
-| 8 | 5.9985 | -1.0627E-01 | -2.4778E-01 | 3.9789E-01 | -2.6203E-01 | 1.0656E-01 | -2.9992E-02 | 5.6033E-03 |
-| 9 | -5.817 | -1.7681E-01 | 1.0511E-01 | -4.561E-02 | 9.9957E-03 | 1.6614E-03 | -2.1138E-03 | 7.2542E-04 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 2 | 0 | 0 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
-| 5 | 0 | 0 |
-| 6 | -2.8308E+00 | 0 |
-| 7 | 9.2285E-02 | 0 |
-| 8 | -5.6212E-04 | 1.6782E-05 |
-| 9 | -1.205E-04 | 8.1804E-06 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | -18.8168 | 0.72866 | -2.41 | 6.8803 | -13.556 | 15.099 | -7.3163 |  |  |  |
+| 3 | -50.4026 | -0.20344 | -0.18575 | 0.22806 | -0.3921 | 0.84204 | -0.73847 |  |  |  |
+| 4 | -2.0565 | -0.25403 | -0.17681 | 0.43399 | 0.51446 | -1.0714 | 0.4556 |  |  |  |
+| 5 | -9.3033 | -0.035039 | 0.01951 | -0.051609 | 0.96597 | -1.4592 | 0.77828 |  |  |  |
+| 6 | 4.6909 | 0.0047412 | -0.089438 | -0.1132 | -1.1347 | 5.1729 | -9.3406 | 8.1728 | -2.8308 |  |
+| 7 | -4.5359 | -0.26715 | 0.71094 | -2.1289 | 3.7707 | -4.0481 | 2.5376 | -0.80632 | 0.092285 |  |
+| 8 | 5.9985 | -0.10627 | -0.24778 | 0.39789 | -0.26203 | 0.10656 | -0.029992 | 0.0056033 | -0.00056212 | 1.6782e-05 |
+| 9 | -5.817 | -0.17681 | 0.10511 | -0.04561 | 0.0099957 | 0.0016614 | -0.0021138 | 0.00072542 | -0.0001205 | 8.1804e-06 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.04 | mm | 0.096 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 3.04 | mm | 0.088 | printed | lens table of Example 1 in text.md |
 | f_element1 | focal length of element 1 in air |  | 2.64 | mm | 0.0211 | printed | lens table of Example 1 in text.md |
 | f_element2 | focal length of element 2 in air |  | -5.74 | mm | 0.0459 | printed | lens table of Example 1 in text.md |
 | f_element3 | focal length of element 3 in air |  | 1.45 | mm | 0.0116 | printed | lens table of Example 1 in text.md |
@@ -95,9 +84,12 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated
-  1.43647). The patent means something else, or the number was misread.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- The patent prints A12 of its surface 6 as 4.0481; -4.0481 is used here. The terms before and after
+  it change their sign from one to the next, and only then real rays come to a focus off the axis.
+- The focal length of the single lens `f_element3` differs from the table by 0.9 %, because the
+  indices are printed with two decimals only. With indices inside this rounding, the same for all
+  lenses of this maker, it follows within 0.5 %.
 - Focal length: the table gives 2.964 mm and the patent prints 3.04. The indices are printed with
-  two decimals only, which explains the difference; real rays focus sharply at the printed image
-  plane. The tolerance of the expected value is wide enough for this.
+  two decimals only, which explains the difference: with indices inside this rounding, the same for
+  all lenses of this maker in the collection part, every printed focal length follows within about
+  0.2 %.

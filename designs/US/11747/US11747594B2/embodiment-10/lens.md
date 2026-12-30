@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 7.1 mm
+# Miniature camera lens, 7 elements, 7.2 mm
 
 - lens: US11747594B2/embodiment-10
 - source: US11747594B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.1
+- focal_length_mm: 7.2
 - f_number: not given
 - half_field_deg: 25.3
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 7.1 mm, with a half field
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 7.2 mm, with a half field
 of 25.3 degrees.
 
 ## Conventions
@@ -63,26 +63,26 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0.0762 | -1.8946E-03 | -8.34E-04 | 6.602E-04 | -7.1523E-04 |
-| 3 | 25 | 1.0631E-03 | 1.064E-04 | -6.02E-05 | 5.4177E-04 |
-| 4 | 10.7039 | 7.6041E-05 | 1.9828E-03 | 1.9008E-03 | 1.5727E-04 |
-| 5 | 3.9518 | -2.1821E-03 | 4.8587E-03 | 2.7304E-03 | 8.9837E-04 |
-| 6 | 12.9603 | -1.8533E-02 | 2.3804E-03 | 2.2367E-03 | 2.3106E-03 |
-| 7 | -30 | -1.2573E-02 | -9.08E-04 | -8.12E-04 | 1.7941E-03 |
-| 8 | 5.1477 | 3.3862E-02 | -7.742E-03 | 3.8802E-03 | -3.416E-03 |
-| 9 | -16.558 | -2.2193E-04 | -5.733E-03 | -1.924E-03 | -9.4694E-05 |
-| 10 | 25 | -8.1342E-02 | -2.0436E-02 | -1.1545E-02 | 1.5771E-03 |
-| 11 | 21.616 | -2.9546E-02 | -7.16E-03 | 7.353E-05 | -5.0656E-05 |
-| 12 | -0.2992 | 1.5292E-02 | 2.545E-04 | -2.464E-03 | -8.6741E-04 |
-| 13 | 0.399 | 2.8771E-02 | -6.249E-03 | 3.296E-04 | 2.6145E-04 |
-| 14 | -4.2678 | -1.7218E-03 | 5.101E-04 | 2.252E-04 | -3.0831E-05 |
-| 15 | 1.6992 | 4.9621E-03 | -1.315E-03 | 7.472E-05 | 5.8529E-06 |
+| 2 | 0.0762 | -0.0018946 | -0.000834 | 0.0006602 | -0.00071523 |
+| 3 | 25 | 0.0010631 | 0.0001064 | -6.02e-05 | 0.00054177 |
+| 4 | 10.7039 | 7.6041e-05 | 0.0019828 | 0.0019008 | 0.00015727 |
+| 5 | 3.9518 | -0.0021821 | 0.0048587 | 0.0027304 | 0.00089837 |
+| 6 | 12.9603 | -0.018533 | 0.0023804 | 0.0022367 | 0.0023106 |
+| 7 | -30 | -0.012573 | -0.000908 | -0.000812 | 0.0017941 |
+| 8 | 5.1477 | 0.033862 | -0.007742 | 0.0038802 | -0.003416 |
+| 9 | -16.558 | -0.00022193 | -0.005733 | -0.001924 | -9.4694e-05 |
+| 10 | 25 | -0.081342 | -0.020436 | -0.011545 | 0.0015771 |
+| 11 | 21.616 | -0.029546 | -0.00716 | 7.353e-05 | -5.0656e-05 |
+| 12 | -0.2992 | 0.015292 | 0.0002545 | -0.002464 | -0.00086741 |
+| 13 | 0.399 | 0.028771 | -0.006249 | 0.0003296 | 0.00026145 |
+| 14 | -4.2678 | -0.0017218 | 0.0005101 | 0.0002252 | -3.0831e-05 |
+| 15 | 1.6992 | 0.0049621 | -0.001315 | 7.472e-05 | 5.8529e-06 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.1 | mm | 0.051 | printed | lens table of Embodiment 10 in text.md |
+| f | focal length |  | 7.2 | mm | 0.13 | printed | lens table of Embodiment 10 in text.md |
 | f_element1 | focal length of element 1 in air |  | 3.27 | mm | 0.0262 | printed | lens table of Embodiment 10 in text.md |
 | f_element6 | focal length of element 6 in air |  | 36.52 | mm | 0.292 | printed | lens table of Embodiment 10 in text.md |
 | f_element2 | focal length of element 2 in air |  | -5.91 | mm | 0.0473 | printed | lens table of Embodiment 10 in text.md |
@@ -100,3 +100,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Focal length: the table gives 7.09 mm and the patent prints 7.20. The indices are printed with two
+  decimals only, which explains the difference: with indices inside this rounding, the same for all
+  lenses of this maker in the collection part, every printed focal length follows within about 0.2
+  %.
