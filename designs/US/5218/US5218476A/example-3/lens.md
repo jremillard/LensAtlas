@@ -32,7 +32,8 @@ aspheric surfaces. The focal length is 28.9 to 77.5 mm at f/4 to 8.9, with a hal
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: moves with the second lens group (surfaces 7 to 16), inside it or behind it; the place is
+  only drawn. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

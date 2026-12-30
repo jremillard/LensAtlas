@@ -32,7 +32,8 @@ to 15.2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: moves with the second lens group (surfaces 7 to 16), inside it or behind it; the place is
+  only drawn. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

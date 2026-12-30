@@ -32,7 +32,8 @@ and 1 aspheric surface. The focal length is 20.497 to 33.9999 mm at f/2.89, with
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: between surfaces 11 and 12 (text: a diaphragm S between the second and the third lens
+  group), distance not given. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
