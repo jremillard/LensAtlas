@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: camera lens, folded
 - elements: 1
-- surfaces: sphere, off-axis conic, freeform XY polynomial, mirror, tilted and decentered
+- surfaces: sphere, off-axis conic with XY polynomial, freeform XY polynomial, mirror, tilted and decentered
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
