@@ -33,7 +33,7 @@ against color errors. From Minolta.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: see the table.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Wavelengths: 0.5876, 0.6563 and 0.4861 um. The main one is 0.5876 um.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

@@ -62,7 +62,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | gradient | wavelength (um) | N0 | N1 | N2 | N3 | N4 |
 |---|---|---|---|---|---|---|
 | 1 | 0.5876 | 1.71736 | -4.10143E-05 | 1.25167E-07 | 4.07008E-12 | -2.19039E-13 |
-| 1 | 0.4358 | 1.44915 | -3.40663E-05 | -3.75228E-08 | 3.46621E-10 | -4.10301E-13 |
+| 1 | 0.4358 | 1.74915 | -3.40663E-05 | -3.75228E-08 | 3.46621E-10 | -4.10301E-13 |
 
 ## Expected results
 
@@ -79,4 +79,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - Lengths are for a focal length of 100 at the short end, as in the patent.
+- The table prints N0 at 435.8 nm as 1.44915. The glass 1.71736/29.5 has 1.74915 there, as in
+  example 10, so this is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

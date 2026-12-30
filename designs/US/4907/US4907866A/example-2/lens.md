@@ -39,9 +39,9 @@ is scaled to a focal length of 100 at the wide end. From Canon.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 | d21 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 100 | 4.5 | 23 | 61.515 | 15.097 | 3.628 | 76.1984 |
-| 2 | 150 | 4.5 | not given | 21.617 | 8.218 | 18.827 | 103.276 |
-| 3 | 195 | 4.5 | 12.3 | 2.328 | 4.888 | 31.373 | 125.585 |
+| 1 | 100 | 4.5 | 23 | 61.515 | 15.097 | 3.628 | 76.5164 |
+| 2 | 150 | 4.5 | not given | 21.617 | 8.218 | 18.827 | 103.78 |
+| 3 | 195 | 4.5 | 12.3 | 2.328 | 4.888 | 31.373 | 126.287 |
 
 ## Prescription
 
@@ -76,7 +76,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 |---|---|---|---|
 | 1 | 0.5876 | N00 | 1.755 |
 | 1 | 0.5876 | N01 | -2.18362E-02 |
-| 1 | 0.5876 | N02 | -5.31731E-15 |
+| 1 | 0.5876 | N02 | -5.31731E-05 |
 | 1 | 0.4358 | N00 | 1.77296 |
 | 1 | 0.4358 | N01 | -2.27914E-02 |
 | 1 | 0.4358 | N02 | -3.44476E-05 |
@@ -104,4 +104,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 - Surface 22 is a second stop that moves and cuts off stray light.
 - Lengths are for a focal length of 100 at the short end, as in the patent.
 - For the lens graded along the axis the distance counts from its front vertex, as in the patent.
+- The table prints N2 of the first gradient at 587.6 nm as -5.31731 x 10^-15. With it the focal
+  lengths are 0.25 to 0.36 % too short. With 10^-5, the power of the g line, they are right within
+  0.02 %, so this is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

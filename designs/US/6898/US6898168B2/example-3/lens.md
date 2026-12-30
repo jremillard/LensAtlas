@@ -32,7 +32,7 @@ laser. From Konica.
 - Object at infinity.
 - Stop: surface 5, the diaphragm.
 - Aperture: numerical aperture 0.85.
-- Field: not given in the text.
+- Field: image heights up to 0.01.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,4 +70,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints the wavefront error for image heights of 0 and 10 um.
 - The table was read by an AI from the text of the patent and traced before it was taken.

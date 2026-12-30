@@ -70,4 +70,6 @@ The material is the gradient glass of the table below.
 - All lengths are divided by the focal length, as in the patent.
 - The lens is a full ball. The picture lies on its rear face, a sphere around the center of the
   ball, so a flat sensor would not be sharp away from the axis.
+- Stop: the text names a stop S in FIG. 4A, which cuts off stray light, but does not say where it
+  stands.
 - The table was read by an AI from the text of the patent and traced before it was taken.

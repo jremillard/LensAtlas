@@ -33,7 +33,7 @@ correct the color errors. The plane plate at the end stands for the filter. From
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Aperture: see the table.
 - Half field: see the table.
 - Wavelengths: 0.5876, 0.6563 and 0.4861 um. The main one is 0.5876 um.
@@ -97,4 +97,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - The thickness 4.50 of the last plate is printed one line too low, beside surface 11.
+- Stop: the text puts the aperture stop on the object side of the third lens unit, without a
+  distance. So the front surface of that unit is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.
