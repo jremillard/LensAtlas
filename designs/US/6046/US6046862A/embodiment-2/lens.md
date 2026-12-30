@@ -84,7 +84,7 @@ Materials are index / Abbe number.
   are left. The indices are filled in from the glasses that have these Abbe numbers: 1.5168 (64.20),
   1.6968 (55.46), 1.7725 (49.62), 1.84666 (23.78), 1.834 (37.34), 1.72 (50.34). With them both
   printed focal lengths follow within 0.02 percent and the image stays in the same place.
-- The glass of element 7 has the Abbe number 56.12, for which no common glass was found. Its index
+- The glass of element 8 has the Abbe number 56.12, for which no common glass was found. Its index
   of 1.6211 is calculated from the printed focal length of 10.00 mm; the other one, 27.96 mm, and
   the unchanged place of the image confirm it.
 - The table of spaces has lost the values of the middle setting (focal length 16.55 mm) but for d5 =

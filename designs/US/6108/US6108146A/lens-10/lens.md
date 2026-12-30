@@ -64,8 +64,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
 |---|---|---|---|---|---|---|---|---|---|
-| 8 | -1.07394 | 5.5158E-05 | 9.3444E-06 | -6.9206E-07 | 2.4416E-08 | -4.2091E-10 | 2.7688E-12 | 1.2934E-14 | -1.2741E-16 |
-| 9 | -0.23112 | 1.6177E-04 | 3.10329E-06 | -2.2765E-07 | 7.9975E-09 | -1.4109E-10 | 6.14E-13 | 0 | 0 |
+| 8 | -1.07394 | 5.5158E-05 | 9.3444E-06 | -6.9206E-07 | 2.4416E-08 | -4.2091E-10 | 2.7688E-12 | 0 | 0 |
+| 9 | -0.23112 | 1.6177E-04 | 3.10329E-06 | -2.2765E-07 | 7.9975E-09 | -1.4109E-10 | 6.14E-13 | 1.2934E-14 | -1.2741E-16 |
 
 ## Expected results
 
@@ -94,4 +94,7 @@ Materials are index / Abbe number.
 - F-numbers: calculated from the printed diameters of the stop (4.94, 5.46, 6.06, 6.71 and 7.44 mm).
   They are not printed.
 - US6064533A prints the same lens.
+- The terms AJ and AK (A16, A18) stand alone in their lines of the table, without telling the surface.
+  They belong to surface 9: only then is the picture sharp away from the axis. At 30.9 mm and 15 mm
+  from the middle, the rays through the stop then meet within 0.05 mm instead of 7 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
