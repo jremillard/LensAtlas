@@ -19,3 +19,8 @@
 
 - [lens-table-2](lens-table-2/lens.md)
 - [lens-table-3](lens-table-3/lens.md)
+- [lens-table-1](lens-table-1/lens.md)
+- [example-4](example-4/lens.md)
+- [example-5](example-5/lens.md)
+- [example-6](example-6/lens.md)
+- [example-7](example-7/lens.md)
