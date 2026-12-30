@@ -5,7 +5,7 @@
 - example: Table 1, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -33,7 +33,7 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 1.95 mm.
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 2.47.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,8 +56,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -17.9615 | 3.0642E-02 | -7.2951E-03 | 1.2109E-03 | 1.2987E-04 | 8.262E-06 | -2.7182E-07 | 3.1667E-09 |
-| 2 | 6.3792 | 1.1256E-01 | -7.4553E-02 | 1.1962E-01 | 1.1722E-01 | 6.4425E-02 | -1.7817E-02 | 1.8859E-03 |
+| 1 | -17.9615 | 3.0642E-02 | -7.2951E-03 | 1.2109E-03 | -1.2987E-04 | 8.262E-06 | -2.7182E-07 | 3.1667E-09 |
+| 2 | 6.3792 | 1.1256E-01 | -7.4553E-02 | 1.1962E-01 | -1.1722E-01 | 6.4425E-02 | -1.7817E-02 | 1.8859E-03 |
 | 4 | -6.9733 | -9.6298E-02 | 3.2387E-01 | -1.1075E+00 | 2.0286E+00 | -2.1221E+00 | 1.1737E+00 | -2.6935E-01 |
 | 5 | 26.9277 | -1.4363E-01 | 1.1071E-01 | -1.1036E-01 | 7.7104E-02 | -3.4727E-02 | 8.777E-03 | -9.6168E-04 |
 | 6 | -6.612 | 8.599E-03 | -7.0148E-04 | -1.1257E-03 | 5.2453E-04 | -1.1488E-04 | 1.3396E-05 | -6.6236E-07 |
@@ -82,3 +82,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.93578). The
   patent means something else, or the number was misread.
+- Misprint corrected: A10 of surface 1 is -1.2987E-04 here, the patent prints 1.2987E-04; A10 of
+  surface 2 is -1.1722E-01 here, the patent prints 1.1722E-01. As printed, real rays do not come
+  together; with the corrected values they do over most of the field, and the other embodiments have
+  the same sign and size there.

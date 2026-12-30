@@ -1,4 +1,4 @@
-# Miniature camera lens, 10 elements, 5.44 mm
+# Miniature camera lens, 10 elements, 5.44 mm, f/1.3
 
 - lens: US12174348B2/embodiment-1
 - source: US12174348B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.44
-- f_number: not given
+- f_number: 1.3
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.44 mm.
+assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.44 mm at f/1.3.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.44
 
 - Object at infinity.
 - Stop: 0.02 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 4.77.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

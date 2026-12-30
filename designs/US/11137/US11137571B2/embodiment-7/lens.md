@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.61 mm
+# Miniature camera lens, 4 elements, 2.61 mm, f/1.24
 
 - lens: US11137571B2/embodiment-7
 - source: US11137571B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 2.61
-- f_number: not given
+- f_number: 1.24
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly".
-It has 4 elements and 8 aspheric surfaces. The focal length is 2.61 mm.
+It has 4 elements and 8 aspheric surfaces. The focal length is 2.61 mm at f/1.24.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 2.61 mm.
 
 - Object at a distance of 400 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 1.98.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

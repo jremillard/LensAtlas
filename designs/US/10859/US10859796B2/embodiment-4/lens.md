@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.86 mm
+# Miniature camera lens, 6 elements, 3.86 mm, f/1.69
 
 - lens: US10859796B2/embodiment-4
 - source: US10859796B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.86
-- f_number: not given
+- f_number: 1.69
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.86 mm.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.86 mm at f/1.69.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.86 
 
 - Object at infinity.
 - Stop: 0.409 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.05.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

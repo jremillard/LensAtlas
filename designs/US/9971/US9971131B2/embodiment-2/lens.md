@@ -6,13 +6,13 @@
 - type: zoom lens
 - elements: 12
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.49 to 167.49
 - f_number: 3.25 to 7.1
 - half_field_deg: 36.26 to 1.33
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ to 7.1, with a half field of 36.26 to 1.33 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

@@ -1,9 +1,9 @@
-# Telephoto lens, 4 elements, 152.2 mm
+# Telescope objective, 4 elements, 152.2 mm
 
 - lens: US11747601B2/embodiment-1
 - source: US11747601B2
 - example: Embodiment 1, in text.md
-- type: telephoto lens
+- type: telescope objective
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A telephoto lens by ASIA OPTICAL CO., INC. from the patent "Telescope and telescope series". It has
-4 elements with spherical surfaces only. The focal length is 152.2 mm, with a half field of 3.54
+A telescope objective by ASIA OPTICAL CO., INC. from the patent "Telescope and telescope series". It
+has 4 elements with spherical surfaces only. The focal length is 152.2 mm, with a half field of 3.54
 degrees.
 
 ## Conventions
@@ -65,3 +65,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent calls the focal length used here "fo".
+- This is the front of a telescope of 3 to 18 times: the objective and the field lens before the
+  first image plane. The erecting lenses and the eyepiece are not listed. The half field is that of
+  3 times. The printed effective diameter of surface 1 is 50 mm.

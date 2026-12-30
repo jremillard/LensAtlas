@@ -33,7 +33,7 @@ has 3 elements and 6 aspheric surfaces. The focal length is 4.27 mm.
 - Object at a distance of 260 from surface 1.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 1.45.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

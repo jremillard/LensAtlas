@@ -1,4 +1,4 @@
-# Wide-angle lens, 4 elements, 2.14 mm
+# Wide-angle lens, 4 elements, 2.14 mm, f/2.25
 
 - lens: US10962739B2/table-1
 - source: US10962739B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.14
-- f_number: not given
+- f_number: 2.25
 - half_field_deg: 50.23
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly". It has
-4 elements and 8 aspheric surfaces. The focal length is 2.14 mm, with a half field of 50.23 degrees.
+4 elements and 8 aspheric surfaces. The focal length is 2.14 mm at f/2.25, with a half field of
+50.23 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera len
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50.23 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -82,3 +83,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 2.11871). The
   patent means something else, or the number was misread.
+- The patent prints the F-number of this embodiment as 2.2.5. That is a misprint for 2.25, the value
+  of the other embodiments.

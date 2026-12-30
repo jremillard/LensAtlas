@@ -1,4 +1,4 @@
-# Wide-angle lens, 4 elements, 1.73 mm
+# Wide-angle lens, 4 elements, 1.73 mm, f/1.38
 
 - lens: US11269159B2/embodiment-5
 - source: US11269159B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.73
-- f_number: not given
+- f_number: 1.38
 - half_field_deg: 77.6
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
-assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 1.73 mm, with a half field
-of 77.6 degrees.
+assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 1.73 mm at f/1.38, with a
+half field of 77.6 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 77.6 degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 77.6 degrees.
 - Image plane at the printed distance, the last thickness.
 

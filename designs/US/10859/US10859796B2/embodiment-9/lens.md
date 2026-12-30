@@ -1,16 +1,16 @@
-# Miniature camera lens, 6 elements, 3.72 mm
+# Miniature camera lens, 6 elements, 3.72 mm, f/1.68
 
 - lens: US10859796B2/embodiment-9
 - source: US10859796B2
 - example: Embodiment 9, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.72
-- f_number: not given
+- f_number: 1.68
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.72 mm.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.72 mm at f/1.68.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.72 
 
 - Object at infinity.
 - Stop: 0.3458 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 2.9.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 9 | -80 | 1.3842E-01 | -2.6811E-01 | 1.5291E-01 | -4.4325E-02 | 7.5135E-03 | -7.1773E-04 | 2.7922E-05 |
 | 10 | -64.3454 | 1.9802E-01 | -3.5615E-01 | 2.2605E-01 | -7.714E-02 | 1.518E-02 | -1.6042E-03 | 6.9694E-05 |
 | 11 | -38.7425 | -1.9383E-01 | 1.5184E-02 | 5.2852E-02 | -2.7222E-02 | 6.0493E-03 | -6.555E-04 | 2.8332E-05 |
-| 12 | -6.0125 | -1.8885E-01 | 1.2297E-01 | -4.8187E-02 | 1.1149E-01 | -1.5087E-03 | 1.0826E-04 | -3.0459E-06 |
+| 12 | -6.0125 | -1.8885E-01 | 1.2297E-01 | -4.8187E-02 | 1.1149E-02 | -1.5087E-03 | 1.0826E-04 | -3.0459E-06 |
 
 ## Expected results
 
@@ -87,3 +87,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint corrected: A10 of surface 12 is 1.1149E-02 here, the patent prints 0.11149. As printed,
+  real rays do not come together; with the corrected value they do over most of the field, and the
+  other embodiments have the same sign and size there.
