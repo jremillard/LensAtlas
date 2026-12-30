@@ -65,7 +65,7 @@ table gives 3 positions.
 | 17 | -76.828 | 0.117 | air |  |
 | 18 | 17.787 | 5.364 | 1.48749 / 70.44 | element 10 |
 | 19 | -191.752 | 0.1 | air |  |
-| 20 | -1380.472 | 1.305 | 1.84666 | element 11 |
+| 20 | -1380.472 | 1.305 | 1.84666 / 23.82 | element 11 |
 | 21 | 22.105 | d21 | air | asphere |
 | 22 | 13.823 | 2.946 | 1.51742 / 52.15 | element 12 |
 | 23 | -38.168 | 0.1 | air |  |
@@ -74,7 +74,7 @@ table gives 3 positions.
 | 26 | 41.896 | 1.417 | 1.67339 / 29.25 | element 14 |
 | 27 | 183.628 | d27 | air | to the image |
 
-Materials are the refractive index / Abbe number, where printed.
+Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|

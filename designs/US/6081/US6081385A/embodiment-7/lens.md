@@ -16,9 +16,9 @@
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Optical system design and production method". It
-has 4 elements and 5 aspheric surfaces. The focal length is 3.69 to 10.5 mm at f/4.1 to 5.78. The
-table gives 3 positions.
+A zoom lens for a digital camera, by Minolta Co., Ltd. from the patent "Optical system design and
+production method". It has 4 elements and 5 aspheric surfaces. The focal length is 3.69 to 10.5 mm
+at f/4.1 to 5.78. The table gives 3 positions.
 
 ## Conventions
 
@@ -46,7 +46,7 @@ table gives 3 positions.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 46.083 | 0.4 | 1.6228 | element 1, asphere |
+| 1 | 46.083 | 0.4 | 1.6228 / 56.88 | element 1, asphere |
 | 2 | 2.883 | 1.672 | air |  |
 | 3 | 5.884 | 3.868 | 1.84666 / 23.82 | element 2, asphere |
 | 4 | 7.604 | d4 | air | asphere |
@@ -58,7 +58,7 @@ table gives 3 positions.
 | 10 | infinity | 4.2 | 1.54426 / 69.6 | low-pass filter |
 | 11 | infinity | d11 | air | to the image |
 
-Materials are the refractive index / Abbe number, where printed.
+Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
