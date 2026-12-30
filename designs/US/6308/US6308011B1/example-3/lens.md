@@ -33,15 +33,16 @@ f/2.82, with a half field of 32.05 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d17 |
 |---|---|---|---|---|---|---|
 | 1 | 5.31 | 2.82 | 32.05 | 16.32 | 3.13 | 4.028741 |
-| 2 | 12.02 | 2.82 | not given | 4.28 | 12.7 | 4.030653 |
-| 3 | 15.48 | 2.82 | not given | 2.16 | 17.63 | 4.022976 |
+| 2 | 12.02 | not given | not given | 4.28 | 12.7 | 4.030653 |
+| 3 | 15.48 | not given | not given | 2.16 | 17.63 | 4.022976 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the patent prints one F-number, 1:2.82, for the whole zoom range. At the middle and the
+  long end no light would get through the edge of such a wide beam, so the number is taken for the
+  short end only.
