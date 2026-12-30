@@ -30,7 +30,7 @@ field of 9 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

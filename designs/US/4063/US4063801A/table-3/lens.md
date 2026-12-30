@@ -29,7 +29,7 @@ elements. The focal length is 276.06 mm at f/3.5, and 250.8 mm at the setting fo
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.2 degrees.

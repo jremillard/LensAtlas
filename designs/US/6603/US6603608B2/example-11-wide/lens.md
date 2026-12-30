@@ -45,40 +45,41 @@ using the same".
 ## System
 
 - Object at infinity.
-- Stop: surface 15.
+- Stop: surface 16.
 - Entrance pupil diameter 1.15.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 18.31), (0, -18.31), (23.68, 0), (23.68,
   18.31), (23.68, -18.31).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
-- Image: surface 19, plane.
+- Image: surface 20, plane.
 
 ## Prescription
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | XY polynomial | infinity | 5.8516159 | 1.4924 / 57.6 | surface 1 in the patent |
-| 2 | coordinate break |  | 0 |  |  |
-| 3 | XY polynomial | infinity | -12.602609 | mirror | mirror inside the prism, surface 2 in the patent |
-| 4 | coordinate break |  | 0 |  |  |
-| 5 | XY polynomial | infinity | 8.2806937 | mirror | mirror inside the prism, surface 3 in the patent |
-| 6 | coordinate break |  | 0 |  |  |
-| 7 | XY polynomial | infinity | 5.3605416 | air | surface 4 in the patent |
-| 8 | coordinate break |  | 0 |  |  |
-| 9 | sphere | infinity | -5.285581 | mirror | surface 5 in the patent |
-| 10 | coordinate break |  | 0 |  |  |
-| 11 | XY polynomial | infinity | -13.5744276 | 1.4924 / 57.6 | surface 6 in the patent |
-| 12 | coordinate break |  | 0 |  |  |
-| 13 | XY polynomial | infinity | 9.1249802 | mirror | mirror inside the prism, surface 7 in the patent |
-| 14 | coordinate break |  | 0 |  |  |
-| 15 | XY polynomial | infinity | 8.4069936 | mirror | stop, mirror inside the prism, surface 8 in the patent |
-| 16 | coordinate break |  | 0 |  |  |
-| 17 | XY polynomial | infinity | 1.7774483 | air | surface 9 in the patent |
-| 18 | coordinate break |  | 0 |  |  |
-| 19 | sphere | infinity |  |  | image |
+| 1 | coordinate break |  | 0 |  |  |
+| 2 | XY polynomial | infinity | 5.8516159 | 1.4924 / 57.6 | surface 1 in the patent |
+| 3 | coordinate break |  | 0 |  |  |
+| 4 | XY polynomial | infinity | -12.602609 | mirror | mirror inside the prism, surface 2 in the patent |
+| 5 | coordinate break |  | 0 |  |  |
+| 6 | XY polynomial | infinity | 8.2806937 | mirror | mirror inside the prism, surface 3 in the patent |
+| 7 | coordinate break |  | 0 |  |  |
+| 8 | XY polynomial | infinity | 5.3605416 | air | surface 4 in the patent |
+| 9 | coordinate break |  | 0 |  |  |
+| 10 | sphere | infinity | -5.285581 | mirror | surface 5 in the patent |
+| 11 | coordinate break |  | 0 |  |  |
+| 12 | XY polynomial | infinity | -13.5744276 | 1.4924 / 57.6 | surface 6 in the patent |
+| 13 | coordinate break |  | 0 |  |  |
+| 14 | XY polynomial | infinity | 9.1249802 | mirror | mirror inside the prism, surface 7 in the patent |
+| 15 | coordinate break |  | 0 |  |  |
+| 16 | XY polynomial | infinity | 8.4069936 | mirror | stop, mirror inside the prism, surface 8 in the patent |
+| 17 | coordinate break |  | 0 |  |  |
+| 18 | XY polynomial | infinity | 1.7774483 | air | surface 9 in the patent |
+| 19 | coordinate break |  | 0 |  |  |
+| 20 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
-| term | surface 1 | surface 3 | surface 5 | surface 7 | surface 11 | surface 13 | surface 15 | surface 17 |
+| term | surface 2 | surface 4 | surface 6 | surface 8 | surface 12 | surface 14 | surface 16 | surface 18 |
 |---|---|---|---|---|---|---|---|---|
 | K | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | x^2 y^0 | -0.039466 | -0.024607 | -0.0053043 | -0.049315 | -0.033525 | 0.003348 | 0.017254 | -0.12819 |
@@ -88,15 +89,16 @@ Materials are index / Abbe number.
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
-| 2 | 0 | -4.8629406 | 61.62 | 0 | 0 | decenter first |
-| 4 | 0 | 8.5014849 | -19.44 | 0 | 0 | decenter first |
-| 6 | 0 | 11.1525384 | -67.55 | 0 | 0 | decenter first |
-| 8 | 0 | -2.1010458 | 74.47 | 0 | 0 | decenter first |
-| 10 | 0 | 4.3966616 | 90.68 | 0 | 0 | decenter first |
-| 12 | 0 | -8.2720139 | -15.65 | 0 | 0 | decenter first |
-| 14 | 0 | -2.5657624 | -127.34 | 0 | 0 | decenter first |
-| 16 | 0 | -6.3253901 | 20.3 | 0 | 0 | decenter first |
-| 18 | 0 | -0.919553 | -154.65 | 0 | 0 | decenter first |
+| 1 | 0 | 0 | -42.44 | 0 | 0 | decenter first |
+| 3 | 0 | -4.8629406 | 61.62 | 0 | 0 | decenter first |
+| 5 | 0 | 8.5014849 | -19.44 | 0 | 0 | decenter first |
+| 7 | 0 | 11.1525384 | -67.55 | 0 | 0 | decenter first |
+| 9 | 0 | -2.1010458 | 74.47 | 0 | 0 | decenter first |
+| 11 | 0 | 4.3966616 | 90.68 | 0 | 0 | decenter first |
+| 13 | 0 | -8.2720139 | -15.65 | 0 | 0 | decenter first |
+| 15 | 0 | -2.5657624 | -127.34 | 0 | 0 | decenter first |
+| 17 | 0 | -6.3253901 | 20.3 | 0 | 0 | decenter first |
+| 19 | 0 | -0.919553 | -154.65 | 0 | 0 | decenter first |
 
 ## Expected results
 
@@ -119,7 +121,8 @@ Materials are index / Abbe number.
 - The other two zoom settings of this example are in the folders beside this one. The headings
   "wide-angle" and "telephoto" of the list of field angles are exchanged in the text; the field
   angles used here fit the focal lengths.
-- The stop is the mirror face 8 in the patent, inside the second prism. Surface 1 is the origin
-  here. The entrance pupil diameter is given for the light in front of the lens.
+- The stop is the mirror face 8 in the patent, inside the second prism. Surface 1 here is
+  only the tilt of the first face by 42.44 degrees (displacement 1 in the patent). The entrance
+  pupil diameter is given for the light in front of the lens.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

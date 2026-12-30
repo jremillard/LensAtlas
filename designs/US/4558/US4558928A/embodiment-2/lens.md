@@ -29,7 +29,7 @@ f/1.8, with a half field of 6.85 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 5.27 behind surface 14, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.85 degrees.

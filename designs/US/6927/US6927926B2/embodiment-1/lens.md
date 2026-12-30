@@ -29,7 +29,7 @@ having the same". It has 12 elements with spherical surfaces only. The focal len
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

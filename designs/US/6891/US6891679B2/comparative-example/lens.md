@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.688 | mm | 0.0148 | printed | Comparative Example in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.646 | mm | 0.0066 | printed | Comparative Example in text.md |
+| bf | paraxial image from the last surface of the table |  | 1.646 | mm | 0.0066 | printed | Comparative Example in text.md |
 
 ## Printed but not compared
 

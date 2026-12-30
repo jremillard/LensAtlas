@@ -31,7 +31,7 @@ lens". It has 14 elements and 3 aspheric surfaces. The focal length is 7.43 to 2
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
