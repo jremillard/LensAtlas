@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 34.31
 - f_number: 1.45
-- half_field_deg: not given
+- half_field_deg: 32.24
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical device and optical apparatus having
-the same". It has 16 elements and 2 aspheric surfaces. The focal length is 34.31 mm at f/1.45.
+the same". It has 16 elements and 2 aspheric surfaces. The focal length is 34.31 mm at f/1.45, with
+a half field of 32.24 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ the same". It has 16 elements and 2 aspheric surfaces. The focal length is 34.31
 - Object at infinity.
 - Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 32.24 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

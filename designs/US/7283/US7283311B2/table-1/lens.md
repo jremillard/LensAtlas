@@ -32,16 +32,16 @@ of 41.8 to 6.1 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 1.1 behind surface 15, as printed in the patent.
+- Stop: behind surface 16, at the distance s16 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d16 | d24 | d30 |
-|---|---|---|---|---|---|---|---|
-| 1 | 16.48 | 3.5 | 41.8 | 2.1 | 25.95 | 4.68 | 39.853228 |
-| 2 | 50 | 5 | 15.6 | 32.8 | 9.85 | 2.41 | 63.965172 |
-| 3 | 131.27 | 5.8 | 6.1 | 61.87 | 3.06 | 1.49 | 76.492156 |
+| position | focal length | F-number | half field (deg) | d6 | d16 | s16 | d24 | d30 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 16.48 | 3.5 | 41.8 | 2.1 | 25.95 | 24.85 | 4.68 | 39.372 |
+| 2 | 50 | 5 | 15.6 | 32.8 | 9.85 | 8.75 | 2.41 | 63.52 |
+| 3 | 131.27 | 5.8 | 6.1 | 61.87 | 3.06 | 1.96 | 1.49 | 76.064 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | -22.068 | 0.5 | air |  |
 | 27 | 781.528 | 2.3 | 1.60276 / 52.1 | element 16, asphere |
 | 28 | -39.535 | 0 | air |  |
-| 29 | -40.57 | 0 | 1.84617 / 23.9 | element 17 |
+| 29 | -40.57 | 1 | 1.84617 / 23.9 | element 17 |
 | 30 | -580.231 | d30 | air | to the image |
 
 Materials are index / Abbe number.
@@ -110,3 +110,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 39.8532),
   `bf_2` (calculated 63.9652). The patent means something else, or the number was misread.
+- The patent prints the thickness of surface 29, a glass lens, as 0.00. The other three embodiments
+  print 1.00, and with 1.00 the printed fB (39.44, 63.68, 76.29) follows within 0.3 mm. The table
+  has 1.
+- Stop: the patent puts it 1.1 in front of surface 17.

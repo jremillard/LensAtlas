@@ -32,16 +32,16 @@ to 8.5 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 9, at the distance s9 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d15 | d17 | d21 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 5.8 | 2.8 | 39.3 | 0.8 | 20.51 | 4.71 | 2.29 | 0.795201 |
-| 2 | 18 | 4.5 | 13.7 | 13.07 | 8.22 | 14.46 | 1.01 | 0.7886 |
-| 3 | 29 | 4.9 | 8.5 | 18.76 | 2.57 | 17.97 | 2.91 | 0.786981 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | s9 | d15 | d17 | d21 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 5.8 | 2.8 | 39.3 | 0.8 | 20.51 | 19.54 | 4.71 | 2.29 | 0.795201 |
+| 2 | 18 | 4.5 | 13.7 | 13.07 | 8.22 | 7.25 | 14.46 | 1.01 | 0.7886 |
+| 3 | 29 | 4.9 | 8.5 | 18.76 | 2.57 | 1.6 | 17.97 | 2.91 | 0.786981 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +97,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints fB = 0.00 for all positions. The focus lies further behind the last plate, at
+  the distance in the table, so the image plane is not at the plate.
+- Stop: the patent puts it 0.97 in front of surface 10.

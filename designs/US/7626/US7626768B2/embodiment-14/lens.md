@@ -32,7 +32,7 @@ a half field of 35.77 to 13.6 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,14 +72,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 1.0157E-03 | -2.4113E-05 | 3.68148E-07 | -5.16203E-10 |
-| 2 | 0 | 1.05848E-03 | -1.21429E-05 | -2.28661E-07 | 1.0121E-08 |
-| 9 | 0 | -8.7138E-04 | -4.11912E-05 | -2.00496E-06 | -8.00461E-08 |
-| 10 | 0 | -4.73025E-04 | -4.68723E-05 | -1.46586E-06 | -1.85909E-08 |
-| 15 | 0 | -8.22096E-03 | 1.04367E-04 | 9.03387E-06 | -9.34746E-07 |
-| 16 | 0 | -6.40932E-03 | 3.0487E-04 | -9.58281E-06 | 2.27246E-07 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 1.0157E-03 | -2.4113E-05 | 3.68148E-07 | -5.16203E-10 | -2.5529E-12 |
+| 2 | 0 | 1.05848E-03 | -1.21429E-05 | -2.28661E-07 | 1.0121E-08 | 2.10694E-10 |
+| 9 | 0 | -8.7138E-04 | -4.11912E-05 | -2.00496E-06 | -8.00461E-08 | 0 |
+| 10 | 0 | -4.73025E-04 | -4.68723E-05 | -1.46586E-06 | -1.85909E-08 | 0 |
+| 15 | 0 | -8.22096E-03 | 1.04367E-04 | 9.03387E-06 | -9.34746E-07 | 5.9347E-08 |
+| 16 | 0 | -6.40932E-03 | 3.0487E-04 | -9.58281E-06 | 2.27246E-07 | -1.47484E-09 |
 
 ## Expected results
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the fourth lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 7, the front of that element.

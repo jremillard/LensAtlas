@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.77 to 14.94 mm, f/2.8 to 4.05
+# Zoom lens, 7 elements, 6.77 to 32.91 mm, f/2.8 to 6.11
 
 - lens: US7423813B2/example-2
 - source: US7423813B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.77 to 14.94
-- f_number: 2.8 to 4.05
-- half_field_deg: 30.71 to 14.02
+- focal_length_mm: 6.77 to 32.91
+- f_number: 2.8 to 6.11
+- half_field_deg: 30.71 to 6.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and image pickup apparatus
-including the same". It has 7 elements and 5 aspheric surfaces. The focal length is 6.77 to 14.94 mm
-at f/2.8 to 4.05. The table gives 2 positions.
+including the same". It has 7 elements and 5 aspheric surfaces. The focal length is 6.77 to 32.91 mm
+at f/2.8 to 6.11, with a half field of 30.71 to 6.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,6 +41,7 @@ at f/2.8 to 4.05. The table gives 2 positions.
 |---|---|---|---|---|---|---|---|
 | 1 | 6.77 | 2.8 | 30.71 | 1 | 14.22 | 4.38 | 2.04 |
 | 2 | 14.94 | 4.05 | 14.02 | 4.21 | 5.51 | 4.45 | 5.97 |
+| 3 | 32.91 | 6.11 | 6.5 | 8.28 | 0.7 | 4.5 | 12.44 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.77 | mm | 0.0271 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 14.94 | mm | 0.0598 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 32.91 | mm | 0.224 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.

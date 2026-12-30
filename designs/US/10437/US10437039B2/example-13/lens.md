@@ -1,4 +1,4 @@
-# Camera lens, 5 elements
+# Camera lens, 5 elements, f/3.049
 
 - lens: US10437039B2/example-13
 - source: US10437039B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: not given
-- f_number: not given
+- f_number: 3.049
 - half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by OLYMPUS CORPORATION from the patent "Image-acquisition apparatus". It has 5
-elements with spherical surfaces only. The patent prints no focal length; the table gives 0.637 mm.
+elements with spherical surfaces only. The patent prints no focal length; the table gives 0.637 mm
+at f/3.049.
 
 ## Conventions
 
@@ -29,8 +30,8 @@ elements with spherical surfaces only. The patent prints no focal length; the ta
 ## System
 
 - Object at a distance of 12.7 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -61,7 +62,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 0.437 | mm | 0.013 | printed | last thickness of the lens table in text.md |
+| bf | paraxial image distance from the last surface of the table | object at 12.7 mm | 0.437 | mm | 0.013 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 
@@ -71,3 +72,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 0.637 mm follows from the table.
+- The f-number is from Table 1 of the patent. The focal lengths of the two groups there, -0.752 mm
+  and 1.239 mm, and their ratios to the focal length agree with the table.

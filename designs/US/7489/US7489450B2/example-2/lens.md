@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.32 to 15.31
 - f_number: 2.57 to 4.05
-- half_field_deg: 72.61
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Photo Imaging, Inc. from the patent "Lens unit and an image-sensing
 apparatus therewith". It has 10 elements and 5 aspheric surfaces. The focal length is 5.32 to 15.31
-mm at f/2.57 to 4.05, with a half field of 72.61 degrees. The table gives 3 positions.
+mm at f/2.57 to 4.05. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ mm at f/2.57 to 4.05, with a half field of 72.61 degrees. The table gives 3 posi
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d19 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.32 | 2.57 | 72.615 | 0.705 | 15.694 | 1.012 | 1.193463 |
+| 1 | 5.32 | 2.57 | not given | 0.705 | 15.694 | 1.012 | 1.193463 |
 | 2 | 9.3 | 3.24 | not given | 2.674 | 7.284 | 8.099 | 1.196685 |
 | 3 | 15.31 | 4.05 | not given | 5.02 | 2.389 | 16.776 | 1.201838 |
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.101 to 60.996
 - f_number: 2.88 to 4.77
-- half_field_deg: 60.67 to 6.7
+- half_field_deg: 30.336 to 3.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 equipped with the same". It has 10 elements and one aspheric surface. The focal length is 6.101 to
-60.996 mm at f/2.88 to 4.77, with a half field of 60.67 to 6.7 degrees. The table gives 3 positions.
+60.996 mm at f/2.88 to 4.77, with a half field of 30.336 to 3.35 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -39,9 +40,9 @@ equipped with the same". It has 10 elements and one aspheric surface. The focal 
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d19 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 6.1005 | 2.87759 | 60.6721 | 0.8 | 13.52229 | 8 | 3.61087 | 8.52896 | 0.496131 |
-| 2 | 7.5637 | 3.23235 | 50.5335 | 1.61547 | 11.61222 | 6.11514 | 5.31518 | 9.01636 | 0.495817 |
-| 3 | 60.9959 | 4.7653 | 6.6992 | 22.1186 | 1.99739 | 1.47215 | 14.98408 | 5.52445 | 0.494477 |
+| 1 | 6.1005 | 2.87759 | 30.33605 | 0.8 | 13.52229 | 8 | 3.61087 | 8.52896 | 0.496131 |
+| 2 | 7.5637 | 3.23235 | 25.26675 | 1.61547 | 11.61222 | 6.11514 | 5.31518 | 9.01636 | 0.495817 |
+| 3 | 60.9959 | 4.7653 | 3.3496 | 22.1186 | 1.99739 | 1.47215 | 14.98408 | 5.52445 | 0.494477 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +86,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.1005 | mm | 0.0244 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 9.68844 | mm | 0.0388 | printed | lens table of Example 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 60.6721 deg, position 1 | 7.14 | mm | 0.143 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 7.5637 | mm | 0.0303 | printed | lens table of Example 1 in text.md |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 10.17585 | mm | 0.0407 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 60.9959 | mm | 0.244 | printed | lens table of Example 1 in text.md |
@@ -100,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints an "angle of view" of 60.6721 degrees and an "image height" of 7.14 mm. Both
+  belong to the whole image, from corner to corner, so the half field is half the printed angle and
+  the image height is about 3.57 mm.

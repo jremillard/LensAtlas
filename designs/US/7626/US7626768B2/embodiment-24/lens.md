@@ -32,7 +32,7 @@ a half field of 36.49 to 14.22 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,14 +70,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 4.83418E-04 | -3.76316E-05 | 1.8065E-06 | -3.87164E-08 |
-| 2 | 0 | 9.08249E-05 | -4.08304E-05 | -1.54844E-07 | 9.31813E-08 |
-| 7 | 0 | -5.88057E-04 | 2.34603E-07 | -2.12783E-07 | 1.84163E-08 |
-| 8 | 0 | 7.26207E-04 | -5.68176E-06 | 2.14998E-07 | 1.28436E-08 |
-| 13 | 0 | -4.43529E-03 | -2.56504E-04 | 3.59018E-05 | -2.61866E-06 |
-| 14 | 0 | -4.41608E-03 | 1.47767E-05 | 3.81834E-06 | -2.85526E-07 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 4.83418E-04 | -3.76316E-05 | 1.8065E-06 | -3.87164E-08 | 3.27232E-10 |
+| 2 | 0 | 9.08249E-05 | -4.08304E-05 | -1.54844E-07 | 9.31813E-08 | -3.03998E-09 |
+| 7 | 0 | -5.88057E-04 | 2.34603E-07 | -2.12783E-07 | 1.84163E-08 | 0 |
+| 8 | 0 | 7.26207E-04 | -5.68176E-06 | 2.14998E-07 | 1.28436E-08 | 0 |
+| 13 | 0 | -4.43529E-03 | -2.56504E-04 | 3.59018E-05 | -2.61866E-06 | 2.56084E-08 |
+| 14 | 0 | -4.41608E-03 | 1.47767E-05 | 3.81834E-06 | -2.85526E-07 | 0 |
 
 ## Expected results
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the fourth lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 7, the front of that element.

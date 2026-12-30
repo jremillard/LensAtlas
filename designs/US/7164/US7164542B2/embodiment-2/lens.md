@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Doubtful: A12 of surface 4 is printed as -5.78120E-06, far larger than its neighbours, and at the
+  long end the image is 0.09 mm wide. Several other values and signs of A6 to A12 make it sharp, so
+  the right one is not known. The table keeps the printed numbers.
