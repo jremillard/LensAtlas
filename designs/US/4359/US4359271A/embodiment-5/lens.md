@@ -19,7 +19,7 @@
 
 A very short lens for compact 35 mm cameras by Olympus. The negative rear lens with two aspheric
 surfaces makes the whole lens shorter than its focal length. It has four elements. The focal length
-is 1 mm at f/4.5.
+is 1 mm at f/4.5, with a half field of 31.7 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ is 1 mm at f/4.5.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.01753 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it stands between the second and the third lens, without a distance.
 - Aspheric terms A, B, C, D are those of the 4th, 6th, 8th and 10th power (formula 7 of the patent
   is an image; the rays on the axis are sharp with this reading).
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,9 +1,9 @@
-# Camera lens, 4 elements, 4.7 mm, f/2.8
+# Miniature camera lens, 4 elements, 4.7 mm, f/2.8
 
 - lens: US7092172B2/embodiment-2
 - source: US7092172B2
 - example: Numerical Data 2 in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass

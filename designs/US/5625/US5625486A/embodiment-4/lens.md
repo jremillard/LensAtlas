@@ -49,7 +49,7 @@ bare eye sees it.
 | 6 | 29.7112 | 4 | 1.58313 / 59.36 | element 4 |
 | 7 | -6.9363 | 0.2 | air | asphere |
 | 8 | 12.9332 | 2.8 | 1.48749 / 70.2 | element 5 |
-| 9 | 5.0355 | 1.25 | air |  |
+| 9 | 15.0355 | 1.25 | air |  |
 | 10 | infinity | 12.428 | air | intermediate picture, frame |
 | 11 | -9.0117 | 5 | 1.72916 / 54.68 | element 6 |
 | 12 | -9.4143 | 2.5 | air |  |
@@ -62,8 +62,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | -1 | 3.2815E-04 | 4.659E-06 | 1.9283E-08 | 1.3396E-09 |
-| 16 | 2 | 2.6368E-05 | -3.4382E-07 | 6.7396E-09 | -6.4121E-11 |
+| 7 | -0.087 | 3.2815E-04 | 4.659E-06 | 1.9283E-08 | 1.3396E-09 |
+| 16 | 2.2208 | 2.6368E-05 | -3.4382E-07 | 6.7396E-09 | -6.4121E-11 |
 
 ## Expected results
 
@@ -77,7 +77,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Calculated for an object at infinity: magnification 1.391; the light reaches the eye with -51.14
+- The radius of surface 9 is printed as 5.0355; 15.0355 is used, the first digit is lost: with it
+  the magnification is the printed 0.5 and the light reaches the eye with -0.5 diopters, as in
+  embodiments 5 to 8.
+- Calculated for an object at infinity: magnification 0.503; the light reaches the eye with -0.52
   diopters. The picture is upside down in the calculation (minus sign); the prism of the real finder
   turns it upright.
 - The prisms are drawn straight; their mirror surfaces turn the picture upright.

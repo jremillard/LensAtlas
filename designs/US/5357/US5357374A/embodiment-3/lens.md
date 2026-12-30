@@ -16,7 +16,7 @@
 ## Description
 
 A zoom lens of only three plastic lenses for a cheap compact camera, with aspheric surfaces. The
-groups move against each other. The focal length is 29 to 43 mm.
+groups move against each other. The focal length is 29 to 42.97 mm.
 
 ## Conventions
 
@@ -75,6 +75,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Second check: all single misprints of the aspheric table (digit, sign, power of ten) were traced
+  in both positions at f/8; none makes the lens sharp, so more than one number is wrong.
 - The formula of the aspheric surfaces stands in the patent as a picture. The conic constant here is
   K - 1 ("eccentricity" K, 1 for a sphere) as in the other two embodiments.
 - No F-number is printed.

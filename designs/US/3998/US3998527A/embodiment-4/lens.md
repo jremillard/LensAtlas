@@ -30,7 +30,7 @@ whole lens shorter than its focal length. One face of the last lens is aspheric.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.04915 behind surface 3, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 - The printed telephoto ratio, 0.922, is the length from the first surface to the image; the table
   gives 0.9213.
 - The stop lies between the first and the second component (surfaces 3 and 4); the patent does not
-  tell where. The field is 62 degrees or more.
+  tell where, so the middle of the space is used. The field is 62 degrees or more.
 - The patent prints F = 0.8612 x 10^3 without a minus sign. It is negative in the other five
   embodiments, and with the minus sign the picture at 31 degrees is flat like theirs (0.02 instead
   of 0.18 off). Read as negative.

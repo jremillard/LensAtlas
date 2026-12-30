@@ -1,9 +1,9 @@
-# Zoom lens, 4 elements, 35.86 to 36.2 mm, f/2.9
+# Camera lens, 4 elements, 35.86 to 36.2 mm, f/2.9
 
 - lens: US5392082A/embodiment-4
 - source: US5392082A
 - example: Numerical Value Embodiment 4 in text.md
-- type: zoom lens
+- type: camera lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -19,7 +19,7 @@
 
 A photo lens by Canon for a compact camera that also makes cropped "telephoto" pictures. For these
 it widens one air space, and the middle of the picture gets sharper. It has 4 elements. The focal
-length is 36.2 mm at f/2.9.
+length is 35.86 to 36.2 mm at f/2.9, with a half field of 31 to 16.7 degrees.
 
 ## Conventions
 

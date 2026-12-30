@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints an apparent half field of 11.27 degrees, that is the field behind the eyepiece.
 - Calculated for an object at infinity: magnification 0.356; the light reaches the eye with -1.19
   diopters. The picture is upside down in the calculation (minus sign); the prism of the real finder
   turns it upright.

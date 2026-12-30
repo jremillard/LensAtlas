@@ -53,7 +53,7 @@ magnification finder optical system". It has 6 elements and 5 aspheric surfaces 
 | 4 | -8.138 | d4 | air | asphere |
 | 5 | 145.97 | 1.23 | 1.58423 / 30.49 | element 3 |
 | 6 | 11.317 | d6 | air | asphere |
-| 7 | -23.911 | 16.5 | 1.58542 / 55.78 | element 4, asphere |
+| 7 | -23.911 | 16.5 | 1.52542 / 55.78 | element 4, asphere |
 | 8 | infinity | 1 | air |  |
 | 9 | 10.135 | 29.5 | 1.52542 / 55.78 | element 5 |
 | 10 | infinity | 1.39 | air |  |
@@ -83,8 +83,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Calculated for an object at infinity: magnifications 0.393, 0.837, 1.286 in the positions 1 to 3;
-  the light reaches the eye with -2.11 to -1.70 diopters. The picture is upside down in the
+- The index of surface 7 is printed as 1.58542; 1.52542 is used, the index of the same plastic (Abbe
+  number 55.78) at all other surfaces: with it the printed magnifications 0.4 and 1.3 follow exactly
+  and the light leaves the finder with -0.47 to -0.05 diopters, the same as in embodiment 1. As
+  printed it would be -2.1 diopters.
+- Calculated for an object at infinity: magnifications 0.400, 0.850, 1.298 in the positions 1 to 3;
+  the light reaches the eye with -0.47 to -0.05 diopters. The picture is upside down in the
   calculation (minus sign); the prism of the real finder turns it upright.
 - The prisms are drawn straight; the real light path is folded and turns the picture upright.
 - In the patent P = 1 means a sphere at the bottom of the aspheric surface; the conic constant is P
