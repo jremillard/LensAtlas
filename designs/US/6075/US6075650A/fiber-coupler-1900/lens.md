@@ -36,7 +36,7 @@ optical fiber. Both curved faces are thin layers on a flat glass plate.
 ## System
 
 - Object at a distance of 0.075 from surface 1. It is the end face of the laser.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - F-number: not given in the text. No expected value depends on it. Use F/1.5 for drawings.
 - Field: not given in the text.
 - Image: the last surface, plane.
@@ -69,6 +69,8 @@ optical fiber. Both curved faces are thin layers on a flat glass plate.
 
 ## Notes
 
+- The text puts the clear aperture at the last lens surface; its diameter is 1.3 times that of the
+  beam (where the brightness falls to 1/e²).
 - Check with rays near the axis: the light comes together 0.573 mm (y) and 0.561 mm (x) behind the
   lens; printed 0.572. A ray with a sine of 0.35 in y arrives at 6.5 degrees, one with 0.1 in x at
   7.9 degrees.

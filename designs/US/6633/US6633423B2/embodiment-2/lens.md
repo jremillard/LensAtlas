@@ -46,8 +46,8 @@ mirror to the drum.
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | toroid | y: 404.15, x: infinity | 8.77 | 1.5242 | element 1, asphere |
-| 2 | toroid | y: -953.301, x: infinity | 198 | air | diffractive, asphere |
+| 1 | toroid | y: 404.15, x: infinity | 8.77 | 1.5242 | element 1, diffractive, asphere |
+| 2 | toroid | y: -953.301, x: infinity | 198 | air | asphere |
 | 3 | toroid | y: -1000, x: -142.976 | 4 | 1.5242 | element 2, shifted 8 mm across the scan line |
 | 4 | toroid | y: -1000, x: -37.219 | 139.43 | air |  |
 | 5 | sphere | infinity |  |  | image |
@@ -65,9 +65,9 @@ Change of the radius across the scan line:
 |---|---|---|
 | 4 | 6.019e-06 | -2.899e-11 |
 
-Diffractive terms of surface 2, in mm of light path at 0.78 µm:
+Diffractive terms of surface 1, in mm of light path at 0.78 µm:
 
-| term | surface 2 |
+| term | surface 1 |
 |---|---|
 | x^0 y^2 | -0.0005315 |
 | x^0 y^4 | 6.257e-08 |
@@ -87,11 +87,14 @@ Diffractive terms of surface 2, in mm of light path at 0.78 µm:
 
 ## Notes
 
+- The diffraction grating is on the face that looks at the turning mirror, as the text says. There
+  the parallel light comes together 0.2 mm from the printed drum; on the other face it would miss it
+  by 3 mm, and by 24 mm at 27 degrees.
+- Check with real rays: with parallel light on the mirror the beam lands at 48.2, 96.4, 144.6 mm for
+  8, 16 and 24 degrees. The focus along the scan line stays within 6 mm of the drum up to 27
+  degrees.
 - The stop is the turning mirror (polygon), at the printed distance in front of the first lens. The
   light goes straight on here, without the fold, and the scan angle is the field angle.
-- Check with real rays: with parallel light on the mirror the beam lands at 48.0, 96.2, 144.3 mm for
-  8, 16 and 24 degrees. The focus along the scan line stays within 3 mm of the drum and across it
-  (with the light starting as a line on the mirror) within 1.4 mm.
 - In the patent the light meets the mirror 2 degrees out of the plane of the scan, and the long lens
   is moved by 8.00 mm across the scan line so that the slanted beam passes through its middle. The
   table here has the lenses in one line, without both.

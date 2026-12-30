@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- half_field_deg: 42
+- half_field_deg: 37.9
 - wavelength_um: 0.78
 - reading: AI
 
@@ -37,7 +37,7 @@ the turning mirror to the drum.
 - Object at a distance of -1814.4 from surface 1.
 - Stop: 45.6 in front of surface 1.
 - F-number: not given in the text. No expected value depends on it. Use F/50 for drawings.
-- Half field: 42 degrees.
+- Half field: 37.9 degrees.
 - Image: surface 5, plane.
 
 ## Prescription
@@ -77,14 +77,14 @@ Change of the radius across the scan line:
 
 ## Notes
 
+- The half field of 37.9 degrees is calculated from the printed image height of about 108 mm: the
+  beam moves 2.85 mm for each degree.
 - The stop is the turning mirror (polygon), at the printed distance in front of the first lens. The
   light goes straight on here, without the fold, and the scan angle is the field angle.
 - The beam runs together weakly: without the lenses it would come to a point 1860 mm behind the
   mirror along the scan line. Across the scan line it has a line focus on the mirror.
 - Check with real rays: the beam lands at 0.0, 42.7, 85.4, 119.6 mm for 0, 15, 30 and 42 degrees;
   the focus stays within 1.6 mm along the scan line and 2.1 mm across it.
-- The half field of 42 degrees is a choice; the patent prints no scan angle here. It gives a line of
-  239 mm.
 - The lenses are shifted by 0.7 to 0.8 mm along the scan line and tilted a little, to balance the
   turning mirror, whose face moves. That is left out here.
 - Example 2 is a single lens. It is left out: with the printed terms the beam across the scan line

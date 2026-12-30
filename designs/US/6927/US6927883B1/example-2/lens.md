@@ -32,7 +32,7 @@ The table runs from the turning mirror to the drum.
 
 - Object at infinity.
 - Stop: 25 in front of surface 1.
-- F-number: not given in the text. No expected value depends on it. Use F/50 for drawings.
+- F-number: 40.
 - Field: not given in the text.
 - Image: surface 7, plane.
 
@@ -69,6 +69,7 @@ Change of the radius across the scan line:
 
 ## Notes
 
+- The F-number is told in words, "about 40", for the light that reaches the drum.
 - The stop is the turning mirror (polygon), at the printed distance in front of the first lens. The
   light goes straight on here, without the fold, and the scan angle is the field angle.
 - Check with real rays: the beam lands at 48.2, 96.6, 145.1 mm for 8, 16 and 24 degrees; the focus
