@@ -26,3 +26,8 @@
 - [embodiment-6](embodiment-6/lens.md)
 - [embodiment-12](embodiment-12/lens.md)
 - [embodiment-13](embodiment-13/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
+- [embodiment-5](embodiment-5/lens.md)
+- [embodiment-7](embodiment-7/lens.md)
+- [embodiment-8](embodiment-8/lens.md)
+- [embodiment-9](embodiment-9/lens.md)

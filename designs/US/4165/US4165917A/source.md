@@ -19,3 +19,10 @@
 
 - [embodiment-5](embodiment-5/lens.md)
 - [embodiment-6](embodiment-6/lens.md)
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-4](embodiment-4/lens.md)
+- [embodiment-1-relay](embodiment-1-relay/lens.md)
+- [embodiment-3-relay](embodiment-3-relay/lens.md)
+- [embodiment-4-relay](embodiment-4-relay/lens.md)
+- [embodiment-5-relay](embodiment-5-relay/lens.md)
+- [embodiment-6-relay](embodiment-6-relay/lens.md)

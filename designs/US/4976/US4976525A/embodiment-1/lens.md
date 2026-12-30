@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 3 | 0.0026903 | 2.38347E-07 | -9.12015E-11 | 5.46568E-14 | -3.68011E-18 |
 | 4 | 0.0194803 | -1.4612E-07 | -5.43556E-12 | 9.5048E-15 | 1.27981E-18 |
 | 11 | -0.0135108 | 8.36018E-07 | -9.6864E-11 | 3.42831E-13 | -2.38327E-16 |
-| 12 | -0.00758191 | 9.41042E-07 | 5E-10 | 1.02137E-12 | -4.45E-16 |
+| 12 | -0.00758191 | 9.41042E-07 | -5E-10 | 1.02137E-12 | -4.45E-16 |
 
 ## Expected results
 
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
   table starts at the screen, so the magnification here is -1/22.7. The object distance and the last
   thickness are calculated from it.
 - Index: The text says that the refractive index is at the e line.
+- The patent prints a2 = 5.0000e-10 for surface 12. The minus sign is probably lost: the other three
+  embodiments print -3.3e-10 to -5.9e-10 at the same place, and with it the blur over the field
+  falls from 0.25 to 0.16.

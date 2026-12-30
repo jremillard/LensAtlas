@@ -39,9 +39,9 @@ the same". It has 14 elements and 2 aspheric surfaces. The focal length is 9.1 t
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d13 | d19 | d26 | d32 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 9.1 | 2.04 | 34 | 1 | 28.505 | 12.56 | 7.123 | 1.517 | 1.302146 |
-| 2 | 18.1 | 2.107 | 17.8 | 18.301 | 11.203 | 10.025 | 6.596 | 4.579 | 1.317177 |
-| 3 | 36 | 2.628 | 9.2 | 27.797 | 1.708 | 1.5 | 9.873 | 9.828 | 1.358874 |
+| 1 | 9.1 | 2.04 | 34 | 1 | 28.505 | 12.56 | 7.123 | 1.517 | 1.28975 |
+| 2 | 18.1 | 2.107 | 17.8 | 18.301 | 11.203 | 10.025 | 6.596 | 4.579 | 1.290317 |
+| 3 | 36 | 2.628 | 9.2 | 27.797 | 1.708 | 1.5 | 9.873 | 9.828 | 1.2899 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 55.6725 | 1.9 | 1.7725 / 49.6 | element 4 |
 | 7 | 12.4573 | 8.188 | air |  |
 | 8 | -59.8148 | 1.3 | 1.48749 / 70.21 | element 5 |
-| 9 | 15.09 | 4.1 | 1.80518 / 25.42 | element 6 |
+| 9 | 15.009 | 4.1 | 1.80518 / 25.42 | element 6 |
 | 10 | 60.0263 | 1.9444 | air |  |
 | 11 | -43.8555 | 1.4328 | 1.84666 / 23.78 | element 7 |
 | 12 | -73.9217 | d12 | air |  |
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints r9 = 15.09. US6414799B1 prints the same lens with 15.009, and only that gives all
+  three focal lengths (9.100, 18.100 and 36.000) and the printed image distance of 1.290.
