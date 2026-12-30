@@ -29,15 +29,15 @@ two places. In both the picture is sharp, but its size and with it the field of 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 5.
 - Numerical aperture at the object 0.008.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | object distance | d12 | d18 |
-|---|---|---|---|
-| 1 | 10 | 4 | 3.4 |
-| 2 | 10 | 3.4 | 4 |
-| 3 | 20.11 | 4.4 | 3.1 |
-| 4 | 5.37 | 3.4 | 4.1 |
+| position | object distance | half field (deg) | d12 | d18 |
+|---|---|---|---|---|
+| 1 | 10 | 52.36 | 4 | 3.4 |
+| 2 | 10 | 38.23 | 3.4 | 4 |
+| 3 | 20.11 | 64.63 | 4.4 | 3.1 |
+| 4 | 5.37 | 37.14 | 3.4 | 4.1 |
 
 ## Prescription
 

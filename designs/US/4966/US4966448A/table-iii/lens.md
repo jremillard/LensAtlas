@@ -29,7 +29,7 @@ micrometers.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.

@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - magnification: 1
+- numerical_aperture: 0.05
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,7 +30,7 @@ Rows of such pairs side by side cover the width of the page over a very short di
 
 - Object at a distance of 20 from surface 1.
 - Stop: surface 3.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Numerical aperture at the object 0.05.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -66,3 +67,5 @@ Materials are index / Abbe number.
   50 percent, the table gives 74 percent.
 - Abbe number: not printed in this table. Table II has 56.1 for the same index.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the text says that the lens is stopped down to a cone of about F/10 at the object and
+  the image, so 1 / (2 x 10) = 0.05. The lenses are 2 mm wide.

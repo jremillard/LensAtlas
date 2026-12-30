@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - f_number: 60
+- half_field_deg: 34.38
 - wavelength_um: 0.8
 - reading: AI
 
@@ -33,7 +34,7 @@ harm. The table is scaled to a focal length of 100.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 60 (focal length divided by entrance pupil diameter).
-- Field: not given in the text.
+- Half field: 34.38 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -75,3 +76,6 @@ Materials are index / Abbe number.
 - Space 2 is printed as 117.94. With 17.94 the printed focal lengths (100.0 and 23.23) and both
   image distances are met; with 117.94 they are not. The corrected number is in the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Field: the text gives 0.6 times the focal length as the largest image height. The lens is an
+  f-theta lens (image height = focal length times angle), so the half field is 0.6 radians or 34.38
+  degrees.
