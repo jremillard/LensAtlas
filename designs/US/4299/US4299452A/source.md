@@ -1,0 +1,21 @@
+# Zoom lens having two movable lens groups
+
+- source: US4299452A
+- kind: patent
+- country: US
+- number: 4299452
+- inventor: Keiji Ikemori
+- owner: Canon Kabushiki Kaisha
+- published: 1981-11-10
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4299452)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)

@@ -1,0 +1,21 @@
+# Compact two-group zoom lens
+
+- source: US5991095A
+- kind: patent
+- country: US
+- number: 5991095
+- inventor: Kenichi Sato
+- owner: Fuji Photo Optical Co., Ltd.
+- published: 1999-11-23
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5991095)
+
+## Lenses in this file
+
+- [table-1](table-1/lens.md)
+- [embodiment-1](embodiment-1/lens.md)

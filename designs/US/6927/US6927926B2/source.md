@@ -1,0 +1,20 @@
+# Telephoto lens and telephoto lens apparatus having the same
+
+- source: US6927926B2
+- kind: patent
+- country: US
+- number: 6927926
+- inventor: Takashi Kasahara and others
+- owner: Olympus Corporation
+- published: 2005-08-09
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6927926)
+
+## Lenses in this file
+
+- [embodiment-2](embodiment-2/lens.md)
