@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed focal lengths of element 1 (-12.487), element 3 (97.088) and the eyepiece (18.320) and
+  the printed length of 29.177 from surface 1 to the picture inside follow exactly from the table.
 - Position 1 is wide angle and position 2 is tele. The middle position is left out: two of its
   three spaces are lost in the text of the patent.
 - The angular magnifications of 0.453 and 0.781 are calculated from the table. The patent prints a

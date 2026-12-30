@@ -32,7 +32,7 @@ surfaces. The focal length is 1.7644 mm at f/0.588.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Aperture: numerical aperture 0.85. The beam in front of the lens is 3 mm wide.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table prints the stop as a plane at a distance of 0 in front of surface 1.
 - The table prints the space between the two lenses as 0.96. The text says 0.096. Only 0.096 gives
   the printed focal length and a sharp spot. It is corrected here.
 - One term of surface 1 is printed as "-0.25.7842E-04". It is read as -0.257842E-04.

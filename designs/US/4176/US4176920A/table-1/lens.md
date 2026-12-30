@@ -17,9 +17,9 @@
 
 ## Description
 
-A indirect ophthalmoscopy lens by Canon Kabushiki Kaisha from the patent "Ophthalmoscopic system
-with a wide angle objective lens". It has 2 elements with spherical surfaces only. The focal length
-is 100 mm at f/1, with a half field of 30 degrees.
+An indirect ophthalmoscopy lens by Canon Kabushiki Kaisha from the patent "Ophthalmoscopic system
+with a wide angle objective lens". It has 2 elements. The focal length is 100 mm at f/1, with a half
+field of 30 degrees.
 
 ## Conventions
 
@@ -30,8 +30,7 @@ is 100 mm at f/1, with a half field of 30 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it. It is the pupil of
-  the eye in front of the lens.
+- Stop: 96.05 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,7 +58,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The stop is the pupil of the eye. The text puts it at the center of curvature of surface 1.
 - The last surface is an asphere in the patent, but the text prints no aspheric terms. It stands
   here as a sphere.
-- The focal length calculated from the table is 95.98 mm. The patent prints 100 mm, a rounded value.
+- The focal length calculated from the table is 95.98 mm. The patent prints 100 mm, perhaps because
+  terms of the asphere are missing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

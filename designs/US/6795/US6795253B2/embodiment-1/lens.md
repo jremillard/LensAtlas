@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.42
+- half_field_deg: 32.8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -34,7 +35,7 @@ A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Imaging lens". It
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 32.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -74,6 +75,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Doubtful: as printed the picture is not sharp. On the axis the blur is 0.018 mm for this focal
+  length of 1 mm, and the oblique light misses the picture. Embodiment 2 is sharp to 0.004 mm. At
+  least two aspheric numbers seem to be misprinted, probably the conic constant of surface 1 and a
+  term of surface 6. No single change repairs it, so the numbers stand here as printed.
 - The focal length calculated from the table is 1.004 and not 1.000, as if the indices belonged to a
   slightly shorter wavelength.
 - The printed image distance is 0.05329. It is the best focus and lies 0.0117 behind the paraxial

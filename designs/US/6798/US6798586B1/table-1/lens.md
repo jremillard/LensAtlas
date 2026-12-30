@@ -30,7 +30,7 @@ modeled with three ideal lenses at its middle setting.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 8.5.
 - Image plane: the back of the prism.
 
 ## Prescription
@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The plots of the patent are for f/4 and a square picture of 12 mm, with a half diagonal of 8.5 mm.
 - The ideal lenses stand for the camera lens. They are part of the table of the patent.
 - The paraxial focus of the table lies at the back of the prism, where the patent has the image,
   within 0.078 mm.
