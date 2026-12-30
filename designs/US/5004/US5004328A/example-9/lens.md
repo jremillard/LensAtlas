@@ -28,10 +28,10 @@ same". It has 3 elements with spherical surfaces only. The focal length is 10 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 2. No expected value depends on it.
+- Stop: 3.459 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image: surface 5, sphere with the radius -10.
 
 ## Prescription
 
@@ -40,7 +40,8 @@ same". It has 3 elements with spherical surfaces only. The focal length is 10 mm
 | 1 | 10 | 6.541 | 2.5 / 20 | element 1 |
 | 2 | 3.459 | 6.918 | 2.301 / 31.3 | element 2 |
 | 3 | -3.459 | 6.541 | 2.5 / 20 | element 3 |
-| 4 | -10 | 0.0002113333 | air | to the image |
+| 4 | -10 | 0 | air |  |
+| 5 | -10 |  |  | image |
 
 Materials are index / Abbe number.
 
@@ -49,6 +50,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10 | mm | 0.04 | printed | Example 9 in text.md |
+| bf | paraxial image distance from the last surface |  | 0 | mm | 0.05 | printed | Numerical example 20 in text.md |
 
 ## Printed but not compared
 
@@ -56,8 +58,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Numerical example 20 is the same lens: the image lies on the back of the lens (l = 0).
+- Stop: the text puts the diaphragm on a plane through the centre of the sphere, inside element 2.
 - A sphere of glass inside a shell of another glass, all surfaces with one centre. The radius of the
   sphere is set to 10.
-- The lens has no axis of its own: every direction is treated alike and the image lies on a sphere
-  around the same centre. The image plane here is flat, at the paraxial focus.
+- The lens has no axis of its own: every direction is treated alike. The image lies on a sphere
+  around the same centre with the focal length as its radius, as the patent says, so the image
+  surface is curved here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

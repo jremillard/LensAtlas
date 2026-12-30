@@ -31,7 +31,7 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: 1.5 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d7 | d13 | d15 |
@@ -76,6 +76,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent says that this lens is scaled for a picture diagonal of 11 mm; half of that is
+  used.
 - The patent gives refractive indices and Abbe numbers for the e line (546.1 nm).
 - The lenses are scaled for a picture diagonal of 11 mm.
 - Surfaces 14 and 15 are a plano-convex field lens close to the image. The table prints no distance

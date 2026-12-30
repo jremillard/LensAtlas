@@ -28,9 +28,8 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 15.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Stop: surface 15, diameter 10.53.
+- Field: image heights up to 21.63.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | d6 | d9 | d14 | d15 |
@@ -41,23 +40,23 @@ gives 3 positions.
 
 ## Prescription
 
-| surface | radius | thickness | material | remarks |
-|---|---|---|---|---|
-| 1 | 104.8 | 2 | 1.8061 / 33.3 | element 1 |
-| 2 | 24.03 | 10.33 | air |  |
-| 3 | -39.33 | 2 | 1.834 / 37.3 | element 2 |
-| 4 | -130.03 | 0.1 | air |  |
-| 5 | 176.34 | 5 | 1.80518 / 25.5 | element 3 |
-| 6 | -59.04 | d6 | air |  |
-| 7 | 36.02 | 6.65 | 1.64 / 60.2 | element 4 |
-| 8 | -35.1 | 1.4 | 1.84666 / 23.8 | element 5 |
-| 9 | -63.03 | d9 | air |  |
-| 10 | 18.81 | 6 | 1.48749 / 70.4 | element 6 |
-| 11 | 34.18 | 7.3 | air |  |
-| 12 | -111.03 | 1 | 1.8042 / 46.5 | element 7 |
-| 13 | 10.86 | 3.5 | 1.50137 / 56.3 | element 8 |
-| 14 | -168.92 | d14 | air |  |
-| 15 | infinity | d15 | air | stop, to the image |
+| surface | radius | thickness | material | semi-diameter | remarks |
+|---|---|---|---|---|---|
+| 1 | 104.8 | 2 | 1.8061 / 33.3 | 19.44 | element 1 |
+| 2 | 24.03 | 10.33 | air | 16.59 |  |
+| 3 | -39.33 | 2 | 1.834 / 37.3 | 16.59 | element 2 |
+| 4 | -130.03 | 0.1 | air | 17.395 |  |
+| 5 | 176.34 | 5 | 1.80518 / 25.5 | 17.86 | element 3 |
+| 6 | -59.04 | d6 | air | 17.95 |  |
+| 7 | 36.02 | 6.65 | 1.64 / 60.2 | 13.17 | element 4 |
+| 8 | -35.1 | 1.4 | 1.84666 / 23.8 | 12.975 | element 5 |
+| 9 | -63.03 | d9 | air | 12.83 |  |
+| 10 | 18.81 | 6 | 1.48749 / 70.4 | 9.565 | element 6 |
+| 11 | 34.18 | 7.3 | air | 8.19 |  |
+| 12 | -111.03 | 1 | 1.8042 / 46.5 | 6.315 | element 7 |
+| 13 | 10.86 | 3.5 | 1.50137 / 56.3 | 5.915 | element 8 |
+| 14 | -168.92 | d14 | air | 5.85 |  |
+| 15 | infinity | d15 | air | 5.265 | stop, to the image |
 
 Materials are index / Abbe number.
 
@@ -78,4 +77,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Aperture: the table prints the clear aperture of every surface. The semi-diameters are half of
+  them, and the clear aperture of the diaphragm is taken as the stop diameter. No F-number is
+  printed.
+- Field: the patent says that the lens is dimensioned for the 24 x 36 mm format with a diagonal of
+  43.26 mm; half of that is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.
