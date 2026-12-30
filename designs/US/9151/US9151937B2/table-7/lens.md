@@ -31,7 +31,7 @@ instrument, image pickup apparatus, and image pickup system using the same". It 
 
 - Object at a distance of 1.46 from surface 1.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.17.
 - Field: image heights up to 2.24.
 - Image plane at the printed distance, the last thickness.
 

@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 17.35 mm
+# Camera lens, 5 elements, 16.82 mm
 
 - lens: US12032137B2/table-1
 - source: US12032137B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 17.35
+- focal_length_mm: 16.82
 - half_field_deg: 14.35
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens assembly". It
-has 5 elements and 10 aspheric surfaces. The focal length is 17.35 mm, with a half field of 14.35
+has 5 elements and 10 aspheric surfaces. The focal length is 16.82 mm, with a half field of 14.35
 degrees.
 
 ## Conventions
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 17.35 | mm | 0.102 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 16.82 | mm | 0.715 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,6 +82,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.646 for 1.65 / 23.5
-  the focal length is 17.33 mm and the rays meet; with the printed ones it is 17.44 mm. These finer
-  indices are those of common plastics and glasses with the same Abbe number, our choice.
+- The patent rounds the indices to two decimals. With 1.546 for 1.54 / 56.1 and 1.646 for 1.65 /
+  23.5 the focal length is 16.85 mm and the rays meet; with the printed ones it is 17.44 mm. These
+  finer indices are those of common plastics with the same Abbe number, our choice.

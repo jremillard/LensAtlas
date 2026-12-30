@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.06
 - f_number: 1.94
 - wavelength_um: 0.5876
@@ -29,7 +29,7 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 3.06 mm at f/1.9
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 350 from surface 1.
 - Stop: 0.2534 behind surface 1, as printed in the patent.
 - F-number 1.94 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.53.
@@ -89,6 +89,6 @@ Materials are index / Abbe number.
   1.545 for 1.55 / 56.1, 1.667 for 1.67 / 20.4, 1.678 for 1.68 / 19.2 the focal length is 3.063 mm
   and the rays meet; with the printed ones it is 3.02 mm. These finer indices are those of common
   plastics and glasses with the same Abbe number, our choice.
-- Rays in the inner 85 percent of the aperture meet within 0.88 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- The patent prints the aspheric terms only up to A20, although they still grow at that power. The
+  faces are right to about 0.35 mm from the axis, half of the aperture; outside of that the printed
+  terms give no usable face, and the higher ones are not in the text.

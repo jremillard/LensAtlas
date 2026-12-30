@@ -31,16 +31,17 @@ apparatus". It has 6 elements and 7 aspheric surfaces. The focal length is 3 to 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 9. The text puts it between the first and the second lens group, and it moves with
+  the second.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d8 | d12 | d14 |
-|---|---|---|---|---|---|
-| 1 | 3 | 3.5 | 7.467 | 2 | 1.756 |
-| 2 | 5.1 | 4.6 | 3.934 | 6.487 | 0.802 |
-| 3 | 8.55 | 5.8 | 0.199 | 2.979 | 8.044 |
+| position | focal length | F-number | half field (deg) | d8 | d12 | d14 |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 3.5 | 44.6 | 7.467 | 2 | 1.756 |
+| 2 | 5.1 | 4.6 | 25.8 | 3.934 | 6.487 | 0.802 |
+| 3 | 8.55 | 5.8 | 15.4 | 0.199 | 2.979 | 8.044 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -32,7 +32,7 @@ half field of 44.65 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5. The text puts it between the second and the third lens.
 - F-number 1.68 (focal length divided by entrance pupil diameter).
 - Half field: 44.65 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The aspheric terms are printed with three decimals, although some rise to 70. Rays outside the
+  inner half of the aperture cannot be traced with them.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 10 elements, 5.95 mm, f/1.43
+# Miniature camera lens, 10 elements, 5.98 mm, f/1.43
 
 - lens: US12189087B2/table-9
 - source: US12189087B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.95
+- focal_length_mm: 5.98
 - f_number: 1.43
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.95 mm at f/1.43.
+assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.98 mm at f/1.43.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.95
 - Object at infinity.
 - Stop: 0.02 in front of surface 1.
 - F-number 1.43 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 5.35.
+- Field: image heights up to 5.34.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.95 | mm | 0.124 | printed | TABLE-US-00009 or the text next to it |
+| f | focal length |  | 5.98 | mm | 0.124 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Telephoto lens, 6 elements, 5.37 mm, f/2.21
+# Telephoto lens, 6 elements, 5.37 mm, f/1.93
 
 - lens: US11668908B2/table-17
 - source: US11668908B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.37
-- f_number: 2.21
-- half_field_deg: 4.63
+- f_number: 1.93
+- half_field_deg: 39.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system". It has
-6 elements and 12 aspheric surfaces. The focal length is 5.37 mm at f/2.21, with a half field of
-4.63 degrees.
+6 elements and 12 aspheric surfaces. The focal length is 5.37 mm at f/1.93, with a half field of
+39.7 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ A telephoto lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical ima
 
 - Object at infinity.
 - Stop: 0.5472 behind surface 1, as printed in the patent.
-- F-number 2.21 (focal length divided by entrance pupil diameter).
-- Half field: 4.63 degrees.
+- F-number 1.93 (focal length divided by entrance pupil diameter).
+- Half field: 39.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.667 for 1.67 / 20.4, 1.678 for 1.68 / 19.2 the focal length is 5.369 mm
   and the rays meet; with the printed ones it is 5.294 mm. These finer indices are those of common
   plastics and glasses with the same Abbe number, our choice.
+- The patent does not print the F-number and the field directly. They follow from two conditions of
+  its Table 19: TTL f / (ImgH EPD) = 2.64 and f tan(half field) = 4.46 mm. The image height is 4.58
+  mm.

@@ -5,19 +5,20 @@
 - example: Table 4, TABLE-US-00004 in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.251
 - f_number: 2
+- half_field_deg: 58.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by YOUNG OPTICS INC. from the patent "Optical lens". It has 5 elements and 8
-aspheric surfaces. The focal length is 4.251 mm at f/2.
+aspheric surfaces. The focal length is 4.251 mm at f/2, with a half field of 58.85 degrees.
 
 ## Conventions
 
@@ -26,13 +27,16 @@ aspheric surfaces. The focal length is 4.251 mm at f/2.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ in mm at the design wavelength
+  of 0.5876 um, first order. At another wavelength λ the path is φ λ / 0.5876 (λ in um). A negative
+  C2 focuses.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 7.54.
+- Half field: 58.85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -45,7 +49,7 @@ aspheric surfaces. The focal length is 4.251 mm at f/2.
 | 4 | -7.07 | 1.45 | air | asphere |
 | 5 | infinity | 0.71 | air | stop |
 | 6 | 8.51 | 1.82 | 1.53 / 55.75 | element 3, asphere |
-| 7 | -10.73 | 0.1 | air | asphere |
+| 7 | -10.73 | 0.1 | air | asphere, diffractive |
 | 8 | -42.05 | 0.7 | 1.64 / 23.97 | element 4, asphere |
 | 9 | 6.25 | 0.2 | air | asphere |
 | 10 | 6.59 | 2.86 | 1.44 / 94.95 | element 5 |
@@ -66,6 +70,10 @@ Materials are index / Abbe number.
 | 8 | 0 | 2.34E-04 | 1.16E-04 |
 | 9 | 0 | 7.68E-04 | 7.23E-07 |
 
+| surface | C2 | C4 |
+|---|---|---|
+| 7 | -5.74E-04 | 6.62E-06 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -80,7 +88,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.17, 1.535 for 1.53 /
-  55.75, 1.635 for 1.64 / 23.97 the focal length is 4.24 mm and the rays meet; with the printed ones
-  it is 4.305 mm. These finer indices are those of common plastics and glasses with the same Abbe
-  number, our choice.
+- Surface 7 is diffractive (Table 6 of the patent, C1 and C2 of its Equation 2, which are C2 and C4
+  here). The patent does not print the design wavelength; the d line is taken. With this surface and
+  the printed indices the rays meet within 3 micrometers; the focal length is then 4.270 mm.
+- The patent prints 7.54 mm as the maximum image height. It is the diameter of the image: the chief
+  ray at 58.85 degrees lands at 3.79 mm.
+- The patent rounds the indices to two decimals, so the focal length that follows from the table can
+  differ a little from the printed one.

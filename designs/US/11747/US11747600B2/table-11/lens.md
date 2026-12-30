@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.7375 mm
+# Miniature camera lens, 5 elements, 3.7375 mm, f/0.9
 
 - lens: US11747600B2/table-11
 - source: US11747600B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.7375
+- f_number: 0.9
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD from the patent "Optical
-image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.7375 mm.
+image capturing system". It has 5 elements and 10 aspheric surfaces. The focal length is 3.7375 mm
+at f/0.9, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 0.9 (focal length divided by entrance pupil diameter).
+- Half field: 40 degrees.
 - Image: surface 14, plane.
 
 ## Prescription
@@ -49,8 +52,8 @@ image capturing system". It has 5 elements and 10 aspheric surfaces. The focal l
 | 9 | -2.036680821 | 0.05 | air | asphere |
 | 10 | 2.621058282 | 0.9 | 1.661 / 20.390 | element 5, asphere |
 | 11 | 2.022023734 | 0.719 | air | asphere |
-| 12 | infinity | 0.215 | air |  |
-| 13 | infinity | 0.592869 | air |  |
+| 12 | infinity | 0.215 | 1.517 / 64.13 | filter or cover glass |
+| 13 | infinity | 0.6488 | air |  |
 | 14 | infinity |  |  | image |
 
 Materials are index / Abbe number.
@@ -65,7 +68,7 @@ Materials are index / Abbe number.
 | 7 | -15.74199 | 3.435062E-02 | -9.770166E-04 | -1.154149E-03 | -2.854454E-03 | 1.200497E-03 | -1.755367E-04 | 9.053857E-06 |
 | 8 | -2.779203 | 7.156201E-02 | -3.430538E-02 | 2.931102E-02 | -1.654238E-02 | 4.383475E-03 | -5.372325E-04 | 2.502191E-05 |
 | 9 | -1.265437 | 3.94829E-02 | -3.057765E-02 | 1.745063E-02 | -6.595221E-03 | 1.508809E-03 | -1.864643E-04 | 9.954648E-06 |
-| 10 | -2.5887 | -1.979829E-02 | 1.606013E-02 | 9.004992E-03 | 2.150697E-03 | -2.517956E-04 | 1.413413E-05 | -2.945607E-07 |
+| 10 | -2.5887 | -1.979829E-02 | 1.606013E-02 | -9.004992E-03 | 2.150697E-03 | -2.517956E-04 | 1.413413E-05 | -2.945607E-07 |
 | 11 | -5.943835 | -2.376332E-03 | 1.307309E-02 | -8.089183E-03 | 1.886571E-03 | -2.191968E-04 | 1.27656E-05 | -2.986422E-07 |
 
 ## Expected results
@@ -82,6 +85,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.75 for the last distance. There the rays do not meet: they come together 0.5929
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- The table prints +9.004992E-03 for A8 of surface 10. With it the rays at 20 degrees miss each
+  other by more than 1 mm; with the minus sign they meet within 0.03 mm, and the chief ray at 40
+  degrees lands at 3.25 mm (printed image height 3.3 mm). The minus sign is used here.
+- The table prints 0.75 for the last distance. The printed total length of 7.21294 mm leaves 0.6488,
+  and there the rays meet, so this distance is used. The filter is BK_7 in the table, without
+  numbers; the usual ones are used.

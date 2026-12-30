@@ -35,7 +35,7 @@ f/2.45, with a half field of 33.1 degrees.
 - Stop: surface 3.
 - F-number 2.45 (focal length divided by entrance pupil diameter).
 - Half field: 33.1 degrees.
-- Image: surface 16, plane.
+- Image: surface 14, plane.
 
 ## Prescription
 
@@ -53,10 +53,8 @@ f/2.45, with a half field of 33.1 degrees.
 | 10 | -2.746930 | 0.945 | 1.544 / 55.9 | element 5, asphere |
 | 11 | -0.867770 | 0.277 | air | asphere |
 | 12 | -4.612100 | 0.365 | 1.544 / 55.9 | element 6, asphere |
-| 13 | 1.394850 | 0.5 | air | asphere |
-| 14 | infinity | 0.891 | air |  |
-| 15 | infinity | 0.010963 | air |  |
-| 16 | infinity |  |  | image |
+| 13 | 1.394850 | 1.391 | air | asphere |
+| 14 | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
@@ -87,6 +85,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 587.6 for the last distance. There the rays do not meet: they come together 0.011
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- The last rows of the table are the image row with a thickness of 0.891 and one more plane. The
+  image lies at the second plane, 1.391 behind the last lens, where the rays meet.

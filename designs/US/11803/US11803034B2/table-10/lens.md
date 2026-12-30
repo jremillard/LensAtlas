@@ -1,4 +1,4 @@
-# Telephoto lens, 9 elements, 10 mm, f/4.1
+# Telephoto lens, 9 elements, 14 to 8 mm
 
 - lens: US11803034B2/table-10
 - source: US11803034B2
@@ -7,11 +7,9 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 10
-- f_number: 4.1
-- half_field_deg: 9.3997
+- focal_length_mm: 14 to 8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +17,8 @@
 
 A telephoto lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system
 including six lenses of +---++, or seven lenses of --+-++-, +-+--++, -++-+-- or -++-++- refractive
-powers". It has 9 elements and 14 aspheric surfaces. The focal length is 10 mm at f/4.1, with a half
-field of 9.3997 degrees.
+powers". It has 9 elements and 14 aspheric surfaces. The focal length is 14 to 8 mm. The table gives
+2 positions.
 
 ## Conventions
 
@@ -34,9 +32,16 @@ field of 9.3997 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 4.1 (focal length divided by entrance pupil diameter).
-- Half field: 9.3997 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d7 | d13 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 14 | 4.1 | 9.39975 | 0.3 | 0.514 | 4.221 |
+| 2 | 8 | 2.8 | 15.9895 | 2.983 | 1.831 | 0.224 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -48,17 +53,17 @@ field of 9.3997 degrees.
 | 4 | 4.8689049 | 1.994 | 1.546 / 56.114 | element 3, asphere |
 | 5 | 3.62173711 | 0.116 | air | asphere |
 | 6 | 2.60002888 | 0.528 | 1.667 / 20.353 | element 4, asphere |
-| 7 | 2.1174067 | 1.534 | air | asphere |
+| 7 | 2.1174067 | d7 | air | asphere |
 | 8 | 2.43338118 | 1.394 | 1.546 / 56.114 | element 5, asphere |
 | 9 | -9.6505006 | 0.03 | air | asphere |
 | 10 | -15.678798 | 0.3 | 1.667 / 20.353 | element 6, asphere |
 | 11 | 10.7285859 | 0.03 | air | asphere |
 | 12 | 7.98602466 | 0.744 | 1.546 / 56.114 | element 7, asphere |
-| 13 | 28.6477292 | 1.241 | air | asphere |
+| 13 | 28.6477292 | d13 | air | asphere |
 | 14 | -4.8839204 | 1 | 1.667 / 20.353 | element 8, asphere |
 | 15 | -2.7672977 | 0.134 | air | asphere |
 | 16 | -3.0550594 | 0.765 | 1.546 / 56.114 | element 9, asphere |
-| 17 | 7.30594698 | 1.738 | air | asphere |
+| 17 | 7.30594698 | d17 | air | asphere |
 | 18 | infinity | 0.21 | 1.518 / 64.197 | filter or cover glass |
 | 19 | infinity | 1.173 | air | to the image |
 
@@ -85,7 +90,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.783 | printed | TABLE-US-00010 or the text next to it |
+| f_1 | focal length | position 1 | 14 | mm | 0.07 | printed | TABLE-US-00010 or the text next to it |
+| f_2 | focal length | position 2 | 8 | mm | 0.07 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +101,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- An earlier version of this file had taken the largest effective radii (1.534, 1.241 and 1.738) for
+  the three spaces that change. The settings are printed in Table 11. The image height is 2.35 mm.

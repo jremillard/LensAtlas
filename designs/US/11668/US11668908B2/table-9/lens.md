@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.38 mm
+# Miniature camera lens, 6 elements, 5.38 mm, f/1.86
 
 - lens: US11668908B2/table-9
 - source: US11668908B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.38
+- f_number: 1.86
+- half_field_deg: 39.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 6 elements and 12 aspheric surfaces. The focal length is 5.38 mm.
+It has 6 elements and 12 aspheric surfaces. The focal length is 5.38 mm at f/1.86, with a half field
+of 39.5 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 5.38 mm.
 
 - Object at infinity.
 - Stop: 0.5915 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.86 (focal length divided by entrance pupil diameter).
+- Half field: 39.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +91,6 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.667 for 1.67 / 20.4, 1.678 for 1.68 / 19.2 the focal length is 5.378 mm
   and the rays meet; with the printed ones it is 5.302 mm. These finer indices are those of common
   plastics and glasses with the same Abbe number, our choice.
+- The patent does not print the F-number and the field directly. They follow from two conditions of
+  its Table 19: TTL f / (ImgH EPD) = 2.56 and f tan(half field) = 4.44 mm. The image height is 4.55
+  mm.

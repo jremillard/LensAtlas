@@ -31,7 +31,7 @@ surfaces. The focal length is 26.53 mm.
 
 - Object at a distance of 10 from surface 1.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.25.
 - Field: image heights up to 5.
 - Image plane at the printed distance, the last thickness.
 
@@ -104,6 +104,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 7 micrometers (rms). Rays at the edge of
-  the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
-  smaller in use.

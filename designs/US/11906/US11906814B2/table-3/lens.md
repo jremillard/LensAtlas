@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 7.71 mm
+# Camera lens, 7 elements, 7.71 mm, f/2.8
 
 - lens: US11906814B2/table-3
 - source: US11906814B2
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.71
+- f_number: 2.8
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +19,7 @@
 
 A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Prime lens module,
 in-vehicle camera system, and camera module". It has 7 elements and 2 aspheric surfaces. The focal
-length is 7.71 mm.
+length is 7.71 mm at f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ length is 7.71 mm.
 
 - Object at infinity.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

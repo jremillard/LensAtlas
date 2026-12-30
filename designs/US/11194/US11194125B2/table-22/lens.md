@@ -75,3 +75,6 @@ Materials are index / Abbe number.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2 the focal length is
   4.042 mm and the rays meet; with the printed ones it is 4.042 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.
+- The aspheric terms of surfaces 3 to 6 in this table are the same as those of the table for
+  surfaces 3 to 6 two examples before, although the radii differ. With them the rays at the edge of
+  the aperture miss each other by up to 0.27 mm. The right terms are not in the text.

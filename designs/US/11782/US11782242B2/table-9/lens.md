@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 6.55 mm, f/1.69
+# Miniature camera lens, 8 elements, 6.53 mm, f/1.69
 
 - lens: US11782242B2/table-9
 - source: US11782242B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 6.55
+- focal_length_mm: 6.53
 - f_number: 1.69
-- half_field_deg: 42.1
+- half_field_deg: 41.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 6.55 mm at f/1.69, with a
-half field of 42.1 degrees.
+assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 6.53 mm at f/1.69, with a
+half field of 41.8 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 42.1 degrees.
 - Object at infinity.
 - Stop: 0.7421 behind surface 1, as printed in the patent.
 - F-number 1.69 (focal length divided by entrance pupil diameter).
-- Half field: 42.1 degrees.
+- Half field: 41.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.55 | mm | 0.11 | printed | TABLE-US-00009 or the text next to it |
+| f | focal length |  | 6.53 | mm | 0.11 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 

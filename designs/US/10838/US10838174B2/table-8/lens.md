@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.5287 mm, f/1.8439
+# Miniature camera lens, 6 elements, 3.5287 mm, f/1.9524
 
 - lens: US10838174B2/table-8
 - source: US10838174B2
@@ -10,14 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.5287
-- f_number: 1.8439
+- f_number: 1.9524
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by JIANGXI LIANYI OPTICS CO., LTD. from the patent "Miniature imaging lens".
-It has 6 elements and 11 aspheric surfaces. The focal length is 3.5287 mm at f/1.8439.
+It has 6 elements and 11 aspheric surfaces. The focal length is 3.5287 mm at f/1.9524.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ It has 6 elements and 11 aspheric surfaces. The focal length is 3.5287 mm at f/1
 
 - Object at infinity.
 - Stop: 0.357 behind surface 1, as printed in the patent.
-- F-number 1.8439 (focal length divided by entrance pupil diameter).
+- F-number 1.9524 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image: surface 15, plane.
 
@@ -85,10 +85,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.3598 for the last distance. There the rays do not meet: they come together
-  0.5902 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.531 for 1.53 / 55.7,
   1.544 for 1.54 / 56, 1.661 for 1.66 / 20.4 the focal length is 3.524 mm and the rays meet; with
   the printed ones it is 3.589 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
+- The table prints 0.3598 for the last distance, the number of another embodiment. With it the total
+  length would not be the printed 4.1505 mm. The printed total length and the rays both give the
+  distance used here.

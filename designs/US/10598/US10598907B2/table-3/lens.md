@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.34
 - f_number: 2
+- half_field_deg: 108
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by RAYS OPTICS INC. from the patent "Optical lens". It has 7 elements and 6
-aspheric surfaces. The focal length is 1.34 mm at f/2.
+aspheric surfaces. The focal length is 1.34 mm at f/2, with a half field of 108 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ aspheric surfaces. The focal length is 1.34 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
-- Image: surface 19, plane.
+- Half field: 108 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,8 +57,7 @@ aspheric surfaces. The focal length is 1.34 mm at f/2.
 | 15 | infinity | 0.21 | 1.51 / 64.1 | filter or cover glass |
 | 16 | infinity | 1.27 | air |  |
 | 17 | infinity | 0.4 | 1.51 / 64.1 | filter or cover glass |
-| 18 | infinity | 0.162826 | air |  |
-| 19 | infinity |  |  | image |
+| 18 | infinity | 0.13 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,8 +84,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.13 for the last distance. There the rays do not meet: they come together 0.1628
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (1.365 mm) can differ a little from the printed one.
+- The image circle printed in the patent is 5.26 mm.

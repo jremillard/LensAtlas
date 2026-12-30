@@ -55,7 +55,7 @@ mm at f/1.66, with a half field of 39.3 degrees.
 | 12 | 11.8107 | 0.9167 | air | asphere |
 | 13 | 5.0578 | 0.6 | 1.54 / 55.75 | element 7, asphere |
 | 14 | 1.8204 | 0.5312 | air | asphere |
-| 15 | infinity | 0.21 | air |  |
+| 15 | infinity | 0.21 | 1.517 / 64.2 | filter or cover glass |
 | 16 | infinity | 0.5364 | air | to the image |
 
 Materials are index / Abbe number.
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 6.9 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The infrared cut filter is of glass, without an index in the table. 1.517 / 64.2 of common filter
+  glass is used, our choice; with it the rays meet at the printed distance.

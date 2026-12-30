@@ -35,7 +35,7 @@ mm at f/1.66, with a half field of 38.9 degrees.
 - Stop: 0.6844 behind surface 1, as printed in the patent.
 - F-number 1.66 (focal length divided by entrance pupil diameter).
 - Half field: 38.9 degrees.
-- Image: surface 17, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -55,9 +55,8 @@ mm at f/1.66, with a half field of 38.9 degrees.
 | 12 | 11.8192 | 0.8872 | air | asphere |
 | 13 | 5.9656 | 0.6 | 1.54 / 55.75 | element 7, asphere |
 | 14 | 1.9306 | 0.5069 | air | asphere |
-| 15 | infinity | 0.21 | air |  |
-| 16 | infinity | 0.435452 | air |  |
-| 17 | infinity |  |  | image |
+| 15 | infinity | 0.21 | 1.517 / 64.2 | filter or cover glass |
+| 16 | infinity | 0.5122 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,9 +91,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.5122 for the last distance. There the rays do not meet: they come together
-  0.4355 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.75, 1.546 for 1.55 /
   56.11, 1.667 for 1.67 / 20.37 the focal length is 6.45 mm and the rays meet; with the printed ones
   it is 6.36 mm. These finer indices are those of common plastics and glasses with the same Abbe
@@ -102,3 +98,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 5.4 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The infrared cut filter is of glass, without an index in the table. 1.517 / 64.2 of common filter
+  glass is used, our choice; with it the rays meet at the printed distance.
