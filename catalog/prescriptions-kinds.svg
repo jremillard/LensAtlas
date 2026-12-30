@@ -49,13 +49,13 @@
 <rect x="671.2" y="186" width="7.3" height="21" fill="#00a888"><title>1995 to 1999, freeform: 28 of 1,779</title></rect>
 <text x="688" y="201">1,779</text>
 <text x="110" y="231" text-anchor="end">2000 to 2004</text>
-<rect x="120.0" y="216" width="145.8" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 483 of 1,836</title></rect>
-<rect x="267.3" y="216" width="0.8" height="21" fill="#f2a600"><title>2000 to 2004, conic only: 3 of 1,836</title></rect>
-<rect x="268.2" y="216" width="310.5" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 1,023 of 1,836</title></rect>
-<rect x="580.3" y="216" width="0.8" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 5 of 1,836</title></rect>
-<rect x="581.8" y="216" width="24.1" height="21" fill="#ee7fac"><title>2000 to 2004, other: 84 of 1,836</title></rect>
-<rect x="607.4" y="216" width="71.1" height="21" fill="#00a888"><title>2000 to 2004, freeform: 238 of 1,836</title></rect>
-<text x="688" y="231">1,836</text>
+<rect x="120.0" y="216" width="145.9" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 483 of 1,835</title></rect>
+<rect x="267.4" y="216" width="0.8" height="21" fill="#f2a600"><title>2000 to 2004, conic only: 3 of 1,835</title></rect>
+<rect x="268.3" y="216" width="310.4" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 1,022 of 1,835</title></rect>
+<rect x="580.2" y="216" width="0.8" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 5 of 1,835</title></rect>
+<rect x="581.7" y="216" width="24.1" height="21" fill="#ee7fac"><title>2000 to 2004, other: 84 of 1,835</title></rect>
+<rect x="607.4" y="216" width="71.1" height="21" fill="#00a888"><title>2000 to 2004, freeform: 238 of 1,835</title></rect>
+<text x="688" y="231">1,835</text>
 <text x="110" y="261" text-anchor="end">2005 to 2009</text>
 <rect x="120.0" y="246" width="132.9" height="21" fill="#9aa0a6"><title>2005 to 2009, spheres only: 266 of 1,108</title></rect>
 <rect x="254.4" y="246" width="353.3" height="21" fill="#257de0"><title>2005 to 2009, even asphere: 702 of 1,108</title></rect>

@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **21,857 lenses** from 5,557 sources.
+There are **21,856 lenses** from 5,556 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -61,7 +61,7 @@ There are **21,857 lenses** from 5,557 sources.
 | **Telescopes** | 33 | 22 | 11 | 2 to 11 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
 | **Projection, with anamorphic** | 997 | 216 | 781 | 1 to 29 | 1 to 525 |
-| **Lithography** | 598 | 222 | 376 | 2 to 64 | 30 to 5,198 |
+| **Lithography** | 597 | 222 | 375 | 2 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 13 | 13 | 0 | 8 to 34 | 25 |
 | **Spectrometers** | 19 | 13 | 6 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 279 | 71 | 208 | 1 to 11 | 1 to 100 |
@@ -70,7 +70,7 @@ There are **21,857 lenses** from 5,557 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 14,337 |
+| even aspheres | 14,336 |
 | odd aspheres | 1,218 |
 | conics | 267 |
 | Forbes polynomials | 27 |
@@ -79,14 +79,14 @@ There are **21,857 lenses** from 5,557 sources.
 | diffractive surfaces or gratings | 82 |
 | splines and superconics | 4 |
 | gradient index | 34 |
-| mirrors | 1,001 |
+| mirrors | 1,000 |
 | tilted or decentered parts | 597 |
 | several zoom or focus positions | 7,607 |
-| object at a finite distance | 2,596 |
+| object at a finite distance | 2,595 |
 | infrared, beyond 2 um | 28 |
 | extreme ultraviolet | 104 |
 
-How they were read: 18,915 by a program from patent tables, 77 from the LensLibrary, 2865 by an AI from the source.
+How they were read: 18,915 by a program from patent tables, 77 from the LensLibrary, 2864 by an AI from the source.
 
 <!-- end of lenses -->
 
