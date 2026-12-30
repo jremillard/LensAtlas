@@ -42,13 +42,13 @@
 <rect x="679.8" y="156" width="0.8" height="21" fill="#00a888"><title>1990 to 1994, freeform: 1 of 2,413</title></rect>
 <text x="688" y="171">2,413</text>
 <text x="110" y="201" text-anchor="end">1995 to 1999</text>
-<rect x="120.0" y="186" width="226.2" height="21" fill="#9aa0a6"><title>1995 to 1999, spheres only: 1,274 of 3,133</title></rect>
-<rect x="347.7" y="186" width="11.0" height="21" fill="#f2a600"><title>1995 to 1999, conic only: 70 of 3,133</title></rect>
-<rect x="360.2" y="186" width="237.8" height="21" fill="#257de0"><title>1995 to 1999, even asphere: 1,339 of 3,133</title></rect>
-<rect x="599.6" y="186" width="3.0" height="21" fill="#f47230"><title>1995 to 1999, odd asphere: 25 of 3,133</title></rect>
-<rect x="604.0" y="186" width="67.7" height="21" fill="#ee7fac"><title>1995 to 1999, other: 387 of 3,133</title></rect>
-<rect x="673.2" y="186" width="5.3" height="21" fill="#00a888"><title>1995 to 1999, freeform: 38 of 3,133</title></rect>
-<text x="688" y="201">3,133</text>
+<rect x="120.0" y="186" width="225.5" height="21" fill="#9aa0a6"><title>1995 to 1999, spheres only: 1,274 of 3,143</title></rect>
+<rect x="347.0" y="186" width="11.0" height="21" fill="#f2a600"><title>1995 to 1999, conic only: 70 of 3,143</title></rect>
+<rect x="359.5" y="186" width="238.9" height="21" fill="#257de0"><title>1995 to 1999, even asphere: 1,349 of 3,143</title></rect>
+<rect x="599.8" y="186" width="3.0" height="21" fill="#f47230"><title>1995 to 1999, odd asphere: 25 of 3,143</title></rect>
+<rect x="604.3" y="186" width="67.5" height="21" fill="#ee7fac"><title>1995 to 1999, other: 387 of 3,143</title></rect>
+<rect x="673.2" y="186" width="5.3" height="21" fill="#00a888"><title>1995 to 1999, freeform: 38 of 3,143</title></rect>
+<text x="688" y="201">3,143</text>
 <text x="110" y="231" text-anchor="end">2000 to 2004</text>
 <rect x="120.0" y="216" width="144.8" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 722 of 2,764</title></rect>
 <rect x="266.3" y="216" width="0.8" height="21" fill="#f2a600"><title>2000 to 2004, conic only: 6 of 2,764</title></rect>

@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | 100 | 4.971736374E-05 | 9.326790423E-08 | 4.473904272E-10 | 3.85668185E-12 |
+| 8 | -100 | 4.971736374E-05 | 9.326790423E-08 | 4.473904272E-10 | 3.85668185E-12 |
 
 ## Expected results
 
@@ -89,4 +89,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The conic constant of surface 8 is printed as 0.1000000000000E + 3. Used here: -100. With the
+  printed sign the edge of the light misses the focus by 1.3 mm and 7.7 mm; with the minus sign the
+  lens is as sharp as the other examples.
 - The table was read by an AI from the text of the patent and traced before it was taken.
