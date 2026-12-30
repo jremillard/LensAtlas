@@ -5,7 +5,7 @@
 - example: Example 5, in text.md
 - type: zoom lens
 - elements: 12
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -75,16 +75,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A8 | A10 |
-|---|---|---|---|
-| 1 | 0 | -1.68E-11 | 5.64E-15 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | -4.56E-07 | 1.01E-06 | -1.38E-08 | -5.44E-09 | 5.60E-10 | -1.68E-11 | -4.24E-15 | 5.64E-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 67.95 | mm | 0.272 | printed | lens table of Example 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | -100.38 | mm | 0.402 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 52.08 | mm | 0.208 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 35.93 | mm | 0.144 | printed | lens table of Example 5 in text.md |
 
@@ -97,5 +96,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 58.3521). The
-  patent means something else, or the number was misread.

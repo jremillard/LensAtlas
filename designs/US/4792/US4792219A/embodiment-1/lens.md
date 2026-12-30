@@ -1,8 +1,8 @@
 # Camera lens, 9 elements, 100 mm, f/2.06
 
-- lens: US4792219A/claim-4
+- lens: US4792219A/embodiment-1
 - source: US4792219A
-- example: Claim 4, in text.md
+- example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 9
 - surfaces: sphere
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 4 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

@@ -40,7 +40,7 @@ a half field of 17.5 to 31 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d8 | d15 | d19 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 68 | 2.828 | 17.5 | 0.45 | 15.4 | 2.83 | 62.070131 |
-| 2 | not given | 2.828 | not given | 13.1 | 9.08 | 9.15 | 56.796219 |
+| 2 | 52.13 | 2.828 | not given | 13.1 | 9.08 | 9.15 | 56.796219 |
 | 3 | 36 | 2.828 | 31 | 37.85 | 2.76 | 15.47 | 51.511743 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -49,13 +49,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 164.458 | 2.2 | 1.7725 / 49.6 | element 1 |
+| 1 | 164.458 | 2.2 | 1.7725 / 49.6 | element 1, asphere |
 | 2 | 37.504 | 5.59 | air |  |
 | 3 | 304.257 | 1.95 | 1.68893 / 31.1 | element 2 |
 | 4 | 2079.191 | 8.8 | air |  |
 | 5 | -829.587 | 1.8 | 1.883 / 40.8 | element 3 |
 | 6 | 59.891 | 1.57 | air |  |
-| 7 | 59.299 | 3.15 | 1.84666 / 23.9 | element 4, asphere |
+| 7 | 59.299 | 3.15 | 1.84666 / 23.9 | element 4 |
 | 8 | 214.128 | d8 | air |  |
 | 9 | 84.438 | 1.5 | 1.84666 / 23.9 | element 5 |
 | 10 | 34.234 | 5.96 | 1.71299 / 53.8 | element 6 |
@@ -77,15 +77,16 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A8 | A10 |
-|---|---|---|---|
-| 7 | 0 | 3.16E-12 | -2.8E-15 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 9.86E-07 | -1.18E-09 | 3.16E-12 | -2.8E-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 68 | mm | 0.272 | printed | lens table of Example 7 in text.md |
+| f_2 | focal length | position 2 | 52.13 | mm | 0.209 | printed | lens table of Example 7 in text.md |
 | f_3 | focal length | position 3 | 36 | mm | 0.144 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
@@ -97,4 +98,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.

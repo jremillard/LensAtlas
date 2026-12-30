@@ -1,14 +1,14 @@
 # Camera lens, 8 elements, 1 mm, f/2
 
-- lens: US4708445A/claim-8
+- lens: US4708445A/embodiment-2
 - source: US4708445A
-- example: Claim 8, in text.md
+- example: Embodiment 2, in text.md
 - type: camera lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: finite
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 1
 - f_number: 2
 - half_field_deg: 22.8
@@ -20,7 +20,7 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Large aperture ratio photographic lens
 system". It has 8 elements with spherical surfaces only. The focal length is 1 mm at f/2, with a
-half field of 22.8 degrees.
+half field of 22.8 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,11 +30,20 @@ half field of 22.8 degrees.
 
 ## System
 
-- Object at a distance of 2.42176 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 22.8 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: 0.10065 behind surface 8, the middle of the space.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d4 | d15 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 2 | 22.8 | infinity | 0 | 0.0031 | 0.75465 |
+| 2 | not given | not given | not given | 2.403588 | -0.5 | 0.151 | 1.258058 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,7 +52,7 @@ half field of 22.8 degrees.
 | 1 | 1.1356 | 0.0396 | 1.68893 / 31.08 | element 1 |
 | 2 | 0.7265 | 0.0451 | air |  |
 | 3 | 3.1457 | 0.0636 | 1.713 / 53.84 | element 2 |
-| 4 | -1.6344 | 0.0031 | air |  |
+| 4 | -1.6344 | d4 | air |  |
 | 5 | 0.4659 | 0.1467 | 1.7725 / 49.66 | element 3 |
 | 6 | 1.0347 | 0.0275 | air |  |
 | 7 | -5.9928 | 0.0235 | 1.58921 / 41.08 | element 4 |
@@ -54,7 +63,7 @@ half field of 22.8 degrees.
 | 12 | -0.5875 | 0.002 | air |  |
 | 13 | 1.8771 | 0.0817 | 1.72916 / 54.68 | element 7 |
 | 14 | -0.6521 | 0.0255 | 1.7552 / 27.51 | element 8 |
-| 15 | -4.8988 | 1.25432 | air | to the image |
+| 15 | -4.8988 | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -62,7 +71,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 8 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.004 | printed | lens table of Embodiment 2 in text.md |
+| m_2 | magnification, object at the given distance | position 2 | -0.5 |  | 0.05 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,4 +82,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- Object distance: calculated from the printed magnification, -0.5, like the distance of the image.
+- Position 2 is a near setting: the space behind surface 4 is printed for the magnification. The
+  near object distance is not printed. It is calculated from the printed magnification.
+- Stop: the text says that the stop lies between the second and the third group, without a distance.

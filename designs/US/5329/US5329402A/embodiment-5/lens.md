@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 50.2 | d6 | air |  |
 | 7 | 22.967 | 4 | 1.66755 / 42 | element 4 |
 | 8 | -98.311 | 2.8 | air |  |
-| 9 | 18.686 | 3 | 1.51835 | element 5 |
+| 9 | 18.686 | 3 | 1.51835 / 60.2 | element 5 |
 | 10 | 97.91 | 1.1 | air |  |
 | 11 | -45.477 | 4 | 1.86074 / 23 | element 6 |
 | 12 | 21.162 | 1.05 | air |  |
@@ -91,3 +91,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe number of element 5 is damaged in the text, "6 .2". Another embodiment has the same glass
+  with 60.2.
+- Stop: the stop S of the table, 0.0094 in front of surface 17 at position 1 and up to 7.49 behind
+  it at position 3, is a diaphragm of fixed size against stray light. The table does not say where
+  the aperture stop is.

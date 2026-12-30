@@ -7,11 +7,12 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 100
 - f_number: 3.6
 - half_field_deg: 6.3
+- magnification: -0.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A telephoto lens by Olympus Optical Co., Ltd. from the patent "Telephoto lens system". It has 9
 elements with spherical surfaces only. The focal length is 100 mm at f/3.6, with a half field of 6.3
-degrees.
+degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +30,20 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.3 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d13 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 100 | 3.6 | 6.3 | infinity | 0 | 2.16 | 33.634424 |
+| 2 | not given | not given | not given | 1107.74231 | -0.1 | 10.81 | 33.640478 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -51,11 +61,11 @@ degrees.
 | 10 | -93.087 | 0.97 | 1.6125 / 44.9 | element 6 |
 | 11 | 16.424 | 18.28 | air |  |
 | 12 | 34.3 | 1.59 | 1.48749 / 70.15 | element 7 |
-| 13 | 104.99 | 2.16 | air |  |
+| 13 | 104.99 | d13 | air |  |
 | 14 | -180.05 | 1.65 | 1.63636 / 35.37 | element 8 |
 | 15 | -35.61 | 0.91 | air |  |
 | 16 | -33.61 | 0.97 | 1.6779 / 50.72 | element 9 |
-| 17 | -213.17 | 33.634424 | air | to the image |
+| 17 | -213.17 | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,7 +73,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Embodiment 3 in text.md |
+| m_2 | magnification, object at the given distance | position 2 | -0.1 |  | 0.05 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -73,5 +84,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 13 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- Position 2 is the near setting at 1/10. The first three units move together. The near object
+  distance is not printed. It is calculated from the printed magnification.
+- Stop: the aberration tables have an empty row between surfaces 11 and 12, which is the stop. Its
+  distance is not printed.

@@ -38,7 +38,7 @@ with a half field of 17.5 to 31 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d8 | d15 | d19 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 68 | 2.828 | 17.5 | 1.3 | 19.74 | 0.96 | 60.823509 |
-| 2 | not given | 2.828 | not given | 12.45 | 11.18 | 9.51 | 54.230093 |
+| 2 | 52.17 | 2.828 | not given | 12.45 | 11.18 | 9.51 | 54.230093 |
 | 3 | 36 | 2.828 | 31 | 34.62 | 2.63 | 18.06 | 47.61444 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 68 | mm | 0.272 | printed | lens table of Example 8 in text.md |
+| f_2 | focal length | position 2 | 52.17 | mm | 0.209 | printed | lens table of Example 8 in text.md |
 | f_3 | focal length | position 3 | 36 | mm | 0.144 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
@@ -91,4 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
