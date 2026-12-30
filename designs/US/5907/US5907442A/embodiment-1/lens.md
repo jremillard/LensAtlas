@@ -72,4 +72,9 @@ Materials are index / Abbe number.
 - The picture lies on a sphere with the printed radius 332.448.
 - The mirrors are cut from larger mirrors around the common axis. The patent does not print their
   outlines.
+- The stop stands on the axis here, because the patent prints no shift. The real opening must stand
+  beside the axis: otherwise the picture, 50 to 73 mm from the axis, lies in the light that runs to
+  the main mirror. Rays traced through an opening whose middle is 60 to 110 mm to the other side
+  (y = -60 to -110) miss the light and meet within about 0.01 mm (rms). With the opening on the
+  axis it is 0.06 to 0.08 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

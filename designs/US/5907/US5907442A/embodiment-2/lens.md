@@ -74,4 +74,6 @@ Materials are given by their refractive index.
   332.49 mm at the d line, and the picture is 327.5 mm from the mirror. With +60218.2 it is the
   other way round. The printed radius is used here, with the calculated place of the picture.
 - The patent names only the material, zinc sulfide.
+- The stop stands on the axis here, because the patent prints no shift. The picture, 0 to 16 mm from
+  the axis, then lies in the light that comes in. The real opening must stand beside the axis.
 - The table was read by an AI from the text of the patent and traced before it was taken.

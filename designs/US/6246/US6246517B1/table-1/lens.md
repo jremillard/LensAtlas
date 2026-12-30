@@ -64,6 +64,8 @@ Materials are given by their refractive index.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 28 | mm | 0.03 | printed | first order data in text.md |
 | bf | paraxial focus from the last surface |  | 23.6181 | mm | 0.03 | printed | first order data in text.md |
+| ffl | distance of the front focus from surface 1 |  | -11.16 | mm | 0.02 | printed | first order data in text.md |
+| entrance_pupil | distance of the entrance pupil behind surface 1 |  | 7.5919 | mm | 0.005 | printed | first order data in text.md |
 
 ## Printed but not compared
 
