@@ -26,34 +26,34 @@
 <rect x="678.2" y="96" width="0.8" height="21" fill="#ee7fac"><title>1970 to 1979, other: 1 of 312</title></rect>
 <text x="688" y="111">312</text>
 <text x="110" y="141" text-anchor="end">1980 to 1989</text>
-<rect x="120.0" y="126" width="432.4" height="21" fill="#9aa0a6"><title>1980 to 1989, spheres only: 1,142 of 1,474</title></rect>
-<rect x="553.9" y="126" width="0.8" height="21" fill="#f2a600"><title>1980 to 1989, conic only: 4 of 1,474</title></rect>
-<rect x="555.4" y="126" width="118.9" height="21" fill="#257de0"><title>1980 to 1989, even asphere: 317 of 1,474</title></rect>
-<rect x="675.8" y="126" width="2.7" height="21" fill="#f47230"><title>1980 to 1989, odd asphere: 11 of 1,474</title></rect>
-<text x="688" y="141">1,474</text>
+<rect x="120.0" y="126" width="419.2" height="21" fill="#9aa0a6"><title>1980 to 1989, spheres only: 1,145 of 1,524</title></rect>
+<rect x="540.7" y="126" width="0.8" height="21" fill="#f2a600"><title>1980 to 1989, conic only: 4 of 1,524</title></rect>
+<rect x="542.2" y="126" width="132.3" height="21" fill="#257de0"><title>1980 to 1989, even asphere: 364 of 1,524</title></rect>
+<rect x="676.0" y="126" width="2.5" height="21" fill="#f47230"><title>1980 to 1989, odd asphere: 11 of 1,524</title></rect>
+<text x="688" y="141">1,524</text>
 <text x="110" y="171" text-anchor="end">1990 to 1994</text>
-<rect x="120.0" y="156" width="287.7" height="21" fill="#9aa0a6"><title>1990 to 1994, spheres only: 567 of 1,098</title></rect>
-<rect x="409.2" y="156" width="0.8" height="21" fill="#f2a600"><title>1990 to 1994, conic only: 4 of 1,098</title></rect>
-<rect x="411.2" y="156" width="261.2" height="21" fill="#257de0"><title>1990 to 1994, even asphere: 515 of 1,098</title></rect>
-<rect x="673.9" y="156" width="2.1" height="21" fill="#f47230"><title>1990 to 1994, odd asphere: 7 of 1,098</title></rect>
-<rect x="677.4" y="156" width="1.1" height="21" fill="#ee7fac"><title>1990 to 1994, other: 5 of 1,098</title></rect>
-<text x="688" y="171">1,098</text>
+<rect x="120.0" y="156" width="284.4" height="21" fill="#9aa0a6"><title>1990 to 1994, spheres only: 577 of 1,130</title></rect>
+<rect x="405.9" y="156" width="4.0" height="21" fill="#f2a600"><title>1990 to 1994, conic only: 11 of 1,130</title></rect>
+<rect x="411.4" y="156" width="261.2" height="21" fill="#257de0"><title>1990 to 1994, even asphere: 530 of 1,130</title></rect>
+<rect x="674.1" y="156" width="2.0" height="21" fill="#f47230"><title>1990 to 1994, odd asphere: 7 of 1,130</title></rect>
+<rect x="677.5" y="156" width="1.0" height="21" fill="#ee7fac"><title>1990 to 1994, other: 5 of 1,130</title></rect>
+<text x="688" y="171">1,130</text>
 <text x="110" y="201" text-anchor="end">1995 to 1999</text>
-<rect x="120.0" y="186" width="257.3" height="21" fill="#9aa0a6"><title>1995 to 1999, spheres only: 715 of 1,547</title></rect>
-<rect x="378.8" y="186" width="1.0" height="21" fill="#f2a600"><title>1995 to 1999, conic only: 7 of 1,547</title></rect>
-<rect x="381.4" y="186" width="273.6" height="21" fill="#257de0"><title>1995 to 1999, even asphere: 760 of 1,547</title></rect>
-<rect x="656.5" y="186" width="4.3" height="21" fill="#f47230"><title>1995 to 1999, odd asphere: 16 of 1,547</title></rect>
-<rect x="662.3" y="186" width="11.2" height="21" fill="#ee7fac"><title>1995 to 1999, other: 35 of 1,547</title></rect>
-<rect x="674.9" y="186" width="3.6" height="21" fill="#00a888"><title>1995 to 1999, freeform: 14 of 1,547</title></rect>
-<text x="688" y="201">1,547</text>
+<rect x="120.0" y="186" width="270.2" height="21" fill="#9aa0a6"><title>1995 to 1999, spheres only: 786 of 1,620</title></rect>
+<rect x="391.7" y="186" width="0.9" height="21" fill="#f2a600"><title>1995 to 1999, conic only: 7 of 1,620</title></rect>
+<rect x="394.1" y="186" width="261.9" height="21" fill="#257de0"><title>1995 to 1999, even asphere: 762 of 1,620</title></rect>
+<rect x="657.5" y="186" width="4.0" height="21" fill="#f47230"><title>1995 to 1999, odd asphere: 16 of 1,620</title></rect>
+<rect x="663.1" y="186" width="10.6" height="21" fill="#ee7fac"><title>1995 to 1999, other: 35 of 1,620</title></rect>
+<rect x="675.2" y="186" width="3.3" height="21" fill="#00a888"><title>1995 to 1999, freeform: 14 of 1,620</title></rect>
+<text x="688" y="201">1,620</text>
 <text x="110" y="231" text-anchor="end">2000 to 2004</text>
-<rect x="120.0" y="216" width="165.7" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 414 of 1,387</title></rect>
-<rect x="287.2" y="216" width="0.8" height="21" fill="#f2a600"><title>2000 to 2004, conic only: 2 of 1,387</title></rect>
-<rect x="288.0" y="216" width="312.2" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 777 of 1,387</title></rect>
-<rect x="601.7" y="216" width="0.8" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 4 of 1,387</title></rect>
-<rect x="603.3" y="216" width="16.3" height="21" fill="#ee7fac"><title>2000 to 2004, other: 44 of 1,387</title></rect>
-<rect x="621.1" y="216" width="57.4" height="21" fill="#00a888"><title>2000 to 2004, freeform: 146 of 1,387</title></rect>
-<text x="688" y="231">1,387</text>
+<rect x="120.0" y="216" width="164.4" height="21" fill="#9aa0a6"><title>2000 to 2004, spheres only: 420 of 1,418</title></rect>
+<rect x="285.9" y="216" width="0.8" height="21" fill="#f2a600"><title>2000 to 2004, conic only: 2 of 1,418</title></rect>
+<rect x="286.7" y="216" width="315.2" height="21" fill="#257de0"><title>2000 to 2004, even asphere: 802 of 1,418</title></rect>
+<rect x="603.4" y="216" width="0.8" height="21" fill="#f47230"><title>2000 to 2004, odd asphere: 4 of 1,418</title></rect>
+<rect x="605.0" y="216" width="15.9" height="21" fill="#ee7fac"><title>2000 to 2004, other: 44 of 1,418</title></rect>
+<rect x="622.3" y="216" width="56.2" height="21" fill="#00a888"><title>2000 to 2004, freeform: 146 of 1,418</title></rect>
+<text x="688" y="231">1,418</text>
 <text x="110" y="261" text-anchor="end">2005 to 2009</text>
 <rect x="120.0" y="246" width="159.9" height="21" fill="#9aa0a6"><title>2005 to 2009, spheres only: 251 of 871</title></rect>
 <rect x="281.4" y="246" width="354.0" height="21" fill="#257de0"><title>2005 to 2009, even asphere: 553 of 871</title></rect>

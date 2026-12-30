@@ -18,4 +18,3 @@
 ## Lenses in this file
 
 - [figure-1](figure-1/lens.md)
-- [figure-4](figure-4/lens.md)
