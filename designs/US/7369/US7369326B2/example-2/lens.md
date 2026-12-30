@@ -32,7 +32,7 @@ at f/3.43 to 5.31. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -65,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | -20.746 | 0.2 | air |  |
 | 15 | -4476.156 | 0.6 | 1.87275 / 34.14 | element 7 |
 | 16 | 11211.315 | d16 | air |  |
-| 17 | infinity | 0.5 | air |  |
+| 17 | infinity | 0.5 | air | stop |
 | 18 | 7.986 | 4 | 1.56625 / 40.96 | element 8, asphere |
 | 19 | 41.008 | 2.26 | air |  |
 | 20 | 9.072 | 3.54 | 1.497 / 81.61 | element 9 |
@@ -109,3 +109,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text has the stop between the second and the third lens group. Surface 17 is the plane there.

@@ -17,7 +17,7 @@
 
 ## Lenses in this file
 
-- [example-2](example-2/lens.md)
+- [example-1-zoom-lens-a](example-1-zoom-lens-a/lens.md)
 - [lens-b](lens-b/lens.md)
-- [example-2-lens-table-3](example-2-lens-table-3/lens.md)
+- [example-2-zoom-lens-a](example-2-zoom-lens-a/lens.md)
 - [lens-b-lens-table-4](lens-b-lens-table-4/lens.md)

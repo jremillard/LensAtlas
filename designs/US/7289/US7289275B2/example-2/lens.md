@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.2 to 19.4
 - f_number: 3.38 to 3.98
-- half_field_deg: 14.85 to 4.25
+- half_field_deg: 29.7 to 8.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 having the system". It has 7 elements and one aspheric surface. The focal length is 5.2 to 19.4 mm
-at f/3.38 to 3.98, with a half field of 14.85 to 4.25 degrees. The table gives 3 positions.
+at f/3.38 to 3.98, with a half field of 29.7 to 8.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ at f/3.38 to 3.98, with a half field of 14.85 to 4.25 degrees. The table gives 3
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.2 | 3.38 | 14.85 | 16.8 | 3.12 | 4.56 | 0.751009 |
+| 1 | 5.2 | 3.38 | 29.7 | 16.8 | 3.12 | 4.56 | 0.751009 |
 | 2 | 15.95 | not given | not given | 2.94 | 17.24 | 3.28 | 0.721862 |
-| 3 | 19.4 | 3.98 | 4.25 | 1.8 | 21.45 | 2.69 | 0.719375 |
+| 3 | 19.4 | 3.98 | 8.5 | 1.8 | 21.45 | 2.69 | 0.719375 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,3 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints "2w = 29.7 to 8.5" for this example. These must be the half fields: with them
+  the image height is about 3 mm as in examples 11 to 14, where the printed 2w is the full field.
+- The patent prints "Fno = 3.38 to 3.98". The other examples end at about f/7, and at f/3.98 the
+  rays do not focus at position 3, so 3.98 is probably a misprint of 6.98.

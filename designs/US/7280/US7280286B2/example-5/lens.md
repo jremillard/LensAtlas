@@ -32,16 +32,16 @@ aspheric surfaces. The focal length is 18.5 to 131 mm at f/3.6 to 5.9, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d14 | d19 | d23 | d31 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.6 | 40.35 | 2.1 | 20.59 | 2.71 | 12.09 | 38.001024 |
-| 2 | 50 | 4.9 | 16.05 | 25.6 | 8.89 | 10.13 | 4.67 | 54.31016 |
-| 3 | 131 | 5.9 | 6.35 | 49.66 | 2.5 | 13.8 | 1 | 67.964235 |
+| position | focal length | F-number | half field (deg) | d5 | d14 | s14 | d19 | d23 | d31 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 18.5 | 3.6 | 40.35 | 2.1 | 20.59 | 20.09 | 2.71 | 12.09 | 38.001024 |
+| 2 | 50 | 4.9 | 16.05 | 25.6 | 8.89 | 8.39 | 10.13 | 4.67 | 54.31016 |
+| 3 | 131 | 5.9 | 6.35 | 49.66 | 2.5 | 2 | 13.8 | 1 | 67.964235 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -105,3 +105,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text puts the stop 0.5 mm in front of the first surface of the third lens group, surface 15,
+  and it moves with that group.

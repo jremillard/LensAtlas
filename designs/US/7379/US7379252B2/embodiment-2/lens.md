@@ -31,7 +31,7 @@ has 5 elements with spherical surfaces only. The focal length is 1.2 mm at f/8, 
 ## System
 
 - Object at a distance of 9.98549 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 70.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -43,7 +43,7 @@ has 5 elements with spherical surfaces only. The focal length is 1.2 mm at f/8, 
 | 1 | infinity | 0.402 | 1.883 / 40.8 | element 1 |
 | 2 | 0.748 | 0.18 | air |  |
 | 3 | 2.265 | 0.64 | 1.92286 / 18.9 | element 2 |
-| 4 | infinity | 0.063 | air |  |
+| 4 | infinity | 0.063 | air | stop |
 | 5 | -3.107 | 0.745 | 1.7725 / 49.6 | element 3 |
 | 6 | -0.856 | 0.3 | air |  |
 | 7 | -8.485 | 0.25 | 1.92286 / 18.9 | element 4 |
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.2 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.05 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
+| bf | image distance from the last surface of the table |  | 0.05 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,7 +72,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.0906929). The
-  patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.116, like the distance of the
   image.
+- The printed F-number is the effective one, FE, for the printed magnification.

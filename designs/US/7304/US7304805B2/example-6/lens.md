@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 77.53 to 290.11 mm, f/4.4
+# Zoom lens, 14 elements, 77.53 to 290.11 mm, f/4.4 to 6.29
 
 - lens: US7304805B2/example-6
 - source: US7304805B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 77.53 to 290.11
-- f_number: 4.4
-- half_field_deg: 15.6
+- f_number: 4.4 to 6.29
+- half_field_deg: 15.6 to 4.25
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 including the same". It has 14 elements and one aspheric surface. The focal length is 77.53 to
-290.11 mm at f/4.4, with a half field of 15.6 degrees. The table gives 3 positions.
+290.11 mm at f/4.4 to 6.29, with a half field of 15.6 to 4.25 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,16 @@ including the same". It has 14 elements and one aspheric surface. The focal leng
 
 - Object at infinity.
 - Stop: surface 11.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d19 | d24 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 77.53 | 4.4 | 15.6 | 3 | 29.41 | 0.76 | 22.67 | 38.971856 |
-| 2 | not given | 4.4 | not given | 31.95 | 17.34 | 12.83 | 17.27 | 44.38551 |
-| 3 | 290.11 | 4.4 | not given | 58 | 1.4 | 28.77 | 1.65 | 60.019424 |
+| 2 | not given | not given | not given | 31.95 | 17.34 | 12.83 | 17.27 | 44.38551 |
+| 3 | 290.11 | 6.29 | 4.25 | 58 | 1.4 | 28.77 | 1.65 | 60.019424 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +98,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- The patent prints 149.98 mm for position 2, the geometric mean of the two ends. The printed spaces
+  give 133.6 mm, with the lens in focus, so 149.98 is not the focal length at these spaces.

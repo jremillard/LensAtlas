@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.66 to 16.57
 - f_number: 1.75 to 2.07
-- half_field_deg: not given
+- half_field_deg: 38.1 to 3.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup apparatus". It has 12
-elements and 3 aspheric surfaces. The focal length is 1.66 to 16.57 mm at f/1.75 to 2.07. The table
-gives 3 positions.
+elements and 3 aspheric surfaces. The focal length is 1.66 to 16.57 mm at f/1.75 to 2.07, with a
+half field of 38.1 to 3.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d14 | d17 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1.66 | 1.75 | not given | 0.6695 | 11.5083 | 3.6681 | 4.8648 |
-| 2 | 5.24 | 1.93 | not given | 7.2471 | 4.9262 | 1.9519 | 6.5809 |
-| 3 | 16.57 | 2.07 | not given | 11.3733 | 0.8 | 1.4864 | 7.0464 |
+| 1 | 1.66 | 1.75 | 38.1 | 0.6695 | 11.5083 | 3.6681 | 4.8648 |
+| 2 | 5.24 | 1.93 | 12.1 | 7.2471 | 4.9262 | 1.9519 | 6.5809 |
+| 3 | 16.57 | 2.07 | 3.85 | 11.3733 | 0.8 | 1.4864 | 7.0464 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | 0 | -5.4E-04 | 1.8E-07 | -6.2E-09 | 1.2E-10 |
+| 8 | 0 | -5.4E-06 | 1.8E-07 | -6.2E-09 | 1.2E-10 |
 | 15 | 0 | -3.3E-04 | -6.8E-05 | 8.6E-06 | -4.8E-07 |
 | 18 | 0 | -1.5E-03 | 3.7E-05 | -8.2E-06 | 5.8E-07 |
 
@@ -98,3 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints -0.54 x 10^-3 for A4 of surface 8. With it the lens has no image at position 3.
+  With -0.54 x 10^-5 real rays focus at all three positions, so that is taken: the exponent is a
+  misprint.
