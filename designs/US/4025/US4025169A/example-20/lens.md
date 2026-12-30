@@ -48,7 +48,7 @@ field of 30 degrees.
 | 7 | -1.38496 | 0.529119 | 1.62004 / 36.37 | element 4 |
 | 8 | -2.7243 | 0.038339 | air |  |
 | 9 | 10.56737 | 0.178584 | 1.6425 / 57.94 | element 5 |
-| 10 | -3.64117 | 0.2654594 | air |  |
+| 10 | -3.64117 | 0.264594 | air |  |
 | 11 | 1.59675 | 0.285969 | 1.7847 / 26.08 | element 6 |
 | 12 | -56.84085 | 0.408633 | air |  |
 | 13 | -10.07983 | 0.074812 | 1.80518 / 25.43 | element 7 |
@@ -76,5 +76,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The space s45 (surface 10) is printed as 0.2654594 in the description and 0.264594 in the claim.
+  The claim is right: with it the focal length is 1.00000 and the image distance 1.53253 (printed
+  1.53252).
 - Lengths are for a focal length of 1. The printed diameter of the entrance pupil is 0.770.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 7.22 to 43.86 mm
+# Zoom lens, 16 elements, 7.22 to 43.86 mm, f/1.2
 
 - lens: US4062621A/table-1
 - source: US4062621A
@@ -10,6 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.22 to 43.86
+- f_number: 1.2
 - half_field_deg: 27.36 to 4.46
 - wavelength_um: 0.5876
 - reading: AI
@@ -17,8 +18,8 @@
 ## Description
 
 A zoom lens by Bell &amp; Howell Company from the patent "Large aperture extended range zoom lens".
-It has 16 elements with spherical surfaces only. The focal length is 7.22 to 43.86 mm, with a half
-field of 27.36 to 4.46 degrees. The table gives 3 positions.
+It has 16 elements with spherical surfaces only. The focal length is 7.22 to 43.86 mm at f/1.2, with
+a half field of 27.36 to 4.46 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ field of 27.36 to 4.46 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: 10.668 behind surface 19, as printed in the patent.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
@@ -92,6 +93,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- F-number: the text says an aperture of at least f/1.2 over the whole range.
 - In the patent a radius is positive if the surface is convex, on both sides of a lens. The signs
   are changed here to the usual ones. Radii R1, R3, R5 and so on are only in claim 1; the
   description leaves them out.

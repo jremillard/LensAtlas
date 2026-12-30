@@ -43,7 +43,7 @@ with a half field of 37.25 degrees.
 | 2 | 0.79256 | 0.401806 | air |  |
 | 3 | -2.85344 | 0.536455 | 1.63854 / 55.38 | element 2 |
 | 4 | -1.68505 | 0.003623 | air |  |
-| 5 | 0.84159 | 0.064739 | 1.744 / 44.77 | element 3 |
+| 5 | 0.84159 | 0.064771 | 1.744 / 44.77 | element 3 |
 | 6 | 0.62461 | 0.310465 | air |  |
 | 7 | 0.92793 | 0.315917 | 1.744 / 44.77 | element 4 |
 | 8 | -0.6926 | 0.11246 | 1.67003 / 47.12 | element 5 |
@@ -72,8 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The thickness d3 (surface 5) is missing in the text. 0.064739 is calculated from the printed focal
-  length; the image distance is then also the printed one. Example 10, nearly the same lens, has
-  0.06477.
+- The thickness d3 (surface 5) is missing in the description; claim 10 has 0.064771. With it the
+  focal length is 1.00001 and the image distance 1.2590, as printed.
 - Stop: the patent says that this space may contain the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

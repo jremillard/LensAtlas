@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 100 mm
+# Camera lens, 8 elements, 100 mm, f/1.9
 
 - lens: US3942875A/table-3
 - source: US3942875A
@@ -10,13 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
+- f_number: 1.9
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Ponder & Best, Inc. from the patent "Wide aperture long focal length lens". It has
-8 elements with spherical surfaces only. The focal length is 100 mm.
+8 elements with spherical surfaces only. The focal length is 100 mm at f/1.9.
 
 ## Conventions
 
@@ -28,8 +29,8 @@ A camera lens by Ponder & Best, Inc. from the patent "Wide aperture long focal l
 
 - Object at infinity.
 - Stop: 7.9775 behind surface 7, the middle of the space.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,6 +65,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the lens is made for the picture of 24 x 36 mm. Half of its diagonal is 21.6 mm.
 - Stop: the text says that it is behind the second lens group, that is in this space.
 - The table prints 40.0 mm to the film. From the table the light comes together at 41.54 mm, and
   this distance is used here. The description and claim 2 have the same numbers. No single changed

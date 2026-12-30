@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 1.7
+- half_field_deg: 12.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -18,7 +19,7 @@
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "High speed lens having short back focus and
 compact rear member". It has 6 elements with spherical surfaces only. The focal length is 1 mm at
-f/1.7.
+f/1.7, with a half field of 12.5 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ f/1.7.
 - Object at infinity.
 - Stop: 0.10625 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 12.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

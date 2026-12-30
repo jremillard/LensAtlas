@@ -30,7 +30,7 @@ half field of 40 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 8.12 behind surface 10, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: calculated from the printed place of the entrance pupil, 0.735 focal lengths behind surface
+  1.
 - The patent does not say where the diaphragm is. The entrance pupil is 0.735 focal lengths behind
   surface 1 (EP in the table of coefficients).
 - The table was read by an AI from the text of the patent and traced before it was taken.

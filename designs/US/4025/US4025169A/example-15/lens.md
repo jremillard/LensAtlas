@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 13 | -1 | 3.3887542E-02 | 7.0454329E-04 | 2.5439721E-04 |
-| 21 | -1 | 1.173002E-01 | -1.0769779E-02 | 0 |
+| 21 | -1 | 1.175300E-01 | -1.0769779E-02 | 0 |
 
 ## Expected results
 
@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Term c_2 of surface 21 is printed as "+1,17 3002" in the table and as +1,175 3002 in claim 20. The
+  value of the claim is used; the table has lost a digit.
 - Lengths are for a focal length of 1. The printed diameter of the entrance pupil is 0.800.
 - Aspheres: the patent gives the sag as P = c1 H² + c2 H⁴ + c3 H⁶ + ... with c1 = 1/(2 R). That is a
   parabola (conic -1) with the terms c2, c3, ... for H⁴, H⁶, ...

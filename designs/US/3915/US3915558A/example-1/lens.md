@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 1.75
+- half_field_deg: 30.5
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "High power wide-angle lens". It has 9 elements
-with spherical surfaces only. The focal length is 1 mm at f/1.75.
+with spherical surfaces only. The focal length is 1 mm at f/1.75, with a half field of 30.5 degrees.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ with spherical surfaces only. The focal length is 1 mm at f/1.75.
 - Object at infinity.
 - Stop: 0.12 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 30.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

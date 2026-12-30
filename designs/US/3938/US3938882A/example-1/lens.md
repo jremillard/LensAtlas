@@ -28,7 +28,7 @@ is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.635 behind surface 8, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the fourth and the fifth lens; its exact place in this space is
+  not printed.
 - Field: the text names an angle of view of 55 to 60 degrees for the lenses of the patent.
 - Radius r7 is printed as 68.313. With it the focal length is 99.37 and that of the first four
   lenses 82.63 mm. The aberration table of the patent (Petzval term 0.637 of surface 7) gives a

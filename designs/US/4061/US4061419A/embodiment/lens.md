@@ -28,17 +28,19 @@ gives 3 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
   the object.
 
-| position | focal length | object distance | d2 | d6 | d10 | d12 |
-|---|---|---|---|---|---|---|
-| 1 | 346.99 | 633.55118 | 1.32131 | 21.23491 | 1.32131 | 639.1644 |
-| 2 | 342.97 | 713.07223 | 1.74549 | 20.38655 | 1.74549 | 559.8467 |
-| 3 | 328.45 | 801.66997 | 3.40436 | 17.06829 | 3.40436 | 472.0272 |
+| position | focal length | object distance | d2 | d6 | d7 | d11 | d13 |
+|---|---|---|---|---|---|---|---|
+| 1 | 346.99 | 633.55118 | 1.32131 | 10.617455 | 10.617455 | 1.32131 | 639.1644 |
+| 2 | 342.97 | 713.07223 | 1.74549 | 10.193275 | 10.193275 | 1.74549 | 559.8467 |
+| 3 | 328.45 | 801.66997 | 3.40436 | 8.534145 | 8.534145 | 3.40436 | 472.0272 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,12 +52,13 @@ gives 3 positions.
 | 4 | 50.66843 | 9.55523 | air |  |
 | 5 | 90.96731 | 7.83895 | 1.6031 / 60.6 | element 3 |
 | 6 | 156.23565 | d6 | air |  |
-| 7 | -156.23565 | 7.83895 | 1.6031 / 60.6 | element 4 |
-| 8 | -90.96731 | 9.55523 | air |  |
-| 9 | -50.66843 | 7.48157 | 1.5919 / 48.51 | element 5 |
-| 10 | -944.25897 | d10 | air |  |
-| 11 | -803.84066 | 18.3327 | 1.5891 / 61.27 | element 6 |
-| 12 | -63.59093 | d12 | air | to the image |
+| 7 | infinity | d7 | air | stop |
+| 8 | -156.23565 | 7.83895 | 1.6031 / 60.6 | element 4 |
+| 9 | -90.96731 | 9.55523 | air |  |
+| 10 | -50.66843 | 7.48157 | 1.5919 / 48.51 | element 5 |
+| 11 | -944.25897 | d11 | air |  |
+| 12 | -803.84066 | 18.3327 | 1.5891 / 61.27 | element 6 |
+| 13 | -63.59093 | d13 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,6 +79,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the aperture stop stands in the middle, the lens is symmetrical about it. It is a row of its
+  own here, so the numbers of the surfaces behind it are one higher than in the patent.
 - The patent prints all lengths in inches. They are converted to mm here (1 inch = 25.4 mm).
 - Printed magnifications: 1.007, 0.800 and 0.615. The paper and the picture stay in place; the two
   inner pairs of lenses and the whole lens move.

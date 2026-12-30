@@ -30,7 +30,7 @@ field of 41.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.08 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.45 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -75,6 +75,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the fifth and the sixth lens; its exact place in this space is
+  not printed.
 - Space 6 closes to 2.2 for a near object at 1/10 of its size.
 - The patent does not say where the diaphragm is.
 - The table was read by an AI from the text of the patent and traced before it was taken.

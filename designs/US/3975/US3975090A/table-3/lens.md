@@ -29,7 +29,7 @@ It has 9 elements with spherical surfaces only. The focal length is 28.5 mm.
 - Object at infinity.
 - Stop: 11.5 behind surface 6, as printed in the patent.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the lens is made for the picture of 24 x 36 mm. Half of its diagonal is 21.6 mm.
 - The table is for an object at infinity. For an object at 203 mm the space after surface 12 is 0.10
   mm and the image distance is 43.2 mm.
 - The calculated focal length is 28.61 mm.

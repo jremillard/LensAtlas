@@ -30,7 +30,7 @@ length is 100 mm at f/1.4, with a half field of 47.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 6.796 behind surface 13, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the C group and the D group; its exact place in this space is not
+  printed.
 - The lens is scaled to a focal length of 100 mm.
 - The thicknesses d14 and d16 are missing in the text. d14 = 5.825 follows from the printed distance
   d_C.D = 165.728; for d16 the same value is used, with which the focal length and the image

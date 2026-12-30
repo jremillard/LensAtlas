@@ -30,7 +30,7 @@ length is 100 mm at f/1.4, with a half field of 47.25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 6.829 behind surface 11, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.25 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -76,6 +76,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the C group and the D group; its exact place in this space is not
+  printed.
 - The lens is scaled to a focal length of 100 mm.
 - The thickness d14 is missing in the description. Used: 5.854, from the claim.
 - The table was read by an AI from the text of the patent and traced before it was taken.

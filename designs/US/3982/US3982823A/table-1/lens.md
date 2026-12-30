@@ -30,7 +30,7 @@ mm at f/2, with a half field of 38 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0768 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between components V and VI; its exact place in this space is not
+  printed.
 - Radius r16 is printed as -3.2359 in the description and as +3.2359 in the claim. With + the focal
   length and the back focus are the printed ones.
 - The table was read by an AI from the text of the patent and traced before it was taken.
