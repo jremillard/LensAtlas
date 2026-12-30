@@ -29,9 +29,9 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 13.
+- Stop: surface 13, diameter 4.4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d7 | d12 | d24 |
@@ -42,32 +42,32 @@ gives 3 positions.
 
 ## Prescription
 
-| surface | radius | thickness | material | remarks |
-|---|---|---|---|---|
-| 1 | 15625 | 2.5 | 1.7918 | element 1 |
-| 2 | 59.8766540926 | 8.4 | 1.6229 | element 2 |
-| 3 | -184.5018450185 | 0.2 | air |  |
-| 4 | 45.9770114943 | 5.9 | 1.6229 | element 3 |
-| 5 | 203.4587995931 | 0.2 | air |  |
-| 6 | 27.7015983822 | 5.1 | 1.694 | element 4 |
-| 7 | 68.3200109312 | d7 | air |  |
-| 8 | infinity | 1.2 | 1.694 | element 5 |
-| 9 | 7.7893146182 | 4.3 | air |  |
-| 10 | -22.9510454201 | 3.1 | 1.7918 | element 6 |
-| 11 | -8.6771660376 | 1 | 1.6229 | element 7 |
-| 12 | -136.761487965 | d12 | air |  |
-| 13 | infinity | 3.5 | air | stop |
-| 14 | -114.8633126579 | 1.4 | 1.6229 | element 8 |
-| 15 | -18.063583815 | 5.7716 | air |  |
-| 16 | -140.924464487 | 3.3 | 1.7923 | element 9 |
-| 17 | -7.6289870994 | 1 | 1.7918 | element 10 |
-| 18 | -32.0061451799 | 4.8592 | air |  |
-| 19 | infinity | 1 | 1.5187 | element 11 |
-| 20 | infinity | 3 | air |  |
-| 21 | 106.0332944545 | 3 | 1.6229 | element 12 |
-| 22 | -56.7279328341 | 0.2 | air |  |
-| 23 | 25.5036980362 | 3 | 1.6229 | element 13 |
-| 24 | 138.3317194633 | d24 | air | to the image |
+| surface | radius | thickness | material | semi-diameter | remarks |
+|---|---|---|---|---|---|
+| 1 | 15625 | 2.5 | 1.7918 | 26.4 | element 1 |
+| 2 | 59.8766540926 | 8.4 | 1.6229 | 24.5 | element 2 |
+| 3 | -184.5018450185 | 0.2 | air | 24.5 |  |
+| 4 | 45.9770114943 | 5.9 | 1.6229 | 22 | element 3 |
+| 5 | 203.4587995931 | 0.2 | air | 22 |  |
+| 6 | 27.7015983822 | 5.1 | 1.694 | 17.5 | element 4 |
+| 7 | 68.3200109312 | d7 | air | 17.5 |  |
+| 8 | infinity | 1.2 | 1.694 | 9.5 | element 5 |
+| 9 | 7.7893146182 | 4.3 | air | 6.35 |  |
+| 10 | -22.9510454201 | 3.1 | 1.7918 | 6.3 | element 6 |
+| 11 | -8.6771660376 | 1 | 1.6229 | 6.3 | element 7 |
+| 12 | -136.761487965 | d12 | air | 6.75 |  |
+| 13 | infinity | 3.5 | air | 2.2 | stop |
+| 14 | -114.8633126579 | 1.4 | 1.6229 | 4.5 | element 8 |
+| 15 | -18.063583815 | 5.7716 | air | 4.5 |  |
+| 16 | -140.924464487 | 3.3 | 1.7923 | 5.85 | element 9 |
+| 17 | -7.6289870994 | 1 | 1.7918 | 5.85 | element 10 |
+| 18 | -32.0061451799 | 4.8592 | air | 7 |  |
+| 19 | infinity | 1 | 1.5187 | 8 | element 11 |
+| 20 | infinity | 3 | air | 8 |  |
+| 21 | 106.0332944545 | 3 | 1.6229 | 8.5 | element 12 |
+| 22 | -56.7279328341 | 0.2 | air | 8.5 |  |
+| 23 | 25.5036980362 | 3 | 1.6229 | 9 | element 13 |
+| 24 | 138.3317194633 | d24 | air | 9 | to the image |
 
 Materials are the refractive index. The patent prints no Abbe numbers.
 
@@ -85,6 +85,8 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Field: the text speaks of an image sensor with a diagonal of 11 mm and a zoom lens with the same
+  picture diagonal; half of that is used.
 - **Doubtful values:** a ray tracer gives other values than these: `f_1` (calculated 24.836), `f_3`
   (calculated 10.782). The printed focal lengths are rounded or belong to slightly other spaces.
 - The index of the second part of lens L_1 is printed as 1.6629 in both tables of the patent. With
