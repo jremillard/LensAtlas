@@ -105,7 +105,10 @@ Materials are index / Abbe number.
 
 - F-number and field are printed for the focal lengths 38.8, 70.77 and 121.99 only.
 - The index of element 2 is printed as 1.867074, with one digit too many. With 1.86074, the glass of
-  the second embodiment, all eight back focuses come out as printed.
+  the second embodiment, the focal lengths and
+  back focuses come out within 0.2 percent.
+- `bf_5` is 34.680 in the trace, printed 34.913. The printed total length does not fit the printed
+  spaces at this position either, by 0.03, so one of them has a misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

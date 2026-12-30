@@ -1,8 +1,8 @@
 # Zoom lens, 7 elements, 21.9 to 56.1 mm, f/5.1 to 7.1
 
-- lens: US6181484B1/table-1
+- lens: US6181484B1/embodiment-1
 - source: US6181484B1
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
@@ -33,7 +33,7 @@ lens". It has 7 elements and 5 aspheric surfaces. The focal length is 21.9 to 56
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.485 behind surface 4, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -78,8 +78,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 21.9 | mm | 0.0876 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 56.1 | mm | 0.224 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 21.9 | mm | 0.0876 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 56.1 | mm | 0.224 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the shutter, which is the stop, between the parts G1A and G1B of the first
+  lens group, in the space behind surface 4. Its place there is not printed, so the middle is taken.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

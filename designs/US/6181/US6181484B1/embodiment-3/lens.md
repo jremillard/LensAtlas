@@ -1,8 +1,8 @@
 # Zoom lens, 7 elements, 22.6 to 58 mm, f/6.2 to 7.1
 
-- lens: US6181484B1/table-7
+- lens: US6181484B1/embodiment-3
 - source: US6181484B1
-- example: Table 7, in text.md
+- example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
@@ -33,7 +33,7 @@ with a half field of 37.35 to 16.55 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.215 behind surface 4, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | -1.91578 | -1.91757E-05 | 1.28614E-07 | -1.10816E-08 | 8.72131E-11 |
-| 4 | -0.0289 | -2.18283E-07 | -9.98124E-09 | -2.90363E-10 | 0 |
+| 4 | -0.0289 | 0 | -2.18283E-07 | -9.98124E-09 | -2.90363E-10 |
 | 5 | -0.0671 | 3.27183E-04 | 4.54893E-06 | -7.21002E-08 | -1.24349E-09 |
 | 6 | -0.31232 | 3.84013E-04 | 8.23351E-06 | -7.32471E-08 | 8.61178E-10 |
 | 8 | 1.79275 | -3.75961E-05 | -2.16012E-06 | -3.7021E-08 | -1.92628E-10 |
@@ -80,8 +80,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 22.6 | mm | 0.0904 | printed | lens table of Table 7 in text.md |
-| f_2 | focal length | position 2 | 58 | mm | 0.232 | printed | lens table of Table 7 in text.md |
+| f_1 | focal length | position 1 | 22.6 | mm | 0.0904 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 58 | mm | 0.232 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -89,6 +89,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the shutter, which is the stop, between the parts G1A and G1B of the first
+  lens group, in the space behind surface 4. Its place there is not printed, so the middle is taken.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

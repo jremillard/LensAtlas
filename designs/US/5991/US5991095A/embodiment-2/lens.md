@@ -1,25 +1,25 @@
-# Zoom lens, 5 elements, 22.3 to 45.1 mm, f/5.9 to 9.2
+# Zoom lens, 5 elements, 23.9 to 48.4 mm, f/5.9 to 9.2
 
-- lens: US5991095A/table-1
+- lens: US5991095A/embodiment-2
 - source: US5991095A
-- example: Table 1, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
-- focal_length_mm: 22.3 to 45.1
+- focal_length_mm: 23.9 to 48.4
 - f_number: 5.9 to 9.2
-- half_field_deg: 37.3 to 20.9
+- half_field_deg: 36 to 19.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Compact two-group zoom lens". It has 5
-elements and 4 aspheric surfaces. The focal length is 22.3 to 45.1 mm at f/5.9 to 9.2, with a half
-field of 37.3 to 20.9 degrees. The table gives 2 positions.
+elements and 4 aspheric surfaces. The focal length is 23.9 to 48.4 mm at f/5.9 to 9.2, with a half
+field of 36 to 19.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ field of 37.3 to 20.9 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
-| 1 | 22.3 | 5.9 | 37.3 | 8.13 | 6.518053 |
-| 2 | 45.1 | 9.2 | 20.9 | 4 | 26.859057 |
+| 1 | 23.9 | 5.9 | 36 | 7.61 | 7.838929 |
+| 2 | 48.4 | 9.2 | 19.7 | 3.7 | 29.975463 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,32 +49,32 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -13.874 | 0.9 | 1.84665 / 23.9 | element 1 |
-| 2 | -25.977 | 1.49 | air |  |
-| 3 | 250 | 1.2 | 1.49023 / 57.5 | element 2, asphere |
-| 4 | 276.655 | 1.04 | air | asphere |
-| 5 | 22.3397 | 3.4 | 1.48749 / 70.4 | element 3 |
-| 6 | -7.537 | d6 | air |  |
-| 7 | -20.333 | 2.23 | 1.49023 / 57.5 | element 4, asphere |
-| 8 | -11.45 | 2.055 | air | asphere |
-| 9 | -5.983 | 1 | 1.713 / 53.9 | element 5 |
-| 10 | -37.468 | d10 | air | to the image |
+| 1 | -13.555 | 0.9 | 1.84665 / 23.9 | element 1 |
+| 2 | -25.721 | 1.49 | air |  |
+| 3 | 120 | 1.2 | 1.49023 / 57.5 | element 2, asphere |
+| 4 | 1000 | 1.04 | air | asphere |
+| 5 | 26.099 | 3.4 | 1.48749 / 70.4 | element 3 |
+| 6 | -7.445 | d6 | air |  |
+| 7 | -20.416 | 2.23 | 1.49023 / 57.5 | element 4, asphere |
+| 8 | -11.676 | 2.1 | air | asphere |
+| 9 | -5.944 | 1 | 1.72916 / 54.8 | element 5 |
+| 10 | -31.455 | d10 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -8.526813 | -6.775195E-04 | -2.720918E-06 | -4.290919E-07 | 5.283378E-10 |
-| 4 | -0.2813456 | 4.509014E-06 | 7.671375E-06 | 1.024648E-07 | -2.267622E-11 |
-| 7 | -24.46723 | -2.315072E-04 | 3.615716E-05 | -1.25635E-06 | 2.303E-08 |
-| 8 | -10.213355 | -1.001088E-03 | 3.580379E-05 | -1.019483E-06 | 9.534009E-09 |
+| 3 | -8.525426 | -6.822857E-04 | -3.84737E-06 | -4.289756E-07 | 5.508285E-10 |
+| 4 | -0.2812211 | 4.509014E-06 | 7.016549E-06 | 7.834742E-08 | -2.461998E-10 |
+| 7 | -24.61019 | -2.22226E-04 | 3.644828E-05 | -1.2515E-06 | 2.30473E-08 |
+| 8 | -10.376626 | -9.912453E-04 | 3.500264E-05 | -1.037293E-06 | 9.313598E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 22.3 | mm | 0.0892 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 45.1 | mm | 0.18 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 23.9 | mm | 0.0956 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 48.4 | mm | 0.194 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

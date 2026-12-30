@@ -1,8 +1,8 @@
 # Zoom lens, 11 elements, 20.6 to 34 mm, f/4
 
-- lens: US6246529B1/table-3
+- lens: US6246529B1/embodiment-3
 - source: US6246529B1
-- example: Table 3, in text.md
+- example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 11
 - surfaces: sphere, even asphere
@@ -74,16 +74,16 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 5 | -1 | -9.901E-06 | -1.641E-08 | -6.366E-11 |
-| 20 | 0 | -3.449E-06 | -2.773E-09 | -1.103E-10 |
+| 20 | 0 | 3.449E-06 | -2.773E-09 | -1.103E-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 20.6 | mm | 0.0824 | printed | lens table of Table 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.92 | mm | 0.152 | printed | lens table of Table 3 in text.md |
-| f_2 | focal length | position 2 | 34 | mm | 0.136 | printed | lens table of Table 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 54.88 | mm | 0.22 | printed | lens table of Table 3 in text.md |
+| f_1 | focal length | position 1 | 20.6 | mm | 0.0824 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.92 | mm | 0.152 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 34 | mm | 0.136 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 54.88 | mm | 0.22 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric term A4 of the last surface is printed as -0.3449E-5. The picture is sharp at both
+  positions only with the plus sign, eight times better than as printed. The sister Embodiment 5
+  also has a plus there.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
