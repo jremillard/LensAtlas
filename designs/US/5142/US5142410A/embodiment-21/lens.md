@@ -33,7 +33,7 @@ Some surfaces are aspheric. From the patent "Image relaying optical system".
 ## System
 
 - Object at a distance of 5 from surface 1.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 5 behind surface 4, the middle of the space.
 - Numerical aperture at the object 0.09.
 - Field: object heights up to 2.
 - Image plane at the printed distance, the last thickness.
@@ -76,4 +76,7 @@ Materials are index / Abbe number.
 - The patent prints F2, F2, F6 and F7, all with a minus sign. The second F2 is F3, and F3 and F7
   have a plus sign, because the lens is symmetric. The rays then agree to 0.01 waves, with the other
   choice of signs to 1.1 waves.
+- Stop: the text puts the pupil plane P in the middle of the symmetric lens. With the stop there
+  the chief rays leave the object parallel to the axis (calculated), as the printed entrance pupil
+  at infinity asks.
 - The table was read by an AI from the text of the patent and traced before it was taken.

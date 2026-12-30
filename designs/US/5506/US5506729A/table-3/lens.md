@@ -30,7 +30,7 @@ stop, a positive and a negative one on each side. No glass is cemented. From the
 ## System
 
 - Object at a distance of 193.203 from surface 1.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 1.202 behind surface 4, the middle of the space.
 - F-number 8 (focal length divided by entrance pupil diameter).
 - Half field: 19.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -66,4 +66,6 @@ Materials are index / Abbe number.
   which a symmetric lens like this is made.
 - The patent prints R8 = -27.810, the value of table II. The lens is symmetric, and R1/R2 = -0.462
   below the table fits R1 = 26.574, so R8 = -26.574. Only this gives the printed focal length.
+- Stop: the text says that the four lenses stand symmetrically about the aperture, two on each
+  side.
 - The table was read by an AI from the text of the patent and traced before it was taken.

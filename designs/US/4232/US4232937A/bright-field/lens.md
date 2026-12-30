@@ -32,7 +32,7 @@ field-dark field illumination system".
 ## System
 
 - Object at a distance of 8 from surface 1.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 4 behind surface 6, as printed in the patent.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.3
   at the object for drawings.
 - Field: not given in the text.
@@ -79,4 +79,8 @@ Materials are index / Abbe number.
 - The table for the dark field has two more lenses. With R13 = -115.723 (printed without a minus
   sign) they give a picture of the filament 93 mm behind the last lens, printed are 87 mm to the
   shoulder of the objective. It is not entered here.
+- Stop: behind lens III the light passes first the aperture diaphragm and then the field diaphragm
+  (text). The table prints the spaces S4 = 4.00, S5 = 54.00 and S6 = 44.01 there, which are added
+  in the table here. So the aperture diaphragm stands 4.00 mm and the field diaphragm 58.00 mm
+  behind surface 6.
 - The table was read by an AI from the text of the patent and traced before it was taken.

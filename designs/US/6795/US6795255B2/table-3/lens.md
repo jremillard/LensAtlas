@@ -30,7 +30,7 @@ its light. It is made for film that lies flat. From the patent "Projection objec
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 9. No expected value depends on it.
+- Stop: 0.1 behind surface 4, the middle of the space.
 - F-number 1.9 (focal length divided by entrance pupil diameter).
 - Half field: 13.2 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -70,4 +70,6 @@ Materials are index / Abbe number.
 
 - The table runs from the screen to the film. It prints each thickness and glass in the row of the
   surface behind it.
+- Stop: the text puts the diaphragm between lenses 2 and 3. Seen from the film it then appears 199
+  mm away (calculated within 1 mm), as the text prints for the pupil (LEP = 199 mm).
 - The table was read by an AI from the text of the patent and traced before it was taken.

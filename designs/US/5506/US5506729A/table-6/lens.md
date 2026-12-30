@@ -30,7 +30,7 @@ stop, a positive and a negative one on each side. No glass is cemented. From the
 ## System
 
 - Object at a distance of 194.594 from surface 1.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 1.5045 behind surface 4, the middle of the space.
 - F-number 10 (focal length divided by entrance pupil diameter).
 - Half field: 20.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -64,4 +64,6 @@ Materials are index / Abbe number.
 
 - The object and image distances are not printed. They are calculated for a magnification of -1, for
   which a symmetric lens like this is made.
+- Stop: the text says that the four lenses stand symmetrically about the aperture, two on each
+  side.
 - The table was read by an AI from the text of the patent and traced before it was taken.

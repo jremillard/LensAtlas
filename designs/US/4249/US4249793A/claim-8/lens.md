@@ -28,7 +28,7 @@ zoom telescopic optical system".
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Aperture: see the table.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
@@ -92,4 +92,8 @@ Materials are index / Abbe number.
   of the three changing spaces also differs by 0.18 mm between the two positions, which is the same
   difference.
 - The prisms are listed as two plane blocks of glass, so the light path is drawn straight.
+- Stop: the text puts stops at the front, the back and the inner faces of the moving prism; they
+  keep the exit pupil at 3.0 mm. The front face is taken: its image lies 13.2 to 13.4 mm behind
+  the last lens (calculated), close to the printed eye relief of 12.3 mm, the faces behind it lie
+  farther off.
 - The table was read by an AI from the text of the patent and traced before it was taken.
