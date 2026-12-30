@@ -39,7 +39,7 @@ several beams at once.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter 4. A slit cuts the beam to 2.4 in y.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um. It is an assumption; the indices are given for the
   laser.
 - Image: surface 11, plane.
@@ -113,4 +113,5 @@ Materials are given by their refractive index.
   a parallel beam the focus along the line is about 8 mm in front of the drum in the examples of
   this patent; the real beam may not be quite parallel. Across the line it is within 3 mm of the
   drum, here 6 mm.
+- Field: the patent prints an angle of view of ±35 degrees, ±17.5 degrees at the polygon.
 - The table was read by an AI from the text of the patent and traced before it was taken.

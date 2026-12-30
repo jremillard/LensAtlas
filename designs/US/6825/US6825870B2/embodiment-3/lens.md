@@ -71,6 +71,7 @@ Change of the radius across the scan line:
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | distance from the last surface to the drum, taken as the paraxial image along the scan line |  | 147.28 | mm | 1.87 | printed | text.md, design data |
+| h | height y of the light point on the drum | field 40.9 deg | 107 | mm | 1.2 | printed | half of the effective scanning width of 214 mm, in text.md |
 
 ## Printed but not compared
 

@@ -53,8 +53,8 @@ harm.
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | sphere | -57.481 | 17 | 1.51072 |  |
-| 2 | sphere | -55.22 | 45.1 | air |  |
+| 1 | toroid | y: -57.481, x: infinity | 17 | 1.51072 |  |
+| 2 | toroid | y: -55.22, x: infinity | 45.1 | air |  |
 | 3 | coordinate break |  | 0 |  | shift of the lens |
 | 4 | toroid | y: 173.409, x: -98.391 | 8 | 1.5242 |  |
 | 5 | toroid | y: 387.488, x: -98.478 | 0 | air |  |
@@ -102,13 +102,16 @@ Change of the radius across the scan line:
   angle.
 - The beam leaves the mirror face at 2 degrees across the scan line, towards positive x.
 - Check over the scan of -27 to 27 degrees with a ray trace that includes all terms and the slant of
-  the beam: along the scan line the focus is 0.8 mm in front of the drum to 3.9 mm behind it, across
-  it 1.6 to 3.9 mm in front of the drum. The beam lands 154.98 mm from the middle at the end of the
-  line, and the line is straight within 0.28 mm.
+  the beam: along the scan line the focus is 0.7 mm in front of the drum to 4.2 mm behind it, across
+  it 5.2 to 6.6 mm in front of the drum. The beam lands 154.97 mm from the middle at the end of the
+  line, and the line is straight within 0.27 mm.
 - The lens of plastic is shifted across the scan line by 4.34 mm (printed -4.34). It is taken as the
   side away from the beam: the light point is then much sharper at the ends of the line than with a
   shift to the other side.
 - The mirror stands at 44 degrees (printed). The text does not say to which side it turns, which
   moves the focus across the line by about 9 mm.
 - The collimator and the cylinder lens in front of the polygon are not in this table.
+- Aperture: the patent prints an aperture stop of 5.14 across the scan line, in front of the
+  cylinder lens that makes the line focus on the mirror face. Along the scan line the beam is wider
+  than the mirror face, which cuts it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

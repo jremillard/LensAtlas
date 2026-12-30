@@ -39,7 +39,7 @@ several beams at once.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter 4. A slit cuts the beam to 2.4 in y.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um. It is an assumption; the indices are given for the
   laser.
 - Image: surface 8, plane.
@@ -68,7 +68,7 @@ Materials are given by their refractive index.
 
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 6 | 128 | 21.2907 | -1.095117E-07 | 7.314465E-11 | -1.616364E-14 | -1.524816E-15 | 0.639239 | -0.198745 | -0.3076676 | -0.875629 |
+| 6 | 128 | 21.2907 | -1.095117E-07 | 7.314465E-11 | -1.616364E-14 | -1.524816E-15 | 0.639239 | -0.198745 | -0.376676 | -0.875629 |
 | 7 | -0.503509 | -3.52887 | -3.305138E-08 | 2.776293E-12 | 7.065139E-14 | -3.902291E-18 | 2.27548 | -2.61151 | -0.4728 | -0.25269 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
@@ -97,13 +97,16 @@ Materials are given by their refractive index.
   taken at the height of the point where the beam meets the face.
 - Across the scan line the light comes from a line focus on the mirror, not from infinity. A
   cylinder lens of 50 mm focal length makes it; it is not in the table.
-- CP of the first face is printed with one digit too many, "-3.0766760E-01", and is taken as it
-  stands. At the ends of the line the focus is then 7 mm behind that in the middle and the line is
-  bent by 0.38 mm (printed 0.35 mm), so a digit may be wrong there.
+- CP of the first face is printed with one digit too many, "-3.0766760E-01". It is taken as
+  -3.766760E-01, without the first 0: the focus along the line then stays within 1.5 mm from end to
+  end (8 mm with the printed number), the height of the light point follows the focal length within
+  0.07 mm (printed 0.1 mm or less, 0.21 mm with the printed number), and the line is bent by 0.33 mm
+  (printed 0.35 mm).
 - The patent gives 172.02847 mm as focal length. That is the travel of the light point for each
   radian; for a parallel beam near the axis the focal length is 167.0 mm.
-- Check: over the whole line the light point stays on a line that is straight within 0.381 mm. With
+- Check: over the whole line the light point stays on a line that is straight within 0.330 mm. With
   a parallel beam the focus along the line is about 8 mm in front of the drum in the examples of
   this patent; the real beam may not be quite parallel. Across the line it is within 3 mm of the
   drum.
+- Field: the patent prints an angle of view of ±35 degrees, ±17.5 degrees at the polygon.
 - The table was read by an AI from the text of the patent and traced before it was taken.

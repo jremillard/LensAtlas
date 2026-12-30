@@ -41,7 +41,7 @@ Mirrors behind the lens, which are left out here, send the colors to their drums
 - Stop: surface 4.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 for drawings.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um. It is an assumption, the usual laser.
 - Image: surface 13, plane.
 
@@ -160,4 +160,5 @@ Materials are given by their refractive index.
   table has it untilted.
 - US6337757B1, US6452709B1, US6061162A, US6104519A, US6683708B2, US6055084A, US6201625B1 and
   US6219167B1 print the same lens.
+- Field: the patent prints an effective field angle of 1.01237 rad, 58.0 degrees for the whole scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.

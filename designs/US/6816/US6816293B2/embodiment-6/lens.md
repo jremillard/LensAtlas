@@ -102,7 +102,7 @@ Diffractive surface, terms of the optical path that it adds:
 - The stop is the face of the turning mirror (polygon), at the printed distance in front of the
   first lens. The light goes straight on here, without the fold, and the scan angle is the field
   angle.
-- The radius of the first face along the scan line is printed -144.495. It is taken as +144.495:
+- The radius of the first face across the scan line is printed -144.495. It is taken as +144.495:
   with the minus sign the focus misses the drum widely.
 - Check over the scan of -45 to 45 degrees with a ray trace that includes all terms: along the scan
   line the focus is 2.8 to 4.6 mm in front of the drum, across it 12.7 mm in front of the drum to

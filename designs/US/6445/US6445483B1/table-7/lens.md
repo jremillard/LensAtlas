@@ -102,6 +102,8 @@ Materials are given by their refractive index.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | t | distance from the last surface to the drum, taken as the place where the light is sharp along the scan line | position 1 | 100.27909 | mm | 3.02 | printed | Table 7, in text.md |
+| mt | lateral magnification of the transfer lenses across the scan line, from the first mirror face to the second (size) | position 1 | 1.12 |  | 0.02 | printed | text.md, paragraph 113 |
+| mty | ratio of the beam widths behind and in front of the transfer lenses, along the scan line (size) | position 1 | 8.24 |  | 0.04 | printed | text.md, paragraph 113 |
 
 ## Printed but not compared
 
@@ -120,4 +122,10 @@ Materials are given by their refractive index.
   scan line the focus is 2.6 to 16.0 mm behind the drum, across it 5.9 mm in front of the drum to
   7.7 mm behind it. The beam lands 134.6 mm from the middle at the end of the line. The face of the
   real polygon moves a little while it turns, which this table leaves out.
+- The text tilts three faces across the scan line, which this table leaves out: surface 24 by 13
+  degrees (it is a prism that straightens the scan line), surface 25 by 8.750387 degrees and surface
+  26 by 2.875374 degrees. The sides are only in the figures. The printed magnification of the
+  scanning lenses across the line is 0.406; without the tilts it is 0.387.
+- Aperture: a rectangular stop at surface 3, 0.7154 wide along the scan line and 1.0526 across it,
+  as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

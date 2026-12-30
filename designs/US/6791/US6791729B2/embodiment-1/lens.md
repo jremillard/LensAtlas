@@ -118,4 +118,5 @@ Higher terms of surface 4 across the scan line:
   1.527238. These texts also name two glass plates of 1.9 mm for the housing and against sound,
   which this table leaves out.
 - The lens in front of the mirror, which makes the line on the mirror face, is not in this table.
+- The text shifts both lenses by 0.2 mm along the scan line (d12 and d13). Here they are centered.
 - The table was read by an AI from the text of the patent and traced before it was taken.

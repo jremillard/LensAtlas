@@ -82,7 +82,7 @@ Diffractive surface, terms of the optical path that it adds:
 | x^0 y^10 | -7.003E-21 |
 | x^2 y^0 | -0.003898 |
 | x^2 y^1 | 6.286E-07 |
-| x^2 y^2 | 3.485E-07 |
+| x^2 y^2 | 3.485E-08 |
 | x^2 y^4 | 2.123E-13 |
 
 ## Expected results
@@ -105,8 +105,8 @@ Diffractive surface, terms of the optical path that it adds:
   then come out; with 25 they do not.
 - Half field: beyond 36 degrees the light is no longer sharp with the printed numbers.
 - Check over the scan of -36 to 36 degrees with a ray trace that includes all terms: along the scan
-  line the focus is 0.5 mm in front of the drum to 0.6 mm behind it, across it 10.2 to 43.8 mm
-  behind the drum. The beam lands 115.68 mm from the middle at the end of the line.
+  line the focus is 0.5 mm in front of the drum to 0.6 mm behind it, across it 4.9 mm in front of
+  the drum to 10.2 mm behind it. The beam lands 115.68 mm from the middle at the end of the line.
 - Across the scan line the drum is the image of the mirror face with a magnification of 3.28 in the
   middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 11
   mm; that explains most of the difference.

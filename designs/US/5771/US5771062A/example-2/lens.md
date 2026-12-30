@@ -41,7 +41,7 @@ a part of the lens, and few other lenses are needed.
 - Stop: surface 4.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 for drawings.
-- Field: not given. The scan comes from the turning of the lens mirror, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um.
 - Image: surface 12, plane.
 
@@ -98,4 +98,5 @@ Materials are given by their refractive index.
   scan line the focus is 0.4 mm in front of the drum to 0.4 mm behind it, across it 0.6 mm in front
   of the drum to 0.5 mm behind it. The beam lands 102.7 mm from the middle at the end of the line.
 - The start plane is a choice.
+- Field: the patent prints 2ω = 32.2 degrees, the whole angle over which the lens mirror turns.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -41,7 +41,7 @@ to the polygon.
 - Stop: surface 6.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.1
   at the object for drawings.
-- Field: not given. The scan comes from the turning of the lens mirror, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um.
 - Image: surface 10, plane.
 
@@ -100,4 +100,5 @@ Materials are given by their refractive index.
 - The first face of the last lens is a curve along the scan line that is turned about an axis
   parallel to y (text). The second face is a circle across the scan line that is turned about an
   axis parallel to x.
+- Field: the patent prints 2ω = 40.4 degrees, the whole view angle.
 - The table was read by an AI from the text of the patent and traced before it was taken.

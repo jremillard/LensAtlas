@@ -115,4 +115,7 @@ Diffractive surface, terms of the optical path that it adds:
 - Across the scan line the drum is the image of the mirror face with a magnification of 6.96 in the
   middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 48
   mm; that explains most of the difference.
+- The cylinder lens with a grating in front of the polygon (TABLE 6) is left out: radius 32.22
+  across the scan line, index 1.51072, thickness 5, C1 = -0.00289387 for x² in the optical path, 45
+  mm in front of the mirror face.
 - The table was read by an AI from the text of the patent and traced before it was taken.
