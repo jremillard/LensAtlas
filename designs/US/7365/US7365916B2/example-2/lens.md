@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Aspherical lens and optical instrument using the
-same". It has 13 elements and 5 aspheric surfaces. The focal length is 12.3 to 23.3 mm at f/4, with
+same". It has 13 elements and 6 aspheric surfaces. The focal length is 12.3 to 23.3 mm at f/4, with
 a half field of 49.4 to 31 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -40,9 +40,9 @@ a half field of 49.4 to 31 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d9 | d21 |
 |---|---|---|---|---|---|
-| 1 | 12.3 | 4 | 49.4 | 25.878 | 38.000923 |
-| 2 | 18 | 4 | not given | 9.804 | 48.370855 |
-| 3 | 23.3 | 4 | 31 | 1.914 | 58.086447 |
+| 1 | 12.3 | 4 | 49.4 | 25.878 | 37.96849 |
+| 2 | 18 | 4 | not given | 9.804 | 48.369491 |
+| 3 | 23.3 | 4 | 31 | 1.914 | 58.029147 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 78.092 | 2 | 1.74443 / 49.55 | element 1, asphere |
-| 2 | 19.627 | 0.03 | 1.55389 / 38.09 | element 2 |
+| 2 | 19.627 | 0.03 | 1.55389 / 38.09 | element 2, asphere |
 | 3 | 19.627 | 16.65 | air | asphere |
 | 4 | 242.623 | 5 | 1.58144 / 40.75 | element 3 |
 | 5 | -65.892 | 1.5 | 1.7725 / 49.61 | element 4 |
@@ -62,7 +62,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 30.681 | 0.9 | 1.741 / 52.67 | element 7 |
 | 11 | 16.891 | 3 | 1.54814 / 45.79 | element 8 |
 | 12 | -82.956 | 3.43 | air |  |
-| 13 | infinity | 0 | air | stop |
+| 13 | infinity | 1 | air | stop |
 | 14 | -4845.745 | 9 | 1.49782 / 82.52 | element 9 |
 | 15 | -11.96 | 1.35 | 1.804 / 46.58 | element 10 |
 | 16 | -24.952 | 6.95 | air |  |
@@ -76,7 +76,8 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -14.9624 | 2.6968E-05 | 7.0386E-07 | 1.2342E-10 | 2.3507E-13 | 4.7875E-16 | 1.3662E-19 | 4.1171E-21 |
+| 1 | -14.9624 | 0 | 7.0386E-07 | 1.2342E-10 | 2.3507E-13 | 4.7875E-16 | 1.3662E-19 | 0 |
+| 2 | -1.6055 | 2.6968E-05 | -4.777E-06 | -3.1245E-09 | 1.2368E-12 | 3.3971E-15 | 1.6057E-17 | 4.1171E-21 |
 | 3 | -1.6055 | 2.6968E-05 | -4.777E-06 | -3.1245E-09 | 1.2368E-12 | 3.3971E-15 | 1.6057E-17 | 4.1171E-21 |
 | 7 | -0.6586 | 2.5582E-05 | 3.6794E-05 | -6.9701E-08 | 7.1618E-10 | -3.182E-12 | 1.9011E-17 | 3.2012E-18 |
 | 20 | 0.4732 | 3.7935E-06 | -3.8764E-06 | -6.0202E-08 | -9.0241E-10 | -1.9062E-12 | 0 | 0 |
@@ -87,8 +88,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 12.3 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.966 | mm | 0.152 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 18 | mm | 0.072 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 48.367 | mm | 0.193 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 23.3 | mm | 0.0932 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 58.026 | mm | 0.232 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -99,5 +103,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 23.4456). The
-  patent means something else, or the number was misread.

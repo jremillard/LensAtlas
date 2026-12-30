@@ -6,13 +6,13 @@
 - type: telephoto lens
 - elements: 13
 - surfaces: sphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 780
 - f_number: 5.8
 - half_field_deg: 1.59
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ f/5.8, with a half field of 1.59 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 1.59 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,7 +72,6 @@ f/5.8, with a half field of 1.59 degrees.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 780 | mm | 3.12 | printed | lens table of Example 5 in text.md |
-| bf | paraxial focus from the last surface with power |  | 100.92 | mm | 0.404 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +82,6 @@ f/5.8, with a half field of 1.59 degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 87.2042). The
-  patent means something else, or the number was misread.
+- **Misprint:** the patent prints a back focus of 100.92 mm, which is the one of example 1. The
+  spaces of this table and the paraxial focus add up to 480.76 mm, the printed total length, so the
+  table is right and the back focus is not. It is not an expected value here.

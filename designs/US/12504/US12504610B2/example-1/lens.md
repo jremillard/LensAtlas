@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 72 to 193.99 mm
+# Zoom lens, 19 elements, 72 to 193.99 mm, f/4.1
 
 - lens: US12504610B2/example-1
 - source: US12504610B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 72 to 193.99
-- f_number: not given
+- f_number: 4.1
 - half_field_deg: 17.08 to 6.16
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and method
 for manufacturing the zoom optical system". It has 19 elements with spherical surfaces only. The
-focal length is 72 to 193.99 mm, with a half field of 17.08 to 6.16 degrees. The table gives 3
-positions.
+focal length is 72 to 193.99 mm at f/4.1, with a half field of 17.08 to 6.16 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d22 | d24 | d27 | d32 | d34 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 72 | not given | 17.079 | 3.55932 | 36.3561 | 1.86104 | 2.50539 | 11.711 | 15.058 | 23.87795 | 9.73607 |
-| 2 | 123 | not given | 9.7854 | 39.103 | 19.9769 | 3.7562 | 2.4 | 9.41711 | 17.468 | 16.29295 | 17.32302 |
-| 3 | 193.99 | not given | 6.1564 | 61.1932 | 1.08809 | 7.53637 | 8.87949 | 1.95377 | 18.4803 | 8.50055 | 25.1059 |
+| 1 | 72 | 4.0951 | 17.079 | 3.55932 | 36.3561 | 1.86104 | 2.50539 | 11.711 | 15.058 | 23.87795 | 9.73607 |
+| 2 | 123 | 4.09535 | 9.7854 | 39.103 | 19.9769 | 3.7562 | 2.4 | 9.41711 | 17.468 | 16.29295 | 17.32302 |
+| 3 | 193.99 | 4.09833 | 6.1564 | 61.1932 | 1.08809 | 7.53637 | 8.87949 | 1.95377 | 18.4803 | 8.50055 | 25.1059 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

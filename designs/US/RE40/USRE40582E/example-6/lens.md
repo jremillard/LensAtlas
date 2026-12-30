@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 11 | -0.2184 | -7.1086E-04 | 2.9893E-05 | -3.3152E-06 | -1.3762E-07 |
+| 11 | -0.2184 | -7.1086E-04 | 2.9893E-05 | -3.3152E-06 | 1.3762E-07 |
 
 ## Expected results
 
@@ -91,3 +91,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Misprint corrected:** A10 of surface 11 is printed -1.3762E-07. With the plus sign real rays 19
+  degrees off the axis at the short focal length focus to 0.006 mm, with the printed sign to 0.23
+  mm. Example 8 is the same lens with one more decimal; its list says "A10 = = 1.3762", without a
+  minus.

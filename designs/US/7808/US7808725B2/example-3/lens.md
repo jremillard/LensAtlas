@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 9.54
 - f_number: 2.5
 - half_field_deg: 9.8
+- magnification: -0.009542
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,8 +30,8 @@ elements with spherical surfaces only. The focal length is 9.54 mm at f/2.5, wit
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 1000 from surface 1.
+- Stop: surface 12. The patent calls it a flare stop. It is the only one.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 9.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -59,7 +60,7 @@ elements with spherical surfaces only. The focal length is 9.54 mm at f/2.5, wit
 | 18 | -6.2884 | 2 | 1.883 / 40.76 | element 5 |
 | 19 | infinity | 0.03 | 1.51 / 64.1 |  |
 | 20 | infinity | 1 | 1.61062 / 50.5 |  |
-| 21 | infinity | 0.01 | air | to the image |
+| 21 | infinity | 0.01 | 1.52 / 64.1 | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,7 +69,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 9.54 | mm | 0.0382 | printed | lens table of Example 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.65 | mm | 0.006 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -79,7 +79,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.0694037). The
-  patent means something else, or the number was misread.
-- The space after surface 8, 17 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The printed back focus of 0.65 mm is the length in air of everything behind the last lens: 0.03 /
+  1.51 + 1 / 1.61062 + 0.01 / 1.52 = 0.647 mm.
+- The lens is focused by moving the first group. The table has the setting for an object at 1000 mm.
+  For an object at 166 mm the space after surface 8 is 1.29794 and after surface 17 is 1.80292, for
+  light that converges to a point 500 mm behind surface 1 (printed as -500) 1.76319 and 1.33767.

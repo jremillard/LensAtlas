@@ -39,9 +39,9 @@ half field of 38.26 to 14.45 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 10.67 | 2.88 | 38.26 | 20.035 | 7.244 | 5.2 | 1.38865 |
-| 2 | 18.17 | 3.88 | 23.71 | 8.568 | 15.961 | 4.571 | 1.416566 |
-| 3 | 30.73 | 5.55 | 14.45 | 2 | 29.162 | 3.192 | 1.726205 |
+| 1 | 10.67 | 2.88 | 38.26 | 20.035 | 7.244 | 5.2 | 1.341837 |
+| 2 | 18.17 | 3.88 | 23.71 | 8.568 | 15.961 | 4.571 | 1.280749 |
+| 3 | 30.73 | 5.55 | 14.45 | 2 | 29.162 | 3.192 | 1.339597 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 245.177 | 0.95 | 1.8883 / 40.8 | element 1 |
+| 1 | 245.177 | 0.95 | 1.883 / 40.8 | element 1 |
 | 2 | 12.18 | 0.1 | 1.5342 / 41.7 | element 2 |
 | 3 | 10.537 | 3.63 | air | asphere |
 | 4 | 18.609 | 3 | 1.84666 / 23.8 | element 3 |
@@ -93,5 +93,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 30.5413). The
-  patent means something else, or the number was misread.
+- **Misprint corrected:** the index of element 1 is printed 1.88830 with the Abbe number 40.8.
+  Embodiments 1 and 2 have 1.88300 / 40.8, a glass that exists. With 1.88300 all three focal lengths
+  agree with the printed ones to 0.1 % and the image stays in place to 0.06 mm. With 1.88830 it
+  moves by 0.34 mm.

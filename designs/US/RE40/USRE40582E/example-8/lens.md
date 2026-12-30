@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.524 to 15.914
 - f_number: 2.78 to 4.21
-- half_field_deg: not given
+- half_field_deg: 33.52 to 11.86
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens system". It has 9 elements and one
-aspheric surface. The focal length is 5.524 to 15.914 mm at f/2.78 to 4.21. The table gives 3
-positions.
+aspheric surface. The focal length is 5.524 to 15.914 mm at f/2.78 to 4.21, with a half field of
+33.52 to 11.86 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d10 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.524 | 2.784 | not given | 0.6836 | 8.4251 | 5.3747 | 1.9272 | 5.082329 |
+| 1 | 5.524 | 2.784 | 33.52 | 0.6836 | 8.4251 | 5.3747 | 1.9272 | 5.082329 |
 | 2 | 9.537 | 3.389 | not given | 4.781 | 4.3267 | 3.2145 | 3.5002 | 5.670727 |
-| 3 | 15.914 | 4.215 | not given | 7.8162 | 1.3 | 0.936 | 3.547 | 7.902924 |
+| 3 | 15.914 | 4.215 | 11.86 | 7.8162 | 1.3 | 0.936 | 3.547 | 7.902924 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,9 +70,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 11 | -0.2184 | -7.1086E-04 | 2.9893E-05 | -3.3152E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | -0.2184 | -7.1086E-04 | 2.9893E-05 | -3.3152E-06 | 1.3762E-07 |
 
 ## Expected results
 
@@ -91,3 +91,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A10 of surface 11 is printed "= = 1.3762". It is taken as positive: with it real rays 19 degrees
+  off the axis focus to 0.006 mm, with a minus sign to 0.23 mm.
+- Example 6 is the same lens with rounded numbers.
+- The half fields of the first and last position are from the text of the patent, which gives the full
+  angles 67.04 and 23.72 degrees.
