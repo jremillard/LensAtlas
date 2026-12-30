@@ -4,7 +4,7 @@
 - source: US5054898A
 - example: Example 20
 - type: zoom lens
-- elements: 13
+- elements: 14
 - surfaces: sphere
 - materials: radial gradient index, model glass
 - configurations: 3
@@ -29,7 +29,7 @@ distance from the axis. The table is scaled to a focal length of 100 at the wide
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 17.
 - Aperture: see the table.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -58,7 +58,7 @@ distance from the axis. The table is scaled to a focal length of 100 at the wide
 | 12 | 15112.848 | d12 | air |  |
 | 13 | 621.683 | 47.73 | 1.71300/53.8 |  |
 | 14 | -310.849 | 2.27 | air |  |
-| 15 | infinity | 68.18 | air |  |
+| 15 | infinity | 68.18 | 1.51633/64.1 |  |
 | 16 | infinity | 77.84 | air |  |
 | 17 | 424.196 | 34.09 | 1.74400/44.7 |  |
 | 18 | -4610.598 | 32.5 | air |  |
@@ -69,7 +69,7 @@ distance from the axis. The table is scaled to a focal length of 100 at the wide
 | 23 | 6543 | 91.66 | gradient 1 |  |
 | 24 | -468.554 | 22.73 | air |  |
 | 25 | infinity | 62.5 | 1.51633/64.1 |  |
-| 26 | infinity | 85.8561 | air |  |
+| 26 | infinity | 85.89375 | air |  |
 
 Materials are index / Abbe number, or a gradient glass of the table below.
 
@@ -92,4 +92,9 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - Lengths are for a focal length of 100 at the short end, as in the patent.
+- Stop: the text says that surfaces 17 to 22 stand just behind a diaphragm, without a distance. So
+  surface 17 is taken.
+- The table prints no glass between surfaces 15 and 16. Examples 5 and 6 have the same beam
+  splitter there with 1.51633/64.1. With it the focal lengths are 100.003, 280.01 and 570.04 mm as
+  printed, without it 0.33 % too short, so it is added here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

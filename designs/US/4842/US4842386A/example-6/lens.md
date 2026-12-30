@@ -29,7 +29,7 @@ a focal length of 100 at the wide end. From Canon.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 17.
 - Aperture: see the table.
 - Half field: see the table.
 - Wavelengths: 0.4358, 0.5876 um. The main one is 0.5876 um.
@@ -94,4 +94,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - Lengths are for a focal length of 100 at the short end, as in the patent.
+- Stop: the text puts the gradient lens just behind the diaphragm, without a distance. So its
+  front surface is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

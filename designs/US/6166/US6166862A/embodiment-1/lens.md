@@ -68,7 +68,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | 1 | 0.4861 | 1.78333 | 5.3287161E-04 | -1.411985E-05 | -1.2578E-08 | 2.7685556E-10 |
 | 2 | 0.5876 | 1.5168 | 5.3808011E-04 | 2.5868273E-05 | -9.4117797E-09 | -4.8052805E-10 |
 | 2 | 0.6563 | 1.51432 | 5.3575456E-04 | 2.5868263E-05 | -9.4117797E-09 | -4.8052805E-10 |
-| 2 | 0.4861 | 1.52237 | 5.4522546E-04 | 2.5828263E-05 | -9.4117797E-08 | -4.8052805E-10 |
+| 2 | 0.4861 | 1.52237 | 5.4522546E-04 | 2.5828263E-05 | -9.4117797E-09 | -4.8052805E-10 |
 
 ## Expected results
 
@@ -92,4 +92,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
   corrected here.
 - N2 of the first gradient at 486.1 nm is printed without the minus sign that it has at the two
   other wavelengths. It is added here.
+- The table prints N3 of the second gradient at 486.1 nm with 10^-8. The other two colors have the
+  same number with 10^-9, which is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

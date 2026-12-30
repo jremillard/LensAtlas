@@ -33,7 +33,7 @@ correct the color errors. The plane plate at the end stands for the filter. From
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Aperture: see the table.
 - Half field: see the table.
 - Wavelengths: 0.5876, 0.6563 and 0.4861 um. The main one is 0.5876 um.
@@ -100,4 +100,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 - The table prints R6 of the grooves on surface 2 as 0.116234e-5. With it the light from the axis is
   8 waves out of focus at the longest setting. With 0.116234e-6, near the values of the other
   examples, it is 0.03 waves, so this is taken for a misprint and corrected here.
+- Stop: the text puts the aperture stop on the object side of the third lens unit, without a
+  distance. So the front surface of that unit is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

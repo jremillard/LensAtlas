@@ -35,7 +35,7 @@ wavelength. From Konica.
 - Object at infinity.
 - Stop: surface 5, the diaphragm.
 - Aperture: numerical aperture 0.85.
-- Field: not given in the text.
+- Field: image heights up to 0.01.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,4 +83,5 @@ Materials are index / Abbe number.
 
 - The path difference on the axis is 0.33 waves with the numbers of the table. A small misprint may
   be left in the aspheric terms. Several single changes would repair it, so none is made.
+- Field: the patent prints the wavefront error for image heights of 0 and 10 um.
 - The table was read by an AI from the text of the patent and traced before it was taken.

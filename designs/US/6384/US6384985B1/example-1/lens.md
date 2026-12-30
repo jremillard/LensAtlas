@@ -33,7 +33,7 @@ correct the color errors. The plane plate at the end stands for the filter. From
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Aperture: see the table.
 - Half field: see the table.
 - Wavelengths: 0.5876, 0.6563 and 0.4861 um. The main one is 0.5876 um.
@@ -73,7 +73,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | gradient | wavelength (um) | N0 | N1 | N2 | N3 | N4 |
 |---|---|---|---|---|---|---|
 | 1 | 0.5876 | 1.68893 | 2.449E-03 | 2.5E-06 | 1.8E-07 | 6E-09 |
-| 1 | 0.6563 | 1.6825 | 2.4E-03 | 1.8E-06 | 1.28E-09 | 8E-09 |
+| 1 | 0.6563 | 1.6825 | 2.4E-03 | 1.8E-06 | 1.28E-07 | 8E-09 |
 | 1 | 0.4861 | 1.70461 | 2.489E-03 | 3.6E-06 | 2.4E-07 | 4E-09 |
 | 2 | 0.5876 | 1.58913 | -3.52716E-02 | -1.38879E-04 | -7.61692E-06 | 3.97344E-07 |
 | 2 | 0.6563 | 1.58619 | -3.53733E-02 | -1.43585E-04 | -7.37068E-06 | 3.96329E-07 |
@@ -100,4 +100,9 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 - N1 of the second gradient at 656.3 nm is printed as -03.53733 x 10^-1. It is read as -0.353733 x
   10^-1.
+- Stop: the text puts the aperture stop on the object side of the third lens unit, without a
+  distance. So the front surface of that unit is taken.
+- The table prints N3 of the first gradient at 656.3 nm as 0.128000 x 10^-8. Examples 3 and 4 have
+  the same glass with 0.128000 x 10^-6, which lies in line with the other two colors, so this is
+  used.
 - The table was read by an AI from the text of the patent and traced before it was taken.
