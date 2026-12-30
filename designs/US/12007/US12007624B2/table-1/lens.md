@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 16.55 | mm | 0.157 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 15.6 deg | 4.58 | mm | 0.0458 | printed | text.md |
 
 ## Printed but not compared
 
@@ -79,3 +80,6 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (16.41 mm) can differ a little from the printed one.
+- Rays off the axis do not meet well with this table: at a third of the field they miss each other
+  by 0.03 to 0.1 mm at f/2.4. The numbers are copied right, no single changed number or sign repairs
+  it, and the other examples of the patent behave the same way. The cause is not known.

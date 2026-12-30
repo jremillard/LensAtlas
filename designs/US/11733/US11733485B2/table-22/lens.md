@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.5 mm, f/12
+# Miniature camera lens, 6 elements, 1.5 mm, f/1.58
 
 - lens: US11733485B2/table-22
 - source: US11733485B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.5
-- f_number: 12
+- f_number: 1.58
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +31,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 1.5 m
 
 - Object at a distance of 2.9 from surface 1.
 - Stop: surface 7.
-- F-number 12 (focal length divided by entrance pupil diameter).
+- F-number 1.58 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   none, 7, 8, 9, 10, 11, 12.
+- The patent prints two F-numbers: 4.88 at the image for this near object, and 1.58 for an object at
+  infinity. The second one is the focal length divided by the entrance pupil diameter and is used
+  here.

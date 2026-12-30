@@ -1,9 +1,9 @@
-# Wide-angle lens, 6 elements, 3.95 mm, f/1.68
+# Miniature camera lens, 6 elements, 3.95 mm, f/1.68
 
 - lens: US11693214B2/table-5
 - source: US11693214B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: wide-angle lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.95
 - f_number: 1.68
-- half_field_deg: 59
+- half_field_deg: 36.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: 0.4449 behind surface 1, as printed in the patent.
 - F-number 1.68 (focal length divided by entrance pupil diameter).
-- Half field: 59 degrees.
+- Half field: 36.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -1,9 +1,9 @@
-# Telephoto lens, 4 elements, 1.79 mm, f/1.13
+# Miniature camera lens, 4 elements, 1.79 mm, f/1.13
 
 - lens: US11971521B2/table-22
 - source: US11971521B2
 - example: Table 22, TABLE-US-00022 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 1.79
 - f_number: 1.13
-- half_field_deg: 8
+- half_field_deg: 41.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ degrees.
 - Object at a distance of 700 from surface 1.
 - Stop: 0.0787 behind surface 1, as printed in the patent.
 - F-number 1.13 (focal length divided by entrance pupil diameter).
-- Half field: 8 degrees.
+- Half field: 41.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,3 +81,4 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (1.811 mm) can differ a little from the printed one.
+- Field: the patent also prints the image height 1.6 mm.

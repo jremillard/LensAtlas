@@ -1,16 +1,16 @@
-# Telephoto lens, 6 elements, 5.99 mm
+# Miniature camera lens, 6 elements, 5.99 mm
 
 - lens: US11709349B2/table-19
 - source: US11709349B2
 - example: Table 19, TABLE-US-00019 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.99
-- half_field_deg: 6
+- half_field_deg: 24
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +33,7 @@ field of 6 degrees.
 - Object at infinity.
 - Stop: 0.5528 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 6 degrees.
+- Half field: 24 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

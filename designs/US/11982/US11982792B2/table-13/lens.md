@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.7 mm, f/2.25
+# Wide-angle lens, 6 elements, 2.72 mm, f/2.41
 
 - lens: US11982792B2/table-13
 - source: US11982792B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.7
-- f_number: 2.25
-- half_field_deg: 51.5
+- focal_length_mm: 2.72
+- f_number: 2.41
+- half_field_deg: 51.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +33,8 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.0132 behind surface 1, as printed in the patent.
-- F-number 2.25 (focal length divided by entrance pupil diameter).
-- Half field: 51.5 degrees.
+- F-number 2.41 (focal length divided by entrance pupil diameter).
+- Half field: 51.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.7 | mm | 0.0715 | printed | TABLE-US-00013 or the text next to it |
+| f | focal length |  | 2.72 | mm | 0.0915 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +94,7 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 4 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- Rays off the axis meet only in a part of the aperture. The terms are copied right; the last
+  printed ones (A20) are still large for some surfaces, so higher terms may exist that the patent
+  does not print.
+- Field: the patent also prints the image height 3.32 mm.

@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.01
+- half_field_deg: 23.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +32,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 6.01 
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.62.
+- Half field: 23.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +77,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.01 | mm | 0.126 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 23.2 deg | 2.62 | mm | 0.0262 | printed | text.md |
 
 ## Printed but not compared
 

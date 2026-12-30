@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 7 | -13.6376 | -1.976E-02 | 4.207E-02 | -3.289E-02 | 6.4106E-02 | -9.534E-02 | 9.3043E-02 | -5.379E-02 | 1.6711E-02 | -2.03E-03 |
 | 8 | -40.5147 | -4.383E-02 | -4.387E-02 | 1.0116E-01 | -2.3882E-01 | 3.5368E-01 | -3.3501E-01 | 1.991E-01 | -6.709E-02 | 9.738E-03 |
 | 9 | -99 | -5.593E-02 | -5.939E-02 | 1.7114E-01 | -2.8395E-01 | 2.8633E-01 | -1.8584E-01 | 7.7322E-02 | -1.887E-02 | 2.04E-03 |
-| 10 | -99 | -1.0436E-01 | -4.604E-02 | 1.6277E-01 | -1.8424E-01 | 1.2016E-01 | 4.783E-02 | 1.1181E-02 | -1.41E-03 | 7.73E-05 |
+| 10 | -99 | -1.0436E-01 | -4.604E-02 | 1.6277E-01 | -1.8424E-01 | 1.2016E-01 | -4.7830E-02 | 1.1181E-02 | -1.41E-03 | 7.73E-05 |
 | 11 | -99 | -9.263E-02 | -2.173E-02 | 6.9058E-02 | -5.11E-02 | 1.6883E-02 | 6.88E-04 | -2.67E-03 | 8.68E-04 | -9.3E-05 |
 | 12 | 39.2646 | 1.2115E-02 | -4.757E-02 | 2.1437E-02 | -1.082E-02 | 6.652E-03 | -2.79E-03 | 6.61E-04 | -8E-05 | 3.83E-06 |
 | 13 | -6.7804 | 4.3821E-02 | -5.588E-02 | 2.0895E-02 | -6.17E-03 | 2.293E-03 | -6.3E-04 | 9.86E-05 | -7.9E-06 | 2.52E-07 |
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18.
+- The patent prints A14 of surface 10 as +4.7830E-02. This is a misprint, -4.7830E-02 is used here:
+  with the printed sign rays miss each other by 270 micrometers on the axis and 440 off it, with the
+  other one by less than 10.

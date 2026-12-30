@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.57
+- half_field_deg: 40.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +32,7 @@ group". It has 6 elements and 12 aspheric surfaces. The focal length is 4.57 mm.
 - Object at infinity.
 - Stop: 0.4436 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 4.1.
+- Half field: 40.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

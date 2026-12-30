@@ -1,15 +1,16 @@
-# Miniature camera lens, 7 elements, 1.35 mm
+# Wide-angle lens, 7 elements, 1.35 mm
 
 - lens: US11874439B2/table-9
 - source: US11874439B2
 - example: Table 9, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.35
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +33,7 @@ aspheric surfaces. The focal length is 1.35 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.57.
+- Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +66,7 @@ Materials are index / Abbe number.
 | 2 | 7.8031 | 2.4836E-01 | -1.7763E-01 | 4.0114E-02 | 1.0143E-01 | -1.6026E-01 | 1.3716E-01 | -7.414E-02 | 2.2322E-02 | -2.8E-03 |
 | 3 | 99 | 3.7215E-02 | -2.0059E-01 | 5.278E-01 | -7.9889E-01 | 7.2817E-01 | -4.1109E-01 | 1.4168E-01 | -2.748E-02 | 2.311E-03 |
 | 4 | 66.1075 | -1.1127E-01 | 9.7322E-01 | -2.8252E+00 | 3.7261E+00 | -1.1403E+00 | -2.9441E+00 | 3.9723E+00 | -2.0281E+00 | 3.897E-01 |
-| 5 | 1.5575 | -1.0595E-01 | 1.2088E+00 | -4.3818E+00 | 1.2159E+01 | -3.3835E+01 | 7.6889E+00 | -1.0925E+02 | 8.3251E+01 | -2.6145E+01 |
+| 5 | 1.5575 | -1.0595E-01 | 1.2088E+00 | -4.3818E+00 | 1.2159E+01 | -3.3835E+01 | 7.6889E+01 | -1.0925E+02 | 8.3251E+01 | -2.6145E+01 |
 | 6 | 3.2977 | 1.4585E-01 | -1.0418E-01 | 4.0591E+00 | -2.4508E+01 | 6.2065E+01 | 5.4461E+01 | -6.372E+02 | 1.2921E+03 | -8.8575E+02 |
 | 8 | -0.0492 | 5.5862E-02 | -4.7366E-01 | 5.983E+00 | -4.2996E+01 | 1.8768E+02 | -5.0862E+02 | 8.35E+02 | -7.5826E+02 | 2.9111E+02 |
 | 9 | 1.4436 | -6.0433E-01 | 1.3413E+00 | 9.6727E-01 | -2.5948E+01 | 1.0372E+02 | -2.1944E+02 | 2.7413E+02 | -1.8933E+02 | 5.5127E+01 |
@@ -97,3 +98,7 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   none, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- The patent prints A14 of surface 5 as 7.6889E+00. This is a misprint of the power of ten;
+  7.6889E+01 is used here. With it rays on the axis meet within 1 micrometer over the full f/2.4 (48
+  with the printed one), and rays of a third of the field within 1 (40 with the printed one).
+- Field: the patent also prints the image height 2.57 mm.

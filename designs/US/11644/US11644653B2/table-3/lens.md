@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 24 mm, f/3.12
+# Telephoto lens, 6 elements, 24 mm, f/3.12
 
 - lens: US11644653B2/table-3
 - source: US11644653B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 24
 - f_number: 3.12
+- half_field_deg: 10
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +33,7 @@ electronic device". It has 6 elements and 12 aspheric surfaces. The focal length
 - Object at infinity.
 - Stop: 0.5 behind surface 1, as printed in the patent.
 - F-number 3.12 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.25.
+- Half field: 10 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +77,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 24 | mm | 0.723 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 10 deg | 4.25 | mm | 0.0425 | printed | text.md |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 1.38 mm
+# Miniature camera lens, 3 elements, 1.38 mm, f/2.92
 
 - lens: US11733485B2/table-5
 - source: US11733485B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.38
+- f_number: 2.92
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,7 +31,7 @@ assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 1.38 m
 
 - Object at a distance of 2.0009 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.92 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -77,3 +78,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6.
+- The patent prints two F-numbers: 9.5 at the image for this near object, and 2.92 for an object at
+  infinity. The second one is the focal length divided by the entrance pupil diameter and is used
+  here.

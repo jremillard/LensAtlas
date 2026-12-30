@@ -1,16 +1,16 @@
-# Telephoto lens, 6 elements, 6.17 mm
+# Miniature camera lens, 6 elements, 6.17 mm
 
 - lens: US11709349B2/table-10
 - source: US11709349B2
 - example: Table 10, TABLE-US-00010 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.17
-- half_field_deg: 4
+- half_field_deg: 23.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +33,7 @@ field of 4 degrees.
 - Object at infinity.
 - Stop: 0.562 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 4 degrees.
+- Half field: 23.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.0629 | -8.26E-03 | -7.23E-03 | 1.865E-02 | -7.154E-02 | 1.3834E-01 | -1.5986E-01 | 1.0853E-01 | -1.027E-02 | 6.358E-03 |
+| 1 | 0.0629 | -8.26E-03 | -7.23E-03 | 1.865E-02 | -7.154E-02 | 1.3834E-01 | -1.5986E-01 | 1.0853E-01 | -4.0270E-02 | 6.358E-03 |
 | 2 | -0.9358 | 3.8506E-02 | -1.976E-02 | 4.227E-02 | -1.0074E-01 | 1.5118E-01 | -1.4841E-01 | 9.8168E-02 | -3.966E-02 | 7.44E-03 |
 | 3 | 99 | 3.8733E-02 | 2.4105E-02 | -1.825E-02 | 4.6095E-02 | -1.8342E-01 | 3.1543E-01 | -2.758E-01 | 1.2181E-01 | -2.139E-02 |
 | 4 | 5.5473 | 2.1464E-02 | 7.1804E-02 | -1.2249E-01 | 5.5432E-01 | -1.5938E+00 | 2.6295E+00 | -2.4974E+00 | 1.2361E+00 | -2.4367E-01 |
@@ -90,3 +90,6 @@ Materials are index / Abbe number.
   1.667 for 1.67 / 20.4 the focal length is 6.173 mm and the rays meet; with the printed ones it is
   6.089 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The patent prints A18 of surface 1 as -1.0270E-02. This is a misprint, -4.0270E-02 is used here:
+  the value that makes the rays on the axis meet is -0.04027, the first digit was misread. With the
+  printed one they miss each other by 2 mm at f/3, with this one by less than 1 micrometer.

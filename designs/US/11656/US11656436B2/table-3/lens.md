@@ -1,4 +1,4 @@
-# Telephoto lens, 6 elements, 15.26 mm
+# Telephoto lens, 6 elements, 15.27 mm
 
 - lens: US11656436B2/table-3
 - source: US11656436B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 15.26
+- focal_length_mm: 15.27
 - half_field_deg: 9.78
 - wavelength_um: 0.5876
 - reading: program
@@ -77,7 +77,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 15.26 | mm | 0.179 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 15.27 | mm | 0.189 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 9.78 deg | 2.72 | mm | 0.0528 | printed | text.md |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.11 mm
+# Wide-angle lens, 6 elements, 2.11 mm, f/2.4
 
 - lens: US11719912B2/table-11
 - source: US11719912B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.11
+- f_number: 2.4
 - half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
@@ -32,7 +33,7 @@ degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.4 (focal length divided by entrance pupil diameter).
 - Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -78,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.11 | mm | 0.0709 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 65 deg | 3.02 | mm | 0.0302 | printed | text.md |
 
 ## Printed but not compared
 

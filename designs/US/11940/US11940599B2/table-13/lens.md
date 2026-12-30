@@ -1,15 +1,17 @@
-# Camera lens, 7 elements, 17 mm
+# Telephoto lens, 7 elements, 17 mm, f/2.787
 
 - lens: US11940599B2/table-13
 - source: US11940599B2
 - example: Table 13, TABLE-US-00013 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 17
+- f_number: 2.787
+- half_field_deg: 8.633
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +32,8 @@ has 7 elements and 10 aspheric surfaces. The focal length is 17 mm.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.787 (focal length divided by entrance pupil diameter).
+- Half field: 8.633 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,6 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 17 | mm | 0.068 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 8.633 deg | 2.6 | mm | 0.026 | printed | text.md |
 
 ## Printed but not compared
 

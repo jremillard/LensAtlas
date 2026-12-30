@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 1.99 mm, f/1.33
+# Miniature camera lens, 3 elements, 2.03 mm, f/1.33
 
 - lens: US11885930B2/example-6
 - source: US11885930B2
@@ -9,10 +9,10 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.99
+- focal_length_mm: 2.03
 - f_number: 1.33
 - half_field_deg: 39
-- wavelength_um: 0.5876
+- wavelength_um: 0.94
 - reading: program
 
 ## Description
@@ -35,22 +35,21 @@ f/1.33, with a half field of 39 degrees.
 - Stop: surface 1.
 - F-number 1.33 (focal length divided by entrance pupil diameter).
 - Half field: 39 degrees.
-- Image: surface 10, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | -0.006 | air | stop |
-| 2 | 2.920 | 0.641 | 1.535 / 56.0 | element 1, asphere |
+| 2 | 2.920 | 0.641 | 1.5245 | element 1, asphere |
 | 3 | -4.773 | 0.447 | air | asphere |
-| 4 | -0.404 | 0.246 | 1.535 / 56.0 | element 2, asphere |
+| 4 | -0.404 | 0.246 | 1.5245 | element 2, asphere |
 | 5 | -0.849 | 0.031 | air | asphere |
-| 6 | 0.737 | 1.279 | 1.535 / 56.0 | element 3, asphere |
+| 6 | 0.737 | 1.279 | 1.5245 | element 3, asphere |
 | 7 | -13.899 | 0.438 | air | asphere |
-| 8 | infinity | 0.21 | 1.517 / 64.2 | filter or cover glass |
-| 9 | infinity | 0.460864 | air |  |
-| 10 | infinity |  |  | image |
+| 8 | infinity | 0.21 | 1.508 | filter or cover glass |
+| 9 | infinity | 0.5 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.99 | mm | 0.00796 | printed | TABLE-US-00015 or the text next to it |
+| f | focal length |  | 2.03 | mm | 0.048 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
 
@@ -77,9 +76,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.5 for the last distance. There the rays do not meet: they come together 0.4609
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
-- Rays in the inner 85 percent of the aperture meet within 2.5 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- The lens is made for 940 nm, and the printed focal lengths hold for that color, but the table
+  prints the index at the d line (1.535 / 56.0; filter 1.517 / 64.2). 1.5245 is used here: it is
+  calculated from the printed focal lengths of the three elements (3.55, -1.81 and 1.37). For the
+  filter 1.508 is the index of common glass at 940 nm. Then the focal length of the lens and the
+  printed last distance fit too.

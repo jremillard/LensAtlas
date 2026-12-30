@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 4.2 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Field: the patent also prints the image height 3.53 mm.

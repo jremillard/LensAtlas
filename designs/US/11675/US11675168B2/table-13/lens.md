@@ -1,9 +1,9 @@
-# Miniature camera lens, 7 elements, 2.21 mm, f/2.2
+# Wide-angle lens, 7 elements, 2.21 mm, f/2.2
 
 - lens: US11675168B2/table-13
 - source: US11675168B2
 - example: Table 13, TABLE-US-00013 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.21
 - f_number: 2.2
+- half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +32,9 @@ length is 2.21 mm at f/2.2.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: surface 3.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.552.
+- Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,3 +95,4 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- Field: the patent also prints the image height 3.552 mm.

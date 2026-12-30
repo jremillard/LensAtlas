@@ -1,15 +1,16 @@
-# Miniature camera lens, 7 elements, 1.41 mm
+# Wide-angle lens, 7 elements, 1.41 mm
 
 - lens: US11874439B2/table-5
 - source: US11874439B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.41
+- half_field_deg: 57
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +33,7 @@ aspheric surfaces. The focal length is 1.41 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.57.
+- Half field: 57 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,3 +98,4 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   none, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- Field: the patent also prints the image height 2.57 mm.

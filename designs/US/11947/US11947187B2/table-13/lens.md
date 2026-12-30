@@ -99,3 +99,4 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.567 for 1.57 / 37.4, 1.678 for 1.68 / 19.2 the focal length is 9.067 mm
   and the rays meet; with the printed ones it is 8.909 mm. These finer indices are those of common
   plastics and glasses with the same Abbe number, our choice.
+- Field: the patent also prints the image height 6 mm.

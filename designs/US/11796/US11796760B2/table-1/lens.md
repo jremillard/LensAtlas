@@ -32,7 +32,7 @@ has 7 elements and 10 aspheric surfaces. The focal length is 19 mm at f/3.26.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number 3.26 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Field: image heights up to 4.2.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 6 | -0.3931 | 7.5277E-02 | 1.1647E-01 | -2.0712E-02 | 4.3999E-03 | -2.8999E-03 | 1.9648E-03 | -3.6714E-04 | 1.2699E-04 | -1.6103E-05 |
 | 7 | 0.5443 | -7.3051E-02 | 1.2384E-01 | -1.4008E-02 | -1.0817E-03 | -6.8132E-04 | 1.7914E-03 | -8.0244E-04 | 1.4921E-04 | -1.9515E-07 |
 | 8 | -0.5053 | 7.2623E-01 | -3.028E+00 | 5.1176E+00 | -4.7494E+00 | 4.4404E+00 | -5.0478E+00 | 4.0384E+00 | -1.6913E+00 | 2.799E-01 |
-| 9 | -2.6613 | -1.287E+00 | 2.4019E-01 | 5.0542E-04 | 0 | 0 | -2.3145E-03 | 3.3958E-03 | 7.1231E-04 | -9.6672E-04 |
+| 9 | -2.6613 | -1.287E+00 | 2.4019E-01 | 5.0542E-04 | -2.4385E-02 | -1.7282E-02 | -2.3145E-03 | 3.3958E-03 | 7.1231E-04 | -9.6672E-04 |
 | 10 | -3.1347 | -9.7022E-01 | 9.652E-02 | -1.1715E-02 | -3.3133E-03 | 2.3118E-03 | -1.1275E-02 | -8.2141E-04 | -4.3683E-03 | -5.9503E-05 |
 
 ## Expected results
@@ -90,3 +90,4 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 2.9 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Field: the patent also prints the image height 2.45 mm.

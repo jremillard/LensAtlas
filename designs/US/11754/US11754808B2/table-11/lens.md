@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number 2.1 (focal length divided by entrance pupil diameter).
 - Half field: 35.8 degrees.
 - Image plane at the printed distance, the last thickness.

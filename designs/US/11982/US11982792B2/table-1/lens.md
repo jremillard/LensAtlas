@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.71 mm, f/2.46
+# Wide-angle lens, 6 elements, 2.72 mm, f/2.42
 
 - lens: US11982792B2/table-1
 - source: US11982792B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.71
-- f_number: 2.46
-- half_field_deg: 51.2
+- focal_length_mm: 2.72
+- f_number: 2.42
+- half_field_deg: 50.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,8 +33,8 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.012 in front of surface 1.
-- F-number 2.46 (focal length divided by entrance pupil diameter).
-- Half field: 51.2 degrees.
+- F-number 2.42 (focal length divided by entrance pupil diameter).
+- Half field: 50.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.71 | mm | 0.0893 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 2.72 | mm | 0.0993 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,3 +91,7 @@ Materials are index / Abbe number.
   1.545 for 1.55 / 56.1 the focal length is 2.697 mm and the rays meet; with the printed ones it is
   2.63 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- Rays off the axis meet only in a part of the aperture. The terms are copied right; the last
+  printed ones (A20) are still large for some surfaces, so higher terms may exist that the patent
+  does not print.
+- Field: the patent also prints the image height 3.32 mm.

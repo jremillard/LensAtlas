@@ -11,7 +11,6 @@
 - object: finite
 - focal_length_mm: 3.77
 - f_number: 1.95
-- half_field_deg: 4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +33,7 @@ f/1.95, with a half field of 4 degrees.
 - Object at a distance of 350 from surface 1.
 - Stop: surface 3.
 - F-number 1.95 (focal length divided by entrance pupil diameter).
-- Half field: 4 degrees.
+- Field: image heights up to 3.4.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.13
 - f_number: 2.23
 - wavelength_um: 0.5876
@@ -30,11 +30,11 @@ mm at f/2.23.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 350 from surface 1.
 - Stop: surface 3.
 - F-number 2.23 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 1.95.
-- Image: surface 10, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,8 +48,9 @@ mm at f/2.23.
 | 6 | -0.6885 | 0.3279 | 1.67 / 20.4 | element 3, asphere |
 | 7 | -2.9544 | 0.1732 | air | asphere |
 | 8 | 0.8262 | 1.0273 | 1.55 / 56.1 | element 4, asphere |
-| 9 | 1.5324 | 0.677342 | air | asphere |
-| 10 | infinity |  |  | image |
+| 9 | 1.5324 | 0.232 | air | asphere |
+| 10 | infinity | 0.21 | 1.52 / 64.2 | filter or cover glass |
+| 11 | infinity | 0.316 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,13 +77,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.232 for the last distance. There the rays do not meet: they come together
-  0.6773 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,
   1.667 for 1.67 / 20.4 the focal length is 2.134 mm and the rays meet; with the printed ones it is
   2.108 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
-  5, 6, 7, 8.
+  5, 6, 7, 8, 17, 18.

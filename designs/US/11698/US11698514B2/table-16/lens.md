@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.99
 - f_number: 2.48
-- half_field_deg: 22.4
+- half_field_deg: 23.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ of 22.4 degrees.
 - Object at infinity.
 - Stop: 0.5412 behind surface 1, as printed in the patent.
 - F-number 2.48 (focal length divided by entrance pupil diameter).
-- Half field: 22.4 degrees.
+- Half field: 23.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

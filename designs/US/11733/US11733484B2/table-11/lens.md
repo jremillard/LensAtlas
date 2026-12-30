@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | 10 | -93.5252 | -1.213E-02 | 9.046E-03 | -1.942E-02 | 2.0104E-02 | -1.289E-02 | 5.161E-03 | -1.26E-03 | 1.7E-04 | -9.7734E-06 |
 | 11 | 99 | -1.997E-02 | 1.3379E-02 | -1.69E-02 | 1.2752E-02 | -6.26E-03 | 1.959E-03 | -3.8E-04 | 4.02E-05 | -1.8219E-06 |
 | 12 | -0.8525 | -4.267E-02 | 1.1622E-02 | -3.02E-03 | 6.98E-04 | -1.5E-04 | 2.26E-05 | -2E-06 | 1.04E-07 | -2.3491E-09 |
-| 13 | -12.479 | -8.96E-03 | 4.98E-03 | 3.163E-03 | -9.1E-04 | 1.5E-04 | -1.6E-05 | 1.16E-06 | -5.2E-08 | 1.0362E-09 |
+| 13 | -12.479 | -8.96E-03 | -4.9800E-03 | 3.163E-03 | -9.1E-04 | 1.5E-04 | -1.6E-05 | 1.16E-06 | -5.2E-08 | 1.0362E-09 |
 | 14 | -6.7685 | 1.155E-02 | -3.95E-03 | 3.07E-04 | -2E-05 | -5.6E-06 | 1.76E-06 | -1.8E-07 | 7.68E-09 | -1.2664E-10 |
 | 15 | -0.25 | 3.6859E-02 | -5.51E-03 | 4.7E-04 | -1.3E-04 | 2.79E-05 | -2.9E-06 | 1.54E-07 | -4.2E-09 | 4.5367E-11 |
 | 16 | -0.445 | -1.771E-02 | 1.845E-03 | -1.2E-04 | 2.78E-05 | -4E-06 | 2.9E-07 | -1.1E-08 | 2.35E-10 | -2.0176E-12 |
@@ -97,9 +97,10 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.646 for 1.65 / 23.5, 1.669 for 1.67 / 20.4 the focal length is 7.223 mm
   and the rays meet; with the printed ones it is 7.123 mm. These finer indices are those of common
   plastics and glasses with the same Abbe number, our choice.
-- Rays in the inner 85 percent of the aperture meet within 10 micrometers (rms). Rays at the edge of
-  the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
-  smaller in use.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18.
+- The patent prints A6 of surface 13 (S12) as +4.9800E-03. This is a misprint, -4.9800E-03 is used
+  here: with the printed sign rays at a third of the field miss each other by 30 to 300 micrometers,
+  with the other one by 2. The terms have only two or three digits, so the edge of the field is
+  still not sharp.

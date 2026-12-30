@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.87
 - f_number: 1.79
-- half_field_deg: 36
+- half_field_deg: 40.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -35,7 +35,7 @@ focal length is 3.87 mm at f/1.79, with a half field of 36 degrees.
 - Object at infinity.
 - Stop: 0.4604 behind surface 1, as printed in the patent.
 - F-number 1.79 (focal length divided by entrance pupil diameter).
-- Half field: 36 degrees.
+- Half field: 40.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -100,3 +100,4 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.646 for 1.65 / 23.5, 1.656 for 1.66 / 21.5, 1.667 for 1.67 / 20.4 the
   focal length is 3.871 mm and the rays meet; with the printed ones it is 3.825 mm. These finer
   indices are those of common plastics and glasses with the same Abbe number, our choice.
+- Field: the patent also prints the image height 3.37 mm.

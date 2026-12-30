@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.7
-- half_field_deg: 28.1
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +33,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 28.1 degrees.
+- Half field: 28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
