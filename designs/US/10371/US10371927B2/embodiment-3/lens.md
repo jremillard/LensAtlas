@@ -46,7 +46,7 @@ The focal length is 7.01 mm at f/2.8, with a half field of 17.5 degrees.
 | 3 | -4.689 | 0.059 | air | asphere |
 | 4 | -13.477 | 0.308 | 1.639 / 23.5 | element 2, asphere |
 | 5 | 4.074 | 0.498 | air | asphere |
-| 6 | -8.604 | 0.24 | 1.544 / 55.9 | element 3, asphere |
+| 6 | -8.504 | 0.24 | 1.544 / 55.9 | element 3, asphere |
 | 7 | 4.31 | 0.838 | air | asphere |
 | 8 | 3.085 | 0.28 | 1.65 / 21.4 | element 4, asphere |
 | 9 | 2.563 | 0.79 | air | asphere |
@@ -98,3 +98,6 @@ Materials are index / Abbe number.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the radius of surface 6 is -8.504; the patent prints -8.604. US9726858B2
+  prints the same lens with -8.504. Only then do the printed focal lengths 7.01 of the lens and
+  -5.22 of element 3 come out (7.010 and -5.223 instead of 6.983 and -5.244).

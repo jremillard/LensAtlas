@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 14 | -24.376 | -1.0319505E-03 | 1.0054363E-06 | -3.0687909E-05 | 3.3189233E-06 | 8.1315468E-08 |
+| 14 | -24.376 | -1.0319505E-03 | 1.0054363E-06 | -3.0687909E-05 | 3.3189233E-06 | -8.1315468E-08 |
 | 15 | -0.677274 | -4.5411469E-05 | 4.4909574E-05 | -1.383615E-05 | 1.5722116E-06 | -3.6884E-09 |
 
 ## Expected results
@@ -93,3 +93,8 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: focal lengths of the
   elements, conic constants, which surfaces belong to an element.
+- **Corrected misprint:** the aspheric term A12 of surface 14 is -8.1315468E-08, not 8.1315468E-08;
+  the sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge
+  of the field are now 2.1, 2.8, 3.3, 5.5 micrometers (rms radius); with the printed value they are
+  2.3, 18, 71, 390. No other single wrong digit, sign or power of ten in the table does as well, and
+  the printed focal lengths don't depend on this value.

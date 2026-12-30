@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.806583 | mm | 0.0352 | printed | Table 2 in text.md |
 | magnification | magnification |  | -0.01134926 |  | 4.54e-05 | printed | Table 2 in text.md |
-| bfl | paraxial focus for a far object, from the last surface |  | 0.4613371 | mm | 0.004 | printed | Table 2 in text.md |
+| bfl | paraxial focus from the last surface, object at infinity |  | 0.4613371 | mm | 0.004 | printed | Table 2 in text.md |
 
 ## Printed but not compared
 

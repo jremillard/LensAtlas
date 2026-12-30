@@ -47,7 +47,7 @@ of 42.5 degrees.
 | 6 | 1.218814 | 0.2866 | air |  |
 | 7 | 13.671105 | 0.0833 | 1.497 / 81.54 | element 4 |
 | 8 | 1.678148 | 0.7411 | air |  |
-| 9 | 18.36077 | 0.5555 | 1.8061 / 40.92 | element 5 |
+| 9 | 18.86077 | 0.5555 | 1.8061 / 40.92 | element 5 |
 | 10 | -1.059748 | 0.0833 | 1.71736 / 29.52 | element 6 |
 | 11 | -8.377437 | 0.0167 | air |  |
 | 12 | 16.673103 | 0.2111 | 1.84661 / 23.78 | element 7 |
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the radius of surface 9 is 18.86077; the patent prints 18.36077.
+  US9261678B2 prints the same lens with 18.86077. The light spots in the field are then less than
+  half as large (0.76 instead of 1.74 in the middle).

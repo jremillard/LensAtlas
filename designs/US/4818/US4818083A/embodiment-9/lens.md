@@ -67,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | 218.8046 | 3.8 | 1.7725 / 49.66 | element 10 |
 | 19 | -37.4666 | 0.15 | air |  |
 | 20 | 28.8015 | 6.6 | 1.6968 / 55.52 | element 11 |
-| 21 | -27.3008 | 1.2 | 1.84666 / 223.78 | element 12 |
+| 21 | -27.3008 | 1.2 | 1.84666 / 23.78 | element 12 |
 | 22 | 144.0063 | d22 | air |  |
 | 23 | infinity | 14 | 1.51633 / 64.15 |  |
 | 24 | infinity | 1 | air |  |
@@ -97,3 +97,7 @@ Materials are index / Abbe number.
   image stays in place in all three positions (within 0.003 mm) with the numbers as printed, and all
   embodiments of the patent differ in the same way, so the printed focal lengths are nominal values
   and not a sign of a misprint. The tolerance is wide for this reason.
+- Corrected on 2026-12-30: the Abbe number of surface 21 is 23.78, not 223.78. The patent prints
+  223.78. The other lenses of this patent print 23.78 for the same index. Of 2368 patents in
+  LensAtlas with this index, 2365 print an Abbe number within 0.25 of 23.78. The focus for blue and
+  red light (486 and 656 nm) then differs by 0.73 % of the focal length instead of 5.5 %.

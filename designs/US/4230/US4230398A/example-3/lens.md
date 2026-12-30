@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.179 | 0.409 | air |  |
 | 3 | 6.639 | 1.43 | 1.60311 / 60.7 | element 2 |
 | 4 | -15.984 | 0.013 | air |  |
-| 5 | 5.119 | 0.68 | 1.60311 / 60.7 | element 3 |
+| 5 | 5.119 | 0.689 | 1.60311 / 60.7 | element 3 |
 | 6 | 10.986 | d6 | air |  |
 | 7 | 6.339 | 0.13 | 1.744 / 44.8 | element 4 |
 | 8 | 1.766 | 0.604 | air |  |
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - Stop: the text says that it is in front of the basic objective V, which begins with surface 21.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 3.4221), `f_3`
   (calculated 7.55586). The printed spaces are rounded.
+- Corrected on 2026-12-30: the thickness of surface 5 is 0.689; the patent prints 0.68. US4240698A
+  prints the same lens with 0.689. Only then do the printed focal lengths 3.436 and 7.609 come out
+  (3.4358 and 7.6074 instead of 3.4221 and 7.5559).

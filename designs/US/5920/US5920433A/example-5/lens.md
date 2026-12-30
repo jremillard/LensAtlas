@@ -52,7 +52,7 @@ of 39.7 degrees.
 | 9 | -28.818 | 2.5 | 1.84666 / 23.8 | element 5 |
 | 10 | 53.053 | 15.62 | 1.6968 / 55.5 | element 6 |
 | 11 | -40.035 | 0.25 | air |  |
-| 12 | 47.476 | 15.72 | 1.60311 / 50.7 | element 7 |
+| 12 | 47.476 | 15.72 | 1.60311 / 60.7 | element 7 |
 | 13 | -189.244 | 17.93 | air |  |
 | 14 | 45.871 | 9 | 1.49171 / 57.4 | element 8, asphere |
 | 15 | -81.095 | 3.81 | air |  |
@@ -81,3 +81,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the Abbe number of surface 12 is 60.7, not 50.7. The patent prints 50.7.
+  The other lenses of this patent print 60.7 for the same index. Of 966 patents in LensAtlas with
+  this index, 957 print an Abbe number within 0.25 of 60.7. The focus for blue and red light (486
+  and 656 nm) then differs by 0.21 % of the focal length instead of 0.67 %.

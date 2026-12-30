@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 14 | 86.939 | 6.8 | 1.4645 / 65.8 | element 9 |
 | 15 | -45.776 | 1.5 | 1.79504 / 28.6 | element 10 |
 | 16 | -163.579 | d16 | air |  |
-| 17 | 55.261 | 5 | 1.6172 / 50 | element 11 |
+| 17 | 55.261 | 5 | 1.6172 / 54 | element 11 |
 | 18 | -244.826 | 3.9 | air |  |
 | 19 | -374.065 | 3.2 | 1.4645 / 65.8 | element 12 |
 | 20 | -71.491 | 1.4 | air |  |
@@ -96,3 +96,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the Abbe number of surface 17 is 54, not 50. The patent prints 50. The
+  other lenses of this patent print 54 for the same index. Of 69 patents in LensAtlas with this
+  index, 67 print an Abbe number within 0.25 of 54. The focus for blue and red light (486 and 656
+  nm) then differs by 0.47 % of the focal length instead of 0.87 %.

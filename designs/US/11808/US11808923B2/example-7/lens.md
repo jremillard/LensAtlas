@@ -48,7 +48,7 @@ degrees.
 | 5 | -4.675 | 0.018 | air | asphere |
 | 6 | 5.866 | 0.409 | 1.6349 / 23.97 | element 3, asphere |
 | 7 | 3.438 | 0.378 | air | asphere |
-| 8 | 22.701 | 0.675 | 1.5438 / 55.57 | element 4, asphere |
+| 8 | 22.701 | 0.675 | 1.6142 / 25.58 | element 4, asphere |
 | 9 | 20 | 1.004 | air | asphere |
 | 10 | -3.416 | 0.973 | 1.5438 / 55.57 | element 5, asphere |
 | 11 | -2.536 | 0.02 | air | asphere |
@@ -95,3 +95,9 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the index of surface 8 is 1.6142; the patent prints 1.5438. US9507125B2
+  prints the same lens with 1.6142. Only then does the printed focal length 7.52 come out (7.520
+  instead of 7.507), and the light spots are half as large.
+- Corrected on 2026-12-30: the Abbe number of surface 8 is 25.58; the patent prints 55.57.
+  US9507125B2 prints the same lens with 25.58. The two numbers belong to one plastic, see the index
+  of the same surface.

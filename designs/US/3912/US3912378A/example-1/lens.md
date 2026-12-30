@@ -46,7 +46,7 @@ mm.
 | 2 | -7.328 | 0.98 | 1.45609 / 58.4 | element 2 |
 | 3 | 7.852 | 2.29 | 1.57957 / 53.75 | element 3 |
 | 4 | -6.435 | 0.62 | air |  |
-| 5 | 6.645 | 0.5 | 1.6134 / 45.84 | element 4 |
+| 5 | 6.645 | 0.5 | 1.6134 / 43.84 | element 4 |
 | 6 | 3.518 | 2.75 | 1.43389 / 95.2 | element 5 |
 | 7 | -4.68 | 0.5 | 1.6134 / 43.84 | element 6 |
 | 8 | -59.153 | 0.32 | air |  |
@@ -81,3 +81,6 @@ Materials are index / Abbe number.
 - **Doubtful values:** the table gives other values than these: `f` (calculated 1.76118). A number
   in the table or the printed value may be misprinted, or it is rounded differently.
 - Aperture: the patent prints a numerical aperture of 1.35.
+- Corrected on 2026-12-30: the Abbe number of surface 5 is 43.84, not 45.84. The patent prints
+  45.84. The other lenses of this patent print 43.84 for the same index. The focus for blue and red
+  light (486 and 656 nm) then differs by 0.046 % of the focal length instead of 0.068 %.

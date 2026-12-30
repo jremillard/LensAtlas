@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | 3.72147 | 2.82999E-02 | -1.44233E-02 | 1.08416E-03 | -7.23917E-06 | 0 |
 | 11 | -7.25742 | 1.19414E-01 | -4.25677E-02 | 6.8646E-03 | -6.17852E-04 | 2.34147E-05 |
 | 12 | -0.837208 | -6.6871E-02 | 2.03052E-03 | 8.55185E-04 | -1.24435E-04 | 4.782E-06 |
-| 13 | -3.30201 | -3.43016E-02 | -4.2815E-03 | -2.61852E-04 | 7.9805E-06 | -1.68955E-07 |
+| 13 | -3.30201 | -3.43016E-02 | 4.2815E-03 | -2.61852E-04 | 7.9805E-06 | -1.68955E-07 |
 
 ## Expected results
 
@@ -99,3 +99,10 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height, aspheric
   terms.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- **Corrected misprint:** the aspheric term A6 of surface 13 is 4.2815E-03, not -4.2815E-03; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 0.58, 2.1, 3.1, 19 micrometers (rms radius); with the printed value they are
+  0.61, 23, 59, no light. No other single wrong digit, sign or power of ten in the table does as
+  well, and the printed focal lengths don't depend on this value. The text prints "A6 -4.28150e-03"
+  without the equals sign that all other terms have, so the minus is most likely that sign, misread.
+  In the other examples of this kind A6 of this surface is positive, too.

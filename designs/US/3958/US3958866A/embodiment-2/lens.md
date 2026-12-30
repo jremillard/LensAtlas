@@ -57,8 +57,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.2 | printed | header of the table |
-| f2 | focal length of surfaces 2 to 3 |  | -52 | mm | 0.2 | printed | f_2 |
-| f4 | focal length of surfaces 6 to 7 |  | 621.6 | mm | 1 | printed | f_4 |
+| f2 | focal length of surfaces 2 to 3 in air |  | -52 | mm | 0.2 | printed | f_2 |
+| f4 | focal length of surfaces 6 to 7 in air |  | 621.6 | mm | 1 | printed | f_4 |
 
 ## Printed but not compared
 

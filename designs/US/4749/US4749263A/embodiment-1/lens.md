@@ -49,7 +49,7 @@ at f/5.6, with a half field of 8.8 degrees.
 | 8 | infinity | 1.2 | air | stop |
 | 9 | -147.897 | 1.574 | 1.52584 / 52.1 | element 5 |
 | 10 | -13.842 | 1.399 | air |  |
-| 11 | -12.34 | 0.944 | 1.78831 / 37.3 | element 6 |
+| 11 | -12.34 | 0.944 | 1.78831 / 47.3 | element 6 |
 | 12 | 9.542 | 2.086 | 1.85 / 40.5 | element 7 |
 | 13 | 227.137 | 41.85089 | air | to the image |
 
@@ -72,3 +72,7 @@ Materials are index / Abbe number.
   of the picture is enlarged. The true focal length is 35 mm times 2.
 - The image distance is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 11 is 47.3, not 37.3. The patent prints 37.3.
+  Of 68 patents in LensAtlas with this index, 56 print an Abbe number within 0.25 of 47.3. The focus
+  for blue and red light (486 and 656 nm) then differs by 0.47 % of the focal length instead of 1.8
+  %.

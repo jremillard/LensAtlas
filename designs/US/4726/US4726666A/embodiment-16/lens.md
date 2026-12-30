@@ -64,7 +64,7 @@ behind. The last lens is thin and has two aspheric faces. 10 elements, 2 aspheri
 | 16 | 15.477 | 3 | air |  |
 | 17 | -810.657 | 1.5 | 1.83400 / 37.2 | element 9, asphere |
 | 18 | 75.063 | 0.2 | air | asphere |
-| 19 | 31.561 | 3.5 | 1.60342 / 28.0 | element 10 |
+| 19 | 31.561 | 3.5 | 1.60342 / 38.0 | element 10 |
 | 20 | -38.24 | d20 | air | to the image |
 
 Materials are index / Abbe number.
@@ -96,3 +96,7 @@ Materials are index / Abbe number.
 - The F-number of the middle position is not printed.
 - The half field of the middle position is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 19 is 38.0, not 28.0. The patent prints 28.0.
+  Of 478 patents in LensAtlas with this index, 476 print an Abbe number within 0.25 of 38.0. The
+  focus for blue and red light (486 and 656 nm) then differs by 0.76 % of the focal length instead
+  of 2.3 %.

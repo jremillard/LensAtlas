@@ -65,8 +65,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | Embodiment 3 table 3 in text.md |
-| f_g1 | focal length, surfaces 1 to 8 |  | 148.9 | mm | 0.5956 | printed | lens table of Embodiment 3 table 3 in text.md |
-| f_g2 | focal length, surfaces 9 to 13 |  | -184.5 | mm | 0.738 | printed | lens table of Embodiment 3 table 3 in text.md |
+| f_g1 | focal length, surfaces 1 to 6 |  | 148.9 | mm | 0.5956 | printed | lens table of Embodiment 3 table 3 in text.md |
+| f_g2 | focal length, surfaces 7 to 13 |  | -184.5 | mm | 0.738 | printed | lens table of Embodiment 3 table 3 in text.md |
 | f_g3 | focal length, surfaces 14 to 18 |  | 80.9 | mm | 0.3236 | printed | lens table of Embodiment 3 table 3 in text.md |
 
 ## Printed but not compared

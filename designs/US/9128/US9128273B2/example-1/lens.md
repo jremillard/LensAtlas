@@ -98,11 +98,11 @@ Materials are index / Abbe number.
 | f_tele | focal length | tele | 38.8 | mm | 0.1552 | printed | Various data |
 | f_zoom4 | focal length | zoom4 | 7.29 | mm | 0.0292 | printed | Various data |
 | f_zoom5 | focal length | zoom5 | 30.65 | mm | 0.1226 | printed | Various data |
-| bf_wide | back focus in air | wide | 4.54 | mm | 0.0182 | printed | BF, Various data |
-| bf_middle | back focus in air | middle | 7.03 | mm | 0.0281 | printed | BF, Various data |
-| bf_tele | back focus in air | tele | 4.08 | mm | 0.0163 | printed | BF, Various data |
-| bf_zoom4 | back focus in air | zoom4 | 5.75 | mm | 0.023 | printed | BF, Various data |
-| bf_zoom5 | back focus in air | zoom5 | 4.16 | mm | 0.0166 | printed | BF, Various data |
+| bf_wide | paraxial focus from the last surface with power, plane plates counted as thickness / index | wide | 4.54 | mm | 0.0182 | printed | BF, Various data |
+| bf_middle | paraxial focus from the last surface with power, plane plates counted as thickness / index | middle | 7.03 | mm | 0.0281 | printed | BF, Various data |
+| bf_tele | paraxial focus from the last surface with power, plane plates counted as thickness / index | tele | 4.08 | mm | 0.0163 | printed | BF, Various data |
+| bf_zoom4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | zoom4 | 5.75 | mm | 0.023 | printed | BF, Various data |
+| bf_zoom5 | paraxial focus from the last surface with power, plane plates counted as thickness / index | zoom5 | 4.16 | mm | 0.0166 | printed | BF, Various data |
 | f_unit1 | focal length of unit 1 |  | 23.09 | mm | 0.185 | printed | Zoom lens unit data |
 | f_unit2 | focal length of unit 2 |  | -5.94 | mm | 0.048 | printed | Zoom lens unit data |
 | f_unit3 | focal length of unit 3 |  | 9.68 | mm | 0.077 | printed | Zoom lens unit data |
@@ -126,3 +126,4 @@ Materials are index / Abbe number.
   the printed image height. This choice was made after a first run: with the angle instead, the
   distortion at the wide end is -12.3% and not the -15.7% of the plot.
 - A second AI compared the numbers with the source and found no mistake.
+- The printed BF runs from the last lens to the image, with the glass block counted as air.

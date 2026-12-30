@@ -64,10 +64,10 @@ The material column has the index at 365 nm: 1.4745 is quartz, 1.4449 is fluorit
 |---|---|---|---|---|---|---|---|
 | f_over_f1 | focal length divided by that of surfaces 1 to 7 |  | 0.31 |  | 0.011 | printed | Table 9 in text.md, expression (1) |
 | f_over_f2 | focal length divided by that of surfaces 8 to 15 |  | 0.64 |  | 0.011 | printed | Table 9 in text.md, expression (2) |
-| f_over_fa | focal length divided by that of surfaces 1 to 2 |  | 1.44 |  | 0.011 | printed | Table 9 in text.md, expression (3) |
-| f_over_fb | focal length divided by that of surfaces 3 to 4, without sign |  | 0.92 |  | 0.011 | printed | Table 9 in text.md, expression (4) |
-| f_over_fc | focal length divided by that of surfaces 5 to 6, without sign |  | 2.23 |  | 0.011 | printed | Table 9 in text.md, expression (5) |
-| f_over_fd | focal length divided by that of surfaces 6 to 7 |  | 1.67 |  | 0.011 | printed | Table 9 in text.md, expression (6) |
+| f_over_fa | focal length divided by that of surfaces 1 to 2 in air |  | 1.44 |  | 0.011 | printed | Table 9 in text.md, expression (3) |
+| f_over_fb | focal length divided by that of surfaces 3 to 4 in air, without sign |  | 0.92 |  | 0.011 | printed | Table 9 in text.md, expression (4) |
+| f_over_fc | focal length divided by that of surfaces 5 to 6 in air, without sign |  | 2.23 |  | 0.011 | printed | Table 9 in text.md, expression (5) |
+| f_over_fd | focal length divided by that of surfaces 6 to 7 in air |  | 1.67 |  | 0.011 | printed | Table 9 in text.md, expression (6) |
 
 ## Printed but not compared
 

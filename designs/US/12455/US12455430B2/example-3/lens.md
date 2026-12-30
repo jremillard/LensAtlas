@@ -62,7 +62,7 @@ mm at f/1.86, with a half field of 23 degrees.
 | 19 | -30.204 | 1.7 | air | asphere |
 | 20 | -294.17915 | 6.9 | 1.49782 / 82.6 | element 11 |
 | 21 | -26.73936 | 3 | air |  |
-| 22 | -208.87897 | 3.5 | 2.0069 / 25.5 | element 12 |
+| 22 | -208.87897 | 3.5 | 2.00069 / 25.5 | element 12 |
 | 23 | -59.64897 | 4.172 | air |  |
 | 24 | -45.02223 | 2 | 1.62004 / 36.4 | element 13 |
 | 25 | -133.33333 | 2.419 | air |  |
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
+- Corrected on 2026-12-30: the index of surface 22 is 2.00069; the patent prints 2.0069.
+  US12386162B2 prints the same lens with 2.00069. Only then do the printed focal length 51.6 and
+  back focus 13.826 come out (51.600 and 13.836 instead of 51.494 and 13.798).

@@ -61,7 +61,7 @@ mm at f/1.85, with a half field of 22.9 degrees.
 | 18 | -73.80381 | 6.4 | 1.49782 / 82.6 | element 10 |
 | 19 | -23.23519 | 6.356 | air |  |
 | 20 | -177.7544 | 2.927 | 1.94595 / 18 | element 11 |
-| 21 | -63.69645 | 2 | 1.64769 / 33.7 | element 12 |
+| 21 | -63.69645 | 1.9 | 1.64769 / 33.7 | element 12 |
 | 22 | -482.01125 | 2.887 | air |  |
 | 23 | -50.20764 | 1.9 | 1.64769 / 33.7 | element 13 |
 | 24 | infinity | 10.5 | air |  |
@@ -100,3 +100,6 @@ Materials are index / Abbe number.
   focus.
 - **Doubtful value** `bf` (calculated 13.6272): measured from surface 24; from surface 23 it is
   1.9/1.64769+12.554=13.707 (paraxial 13.627, rest is design/rounding).
+- Corrected on 2026-12-30: the thickness of surface 21 is 1.9; the patent prints 2. US12386162B2
+  prints the same lens with 1.9. Only then does the printed back focus 13.707 come out (13.708
+  instead of 13.627), and the light spot in the middle shrinks from 22 to 7 micrometers.

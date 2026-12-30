@@ -24,7 +24,8 @@ part. A prism between the two halves lets light in to illuminate the part.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at 546.1 nm.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number. The printed results are for
+  546 nm.
 
 ## System
 
@@ -88,3 +89,6 @@ Materials are index / Abbe number.
 - The field is the printed "full field of view image height" of 18.5 mm. The text does not say
   whether it is measured from the axis; it is taken so here, which is about 6.2 mm at the object.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the printed indices are for the d line; LensAtlas said 546.1 nm under
+  Conventions, against the note above. The table heads its columns with nd and vd, and only with the
+  indices for 546 nm that follow from them do the printed focal lengths come out.
