@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 1.4088
 - wavelength_um: 0.5876
 - reading: AI
@@ -27,11 +27,12 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | d8 | d15 | d20 |
 |---|---|---|---|---|---|

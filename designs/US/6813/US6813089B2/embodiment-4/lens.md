@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 153.84
 - wavelength_um: 0.5876
 - reading: AI
@@ -27,11 +27,12 @@ blocks are the color prism and a filter.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: image heights up to 5.5.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | d16 |
 |---|---|---|---|

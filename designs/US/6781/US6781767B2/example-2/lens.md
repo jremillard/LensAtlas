@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 53.305 to 60.606
 - magnification: -0.65 to -1.5
 - wavelength_um: 0.5876
@@ -28,11 +28,12 @@ prescribed conjugate distance". It has 15 elements with spherical surfaces only.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | d6 | d14 | d27 | d29 |
 |---|---|---|---|---|---|---|

@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 38.063 to 51.544
 - f_number: 2.8
 - half_field_deg: 11.5
@@ -29,11 +29,12 @@ field of 11.5 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | F-number | half field (deg) | d7 | d12 | d13 | d18 | d22 |
 |---|---|---|---|---|---|---|---|---|---|
