@@ -32,7 +32,7 @@ elements with 8 aspheric surfaces. The focal length is 11.4 mm at f/1.85.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 5.45.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

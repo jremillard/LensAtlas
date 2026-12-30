@@ -103,6 +103,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Traced at full aperture, the image is sharpest about 0.07 mm behind the paraxial focus, over the
+  whole field.
 - The light makes a real image inside the lens, between the front and the rear part. A usual sign
   rule makes the focal length negative. The patent prints its absolute value.
 - With the printed numbers the picture is sharpest about 0.07 mm in front of the calculated image

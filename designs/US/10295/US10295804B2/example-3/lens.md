@@ -34,10 +34,11 @@ mm at f/2, with a half field of 70.8 to 70 degrees. The table gives 2 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 29. No expected value depends on it.
+- Stop: not given in the text. Use surface 26. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent prints the distance rounded to 0.00. The last thickness is the paraxial
+  focus.
 
 | position | focal length | F-number | half field (deg) | d22 | d25 | d34 | d38 | object distance |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +114,8 @@ Materials are index / Abbe number.
 
 - The light makes a real image inside the lens, between the front and the rear part. A usual sign
   rule makes the focal length negative. The patent prints its absolute value.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text says that the display side is telecentric and that the pupil lies near the space
+  between the front and the rear part of the relay group. With the stop at this surface the traced
+  picture is sharp up to the edge at both positions.
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -34,15 +34,15 @@ positions.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.6 for drawings.
+- Field: image heights up to 13.54.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d11 | d13 | d15 | d16 | d19 | d22 | d27 | object distance |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 17.07 | 2.6 | 38.29 | 86.686 | 1 | 2.276 | 17.353 | 2 | 3.72 | 1.736 | 1534 |
-| 2 | not given | not given | not given | 57.331 | 13.211 | 10.662 | 11.766 | 2 | 4.869 | 14.932 | 1534 |
+| 2 | not given | 2.6 | not given | 57.331 | 13.211 | 10.662 | 11.766 | 2 | 4.869 | 14.932 | 1534 |
 | 3 | 25.6 | 2.6 | 27.79 | 28.833 | 29.832 | 17.562 | 1.158 | 8.831 | 4.069 | 24.487 | 1534 |
 
 ## Prescription
@@ -103,5 +103,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field, F-number: the patent prints one F-number, 2.6, and an image circle of 27.08 for all
+  positions.
 - Surface 17 is printed with the number 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -32,7 +32,7 @@ of 62.8 degrees. The table gives 3 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 18. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -100,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: chosen by ray tracing. With the stop at this surface the picture is sharp over the whole
+  field at every position.
 - The rays that reach the display are not parallel to the axis: the lens is sharp up to the edge of
   the picture if the exit pupil lies about 80 mm in front of the display (found by ray tracing). The
   printed focal length is the nominal one; it changes by about 1 % with focusing.

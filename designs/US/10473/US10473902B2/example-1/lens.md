@@ -32,7 +32,7 @@ at f/1.95, with a half field of 68.6 to 68.9 degrees. The table gives 3 position
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -120,6 +120,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not give its place for this example. Examples 2 and 4 have a stop ST1 just in
+  front of the lens that is here at surface 13. With the stop there the traced picture is sharp at
+  every position.
 - The lens makes a real image of the display inside; the front lenses enlarge it. A usual sign rule
   therefore makes the focal length negative. The patent prints its absolute value.
 - Surfaces 1 and 2 have even and odd terms. The table calls the term r^n the "n-th aspheric surface

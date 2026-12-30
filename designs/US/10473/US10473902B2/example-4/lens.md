@@ -32,7 +32,7 @@ at f/1.95, with a half field of 68 to 68.23 degrees. The table gives 3 positions
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: surface 22.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -59,7 +59,7 @@ at f/1.95, with a half field of 68 to 68.23 degrees. The table gives 3 positions
 | 10 | -40.792 | 0.2 | air |  |
 | 11 | 138.567 | 9.28 | 1.7725 / 49.6 |  |
 | 12 | -104.935 | d12 | air |  |
-| 13 | infinity | 30.05 | air |  |
+| 13 | infinity | 30.05 | air | stop |
 | 14 | 38.262 | 9.22 | 1.497 / 81.54 |  |
 | 15 | -176.384 | 3.616 | air |  |
 | 16 | 74.085 | 1.83 | 1.80518 / 25.42 |  |
@@ -68,7 +68,7 @@ at f/1.95, with a half field of 68 to 68.23 degrees. The table gives 3 positions
 | 19 | -30.869 | 1.4 | 1.90366 / 31.32 |  |
 | 20 | 44.674 | 23.146 | 1.437 / 95.1 |  |
 | 21 | -40.694 | 15.371 | air |  |
-| 22 | infinity | 5.454 | air | stop |
+| 22 | infinity | 5.454 | air | second stop |
 | 23 | 263.035 | 12 | 1.58573 / 59.7 | asphere |
 | 24 | -62.45 | 78.11 | air | asphere |
 | 25 | 218.2 | 8.53 | 1.92286 / 20.88 |  |
@@ -114,6 +114,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the table has two stops, ST1 (surface 13) and ST2 (surface 22). ST1 is the one of example 2.
+  With it the traced picture is sharp up to the edge; if the middle rays of each beam had to cross
+  the axis at ST2, no light from the outer part of the display would come through.
 - The lens makes a real image of the display inside; the front lenses enlarge it. A usual sign rule
   therefore makes the focal length negative. The patent prints its absolute value.
 - Surfaces 1 and 2 have even and odd terms. The table calls the term r^n the "n-th aspheric surface

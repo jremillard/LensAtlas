@@ -108,7 +108,9 @@ Materials are index / Abbe number.
 
 - The light makes a real image inside the lens, between the front and the rear part. A usual sign
   rule makes the focal length negative. The patent prints its absolute value.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text does not give its place, and it does not say that the display side is telecentric.
+  The stop is put where a ray that leaves the display parallel to the axis crosses the axis.
+  Projectors with a prism in front of the display are usually built so, and the picture is sharp
+  with it.
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

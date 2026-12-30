@@ -32,7 +32,7 @@ screen, 135 to 151 times. 5 surfaces are aspheric. All surfaces share one axis.
 
 - Object at a distance of 28.75 from surface 1.
 - Stop: surface 13.
-- F-number: not given in the text. No expected value depends on it. Use F/2.4 for drawings.
+- F-number: not given in the lens table. No expected value depends on it. Use F/2 for drawings.
 - Fields, object height in mm as (x, y): (0, 3.7), (0, 7.4), (0, 11).
 - Image: the screen, at the last thickness behind the mirror.
 
@@ -95,6 +95,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives the F-number of the embodiment as 2.
 - The table prints no distance between the display and surface 1 and names no plates there. The
   distance in air at which the picture is sharpest on a flat screen, found by ray tracing, is 28.75
   mm. With it the picture is sharp up to 11 mm from the axis (about 3 mm on a screen 135 times as

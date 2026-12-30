@@ -32,7 +32,7 @@ elements with 4 aspheric surfaces. The focal length is 16.458 mm at f/1.4.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 18.95.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +76,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the table prints 18.95 mm as half of the effective aperture of the image source.
+- Traced at full aperture for an object at infinity, the image is sharpest about 0.17 mm in front of
+  the printed place, over the whole field.
 - The table prints the index of surface 7 as 1.662992. This is a misprint for 1.622992: the Abbe
   number 58.17 belongs to that glass, the printed focal length of this lens (28.274 mm) needs it,
   and with it the printed focal length of the whole lens comes out and the lens is sharp.

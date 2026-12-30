@@ -17,7 +17,7 @@
 
 ## Description
 
-A infrared projection lens by Newmax Technology from the patent "Two-piece infrared single
+An infrared projection lens by Newmax Technology from the patent "Two-piece infrared single
 wavelength projection lens system". It has 2 elements with 4 aspheric surfaces. The focal length is
 3.4 mm at f/2.5, with a half field of 7.4 degrees.
 

@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 9 | 0 | -2.0231E-05 | 1.5191E-04 | -8.0932E-07 |
 | 10 | -0.7927 | 7.2589E-04 | 5.2675E-05 | 0 |
 | 15 | -9.044 | 2.9563E-04 | -1.24E-05 | 0 |
-| 16 | -0.4264 | 1.9975E-03 | -1.7495E-05 | -1.7823E-06 |
+| 16 | -0.4264 | 1.9975E-03 | -1.7495E-05 | 1.7823E-06 |
 
 ## Expected results
 
@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- At 80 degrees the picture is badly blurred (about 1 mm), which does not happen in the other
-  examples. One number of the table is probably misprinted; it was not found.
+- The table prints A8 of surface 16 as -1.7823E-06. The sign is a misprint: with it the picture is
+  blurred beyond 60 degrees and the image height at 80 degrees is 4.5 % too small. With +1.7823E-06
+  the lens is sharp up to 80 degrees, and the image heights agree with the distortion in table 12 of
+  the patent (0.08, 0.23, 0.46 and 0.44 % at 20, 40, 60 and 80 degrees) within the rounding.
 - The table was read by an AI from the text of the patent and traced before it was taken.

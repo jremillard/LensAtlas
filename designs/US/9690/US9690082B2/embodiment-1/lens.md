@@ -32,7 +32,7 @@ It has 10 elements with 4 aspheric surfaces. The focal length is 9.188 mm at f/1
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 8.2.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,6 +83,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Traced, the picture is blurred off the axis, to about 0.2 mm at 32 degrees and 0.3 mm at the edge
+  of the field, more than the curves the text describes would allow. The aspheric table probably has
+  a misprint. No single digit or sign cures it, so the table is kept as printed.
 - The table prints A4 of surface 18 as +3.61E-05. The sign is a misprint: the second embodiment has
   the same lens with -3.73E-05, and as printed the lens is badly blurred (blur of 6 % of the focal
   length on the axis). With the minus sign the rest of the blur comes from the rounded numbers: the

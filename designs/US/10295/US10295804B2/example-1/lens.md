@@ -37,7 +37,8 @@ at f/2, with a half field of 66.8 to 65.9 degrees. The table gives 2 positions.
 - Stop: not given in the text. Use surface 29. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent prints the distance rounded to 0.00. The last thickness is the paraxial
+  focus.
 
 | position | focal length | F-number | half field (deg) | d12 | d22 | d25 | d34 | d38 | object distance |
 |---|---|---|---|---|---|---|---|---|---|
@@ -111,6 +112,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Traced at full aperture, the image is sharpest about 0.11 mm behind the paraxial focus, over the
+  whole field.
 - The light makes a real image inside the lens, between the front and the rear part. A usual sign
   rule makes the focal length negative. The patent prints its absolute value.
 - Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
