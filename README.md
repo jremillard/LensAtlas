@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **38,746 lenses** from 8,923 sources.
+There are **38,747 lenses** from 8,923 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -31,11 +31,11 @@ There are **38,746 lenses** from 8,923 sources.
 | &emsp;3x to 6x | 3,056 | 676 | 2,380 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,713 | 200 | 1,513 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,384 | 284 | 1,100 | 7 to 37 | 0.73 to 31,804 |
-| **Camera lenses, normal field** | 5,304 | 2,436 | 2,868 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 5,305 | 2,437 | 2,868 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 462 | 156 | 306 | 1 to 42 | 0.8 to 250 |
 | &emsp;f/2 or faster | 1,768 | 845 | 923 | 1 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 2,451 | 1,077 | 1,374 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 623 | 358 | 265 | 1 to 45 | 1 to 3,000 |
+| &emsp;slower than f/4 | 624 | 359 | 265 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,708 | 334 | 2,374 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,572 | 126 | 1,446 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,136 | 208 | 928 | 2 to 23 | 0.23 to 103 |
@@ -81,12 +81,12 @@ There are **38,746 lenses** from 8,923 sources.
 | gradient index | 776 |
 | mirrors | 1,738 |
 | tilted or decentered parts | 1,081 |
-| several zoom or focus positions | 14,817 |
+| several zoom or focus positions | 14,818 |
 | object at a finite distance | 6,302 |
 | infrared, beyond 2 um | 164 |
 | extreme ultraviolet | 119 |
 
-How they were read: 24,581 by a program from patent tables, 77 from the LensLibrary, 14088 by an AI from the source.
+How they were read: 24,581 by a program from patent tables, 77 from the LensLibrary, 14089 by an AI from the source.
 
 <!-- end of lenses -->
 
