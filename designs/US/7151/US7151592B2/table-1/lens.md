@@ -82,6 +82,11 @@ There is no glass.
 - Aperture: the numerical aperture 0.22 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives a ring with a mean radius of 30 mm and a width of 2 mm in the image.
+- In the ring of the image that is used, the light only meets within 20 to 40 micrometers (rms radius)
+  with this table, and the text promises a nearly perfect picture. So at least two constants of the
+  aspheric table are misprinted. Surface 5 (mirror 4) is the most likely place: with A10 = -1.65E-26 for
+  -1.4503E-26 the blur is four times less. The right numbers were not found, and the table stays as
+  printed.
 - Check of the table: with the full aperture the light on the axis has path differences of about 1.7
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.

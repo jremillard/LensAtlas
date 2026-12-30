@@ -95,6 +95,7 @@ mirror sends the light back into the material in front of it.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| magnification | magnification, absolute value |  | 0.2 |  | 0.0035 | printed | text |
 | na_image | numerical aperture at the image | axis | 0.45 |  | 0.0045 | printed | text |
 | image | paraxial image behind the last surface of the table |  | 12 | mm | 0.25 | printed | last thickness of the table |
 

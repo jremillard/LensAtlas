@@ -15,7 +15,7 @@
 
 ## Description
 
-A zoom lens only from mirrors: thirteen curved mirrors in air, in three groups. There is no glass
+A zoom lens only from mirrors: fourteen curved mirrors in air, in three groups. There is no glass
 except for the plate in front of the sensor, so there is no color error. The second and third
 group and the stop move to zoom. The mirrors are tilted and have no axis of symmetry, only a
 plane. By Canon, from the patent "Optical system and optical apparatus having the same".
@@ -148,6 +148,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- F-number 4, the same at all positions.
 - Curves of the lateral aberrations in figures of the patent.
 
 ## Notes
@@ -156,3 +157,5 @@ Materials are index / Abbe number.
   0.021 to 0.066, 0.018 to 0.053, 0.022 to 0.050 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+| f1 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 1, ray close to the axis, in x | 5.2 | mm | 0.05 | printed | text |
+| f3 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 3, ray close to the axis, in x | 15.6 | mm | 0.16 | printed | text |

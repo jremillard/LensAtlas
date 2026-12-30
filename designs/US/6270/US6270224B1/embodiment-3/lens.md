@@ -139,6 +139,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- F-number nearly 3.5, the same at all positions.
 - Curves of the lateral aberrations in figures of the patent.
 
 ## Notes
@@ -150,3 +151,5 @@ Materials are index / Abbe number.
   0.008 to 0.103, 0.002 to 0.018, 0.017 to 0.033 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+| f1 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 1, ray close to the axis, in x | 4.67 | mm | 0.05 | printed | text |
+| f3 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 3, ray close to the axis, in x | 9.27 | mm | 0.09 | printed | text |

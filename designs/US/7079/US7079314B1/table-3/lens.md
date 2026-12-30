@@ -122,6 +122,8 @@ front of it.
   found.
 - Aperture: the numerical aperture 0.75 at the image is printed. The one at the object is this times
   the magnification.
+- The distances add up to 1349.65 mm with the calculated one, and the patent uses 1350 mm. Light from
+  points beside the axis meets within 0.6 to 1 micrometer (rms radius). Both speak for the misprint too.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.3 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -95,6 +95,7 @@ of it.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| magnification | magnification, absolute value |  | 0.25 |  | 0.0015 | printed | text |
 | na_image | numerical aperture at the image | axis | 0.3 |  | 0.003 | printed | text |
 | image | paraxial image behind the last surface of the table |  | -11.9 | mm | 0.25 | printed | last thickness of the table |
 

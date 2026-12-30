@@ -139,6 +139,9 @@ SiO2 is fused silica with the index 1.6590812; CaF2 is calcium fluoride with the
 - Aperture: the numerical aperture 0.85 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the printed diagonal of the image field is 14.3 mm. This is half of it.
+- Off the axis the light only meets within 18 micrometers at half the picture and 37 at its edge (rms
+  radius). So more misprints are left, probably in the aspheric constants of surface 18 or 26. They were
+  not found.
 - Check of the table: with the full aperture the light on the axis has path differences of about 1.4
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.
