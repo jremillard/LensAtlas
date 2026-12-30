@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **34,428 lenses** from 8,150 sources.
+There are **34,432 lenses** from 8,151 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,8 +26,8 @@ There are **34,428 lenses** from 8,150 sources.
 | &emsp;6 elements | 1,494 | 7 | 1,487 | 6 | 0.61 to 25 |
 | &emsp;7 elements | 827 | 0 | 827 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,987 | 2,787 | 8,200 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,485 | 1,776 | 3,709 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 10,991 | 2,787 | 8,204 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,489 | 1,776 | 3,713 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,738 | 603 | 2,135 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,477 | 151 | 1,326 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,287 | 257 | 1,030 | 7 to 37 | 0.73 to 2,945 |
@@ -72,21 +72,21 @@ There are **34,428 lenses** from 8,150 sources.
 |---|---:|
 | even aspheres | 21,374 |
 | odd aspheres | 1,344 |
-| conics | 605 |
+| conics | 609 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 742 |
+| freeform polynomials | 746 |
 | cylinders and toroids | 599 |
 | diffractive surfaces or gratings | 565 |
 | splines and superconics | 4 |
 | gradient index | 700 |
-| mirrors | 1,459 |
-| tilted or decentered parts | 878 |
-| several zoom or focus positions | 13,035 |
+| mirrors | 1,463 |
+| tilted or decentered parts | 882 |
+| several zoom or focus positions | 13,039 |
 | object at a finite distance | 5,536 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,930 by a program from patent tables, 77 from the LensLibrary, 11421 by an AI from the source.
+How they were read: 22,930 by a program from patent tables, 77 from the LensLibrary, 11425 by an AI from the source.
 
 <!-- end of lenses -->
 
