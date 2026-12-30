@@ -37,9 +37,9 @@ gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 12 | 1.2 | not given | 1 | 40.808 | 22.376 | 4.181 | 6.478579 |
-| 2 | 29 | not given | not given | 23.87 | 17.938 | 20.186 | 6.371 | 6.482332 |
-| 3 | 72 | 1.4 | not given | 40.808 | 1 | 23.556 | 3 | 6.477824 |
+| 1 | 12 | 1.2 | not given | 1 | 40.808 | 22.376 | 4.181 | 6.332610 |
+| 2 | 29 | not given | not given | 23.87 | 17.938 | 20.186 | 6.371 | 6.332414 |
+| 3 | 72 | 1.4 | not given | 40.808 | 1 | 23.556 | 3 | 6.332521 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | -260.2746 | d10 | air |  |
 | 11 | 1399.3348 | 4.2 | 1.7725 / 49.66 | element 7 |
 | 12 | -29.801 | 1.1 | air |  |
-| 13 | -22.4006 | 1.2 | 1.85666 / 23.78 | element 8 |
+| 13 | -22.4006 | 1.2 | 1.84666 / 23.78 | element 8 |
 | 14 | -39.0155 | 1.5 | air |  |
 | 15 | infinity | d15 | air | stop |
 | 16 | 355.6424 | 3.8 | 1.7725 / 49.66 | element 9 |
@@ -91,7 +91,12 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Focal length: the table gives 12.36, 29.42 and 69.80 where the patent prints 12, 29 and 72. The
+- Focal length: the table gives 12.36, 29.40 and 69.80 where the patent prints 12, 29 and 72. The
   image stays in place in all three positions (within 0.003 mm) with the numbers as printed, and all
   embodiments of the patent differ in the same way, so the printed focal lengths are nominal values
   and not a sign of a misprint. The tolerance is wide for this reason.
+- Misprint: this claim prints the index 1.85666 for surface 13. The table of embodiment 12, which is
+  the same lens, prints 1.84666, the glass of the other embodiments. With it the three focal lengths
+  are 12.36, 29.40 and 69.80, as for all other embodiments, and the image moves by less than 0.001 mm.
+  Embodiment 12 prints the Abbe number 64.15 for surface 2 where this claim has 60.70; 60.70 belongs
+  to the index 1.60311.

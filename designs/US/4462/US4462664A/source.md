@@ -18,3 +18,14 @@
 ## Lenses in this file
 
 - [table-xx](table-xx/lens.md)
+- [table-i](table-i/lens.md)
+- [table-iv](table-iv/lens.md)
+- [table-v](table-v/lens.md)
+- [table-viii](table-viii/lens.md)
+- [table-x](table-x/lens.md)
+- [table-xii](table-xii/lens.md)
+- [table-xiii](table-xiii/lens.md)
+- [table-xvi](table-xvi/lens.md)
+- [table-xxii](table-xxii/lens.md)
+- [table-xxiv](table-xxiv/lens.md)
+- [table-xxv](table-xxv/lens.md)

@@ -1,31 +1,31 @@
-# Zoom lens, 8 elements, 39.9 to 152 mm, f/5 to 12
+# Zoom lens, 8 elements, 39.9028 to 152.0185 mm, f/5 to 12
 
 - lens: US6271973B1/embodiment-7
 - source: US6271973B1
-- example: Embodiment 7, in text.md
+- example: Embodiment 7 in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
 - object: infinity
-- focal_length_mm: 39.9 to 152
+- focal_length_mm: 39.9028 to 152.0185
 - f_number: 5 to 12
 - half_field_deg: 27.47 to 7.87
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length lens system". It has 8
-elements and 3 aspheric surfaces. The focal length is 39.9 to 152 mm at f/5 to 12, with a half field
-of 27.47 to 7.87 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 39.9028 to 152.0185 mm at f/5 to 12, with a
+half field of 27.47 to 7.87 degrees. The table gives 4 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -35,16 +35,14 @@ of 27.47 to 7.87 degrees. The table gives 4 positions.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d10 | d14 |
 |---|---|---|---|---|---|---|
-| 1 | 39.9 | 5 | 27.47 | 1.3 | 17.0189 | 11.265404 |
-| 2 | 61.07 | 7.08 | 18.745 | 5.7231 | 10.903 | 26.677748 |
-| 3 | 98.87 | 9.77 | 11.95 | 13.8726 | 5.4539 | 49.25528 |
-| 4 | 152 | 12 | 7.87 | 23.2642 | 0.8 | 73.648119 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| 1 | 39.9028 | 5 | 27.47 | 1.3 | 17.0189 | 11.265 |
+| 2 | 61.0692 | 7.08 | 18.745 | 5.7231 | 10.903 | 26.677 |
+| 3 | 98.8733 | 9.77 | 11.95 | 13.8726 | 5.4539 | 49.2537 |
+| 4 | 152.0185 | 12 | 7.87 | 23.2642 | 0.8 | 73.6455 |
 
 ## Prescription
 
@@ -77,25 +75,23 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.9 | mm | 0.16 | printed | lens table of Embodiment 7 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 11.265 | mm | 0.0451 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 61.07 | mm | 0.244 | printed | lens table of Embodiment 7 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 26.67 | mm | 0.107 | printed | lens table of Embodiment 7 in text.md |
-| f_3 | focal length | position 3 | 98.87 | mm | 0.395 | printed | lens table of Embodiment 7 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 49.2537 | mm | 0.197 | printed | lens table of Embodiment 7 in text.md |
-| f_4 | focal length | position 4 | 152 | mm | 0.608 | printed | lens table of Embodiment 7 in text.md |
-| bf_4 | paraxial focus from the last surface of the table | position 4 | 73.6455 | mm | 0.295 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 39.9028 | mm | 0.16 | printed | Embodiment 7 in text.md |
+| bf_1 | paraxial focus from the last surface | position 1 | 11.265 | mm | 0.2394168 | printed | Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 61.0692 | mm | 0.244 | printed | Embodiment 7 in text.md |
+| bf_2 | paraxial focus from the last surface | position 2 | 26.677 | mm | 0.3664152 | printed | Embodiment 7 in text.md |
+| f_3 | focal length | position 3 | 98.8733 | mm | 0.395 | printed | Embodiment 7 in text.md |
+| bf_3 | paraxial focus from the last surface | position 3 | 49.2537 | mm | 0.5932398 | printed | Embodiment 7 in text.md |
+| f_4 | focal length | position 4 | 152.0185 | mm | 0.608 | printed | Embodiment 7 in text.md |
+| bf_4 | paraxial focus from the last surface | position 4 | 73.6455 | mm | 0.912111 | printed | Embodiment 7 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
-- The kappa of the patent is 1 + K. The table above has K.
-- A8 of surface 12 is printed as -9.4495E-09. Taken as +9.4495E-09, as in table 10, which prints the
-  same lens once more: only then do the rays come together at the long end (blur 0.006 mm instead of
-  0.21 mm).
+- The patent repeats this table as example 10. C_8 of surface 12 is printed with a minus sign here
+  and a plus sign there; with the plus sign, as in the other examples, the light meets in one point.
+  The second image distance is 26.670 here and 26.677 there; the lens gives 26.678. Radius 9 is
+  -7.2147 here and -7.2417 there; -7.2147 gives the printed focal lengths.
+- The table was read by an AI from the text of the patent and traced before it was taken.
