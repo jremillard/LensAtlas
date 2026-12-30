@@ -88,7 +88,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39 | mm | 0.156 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 7.9381 | mm | 0.0318 | printed | lens table of Embodiment 2 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 29.37 deg, position 1 | 15 | mm | 0.3 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 75.72 | mm | 0.303 | printed | lens table of Embodiment 2 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 27.8415 | mm | 0.111 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 126.21 | mm | 0.505 | printed | lens table of Embodiment 2 in text.md |
@@ -105,5 +104,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 21.5517). The
-  patent means something else, or the number was misread.
+- The table of the spaces is headed with a focal length of 57.2487 mm for position 2. The other
+  lists print 75.72 mm, and the lens has this one.

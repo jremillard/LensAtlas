@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 25.2 to 66.5
 - f_number: 4.1 to 7.5
-- half_field_deg: not given
+- half_field_deg: 41.6 to 17.605
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length lens system". It has 8
-elements and 3 aspheric surfaces. The focal length is 25.2 to 66.5 mm at f/4.1 to 7.5. The table
-gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 25.2 to 66.5 mm at f/4.1 to 7.5, with a half
+field of 41.6 to 17.605 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ gives 4 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d12 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 25.2 | 4.1 | not given | 2.8376 | 2.4413 | 9.2832 | 7.634745 |
-| 2 | 38 | 5.43 | not given | 6.1764 | 1.9145 | 4.6885 | 19.969602 |
-| 3 | 50 | 6.35 | not given | 10.1443 | 1.1651 | 2.9393 | 28.854082 |
-| 4 | 66.5 | 7.5 | not given | 14.9116 | 0.4196 | 1.4707 | 39.711269 |
+| 1 | 25.2 | 4.1 | 41.6 | 2.8376 | 2.4413 | 9.2832 | 7.634745 |
+| 2 | 38 | 5.43 | 29.27 | 6.1764 | 1.9145 | 4.6885 | 19.969602 |
+| 3 | 50 | 6.35 | 22.93 | 10.1443 | 1.1651 | 2.9393 | 28.854082 |
+| 4 | 66.5 | 7.5 | 17.605 | 14.9116 | 0.4196 | 1.4707 | 39.711269 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,6 +87,10 @@ Materials are index / Abbe number.
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 28.8529 | mm | 0.115 | printed | lens table of Table 1 in text.md |
 | f_4 | focal length | position 4 | 66.5 | mm | 0.266 | printed | lens table of Table 1 in text.md |
 | bf_4 | paraxial focus from the last surface of the table | position 4 | 39.7095 | mm | 0.159 | printed | lens table of Table 1 in text.md |
+| f_g1 | focal length, first group, surfaces 1 to 4 |  | 99.303 | mm | 0.794 | printed | lens table of Table 1 in text.md |
+| f_g2 | focal length, second group, surfaces 5 to 8 |  | -19.747 | mm | 0.158 | printed | lens table of Table 1 in text.md |
+| f_g3 | focal length, third group, surfaces 10 to 12 |  | 12.638 | mm | 0.101 | printed | lens table of Table 1 in text.md |
+| f_g4 | focal length, fourth group, surfaces 13 to 16 |  | -21.81 | mm | 0.174 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
 

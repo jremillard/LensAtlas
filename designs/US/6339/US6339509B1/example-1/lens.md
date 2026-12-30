@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 39.9 to 142.5
 - f_number: 5.9 to 12.01
-- half_field_deg: not given
+- half_field_deg: 27.65 to 9.44
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 7
-elements and 4 aspheric surfaces. The focal length is 39.9 to 142.5 mm at f/5.9 to 12.01. The table
-gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 39.9 to 142.5 mm at f/5.9 to 12.01, with a
+half field of 27.65 to 9.44 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d13 |
 |---|---|---|---|---|---|---|
-| 1 | 39.9 | 5.9 | not given | 1.3 | 15.7443 | 10.258648 |
-| 2 | 78.73 | 9.34 | not given | 6.5074 | 6.9569 | 36.678003 |
-| 3 | 142.5 | 12.01 | not given | 14.8317 | 0.8 | 71.019843 |
+| 1 | 39.9 | 5.9 | 27.65 | 1.3 | 15.7443 | 10.258648 |
+| 2 | 78.73 | 9.34 | 14.995 | 6.5074 | 6.9569 | 36.678003 |
+| 3 | 142.5 | 12.01 | 9.44 | 14.8317 | 0.8 | 71.019843 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,10 +67,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | 0 | 3.3673E-05 | 1.2901E-06 | -4.2454E-08 | 8.5829E-10 |
-| 9 | 0 | 4.9416E-05 | 1.8617E-06 | -7.7015E-08 | 1.5279E-09 |
-| 10 | 0 | 1.9481E-05 | 1.1381E-06 | -2.1373E-08 | 1.0299E-10 |
-| 11 | 0 | -3.8424E-05 | 1.2406E-06 | -2.3479E-08 | 8.1913E-11 |
+| 8 | 1.5351 | 3.3673E-05 | 1.2901E-06 | -4.2454E-08 | 8.5829E-10 |
+| 9 | -1.0338 | 4.9416E-05 | 1.8617E-06 | -7.7015E-08 | 1.5279E-09 |
+| 10 | 10 | 1.9481E-05 | 1.1381E-06 | -2.1373E-08 | 1.0299E-10 |
+| 11 | 0.1282 | -3.8424E-05 | 1.2406E-06 | -2.3479E-08 | 8.1913E-11 |
 
 ## Expected results
 
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The kappa of the patent (printed as eta in the text) is 1 + K. The table above has K.

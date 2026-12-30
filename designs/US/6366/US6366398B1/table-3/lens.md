@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 392.7 mm
+# Microscope objective, 7 elements, 392.7 mm
 
 - lens: US6366398B1/table-3
 - source: US6366398B1
 - example: Table 3, in text.md
-- type: camera lens
+- type: microscope objective
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 392.7
 - numerical_aperture: 0.025
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
+- magnification: -0.5
 
 ## Description
 
-A camera lens by Nikon Corporation from the patent "Observation apparatus". It has 7 elements with
-spherical surfaces only. The focal length is 392.7 mm.
+A microscope objective by Nikon Corporation from the patent "Observation apparatus". It has 7
+elements with spherical surfaces only. The focal length is 392.7 mm.
 
 ## Conventions
 
@@ -28,12 +29,11 @@ spherical surfaces only. The focal length is 392.7 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: 2 × focal length × numerical aperture = 19.64. The patent prints the
-  numerical aperture, 0.025, and no F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 7.8 from surface 1.
+- Stop: 56.42 behind surface 11, calculated.
+- Numerical aperture at the object 0.025.
+- Field: object heights up to 25.
+- Image plane: none, the light leaves parallel.
 
 ## Prescription
 
@@ -49,7 +49,7 @@ spherical surfaces only. The focal length is 392.7 mm.
 | 8 | 18.3 | 118.8 | air |  |
 | 9 | -280.994 | 4 | 1.6172 / 54.01 | element 6 |
 | 10 | -32.369 | 2 | 1.75692 / 31.62 | element 7 |
-| 11 | -56.067 | 56.419994 | air | to the image |
+| 11 | -56.067 | 0 | air |  |
 
 Materials are index / Abbe number.
 
@@ -58,6 +58,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 392.7 | mm | 1.57 | printed | lens table of Table 3 in text.md |
+| object | distance from the object to surface 1 for parallel light |  | 7.8 | mm | 0.05 | printed | lens table of Table 3 in text.md |
+| total | distance from the object to the last surface |  | 184 | mm | 0.05 | printed | lens table of Table 3 in text.md |
 
 ## Printed but not compared
 
@@ -67,3 +69,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the patent prints the entrance pupil at infinity, so the chief rays at the object are
+  parallel to the axis and the stop lies in the back focal plane of the whole lens.
+- A weak objective of a microscope for looking at large fields: a changeable front part (elements 1
+  to 5) and an additional lens (elements 6 and 7) that stays in the stand. The magnification of -0.5
+  belongs to the tube lens of the patent.

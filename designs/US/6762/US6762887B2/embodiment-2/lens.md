@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 3.05 to 7.9 mm, f/2
+# Zoom lens, 7 elements, 3.05 to 7.9 mm, f/0.95 to 1.57
 
 - lens: US6762887B2/embodiment-2
 - source: US6762887B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.05 to 7.9
-- f_number: 2
-- half_field_deg: not given
+- f_number: 0.95 to 1.57
+- half_field_deg: 59.55 to 21.75
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Wide-angle zoom lens". It has 7
-elements and 3 aspheric surfaces. The focal length is 3.05 to 7.9 mm at f/2. The table gives 3
-positions.
+elements and 3 aspheric surfaces. The focal length is 3.05 to 7.9 mm at f/0.95 to 1.57, with a half
+field of 59.55 to 21.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,17 +33,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 3.05 | 2 | not given | 9.688 | 7.282 | 1.685077 |
-| 2 | 5.33 | not given | not given | 2.646 | 4.117 | 4.853548 |
-| 3 | 7.9 | not given | not given | 1.781 | 0.548 | 8.425874 |
+| 1 | 3.05 | 0.95 | 59.55 | 9.688 | 7.282 | 1.685077 |
+| 2 | 5.33 | 1.07 | 32.35 | 2.646 | 4.117 | 4.853548 |
+| 3 | 7.9 | 1.57 | 21.75 | 1.781 | 0.548 | 8.425874 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

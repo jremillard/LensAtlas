@@ -33,9 +33,8 @@ to 3.35 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d21 | d26 |
@@ -79,9 +78,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 14 | -0.852951 | -4.75973E-09 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A10 |
+|---|---|---|---|---|---|---|---|---|
+| 14 | 0.147049 | -6.69157E-05 | -3.16092E-05 | -8.82016E-05 | 3.00972E-05 | -6.08389E-06 | 5.94624E-07 | -4.75973E-09 |
 
 ## Expected results
 
@@ -100,3 +99,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The formula of the asphere is a picture in the text. It has even terms B to E and odd terms A′,
+  B′, C′. Rays come together if these are the powers 4 to 10 and 3, 5, 7 and k is the conic constant
+  itself.

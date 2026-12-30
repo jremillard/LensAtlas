@@ -1,24 +1,25 @@
-# Camera lens, 5 elements, 700 mm
+# Laser scanning lens, 5 elements, 700 mm, f/31.5
 
 - lens: US6850350B2/table-10
 - source: US6850350B2
 - example: Table 10, in text.md
-- type: camera lens
+- type: laser scanning lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 700
-- f_number: not given
-- half_field_deg: not given
+- f_number: 31.5
+- half_field_deg: 22.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Optical scanner". It has 5
-elements with spherical surfaces only. The focal length is 700 mm.
+A laser scanning lens by Dainippon Screen Mfg. Co., Ltd. from the patent "Optical scanner". It has 5
+elements with spherical surfaces only. The focal length is 700 mm at f/31.5, with a half field of
+22.5 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ elements with spherical surfaces only. The focal length is 700 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 22.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,3 +64,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The lens is made for a laser of 635 nm (625 to 645 nm). The table has indexes for the d line, and
+  the focal length follows from them.
+- The light comes from a turning mirror in front of surface 1. The scan covers 45 degrees in all.
+- Stop: the turning mirror in front of surface 1. The patent does not print its distance. The scan
+  covers 45 degrees in all.

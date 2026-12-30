@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 5.9 to 23.6 mm
+# Zoom lens, 10 elements, 5.9 to 23.6 mm, f/3.14 to 3.83
 
 - lens: US6924938B2/example-1-lens-table-3
 - source: US6924938B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.9 to 23.6
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.14 to 3.83
+- half_field_deg: 36.7 to 10.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 10 elements and 2 aspheric surfaces. The focal length is 5.9 to 23.6 mm. The table
-gives 3 positions.
+terminal". It has 10 elements and 2 aspheric surfaces. The focal length is 5.9 to 23.6 mm at f/3.14
+to 3.83, with a half field of 36.7 to 10.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d18 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.9 | not given | not given | 1 | 15.971 | 1 | 0.997952 |
+| 1 | 5.9 | 3.14 | 36.7 | 1 | 15.971 | 1 | 0.997952 |
 | 2 | 11.3 | not given | not given | 5.192 | 6.028 | 4.335 | 0.996685 |
-| 3 | 23.6 | not given | not given | 14.38 | 1.064 | 5.948 | 0.996945 |
+| 3 | 23.6 | 3.83 | 10.6 | 14.38 | 1.064 | 5.948 | 0.996945 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,3 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number and half field are those that the text prints next to this table. The text gives there a
+  focal length of 5.899 to 23.611 mm and gives 5.900 to 23.600 mm next to table 13: these two pairs
+  are exchanged.

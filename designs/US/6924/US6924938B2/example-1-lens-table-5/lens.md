@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5.9 to 35.404 mm
+# Zoom lens, 11 elements, 5.9 to 35.404 mm, f/3.6 to 3.88
 
 - lens: US6924938B2/example-1-lens-table-5
 - source: US6924938B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.9 to 35.404
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.6 to 3.88
+- half_field_deg: 38.2 to 7.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.9 to 35.404 mm. The
-table gives 3 positions.
+terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.9 to 35.404 mm at f/3.6
+to 3.88, with a half field of 38.2 to 7.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 11.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d19 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.9 | not given | not given | 1 | 16.155 | 1.928 | 1.000166 |
+| 1 | 5.9 | 3.6 | 38.2 | 1 | 16.155 | 1.928 | 1.000166 |
 | 2 | 13.702 | not given | not given | 8.393 | 6.412 | 6.451 | 1.00049 |
-| 3 | 35.404 | not given | not given | 18.941 | 1.011 | 8.975 | 0.99975 |
+| 3 | 35.404 | 3.88 | 7.5 | 18.941 | 1.011 | 8.975 | 0.99975 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

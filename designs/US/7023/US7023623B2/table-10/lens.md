@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 5.964 to 17.393 mm
+# Zoom lens, 7 elements, 5.964 to 17.393 mm, f/2.8 to 5.01
 
 - lens: US7023623B2/table-10
 - source: US7023623B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.964 to 17.393
-- f_number: not given
+- f_number: 2.8 to 5.01
 - half_field_deg: 31.5 to 11.6
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,8 @@
 
 A zoom lens by Matsushita Electric Industrial Co., Ltd. from the patent "Zoom lens and electronic
 still camera using the same". It has 7 elements and 3 aspheric surfaces. The focal length is 5.964
-to 17.393 mm, with a half field of 31.5 to 11.6 degrees. The table gives 3 positions.
+to 17.393 mm at f/2.8 to 5.01, with a half field of 31.5 to 11.6 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ to 17.393 mm, with a half field of 31.5 to 11.6 degrees. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: surface 4.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.964 | not given | 31.5 | 15.529 | 4.857 | 3.341 | 1.129545 |
-| 2 | 10.059 | not given | 19.65 | 7.298 | 11.061 | 2.565 | 1.109536 |
-| 3 | 17.393 | not given | 11.6 | 1.65 | 20.065 | 2.314 | 1.073024 |
+| 1 | 5.964 | 2.8 | 31.5 | 15.529 | 4.857 | 3.341 | 1.129545 |
+| 2 | 10.059 | 3.64 | 19.65 | 7.298 | 11.061 | 2.565 | 1.109536 |
+| 3 | 17.393 | 5.01 | 11.6 | 1.65 | 20.065 | 2.314 | 1.073024 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,8 +53,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 61.136 | 1.5 | 1.75016 / 45.1 | element 1 |
 | 2 | 5.435 | 2.63 | air | asphere |
 | 3 | 10.744 | 1.73 | 1.84666 / 23.8 | element 2 |
-| 4 | 24.549 | d4 | air | stop |
-| 5 | infinity | 0.9 | air |  |
+| 4 | 24.549 | d4 | air |  |
+| 5 | infinity | 0.9 | air | stop |
 | 6 | 7.89 | 1.68 | 1.80431 / 40.9 | element 3, asphere |
 | 7 | 42.884 | 1.076 | air |  |
 | 8 | 9.227 | 1.4 | 1.7725 / 49.6 | element 4 |

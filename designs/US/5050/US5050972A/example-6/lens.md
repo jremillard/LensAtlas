@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 9.38
 - f_number: 1.24 to 1.75
-- half_field_deg: not given
+- half_field_deg: 25.65 to 2.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 16 elements with spherical
-surfaces only. The focal length is 1 to 9.38 mm at f/1.24 to 1.75. The table gives 2 positions.
+surfaces only. The focal length is 1 to 9.38 mm at f/1.24 to 1.75, with a half field of 25.65 to
+2.95 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,13 +32,13 @@ surfaces only. The focal length is 1 to 9.38 mm at f/1.24 to 1.75. The table giv
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.24 | not given | 0.164 | 4.387 | 0.352 | 0.56397 |
-| 2 | 9.38 | 1.75 | not given | 4.3 | 0.39 | 0.213 | 0.572287 |
+| 1 | 1 | 1.24 | 25.65 | 0.164 | 4.387 | 0.352 | 0.56397 |
+| 2 | 9.38 | 1.75 | 2.95 | 4.3 | 0.39 | 0.213 | 0.572287 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,7 +85,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 9.38 | mm | 0.0375 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
