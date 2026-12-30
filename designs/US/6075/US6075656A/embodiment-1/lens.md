@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - numerical_aperture: 0.83
+- half_field_deg: 1.48
 - wavelength_um: 0.66
 - reading: AI
 
@@ -31,8 +32,8 @@ one mold. The spot lies in air 0.03 mm behind the lens.
 
 - Object at a distance of 1.02056 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Numerical aperture at the object 0.118.
-- Field: not given in the text.
+- Numerical aperture at the object 0.12.
+- Half field: 1.48 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +64,9 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Field: the table of the image quality has the field angles 0 and 1.48 degrees.
 - Glass TAC4, with the printed index at 660 nm. At 670 nm it is 1.722924, at 650 nm 1.723993.
-- The numerical aperture is printed for the image. The magnification follows as -0.1421.
+- The numerical aperture is printed for the image, 0.83. A real ray that leaves the object with 0.12
+  arrives with it. The magnification is -0.1421.
 - Real rays meet within 0.0005 mm of the printed image. This proves the aspheric terms.
 - The table was read by an AI from the text of the patent and traced before it was taken.

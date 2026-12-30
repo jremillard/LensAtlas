@@ -72,6 +72,8 @@ Diffractive terms, in mm of light path at 0.5876 µm:
 
 ## Notes
 
+- The printed half field of 25 degrees does not agree with the printed heights: 25 mm on the page is
+  18 degrees from the aperture. One of the two is a misprint; which one is not known.
 - The patent describes the grating as a layer without thickness and with an index of 5877 (the
   wavelength 587.7 nm times 10, to imitate a grating at the d line). The path difference between the
   two nearly equal faces is turned into the terms C2, C4 and so on here, and the last of the two
