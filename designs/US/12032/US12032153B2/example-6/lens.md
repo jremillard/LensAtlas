@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 3.66
-- half_field_deg: 40.05
+- half_field_deg: 80.1
 - wavelength_um: 0.5461
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Endoscope objective optical system
 and endoscope". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.66,
-with a half field of 40.05 degrees.
+with a half field of 80.1 degrees.
 
 ## Conventions
 
@@ -29,11 +29,11 @@ with a half field of 40.05 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 18.9 from surface 1.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.05 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 80.1 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -47,7 +47,7 @@ with a half field of 40.05 degrees.
 | 6 | infinity | 0.0395 | air |  |
 | 7 | infinity | 0.7893 | 1.88815 / 40.76 | element 3 |
 | 8 | -2.5233 | 0.0474 | air |  |
-| 9 | infinity | 0.0474 | air |  |
+| 9 | infinity | 0.0474 | air | stop |
 | 10 | infinity | 0.5525 | air |  |
 | 11 | 3.9748 | 1.0261 | 1.88815 / 40.76 | element 4 |
 | 12 | -1.7531 | 0.4736 | 1.97189 / 17.47 | element 5 |
@@ -57,7 +57,7 @@ with a half field of 40.05 degrees.
 | 16 | infinity | 0.7893 | 1.51825 / 64.14 |  |
 | 17 | infinity | 0.0158 | 1.515 / 64 |  |
 | 18 | infinity | 0.5525 | 1.507 / 63.26 |  |
-| 19 | infinity | -0.033304 | air | to the image |
+| 19 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 

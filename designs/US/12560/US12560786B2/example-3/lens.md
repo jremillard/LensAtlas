@@ -1,4 +1,4 @@
-# Zoom projection lens, 25 elements, -5.434 to -5.828 mm, f/-1.99
+# Zoom projection lens, 25 elements, -5.434 to --5.434 to -5.8279 mm, f/-1.99441 to -1.99434, f/-1.99
 
 - lens: US12560786B2/example-3
 - source: US12560786B2
@@ -8,10 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
-- focal_length_mm: -5.434 to -5.828
-- f_number: -1.99
-- half_field_deg: not given
+- object: finite
+- focal_length_mm: -5.434 to -5.8279
+- f_number: -1.99441 to -1.99434
+- half_field_deg: 67.253 to 65.8875
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom projection lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
 "Optical system, image projection apparatus, and imaging apparatus". It has 25 elements and 4
-aspheric surfaces. The focal length is -5.434 to -5.828 mm at f/-1.99. The table gives 3 positions.
+aspheric surfaces. The focal length is -5.434 to -5.8279 mm at f/-1.99441 to -1.99434, with a half
+field of 67.25 to 65.89 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,17 +32,17 @@ aspheric surfaces. The focal length is -5.434 to -5.828 mm at f/-1.99. The table
 
 ## System
 
-- Object at infinity.
-- Stop: 0.1 behind surface 39, the middle of the space.
+- Object at a distance of 1080 from surface 1.
+- Stop: surface 39.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d30 | d36 | d45 | d51 | d53 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -5.434 | -1.99441 | not given | 97.891 | 2 | 3.0055 | 16.368 | 1.691276 |
-| 2 | -5.6115 | -1.99405 | not given | 92.278 | 7.6127 | 2.588 | 16.7855 | 1.698073 |
-| 3 | -5.8279 | -1.99434 | not given | 85.417 | 14.4741 | 2.0014 | 17.3722 | 1.706197 |
+| 1 | -5.434 | -1.99441 | 67.253 | 97.891 | 2 | 3.0055 | 16.368 | 1.717801 |
+| 2 | -5.6115 | -1.99405 | 66.6367 | 92.278 | 7.6127 | 2.588 | 16.7855 | 1.726358 |
+| 3 | -5.8279 | -1.99434 | 65.8875 | 85.417 | 14.4741 | 2.0014 | 17.3722 | 1.736705 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +88,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 36 | -47.6968 | d36 | air |  |
 | 37 | 30.0113 | 6.0722 | 1.673 / 38.3 | element 19 |
 | 38 | 75.0369 | 1.8869 | air |  |
-| 39 | 39 | 0.2 | air |  |
+| 39 | infinity | 0.2 | air | stop |
 | 40 | 38.5539 | 1.5 | 1.5168 / 64.2 | element 20 |
 | 41 | 19.4461 | 28.347 | air |  |
 | 42 | -24.9145 | 1.5 | 1.738 / 32.3 | element 21 |
@@ -117,12 +118,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | -5.434 | mm | 0.0217 | printed | lens table of Example 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.71804 | mm | 0.00687 | printed | lens table of Example 3 in text.md |
-| ih_1 | image height of the chief ray, magnitude | None deg, position 1 | 13.25 | mm | 0.265 | printed | lens table of Example 3 in text.md |
+| bf_1 | image distance from the last surface of the table | position 1 | 1.71804 | mm | 0.00687 | printed | lens table of Example 3 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 67.2530 deg, position 1 | 13.25 | mm | 0.265 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | -5.6115 | mm | 0.0224 | printed | lens table of Example 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.72661 | mm | 0.00691 | printed | lens table of Example 3 in text.md |
+| bf_2 | image distance from the last surface of the table | position 2 | 1.72661 | mm | 0.00691 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | -5.8279 | mm | 0.0233 | printed | lens table of Example 3 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.73698 | mm | 0.00695 | printed | lens table of Example 3 in text.md |
+| bf_3 | image distance from the last surface of the table | position 3 | 1.73698 | mm | 0.00695 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -132,6 +133,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.69128),
-  `bf_2` (calculated 1.69807), `bf_3` (calculated 1.7062). The patent means something else, or the
-  number was misread.
+- The focal lengths are negative because the lens makes an image inside itself. The patent prints
+  them and the F-numbers with a minus sign.

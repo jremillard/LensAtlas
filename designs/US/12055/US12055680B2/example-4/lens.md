@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.7 mm
+# Miniature camera lens, 7 elements, 4.7 mm, f/1.08
 
 - lens: US12055680B2/example-4
 - source: US12055680B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.7
-- f_number: not given
+- f_number: 1.08
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.7 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.7 mm at f/1.08.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.7 m
 
 - Object at infinity.
 - Stop: 1.1541 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.14.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -115,3 +115,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the patent prints f/EPD = 1.08 in its table of conditions. Real rays with the printed
+  table reach the focus up to about F/1.5 only; rays nearer to the edge do not.

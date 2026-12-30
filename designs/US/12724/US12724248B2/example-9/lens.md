@@ -1,4 +1,4 @@
-# Zoom lens, 20 elements, 72.1 mm, f/2.91
+# Zoom lens, 20 elements, 72.1 to 193.99 mm, f/2.91 to 2.92
 
 - lens: US12724248B2/example-9
 - source: US12724248B2
@@ -7,19 +7,19 @@
 - elements: 20
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 72.1
-- f_number: 2.91
-- half_field_deg: 16.42
+- focal_length_mm: 72.1 to 193.99
+- f_number: 2.91 to 2.92
+- half_field_deg: 16.42 to 6.09
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto zoom lens". It has
-20 elements and 4 aspheric surfaces. The focal length is 72.1 mm at f/2.91, with a half field of
-16.42 degrees.
+20 elements and 4 aspheric surfaces. The focal length is 72.1 to 193.99 mm at f/2.91 to 2.92, with a
+half field of 16.42 to 6.09 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,10 +32,18 @@ A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 16.42 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d7 | d10 | d12 | d26 | d30 | d32 | d38 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 72.1 | 2.91 | 16.42 | 2 | 19.8455 | 34.6173 | 24.1171 | 8.4098 | 12.7819 | 4.8535 | 1.001261 |
+| 2 | 118.01 | 2.89 | 9.995 | 36.4744 | 13.2866 | 15.4078 | 15.413 | 6.7494 | 11.8574 | 7.4388 | 1.000396 |
+| 3 | 193.99 | 2.92 | 6.09 | 68.1324 | 7.3989 | 1 | 4.0495 | 3 | 19.9307 | 3.1082 | 1.00726 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,14 +53,14 @@ A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto
 | 2 | 94.6616 | 8.1932 | 1.437 / 95.1 | element 2 |
 | 3 | -919.8502 | 0.15 | air |  |
 | 4 | 83.2321 | 8.4267 | 1.437 / 95.1 | element 3 |
-| 5 | 6249.7235 | 2 | air |  |
+| 5 | -6249.7235 | d5 | air |  |
 | 6 | 194.9554 | 1.5 | 1.437 / 95.1 | element 4 |
-| 7 | 39.881 | 19.8455 | air |  |
+| 7 | 39.881 | d7 | air |  |
 | 8 | -89.0379 | 1.1 | 1.55032 / 75.5 | element 5 |
 | 9 | 57.2432 | 2.3365 | 1.85883 / 30 | element 6 |
-| 10 | 106.5123 | 34.6173 | air |  |
+| 10 | 106.5123 | d10 | air |  |
 | 11 | 47.8952 | 2.4851 | 1.8707 / 40.73 | element 7 |
-| 12 | 76.7883 | 24.1171 | air |  |
+| 12 | 76.7883 | d12 | air |  |
 | 13 | infinity | 1.2 | air | stop |
 | 14 | 61.8479 | 3.1839 | 1.8061 / 40.73 | element 8, asphere |
 | 15 | 137.8128 | 0.15 | air |  |
@@ -66,19 +74,19 @@ A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto
 | 23 | -43.5994 | 1.05 | 1.85451 / 25.15 | element 14 |
 | 24 | -571.7137 | 0.9023 | air |  |
 | 25 | 66.6207 | 7.6445 | 1.7645 / 49.09 | element 15, asphere |
-| 26 | -44.9262 | 8.4098 | air | asphere |
+| 26 | -44.9262 | d26 | air | asphere |
 | 27 | -341.2854 | 1.86 | 1.86966 / 20.02 | element 16 |
 | 28 | -100.167 | 1.4619 | air |  |
 | 29 | -215.1811 | 0.8 | 1.755 / 52.32 | element 17 |
-| 30 | 31.8982 | 12.7819 | air |  |
+| 30 | 31.8982 | d30 | air |  |
 | 31 | 59.9265 | 5.4081 | 1.651 / 56.24 | element 18 |
-| 32 | -108.3618 | 4.8535 | air |  |
+| 32 | -108.3618 | d32 | air |  |
 | 33 | 105.5837 | 1 | 1.437 / 95.1 | element 19 |
 | 34 | 47.9091 | 6.3338 | air |  |
 | 35 | -44.798 | 1 | 1.497 / 81.61 | element 20 |
 | 36 | -15833.3658 | 29.9808 | air |  |
 | 37 | infinity | 2.5 | 1.5168 / 64.2 |  |
-| 38 | infinity | 1.665482 | air | to the image |
+| 38 | infinity | d38 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -100,9 +108,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 72.1 | mm | 0.288 | printed | lens table of Example 9 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.051 | printed | lens table of Example 9 in text.md |
 | ih | image height of the chief ray, magnitude | 16.42 deg | 21.63 | mm | 0.433 | printed | lens table of Example 9 in text.md |
+| f_1 | focal length | position 1 | 72.1 | mm | 0.288 | printed | lens table of Example 9 in text.md |
+| f_2 | focal length | position 2 | 118.01 | mm | 0.472 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 193.99 | mm | 0.776 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -113,7 +122,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.66548). The
-  patent means something else, or the number was misread.
-- The space after surface 5, 7, 10, 12, 26, 30, 32 of the patent is variable. The lens is given at
-  one setting only, the first that the patent prints.
+- Radius of surface 5: the text prints 6249.7235. With -6249.7235 the first group has its printed
+  focal length of 159.74 mm (163.22 mm without the sign), and focal lengths and focus come out at
+  all positions, so the minus sign was lost.

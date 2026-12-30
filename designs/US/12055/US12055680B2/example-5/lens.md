@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.69 mm
+# Miniature camera lens, 7 elements, 4.69 mm, f/1.06
 
 - lens: US12055680B2/example-5
 - source: US12055680B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.69
-- f_number: not given
+- f_number: 1.06
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm at f/1.06.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 
 
 - Object at infinity.
 - Stop: 1.2046 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.24.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,8 +72,8 @@ Materials are index / Abbe number.
 | 9 | -87.9544 | 2.7918E-01 | -1.1303E+00 | 2.3318E+00 | -2.7623E+00 | 1.9951E+00 | -8.9889E-01 | 2.4694E-01 |
 | 10 | 52.5671 | 7.2785E-02 | -5.5264E-01 | 1.0822E+00 | -1.158E+00 | 7.504E-01 | -3.03E-01 | 7.4423E-02 |
 | 11 | -1.6694 | -4.041E-02 | -1.143E-01 | 2.2685E-01 | -2.687E-01 | 1.8093E-01 | -7.188E-02 | 1.6741E-02 |
-| 12 | -59.2092 | 8.5203E-02 | -1.08005E-03 | -1.0226E-01 | 9.4181E-02 | -4.402E-02 | 1.22895E-02 | -2.06E-03 |
-| 13 | -2.1161 | -4.0922E-01 | 3.2101E-01 | -1.8745E-01 | 7.8315E-02 | -2.156E-02 | 3.78305E-03 | -4.1E-04 |
+| 12 | -59.2092 | 8.5203E-02 | -1.08E-03 | -1.0226E-01 | 9.4181E-02 | -4.402E-02 | 1.2289E-02 | -2.06E-03 |
+| 13 | -2.1161 | -4.0922E-01 | 3.2101E-01 | -1.8745E-01 | 7.8315E-02 | -2.156E-02 | 3.783E-03 | -4.1E-04 |
 | 14 | -6.7153 | -1.7485E-01 | 1.0759E-01 | -5.088E-02 | 1.5742E-02 | -2.94E-03 | 3.29E-04 | -2.2E-05 |
 
 | surface | A18 | A20 |
@@ -89,8 +89,8 @@ Materials are index / Abbe number.
 | 9 | -3.788E-02 | 2.488E-03 |
 | 10 | -1.014E-02 | 5.86E-04 |
 | 11 | -2.1E-03 | 1.1E-04 |
-| 12 | 1.91005E-04 | -7.5E-06 |
-| 13 | 2.46005E-05 | -6.4E-07 |
+| 12 | 1.91E-04 | -7.5E-06 |
+| 13 | 2.46E-05 | -6.4E-07 |
 | 14 | 7.73E-07 | -1.2E-08 |
 
 ## Expected results
@@ -117,3 +117,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.64456). The
   patent means something else, or the number was misread.
+- Aperture: the patent prints f/EPD = 1.06 in its table of conditions. Real rays with the printed
+  table reach the focus up to about F/1.5 only; rays nearer to the edge do not.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 3.52 mm
+# Miniature camera lens, 8 elements, 3.52 mm, f/1.31
 
 - lens: US12153196B2/embodiment-2
 - source: US12153196B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.52
-- f_number: not given
+- f_number: 1.31
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens".
-It has 8 elements and 16 aspheric surfaces. The focal length is 3.52 mm.
+It has 8 elements and 16 aspheric surfaces. The focal length is 3.52 mm at f/1.31.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 8 elements and 16 aspheric surfaces. The focal length is 3.52 mm.
 
 - Object at infinity.
 - Stop: 0.52 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -122,3 +122,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the F-number is calculated from the printed f × (TTL/EPD) = 6.46 mm and TTL = 4.92 mm.

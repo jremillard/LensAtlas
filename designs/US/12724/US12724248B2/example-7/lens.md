@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 72.1 to 193.99
 - f_number: 2.89 to 2.93
-- half_field_deg: 16.4 to 6.09
+- half_field_deg: 16.405 to 6.09
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto zoom lens". It has
 20 elements and 4 aspheric surfaces. The focal length is 72.1 to 193.99 mm at f/2.89 to 2.93, with a
-half field of 16.4 to 6.09 degrees. The table gives 3 positions.
+half field of 16.41 to 6.09 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ half field of 16.4 to 6.09 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -125,7 +125,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 12.7885). The
-  patent means something else, or the number was misread.
-- The patent prints a number 20 in front of the three full angles of view (32.81, 19.99 and 12.18
-  degrees). It belongs to none of the positions.

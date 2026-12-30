@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 1.87 mm, f/11
+# Wide-angle lens, 6 elements, 1.87 mm
 
 - lens: US12135408B2/example-5
 - source: US12135408B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.87
-- f_number: 11
+- f_number: not given
 - half_field_deg: 87.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,7 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly". It has
-6 elements and 12 aspheric surfaces. The focal length is 1.87 mm at f/11, with a half field of 87.5
-degrees.
+6 elements and 12 aspheric surfaces. The focal length is 1.87 mm, with a half field of 87.5 degrees.
 
 ## Conventions
 
@@ -33,7 +32,7 @@ degrees.
 
 - Object at a distance of 1000 from surface 1.
 - Stop: surface 5.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
 - Half field: 87.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -97,4 +96,3 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.85183). The
   patent means something else, or the number was misread.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

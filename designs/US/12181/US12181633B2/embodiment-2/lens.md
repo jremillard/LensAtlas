@@ -32,7 +32,7 @@ of 70 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.2953 behind surface 2, the middle of the space.
+- Stop: 0.5906 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 70.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -42,7 +42,7 @@ of 70 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -3.774 | 0.2989 | 1.54 / 55.9 | element 1, asphere |
-| 2 | 4.2313 | 0.5906 | air | asphere |
+| 2 | 4.2313 | 0.6106 | air | asphere |
 | 3 | 6.5965 | 0.5787 | 1.55 / 56.1 | element 2, asphere |
 | 4 | -1.3487 | 0.2792 | air | asphere |
 | 5 | 4.429 | 0.6898 | 1.55 / 56.1 | element 3, asphere |
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.27834). The indexes
+  are printed with two decimals only. The spaces add up to the printed TTL of 3.71 mm.

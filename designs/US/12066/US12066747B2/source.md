@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [table-10](table-10/lens.md)
+- [lens-system-1000](lens-system-1000/lens.md)

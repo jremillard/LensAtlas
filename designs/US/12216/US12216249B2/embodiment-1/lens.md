@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.55
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 43.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens including six
 lenses of +-+-+-or +++-+-refractive powers". It has 6 elements and 12 aspheric surfaces. The focal
-length is 5.55 mm.
+length is 5.55 mm, with a half field of 43.1 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 5.55 mm.
 - Object at infinity.
 - Stop: 0.4451 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 43.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 5.4972). The
   patent means something else, or the number was misread.
 - The aspheric table was missing here and was added from the text of the patent.
+- Field: calculated from the printed f × tan(Semi-FOV) = 5.20 mm.

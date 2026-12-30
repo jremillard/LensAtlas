@@ -32,7 +32,7 @@ half field of 16.44 to 6.09 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 | 14 | 0 | -1.66065E-06 | -1.03894E-09 | -1.37293E-12 | 1.54808E-16 | 0 | 0 | 0 |
 | 21 | 0 | -2.25769E-06 | 2.6337E-08 | -5.10494E-10 | 6.34501E-12 | -5.0102E-14 | 2.47738E-16 | -7.39129E-19 |
 | 25 | 5.92 | -6.36733E-06 | 7.66082E-09 | -5.39754E-11 | 1.40567E-13 | -1.65794E-16 | 0 | 0 |
-| 26 | 0.03905 | 7.31884E-07 | 4.21926E-09 | -3.39511E-11 | 9.08068E-14 | -1.07352E-16 | 0 | 0 |
+| 26 | -0.03905 | 7.31884E-07 | 4.21926E-09 | -3.39511E-11 | 9.08068E-14 | -1.07352E-16 | 0 | 0 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -125,3 +125,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- K of surface 26: the text prints 0.03905 without a sign. With -0.03905 real rays at full aperture
+  reach one focus as in the other examples (0.007 mm instead of 0.14 mm), so the minus sign was
+  lost.
