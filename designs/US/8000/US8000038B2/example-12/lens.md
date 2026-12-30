@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 3 elements, 2.973 mm, f/2.8
+# Miniature camera lens, 3 elements, 2.973 mm, f/2.8
 
 - lens: US8000038B2/example-12
 - source: US8000038B2
 - example: Example 12, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup apparatus and mobile terminal". It has 3 elements and 4 aspheric surfaces. The focal
-length is 2.973 mm at f/2.8, with a half field of 30.48 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus and mobile terminal". It has 3 elements and 4 aspheric surfaces. The focal length
+is 2.973 mm at f/2.8, with a half field of 30.48 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 2.973 mm at f/2.8, with a half field of 30.48 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.48 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -42,7 +42,7 @@ length is 2.973 mm at f/2.8, with a half field of 30.48 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 0.934 | 0.362 | 1.48749 / 70.45 | element 1, asphere |
-| 2 | infinity | 0.427 | 1.68855 / 47.43 |  |
+| 2 | infinity | 0.427 | 1.68855 / 47.43 | stop |
 | 3 | infinity | 0.074 | 1.68893 / 31.16 | element 2 |
 | 4 | 2.194 | 0.726 | air | asphere |
 | 5 | 4.356 | 1.106 | 1.53048 / 55.72 | element 3, asphere |
@@ -72,3 +72,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Table 23 prints the mark "(ape)" of the stop at surface 1 and the asterisk of the asphere at
+  surface 2. In the nearly equal fifth example, and in the list of aspheres, it is the other way
+  round. The stop is taken at surface 2.

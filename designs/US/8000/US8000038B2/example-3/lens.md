@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 2.895 mm, f/2.8
+# Miniature camera lens, 4 elements, 2.895 mm, f/2.8
 
 - lens: US8000038B2/example-3
 - source: US8000038B2
 - example: Example 3, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup apparatus and mobile terminal". It has 4 elements and 4 aspheric surfaces. The focal
-length is 2.895 mm at f/2.8, with a half field of 31.15 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus and mobile terminal". It has 4 elements and 4 aspheric surfaces. The focal length
+is 2.895 mm at f/2.8, with a half field of 31.15 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 2.895 mm at f/2.8, with a half field of 31.15 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.15 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -42,7 +42,7 @@ length is 2.895 mm at f/2.8, with a half field of 31.15 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 0.938 | 0.31 | 1.5071 / 54 | element 1, asphere |
-| 2 | infinity | 0.379 | 1.4875 / 70.42 |  |
+| 2 | infinity | 0.379 | 1.48752 / 70.42 | stop |
 | 3 | infinity | 0.1 | 1.5737 / 29 | element 2 |
 | 4 | 1.74 | 0.734 | air | asphere |
 | 5 | 3.356 | 0.124 | 1.5071 / 54 | element 3, asphere |

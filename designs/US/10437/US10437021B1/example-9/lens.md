@@ -29,7 +29,7 @@ only. The focal length is 18.6 mm at f/1.8, with a half field of 25.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the indices with two decimals only. The image therefore lies up to 0.26 mm away
+  from the printed plane.

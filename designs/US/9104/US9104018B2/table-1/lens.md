@@ -30,7 +30,7 @@ a half field of 60 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 60.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,7 +41,7 @@ a half field of 60 degrees.
 |---|---|---|---|---|
 | 1 | 3.1178 | 2.2559 | 1.902 / 25.1 | element 1 |
 | 2 | 1.0248 | 0.8652 | 1.850259 / 32.3 | element 2 |
-| 3 | infinity | 1.023 | 1.850259 / 32.3 | element 3 |
+| 3 | infinity | 1.023 | 1.850259 / 32.3 | element 3, stop |
 | 4 | -1.1111 | 2.0263 | 1.92286 / 18.9 | element 4 |
 | 5 | -2.9693 | 0.5323 | air |  |
 | 6 | -3.5534 | 0.017684 | air | to the image |

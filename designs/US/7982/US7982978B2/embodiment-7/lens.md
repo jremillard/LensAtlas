@@ -1,24 +1,24 @@
-# Telephoto lens, 4 elements, 5.54 mm, f/2.81
+# Miniature camera lens, 4 elements, 5.55 mm, f/2.93
 
 - lens: US7982978B2/embodiment-7
 - source: US7982978B2
 - example: Embodiment 7, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.54
-- f_number: 2.81
-- half_field_deg: 5.5
+- focal_length_mm: 5.55
+- f_number: 2.93
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Tamron Co., Ltd. from the patent "Imaging lens". It has 4 elements and 6
-aspheric surfaces. The focal length is 5.54 mm at f/2.81, with a half field of 5.5 degrees.
+A miniature camera lens by Tamron Co., Ltd. from the patent "Imaging lens". It has 4 elements and 6
+aspheric surfaces. The focal length is 5.55 mm at f/2.93.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 5.54 mm at f/2.81, with a half field of 5
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.5 degrees.
+- Field: image heights up to 3.88.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,29 +52,20 @@ aspheric surfaces. The focal length is 5.54 mm at f/2.81, with a half field of 5
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 3.1456 | -1.1554E-02 | 2.7909E-02 | -8.1322E-02 | 2.796E-02 | 3.5069E-02 | -1.876E-02 | -4.104E-02 |
-| 3 | 15.37508 | 3.8243E-02 | -6.8852E-02 | 1.25E-02 | 1.3566E-02 | -6.0729E-03 | -1.5126E-02 | -6.8507E-03 |
-| 4 | -0.33783 | 6.7024E-02 | -3.7942E-02 | -3.104E-03 | 8.381E-03 | -2.2691E-04 | -1.19E-02 | -3.3813E-03 |
-| 5 | -0.56503 | 2.7997E-02 | -4.2903E-02 | -1.8395E-02 | 1.3989E-02 | 1.0886E-02 | 3.4923E-03 | 5.1587E-04 |
-| 6 | -5.82771 | 5.4742E-02 | -1.5264E-01 | 3.9188E-02 | 1.8601E-02 | -6.4017E-04 | -3.0013E-03 | -9.0033E-04 |
-| 7 | -1.00965 | 1.0458E-02 | -6.5312E-02 | 2.9784E-03 | 6.0879E-03 | 1.1105E-03 | -4.9924E-04 | -2.2353E-04 |
-
-| surface | A10 |
-|---|---|
-| 1 | 2.5394E-02 |
-| 3 | 9.549E-03 |
-| 4 | 1.7174E-02 |
-| 5 | -1.5298E-03 |
-| 6 | 4.6109E-04 |
-| 7 | 5.4487E-05 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 3.1456 | -1.1554E-02 | 2.7909E-02 | -8.1322E-02 | 2.796E-02 | 3.5069E-02 | -1.876E-02 | -4.104E-02 | 2.5394E-02 |
+| 3 | 15.37508 | 3.8243E-02 | -6.8852E-02 | 1.25E-02 | 1.3566E-02 | -6.0729E-03 | -1.5126E-02 | -6.8507E-03 | 9.549E-03 |
+| 4 | -0.33783 | 6.7024E-02 | -3.7942E-02 | -3.104E-03 | 8.381E-03 | -2.2691E-04 | -1.19E-02 | -3.3813E-03 | 1.7174E-02 |
+| 5 | -0.56503 | 2.7997E-02 | -4.2903E-02 | -1.8395E-02 | 1.3989E-02 | 1.0886E-02 | 3.4923E-03 | 5.1587E-04 | -1.5298E-03 |
+| 6 | -5.82771 | 5.4742E-02 | -1.5264E-01 | 3.9188E-02 | 1.8601E-02 | -6.4017E-04 | -3.0013E-03 | -9.0033E-04 | 4.6109E-04 |
+| 7 | -1.00965 | 1.0458E-02 | -6.5312E-02 | 2.9784E-03 | 6.0879E-03 | 1.1105E-03 | -4.9924E-04 | -2.2353E-04 | 5.4487E-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.54 | mm | 0.0222 | printed | lens table of Embodiment 7 in text.md |
+| f | focal length |  | 5.55 | mm | 0.0222 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +76,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: half of the diameter 7.76 mm of the image circle (2Y) that the text prints.

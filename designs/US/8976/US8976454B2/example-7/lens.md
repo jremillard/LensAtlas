@@ -1,4 +1,4 @@
-# Projection lens, 18 elements, 10 mm, f/2.5
+# Projection lens, 18 elements, 10 to 15.16 mm, f/2.5
 
 - lens: US8976454B2/example-7
 - source: US8976454B2
@@ -7,11 +7,11 @@
 - elements: 18
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10
+- focal_length_mm: 10 to 15.16
 - f_number: 2.5
-- half_field_deg: 31.1
+- half_field_deg: 31.1 to 21.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A projection lens by Fujifilm Corporation from the patent "Variable-magnification projection optical
 system and projection display device". It has 18 elements with spherical surfaces only. The focal
-length is 10 mm at f/2.5, with a half field of 31.1 degrees.
+length is 10 to 15.16 mm at f/2.5, with a half field of 31.1 to 21.5 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,10 +31,18 @@ length is 10 mm at f/2.5, with a half field of 31.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.6861 behind surface 23, the middle of the space.
+- Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 31.1 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d11 | d13 | d15 | d21 | d39 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 10 | 2.5 | 31.1 | 23.5793 | 2.7621 | 14.3148 | 1.1958 | -0.000829 |
+| 2 | 13.2 | 2.5 | not given | 9.2258 | 7.3108 | 7.905 | 17.4104 | -0.013271 |
+| 3 | 15.16 | 2.5 | 21.5 | 1.0456 | 8.6182 | 6.8364 | 25.3518 | -0.022433 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,17 +58,17 @@ length is 10 mm at f/2.5, with a half field of 31.1 degrees.
 | 8 | 36.4235 | 1.64133 | air |  |
 | 9 | 27.0783 | 1.1438 | 1.80518 / 25.42 | element 5 |
 | 10 | 18.4794 | 7.7009 | 1.56732 / 42.82 | element 6 |
-| 11 | -27.8512 | 23.5793 | air |  |
+| 11 | -27.8512 | d11 | air |  |
 | 12 | -31.5151 | 0.928 | 1.56384 / 60.67 | element 7 |
-| 13 | 69.1095 | 2.7621 | air |  |
+| 13 | 69.1095 | d13 | air |  |
 | 14 | -46.9436 | 2.115 | 1.51742 / 52.43 | element 8 |
-| 15 | -31.6058 | 14.3148 | air |  |
+| 15 | -31.6058 | d15 | air |  |
 | 16 | 56.6095 | 3.172 | 1.497 / 81.61 | element 9 |
 | 17 | -49.1548 | 0.1465 | air |  |
 | 18 | 88.8389 | 1.0091 | 1.7552 / 27.51 | element 10 |
 | 19 | 28.6964 | 0.0984 | air |  |
 | 20 | 30.0492 | 3.071 | 1.7432 / 49.34 | element 11 |
-| 21 | 1044.9703 | 1.1958 | air |  |
+| 21 | 1044.9703 | d21 | air |  |
 | 22 | 99.8123 | 0.7486 | 1.48749 / 70.23 | element 12 |
 | 23 | 20.9293 | 1.3722 | air |  |
 | 24 | infinity | 7.3986 | air | stop |
@@ -77,7 +86,7 @@ length is 10 mm at f/2.5, with a half field of 31.1 degrees.
 | 36 | -16.0495 | 6.3175 | air |  |
 | 37 | infinity | 34.8824 | 1.51633 / 64.14 |  |
 | 38 | infinity | 0.8983 | 1.50847 / 61.19 |  |
-| 39 | infinity | -0.000829 | air | to the image |
+| 39 | infinity | d39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,7 +94,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Example 7 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.04 | printed | lens table of Example 7 in text.md |
+| f_2 | focal length | position 2 | 13.2 | mm | 0.0528 | printed | lens table of Example 7 in text.md |
+| f_3 | focal length | position 3 | 15.16 | mm | 0.0606 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -96,5 +107,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11, 13, 15, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

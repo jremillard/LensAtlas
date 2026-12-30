@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 6.55 to 60.1 mm, f/3.5
+# Zoom lens, 11 elements, 6.55 to 60.1 mm, f/3.5 to 3.5
 
 - lens: US8040615B2/example-7
 - source: US8040615B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.55 to 60.1
-- f_number: 3.5
-- half_field_deg: 4.36
+- f_number: 3.5 to 3.5
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens and optical apparatus equipped
-therewith". It has 11 elements and 4 aspheric surfaces. The focal length is 6.55 to 60.1 mm at
-f/3.5, with a half field of 4.36 degrees. The table gives 3 positions.
+therewith". It has 11 elements and 4 aspheric surfaces. The focal length is 6.55 to 60.1 mm at f/3.5
+to 3.5. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,12 +34,12 @@ f/3.5, with a half field of 4.36 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d19 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.55 | 3.5 | 4.358 | 1.0202 | 15.43955 | 8.90776 | 3.92934 | 2.372215 |
+| 1 | 6.55 | 3.5 | not given | 1.0202 | 15.43955 | 8.90776 | 3.92934 | 2.372215 |
 | 2 | 30 | 3.8 | not given | 12.17258 | 4.28717 | 3.12446 | 9.71264 | 2.37254 |
 | 3 | 60.1 | 3.5 | not given | 15.26467 | 1.19508 | 10.80427 | 2.03283 | 2.372829 |
 

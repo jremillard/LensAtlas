@@ -30,7 +30,7 @@ digital apparatus". It has 13 elements with spherical surfaces only. The focal l
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

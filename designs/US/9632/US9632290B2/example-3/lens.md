@@ -1,4 +1,4 @@
-# Wide-angle lens, 10 elements, 1.308 mm, f/1.98
+# Wide-angle lens, 10 elements, 1.308 mm, f/1.97708
 
 - lens: US9632290B2/example-3
 - source: US9632290B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.308
-- f_number: 1.98
+- f_number: 1.97708
 - half_field_deg: 94
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
 "Wide-angle lens system and imaging apparatus". It has 10 elements and 4 aspheric surfaces. The
-focal length is 1.308 mm at f/1.98, with a half field of 94 degrees.
+focal length is 1.308 mm at f/1.97708, with a half field of 94 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ focal length is 1.308 mm at f/1.98, with a half field of 94 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.7765 behind surface 8, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 94.0 degrees.
+- Half field: 94 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -49,7 +49,7 @@ focal length is 1.308 mm at f/1.98, with a half field of 94 degrees.
 | 6 | 1.8005 | 1.6351 | air | asphere |
 | 7 | 14.3555 | 1.1967 | 1.94595 / 18 | element 4 |
 | 8 | -9.6706 | 1.553 | air |  |
-| 9 | infinity | 0.459 | air |  |
+| 9 | infinity | 0.459 | air | stop |
 | 10 | 21.1574 | 1.5 | 1.94595 / 18 | element 5 |
 | 11 | 4.0009 | 0.01 | 1.56732 / 42.8 | element 6 |
 | 12 | 4.0009 | 1.3318 | 1.713 / 53.9 | element 7 |

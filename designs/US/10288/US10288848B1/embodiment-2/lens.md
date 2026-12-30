@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.813 mm
+# Miniature camera lens, 7 elements, 3.813 mm, f/2.309
 
 - lens: US10288848B1/embodiment-2
 - source: US10288848B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.813
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.309
+- half_field_deg: 38.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.813 mm.
+7 elements and 14 aspheric surfaces. The focal length is 3.813 mm at f/2.309, with a half field of
+38.25 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.04 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,6 +82,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.813 | mm | 0.0153 | printed | lens table of Embodiment 2 in text.md |
+| ih | image height of the chief ray, magnitude | 38.25 deg | 2.994 | mm | 0.0898 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

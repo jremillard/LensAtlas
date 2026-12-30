@@ -1,8 +1,8 @@
 # Miniature camera lens, 6 elements, 4.81 mm, f/2
 
-- lens: US9664881B2/table-1
+- lens: US9664881B2/embodiment-1
 - source: US9664881B2
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 6
 - surfaces: even asphere
@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.355 behind surface 4, the middle of the space.
+- Stop: 0.54 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.2 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.81 | mm | 0.0192 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 4.81 | mm | 0.0192 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

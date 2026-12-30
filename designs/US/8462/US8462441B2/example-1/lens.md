@@ -32,16 +32,16 @@ aspheric surfaces. The focal length is 6.9 to 65.6 mm at f/2.88 to 4.6, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 13, at the distance s13 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d20 | d22 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 6.9 | 2.88 | 29.4 | 0.6 | 23.69 | 10.67 | 7.91 | 0.595836 |
-| 2 | 21.2 | 3.93 | 10.1 | 13.67 | 10.62 | 4.81 | 13.77 | 0.60464 |
-| 3 | 65.6 | 4.6 | 3.2 | 21.69 | 2.6 | 9.95 | 8.63 | 0.564786 |
+| position | focal length | F-number | half field (deg) | s13 | d5 | d13 | d18 | d20 | d22 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 6.9 | 2.88 | 29.4 | 23.29 | 0.6 | 23.69 | 10.67 | 7.91 | 0.595836 |
+| 2 | 21.2 | 3.93 | 10.1 | 10.22 | 13.67 | 10.62 | 4.81 | 13.77 | 0.60464 |
+| 3 | 65.6 | 4.6 | 3.2 | 2.2 | 21.69 | 2.6 | 9.95 | 8.63 | 0.564786 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,3 +104,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 0.564786). The
   patent means something else, or the number was misread.
+- Stop: the text puts it 0.4 mm in front of surface 14. s13 in the table is d13 less 0.4 mm.

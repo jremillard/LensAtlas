@@ -1,4 +1,4 @@
-# Zoom lens, 17 elements, 7.35 to 74.5 mm, f/3.61 to 5.5
+# Zoom lens, 17 elements, 7.35 to 74.5 mm, f/3.61 to 5.52
 
 - lens: US8498051B2/example-2
 - source: US8498051B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.35 to 74.5
-- f_number: 3.61 to 5.5
-- half_field_deg: 19.65 to 2.2
+- f_number: 3.61 to 5.52
+- half_field_deg: 39.3 to 4.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, optical apparatus, and method
 for forming an image". It has 17 elements and 3 aspheric surfaces. The focal length is 7.35 to 74.5
-mm at f/3.61 to 5.5, with a half field of 19.65 to 2.2 degrees. The table gives 3 positions.
+mm at f/3.61 to 5.52, with a half field of 39.3 to 4.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,9 +40,9 @@ mm at f/3.61 to 5.5, with a half field of 19.65 to 2.2 degrees. The table gives 
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d24 | d30 | d34 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.35 | 3.61 | 19.65 | 1.2034 | 11.9674 | 3.6796 | 1.0307 | 1.829904 |
-| 2 | 26.7 | 4.81 | 5.95 | 18.4348 | 3.9193 | 1.535 | 17.3639 | 1.830366 |
-| 3 | 74.5 | 5.5 | 2.2 | 29.9784 | 0.9997 | 0.9995 | 25.3742 | 1.830866 |
+| 1 | 7.35 | 3.61 | 39.3 | 1.2034 | 11.9674 | 3.6796 | 1.0307 | 1.829904 |
+| 2 | 26.7 | 4.81 | 11.9 | 18.4348 | 3.9193 | 1.535 | 17.3639 | 1.830366 |
+| 3 | 74.5 | 5.52 | 4.4 | 29.9784 | 0.9997 | 0.9995 | 25.3742 | 1.830866 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

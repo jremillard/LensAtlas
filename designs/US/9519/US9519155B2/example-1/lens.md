@@ -31,15 +31,14 @@ is 95 to 226.6 mm at f/4.68 to 4.7. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d31 |
 |---|---|---|---|---|---|---|---|
 | 1 | 95 | 4.68 | not given | 1.6 | 61.4 | 11.8 | 50.782821 |
-| 2 | 163.1 | not given | not given | 46.7 | 2.5 | 25.7 | 50.715973 |
+| 2 | 163.1 | 4.68 | not given | 46.7 | 2.5 | 25.7 | 50.715973 |
 | 3 | 226.6 | 4.7 | not given | 68.9 | 3.4 | 2.7 | 50.607132 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

@@ -1,11 +1,11 @@
-# Optical disc lens or collimator, 4 elements, 2.823 mm, f/2.4
+# Miniature camera lens, 4 elements, 2.823 mm, f/2.4
 
 - lens: US8619375B2/embodiment-16
 - source: US8619375B2
 - example: Embodiment 16, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by AAC Technologies Japan R D Center from the patent "Image
-pickup lens". It has 4 elements and 8 aspheric surfaces. The focal length is 2.823 mm at f/2.4, with
-a half field of 38.25 degrees.
+A miniature camera lens by AAC Technologies Japan R D Center from the patent "Image pickup lens". It
+has 4 elements and 8 aspheric surfaces. The focal length is 2.823 mm at f/2.4, with a half field of
+38.25 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ a half field of 38.25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.02 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.25 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -54,16 +54,16 @@ a half field of 38.25 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A16 |
-|---|---|---|---|---|---|---|---|
-| 1 | -1.8184 | 1.1146E-02 | 1.5533E-01 | -7.9384E-01 | 4.5016E-01 | 8.4317E-01 | 0 |
-| 2 | -10.378 | -8.8632E-02 | -3.0322E-01 | 3.1697E-01 | -1.4871E-01 | -3.4681E-01 | -3.6506E-01 |
-| 3 | 747.74 | -7.2129E-02 | -1.6932E-01 | 2.3313E-02 | 5.6897E-01 | -6.435E-01 | 0 |
-| 4 | 4.6432 | 4.2166E-02 | -1.6127E-01 | 1.0253E-01 | 7.1736E-02 | -4.292E-02 | 0 |
-| 5 | -8.8339 | 4.0968E-02 | -5.4706E-02 | 3.5823E-02 | -6.6339E-02 | 2.1539E-02 | 0 |
-| 6 | -3.7012 | -1.1957E-01 | 1.0153E-01 | -6.4485E-03 | -3.0621E-03 | 2.8512E-03 | 0 |
-| 7 | 12.903 | -1.6412E-01 | 5.8105E-02 | 6.7739E-03 | -7.6926E-03 | 1.3565E-03 | 0 |
-| 8 | -5.842 | -1.2132E-01 | 5.402E-02 | -1.8315E-02 | 3.9258E-03 | -3.7036E-04 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -1.8184E+00 | 1.1146E-02 | 1.5533E-01 | -7.9384E-01 | 4.5016E-01 | 8.4317E-01 | 8.5320E-01 | -3.1326E+00 |
+| 2 | -1.0378E+01 | -8.8632E-02 | -3.0322E-01 | 3.1697E-01 | -1.4871E-01 | -3.4681E-01 | -3.6506E-01 | 9.7190E-01 |
+| 3 | 7.4774E+02 | -7.2129E-02 | -1.6932E-01 | 2.3313E-02 | 5.6897E-01 | -6.4350E-01 | -2.4060E-01 | 6.2937E-01 |
+| 4 | 4.6432E+00 | 4.2166E-02 | -1.6127E-01 | 1.0253E-01 | 7.1736E-02 | -4.2920E-02 | 5.1079E-02 | -1.4106E-01 |
+| 5 | -8.8339E+00 | 4.0968E-02 | -5.4706E-02 | 3.5823E-02 | -6.6339E-02 | 2.1539E-02 | 5.7504E-02 | -5.5710E-02 |
+| 6 | -3.7012E+00 | -1.1957E-01 | 1.0153E-01 | -6.4485E-03 | -3.0621E-03 | 2.8512E-03 | 6.5568E-04 | -7.5603E-04 |
+| 7 | 1.2903E+01 | -1.6412E-01 | 5.8105E-02 | 6.7739E-03 | -7.6926E-03 | 1.3565E-03 | -3.1187E-05 | -1.2656E-05 |
+| 8 | -5.8420E+00 | -1.2132E-01 | 5.4020E-02 | -1.8315E-02 | 3.9258E-03 | -3.7036E-04 | -1.1882E-05 | 2.6099E-06 |
 
 ## Expected results
 

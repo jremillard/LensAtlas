@@ -1,9 +1,9 @@
-# Telephoto lens, 3 elements, 0.43 mm, f/3.3
+# Wide-angle lens, 3 elements, 0.43 mm, f/3.3
 
 - lens: US12838420B2/embodiment-2
 - source: US12838420B2
 - example: Embodiment 2, in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.43
 - f_number: 3.3
-- half_field_deg: 5
+- half_field_deg: 70.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens system,
+A wide-angle lens by LARGAN PRECISION CO., LTD. from the patent "Photographing optical lens system,
 image capturing unit and electronic device". It has 3 elements and 6 aspheric surfaces. The focal
-length is 0.43 mm at f/3.3, with a half field of 5 degrees.
+length is 0.43 mm at f/3.3, with a half field of 70.3 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 0.43 mm at f/3.3, with a half field of 5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.04 behind surface 3, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Half field: 70.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -43,7 +43,7 @@ length is 0.43 mm at f/3.3, with a half field of 5 degrees.
 |---|---|---|---|---|
 | 1 | 0.9615 | 0.13 | 1.544 / 56 | element 1, asphere |
 | 2 | 0.2471 | 0.42 | air | asphere |
-| 3 | 3 | 0.08 | air |  |
+| 3 | infinity | 0.08 | air | stop |
 | 4 | 0.438 | 0.411 | 1.544 / 56 | element 2, asphere |
 | 5 | -0.2064 | 0.04 | air | asphere |
 | 6 | -0.5259 | 0.332 | 1.697 / 16.3 | element 3, asphere |
@@ -53,14 +53,14 @@ length is 0.43 mm at f/3.3, with a half field of 5 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | -7.57514 | 9.2637E-01 | -1.1248E+01 | 2.8992E+01 | -2.171E+01 |
-| 2 | -0.791975 | 6.7611E+00 | -7.9528E+01 | 2.3547E+03 | -3.8197E+04 |
-| 4 | -0.100458 | -3.6731E+00 | 4.109E+01 | -8.7215E+02 | 1.2845E+04 |
-| 5 | -0.814275 | 3.8417E+01 | -9.112E+02 | 1.5727E+04 | -1.6655E+05 |
-| 6 | -1.96399 | 3.0066E+01 | -9.7775E+02 | 1.8022E+04 | -2.1651E+05 |
-| 7 | 5.15868 | 1.49E+00 | -3.0504E+01 | 1.5653E+02 | -2.4093E+02 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 1 | -7.57514 | 9.2637E-01 | -1.1248E+01 | 2.8992E+01 | -2.171E+01 |  |  |
+| 2 | -0.791975 | 6.7611E+00 | -7.9528E+01 | 2.3547E+03 | -3.8197E+04 | 2.0665E+05 |  |
+| 4 | -0.100458 | -3.6731E+00 | 4.109E+01 | -8.7215E+02 | 1.2845E+04 | -6.3390E+04 |  |
+| 5 | -0.814275 | 3.8417E+01 | -9.112E+02 | 1.5727E+04 | -1.6655E+05 | 9.5218E+05 | -1.9443E+06 |
+| 6 | -1.96399 | 3.0066E+01 | -9.7775E+02 | 1.8022E+04 | -2.1651E+05 | 1.3943E+06 | -3.5356E+06 |
+| 7 | 5.15868 | 1.49E+00 | -3.0504E+01 | 1.5653E+02 | -2.4093E+02 |  |  |
 
 ## Expected results
 

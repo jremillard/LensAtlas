@@ -5,35 +5,38 @@
 - example: Embodiment 4, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.004
 - f_number: 2.43
-- half_field_deg: not given
+- half_field_deg: 35.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 4 elements and
-8 aspheric surfaces. The focal length is 4.004 mm at f/2.43.
+8 aspheric surfaces. The focal length is 4.004 mm at f/2.43, with a half field of 35.6 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.07 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ + ... + C14 r¹⁴ in mm at the
+  design wavelength of 546.07 nm, first order. A negative C2 focuses. The patent prints B2 to B14 in
+  waves; the C here are B times 0.00054607 mm.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +65,13 @@ Materials are index / Abbe number.
 | 5 | 3.7062 | 2.179E-02 | -1.5443E-01 | 4.808E-01 | -1.078E+00 | 1.2645E+00 | -7.2125E-01 | 1.0988E-01 |
 | 6 | -4.137 | -2.2502E-01 | 1.9512E-01 | -1.6139E-01 | 5.9838E-02 | -1.3734E-02 | 5.8566E-03 | -2.8217E-03 |
 | 7 | 0 | -7.2324E-02 | 1.7364E-02 | -1.0476E-03 | -8.7415E-05 | 0 | 0 | 0 |
-| 8 | -8.1384 | -9.0489E-02 | 4.1382E-02 | -1.6468E-02 | 4.3533E-03 | 0 | 0 | 0 |
+| 8 | -8.1384 | -9.0489E-02 | 4.1382E-02 | -1.6468E-02 | 4.3533E-03 | -7.4999E-04 | 7.5974E-05 | -3.5192E-06 |
+
+Diffractive surface:
+
+| surface | C2 | C4 | C6 | C8 | C10 | C12 | C14 |
+|---|---|---|---|---|---|---|---|
+| 1 | -2.83449E-04 | -1.77489E-02 | 9.40606E-02 | -2.53710E-01 | 4.20316E-01 | -4.07974E-01 | 1.75534E-01 |
 
 ## Expected results
 
@@ -76,6 +85,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Diffractive surface: the unit is not printed. B2 in waves of 546 nm gives the printed f/f_d of all
+  embodiments, for example 0.045 in embodiment 2.
+- Index line: the text names the e line for the Abbe numbers, and 1.51872 is BK7 at the e line.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
