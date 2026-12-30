@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements
+# Miniature camera lens, 4 elements, 4.256 mm, f/2.24
 
 - lens: US10921557B2/table-14
 - source: US10921557B2
@@ -8,17 +8,18 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- object: finite
+- focal_length_mm: 4.256
+- f_number: 2.24
+- half_field_deg: 22.529
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
-of camera lens assembly". It has 4 elements and 7 aspheric surfaces. The patent prints no focal length; the table gives 4.258 mm.
+of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.256 mm
+at f/2.24, with a half field of 22.529 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ of camera lens assembly". It has 4 elements and 7 aspheric surfaces. The patent 
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 260 from surface 1.
 - Stop: 0.0629 behind surface 3, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number 2.24 (focal length divided by entrance pupil diameter).
+- Half field: 22.529 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.085 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 4.256 | mm | 0.017 | printed | Table 13 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +77,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.258 mm follows from the table.
+- The table was read by a program and not by a person. Table 13 prints the focal length 4.256 mm, the F-number 2.24, the half field 22.529 degrees and an image height of 1.815 mm.

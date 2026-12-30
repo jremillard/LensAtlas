@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 205 | mm | 0.82 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 68.49 | mm | 0.274 | printed | lens table of Example 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 4.31 deg, position 1 | 21.64 | mm | 0.433 | printed | lens table of Example 1 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 6.02 deg, position 1 | 21.64 | mm | 0.433 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 389.99 | mm | 1.56 | printed | lens table of Example 1 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 68.49 | mm | 0.274 | printed | lens table of Example 1 in text.md |
 
@@ -112,3 +112,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected:** the field angle that belongs to the printed image height at position 1 is 6.02
+  degrees, as in the table of the positions, not 4.31. That is the angle with the built-in extender.

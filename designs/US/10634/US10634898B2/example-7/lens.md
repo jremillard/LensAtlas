@@ -110,3 +110,5 @@ Materials are index / Abbe number.
   The lines are taken to run along y, because the grating stands where Example 6 has a wedge prism
   that turns the light along x; the sign that brings the light closer to the perpendicular is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The printed focal length `f` is that of the straightened system: the patent says that it takes all shifts and tilts out for it.
+  Here the grating stays, so the value cannot be compared. The value along the bent way of the light is smaller.

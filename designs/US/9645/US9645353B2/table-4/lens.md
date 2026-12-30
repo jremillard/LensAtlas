@@ -17,9 +17,9 @@
 
 ## Description
 
-A telephoto lens by Tamron Co., Ltd. from the patent "Optical system and image pickup apparatus". It
-has 13 elements with spherical surfaces only. The focal length is 86.875 mm at f/1.836.45, with a half
-field of 10.76 degrees.
+A telephoto lens by Tamron Co., Ltd. from the patent "Optical system and image pickup apparatus".
+It has 13 elements with spherical surfaces only. The focal length is 86.875 mm at f/1.836, with a
+half field of 13.958 degrees.
 
 ## Conventions
 

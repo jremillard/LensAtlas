@@ -104,3 +104,5 @@ Materials are index / Abbe number.
 - Tilts: the patent counts α the other way round. With the signs used here the picture lies at the
   printed place, y = -0.42 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The printed focal length `f` is that of the straightened system: the patent says that it takes all shifts and tilts out for it.
+  With them taken out, TrueRay finds 1.2905 mm. The value along the bent way of the light is smaller.
