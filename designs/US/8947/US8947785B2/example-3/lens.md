@@ -31,7 +31,7 @@ lens to a focal length of 1 mm at the far object. The table gives 2 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 10. No expected value depends on it.
 - F-number: not given. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table of this example does not say where the stop is. Surface 10 is taken because oblique rays
+  through it meet on the image plane at the far object.
 - The image lies on the back of the last glass plate.
 - The focal length at the near object is from the condition ft/fw in the last table of the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -30,7 +30,7 @@ endoscope using same". It has 6 elements with spherical surfaces only.
 
 - Object at infinity.
 - Stop: surface 6.
-- F-number: not given. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 68.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -67,5 +67,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The F-number and the half field are those of the aberration plots, given in the text. The focal
+  length is not printed; the table gives 0.577 mm.
 - The image lies on the back of the last glass plate.
 - The table was read by an AI from the text of the patent and traced before it was taken.
