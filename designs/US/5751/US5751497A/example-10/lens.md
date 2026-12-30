@@ -5,35 +5,36 @@
 - example: Example 10, in text.md
 - type: zoom lens
 - elements: 25
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
 - focal_length_mm: 12.5 to 212.5
 - f_number: 1.6 to 2
 - half_field_deg: 32.6 to 1.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 25 elements with spherical
-surfaces only. The focal length is 12.5 to 212.5 mm at f/1.6 to 2, with a half field of 32.6 to 1.1
-degrees. The table gives 5 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 25 elements and one
+aspheric surface. The focal length is 12.5 to 212.5 mm at f/1.6 to 2, with a half field of 32.6 to
+1.1 degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
 - Stop: surface 30.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d15 | d22 | d29 | d46 |
@@ -74,7 +75,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 22 | -100.96 | d22 | air |  |
 | 23 | -3606.86 | 8.89 | 1.48915 / 70.2 | element 13 |
 | 24 | -82.7 | 0.3 | air |  |
-| 25 | 254.65 | 12.52 | 1.64254 / 60.1 | element 14 |
+| 25 | 254.65 | 12.52 | 1.64254 / 60.1 | element 14, asphere |
 | 26 | -74.51 | 2.4 | 1.81265 / 25.4 | element 15 |
 | 27 | -246.12 | 0.3 | air |  |
 | 28 | 84.85 | 10.17 | 1.48915 / 70.2 | element 16 |
@@ -99,6 +100,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A6 | A8 | A10 |
+|---|---|---|---|---|
+| 25 | 0 | 2.534E-15 | -3.133E-16 | 1.845E-18 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -118,3 +123,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A6 of the asphere: the text has "2534 x 10^-15". The table of the aspheric amounts (0.04, 0.65 and
+  1.94 um at the heights 22.61, 29.07 and 32.30) fits 2.534E-15.
+- Index: the text does not name the line. The printed indices are those of known glasses at the e
+  line (1.51825 is the common glass BK7 there, 1.51680 at the d line), with the Abbe numbers of the
+  d line.

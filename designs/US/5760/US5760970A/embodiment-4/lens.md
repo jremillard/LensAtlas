@@ -1,16 +1,16 @@
-# Zoom lens, 6 elements, 38.1 to 116.52 mm, f/5
+# Zoom lens, 6 elements, 38.1 to 116.52 mm, f/5 to 10
 
 - lens: US5760970A/embodiment-4
 - source: US5760970A
 - example: Embodiment 4, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere, odd asphere
+- surfaces: sphere, odd asphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 38.1 to 116.52
-- f_number: 5
+- f_number: 5 to 10
 - half_field_deg: 29 to 10.6
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens of high magnification". It has 6
-elements and 4 aspheric surfaces. The focal length is 38.1 to 116.52 mm at f/5, with a half field of
-29 to 10.6 degrees. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 38.1 to 116.52 mm at f/5 to 10, with a half
+field of 29 to 10.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ elements and 4 aspheric surfaces. The focal length is 38.1 to 116.52 mm at f/5, 
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
 |---|---|---|---|---|---|---|
 | 1 | 38.1 | 5 | 29 | 3.247 | 16.772 | 7.802621 |
-| 2 | 68 | not given | 17.9 | 11.861 | 7.865 | 33.381429 |
-| 3 | 116.52 | not given | 10.6 | 18.35 | 2.574 | 73.023722 |
+| 2 | 68 | 6.9 | 17.9 | 11.861 | 7.865 | 33.381429 |
+| 3 | 116.52 | 10 | 10.6 | 18.35 | 2.574 | 73.023722 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -66,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | -0.16689 | -3.37964E-06 | -4.18889E-08 | 3.57489E-10 | -3.91696E-12 |
 | 7 | -0.97484 | -8.62646E-07 | 1.66534E-06 | -9.15615E-08 | 1.95259E-09 |
@@ -93,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- With the printed terms the light on the axis is less sharp at the long positions than in the other
+  embodiments (rms radius 0.022 and 0.045). One of the terms may be a misprint, but it is not clear
+  which.

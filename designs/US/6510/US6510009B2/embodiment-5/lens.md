@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 29 to 89.1
 - f_number: 5.8 to 11.5
-- half_field_deg: not given
+- half_field_deg: 38.1 to 13.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide-angle zoom lens and photographing
-apparatus using the same". It has 7 elements and one aspheric surface. The focal length is 29 to
-89.1 mm at f/5.8 to 11.5. The table gives 3 positions.
+apparatus using the same". It has 7 elements and one aspheric surface. The focal length is 29 to 89.1
+mm at f/5.8 to 11.5, with a half field of 38.1 to 13.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ apparatus using the same". It has 7 elements and one aspheric surface. The focal
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
-| 1 | 29 | 5.8 | not given | 12.7755 | 6.892019 |
-| 2 | 50.2 | 8.4 | not given | 5.54481 | 29.27039 |
-| 3 | 89.1 | 11.5 | not given | 1.23674 | 70.277606 |
+| 1 | 29 | 5.8 | 38.1 | 12.7755 | 6.892019 |
+| 2 | 50.2 | 8.4 | 23.8 | 5.54481 | 29.27039 |
+| 3 | 89.1 | 11.5 | 13.8 | 1.23674 | 70.277606 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | -1 | -1.7665E-04 | -1.3885E-06 | -6.1087E-09 |
+| 3 | 0 | -1.7665E-04 | -1.3885E-06 | -6.1087E-09 |
 
 ## Expected results
 

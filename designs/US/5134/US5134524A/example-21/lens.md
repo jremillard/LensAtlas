@@ -33,9 +33,8 @@ and 5 aspheric surfaces. The focal length is 1 to 5.55 mm at f/1.8 to 2.4, with 
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d11 | d17 |

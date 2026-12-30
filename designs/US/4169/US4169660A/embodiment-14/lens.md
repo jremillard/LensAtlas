@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100 to 190.97
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,12 +32,12 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
 |---|---|---|---|---|---|
-| 1 | 100 | 3.5 | not given | 96.316 | 121.00095 |
+| 1 | 100 | 3.5 | 31 | 96.316 | 121.00095 |
 | 2 | 137.4 | 3.5 | not given | 44.285 | 146.808433 |
 | 3 | 190.97 | 3.5 | not given | 5.264 | 183.763186 |
 
@@ -77,6 +77,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Embodiment 14 in text.md |
 | f_2 | focal length | position 2 | 137.4 | mm | 0.55 | printed | lens table of Embodiment 14 in text.md |
 | f_3 | focal length | position 3 | 190.97 | mm | 0.764 | printed | lens table of Embodiment 14 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 121.01 | mm | 0.484 | printed | lens table of Embodiment 14 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 146.83 | mm | 0.587 | printed | lens table of Embodiment 14 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 183.81 | mm | 0.735 | printed | lens table of Embodiment 14 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +90,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives 31 degrees for the shortest focal length, for Embodiments 1 to 6, 13 and 14
+  together.
+- Field: the text gives 31 degrees for the shortest focal length, for Embodiments 1 to 6, 13 and 14
+  together.

@@ -18,14 +18,14 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 13 elements and
-one aspheric surface. The focal length is 7.52 to 60 mm at f/2, with a half field of 29.55 to 3.65
+3 aspheric surfaces. The focal length is 7.52 to 60 mm at f/2, with a half field of 29.55 to 3.65
 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 85.3332 | d13 | air |  |
 | 14 | infinity | 1.1 | air | stop |
 | 15 | 22.2995 | 4.1553 | 1.57098 / 71.3 | element 8, asphere |
-| 16 | -20.1628 | 1.0629 | air |  |
+| 16 | -20.1628 | 1.0629 | air | asphere |
 | 17 | -15.8936 | 1 | 1.82017 / 46.62 | element 9 |
 | 18 | -79.7583 | d18 | air |  |
 | 19 | 62.6218 | 3.7459 | 1.82017 / 46.62 | element 10 |
@@ -72,7 +72,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 21 | 18.4299 | 1 | 1.81264 / 25.43 | element 11 |
 | 22 | 10.3448 | 4.9146 | 1.62032 / 63.39 | element 12 |
 | 23 | -169.8183 | d23 | air |  |
-| 24 | 9.5808 | 1.4502 | 1.69417 / 31.08 | element 13 |
+| 24 | 9.5808 | 1.4502 | 1.69417 / 31.08 | element 13, asphere |
 | 25 | 6.0393 | 5.3543 | air |  |
 | 26 | infinity | 5 | 1.51825 / 64.15 |  |
 | 27 | infinity | d27 | air | to the image |
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 15 | 0 | -4.541E-05 | 1.0984E-08 | -1.5415E-09 |
+| 16 | -1 | -1.7051E-05 | -3.3448E-11 | -2.1172E-09 |
+| 24 | 0 | -4.4752E-08 | -1.427E-08 | -3.9118E-09 |
 
 ## Expected results
 

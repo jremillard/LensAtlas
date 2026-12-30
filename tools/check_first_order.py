@@ -21,6 +21,12 @@ def number(text):
     return math.inf if text == "infinity" else float(text)
 
 
+def radius(cell, plane):
+    """A toroid has two radii in its cell: `y: -12.5, x: infinity`."""
+    found = re.search(rf"\b{plane}: ([^,]+)", cell)
+    return number(found.group(1) if found else cell)
+
+
 def trace(surfaces):
     """Height and angle after the last surface, and the index there, for a ray at height 1 that
     is parallel to the axis."""
@@ -55,11 +61,11 @@ def check(path):
     text = path.read_text(encoding="utf-8")
     if header(text).get("reading") != "program":
         return []
-    rows = tables(section(text, "Prescription"))[0]
+    rows = [r for r in tables(section(text, "Prescription"))[0] if r["material"]]  # no image row
     moving = tables(section(text, "System"))
     moving = moving[0] if moving else [{}]
 
-    def surfaces(position):
+    def surfaces(position, plane="y"):
         def space(cell):
             if not cell:  # nothing behind the pupil of the eye
                 return 0.0
@@ -67,9 +73,9 @@ def check(path):
 
         return [
             (
-                1 / (1 / number(row["radius"]) + 2 * row["A2"])
+                1 / (1 / radius(row["radius"], plane) + 2 * row["A2"])
                 if "A2" in row
-                else number(row["radius"]),
+                else radius(row["radius"], plane),
                 space(row["thickness"]),
                 1.0 if row["material"] == "air" else float(row["material"].split(" / ")[0]),
             )
@@ -85,7 +91,8 @@ def check(path):
     results = []
     for row in expected(text):
         found = re.search(r"position (\d+)", row["conditions"])
-        lens = surfaces(moving[int(found.group(1)) - 1 if found else 0])
+        plane = "x" if "XZ plane" in row["quantity"] else "y"
+        lens = surfaces(moving[int(found.group(1)) - 1 if found else 0], plane)
         element = re.match(r"focal length of element (\d+)", row["quantity"])
         if element:
             label = re.compile(rf"\belement {element.group(1)}\b")
@@ -93,7 +100,7 @@ def check(path):
             pair = lens[first : first + 2]
             pair[1] = (pair[1][0], pair[1][1], 1.0)
             value = focal_length(pair)
-        elif row["quantity"] == "focal length":
+        elif re.fullmatch(r"focal length( in the (XZ|YZ) plane)?", row["quantity"]):
             value = focal_length(lens)
         elif row["quantity"].startswith("paraxial focus"):
             height, angle, index = trace(lens)

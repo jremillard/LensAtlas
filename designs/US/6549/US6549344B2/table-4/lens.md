@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 1 mm
+# Camera lens, 7 elements, 1 mm, f/1.25
 
 - lens: US6549344B2/table-4
 - source: US6549344B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 1.25
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Retro focus type wide-angle lens
-apparatus using the same". It has 7 elements with spherical surfaces only. The focal length is 1 mm.
+apparatus using the same". It has 7 elements with spherical surfaces only. The focal length is 1 mm
+at f/1.25.
 
 ## Conventions
 
@@ -29,8 +30,8 @@ apparatus using the same". It has 7 elements with spherical surfaces only. The f
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -47,7 +48,7 @@ apparatus using the same". It has 7 elements with spherical surfaces only. The f
 | 7 | infinity | 0.5 | air |  |
 | 8 | -1.875 | 0.86 | 1.71299 / 53.8 | element 4 |
 | 9 | -1.598 | 0.3 | air |  |
-| 10 | infinity | 0.7 | air |  |
+| 10 | infinity | 0.7 | air | stop |
 | 11 | -38.308 | 0.2 | 1.80517 / 25.4 | element 5 |
 | 12 | 1.621 | 0.9 | 1.71299 / 53.8 | element 6 |
 | 13 | -3.191 | 0.03 | air |  |
@@ -73,3 +74,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number: Table 5 of the patent.
+- Stop: the text has an aperture stop between the fourth and fifth lens. Surface 7 is a further stop
+  that only cuts rays at the edge of the field.

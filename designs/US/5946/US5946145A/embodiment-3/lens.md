@@ -74,9 +74,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 15 | 0 | 2.4652E-05 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 15 | 0 | 2.4652E-05 | 6.3844E-08 | -5.8082E-10 |
 
 ## Expected results
 
@@ -100,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint: A6 is printed with a minus sign, -6.38440E-08. With it the light on the axis does not
+  come to a sharp focus at any position (rms radius 0.055 to 0.17), with a plus sign it does (0.003
+  to 0.007). Embodiment 4, nearly the same lens, has a plus sign there.

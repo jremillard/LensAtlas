@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 3.35 to 6.44 mm
+# Zoom lens, 6 elements, 3.35 to 6.44 mm, f/2.88 to 4.39
 
 - lens: US6898023B2/table-14
 - source: US6898023B2
@@ -10,15 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.35 to 6.44
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.88 to 4.39
+- half_field_deg: 30.7 to 15.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Nidec Copal Corporation from the patent "Zoom lens". It has 6 elements and 2 aspheric
-surfaces. The focal length is 3.35 to 6.44 mm. The table gives 3 positions.
+A zoom lens by Nidec Copal Corporation from the patent "Zoom lens". It has 6 elements and 4 aspheric
+surfaces. The focal length is 3.35 to 6.44 mm at f/2.88 to 4.39, with a half field of 30.7 to 15.85
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ surfaces. The focal length is 3.35 to 6.44 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d6 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.35 | not given | not given | 1 | 5.7 | 3.8 | 1.000123 |
-| 2 | 4.75 | not given | not given | 2.977 | 1.423 | 6.1 | 1.000166 |
-| 3 | 6.44 | not given | not given | 1.301 | 0.814 | 8.385 | 1.000103 |
+| 1 | 3.35 | 2.88 | 30.7 | 1 | 5.7 | 3.8 | 1.000123 |
+| 2 | 4.75 | 3.53 | 21.5 | 2.977 | 1.423 | 6.1 | 1.000166 |
+| 3 | 6.44 | 4.39 | 15.85 | 1.301 | 0.814 | 8.385 | 1.000103 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,18 +61,20 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 7.738 | 2 | 1.48749 / 70.4 | element 4 |
 | 11 | -14.932 | 0.8 | air |  |
 | 12 | -37.395 | 1.5 | 1.58385 / 30.3 | element 5 |
-| 13 | 10.472 | 0.9 | air |  |
-| 14 | 17.002 | 2 | 1.50914 / 56.4 | element 6 |
+| 13 | 10.472 | 0.9 | air | asphere |
+| 14 | 17.002 | 2 | 1.50914 / 56.4 | element 6, asphere |
 | 15 | -59.703 | d15 | air |  |
 | 16 | infinity | 1.2 | 1.5168 / 64.2 |  |
 | 17 | infinity | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -0.447 | 4.103685E-05 | 2.631008E-06 | -3.26838E-07 |
-| 8 | -4.5 | 6.721384E-05 | -6.822639E-06 | -1.395979E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.447 | -9.2475E-04 | 4.103685E-05 | 2.631008E-06 | -3.26838E-07 |
+| 8 | -4.5 | 4.864181E-04 | 6.721384E-05 | -6.822639E-06 | -1.395979E-06 |
+| 13 | -11.3 | -7.456721E-05 | -1.48376E-04 | -1.886347E-05 | -9.735793E-07 |
+| 14 | -66 | -0.001716089 | -2.455649E-04 | -1.227574E-05 | -9.496339E-06 |
 
 ## Expected results
 

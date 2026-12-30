@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 12 elements and
-one aspheric surface. The focal length is 28.97 to 135.291 mm at f/4.92 to 7.01, with a half field
-of 38.15 to 8.7 degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 28.97 to 135.291 mm at f/4.92 to 7.01, with a half field of
+38.15 to 8.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -76,9 +76,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 23 | 0 | -2.8223E-05 | -1.0444E-07 | -4.0745E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 23 | 0 | -2.8223E-05 | -1.0444E-07 | 7.2762E-10 | -4.0745E-12 |
 
 ## Expected results
 
@@ -100,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 23: the patent prints 7.2762 x 10^12. The exponent -10 is taken: real rays focus
+  four times better than with -12, and embodiments 1, 7 and 8 have an A8 of that size next to such
+  an A10.

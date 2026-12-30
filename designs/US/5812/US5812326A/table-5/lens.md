@@ -1,14 +1,14 @@
-# Camera lens, 8 elements, 66.85 mm
+# Projection lens, 8 elements, 66.85 mm
 
 - lens: US5812326A/table-5
 - source: US5812326A
 - example: Table 5, in text.md
-- type: camera lens
+- type: projection lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 66.85
 - f_number: not given
 - half_field_deg: not given
@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Wide angle lens". It has 8 elements
-and 5 aspheric surfaces. The focal length is 66.85 mm.
+A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Wide angle lens". It has 8
+elements and 5 aspheric surfaces. The focal length is 66.85 mm.
 
 ## Conventions
 
@@ -31,11 +31,11 @@ and 5 aspheric surfaces. The focal length is 66.85 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 612.865 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image: the last surface. It is the picture panel, behind its cover glass.
 
 ## Prescription
 
@@ -57,7 +57,7 @@ and 5 aspheric surfaces. The focal length is 66.85 mm.
 | 14 | infinity | 2 | 1.49018 / 57.8 | element 8 |
 | 15 | -84.14 | 8 | air | asphere |
 | 16 | infinity | 3 | 1.51633 / 64.1 |  |
-| 17 | infinity | -6.659134 | air | to the image |
+| 17 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,3 +83,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Object distance: calculated, so that the image of the screen falls on the last surface, where the
+  text has the picture panel. The magnification is then -0.0995 (screen 10 times larger).
+- Other setting: for another size of the picture the patent prints 34.02 behind surface 6 and 107.92
+  behind surface 13. The screen is then at about 829 (calculated), 13.4 times larger than the panel.

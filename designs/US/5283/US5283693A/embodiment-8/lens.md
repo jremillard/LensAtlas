@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 36 to 50 mm, f/4.6 to 5.6
+# Zoom lens, 4 elements, 36 to 68 mm, f/4.6 to 6.8
 
 - lens: US5283693A/embodiment-8
 - source: US5283693A
@@ -7,10 +7,10 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 50
-- f_number: 4.6 to 5.6
+- focal_length_mm: 36 to 68
+- f_number: 4.6 to 6.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system". It has 4
-elements and 4 aspheric surfaces. The focal length is 36 to 50 mm at f/4.6 to 5.6. The table gives 2
+elements and 4 aspheric surfaces. The focal length is 36 to 68 mm at f/4.6 to 6.8. The table gives 3
 positions.
 
 ## Conventions
@@ -34,13 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 |
 |---|---|---|---|---|---|
 | 1 | 36 | 4.6 | not given | 25.194 | 44.244606 |
 | 2 | 50 | 5.6 | not given | 12.185 | 53.613271 |
+| 3 | 68 | 6.8 | not given | 3.33 | 65.659608 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +65,7 @@ Materials are index / Abbe number.
 | 2 | 0.4772 | -1.9835E-05 | -6.6077E-09 | -9.1491E-10 |
 | 5 | 0.2911 | -1.9849E-05 | 5.9001E-08 | -1.4707E-09 |
 | 7 | 0 | 9.8005E-06 | -3.7611E-07 | -1.9401E-09 |
-| 8 | 0 | 6.642E-05 | 0 | -1.1571E-09 |
+| 8 | 0 | 6.642E-05 | -3.5319E-08 | -1.1571E-09 |
 
 ## Expected results
 
@@ -72,6 +73,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 8 in text.md |
 | f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.272 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 

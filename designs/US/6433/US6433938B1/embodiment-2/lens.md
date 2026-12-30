@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 9 | 0 | -2.8425E-06 | 6.947E-09 | 1.0087E-10 | -7.678E-13 |
-| 22 | 0 | 2.5343E-05 | 1.0044E-07 | -4.784E-10 | 0 |
+| 22 | 0 | 2.5343E-05 | 1.0044E-07 | -4.784E-10 | 2.0039E-12 |
 
 ## Expected results
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A10 of surface 22: the patent prints 2.0039 x 10^12. The minus sign of the exponent is lost.

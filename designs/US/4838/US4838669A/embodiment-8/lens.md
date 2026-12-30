@@ -33,9 +33,8 @@ of 31.7 to 17.15 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
@@ -68,10 +67,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 8 | -2.8307 | -1.2464E-11 |
-| 14 | 0.0075 | 1.6894E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | -2.8307 | -1.0512E-06 | 8.7547E-08 | 7.6884E-10 | -1.2464E-11 |
+| 14 | 0.0075 | 1.1148E-05 | 5.7883E-08 | -1.3852E-09 | 1.6894E-11 |
 
 ## Expected results
 
