@@ -34,7 +34,7 @@ around the axis is used.
 - Object at a distance of 537.842 from surface 1.
 - Stop: surface 2.
 - Numerical aperture at the object 0.05.
-- Field: object heights 118 to 122.
+- Field: object heights up to 122.
 - Image: surface 7, plane.
 
 ## Prescription

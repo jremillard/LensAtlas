@@ -33,7 +33,7 @@ surfaces near the mirrors more than once, and the table lists each pass.
 ## System
 
 - Object at a distance of 50.91283 from surface 1.
-- Stop: surface None.
+- Stop: surface 53.
 - Numerical aperture at the object 0.1875.
 - Field: not given in the text.
 - Image: surface 64, plane.
@@ -94,7 +94,7 @@ surfaces near the mirrors more than once, and the table lists each pass.
 | 50 | sphere | 3000 | 18 | air |  |
 | 51 | sphere | 321.09183 | 25 | 1.56 |  |
 | 52 | even asphere | 3000 | 31.2 | air |  |
-| 53 | sphere | infinity | 32.963838 | air |  |
+| 53 | sphere | infinity | 32.963838 | air | stop |
 | 54 | sphere | 179.49045 | 30.535668 | 1.56 |  |
 | 55 | sphere | 3000 | 42.026705 | air |  |
 | 56 | sphere | 228.90738 | 20.198128 | 1.56 |  |
