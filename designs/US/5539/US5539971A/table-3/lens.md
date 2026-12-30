@@ -1,28 +1,28 @@
-# Eyepiece of a disposable endoscope, plastic doublet
+# Eyepiece of a disposable endoscope, two plastic lenses
 
-- lens: US5412504A/table-6
-- source: US5412504A
-- example: Table 6, in text.md
+- lens: US5539971A/table-3
+- source: US5539971A
+- example: Table 3, in text.md
 - type: eyepiece
 - elements: 2
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 19.47
-- wavelength_um: 0.5876
+- focal_length_mm: 21.11
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
 
-The eyepiece of an endoscope: one cemented doublet of acrylic and polystyrene, both molded. The eye
-or a camera lens stands at the exit pupil.
+The eyepiece of a throwaway endoscope: a polystyrene and an acrylic lens with a thin air gap. The
+eye or a camera lens stands at the exit pupil.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index and Abbe number as printed.
+- Refractive index is at the e line (546.1 nm). The patent prints no Abbe number.
 
 ## System
 
@@ -36,10 +36,11 @@ or a camera lens stands at the exit pupil.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 22 | air | exit pupil, the eye |
-| 2 | 14.9405 | 1 | 1.590 / 30.9 | polystyrene |
-| 3 | 6.4 | 3.5 | 1.492 / 57.4 | acrylic |
-| 4 | -16.846 | 17.867 | air |  |
+| 1 | infinity | 29.618094 | air | exit pupil, the eye |
+| 2 | 17.0337 | 3 | 1.493795 | acrylic |
+| 3 | -7.0497 | 0.223245 | air |  |
+| 4 | -6.7967 | 1 | 1.595010 | polystyrene |
+| 5 | -16.4367 | 19.188673 | air |  |
 
 Materials are index / Abbe number.
 
@@ -47,6 +48,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| bf | distance to the intermediate image |  | 19.188673 | mm | 0.08 | printed | Table 3 |
 
 ## Printed but not compared
 
@@ -56,7 +58,7 @@ Materials are index / Abbe number.
 
 - The table runs from the intermediate image to the eye. Here it is turned around: parallel light
   enters from the eye, and all radii change their sign.
+- The table calls the last plane "exit image plane". The light is parallel there, so it is the exit
+  pupil.
 - The focal length is calculated.
-- The table leaves out the distance to the intermediate image. The value here is calculated for
-  parallel light at the eye.
 - The table was read by an AI from the text of the patent and traced before it was taken.
