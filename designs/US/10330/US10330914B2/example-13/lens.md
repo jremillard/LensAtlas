@@ -109,5 +109,10 @@ Materials are index / Abbe number.
   13 alike; in examples 11 and 14 it falls on it. So this space seems to be counted twice, and 0 is
   used here.
 - The printed focal length belongs to the farthest object.
+- **Doubtful values:** the radii 36.987 and 30.471 of the two moving lenses are those of Example 11
+  and probably repeated by mistake. The list of conditions prints a focal length of -111.459 mm for
+  this group; the table gives 190.7 mm. In Examples 10 to 12 and 14 the table gives the printed one.
+  With these radii the picture moves by 0.046 mm between the farthest and the nearest object, in the
+  other examples by less than 0.01 mm. The right radii are not printed, so the table is kept.
 - The patent prints an image height of 1 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
