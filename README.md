@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **27,711 lenses** from 6,840 sources.
+There are **27,712 lenses** from 6,840 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -31,10 +31,10 @@ There are **27,711 lenses** from 6,840 sources.
 | &emsp;3x to 6x | 2,185 | 494 | 1,691 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,078 | 129 | 949 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,051 | 203 | 848 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 3,638 | 1,872 | 1,766 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 3,639 | 1,872 | 1,767 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 183 | 101 | 82 | 1 to 17 | 1 to 250 |
 | &emsp;f/2 or faster | 1,454 | 702 | 752 | 2 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 1,580 | 795 | 785 | 1 to 37 | 0.19 to 392 |
+| &emsp;f/2 to f/4 | 1,581 | 795 | 786 | 1 to 37 | 0.19 to 392 |
 | &emsp;slower than f/4 | 421 | 274 | 147 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,428 | 282 | 2,146 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,408 | 100 | 1,308 | 2 to 30 | 0.19 to 194 |
@@ -74,19 +74,19 @@ There are **27,711 lenses** from 6,840 sources.
 | odd aspheres | 1,265 |
 | conics | 480 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 659 |
+| freeform polynomials | 660 |
 | cylinders and toroids | 523 |
 | diffractive surfaces or gratings | 249 |
 | splines and superconics | 4 |
 | gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 9,606 |
+| several zoom or focus positions | 9,607 |
 | object at a finite distance | 4,313 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 7067 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 7068 by an AI from the source.
 
 <!-- end of lenses -->
 
