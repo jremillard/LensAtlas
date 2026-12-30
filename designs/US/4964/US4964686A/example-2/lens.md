@@ -56,9 +56,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| ft | focal length of surfaces 1 to 4 |  | 11.35 | mm | 0.045 | printed | printed with the table |
-| fe | focal length of surfaces 1 to 11 |  | 20.37 | mm | 49 | printed | printed with the table |
+| ft | focal length of surfaces 1 to 4 |  | 11.34 | mm | 0.045 | printed | printed with the table |
 | fr | focal length of surfaces 5 to 7 |  | 15.39 | mm | 0.062 | printed | printed with the table |
+| fe | focal length of surfaces 10 to 13 |  | 18.61 | mm | 0.074 | printed | printed with the table |
 
 ## Printed but not compared
 

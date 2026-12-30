@@ -30,15 +30,14 @@ blocks of glass, so the light path is unfolded.
 
 - Object at infinity.
 - Stop: surface 17.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.8 mm for
-  drawings.
+- Aperture: 4 mm diameter at the stop.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | angular magnification | half field (deg) | d2 | d4 | d6 |
 |---|---|---|---|---|---|
 | 1 | 0.504 | 27.5 | 11.15878 | 1.27227 | 14.30072 |
-| 2 | not given | not given | 6.1814 | 3.89338 | 16.657 |
+| 2 | 0.796 | not given | 6.1814 | 3.89338 | 16.657 |
 | 3 | 1.259 | 10.1 | 2.3452 | 10.0798 | 14.30673 |
 
 ## Prescription
@@ -57,7 +56,7 @@ blocks of glass, so the light path is unfolded.
 | 10 | infinity | 7.8 | air |  |
 | 11 | infinity | 18.6 | 1.525 / 50.97 |  |
 | 12 | infinity | 0.1 | air |  |
-| 13 | 22.0718 | 4 | 1.49108 / 57.57 |  |
+| 13 | 22.0718 | 4 | 1.49108 / 57.57 | asphere |
 | 14 | -18.9403 | 0.5 | air |  |
 | 15 | 8.2403 | 2.9 | 1.58518 / 30.24 |  |
 | 16 | 6.8958 | 12 | air |  |
@@ -71,6 +70,7 @@ Materials are index / Abbe number.
 | 3 | -3.1612 | 4.4967E-05 | -2.7184E-06 | -7.7524E-07 | -6.1964E-08 | -2.3853E-09 | 3.8816E-10 | -4.1806E-12 |
 | 4 | -0.3833 | 6.4698E-06 | 3.6147E-05 | -4.4753E-06 | 1.0384E-07 | 0 | 0 | 0 |
 | 7 | -3.5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 13 | -6.8607 | 8.8139E-06 | -4.3212E-07 | 1.7795E-09 | 1.1569E-11 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.504 |  | 0.002 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.259 |  | 0.005 | printed | head of the table |
 | dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.796 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -88,7 +89,7 @@ Materials are index / Abbe number.
 
 - The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.36 dioptres of that.
+- Real rays through a pupil of 2 mm diameter leave within 0.18 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
 - The table was read by a program and not by a person.

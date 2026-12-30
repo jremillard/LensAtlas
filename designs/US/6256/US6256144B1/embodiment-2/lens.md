@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5876
 - reading: program
 
@@ -28,17 +28,17 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 12.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.43 | 3.232 | 5.729 | 0.8 |
-| 2 | 0.64 | 3.555 | 2.449 | 3.757 |
-| 3 | 1 | 1.069 | 0.8 | 7.893 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.43 | 25.6 | 3.232 | 5.729 | 0.8 |
+| 2 | 0.64 | 16.7 | 3.555 | 2.449 | 3.757 |
+| 3 | 1 | 10.4 | 1.069 | 0.8 | 7.893 |
 
 ## Prescription
 
@@ -81,8 +81,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.39 to -0.29 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -0.63 to -0.42 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.23 dioptres of that.
+- Object: The distance of the object is not printed. 3000 mm is taken as for embodiment 1, where the
+  light then leaves with the same convergence at every position. Here position 3 differs by 0.2
+  dioptres.
 - The table was read by a program and not by a person.
