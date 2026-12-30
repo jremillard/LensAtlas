@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 5.19 mm
+# Miniature camera lens, 7 elements, 5.19 mm, f/1.43
 
 - lens: US11366289B2/embodiment-5
 - source: US11366289B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.19
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 5.25
+- f_number: 1.43
+- half_field_deg: 39.53
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.19 mm.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.25 mm at f/1.43, with a
+half field of 39.53 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 5.19 mm
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.53 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,7 +99,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.19 | mm | 0.0208 | printed | lens table of Embodiment 5 in text.md |
+| f | focal length |  | 5.25 | mm | 0.0761 | printed | Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -106,5 +107,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.2 %
+  short (5.189 instead of 5.25 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 5.249 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

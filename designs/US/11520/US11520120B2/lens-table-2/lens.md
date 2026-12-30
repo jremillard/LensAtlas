@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 19.6 mm
+# Camera lens, 3 elements, 19.6 mm, f/6.2
 
 - lens: US11520120B2/lens-table-2
 - source: US11520120B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 19.6
-- f_number: not given
+- f_number: 6.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system, and imaging apparatus and
 accessory apparatus including the same". It has 3 elements with spherical surfaces only. The focal
-length is 19.6 mm.
+length is 19.6 mm at f/6.2.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ length is 19.6 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

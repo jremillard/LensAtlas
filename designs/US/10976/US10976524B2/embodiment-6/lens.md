@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.09
+- focal_length_mm: 2.05
 - f_number: 2.2
 - half_field_deg: 62.1
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Five-piece optical lens system
-with a wide field of view". It has 5 elements and 10 aspheric surfaces. The focal length is 2.09 mm
+with a wide field of view". It has 5 elements and 10 aspheric surfaces. The focal length is 2.05 mm
 at f/2.2, with a half field of 62.1 degrees.
 
 ## Conventions
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.09 | mm | 0.00836 | printed | lens table of Embodiment 6 in text.md |
+| f | focal length |  | 2.05 | mm | 0.0417 | printed | Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -83,6 +83,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The focal lengths of all five elements come out 0.8 to 1.1 % longer than printed too. The indices
+  are cut off to two decimals (1.544 becomes 1.54) and the program of the patent works at a shorter
+  wavelength. Both together explain the difference.
+- The calculated focal length is 2.083 mm, 1.6 % above the printed 2.05 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

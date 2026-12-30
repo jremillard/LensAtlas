@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 2.488 mm, f/2.55
+# Camera lens, 7 elements, 2.488 mm, f/2.1
 
 - lens: US11181725B1/lens-table-8
 - source: US11181725B1
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.488
-- f_number: 2.55
-- half_field_deg: 15
+- f_number: 2.1
+- half_field_deg: 80
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens from the patent "Wide-angle hyperspectral lenses". It has 7 elements and one aspheric
-surface. The focal length is 2.488 mm at f/2.55, with a half field of 15 degrees.
+surface. The focal length is 2.488 mm at f/2.1, with a half field of 80 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ surface. The focal length is 2.488 mm at f/2.55, with a half field of 15 degrees
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.0 degrees.
+- Half field: 80 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,7 +52,7 @@ surface. The focal length is 2.488 mm at f/2.55, with a half field of 15 degrees
 | 10 | 3.705912 | 1.293843 | 1.592824 / 68.624378 | element 5 |
 | 11 | -1.97141 | 0.447431 | 1.846666 / 23.787324 | element 6 |
 | 12 | 9.032643 | 1.062894 | air |  |
-| 13 | 4.139499 | 1.770446 | 1.608858 / 57.965801 | element 7 |
+| 13 | 4.139499 | 1.770446 | 1.608858 / 57.965801 | element 7, asphere |
 | 14 | -9.27378 | 0.5 | air | asphere |
 | 15 | infinity | 0.5 | 1.516797 / 64.212351 |  |
 | 16 | infinity | 0.724835 | air |  |
@@ -61,9 +61,10 @@ surface. The focal length is 2.488 mm at f/2.55, with a half field of 15 degrees
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 14 | 0 | -4.1761955E-03 | 2.5512961E-04 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 13 | 0 | -4.176196E-03 | 2.551296E-04 | 0 |
+| 14 | 0 | 5.408879E-04 | -1.377101E-04 | 4.3509E-05 |
 
 ## Expected results
 

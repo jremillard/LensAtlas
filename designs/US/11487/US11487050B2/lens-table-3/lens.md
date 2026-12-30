@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 51.11 mm
+# Camera lens, 3 elements, 51.11 mm, f/14.6
 
 - lens: US11487050B2/lens-table-3
 - source: US11487050B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 51.11
-- f_number: not given
-- half_field_deg: not given
+- f_number: 14.6
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Observation optical system and observation
-apparatus including same". It has 3 elements and 2 aspheric surfaces. The focal length is 51.11 mm.
+apparatus including same". It has 3 elements and 2 aspheric surfaces. The focal length is 51.11 mm
+at f/14.6, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ apparatus including same". It has 3 elements and 2 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +42,7 @@ apparatus including same". It has 3 elements and 2 aspheric surfaces. The focal 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 10 | air |  |
-| 2 | -129.97 | 1.2 | 1.634 / 23.9 | element 1 |
+| 2 | -129.97 | 1.2 | 1.634 / 23.9 | element 1, Fresnel surface |
 | 3 | infinity | 0.46 | air |  |
 | 4 | 976.71 | 20.02 | 1.5311 / 56 | element 2, asphere |
 | 5 | -37.804 | 1 | air |  |
@@ -68,6 +69,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 2 is a Fresnel surface. The table gives the smooth asphere; the patent calls it an ideal
+  thin profile, so the real face is stepped and nearly flat. The distance from the eye to surface 2
+  is 10 or 20 mm (half field 40 degrees at 20 mm).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

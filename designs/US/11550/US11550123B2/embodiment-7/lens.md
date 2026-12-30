@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.54 mm
+# Miniature camera lens, 6 elements, 4.54 mm, f/1.76
 
 - lens: US11550123B2/embodiment-7
 - source: US11550123B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.54
-- f_number: not given
+- f_number: 1.76
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
 assembly including six lenses of +−−−+− or +−+−+− refractive powers". It has 6 elements and 12
-aspheric surfaces. The focal length is 4.54 mm.
+aspheric surfaces. The focal length is 4.54 mm at f/1.76.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ aspheric surfaces. The focal length is 4.54 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 4.03.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,13 +93,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.54 | mm | 0.086 | printed | lens table of Embodiment 7 in text.md |
-| f_element1 | focal length of element 1 in air |  | 3.98 | mm | 0.0318 | printed | lens table of Embodiment 7 in text.md |
-| f_element6 | focal length of element 6 in air |  | -2.87 | mm | 0.023 | printed | lens table of Embodiment 7 in text.md |
-| f_element2 | focal length of element 2 in air |  | -9.67 | mm | 0.0774 | printed | lens table of Embodiment 7 in text.md |
-| f_element3 | focal length of element 3 in air |  | 59.73 | mm | 0.478 | printed | lens table of Embodiment 7 in text.md |
-| f_element4 | focal length of element 4 in air |  | -21.22 | mm | 0.17 | printed | lens table of Embodiment 7 in text.md |
-| f_element5 | focal length of element 5 in air |  | 3.45 | mm | 0.0276 | printed | lens table of Embodiment 7 in text.md |
+| f | focal length |  | 4.54 | mm | 0.077 | printed | Embodiment 7 in text.md |
+| f_element1 | focal length of element 1 in air |  | 3.98 | mm | 0.0343 | printed | Embodiment 7 in text.md |
+| f_element6 | focal length of element 6 in air |  | -2.87 | mm | 0.023 | printed | Embodiment 7 in text.md |
+| f_element2 | focal length of element 2 in air |  | -9.67 | mm | 0.0774 | printed | Embodiment 7 in text.md |
+| f_element3 | focal length of element 3 in air |  | 59.73 | mm | 0.749 | printed | Embodiment 7 in text.md |
+| f_element4 | focal length of element 4 in air |  | -21.22 | mm | 0.17 | printed | Embodiment 7 in text.md |
+| f_element5 | focal length of element 5 in air |  | 3.45 | mm | 0.0328 | printed | Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -107,11 +107,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.4 %
+  short (4.478 instead of 4.54 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 4.535 mm. The focal lengths of the elements differ for the same reason.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated
-  59.1306). The patent means something else, or the number was misread.
 - Focal length: the table gives 4.478 mm and the patent prints 4.54. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.

@@ -31,9 +31,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 3.92 mm
 ## System
 
 - Object at infinity.
-- Stop: 0.2323 behind surface 8, the middle of the space.
+- Stop: surface 8.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 3.36.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,14 +97,14 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.92 | mm | 0.068 | printed | lens table of Example 9 in text.md |
-| f_element1 | focal length of element 1 in air |  | -20.56 | mm | 0.164 | printed | lens table of Example 9 in text.md |
-| f_element6 | focal length of element 6 in air |  | 5.31 | mm | 0.0425 | printed | lens table of Example 9 in text.md |
-| f_element2 | focal length of element 2 in air |  | 3.45 | mm | 0.0276 | printed | lens table of Example 9 in text.md |
-| f_element7 | focal length of element 7 in air |  | -4.39 | mm | 0.0351 | printed | lens table of Example 9 in text.md |
-| f_element3 | focal length of element 3 in air |  | -11.06 | mm | 0.0885 | printed | lens table of Example 9 in text.md |
-| f_element4 | focal length of element 4 in air |  | 8.39 | mm | 0.0671 | printed | lens table of Example 9 in text.md |
-| f_element5 | focal length of element 5 in air |  | -10.87 | mm | 0.087 | printed | lens table of Example 9 in text.md |
+| f | focal length |  | 3.92 | mm | 0.0593 | printed | Example 9 in text.md |
+| f_element1 | focal length of element 1 in air |  | -20.56 | mm | 0.164 | printed | Example 9 in text.md |
+| f_element6 | focal length of element 6 in air |  | 5.31 | mm | 0.0452 | printed | Example 9 in text.md |
+| f_element2 | focal length of element 2 in air |  | 3.45 | mm | 0.0352 | printed | Example 9 in text.md |
+| f_element7 | focal length of element 7 in air |  | -4.39 | mm | 0.0351 | printed | Example 9 in text.md |
+| f_element3 | focal length of element 3 in air |  | -11.06 | mm | 0.0885 | printed | Example 9 in text.md |
+| f_element4 | focal length of element 4 in air |  | 8.39 | mm | 0.0687 | printed | Example 9 in text.md |
+| f_element5 | focal length of element 5 in air |  | -10.87 | mm | 0.087 | printed | Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -112,11 +112,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.2 %
+  short (3.873 instead of 3.92 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 3.917 mm. The focal lengths of the elements differ for the same reason.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
-  3.42183). The patent means something else, or the number was misread.
 - Focal length: the table gives 3.873 mm and the patent prints 3.92. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.

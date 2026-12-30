@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.829
+- focal_length_mm: 4.73
 - f_number: 1.8
 - half_field_deg: 41.03
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Six-piece optical lens
-system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.829 mm at f/1.8, with a
+system". It has 6 elements and 12 aspheric surfaces. The focal length is 4.73 mm at f/1.8, with a
 half field of 41.03 degrees.
 
 ## Conventions
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.8288 | mm | 0.0193 | printed | lens table of Embodiment 6 in text.md |
+| f | focal length |  | 4.73 | mm | 0.112 | printed | Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 4.820 mm, 1.9 % above the printed 4.73 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

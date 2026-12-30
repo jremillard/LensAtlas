@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.07 mm
+# Miniature camera lens, 7 elements, 4.07 mm, f/1.58
 
 - lens: US10983311B2/table-16
 - source: US10983311B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.07
-- f_number: not given
+- f_number: 1.58
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens group". It
-has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm.
+has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm at f/1.58.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ has 7 elements and 14 aspheric surfaces. The focal length is 4.07 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.41.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,7 +98,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.07 | mm | 0.074 | printed | lens table of Table 16 in text.md |
+| f | focal length |  | 4.07 | mm | 0.066 | printed | Table 16 in text.md |
 
 ## Printed but not compared
 
@@ -106,6 +106,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.3 %
+  short (4.017 instead of 4.07 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 4.067 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 4.017 mm and the patent prints 4.07. The indices are printed with

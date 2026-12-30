@@ -1,16 +1,16 @@
-# Wide-angle lens, 5 elements
+# Wide-angle lens, 5 elements, f/1.2
 
 - lens: US10996439B2/embodiment-4
 - source: US10996439B2
 - example: Embodiment 4, in text.md
 - type: wide-angle lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 2.19
+- f_number: 1.2
 - half_field_deg: 54.55
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Imaging lens assembly". It has
-5 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 2.169 mm, with a half field of 54.55
-degrees.
+5 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 2.169 mm,
+with a half field of 54.55 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.5554 behind surface 4, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.6124 behind surface 4, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 54.55 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | 1 | -12.3472 | 1.0156E-02 | -1.4977E-03 | 1.482E-04 | -8.8274E-06 | 3.0248E-07 | -5.262E-09 | 3.4787E-11 |
 | 2 | -19.0583 | 9.7091E-03 | -2.4556E-03 | 4.254E-04 | -4.4346E-05 | 2.6869E-06 | -8.6024E-08 | 1.1185E-09 |
 | 3 | 3.4834 | 5.0675E-02 | -1.0399E-01 | 8.5904E-02 | -4.1348E-02 | 1.1657E-02 | -1.7798E-03 | 1.1218E-04 |
-| 4 | 0.4984 | -9.8009E-02 | 2.2559E-01 | -5.4619E-01 | 9.2848E-01 | -9.0115E-01 | 4.6089E-01 | -9.507E-02 |
+| 4 | -0.2546 | -9.8009E-02 | 2.2559E-01 | -5.4619E-01 | 9.2848E-01 | -9.0115E-01 | 4.6089E-01 | -9.507E-02 |
 | 5 | -99 | -4.8695E-03 | -1.9755E-02 | 2.5941E-02 | -2.1526E-02 | 1.0056E-02 | -2.2828E-03 | 1.9711E-04 |
 | 6 | 2.4926 | -3.5884E-03 | -2.743E-02 | 2.0257E-02 | -1.1456E-02 | 4.3734E-03 | -9.7333E-04 | 9.1202E-05 |
 | 7 | -4.1795 | 1.3251E-02 | -1.7221E-02 | 7.7291E-03 | -1.959E-03 | 2.9088E-04 | -2.2677E-05 | 6.8497E-07 |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.3499 | mm | 0.043 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 2.19 | mm | 0.026 | printed | Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +82,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.0 %
+  short (2.169 instead of 2.19 mm).
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.169 mm follows from the table.

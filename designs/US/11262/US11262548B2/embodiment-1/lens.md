@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 3.597
 - f_number: 1.76
-- half_field_deg: not given
+- half_field_deg: 38.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +32,9 @@ The patent prints no focal length; the table gives 3.618 mm at f/1.76.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.396 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 2.056.
-- Field: not given in the lens table.
+- Half field: 38.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,9 +52,9 @@ The patent prints no focal length; the table gives 3.618 mm at f/1.76.
 | 9 | -1.451 | 0.26 | 1.7002 / 22.96 | element 5, asphere |
 | 10 | -1.899 | 0.04 | air | asphere |
 | 11 | 2.725 | 0.42 | 1.5439 / 55.9 | element 6, asphere |
-| 12 | -3.863 | 0.28 | air |  |
-| 13 | -15.617 | 0.262 | 1.5348 / 55.71 | element 7 |
-| 14 | 1.412 | 0.42 | air |  |
+| 12 | -3.863 | 0.28 | air | asphere |
+| 13 | -15.617 | 0.262 | 1.5348 / 55.71 | element 7, asphere |
+| 14 | 1.412 | 0.42 | air | asphere |
 | 15 | infinity | 0.21 | 1.5168 / 64.17 |  |
 | 16 | infinity | 0.337 | air | to the image |
 
@@ -72,13 +72,17 @@ Materials are index / Abbe number.
 | 8 | 99 | -3.8646E-01 | -6.6475E-02 | 2.9111E-01 | 3.3436E-01 | -5.8527E-01 | 2.6479E-01 | -3.8525E-02 |
 | 9 | -5.4811 | -1.6975E-01 | 4.0897E-01 | -3.3002E-01 | 1.5623E-01 | -7.6386E-02 | 3.6077E-02 | -7.5623E-03 |
 | 10 | -2.1552 | -2.1601E-01 | 1.0989E+00 | -1.7548E+00 | 1.4592E+00 | -6.7479E-01 | 1.6453E-01 | -1.6524E-02 |
-| 11 | -63.912 | 1.8413E-01 | -2.4296E-01 | 0 | 0 | 0 | 0 | 0 |
+| 11 | -63.912 | 1.8413E-01 | -2.4296E-01 | -1.1694E-02 | 1.6278E-01 | -1.3134E-01 | 4.4813E-02 | -5.5844E-03 |
+| 12 | -99 | 3.0394E-01 | -4.2536E-01 | 2.5684E-01 | -9.3967E-02 | 2.0182E-02 | -2.2258E-03 | 9.5463E-05 |
+| 13 | 23.215 | -1.767E-01 | 5.2289E-03 | 5.6366E-02 | -2.6661E-02 | 5.5555E-03 | -5.6533E-04 | 2.276E-05 |
+| 14 | -11.338 | -1.608E-01 | 5.8578E-02 | -6.7405E-03 | -2.4368E-03 | 8.7417E-04 | -9.5342E-05 | 3.2664E-06 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.337 | mm | 0.072 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 3.597 | mm | 0.0258 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 

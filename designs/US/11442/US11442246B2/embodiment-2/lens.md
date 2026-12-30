@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements
+# Miniature camera lens, 6 elements, f/1.95
 
 - lens: US11442246B2/embodiment-2
 - source: US11442246B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.856
+- f_number: 1.95
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 4.895 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.856 mm at f/1.95, with a half field
+of 39 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.426 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.712 | mm | 0.098 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 4.856 | mm | 0.049 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -84,6 +86,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 4.895 mm, 0.8 % above the printed 4.856 mm.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
 - Focal length: 4.895 mm follows from the table.

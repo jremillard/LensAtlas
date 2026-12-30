@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.2 mm
+# Miniature camera lens, 7 elements, 6.2 mm, f/1.86
 
 - lens: US11543634B2/example-8
 - source: US11543634B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.2
-- f_number: not given
+- f_number: 1.86
 - half_field_deg: 23.9
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-group". It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm, with a half field
-of 23.9 degrees.
+group". It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm at f/1.86, with a
+half field of 23.9 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 23.9 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.2 | mm | 0.15 | printed | lens table of Example 8 in text.md |
+| f | focal length |  | 6.2 | mm | 0.137 | printed | Example 8 in text.md |
 
 ## Printed but not compared
 
@@ -107,6 +107,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.8 %
+  short (6.091 instead of 6.2 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 6.187 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 6.091 mm and the patent prints 6.2. The indices are printed with two

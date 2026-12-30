@@ -1,4 +1,4 @@
-# Wide-angle lens, 2 elements, 55.16 mm
+# Wide-angle lens, 2 elements, 55.16 mm, f/15.76
 
 - lens: US11487050B2/lens-table-2
 - source: US11487050B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 55.16
-- f_number: not given
+- f_number: 15.76
 - half_field_deg: 57.5
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Observation optical system and
 observation apparatus including same". It has 2 elements and 2 aspheric surfaces. The focal length
-is 55.16 mm, with a half field of 57.5 degrees.
+is 55.16 mm at f/15.76, with a half field of 57.5 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ is 55.16 mm, with a half field of 57.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 57.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -47,7 +47,7 @@ is 55.16 mm, with a half field of 57.5 degrees.
 | 4 | -265.909 | 13.39 | 1.5311 / 56 | element 1, asphere |
 | 5 | -36.393 | 0.2 | air | asphere |
 | 6 | 1964.346 | 3 | 1.5311 / 56 | element 2 |
-| 7 | -105 | 54.56 | air | to the image |
+| 7 | -105 | 54.56 | air | to the image, Fresnel surface |
 
 Materials are index / Abbe number.
 
@@ -69,6 +69,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 7 is a Fresnel surface. The table gives the smooth asphere; the patent calls it an ideal
+  thin profile, so the real face is stepped and nearly flat. The distance from the eye to surface 2
+  is 10 or 20 mm (half field 47.5 degrees at 20 mm).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

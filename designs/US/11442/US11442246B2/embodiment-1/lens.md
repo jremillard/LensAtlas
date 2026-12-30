@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.856 mm
+# Miniature camera lens, 6 elements, 4.856 mm, f/1.7
 
 - lens: US11442246B2/embodiment-1
 - source: US11442246B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.856
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.84
+- f_number: 1.7
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 4.856 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.84 mm at f/1.7, with a half field of
+39.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 4.856 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.607 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.856 | mm | 0.0194 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 4.84 | mm | 0.0403 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 4.872 mm, 0.7 % above the printed 4.84 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

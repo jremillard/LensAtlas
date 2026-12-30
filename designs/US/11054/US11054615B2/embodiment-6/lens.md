@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 22
 - f_number: 3
-- half_field_deg: not given
+- half_field_deg: 7.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and electronic
-device comprising same". It has 10 elements and 20 aspheric surfaces. The patent prints no focal length; the table gives 22 mm at
-f/3.
+device comprising same". It has 10 elements and 20 aspheric surfaces. The patent prints no focal
+length; the table gives 22 mm at f/3.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/3.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter 7.333.
-- Field: not given in the lens table.
+- Half field: 7.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.4 | mm | 0.44 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 22 | mm | 0.088 | printed | Embodiment 6 in text.md |
 
 ## Printed but not compared
 

@@ -1,16 +1,16 @@
-# Miniature camera lens, 4 elements, 2.95 mm
+# Miniature camera lens, 4 elements, 2.95 mm, f/0.95
 
 - lens: US11125973B2/table-5
 - source: US11125973B2
 - example: Table 5, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.95
-- f_number: not given
+- f_number: 0.95
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system comprising four lenses of ++++ refractive powers". It has 4 elements and 8 aspheric surfaces.
-The focal length is 2.95 mm.
+The focal length is 2.95 mm at f/0.95.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ The focal length is 2.95 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -54,16 +54,16 @@ The focal length is 2.95 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A14 |
-|---|---|---|---|---|---|
-| 1 | -0.5738 | -2.77E-02 | 4.3E-02 | -6.655E-02 | 6.32E-03 |
-| 2 | -2.23 | -8.218E-02 | 2.123E-02 | 2.339E-02 | 1.5E-04 |
-| 3 | -5.729 | 7.55E-03 | -1.605E-01 | 1.358E-01 | -2.78E-03 |
-| 4 | -1.245 | 1.81E-02 | -1.882E-01 | 1.071E-01 | 5.97E-03 |
-| 5 | 92.09 | 2.166E-01 | -2.283E-01 | 1.68E-01 | -4.07E-03 |
-| 6 | -24.96 | -1.075E-02 | -6.222E-02 | 1.896E-01 | -2.89E-02 |
-| 7 | -1.159 | -5.739E-02 | -3.244E-02 | 6.72E-03 | -1.7E-06 |
-| 8 | -0.9965 | 1.652E-02 | -1.168E-01 | 6.639E-02 | -3.4E-04 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -0.5738 | -2.77E-02 | 4.3E-02 | -6.655E-02 | 5.758E-02 | -2.724E-02 | 6.32E-03 | -6.1E-04 |
+| 2 | -2.23 | -8.218E-02 | 2.123E-02 | 2.339E-02 | -1.584E-02 | 2.38E-03 | 1.5E-04 | -5E-05 |
+| 3 | -5.729 | 7.55E-03 | -1.605E-01 | 1.358E-01 | -5.344E-02 | 1.445E-02 | -2.78E-03 | 2.5E-04 |
+| 4 | -1.245 | 1.81E-02 | -1.882E-01 | 1.071E-01 | -9.16E-03 | -1.38E-02 | 5.97E-03 | -7.8E-04 |
+| 5 | 92.09 | 2.166E-01 | -2.283E-01 | 1.68E-01 | -9.043E-02 | 2.967E-02 | -4.07E-03 | -3E-05 |
+| 6 | -24.96 | -1.075E-02 | -6.222E-02 | 1.896E-01 | -2.039E-01 | 1.097E-01 | -2.89E-02 | 2.94E-03 |
+| 7 | -1.159 | -5.739E-02 | -3.244E-02 | 6.72E-03 | 1.84E-03 | -4.5E-04 | -1.7E-06 | -1.7E-14 |
+| 8 | -0.9965 | 1.652E-02 | -1.168E-01 | 6.639E-02 | -2.008E-02 | 3.56E-03 | -3.4E-04 | 1E-05 |
 
 ## Expected results
 

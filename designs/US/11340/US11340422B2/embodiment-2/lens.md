@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.245
+- focal_length_mm: 3.236
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 45.065
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.245 mm at f/2.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.236 mm at f/2, with a half field of
+45.065 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.245 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.1 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 45.065 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.245 | mm | 0.013 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.236 | mm | 0.0135 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 

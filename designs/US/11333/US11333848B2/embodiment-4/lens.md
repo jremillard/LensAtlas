@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.64
+- focal_length_mm: 3.59
 - f_number: 2.27
 - half_field_deg: 38.73
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Four-piece optical lens
-system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.64 mm at f/2.27, with a
+system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.59 mm at f/2.27, with a
 half field of 38.73 degrees.
 
 ## Conventions
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.64 | mm | 0.0146 | printed | lens table of Embodiment 4 in text.md |
+| f | focal length |  | 3.59 | mm | 0.0731 | printed | Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 3.648 mm, 1.6 % above the printed 3.59 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

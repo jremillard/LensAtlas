@@ -1,4 +1,4 @@
-# Endoscope objective, 6 elements, 2.39 mm, f/2.35
+# Endoscope objective, 6 elements, 2.39 mm, f/2.354
 
 - lens: US11119306B2/example-5
 - source: US11119306B2
@@ -8,9 +8,9 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.39
-- f_number: 2.35
+- f_number: 2.354
 - half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Image pickup optical system,
 endoscope, and image pickup apparatus". It has 6 elements with spherical surfaces only. The focal
-length is 2.39 mm at f/2.35.
+length is 2.39 mm at f/2.354.
 
 ## Conventions
 
@@ -29,11 +29,11 @@ length is 2.39 mm at f/2.35.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 0.6 from surface 1.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 0.27.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ length is 2.39 mm at f/2.35.
 | 18 | infinity | 0.73 | air |  |
 | 19 | infinity | 0.45 | 1.51825 / 63.93 |  |
 | 20 | infinity | 0.4 | 1.51825 / 63.93 |  |
-| 21 | infinity | -2.802129 | air | to the image |
+| 21 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.39 | mm | 0.00956 | printed | lens table of Example 5 in text.md |
+| m | lateral magnification |  | -1.18 |  | 0.005 | printed | table of Examples 4 and 5 in text.md |
 
 ## Printed but not compared
 
@@ -75,5 +76,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table gives an object distance of 0.6 mm and a magnification of -1.18. The calculated
+  magnification is -1.180, and the image lies 0.018 mm behind surface 21, the image sensor.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

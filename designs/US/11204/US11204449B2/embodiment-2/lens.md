@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements
+# Miniature camera lens, 6 elements, f/1.763
 
 - lens: US11204449B2/embodiment-2
 - source: US11204449B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 5.607
+- f_number: 1.763
+- half_field_deg: 38.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Wide-angle lens". It has
-6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 5.608 mm.
+6 elements and 12 aspheric surfaces. The focal length is 5.607 mm at f/1.763, with a half field of
+38.7 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Wide-
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.6 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,6 +93,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface with power |  | 1.2 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 5.607 | mm | 0.0224 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 

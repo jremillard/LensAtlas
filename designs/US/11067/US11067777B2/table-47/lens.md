@@ -1,25 +1,25 @@
-# Wide-angle lens, 7 elements, 0.79 mm
+# Wide-angle lens, 7 elements, 0.79 mm, f/1.35
 
 - lens: US11067777B2/table-47
 - source: US11067777B2
 - example: Table 47, in text.md
 - type: wide-angle lens
 - elements: 7
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 0.79
-- f_number: not given
-- half_field_deg: 78.1
+- focal_length_mm: 0.8
+- f_number: 1.35
+- half_field_deg: 75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system". It
-has 7 elements and 14 aspheric surfaces. The focal length is 0.79 mm, with a half field of 78.1
-degrees.
+has 7 elements and 14 aspheric surfaces. The focal length is 0.8 mm at f/1.35, with a half field of
+75 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.1413 behind surface 7, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 78.1 degrees.
+- Stop: 0.856 behind surface 6, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 75.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | 3 | 0.2735 | -2.9886E-02 | -1.0712E-02 | -1.3421E-03 | -2.9571E-03 | 0 |
 | 4 | 0.9109 | 1.5877E-02 | -1.1268E-02 | 3.6109E-03 | -8.4881E-03 | 0 |
 | 5 | 5.2247 | 4.2088E-03 | 3.7491E-03 | 7.304E-03 | 2.0876E-03 | 0 |
-| 6 | -0.1413 | 3.182E-03 | 1.3259E-02 | 7.8072E-03 | 6.5239E-03 | 0 |
+| 6 | -8.5561 | 3.182E-03 | 1.3259E-02 | 7.8072E-03 | 6.5239E-03 | 0 |
 | 7 | 0.4571 | -1.2294E-02 | -8.2805E-03 | 0 | 0 | 0 |
 | 8 | 2.5612 | -4.0834E-02 | 3.8783E-02 | -5.9181E-03 | 1.8351E-03 | 0 |
 | 9 | -50.935 | -1.578E-01 | -2.2525E-03 | -2.5308E-02 | -5.0645E-02 | 0 |
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.79 | mm | 0.006 | printed | lens table of Table 47 in text.md |
+| f | focal length |  | 0.8 | mm | 0.0143 | printed | Table 47 in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.4 %
+  short (0.789 instead of 0.8 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 0.798 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
