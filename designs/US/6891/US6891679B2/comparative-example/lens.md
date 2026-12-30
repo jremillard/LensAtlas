@@ -1,4 +1,4 @@
-# Miniature camera lens with a fluid lens for focusing, 3.812 mm, f/2.88
+# Miniature camera lens with a fluid lens for focusing, 3.688 mm, f/2.88
 
 - lens: US6891679B2/comparative-example
 - source: US6891679B2
@@ -8,8 +8,8 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 3.812
+- object: finite
+- focal_length_mm: 3.688
 - f_number: 2.88
 - wavelength_um: 0.5876
 - reading: AI
@@ -19,7 +19,7 @@
 A small camera lens by Konica Minolta Opto from the patent "Optical system and image pickup
 apparatus", for phones. In front of three plastic lenses stands a fluid lens: water and oil between
 two glass plates. A voltage bends the border between them, and so the camera focuses without moving
-parts. The focal length is 3.812 mm at f/2.88.
+parts. The focal length is 3.688 mm at f/2.88, with the lens focused on an object 50 mm away.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ parts. The focal length is 3.812 mm at f/2.88.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 50 from surface 1.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
@@ -43,7 +43,7 @@ parts. The focal length is 3.812 mm at f/2.88.
 |---|---|---|---|---|
 | 1 | infinity | 0.2 | 1.51633 / 64.1 | sealing plate, element 1 |
 | 2 | infinity | 0.4 | 1.5151 / 41.5 | oil-like fluid, element 2 |
-| 3 | infinity | 0.4 | 1.333 / 55 | water-like fluid, element 3 |
+| 3 | -9.17 | 0.4 | 1.333 / 55 | water-like fluid, element 3 |
 | 4 | infinity | 0.2 | 1.51633 / 64.1 | sealing plate, element 4 |
 | 5 | infinity | 0.5 | air |  |
 | 6 | 1.818 | 1 | 1.5318 / 56 | element 5, asphere |
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.812 | mm | 0.0152 | printed | Comparative Example in text.md |
-| bf | paraxial focus from the last surface |  | 1.646 | mm | 0.01 | printed | Comparative Example in text.md |
+| f | focal length |  | 3.688 | mm | 0.0148 | printed | Comparative Example in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.646 | mm | 0.0066 | printed | Comparative Example in text.md |
 
 ## Printed but not compared
 
@@ -79,15 +79,13 @@ Materials are index / Abbe number.
 ## Notes
 
 - Surface 3 is the border between two fluids. A voltage changes its radius, which focuses the camera
-  without any moving part. This file is for a far object.
-- For an object 50 mm in front of surface 1 the radius of surface 3 is -9.17. The patent prints a
-  focal length of 3.688 mm for that, and the table gives 3.692; the image then lies 1.647 mm behind
-  the last surface, where the sensor is (1.646 mm).
+  without any moving part. This file is for an object 50 mm in front of surface 1.
+- For a far object surface 3 is flat, and the focal length is printed as 3.812
+  mm. The lens is then the same as example 1 of US7420609B2 behind plane plates.
 - The focal length of the fluid lens alone is printed as infinite for a far object and 50.357 mm for
   the near one. Both follow from the table.
 - The diagonal of the picture is printed as 5.00 mm, so the half field is about 33 degrees.
-- Check with real rays: at f/2.88 all light from the middle of the picture meets within 0.00072 mm
-  of the axis, after refocusing.
-- This is the comparative example of the patent: the fluid lens is turned around, and the picture is
-  worse at the edge for near objects.
+- The sensor stays in the same place, 1.646 mm behind the last surface, for both settings.
+- This is the comparative example of the patent: the two fluids are exchanged, and the picture is
+  worse at the edge than in example 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.
