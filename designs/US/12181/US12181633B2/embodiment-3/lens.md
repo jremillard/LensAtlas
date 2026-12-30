@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.54702). The indexes
+  are printed with two decimals only. The spaces add up to the printed TTL of 3.75 mm.
