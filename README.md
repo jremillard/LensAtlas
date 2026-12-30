@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **27,584 lenses** from 6,792 sources.
+There are **27,585 lenses** from 6,792 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -36,8 +36,8 @@ There are **27,584 lenses** from 6,792 sources.
 | &emsp;f/2 or faster | 1,451 | 669 | 782 | 2 to 32 | 0.8 to 300 |
 | &emsp;f/2 to f/4 | 1,677 | 807 | 870 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 367 | 257 | 110 | 2 to 45 | 1 to 3,000 |
-| **Wide-angle and fisheye** | 2,564 | 305 | 2,259 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,460 | 100 | 1,360 | 2 to 30 | 0.19 to 194 |
+| **Wide-angle and fisheye** | 2,565 | 306 | 2,259 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field 90 to 120 degrees | 1,461 | 101 | 1,360 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,104 | 205 | 899 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 781 | 562 | 219 | 2 to 27 | 0.6 to 1,180 |
 | &emsp;F-number not given | 5 | 3 | 2 | 3 to 14 | 100 to 297 |
@@ -86,7 +86,7 @@ There are **27,584 lenses** from 6,792 sources.
 | infrared, beyond 2 um | 99 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,941 by a program from patent tables, 77 from the LensLibrary, 4566 by an AI from the source.
+How they were read: 22,941 by a program from patent tables, 77 from the LensLibrary, 4567 by an AI from the source.
 
 <!-- end of lenses -->
 

@@ -21,6 +21,7 @@
 - [table-ii](table-ii/lens.md)
 - [table-iii](table-iii/lens.md)
 - [table-iv](table-iv/lens.md)
+- [table-v](table-v/lens.md)
 - [table-vi](table-vi/lens.md)
 - [table-i-with-table-v](table-i-with-table-v/lens.md)
 - [table-i-with-table-vi](table-i-with-table-vi/lens.md)
