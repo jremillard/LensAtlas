@@ -31,7 +31,7 @@ to 7.45. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 19.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/8
   for drawings.
 - Field: not given in the lens table for every position.
@@ -98,7 +98,8 @@ Materials are index / Abbe number.
   is printed 0.0150 and given as 0.15, space 6 at the middle position is printed 2.828 and given as
   12.828. The middle focal length is then 69.99 (printed 70.0) instead of 74.
 - The table does not name the stop. The text puts the diaphragm at the front or the rear end of the
-  second lens unit (surfaces 6 to 19); with the rear end the picture is sharpest.
+  second lens unit (surfaces 6 to 19); with the rear end the picture is sharpest. So surface 19 is
+  given.
 - The printed lengths of the lens at the three positions (59.806, 62.131, 67.304 mm) are the sums of
   the spaces.
 - The table was read by an AI from the text of the patent and traced before it was taken.

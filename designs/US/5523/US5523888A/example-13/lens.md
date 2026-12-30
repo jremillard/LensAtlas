@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 29.09 to 101.23 mm at f/4.6 to 9.4, with 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use
   F/10 for drawings.
 - Field: not given in the lens table for every position.
@@ -57,7 +57,7 @@ aspheric surfaces. The focal length is 29.09 to 101.23 mm at f/4.6 to 9.4, with 
 | 7 | 19.06 | 0.9 | 1.84665 / 23.8 |  |
 | 8 | 13.2 | 3.8 | 1.48749 / 70.2 |  |
 | 9 | -30.69 | d9 | air |  |
-| 10 | infinity | 3.33 | air |  |
+| 10 | infinity | 3.33 | air | stop |
 | 11 | -24.42 | 1.31 | 1.80518 / 25.4 | asphere |
 | 12 | -79.74 | 0.45 | air |  |
 | 13 | -42.23 | 6.91 | 1.69679 / 55.5 |  |
@@ -93,6 +93,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table does not mark the stop. The text puts it between the second and the third lens unit,
+  where the plane surface 10 stands; examples 10 and 15 mark the same surface. With it the picture
+  is sharp from edge to edge.
 - Misprint corrected: the first set of aspheric terms is printed for R1. It belongs to surface 11
   (example 10 has nearly the same terms there): only then does the light come together.
 - The focal length at position 3 is 0.5 % longer than printed.

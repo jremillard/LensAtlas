@@ -31,7 +31,7 @@ ratio". It has 11 elements with 2 aspheric surfaces. The focal length is 37 to 1
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -91,7 +91,8 @@ Materials are index / Abbe number.
 - Misprint corrected: A8 of surface 16 is printed 0.48737 x 10^-6. With 10^-8 the picture is sharp,
   with 10^-6 no picture is formed at the edge. Embodiment 5, a similar lens, has 0.37 x 10^-8.
 - The table does not name the stop. The text puts the diaphragm at the front or the rear end of the
-  second lens unit (surfaces 6 to 15); with the rear end the picture is sharpest.
+  second lens unit (surfaces 6 to 15); with the rear end the picture is sharpest. So surface 15 is
+  given.
 - The printed lengths of the lens at the three positions (41.959, 42.044, 47.646 mm) are the sums of
   the spaces.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -31,7 +31,7 @@ ratio". It has 11 elements with 2 aspheric surfaces. The focal length is 29.4 to
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/8
   for drawings.
 - Field: not given in the lens table for every position.
@@ -94,7 +94,8 @@ Materials are index / Abbe number.
   terms. One or two terms are probably misprinted (A10 or A12 of surface 10, A10 of surface 16). No
   change is proven, so nothing was changed. The focal lengths do not depend on them.
 - The table does not name the stop. The text puts the diaphragm at the front or the rear end of the
-  second lens unit (surfaces 6 to 15); with the rear end the picture is sharpest.
+  second lens unit (surfaces 6 to 15); with the rear end the picture is sharpest. So surface 15 is
+  given.
 - The printed lengths of the lens at the three positions (41.313, 44.195, 51.48 mm) are the sums of
   the spaces.
 - The table was read by an AI from the text of the patent and traced before it was taken.
