@@ -78,5 +78,3 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the same aspheric terms A4 to A10 for surfaces 5 and 6. This is probably a
   misprint; they are kept as printed.
-- The patent prints the same aspheric terms A4 to A10 for surfaces 5 and 6. This is probably a
-  misprint; they are kept as printed.
