@@ -8,10 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 11.32
 - f_number: 2.1
-- half_field_deg: not given
+- half_field_deg: 66.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A projection lens by FUJIFILM Corporation from the patent "Imaging optical system, projection type
 display device, and imaging apparatus". It has 31 elements and 2 aspheric surfaces. The focal length
-is 11.32 mm at f/2.1.
+is 11.32 mm at f/2.1, with a half field of 66.5 degrees.
 
 ## Conventions
 
@@ -32,10 +32,10 @@ is 11.32 mm at f/2.1.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 49 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 1550 from surface 1.
+- Stop: surface 49.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 66.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -112,8 +112,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1 | 9.00256855959E-06 | -3.65462193146E-09 | 1.75319534256E-12 | -4.94267294884E-16 |
-| 4 | -1 | 7.96956447275E-06 | 2.03323254043E-09 | -8.74265305975E-13 | -2.95018575103E-15 |
+| 3 | 0 | 9.00256855959E-06 | -3.65462193146E-09 | 1.75319534256E-12 | -4.94267294884E-16 |
+| 4 | 0 | 7.96956447275E-06 | 2.03323254043E-09 | -8.74265305975E-13 | -2.95018575103E-15 |
 
 ## Expected results
 
@@ -130,3 +130,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere: the patent prints KA = 1 for a formula with 1 - KA C² H². KA is 1 + K, so K is 0.

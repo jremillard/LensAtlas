@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.4 to 48.5
 - f_number: 2.9
-- half_field_deg: 42
+- half_field_deg: 42 to 16.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by RICOH COMPANY, LTD. from the patent "Zoom lens system, interchangeable lens, and
 imaging apparatus". It has 18 elements and 4 aspheric surfaces. The focal length is 16.4 to 48.5 mm
-at f/2.9, with a half field of 42 degrees. The table gives 3 positions.
+at f/2.9, with a half field of 42 to 16.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/2.9, with a half field of 42 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d20 | d25 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 16.4 | 2.9 | 42 | 1 | 6.696 | 23.511 | 1.5 | 9.848 | 37.498001 |
-| 2 | 28.2 | 2.9 | not given | 2.967 | 8.038 | 6.739 | 7.349 | 4.039 | 52.385678 |
-| 3 | 48.5 | 2.9 | not given | 32.172 | 8.363 | 1.5 | 9.848 | 1.5 | 62.836687 |
+| 2 | 28.2 | 2.9 | 27.1 | 2.967 | 8.038 | 6.739 | 7.349 | 4.039 | 52.385678 |
+| 3 | 48.5 | 2.9 | 16.1 | 32.172 | 8.363 | 1.5 | 9.848 | 1.5 | 62.836687 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

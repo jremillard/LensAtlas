@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 3.12 to 8.96 mm
+# Zoom lens, 8 elements, 3.12 to 8.96 mm, f/1.46 to 2.68
 
 - lens: US9354431B2/table-1
 - source: US9354431B2
@@ -10,15 +10,16 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 3.12 to 8.96
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.46 to 2.68
+- half_field_deg: 65.08 to 21.43
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CALIN TECHNOLOGY CO., LTD. from the patent "Zoom lens". It has 8 elements and 4
-aspheric surfaces. The focal length is 3.12 to 8.96 mm. The table gives 2 positions.
+aspheric surfaces. The focal length is 3.12 to 8.96 mm at f/1.46 to 2.68, with a half field of 65.08
+to 21.43 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,14 +33,14 @@ aspheric surfaces. The focal length is 3.12 to 8.96 mm. The table gives 2 positi
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d16 |
 |---|---|---|---|---|---|---|
-| 1 | 3.12 | not given | not given | 10.85 | 7.62492 | 5.3 |
-| 2 | 8.96 | not given | not given | 1.70997 | 0.757 | 12.16701 |
+| 1 | 3.12 | 1.46 | 65.075 | 10.85 | 7.62492 | 5.3 |
+| 2 | 8.96 | 2.68 | 21.425 | 1.70997 | 0.757 | 12.16701 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

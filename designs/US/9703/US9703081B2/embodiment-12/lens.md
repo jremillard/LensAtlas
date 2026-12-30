@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 13 to 19.6
 - f_number: 2.56 to 3.34
 - half_field_deg: 42.1
@@ -31,16 +31,16 @@ with a half field of 42.1 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 20 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 1600 from surface 1.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d20 | d27 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 13 | 2.56 | 42.1 | 7.4 | 10.36 | 8.16 | 1.17 | 0.3 | 32.604855 |
-| 2 | 19.6 | 3.34 | not given | 9.85 | 0.88 | 1.3 | 2.51 | 4.11 | 41.122264 |
+| 1 | 13 | 2.56 | 42.1 | 7.4 | 10.36 | 8.16 | 1.17 | 0.3 | 32.709518 |
+| 2 | 19.6 | 3.34 | not given | 9.85 | 0.88 | 1.3 | 2.51 | 4.11 | 41.360164 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,3 +102,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent also prints the spaces of an intermediate position, without its focal length: d6 9.78,
+  d13 3.94, d15 5.34, d20 1.76, d27 2.97.
+- Asphere: the formula of the patent has 1 - k (H/R)², and the table prints K = 0. Read as the usual
+  conic constant 0 the image is sharp, with a paraboloid it is not, so K is 0.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.331 to 17.312
 - f_number: 3.58 to 7.1
-- half_field_deg: 29.5 to 14.75
+- half_field_deg: 29.5 to 11.16
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable power optical system, imaging
 device, and digital device". It has 7 elements and 6 aspheric surfaces. The focal length is 6.331 to
-17.312 mm at f/3.58 to 7.1, with a half field of 29.5 to 14.75 degrees. The table gives 3 positions.
+17.312 mm at f/3.58 to 7.1, with a half field of 29.5 to 11.16 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ device, and digital device". It has 7 elements and 6 aspheric surfaces. The foca
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -40,8 +40,8 @@ device, and digital device". It has 7 elements and 6 aspheric surfaces. The foca
 | position | focal length | F-number | half field (deg) | d2 | d9 | d13 |
 |---|---|---|---|---|---|---|
 | 1 | 6.331 | 3.575 | 29.503 | 7.485 | 1.495 | 0.551 |
-| 2 | 10.421 | 5.178 | 14.7515 | 4.584 | 0.5 | 4.42 |
-| 3 | 17.312 | 7.1 | 14.7515 | 0.905 | 0.299 | 8.233 |
+| 2 | 10.421 | 5.178 | 18.815 | 4.584 | 0.5 | 4.42 |
+| 3 | 17.312 | 7.1 | 11.157 | 0.905 | 0.299 | 8.233 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -6,43 +6,42 @@
 - type: zoom lens
 - elements: 33
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.2 to 133.17
 - f_number: 1.54 to 1.85
-- half_field_deg: 37.38 to 18.69
-- wavelength_um: 0.4861
+- half_field_deg: 37.38 to 2.36
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
 33 elements and one aspheric surface. The focal length is 7.2 to 133.17 mm at f/1.54 to 1.85, with a
-half field of 37.38 to 18.69 degrees. The table gives 3 positions.
+half field of 37.38 to 2.36 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4861 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: 1.66 behind surface 37, the middle of the space.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Stop: surface 37.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d17 | d26 | d36 |
 |---|---|---|---|---|---|---|
 | 1 | 7.2 | 1.54 | 37.38 | 5.08 | 150.47 | 2.15 |
-| 2 | 31.29 | not given | 9.345 | 79.08 | 62.77 | 15.84 |
-| 3 | 133.17 | 1.85 | 18.69 | 112.22 | 4.53 | 40.95 |
+| 2 | 31.29 | 1.54 | 9.97 | 79.08 | 62.77 | 15.84 |
+| 3 | 133.17 | 1.85 | 2.36 | 112.22 | 4.53 | 40.95 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

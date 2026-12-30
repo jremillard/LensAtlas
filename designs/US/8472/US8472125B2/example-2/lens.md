@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.789 to 13.117
 - f_number: 4.84 to 6.95
-- half_field_deg: 39.11 to 19.55
+- half_field_deg: 39.11 to 15.89
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable power optical system, imaging
 device, and digital device". It has 5 elements and 8 aspheric surfaces. The focal length is 4.789 to
-13.117 mm at f/4.84 to 6.95, with a half field of 39.11 to 19.55 degrees. The table gives 3
+13.117 mm at f/4.84 to 6.95, with a half field of 39.11 to 15.89 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.21465 behind surface 7, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -41,8 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d2 | d6 | d11 |
 |---|---|---|---|---|---|---|
 | 1 | 4.789 | 4.838 | 39.11 | 5.679 | 0.3 | 0.163 |
-| 2 | 9.317 | 6.582 | 19.555 | 1.813 | 0.729 | 3.576 |
-| 3 | 13.117 | 6.952 | 19.555 | 0.3 | 1.51 | 4.305 |
+| 2 | 9.317 | 6.582 | 22.247 | 1.813 | 0.729 | 3.576 |
+| 3 | 13.117 | 6.952 | 15.895 | 0.3 | 1.51 | 4.305 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -56,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 5.4212 | 1.3959 | air | asphere |
 | 5 | 2.5214 | 1.7298 | 1.53048 / 55.72 | element 3, asphere |
 | 6 | -7.2378 | d6 | air | asphere |
-| 7 | 7 | 0.4293 | air |  |
+| 7 | infinity | 0.4293 | air | stop |
 | 8 | -13.2758 | 1.3837 | 1.7985 / 22.59 | element 4, asphere |
 | 9 | 3.12 | 2.9872 | air | asphere |
 | 10 | 7.467 | 1.9582 | 1.55389 / 42.65 | element 5, asphere |

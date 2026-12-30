@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.749 to 12.942
 - f_number: 4.02 to 7.1
-- half_field_deg: 37.4 to 18.7
+- half_field_deg: 37.4 to 15.68
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable power optical system, imaging
 device, and digital device". It has 5 elements and 8 aspheric surfaces. The focal length is 4.749 to
-12.942 mm at f/4.02 to 7.1, with a half field of 37.4 to 18.7 degrees. The table gives 3 positions.
+12.942 mm at f/4.02 to 7.1, with a half field of 37.4 to 15.68 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ device, and digital device". It has 5 elements and 8 aspheric surfaces. The foca
 | position | focal length | F-number | half field (deg) | d2 | d4 | d11 |
 |---|---|---|---|---|---|---|
 | 1 | 4.749 | 4.019 | 37.4 | 7.272 | 2.098 | 1.336 |
-| 2 | 9.215 | 5.702 | 18.7 | 2.117 | 2.958 | 5.624 |
-| 3 | 12.942 | 7.1 | 18.7 | 0.608 | 1.024 | 9.011 |
+| 2 | 9.215 | 5.702 | 21.507 | 2.117 | 2.958 | 5.624 |
+| 3 | 12.942 | 7.1 | 15.678 | 0.608 | 1.024 | 9.011 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 4.8437 | d2 | air |  |
 | 3 | 3.9385 | 1.5655 | 1.53048 / 55.72 | element 2, asphere |
 | 4 | 21.9017 | d4 | air | asphere |
-| 5 | 5 | 0 | air | stop |
+| 5 | infinity | 0 | air | stop |
 | 6 | 2.1411 | 1.0187 | 1.55989 / 43.15 | element 3, asphere |
 | 7 | 6.3667 | 0.8591 | air | asphere |
 | 8 | 126.891 | 0.6 | 1.7985 / 22.59 | element 4, asphere |
@@ -95,3 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Edge of the field: with the printed aspheric terms the image is blurred at the edge at every
+  position (at 37.4 degrees the chief ray does not reach the image) and the image height is 3.52 to
+  3.64 mm instead of the printed 3.45 mm. One of the terms is probably misprinted. No single sign or
+  power of ten puts it right, so the numbers stay as printed.

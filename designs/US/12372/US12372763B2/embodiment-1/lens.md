@@ -1,4 +1,4 @@
-# Zoom lens, 32 elements, 8.5 to 100.01 mm, f/1.75
+# Zoom lens, 32 elements, 8.5 to 1020.12 mm, f/1.75 to 5.25
 
 - lens: US12372763B2/embodiment-1
 - source: US12372763B2
@@ -6,41 +6,42 @@
 - type: zoom lens
 - elements: 32
 - surfaces: sphere, odd asphere
-- materials: constant index
-- configurations: 2
+- materials: model glass
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.5 to 100.01
-- f_number: 1.75
-- half_field_deg: not given
-- wavelength_um: 0.4861
+- focal_length_mm: 8.5 to 1020.12
+- f_number: 1.75 to 5.25
+- half_field_deg: 32.9 to 0.31
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
-32 elements and 3 aspheric surfaces. The focal length is 8.5 to 100.01 mm at f/1.75. The table gives
-2 positions.
+32 elements and 3 aspheric surfaces. The focal length is 8.5 to 1020.12 mm at f/1.75 to 5.25, with a
+half field of 32.9 to 0.31 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4861 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: 2.73 behind surface 31, the middle of the space.
+- Stop: surface 31.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d12 | d19 | d25 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.5 | 1.75 | not given | 3.47 | 289.33 | 4.21 | 2.99 |
-| 2 | 100.01 | 1.75 | not given | 154.53 | 96.92 | 10.3 | 38.24 |
+| 1 | 8.5 | 1.75 | 32.9 | 3.47 | 289.33 | 4.21 | 2.99 |
+| 2 | 100.01 | 1.75 | 3.15 | 154.53 | 96.92 | 10.3 | 38.24 |
+| 3 | 1020.12 | 5.25 | 0.31 | 194.08 | 2 | 4.5 | 99.42 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -132,6 +133,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 51.79 | mm | 0.207 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 100.01 | mm | 0.4 | printed | lens table of Embodiment 1 in text.md |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 51.79 | mm | 0.207 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 1020.12 | mm | 4.08 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 51.79 | mm | 0.207 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -142,3 +145,6 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 1015.79). The
+  patent prints the indices at the d line but the focal lengths at the e line (546.1 nm), and at the
+  long end that difference shows.

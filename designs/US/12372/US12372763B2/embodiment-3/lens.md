@@ -6,43 +6,42 @@
 - type: zoom lens
 - elements: 21
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.8 to 170.11
 - f_number: 1.8 to 2.68
-- half_field_deg: not given
-- wavelength_um: 0.4861
+- half_field_deg: 35.19 to 1.85
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
-21 elements and one aspheric surface. The focal length is 7.8 to 170.11 mm at f/1.8 to 2.68. The
-table gives 3 positions.
+21 elements and one aspheric surface. The focal length is 7.8 to 170.11 mm at f/1.8 to 2.68, with a
+half field of 35.19 to 1.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4861 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: 1 behind surface 24, the middle of the space.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: surface 24.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d11 | d18 | d21 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 7.8 | 1.8 | not given | 0.39 | 60.06 | 6.57 | 3.75 |
-| 2 | 25.8 | not given | not given | 33.23 | 13.48 | 15.95 | 8.1 |
-| 3 | 170.11 | 2.68 | not given | 55.49 | 11.78 | 1.42 | 2.06 |
+| 1 | 7.8 | 1.8 | 35.19 | 0.39 | 60.06 | 6.57 | 3.75 |
+| 2 | 25.8 | 1.8 | 12.03 | 33.23 | 13.48 | 15.95 | 8.1 |
+| 3 | 170.11 | 2.68 | 1.85 | 55.49 | 11.78 | 1.42 | 2.06 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

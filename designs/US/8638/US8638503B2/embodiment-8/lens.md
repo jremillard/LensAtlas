@@ -7,7 +7,7 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 16.146 to 53.86
 - f_number: 3.64 to 5.75
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens and information device incorporating
 the same". It has 11 elements and 6 aspheric surfaces. The focal length is 16.146 to 53.86 mm at
-f/3.64 to 5.75, with a half field of 41.53 to 14.87 degrees. The table gives 2 positions.
+f/3.64 to 5.75, with a half field of 41.53 to 14.87 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,17 @@ f/3.64 to 5.75, with a half field of 41.53 to 14.87 degrees. The table gives 2 p
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Stop: surface 12.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d17 | d21 | d25 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 16.146 | 3.64 | 41.53 | 0.50072 | 3.48321 | 17.98655 | 5.94076 | 26.7382 | 0.499982 |
-| 2 | 53.86 | 5.75 | 14.87 | 26.42607 | 4.17288 | 2.50075 | 1.65198 | 51.63369 | 0.499861 |
+| 2 | 29.48 | not given | not given | 10.08202 | 3.16098 | 7.89556 | 2.88738 | 39.32604 | 0.499975 |
+| 3 | 53.86 | 5.75 | 14.87 | 26.42607 | 4.17288 | 2.50075 | 1.65198 | 51.63369 | 0.499861 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,7 +92,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 16.146 | mm | 0.0646 | printed | lens table of Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 53.86 | mm | 0.215 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 29.48 | mm | 0.118 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 53.86 | mm | 0.215 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -101,3 +104,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Space d9 at position 2: the patent prints 3.6098. With that the focal length is 29.28 mm. With
+  3.16098 the focal length and the focus are those of the other positions and of the print, so a
+  digit 1 is missing and 3.16098 is used.
