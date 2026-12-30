@@ -5,7 +5,7 @@
 - example: Table 14, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere, conic
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -44,7 +44,7 @@ of camera lens assembly". It has 4 elements and 7 aspheric surfaces. The patent 
 | 2 | 4.2149 | 0.5099 | air | asphere |
 | 3 | 2.4455 | 0.25 | 1.528 / 55.78 | element 2, asphere |
 | 4 | 2.0473 | 0.3953 | air | asphere |
-| 5 | -7.2354 | 0.243 | 1.622 / 23.53 | element 3, conic |
+| 5 | -7.2354 | 0.243 | 1.622 / 23.53 | element 3, asphere |
 | 6 | 38.752 | 0.6982 | air | asphere |
 | 7 | -32.1547 | 0.37 | 1.528 / 55.78 | element 4, asphere |
 | 8 | 3.8425 | 0.053 | air | asphere |

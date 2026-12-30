@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -48,7 +48,7 @@ device, and image forming method". It has 4 elements and 7 aspheric surfaces. Th
 | 5 | -5.127 | 1.265 | 1.547 / 56.1 | element 3, asphere |
 | 6 | 4.907 | 0.125 | air | asphere |
 | 7 | 28.221 | 0.71 | 1.642 / 23.9 | element 4, asphere |
-| 8 | -49.849 | 0.03 | air |  |
+| 8 | -49.849 | 0.03 | air | asphere |
 | 9 | infinity | 0.11 | 1.517 / 64.2 |  |
 | 10 | infinity | 0.48 | air | to the image |
 
@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 | 5 | 14.8 | -6.65E-02 | -2.95E-02 | 1.32E-02 | -1.3E-03 | -7.47E-04 | -4.88E-03 | 0 |
 | 6 | 3.45 | -5.39E-02 | 4.72E-03 | -1.25E-03 | -6.6E-05 | 7.36E-05 | -1.21E-05 | 0 |
 | 7 | -6960 | -7.38E-02 | 6.25E-02 | -2.85E-02 | 7.53E-03 | -1.15E-03 | 9.53E-05 | -3.34E-06 |
-| 8 | -4.61e+28 | -1.32E-01 | 7.95E-02 | -2.4E-02 | 3.9E-03 | -3.25E-04 | 1.07E-05 | 0 |
+| 8 | -4.61E+28 | -1.32E-01 | 7.95E-02 | -2.4E-02 | 3.9E-03 | -3.25E-04 | 1.07E-05 | 0 |
 
 ## Expected results
 
@@ -80,5 +80,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Conic constants such as -4.61E+25 are kept as printed. With such a number the conic part of the
-  surface is practically a plane.

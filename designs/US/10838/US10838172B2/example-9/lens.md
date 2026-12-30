@@ -54,7 +54,7 @@ device, and image forming method". It has 7 elements and 11 aspheric surfaces. T
 | 11 | -3.902 | 0.3 | 1.547 / 56.1 | element 6, asphere |
 | 12 | 1070.618 | 0.03 | air | asphere |
 | 13 | 58.423 | 0.653 | 1.658 / 21.5 | element 7, asphere |
-| 14 | -47.614 | 0.03 | air |  |
+| 14 | -47.614 | 0.03 | air | asphere |
 | 15 | infinity | 0.11 | 1.517 / 64.2 |  |
 | 16 | infinity | 0.47 | air | to the image |
 
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | 11 | -10.2 | -3.1E-02 | -2.03E-03 | -1.36E-07 | 1.23E-05 | 8.09E-06 | 2.23E-06 | 0 |
 | 12 | -4720 | -1.62E-02 | -5.46E-04 | -1.58E-03 | 1.83E-04 | 7.26E-06 | -4.43E-06 | 0 |
 | 13 | 492 | -7.54E-02 | 6.25E-02 | -2.85E-02 | 7.54E-03 | -1.15E-03 | 9.51E-05 | -3.38E-06 |
-| 14 | -1.29e+26 | -1.36E-01 | 7.68E-02 | -2.34E-02 | 3.93E-03 | -3.25E-04 | 1.01E-05 | 0 |
+| 14 | -1.29E+26 | -1.36E-01 | 7.68E-02 | -2.34E-02 | 3.93E-03 | -3.25E-04 | 1.01E-05 | 0 |
 
 ## Expected results
 
@@ -92,5 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Conic constants such as -4.61E+25 are kept as printed. With such a number the conic part of the
-  surface is practically a plane.

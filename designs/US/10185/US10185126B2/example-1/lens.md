@@ -60,10 +60,10 @@ has 7 elements and 2 aspheric surfaces. The patent prints no focal length; the t
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 14 | -2.129839 | -3.4231E-03 | 3.008E-04 |
-| 15 | -1.2602675 | 7.732E-04 | 4.72E-05 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 14 | -2.129839 | -3.4231E-03 | 3.008E-04 | -1.79E-05 |
+| 15 | -1.2602675 | 7.732E-04 | 4.72E-05 | 1.7E-06 |
 
 ## Expected results
 

@@ -47,7 +47,7 @@ It has 8 elements and 10 aspheric surfaces. The patent prints no focal length; t
 | 5 | 88.50505 | 1.251 | 1.64 / 60.2 | element 3 |
 | 6 | 6.560419 | 4.146 | air |  |
 | 7 | -6.76256 | 15.174 | 1.544 / 56 | element 4, asphere |
-| 8 | -6.08369 | 10.299 | air | , asphere |
+| 8 | -6.08369 | 10.299 | air | asphere |
 | 9 | 4.510926 | 1.767 | 1.589 / 61.3 | element 5, asphere |
 | 10 | -4.13438 | 0.772 | air | asphere |
 | 11 | -2.80403 | 0.396 | 1.642 / 22.5 | element 6, asphere |

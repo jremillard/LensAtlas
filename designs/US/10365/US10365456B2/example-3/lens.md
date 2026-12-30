@@ -54,7 +54,7 @@ elements with 14 aspheric surfaces. The patent prints no focal length; the table
 | 12 | 2.455 | 0.281 | air | asphere |
 | 13 | 2.075 | 0.537 | 1.544 / 56.1 | element 7, asphere |
 | 14 | 1.514 | 0.252 | air | asphere |
-| 15 | infinity | 0.3 | 1.517 / 64.2 | conic |
+| 15 | infinity | 0.3 | 1.517 / 64.2 |  |
 | 16 | infinity | 0.6 | air | to the image |
 
 Materials are index / Abbe number.
@@ -90,6 +90,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.269 mm follows from the table.
-- The patent prints the aspheric terms with only three digits after the point, and the radii in the
-  table of terms differ a little from the lens table. With these numbers the lens is not sharp; at
-  least one of them is a misprint.

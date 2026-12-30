@@ -5,7 +5,7 @@
 - example: Table 31, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: even asphere, conic
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -51,9 +51,9 @@ assembly". It has 7 elements and 11 aspheric surfaces. The focal length is 3.91 
 | 9 | -12.1547 | 0.2692 | 1.67 / 20.4 | element 5, asphere |
 | 10 | -18.7459 | 0.1845 | air | asphere |
 | 11 | 10.5842 | 0.4978 | 1.55 / 56.1 | element 6, asphere |
-| 12 | -1.7131 | 0.2741 | air | conic |
-| 13 | -3.005 | 0.3066 | 1.54 / 55.7 | element 7, conic |
-| 14 | 1.6121 | 0.2976 | air | conic |
+| 12 | -1.7131 | 0.2741 | air | asphere |
+| 13 | -3.005 | 0.3066 | 1.54 / 55.7 | element 7, asphere |
+| 14 | 1.6121 | 0.2976 | air | asphere |
 | 15 | infinity | 0.11 | 1.52 / 64.2 |  |
 | 16 | infinity | 0.5504 | air | to the image |
 

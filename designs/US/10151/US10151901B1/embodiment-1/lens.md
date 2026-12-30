@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -50,10 +50,10 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 | 8 | 5.618 | 0.715 | air | asphere |
 | 9 | -4.483 | 0.55 | 1.755 / 51.16 | element 5, asphere |
 | 10 | -1.144 | 0.03 | air | asphere |
-| 11 | 15.35 | 0.421 | 1.713 / 53.94 | element 6 |
-| 12 | 2.278 | 0.035 | air |  |
-| 13 | 1.851 | 0.26 | 1.6509 / 21.52 | element 7 |
-| 14 | 0.961 | 0.631 | air |  |
+| 11 | 15.35 | 0.421 | 1.713 / 53.94 | element 6, asphere |
+| 12 | 2.278 | 0.035 | air | asphere |
+| 13 | 1.851 | 0.26 | 1.6509 / 21.52 | element 7, asphere |
+| 14 | 0.961 | 0.631 | air | asphere |
 | 15 | infinity | 0.21 | 1.5168 / 64.17 |  |
 | 16 | infinity | 0.5 | air | to the image |
 
