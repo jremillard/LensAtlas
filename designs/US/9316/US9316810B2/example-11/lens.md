@@ -1,0 +1,94 @@
+# Folded phone telephoto lens, 4 elements, 14 mm, f/2.8
+
+- lens: US9316810B2/example-11
+- source: US9316810B2
+- example: Example 11, Tables 11A to 11E, in text.md
+- type: miniature camera lens
+- elements: 6
+- surfaces: sphere, even asphere, conic
+- materials: model glass
+- configurations: 2
+- object: finite
+- focal_length_mm: 14 to None
+- f_number: 2.8
+- half_field_deg: 13
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A flat telephoto lens by Apple for phones. A glass prism behind the first two lenses turns the light
+by 90 degrees, so that the long lens lies along the phone. It focuses down to 1 m by moving the
+sensor.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 3.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 13 degrees.
+- Image plane at the printed distance, the last thickness.
+
+| position | object distance | focal length | D1 |
+|---|---|---|---|
+| 1 | infinity | 14 | 1.2378 |
+| 2 | 1000 | not given | 1.4326 |
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 3.556 | 1.4952 | 1.544 / 56.1 | element 1, asphere |
+| 2 | infinity | 0.1209 | air |  |
+| 3 | infinity | 0 | air | stop |
+| 4 | 8.933 | 0.4773 | 1.632 / 23.3 | element 2, asphere |
+| 5 | 3.977 | 0.8067 | air | asphere |
+| 6 | infinity | 2.4 | 1.516 / 64.1 | prism |
+| 7 | infinity | 2.4 | 1.516 / 64.1 | prism, fold mirror |
+| 8 | infinity | 1.0007 | air |  |
+| 9 | -19.925 | 0.4773 | 1.544 / 56.1 | element 3, asphere |
+| 10 | 8.852 | 1.2389 | air | asphere |
+| 11 | 4.679 | 0.5946 | 1.632 / 23.3 | element 4, asphere |
+| 12 | 5.802 | 1.2507 | air | asphere |
+| 13 | infinity | 0.3 | 1.516 / 64.1 | filter |
+| 14 | infinity | D1 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -0.0199312 | 0 | 0 | 0 | 0 |
+| 4 | 0 | -2.2724E-03 | 8.19742E-05 | 0 | 0 |
+| 5 | 0 | -4.85039E-05 | 5.29461E-04 | -7.64021E-05 | 2.05357E-05 |
+| 9 | 0 | -1.43044E-02 | -5.9424E-04 | -6.49751E-05 | 0 |
+| 10 | 0 | -1.15308E-02 | -4.31319E-04 | 2.96326E-05 | 0 |
+| 11 | 0 | -5.2638E-03 | 8.40412E-05 | 0 | 0 |
+| 12 | 0 | -6.58069E-03 | 2.5487E-04 | 0 | 0 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 14 | mm | 0.056 | printed | lens table of Example 11, Tables 11A to 11E in text.md |
+| im_1 | paraxial image distance from the last surface | position 1 | 1.2378 | mm | 0.03 | printed | last thickness of the table |
+| im_2 | paraxial image distance from the last surface | position 2 | 1.4326 | mm | 0.04 | printed | last thickness of the table, near object |
+| total_length | surface 1 to the image, along the light | position 1 | 13.8 | mm | 0.01 | printed | Table 11A in text.md: TTL |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table is unfolded: the mirror at surface 7 stands straight across the light, and the signs of
+  all radii, distances and aspheric terms behind it are turned round. In the patent the mirror is
+  tilted by 45 degrees.
+- The table was read by an AI from the text of the patent and traced before it was taken.
