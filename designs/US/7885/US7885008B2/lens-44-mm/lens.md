@@ -33,7 +33,7 @@ Optische Werke GmbH, from the patent "Optical system for digital cinema projecti
 - Stop: 27.05 behind surface 14, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 

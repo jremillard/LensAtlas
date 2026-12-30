@@ -34,7 +34,7 @@ Schneider Optische Werke GmbH, from the patent "Optical system for digital cinem
 - Stop: 5 behind surface 14, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 

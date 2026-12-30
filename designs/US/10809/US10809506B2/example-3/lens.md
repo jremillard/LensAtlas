@@ -5,7 +5,7 @@
 - example: Tables 9 to 13 in text.md
 - type: projection lens with freeform mirrors
 - elements: 6
-- surfaces: sphere, even asphere, freeform XY polynomial, mirror, tilted and decentered
+- surfaces: sphere, odd asphere, freeform XY polynomial, mirror, tilted and decentered
 - materials: model glass
 - configurations: 1
 - object: finite

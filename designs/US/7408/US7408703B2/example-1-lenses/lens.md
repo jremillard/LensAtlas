@@ -38,7 +38,7 @@ system".
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 

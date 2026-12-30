@@ -5,7 +5,7 @@
 - example: Embodiment 4, tables from 22 in text.md
 - type: projection lens
 - elements: 19
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 2
 - object: finite
