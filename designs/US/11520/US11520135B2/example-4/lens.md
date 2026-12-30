@@ -89,7 +89,7 @@ cover glass at each end. The first inner image is at surface 15. An ideal thin l
 | 43 | sphere | infinity | 0.6897 | air | 1.113 | stop |
 | 44 | sphere | 6.3604 | 1.3828 | 1.75500/52.32 | 1.262 | S-YGH51 |
 | 45 | sphere | 3.2818 | 1.0767 | 1.43747/94.28 | 1.262 | S-FPL55-M |
-| 46 | conic | -6.3563 | 0.2961 | air | 1.262 | asphere |
+| 46 | even asphere | -6.3563 | 0.2961 | air | 1.262 | asphere |
 | 47 | sphere | infinity | 11.1031 | 1.58913/61.14 | 1.262 | S-BAL35 |
 | 48 | sphere | -5.7712 | 1.8875 | air | 1.262 |  |
 | 49 | sphere | infinity | 5.4943 | air | 1.682 |  |
@@ -114,7 +114,7 @@ Materials are index / Abbe number.
 | 29 | 2.071 | -1.7948E-03 | 0 |
 | 34 | 2.071 | 1.7948E-03 | 0 |
 | 40 | 2.071 | -1.7948E-03 | 0 |
-| 46 | 2.071 | 0 | 0 |
+| 46 | 2.071 | 1.7948E-03 | 0 |
 
 ## Expected results
 
