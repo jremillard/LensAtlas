@@ -25,7 +25,7 @@ whole field.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 3.5 um.
 
 ## System
 
@@ -74,3 +74,4 @@ Materials are given by their refractive index.
   The signs of the table are taken: with other signs the focal length does not fit (2.40 or 2.81
   inches).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 75.1737): the reason is given in the notes above.

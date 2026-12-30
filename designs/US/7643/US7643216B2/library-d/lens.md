@@ -91,3 +91,4 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - The printed focal length of 65.59 does not follow from the table of the patent, which gives 67.25.
 - A second AI compared the numbers with the source and corrected: meaning of the index and Abbe
   number (e line in the patent).
+- **Doubtful value** `f` (calculated 67.247): the reason is given in the notes above.

@@ -77,3 +77,5 @@ Materials are index / Abbe number.
   single wrong digit explains this; the picture stays in place in both positions, so the table is
   taken as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_2` (calculated 41.7067 and 69.2033): the reason is given in the
+  notes above.

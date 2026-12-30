@@ -23,7 +23,7 @@ lens swings to and fro and moves the picture over the detector: a scanner withou
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 10 um.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

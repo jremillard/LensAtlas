@@ -49,12 +49,12 @@ The common objective of a stereo microscope, with the object in its focal plane,
 | 7 | -334.943 | 22.7 | 1.49845 / 81.3 | 33.29 |  |
 | 8 | -65.5505 | 0.2 | air | 36.44 |  |
 | 9 | 86.5932 | 21.2 | 1.49845 / 81.3 | 37.18 |  |
-| 10 | -86.5932 | 9 | 1.74794 / 44.6 | 36.56 |  |
+| 10 | -96.5932 | 9 | 1.74794 / 44.6 | 36.56 |  |
 | 11 | -487.025 | 0.2 | air | 35.93 |  |
 | 12 | 61.77 | 10 | 1.49845 / 81.3 | 34.39 |  |
 | 13 | 156.2255 | 0.2 | air | 33.45 |  |
 | 14 | 45.6448 | 12.7 | 1.49845 / 81.3 | 30.62 |  |
-| 15 | 143.2834 | 34.01168179 | air | 28.7 | to the image |
+| 15 | 143.2834 | 33.26053 | air | 28.7 | to the image |
 | 16 | infinity |  |  | 7.19 | image |
 
 Materials with two numbers are index / Abbe number. The patent prints them for the e line (546.1 nm).
@@ -69,17 +69,12 @@ The Zemax file takes them for the d line (587.6 nm), and so do the values below.
 
 Refractive index at each wavelength, from the Zemax report of the LensLibrary.
 
-The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
-
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 50 | mm | 0.5 | printed | text |
 | wd | working distance, from surface 15 to the paraxial image |  | 33.23399 | mm | 0.133 | printed | text |
-| zemax_f | focal length, magnitude, in the image medium |  | 50.68487 | mm | 0.0507 | zemax | 7643216a.txt |
-| zemax_bf | paraxial image distance from the last surface before the image, object at infinity |  | 34.01168 | mm | 0.034 | zemax | 7643216a.txt |
-| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields and wavelengths |  | 7.18967 | mm | 0.0719 | zemax | 7643216a.txt |
 
 ## Printed but not compared
 
@@ -92,7 +87,11 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
   `prescription_files/7643216a.txt`. They were converted by a script.
 - Radii, thicknesses, glasses and aspheric terms were compared with the tables of the patent and
   agree, apart from rounding, scale and focus.
-- **Doubtful in the source:** the table gives a focal length of 50.68 and a working distance of
-  34.01, not 50 and 33.234.
+- **Corrected misprint:** the patent prints 86.5932 for the cemented surface 10, the same number as
+  for surface 9. With it the focal length is 50.68 instead of 50 and the working distance 34.01
+  instead of 33.234, and the light on the axis meets only within 0.08 mm (root mean square) at the
+  full opening of f/0.9. With 96.5932 the focal length is 49.99, the sharpest image lies 33.235 mm
+  behind the lens, and the light meets within 0.004 mm. No other change of one digit fits all three.
+  The Zemax report of the library has the values before the correction, so it is not used here.
 - A second AI compared the numbers with the source and corrected: meaning of the index and Abbe
   number (e line in the patent).

@@ -100,3 +100,5 @@ and only for them.
   that field. The patent prints F/2.88, but 1.28 / 0.45 is 2.84.
 - A second AI compared the numbers with the source and corrected: indices and Abbe numbers of all glasses;
   wavelength of the printed values; half field.
+- **Doubtful value** `f` (calculated 1.27483): the difference is 0.4 % and close to the rounding of
+  the printed 1.28.

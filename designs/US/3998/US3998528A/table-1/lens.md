@@ -25,7 +25,7 @@ by Bell & Howell. The table runs from the screen to the film.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the D line (589.3 nm), the Abbe number as printed.
 
 ## System
 

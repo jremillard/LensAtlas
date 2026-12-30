@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere, anamorphic asphere, mirror, diffractive, tilted
 - materials: index and Abbe number
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 27.715
 - half_field_deg: 24.3
 - wavelength_um: 0.58756
@@ -48,7 +48,8 @@ the eye to the display.
 
 ## System
 
-- Object at infinity. It is the eye's side: the table runs from the eye to the display.
+- Object at a distance of -1000 from surface 1. It is the eye's side: the table runs from the eye to
+  the display.
 - Stop: surface 1.
 - Entrance pupil diameter 4.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 15), (0, -15), (20, 0), (20, 15), (20, -15).
@@ -67,7 +68,7 @@ the eye to the display.
 | 6 | coordinate break |  | 0 |  |  |
 | 7 | anamorphic asphere | y: -79.38031, x: -80.18493 | -7.139325 | mirror | patent surface 4, inside the prism |
 | 8 | coordinate break |  | 0 |  |  |
-| 9 | anamorphic asphere | y: -42.27641, x: -89.13397 | 1.511909 | air | patent surface 5 |
+| 9 | anamorphic asphere | y: -42.27641, x: -89.13397 | 1.029194 | air | patent surface 5 |
 | 10 | coordinate break |  | 0 |  |  |
 | 11 | sphere | infinity | 0.25 | 1.5163 / 64.1 | patent surface 6, plate that carries the diffractive element |
 | 12 | sphere | infinity | 0 | 1001 / -3.45 | patent surface 7, diffractive element |
@@ -84,7 +85,7 @@ Materials are index / Abbe number.
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 3 | 0 | 0 | 1.469560E-06 | 5.495790E-16 | -2.584660E-14 | -7.322600E-16 | -0.147439 | 55.826649 | 0.0125 | -0.775575 |
-| 5 | 0 | 0 | -3.799500E-12 | 5.871130E-11 | -5.775260E-14 | -1.079060E-15 | -151.584065 | 1.826841 | 0.952204 | -0.242091 |
+| 5 | 0 | 0 | 3.799500E-12 | 5.871130E-11 | -5.775260E-14 | -1.079060E-15 | -151.584065 | 1.826841 | 0.952204 | -0.242091 |
 | 7 | 0 | 0 | 1.469560E-06 | 5.495790E-16 | -2.584660E-14 | -7.322600E-16 | -0.147439 | 55.826649 | 0.0125 | -0.775575 |
 | 9 | 0 | 0 | 3.627490E-08 | -1.234330E-08 | 0 | 0 | -14.544698 | 0.08867 | 0 | 0 |
 
@@ -93,8 +94,8 @@ Materials are index / Abbe number.
 | 2 | 0 | 41.448 | -21.53 | 0 | 0 | decenter first |
 | 4 | 0 | -36.737847 | 33.61 | 0 | 0 | decenter first |
 | 6 | 0 | 25.630056 | -33.61 | 0 | 0 | decenter first |
-| 8 | 0 | -12.30879 | -62.81 | 0 | 0 | decenter first |
-| 10 | 0 | -13.805193 | 40.3 | 0 | 0 | decenter first |
+| 8 | 0 | -12.30879 | -64.81 | 0 | 0 | decenter first |
+| 10 | 0 | -13.849548 | 42.3 | 0 | 0 | decenter first |
 | 14 | 0 | -5.549858 | 5.06 | 0 | 0 | decenter first |
 
 ## Expected results
@@ -112,11 +113,19 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays from the 4 mm pupil were traced through all surfaces to the display. At the middle
-  and the edges of the field they meet within 0.02 to 0.14 mm (rms diameter).
-- Focal length: the traced value is 27.07 mm for y and 28.10 mm for x. The patent does not say how
+  and the edges of the field they meet within 0.01 to 0.03 mm (rms diameter).
+- Object: the text says "The object position is a virtual image position which is -1 m away from
+  the pupil", and so does the sister patent US5790312A for its seven examples. The light that
+  enters the pupil comes together 1 m behind it. With it the picture is sharper than with an
+  object at infinity.
+- Focal length: the traced value is 27.85 mm for y and 28.09 mm for x. The patent does not say how
   it defines the focal length of a folded system without symmetry, so the tolerance is wide.
 - The prism face next to the eye is used twice, first to let the light in and then as a mirror by
   total reflection. It has a row for each pass.
 - Fields: the patent prints the full angles 40 and 30 degrees.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Two misprints: the patent has AR of its surface 3 as -0.37995 x 10^-11 and the angle of its
+  surface 5 as 84.34 degrees. The sister patent US5790312A prints +0.37995 x 10^-11 and 86.34
+  degrees. With these two values the light is sharper and the middle of the picture falls on the
+  middle of the display (0.002 mm instead of 0.1 mm), so they are used here.

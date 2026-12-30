@@ -89,3 +89,6 @@ Materials with two numbers are index / Abbe number at the e line (546.1 nm).
   on them.
 - A second AI compared the numbers with the source and corrected: a missing remark
   that the field is not from the patent. The table and the other numbers agree.
+- **Doubtful values** `f_y`, `f_x` (calculated 98.628 and 48.0721): both directions come out 0.5 %
+  shorter than printed. Thicknesses with one decimal and indices with three explain most of it, and
+  no single changed digit explains it convincingly.

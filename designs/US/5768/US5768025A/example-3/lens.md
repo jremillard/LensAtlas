@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere, anamorphic asphere, mirror, diffractive, tilted
 - materials: index and Abbe number
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 27.286
 - half_field_deg: 24.3
 - wavelength_um: 0.58756
@@ -48,7 +48,8 @@ the eye to the display.
 
 ## System
 
-- Object at infinity. It is the eye's side: the table runs from the eye to the display.
+- Object at a distance of -1000 from surface 1. It is the eye's side: the table runs from the eye to
+  the display.
 - Stop: surface 1.
 - Entrance pupil diameter 4.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 15), (0, -15), (20, 0), (20, 15), (20, -15).
@@ -112,7 +113,11 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays from the 4 mm pupil were traced through all surfaces to the display. At the middle
-  and the edges of the field they meet within 0.03 to 0.05 mm (rms diameter).
+  and the edges of the field they meet within 0.02 to 0.05 mm (rms diameter).
+- Object: the text says "The object position is a virtual image position which is -1 m away from
+  the pupil", and so does the sister patent US5790312A for its seven examples. The light that
+  enters the pupil comes together 1 m behind it. With it the picture is sharper than with an
+  object at infinity.
 - Focal length: the traced value is 27.99 mm for y and 28.06 mm for x. The patent does not say how
   it defines the focal length of a folded system without symmetry, so the tolerance is wide.
 - Surface 4 of the patent: it prints A and B with x 10^9 and x 10^11. The minus signs of the

@@ -90,3 +90,6 @@ Materials are index / Abbe number.
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
 - Example 9 of the patent is the same lens with a longer long end.
+- **Doubtful value** `bf_3` (calculated 63.0302): the image distance at the long end hangs on
+  indices with four decimals and radii with two. Their rounding explains the difference of 0.3 mm;
+  the focal lengths agree.

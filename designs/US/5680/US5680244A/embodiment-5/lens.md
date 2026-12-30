@@ -1,38 +1,37 @@
-# Laser scanning lens, 3 elements, -500 mm
+# Laser scanning lens, 3 elements, 333 mm line
 
 - lens: US5680244A/embodiment-5
 - source: US5680244A
-- example: Embodiment 5, in text.md
+- example: Fifth embodiment, table 5
 - type: laser scanning lens
 - elements: 3
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: -500
-- f_number: not given
 - half_field_deg: 23
 - wavelength_um: 0.78
-- reading: program
+- reading: AI
 
 ## Description
 
-A laser scanning lens by Minolta Co., Ltd. from the patent "Scanning optical system". It has 3
-elements and 2 aspheric surfaces. The focal length is -500 mm, with a half field of 23 degrees.
+A scanning lens for a laser printer, by Minolta. The beam already runs together when it meets the
+mirror, so the lens has almost no power of its own or even a negative one, and the printer can be
+shorter. The lens keeps the line sharp and the spot moving at even speed.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.78 um.
+- Refractive index is at 780 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at a distance of -176 from surface 1.
-- Stop: 24 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 24 in front of surface 1.
+- F-number: not given in the lens table. No expected value depends on it. Use F/50 for drawings.
 - Half field: 23 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -45,7 +44,9 @@ elements and 2 aspheric surfaces. The focal length is -500 mm, with a half field
 | 3 | 243.954 | 10 | 1.51118 | element 2 |
 | 4 | 121.323 | 40 | air |  |
 | 5 | 127.693 | 24 | 1.78571 | element 3 |
-| 6 | 485.215 | 401.358 | air | asphere, to the image |
+| 6 | 485.215 | 401.358 | air | asphere |
+
+Materials are given by their refractive index.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
@@ -56,18 +57,21 @@ elements and 2 aspheric surfaces. The focal length is -500 mm, with a half field
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | -500 | mm | 2 | printed | lens table of Embodiment 5 in text.md |
-| bf | paraxial image distance from the last surface |  | 401.358 | mm | 1.6 | printed | Table 5 in text.md, LB |
+| f | focal length |  | -500 | mm | 2 | printed | table 5 |
+| bf | distance from the last surface to the image |  | 401.358 | mm | 0.8 | printed | table 5 |
+| h | height of the chief ray on the drum | mirror 24 mm in front of surface 1, beam at 23 deg | 166.727 | mm | 1.000362 | printed | table 5 |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- A traced ray at the largest deflection angle, 23 degrees, meets the image plane at a height of
-  166.727, as printed.
-- The light arrives as a converging beam: it would come to a point S1 = 200 behind the deflection
-  surface, which is 24 in front of surface 1. The object distance is therefore negative.
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+- The light that falls on the mirror is not parallel: it would come together 200 mm behind the
+  mirror. So the object distance is -176 mm, on the image side of surface 1.
+- Check over the scan up to 23 degrees: along the scan line the focus stays within 1.6 mm of the
+  drum. The height at 23 degrees is 166.73 mm; the patent gives 166.727. At smaller angles the
+  height is up to 7 % more than k times the angle: this comes from the radii and distances alone.
+- The stop is the turning mirror. The light goes straight on here, and the scan angle is the field
+  angle.
+- The table was read by an AI from the text of the patent and traced before it was taken.

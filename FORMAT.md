@@ -209,6 +209,17 @@ keep all printed digits.
   table has the columns `gradient`, `wavelength (um)`, `N0`, `N1`, `N2` and so on, with one row per wavelength.
   n(r) = N0 + N1 r² + N2 r⁴ + …, with r the distance from the axis. A stop inside such a lens splits it into two
   surfaces with the same gradient.
+- **Gradient index along the axis**: if the index changes with z, alone or together with r, the table has the columns
+  `gradient`, `wavelength (um)`, `term` and `value`, with one row per term. The term `N20` is the coefficient of
+  r² z⁰, `N01` the one of r⁰ z¹: n(r, z) = sum of N_ij r^i z^j. N00 is the index at r = 0, z = 0. z is measured from
+  the vertex of the surface where the glass begins, positive to the right. A power above 9 needs a comma: `N10,0`.
+  A term that is missing is 0. A gradient that only changes with r keeps the table above.
+- **Spherical gradient index**: the index is the same on spheres around one point of the axis. The table has the
+  columns `gradient`, `wavelength (um)`, `center`, `N0`, `N1`, `N2` and so on. `center` is the z of that point, measured
+  like z above. n(s) = N0 + N1 s + N2 s² + …, where s is how far the sphere through the point lies from the vertex
+  along the axis: s = z on the axis, and s = center − d for a center to the right, s = center + d for one to the left (center is negative there),
+  with d the distance from the center. If the patent counts from the center instead, the columns are `D0`, `D1`,
+  `D2` and so on: n(d) = D0 + D1 d + D2 d² + ….
 - **XY polynomials and Zernike terms**: one row for each term and one column for each surface: `term`, `surface 13`,
   `surface 14`. The first rows are `K` and, if there is one, `r_norm`. The terms are `x^2 y^1` or, for Zernike, `Z5`.
   Zernike tables also have a row `order` with `noll`, `fringe` or `codev` (the numbering of the program Code V), because the numbering differs. An empty cell means that

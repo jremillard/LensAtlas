@@ -71,3 +71,5 @@ The number in the material column is the index of fused silica at 266 nm, as pri
 - The space behind surface 4 changes with the magnification. The text says that the four rear lenses
   move by 160 mm and the detector by 777 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- There is a picture of the object inside the lens, so the traced focal length is negative, -153.2
+  mm. The patent prints its size.

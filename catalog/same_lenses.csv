@@ -710,3 +710,35 @@ US/6246/US6246529B1/embodiment-5,US/6327/US6327098B1/embodiment-5,air spaces dif
 US/5721/US5721986A/table-1,US/5751/US5751498A/embodiment-3,nearly all numbers are the same,left out
 US/5748/US5748384A/embodiment-1,US/5786/US5786942A/embodiment-1,nearly all numbers are the same,left out
 US/12771/US12771918B2/lens-table-8,US/12771/US12771918B2/lens-table-7,the same lens printed for 85 degrees Celsius,left out
+US/7095/US7095563B2/example-1,US/7095/US7095563B2/example-2,the radii in the other direction (x) differ,kept
+US/7095/US7095563B2/example-1,US/7095/US7095563B2/example-3,the radii in the other direction (x) differ,kept
+US/7095/US7095563B2/example-2,US/7095/US7095563B2/example-3,the radii in the other direction (x) differ,kept
+US/5359/US5359456A/embodiment-1,US/5359/US5359456A/embodiment-2,the gradient of the first glass differs at the F and C lines,kept
+US/5182/US5182592A/table-1,US/5155/US5155517A/example-1,,left out
+US/5182/US5182592A/table-4,US/5155/US5155517A/example-2,,left out
+US/4650/US4650292A/example-4,US/4650/US4650292A/example-5,free-form terms differ,kept
+US/4650/US4650292A/example-4,US/4650/US4650292A/example-6,free-form terms differ,kept
+US/4650/US4650292A/example-5,US/4650/US4650292A/example-6,free-form terms differ,kept
+US/5640/US5640632A/figure-1,US/5640/US5640632A/figure-11,air spaces differ,kept
+US/6044/US6044229A/embodiment-1,US/6044/US6044229A/embodiment-3,air spaces differ; no filter,kept
+US/4525/US4525036A/example-1,US/4820/US4820028A/position-a,another lens with an elastic part,kept
+US/4525/US4525036A/example-1,US/4820/US4820028A/position-b,another lens with an elastic part,kept
+US/4525/US4525036A/example-1,US/4820/US4820028A/position-c,another lens with an elastic part,kept
+US/4303/US4303315A/table-i,US/4182/US4182549A/table-i,"index of one glass 1.617 for 1.618, a minus sign lost",left out
+US/4303/US4303315A/table-ii,US/4182/US4182549A/table-ii,a minus sign lost,left out
+US/4298/US4298251A/table,US/4230/US4230397A/table,"same glass, spaces for a distant object and not for 1524 mm",kept
+US/4240/US4240699A/example-2,US/4094/US4094586A/example-2,only the F-number is added,left out
+US/4284/US4284331A/embodiment-1,US/4099/US4099845A/embodiment,same glass with other air spaces and zoom positions,kept
+US/4506/US4506970A/example-2,US/4105/US4105291A/embodiment-1,same zoom part with another diaphragm and rounded values,kept
+US/4336/US4336983A/example-2,US/4278/US4278331A/table,same lens with four zoom positions instead of two and more digits,kept
+US/5142/US5142410A/embodiment-37,US/5142/US5142410A/embodiment-36,the relay lens is turned round,kept
+US/5278/US5278697A/embodiment-6,US/5278/US5278697A/embodiment-3,same glass with other air spaces at the ends of the range,kept
+US/6166/US6166862A/embodiment-1,US/5973/US5973849A/embodiment-1,aspheric terms differ,kept
+US/6529/US6529334B2/example-1,US/6384/US6384984B1/example-1,other spaces at magnification 0.6,kept
+US/4256/US4256371A/table,US/3972/US3972591A/example-1,one glass and the image distance differ,kept
+US/5359/US5359456A/embodiment-2,US/5359/US5359456A/embodiment-1,same lens with other gradients at two wavelengths,kept
+US/4099/US4099849A/table-i,US/3975/US3975090A/table-1,same table,left out
+US/3937/US3937562A/table-1,US/3989/US3989349A/table-1,same table,left out
+US/4110/US4110005A/table-a,US/4050/US4050788A/table-a,same table,left out
+US/4078/US4078857A/first-table,US/4110/US4110005A/table-b-objective,same table,left out
+US/3992/US3992083A/example-1,US/4033/US4033674A/example-1,same lens,left out

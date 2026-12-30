@@ -1,0 +1,96 @@
+# Copying lens system
+
+Text of US4285579A as published by the US patent office. It is included for reference and is not covered by
+the MIT license of this repository. The office's text can have reading errors in its numbers. The PDF
+is the original: see [source.md](source.md).
+
+## Abstract
+
+A copying lens system having four lenses disposed symmetrically about a diaphragm is characterized in that it has an F-number of 5 to 6, has a half angle of view of 15.degree. to 18.degree. and is good in spherical aberration, field curvature and astigmatic difference.
+
+## Background and drawings
+
+(1) BACKGROUND OF THE INVENTION
+(2) 1. Field of the Invention
+(3) This invention relates to a copying lens system suited for copying at a magnification in the vicinity of one-to-one magnification.
+(4) 2. Description of the Prior Art
+(5) Heretofore, a lens system used for copying has usually comprised six to eight lenses disposed symmetrically about a diaphragm with the brightness and aberrations thereof taken into account. In the copying lens system of such construction, if the number of lenses forming the lens system is reduced to reduce the cost thereof and make the system compact, the brightness and aberrations are remarkably deteriorated. For example, if the lens system is formed by four lenses, F-number in such lens system comprising lenses disposed symmetrically about a diaphragm exceeds 9 as known in DAS No. 11 63 045, and the spherical aberration, etc. become greater.
+(6) German Patent No. 346029 (published on Dec. 23, 1921) discloses a four-lens lens system having an F-number of 4.5, but the present invention provides a copying lens system in which aberrations are further improved.
+(7) SUMMARY OF THE INVENTION
+(8) It is the object of the present invention to provide a compact copying lens system which comprises four lenses disposed symmetrically about a diaphragm and in which F-number is 5 to 6, the half angle of view is 15.degree. to 18.degree. and spherical aberration, field curvature and astigmatic difference are reduced.
+(9) Such object is achieved by disposing a first biconvex positive lens, a first biconcave negative lens, a diaphragm, a second biconcave negative lens and a second biconvex positive lens in the named order from the object side and by causing these lenses to satisfy the following conditions:
+(10) 0.298F&lt;f.sub.1 &lt;0.378F                                     (1)
+(11) -0.41F&lt;f.sub.2 &lt;-0.312F                                    (2)
+(12) 1.54 &lt;r.sub.2 /r.sub.3 &lt;2.38                               (3)
+(13) 0.064&lt;N.sub.1 -N.sub.2 &lt;0.146                              (4)
+(14) where
+(15) F: the focal length of the entire lens system
+(16) f.sub.1 : the focal length of the first and second biconvex positive lenses
+(17) f.sub.2 : the focal length of the first and second biconcave negative lenses
+(18) r.sub.2 /r.sub.3 : the ratio of curvature radii of the adjacent surfaces of the biconvex positive lens and the biconcave negative lens
+(19) N.sub.1 -N.sub.2 : difference between the refractive index of the biconvex positive lens and the refractive index of the biconcave negative lens.
+(20) The invention will become fully apparent from the following detailed description thereof taken in conjunction with the accompanying drawings.
+
+## Description
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+FIG. 1 is a cross-sectional view of the copying lens system according to the present invention.
+FIGS. 2 and 3 show the aberrations in embodiments of the copying lens system according to the present invention.
+(1) DESCRIPTION OF THE PREFERRED EMBODIMENTS
+(2) As shown in FIG. 1, the lens system of the present invention comprises four lenses, of which biconvex positive lenses I and I' are equal lenses and biconcave negative lenses II and II' are equal lenses. These lenses are disposed symmetrically about a diaphragm A and satisfy the following conditions:
+(3) 0.298F&lt;f.sub.1 &lt;0.378F                                     (1)
+(4) -0.41F &lt;f.sub.2 &lt;-0.312F                                   (2)
+(5) 1.54&lt;r.sub.2 /r.sub.3 &lt;2.38                                (3)
+(6) 0.064&lt;N.sub.1 -N.sub.2 &lt;0.146                              (4)
+(7) where
+(8) F: the focal length of the entire lens system
+(9) f.sub.1 : the focal length of the first and second biconvex positive lenses
+(10) f.sub.2 : the focal length of the first and second biconcave negative lenses
+(11) r.sub.2 /r.sub.3 : the ratio of curvature radii of the adjacent surfaces of the biconvex positive lens and the biconcave negative lens
+(12) N.sub.1 -N.sub.2 : difference between the refractive index of the biconvex positive lens and the refractive index of the biconcave negative lens
+(13) If the lower limit of condition (1) or the upper limit of condition (2) is exceeded, the spherical aberration will be over-corrected and it will become difficult to provide a great aperture and moreover, the meridional ring zone image plane will be under-corrected.
+(14) If the upper limit of condition (1) or the lower limit of condition (2) is exceeded, it will be advantageous for providing a great aperture but the meridional ring zone image plane will be over-corrected and the astigmatic difference will be great, thus making it difficult to provide a wide angle of view.
+(15) The lower limit of condition (3) is a condition for keeping the astigmatism well and if this lower limit is exceeded, the astigmatism will be over-corrected. On the other hand, if the upper limit of condition (3) is exceeded, the meridional ring zone image plane will be over corrected and the astigmatic difference will become great.
+(16) If the lower limit of condition (4) is exceeded, the spherical aberration will be over-corrected and the meridional ring zone image plane will be over-corrected and the astigmatic difference will become great. On the other hand, if the upper limit of condition (4) is exceeded, the meridional ring zone image plane will be under-corrected.
+(17) The data of embodiments of the lens system according to the present invention when the focal length F of the entire system is F=1 will be shown later. The biconvex positive lenses I and I' are equal lenses and the biconcave negative lenses II and II' are equal lenses, and these lenses are disposed symmetrically about the diaphragm A. Here, r.sub.i is the curvature radius of the ith lens surface as counted from the object side, di is the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i is the refractive index of the ith lens, and .nu..sub.i is the dispersion value of the ith lens.
+(18) The F-number of the lens systems of embodiments 1 to 8 is 5, and the half angle of view thereof is 15.degree. to 18.degree..
+(19) FIG. 2 shows the aberrations when the focal length of the entire system of embodiment 1 (half angle of view 15.degree.) is F=280 mm, and FIG. 3 shows the aberrations when the focal length of the entire system of embodiment 2 (half angle of view 18.degree.) is F=204 mm. As shown in FIGS. 2 and 3, in the lens system of the present invention comprising four lenses, the spherical aberration and field curvature are well corrected. The astigmatic difference is also well corrected.
+(20) ______________________________________  Embodiment 1:  r.sub.1 = -r.sub.8 = 0.31691  d.sub.1 = d.sub.7 = 0.0544  r.sub.2 = -r.sub.7 = -0.96330  d.sub.2 = d.sub.6 = 0.0208  r.sub.3 = -r.sub.6 = -0.46932  d.sub.3 = d.sub.5 = 0.0134  r.sub.4 = -r.sub.5 = 0.41820  d.sub.4 = 0.0276  N.sub.1 = N.sub.4 = 1.6935  .nu..sub.1 = .nu..sub.4 = 53.2  f.sub.1 = 0.350  f.sub.2 = -0.378  N.sub.2 = N.sub.3 = 1.58144  .nu..sub.2 = .nu..sub.3 = 40.7  r.sub.2 /r.sub.3 = 2.053  N.sub.1 -N.sub.2 = 0.112  Embodiment 2:  r.sub.1 = -r.sub.8 = 0.33348  d.sub.1 = d.sub.7 = 0.0570  r.sub.2 = -r.sub.7 = -0.94949  d.sub.2 = d.sub.6 = 0.0195  r.sub.3 = -r.sub.6 = -0.48473  d.sub.3 = d.sub.5 = 0.0147  r.sub.4 = -r.sub.5 = 0.44655  d.sub.4 = 0.0339  N.sub.1 = N.sub.4 = 1.6935  .nu..sub.1 = .nu..sub.4 = 53.2  f.sub.1 = 0.363  f.sub.2 = -0.397  N.sub.2 = N.sub.3 = 1.58144  .nu..sub.2 = .nu..sub.3 = 40.7  r.sub.2 /r.sub.3 = 1.959  N.sub.1 -N.sub.2 = 0.112  Embodiment 3:  r.sub.1 = -r.sub.8 = 0.34435  d.sub.1 = d.sub.7 = 0.0550  r.sub.2 = -r.sub.7 = -1.07109  d.sub.2 = d.sub.6 = 0.0181  r.sub.3 = -r.sub.6 = -0.52128  d.sub.3 = d.sub.5 = 0.0260  r.sub.4 = -r.sub.5 = 0.42581  d.sub.4 = 0.0183  N.sub.1 = N.sub.4 = 1.726  .nu..sub.1 = .nu..sub.4 = 53.5  f.sub.1 = 0.365  f.sub.2 = -0.399  N.sub.2 = N.sub.3 = 1.58144  .nu..sub.2 = .nu..sub.3 = 40.7  r.sub.2 /r.sub.3 = 2.055  N.sub.1 -N.sub.2 = 0.145  Embodiment 4:  r.sub.1 = -r.sub.8 = 0.29039  d.sub.1 = d.sub.7 = 0.0544  r.sub.2 = -r.sub.7 = -0.76262  d.sub.2 = d.sub.6 = 0.0233  r.sub.3 = -r.sub.6 = -0.40310  d.sub.3 = d.sub.5 = 0.0051  r.sub.4 = -r.sub.5 = 0.41535  d.sub.4 = 0.0377  N.sub.1 = N.sub.4 = 1.6485  .nu..sub.1 = .nu..sub.4 = 53.  f.sub.1 = 0.331  f.sub.2 = -0.351  N.sub.2 = N.sub.3 = 1.58144  .nu..sub.2 = .nu..sub.3 = 40.7  r.sub.2 /r.sub.3 = 1.892  N.sub.1 -N.sub.2 = 0.067  Embodiment 5:  r.sub.1 = -r.sub.8 = 0.29321  d.sub.1 = d.sub.7 = 0.0414  r.sub.2 = -r.sub.7 = -1.03458  d.sub.2 = d.sub.6 = 0.0176  r.sub.3 = -r.sub.6 = -0.47557  d.sub.3 = d.sub.5 = 0.0107  r.sub.4 = -r.sub. 5 = 0.36869  d.sub.4 = 0.0285  N.sub.1 = N.sub.4 = 1.691  .nu..sub.1 = .nu..sub.4 = 54.8  f.sub.1 = 0.335  f.sub.2 = -0.364  N.sub.2 = N.sub.3 = 1.56732  .nu..sub.2 = .nu..sub.3 = 42.8  r.sub.2 /r.sub.3 = 2.175  N.sub.1 -N.sub.2 = 0.124  Embodiment 6:  r.sub.1 = -r.sub.8 = 0.33271  d.sub.1 = d.sub.7 = 0.0548  r.sub.2 = -r.sub.7 = -1.10922  d.sub.2 = d.sub.6 = 0.0317  r.sub.3 = -r.sub.6 = -0.46931  d.sub.3 = d.sub.5 = 0.0075  r.sub.4 = -r.sub.5 = 0.50650  d.sub.4 = 0.0398  N.sub.1 = N.sub.4 = 1.6935  .nu..sub.1 = .nu..sub.4 = 53.2  f.sub.1 = 0.375  f.sub.2 = -0.408  N.sub.2 = N.sub.3 = 1.59551  .nu..sub.2 = .nu..sub.3 = 39.2  r.sub.2 /r.sub.3 = 2.364  N.sub.1 -N.sub.2 = 0.098  Embodiment 7:  r.sub.1 = -r.sub.8 = 0.30394  d.sub.1 = d.sub.7 = 0.0555  r.sub.2 = -r.sub.7 = -0.69051  d.sub.2 = d.sub.6 = 0.0132  r.sub.3 = -r.sub.6 = -0.44054  d.sub.3 = d.sub.5 = 0.0169  r.sub.4 = -r.sub.5 = 0.37475  d.sub.4 = 0.0318  N.sub.1 = N.sub.4 = 1.72  .nu..sub.1 = .nu..sub.4 = 43.7  f.sub.1 = 0.300  f.sub.2 = -0.314  N.sub.2 = N.sub.3 = 1.6398  .nu..sub.2 = .nu..sub.3 = 34.5  r.sub.2 /r.sub.3 = 1.567  N.sub.1 -N.sub.2 = 0.080  Embodiment 8:  r.sub.1 = -r.sub.8 = 0.31041  d.sub.1 = d.sub.7 = 0.0587  r.sub.2 = -r.sub.7 = -0.85931  d.sub.2 = d.sub.6 = 0.0123  r.sub.3 = -r.sub.6 = -0.49107  d.sub.3 = d.sub.5 = 0.0105  r.sub.4 = -r.sub.5 = 0.37531  d.sub.4 = 0.0303  N.sub.1 = N.sub.4 = 1.744  .nu..sub.1 = .nu..sub.4 = 44.7  f.sub.1 = 0.313  f.sub.2 = -0.333  N.sub.2 = N.sub.3 = 1.63636  .nu..sub.2 = .nu..sub.3 = 35.4  r.sub.2 /r.sub.3 = 1.750  N.sub.1 -N.sub.2 = 0.108  ______________________________________
+
+## Claims
+
+1. A copying lens system comprising, in succession from the object side, a first biconvex positive lens, a first biconcave negative lens, a diaphragm, a second biconcave negative lens identical to said first biconcave negative lens, and a second biconvex positive lens identical to said first biconvex positive lens, said system satisfying the following conditions:
+0.298F &lt;f.sub.1 &lt;0.378F
+-0.41F &lt;f.sub.2 &lt;-0.312F
+1.54&lt;r.sub.2 /r.sub.3 &lt;2.38
+0.064&lt;N.sub.1 -N.sub.2 &lt;0.146
+where
+F: the focal length of the entire lens system
+f.sub.1 : the focal length of the first and second biconvex positive lenses
+f.sub.2 : the focal length of the first and second biconcave negative lenses
+r.sub.2 /r.sub.3 : the ratio of curvature radii of the adjacent surfaces of the biconvex positive lens and the biconcave negative lens
+N.sub.1 -N.sub.2 : difference between the refractive index of the biconvex positive lens and the refractive index of the biconcave negative lens
+2. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.31691 d.sub.1 = d.sub.7 = 0.0544 r.sub.2 = -r.sub.7 = -0.96330 d.sub.2 = d.sub.6 = 0.0208 r.sub.3 = -r.sub.6 = -0.46932 d.sub.3 = d.sub.5 = 0.0134 r.sub.4 = -r.sub.5 = 0.41820 d.sub.4 = 0.0276 N.sub.1 = N.sub.4 = 1.6935 .nu..sub.1 = .nu..sub.4 = 53.2 f.sub.1 = 0.350 f.sub.2 = -0.378 N.sub.2 = N.sub.3 = 1.58144 .nu..sub.2 = .nu..sub.3 = 40.7 r.sub. 2 /r.sub.3 = 2.053 N.sub.1 - N.sub.2 = 0.112 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+3. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.33348 d.sub.1 = d.sub.7 = 0.0570 r.sub.2 = -r.sub.7 = -0.94949 d.sub.2 = d.sub.6 = 0.0195 r.sub.3 = -r.sub.6 = -0.48473 d.sub.3 = d.sub.5 = 0.0147 r.sub.4 = -r.sub.5 = 0.44655 d.sub.4 = 0.0339 N.sub.1 = N.sub.4 = 1.6935 .nu..sub.1 = .nu..sub.4 = 53.2 f.sub.1 = 0.363 f.sub.2 = -0.397 N.sub.2 = N.sub.3 = 1.58144 .nu..sub.2 = .nu..sub.3 = 40.7 r.sub.2 /r.sub.3 = 1.959 N.sub.1 -N.sub.2 = 0.112 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+4. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.34435 d.sub.1 = d.sub.7 = 0.0550 r.sub.2 = -r.sub.7 = -1.07109 d.sub.2 = d.sub.6 = 0.0181 r.sub.3 = -r.sub.6 = -0.52128 d.sub.3 = d.sub.5 = 0.0260 r.sub.4 = -r.sub.5 = 0.42581 d.sub.4 = 0.0183 N.sub.1 = N.sub.4 = 1.726 .nu..sub.1 = .nu..sub.4 = 53.5 f.sub.1 = 0.365 f.sub.2 = -0.399 N.sub.2 = N.sub.3 = 1.58144 .nu..sub.2 = .nu..sub.3 = 40.7 r.sub. 2 /r.sub.3 = 2.055 N.sub.1  -N.sub.2 = 0.145 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+5. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.29039 d.sub.1 = d.sub.7 = 0.0544 r.sub.2 = -r.sub.7 = -0.76262 d.sub.2 = d.sub.6 = 0.0233 r.sub.3 = -r.sub.6 = -0.40310 d.sub.3 = d.sub.5 = 0.0051 r.sub.4 = -r.sub.5 = 0.41535 d.sub.4 = 0.0377 N.sub.1 = N.sub.4 = 1.6485 .nu..sub.1 = .nu..sub.4 = 53. f.sub.1 = 0.331 f.sub.2 = -0.351 N.sub.2 = N.sub.3 = 1.58144 .nu..sub.2 = .nu..sub.3 = 40.7 r.sub.2 /r.sub.3 = 1.892 N.sub.1 -N.sub.2 = 0.067 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+6. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.29321 d.sub.1 = d.sub.7 = 0.0414 r.sub.2 = -r.sub.7 = -1.03458 d.sub.2 = d.sub.6 = 0.0176 r.sub.3 = -r.sub.6 = -0.47557 d.sub.3 = d.sub.5 = 0.0107 r.sub.4 = -r.sub.5 = 0.36869 d.sub.4 = 0.0285 N.sub.1 = N.sub.4 = 1.691 .nu..sub.1 = .nu..sub.4 = 54.8 f.sub.1 = 0.335 f.sub.2 = -0.364 N.sub.2 = N.sub.3 = 1.56732 .nu..sub.2 = .nu..sub.3 = 42.8 r.sub.2 /r.sub.3 = 2.175 N.sub.1 -N.sub.2 = 0.124 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+7. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.33271 d.sub.1 = d.sub.7 = 0.0548 r.sub.2 = -r.sub.7 = -1.10922 d.sub.2 = d.sub.6 = 0.0317 r.sub.3 = -r.sub.6 = -0.46931 d.sub.3 = d.sub.5 = 0.0075 r.sub.4 = -r.sub.5 = 0.50650 d.sub.4 = 0.0398 N.sub.1 = N.sub.4 = 1.6935 .nu..sub.1 = .nu..sub.4 = 53.2 f.sub.1 = 0.375 f.sub.2 = -0.408 N.sub.2 = N.sub.3 = 1.59551 .nu..sub.2 = .nu..sub.3 = 39.2 r.sub. 2 /r.sub.3 = 2.364 N.sub.1 -N.sub.2 = 0.098 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+8. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.30394 d.sub.1 = d.sub.7 = 0.0555 r.sub.2 = -r.sub.7 = -0.69051 d.sub.2 = d.sub.6 = 0.0132 r.sub.3 = -r.sub.6 = -0.44054 d.sub.3 = d.sub.5 = 0.0169 r.sub.4 = -r.sub.5 = 0.37475 d.sub.4 = 0.0318 N.sub.1 = N.sub.4 = 1.72 .nu..sub.1 = .nu..sub.4 = 43.7 f.sub.1 = 0.300 f.sub.2 = -0.314 N.sub.2 = N.sub.3 = 1.6398 .nu..sub.2 = .nu..sub.3 = 34.5 r.sub.2 /r.sub.3 = 1.567 N.sub.1 -N.sub.2 = 0.080 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.
+9. A copying lens system according to claim 1, satisfying the following data:
+______________________________________ r.sub.1 = -r.sub.8 = 0.31041 d.sub.1 = d.sub.7 = 0.0587 r.sub.2 = -r.sub.7 = -0.85931 d.sub.2 = d.sub.6 = 0.0123 r.sub.3 = -r.sub.6 = -0.49107 d.sub.3 = d.sub.5 = 0.0105 r.sub.4 = -r.sub.5 = 0.37531 d.sub.4 = 0.0303 N.sub.1 = N.sub.4 = 1.744 .nu..sub.1 = .nu..sub.4 = 44.7 f.sub.1 = 0.313 f.sub.2 = -0.333 N.sub.2 = N.sub.3 = 1.63636 .nu..sub.2 = .nu..sub.3 = 35.4 r.sub.2 /r.sub.3 = 1.750 N.sub.1 -N.sub.2 = 0.108 ______________________________________
+where r.sub.i represents the curvature radius of the ith lens surface as counted from the object side, d.sub.i represents the axial thickness or the axial air space between the ith lens surface and the i+1th lens surface, N.sub.i represents the refractive index of the ith lens, and .nu..sub.i represents the dispersion value of the ith lens.

@@ -101,3 +101,7 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
   position. Its Table 21 prints 58.2 deg for the full field at position 1, its text 59.2.
 - A second AI compared the numbers with the source and corrected: F-number of position 2 is 2.74
   (FIG. 6), not 2.75.
+- **Doubtful values** `f_1`, `f_3` (calculated 19.9547 and 25.8444): the table gives focal lengths
+  about 1 % longer than printed. It is right all the same: for the printed screen distance of 2000
+  mm the image stays in place within 0.004 mm at all three positions, and the printed ratios of the
+  groups fit.
