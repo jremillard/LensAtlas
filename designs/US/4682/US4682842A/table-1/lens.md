@@ -4,7 +4,7 @@
 - source: US4682842A
 - example: Table I, in text.md
 - type: laser scanning system
-- elements: 4 mirrors (the polygon counts twice)
+- elements: 0
 - surfaces: conic, mirror, tilted and decentered
 - materials: mirrors
 - configurations: 6
