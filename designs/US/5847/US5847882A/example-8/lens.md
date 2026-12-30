@@ -33,15 +33,16 @@ and one aspheric surface. The focal length is 1 to 19.89 mm at f/1.65 to 3.69, w
 
 - Object at infinity.
 - Stop: surface 13.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d18 | d21 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.65 | 31.05 | 0.22 | 6.68 | 0.52 | 2.87 | 1.097117 |
-| 2 | 8.01 | not given | not given | 5.2 | 1.7 | 2.39 | 1 | 1.066567 |
-| 3 | 19.89 | 3.69 | 1.75 | 6.61 | 0.29 | 0.52 | 2.87 | 0.952038 |
+| 1 | 1 | 1.65 | 31.05 | 0.22 | 6.68 | 0.52 | 2.87 | 1.097461 |
+| 2 | 8.01 | not given | not given | 5.2 | 1.7 | 2.39 | 1 | 1.088797 |
+| 3 | 19.89 | 3.69 | 1.75 | 6.61 | 0.29 | 0.52 | 2.87 | 1.0933 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 14.031 | 0.29 | 1.846659 / 23.8 | element 1 |
 | 2 | 7.255 | 0.17 | air |  |
-| 3 | 10.215 | 0.71 | 1.603112 / 60.7 | element 2 |
+| 3 | 10.275 | 0.71 | 1.603112 / 60.7 | element 2 |
 | 4 | -73.155 | 0.05 | air |  |
 | 5 | 5.592 | 0.91 | 1.603112 / 60.7 | element 3 |
 | 6 | 56.632 | d6 | air |  |
@@ -102,7 +103,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 20 is printed as -20.86 and taken as -2.086. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length and the
-  sharpest picture.
+- Misprints corrected: the radius of surface 20 is printed as -20.86 and taken as -2.086, the radius
+  of surface 3 is printed as 10.215 and taken as 10.275. The first change gives the short focal
+  length. With the second one the other two printed focal lengths follow too, and the image stays in
+  the same place in all three positions (1.09 to 1.10 behind the last surface). The second change is
+  likely, not proven: 54.632 for the radius of surface 6 would do nearly as well.

@@ -71,3 +71,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   and the sharpest picture.
+- Stop: the text puts it between surfaces 6 and 7 (between the two groups), but does not print the
+  distance.

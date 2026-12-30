@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - Misprint corrected: the radius of surface 2 is printed as 88.945 and taken as 84.945. With this
   change the printed focal lengths follow, and the printed image distances of the three positions
   too (42.3778, 67.7948 and 105.7953).
+- Stop: the text puts it in front of surface 14, as the first part of the fourth lens group, but
+  does not print the distance.

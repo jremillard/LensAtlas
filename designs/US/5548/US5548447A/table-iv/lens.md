@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 4
-- half_field_deg: 1
+- half_field_deg: 29.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Fuji Photo Optical Co., Ltd. from the patent "Photographic lens system". It has
-7 elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 1
-degrees.
+7 elements with spherical surfaces only. The focal length is 100 mm at f/4, with a half field of 29.6 degrees.
 
 ## Conventions
 
@@ -32,7 +31,7 @@ degrees.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.0 degrees.
+- Half field: 29.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -75,3 +74,4 @@ Materials are index / Abbe number.
   not follow from the table. A program tried every single wrong digit, lost sign and shifted decimal
   point and pairs of them. This is the change that gives the printed focal length and the sharpest
   picture.
+- Stop: the text puts it between the front and the rear lens group, but does not print the distance.

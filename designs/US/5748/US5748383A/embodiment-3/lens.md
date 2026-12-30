@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 30.9 to 60.52 mm, f/4.24 to 6.54
+# Zoom lens, 11 elements, 30.9 to 147.8616 mm, f/4.24 to 11
 
 - lens: US5748383A/embodiment-3
 - source: US5748383A
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 30.9 to 60.52
-- f_number: 4.24 to 6.54
-- half_field_deg: 35.75 to 18.99
+- focal_length_mm: 30.9 to 147.8616
+- f_number: 4.24 to 11
+- half_field_deg: 35.75 to 8.14
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
-elements and 2 aspheric surfaces. The focal length is 30.9 to 60.52 mm at f/4.24 to 6.54, with a
-half field of 35.75 to 18.99 degrees. The table gives 2 positions.
+elements and 2 aspheric surfaces. The focal length is 30.9 to 147.8616 mm at f/4.24 to 11, with a
+half field of 35.75 to 8.14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,9 @@ half field of 35.75 to 18.99 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d11 | d16 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 30.9 | 4.24 | 35.75 | 1.3333 | 7.088 | 3.4753 | 18.2872 | 8.294417 |
-| 2 | 60.52 | 6.54 | 18.99 | 11.8161 | 3.7091 | 4.1343 | 10.5172 | 27.622349 |
+| 1 | 30.9 | 4.24 | 35.75 | 1.3333 | 7.088 | 3.4753 | 18.2872 | 8.387233 |
+| 2 | 60.5245 | 6.54 | 18.99 | 11.8161 | 3.7091 | 4.1343 | 10.5172 | 27.878261 |
+| 3 | 147.8616 | 11 | 8.14 | 27.0135 | 1.8181 | 5.212 | 1.8181 | 72.210477 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -55,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | -103.5869 | 0.9697 | 1.835 / 42.97 | element 3 |
 | 5 | 14.5802 | 3.3938 | air |  |
 | 6 | 18.4802 | 3.9999 | 1.71736 / 29.5 | element 4 |
-| 7 | -24.6667 | 0.9697 | 1.835 / 42.97 | element 5 |
+| 7 | -24.2667 | 0.9697 | 1.835 / 42.97 | element 5 |
 | 8 | 83.2334 | d8 | air |  |
 | 9 | 64.955 | 1.8181 | 1.6228 / 56.93 | element 6 |
 | 10 | -34.6927 | 1.2121 | air |  |
@@ -82,7 +83,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 30.9 | mm | 0.124 | printed | lens table of Embodiment 3 in text.md |
-| f_2 | focal length | position 2 | 60.52 | mm | 0.242 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 60.5245 | mm | 0.242 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 147.8616 | mm | 0.591 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -93,9 +95,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 60.1848). The
-  patent means something else, or the number was misread.
-- Misprint corrected: the radius of surface 16 is printed as -15.526 and taken as -13.526. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  and the sharpest picture.
+- Misprints corrected: the radius of surface 16 is printed as -15.5260 and taken as -13.5260, the
+  radius of surface 7 is printed as -24.6667 and taken as -24.2667. With both changes the printed
+  focal lengths, the printed image distances (8.3893, 27.8860 and 72.2504) and the printed focal
+  lengths of the parts of the second group (39.2894 and -27.0552) follow.
+- F-number and field: the patent prints a fourth position (109.06 mm, F/9.27) without its spaces.
+  The field 8.14 degrees belongs to the longest focal length.

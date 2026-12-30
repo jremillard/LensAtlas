@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 210 | mm | 0.84 | printed | lens table of Embodiment 9 in text.md |
+| f_1 | focal length | position 1 | 210 | mm | 1.05 | printed | lens table of Embodiment 9 in text.md |
 | f_2 | focal length | position 2 | 185 | mm | 0.74 | printed | lens table of Embodiment 9 in text.md |
 | f_3 | focal length | position 3 | 185 | mm | 0.74 | printed | lens table of Embodiment 9 in text.md |
 

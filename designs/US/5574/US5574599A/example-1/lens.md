@@ -88,3 +88,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Stop: the drawing has it at the letters SP. The text puts it inside the second lens unit (surfaces
+  5 to 12), but does not print the distance.

@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 142.8 to 167.29 mm, f/5.6
+# Zoom lens, 10 elements, 142.8 to 196 mm, f/5.6
 
 - lens: US5666232A/table-5
 - source: US5666232A
@@ -7,19 +7,18 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 142.8 to 167.29
+- focal_length_mm: 142.8 to 196
 - f_number: 5.6
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fuji Photo Optical Co. Ltd. from the patent "Three-group zoom lens". It has 10
-elements with spherical surfaces only. The focal length is 142.8 to 167.29 mm at f/5.6. The table
-gives 2 positions.
+elements with spherical surfaces only. The focal length is 142.8 to 196 mm at f/5.6. The table gives
+3 positions.
 
 ## Conventions
 
@@ -32,13 +31,14 @@ gives 2 positions.
 - Object at infinity.
 - Stop: not marked. Surface 17 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d1 | d8 | d16 | d21 |
-|---|---|---|---|---|---|---|---|
-| 1 | 142.8 | 5.6 | not given | 6 | 41.82 | 3 | 162.361955 |
-| 2 | 167.29 | 5.6 | not given | 3 | 19.37 | 11.01 | 162.629083 |
+| position | focal length | F-number | half field (deg) | d8 | d16 | d21 |
+|---|---|---|---|---|---|---|
+| 1 | 142.8 | 5.6 | not given | 41.82 | 3 | 162.447826 |
+| 2 | 167.29 | 5.6 | not given | 19.37 | 11.01 | 162.441213 |
+| 3 | 196 | 5.6 | not given | 0.21 | 20.38 | 162.467817 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,7 +46,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 323.173 | d1 | 1.80501 / 24.75 | element 1 |
+| 1 | 323.173 | 6.01 | 1.80501 / 24.75 | element 1 |
 | 2 | 3558.927 | 0.02 | air |  |
 | 3 | 291.404 | 3 | 1.805 / 47.5 | element 2 |
 | 4 | 76.39 | 7.93 | air |  |
@@ -61,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 136.25 | 1.8 | 1.80501 / 24.75 | element 7 |
 | 14 | 39.134 | 2.57 | air |  |
 | 15 | 56.702 | 12 | 1.79138 / 48.86 | element 8 |
-| 16 | -1105.58 | d16 | air |  |
+| 16 | -1110.558 | d16 | air |  |
 | 17 | infinity | 3 | air | stop |
 | 18 | -151.91 | 1.8 | 1.80503 / 47.5 | element 9 |
 | 19 | 97.083 | 15 | air |  |
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 142.8 | mm | 0.571 | printed | lens table of Table 5 in text.md |
 | f_2 | focal length | position 2 | 167.29 | mm | 0.669 | printed | lens table of Table 5 in text.md |
+| f_3 | focal length | position 3 | 196 | mm | 0.784 | printed | lens table of Table 5 in text.md |
 
 ## Printed but not compared
 
@@ -86,7 +87,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 16 is printed as -110.558 and taken as -1105.58. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  at every position and the sharpest picture.
+- Misprint corrected: the radius of surface 16 is printed as -110.558 and taken as -1110.558 (one
+  digit lost). The patent prints -7.78 for this radius divided by the shortest focal length, which
+  gives -1111. The printed ratios of the three group focal lengths follow too.

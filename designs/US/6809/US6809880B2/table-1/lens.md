@@ -30,16 +30,16 @@ spherical surfaces only. The focal length is 29 to 87 mm at f/3.7 to 6, with a h
 ## System
 
 - Object at infinity.
-- Stop: 2.655 behind surface 11, as printed in the patent.
+- Stop: behind surface 11, at the distance s11 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d18 |
-|---|---|---|---|---|---|---|---|
-| 1 | 29 | 3.7 | 38.3 | 35.76 | 4.15 | 9.15 | 36.677923 |
-| 2 | 52.42 | 4.6 | 22.2 | 12.14 | 7.31 | 5.99 | 51.731814 |
-| 3 | 87 | 6 | 13.7 | 1.2 | 11.46 | 1.84 | 71.504795 |
+| position | focal length | F-number | half field (deg) | d6 | d11 | s11 | d14 | d18 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 29 | 3.7 | 38.3 | 35.76 | 4.15 | 2.655 | 9.15 | 36.677923 |
+| 2 | 52.42 | 4.6 | 22.2 | 12.14 | 7.31 | 5.815 | 5.99 | 51.731814 |
+| 3 | 87 | 6 | 13.7 | 1.2 | 11.46 | 9.965 | 1.84 | 71.504795 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - Misprints corrected: the space 6 is printed as 7.01 in the middle and 2.50 at the long end. 12.14
   and 1.20 are used. They were calculated from the printed focal lengths, and with them the printed
   back focus follows too (51.74 and 71.51). In the first position the printed space is right.
+- Stop: the patent puts it 1.495 in front of surface 12. s11 is calculated from this and d11.

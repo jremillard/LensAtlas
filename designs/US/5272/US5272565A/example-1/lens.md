@@ -7,7 +7,7 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 131
 - f_number: 4.6 to 5.84
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 15
 elements with spherical surfaces only. The focal length is 36 to 131 mm at f/4.6 to 5.84, with a
-half field of 31 to 9.38 degrees. The table gives 2 positions.
+half field of 31 to 9.38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,10 +35,11 @@ half field of 31 to 9.38 degrees. The table gives 2 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d1 | d5 | d12 | d28 | d30 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 36 | 4.6 | 31 | 2 | 1.928 | 17.257 | 1 | 5.988679 |
-| 2 | 131 | 5.84 | 9.38 | 8.266 | 16.596 | 1 | 29.268 | 5.934229 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d28 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 36 | 4.6 | 31 | 1.928 | 17.257 | 1 | 5.988679 |
+| 2 | 69 | 5.2 | 17.41 | 7.881 | 8.266 | 13.886 | 6.008227 |
+| 3 | 131 | 5.84 | 9.38 | 16.596 | 1 | 29.268 | 5.979521 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,7 +47,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 924.312 | d1 | 1.80518 / 25.43 | element 1 |
+| 1 | 924.312 | 2 | 1.80518 / 25.43 | element 1 |
 | 2 | 77.7283 | 5.426 | 1.60311 / 60.7 | element 2 |
 | 3 | -86.7767 | 0.15 | air |  |
 | 4 | 30.0958 | 3.2 | 1.48749 / 70.2 | element 3 |
@@ -84,7 +85,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 131 | mm | 0.524 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 69 | mm | 0.276 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 131 | mm | 0.524 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

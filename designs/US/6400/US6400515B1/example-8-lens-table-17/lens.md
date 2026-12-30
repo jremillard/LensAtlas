@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.7 | mm | 0.0268 | printed | lens table of Example 8 lens table 17 in text.md |
+| f_1 | focal length | position 1 | 6.7 | mm | 0.041 | printed | lens table of Example 8 lens table 17 in text.md |
 | f_2 | focal length | position 2 | 16.3 | mm | 0.0652 | printed | lens table of Example 8 lens table 17 in text.md |
 | f_3 | focal length | position 3 | 25.5 | mm | 0.102 | printed | lens table of Example 8 lens table 17 in text.md |
 

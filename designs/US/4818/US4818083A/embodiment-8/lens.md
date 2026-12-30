@@ -30,7 +30,8 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 18.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

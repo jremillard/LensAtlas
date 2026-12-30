@@ -37,7 +37,7 @@ spherical surfaces only. The focal length is 36 to 103 mm. The table gives 3 pos
 | position | focal length | F-number | half field (deg) | d6 | d13 | d24 |
 |---|---|---|---|---|---|---|
 | 1 | 36 | not given | not given | 0.277 | 32.7848 | 51.550083 |
-| 2 | not given | not given | not given | 15.277 | 16.267 | 57.072337 |
+| 2 | 61 | not given | not given | 15.277 | 16.267 | 57.072337 |
 | 3 | 103 | not given | not given | 33.277 | 1.058 | 49.282132 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 61 | mm | 0.305 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 103 | mm | 0.412 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
