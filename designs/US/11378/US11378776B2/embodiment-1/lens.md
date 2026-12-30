@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04, with a half field of
+has 5 elements and 10 aspheric surfaces. The focal length is 3.069 mm at f/2.04, with a half field of
 39.45 degrees.
 
 ## Conventions
@@ -48,7 +48,7 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04, 
 | 5 | 5.768 | 0.433 | 1.5438 / 56.03 | element 3, asphere |
 | 6 | 8.972 | 0.286 | air | asphere |
 | 7 | -4.852 | 0.534 | 1.5346 / 55.69 | element 4, asphere |
-| 8 | -1.161 | 0.295 | air |  |
+| 8 | -1.161 | 0.295 | air | asphere |
 | 9 | 1.959 | 0.332 | 1.5346 / 55.69 | element 5, asphere |
 | 10 | 0.733 | 0.382 | air | asphere |
 | 11 | infinity | 0.21 | 1.5168 / 64.17 |  |
@@ -65,6 +65,7 @@ Materials are index / Abbe number.
 | 5 | -12.762 | -3.6379E-01 | 1.4111E+00 | -1.2929E+01 | 7.4409E+01 | -2.6665E+02 | 5.9423E+02 | -8.1253E+02 | 6.2632E+02 | -2.0599E+02 |
 | 6 | -97.648 | -2.0504E-01 | 3.3605E-01 | -3.9348E+00 | 1.9589E+01 | -5.6427E+01 | 9.8802E+01 | -1.0509E+02 | 6.2566E+01 | -1.5824E+01 |
 | 7 | 12.447 | 3.6615E-02 | -8.331E-01 | 3.45E+00 | -1.3536E+01 | 3.5039E+01 | -5.4209E+01 | 4.8295E+01 | -2.2735E+01 | 4.3608E+00 |
+| 8 | -1.5347 | -3.4859E-02 | -5.5464E-02 | 1.9452E-01 | -1.0365E+00 | 2.3877E+00 | -2.4786E+00 | 1.3291E+00 | -3.6636E-01 | 4.1590E-02 |
 | 9 | -37.613 | -5.4775E-01 | 3.2667E-01 | 7.7335E-02 | -2.1367E-01 | 1.3343E-01 | -4.2995E-02 | 7.608E-03 | -6.7684E-04 | 2.1816E-05 |
 | 10 | -4.6127 | -3.4555E-01 | 3.5519E-01 | -2.5945E-01 | 1.3424E-01 | -4.9058E-02 | 1.231E-02 | -2.0134E-03 | 1.9301E-04 | -8.1927E-06 |
 
@@ -83,6 +84,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful: the aspheric terms.** With the printed numbers rays do not meet in a sharp point at
-  the printed F-number. One of the terms is probably misprinted, but no single change was proven.
-  The numbers are as printed.
+- Surface 8: the text calls its row of aspheric terms "RS" (R8 is meant).

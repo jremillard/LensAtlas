@@ -72,9 +72,9 @@ lens is aspheric against distortion.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | -34.9147 | 3.8319E-03 | -7.736E-05 | 1.4079E-09 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -34.9147 | 3.8319E-03 | -7.736E-05 | 1.4079E-09 | -8.7328E-29 |
 
 ## Expected results
 
@@ -88,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  1: A10). It is too small to matter.
 - The patent prints P = 1 + K.
 - The patent also prints a term L of -0.87E-28. It belongs to a very high power of the height and is
   far too small to matter, so it is left out.

@@ -17,12 +17,12 @@
 
 ## Lenses in this file
 
+- [example-17](example-17/lens.md)
+- [example-19](example-19/lens.md)
 - [lens-table-4](lens-table-4/lens.md)
 - [lens-table-5](lens-table-5/lens.md)
 - [lens-table-13](lens-table-13/lens.md)
-- [example-17](example-17/lens.md)
-- [example-19](example-19/lens.md)
-- [lens-table-21](lens-table-21/lens.md)
 - [lens-table-14](lens-table-14/lens.md)
 - [lens-table-15](lens-table-15/lens.md)
 - [lens-table-16](lens-table-16/lens.md)
+- [lens-table-21](lens-table-21/lens.md)

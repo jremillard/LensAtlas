@@ -74,6 +74,5 @@ Materials are index / Abbe number.
 - Traced with three-dimensional rays, all light of a point in the row lands within 8 to 14 µm around
   its center.
 - The machine works with light of 350 to 387 nm. Mirrors do not care about the color.
-- The same listing has a 1:1 relay and a 2.5:1 relay with tilted mirrors. They are not in LensAtlas
-  yet.
+- The same listing has a 1:1 relay (relay-1-1) and a 2.5:1 relay (relay-2-5-1).
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | 1 | -7.5007 | 2.4117E-01 | -1.9093E-01 | 1.4486E-01 | -1.1073E-01 | 0 | 0 | 0 |
 | 2 | 0 | 1.6752E-01 | -5.4993E-01 | 3.1112E-01 | 0 | 0 | 0 | 0 |
 | 3 | 0 | 2.7752E-01 | -5.8953E-01 | 2.3311E-01 | 1.7859E-01 | 0 | 0 | 0 |
-| 4 | 19.879 | 1.4195E-01 | -1.0296E-01 | -1.5879E-01 | 3.1977E-01 | 0 | 0 | 0 |
+| 4 | 19.879 | 1.4195E-01 | -1.0296E-01 | -1.5879E-01 | 3.1977E-01 | -1.5331E-01 | 0 | 0 |
 | 5 | 3.7062 | 2.179E-02 | -1.5443E-01 | 4.808E-01 | -1.078E+00 | 1.2645E+00 | -7.2125E-01 | 1.0988E-01 |
 | 6 | -4.137 | -2.2502E-01 | 1.9512E-01 | -1.6139E-01 | 5.9838E-02 | -1.3734E-02 | 5.8566E-03 | -2.8217E-03 |
 | 7 | 0 | -7.2324E-02 | 1.7364E-02 | -1.0476E-03 | -8.7415E-05 | 0 | 0 | 0 |
@@ -91,3 +91,5 @@ Diffractive surface:
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text prints the term A12 = -0.15331 once, for surface 3 or 4, without showing the column. With
+  it on surface 4 the picture gets sharper, on surface 3 less sharp.

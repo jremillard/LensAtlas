@@ -59,7 +59,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | 1 | 0.5876 | 1.62506 | -1.0392E-04 | -4.4458E-08 | -3.532E-10 |
 | 1 | 0.4358 | 1.63716 | -7.9195E-05 | 7.9952E-08 | -8.9957E-10 |
 | 2 | 0.5876 | 1.83757 | -1.3378E-03 | 1.4051E-06 | 3.2887E-09 |
-| 2 | 0.4358 | 1.88279 | -1.3392E-03 | 1.3198E-06 | 0 |
+| 2 | 0.4358 | 1.88279 | -1.3392E-03 | 1.3198E-06 | 3.7192E-09 |
 
 ## Expected results
 
@@ -74,4 +74,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- The patent prints more gradient terms than the first reading had; they were added after a second
+  look at the text (N3 of gradient 2 at 0.4358 um).
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 | x^4 y^1 | -2.030110E-04 | -2.977200E-04 | 5.512060E-05 | 2.336520E-05 |
 | x^2 y^3 | 1.383710E-06 | 2.128930E-04 | 4.138080E-05 | -6.372400E-06 |
 | x^0 y^5 | -2.564670E-05 | -6.277000E-05 | 4.689760E-05 | 1.653770E-05 |
+| x^6 y^0 | 5.932220E-06 | 1.902050E-05 | -4.047690E-05 | -1.155320E-05 |
 | x^4 y^2 | -3.146370E-06 | -7.551430E-05 | -1.501100E-04 | -4.086640E-05 |
 | x^2 y^4 | 1.682250E-05 | 1.410500E-04 | -6.344220E-05 | -2.169280E-05 |
 | x^0 y^6 | -1.977010E-05 | -7.197420E-05 | -3.222590E-05 | -1.062580E-05 |
@@ -112,6 +113,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays were traced through the stop to the image for all these fields. They meet within
-  0.019 to 0.104 mm (rms diameter).
+  0.025 to 0.055 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

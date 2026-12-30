@@ -16,7 +16,7 @@
 ## Description
 
 A zoom viewfinder by Olympus Optical Co., Ltd. from the patent "Real image mode finder optical
-system". It has 7 elements and 5 aspheric surfaces and shows the scene 0.557 to 2.023 times as large
+system". It has 7 elements and 7 aspheric surfaces and shows the scene 0.557 to 2.023 times as large
 as the bare eye sees it.
 
 ## Conventions
@@ -59,8 +59,8 @@ as the bare eye sees it.
 | 11 | infinity | 2.434 | air | field frame |
 | 12 | 15.7244 | 18.3578 | 1.52542 / 55.78 | element 6, asphere |
 | 13 | -20.5538 | 1.2739 | air |  |
-| 14 | 30.8079 | 3.4263 | 1.52542 / 55.78 | element 7 |
-| 15 | -24.2754 | 15.7651 | air |  |
+| 14 | 30.8079 | 3.4263 | 1.52542 / 55.78 | element 7, asphere |
+| 15 | -24.2754 | 15.7651 | air | asphere |
 
 Materials are index / Abbe number.
 
@@ -70,7 +70,9 @@ Materials are index / Abbe number.
 | 3 | -0.2445 | -3.33944E-04 | 3.11379E-07 | -1.6475E-08 |
 | 6 | -0.065 | -5.31385E-04 | 4.9935E-06 | -6.09994E-08 |
 | 8 | 0.1673 | 2.10857E-04 | 1.83918E-07 | 3.12747E-08 |
-| 12 | 0 | 8.28668E-05 | 3.99233E-07 | 0 |
+| 12 | 0 | -1.45924E-03 | 1.59291E-05 | 0 |
+| 14 | 0 | 7.0302E-05 | 4.8924E-07 | 0 |
+| 15 | 0 | 8.28668E-05 | 3.99233E-07 | 0 |
 
 ## Expected results
 
@@ -101,4 +103,6 @@ Materials are index / Abbe number.
 - The first half field is that of the wide end. The pupil of the eye has 4 mm.
 - The blocks of glass are prisms, drawn straight; the field frame is surface 11.
 - The same table is printed in US6862411B2 and US6973266B2 and was compared with them.
+- Rays traced back from the pupil of the eye meet in the far field within 5 minutes of arc, as the
+  eye sees it, up to 0.9 of the half field at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

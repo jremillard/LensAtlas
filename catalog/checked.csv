@@ -35767,3 +35767,489 @@ US/RE29/USRE29856E/alignment,ok,,
 US/RE29/USRE29856E/printing,ok,,
 US/RE40/USRE40582E/example-6,corrected,yes,misprint: A10 is positive (rays focus to 0.006 instead of 0.23 mm). Same lens as example 8
 US/RE40/USRE40582E/example-8,corrected,yes,A10 was missing; field from the text. Same lens as example 6
+US/5737/US5737128A/example-1,corrected,missing glass,second glass block (n24) was read as air; sharp at both ends now
+US/6069/US6069743A/example-11,corrected,Abbe number,Abbe number of element 3 was missing
+US/6633/US6633437B1/example-4,corrected,Abbe number,Abbe number of element 8 was missing
+US/4258/US4258985A/embodiment-3,corrected,stop,stop is told in the text
+US/4258/US4258985A/embodiment-4,corrected,stop,stop is told in the text
+US/5548/US5548447A/table-vi,corrected,stop,stop is told in the text
+US/5442/US5442486A/embodiment-1,corrected,stop for drawings,stop is told in the text
+US/5442/US5442486A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/5508/US5508847A/embodiment-1,corrected,stop for drawings,stop is told in the text
+US/5508/US5508847A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/5321/US5321553A/embodiment-5,corrected,stop for drawings,stop is told in the text
+US/4509/US4509833A/example-6,corrected,stop for drawings,stop is told in the text
+US/4509/US4509833A/example-7,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-5,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-6,corrected,stop for drawings,stop is told in the text
+US/4906/US4906077A/example-3,corrected,stop for drawings,stop for drawings
+US/4906/US4906077A/example-4,corrected,stop for drawings,stop for drawings
+US/4906/US4906077A/example-5,corrected,stop for drawings,stop for drawings
+US/4477/US4477154A/example-1,corrected,stop for drawings,stop for drawings
+US/4477/US4477154A/example-2,corrected,stop for drawings,stop for drawings
+US/4203/US4203653A/embodiment-2,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-4,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-5,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-6,corrected,stop for drawings,stop for drawings
+US/5223/US5223979A/example-1,corrected,stop for drawings,stop for drawings
+US/5223/US5223979A/example-3,corrected,stop for drawings,stop for drawings
+US/5677/US5677798A/embodiment-1,corrected,field,image height Y = 12.1 is printed
+US/5677/US5677798A/embodiment-8,corrected,field,image height Y = 12.1 is printed
+US/5677/US5677798A/embodiment-13,corrected,field,image height Y = 12 is printed
+US/5970/US5970266A/embodiment-1,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-2,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-3,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-4,corrected,aperture,pupil diameter is printed
+US/4531/US4531815A/embodiment-4,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/4531/US4531815A/embodiment-5,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/4531/US4531815A/embodiment-6,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/5914/US5914820A/embodiment-4,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-14,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-17,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-21,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/6069/US6069743A/example-1,corrected,back focus,printed back focus was not compared
+US/6069/US6069743A/example-2,corrected,back focus,printed back focus was not compared
+US/6975/US6975461B2/embodiment-3,corrected,note,printed fB = 0.00 noted
+US/6975/US6975461B2/embodiment-5,corrected,note,printed fB = 0.00 noted
+US/4269/US4269477A/example-2,ok,,
+US/4269/US4269477A/example-3,ok,,
+US/4324/US4324458A/example-1,ok,,
+US/4324/US4324458A/example-3,ok,,
+US/4525/US4525036A/example-13,ok,,
+US/4525/US4525036A/example-8,ok,,
+US/4643/US4643536A/example-1-with-master-lens,ok,,
+US/4643/US4643536A/example-2-with-master-lens,ok,,
+US/4643/US4643536A/example-3-with-master-lens,ok,,
+US/4824/US4824226A/embodiment-6,ok,,
+US/4824/US4824226A/embodiment-8,ok,,
+US/4824/US4824226A/embodiment-9,ok,,
+US/4838/US4838669A/embodiment-13,ok,,
+US/4892/US4892397A/example-1,ok,,
+US/4892/US4892397A/example-2,ok,,
+US/4991/US4991942A/example-1,ok,,
+US/4991/US4991942A/example-3,ok,,
+US/5071/US5071235A/embodiment-6,ok,,
+US/5071/US5071235A/embodiment-7,ok,,
+US/5078/US5078481A/embodiment-6,ok,,
+US/5078/US5078481A/embodiment-7,ok,,
+US/5134/US5134524A/example-15,ok,,
+US/5134/US5134524A/example-5,ok,,
+US/5455/US5455714A/embodiment-2,ok,,
+US/5528/US5528429A/embodiment-2,ok,,
+US/5528/US5528429A/embodiment-5,ok,,
+US/5546/US5546236A/embodiment-11,ok,,
+US/5546/US5546236A/embodiment-5,ok,,
+US/5572/US5572277A/example-1,ok,,
+US/5579/US5579172A/table-11,ok,,
+US/5579/US5579172A/table-3,ok,,
+US/5606/US5606461A/embodiment-2,ok,,
+US/5606/US5606461A/embodiment-3,ok,,
+US/5606/US5606461A/embodiment-4,ok,,
+US/5625/US5625497A/table-2,ok,,
+US/5625/US5625497A/table-5,ok,,
+US/5640/US5640276A/example-3,ok,,
+US/5640/US5640276A/example-4,ok,,
+US/5646/US5646779A/embodiment-4,ok,,
+US/5646/US5646779A/embodiment-6,ok,,
+US/5663/US5663837A/lens-table-4,ok,,
+US/5663/US5663837A/lens-table-5,ok,,
+US/5666/US5666233A/example-1,ok,,
+US/5666/US5666233A/example-2,ok,,
+US/5710/US5710670A/table-i,ok,,
+US/5710/US5710670A/table-ii,ok,,
+US/5710/US5710670A/table-iii,ok,,
+US/5737/US5737128A/example-3,ok,,
+US/5737/US5737128A/example-4,ok,,
+US/5760/US5760967A/example-12,ok,,
+US/5760/US5760967A/example-8,ok,,
+US/5760/US5760970A/embodiment-6,ok,,
+US/5781/US5781349A/example-1,ok,,
+US/5781/US5781349A/example-3,ok,,
+US/5812/US5812326A/table-1,ok,,
+US/5812/US5812326A/table-3,ok,,
+US/5812/US5812326A/table-7,ok,,
+US/5870/US5870231A/embodiment-2,ok,,
+US/5870/US5870231A/embodiment-3,ok,,
+US/5870/US5870231A/embodiment-7,ok,,
+US/5870/US5870231A/embodiment-8,ok,,
+US/5875/US5875057A/embodiment-2,ok,,
+US/5875/US5875057A/embodiment-3,ok,,
+US/5930/US5930043A/example-1,ok,,
+US/5930/US5930043A/example-2,ok,,
+US/5930/US5930043A/example-3,ok,,
+US/5930/US5930043A/example-4,ok,,
+US/5933/US5933283A/example-2,ok,,
+US/5933/US5933283A/example-5,ok,,
+US/5933/US5933283A/example-6,ok,,
+US/5973/US5973854A/embodiment-2,ok,,
+US/5973/US5973854A/embodiment-7,ok,,
+US/6069/US6069743A/example-9,ok,,
+US/6124/US6124984A/embodiment-2,ok,,
+US/6124/US6124984A/embodiment-5,ok,,
+US/6124/US6124984A/embodiment-6,ok,,
+US/6124/US6124984A/embodiment-7,ok,,
+US/6191/US6191896B1/example-1,ok,,
+US/6191/US6191896B1/example-2,ok,,
+US/6191/US6191896B1/example-5,ok,,
+US/6191/US6191896B1/example-6,ok,,
+US/6307/US6307684B1/embodiment-2,ok,,
+US/6307/US6307684B1/embodiment-3,ok,,
+US/6320/US6320704B1/example-1,ok,,
+US/6320/US6320704B1/example-3,ok,,
+US/6320/US6320704B1/example-5,ok,,
+US/6333/US6333824B1/embodiment-1,ok,,
+US/6333/US6333824B1/embodiment-2,ok,,
+US/6333/US6333824B1/embodiment-3,ok,,
+US/6333/US6333824B1/embodiment-8,ok,,
+US/6349/US6349002B1/embodiment-6,ok,,
+US/6349/US6349002B1/embodiment-7,ok,,
+US/6351/US6351332B1/embodiment-12,ok,,
+US/6404/US6404561B1/example-4,ok,,
+US/6404/US6404561B1/example-5,ok,,
+US/6404/US6404561B1/example-6,ok,,
+US/6449/US6449433B2/example-5,ok,,
+US/6449/US6449433B2/example-6,ok,,
+US/6515/US6515805B2/example-1,ok,,
+US/6515/US6515805B2/example-4,ok,,
+US/6515/US6515805B2/example-5,ok,,
+US/6515/US6515805B2/example-6,ok,,
+US/6515/US6515805B2/example-7,ok,,
+US/6515/US6515805B2/example-8,ok,,
+US/6552/US6552857B2/embodiment-10,ok,,
+US/6552/US6552857B2/embodiment-21,ok,,
+US/6552/US6552857B2/embodiment-6,ok,,
+US/6606/US6606202B2/example-2,ok,,
+US/6606/US6606202B2/example-7,ok,,
+US/6633/US6633437B1/example-3,ok,,
+US/6754/US6754009B2/embodiment-2,ok,,
+US/6754/US6754009B2/embodiment-3,ok,,
+US/6809/US6809882B2/embodiment-1,ok,,
+US/6809/US6809882B2/embodiment-3,ok,,
+US/6839/US6839186B2/embodiment-1,ok,,
+US/6839/US6839186B2/embodiment-4,ok,,
+US/6922/US6922285B2/example-1,ok,,
+US/6922/US6922285B2/example-3,ok,,
+US/6922/US6922285B2/example-4,ok,,
+US/6965/US6965481B2/embodiment-1,ok,,
+US/6965/US6965481B2/embodiment-4,ok,,
+US/6965/US6965481B2/embodiment-5,ok,,
+US/5771/US5771062A/example-1,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-10,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-11,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-12,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-13,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-14,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-15,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-17,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-2,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-3,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-4,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-5,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-6,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-7,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5771/US5771062A/example-8,corrected,field,field said not given although the patent prints 2w; numbers agree
+US/5774/US5774250A/table-1,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-2,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-3,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-4,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-5,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-6,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-7,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5774/US5774250A/table-8,ok,,"numbers compared with the text, all digits agree; f1 as printed within 0.3 to 4 %"
+US/5812/US5812298A/example-1,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-10,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-11,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-12,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-13,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-14,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-15,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-16,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-2,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-3,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-4,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-5,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-6,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-7,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-8,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5812/US5812298A/example-9,ok,,numbers calculated again from A and a_i; second trace agrees; corrected signs and labels are in the notes and right
+US/5870/US5870133A/embodiment-1,corrected,note,"note on embodiment 2, which is now read (new lens)"
+US/6067/US6067106A/embodiment-1,corrected,note,"grating and cylinder lens in front of the polygon are left out, now said"
+US/6067/US6067106A/embodiment-2,ok,,numbers compared with the text
+US/6067/US6067106A/embodiment-3,corrected,note,"grating and cylinder lens in front of the polygon are left out, now said"
+US/6084/US6084699A/post-deflection-optics,corrected,field,effective field angle 1.01237 rad is printed; numbers agree with eight sister patents
+US/6118/US6118591A/table-1,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-2,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-3,unclear,,focus up to 11.6 mm off the drum with the printed numbers; no single misprint found in a search over all terms; needs page image
+US/6118/US6118591A/table-4,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-5,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-6,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-7,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6118/US6118591A/table-8,ok,,numbers compared with the text; second trace; half field is a choice and said so
+US/6201/US6201561B1/example-1,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-2,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-3,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-4,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-6,corrected,"K, field","K across the line of the first face: extra digit removed, -0.3076676 is -0.376676, proven by focus, height and bow"
+US/6201/US6201561B1/example-7,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-8,corrected,field,angle of view is printed
+US/6201/US6201561B1/example-9,corrected,field,angle of view is printed
+US/6208/US6208450B1/embodiment-1,corrected,note,shift of the lens along the scan line (text) added
+US/6208/US6208450B1/embodiment-2,corrected,note,shift of the lens along the scan line (text) added
+US/6208/US6208450B1/embodiment-3,corrected,note,shift of the lens along the scan line (text) added
+US/6208/US6208450B1/embodiment-4,ok,,numbers compared with the text
+US/6215/US6215574B1/embodiment-1,ok,,numbers compared with the text
+US/6215/US6215574B1/embodiment-2,ok,,numbers compared with the text
+US/6215/US6215574B1/embodiment-3,ok,,numbers compared with the text
+US/6239/US6239894B1/embodiment-1,corrected,aperture,printed stop across the line added
+US/6239/US6239894B1/embodiment-2,corrected,"surfaces 1 and 2, aperture","faces 1 and 2 were spheres, the text has them flat across the line; traced again"
+US/6400/US6400745B1/embodiment-2,ok,,numbers compared with the text
+US/6445/US6445483B1/table-1,corrected,"field, expected values",2w printed; beam sizes and magnifications added
+US/6445/US6445483B1/table-3,corrected,"field, expected values",2w printed; beam sizes and magnifications added
+US/6445/US6445483B1/table-5,corrected,"field, note","aspheric table repeats the one of the first example, said in the notes"
+US/6445/US6445483B1/table-7,corrected,"field, aperture, note, expected values",three tilted faces and the rectangular stop of the text were not mentioned
+US/6489/US6489982B2/embodiment-1,ok,,numbers compared with the text
+US/6512/US6512623B1/embodiment-1,ok,,numbers compared with the text; second trace; two corrected spaces are right
+US/6512/US6512623B1/embodiment-2,ok,,numbers compared with the text; second trace; two corrected spaces are right
+US/6512/US6512623B1/embodiment-3,ok,,numbers compared with the text; second trace; two corrected spaces are right
+US/6512/US6512623B1/embodiment-4,ok,,numbers compared with the text; second trace; two corrected spaces are right
+US/6535/US6535317B2/embodiment-1,corrected,note,tilt of 20 minutes of the second lens added; printed ratio of powers follows
+US/6535/US6535317B2/embodiment-2,corrected,thickness 1,8.00 is 8.5: printed ratio of powers 241929.887 follows (241930.2) and the focus along the line goes from 6.8 to 1 mm
+US/6535/US6535317B2/embodiment-3,corrected,radius 2 across,-67 is -59: printed ratio 0.05519 follows to the last digit
+US/6603/US6603500B2/embodiment-1,ok,,numbers compared with the text; corrected power of ten is right
+US/6603/US6603500B2/embodiment-2,ok,,numbers compared with the text; corrected power of ten is right
+US/6603/US6603500B2/embodiment-3,ok,,numbers compared with the text; corrected power of ten is right
+US/6627/US6627869B2/example-1,ok,,numbers compared with the text
+US/6627/US6627869B2/example-2,ok,,numbers compared with the text
+US/6627/US6627869B2/example-3,ok,,numbers compared with the text
+US/6627/US6627869B2/example-4,ok,,numbers compared with the text
+US/6677/US6677972B2/embodiment-1,ok,,numbers compared with the text; printed focal lengths of the parts follow; corrected powers of ten are right
+US/6677/US6677972B2/embodiment-2,ok,,numbers compared with the text; printed focal lengths of the parts follow; corrected powers of ten are right
+US/6677/US6677972B2/embodiment-3,ok,,numbers compared with the text; printed focal lengths of the parts follow; corrected powers of ten are right
+US/6677/US6677972B2/embodiment-4,ok,,numbers compared with the text; printed focal lengths of the parts follow; corrected powers of ten are right
+US/6677/US6677972B2/embodiment-5,corrected,x2y2 term,the reader had changed 3.485E-08 to E-07; the printed number is right (focus across within 10 mm in place of 44)
+US/6724/US6724534B2/embodiment-1,ok,,numbers compared with the text; sides of the terms proven by a trace
+US/6724/US6724534B2/embodiment-3,ok,,numbers compared with the text; sides of the terms proven by a trace
+US/6791/US6791729B2/embodiment-1,corrected,note,shift of both lenses by 0.2 mm (text) added; all numbers agree
+US/6816/US6816293B2/embodiment-1,ok,,numbers compared with the text
+US/6816/US6816293B2/embodiment-3,ok,,numbers compared with the text
+US/6816/US6816293B2/embodiment-5,ok,,numbers compared with the text
+US/6816/US6816293B2/embodiment-6,corrected,note,the corrected radius is the one across the line
+US/6825/US6825870B2/embodiment-1,ok,,numbers compared with the text
+US/6825/US6825870B2/embodiment-2,ok,,numbers compared with the text
+US/6825/US6825870B2/embodiment-3,corrected,expected values,height from the printed scanning width of 214 mm added
+US/6831/US6831763B2/inner-beams,ok,,numbers compared with the text; second trace
+US/6831/US6831763B2/outer-beams,corrected,y8 term of surface 4,"lost minus sign, proven by focus and height"
+US/6882/US6882453B2/example-1,ok,,"numbers compared with the text; example 2 tried again: several misprints, stays out"
+US/4523/US4523813A/embodiment-4,corrected,thickness of surfaces 10 and 15,"d10 is 3.38 in the claims (description 3.83); with it the thickness behind surface 15 is 5.5, printed focal length of the rear group follows exactly"
+US/4439/US4439017A/embodiment-1,unclear,half field,"one more misprint in surfaces 16 to 19 (printed focal length 59.97, calculated 61.11, spherical aberration four times that of the other examples); not unique, note added; needs the page image"
+US/4472/US4472034A/embodiment-3,corrected,wavelength,"indices are for 780 nm, as in embodiment-1"
+US/4874/US4874231A/embodiment-2,corrected,wavelength,"indices are for the e line, as in the other examples"
+US/5247/US5247394A/table-3,corrected,"wavelength, object",focal length and indices are for the e line; object is at the finite distances of the table
+US/4709/US4709997A/embodiment-2,corrected,object,"object is at the finite distances of the table; third group 0.35 % off the printed focal length, not one clear misprint, see the note"
+US/5216/US5216547A/embodiment-4,corrected,half field,half field from the examples with the same focal lengths
+US/4591/US4591235A/embodiment-6,corrected,half field,"half field told in the text, as in embodiment-1"
+US/5126/US5126884A/embodiment-3,corrected,stop,"stop between surfaces 12 and 13, told in the text"
+US/5442/US5442485A/embodiment-4,corrected,half field,"2 omega at the long end is 18.72, the text lost a digit"
+US/5416/US5416639A/embodiment-5,corrected,half field,2 omega at the short end is 89.7 (text 49.7): image height 21.6 mm as at the long end
+US/4448/US4448495A/embodiment-1,corrected,near position,"near setting added as position 3, as in embodiment-2"
+US/4812/US4812027A/embodiment-2,corrected,near position,"near setting added as position 2, as in embodiments 1 and 3"
+US/4380/US4380376A/example-3,corrected,half field,"half field told in the text, as in example-1"
+US/4730/US4730907A/embodiment-2,corrected,note,note: rounded indices explain 0.4 to 0.6 % of the focal length
+US/4291/US4291951A/embodiment-3,ok,,
+US/4348/US4348082A/example-2,ok,,
+US/4372/US4372654A/embodiment-3,ok,,
+US/4407/US4407568A/example-4,ok,,
+US/4444/US4444473A/embodiment-4,ok,,
+US/4452/US4452512A/embodiment-2,ok,,
+US/4465/US4465343A/embodiment-4,ok,,
+US/4469/US4469412A/example-3,ok,,
+US/4490/US4490017A/example-2,ok,,
+US/4504/US4504124A/embodiment-1,ok,,
+US/4527/US4527868A/embodiment-3-table-3,ok,,
+US/4566/US4566764A/example-3,ok,,
+US/4576/US4576443A/example-6,ok,,
+US/4576/US4576445A/example-6,ok,,
+US/4607/US4607918A/embodiment-3,ok,,
+US/4629/US4629292A/embodiment-5,ok,,
+US/4653/US4653873A/embodiment-4,ok,,
+US/4684/US4684223A/example-6,ok,,
+US/4693/US4693566A/embodiment-2,ok,,
+US/4743/US4743101A/example-3,ok,,
+US/4772/US4772106A/embodiment-3,ok,,
+US/4787/US4787718A/embodiment-3,ok,,
+US/4792/US4792216A/embodiment-1,ok,,
+US/4812/US4812024A/example-2,ok,,
+US/4836/US4836665A/embodiment-2,ok,,
+US/4854/US4854681A/example-3,ok,,
+US/4854/US4854684A/example-1,ok,,
+US/4865/US4865434A/example-2,ok,,
+US/4969/US4969721A/embodiment-11,ok,,
+US/5050/US5050972A/example-7,ok,,
+US/5059/US5059007A/example-2,ok,,
+US/5111/US5111338A/example-6,ok,,
+US/5153/US5153779A/embodiment-2,ok,,
+US/5218/US5218475A/attachment-with-master-lens,ok,,
+US/5257/US5257134A/example-3,ok,,
+US/5267/US5267084A/example-4,ok,,
+US/5270/US5270863A/embodiment-7,ok,,
+US/5272/US5272565A/example-4,ok,,
+US/5272/US5272566A/example-1,ok,,
+US/5325/US5325235A/example-5,ok,,
+US/5329/US5329402A/embodiment-6,ok,,
+US/5331/US5331462A/example-2,ok,,
+US/5339/US5339195A/example-3,ok,,
+US/5418/US5418647A/example-6,ok,,
+US/5479/US5479295A/embodiment-2,ok,,
+US/5493/US5493447A/embodiment-6,ok,,
+US/5517/US5517361A/table-1,ok,,
+US/5543/US5543969A/embodiment-5,ok,,all numbers compared with the text; traced again over the field
+US/5557/US5557472A/embodiment-5,ok,,all numbers compared with the text; traced again over the field
+US/5561/US5561560A/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/5579/US5579171A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5592/US5592334A/example-3,ok,,all numbers compared with the text; traced again over the field
+US/5604/US5604637A/example-2,ok,,all numbers compared with the text; traced again over the field
+US/5630/US5630181A/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/5644/US5644433A/example-2,ok,,"numbers agree; indices are rounded to three decimals, which explains the small differences"
+US/5661/US5661606A/embodiment-2,corrected,K of surface 3,printed k is 1 + K by the formula of the text; K = -1
+US/5668/US5668668A/embodiment-14,ok,,all numbers compared with the text; traced again over the field
+US/5678/US5678071A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5737/US5737127A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5745/US5745300A/example-7,ok,,all numbers compared with the text; traced again over the field
+US/5745/US5745303A/table-2,corrected,"image, note",curved image surface of the text (radius 100) was not mentioned; it explains the unsharp edge. The same in table-iii
+US/5760/US5760958A/embodiment-1,corrected,note,k = 0 with 1 - k(h/r)^2 is left at K = 0; reason given
+US/5764/US5764421A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5781/US5781340A/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/5790/US5790316A/example-2,ok,,all numbers compared with the text; traced again over the field
+US/5790/US5790324A/embodiment-1,corrected,field,"viewing angle 84 degrees is printed for this embodiment, not 82"
+US/5808/US5808810A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5835/US5835286A/embodiment-6,ok,,all numbers compared with the text; traced again over the field
+US/5838/US5838499A/table-1,ok,,all numbers compared with the text; traced again over the field
+US/5844/US5844725A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5872/US5872660A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5880/US5880892A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5900/US5900994A/table-4,ok,,all numbers compared with the text; traced again over the field
+US/5930/US5930056A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5949/US5949589A/table-2,ok,,all numbers compared with the text; traced again over the field
+US/5949/US5949589A/table-3,ok,,all numbers compared with the text; traced again over the field
+US/5966/US5966251A/example-2,ok,,"numbers agree; f 6.945 for 7.0 printed: many single digits would fit, none can be proven"
+US/5973/US5973836A/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/6084/US6084720A/embodiment-2,corrected,field,2w (52.0 to 18.5 degrees) is printed; magnifications agree
+US/6226/US6226122B1/example-2,ok,,all numbers compared with the text; traced again over the field
+US/6229/US6229962B1/embodiment-6,ok,,all numbers compared with the text; traced again over the field
+US/6278/US6278544B1/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6278/US6278559B1/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/6282/US6282032B1/embodiment-8,corrected,A4 of surface 24,"printed power 10^-4 is 10^-5, proven by the focus on the axis at both ends"
+US/6317/US6317271B1/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/6388/US6388818B1/example-4,ok,,all numbers compared with the text; traced again over the field
+US/6421/US6421186B2/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6493/US6493157B1/embodiment-1,ok,,"numbers agree; f 3.451 for 3.47 printed, no single digit explains it"
+US/6519/US6519097B2/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/6522/US6522476B2/table-1,ok,,all numbers compared with the text; traced again over the field
+US/6542/US6542310B2/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6545/US6545824B2/example-3,ok,,all numbers compared with the text; traced again over the field
+US/6674/US6674581B2/prior-art-example-2,ok,,all numbers compared with the text; traced again over the field
+US/6747/US6747817B2/example-2,ok,,all numbers compared with the text; traced again over the field
+US/6762/US6762887B2/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/6781/US6781769B2/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/6809/US6809878B2/table-2,corrected,"R2, field, image distance","R2 -31.975 is -34.975 (group focal length, focus at all positions and sister embodiment); 2w is printed in Table 1; printed image distance added"
+US/6833/US6833963B2/embodiment-3,ok,,numbers agree; f 0.2 to 0.5 % small: search over single digits gives no one that fits all; needs page image
+US/6995/US6995924B2/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5768/US5768024A/example-1,ok,,
+US/5768/US5768024A/example-11,ok,,
+US/5768/US5768024A/example-12,ok,,
+US/5768/US5768024A/example-13,ok,,
+US/5768/US5768024A/example-14,ok,,
+US/5768/US5768024A/example-15,ok,,
+US/5768/US5768024A/example-16,ok,,
+US/5768/US5768024A/example-17,ok,,
+US/5768/US5768024A/example-18,ok,,
+US/5768/US5768024A/example-2,ok,,
+US/5768/US5768024A/example-3,ok,,
+US/5768/US5768024A/example-4,ok,,
+US/5768/US5768024A/example-5,ok,,
+US/5768/US5768024A/example-6,ok,,
+US/5768/US5768024A/example-7,ok,,
+US/5768/US5768024A/example-8,ok,,
+US/5768/US5768024A/example-9,ok,,
+US/5812/US5812100A/example-1,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-2,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-3,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-4,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-5,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-6,corrected,"half field, elements",half field from the printed field of view
+US/5812/US5812100A/example-8,corrected,half field,half field from the printed field of view
+US/5854/US5854951A/embodiment-1,ok,,
+US/5854/US5854951A/embodiment-2-magnified,ok,,
+US/5854/US5854951A/embodiment-2-standard,ok,,
+US/5930/US5930538A/table-1,ok,,
+US/5930/US5930538A/table-2,ok,,
+US/5930/US5930538A/table-3,ok,,
+US/5959/US5959788A/table-9,ok,,
+US/5963/US5963377A/example-9,ok,,
+US/6014/US6014265A/embodiment-5,ok,,
+US/6043/US6043939A/table-5,ok,,
+US/6046/US6046852A/embodiment-2,ok,,
+US/6055/US6055105A/example-1,ok,,
+US/6055/US6055105A/example-2,ok,,
+US/6055/US6055105A/example-3,ok,,
+US/6055/US6055105A/example-5,corrected,stop for drawings,"surface 3 instead of 1, field then sharp"
+US/6055/US6055105A/example-6,corrected,stop for drawings,"surface 3 instead of 1, field then sharp"
+US/6055/US6055105A/example-7,corrected,stop for drawings,"surface 3 instead of 1, field then sharp"
+US/6055/US6055105A/example-8,corrected,stop for drawings,"surface 3 instead of 1, field then sharp"
+US/6066/US6066857A/table-1,ok,,
+US/6088/US6088059A/embodiment-1,ok,,
+US/6091/US6091910A/embodiment-1,ok,,
+US/6091/US6091910A/embodiment-2,ok,,
+US/6108/US6108146A/lens-10,ok,,
+US/6118/US6118593A/example-4,corrected,K of surfaces 15 and 23,"as printed (2.04144 and -6.24623), sharper on the axis and like the sister examples; same lens as US6388818B1/example-4, which is removed"
+US/6141/US6141504A/table-1,corrected,field,from the printed frame size
+US/6188/US6188521B1/example-1,ok,,
+US/6215/US6215597B1/table-6,ok,,
+US/6215/US6215959B1/example-3-reception-lens,ok,,
+US/6215/US6215959B1/example-3,ok,,
+US/6226/US6226123B1/embodiment-1,ok,,
+US/6226/US6226123B1/embodiment-2,ok,,
+US/6226/US6226123B1/embodiment-3,corrected,note,printed Abbe number 0.0 is named
+US/6236/US6236516B1/example-1,ok,,
+US/6310/US6310736B1/example-1,ok,,
+US/6310/US6310736B1/example-10,ok,,
+US/6310/US6310736B1/example-11,ok,,
+US/6310/US6310736B1/example-12,ok,,
+US/6310/US6310736B1/example-13,ok,,
+US/6310/US6310736B1/example-14,ok,,
+US/6310/US6310736B1/example-15,ok,,
+US/6310/US6310736B1/example-16,ok,,
+US/6310/US6310736B1/example-17,ok,,
+US/6310/US6310736B1/example-18,ok,,
+US/6310/US6310736B1/example-2,ok,,
+US/6310/US6310736B1/example-3,ok,,
+US/6310/US6310736B1/example-4,ok,,
+US/6310/US6310736B1/example-5,ok,,
+US/6310/US6310736B1/example-6,ok,,
+US/6310/US6310736B1/example-7,ok,,
+US/6310/US6310736B1/example-8,ok,,
+US/6310/US6310736B1/example-9,ok,,
+US/6313/US6313955B1/embodiment-2,corrected,"type, title","focusing lens, not a zoom"
+US/6314/US6314247B1/finder,ok,,
+US/6314/US6314247B1/light-meter-lens,corrected,surface 3,cover glass thickness 1.6 had been left out
+US/6353/US6353505B1/embodiment-2,ok,,
+US/6421/US6421184B1/example-2,ok,,
+US/6433/US6433939B1/embodiment-2,ok,,
+US/6519/US6519090B2/embodiment-1,ok,,
+US/6519/US6519090B2/embodiment-2,ok,,
+US/6577/US6577456B2/embodiment-3,ok,,
+US/6603/US6603610B2/embodiment-3,ok,,
+US/6618/US6618197B1/example-3,ok,,
+US/6735/US6735019B2/embodiment-1,ok,,
+US/6751/US6751030B2/example-5,corrected,index of plate,"1.5188 as printed, not 1.51633"
+US/6760/US6760295B1/example-1-cd,ok,,
+US/6760/US6760295B1/example-1-dvd,ok,,
+US/6760/US6760295B1/example-2-cd,ok,,
+US/6760/US6760295B1/example-2-dvd,ok,,
+US/6760/US6760295B1/example-3-cd,ok,,
+US/6760/US6760295B1/example-3-dvd,ok,,
+US/6825/US6825993B2/embodiment-2,ok,,
+US/6865/US6865026B2/example-2,ok,,
+US/6940/US6940662B2/example-3,ok,,
+US/6940/US6940663B2/example-1,ok,,

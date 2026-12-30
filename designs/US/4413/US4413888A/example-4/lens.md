@@ -18,7 +18,8 @@
 ## Description
 
 A short lens for compact cameras by Canon. The rear lens has an aspheric front surface and is meant
-to be molded from plastic. It has four elements. The focal length is 100 mm at f/2.8.
+to be molded from plastic. It has four elements. The focal length is 100 mm at f/2.8, with a half
+field of 29.5 degrees.
 
 ## Conventions
 
@@ -51,9 +52,9 @@ to be molded from plastic. It has four elements. The focal length is 100 mm at f
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|---|
-| 7 | 0 | 4.422E-04 | -5.585E-05 | 5.967E-06 | -4.613E-07 | 1.353E-08 | 3.007E-09 | -1.928E-10 | -5.191E-12 |
+| surface | K | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 0 | 4.422E-04 | -5.585E-05 | 5.967E-06 | -4.613E-07 | 1.353E-08 | 3.007E-09 | -1.928E-10 | -5.191E-12 | 4.639E-13 |
 
 ## Expected results
 
@@ -67,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  7: A10). The field is clearly sharper with it.
 - The glasses stand in the first four lines of the table; glass i belongs to lens i.
 - The radius of surface 7 is the one of the reference sphere (R7*). The terms a1 to a5 are those of
   the powers 2, 4, 6, 8, 10 and b1 to b4 those of 3, 5, 7, 9. The printed focal length follows only

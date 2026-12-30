@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 | x^4 y^1 | -2.732130E-05 | 4.729810E-04 | -1.021680E-05 | 3.538050E-06 |
 | x^2 y^3 | -1.760550E-04 | 7.206840E-04 | 9.992170E-05 | 3.143940E-05 |
 | x^0 y^5 | -1.012250E-05 | -8.695470E-05 |  | 4.056550E-06 |
+| x^6 y^0 | 2.205830E-05 | 3.072780E-06 | 5.481570E-06 | 1.330380E-06 |
 | x^4 y^2 | -2.508260E-05 | 9.962680E-05 | -1.621640E-05 | -6.830230E-06 |
 | x^2 y^4 | 4.887630E-05 | 9.374470E-05 | 1.006030E-05 | 2.861890E-06 |
 | x^0 y^6 | 6.497160E-06 | -3.567050E-05 | -2.970820E-06 | 5.042970E-07 |
@@ -112,6 +113,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays were traced through the stop to the image for all these fields. They meet within
-  0.008 to 0.061 mm (rms diameter).
+  0.010 to 0.034 mm (rms diameter).
+- The patent prints C60 of surface 6 as 3.07278e06. A minus sign is missing in the exponent: it is
+  taken as 3.07278e-06.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
