@@ -37,9 +37,9 @@ spherical surfaces only. The focal length is 28.8 to 67.2 mm at f/4.05 to 6.95, 
 
 | position | focal length | F-number | half field (deg) | d6 | d20 |
 |---|---|---|---|---|---|
-| 1 | 28.8 | 4.05 | 38.75 | 21.12 | 19.025036 |
-| 2 | 46.52 | 5.4 | 24.71 | 8.32 | 30.768263 |
-| 3 | 67.2 | 6.95 | 17.57 | 1.92 | 44.470815 |
+| 1 | 28.8 | 4.05 | 38.75 | 21.12 | 18.898819 |
+| 2 | 46.52 | 5.4 | 24.71 | 8.32 | 30.623912 |
+| 3 | 67.2 | 6.95 | 17.57 | 1.92 | 44.303767 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 32.2218 | 1.92 | air |  |
 | 5 | 23.5811 | 3.84 | 1.7552 / 27.61 | element 3 |
 | 6 | 64.192 | d6 | air |  |
-| 7 | 19.8011 | 2.56 | 1.62041 / 60.14 | element 4 |
+| 7 | 19.8011 | 2.816 | 1.62041 / 60.14 | element 4 |
 | 8 | -435.6789 | 3.84 | air |  |
 | 9 | infinity | 1.28 | air | stop |
 | 10 | 14.9697 | 3.456 | 1.53996 / 59.6 | element 5 |
@@ -87,8 +87,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints the thickness 2.560 behind surface 7. With it the back focus is 0.13
+  to 0.17 mm too long. With 2.816 the focal lengths and the back focus of all three positions and
+  the printed focal lengths f2 and f2a of the groups all come out within 0.001 mm, so 2.816 is used.
+- The printed thickness 2.560 behind surface 7 is probably a misprint of 2.816. With 2.816 the focal
+  lengths, the back focus at all three positions and the printed focal lengths f2 and f2a of the
+  groups all come out within 0.001 mm. The table keeps the printed 2.56.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 19.025),
-  `bf_2` (calculated 30.7683). The patent means something else, or the number was misread.

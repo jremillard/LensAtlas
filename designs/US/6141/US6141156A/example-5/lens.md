@@ -1,8 +1,8 @@
 # Zoom lens, 16 elements, 82 to 390 mm, f/4.6 to 5.72
 
-- lens: US6141156A/example-1-lens-table-5
+- lens: US6141156A/example-5
 - source: US6141156A
-- example: Example 1 lens table 5, in text.md
+- example: Working Example 5, Table 5A in text.md
 - type: zoom lens
 - elements: 16
 - surfaces: sphere
@@ -95,6 +95,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it stands between the third and the fourth lens group, in the space
+  behind surface 17. Its place is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 5 elements, 39.199 to 79.774 mm, f/4.66 to 9.48
+# Zoom lens, 5 elements, 39.199 to 79.774 mm, f/4.66 to 9.48
 
 - lens: US6195210B1/embodiment-7
 - source: US6195210B1
 - example: Embodiment 7, in text.md
-- type: optical disc lens or collimator
+- type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,16 +11,15 @@
 - object: infinity
 - focal_length_mm: 39.199 to 79.774
 - f_number: 4.66 to 9.48
-- half_field_deg: 0.69
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Olympus Optical Co., Ltd. from the patent "Image pickup lens
-system and camera equipped with the same". It has 5 elements and 2 aspheric surfaces. The focal
-length is 39.199 to 79.774 mm at f/4.66 to 9.48, with a half field of 0.69 degrees. The table gives
-3 positions.
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Image pickup lens system and camera
+equipped with the same". It has 5 elements and 2 aspheric surfaces. The focal length is 39.199 to
+79.774 mm at f/4.66 to 9.48. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,12 +34,12 @@ length is 39.199 to 79.774 mm at f/4.66 to 9.48, with a half field of 0.69 degre
 - Object at infinity.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
-| 1 | 39.199 | 4.66 | 0.688 | 10.67 | 10.17699 |
+| 1 | 39.199 | 4.66 | not given | 10.67 | 10.17699 |
 | 2 | 58.21 | 6.92 | not given | 4.76 | 28.688701 |
 | 3 | 79.774 | 9.48 | not given | 1.46 | 49.713864 |
 

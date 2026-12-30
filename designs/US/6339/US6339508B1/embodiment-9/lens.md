@@ -61,9 +61,9 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 12 | 0 | 2.0496E-03 | -8.3731E-05 | -5.1232E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 12 | 0 | 2.0496E-03 | -8.3731E-05 | 1.3273E-05 | -5.1232E-07 |
 
 ## Expected results
 
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the name A6 twice in the list of surface 12. The second value is the term A8:
+  the other embodiments and the traced rays show it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

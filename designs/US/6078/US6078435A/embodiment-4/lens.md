@@ -1,8 +1,8 @@
 # Zoom lens, 8 elements, 29 to 77.1 mm, f/3.5 to 6
 
-- lens: US6078435A/embodiment-2-lens-table-4
+- lens: US6078435A/embodiment-4
 - source: US6078435A
-- example: Embodiment 2 lens table 4, in text.md
+- example: Embodiment 4, in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere

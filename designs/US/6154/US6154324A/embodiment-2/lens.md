@@ -1,9 +1,9 @@
-# Zoom lens, 9 elements, 121.03 to 105.93 mm, f/3.8 to 6.1
+# Macro lens, 9 elements, 121.03 to 105.93 mm, f/3.8 to 6.1
 
 - lens: US6154324A/embodiment-2
 - source: US6154324A
 - example: Embodiment 2, in text.md
-- type: zoom lens
+- type: camera lens
 - elements: 9
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 9
+A macro lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 9
 elements with spherical surfaces only. The focal length is 121.03 to 105.93 mm at f/3.8 to 6.1. The
 table gives 2 positions.
 
@@ -29,16 +29,16 @@ table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d10 | d11 | d17 |
-|---|---|---|---|---|---|---|
-| 1 | 121.03 | 3.8 | not given | 1.5 | 2.5 | 76.005997 |
-| 2 | 105.93 | 6.1 | not given | 24.65 | 24.66 | -9.109651 |
+| position | focal length | F-number | half field (deg) | d10 | d11 | d17 | object distance |
+|---|---|---|---|---|---|---|---|
+| 1 | 121.03 | 3.8 | not given | 1.5 | 2.5 | 76.005997 | infinity |
+| 2 | 105.93 | 6.1 | not given | 24.65 | 24.66 | 96.833552 | 167.687 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 121.03 | mm | 0.484 | printed | lens table of Embodiment 2 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 76 | mm | 0.304 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 105.93 | mm | 0.424 | printed | lens table of Embodiment 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 96.84 | mm | 0.387 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial image of the object from the last surface of the table | position 2 | 96.84 | mm | 0.387 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -81,8 +81,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text calls the F-number the effective one. At the magnification of -1 the printed 6.1
+  therefore belongs to the image side.
+- Position 1 is for a distant object, position 2 for the printed magnification of -1. The object
+  distance of position 2 is not printed. It is calculated from the magnification, and the image then
+  lies at the printed distance.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated -9.10965). The
-  patent means something else, or the number was misread.

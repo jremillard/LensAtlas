@@ -30,16 +30,16 @@ with a half field of 85 to 46 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 |
+| position | focal length | F-number | half field (deg) | d6 | d15 |
 |---|---|---|---|---|---|
-| 1 | 16.79 | 3.6 | 85 | 15.11 | 41.253846 |
-| 2 | 20.64 | 4 | 62 | 8.9 | 46.002666 |
-| 3 | 27 | 4.6 | 46 | 2.51 | 53.838842 |
+| 1 | 16.79 | 3.6 | 85 | 13.91 | 41.253846 |
+| 2 | 20.64 | 4 | 62 | 7.7 | 46.002666 |
+| 3 | 27 | 4.6 | 46 | 1.31 | 53.838842 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,14 +53,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 24.504 | 0.1 | air |  |
 | 5 | 20.267 | 12.19 | 1.7552 / 27.5 | element 3 |
 | 6 | -297.354 | d6 | air |  |
-| 7 | 20.942 | 3.16 | 1.6968 / 55.5 | element 4 |
-| 8 | -35.434 | 0.91 | air |  |
-| 9 | -16.512 | 4.86 | 1.834 / 37.2 | element 5 |
-| 10 | -24.991 | 0.41 | air |  |
-| 11 | 106.058 | 1.5 | 1.80518 / 25.4 | element 6 |
-| 12 | 20.581 | 1.26 | air |  |
-| 13 | 67.502 | 3.5 | 1.60311 / 60.7 | element 7 |
-| 14 | -22.784 | d14 | air | to the image |
+| 7 | infinity | 1.2 | air | stop |
+| 8 | 20.942 | 3.16 | 1.6968 / 55.5 | element 4 |
+| 9 | -35.434 | 0.91 | air |  |
+| 10 | -16.512 | 4.86 | 1.834 / 37.2 | element 5 |
+| 11 | -24.991 | 0.41 | air |  |
+| 12 | 106.058 | 1.5 | 1.80518 / 25.4 | element 6 |
+| 13 | 20.581 | 1.26 | air |  |
+| 14 | 67.502 | 3.5 | 1.60311 / 60.7 | element 7 |
+| 15 | -22.784 | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -81,6 +82,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm moves together with the rear group. The patent prints the place of the
+  paraxial entrance pupil at the wide end (ENP(P)). It puts the stop 1.2 mm in front of the first
+  surface of the rear group.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

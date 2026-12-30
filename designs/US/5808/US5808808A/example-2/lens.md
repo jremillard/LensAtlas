@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | 3.0796E-05 | -7.0655E-08 | 4.8647E-11 | -3.8393E-16 |
 | 2 | 0 | 4.78E-05 | 3.0958E-08 | 3.3067E-10 | -1.0766E-12 |
-| 8 | 0 | 4.0069E-05 | -1.7837E-06 | 6.5836E-08 | -1.018E-09 |
+| 8 | 0 | 4.0069E-05 | -1.7837E-06 | 6.5836E-08 | -1.818E-09 |
 | 10 | 0 | 6.3131E-05 | 2.7381E-07 | -2.1398E-12 | 1.7554E-11 |
 
 ## Expected results
@@ -73,6 +73,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints A10 of surface 8 as -0.10180 x 10^-8. With it the blur at 12 mm image
+  height is 1.4 mm. With -0.18180 x 10^-8 it is 0.07 mm, and no other change of one digit does
+  nearly as well, so that value is used.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

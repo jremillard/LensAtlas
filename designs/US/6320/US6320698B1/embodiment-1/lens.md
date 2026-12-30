@@ -30,15 +30,15 @@ has 15 elements with spherical surfaces only. The focal length is 28.8 to 83.22 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d9 | d15 | d20 | d26 |
+| position | focal length | F-number | half field (deg) | d9 | d15 | d21 | d27 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.52 | 38.22 | 41.76003 | 3.01227 | 20.48832 | 38.761149 |
-| 2 | 83.22 | 4.51 | 14.12 | 1.28383 | 20.81217 | 2.68842 | 56.596779 |
+| 1 | 28.8 | 3.52 | 38.22 | 41.76003 | 1.51227 | 20.48832 | 38.761149 |
+| 2 | 83.22 | 4.51 | 14.12 | 1.28383 | 19.31217 | 2.68842 | 56.596779 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -61,17 +61,18 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -55.364 | 0.1 | air |  |
 | 14 | 33.652 | 3.6 | 1.62041 / 60.35 | element 9 |
 | 15 | -516.6524 | d15 | air |  |
-| 16 | -104.82 | 1.9 | 1.7847 / 26.05 | element 10 |
-| 17 | -32.631 | 1 | 1.5168 / 64.1 | element 11 |
-| 18 | 4434 | 1.2 | air |  |
-| 19 | -52.62 | 1.2 | 1.56384 / 60.69 | element 12 |
-| 20 | 37.001 | d20 | air |  |
-| 21 | 319 | 5.5 | 1.58913 / 61.09 | element 13 |
-| 22 | -29.749 | 0.1 | air |  |
-| 23 | 92.773 | 3.7 | 1.61025 / 56.66 | element 14 |
-| 24 | -76.518 | 2.8 | air |  |
-| 25 | -29.81 | 1.2 | 1.79504 / 28.56 | element 15 |
-| 26 | -155.945 | d26 | air | to the image |
+| 16 | infinity | 1.5 | air | stop |
+| 17 | -104.82 | 1.9 | 1.7847 / 26.05 | element 10 |
+| 18 | -32.631 | 1 | 1.5168 / 64.1 | element 11 |
+| 19 | 4434 | 1.2 | air |  |
+| 20 | -52.62 | 1.2 | 1.56384 / 60.69 | element 12 |
+| 21 | 37.001 | d21 | air |  |
+| 22 | 319 | 5.5 | 1.58913 / 61.09 | element 13 |
+| 23 | -29.749 | 0.1 | air |  |
+| 24 | 92.773 | 3.7 | 1.61025 / 56.66 | element 14 |
+| 25 | -76.518 | 2.8 | air |  |
+| 26 | -29.81 | 1.2 | 1.79504 / 28.56 | element 15 |
+| 27 | -155.945 | d27 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -90,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it between the second and the third lens group and says that it is best near
+  the third group. Its place is not printed. It is taken 1.5 mm in front of the third group, and the
+  picture hardly changes with it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

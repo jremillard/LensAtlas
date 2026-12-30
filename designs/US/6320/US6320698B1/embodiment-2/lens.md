@@ -1,8 +1,8 @@
 # Zoom lens, 14 elements, 20.5 to 34 mm, f/2.85 to 2.89
 
-- lens: US6320698B1/table-2
+- lens: US6320698B1/embodiment-2
 - source: US6320698B1
-- example: Table 2, in text.md
+- example: Embodiment 2, Table 2 in text.md
 - type: zoom lens
 - elements: 14
 - surfaces: sphere, even asphere
@@ -32,15 +32,15 @@ a half field of 47.62 to 32.32 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d25 |
+| position | focal length | F-number | half field (deg) | d8 | d13 | d17 | d26 |
 |---|---|---|---|---|---|---|---|
-| 1 | 20.5 | 2.85 | 47.62 | 17.80931 | 3.60321 | 9.14332 | 38.597381 |
-| 2 | 34 | 2.89 | 32.32 | 1.49721 | 11.73891 | 1.00762 | 50.219936 |
+| 1 | 20.5 | 2.85 | 47.62 | 17.80931 | 1.80321 | 9.14332 | 38.597381 |
+| 2 | 34 | 2.89 | 32.32 | 1.49721 | 9.93891 | 1.00762 | 50.219936 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -61,24 +61,25 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | -56.7508 | 3.3043 | air |  |
 | 12 | 48.3572 | 3 | 1.713 / 53.93 | element 7 |
 | 13 | 434.2482 | d13 | air |  |
-| 14 | -63.7697 | 1.2 | 1.7481 / 52.3 | element 8 |
-| 15 | 22.25 | 4 | 1.80518 / 25.35 | element 9 |
-| 16 | 76.7021 | d16 | air |  |
-| 17 | 28.7572 | 3 | 1.65844 / 50.84 | element 10 |
-| 18 | 68.4386 | 1.5 | air |  |
-| 19 | 67.8965 | 2 | 1.7847 / 26.05 | element 11 |
-| 20 | 27.6436 | 2.5 | air |  |
-| 21 | 2047.9031 | 4 | 1.79668 / 45.37 | element 12 |
-| 22 | -50.1414 | 0.2 | air |  |
-| 23 | 105.9867 | 8 | 1.6228 / 57.03 | element 13 |
-| 24 | -20.35 | 1.7 | 1.86074 / 23.01 | element 14 |
-| 25 | -44.6298 | d25 | air | to the image |
+| 14 | infinity | 1.8 | air | stop |
+| 15 | -63.7697 | 1.2 | 1.7481 / 52.3 | element 8 |
+| 16 | 22.25 | 4 | 1.80518 / 25.35 | element 9 |
+| 17 | 76.7021 | d17 | air |  |
+| 18 | 28.7572 | 3 | 1.65844 / 50.84 | element 10 |
+| 19 | 68.4386 | 1.5 | air |  |
+| 20 | 67.8965 | 2 | 1.7847 / 26.05 | element 11 |
+| 21 | 27.6436 | 2.5 | air |  |
+| 22 | 2047.9031 | 4 | 1.79668 / 45.37 | element 12 |
+| 23 | -50.1414 | 0.2 | air |  |
+| 24 | 105.9867 | 8 | 1.6228 / 57.03 | element 13 |
+| 25 | -20.35 | 1.7 | 1.86074 / 23.01 | element 14 |
+| 26 | -44.6298 | d26 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 1 | 0 | 4.78E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 4.78E-06 | 4.468E-09 | -7.609E-12 | 1.215E-14 |
 
 ## Expected results
 
@@ -95,6 +96,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints the term C8 of surface 1 as 0.7609E-11. With a minus sign the picture
+  is sharp away from the axis, as the terms on both sides of it suggest. As printed the light
+  spreads over 1 mm at 13 mm from the axis, and no other single change does as well.
+- Stop: the text puts it between the second and the third lens group and says that it is best near
+  the third group. Its place is not printed. It is taken 1.8 mm in front of the third group.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
