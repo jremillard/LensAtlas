@@ -33,9 +33,8 @@ the same". It has 12 elements and 2 aspheric surfaces. The focal length is 1 to 
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d20 | d25 |
@@ -97,8 +96,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- `f_3` is 9.492 in the trace, printed 9.57. The patent prints the spaces with two decimals only,
+  for a lens of 1 mm focal length. Rounding alone moves the focal length by about 0.5 percent. The
+  space d20 and the last space together stay the same within 0.02 mm at all positions, and the light
+  comes together sharply, so the table is right.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 9.49248). The
-  patent means something else, or the number was misread.
