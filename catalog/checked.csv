@@ -23292,3 +23292,65 @@ US/7019/US7019909B2/example-5,ok,,
 US/7019/US7019909B2/example-6,ok,,
 US/7019/US7019909B2/example-7,corrected,notes,"A misprint in the shape of FFS4: c11 is printed ""-10037e-005"" and read as -1.0037e-005, as in FFS6, which is the same surface."
 US/7019/US7019909B2/example-8,ok,,
+US/10948/US10948699B1/example-1,corrected,"object distance, half field, stop, K","Object 1550 mm away. The printed KA = 1 is 1 + K, so K is 0; the lens is sharp only so."
+US/11150/US11150450B2/example-1,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-2,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-3,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-4,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-5,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-6,corrected,stop,"Row ""(stop)""."
+US/11150/US11150450B2/example-7,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-1,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-2,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-3,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-4,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-5,corrected,"stop, half field",34.395 and 24.036 for positions 2 and 3; they had been invented.
+US/11187/US11187880B2/example-6,corrected,stop,"Row ""(stop)""."
+US/11187/US11187880B2/example-7,corrected,stop,"Row ""(stop)""."
+US/11307/US11307393B2/example-1,corrected,half field,Printed for all three positions.
+US/11307/US11307393B2/example-4,corrected,half field,Printed 46.1 at the long end is a misprint for 16.1.
+US/11307/US11307393B2/table-1,corrected,half field,Printed for all three positions.
+US/11307/US11307393B2/table-16,corrected,half field,Printed for all three positions.
+US/11307/US11307393B2/table-26,corrected,half field,Printed for all three positions.
+US/11307/US11307393B2/table-36,corrected,half field,Printed for all three positions.
+US/11846/US11846764B2/example-1,corrected,stop,"Row ""(stop)""."
+US/11846/US11846764B2/example-2,corrected,stop,"Row ""(stop)""."
+US/11846/US11846764B2/example-3,corrected,stop,"Row ""(stop)""."
+US/11846/US11846764B2/example-4,corrected,stop,"Row ""(stop)""."
+US/11846/US11846764B2/example-5,corrected,stop,"Row ""(stop)""."
+US/11846/US11846764B2/example-6,corrected,stop,"Row ""(stop)""."
+US/12372/US12372763B2/embodiment-1,corrected,"third position, F-number, half field, stop, wavelength","Indices are at the d line, not 0.4861. The printed long focal length is that of the e line and 0.4 % longer."
+US/12372/US12372763B2/embodiment-2,corrected,"F-number, half field, stop, wavelength","Indices are at the d line, not 0.4861."
+US/12372/US12372763B2/embodiment-3,corrected,"F-number, half field, stop, wavelength","Indices are at the d line, not 0.4861."
+US/7277/US7277629B2/example-9,ok,,
+US/7719/US7719773B2/example-1,corrected,"F-number, asphere",The asphere of surface 27 had been put on surface 7; with it the long end is sharp.
+US/7719/US7719773B2/example-3,corrected,"F-number, asphere",The asphere of surface 27 had been put on surface 7; with it the long end is sharp.
+US/7719/US7719773B2/example-4,corrected,"F-number, asphere",The asphere of surface 27 had been put on surface 7; with it the long end is sharp.
+US/7948/US7948691B2/embodiment-1,corrected,"wavelength, stop","Indices are at the d line, not 0.4358. Row ""(Stop)""."
+US/7948/US7948691B2/embodiment-2,corrected,"wavelength, stop","Indices are at the d line, not 0.4358. Row ""(Stop)""."
+US/7948/US7948691B2/embodiment-3,corrected,"wavelength, stop","Indices are at the d line, not 0.4358. Row ""(Stop)""."
+US/7948/US7948691B2/embodiment-5,corrected,"wavelength, stop","Indices are at the d line, not 0.4358. Row ""(Stop)""."
+US/7948/US7948691B2/embodiment-6,corrected,"wavelength, stop","Indices are at the d line, not 0.4358. Row ""(Stop)""."
+US/8472/US8472125B2/example-1,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-10,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-11,unclear,"stop plane, half field",The number of the stop row had been read as its radius. The edge of the field is blurred with the printed aspheric terms; one is probably misprinted. Page image needed.
+US/8472/US8472125B2/example-2,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-3,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-4,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-6,corrected,half field,Printed for all three positions.
+US/8472/US8472125B2/example-7,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-8,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8472/US8472125B2/example-9,corrected,"stop plane, half field",The number of the stop row had been read as its radius; stop had been put behind it.
+US/8570/US8570660B2/example-8,corrected,"wavelength, stop, F-number, image height",Indices are at the d line. The lens is the master lens of all the examples.
+US/8638/US8638503B2/embodiment-8,corrected,"stop, middle position",Printed d9 3.6098 has lost a digit: 3.16098 gives the printed focal length and focus.
+US/8705/US8705180B2/embodiment-1,ok,,
+US/8705/US8705180B2/embodiment-2,ok,,
+US/8705/US8705180B2/embodiment-4,ok,,
+US/8705/US8705180B2/embodiment-5,ok,,
+US/8705/US8705180B2/embodiment-7,ok,,
+US/8891/US8891173B2/example-5,corrected,"three positions, stop, focal length",Only the first position had been given.
+US/9128/US9128274B2/embodiment-2,corrected,"F-number, stop",From table 7.
+US/9354/US9354431B2/table-1,corrected,"F-number, half field",From table 2.
+US/9664/US9664881B2/embodiment-3,corrected,stop,"0.44 behind surface 1, the row ""(Diaphragm)"" before it."
+US/9664/US9664881B2/embodiment-6,corrected,"stop, A10 of surface 8",0.52 behind surface 1. A10 is ten times too large in the patent; image height and sharpness prove it.
+US/9703/US9703081B2/embodiment-12,corrected,"object distance, last thickness, stop",Projection distance 1600 mm.

@@ -31,6 +31,7 @@ WORDS = {
     "mirror": None, "tilted and decentered": None, "curved image": None,
     "ideal lens": "ideal lens",
     "diffractive": "diffractive",
+    "Fresnel": "Fresnel",
     "grating": "grating",
     "toroidal grating": "grating",
     "cylinder": "cylinder or toroid",
