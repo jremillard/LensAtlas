@@ -31,7 +31,7 @@ surfaces. The focal length is 6.88 mm at f/2.6, with a half field of 57.88 degre
 ## System
 
 - Object at a distance of 1000 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 18. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 57.88 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -90,4 +90,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not give its place. It is chosen by ray tracing: with the stop at this surface
+  the picture is sharp over the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

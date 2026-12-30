@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at a distance of 900 from surface 1.
-- Stop: 0.836 behind surface 2, calculated.
+- Stop: 0.6 behind surface 3, calculated.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Half field: 15.3941927449 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 - The thickness of the first lens is missing in the table (D1). 6.571 is calculated from the printed
   focal length. With it the image also lies on the display within 0.2 mm and is sharp; the first
   lenses of the other two examples are 6.31 and 6.81 thick.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text says that the display side is telecentric. Rays that leave the display parallel to
+  the axis cross the axis near this place, and with the stop at this place the picture is sharp over
+  the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

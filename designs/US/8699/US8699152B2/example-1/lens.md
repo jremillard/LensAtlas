@@ -30,7 +30,7 @@ a half field of 38.1 degrees. The table gives 3 positions.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 21.
-- F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
+- F-number: not given in the text. No expected value depends on it. Use F/2.8 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -96,5 +96,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent scales all lengths so that the focal length of the first position is 1.
-- The diameter of the variable aperture is in the table of text.md.
+- The patent prints 0.447, 0.463 and 0.514 as diameters of the variable aperture at the three
+  positions. They give the same F-number at every position, as the text says: F/5.6 if they are
+  diameters, F/2.8 if they are radii. In US8179607B2, a patent of the same company with an F-number,
+  the printed values are radii, so F/2.8 is likely.
 - The table was read by an AI from the text of the patent and traced before it was taken.

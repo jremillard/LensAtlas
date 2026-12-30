@@ -31,7 +31,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -50,7 +50,7 @@ gives 3 positions.
 | 2 | 7.444151 | d2 | air | asphere |
 | 3 | 25.42443 | 4.37612 | 1.772499 / 49.60 |  |
 | 4 | -163.263 | 13.2237 | air |  |
-| 5 | -14.1112 | 0.652145 | 1.84663 / 23.59 | asphere |
+| 5 | -14.1112 | 0.652145 | 1.84663 / 23.59 | stop |
 | 6 | 104.4594 | 0.807832 | air | asphere |
 | 7 | 136.4019 | 5.641069 | 1.788001 / 47.39 |  |
 | 8 | -11.057 | d8 | air |  |
@@ -78,6 +78,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the aperture stop between the second and the third lens, without a distance.
+  It is taken at the front surface of the third lens; with it the traced picture is sharp at every
+  position.
 - The patent prints 21 from the last lens to the display, the same for all positions; it is not told
   whether a cover glass belongs to it. The display distances here are the calculated paraxial image
   distances in air; only there is the picture sharp.

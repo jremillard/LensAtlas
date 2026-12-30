@@ -33,8 +33,8 @@ f/1.63 to 1.72, with a half field of 36.75 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 18. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/1.63 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

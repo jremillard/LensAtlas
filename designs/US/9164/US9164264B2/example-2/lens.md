@@ -1,4 +1,4 @@
-# Projection zoom lens, 15 elements, 1 to 1.25 mm
+# Projection zoom lens, 15 elements, 1 to 1.25 mm, f/1.81
 
 - lens: US9164264B2/example-2
 - source: US9164264B2
@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 1 to 1.25
+- f_number: 1.81
 - half_field_deg: 39.9
 - wavelength_um: 0.5876
 - reading: AI
@@ -17,8 +18,8 @@
 ## Description
 
 A projection zoom lens by Fujifilm from the patent "Projection zoom lens and projection display
-apparatus". It has 15 elements with 2 aspheric surfaces. The focal length is 1 to 1.25 mm, with a
-half field of 39.9 degrees. The table gives 3 positions.
+apparatus". It has 15 elements with 2 aspheric surfaces. The focal length is 1 to 1.25 mm at f/1.81,
+with a half field of 39.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +33,14 @@ half field of 39.9 degrees. The table gives 3 positions.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 17. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/1.81
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d10 | d13 | d15 | d26 | d30 | object distance |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 39.9 | 0.721 | 1.386 | 0.343 | 0.47 | 0.025 | 0.0007722924 | 102.039 |
+| 1 | 1 | 1.81 | 39.9 | 0.721 | 1.386 | 0.343 | 0.47 | 0.025 | 0.0007722924 | 102.039 |
 | 2 | 1.15 | not given | not given | 0.53 | 1.202 | 0.536 | 0.245 | 0.43 | 0.0002677158 | 117.345 |
 | 3 | 1.25 | not given | not given | 0.4457 | 1.092 | 0.6646 | 0.1053 | 0.6354 | -0.0003588099 | 127.549 |
 
@@ -98,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The F-number 1.81 is printed in the text behind the table, not for which position; it is taken for
+  the first one, whose field is named with it.
 - The patent scales all lengths so that the focal length of the first position is 1.
 - Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
   crosses the axis near this surface at the first position.

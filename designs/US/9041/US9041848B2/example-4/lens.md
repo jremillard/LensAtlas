@@ -117,6 +117,6 @@ Materials are index / Abbe number.
 - The display distance is not printed; the paraxial image distance behind the last prism is used.
 - The positions are three screen distances: 667, 400 and 1000. The printed focal length belongs to
   the lens as a whole; only the first position is compared.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text does not give its place. It is put where a ray that leaves the display parallel to
+  the axis crosses the axis; projectors with a prism in front of the display are usually built so.
 - The table was read by an AI from the text of the patent and traced before it was taken.

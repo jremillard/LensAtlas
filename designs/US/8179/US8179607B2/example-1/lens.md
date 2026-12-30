@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 0.486 as the diameter of the aperture stop. By the F-number and the lens table
+  the diameter is 0.96 to 0.97, so the printed value is about the radius.
 - The patent scales all lengths so that the focal length of the first position is 1.
 - Misprint corrected: the index of surface 18 is printed as 1.0477, 1.6477 is meant (Abbe number
   33.8). Only then do the focal lengths fit and is the image sharp.
