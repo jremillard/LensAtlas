@@ -33,7 +33,7 @@ calcium fluoride.
 ## System
 
 - Object at a distance of 75.1468 from surface 1.
-- Stop: not marked. The text puts it in the second part of the lens.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.1875.
 - Field: not given in the text.
 - Image: surface 34, plane.
@@ -103,6 +103,7 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
+- Stop: the text puts it in the second part of the lens, near the pupil, and gives no distance.
 - The distance from the mask to the first lens is not printed, and the last distance of the table,
   12.9205 mm, is not where the image lies. With 8 mm behind the last lens and the length of 1350 mm
   that the patent uses for its condition (1), image, reduction and the printed magnification of the

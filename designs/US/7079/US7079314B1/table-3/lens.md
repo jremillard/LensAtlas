@@ -32,7 +32,7 @@ image flat; the lenses behind them make the small image. All lenses are of calci
 ## System
 
 - Object at a distance of 111.6078 from surface 1.
-- Stop: not marked. The text puts it in the second part of the lens.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.1875.
 - Field: not given in the text.
 - Image: surface 33, plane.
@@ -110,6 +110,7 @@ front of it.
 
 ## Notes
 
+- Stop: the text puts it in the second part of the lens, near the pupil, and gives no distance.
 - The distance from the mask to the first lens is not printed. It is calculated so that the first
   part of the lens has the printed magnification of 1.4453.
 - The lens has two images: one between the two parts and one on the wafer. The mirrors have no hole
