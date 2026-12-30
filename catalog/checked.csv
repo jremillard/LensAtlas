@@ -14828,7 +14828,6 @@ US/6809/US6809875B2/embodiment-1,corrected,aspheric terms; conic constant,"All t
 US/6844/US6844991B2/example-1,corrected,Abbe numbers,Abbe numbers missing or replaced by next surface number.
 US/6870/US6870688B2/example-1,corrected,F-number,Printed FNO 2.8 / 3.5 / 4.7; ours has 3.5 at the tele end and none in the middle.
 US/6917/US6917479B2/embodiment-1,corrected,radius,"First lens radius is printed 4.50400, ours 4.5. Also missing the printed first surface (flat, thickness 0.15) in front of our surface 1."
-US/6930/US6930839B2/example-2,ok,,
 US/6940/US6940655B2/example-1,corrected,F-number; Abbe numbers; spaces; distance to the image,FNO 4.1 printed; Abbe numbers missing or replaced by next surface number; wide-end BF at infinity is 37.99664 (38.02654 is the close-focus position 7).
 US/6962/US6962447B2/embodiment-1,ok,,"Positions are diopter adjustment (+1, 0, -3). Patent's first surface (flat, d1 = 2.50) is left out; 23.00 after the last surface runs to the pupil."
 US/7023/US7023628B1/embodiment-1,corrected,spaces; distance to the image,Surface 2 thickness printed 1.98 (ours 2); last space to image is printed 0.55.
@@ -14841,7 +14840,6 @@ US/7085/US7085067B2/embodiment-1,corrected,spaces; distance to the image,"Plate 
 US/7085/US7085070B2/embodiment-1,ok,,
 US/7106/US7106522B2/embodiment-1,ok,,Only the middle position is carried; the excerpt prints no F-number or field for embodiment 1.
 US/7123/US7123421B1/table-1,ok,,
-US/7139/US7139129B2/example-1,ok,,middle zoom position matches
 US/7142/US7142372B2/embodiment-1,corrected,spaces; F-number; half field,"Zoom, only one position (tele, f=10.55). d7 there is 0.50; 2.8 was taken from the F-number row (2.8 4.6 6.2). Tele F-number is 6.2 and half field W=11.5. With d7=0.5 the paraxial focus is about 0.486 instead of -1.8144."
 US/7154/US7154681B2/embodiment-1,corrected,spaces; distance to the image,"Missing the printed stop S1 (flat, thickness 0.699894) in front of surface 1; the stop is that plane, not surface 1. Last thickness is printed 0.385585 (ours 0.4069)."
 US/7158/US7158320B2/embodiment-3,ok,,
@@ -25564,9 +25562,6 @@ US/6744/US6744570B1/example-4,ok,,
 US/6771/US6771433B2/embodiment-11,corrected,A6 and A8 of surface 15,
 US/6853/US6853807B2/example-3,corrected,A10 of surface 9 (broken exponent in the text),"position 3 stays blurred, probably one more misprint; Example 4 (part of main) is sharp only with A10 of surface 9 positive, printed negative"
 US/6930/US6930839B2/example-1,ok,,
-US/6930/US6930839B2/example-3,ok,,
-US/6930/US6930839B2/example-4,ok,,
-US/6930/US6930839B2/example-5,ok,,
 US/6995/US6995925B2/embodiment-5,corrected,A10 terms added,
 US/6995/US6995925B2/embodiment-1,corrected,renamed from table-1,
 US/7054/US7054076B2/table-4,ok,,

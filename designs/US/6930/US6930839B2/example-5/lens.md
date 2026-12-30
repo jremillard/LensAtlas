@@ -11,9 +11,8 @@
 - object: infinity
 - focal_length_mm: 5.6 to 21.2
 - f_number: 2.95 to 5.27
-- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
@@ -25,7 +24,7 @@ positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,16 +33,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d2 | d9 | d15 |
-|---|---|---|---|---|---|---|
-| 1 | 5.6 | 2.95 | not given | 27.324 | 1 | 0.998938 |
-| 2 | 16.1 | 4.51 | not given | 5.086 | 13.487 | 0.998525 |
-| 3 | 21.2 | 5.27 | not given | 2.21 | 19.631 | 0.999037 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| position | focal length | F-number | d2 | d9 | d15 |
+|---|---|---|---|---|---|
+| 1 | 5.6 | 2.95 | 27.324 | 1 | 0.9989378 |
+| 2 | 16.1 | 4.51 | 5.086 | 13.487 | 0.9985252 |
+| 3 | 21.2 | 5.27 | 2.21 | 19.631 | 0.9990375 |
 
 ## Prescription
 
@@ -62,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | 6.499 | 0.1 | air |  |
 | 12 | 5.624 | 3.076 | 1.5251 / 56.38 | element 6, asphere |
 | 13 | 67.25 | 1 | air | asphere |
-| 14 | infinity | 2 | 1.5168 / 64.2 |  |
+| 14 | infinity | 2 | 1.5168 / 64.2 | plate |
 | 15 | infinity | d15 | air | to the image |
 
 Materials are index / Abbe number.
@@ -80,16 +77,17 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.6 | mm | 0.051 | printed | lens table of Example 5 in text.md |
-| f_2 | focal length | position 2 | 16.1 | mm | 0.0644 | printed | lens table of Example 5 in text.md |
-| f_3 | focal length | position 3 | 21.2 | mm | 0.0848 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 5.6 | mm | 0.0224 | printed | Example 5, in text.md |
+| f_2 | focal length | position 2 | 16.1 | mm | 0.0644 | printed | Example 5, in text.md |
+| f_3 | focal length | position 3 | 21.2 | mm | 0.0848 | printed | Example 5, in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The same lens is printed in US7042650B2.

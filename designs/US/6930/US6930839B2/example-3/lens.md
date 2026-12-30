@@ -11,9 +11,8 @@
 - object: infinity
 - focal_length_mm: 6 to 17.3
 - f_number: 2.95 to 3.84
-- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
@@ -24,7 +23,7 @@ aspheric surfaces. The focal length is 6 to 17.3 mm at f/2.95 to 3.84. The table
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -33,16 +32,14 @@ aspheric surfaces. The focal length is 6 to 17.3 mm at f/2.95 to 3.84. The table
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d2 | d7 | d9 | d11 | d13 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 6 | 2.95 | not given | 28.005 | 4.9 | 0.8 | 0.8 | 1.00301 |
-| 2 | 12 | 3.6 | not given | 8.738 | 5.414 | 2.578 | 2.807 | 1.004557 |
-| 3 | 17.3 | 3.84 | not given | 1.125 | 4.248 | 8.087 | 1.046 | 1.004778 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| position | focal length | F-number | d2 | d7 | d9 | d11 | d13 |
+|---|---|---|---|---|---|---|---|
+| 1 | 6 | 2.95 | 28.005 | 4.9 | 0.8 | 0.8 | 1.00301 |
+| 2 | 12 | 3.6 | 8.738 | 5.414 | 2.578 | 2.807 | 1.004557 |
+| 3 | 17.3 | 3.84 | 1.125 | 4.248 | 8.087 | 1.046 | 1.004778 |
 
 ## Prescription
 
@@ -59,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -18.055 | d9 | air |  |
 | 10 | 7.794 | 1.157 | 1.80518 / 25.43 | element 5, asphere |
 | 11 | 5.486 | d11 | air | asphere |
-| 12 | infinity | 2 | 1.5168 / 64.2 |  |
+| 12 | infinity | 2 | 1.5168 / 64.2 | plate |
 | 13 | infinity | d13 | air | to the image |
 
 Materials are index / Abbe number.
@@ -77,16 +74,17 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6 | mm | 0.051 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 12 | mm | 0.051 | printed | lens table of Example 3 in text.md |
-| f_3 | focal length | position 3 | 17.3 | mm | 0.0692 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 6 | mm | 0.024 | printed | Example 3, in text.md |
+| f_2 | focal length | position 2 | 12 | mm | 0.048 | printed | Example 3, in text.md |
+| f_3 | focal length | position 3 | 17.3 | mm | 0.0692 | printed | Example 3, in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The same lens is printed in US7042650B2.
