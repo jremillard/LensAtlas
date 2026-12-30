@@ -54,7 +54,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.88 | d2 | air |  |
 | 3 | 18.453 | 1 | 1.697 / 55.5 | element 2 |
 | 4 | 4.373 | 1.24 | air |  |
-| 5 | 8.151 | 1.45 | 1.847 / 23.8 | element 3 |
+| 5 | 8.151 | 1.45 | 1.847 / 23.8 | element 3, asphere |
 | 6 | 9.729 | d6 | air |  |
 | 7 | 15.609 | 1.47 | 1.49367 / 69.6 | element 4 |
 | 8 | -9.984 | 0.2 | air |  |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
+| 5 | 0 | 4.67167E-04 | 4.28221E-05 | -2.21266E-06 | 1.51236E-07 |
 | 15 | 0 | 1.45364E-03 | -1.39989E-05 | 4.64898E-06 | -4.92888E-07 |
 
 ## Expected results
@@ -90,6 +91,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  5: A4, A6, A8, A10).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

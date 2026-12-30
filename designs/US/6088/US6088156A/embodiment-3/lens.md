@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 4 | 0 | -2.2218E-04 | -1.1793E-05 | 6.0251E-07 |
-| 5 | 0 | -1.117E-03 | 0 | -2.2201E-06 |
+| 5 | 0 | -1.117E-03 | 8.9001E-06 | -2.2201E-06 |
 | 9 | 0 | -9.7256E-05 | -3.9153E-05 | 1.4898E-06 |
 | 15 | 0 | -1.2848E-04 | 4.336E-07 | -8.5149E-09 |
 
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  5: A6). The field is clearly sharper with them.
 - The surfaces behind the first intermediate image are a prism (a block of plastic with folded light
   path) and the eyepiece. The mirrors do not appear in the table of the patent, which gives the
   light path unfolded.
