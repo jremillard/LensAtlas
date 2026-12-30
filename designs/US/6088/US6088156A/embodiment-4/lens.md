@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 2
 - object: infinity
+- half_field_deg: 24.3 to 13.16
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,13 +32,13 @@ prism is listed as a plane block, so the light path is unfolded.
 - Object at infinity.
 - Stop: surface 13.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2 mm for drawings.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.417 | 9.13 | 5.671 | 5.091 |
-| 2 | 0.736 | 1.679 | 1.049 | 17.164 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.417 | 24.3 | 9.13 | 5.671 | 5.091 |
+| 2 | 0.736 | 13.16 | 1.679 | 1.049 | 17.164 |
 
 ## Prescription
 
@@ -86,4 +87,7 @@ Materials are index / Abbe number.
   divergence of half a diopter.
 - The patent also moves or tilts parts for a near object. These settings are not in the table here,
   which holds the positions for an object at infinity.
+- The half field is printed with embodiment 14, which uses the same finder: same radii and spaces,
+  indices 1.58423 and 1.49241. It prints surface 12 as -63.396 and gives the last asphere to
+  surface 11.
 - The table was read by an AI from the text of the patent and traced before it was taken.
