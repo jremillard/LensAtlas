@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 7.24 mm
+# Miniature camera lens, 8 elements, 7.23 mm
 
 - lens: US12443009B2/table-11
 - source: US12443009B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.24
+- focal_length_mm: 7.23
 - half_field_deg: 43.6
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 7.24 mm, with a half field
+system". It has 8 elements and 16 aspheric surfaces. The focal length is 7.23 mm, with a half field
 of 43.6 degrees.
 
 ## Conventions
@@ -31,7 +31,7 @@ of 43.6 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 43.6 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.24 | mm | 0.029 | printed | TABLE-US-00011 or the text next to it |
+| f | focal length |  | 7.23 | mm | 0.0289 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +94,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints the high aspheric terms with few digits. Changing them within their last digit
+  moves the rays of the outer field by more than 0.1 mm, so the blur there says nothing about the
+  lens.

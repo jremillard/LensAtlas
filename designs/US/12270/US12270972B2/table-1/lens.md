@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.388
 - f_number: 2.25
+- half_field_deg: 43.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by JIANGXI LIANYI OPTICS CO., LTD. from the patent "Optical lens, camera
 module and terminal". It has 6 elements and 12 aspheric surfaces. The focal length is 3.388 mm at
-f/2.25.
+f/2.25, with a half field of 43.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ f/2.25.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number 2.25 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.3.
+- Half field: 43.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

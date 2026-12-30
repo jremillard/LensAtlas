@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 16.57 mm, f/2.25
+# Camera lens, 8 elements, 16.57 mm, f/2.4
 
 - lens: US12823948B2/table-27
 - source: US12823948B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 16.57
-- f_number: 2.25
+- f_number: 2.4
 - half_field_deg: 12.02
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 8 elements and 12 aspheric surfaces. The focal length is 16.57 mm at f/2.25, with a half field
-of 12.02 degrees.
+has 8 elements and 12 aspheric surfaces. The focal length is 16.57 mm at f/2.4, with a half field of
+12.02 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ of 12.02 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.25 (focal length divided by entrance pupil diameter).
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- F-number 2.4 (focal length divided by entrance pupil diameter).
 - Half field: 12.02 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 9.8 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The text only says that the stop is inside the second lens group. Surface 7 is our choice. Rays
+  from the whole field come together best with it.

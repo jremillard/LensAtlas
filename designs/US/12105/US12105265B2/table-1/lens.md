@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.899
 - f_number: 1.83
+- half_field_deg: 97.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by AAC Optics (Nanning) Co., Ltd. from the patent "Camera optical lens". It has 7
-elements and 4 aspheric surfaces. The focal length is 2.899 mm at f/1.83.
+elements and 4 aspheric surfaces. The focal length is 2.899 mm at f/1.83, with a half field of 97.45
+degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ elements and 4 aspheric surfaces. The focal length is 2.899 mm at f/1.83.
 - Object at infinity.
 - Stop: surface 9.
 - F-number 1.83 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.032.
+- Half field: 97.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

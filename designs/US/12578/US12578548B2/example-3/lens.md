@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 1.37 mm, f/2
+# Wide-angle lens, 6 elements, 1.37 mm, f/2
 
 - lens: US12578548B2/example-3
 - source: US12578548B2
 - example: Example 3, TABLE-US-00008 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.37
 - f_number: 2
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by an unnamed owner from the patent "Optical lens assembly and photographing
-module". It has 6 elements and 8 aspheric surfaces. The focal length is 1.37 mm at f/2.
+A wide-angle lens by an unnamed owner from the patent "Optical lens assembly and photographing
+module". It has 6 elements and 8 aspheric surfaces. The focal length is 1.37 mm at f/2, with a half
+field of 95 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ module". It has 6 elements and 8 aspheric surfaces. The focal length is 1.37 mm 
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

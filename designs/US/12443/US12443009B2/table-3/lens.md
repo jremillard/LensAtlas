@@ -31,7 +31,7 @@ of 42.8 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 42.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -94,3 +94,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints the high aspheric terms with few digits. Changing them within their last digit
+  moves the rays of the outer field by more than 0.1 mm, so the blur there says nothing about the
+  lens.

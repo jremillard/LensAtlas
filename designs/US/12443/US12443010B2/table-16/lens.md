@@ -1,23 +1,24 @@
-# Miniature camera lens, 7 elements, 2.255 mm
+# Wide-angle lens, 7 elements, 2.255 mm
 
 - lens: US12443010B2/table-16
 - source: US12443010B2
 - example: Table 16, TABLE-US-00016 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.255
+- half_field_deg: 97
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens
-assembly and imaging device including seven lenses of −−−++−+ or −−−+−++ refractive powers". It has
-7 elements and 9 aspheric surfaces. The focal length is 2.255 mm.
+A wide-angle lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens assembly
+and imaging device including seven lenses of −−−++−+ or −−−+−++ refractive powers". It has 7
+elements and 9 aspheric surfaces. The focal length is 2.255 mm, with a half field of 97 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ assembly and imaging device including seven lenses of −−−++−+ or −−�
 - Object at infinity.
 - Stop: surface 9.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Half field: 97 degrees.
 - Image: surface 19, plane.
 
 ## Prescription
@@ -94,3 +95,6 @@ Materials are index / Abbe number.
   1.589 for 1.59 / 61.2, 1.639 for 1.64 / 23.5 the focal length is 2.257 mm and the rays meet; with
   the printed ones it is 2.229 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
+- The back focus is printed twice, 3.438 as a sum and in the table, so 0.5 is no misprint of one
+  digit. No single digit of the table brings the image there. The lens as printed is sharp at the
+  distance used here.

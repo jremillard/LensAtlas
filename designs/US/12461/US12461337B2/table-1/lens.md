@@ -1,4 +1,4 @@
-# Wide-angle lens, 5 elements, 2.74 mm, f/2
+# Wide-angle lens, 5 elements, 2.75 mm, f/2
 
 - lens: US12461337B2/table-1
 - source: US12461337B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.74
+- focal_length_mm: 2.75
 - f_number: 2
-- half_field_deg: 53.62
+- half_field_deg: 53.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 2.74 mm at f/2, with a half field of
-53.62 degrees.
+It has 5 elements and 10 aspheric surfaces. The focal length is 2.75 mm at f/2, with a half field of
+53.6 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 2.74 mm at f/2, 
 - Object at infinity.
 - Stop: surface 3.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Half field: 53.62 degrees.
+- Half field: 53.6 degrees.
 - Image: surface 14, plane.
 
 ## Prescription
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.74 | mm | 0.011 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 2.75 | mm | 0.0169 | printed | TABLE-US-00001 or the text next to it |
 | ih | image height of the chief ray, magnitude | 53.62 deg | 2.5 | mm | 0.05 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared

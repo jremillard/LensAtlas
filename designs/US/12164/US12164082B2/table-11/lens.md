@@ -1,22 +1,25 @@
-# Miniature camera lens, 7 elements, 1.88 mm
+# Wide-angle lens, 7 elements, 1.88 mm, f/2.8
 
 - lens: US12164082B2/table-11
 - source: US12164082B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.88
+- f_number: 2.8
+- half_field_deg: 60.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.88 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
+assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.88 mm at f/2.8, with a
+half field of 60.05 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.88 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.25.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 60.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -96,3 +99,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- The patent prints zeros for all aspheric terms of the last two lenses. The rays of the field meet
+  only within about 0.05 mm.

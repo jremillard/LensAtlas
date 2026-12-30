@@ -32,7 +32,7 @@ with a half field of 38 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - F-number 1.17 (focal length divided by entrance pupil diameter).
 - Half field: 38 degrees.
 - Image: surface 10, plane.
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
   another focus setting or be a misprint.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (3.685 mm) can differ a little from the printed one.
+- The text only says that the stop is between the lens groups G1 and G2 or G2 and G3. Surface 5 is
+  our choice. Rays from the whole field come together best with it.

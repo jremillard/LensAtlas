@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 3.77 mm, f/2.18
+# Wide-angle lens, 6 elements, 3.77 mm, f/2.18
 
 - lens: US12566317B2/table-5
 - source: US12566317B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.77
 - f_number: 2.18
-- half_field_deg: 24.825
+- half_field_deg: 49.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly
-including six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12
-aspheric surfaces. The focal length is 3.77 mm at f/2.18, with a half field of 24.825 degrees.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly including
+six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12 aspheric
+surfaces. The focal length is 3.77 mm at f/2.18, with a half field of 49.65 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ aspheric surfaces. The focal length is 3.77 mm at f/2.18, with a half field of 2
 - Object at infinity.
 - Stop: 0.0035 in front of surface 1.
 - F-number 2.18 (focal length divided by entrance pupil diameter).
-- Half field: 24.825 degrees.
+- Half field: 49.65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
   1.545 for 1.55 / 56.1, 1.667 for 1.67 / 20.4 the focal length is 3.769 mm and the rays meet; with
   the printed ones it is 3.706 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
+- The rays near the axis meet, but toward the edge of the image they do not, in all examples of this
+  patent alike. The table was compared with the text and no single term explains it. The patent may
+  leave out terms above A20.

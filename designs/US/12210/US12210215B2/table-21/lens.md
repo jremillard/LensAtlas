@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.72 mm
+# Miniature camera lens, 7 elements, 4.7 mm, f/1.808
 
 - lens: US12210215B2/table-21
 - source: US12210215B2
@@ -9,7 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.72
+- focal_length_mm: 4.7
+- f_number: 1.808
+- half_field_deg: 39.41
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +19,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system including seven lenses of various refractive powers". It has 7 elements and 14 aspheric
-surfaces. The focal length is 4.72 mm.
+surfaces. The focal length is 4.7 mm at f/1.808, with a half field of 39.41 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ surfaces. The focal length is 4.72 mm.
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.808 (focal length divided by entrance pupil diameter).
+- Half field: 39.41 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.72 | mm | 0.0189 | printed | TABLE-US-00021 or the text next to it |
+| f | focal length |  | 4.7 | mm | 0.0188 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 

@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 4.05 mm, f/2.24
+# Wide-angle lens, 6 elements, 4.05 mm, f/2.24
 
 - lens: US12566317B2/table-11
 - source: US12566317B2
 - example: Table 11, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.05
 - f_number: 2.24
+- half_field_deg: 48.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly
-including six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12
-aspheric surfaces. The focal length is 4.05 mm at f/2.24.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly including
+six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12 aspheric
+surfaces. The focal length is 4.05 mm at f/2.24, with a half field of 48.1 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ aspheric surfaces. The focal length is 4.05 mm at f/2.24.
 - Object at infinity.
 - Stop: 0.0557 in front of surface 1.
 - F-number 2.24 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.2.
+- Half field: 48.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +94,6 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 1.3 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The rays near the axis meet, but toward the edge of the image they do not, in all examples of this
+  patent alike. The table was compared with the text and no single term explains it. The patent may
+  leave out terms above A20.

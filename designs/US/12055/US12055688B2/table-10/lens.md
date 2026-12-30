@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 | A22 | A24 | A26 | A28 | A30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | -0.4403 | -3.6116E-02 | 3.2936E-01 | -4.7278E+00 | 3.4777E+01 | -1.5891E+02 | 4.5079E+02 | -7.7589E+02 | 7.4175E+02 | -3.0233E+02 | 0 | 0 | 0 | 0 | 0 |
-| 2 | -99 | -1.7667E-01 | 3.5756E-01 | -2.2528E+00 | 1.0313E+01 | -3.5179E+01 | 7.877E+01 | -1.069E+02 | 7.9876E-01 | -2.5647E+01 | 0 | 0 | 0 | 0 | 0 |
+| 2 | -99 | -1.7667E-01 | 3.5756E-01 | -2.2528E+00 | 1.0313E+01 | -3.5179E+01 | 7.877E+01 | -1.069E+02 | 7.9876E+01 | -2.5647E+01 | 0 | 0 | 0 | 0 | 0 |
 | 3 | 80 | -9.6149E-02 | 7.0408E-01 | -3.2129E+00 | 1.5032E+01 | -5.4956E+01 | 1.3201E+02 | -1.9047E+02 | 1.506E+02 | -5.0678E+01 | 0 | 0 | 0 | 0 | 0 |
 | 4 | 7.2831 | -3.8944E-02 | 5.6818E-01 | -1.7173E+00 | 6.0462E+00 | -2.0177E+01 | 4.7778E+01 | -7.0173E+01 | 5.8292E+01 | -2.1032E+01 | 0 | 0 | 0 | 0 | 0 |
 | 6 | -15.3054 | -4.0087E-01 | 3.4341E+00 | -4.9537E+01 | 4.8314E+02 | -3.2284E+03 | 1.5211E+04 | -5.1545E+04 | 1.2684E+05 | -2.2661E+05 | 2.9053E+05 | -2.6011E+05 | 1.5414E+05 | -5.4209E+04 | 8.5423E+03 |
@@ -88,3 +88,9 @@ Materials are index / Abbe number.
   1.545 for 1.55 / 56.1, 1.678 for 1.68 / 19.2 the focal length is 3.243 mm and the rays meet; with
   the printed ones it is 3.194 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
+- Misprint in the table of the aspheres: A18 of surface 2 is printed as 7.9876E-01, here it is
+  7.9876E+01. The terms before and after it are -106.9 and -25.6; the other examples have the same
+  series.
+- The rays near the axis meet, but not those of the outer field, while other examples of the patent
+  are sharp. The table agrees with the text and no single change of sign or power explains it, so
+  more than one term may be misprinted.

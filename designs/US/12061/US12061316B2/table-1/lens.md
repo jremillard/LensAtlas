@@ -1,23 +1,25 @@
-# Miniature camera lens, 6 elements, 2.68 mm, f/2.4025
+# Wide-angle lens, 6 elements, 2.677 mm, f/2.2
 
 - lens: US12061316B2/table-1
 - source: US12061316B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.68
-- f_number: 2.4025
+- focal_length_mm: 2.677
+- f_number: 2.2
+- half_field_deg: 64.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 6 elements and 12 aspheric surfaces. The focal length is 2.68 mm at f/2.4025.
+A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
+It has 6 elements and 12 aspheric surfaces. The focal length is 2.677 mm at f/2.2, with a half field
+of 64.2 degrees.
 
 ## Conventions
 
@@ -30,9 +32,9 @@ system". It has 6 elements and 12 aspheric surfaces. The focal length is 2.68 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.4025 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.628.
+- Stop: surface 3.
+- F-number 2.2 (focal length divided by entrance pupil diameter).
+- Half field: 64.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.68 | mm | 0.0107 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 2.677 | mm | 0.0107 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -85,3 +87,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The text says that the stop is between the first and the second lens. The table prints the
+  distance from the stop to the image, SL = 5.1245; the total length minus SL is 1.0515, and that is
+  the vertex of surface 3.
+- The patent prints the high aspheric terms with few digits. Changing them within their last digit
+  moves the rays of the outer field by more than 0.1 mm, so the blur there says nothing about the
+  lens.

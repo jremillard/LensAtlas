@@ -32,7 +32,7 @@ half field of 45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 4. No expected value depends on it.
 - F-number 1.11 (focal length divided by entrance pupil diameter).
 - Half field: 45 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (2.913 mm) can differ a little from the printed one.
+- The text only says that the stop is between the lens groups G1 and G2 or G2 and G3. Surface 4 is
+  our choice. Rays from the whole field come together best with it.

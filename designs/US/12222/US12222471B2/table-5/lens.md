@@ -1,9 +1,9 @@
-# Telephoto lens, 5 elements, 8.5 mm, f/2.8
+# Miniature camera lens, 5 elements, 8.5 mm, f/2.8
 
 - lens: US12222471B2/table-5
 - source: US12222471B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.5
 - f_number: 2.8
-- half_field_deg: 6.89
+- half_field_deg: 13.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
-elements and 10 aspheric surfaces. The focal length is 8.5 mm at f/2.8, with a half field of 6.89
-degrees.
+A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
+has 5 elements and 10 aspheric surfaces. The focal length is 8.5 mm at f/2.8, with a half field of
+13.15 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: 0.501 behind surface 1, as printed in the patent.
 - F-number 2.8 (focal length divided by entrance pupil diameter).
-- Half field: 6.89 degrees.
+- Half field: 13.15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 | 3 | -53.669 | -9.5593E-03 | 6.915E-02 | -1.6602E-01 | 3.0215E-01 | -3.8177E-01 | 3.0662E-01 | -1.4967E-01 | 4.0753E-02 | -4.8988E-03 |
 | 4 | 1.7309 | -1.3908E-01 | 2.163E-01 | -7.1461E-01 | 1.9982E+00 | -3.6231E+00 | 4.1546E+00 | -2.9125E+00 | 1.1383E+00 | -1.915E-01 |
 | 5 | 1.1663 | 4.6232E-02 | 5.4561E-02 | -1.3466E-03 | -4.3671E-02 | 1.1415E-01 | -1.3565E-01 | 8.886E-02 | -3.036E-02 | 3.7527E-03 |
-| 6 | -9.3254E+06 | 8.7718E-02 | 4.246E-02 | 3.4104E-02 | -1.7927E-01 | 0 | -3.6459E-01 | 2.3232E-01 | -7.7398E-02 | 1.0377E-02 |
+| 6 | -9.3254E+06 | 8.7718E-02 | 4.246E-02 | 3.4104E-02 | -1.7927E-01 | 3.311E-01 | -3.6459E-01 | 2.3232E-01 | -7.7398E-02 | 1.0377E-02 |
 | 7 | -26.924 | -3.7424E-02 | 5.3063E-02 | -7.5832E-02 | 5.8206E-02 | -2.6297E-02 | 7.2422E-03 | -1.2011E-03 | 1.1099E-04 | -4.4951E-06 |
 | 8 | 1.5303 | -9.2496E-02 | 1.2981E-01 | -1.0324E-01 | 4.9422E-02 | -1.4892E-02 | 2.8343E-03 | -3.2613E-04 | 2.0318E-05 | -5.1266E-07 |
 | 9 | 4.1896 | -2.0186E-01 | 1.6656E-01 | -7.7202E-02 | 1.912E-02 | -2.0839E-03 | -6.9505E-05 | 4.3421E-05 | -4.2601E-06 | 1.4162E-07 |
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 9, 10, 13, 14.
 - The printed angle is the full field; half of it is given here.
+- A12 of surface 6 is "3.311OE-O1" in the patent text, with letters for the zeros: 3.3110E-01. With
+  it the rays of the whole field meet.

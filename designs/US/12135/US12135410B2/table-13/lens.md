@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 2.16 mm, f/2.28
+# Wide-angle lens, 6 elements, 2.16 mm, f/2.28
 
 - lens: US12135410B2/table-13
 - source: US12135410B2
 - example: Table 9, TABLE-US-00013 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.16
 - f_number: 2.28
+- half_field_deg: 61
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optics Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 2.16 mm at f/2.28.
+A wide-angle lens by Zhejiang Sunny Optics Co., Ltd. from the patent "Optical imaging lens
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 2.16 mm at f/2.28, with a
+half field of 61 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 2.16 
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2.28 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.63.
+- Half field: 61 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -96,3 +98,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The rays near the axis meet, but not those of the outer field, while other examples of the patent
+  are sharp. The table agrees with the text and no single change of sign or power explains it, so
+  more than one term may be misprinted.

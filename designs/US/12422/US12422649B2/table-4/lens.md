@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 16.388 mm, f/1.9952
+# Camera lens, 5 elements, 16.4703 mm, f/1.9952
 
 - lens: US12422649B2/table-4
 - source: US12422649B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 16.388
+- focal_length_mm: 16.4703
 - f_number: 1.9952
-- half_field_deg: 15
+- half_field_deg: 15.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 4 aspheric surfaces. The focal length is 16.388 mm at f/1.9952, with a half field of 15
-degrees.
+elements and 4 aspheric surfaces. The focal length is 16.4703 mm at f/1.9952, with a half field of
+15.6 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 3.
 - F-number 1.9952 (focal length divided by entrance pupil diameter).
-- Half field: 15 degrees.
+- Half field: 15.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 16.388 | mm | 0.193 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 16.4703 | mm | 0.332 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
