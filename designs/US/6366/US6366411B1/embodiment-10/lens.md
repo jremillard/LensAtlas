@@ -126,3 +126,6 @@ Materials are index / Abbe number.
   ray (in y it is 2.84 mm).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Image size: the traced picture is 1.80 mm high in y and 1.71 mm in x, the patent prints 2.0 and
+  1.5. The picture is sharp, and a second patent with the same table, US6166866A, prints the same
+  numbers. So no misprint is assumed.
