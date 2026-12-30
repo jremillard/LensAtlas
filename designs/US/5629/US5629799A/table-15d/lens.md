@@ -1,38 +1,37 @@
-# Telephoto lens, 9 elements, 293.1 mm
+# Telephoto lens, 9 elements, 293.1 mm, f/2.9
 
-- lens: US5629799A/lens-table-1
+- lens: US5629799A/table-15d
 - source: US5629799A
-- example: Lens table 1, in text.md
+- example: Table 15D in text.md
 - type: telephoto lens
 - elements: 9
 - surfaces: sphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 293.1
-- numerical_aperture: 2.9
+- f_number: 2.9
 - half_field_deg: 4.2
-- wavelength_um: 0.78
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Chromatic aberration
 correcting element and its application". It has 9 elements with spherical surfaces only. The focal
-length is 293.1 mm, with a half field of 4.2 degrees.
+length is 293.1 mm at f/2.9, with a half field of 4.2 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.78 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: 2 × focal length × numerical aperture = 1700. The patent prints the
-  numerical aperture, 2.9, and no F-number.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -62,8 +61,8 @@ length is 293.1 mm, with a half field of 4.2 degrees.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 293.1 | mm | 1.17 | printed | lens table of Lens table 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 72 | mm | 0.288 | printed | lens table of Lens table 1 in text.md |
+| f | focal length |  | 293.1 | mm | 1.17 | printed | lens table of Table 15D in text.md |
+| bf | paraxial focus from the last surface of the table |  | 72 | mm | 0.288 | printed | lens table of Table 15D in text.md |
 
 ## Printed but not compared
 
@@ -71,6 +70,9 @@ length is 293.1 mm, with a half field of 4.2 degrees.
 
 ## Notes
 
+- This is the comparison design without a diffraction element, for Example 4D.
+- The table calls the value 2.9 "NA". It is the F-number: the first lens of the sister design is
+  told to have an effective radius of 52.3 mm at "NA = 2.8", and 293.1 / 2.8 is twice that.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

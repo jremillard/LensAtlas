@@ -1,8 +1,8 @@
 # Telephoto lens, 3 elements, 249.7 mm, f/5
 
-- lens: US5661597A/lens-table-8
+- lens: US5661597A/embodiment-8
 - source: US5661597A
-- example: Lens table 8, in text.md
+- example: Embodiment 8, in text.md
 - type: telephoto lens
 - elements: 3
 - surfaces: sphere
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 249.7 | mm | 0.999 | printed | lens table of Lens table 8 in text.md |
+| f | focal length |  | 249.7 | mm | 0.999 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 

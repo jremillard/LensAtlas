@@ -1,8 +1,8 @@
 # Zoom lens, 15 elements, 36.1 to 192.3 mm, f/4.3 to 5.6
 
-- lens: US5623364A/example-1
+- lens: US5623364A/prior-design-example
 - source: US5623364A
-- example: Example 1, in text.md
+- example: Prior design example, in text.md
 - type: zoom lens
 - elements: 15
 - surfaces: sphere
@@ -84,9 +84,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36.1 | mm | 0.144 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 82 | mm | 0.328 | printed | lens table of Example 1 in text.md |
-| f_3 | focal length | position 3 | 192.3 | mm | 0.769 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 36.1 | mm | 0.144 | printed | lens table of the prior design example in text.md |
+| f_2 | focal length | position 2 | 82 | mm | 0.328 | printed | lens table of the prior design example in text.md |
+| f_3 | focal length | position 3 | 192.3 | mm | 0.769 | printed | lens table of the prior design example in text.md |
 
 ## Printed but not compared
 
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is the older design that the patent compares its examples with.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

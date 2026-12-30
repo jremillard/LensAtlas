@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Table 8 prints the back focus 36.92 for all three positions. That is true for the first only: the
+  image distances here follow from the printed spaces, and in the fourth embodiment the printed ones
+  grow in the same way.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

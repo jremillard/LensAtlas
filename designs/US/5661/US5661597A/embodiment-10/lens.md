@@ -1,15 +1,15 @@
-# Telephoto lens, 3 elements, 250.003 mm, f/5
+# Telephoto lens, 2 elements, 249 mm, f/5
 
-- lens: US5661597A/lens-table-7
+- lens: US5661597A/embodiment-10
 - source: US5661597A
-- example: Lens table 7, in text.md
+- example: Embodiment 10, in text.md
 - type: telephoto lens
-- elements: 3
+- elements: 2
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 250.003
+- focal_length_mm: 249
 - f_number: 5
 - half_field_deg: 3.2
 - wavelength_um: 0.5876
@@ -17,9 +17,9 @@
 
 ## Description
 
-A telephoto lens by Canon Kabushiki Kaisha from the patent "Image deflection apparatus". It has 3
-elements with spherical surfaces only. The focal length is 250.003 mm at f/5, with a half field of
-3.2 degrees.
+A telephoto lens by Canon Kabushiki Kaisha from the patent "Image deflection apparatus". It has 2
+elements with spherical surfaces only. The focal length is 249 mm at f/5, with a half field of 3.2
+degrees.
 
 ## Conventions
 
@@ -39,18 +39,18 @@ elements with spherical surfaces only. The focal length is 250.003 mm at f/5, wi
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 85.116 | 11.75 | 1.497 / 81.6 | element 1 |
-| 2 | -56.943 | 0.1 | air |  |
-| 3 | -57.412 | 2.6 | 1.60311 / 60.7 | element 2 |
-| 4 | -245.837 | 50.13 | air |  |
-| 5 | 70.605 | 2 | 1.6393 / 44.9 | element 3 |
-| 6 | 47.867 | 42.33 | air |  |
+| 1 | 156.441 | 7.27 | 1.51633 / 64.2 | element 1 |
+| 2 | -114.619 | 0.13 | air |  |
+| 3 | -113.201 | 2.5 | 1.64769 / 33.8 | element 2 |
+| 4 | -332.564 | 80 | air |  |
+| 5 | infinity | 60 | 1.56883 / 56.3 |  |
+| 6 | infinity | 10 | air |  |
 | 7 | infinity | 1.6 | 1.51633 / 64.2 |  |
 | 8 | infinity | 3.3 | 1.4165 / 52.2 |  |
 | 9 | infinity | 1.6 | 1.51633 / 64.2 |  |
 | 10 | infinity | 10 | air |  |
-| 11 | infinity | 120 | 1.62004 / 36.3 |  |
-| 12 | infinity | 20.588589 | air | to the image |
+| 11 | infinity | 60 | 1.56883 / 56.3 |  |
+| 12 | infinity | 63.013609 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 250.00313 | mm | 1 | printed | lens table of Lens table 7 in text.md |
+| f | focal length |  | 249 | mm | 0.996 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 

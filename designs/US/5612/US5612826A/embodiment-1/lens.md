@@ -1,8 +1,8 @@
 # Camera lens, 3 elements, 32.002 mm, f/4.5
 
-- lens: US5612826A/table-1
+- lens: US5612826A/embodiment-1
 - source: US5612826A
-- example: Table 1, in text.md
+- example: Embodiment 1, Table 1 in text.md
 - type: camera lens
 - elements: 3
 - surfaces: sphere, even asphere
@@ -60,8 +60,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 32.002 | mm | 0.128 | printed | lens table of Table 1 in text.md |
-| bf | paraxial focus from the last surface with power |  | 26.036 | mm | 0.104 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 32.002 | mm | 0.128 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial focus from the last surface with power |  | 26.036 | mm | 0.104 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
