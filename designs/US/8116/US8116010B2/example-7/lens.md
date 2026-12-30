@@ -33,8 +33,8 @@ lens and projection display device". It has 7 elements with 2 aspheric surfaces.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 7. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.2 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

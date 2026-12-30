@@ -28,9 +28,9 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0928 behind surface 17, calculated.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 0.211.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d9 | d11 | d16 | d28 |
@@ -88,6 +88,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: calculated from the printed distance of the exit pupil from the image, 0.989 at the first
+  position. It belongs to the last lens group; with it the traced picture is sharp at every
+  position. The maximum image height 0.211 is printed too (Ymax).
 - The patent scales all lengths so that the focal length of the first position is 1.
 - The largest image height is 0.211, the distance from the exit pupil to the image at the first
   position 0.989 (both printed).

@@ -33,8 +33,8 @@ length is 1 mm at f/2.05, with a half field of 26.8 degrees. The table gives 4 p
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.05 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

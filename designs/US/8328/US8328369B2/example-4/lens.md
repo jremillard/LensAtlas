@@ -92,5 +92,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent scales all lengths so that the focal length of the first position is 1.
-- The diameter of the diaphragm changes with the zoom position, see text.md.
+- The patent prints 0.342, 0.349 and 0.361 as diameters of the variable diaphragm at the three
+  positions. By the F-number and the lens table the diameters are 0.68, 0.69 and 0.72, so the
+  printed values are the radii.
 - The table was read by an AI from the text of the patent and traced before it was taken.

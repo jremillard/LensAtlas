@@ -96,5 +96,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 0.556 as the diameter of the aperture stop. By the F-number and the lens table
+  the diameter is 1.05 to 1.10, so the printed value is about the radius.
 - The patent scales all lengths so that the focal length of the first position is 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

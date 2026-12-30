@@ -100,6 +100,6 @@ Materials are index / Abbe number.
   change their signs.
 - A plane mirror 46 in front of surface 1 folds the light to the screen, 654.83 further on. It is
   left out here: the screen is 700.83 in front of surface 1.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text does not give its place. It is put where a ray that leaves the display parallel to
+  the axis crosses the axis; projectors with a prism in front of the display are usually built so.
 - The table was read by an AI from the text of the patent and traced before it was taken.

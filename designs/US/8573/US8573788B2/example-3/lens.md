@@ -31,7 +31,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 14. No expected value depends on it.
+- Stop: surface 17.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -62,7 +62,7 @@ positions.
 | 14 | 437.97 | d14 | air |  |
 | 15 | 82.379 | 3 | 1.497 / 81.5 |  |
 | 16 | -326.102 | 1.26 | air |  |
-| 17 | infinity | d17 | air |  |
+| 17 | infinity | d17 | air | stop |
 | 18 | -92.508 | 1.25 | 1.80518 / 25.4 |  |
 | 19 | 26.201 | 7.35 | 1.48749 / 70.2 |  |
 | 20 | -40.587 | 2.06 | air |  |
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The display distance is not printed, the paraxial image distance is used.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text does not mark it for this example. Surface 17 is the only plane surface in air, and
+  in the other example the stop is a surface of this kind. With the stop there the traced picture is
+  sharp at every position.
 - The table was read by an AI from the text of the patent and traced before it was taken.

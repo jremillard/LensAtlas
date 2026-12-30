@@ -89,8 +89,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text puts it between the front and the rear lens group. Surface 14 is the first surface
+  of the rear group.
 - Image distance: the patent prints a distance for the display and not for the screen. The screen is at
   a finite distance, so the image of an object at infinity lies a little in front of the display.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -30,9 +30,9 @@ f/2.4 to 2.54, with a half field of 26.805 to 24.4 degrees. The table gives 4 po
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 2. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.4 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -76,6 +76,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text does not give its place. It is chosen by ray tracing: with the stop at this surface
+  the picture is sharp at every position.
 - The table was read by an AI from the text of the patent and traced before it was taken.

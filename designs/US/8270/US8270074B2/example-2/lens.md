@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 5.18
 - f_number: 2.5
+- half_field_deg: 80
 - wavelength_um: 0.5876
 - reading: AI
 

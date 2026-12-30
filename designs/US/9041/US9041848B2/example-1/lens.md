@@ -109,6 +109,6 @@ Materials are index / Abbe number.
 - The picture is sharp on the axis and up to half of the image height, but not at the edge. A
   misprint in the high terms of surface 1 is possible; none could be proven, so everything is kept
   as printed.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text does not give its place. It is put where a ray that leaves the display parallel to
+  the axis crosses the axis; projectors with a prism in front of the display are usually built so.
 - The table was read by an AI from the text of the patent and traced before it was taken.

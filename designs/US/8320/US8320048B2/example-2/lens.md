@@ -29,7 +29,7 @@ using the lens". It has 6 elements with 4 aspheric surfaces. The focal length is
 ## System
 
 - Object at a distance of 113.44 from surface 1.
-- Stop: 6.79 behind surface 4, calculated.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -78,7 +78,8 @@ Materials are index / Abbe number.
   55.5 to 55.8 degrees.
 - Lengths have two decimals only at a focal length of 1, so the image is calculated less sharp than
   it was designed.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text says that the display side is telecentric. Rays that leave the display parallel to
+  the axis cross the axis near this place, and with the stop at this surface the picture is sharp
+  over the whole field.
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

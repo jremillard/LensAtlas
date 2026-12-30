@@ -111,6 +111,6 @@ Materials are index / Abbe number.
 - The image circle has a diameter of 18.8. The lens makes an image of the display between its two
   parts, so the focal length is negative.
 - The display distance is not printed; the paraxial image distance behind the last prism is used.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text does not give its place. It is put where a ray that leaves the display parallel to
+  the axis crosses the axis; projectors with a prism in front of the display are usually built so.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at a distance of 900 from surface 1.
-- Stop: 0.387 behind surface 2, calculated.
+- Stop: 1.12 behind surface 4, calculated.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Half field: 15.4632172907 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 - Misprint corrected: C2 (A4) of surface A3 is printed as -3.5290E-04, 3.5290E-04 is meant. Only
   then is the picture sharp, and evenly so over the whole field.
 - C2 of surface A4 is printed as -1.9260E-94; -1.9260E-04 is taken.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text says that the display side is telecentric. Rays that leave the display parallel to
+  the axis cross the axis near this place, and with the stop at this place the picture is sharp over
+  the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

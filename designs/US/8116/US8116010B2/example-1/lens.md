@@ -32,9 +32,9 @@ lens and projection display device". It has 7 elements with 4 aspheric surfaces.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 6. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Stop: 1.2 behind surface 6, calculated.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.2 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -89,7 +89,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent scales all lengths so that the focal length of the first position is 1.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text says that the display side is telecentric. Rays that leave the display parallel to
+  the axis cross the axis near this place, and with the stop at this place the picture is sharp at
+  every position.
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

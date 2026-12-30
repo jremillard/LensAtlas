@@ -1,4 +1,4 @@
-# Projection zoom lens, 16 elements, 1 to 1.29 mm
+# Projection zoom lens, 16 elements, 1 to 1.29 mm, f/2.6
 
 - lens: US8179607B2/example-3
 - source: US8179607B2
@@ -10,14 +10,15 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 1.29
+- f_number: 2.6
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A projection zoom lens by Fujifilm from the patent "Projection zoom lens and projection-type display
-apparatus". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.29 mm. The
-table gives 3 positions.
+apparatus". It has 16 elements with spherical surfaces only. The focal length is 1 to 1.29 mm at
+f/2.6. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,16 +29,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 22.
-- F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
+- Stop: surface 21.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d14 | d18 | d20 | d21 | d30 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 0.509 | 2.143 | 0.099 | 0.968 | 0.05 | -0.01022898 |
-| 2 | 1.16 | not given | not given | 0.329 | 1.628 | 0.487 | 0.882 | 0.443 | -0.01364958 |
-| 3 | 1.29 | not given | not given | 0.26 | 1.208 | 0.767 | 0.803 | 0.731 | -0.01686411 |
+| 1 | 1 | 2.6 | not given | 0.509 | 2.143 | 0.099 | 0.968 | 0.05 | -0.01022898 |
+| 2 | 1.16 | 2.6 | not given | 0.329 | 1.628 | 0.487 | 0.882 | 0.443 | -0.01364958 |
+| 3 | 1.29 | 2.6 | not given | 0.26 | 1.208 | 0.767 | 0.803 | 0.731 | -0.01686411 |
 
 ## Prescription
 
@@ -63,8 +64,8 @@ table gives 3 positions.
 | 18 | -5.59 | d18 | air |  |
 | 19 | 2.944 | 0.149 | 1.497 / 81.5 |  |
 | 20 | -18.899 | d20 | air |  |
-| 21 | infinity | d21 | air |  |
-| 22 | 2.863 | 0.052 | 1.5955 / 39.2 | stop |
+| 21 | infinity | d21 | air | stop |
+| 22 | 2.863 | 0.052 | 1.5955 / 39.2 |  |
 | 23 | 1.773 | 0.295 | air |  |
 | 24 | -1.199 | 0.058 | 1.8348 / 42.7 |  |
 | 25 | 5.252 | 0.237 | 1.497 / 81.5 |  |
@@ -94,5 +95,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table prints the words "aperture stop" beside surface 22, the front of a lens. Surface 21, a
+  plane surface in air just before it, is taken as the stop, as in examples 1 and 2.
+- The patent prints 0.52 as the diameter of the aperture stop. By the F-number and the lens table
+  the diameter is 0.97 to 1.02, so the printed value is about the radius.
 - The patent scales all lengths so that the focal length of the first position is 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

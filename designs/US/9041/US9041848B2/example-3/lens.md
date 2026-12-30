@@ -32,7 +32,7 @@ surfaces. The focal length is -12.4 mm at f/2, with a half field of 37.2 degrees
 ## System
 
 - Object at infinity.
-- Stop: 26.5 behind surface 21, calculated.
+- Stop: not given in the text. Use surface 22. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -99,6 +99,6 @@ Materials are index / Abbe number.
 - The image circle has a diameter of 18.8. The lens makes an image of the display between its two
   parts, so the focal length is negative.
 - The display distance is not printed; the paraxial image distance behind the last prism is used.
-- Stop: the text says that the display side is telecentric. The stop is put where a ray that is
-  parallel to the axis there crosses the axis.
+- Stop: the text does not give its place. It is chosen by ray tracing: with the stop at this surface
+  the picture is sharp over the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

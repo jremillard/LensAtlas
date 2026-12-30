@@ -16,8 +16,9 @@
 
 ## Description
 
-A projection lens by  from the patent "Projection lens system with high resolution and compact
-size". It has 13 elements with 4 aspheric surfaces. The focal length is 7.01 mm at f/2.6.
+A projection lens by Hong Fu Jin Precision Industry from the patent "Projection lens system with
+high resolution and compact size". It has 13 elements with 4 aspheric surfaces. The focal length is
+7.01 mm at f/2.6.
 
 ## Conventions
 
@@ -87,4 +88,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Traced, the picture is sharp on the axis but spread over about 0.05 mm at 3 mm from the axis, more
+  than in example 2. The table may have a misprint. No change of one digit of a radius or space, nor
+  of one sign, cures it, so it is kept as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

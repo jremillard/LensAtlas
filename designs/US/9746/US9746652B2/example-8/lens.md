@@ -33,8 +33,8 @@ half field of 42.4 to 35.5 degrees. The table gives 3 positions.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 23.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.56 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
