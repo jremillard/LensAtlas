@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0 | -7.98322E-04 | -2.51344E-05 | 1.45871E-06 | -3.54094E-07 | -1.7657E-08 | 7.97744E-09 | -6.22065E-10 |
+| 3 | 0 | -7.98322E-04 | -2.51344E-05 | 1.45871E-06 | -3.54094E-07 | -1.7657E-08 | 7.97744E-09 | -5.22065E-10 |
 | 4 | 0 | -1.30032E-05 | -1.90665E-05 | 8.57751E-07 | -2.17195E-08 | 0 | 0 | 0 |
 | 5 | 0 | -1.0127E-04 | -1.66409E-06 | 3.06812E-08 | 3.37143E-10 | -1.26677E-11 | 1.15143E-13 | -3.52772E-16 |
 | 6 | 0 | -1.77819E-04 | 8.82777E-07 | -1.92044E-09 | -1.54742E-12 | 0 | 0 | 0 |
@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A16 of surface 3 is printed here as -6.22065E-10. The sister patent US6067196A prints
+  -5.22065E-10, which brings the light on the axis together four times better; it is used here.
 - Diffractive surface: the patent prints the phase as (2π/λ)(R2 h² + R4 h⁴ + ...), λ = 585.75 nm.
   The printed focal lengths follow with these numbers, so they are optical path in mm.
 - The patent does not print the image distance or the field.

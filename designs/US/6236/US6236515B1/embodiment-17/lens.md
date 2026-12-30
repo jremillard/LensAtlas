@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | C2 | C4 | C6 | C8 |
 |---|---|---|---|---|
-| 6 | 0.000306284 | 2.96471E-07 | -2.41019E-08 | 2.16855E-10 |
+| 6 | 0.000306284 | 2.96471E-06 | -2.41019E-08 | 2.16855E-10 |
 
 ## Expected results
 
@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- C4 of surface 6 is printed here as 0.296471E-6. The sister patent US6067196A prints E-5, as in the
+  sister examples; it is used here.
 - Diffractive surface: the patent prints the phase as (2π/λ)(R2 h² + R4 h⁴ + ...), λ = 585.75 nm.
   The printed focal lengths follow with these numbers, so they are optical path in mm.
 - The patent does not print the image distance or the field.

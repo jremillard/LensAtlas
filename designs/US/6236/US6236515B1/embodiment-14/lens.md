@@ -68,8 +68,8 @@ Materials are index / Abbe number.
 
 | surface | C2 | C4 | C6 | C8 |
 |---|---|---|---|---|
-| 2 | -0.000268363 | 1.37123E-05 | 2.82505E-07 | 2.59606E-09 |
-| 6 | 0.000376259 | 1.88764E-06 | 7.10741E-08 | 5.06955E-10 |
+| 2 | -0.000268363 | 1.37123E-05 | -2.82505E-07 | -2.59606E-09 |
+| 6 | 0.000376259 | 1.88764E-06 | -7.10741E-08 | 5.06955E-10 |
 
 ## Expected results
 
@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- C6 and C8 of surface 2 and C6 of surface 6 are printed here without minus signs. The sister patent
+  US6067196A prints them with minus signs, which is twice as sharp; that is used here.
 - Diffractive surface: the patent prints the phase as (2π/λ)(R2 h² + R4 h⁴ + ...), λ = 585.75 nm.
   The printed focal lengths follow with these numbers, so they are optical path in mm.
 - The patent does not print the image distance or the field.

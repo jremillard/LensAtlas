@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **32,499 lenses** from 7,820 sources.
+There are **32,479 lenses** from 7,820 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,9 +26,9 @@ There are **32,499 lenses** from 7,820 sources.
 | &emsp;6 elements | 1,489 | 2 | 1,487 | 6 | 0.84 to 25 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,660 | 2,764 | 7,896 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,307 | 1,755 | 3,552 | 1 to 32 | 0.47 to 1,700 |
-| &emsp;3x to 6x | 2,656 | 601 | 2,055 | 3 to 30 | 0.4 to 980 |
+| **Zoom lenses for cameras** | 10,640 | 2,764 | 7,876 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,289 | 1,755 | 3,534 | 1 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 2,654 | 601 | 2,053 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,419 | 151 | 1,268 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,278 | 257 | 1,021 | 7 to 37 | 0.73 to 2,945 |
 | **Camera lenses, normal field** | 4,405 | 2,210 | 2,195 | 1 to 45 | 0.12 to 3,000 |
@@ -70,23 +70,23 @@ There are **32,499 lenses** from 7,820 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 20,049 |
+| even aspheres | 20,029 |
 | odd aspheres | 1,341 |
 | conics | 559 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 695 |
 | cylinders and toroids | 531 |
-| diffractive surfaces or gratings | 414 |
+| diffractive surfaces or gratings | 394 |
 | splines and superconics | 4 |
 | gradient index | 693 |
 | mirrors | 1,386 |
 | tilted or decentered parts | 796 |
-| several zoom or focus positions | 12,406 |
+| several zoom or focus positions | 12,386 |
 | object at a finite distance | 4,837 |
 | infrared, beyond 2 um | 138 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,934 by a program from patent tables, 77 from the LensLibrary, 9488 by an AI from the source.
+How they were read: 22,934 by a program from patent tables, 77 from the LensLibrary, 9468 by an AI from the source.
 
 <!-- end of lenses -->
 
