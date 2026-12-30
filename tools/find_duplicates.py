@@ -6,7 +6,9 @@
 A pair is reported if all curvatures, element thicknesses and indices agree within 0.1%, after
 scaling both to the same size. A lens that is drawn from the other side is found as well. Plane
 surfaces are left out, so cover glass and the place of the stop don't matter. If the aspheric terms
-or air spaces differ, the pair is called a variant and the difference is named. Pairs that were
+or air spaces differ, the pair is called a variant and the difference is named. A second pass finds what the first
+one can't compare: lenses of other patents with at least 93% of all their numbers in common, such as
+freeform prisms, single lenses, and pairs where one of the two has a wrong digit. Pairs that were
 looked at and are meant to stay are in catalog/same_lenses.csv.
 Exits with 1 if there is a pair that is not in that list.
 """
@@ -14,7 +16,7 @@ Exits with 1 if there is a pair that is not in that list.
 import csv
 import math
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from atlas import ROOT, header, lens_files, lens_id, section, tables
@@ -123,6 +125,44 @@ def pairs(lenses):
                     yield *pair, found
 
 
+def numbers(path):
+    """Every radius and coefficient of a lens, to four digits, without its sign."""
+    found = set()
+    for table in tables(section(path.read_text(encoding="utf-8"), "Prescription")):
+        if "radius" in table[0]:
+            cells = [part for row in table for part in row["radius"].replace(",", " ").split()]
+        elif {"surface", "term"} & table[0].keys():
+            cells = [v for row in table for k, v in row.items() if k not in ("surface", "term")]
+        else:
+            continue
+        for value in map(number, cells):
+            if math.isfinite(value) and value and value % 1:
+                found.add(f"{abs(value):.3e}")
+    return found
+
+
+def alike(paths):
+    """Pairs from different patents with nearly all numbers in common."""
+    sets = {lens_id(path): numbers(path) for path in paths}
+    places = defaultdict(list)
+    for name, found in sets.items():
+        for value in found:
+            places[value].append(name)
+    for name, found in sets.items():
+        if len(found) < 6:
+            continue
+        shared = Counter(
+            other
+            for value in found
+            if len(places[value]) < 400
+            for other in places[value]
+            if other > name and other.split("/")[:3] != name.split("/")[:3]
+        )
+        for other, count in shared.items():
+            if count >= 0.93 * max(len(found), len(sets[other])):
+                yield name, other
+
+
 def main():
     only = {lens_id(Path(p).resolve()) for p in sys.argv[1:]}
     known = set()
@@ -130,11 +170,17 @@ def main():
         with open(KNOWN, encoding="utf-8") as file:
             known = {tuple(sorted((r["lens"], r["same_as"]))) for r in csv.DictReader(file)}
     count = 0
+    reported = set()
     for one, two, found in sorted(pairs([read(path) for path in lens_files()])):
         if (one, two) not in known and (not only or only & {one, two}):
             count += 1
             kind = f"variant ({' and '.join(found)} differ)" if found else "duplicate"
             print(f"{kind}: {one} and {two}")
+            reported.add((one, two))
+    for one, two in sorted(alike(list(lens_files()))):
+        if (one, two) not in known | reported and (not only or only & {one, two}):
+            count += 1
+            print(f"nearly all numbers the same: {one} and {two}")
     print(f"{count} pairs that are not in {KNOWN.name}")
     return count > 0
 
