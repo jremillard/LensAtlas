@@ -31,7 +31,7 @@ field of 27.81 to 4.52 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 23.
-- F-number: not given in the text. F/1.2 is taken from US4230397A, the same lens with other spaces.
+- F-number: not given in the text. No expected value depends on it. Use F/1.2 for drawings.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
@@ -100,6 +100,7 @@ Materials are index / Abbe number.
 
 - The signs of the radii in the table follow the maker convention: plus is convex, minus is concave,
   on either side. They are changed here to the usual rule.
+- The aperture F/1.2 is that of US4230397A.
 - The same glass table as in US4230397A, but the spaces are those for a distant object.
 - The table also gives spaces for two macro ranges: S3 4.699, 5.08, 8.509 with S6 33.8328, 33.0708,
   23.2918 and S9 2.6162, 2.9972, 9.3472 beyond the wide-angle end; S3 19.812, 18.288, 8.509 with S6
