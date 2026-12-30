@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 - The table of aspheric terms names surface 13. It is 18, the third surface with an asterisk: with
   it the light is sharp over the whole field.
 - The space behind surface 17 and the distance of the image always add up to the same length: the
-  last lens moves to focus, the image stays in place.
+  last lens group moves, the image stays in place.
 - The focal lengths follow from the table within 0.4 percent.
 - All lengths are given for a shortest focal length of 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

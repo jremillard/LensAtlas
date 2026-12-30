@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 - The patent prints 3.892e-04 for A8 of surface 12. It is 3.892e-03: with it the light on the axis
   at the wide end is about 18 times sharper and the field is sharp too.
 - The space behind surface 17 and the distance of the image always add up to the same length: the
-  last lens moves to focus, the image stays in place.
+  last lens group moves, the image stays in place.
 - The focal lengths of the table are 0.3 to 1.3 percent shorter than printed.
 - All lengths are given for a shortest focal length of 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

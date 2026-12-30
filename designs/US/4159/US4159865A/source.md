@@ -19,3 +19,4 @@
 
 - [embodiment-i](embodiment-i/lens.md)
 - [embodiment-iii](embodiment-iii/lens.md)
+- [embodiment-ii](embodiment-ii/lens.md)

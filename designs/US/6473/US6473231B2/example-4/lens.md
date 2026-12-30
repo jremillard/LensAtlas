@@ -95,7 +95,7 @@ Materials are index / Abbe number.
 - The patent prints "B = 5.173e-0" for A10 of surface 16. It is 5.173e-03: with it the light is
   sharp over the whole field at all three positions.
 - The space behind surface 17 and the distance of the image always add up to the same length: the
-  last lens moves to focus, the image stays in place.
+  last lens group moves, the image stays in place.
 - The focal lengths of the table are 0.3 to 1.3 percent shorter than printed.
 - All lengths are given for a shortest focal length of 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.
