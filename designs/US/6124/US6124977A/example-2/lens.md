@@ -107,5 +107,8 @@ Materials are index / Abbe number.
 - Aperture: the text prints no pupil size. The rays for the check were traced with 4 mm.
 - Field: the text prints no angles. The rays for the check went to 10 degrees in x and 7.5 degrees
   in y.
+- Sharpness: the lens is probably made for a picture 1 m in front of the eye. With it the spots
+  measure 0.023 mm on average, with an object at infinity 0.065 mm. The patent does not print an
+  object distance.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

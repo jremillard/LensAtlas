@@ -94,4 +94,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent prints no distance for the last space.
+- Table 11 prints the back focal length as 23.38 mm. Traced for an object at infinity, from surface
+  23 and without the prism and the plate, it is 28.42 mm. 23.38 is a misprint of 28.38.
 - The table was read by an AI from the text of the patent and traced before it was taken.
