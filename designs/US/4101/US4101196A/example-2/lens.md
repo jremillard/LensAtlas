@@ -31,7 +31,7 @@ faces. The picture falls on a bundle of glass fibers.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,4 +68,7 @@ Materials are index / Abbe number, and gradient glass (the table below).
 - The patent also prints β = 0.3 and measures the plots for it. No object distance is printed, so
   the lens is given here for an object far away.
 - The color of the rod: the patent gives the value μ = 60.6, used like an Abbe number.
+- Stop: the text puts it on the entrance face of the gradient rod. The rod is a quarter period
+  long (2.7), so the chief rays then leave it parallel to the axis, as the text says for the fiber
+  bundle behind it.
 - The table was read by an AI from the text of the patent and traced before it was taken.
