@@ -18,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 3 aspheric surfaces. The focal length is 13.972 mm, with a half field of 15 degrees.
+elements and 4 aspheric surfaces. The focal length is 13.972 mm, with a half field of 15 degrees.
 
 ## Conventions
 
@@ -49,7 +49,7 @@ elements and 3 aspheric surfaces. The focal length is 13.972 mm, with a half fie
 | 7 | -23.3900 | 2.5 | 1.67 / 32.18 | element 4 |
 | 8 | 7.0000 | 2.6432 | air |  |
 | 9 | 19.9963 | 4.4 | 1.69 / 31.18 | element 5, asphere |
-| 10 | 31.2574 | 1 | air |  |
+| 10 | 31.2574 | 1 | air | asphere |
 | 11 | infinity | 1.05 | 1.52 / 64.21 | filter or cover glass |
 | 12 | infinity | 1.7744 | air | to the image |
 
@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 | 1 | 1.1417 | 2.2659E-04 | 8.1071E-06 | 5.7623E-08 | 1.4335E-09 | 3.1912E-11 |
 | 2 | 0.4248 | 1.5838E-04 | 5.3593E-06 | -4.6926E-08 | 3.5064E-09 | -6.482E-11 |
 | 9 | 16.9736 | -2.9068E-04 | -9.2706E-06 | -6.8221E-07 | 3.812E-08 | -1.7576E-09 |
+| 10 | 4.2919E+01 | -1.5483E-04 | -1.5656E-05 | -3.0863E-07 | 1.1839E-08 | -1.2314E-09 |
 
 ## Expected results
 

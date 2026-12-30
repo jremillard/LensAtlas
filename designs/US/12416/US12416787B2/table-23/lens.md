@@ -1,23 +1,24 @@
-# Camera lens, 10 elements, 11.8 mm, f/2.8
+# Zoom lens, 10 elements, 11.8 to 29.6 mm, f/2.8 to 5.1
 
 - lens: US12416787B2/table-23
 - source: US12416787B2
 - example: Table 22, TABLE-US-00023 in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 11.8
-- f_number: 2.8
+- focal_length_mm: 11.8 to 29.6
+- f_number: 2.8 to 5.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 10 elements and 12 aspheric surfaces. The focal length is 11.8 mm at f/2.8.
+A zoom lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It has
+10 elements and 12 aspheric surfaces. The focal length is 11.8 to 29.6 mm at f/2.8 to 5.1. The table gives 2
+positions.
 
 ## Conventions
 
@@ -31,21 +32,28 @@ has 10 elements and 12 aspheric surfaces. The focal length is 11.8 mm at f/2.8.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | d7 | d15 | d19 |
+|---|---|---|---|---|---|
+| 1 | 11.8 | 2.8 | 9.221 | 5.192 | 2.638 |
+| 2 | 29.6 | 5.1 | 0.850 | 3.706 | 12.496 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 3.6 | 1.717 / 29.5 | element 1 |
-| 2 | infinity | -3.6 | 1.717 / 29.5 | element 2 |
-| 3 | infinity | -2.5 | air |  |
+| 2 | infinity | 3.6 | 1.717 / 29.5 | element 2 |
+| 3 | infinity | 2.5 | air |  |
 | 4 | -31.793 | 0.62 | 1.544 / 56 | element 3, asphere |
 | 5 | 11.985 | 0.22 | air | asphere |
 | 6 | 7.385 | 0.92 | 1.846 / 23.7 | element 4 |
-| 7 | 8.527 | 9.221 | air |  |
+| 7 | 8.527 | d7 | air |  |
 | 8 | 5.61157 | 1.88 | 1.497 / 81.5 | element 5, asphere |
 | 9 | -28.71067 | 0.65 | air | asphere |
 | 10 | 34.03522 | 0.738 | 1.544 / 56 | element 6, asphere |
@@ -53,11 +61,11 @@ has 10 elements and 12 aspheric surfaces. The focal length is 11.8 mm at f/2.8.
 | 12 | -11.15840 | 0.58 | 1.846 / 23.7 | element 7 |
 | 13 | -76.52858 | 0.287 | air |  |
 | 14 | -56.82152 | 1.088 | 1.535 / 56 | element 8, asphere |
-| 15 | -7.54499 | 5.192 | air | asphere |
+| 15 | -7.54499 | d15 | air | asphere |
 | 16 | -12.58473 | 1.42 | 1.66 / 20.4 | element 9, asphere |
 | 17 | -7.361 | 0.52 | air | asphere |
 | 18 | -11.08049 | 0.72 | 1.535 / 56 | element 10, asphere |
-| 19 | 7.56842 | 2.638 | air | asphere |
+| 19 | 7.56842 | d19 | air | asphere |
 | 20 | infinity | 0.21 | 1.516 / 64.1 | filter or cover glass |
 | 21 | infinity | 0.652 | air | to the image |
 
@@ -82,7 +90,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 11.8 | mm | 0.0549 | printed | TABLE-US-00023 or the text next to it |
+| f_1 | focal length | position 1 | 11.8 | mm | 0.0472 | printed | TABLE-US-00023 or the text next to it |
+| f_2 | focal length | position 2 | 29.6 | mm | 0.1184 | printed | TABLE-US-00023 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +104,6 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 5.4 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The lens has two positions (Table 23). The patent prints -3.600 and -2.500 for the second half of
+  the prism and the space behind it, because the light turns there; here the path is unfolded, so
+  both are positive.

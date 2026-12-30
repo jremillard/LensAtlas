@@ -31,7 +31,7 @@ elements and 8 aspheric surfaces. The focal length is 27.188 mm.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: image heights up to 4.2.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

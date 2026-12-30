@@ -1,16 +1,17 @@
-# Camera lens, 15 elements, -200 mm, f/2.05
+# Camera lens, 15 elements, 196.4 mm, f/2.05
 
 - lens: US11249321B2/table-5
 - source: US11249321B2
 - example: TABLE-US-00005 in text.md
 - type: camera lens
 - elements: 15
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: -200
+- focal_length_mm: 196.4
 - f_number: 2.05
+- half_field_deg: 6.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Diffractive optical element, optical system
 having the same, and imaging apparatus". It has 15 elements and 3 aspheric surfaces. The focal
-length is -200 mm at f/2.05.
+length is 196.4 mm at f/2.05, with a half field of 6.3 degrees.
 
 ## Conventions
 
@@ -27,13 +28,16 @@ length is -200 mm at f/2.05.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path C2 r² + C4 r⁴ + C6 r⁶ in mm at the design wavelength
+  of 0.58756 um, first order. At another wavelength λ the path is multiplied by λ / 0.58756 (λ in
+  um). A negative C2 focuses.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 11.
 - F-number 2.05 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 6.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +48,7 @@ length is -200 mm at f/2.05.
 | 2 | 577.345 | 37 | air |  |
 | 3 | 68.307 | 16.1 | 1.5378 / 74.7 | element 2, asphere |
 | 4 | -104.952 | 0.005 | 1.4799 / 21.7 | element 3 |
-| 5 | -104.952 | 0.05 | 1.5242 / 51.6 | element 4 |
+| 5 | -104.952 | 0.05 | 1.5242 / 51.6 | element 4, diffractive |
 | 6 | -104.952 | 3.95 | 1.7380 / 32.3 | element 5 |
 | 7 | 261.364 | 7.51 | air |  |
 | 8 | 4389.915 | 3.76 | 1.8929 / 20.4 | element 6 |
@@ -75,11 +79,15 @@ Materials are index / Abbe number.
 | 3 | 0 | -3.77246E-07 | -1.31037E-10 | 5.75632E-14 | -2.71228E-16 | 2.43543E-19 | -8.48835E-23 |
 | 12 | 0.732909 | 9.05629E-07 | -1.17485E-09 | 7.56204E-12 | -1.88342E-14 | 1.72746E-17 | 0 |
 
+| surface | C2 | C4 | C6 |
+|---|---|---|---|
+| 5 | -8.84624E-05 | 3.09506E-08 | -1.63650E-11 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | -200 | mm | 419 | printed | TABLE-US-00005 or the text next to it |
+| f | focal length |  | 196.4 | mm | 0.785 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,3 +97,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- `f`: with the diffractive terms the focal length is 196.42 mm and the rays meet 54.02 behind the
+  last surface, as printed (196.4 and 54.00). Without them it is 198.76 mm. The program had left the
+  terms out.

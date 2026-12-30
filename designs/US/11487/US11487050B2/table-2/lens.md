@@ -1,24 +1,25 @@
-# Wide-angle lens, 3 elements, 63.48 mm
+# Eyepiece, 3 elements, 63.48 mm, f/18.14
 
 - lens: US11487050B2/table-2
 - source: US11487050B2
 - example: TABLE-US-00002 in text.md
-- type: wide-angle lens
+- type: eyepiece
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
 - focal_length_mm: 63.48
-- half_field_deg: 60
+- f_number: 18.14
+- half_field_deg: 60 to 47
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Observation optical system and
-observation apparatus including same". It has 3 elements and 3 aspheric surfaces. The focal length
-is 63.48 mm, with a half field of 60 degrees.
+An eyepiece by CANON KABUSHIKI KAISHA from the patent "Observation optical system and observation
+apparatus including same". It has 3 elements and 3 aspheric surfaces. The focal length is 63.48 mm
+at f/18.14, with a half field of 60 to 47 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,21 +33,28 @@ is 63.48 mm, with a half field of 60 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 60 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d1 |
+|---|---|---|---|---|
+| 1 | 63.48 | 18.14 | 60 | 10 |
+| 2 | 63.48 | 18.14 | 47 | 20 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 3.5 | air | stop |
+| 1 | infinity | d1 | air | stop |
 | 2 | infinity | 11.72 | 1.48749 / 70.4 | element 1, asphere |
 | 3 | -39.013 | 0.5 | air | asphere |
 | 4 | -104.408 | 3.2 | 1.63400 / 23.9 | element 2 |
 | 5 | -550.468 | 0.5 | air |  |
 | 6 | -550.000 | 5 | 1.53110 / 56.0 | element 3 |
-| 7 | -55.766 | 60.66 | air | asphere |
+| 7 | -55.766 | 60.66 | air | asphere, Fresnel surface |
 
 Materials are index / Abbe number.
 
@@ -60,7 +68,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 63.48 | mm | 0.254 | printed | TABLE-US-00002 or the text next to it |
+| f_1 | focal length | position 1 | 63.48 | mm | 0.2539 | printed | TABLE-US-00002 or the text next to it |
+| f_2 | focal length | position 2 | 63.48 | mm | 0.2539 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -70,3 +79,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Surface 1 is the eye (diameter 3.50), and d1 is the distance of the eye, 10 or 20. The program had
+  taken the diameter 3.50 for the distance. The display at the image plane is 66.68 and 53.16 high
+  (half) at these two settings.
+- Surface 7 is a Fresnel surface: it is flat, and the radius and the aspheric terms give the slopes
+  of its grooves. The patent does not say more about the grooves.

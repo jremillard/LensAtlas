@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.88 mm
+# Miniature camera lens, 6 elements, 1.88 mm, f/2.44
 
 - lens: US10353178B2/table-1
 - source: US10353178B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.88
+- f_number: 2.44
+- half_field_deg: 63.505
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ACE SOLUTECH CO., LTD. from the patent "Lens optical system and imaging
-device". It has 6 elements and 12 aspheric surfaces. The focal length is 1.88 mm.
+device". It has 6 elements and 12 aspheric surfaces. The focal length is 1.88 mm at f/2.44, with a
+half field of 63.505 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ device". It has 6 elements and 12 aspheric surfaces. The focal length is 1.88 mm
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 4.85.
+- F-number 2.44 (focal length divided by entrance pupil diameter).
+- Half field: 63.505 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +91,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- Table 9 prints an image height IH of 4.85. That is the whole picture: the half is 2.425. Table 7
+  prints the full field of 127.01 degrees and the F-number 2.44.

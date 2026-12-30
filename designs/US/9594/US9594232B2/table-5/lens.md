@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 10.62 mm, f/1.85
+# Camera lens, 6 elements, 10.62 mm, f/1.88
 
 - lens: US9594232B2/table-5
 - source: US9594232B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10.62
-- f_number: 1.85
-- half_field_deg: 32.9
+- f_number: 1.88
+- half_field_deg: 37.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by ABILITY ENTERPRISE CO., LTD. from the patent "Optical lens". It has 6 elements and
-12 aspheric surfaces. The focal length is 10.62 mm at f/1.85, with a half field of 32.9 degrees.
+12 aspheric surfaces. The focal length is 10.62 mm at f/1.88, with a half field of 37.3 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ A camera lens by ABILITY ENTERPRISE CO., LTD. from the patent "Optical lens". It
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 1.85 (focal length divided by entrance pupil diameter).
-- Half field: 32.9 degrees.
+- F-number 1.88 (focal length divided by entrance pupil diameter).
+- Half field: 37.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 7 prints EFL 11.89 for this lens and 10.62 for the second one. The lens tables give 10.6 and
+  12.0, and image height and half field agree with that: the two numbers have changed places in
+  Table 7.

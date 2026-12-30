@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 16.632 mm
+# Camera lens, 5 elements, 16.419 mm
 
 - lens: US12422649B2/table-20
 - source: US12422649B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 16.632
+- focal_length_mm: 16.419
 - half_field_deg: 15.6
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 4 aspheric surfaces. The focal length is 16.632 mm, with a half field of 15.6 degrees.
+elements and 4 aspheric surfaces. The focal length is 16.419 mm, with a half field of 15.6 degrees.
 
 ## Conventions
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 16.632 | mm | 0.0665 | printed | TABLE-US-00020 or the text next to it |
+| f | focal length |  | 16.419 | mm | 0.0665 | printed | TABLE-US-00020 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +81,6 @@ Materials are index / Abbe number.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21 the focal length is
   16.67 mm and the rays meet; with the printed ones it is 16.67 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.
+- `f`: Table 30 prints F 16.419 for this embodiment; the lens table gives 16.667, 1.5 percent more.
+  The total length 29.709 follows, and so do the focal lengths of the single lenses within 0.7
+  percent, except the weak fifth one. The 16.632 of embodiment 9 stood here before.

@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 9 | -2.8576 | 1.1951E-01 | -2.8261E-01 | 3.2869E-01 | -2.4349E-01 | 1.33E-01 | -3.271E-02 |
 | 10 | -2.4883 | -1.6304E-01 | 1.7002E-01 | -9.5172E-02 | 1.5033E-02 | 1.1006E-03 | -2.4562E-04 |
 | 11 | -5.3171 | -4.9893E-02 | -8.7973E-03 | 1.041E-01 | -8.5626E-02 | 2.6126E-02 | -2.6663E-03 |
-| 12 | -20 | -1.2101E-01 | 3.6759E-42 | -6.7267E-03 | 5.1874E-04 | 1.436E-04 | -2.4339E-05 |
+| 12 | -20 | -1.2101E-01 | 3.6759E-02 | -6.7267E-03 | 5.1874E-04 | 1.436E-04 | -2.4339E-05 |
 | 13 | -4.4562 | -7.7847E-02 | 2.6008E-02 | -6.8669E-03 | 1.1516E-03 | -1.1549E-04 | 5.0679E-06 |
 
 ## Expected results
@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 4 prints 3.6759E-42 for A6 of surface 12, a misprint. With 3.6759E-02, the size of the other
+  embodiments, rays meet within 1 micrometer over the field instead of 110.

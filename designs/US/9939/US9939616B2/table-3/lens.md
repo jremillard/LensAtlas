@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.3
 - f_number: 2.2
+- half_field_deg: 40.5355
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by KOLEN CO., LTD. from the patent "Wide angle lens system and imaging
 device having the same". It has 6 elements and 12 aspheric surfaces. The focal length is 4.3 mm at
-f/2.2.
+f/2.2, with a half field of 40.5355 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ f/2.2.
 - Object at infinity.
 - Stop: 0.15 behind surface 1, as printed in the patent.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 7.494.
+- Half field: 40.5355 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,3 +87,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 10 prints ImgH 7.494 or 7.486. That is the whole diagonal: the half is 3.75.

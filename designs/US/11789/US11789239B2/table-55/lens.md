@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.87 mm
+# Miniature camera lens, 7 elements, 4.87 mm, f/1.4848
 
 - lens: US11789239B2/table-55
 - source: US11789239B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.87
+- f_number: 1.4848
+- half_field_deg: 40.144
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.87 mm.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.87 mm at f/1.4848, with a
+half field of 40.144 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.87 mm
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.4848 (focal length divided by entrance pupil diameter).
+- Half field: 40.144 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

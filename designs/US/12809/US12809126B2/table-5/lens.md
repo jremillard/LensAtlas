@@ -31,7 +31,7 @@ same". It has 6 elements and 12 aspheric surfaces. The focal length is 11 mm.
 - Object at infinity.
 - Stop: 0.792 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: image heights up to 6.1.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 5 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- "Img" of the value table is taken as the image height; it fits the printed focal length and total
+  length.

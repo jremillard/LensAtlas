@@ -36,7 +36,7 @@ with a half field of 18.46 degrees.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number 3.23 (focal length divided by entrance pupil diameter).
 - Half field: 18.46 degrees.
-- Image: surface 21, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,13 +56,12 @@ with a half field of 18.46 degrees.
 | 12 | 6.130 | 2.132 | air | asphere |
 | 13 | 14.307 | 1.029 | 1.547 / 56.1 | element 7, asphere |
 | 14 | 58.747 | 3.318 | air | asphere |
-| 15 | infinity | 0 | air |  |
-| 16 | infinity | 6.3 | 1.723 / 29.5 | filter or cover glass |
-| 17 | infinity | 6.3 | 1.723 / 29.5 | filter or cover glass |
+| 15 | infinity | 0 | air | second prism (see the notes) |
+| 16 | infinity | 6.3 | air | second prism, in air |
+| 17 | infinity | 6.3 | air | second prism, in air |
 | 18 | infinity | 1 | air |  |
 | 19 | infinity | 0.21 | 1.519 / 64.2 | filter or cover glass |
-| 20 | infinity | 7.44409 | air |  |
-| 21 | infinity |  |  | image |
+| 20 | infinity | 2.144 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -93,6 +92,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 2.144 for the last distance. There the rays do not meet: they come together
-  7.4441 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
+- The table prints 1.723 / 29.5 for the second prism (surfaces 16 and 17). With glass there the rays
+  meet 7.41 behind the last surface instead of the printed 2.144; with air they meet within 0.04 of
+  the printed place, in both examples. The printed total length and back focal length hold the
+  printed distances. So the path in the second prism is given here as air, like for a mirror.

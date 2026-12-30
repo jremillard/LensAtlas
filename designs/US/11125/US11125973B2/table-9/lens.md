@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.02 mm, f/0.96
+# Miniature camera lens, 4 elements, 3.02 mm, f/0.94
 
 - lens: US11125973B2/table-9
 - source: US11125973B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.02
-- f_number: 0.96
+- f_number: 0.94
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system comprising four lenses of ++++ refractive powers". It has 4 elements and 8 aspheric surfaces.
-The focal length is 3.02 mm at f/0.96.
+The focal length is 3.02 mm at f/0.94.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ The focal length is 3.02 mm at f/0.96.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 0.96 (focal length divided by entrance pupil diameter).
+- F-number 0.94 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 11 prints for the fifth example an entrance pupil diameter of 3.2163 and the F-number 0.94.

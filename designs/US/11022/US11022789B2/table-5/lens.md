@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 2.245 mm, f/4
+# Camera lens, 7 elements, 2.245 mm, f/2.06
 
 - lens: US11022789B2/table-5
 - source: US11022789B2
@@ -10,14 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.245
-- f_number: 4
+- f_number: 2.06
+- half_field_deg: 87
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by TAMRON CO., LTD. from the patent "Observation imaging apparatus". It has 7 elements
-and 4 aspheric surfaces. The focal length is 2.245 mm at f/4.
+and 4 aspheric surfaces. The focal length is 2.245 mm at f/2.06, with a half field of 87 degrees.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ and 4 aspheric surfaces. The focal length is 2.245 mm at f/4.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number 4 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.084.
+- F-number 2.06 (focal length divided by entrance pupil diameter).
+- Half field: 87 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +81,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 7 prints for example 3 the F-number 2.060, the half angle of view 87.000 degrees, an image
+  diagonal YY of 11.000 and an object distance L of 200.

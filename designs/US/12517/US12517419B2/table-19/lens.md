@@ -32,7 +32,7 @@ has 3 elements and 4 aspheric surfaces. The focal length is 18 mm.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
-- Image: surface 14, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,8 +50,7 @@ has 3 elements and 4 aspheric surfaces. The focal length is 18 mm.
 | 10 | infinity | 3 | 1.519 / 64.2 | filter or cover glass |
 | 11 | infinity | 0.5 | air |  |
 | 12 | infinity | 0.21 | 1.519 / 64.2 | filter or cover glass |
-| 13 | infinity | 0.114513 | air |  |
-| 14 | infinity |  |  | image |
+| 13 | infinity | 0.1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,9 +75,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.099 for the last distance. There the rays do not meet: they come together
-  0.1145 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - Rays in the inner 75 percent of the aperture meet within 18 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- The table prints 0.099 for the last distance and 0.001 in the row of the image plane. The aspheric
+  terms have one digit only, so rays near the edge of the aperture miss by some 10 micrometers.

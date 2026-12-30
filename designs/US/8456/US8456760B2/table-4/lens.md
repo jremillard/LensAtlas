@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 2.39 mm
+# Miniature camera lens, 3 elements, 2.39 mm, f/2.82
 
 - lens: US8456760B2/table-4
 - source: US8456760B2
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.39
+- f_number: 2.82
+- half_field_deg: 30.835
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,8 +33,8 @@ length is 2.39 mm.
 
 - Object at infinity.
 - Stop: 0.04 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.82 (focal length divided by entrance pupil diameter).
+- Half field: 30.835 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

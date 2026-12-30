@@ -1,22 +1,25 @@
-# Miniature camera lens, 9 elements, 6.651 mm
+# Zoom lens, 9 elements, 4.00 to 11.40 mm, f/2.88 to 5.07
 
 - lens: US9557536B2/table-7
 - source: US9557536B2
 - example: Table 7, TABLE-US-00007 in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 9
 - surfaces: sphere, odd asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.651
+- focal_length_mm: 4.00 to 11.40
+- f_number: 2.88 to 5.07
+- half_field_deg: 36.35 to 14.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Konica Minolta, Inc. from the patent "Zoom lens and image pickup device".
-It has 9 elements and 6 aspheric surfaces. The focal length is 6.651 mm.
+A zoom lens by Konica Minolta, Inc. from the patent "Zoom lens and image pickup device". It has 9
+elements and 6 aspheric surfaces. The focal length is 4.00 to 11.40 mm at f/2.88 to 5.07, with a
+half field of 36.35 to 14.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,9 +33,17 @@ It has 9 elements and 6 aspheric surfaces. The focal length is 6.651 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
-- Image: surface 19, plane.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d12 | d14 |
+|---|---|---|---|---|---|---|
+| 1 | 4.00 | 2.88 | 36.35 | 6.922 | 2.448 | 1.460 |
+| 2 | 6.66 | 3.87 | 23.85 | 3.575 | 2.674 | 4.581 |
+| 3 | 11.40 | 5.07 | 14.15 | 0.250 | 4.378 | 6.202 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,19 +55,18 @@ It has 9 elements and 6 aspheric surfaces. The focal length is 6.651 mm.
 | 4 | infinity | 0.445 | air |  |
 | 5 | -5.937 | 0.3 | 1.61800 / 63.4 | element 3 |
 | 6 | -91.293 | 0.83 | 1.94594 / 18.0 | element 4 |
-| 7 | -13.577 | 1.9 | air |  |
+| 7 | -13.577 | d7 | air |  |
 | 8 | infinity | 0 | air | stop |
 | 9 | 5.905 | 2.025 | 1.82080 / 42.7 | element 5, asphere |
 | 10 | -6.899 | 0.7 | 1.69895 / 30.1 | element 6 |
 | 11 | 3.959 | 1.784 | 1.59201 / 67.0 | element 7 |
-| 12 | -8.647 | 1.75 | air | asphere |
+| 12 | -8.647 | d12 | air | asphere |
 | 13 | -21.083 | 0.3 | 1.54470 / 56.2 | element 8, asphere |
-| 14 | 5.160 | 1.77 | air | asphere |
+| 14 | 5.160 | d14 | air | asphere |
 | 15 | 14.548 | 2.3 | 1.54470 / 56.2 | element 9, asphere |
 | 16 | -7.938 | 1.608 | air | asphere |
 | 17 | infinity | 0.21 | 1.51680 / 64.2 | filter or cover glass |
-| 18 | infinity | 4.78976 | air |  |
-| 19 | infinity |  |  | image |
+| 18 | infinity | 0.64 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,7 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.651 | mm | 0.0266 | printed | TABLE-US-00007 or the text next to it |
+| f_1 | focal length | position 1 | 4.00 | mm | 0.016 | printed | TABLE-US-00007 or the text next to it |
+| f_2 | focal length | position 2 | 6.66 | mm | 0.0266 | printed | TABLE-US-00007 or the text next to it |
+| f_3 | focal length | position 3 | 11.40 | mm | 0.0456 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -83,6 +95,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 2.99 for the last distance. There the rays do not meet: they come together 4.7898
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- The last distance is not printed. It is calculated from the "Lens entire length" 28.017 of the
+  text; the rays meet 0.61 to 0.65 behind the last surface at all three positions.
+- Letters stand for the spaces d1, d2 and d3 in the lens table; Table 8 has their numbers. The
+  program had taken the effective radii behind them.

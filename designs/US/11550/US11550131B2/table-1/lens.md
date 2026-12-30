@@ -8,15 +8,17 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.02
+- half_field_deg: 60.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Imaging apparatus and
-electronic device". It has 6 elements and 12 aspheric surfaces. The focal length is 1.02 mm.
+electronic device". It has 6 elements and 12 aspheric surfaces. The focal length is 1.02 mm, with a
+half field of 60.2 degrees.
 
 ## Conventions
 
@@ -28,10 +30,10 @@ electronic device". It has 6 elements and 12 aspheric surfaces. The focal length
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 30 from surface 1.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 1.83.
+- Half field: 60.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,3 +94,4 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The object is at the printed distance 30, a close one. The image height is 1.83.

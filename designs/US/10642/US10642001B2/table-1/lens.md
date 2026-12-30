@@ -35,7 +35,7 @@ field of 39.5 degrees.
 - Stop: 0.24 behind surface 1, as printed in the patent.
 - F-number 2 (focal length divided by entrance pupil diameter).
 - Half field: 39.5 degrees.
-- Image: surface 13, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,8 +52,7 @@ field of 39.5 degrees.
 | 9 | 194.68379 | 0.36 | 1.5439 / 55.95 | element 5, asphere |
 | 10 | 1.39173 | 0.4 | air | asphere |
 | 11 | infinity | 0.3 | 1.5168 / 64.17 | filter or cover glass |
-| 12 | infinity | 0.303245 | air |  |
-| 13 | infinity |  |  | image |
+| 12 | infinity | 0.338 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,9 +83,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.338 for the last distance. There the rays do not meet: they come together
-  0.3032 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - Rays in the inner 85 percent of the aperture meet within 1.7 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Rays on the axis meet 0.303 behind the last surface, 0.035 before the printed image plane. The
+  printed total length 4.264 agrees with the printed distance.

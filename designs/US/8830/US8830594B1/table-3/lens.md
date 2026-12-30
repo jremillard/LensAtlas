@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 8 | -1.7628 | 8.944E-02 | -8.7666E-02 | 1.3789E-01 | -1.0971E-01 | 4.4798E-02 | -7.9464E-03 | 0 |
 | 9 | -1.4652 | -1.3627E-02 | 5.6016E-02 | -4.1123E-02 | 2.6258E-02 | -8.6298E-03 | 9.4345E-04 | 0 |
 | 10 | -17.793 | 4.7091E-02 | -5.051E-02 | 1.1873E-03 | 8.245E-03 | -3.8202E-03 | 6.883E-04 | -4.1278E-05 |
-| 11 | -28.349 | 1.4978E-01 | -1.3389E-01 | 5.1896E-02 | 1.2124E-02 | 1.6706E-03 | 1.1459E-04 | 2.4731E-06 |
+| 11 | -28.349 | 1.4978E-01 | -1.3389E-01 | 5.1896E-02 | -1.2124E-02 | 1.6706E-03 | 1.1459E-04 | 2.4731E-06 |
 | 12 | -9.2949 | -9.3775E-02 | -5.8337E-03 | 1.2558E-02 | -3.1319E-03 | 3.5791E-04 | -1.9551E-05 | 3.8474E-07 |
 | 13 | -4.0403 | -8.3502E-02 | 2.1426E-02 | -3.3151E-03 | 3.3478E-04 | -2.6905E-05 | 1.8262E-06 | -5.7418E-08 |
 
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 4 prints +1.2124E-02 for A10 of surface 11. The other embodiments have a negative number
+  there, and with -1.2124E-02 the rays at 20 degrees meet within 3 micrometers instead of 190. So a
+  minus sign is missing.

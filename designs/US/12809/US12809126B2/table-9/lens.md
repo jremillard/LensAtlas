@@ -31,7 +31,7 @@ comprising same". It has 6 elements and 12 aspheric surfaces. The focal length i
 - Object at infinity.
 - Stop: 0.727 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: image heights up to 5.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- "Img" of the value table is taken as the image height; it fits the printed focal length and total
+  length.

@@ -32,7 +32,7 @@ half field of 38.55 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - F-number 1.6 (focal length divided by entrance pupil diameter).
 - Half field: 38.55 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The stop is not in the lens table. Table 57 prints the distance SL from the stop to the image;
+  with TTL it puts the stop at surface 4.

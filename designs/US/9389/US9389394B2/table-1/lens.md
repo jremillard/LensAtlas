@@ -31,7 +31,7 @@ A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.955.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,18 +58,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -1 | -2.8E-02 | -8E-03 | -4.2E-02 | 3.6E-02 | -2.7E-02 |
-| 3 | 22.23 | -3.4E-02 | -1.9E-02 | -3.1E-02 | 2.3E-02 | -9E-03 |
-| 4 | 46.597 | -1.7E-02 | -4E-03 | -2.7E-02 | 2.5E-02 | -3E-03 |
-| 5 | -2.309 | -2.1E-02 | 7E-03 | -1.6E-02 | 1.9E-02 | -6E-03 |
-| 6 | -1 | 2.9E-02 | -1.7E-02 | 1.2E-02 | 7E-03 | -3E-03 |
-| 7 | -1 | 3.3E-02 | -2.1E-02 | 1.1E-02 | -2E-03 | 1E-03 |
-| 8 | -4.936 | -8.4E-02 | 6E-02 | -2E-02 | 9E-03 | -2E-03 |
-| 9 | -0.458 | -2.6E-02 | 4.3E-02 | -1.6E-02 | 7E-03 | -1E-03 |
-| 10 | -4.671 | -4E-03 | -1E-03 | 0 | 0 | 0 |
-| 11 | -7.912 | -3E-03 | 0 | 0 | 0 | 0 |
-| 12 | -7.461 | -7.2E-02 | 2.6E-02 | -6E-03 | 1E-03 | 0 |
-| 13 | -5.343 | -4.9E-02 | 1.4E-02 | -3E-03 | 0 | 0 |
+| 2 | 0 | -2.8E-02 | -8E-03 | -4.2E-02 | 3.6E-02 | -2.7E-02 |
+| 3 | 2.323E+01 | -3.4E-02 | -1.9E-02 | -3.1E-02 | 2.3E-02 | -9E-03 |
+| 4 | 4.7597E+01 | -1.7E-02 | -4E-03 | -2.7E-02 | 2.5E-02 | -3E-03 |
+| 5 | -1.309E+00 | -2.1E-02 | 7E-03 | -1.6E-02 | 1.9E-02 | -6E-03 |
+| 6 | 0 | 2.9E-02 | -1.7E-02 | 1.2E-02 | 7E-03 | -3E-03 |
+| 7 | 0 | 3.3E-02 | -2.1E-02 | 1.1E-02 | -2E-03 | 1E-03 |
+| 8 | -3.936E+00 | -8.4E-02 | 6E-02 | -2E-02 | 9E-03 | -2E-03 |
+| 9 | 5.42E-01 | -2.6E-02 | 4.3E-02 | -1.6E-02 | 7E-03 | -1E-03 |
+| 10 | -3.671E+00 | -4E-03 | -1E-03 | 0 | 0 | 0 |
+| 11 | -6.912E+00 | -3E-03 | 0 | 0 | 0 | 0 |
+| 12 | -6.461E+00 | -7.2E-02 | 2.6E-02 | -6E-03 | 1E-03 | 0 |
+| 13 | -4.343E+00 | -4.9E-02 | 1.4E-02 | -3E-03 | 0 | 0 |
 
 ## Expected results
 
@@ -85,5 +85,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.
