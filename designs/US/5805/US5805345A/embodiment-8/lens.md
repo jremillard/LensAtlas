@@ -29,7 +29,7 @@ gradient glass need far fewer parts than the usual rod lenses. From Olympus.
 ## System
 
 - Object at a distance of 5 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 11.9089 behind surface 2, the middle of the space.
 - Numerical aperture at the object 0.072.
 - Field: image heights up to 1.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -71,4 +71,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
   coefficients of this glass are in the ratio 1 : 0.9985 : 1.0034 for the d, C and F lines. With one
   changed digit each, -0.33010 and -0.32956, these two fit the F line and the ratio, so they are
   corrected here.
+- Stop: no diaphragm is mentioned. The text prints entrance and exit pupil at infinity (EP/IH and
+  OP/IH), which asks for a stop in the middle of the symmetric lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.

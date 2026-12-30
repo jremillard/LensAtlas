@@ -29,7 +29,7 @@ size. The lenses of gradient glass need far fewer parts than the usual rod lense
 ## System
 
 - Object at a distance of 4.9 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 6.3922 behind surface 6, the middle of the space.
 - Numerical aperture at the object 0.072.
 - Field: image heights up to 1.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -75,4 +75,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 - BD is the distance from the object to the first surface. The claims give a magnification of about
   1, so the image lies equally far behind the last surface.
+- Stop: no diaphragm is mentioned. The text wants entrance and exit pupil far away. In the single
+  relay, embodiment 4, they are at infinity, which asks for a stop in its middle. Here the middle
+  of the second relay is taken; the other two hold its images.
 - The table was read by an AI from the text of the patent and traced before it was taken.

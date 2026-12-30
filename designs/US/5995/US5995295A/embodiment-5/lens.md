@@ -31,7 +31,7 @@ most of the focusing, and a lens of ordinary glass corrects its color error. Fro
 - Object at a distance of 1.172 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.4.
-- Field: not given in the text.
+- Field: image heights up to 10.5.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

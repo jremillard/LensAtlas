@@ -32,7 +32,7 @@ enough. The table runs from the eye. From Olympus.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,4 +68,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 - The patent gives the dispersion of the gradient glass only as V00 and V10, so the coefficients are
   known for the d line only.
 - The table runs from the eye to the field stop, as in the patent. Surface 1 is the eye point.
+- Field: the field number 12 is printed. It is the diameter of the field stop, where the image of
+  this table lies.
 - The table was read by an AI from the text of the patent and traced before it was taken.

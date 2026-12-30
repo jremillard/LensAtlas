@@ -29,7 +29,7 @@ gradient glass need far fewer parts than the usual rod lenses. From Olympus.
 ## System
 
 - Object at a distance of 5 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.4857 behind surface 3, the middle of the space.
 - Numerical aperture at the object 0.13.
 - Field: image heights up to 2.8.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -43,7 +43,7 @@ gradient glass need far fewer parts than the usual rod lenses. From Olympus.
 | 2 | -83.6726 | 0.6813 | air |  |
 | 3 | infinity | 4.9714 | gradient 1 |  |
 | 4 | infinity | 0.6813 | air |  |
-| 5 | 83.6726 | 39.3362 | 1.58313/34.48 |  |
+| 5 | 83.6726 | 39.3362 | 1.58313/59.36 |  |
 | 6 | -15.8467 | 5 | air |  |
 
 Materials are index / Abbe number, or a gradient glass of the table below.
@@ -69,4 +69,8 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 - BD is the distance from the object to the first surface. The claims give a magnification of about
   1, so the image lies equally far behind the last surface.
+- Stop: no diaphragm is mentioned. The text prints entrance and exit pupil at infinity (EP/IH and
+  OP/IH), which asks for a stop in the middle of the symmetric lens.
+- The table prints the Abbe number of the last lens as 34.48. The first lens, its mirror image
+  with the same index 1.58313, has 59.36, which is used for both.
 - The table was read by an AI from the text of the patent and traced before it was taken.

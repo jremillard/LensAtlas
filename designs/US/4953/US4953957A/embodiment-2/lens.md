@@ -7,7 +7,7 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: radial gradient index, model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
 - wavelength_um: 0.5876
 - reading: AI
@@ -36,9 +36,10 @@ made of gradient glass whose index changes with the distance from the axis. From
 - Wavelengths: 0.4358, 0.5876 um. The main one is 0.5876 um.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 |
-|---|---|---|---|---|
-| 1 | 41.2 | 4.6 | 27.65 | 34.28 |
+| position | focal length | F-number | half field (deg) | d4 | d8 |
+|---|---|---|---|---|---|
+| 1 | 41.2 | 4.6 | 27.65 | 34.28 | 39.42205 |
+| 2 | 68 | 5.6 | 17.6 | 2.65 | 56.04046 |
 
 ## Prescription
 
@@ -51,7 +52,7 @@ made of gradient glass whose index changes with the distance from the axis. From
 | 5 | 39.366 | 6.121 | gradient 1 |  |
 | 6 | -114.509 | 27.032 | air |  |
 | 7 | -17.773 | 3.524 | gradient 2 |  |
-| 8 | -21.498 | 39.42205 | air |  |
+| 8 | -21.498 | d8 | air |  |
 
 Materials are index / Abbe number, or a gradient glass of the table below.
 
@@ -71,6 +72,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 41.2 | mm | 0.165 | printed | table of the variable spaces |
+| f_2 | focal length | position 2 | 68 | mm | 0.272 | printed | table of the variable spaces |
 
 ## Printed but not compared
 

@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: radial gradient index, model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 2.39
 - f_number: 2.8
 - half_field_deg: 38.8
@@ -30,10 +30,9 @@ axis to the edge and does part of the focusing. From Olympus.
 
 ## System
 
-- Object at a distance of 50 from surface 1.
+- Object at infinity.
 - Stop: surface 5.
-- F-number 2.8 (printed for the lens; the focal length divided by it is used as the entrance pupil
-  diameter).
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.8 degrees.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
 - Image plane at the printed distance, the last thickness.
@@ -72,4 +71,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- The table is for an object at infinity. For an object at 50 mm the patent prints a space of
+  1.921 instead of 1.5721 behind surface 4, which keeps the image in place.
 - The table was read by an AI from the text of the patent and traced before it was taken.

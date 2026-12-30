@@ -31,7 +31,7 @@ gradient glass, which corrects the color error of the front lens. From Olympus.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.9471 behind surface 3, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 56.45 degrees.
 - Wavelengths: 0.4358, 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -69,4 +69,5 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- Stop: the text puts it inside the gradient lens, 0.9471 mm behind its front surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.
