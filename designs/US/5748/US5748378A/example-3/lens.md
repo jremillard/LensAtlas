@@ -1,4 +1,4 @@
-# Eyepiece for a head-worn display with a folded prism, 44.2 mm, 30 x 22.7 degrees
+# Eyepiece for a head-worn display with a folded prism, 45.1 mm, 30 x 22.7 degrees
 
 - lens: US5748378A/example-3
 - source: US5748378A
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 44.21
+- focal_length_mm: 45.1
 - half_field_deg: 18.5
 - wavelength_um: 0.58756
 - reading: AI
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 3 | 0 | 0 | -3.066970E-08 | 8.096870E-11 | 0 | 0 | 2.6398 | 0.0574278 | 0 | 0 |
-| 7 | -0.407545 | -0.06771 | 5.505240E-09 | -1.514330E-12 | 0 | 0 | -0.0155988 | 0.43769 | 0 | 0 |
+| 7 | -0.407545 | -0.06771 | 5.505240E-09 | -1.514330E-12 | 0 | 0 | -1.55988 | 0.43769 | 0 | 0 |
 | 9 | 0 | 0 | -3.066970E-08 | 8.096870E-11 | 0 | 0 | 2.6398 | 0.0574278 | 0 | 0 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.54 | printed | place of the image in the table |
+| center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 
 ## Printed but not compared
 
@@ -97,13 +97,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The ray straight ahead through the middle of the pupil meets the image 0.36 mm beside the zero
-  point of the image plane as the patent places it. The picture is sharp, so this may be meant:
-  the display does not have to be centered on this ray.
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.052 to
-  0.121 mm (rms diameter).
-- Focal length: the patent prints none for this example. 44.21 mm was traced with a ray close to
-  the axial ray (in y it is 52.14 mm).
+- AP of surface 4 of the patent is printed as -0.155988 x 10^-1. The sister patent US5774268A
+  prints -0.155988 x 10^1 for the same lens (its example 6). With that value the light spots are
+  about five times smaller and the ray straight ahead meets the middle of the display within 0.001
+  mm (0.36 mm beside it before). So -1.55988 is used.
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.018 to
+  0.034 mm (rms diameter).
+- Focal length: the patent prints none for this example. 45.1 mm was traced with a ray close to
+  the axial ray (in y it is 53.33 mm).
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
