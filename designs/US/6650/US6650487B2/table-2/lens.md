@@ -68,3 +68,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Object distance: calculated from the printed magnification, -0.3, like the distance of the image.
+- The patent also shows the lens at the magnifications -0.62 and -0.85. For all four lenses together
+  it gives F-numbers from 7.3 to 10.2 between the magnifications -0.3 and -0.85, without saying
+  which belongs to which.

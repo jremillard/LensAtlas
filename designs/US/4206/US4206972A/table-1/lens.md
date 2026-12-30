@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 20.5
 - wavelength_um: 0.5461
 - reading: program
 
@@ -29,9 +29,9 @@ elements with spherical surfaces only. The focal length is 1 mm at f/4.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.089 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 20.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -73,3 +73,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The aperture lies behind the first cemented meniscus lens and in front of the triple lens (text).
+  The place within this space is not printed, the middle is used.

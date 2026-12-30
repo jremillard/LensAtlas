@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 300
 - f_number: 2.8
-- half_field_deg: 2.06
+- half_field_deg: 4.12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Canon Kabushiki Kaisha from the patent "Optical system having image deflecting
 function". It has 14 elements with spherical surfaces only. The focal length is 300 mm at f/2.8,
-with a half field of 2.06 degrees.
+with a half field of 4.12 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 2.06 degrees.
 - Object at infinity.
 - Stop: 2.5 behind surface 19, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 2.06 degrees.
+- Half field: 4.12 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The field is printed as 2 omega = 4.12 degrees x 2, so the half field is 4.12 degrees.

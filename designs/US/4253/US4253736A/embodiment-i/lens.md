@@ -30,7 +30,7 @@ half field of 3.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 40.365 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 3.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -67,3 +67,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The diaphragm lies between the front group (surfaces 1 to 6) and the rear group (text and FIG. 4).
+  The place within this space is not printed, the middle is used.
+- Left out: the lens with the attachment (800 mm). With the printed spaces its focal length does not
+  come out; the misprinted space was not found.

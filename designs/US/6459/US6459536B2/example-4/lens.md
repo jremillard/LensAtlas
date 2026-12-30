@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.17 to 103.49
 - f_number: 3.97 to 11.35
-- half_field_deg: not given
+- half_field_deg: 30.135 to 11.76
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system, and image pickup system
 using the same". It has 7 elements and 2 aspheric surfaces. The focal length is 36.17 to 103.49 mm
-at f/3.97 to 11.35. The table gives 3 positions.
+at f/3.97 to 11.35, with a half field of 30.135 to 11.76 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/3.97 to 11.35. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 36.17 | 3.97 | not given | 15.5 | 4.390967 |
-| 2 | 67.35 | 7.39 | not given | 6.84 | 30.914277 |
-| 3 | 103.49 | 11.35 | not given | 3.33 | 61.66999 |
+| 1 | 36.17 | 3.97 | 30.135 | 15.5 | 4.390967 |
+| 2 | 67.35 | 7.39 | 17.615 | 6.84 | 30.914277 |
+| 3 | 103.49 | 11.35 | 11.76 | 3.33 | 61.66999 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,6 +78,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.17 | mm | 0.145 | printed | lens table of Example 4 in text.md |
 | f_2 | focal length | position 2 | 67.35 | mm | 0.269 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 103.49 | mm | 0.414 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 4.39 | mm | 0.05 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 30.93 | mm | 0.124 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 61.68 | mm | 0.247 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -88,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Example 8 of the patent is the same lens with a longer long end: f = 126.19 mm with d8 = 2.15 mm.

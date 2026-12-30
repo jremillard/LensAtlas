@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 | 14 | 0 | -2.0616E-04 | -1.6151E-06 | -1.8509E-07 | 4.2047E-09 |
 | 17 | 0 | 3.7747E-04 | 2.447E-06 | 2.0211E-07 | -1.1586E-09 |
 | 18 | 0 | 3.3814E-04 | 1.6817E-06 | -3.1906E-08 | 2.6054E-10 |
-| 21 | 0 | 0 | -1.0148E-06 | 3.2467E-09 | 1.3932E-11 |
+| 21 | 0 | -1.0182E-04 | -1.0148E-06 | 3.2467E-09 | 1.3932E-11 |
 
 ## Expected results
 
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A4 of surface 21 is garbled in the text (".times.1.0182-10 -4"). It is read as -1.0182e-4: rays
+  then meet within 1 to 2 micrometers on the axis at all three positions, against 194 micrometers at
+  the long end without it and 449 with a plus sign.

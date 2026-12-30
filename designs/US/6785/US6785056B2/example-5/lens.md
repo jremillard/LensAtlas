@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.527 mm, f/2.52
+# Zoom lens, 7 elements, 4.5269 to 12.88328 mm, f/2.5234 to 4.5401
 
 - lens: US6785056B2/example-5
 - source: US6785056B2
@@ -7,19 +7,19 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.527
-- f_number: 2.52
-- half_field_deg: not given
+- focal_length_mm: 4.5269 to 12.88328
+- f_number: 2.5234 to 4.5401
+- half_field_deg: 28.9 to 11
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Electronic picture taking apparatus having a
-zoom lens system". It has 7 elements and 3 aspheric surfaces. The focal length is 4.527 mm at
-f/2.52.
+zoom lens system". It has 7 elements and 3 aspheric surfaces. The focal length is 4.5269 to 12.88328
+mm at f/2.5234 to 4.5401, with a half field of 28.9 to 11 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ f/2.52.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 4.5269 | 2.5234 | 28.9 | 14.72422 | 2 | 1.2 |
+| 2 | 8.67687 | 3.5716 | 16.05 | 5.33805 | 8.5431 | 0.6 |
+| 3 | 12.88328 | 4.5401 | 11 | 1.5 | 13.63534 | 1.2 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,15 +52,15 @@ f/2.52.
 | 1 | 1364.8623 | 0.7 | 1.7725 / 49.6 | element 1 |
 | 2 | 7.7562 | 2.7 | air | asphere |
 | 3 | 9.1332 | 1.6 | 1.84666 / 23.78 | element 2 |
-| 4 | 12.6368 | 14.72422 | air |  |
+| 4 | 12.6368 | d4 | air |  |
 | 5 | infinity | 1.2 | air | stop |
 | 6 | 4.5764 | 1.7 | 1.8061 / 40.92 | element 3, asphere |
 | 7 | -12.3191 | 0.6 | 1.84666 / 23.78 | element 4 |
 | 8 | -29.2855 | 0.2 | air |  |
 | 9 | 10.1774 | 0.6 | 1.84666 / 23.78 | element 5 |
-| 10 | 3.2791 | 1.65044 | air |  |
+| 10 | 3.2791 | d10 | air |  |
 | 11 | -22.445 | 1.5 | 1.48749 / 70.23 | element 6 |
-| 12 | -8.107 | 1.54956 | air |  |
+| 12 | -8.107 | d12 | air |  |
 | 13 | 12.7877 | 1.5 | 1.58913 / 61.14 | element 7, asphere |
 | 14 | -100 | 0.5 | air |  |
 | 15 | infinity | 1.6 | 1.54771 / 62.84 |  |
@@ -72,7 +80,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.5269 | mm | 0.0181 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 4.5269 | mm | 0.0181 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 8.67687 | mm | 0.0347 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 12.88328 | mm | 0.0515 | printed | lens table of Example 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.1975 | mm | 0.05 | printed | lens table of Example 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.1975 | mm | 0.05 | printed | lens table of Example 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.1975 | mm | 0.05 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +96,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 10, 12 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces of the zoom had been taken from the row for an object at 20 cm. The rows for an object
+  at infinity were put in their place; only with them the image falls on the printed image plane.
+- The patent also prints the spaces for an object at 20 cm. They are not in the table here.

@@ -31,7 +31,7 @@ elements with spherical surfaces only. The focal length is 25 mm.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,3 +68,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The table runs from the eye to the focusing screen. The printed picture size of 6.6 x 8.8 has a
+  diagonal of 11 mm, which gives the image height of 5.5.
