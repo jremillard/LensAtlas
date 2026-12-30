@@ -58,7 +58,7 @@ of 58.35 degrees.
 | 17 | infinity | 0.416 | 1.511 / 64.14 |  |
 | 18 | infinity | 0.0088 | 1.56384 / 60.7 |  |
 | 19 | infinity | 0 | air |  |
-| 20 | infinity | -0.035197 | air | to the image |
+| 20 | infinity | 0.0674 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- **Corrected:** the calculated image distance was -0.035197 here. The narrow beam on the axis meets at 0.0674;
+  two separate calculations agree on this.

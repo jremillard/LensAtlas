@@ -57,7 +57,7 @@ diffraction and so correct the colors, a job that needs extra glass otherwise.
 | 6 | 27.182 | 3.38 | 1.49310 / 83.58 | asphere, diffractive |
 | 7 | -3.068 | d7 | air | asphere, diffractive |
 | 8 | infinity | 3.6 | 1.54426 / 69.60 |  |
-| 9 | infinity | 1.731127 | air |  |
+| 9 | infinity | 1.2729 | air |  |
 
 Materials are index / Abbe number.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table gives A10 of surface 6 as +0.57609604E-4. With the minus sign the mean spot over field
   and zoom shrinks from 0.072 to 0.013 mm, so the minus sign is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 1.731127 here. The narrow beam on the axis meets at 1.2729;
+  two separate calculations agree on this.

@@ -51,7 +51,7 @@ endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm
 | 8 | 4.0195 | 1.4966 | 1.56873 / 63.16 | element 4 |
 | 9 | -2.7906 | 1.1387 | 1.84666 / 23.78 | element 5 |
 | 10 | infinity | 0.7593 | 1.56384 / 60.69 | element 6 |
-| 11 | -5.6376 | 3.934462 | air | asphere, to the image |
+| 11 | -5.6376 | 4.0229 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected:** the calculated image distance was 3.934462 here. The narrow beam on the axis meets at 4.0229;
+  two separate calculations agree on this.

@@ -50,7 +50,7 @@ has 4 elements and 4 aspheric surfaces. The focal length is 1.7642 mm.
 | 5 | 0.863 | 1.1 | 1.52491 / 56.5 | element 3, asphere |
 | 6 | infinity | 0.24 | air |  |
 | 7 | infinity | 0.1 | 1.61949 / 30 | element 4 |
-| 8 | infinity | 0.08076453 | air | to the image |
+| 8 | infinity | 0.0007 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The patent prints the same lens again as Example 6 (Table 7).
 - US6865025B2 prints the same examples.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 0.08076453 here. The narrow beam on the axis meets at 0.0007;
+  two separate calculations agree on this.

@@ -57,7 +57,7 @@ diffraction and so correct the colors, a job that needs extra glass otherwise.
 | 6 | 18.022 | 3.176 | 1.49310 / 83.58 | asphere, diffractive |
 | 7 | -3.021 | d7 | air | asphere, diffractive |
 | 8 | infinity | 3.6 | 1.54426 / 69.60 |  |
-| 9 | infinity | 1.328591 | air |  |
+| 9 | infinity | 0.9979 | air |  |
 
 Materials are index / Abbe number.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - Surface 7 has a diffractive term R4 that may be printed ten times too large: with a tenth of it
   the mean spot shrinks from 0.016 to 0.005 mm. The printed value is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 1.328591 here. The narrow beam on the axis meets at 0.9979;
+  two separate calculations agree on this.

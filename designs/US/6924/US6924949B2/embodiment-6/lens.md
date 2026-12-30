@@ -59,7 +59,7 @@ with a half field of 12.55 degrees.
 | 16 | -45.107 | 7.93 | air |  |
 | 17 | 67.66 | 6.9 | 1.48749 / 70.2 | element 9 |
 | 18 | -48.739 | 1.6 | 1.69895 / 30.1 | element 10 |
-| 19 | -644.867 | 57.94903 | air | to the image |
+| 19 | -644.867 | 54.5504 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
   81.2338); focal length 100.6: d7 = 3.35, d12 = 21.31, d14 = 18.52 (calculated focal length
   100.6143).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 57.94903 here. The narrow beam on the axis meets at 54.5504;
+  two separate calculations agree on this.

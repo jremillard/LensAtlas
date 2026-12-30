@@ -47,7 +47,7 @@ mm.
 | 5 | 1.6841 | 0.2321 | 1.49819 / 57.8 | element 3 |
 | 6 | -2.9405 | 0.0116 | air |  |
 | 7 | 0.8141 | 0.1741 | 1.77861 / 25.71 | element 4 |
-| 8 | 1.8989 | 0.595426 | air | to the image |
+| 8 | 1.8989 | 0.6269 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,3 +75,5 @@ Materials are index / Abbe number.
 - The space after surface 6 is printed as 0.1160, a misprint of 0.0116. With it the printed focal
   length and working distance follow. The focal length of element 1 is printed as 0.3051, a misprint
   of 3.051.
+- **Corrected:** the calculated image distance was 0.595426 here. The narrow beam on the axis meets at 0.6269;
+  two separate calculations agree on this.

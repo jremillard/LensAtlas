@@ -8,7 +8,7 @@
 - surfaces: sphere, toroid or cylinder
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 28.094
 - wavelength_um: 0.5876
 - reading: AI
@@ -28,7 +28,7 @@ display: they stretch the picture, so the focal length is 28.094 mm in height an
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2200 from surface 1, calculated.
 - Stop: surface 17.
 - F-number 4.09 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
@@ -75,7 +75,7 @@ display: they stretch the picture, so the focal length is 28.094 mm in height an
 | 35 | sphere | -256.893 | 6.18 | 1.807655 / 44.4554 |  |
 | 36 | sphere | -43.079 | 1 | air |  |
 | 37 | sphere | infinity | 36 | 1.51633 / 64.142 | plane plate |
-| 38 | sphere | infinity | 10.92 | air |  |
+| 38 | sphere | infinity | 24.87 | air |  |
 | 39 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
@@ -96,8 +96,10 @@ Materials are index / Abbe number.
 - Only the wide end is given here. Table 2 has the spaces 8, 13 and 17 for three positions, but not
   the space 20 behind the third lens group, which also changes (0.12 at the wide end, about 12 and
   27 at the others). Without it the middle and the telephoto position do not work.
-- The table prints 13.95 behind the prism. At the wide end the image lies there at 10.92, in both
-  planes at once for a screen about 2.2 m away. So 10.92 is used here.
+- The table prints 13.95 behind the prism. At the wide end the image lies at 24.87, in both planes at
+  once for a screen about 2.2 m away. So 24.87 is used here.
+- **Corrected:** the distance was 10.92 here. That is how far the image lies behind the printed
+  place, not behind the prism.
 - Surfaces 24 to 29 are cylinders: the first radius is in the YZ plane, the vertical one, the second
   in the XZ plane. They make the focal length 28.094 in the YZ plane and 21.348 in the XZ plane.
 - Aperture: the patent prints F/4.09 in the YZ plane and F/3.10 in the XZ plane.

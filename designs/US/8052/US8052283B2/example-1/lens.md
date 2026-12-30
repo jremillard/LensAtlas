@@ -38,7 +38,7 @@ Inc., from the patent "Oblique projection optical system".
 ## System
 
 - Object at a distance of 1.11 from surface 1.
-- Stop: surface 3.
+- Stop: surface 4.
 - Aperture: 8.94428 mm diameter at the stop.
 - Fields, object height in mm, as (x, y): (0, 0), (0, -2.9187), (0, 2.9187), (5.1867, -2.9187),
   (5.1867, 2.9187).
@@ -150,7 +150,7 @@ Materials are index / Abbe number.
   of 125.3, and the spots are 0.1 to 0.2 mm (rms). Without them the upper part of the picture is
   distorted by 850 mm.
 - The patent gives the stop as a virtual one, as seen from the display: a circle with a radius of
-  4.47214 at surface 3, from which the light goes back to element 1.
+  4.47214 at its surface 3, which is surface 4 here. From there the light goes back to element 1.
 - In the freeform terms of the convex mirror the patent prints G(33,2), G(36,2) and G(37,2). They
   are the terms with the powers 3, 6 and 7.
 - The display is 5.8374 high (y) and 10.3734 wide (x), its middle is the origin.

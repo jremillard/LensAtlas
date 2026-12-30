@@ -51,7 +51,7 @@ most of the image curvature, so three lenses are enough.
 | 8 | sphere | -8.7852 | -10 | 1.557486 |  |
 | 9 | sphere | -10.669 | -0.72 | air |  |
 | 10 | sphere | infinity | -3.2 | 1.613741 | cover plate F6 |
-| 11 | sphere | infinity | -0.274 | air |  |
+| 11 | sphere | infinity | 0.274 | air |  |
 | 12 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
@@ -73,7 +73,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The space between the cover plate and the image is not printed; 0.274 is calculated.
+- The space between the cover plate and the image is not printed; 0.274 is calculated. The image lies
+  that far inside the plate, so close to its outer face, and the magnification there is -0.497 (the
+  patent says 1/2).
+- **Corrected:** this space was -0.274 here, on the wrong side of the face of the plate. There the
+  light was not sharp (0.26 mm).
 - With the printed aspheric terms the light of the whole cone meets within 0.04 mm on the axis;
   without them it is 0.6 mm and with the opposite sign 1.3 mm. The formula of the asphere is missing
   in the text; C1 to C4 are taken as the powers 4, 6, 8 and 10.

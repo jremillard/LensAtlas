@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length | object at infinity | 1 | mm | 0.012 | printed | Example 1, table 1 in text.md |
-| f12 | focal length of surfaces 1 to 2 | the two mirrors, absolute value | 34.4 | mm | 0.06 | printed | Example 1, table 1 in text.md |
+| f12 | focal length of surfaces 1 to 2 (absolute value) | the two mirrors | 34.4 | mm | 0.06 | printed | Example 1, table 1 in text.md |
 
 ## Printed but not compared
 
