@@ -35,7 +35,7 @@ degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 |
@@ -66,12 +66,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0.3285 | 6.666E-05 | -6.76E-07 | 2.231E-09 |
-| 2 | -1.4108 | 1.131E-03 | 1.185E-06 | 1.4E-10 |
-| 6 | 0.2904 | -2.589E-04 | -6.511E-07 | -2.562E-08 |
-| 7 | -4.1702 | 4.89E-04 | 3.293E-06 | 2.462E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0.3285 | 6.666E-05 | -6.76E-07 | 2.231E-09 | 1.543E-12 |
+| 2 | -1.4108 | 1.131E-03 | 1.185E-06 | 1.4E-10 | 8.257E-15 |
+| 6 | 0.2904 | -2.589E-04 | -6.511E-07 | -2.562E-08 | 2.008E-10 |
+| 7 | -4.1702 | 4.89E-04 | 3.293E-06 | 2.462E-08 | 3.257E-10 |
 
 ## Expected results
 
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 14.2697). The
   patent means something else, or the number was misread.
+- The last column of the aspheric table is labelled "A410". It is A10.

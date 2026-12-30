@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.27 to 34.9
 - f_number: 2.4 to 2.8
-- half_field_deg: not given
+- half_field_deg: 39.15 to 9.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Wide-angle, high-zoom-ratio zoom lens". It has
-14 elements and 3 aspheric surfaces. The focal length is 7.27 to 34.9 mm at f/2.4 to 2.8. The table
-gives 3 positions.
+14 elements and 3 aspheric surfaces. The focal length is 7.27 to 34.9 mm at f/2.4 to 2.8, with a
+half field of 39.15 to 9.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d13 | d18 | d21 | d24 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.27 | 2.4 | not given | 0.48 | 19.98765 | 1.0146 | 1 | 4.56508 | 1 |
-| 2 | 15.8 | 2.6 | not given | 12.54231 | 7.08603 | 0.8 | 5.72378 | 3.94182 | 3.33102 |
-| 3 | 34.9 | 2.8 | not given | 28.34515 | 1.6 | 0.8 | 10.17114 | 6.7004 | 3.40282 |
+| 1 | 7.27 | 2.4 | 39.15 | 0.48 | 19.98765 | 1.0146 | 1 | 4.56508 | 1 |
+| 2 | 15.8 | 2.6 | 19.48 | 12.54231 | 7.08603 | 0.8 | 5.72378 | 3.94182 | 3.33102 |
+| 3 | 34.9 | 2.8 | 9.1 | 28.34515 | 1.6 | 0.8 | 10.17114 | 6.7004 | 3.40282 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | 1 | 0 | -2.4017E-06 | 2.9455E-06 | -3.0412E-08 | 1.2502E-11 |
 | 2 | 0 | -1.8797E-04 | -3.8877E-06 | 3.4374E-07 | -6.3589E-09 |
 | 8 | 0 | 5.8124E-04 | 3.3012E-05 | -4.5331E-06 | 1.7297E-07 |
-| 9 | 0 | 1.3667E-03 | 7.9666E-05 | -9.723E-06 | 0 |
+| 9 | 0 | 1.3667E-03 | 7.9666E-05 | -9.723E-06 | 7.7035E-07 |
 | 15 | 0 | 6.3869E-05 | -7.1764E-05 | 3.6999E-06 | -6.6315E-07 |
 
 ## Expected results
@@ -94,3 +94,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful: A10 of surface 9.** The text prints "-0.77035E=05", with a broken exponent. Both the
+  printed value and zero give a blurred image. This file has 7.7035E-07, by the pattern of Example 2
+  (0.62378E=06, positive), which is sharp at positions 1 and 2. Position 3 stays blurred by about
+  0.2 mm at full aperture, so another aspheric term may be misprinted.

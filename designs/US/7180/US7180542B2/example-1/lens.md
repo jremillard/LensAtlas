@@ -34,12 +34,12 @@ f/3.4 to 3.26, with a half field of 3 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d23 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5 | 3.4 | 3 | 0.74 | 13.079 | 5.906 | 3.525 | 1.101789 |
+| 1 | 5 | 3.4 | not given | 0.74 | 13.079 | 5.906 | 3.525 | 1.101789 |
 | 2 | 15 | 3.25 | not given | 10.098 | 3.722 | 2.05 | 7.381 | 1.105195 |
 | 3 | 24 | 3.26 | not given | 12.849 | 0.97 | 3.216 | 6.215 | 1.105569 |
 

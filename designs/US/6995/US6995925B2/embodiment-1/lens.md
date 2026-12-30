@@ -1,8 +1,8 @@
 # Zoom lens, 5 elements, 5.23 to 14.6 mm, f/3.25 to 4.64
 
-- lens: US6995925B2/table-1
+- lens: US6995925B2/embodiment-1
 - source: US6995925B2
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
@@ -75,8 +75,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.23 | mm | 0.0209 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 14.6 | mm | 0.0584 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 5.23 | mm | 0.0209 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 14.6 | mm | 0.0584 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
