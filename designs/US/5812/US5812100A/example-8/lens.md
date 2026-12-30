@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 21.86
+- half_field_deg: 23.3
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +32,7 @@ surface between the eye and a small display. The focal length is 21.9 mm (calcul
 - Object at a distance of -1000 from surface 1.
 - Stop: surface 1.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the text.
+- Half field: 23.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,4 +66,7 @@ Materials are index / Abbe number.
   front of the eye: the light converges behind the pupil, so the object distance is -1000.
 - The paraxial image lies 15.314 mm behind the last surface; the display stands 15.050 mm behind it,
   a compromise for the whole field.
+- Field: the text prints a field of view of 38 by 29 degrees with a 0.7-inch display; the half field
+  is that of the corner. The picture is meant to be good within 20 by 15 degrees; the rays
+  of the edge are cut off or left unsharp on purpose.
 - The table was read by an AI from the text of the patent and traced before it was taken.

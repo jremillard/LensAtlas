@@ -40,9 +40,9 @@ of 33.2 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d16 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.46 | 2.6 | 33.2 | 3 | 39.19 | 9.8 | 2 | 1.322783 |
-| 2 | 16.45 | not given | not given | 18.82 | 19.06 | 13.15 | 2.96 | 1.324295 |
-| 3 | 36.32 | not given | not given | 20.14 | 3.58 | 28.28 | 2 | 1.323441 |
+| 1 | 7.46 | 2.6 | 33.2 | 3 | 39.19 | 9.8 | 2 | 1.327073 |
+| 2 | 16.45 | not given | not given | 18.82 | 19.06 | 13.15 | 2.96 | 1.328585 |
+| 3 | 36.32 | not given | not given | 20.14 | 3.58 | 28.28 | 2 | 1.327731 |
 
 ## Prescription
 
@@ -66,7 +66,7 @@ of 33.2 degrees. The table gives 3 positions.
 | 16 | -18.575 | d16 | air |  |
 | 17 | 19.325 | 2 | 1.8061 / 40.7 | element 9, asphere |
 | 18 | 45.742 | d18 | air |  |
-| 19 | infinity | 4 | 1.51633 / 64.2 | plate |
+| 19 | infinity | 4 | 1.5188 / 64.2 | plate |
 | 20 | infinity | d20 | air | to the image |
 
 Materials are index / Abbe number.

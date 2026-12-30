@@ -4,12 +4,13 @@
 - source: US5812100A
 - example: Example 5 in text.md
 - type: headset eyepiece
-- elements: 3
+- elements: 1
 - surfaces: sphere, even asphere, mirror
 - materials: model glass
 - configurations: 1
 - object: finite
 - focal_length_mm: 25.02
+- half_field_deg: 34.7
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +34,7 @@ mirror to the eye. The focal length is 25.0 mm (calculated).
 - Object at a distance of -1000 from surface 1.
 - Stop: surface 1.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the text.
+- Half field: 34.7 degrees.
 - Image: surface 6, plane.
 
 ## Prescription
@@ -75,4 +76,7 @@ Materials are index / Abbe number.
   compromise for the whole field.
 - The tenth-order term of the concave mirror, D = 2.99171 x 10^-15 in print 0.299171 x 10^-14, is so
   small that it has no effect.
+- Field: the text prints a field of view of 58 by 45 degrees with a 1.3-inch display; the half field
+  is that of the corner. The picture is meant to be good within 35 by 27 degrees; the rays
+  of the edge are cut off or left unsharp on purpose.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -32,7 +32,7 @@ elements and 3 aspheric surfaces. The focal length is 74.9 to 90.11 mm. The tabl
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: not given in the text. No expected value depends on it. Use a pupil of 4 mm at the eye
   for drawings.
-- Field: not given in the text.
+- Field: object heights up to 19.9.
 - Image plane: none, the light leaves for the eye. The distance of the eye is not printed; the last
   thickness of 15 mm is only for drawings.
 
@@ -82,5 +82,6 @@ Materials are index / Abbe number.
   and -1.91 dioptres in the other two, as printed (0, -1 and -2).
 - The mirror prism between the screen and the eyepiece is not in the table; 78.73 mm is the length
   of its light path in air.
-- The printed apparent field is 25.0 degrees across for a picture 33.12 mm wide.
+- Field: the printed field frame is 33.12 by 22.08 mm (Table 2, 92 % of the film picture); 19.9 mm is
+  half its diagonal. Its printed apparent size at 0 dioptres is 25.0 by 16.8 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

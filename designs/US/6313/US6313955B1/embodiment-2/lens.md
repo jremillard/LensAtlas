@@ -1,9 +1,9 @@
-# Zoom lens, 7 elements, 133.12 to 146.97 mm, f/2.9
+# Camera lens, 7 elements, 146.97 mm, f/2.9, at three distances
 
 - lens: US6313955B1/embodiment-2
 - source: US6313955B1
 - example: Embodiment 2 in text.md
-- type: zoom lens
+- type: camera lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,10 @@
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Rear-focusing telephoto lens
-system". It has 7 elements with spherical surfaces only. The focal length is 133.12 to 146.97 mm at
-f/2.9, with a half field of 13.2 degrees. The table gives 3 positions.
+A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Rear-focusing telephoto lens
+system". It has 7 elements with spherical surfaces only. The focal length is 146.97 mm at f/2.9,
+with a half field of 13.2 degrees. It is focused by moving the rear lenses; the table gives the
+spaces for a distant object and two near ones.
 
 ## Conventions
 
