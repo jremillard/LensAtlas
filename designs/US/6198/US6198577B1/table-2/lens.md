@@ -32,7 +32,7 @@ wells to the pixels.
 
 - Object at a distance of 25 from surface 1.
 - Stop: surface 13.
-- Numerical aperture at the image 0.55.
+- Numerical aperture at the object 0.1232.
 - Field: object heights up to 63.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

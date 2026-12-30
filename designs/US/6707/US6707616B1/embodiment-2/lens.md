@@ -34,7 +34,7 @@ reduced picture on the wafer. A flat mirror folds the light.
 
 - Object at a distance of 20 from surface 1.
 - Stop: surface 39.
-- Numerical aperture 0.65 at the image.
+- Numerical aperture at the object 0.1625.
 - Field: not given in the text. The table is sharp up to image heights of 17.5 mm. A strip away from
   the axis is used.
 - Image: surface 46, plane.

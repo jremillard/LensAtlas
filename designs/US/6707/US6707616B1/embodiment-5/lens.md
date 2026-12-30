@@ -34,8 +34,8 @@ of calcium fluoride.
 
 - Object at a distance of 83.47242 from surface 1.
 - Stop: surface 26.
-- Numerical aperture 0.6 at the image.
-- Field: image heights up to 13.2 mm, away from the axis.
+- Numerical aperture at the object 0.15.
+- Field: image heights up to 13.2.
 - Image: surface 31, plane.
 
 ## Prescription
@@ -112,6 +112,7 @@ All lenses are of calcium fluoride. The number is the index at 157 nm.
   thickness printed without its minus sign.
 - Surface 6: radius 360.37184 and 360.87184; surface 8: -3176.57963 and -8176.57963; surface 10:
   47747.21102 and 47747.20963. The first ones fit.
+- A strip of the field away from the axis is used.
 - The flat mirrors stand at 45 degrees in the real lens. They are written here as mirrors square to
   the axis, as in the table.
 - Path difference with these numbers: 0.0027 waves rms on the axis, 0.0028 at 7.92 mm and 0.0065 at
