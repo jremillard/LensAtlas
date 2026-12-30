@@ -26,8 +26,8 @@ There are **32,469 lenses** from 7,818 sources.
 | &emsp;6 elements | 1,489 | 2 | 1,487 | 6 | 0.84 to 25 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,641 | 2,773 | 7,868 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,298 | 1,764 | 3,534 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 10,637 | 2,769 | 7,868 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,294 | 1,760 | 3,534 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,653 | 601 | 2,052 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,412 | 151 | 1,261 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,278 | 257 | 1,021 | 7 to 37 | 0.73 to 2,945 |
@@ -39,10 +39,10 @@ There are **32,469 lenses** from 7,818 sources.
 | **Wide-angle and fisheye** | 2,612 | 330 | 2,282 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,505 | 125 | 1,380 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,107 | 205 | 902 | 2 to 23 | 0.23 to 103 |
-| **Telephoto and other narrow fields** | 872 | 649 | 223 | 2 to 27 | 0.6 to 4,100 |
+| **Telephoto and other narrow fields** | 876 | 653 | 223 | 2 to 27 | 0.6 to 4,100 |
 | &emsp;F-number not given | 18 | 14 | 4 | 3 to 14 | 97 to 4,100 |
 | &emsp;f/2 or faster | 89 | 81 | 8 | 3 to 17 | 1 to 1,000 |
-| &emsp;f/2 to f/4 | 453 | 291 | 162 | 3 to 26 | 0.6 to 693 |
+| &emsp;f/2 to f/4 | 457 | 295 | 162 | 3 to 26 | 0.6 to 693 |
 | &emsp;slower than f/4 | 312 | 263 | 49 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 263 | 39 | 224 | 2 to 14 | 0.43 to 203 |
 | **Microscopes and stereo microscopes** | 824 | 761 | 63 | 1 to 28 | 0.37 to 1,320 |
