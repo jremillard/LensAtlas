@@ -26,7 +26,7 @@ flat glass at the end stands for the color prism. By Fujinon.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.1385 behind surface 14, the middle of the space.
 - Aperture: see the table.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -87,4 +87,7 @@ Materials are index / Abbe number.
 
 - The patent prints this lens scaled to a focal length of 1 at the wide end. The unit is called mm
   here.
+- Stop: the text says that the effective stop, where the middle ray of the outer field crosses the
+  axis, lies between the third and the fourth group, without a distance. The middle of the space
+  is taken. It is the middle at position 1; the space changes with the zoom.
 - The table was read by an AI from the text of the patent and traced before it was taken.

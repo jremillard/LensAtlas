@@ -28,7 +28,7 @@ while the two spaces change.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 14.92 behind surface 9, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: object heights up to 150.
 - Image plane at the printed distance, the last thickness.
@@ -84,6 +84,6 @@ Materials are index / Abbe number.
 - The distances to the original and to the copy are not printed. They follow from the printed
   magnifications. The distance from original to copy then comes out the same at all three
   magnifications, 1025.21 mm, which confirms the table.
-- The diaphragm stands in the middle of the second group, in the space after surface 9. Its place is
-  not printed.
+- Stop: the diaphragm stands in the middle of the second group, in the space after surface 9. Its place is
+  not printed, so the middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

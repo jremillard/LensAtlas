@@ -28,7 +28,7 @@ axis, which lets three lenses do the work of more. By Fuji Photo Optical (Fujino
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.42 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.3 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -84,4 +84,6 @@ n(z) = sum of N0j z^j, with z the distance from surface 3.
 - The lens copies at about natural size. The distances are not printed. The last thickness is the
   focus for a far object.
 - The Abbe number of the middle lens changes too. Its formula is only in a drawing.
+- Stop: the text says that it is between the second and the third lens, without a distance. The
+  middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

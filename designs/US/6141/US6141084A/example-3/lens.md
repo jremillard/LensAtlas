@@ -28,7 +28,7 @@ axis, which lets three lenses do the work of more. By Fuji Photo Optical (Fujino
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.435 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -84,4 +84,6 @@ n(z) = sum of N0j z^j, with z the distance from surface 3.
 - The table prints -0.151928 x 10^-2 for the coefficient n_4. It must be -0.151928 x 10^-1: with it
   the index falls by 0.005 as printed and the focal length is 169.6. With the printed number the
   index would rise from 10 to 19.
+- Stop: the text says that it is between the second and the third lens, without a distance. The
+  middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

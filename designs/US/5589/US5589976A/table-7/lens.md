@@ -30,7 +30,7 @@ magnification. By Asahi Optical (Pentax).
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 19.6.
 - Half field: 3.3 degrees.
 - Image plane: none, the light leaves parallel. The last thickness is a free choice.
 
@@ -81,4 +81,6 @@ Materials are index / Abbe number.
 - The text prints -57.942 for the radius of surface 9. It must be 57.942: only so the converter
   gives the printed focal length 92.32 and the light leaves parallel.
 - Printed too: ER = 2.5 and B = 23.5 degrees.
+- Aperture: calculated from the printed diameter of the exit pupil, ER = 2.5, times the
+  magnification 92.32/11.77.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -30,7 +30,7 @@ magnification. By Asahi Optical (Pentax).
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 19.5.
 - Half field: 3.2 degrees.
 - Image plane: none, the light leaves parallel. The last thickness is a free choice.
 
@@ -79,4 +79,6 @@ Materials are index / Abbe number.
 - The eyepiece has 11.91 mm by the table, printed is 11.77. The table is the same in all seven
   places, so the difference stays unexplained. The light leaves parallel, as it should.
 - Printed too: ER = 2.2 and B = 24.4 degrees.
+- Aperture: calculated from the printed diameter of the exit pupil, ER = 2.2, times the
+  magnification 104.16/11.77.
 - The table was read by an AI from the text of the patent and traced before it was taken.
