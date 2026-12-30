@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 18.5 to 29.64
 - f_number: 1.5 to 1.99
 - wavelength_um: 0.5876
@@ -30,7 +30,7 @@ gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1650 from surface 1.
 - Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | 1 | -7.52 | 1.884E-05 | -3.042E-08 | 4.141E-11 | -3.542E-14 | 2.387E-17 | -5.701E-21 |
 | 2 | -8.149 | 1.867E-05 | -3.362E-08 | 4.668E-11 | -4.293E-14 | 4.143E-17 | -1.671E-20 |
-| 17 | -1.84 | -1.821E-05 | -1.084E-08 | -8.305E-10 | 2.863E-14 | 1.062E-14 | -2.2E-16 |
+| 17 | -1.84 | -1.821E-05 | -1.084E-08 | -8.305E-10 | 2.863E-12 | 1.062E-14 | -2.2E-16 |
 | 18 | 0.592 | -4.586E-06 | -9.462E-09 | -3.565E-10 | -1.821E-12 | 2.926E-14 | -1.729E-16 |
 
 ## Expected results
@@ -97,4 +97,10 @@ Materials are index / Abbe number.
 
 - Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
   crosses the axis near this surface at the first position.
+- Misprint corrected: A10 of surface 17 is printed 2.863E-14 and taken as 2.863E-12. Example 2
+  prints 2.517E-12 for the same surface. The blur away from the axis then drops from about 0.05 mm
+  to a few thousandths of a millimeter. No other single digit does this.
+- The patent does not print the distance of the screen. For a screen at infinity the picture is 0.14
+  to 0.54 mm in front of the printed image place. With the screen at about 1650 mm it is sharp at
+  the printed place at both ends of the zoom, so this calculated distance is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.
