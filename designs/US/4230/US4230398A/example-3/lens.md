@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -2.332 | 0.13 | 1.65844 / 50.9 | element 5 |
 | 10 | 2.332 | 0.429 | 1.80518 / 25.4 | element 6 |
 | 11 | -206.861 | d11 | air |  |
-| 12 | -2.838 | 0.117 | 1.6935 / 43.3 | element 7 |
+| 12 | -2.838 | 0.117 | 1.6935 / 53.3 | element 7 |
 | 13 | 10.546 | 0.195 | 1.80518 / 25.4 | element 8 |
 | 14 | -79.901 | d14 | air |  |
 | 15 | -19.296 | 0.26 | 1.60311 / 60.7 | element 9 |
@@ -106,3 +106,6 @@ Materials are index / Abbe number.
 - Corrected on 2026-12-30: the thickness of surface 5 is 0.689; the patent prints 0.68. US4240698A
   prints the same lens with 0.689. Only then do the printed focal lengths 3.436 and 7.609 come out
   (3.4358 and 7.6074 instead of 3.4221 and 7.5559).
+- Corrected on 2026-12-30: the Abbe number of surface 12 is 53.3; the patent prints 43.3. US4240698A
+  prints the same lens with 53.3, and nearly all other patents in LensAtlas with this index print
+  53.2 to 53.4.

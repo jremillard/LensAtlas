@@ -78,7 +78,6 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 28.95 | mm | 0.116 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 56.91 | mm | 0.228 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 78 | mm | 0.312 | printed | lens table of Example 3 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 1.345 deg, position 1 | 0.67 | mm | 0.0134 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -89,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected:** an image height of 0.67 mm stood here. It is the number of condition 6 of the patent,
+  the focal length divided by the diagonal of the picture. The patent prints no image height.

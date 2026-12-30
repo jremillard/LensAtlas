@@ -38,8 +38,13 @@ path as here. Three lists hold what came out:
   half and 0.7 of the field, and at its edge; the largest of all zoom positions whose aperture and field are printed. Near settings
   of a lens count only if their own aperture and field are printed, because most lenses are stopped down there.
 
-Known reasons for `blurred` that are no fault of the table: most patents do not print how wide each lens is, so rays count that the
-real lens cuts off at a rim. About 50 phone lenses with the stop close to the first lens look this way.
+- `why_not_sharp`: what a second trace says about a lens that is `blurred` or `light stopped`.
+  - `only the outer rays`: with half the beam width the lens is sharp over the field. So the table is right, except perhaps the
+    highest aspheric terms. Most patents do not print how wide each lens is, and then rays count that the real lens cuts off at a rim.
+  - `indices with two decimals`: the patent rounds its glass so much that no sharp picture can come out.
+  - `terms with few digits`: the patent prints the high aspheric terms with so few digits that the height of a surface is unsure
+    by more than 2 micrometers near its edge.
+  - empty: not explained. These are the lenses where a fault in the table is most likely.
 
 `sharp` does not prove a table. A wrong last digit is often too small to see.
 

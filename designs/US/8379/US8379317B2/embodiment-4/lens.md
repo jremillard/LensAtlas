@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.4068 | mm | 0.0136 | printed | lens table of Embodiment 4 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 5.06756 | mm | 0.0203 | printed | lens table of Embodiment 4 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 25.81 deg, position 1 | 3.56 | mm | 0.0712 | printed | lens table of Embodiment 4 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 51.62 deg, position 1 | 3.56 | mm | 0.0712 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 7.6604 | mm | 0.0306 | printed | lens table of Embodiment 4 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 5.24435 | mm | 0.021 | printed | lens table of Embodiment 4 in text.md |
 | f_3 | focal length | position 3 | 17.187 | mm | 0.0687 | printed | lens table of Embodiment 4 in text.md |
@@ -100,5 +100,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 1.5799). The
-  patent means something else, or the number was misread.
+- **Corrected:** the field angle that belongs to the printed image height at position 1 is 51.62
+  degrees, as printed. Half of it was used here before.
