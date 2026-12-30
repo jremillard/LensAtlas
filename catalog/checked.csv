@@ -26549,3 +26549,127 @@ US/10591/US10591702B2/example-4,corrected,"stop, K, field","KA = 1 is 1+K, so K 
 US/10591/US10591702B2/example-5,corrected,"stop, K, field","KA = 1 is 1+K, so K is 0, the file had -1"
 US/10642/US10642005B2/example-11,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
 US/10642/US10642005B2/example-6,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
+US/3998/US3998527A/embodiment-2,corrected,aspheric terms,"aspheric surface 6 was lost; printed back focus is a misprint, proven by the printed total length"
+US/4299/US4299452A/embodiment-1,corrected,"positions, stop, field",stop and field told in the text
+US/4299/US4299452A/embodiment-2,corrected,"positions, stop, field",stop and field told in the text
+US/4319/US4319810A/embodiment-2,corrected,"type, object, positions, focal length, magnification, stop","copying lens with three settings and a stop, was filed as a camera lens for far objects"
+US/4380/US4380375A/embodiment-2,ok,,
+US/4786/US4786153A/embodiment-1,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
+US/4786/US4786153A/embodiment-2,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
+US/4786/US4786153A/embodiment-3,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
+US/4786/US4786153A/embodiment-4,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
+US/4786/US4786153A/embodiment-6,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
+US/5353/US5353161A/embodiment-1,corrected,"type, object, positions, aperture, field, focal length, magnification, image distance",values of the next embodiment replaced by its own; object at the printed magnifications was missing
+US/5353/US5353161A/embodiment-2,corrected,"type, object, positions, aperture, field, focal length, magnification, image distance",values of the next embodiment replaced by its own; object at the printed magnifications was missing
+US/5418/US5418648A/embodiment-1,corrected,"type, object, positions, aperture, field, focal length, magnification, image distance",values of the next embodiment replaced by its own; object at the printed magnifications was missing
+US/5418/US5418648A/embodiment-2,corrected,"type, object, positions, aperture, field, focal length, magnification, image distance",values of the next embodiment replaced by its own; object at the printed magnifications was missing
+US/5528/US5528423A/embodiment-1,corrected,aspheric terms,aspheric surface 6 was lost
+US/5528/US5528423A/embodiment-2,corrected,aspheric terms,aspheric surface 6 was lost
+US/5528/US5528423A/embodiment-3,ok,,
+US/5528/US5528423A/embodiment-4,ok,,
+US/5576/US5576891A/embodiment-32,corrected,"name, positions, aperture, field",was embodiment-2-lens-table-32; F-number and half field at both ends
+US/5576/US5576891A/embodiment-28,unclear,"name, aspheric terms, positions, aperture, field",was embodiment-8; misprint; F-number and half field at both ends
+US/5576/US5576891A/embodiment-26,corrected,"name, positions, aperture, field",was embodiment-6; F-number and half field at both ends
+US/5576/US5576891A/embodiment-25,corrected,"name, positions, aperture, field",was embodiment-5-lens-table-25; F-number and half field at both ends
+US/5576/US5576891A/embodiment-24,corrected,"name, aspheric terms, positions, aperture, field",was embodiment-4-lens-table-24; aspheric term A8 was lost; F-number and half field at both ends
+US/5576/US5576891A/embodiment-22,corrected,"name, positions, aperture, field",was embodiment-2-lens-table-22; F-number and half field at both ends
+US/5576/US5576891A/embodiment-20,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-19,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-18,corrected,"aspheric terms, positions, aperture, field",misprint; F-number and half field at both ends
+US/5576/US5576891A/embodiment-17,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-15,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-14,corrected,"focal length, positions, aperture, field",misprint f 101.013; F-number and half field at both ends
+US/5576/US5576891A/embodiment-13,corrected,"positions, aperture, field",misprint; F-number and half field at both ends
+US/5576/US5576891A/embodiment-12,unclear,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-11,unclear,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-10,corrected,"positions, aperture, field",misprint; F-number and half field at both ends
+US/5576/US5576891A/embodiment-9,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-8,corrected,"name, focal length, positions, aperture, field",was embodiment-7-lens-table-8; misprint f 63.176; F-number and half field at both ends
+US/5576/US5576891A/embodiment-7,unclear,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-5,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-4,unclear,"positions, aperture, field",misprint; F-number and half field at both ends
+US/5576/US5576891A/embodiment-3,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-2,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5576/US5576891A/embodiment-1,corrected,"positions, aperture, field",F-number and half field at both ends
+US/5557/US5557470A/embodiment-2,corrected,"name, positions, aperture, field, stop, paraxial focus from the last surface of the table","was embodiment-1; F-number, field, stop and back focus are printed; table 2 is the second embodiment"
+US/5557/US5557470A/embodiment-3,corrected,"positions, aperture, field, stop, paraxial focus from the last surface of the table","F-number, field, stop and back focus are printed"
+US/4810/US4810072A/example-1,corrected,"positions, aperture, field, aspheric terms",second aspheric term was lost
+US/4810/US4810072A/example-3,corrected,"positions, aperture, field",F-number and field lines
+US/4810/US4810072A/example-4,corrected,"positions, aperture, field",F-number and field lines
+US/4810/US4810072A/example-7,corrected,"positions, aperture, field, aspheric terms, focal length","third position was dropped, asphere belongs on surface 1, misprint in D17"
+US/4957/US4957355A/embodiment-1,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, aperture, field",near setting added
+US/4957/US4957355A/embodiment-2,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, aperture, field",near setting added
+US/4957/US4957355A/embodiment-3,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, aperture, field",near setting added
+US/4957/US4957355A/embodiment-5,corrected,"positions, aperture, field","was filed with the spaces for a far object and a near object; both settings now; F-number, field and stop from the text"
+US/4957/US4957355A/embodiment-6,corrected,"positions, aperture, field, aspheric terms","as embodiment 5; the text puts the aspheric terms on surfaces 20 and 21, only 21 had them"
+US/4957/US4957355A/embodiment-7,corrected,"positions, aperture, field","both settings, stop and field from the text"
+US/4957/US4957355A/embodiment-8,corrected,"positions, aperture, field","both settings, stop and field from the text"
+US/4957/US4957355A/embodiment-9,corrected,"positions, aperture, field","focal length was that of embodiment 1; both settings, stop and field from the text"
+US/4998/US4998808A/example-1,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-2,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-3,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-4,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-5,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-6,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-7,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/4998/US4998808A/example-8,corrected,"stop, aperture, field","stop, F-number and field are told"
+US/5039/US5039211A/table-1,corrected,"positions, focal length, aperture, field","focal lengths of four positions, F-number and field were left out"
+US/5048/US5048939A/example-2,corrected,"positions, focal length, aperture",F-number and the middle focal length were left out
+US/5612/US5612826A/embodiment-2,ok,,
+US/5612/US5612826A/embodiment-1,corrected,name,was table-1; Table 1 is the first embodiment
+US/5617/US5617255A/embodiment-2,unclear,"name, wavelength, aperture, field, stop","was embodiment-1; Table 2 is the second embodiment; e line, F-number, field and stop are told in the text"
+US/5617/US5617255A/embodiment-1,corrected,"name, wavelength, aperture, field, stop","was embodiment-3; Table 1 is the first embodiment; e line, F-number, field and stop are told in the text"
+US/5801/US5801890A/embodiment-3,corrected,"name, wavelength, aperture, field, stop","was embodiment-2; Table 3 is the third embodiment; e line, F-number, field and stop are told in the text"
+US/5801/US5801890A/embodiment-2,corrected,"name, wavelength, aperture, field, stop","was embodiment-1; Table 2 is the second embodiment; e line, F-number, field and stop are told in the text"
+US/5623/US5623364A/prior-design-example,corrected,name,"was example-1; the table is the prior design example, not Example 1"
+US/5623/US5623364A/example-2,ok,,
+US/5627/US5627677A/embodiment-1,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, magnification, aperture, field",was filed with the spaces for a far object and a near object; both settings now
+US/5627/US5627677A/embodiment-2,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, aperture, field",was filed with the spaces for a far object and a near object; both settings now
+US/5627/US5627677A/embodiment-3,corrected,"object, positions, image, focal length, paraxial image distance from the last surface, magnification, aperture, field",was filed with the spaces for a far object and a near object; both settings now
+US/5629/US5629799A/table-15d,corrected,name,was lens-table-1; F-number 2.9 was taken for a numerical aperture
+US/5661/US5661597A/embodiment-1,ok,,
+US/5661/US5661597A/embodiment-2,ok,,
+US/5661/US5661597A/embodiment-7,corrected,name,was lens-table-7; name
+US/5661/US5661597A/embodiment-8,corrected,name,was lens-table-8; name
+US/5661/US5661597A/embodiment-10,corrected,name,was lens-table-10; name
+US/5677/US5677792A/embodiment-3,corrected,"object, positions, aperture, field","object distance 385, F-number and field are printed"
+US/5680/US5680244A/embodiment-5,corrected,"object, stop, field, image, paraxial image distance from the last surface","converging beam, deflection surface as stop, field and image distance are printed"
+US/5696/US5696632A/embodiment-1,corrected,"positions, focal length, paraxial focus from the last surface of the table, aperture, field","misprint in the index of element 2; four positions, F-number and field were left out"
+US/5748/US5748384A/embodiment-3,corrected,,note: the printed back focus is right at the first position only
+US/5825/US5825546A/embodiment-1,corrected,"positions, object, aperture, field, focal length, magnification",the settings for magnification -0.5 and -1 were left out
+US/5825/US5825546A/embodiment-2,corrected,"positions, object, aperture, field, focal length, magnification",the settings for magnification -0.5 and -1 were left out
+US/5825/US5825546A/embodiment-3,corrected,"positions, object, aperture, field, focal length, magnification",the settings for magnification -0.5 and -1 were left out
+US/5825/US5825546A/embodiment-4,corrected,"positions, object, aperture, field, focal length, magnification",the settings for magnification -0.5 and -1 were left out
+US/5825/US5825546A/embodiment-5,corrected,"positions, object, aperture, field, focal length, magnification",the settings for magnification -0.5 and -1 were left out
+US/5825/US5825546A/embodiment-6,corrected,"name, positions, object, aperture, field, focal length, magnification",was embodiment-5-lens-table-6; the settings for magnification -0.5 and -1 were left out
+US/5991/US5991095A/embodiment-2,corrected,name,was embodiment-1; Table 3 is the second embodiment
+US/5991/US5991095A/embodiment-1,corrected,name,was table-1; Table 1 is the first embodiment
+US/6038/US6038083A/embodiment-3,corrected,"positions, focal length, stop, aperture, field","second position, stop, F-number and field at both ends"
+US/6181/US6181484B1/embodiment-1,corrected,"name, stop",was table-1; stop is told in the text
+US/6181/US6181484B1/embodiment-3,corrected,"name, aspheric terms, stop","was table-7; stop is told in the text; A4 of surface 4 is 0, the other terms had moved up"
+US/6246/US6246529B1/embodiment-1,corrected,name,was table-1; name
+US/6246/US6246529B1/embodiment-2,corrected,name,was table-2; name
+US/6246/US6246529B1/embodiment-3,corrected,"name, aspheric terms",was table-3; name; sign of A4 of the last surface is a misprint
+US/6246/US6246529B1/embodiment-4,ok,,
+US/6246/US6246529B1/embodiment-5,ok,,
+US/6498/US6498688B2/example-1,corrected,name,was table-1; name
+US/6498/US6498688B2/example-2,corrected,name,was table-2; name
+US/6525/US6525885B2/embodiment-2,corrected,"aspheric terms, positions, aperture, field",aspheric term A10 of three surfaces was lost
+US/6710/US6710935B2/example-3,corrected,"positions, paraxial focus from the last surface of the table, aperture, field",half field and back focus were left out
+US/6710/US6710935B2/example-4,corrected,"positions, focal length, paraxial focus from the last surface of the table, aperture, field",half field and back focus were left out; two positions were dropped
+US/6710/US6710935B2/example-5,corrected,"positions, paraxial focus from the last surface of the table, aperture, field",half field and back focus were left out
+US/6710/US6710935B2/example-6,corrected,"positions, paraxial focus from the last surface of the table, aperture, field",half field and back focus were left out
+US/6525/US6525885B2/embodiment-1,unclear,,"aspheric term A10 of three surfaces was lost; third position was dropped; longest focal length is printed as 21.33 and 20.91, the trace gives 21.10"
+US/6487/US6487024B2/example-1,corrected,"object, positions, paraxial image distance from the last surface, magnification",six near settings of the table were dropped
+US/6487/US6487024B2/example-3,corrected,"object, positions, paraxial image distance from the last surface, magnification",six near settings of the table were dropped
+US/6768/US6768595B2/embodiment-3,corrected,"name, positions, object, aperture, focal length",was embodiment-2; two zoom positions and the object distance were left out
+US/6768/US6768595B2/embodiment-1,corrected,"name, positions, object, aperture, focal length",was table-1; two zoom positions and the object distance were left out
+US/6809/US6809877B2/embodiment-1,corrected,"positions, object, aperture, focal length",two zoom positions and the object distance were left out; F-number was a condition value
+US/6809/US6809877B2/embodiment-2,corrected,"positions, object, aperture, focal length",two zoom positions were left out; F-number was a condition value
+US/6825/US6825994B2/example-1,corrected,"positions, object, aperture, field, focal length, magnification",half field was the one of the near setting; two life-size settings of this macro lens were dropped
+US/6825/US6825994B2/example-2,corrected,"positions, object, aperture, field, focal length, magnification",half field was the one of the near setting; two life-size settings of this macro lens were dropped
+US/6825/US6825994B2/example-3,corrected,"positions, object, aperture, field, focal length, magnification",half field was the one of the near setting; two life-size settings of this macro lens were dropped
+US/6636/US6636361B2/embodiment-1,corrected,"name, type",was table-1; name and use; stop is told in the text without its place
+US/6636/US6636361B2/embodiment-2,corrected,"name, type",was lens-table-2; name and use; stop is told in the text without its place
+US/6636/US6636361B2/embodiment-3,corrected,"name, type",was lens-table-3; name and use; stop is told in the text without its place
+US/6710/US6710935B2/example-1,corrected,"name, positions, paraxial focus from the last surface of the table, aperture, field",was lens-table-1; half field and back focus were left out
