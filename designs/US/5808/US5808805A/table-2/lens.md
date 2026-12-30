@@ -53,7 +53,7 @@ mirror and goes through the last groups. Lenses of quartz.
 | 11 | sphere | -78.96 | 7.2 | 1.56100 |  |
 | 12 | sphere | -145.84 | 4.3 | air |  |
 | 13 | sphere | -92.7 | -4.3 | mirror | concave mirror |
-| 14 | sphere | -145.54 | -7.2 | 1.56100 |  |
+| 14 | sphere | -145.84 | -7.2 | 1.56100 |  |
 | 15 | sphere | -78.96 | -77.7 | air |  |
 | 16 | sphere | infinity | -40 | 1.56100 |  |
 | 17 | sphere | infinity | -4 | air |  |
@@ -84,7 +84,7 @@ mirror and goes through the last groups. Lenses of quartz.
 | 42 | sphere | -17.52 | -8 | 1.56100 |  |
 | 43 | sphere | -93.95 | -0.5 | air |  |
 | 44 | sphere | -98.19 | -3.7 | 1.56100 |  |
-| 45 | sphere | -31.3 | -7.097715 | air |  |
+| 45 | sphere | -31.3 | -7.139444 | air |  |
 | 46 | sphere | infinity |  |  | image |
 
 The number in the material column is the index at 193 nm. A mirror sends the light back into the
@@ -107,7 +107,9 @@ material in front of it.
 - Field: the object height is printed.
 - Straight drawing: the patent folds the light with a small plane mirror near the picture in
   between. The table is drawn straight.
-- Last thickness: the patent prints 7. The paraxial image of the table lies at 7.0977, and the last
+- Last thickness: the patent prints 7. The paraxial image of the table lies at 7.1394, and the last
   thickness is that.
-- With NA 0.5 the path difference on the axis is 1.2 wavelengths. The table has only two decimals.
+- With NA 0.5 the path difference on the axis is 1.1 wavelengths. The table has only two decimals.
+- The light passes surface 12 twice, the second time as surface 14. The patent prints 145.84 first
+  and 145.54 later. US5999333A prints the same table with 145.84 both times, and this is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

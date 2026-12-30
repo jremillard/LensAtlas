@@ -65,7 +65,7 @@ group of lenses.
 | 21 | even asphere | -171.59 | 10 | CaF2 |  |
 | 22 | sphere | 666.307 | 32.257 | air |  |
 | 23 | sphere | 625.617 | 30.422 | CaF2 |  |
-| 24 | even asphere | -151.533 | 8.609 | air |  |
+| 24 | even asphere | -151.533 | 8.809 | air |  |
 | 25 | sphere | infinity | 47.28 | air | stop |
 | 26 | even asphere | 180.626 | 36.149 | CaF2 |  |
 | 27 | sphere | -335.594 | 9.318 | air |  |
@@ -80,7 +80,7 @@ front of it.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0 | 4.255133E-08 | 1.395979E-13 | -1.009633E-16 | 4.472929E-21 | 1.933908E-24 | -3.573554E-28 |
+| 1 | 0 | 4.255133E-08 | 1.395979E-13 | -1.009633E-16 | 4.472929E-21 | 1.933908E-24 | 3.573554E-28 |
 | 3 | 0 | 1.715982E-08 | 1.867849E-13 | 1.91857E-17 | -5.826782E-20 | 9.440074E-24 | 1.973849E-28 |
 | 5 | 0.8550872 | 1.081079E-08 | 1.551602E-13 | 7.022939E-18 | -6.098034E-21 | 4.929424E-25 | 1.438389E-29 |
 | 7 | 0 | 1.715982E-08 | 1.867849E-13 | 1.91857E-17 | -5.826782E-20 | 9.440074E-24 | 1.973849E-28 |
@@ -111,10 +111,13 @@ front of it.
 
 ## Notes
 
+- Second patent: US7092168B2 prints the same table. The distance behind surface 24 is 8.809 there
+  and 8.609 here, and the term F of surface 1 is positive there and negative here. With the first
+  ones the path difference falls from 0.74 to less than 0.01 wavelength, so they are taken.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives an arc with image heights from 8.19 to 13.65 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.7 wavelength. A wrong digit would give much more.
+  differences of about 0.01 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -90,7 +90,7 @@ front of it.
 | 14 | 0 | -2.178001E-09 | 4.103517E-13 | -1.817801E-17 | 5.715837E-22 | -1.027112E-26 | 8.042716E-32 |
 | 15 | 0 | 4.46348E-09 | 3.163776E-14 | 7.085203E-19 | 0 | 3.066558E-28 | 0 |
 | 17 | 0 | -1.282492E-08 | 3.641378E-13 | -2.566752E-17 | 6.095086E-22 | -8.993226E-27 | -1.018383E-31 |
-| 20 | 0 | 2.891714E-08 | 3.794681E-12 | 1.766293E-16 | -1.533138E-20 | 6.283744E-24 | -5.389611E-28 |
+| 20 | 0 | 2.691714E-08 | 3.794681E-12 | 1.766293E-16 | -1.533138E-20 | 6.283744E-24 | -5.389611E-28 |
 | 21 | 0 | -2.046926E-07 | 8.688717E-12 | 4.769864E-16 | -8.554569E-20 | 5.836557E-24 | -1.386454E-27 |
 | 24 | 0 | 1.946135E-08 | 5.791056E-12 | -3.912959E-16 | 4.417233E-20 | -3.35901E-24 | 9.801933E-29 |
 | 26 | 0 | 2.141413E-09 | -8.073433E-13 | -6.990201E-16 | 6.444734E-20 | -3.453019E-24 | 7.077619E-29 |
@@ -117,11 +117,14 @@ front of it.
   and the first one is taken.
 - Correction: the radius of surface 30 is printed as 58.314. Only 68.314 works. The distance behind
   surface 24 is printed as 6.704. With 8.704 the image is at 30 and the whole length is 1430, as
-  printed. A path difference of 0.3 wavelength is left.
+  printed.
+- Second patent: US7092168B2 prints the same table. The term A of surface 20 is 2.691714e-008 there
+  and 2.891714e-008 here. With the first one the path difference falls from 0.29 to 0.01 wavelength,
+  so it is taken.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives an arc with image heights from 8.19 to 13.65 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.3 wavelength. A wrong digit would give much more.
+  differences of about 0.01 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

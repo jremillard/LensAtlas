@@ -77,9 +77,9 @@ front of it.
 | 4 | -4 | -9.10811E-09 | -4.29951E-13 | -1.602876E-17 | 3.30971E-21 | -7.11589E-25 | 4.509207E-29 |
 | 5 | 0 | -2.136611E-08 | 4.694331E-13 | 1.022387E-17 | -1.167939E-21 | 3.965841E-26 | -6.232492E-31 |
 | 8 | 0 | -9.037445E-09 | 3.670281E-13 | 2.497754E-17 | -1.935627E-21 | 9.346277E-26 | -2.137993E-30 |
-| 10 | 0 | 1.834298E-07 | -9.750539E-12 | -4.421365E-15 | -1.558851E-18 | -7.137854E-23 | -1.911788E-25 |
-| 12 | 0 | 9.777784E-08 | -1.87338E-12 | -2.797369E-15 | 9.645417E-19 | -2.470578E-22 | 3.056952E-26 |
-| 15 | 0 | 8.427543E-11 | 1.174046E-11 | 5.170272E-16 | -9.544492E-20 | 3.589421E-23 | -4.096568E-27 |
+| 10 | 0 | 1.834298E-07 | -9.750539E-12 | -4.421365E-15 | -1.558851E-18 | -7.137854E-23 | -1.911788E-26 |
+| 12 | 0 | 9.777784E-08 | -1.87338E-12 | -2.797369E-15 | 9.646417E-19 | -2.470578E-22 | 3.056952E-26 |
+| 15 | 0 | 8.427543E-11 | 1.174046E-11 | 5.170272E-16 | -9.544492E-20 | 3.689421E-23 | -4.096568E-27 |
 | 16 | 0 | 3.081549E-08 | -1.715163E-11 | -1.340386E-15 | 4.768602E-19 | -4.768922E-23 | 1.934145E-27 |
 | 18 | 0 | -2.081579E-07 | -2.247876E-11 | 7.527512E-15 | 2.070479E-18 | -5.194783E-22 | 1.217812E-25 |
 | 21 | 0 | 2.662651E-07 | -3.356811E-10 | -5.994494E-14 | 9.695043E-17 | -1.088463E-19 | 3.144081E-23 |
@@ -99,12 +99,15 @@ front of it.
 
 ## Notes
 
-- Look again: 4.4 wavelengths of path difference are left on the axis. One number probably has a
-  small misprint, but which one could not be found.
+- Second patent: US7092168B2 prints the same table, and each of the two texts has a few misread
+  digits. The term F of surface 10 is -1.911788e-026 there and e-025 here, and the term D of surface
+  12 is 9.646417e-019 there and 9.645417e-019 here. The first ones are taken.
+- Correction: the term E of surface 15 is printed as 3.589421e-023. With 3.689421e-023 the path
+  difference falls from 4.3 to 0.02 wavelength, so this is taken.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives an arc with image heights from 7.2 to 14.4 mm.
-- Check of the table: with the full aperture the light on the axis has path differences of about 4.4
-  wavelengths at the best focus.
+- Check of the table: with the full aperture the light on the axis meets in one point with path
+  differences of about 0.02 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.
