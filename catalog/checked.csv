@@ -39672,13 +39672,6 @@ US/8947/US8947786B2/example-3,corrected,"F-number, half field, A11 and A16 of su
 US/8228/US8228620B2/embodiment-4,corrected,"F-number, half field, A6 of surface 10",full angle of view stands in the zoom table; sign of A6 of surface 10 is a misprint
 US/8228/US8228620B2/example-1,ok,,
 US/8284/US8284496B2/lens-table-8,corrected,"aspheric terms, zoom positions",all aspheric terms were lost and K was filed as -1; two zoom positions were missing
-US/8284/US8284496B2/lens-table-1,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-2,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-3,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-4,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-5,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-7,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
-US/8284/US8284496B2/lens-table-6,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
 US/8254/US8254042B2/embodiment-1,corrected,field,image height 2.25 stands in table 2
 US/8315/US8315000B2/example-2,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
 US/8315/US8315000B2/example-4,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
@@ -39724,8 +39717,6 @@ US/8715/US8715170B2/example-3,corrected,"aperture, field","focal length, F-numbe
 US/8715/US8715170B2/example-4,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
 US/8715/US8715170B2/example-5,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
 US/8715/US8715170B2/table-9,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
-US/8715/US8715170B2/example-7,corrected,added,new: was left out because the focal length is only in Table 19
-US/8715/US8715170B2/example-8,corrected,added,new: was left out because the focal length is only in Table 19
 US/8976/US8976468B2/example-6,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
 US/9706/US9706906B2/example-1,corrected,decentered rear group,rear group stands 0.72 mm beside the axis (stereo pair)
 US/9706/US9706906B2/example-2,corrected,"decentered rear group, bf","rear group stands 0.72 mm beside the axis (stereo pair); back focus is 3.68799, not 1.252 (that is fs/fb)"
@@ -39748,8 +39739,6 @@ US/8958/US8958151B2/example-3,corrected,"stop, direction, back focus",turned aro
 US/8958/US8958151B2/example-4,corrected,"stop, direction, back focus",turned around so that the eye is the stop (printed eye relief); printed place of the focus Ff added as expected value
 US/8958/US8958151B2/table-1,corrected,"stop, direction, back focus",turned around so that the eye is the stop (printed eye relief); printed place of the focus Ff added as expected value
 US/9507/US9507122B2/example-1,corrected,"diffractive surfaces, aspheric terms, focal length","the terms B1 to B7 are the diffractive path of two surfaces, not odd aspheric terms; the focal length stood there from the neighbouring example; now sharp and f right"
-US/9507/US9507122B2/example-3,corrected,added,new: was left out because its diffractive terms were not read
-US/9507/US9507122B2/example-5,corrected,added,new: was left out because its diffractive terms were not read
 US/9507/US9507122B2/example-6,corrected,"diffractive surfaces, aspheric terms, focal length","the terms B1 to B7 are the diffractive path of two surfaces, not odd aspheric terms; the focal length stood there from the neighbouring example; now sharp and f right"
 US/9541/US9541732B2/example-1,corrected,stop,stop is marked in the table; it was put into the space in front of it
 US/9541/US9541732B2/example-2,corrected,stop,stop is marked in the table; it was put into the space in front of it
@@ -39770,10 +39759,6 @@ US/9817/US9817215B2/table-11,corrected,"image plane, aperture, field","F-number,
 US/9817/US9817215B2/table-13,corrected,"image plane, aperture, field, focal length","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
 US/9817/US9817215B2/table-17,corrected,"image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
 US/9817/US9817215B2/embodiment-10,corrected,"powers of the aspheric terms, image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows; powers r^4 to r^14"
-US/9817/US9817215B2/table-1,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
-US/9817/US9817215B2/table-3,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
-US/9817/US9817215B2/table-5,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
-US/9817/US9817215B2/table-15,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
 US/9939/US9939634B2/embodiment-1,ok,,
 US/9939/US9939634B2/embodiment-4,corrected,field,half field was missing (printed as ANGLE OF VIEW; 3.18 mm / 3.70 mm shows that it is the half angle)
 US/8941/US8941926B2/example-4,corrected,"stop, aspheric terms","stop is marked; the text has ""-4.919536-04"" for -4.91953E-04 (a 6 in place of the E) at all four terms of surface 8"
