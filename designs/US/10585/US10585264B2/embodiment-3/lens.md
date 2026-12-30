@@ -46,7 +46,7 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 | 3 | 6.186 | 0.054 | air | 2 in the patent, asphere |
 | 4 | 5.125 | 0.827 | 1.6523 / 48.6 | 3 in the patent, element 2, asphere |
 | 5 | -7.921 | 0.051 | air | 4 in the patent, asphere |
-| 6 | -5.54 | 0.237 | 1.6052 / 25.3 | 5 in the patent, element 3, asphere |
+| 6 | -5.54 | 0.237 | 1.6052 / 65.3 | 5 in the patent, element 3, asphere |
 | 7 | -2.428 | 0.164 | air | 6 in the patent, asphere |
 | 8 | -1.621 | 0.244 | 1.615 / 25.3 | 7 in the patent, element 4, asphere |
 | 9 | -7.624 | 0.177 | air | 8 in the patent, asphere |
@@ -92,3 +92,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- Corrected on 2026-12-30: the Abbe number of surface 6 is 65.3, not 25.3. The patent prints 25.3.
+  Of 24 patents in LensAtlas with this index, 17 print an Abbe number within 0.25 of 65.3. The focus
+  for blue and red light (486 and 656 nm) then differs by 0.23 % of the focal length instead of 1.1
+  %.

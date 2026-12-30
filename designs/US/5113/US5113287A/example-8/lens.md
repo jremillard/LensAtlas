@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | infinity | d9 | air | stop |
 | 10 | -44.66 | 2.83 | 1.62004 / 36.3 | element 5 |
 | 11 | -17.18 | 2.61 | air |  |
-| 12 | -15.01 | 1.1 | 1.6968 / 35.5 | element 6 |
+| 12 | -15.01 | 1.1 | 1.6968 / 55.5 | element 6 |
 | 13 | -94.74 | 1.22 | air |  |
 | 14 | -32.14 | 1.5 | 1.60311 / 60.7 | element 7 |
 | 15 | -37.74 | 1.92 | air |  |
@@ -90,3 +90,7 @@ Materials are index / Abbe number.
   the focal length does not follow from the table. A program tried every single wrong digit, lost
   sign and shifted decimal point. This is the change that gives the printed focal length at every
   position and the sharpest picture.
+- Corrected on 2026-12-30: the Abbe number of surface 12 is 55.5, not 35.5. The patent prints 35.5.
+  The other lenses of this patent print 55.5 for the same index. Of 1589 patents in LensAtlas with
+  this index, 1489 print an Abbe number within 0.25 of 55.5. The focus for blue and red light (486
+  and 656 nm) then differs by 0.67 % of the focal length instead of 1 %.

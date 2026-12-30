@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 393.1037 | 1.2 | 1.81474 / 37.03 | element 4, asphere |
 | 8 | 31.5103 | 7.75 | air |  |
 | 9 | -160.2839 | 0.9 | 1.835 / 42.97 | element 5 |
-| 10 | 46.1305 | 5.359 | 1.84666 / 23.83 | element 6 |
+| 10 | 46.1305 | 5.35 | 1.84666 / 23.83 | element 6 |
 | 11 | -163.118 | d11 | air |  |
 | 12 | -51.0866 | 1 | 1.65844 / 50.84 | element 7 |
 | 13 | 44.3577 | 3.55 | 1.84666 / 23.83 | element 8 |
@@ -113,3 +113,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 60.511). The
   patent means something else, or the number was misread.
+- Corrected on 2026-12-30: the thickness of surface 10 is 5.35; the patent prints 5.359. US6055114A
+  prints the same lens with 5.35. Only then does the printed back focus 37.9997 come out to its last
+  digit.

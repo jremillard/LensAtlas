@@ -54,7 +54,7 @@ elements with spherical surfaces only. The focal length is 35 mm at f/1.5, with 
 | 13 | 19.74 | 8.35 | 1.497 / 81.54 | element 7 |
 | 14 | -16.759 | 2 | 1.5174 / 52.2 | element 8 |
 | 15 | 14.063 | 3.396 | air |  |
-| 16 | 47.525 | 5.33 | 1.762 / 40.1 | element 9 |
+| 16 | 47.525 | 5.88 | 1.762 / 40.1 | element 9 |
 | 17 | -195.809 | 15.164 | air | to the image |
 
 Materials are index / Abbe number.
@@ -75,3 +75,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the thickness of surface 16 is 5.88; the patent prints 5.33. US11994745B2
+  prints the same lens with 5.88. The focal length is then 34.995 instead of 34.955 (35 is printed),
+  and the light spot in the middle shrinks from 58 to 6 micrometers.

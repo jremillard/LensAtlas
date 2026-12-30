@@ -1,0 +1,20 @@
+# Endoscope and image pickup apparatus
+
+- source: US10914936B2
+- kind: patent
+- country: US
+- number: 10914936
+- inventor: Hiroshi Tsuyuki
+- owner: OLYMPUS CORPORATION
+- published: 2021-02-09
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10914936)
+
+## Lenses in this file
+
+- [example-1](example-1/lens.md)

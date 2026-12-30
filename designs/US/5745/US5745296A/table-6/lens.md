@@ -57,7 +57,7 @@ errors of the distance do not change the size.
 | 10 | 19.757 | 6.5 | air |  |
 | 11 | 53.471 | 3.5 | 1.71354 / 31.1 | element 6 |
 | 12 | -81.213 | 6.13 | air |  |
-| 13 | 9.775 | 5.3 | 1.50347 / 31.6 | element 7 |
+| 13 | 9.775 | 5.3 | 1.50347 / 81.6 | element 7 |
 | 14 | 85.243 | 0.47 | air |  |
 | 15 | 32.114 | 1.2 | 1.66888 / 33.8 | element 8 |
 | 16 | 8.707 | 5 | air |  |
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - The printed F-number 2.5 is for an infinitely distant object.
 - Position 2: diodes 100 mm in front of the first lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 13 is 81.6, not 31.6. The patent prints 31.6.
+  The other lenses of this patent print 81.6 for the same index. The focus for blue and red light
+  (486 and 656 nm) then differs by 0.38 % of the focal length instead of 0.82 %.

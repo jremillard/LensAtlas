@@ -46,7 +46,7 @@ field of 31 to 12 degrees. The table gives 3 positions.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 325.502 | 2.5 | 1.81379 / 35.4 | element 1 |
-| 2 | 50.724 | 9 | 1.51633 / 68.96 | element 2 |
+| 2 | 50.724 | 9 | 1.51633 / 63.96 | element 2 |
 | 3 | -85.321 | 0.1 | air |  |
 | 4 | 35.934 | 5.2 | 1.834 / 40.62 | element 3 |
 | 5 | 56.505 | d5 | air |  |
@@ -95,3 +95,6 @@ Materials are index / Abbe number.
 - The half fields are half of the printed full angles of about 62 and 24 degrees for the whole zoom
   range. The text says that these focal lengths are for 35 mm film.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 2 is 63.96, not 68.96. The patent prints
+  68.96. The other lenses of this patent print 63.96 for the same index. Of 2331 patents in
+  LensAtlas with this index, 2326 print an Abbe number within 0.25 of 63.96.

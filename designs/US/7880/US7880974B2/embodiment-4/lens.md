@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -10.967 | 0.1 | air | asphere |
 | 8 | 12.578 | 1.293 | 1.883 / 40.8 | element 4 |
 | 9 | -6.283 | 0.4 | 1.69895 / 30.1 | element 5 |
-| 10 | 3.754 | d10 | air |  |
+| 10 | 3.745 | d10 | air |  |
 | 11 | 17.651 | 1.787 | 1.61881 / 63.9 | element 6, asphere |
 | 12 | -18.654 | d12 | air | asphere |
 | 13 | infinity | 0.3 | 1.51872 / 64.2 |  |
@@ -97,3 +97,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the radius of surface 10 is 3.745; the patent prints 3.754. US7952811B2
+  prints the same lens with 3.745. The light spots are then less than half as large at all three
+  positions, and the focal length 3.71 comes out (3.712 instead of 3.704).

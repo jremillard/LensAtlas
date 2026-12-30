@@ -20,6 +20,8 @@ path as here. Three lists hold what came out:
 | Printed focal lengths of single lenses and of the groups of a zoom lens | the same, and in which group |
 | Printed total lengths with the sum of the thicknesses | wrong thicknesses |
 | Half field angles of the positions of a zoom lens against each other | full angles taken as half angles |
+| Abbe numbers with those that all other patents print for the same index, and with the color of the lens | wrong Abbe numbers, which no other check sees |
+| Lenses that two patents print, number by number | misprints in one of the two |
 | Rays through the whole aperture, over the whole field, at every zoom position | wrong aspheric terms, a stop in the wrong place |
 
 ## What the columns of ray_checked.csv mean
@@ -33,7 +35,11 @@ path as here. Three lists hold what came out:
 - `values_...`, `groups_...`, `lengths_...`: how many printed numbers agree and how many don't. `lengths_other` are mostly other
   definitions of the length, such as with or without a glass plate.
 - `spot_middle_um`, `spot_inside_um`, `spot_edge_um`: radius (root mean square) of the light spot in micrometers in the middle, at
-  half and 0.7 of the field, and at its edge; the largest of all zoom positions whose aperture and field are printed.
+  half and 0.7 of the field, and at its edge; the largest of all zoom positions whose aperture and field are printed. Near settings
+  of a lens count only if their own aperture and field are printed, because most lenses are stopped down there.
+
+Known reasons for `blurred` that are no fault of the table: most patents do not print how wide each lens is, so rays count that the
+real lens cuts off at a rim. About 50 phone lenses with the stop close to the first lens look this way.
 
 `sharp` does not prove a table. A wrong last digit is often too small to see.
 
@@ -43,14 +49,26 @@ A value was changed only when the patent itself speaks for it: the text prints a
 of ten makes printed numbers of the same lens agree to their last digit, or makes the light sharp over the whole field and at
 every zoom position while no other single change comes close. A lens was never changed only because TrueRay disagrees.
 
-To test the check itself, 1,500 lenses that agree were broken on purpose, one fault each. The printed values alone show these
-shares of the faults:
+An Abbe number was changed only when it is rare for its index, one digit away from the usual one, and the lens has less color with
+the usual one. The other rare Abbe numbers are in `ray_open.csv`: some are misprints, others are plastics or made-up glasses. Where
+two patents print the same lens with different numbers, the number was taken with which the printed focal lengths come out or the
+light is sharper; if neither speaks clearly, both stay as printed.
 
-| fault | first digit | second | third | fourth |
-|---|---|---|---|---|
-| radius | 100 % | 85 % | 53 % | 4 % |
-| thickness | 74 % | 48 % | 21 % | 0 % |
-| index | 95 % | 85 % | 46 % | 6 % |
+To test the check itself, 1,500 lenses that agree were broken on purpose, one fault each. These shares of the faults show, first
+by the printed values alone, then by the rays alone (a light spot more than doubles, or light is stopped), then by either:
 
-A wrong sign of a radius shows in 99 % of the lenses, a wrong sign or power of ten of an aspheric term only in 7 to 12 %. For the
-aspheric terms the rays are needed.
+| fault | printed values | rays | either |
+|---|---|---|---|
+| sign of a radius | 98 % | 97 % | 99 % |
+| radius, 1st, 2nd, 3rd, 4th digit | 100, 85, 54, 4 % | 100, 80, 54, 13 % | 100, 92, 63, 15 % |
+| thickness, 1st, 2nd, 3rd, 4th digit | 74, 47, 21, 0 % | 83, 55, 21, 5 % | 88, 65, 30, 5 % |
+| index, 1st, 2nd, 3rd, 4th decimal | 94, 84, 46, 6 % | 94, 78, 44, 7 % | 98, 87, 58, 10 % |
+| sign of an aspheric term | 6 % | 88 % | 88 % |
+| power of ten of an aspheric term | 12 % | 81 % | 82 % |
+
+The shares for the rays are an upper limit: here the sharp lens was known, while a real table can only be compared with what is usual.
+
+## Corrections made before this check
+
+`corrections.csv` begins with this check. What the second check of each lens corrected before is in `checked.csv`: one line per
+lens, with the names of the corrected fields and a remark, but without the old numbers.

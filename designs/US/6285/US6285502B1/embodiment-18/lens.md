@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -15.872 | 1.024 | 1.7725 / 49.6 | element 6 |
 | 10 | 41.165 | 0.118 | air |  |
 | 11 | 22.587 | 3.071 | 1.78472 / 25.68 | element 7 |
-| 12 | -27.362 | 1.102 | air |  |
+| 12 | -27.632 | 1.102 | air |  |
 | 13 | -18.584 | 1.024 | 1.81554 / 44.36 | element 8 |
 | 14 | 321.763 | d14 | air |  |
 | 15 | infinity | 1.496 | air | stop |
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 46.8926), `f_3`
   (calculated 79.6107). The printed spaces are rounded, and the values change quickly with them.
+- Corrected on 2026-12-30: the radius of surface 12 is -27.632; the patent prints -27.362.
+  US6266189B1 prints the same lens with -27.632. Only then do the printed focal lengths 47.2 and
+  80.7 come out (47.24 and 80.69 instead of 46.89 and 79.61).

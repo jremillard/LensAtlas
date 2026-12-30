@@ -32,16 +32,16 @@ device, and image forming method". It has 6 elements and 12 aspheric surfaces. T
 ## System
 
 - Object at infinity.
-- Stop: 0.4695 behind surface 6, the middle of the space.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.0 degrees.
+- Stop: surface 1.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.433 | 0.814 | 1.534 / 55.7 | element 1, asphere |
+| 1 | 1.433 | 0.814 | 1.534 / 55.7 | element 1, asphere, stop |
 | 2 | 37.712 | 0.03 | air | asphere |
 | 3 | 13.828 | 0.19 | 1.658 / 21.5 | element 2, asphere |
 | 4 | 2.735 | 0.344 | air | asphere |

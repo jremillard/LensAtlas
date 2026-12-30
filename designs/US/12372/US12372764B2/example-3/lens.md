@@ -66,7 +66,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 15 | -19.917 | 0.36 | air |  |
 | 16 | -28.313 | 2.5 | 1.6804 / 18.1 | element 9, asphere |
 | 17 | -28.575 | d17 | air | asphere |
-| 18 | 43.49 | 1 | 1.84666 / 73.8 | element 10 |
+| 18 | 43.49 | 1 | 1.84666 / 23.8 | element 10 |
 | 19 | 34.968 | 2.47 | 1.497 / 81.5 | element 11 |
 | 20 | 73.461 | d20 | air |  |
 | 21 | 1108.89 | 3.1 | 1.92119 / 24 | element 12 |
@@ -106,3 +106,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful values** `ih_2` (calculated 22.3355), `ih_3` (calculated 22.099): the printed height is
   that without distortion.
+- Corrected on 2026-12-30: the Abbe number of surface 18 is 23.8, not 73.8. The patent prints 73.8.
+  Of 2368 patents in LensAtlas with this index, 2365 print an Abbe number within 0.25 of 23.8. The
+  focus for blue and red light (486 and 656 nm) then differs by 0.18 % of the focal length instead
+  of 1.4 %.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.75
 - f_number: 2.8
-- half_field_deg: 27.5
+- half_field_deg: 23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly,
 device, and image forming method". It has 6 elements and 11 aspheric surfaces. The focal length is
-6.75 mm at f/2.8, with a half field of 27.5 degrees.
+6.75 mm at f/2.8, with a half field of 23 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ device, and image forming method". It has 6 elements and 11 aspheric surfaces. T
 ## System
 
 - Object at infinity.
-- Stop: 0.3935 behind surface 6, the middle of the space.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 27.5 degrees.
+- Stop: surface 4.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -44,7 +44,7 @@ device, and image forming method". It has 6 elements and 11 aspheric surfaces. T
 | 1 | 1.453 | 0.823 | 1.547 / 56.1 | element 1, asphere |
 | 2 | 24.973 | 0.031 | air | asphere |
 | 3 | 12.765 | 0.2 | 1.658 / 21.5 | element 2, asphere |
-| 4 | 2.754 | 1.384 | air | asphere |
+| 4 | 2.754 | 1.384 | air | asphere, stop |
 | 5 | -21.5 | 0.2 | 1.547 / 56.1 | element 3, asphere |
 | 6 | 5.347 | 0.787 | air | asphere |
 | 7 | -5.006 | 0.25 | 1.547 / 56.1 | element 4, asphere |

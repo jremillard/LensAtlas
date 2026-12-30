@@ -1,0 +1,77 @@
+# Wide-angle lens, 3 elements, 1 mm, f/2.8
+
+- lens: US10634883B2/table-14
+- source: US10634883B2
+- example: TABLE-US-00014 in text.md
+- type: wide-angle lens
+- elements: 3
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 1
+- f_number: 2.8
+- half_field_deg: 82.3
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A wide-angle lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus and optical
+apparatus using the same". It has 3 elements and 5 aspheric surfaces. The focal length is 1 mm at
+f/2.8, with a half field of 82.3 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 15.80 from surface 1.
+- Stop: surface 3.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 82.3 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.38 | 1.52559 / 56.40 | element 1 |
+| 2 | 0.772 | 0.68 | air | asphere |
+| 3 | infinity | 0.07 | air | stop |
+| 4 | infinity | 0.04 | air |  |
+| 5 | 3.714 | 1 | 1.53110 / 56.00 | element 2, asphere |
+| 6 | -1.009 | 0.13 | air | asphere |
+| 7 | -6.326 | 0.78 | 1.53110 / 56.00 | element 3, asphere |
+| 8 | -1.313 | 1.65 | air | asphere |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 2 | -0.507 | 4.50294E-02 | -1.79172E-01 | -2.43813E-02 |
+| 5 | 0 | 2.81018E-02 | -5.43773E-02 | -3.83177E-01 |
+| 6 | 0 | 2.1799E-01 | -1.61386E-02 | -2.72694E-04 |
+| 7 | 0 | 4.87897E-03 | 7.37041E-02 | -5.43831E-02 |
+| 8 | 0 | 3.30869E-02 | 4.786E-02 | 3.66576E-02 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1 | mm | 0.00658 | printed | TABLE-US-00014 or the text next to it |
+| ih | image height of the chief ray, magnitude | 82.3 deg | 1.22 | mm | 0.0244 | printed | TABLE-US-00014 or the text next to it |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The tables were read by a program and not by a person. The lens was only taken because the printed
+  focal length follows from the table and real rays on the axis meet at the image plane.
