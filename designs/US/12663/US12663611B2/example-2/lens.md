@@ -94,6 +94,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is not sharp, also on the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed. A8 of
+  surface 17 is printed with the same digits as A8 of surface 6, probably a copying mistake. About
+  -2.4E-11 would fit.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.

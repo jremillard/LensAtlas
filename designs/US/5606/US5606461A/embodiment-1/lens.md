@@ -68,6 +68,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is not sharp, also on the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed. The other
+  sign of the conic number would make it sharper.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

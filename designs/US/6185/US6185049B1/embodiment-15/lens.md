@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 6 | 0 | -3.0333905E-03 | -1.029978E-04 | 2.3497966E-05 | -3.1214829E-06 | 1.4925355E-07 | 0 | 0 |
-| 7 | 0 | -1.6591999E-03 | -9.3675085E-05 | 2.6326282E-05 | 2.8668999E-06 | 1.242951E-07 | 0 | 0 |
+| 7 | 0 | -1.6591999E-03 | -9.3675085E-05 | 2.6326282E-05 | -2.8668999E-06 | 1.242951E-07 | 0 | 0 |
 | 10 | -21.1153 | -1.1386614E-03 | 3.3135709E-05 | -6.7211876E-07 | 1.2186154E-08 | -2.3028968E-10 | 3.0093585E-12 | -1.5889185E-14 |
 | 11 | 0 | -3.8680196E-04 | 4.3958235E-06 | 1.7112179E-07 | -8.1088683E-09 | 1.4481787E-10 | 1.2505028E-12 | -4.3356942E-15 |
 
@@ -84,6 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 7, A10. The table gives 2.8668999E-06, and this file uses
+  -2.8668999E-06 (another sign). Of all changes of one number it makes the picture sharpest: the
+  blur on the axis is more than 100 times smaller, and over the field about 13 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

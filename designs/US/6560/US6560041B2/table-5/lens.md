@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is blurred away from the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed. A4 =
+  6.080164E-06 on surface 2 would make it sharper.
 - Surface 6: the patent prints K = -719376. With -0.719376 the light on the axis meets in one point
   (0.2 wavelengths); with the printed number the focus is 15 mm off. "0." is missing.
 - The distance of the screen is not printed, so the object is at infinity here. Then the paraxial

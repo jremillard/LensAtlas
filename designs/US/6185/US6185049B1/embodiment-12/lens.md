@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 6 | 0 | -1.1410562E-03 | -6.4969863E-05 | 1.1385039E-05 | -1.7948192E-06 | 8.7366773E-08 |
 | 7 | 0 | 6.5012332E-04 | -8.3420723E-05 | 2.8329801E-06 | -2.744989E-08 | -1.7990462E-09 |
-| 8 | 0.479 | 9.8528827E-04 | 7.8199969E-05 | 4.5004261E-06 | -1.4439033E-07 | 2.3949823E-09 |
+| 8 | 0.479 | 9.8528827E-04 | -7.8199969E-05 | 4.5004261E-06 | -1.4439033E-07 | 2.3949823E-09 |
 | 9 | 0 | -5.208435E-04 | 6.3508909E-06 | -3.5839484E-08 | 0 | 0 |
 
 ## Expected results
@@ -83,6 +83,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 8, A6. The table gives 7.8199969E-05, and this file uses
+  -7.8199969E-05 (another sign). Of all changes of one number it makes the picture sharpest: the
+  blur on the axis is about 7 times smaller, and over the field about 17 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

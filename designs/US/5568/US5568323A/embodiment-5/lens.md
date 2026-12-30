@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -0.10000000000000009 | 2.9616E-06 | 6.2403E-10 | 1.5674E-12 | -2.0023E-16 |
+| 2 | -1 | 2.9616E-06 | 6.2403E-10 | 1.5674E-12 | -2.0023E-16 |
 
 ## Expected results
 
@@ -86,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 2, K. The patent prints -0.10000 without a power of ten, while its
+  other numbers are written like "0.1 x 10^n". With K = -1 the blur on the axis is about 5 times
+  smaller, and over the field about 28 times.
 - A program found the lens in the text of the patent with the help of the Zemax file
   `US005568323_Example05P.zmx` from the page
   [zooms](https://www.lens-designs.com/photographic-zooms) of lens-designs.com by Daniel J. Reiley,

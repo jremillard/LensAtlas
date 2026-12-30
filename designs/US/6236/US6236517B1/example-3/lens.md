@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 12 | 4.963 | -6.074E-05 | -3.607E-07 | 3.331E-09 |
+| 12 | 4.963 | -6.074E-05 | -3.607E-07 | -3.331E-09 |
 | 16 | -2.664 | -1.127E-04 | 1.634E-07 | -1.376E-09 |
 
 ## Expected results
@@ -94,6 +94,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 12, A8. The table of this example prints 3.331E-09. The patent prints
+  the same digits in another place as -3.331E-09. With that the blur on the axis is about 4 times
+  smaller, and over the field about 3 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

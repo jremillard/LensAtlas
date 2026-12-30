@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 9 | -999.0134 | -1.752E-05 | 5.9396E-08 | -1.9307E-09 | 1.1985E-12 |
-| 10 | 0.4098 | 3.1377E-06 | 2.1734E-08 | -5.7979E-10 | -1.2876E-11 |
+| 10 | -0.4098 | 3.1377E-06 | 2.1734E-08 | -5.7979E-10 | -1.2876E-11 |
 
 ## Expected results
 
@@ -74,6 +74,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 10, K. The table gives 0.4098, and this file uses -0.4098 (another
+  sign). Of all changes of one number it makes the picture sharpest: the blur on the axis is more
+  than 100 times smaller, and over the field more than 100 times.
 - A program found the lens in the text of the patent with the help of the Zemax file
   `US007706085_Example01P.zmx` from the page
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.

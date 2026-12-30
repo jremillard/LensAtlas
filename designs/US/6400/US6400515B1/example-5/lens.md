@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 7 | 0 | 1.0422E-04 | 7.1873E-06 | 6.7492E-07 | 0 |
 | 14 | 0 | 2.0982E-05 | 1.0888E-05 | -1.961E-06 | 1.2639E-07 |
 | 17 | 0 | -8.203E-04 | 2.7014E-05 | -4.0805E-07 | 0 |
-| 18 | 0 | 2.6263E-04 | 4.2079E-05 | -4.9132E-06 | 0 |
+| 18 | 0 | 2.6263E-04 | 4.2079E-05 | -4.9132E-07 | 0 |
 
 ## Expected results
 
@@ -96,6 +96,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 18, A8. The table of this example prints -4.9132E-06. The patent
+  prints the same digits in another place as -4.9132E-07. With that the blur on the axis is about 12
+  times smaller, and over the field about 34 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

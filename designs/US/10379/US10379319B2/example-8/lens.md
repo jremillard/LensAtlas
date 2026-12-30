@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | 7.49847E-06 | -4.72101E-09 | 1.34426E-12 | 7.77327E-16 |
+| 1 | -1 | 7.49847E-06 | -4.72101E-09 | 1.34426E-12 | 7.77327E-16 |
 | 2 | -0.9889 | -2.39129E-05 | 4.34446E-08 | -4.32137E-11 | 3.4493E-14 |
 | 4 | 0 | 3.53137E-05 | 6.7843E-09 | -4.22471E-11 | 4.95919E-14 |
 | 9 | 0 | -4.89433E-06 | -9.35308E-09 | 0 | 0 |
@@ -111,6 +111,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 1: the patent prints κ = 0 in a formula with the root of 1 - κ h²/r², where a sphere has κ
+  = 1. That is a parabola, K = -1. This file had K = 0 before. The picture hardly changes.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

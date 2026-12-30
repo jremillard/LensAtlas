@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 3 | 0 | -1.664E-06 | -8.8888E-09 | 3.0593E-11 | 0 |
 | 4 | 0 | 9.0826E-07 | 1.1064E-08 | 1.7615E-11 | 0 |
 | 5 | 0 | 1.5776E-05 | -1.2957E-07 | 2.4863E-10 | 0 |
-| 7 | 0 | -4.3133E-05 | 1.3659E-07 | 1.0589E-09 | 7.7077E-12 |
+| 7 | 0 | -4.3133E-05 | 1.3659E-07 | 1.0589E-09 | -7.7077E-12 |
 | 8 | 0 | -6.0242E-05 | 1.0352E-07 | -1.1022E-09 | -2.6664E-12 |
 | 10 | 0 | -1.1383E-05 | 5.8691E-08 | -2.9413E-09 | 2.5035E-11 |
 | 12 | 0 | 3.8401E-05 | -5.6513E-08 | -1.5405E-09 | 0 |
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 7, A10. The table of this example prints 7.7077E-12. The patent prints
+  the same digits in another place as -7.7077E-12. With that the blur on the axis is 1.4 times
+  smaller, and over the field 2.3 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

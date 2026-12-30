@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is not sharp, also on the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed.
 - A program found the lens in the text of the patent with the help of the Zemax file
   `US07443599-1.ZMX` from the page [zooms](https://www.lens-designs.com/photographic-zooms) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this

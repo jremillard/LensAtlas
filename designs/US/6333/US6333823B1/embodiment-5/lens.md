@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 |
 |---|---|---|---|
 | 10 | -1 | -1.524E-05 | -3.662E-07 |
-| 16 | 1 | -1.465E-04 | -2.765E-06 |
+| 16 | -1 | -1.465E-04 | -2.765E-06 |
 
 ## Expected results
 
@@ -92,6 +92,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 16, K. The table gives 1, and this file uses -1 (another sign). Of all
+  changes of one number it makes the picture sharpest: the blur on the axis is about 29 times
+  smaller, and over the field about 7 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

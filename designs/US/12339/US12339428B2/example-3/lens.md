@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 | 14 | 5 | 8.64764E-07 | -1.04249E-08 | -8.45595E-12 | 4.36832E-13 |
 | 16 | -1.0411 | -5.82687E-06 | 1.89727E-08 | -3.04157E-10 | 1.94188E-12 |
 | 25 | 0.0633 | 1.55522E-05 | -4.60661E-08 | 2.01166E-10 | -8.69226E-13 |
-| 28 | 0 | -8.62706E-06 | 9.53672E-08 | -5.21848E-10 | 1.74761E-12 |
+| 28 | -1 | -8.62706E-06 | 9.53672E-08 | -5.21848E-10 | 1.74761E-12 |
 
 ## Expected results
 
@@ -115,6 +115,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 28: the patent prints κ = 0 in a formula with the root of 1 - κ h²/r², where a sphere has
+  κ = 1. That is a parabola, K = -1. This file had K = 0 before. With K = -1 the blur on the axis is
+  about 3 times smaller, and over the field 1.8 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

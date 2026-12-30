@@ -49,9 +49,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 30.5677 | 1.5 | 1.80411 / 46.54 | element 1, asphere |
+| 1 | 30.5677 | 1.5 | 1.80411 / 46.54 | element 1 |
 | 2 | 12.1148 | 3.2 | air |  |
-| 3 | 14.4438 | 2.4 | 1.80518 / 25.35 | element 2 |
+| 3 | 14.4438 | 2.4 | 1.80518 / 25.35 | element 2, asphere |
 | 4 | 21.859 | d4 | air |  |
 | 5 | 143.421 | 1.4 | 1.79668 / 45.37 | element 3 |
 | 6 | -83.1373 | 0.1 | air |  |
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 1 | -3.754E-06 | -3.064E-08 | -3.25E-10 | 6.231E-13 |
+| 3 | 0 | -3.754E-06 | -3.064E-08 | -3.25E-10 | 6.231E-13 |
 
 ## Expected results
 
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms belong to surface 3 ("Third Plane" in the patent). This file had them on
+  surface 1 before. The patent prints κ = 1 in a formula with the root of 1 - κ c²y², which is K =
+  0.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

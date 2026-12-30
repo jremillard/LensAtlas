@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | 3.4597E-03 | -2.903E-04 | 1.3266E-05 | -2.4941E-07 |
-| 2 | 0 | 2.6461E-03 | -3.9182E-03 | -3.8071E-05 | 0 |
+| 2 | 0 | 2.6461E-03 | -3.9182E-04 | -3.8071E-05 | 0 |
 | 6 | 0 | 5.5997E-04 | 4.1246E-05 | 2.2329E-05 | 0 |
 | 7 | 0 | 3.8136E-03 | 1.4206E-04 | 1.7258E-05 | 0 |
 
@@ -75,6 +75,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 2, A6. The table gives -3.9182E-03, and this file uses -3.9182E-04
+  (another power of ten). Of all changes of one number it makes the picture sharpest: the blur on
+  the axis is about 8 times smaller, and over the field about 63 times. The other examples of the
+  patent have the power 10^-3 there too.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | -4.9968E-05 | -3.0993E-07 | 6.5332E-09 | -6.2392E-11 |
-| 5 | 0 | -5.3087E-05 | -2.4946E-07 | 5.0351E-08 | -4.8011E-11 |
+| 5 | 0 | -5.3087E-05 | -2.4946E-07 | 5.0351E-09 | -4.8011E-11 |
 | 6 | 0 | -2.0608E-05 | -5.5658E-07 | 1.098E-08 | -1.4641E-10 |
 | 9 | 0 | -2.7634E-05 | 6.0064E-08 | 8.913E-09 | -2.0494E-10 |
 | 13 | 0 | 8.3664E-05 | 2.9972E-06 | -3.5771E-08 | 2.0351E-09 |
@@ -102,6 +102,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 5, A8. The table gives 5.0351E-08, and this file uses 5.0351E-09
+  (another power of ten). Of all changes of one number it makes the picture sharpest: the light on
+  the axis comes to no focus with the printed number, and over the field the blur is about 26 times
+  smaller.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
