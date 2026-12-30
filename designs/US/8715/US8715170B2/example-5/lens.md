@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.526 | mm | 0.009 | printed | Table 19 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.0261 | mm | 0.031 | printed | last thickness of the lens table in text.md |
+| bf | paraxial image distance from the last surface of the table | object at 33.1 mm | 0.0261 | mm | 0.031 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 
