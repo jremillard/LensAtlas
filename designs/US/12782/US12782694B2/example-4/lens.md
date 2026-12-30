@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 2.746 mm
+# Wide-angle lens, 6 elements, 2.746 mm, f/1.852
 
 - lens: US12782694B2/example-4
 - source: US12782694B2
 - example: Example 4, in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.746
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.852
+- half_field_deg: 54.02
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
-A miniature camera lens by Changzhou AAC Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.746 mm.
+A wide-angle lens by Changzhou AAC Raytech Optronics Co., Ltd. from the patent "Camera optical
+lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.746 mm at f/1.852, with a
+half field of 54.02 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.746 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.108 behind surface 5, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 54.02 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,6 +94,7 @@ lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.746 mm.
 
 ## Printed but not compared
 
+- Image height 3.51 mm (half of the printed image circle).
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

@@ -2,7 +2,7 @@
 
 - lens: US12771918B2/lens-table-3
 - source: US12771918B2
-- example: Lens table 3, in text.md
+- example: Example 2 at 25 °C, in text.md
 - type: camera lens
 - elements: 10
 - surfaces: sphere, even asphere
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 9
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus, and
-in-vehicle system". It has 10 elements and 10 aspheric surfaces. The focal length is 9 mm.
+A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus,
+and in-vehicle system". It has 10 elements and 10 aspheric surfaces. The focal length is 9 mm, with
+a half field of 60 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ in-vehicle system". It has 10 elements and 10 aspheric surfaces. The focal lengt
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,7 +85,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9 | mm | 0.051 | printed | lens table of Lens table 3 in text.md |
+| f | focal length |  | 9 | mm | 0.051 | printed | text of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -95,3 +96,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints each lens at 25 °C and at 85 °C. This is the lens at 25 °C.
