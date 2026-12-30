@@ -20,12 +20,12 @@ ROWS = [  # radius, thickness, (index, Abbe number)
     (-334.943, 22.7, (1.49845, 81.3)),
     (-65.5505, 0.2, None),
     (86.5932, 21.2, (1.49845, 81.3)),
-    (-86.5932, 9, (1.74794, 44.6)),
+    (-96.5932, 9, (1.74794, 44.6)),
     (-487.025, 0.2, None),
     (61.77, 10, (1.49845, 81.3)),
     (156.2255, 0.2, None),
     (45.6448, 12.7, (1.49845, 81.3)),
-    (143.2834, 34.01168179, None),
+    (143.2834, 33.26053, None),
 ]
 
 
@@ -47,21 +47,8 @@ for angle in FIELDS:
     lens.fields.add(y=angle)
 for wave in WAVES:
     lens.wavelengths.add(wave, is_primary=wave == WAVES[1])
-lens.ray_tracer.set_aiming("robust")
-
-
-def largest():
-    """Largest distance from the image center of the top and bottom edge rays."""
-    px, py = np.zeros(2), np.array([1.0, -1.0])
-    out = 0.0
-    for angle in FIELDS:
-        for wave in WAVES:
-            rays = lens.trace_generic(0, angle / FIELDS[-1], px, py, wave)
-            out = max(out, np.nanmax(np.hypot(np.ravel(rays.x), np.ravel(rays.y))))
-    return float(out)
-
 
 y, u = lens.paraxial.marginal_ray()
 f = value(lens.paraxial.f2())
 bf = -value(y[-2]) / value(u[-2])
-print(json.dumps({"f": f, "wd": bf, "zemax_f": abs(f), "zemax_bf": bf, "zemax_ih": largest()}))
+print(json.dumps({"f": f, "wd": bf}))

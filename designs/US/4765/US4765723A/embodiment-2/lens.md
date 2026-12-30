@@ -33,7 +33,7 @@ table. From Minolta.
 ## System
 
 - Object at a distance of 0.067 from surface 1, in a medium 1.49.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 2. No expected value depends on it.
 - Aperture: numerical aperture 0.47.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.

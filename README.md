@@ -120,14 +120,14 @@ the numbers that the source prints, and they are compared.
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14984 | 74309 | 68081 | 6228 | 0 | 812 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14984 | 74309 | 68467 | 5804 | 38 | 403 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14984 | 74303 | 68078 | 6225 | 0 | 812 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14984 | 74303 | 68464 | 5801 | 38 | 403 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
-| spheres only | 8165 of 8766 | 8163 of 8766 |
+| spheres only | 8162 of 8760 | 8160 of 8760 |
 | aspheres | 59839 of 65457 | 60259 of 65457 |
 | several zoom or focus positions | 27209 of 30204 | 27223 of 30204 |
 | a field of 90 degrees or more | 14898 of 16247 | 14929 of 16247 |

@@ -4,6 +4,7 @@ NAME Wood 1934
 NOTE 0 US2076190A, LensLibrary design 2076190
 NOTE 0 Zemax file 2076190.zmx of the LensLibrary by Nathan Hagen (MIT license, Copyright (c) 2021 Nathan
 NOTE 0 Hagen), github.com/nzhagen/LensLibrary
+NOTE 0 The index of surface 4 is corrected, see lens.md: 1.51685, printed and in that file 1.51385.
 NOTE 0 Wavelengths F, d and C: the patent gives the indices for the D line.
 PFIL 0 0 0
 LANG 0
@@ -108,7 +109,7 @@ SURF 4
   MIRR 2 0
   SLAB 10
   DISZ 1.754E+1
-  GLAS ___BLANK 1 1 1.51385 6.4E+1 0 0 0 0 0 0 
+  GLAS ___BLANK 1 1 1.51685 6.4E+1 0 0 0 0 0 0 
   DIAM 2.565283502393E+1 0 0 0 1 ""
   POPS 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0
 SURF 5
@@ -150,7 +151,7 @@ SURF 8
   HIDE 0 0 0 0 0 0 0 0 0 0
   MIRR 2 0
   SLAB 2
-  DISZ 5.483242792066
+  DISZ 5.33789
   MAZH 0 0
   DIAM 1.65808499533E+1 0 0 0 1 ""
   POPS 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0
