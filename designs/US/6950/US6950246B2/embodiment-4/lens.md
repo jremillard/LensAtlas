@@ -77,8 +77,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.7222). The
-  printed focal length is rounded.
 - **Doubtful values:** a ray tracer gives another value than this: `f` (calculated 4.722). The radii
   are printed with two decimals only, which explains such a difference for the strong rear lenses.
   The image lies within 0.03 mm of the printed plane.

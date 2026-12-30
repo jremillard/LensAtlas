@@ -28,7 +28,7 @@ positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -46,7 +46,7 @@ positions.
 | 1 | infinity | 0.2798 | 1.883 / 40.76 | element 1 |
 | 2 | 1.0493 | 0.5456 | air |  |
 | 3 | infinity | 2.6232 | 1.8061 / 40.92 | element 2 |
-| 4 | infinity | 0.3848 | air |  |
+| 4 | infinity | 0.3848 | air | stop |
 | 5 | -1.2304 | 0.5774 | 1.69895 / 30.13 | element 3 |
 | 6 | -1.3925 | 0.0962 | air |  |
 | 7 | infinity | 0.5774 | 1.515 / 75 | element 4 |
@@ -85,4 +85,7 @@ Materials are index / Abbe number.
   (1.0001 and 1.4086), and so does the focal length of the moving group.
 - All lengths are given for a focal length of 1 at the wide position; the patent prints no scale.
   The object distances are those of the table (D0).
+- Stop: the text says that the diaphragm stands behind the prism. The patent also prints its
+  distance from surface 2 with the prism counted as air, D_A = 1.998. That is the rear face of the
+  prism, surface 4 (calculated 1.998).
 - The table was read by an AI from the text of the patent and traced before it was taken.

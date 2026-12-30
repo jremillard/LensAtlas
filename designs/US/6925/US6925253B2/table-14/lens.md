@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 4 | -0.465564 | -3.51504E-04 | -5.53578E-06 | 7.4415E-08 | -7.19935E-09 |
-| 8 | -0.0637138 | -1.45258E-04 | -2.69365E-06 | -1.33203E-07 | -6.58408E-09 |
+| 8 | -0.0637138 | -1.45258E-04 | -2.69365E-06 | 1.33203E-07 | -6.58408E-09 |
 | 14 | 0 | 7.49376E-04 | 1.30216E-05 | 2.17091E-06 | -7.28146E-08 |
 
 ## Expected results
@@ -93,4 +93,7 @@ Materials are index / Abbe number.
   millimeters at the long end, with - they meet.
 - The last block is the filter and cover glass. The patent does not print the distance from there to
   the sensor.
+- `F` (A8) of surface 8 is printed as -1.33203e-7 and was read as positive: the spot of light on
+  the axis then shrinks from 29, 46 and 68 to 7, 1 and 6 micrometers at the three positions, and as
+  much over the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

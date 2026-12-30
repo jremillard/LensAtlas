@@ -84,4 +84,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The diaphragm stands behind surface 6.
+- Away from the axis the picture is less sharp than in the other embodiments. `A6` of surface 7 is
+  positive there and negative here, but the plus sign does not repair it fully, so the row was left
+  as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

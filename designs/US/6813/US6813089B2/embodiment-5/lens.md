@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 79.234
+- numerical_aperture: 0.317
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -28,8 +29,8 @@ blocks are the color prism and a filter.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Stop: 219.938 in front of surface 1.
+- Numerical aperture at the object 0.317.
 - Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
   the object.
@@ -78,4 +79,9 @@ Materials are index / Abbe number.
   The patent does not print this distance; it was calculated from the printed magnification. The
   image then falls on the printed place, which checks the table. Surface 1 is the plane from which
   the table starts.
+- Stop: table 6 of the patent prints where the exit pupil of the photographic lens lies, -260 mm
+  from its image. That is the stop here. Check: this lens makes an image of it 128.9 mm behind the
+  picture; the table prints 120.
+- Aperture: the patent prints the F-number of the whole, 1.924. The numerical aperture at the object
+  was calculated from it and the magnification, 1.22 / (2 x 1.924).
 - The table was read by an AI from the text of the patent and traced before it was taken.

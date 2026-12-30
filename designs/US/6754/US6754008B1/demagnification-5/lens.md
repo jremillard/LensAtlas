@@ -30,8 +30,8 @@ dark box. The base lens makes the picture 5 times smaller; lenses put in front c
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Aperture: 51 mm diameter at the stop.
+- Field: image heights up to 13.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
   the object.
 
@@ -91,5 +91,8 @@ Materials are the refractive index / Abbe number, where printed.
 - The cement layers (index about 1.52, 0.01 mm) are entered as printed. The window of the box, the
   filter wheel (one filter in, the second place empty) and the window of the CCD are part of the
   table.
-- The iris has an opening of 51 mm at most.
+- Aperture: the table prints an iris of 51 mm. That gives f/0.923 at the image; the patent says
+  about f/0.9 to f/1.1.
+- Field: the patent gives most of its values for a picture of 26 mm diameter; the sensor is 26 x 26
+  mm. The light falls to about 72 % at 36 mm (45 % at a demagnification of 1.25).
 - The table was read by an AI from the text of the patent and traced before it was taken.

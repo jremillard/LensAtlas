@@ -104,4 +104,7 @@ Materials are index / Abbe number.
 - The radius of surface 21 is printed as 153.678 and was read as -153.678 (surface 23 of example 2
   is of the same kind): only then do all four focal lengths and back distances follow.
 - The stop is 1.70 mm in front of surface 13 and moves with it.
+- Away from the axis the picture is not sharp with the printed numbers. A minus sign at `A6` of
+  surface 21, as in embodiment 2, makes it much better but not good at the short end, so the row
+  was left as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

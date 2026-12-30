@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 | 3 | -1 | 2.9563E-06 | -1.7807E-08 | 1.3876E-11 |
 | 6 | -1 | -2.3265E-06 | -2.8621E-08 | 1.1896E-10 |
 | 7 | -1 | -8.6218E-06 | -1.7031E-08 | 1.0722E-10 |
-| 21 | -1 | -1.8068E-05 | 1.1262E-08 | 6.7757E-11 |
+| 21 | -1 | -1.8068E-05 | -1.1262E-08 | 6.7757E-11 |
 
 ## Expected results
 
@@ -104,4 +104,7 @@ Materials are index / Abbe number.
 - At position 4 the image lies 73.05 mm behind the last surface; the printed 72.79 mm belongs to
   slightly other spaces.
 - The stop is 1.70 mm in front of surface 13 and moves with it.
+- Lost minus sign: `A6` of surface 21 is printed as 0.11262e-7. With the minus sign, as in
+  embodiment 2, the spot of light is 5 to 15 times smaller over most of the field at all four
+  positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.
