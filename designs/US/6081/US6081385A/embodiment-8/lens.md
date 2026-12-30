@@ -16,9 +16,9 @@
 
 ## Description
 
-A zoom lens by Minolta Co., Ltd. from the patent "Optical system design and production method". It
-has 6 elements and 7 aspheric surfaces. The focal length is 22.55 to 85.5 mm at f/5.7 to 10. The
-table gives 3 positions.
+A zoom lens for a lens shutter camera, by Minolta Co., Ltd. from the patent "Optical system design
+and production method". It has 6 elements and 7 aspheric surfaces. The focal length is 22.55 to 85.5
+mm at f/5.7 to 10. The table gives 3 positions.
 
 ## Conventions
 
