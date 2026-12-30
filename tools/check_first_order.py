@@ -61,6 +61,8 @@ def check(path):
 
     def surfaces(position):
         def space(cell):
+            if not cell:  # nothing behind the pupil of the eye
+                return 0.0
             return float(position[cell] if cell in position else cell)
 
         return [
