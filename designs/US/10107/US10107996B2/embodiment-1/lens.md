@@ -32,8 +32,7 @@ share one axis.
 
 - Object at a distance of 0.7 from surface 1.
 - Stop: surface 10.
-- F-number: not given in the text. No expected value depends on it. Use F/2.4 at the display for
-  drawings.
+- F-number: not given in the text. No expected value depends on it. Use F/2.4 for drawings.
 - Fields, object height in mm as (x, y): (0, 3.7), (0, 7.4), (0, 11).
 - Image: the screen, at the last thickness behind the mirror.
 
