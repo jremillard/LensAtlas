@@ -1,0 +1,122 @@
+# Camera lens with a mirror and a freeform prism, 5 mm
+
+- lens: US7515194B2/embodiment-3
+- source: US7515194B2
+- example: Third embodiment, numerical data 3, in text.md
+- type: camera lens
+- elements: 1
+- surfaces: sphere, freeform XY polynomial, mirror, tilted and decentered
+- materials: index and Abbe number
+- configurations: 1
+- object: infinity
+- focal_length_mm: 5.27
+- f_number: 2.81
+- half_field_deg: 30.79
+- wavelength_um: 0.58756
+- reading: AI
+
+## Description
+
+A flat camera lens by Olympus from the patent "Image pickup optical system". A curved mirror in
+front of the stop and one plastic prism behind it fold the light. All their faces are free curved
+faces without an axis of rotation. The cone of light is wider in x than in y: the F-number is 2.81
+in x and 3.91 in y.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right (towards positive
+  z).
+- Thickness is the distance to the next surface along the z axis of the surface, measured to the
+  foot of the next one. The axes do not turn around at a mirror, so after a mirror the light runs
+  against z and thicknesses can have both signs. The material after a mirror is the one before it.
+- A coordinate break moves and turns the axes for everything after it: first by the decenters, then
+  about x, then about the new y, then about the new z ("tilts first": the reverse). A positive tilt
+  about x turns the z axis towards -y. Its thickness follows the new z axis.
+- The patent gives the place of each surface as X, Y, Z and three angles, measured from surface 1.
+  The shifts, tilts and distances here were calculated from these numbers.
+- XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of the coefficients times x^m y^n,
+  with c = 1/radius. The patent numbers the coefficients C2 (x), C3 (y), C4 (x²), C5 (xy), C6 (y²),
+  C7 (x³), C8 (x²y), C10 (y³), C11 (x⁴) and so on.
+- Field (x, y): the tangents of the two angles are the slopes of the light in x and y.
+- Index and Abbe number are at the d line (587.56 nm).
+
+## System
+
+- Object at infinity.
+- Stop: surface 6, a circle of 1.8 diameter.
+- Entrance pupil diameter 1.874. This is in x. In y it is 1.38. Rays are aimed at the stop, which
+  cuts the light to this ellipse.
+- Fields, field angle in deg as (x, y): (0, 0), (25.5, 0), (0, 19.65), (0, -19.65), (25.5, 19.65),
+  (25.5, -19.65).
+- Wavelengths: 0.58756 um. The main one is 0.58756 um.
+- Image: surface 18, plane, 4.48 wide in x and 3.36 in y.
+
+## Prescription
+
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | sphere | infinity | 0.5 | 1.4950 / 65 | cover glass, surface 1 in the patent |
+| 2 | sphere | infinity | 3.74 | air | surface 2 in the patent |
+| 3 | coordinate break |  | 0 |  |  |
+| 4 | XY polynomial | infinity | -2.7839574 | mirror | mirror, surface 3 in the patent |
+| 5 | coordinate break |  | 0 |  |  |
+| 6 | sphere | infinity | 0.7940402 | air | stop, surface 4 in the patent |
+| 7 | coordinate break |  | 0 |  |  |
+| 8 | XY polynomial | infinity | 6.0566114 | 1.5091 / 56.2 | entrance of the prism, surface 5 in the patent |
+| 9 | coordinate break |  | 0 |  |  |
+| 10 | XY polynomial | infinity | 3.6281834 | mirror | mirror inside the prism, surface 6 in the patent |
+| 11 | coordinate break |  | 0 |  |  |
+| 12 | XY polynomial | infinity | 4.1707274 | mirror | mirror inside the prism, surface 7 in the patent |
+| 13 | coordinate break |  | 0 |  |  |
+| 14 | XY polynomial | infinity | 1.2150014 | air | exit of the prism, surface 8 in the patent |
+| 15 | coordinate break |  | 0 |  |  |
+| 16 | sphere | infinity | 0.5 | 1.5163 / 64.1 | cover glass, surface 9 in the patent |
+| 17 | sphere | infinity | 0.59 | air | surface 10 in the patent |
+| 18 | sphere | infinity |  |  | image |
+
+Materials are index / Abbe number.
+
+| term | surface 4 | surface 8 | surface 10 | surface 12 | surface 14 |
+|---|---|---|---|---|---|
+| K | 0 | 0 | 0 | 0 | 0 |
+| x^2 y^0 | -0.0034019 | -0.093351 | 0.024193 | 0.019692 | 0.030508 |
+| x^0 y^2 | 0.015199 | 0.037079 | 0.020387 | 0.0059797 | 0.063482 |
+| x^2 y^1 | -8.613400E-04 | 0.010135 | 0.0013754 | 5.650000E-04 | 0.0013524 |
+| x^0 y^3 | 4.487000E-04 | 0.0010483 | 1.112300E-04 | -6.046100E-04 | -0.01404 |
+| x^4 y^0 | -7.589600E-05 | -0.0015275 | -1.218400E-05 | 3.147700E-05 | -0.0011431 |
+| x^2 y^2 | -1.750300E-04 | -0.0031194 | 3.609500E-04 | -2.449200E-04 | 0.0066454 |
+| x^0 y^4 | 2.180500E-04 | 0.0010323 | -5.968300E-05 | 1.771200E-05 | -0.0049308 |
+| x^4 y^1 | -2.044300E-05 | 0 | 8.679500E-07 | 4.962400E-06 | 0 |
+| x^2 y^3 | -1.706200E-05 | 0 | 4.226800E-06 | -1.169100E-05 | 0 |
+| x^0 y^5 | 2.100900E-05 | 0 | -3.351500E-06 | -8.594700E-08 | 0 |
+
+| coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
+|---|---|---|---|---|---|---|
+| 3 | 0 | 0 | 42.13 | 0 | 0 | decenter first |
+| 5 | 0 | 2.5113504 | -137.88 | 0 | 0 | decenter first |
+| 7 | 0 | 0.0004489 | 0.89 | 0 | 0 | decenter first |
+| 9 | 0 | 0.0570811 | -159.93 | 0 | 0 | decenter first |
+| 11 | 0 | -1.3763304 | -130.41 | 0 | 0 | decenter first |
+| 13 | 0 | -2.3162541 | 33.24 | 0 | 0 | decenter first |
+| 15 | 0 | 0.121126 | -8.04 | 0 | 0 | decenter first |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| fx | focal length in x, from a ray close to the middle ray | (0, 0) | 5.27 | mm | 0.05 | printed | table 1 in text.md |
+| fy | focal length in y, from a ray close to the middle ray | (0, 0) | 5.4 | mm | 0.05 | printed | table 1 in text.md |
+| center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.03 | printed | place of the image in the table |
+| height | place in x where the ray through the middle of the stop meets the image | (25.5, 0) | 2.24 | mm | 0.02 | printed | half the width of the picture, numerical data 3 in text.md |
+
+## Printed but not compared
+
+- Focal lengths of the front unit and conditions (1) and (2): in table 1 of text.md.
+
+## Notes
+
+- Check: rays through the whole stop were traced to the image for all six fields. They meet within
+  0.0073 to 0.0144 mm (rms diameter).
+- The light must be aimed at the stop: the beam in front of the lens is an ellipse of 1.87 by 1.37
+  mm, printed in the patent as 1.874 by 1.38 mm.
+- The numbers were read by a program from the text of the patent and traced before they were taken.
