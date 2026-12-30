@@ -37,7 +37,7 @@ grooves (a diffractive surface) replace a thick lens, and very fast lenses becom
 - Image plane at the printed distance, the last thickness. It is the light-emitting layer inside the
   plastic cover.
 
-| position | focal length | half field | D1 | D2 |
+| position | focal length | half field (deg) | D1 | D2 |
 |---|---|---|---|---|
 | 1 | 5.7 | 2.02 | 12.123 | 14.55 |
 | 2 | 11.5 | 1.01 | 0.644 | 21.381 |

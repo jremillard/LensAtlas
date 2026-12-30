@@ -30,7 +30,7 @@ colors are sharp in one plane.
 - Stop: not given. Use surface 4. No expected value depends on it.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 20 mm for drawings.
-- Field: on the axis only.
+- Field: not given in the text.
 - Image plane: none, the light leaves parallel. The last thickness is a free choice.
 
 ## Prescription

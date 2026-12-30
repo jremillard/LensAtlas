@@ -37,7 +37,7 @@ diffractive surface) replace a thick lens, and very fast lenses become thin plat
 - Image plane at the printed distance, the last thickness. It is the light-emitting layer inside the
   plastic cover.
 
-| position | focal length | half field | object distance | D1 | D2 |
+| position | focal length | half field (deg) | object distance | D1 | D2 |
 |---|---|---|---|---|---|
 | 1 | 12 | 0.95 | 3000 | 3.908 | 9.169 |
 | 2 | 24 | 0.48 | 5000 | 23.908 | 2.036 |

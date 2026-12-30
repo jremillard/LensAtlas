@@ -37,7 +37,7 @@ surface) replace a thick lens, and very fast lenses become thin plates.
 - Image plane at the printed distance, the last thickness. It is the light-emitting layer inside the
   plastic cover.
 
-| position | focal length | half field | object distance | D1 | D2 |
+| position | focal length | half field (deg) | object distance | D1 | D2 |
 |---|---|---|---|---|---|
 | 1 | 5.7 | 5.15 | 3000 | 2.187 | 5.942 |
 | 2 | 11.5 | 2.57 | 5000 | 27.187 | 1.208 |

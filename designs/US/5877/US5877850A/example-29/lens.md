@@ -38,7 +38,7 @@ become thin plates.
 - Image plane at the printed distance, the last thickness. It is the light-emitting layer inside the
   plastic cover.
 
-| position | focal length | half field | object distance | D1 | D2 |
+| position | focal length | half field (deg) | object distance | D1 | D2 |
 |---|---|---|---|---|---|
 | 1 | 12 | 1.42 | 3000 | 6.297 | 1.89 |
 | 2 | 24 | 0.71 | 5000 | 1.297 | 18.755 |
