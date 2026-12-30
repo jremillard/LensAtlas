@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 7 | 0 | 2.1899E-04 | -7.1464E-06 | 1.0891E-06 | 0 |
-| 12 | 0 | 1.5933E-03 | -5.7616E-05 | 0 | -3.8745E-07 |
+| 12 | 0 | 1.5933E-03 | -5.7616E-05 | 7.7259E-06 | -3.8745E-07 |
 
 ## Expected results
 
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the name A6 twice in the list of surface 12. The second value is the term A8:
+  the other embodiments and the traced rays show it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
