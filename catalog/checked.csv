@@ -32479,3 +32479,240 @@ US/6246/US6246517B1/table-1,corrected,expected values,front focus and entrance p
 US/6507/US6507443B2/table-1,ok,,
 US/7154/US7154683B1/example-1,corrected,radii,negative lens turned round: claims 12 to 14 against table I; image distance now 10.588 for 10.58
 US/7154/US7154683B1/example-2,corrected,radii,"negative lens turned round, as in example 1"
+US/3649/US3649103A/example-1,corrected,stop,text: diaphragm in the image space next to the last surface
+US/3649/US3649103A/example-2,corrected,stop,text: diaphragm in the image space next to the last surface
+US/3973/US3973831A/embodiment-1,corrected,object,head said infinity
+US/4087/US4087161A/table-1,corrected,stop,stop between elements 2 and 3
+US/4109/US4109995A/table-1,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-2,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-6,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-7,corrected,"stop, focal length of element 1, focal length of element 3",stop between elements; element focal lengths added
+US/4449/US4449794A/embodiment-1,corrected,field,field number 22.7
+US/4449/US4449794A/embodiment-2,corrected,field,field number 22.7
+US/4664/US4664485A/example-1,corrected,"focal length of element 3, focal length of element 4",printed element focal lengths added
+US/4664/US4664485A/example-2,corrected,"focal length of element 3, focal length of element 4",printed element focal lengths added
+US/4664/US4664485A/example-4,corrected,"focal length of element 2, focal length of element 3",printed element focal lengths added
+US/4664/US4664485A/example-5,corrected,"focal length of element 2, focal length of element 4",printed element focal lengths added
+US/4664/US4664485A/example-6,corrected,"focal length of element 2, focal length of element 4",printed element focal lengths added
+US/4805/US4805999A/table-1,corrected,object,head said infinity
+US/4805/US4805999A/table-2,corrected,object,head said infinity
+US/4805/US4805999A/table-3,corrected,object,head said infinity
+US/4805/US4805999A/table-4,corrected,object,head said infinity
+US/4805/US4805999A/table-5,corrected,object,head said infinity
+US/4907/US4907865A/embodiment-1,corrected,"object, image, stop, magnification",object at 1:1 as the printed field; stop in the middle
+US/4955/US4955701A/embodiment-1,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-2,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-3,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-4,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-5,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-6,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-7,corrected,stop,stop between lens 3 and 4
+US/4955/US4955701A/embodiment-8,corrected,stop,stop between lens 3 and 4
+US/5381/US5381269A/embodiment-1,corrected,"field, half field (deg)",field told in the text
+US/5381/US5381269A/embodiment-2,corrected,"field, half field (deg)",field told in the text
+US/5428/US5428480A/example-1,corrected,stop,stop between elements 1 and 2
+US/5552/US5552936A/example-1,corrected,"focal length of element 1, focal length of element 2",printed focal lengths of the two lenses added
+US/5552/US5552936A/example-2,corrected,"focal length of element 1, focal length of element 2",printed focal lengths of the two lenses added
+US/5552/US5552936A/example-3,corrected,"focal length of element 1, focal length of element 2",printed focal lengths of the two lenses added
+US/5805/US5805348A/example-1,corrected,"field, image height, aperture, stop diameter",image heights and stop diameters of table 1B
+US/6304/US6304388B1/embodiment-2,corrected,stop,stop marked in the table
+US/6304/US6304388B1/embodiment-3,corrected,stop,stop marked in the table
+US/6606/US6606201B1/embodiment-2,corrected,stop,stop marked (SP) in the table
+US/6927/US6927926B2/embodiment-1,corrected,object distance,position 1 is the far setting
+US/6927/US6927926B2/embodiment-3,corrected,object distance,position 1 is the far setting
+US/6222/US6222682B1/example-1,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/6222/US6222682B1/example-2,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/6222/US6222682B1/example-4,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/6222/US6222682B1/example-5,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/5508/US5508848A/embodiment-1,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/5508/US5508848A/embodiment-3,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/6449/US6449105B1/table-1,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/6449/US6449105B1/table-2,corrected,"focal length of element 1, focal length of element 2",focal lengths of the two lenses added
+US/5317/US5317451A/embodiment-1,corrected,"stop, aperture, focal length of element 1, focal length of element 2, focal length of element 3, focal length of element 4",eye ring 3 mm; focal lengths of the four lenses added
+US/5317/US5317451A/embodiment-2,corrected,"stop, aperture, focal length of element 1, focal length of element 2, focal length of element 3, focal length of element 4",eye ring 3 mm; focal lengths of the four lenses added
+US/5317/US5317451A/embodiment-3,corrected,"stop, aperture, focal length of element 1, focal length of element 2, focal length of element 3, focal length of element 4",eye ring 3 mm; focal lengths of the four lenses added
+US/5317/US5317451A/embodiment-4,corrected,"stop, aperture, focal length of element 1, focal length of element 2, focal length of element 3, focal length of element 4",eye ring 3 mm; focal lengths of the four lenses added
+US/5381/US5381269A/embodiment-3,corrected,"field, half field (deg)",field told in the text
+US/7130/US7130131B2/embodiment-1,corrected,"field, aperture",field told in the text; stop diameter 40 mm is printed
+US/7130/US7130131B2/embodiment-2,corrected,"field, aperture",field told in the text; stop diameter 40 mm is printed
+US/7130/US7130131B2/embodiment-3,corrected,"field, aperture",field told in the text; stop diameter 40 mm is printed
+US/4834/US4834513A/embodiment-1,corrected,"field, half field (deg)",field of the strong end
+US/4834/US4834513A/embodiment-2,corrected,"field, half field (deg)",field of the strong end
+US/4834/US4834513A/embodiment-3,corrected,"field, half field (deg)",field of the strong end
+US/4834/US4834513A/embodiment-4,corrected,"field, half field (deg)",field of the strong end
+US/4664/US4664485A/example-3,corrected,focal length of element 2,printed element focal lengths added; f3 printed 2 % shorter than the table
+US/4109/US4109995A/table-11,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-3,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-8,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/4109/US4109995A/table-9,corrected,"stop, focal length of element 1, focal length of element 2, focal length of element 3",stop between elements; element focal lengths added
+US/3951/US3951523A/embodiment-1,corrected,stop,drawing stop chosen by tracing
+US/3951/US3951523A/embodiment-2,corrected,stop,drawing stop chosen by tracing
+US/3955/US3955883A/table-1,corrected,stop,drawing stop chosen by tracing
+US/3955/US3955883A/table-2,corrected,stop,drawing stop chosen by tracing
+US/4076/US4076390A/table-1,corrected,stop,drawing stop chosen by tracing
+US/4521/US4521084A/embodiment-1,corrected,stop,drawing stop chosen by tracing
+US/4521/US4521084A/embodiment-2,corrected,stop,drawing stop chosen by tracing
+US/4521/US4521084A/embodiment-3,corrected,stop,drawing stop chosen by tracing
+US/4521/US4521084A/embodiment-4,corrected,stop,drawing stop chosen by tracing
+US/5412/US5412508A/embodiment-1,corrected,"field, half field (deg), stop",field told in the text; drawing stop chosen by tracing
+US/5546/US5546231A/example-1,corrected,stop,drawing stop chosen by tracing
+US/5546/US5546231A/example-3,corrected,stop,drawing stop chosen by tracing
+US/5546/US5546231A/example-4,corrected,stop,drawing stop chosen by tracing
+US/6657/US6657791B2/embodiment-1,corrected,K of surface 14,"printed -8.5343, was filed as -0.85343"
+US/5392/US5392084A/ordinary-embodiment-1,corrected,field,field stood in the table but the line said not given
+US/5392/US5392084A/ordinary-embodiment-2,corrected,field,field stood in the table but the line said not given
+US/5392/US5392084A/panoramic-embodiment-2,corrected,field,field stood in the table but the line said not given
+US/6671/US6671461B2/example-1,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-10,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-11,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-12,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-13,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-14,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-15,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-16,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-17,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-18,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-19,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-2,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-20,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-21,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-22,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-23,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-24,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-3,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-4,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-5,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-6,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-7,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-8,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/6671/US6671461B2/example-9,corrected,"field, stop, aperture",field stood in the table but the line said not given; pupil diameter 4 mm at the eyepoint is printed
+US/4093/US4093348A/example-1,ok,,
+US/4093/US4093348A/example-2,ok,,
+US/4105/US4105308A/example-1,ok,,
+US/4105/US4105308A/example-3,ok,,
+US/4293/US4293196A/embodiment-1,ok,,
+US/4293/US4293196A/embodiment-2,ok,,
+US/4293/US4293196A/embodiment-3,ok,,
+US/4298/US4298252A/example-1,ok,,
+US/4298/US4298252A/example-2,ok,,
+US/4695/US4695134A/example-1,ok,,
+US/4695/US4695134A/example-2,ok,,
+US/4695/US4695134A/example-3,ok,,
+US/4787/US4787724A/embodiment-1,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-10,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-11,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-12,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-13,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-14,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-2,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-3,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-4,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-5,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-6,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-7,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-8,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4787/US4787724A/embodiment-9,ok,,"numbers as printed; edge rays of embodiments 3, 7, 8, 9, 11, 12 miss, no single digit proves a misprint"
+US/4926/US4926201A/embodiment-1,ok,,
+US/4926/US4926201A/embodiment-2,ok,,
+US/4926/US4926201A/embodiment-3,ok,,
+US/4926/US4926201A/embodiment-4,ok,,
+US/5066/US5066115A/example-1,ok,,
+US/5066/US5066115A/example-2,ok,,
+US/5087/US5087988A/example-1,ok,,
+US/5087/US5087988A/example-2,ok,,
+US/5087/US5087988A/example-3,ok,,
+US/5087/US5087988A/example-4,ok,,
+US/5184/US5184252A/embodiment-1,ok,,
+US/5184/US5184252A/embodiment-2,ok,,
+US/5184/US5184252A/embodiment-3,ok,,
+US/5225/US5225928A/example-1,ok,,
+US/5274/US5274504A/example-1,ok,,
+US/5274/US5274504A/example-2,ok,,
+US/5274/US5274504A/example-3,ok,,
+US/5274/US5274504A/example-4,ok,,
+US/5274/US5274504A/example-5,ok,,
+US/5274/US5274504A/example-6,ok,,
+US/5321/US5321546A/configuration-1,ok,,
+US/5321/US5321546A/configuration-2,ok,,
+US/5321/US5321548A/embodiment-1-setting-1,ok,,
+US/5321/US5321548A/embodiment-1-setting-2,ok,,
+US/5392/US5392084A/panoramic-embodiment-1,ok,,
+US/5446/US5446590A/embodiment-1,ok,,
+US/5446/US5446590A/embodiment-2,ok,,
+US/5446/US5446590A/embodiment-3,ok,,
+US/5446/US5446590A/embodiment-4,ok,,
+US/5446/US5446590A/embodiment-5,ok,,
+US/5508/US5508848A/embodiment-2,ok,,"printed focal lengths belong to acryl, noted by the reader"
+US/5515/US5515122A/embodiment-4,ok,,
+US/5515/US5515122A/embodiment-5,ok,,
+US/5541/US5541772A/embodiment-1,ok,,
+US/5541/US5541772A/embodiment-2,ok,,
+US/5546/US5546228A/embodiment-1,ok,,
+US/5546/US5546228A/embodiment-2,ok,,
+US/5546/US5546228A/embodiment-3,ok,,
+US/5546/US5546228A/embodiment-4,ok,,
+US/5552/US5552931A/setting-1,ok,,
+US/5552/US5552931A/setting-2,ok,,
+US/5659/US5659427A/example-1,ok,,
+US/5659/US5659427A/example-2,ok,,
+US/5659/US5659427A/example-3,ok,,
+US/5659/US5659427A/example-4,ok,,
+US/5659/US5659427A/example-5,ok,,
+US/5745/US5745307A/lens-1,ok,,
+US/5745/US5745307A/lens-2,ok,,
+US/5754/US5754347A/embodiment-1,ok,,
+US/5754/US5754347A/embodiment-2,ok,,
+US/5754/US5754347A/embodiment-3,ok,,
+US/5754/US5754347A/embodiment-4,ok,,
+US/5754/US5754347A/embodiment-5,ok,,
+US/5754/US5754347A/embodiment-6,ok,,
+US/5754/US5754347A/embodiment-7,ok,,
+US/5754/US5754347A/embodiment-8,ok,,
+US/5805/US5805352A/example-1,ok,,
+US/5805/US5805352A/example-2,ok,,
+US/5805/US5805352A/example-3,ok,,
+US/5805/US5805352A/example-4,ok,,
+US/5805/US5805352A/example-5,ok,,
+US/6490/US6490102B1/table-1,ok,,
+US/6490/US6490102B1/table-3,ok,,
+US/6498/US6498902B2/table-1,ok,,
+US/6606/US6606201B1/embodiment-1,ok,,
+US/6639/US6639738B2/example-1,ok,,
+US/6639/US6639738B2/example-2,ok,,
+US/6639/US6639738B2/example-3,ok,,
+US/6657/US6657791B2/embodiment-2,ok,,embodiments 2 and 3 sharp with the C4 terms; embodiment 4 prints the aspheric terms of surfaces 8 and 14 of embodiment 3
+US/6657/US6657791B2/embodiment-3,ok,,embodiments 2 and 3 sharp with the C4 terms; embodiment 4 prints the aspheric terms of surfaces 8 and 14 of embodiment 3
+US/6657/US6657791B2/embodiment-4,ok,,embodiments 2 and 3 sharp with the C4 terms; embodiment 4 prints the aspheric terms of surfaces 8 and 14 of embodiment 3
+US/6813/US6813101B2/embodiment-1,ok,,
+US/6813/US6813101B2/embodiment-2,ok,,
+US/6958/US6958863B2/example-1,ok,,
+US/6958/US6958863B2/example-2,ok,,
+US/6958/US6958863B2/example-3,ok,,
+US/6958/US6958863B2/example-4,ok,,
+US/6958/US6958863B2/example-5,ok,,
+US/6958/US6958863B2/example-6,ok,,
+US/6958/US6958863B2/example-7,ok,,
+US/6972/US6972908B2/embodiment-1,ok,,
+US/6972/US6972908B2/embodiment-2,ok,,
+US/6972/US6972908B2/embodiment-3,ok,,
+US/6987/US6987724B2/embodiment-1,ok,,
+US/6987/US6987724B2/embodiment-2,ok,,
+US/6987/US6987724B2/embodiment-3,ok,,
+US/6987/US6987724B2/embodiment-4,ok,,
+US/7009/US7009783B2/table-1,ok,,
+US/7009/US7009783B2/table-2,ok,,
+US/7009/US7009783B2/table-3,ok,,
+US/7009/US7009783B2/table-4,ok,,
+US/7016/US7016119B2/embodiment-1,ok,,
+US/7016/US7016119B2/embodiment-2,ok,,
+US/7016/US7016119B2/embodiment-3,ok,,
+US/7046/US7046460B2/example-1,ok,,
+US/7046/US7046460B2/example-2,ok,,
+US/7046/US7046460B2/example-3,ok,,
+US/7046/US7046460B2/example-4,ok,,
+US/7046/US7046460B2/example-5,ok,,
+US/7064/US7064905B2/embodiment-1,ok,,
+US/7064/US7064905B2/embodiment-2,ok,,
+US/7064/US7064905B2/embodiment-3,ok,,
+US/7095/US7095571B2/embodiment-1,ok,,
+US/5546/US5546231A/example-2,corrected,stop,drawing stop chosen by tracing; note on 1.52.08
