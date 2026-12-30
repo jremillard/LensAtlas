@@ -95,5 +95,4 @@ Materials are index / Abbe number.
 - The patent gives refractive indices and Abbe numbers for the e line (546.1 nm).
 - The stop is on the object side of the lens, the patent does not say where.
 - F-numbers of positions 2 and 3 are not printed.
-- The F-number of the middle position is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

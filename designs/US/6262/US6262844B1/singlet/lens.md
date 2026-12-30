@@ -23,9 +23,8 @@ by 3.3 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at 0.6328 um. The patent names only acrylic. 1.4898 is the usual value for
-  acrylic at this wavelength. It gives the printed focal length, and it fits the ring radii of Table
-  3.
+- Refractive index is at 0.6328 um. The material is acrylic; index and wavelength are printed below
+  Table 3.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

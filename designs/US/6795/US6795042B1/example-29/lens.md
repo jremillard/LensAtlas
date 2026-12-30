@@ -122,8 +122,9 @@ Materials are index / Abbe number.
   behind surface 1.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.007 to
   0.024 mm (rms diameter).
-- Focal length: the patent prints none for this example. 36 mm was traced with a ray close to the
-  axial ray (in y it is 29.41 mm).
+- Focal length: the patent prints 36 mm. It is the picture height divided by the tangent of the
+  field angle, which the rows height_x and height_y test. Traced with rays close to the axial ray it
+  is 38.4 mm in x and 29.4 mm in y.
 - A face that is used more than once has a row for each pass.
 - The patent does not say from where it counts the places 4 to 7 of the second prism. They only
   fit from a plane halfway between the eyes: 32 mm to the side of the eye and 30 mm in front of

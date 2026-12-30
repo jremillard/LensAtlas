@@ -67,6 +67,7 @@ Materials are refractive indices at 9 µm.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | image distance | at 9 um, behind the stop | 8.75 | mm | 0.05 | printed | Table 1 in text.md |
+| f | focal length | at 9 um, size only | -15 | mm | 0.06 | printed | Table 1 in text.md |
 
 ## Printed but not compared
 
@@ -74,8 +75,8 @@ Materials are refractive indices at 9 µm.
 
 ## Notes
 
-- Calculated at 9 µm: focal length -14.97 mm (negative, because of the intermediate image), paraxial
-  image 8.731 mm behind the stop.
+- Calculated at 9 µm: focal length -14.97 mm (negative, because of the intermediate image; the
+  patent prints f' = 15 mm), paraxial image 8.731 mm behind the stop.
 - The table of the patent gives thickness and material of the space in front of each surface. Here
   they are moved to the usual place. Its first thickness, 10 mm, is the distance from the entrance
   pupil to surface 1.
