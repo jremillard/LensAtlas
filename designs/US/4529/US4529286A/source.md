@@ -17,5 +17,4 @@
 
 ## Lenses in this file
 
-- [master-lens](master-lens/lens.md)
 - [master-lens-with-attachment](master-lens-with-attachment/lens.md)
