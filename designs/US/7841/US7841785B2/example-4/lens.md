@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.979
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 30.43
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device,
 portable terminal, and method for manufacturing imaging lens". It has 4 elements and 4 aspheric
-surfaces. The focal length is 2.979 mm at f/2.8.
+surfaces. The focal length is 2.979 mm at f/2.8, with a half field of 30.43 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 2.979 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.43 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements
+# Zoom lens, 6 elements, 3.8 to 10.7 mm, f/2.8 to 5.5
 
 - lens: US7869134B2/example-9
 - source: US7869134B2
@@ -7,10 +7,10 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 3.8 to 10.7
+- f_number: 2.8 to 5.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable power optical system, imaging
-lens system and digital apparatus". It has 6 elements and 3 aspheric surfaces. The patent prints no focal length; the table gives 3.781 mm.
+lens system and digital apparatus". It has 6 elements and 3 aspheric surfaces. The focal length is
+3.8 to 10.7 mm at f/2.8 to 5.5.
 
 ## Conventions
 
@@ -31,10 +32,18 @@ lens system and digital apparatus". It has 6 elements and 3 aspheric surfaces. T
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | d6 | d10 | d12 |
+|---|---|---|---|---|---|
+| 1 | 3.8 | 2.8 | 5.036 | 1.224 | 2.218 |
+| 2 | 7.5 | 4.3 | 1.659 | 5.902 | 1.077 |
+| 3 | 10.7 | 5.5 | 0.500 | 8.840 | 0.500 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,29 +54,34 @@ lens system and digital apparatus". It has 6 elements and 3 aspheric surfaces. T
 | 3 | -52.859 | 0.5 | 1.7545 / 51.57 | element 2 |
 | 4 | 7.987 | 0.1 | air |  |
 | 5 | 5.381 | 1.058 | 1.7985 / 22.6 | element 3 |
-| 6 | 14.015 | 5.036 | air |  |
+| 6 | 14.015 | d6 | air |  |
 | 7 | infinity | 0.1 | air | stop |
 | 8 | 3.948 | 2.034 | 1.85 / 40.04 | element 4, asphere |
 | 9 | -2.663 | 2 | 1.72176 / 25.48 | element 5 |
-| 10 | 5.014 | 1.224 | air | asphere |
+| 10 | 5.014 | d10 | air | asphere |
 | 11 | 440.397 | 1.271 | 1.80518 / 25.43 | element 6 |
-| 12 | -8.752 | 2.218 | air | asphere |
+| 12 | -8.752 | d12 | air | asphere |
 | 13 | infinity | 0.5 | 1.5168 / 64.2 |  |
-| 14 | infinity | 0.5 | air | to the image |
+| 14 | infinity | 0.500 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 8 | 0 | -1.82E-03 | -2.08E-04 | -2.14E-05 |
-| 10 | 0 | 9.91E-03 | 4.55E-04 | 2.67E-04 |
-| 12 | 0 | 2.24E-03 | -2.37E-04 | 1.61E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | 0 | -1.82E-03 | -2.08E-04 | -2.14E-05 | -4.88E-07 |
+| 10 | 0 | 9.91E-03 | 4.55E-04 | 2.67E-04 | -2.94E-05 |
+| 12 | 0 | 2.24E-03 | -2.37E-04 | 1.61E-05 | -5.2E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.076 | printed | last thickness of the lens table in text.md |
+| f_1 | focal length | position 1 | 3.8 | mm | 0.05 | printed | text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.500 | mm | 0.02 | printed | text.md |
+| f_2 | focal length | position 2 | 7.5 | mm | 0.0614 | printed | text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.500 | mm | 0.02 | printed | text.md |
+| f_3 | focal length | position 3 | 10.7 | mm | 0.05 | printed | text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.500 | mm | 0.02 | printed | text.md |
 
 ## Printed but not compared
 
@@ -75,5 +89,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 3.781 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

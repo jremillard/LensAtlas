@@ -1,25 +1,25 @@
-# Camera lens, 15 elements, 14.492 mm, f/4.08
+# Zoom lens, 15 elements, 14.492 to 147.155 mm, f/4.081 to 5.772
 
 - lens: US8432621B2/example-9
 - source: US8432621B2
 - example: Example 9, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 14.492
-- f_number: 4.08
-- half_field_deg: 38.55
+- focal_length_mm: 14.492 to 147.155
+- f_number: 4.081 to 5.772
+- half_field_deg: 38.546 to 4.271
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Image forming optical system and electronic
+A zoom lens by Olympus Corporation from the patent "Image forming optical system and electronic
 image pickup apparatus using the same". It has 15 elements and 7 aspheric surfaces. The focal length
-is 14.492 mm at f/4.08, with a half field of 38.55 degrees.
+is 14.492 to 147.155 mm at f/4.081 to 5.772, with a half field of 38.546 to 4.271 degrees.
 
 ## Conventions
 
@@ -32,10 +32,18 @@ is 14.492 mm at f/4.08, with a half field of 38.55 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 38.546 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d6 | d12 | d15 | d16 | d27 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 14.492 | 4.081 | 38.546 | 0.600 | 3.037 | 12.115 | 8.5943 | 13.897 |
+| 2 | 46.229 | 5.624 | 13.395 | 22.224 | 2.538 | 7.852 | 1.2583 | 32.832 |
+| 3 | 147.155 | 5.772 | 4.271 | 44.058 | 6.540 | 1.143 | 0.7993 | 44.981 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,17 +54,17 @@ is 14.492 mm at f/4.08, with a half field of 38.55 degrees.
 | 3 | 40.4114 | 7.151 | 1.497 / 81.54 | element 2 |
 | 4 | 495.9819 | 0.15 | air |  |
 | 5 | 50.1867 | 4.8618 | 1.618 / 63.33 | element 3 |
-| 6 | 262.522 | 0.6 | air |  |
+| 6 | 262.522 | d6 | air |  |
 | 7 | -698.1634 | 1.2 | 1.8061 / 40.73 | element 4, asphere |
 | 8 | 12.264 | 5.49 | air | asphere |
 | 9 | -45.3052 | 0.9 | 1.8061 / 40.92 | element 5 |
 | 10 | 62.3258 | 0.15 | air |  |
 | 11 | 22.5487 | 3.8729 | 1.80518 / 25.42 | element 6 |
-| 12 | -32.3052 | 3.037 | air |  |
+| 12 | -32.3052 | d12 | air |  |
 | 13 | -16.5286 | 0.5943 | 1.63387 / 23.38 | element 7, asphere |
 | 14 | -13.3269 | 0.5808 | 1.6968 / 55.53 | element 8 |
-| 15 | -932.4168 | 12.115 | air |  |
-| 16 | infinity | 8.5943 | air | stop |
+| 15 | -932.4168 | d15 | air |  |
+| 16 | infinity | d16 | air | stop |
 | 17 | 24.941 | 2.4958 | 1.58913 / 61.25 | element 9, asphere |
 | 18 | -365.2368 | 0.15 | air | asphere |
 | 19 | 30.9852 | 3.4724 | 1.618 / 63.33 | element 10 |
@@ -67,9 +75,9 @@ is 14.492 mm at f/4.08, with a half field of 38.55 degrees.
 | 24 | -31.637 | 3.9973 | 1.53172 / 48.84 | element 13 |
 | 25 | -14.8445 | 1.2 | 1.883 / 40.76 | element 14 |
 | 26 | -130.7616 | 2.8597 | 1.69895 / 30.13 | element 15 |
-| 27 | -72.2106 | 13.897 | air |  |
+| 27 | -72.2106 | d27 | air |  |
 | 28 | infinity | 4 | 1.51633 / 64.14 |  |
-| 29 | infinity | 0.745 | air | to the image |
+| 29 | infinity | 0.7450 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -87,9 +95,14 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 14.492 | mm | 0.058 | printed | lens table of Example 9 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 17.28 | mm | 0.0691 | printed | lens table of Example 9 in text.md |
-| ih | image height of the chief ray, magnitude | 38.546 deg | 11.15 | mm | 0.223 | printed | lens table of Example 9 in text.md |
+| f_1 | focal length | position 1 | 14.492 | mm | 0.058 | printed | Example 9 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.7450 | mm | 0.02 | printed | Example 9 in text.md |
+| f_2 | focal length | position 2 | 46.229 | mm | 0.185 | printed | Example 9 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.7450 | mm | 0.02 | printed | Example 9 in text.md |
+| f_3 | focal length | position 3 | 147.155 | mm | 0.589 | printed | Example 9 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.7450 | mm | 0.02 | printed | Example 9 in text.md |
+| ih_2 | image height of the chief ray, magnitude | position 2, full field | 11.15 | mm | 0.15 | printed | Example 9 in text.md |
+| ih_3 | image height of the chief ray, magnitude | position 3, full field | 11.15 | mm | 0.15 | printed | Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -97,10 +110,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- At position 1 the printed angle gives an image height of about 10.1 mm and not the printed 11.15
+  mm: the distortion of about -13 % is left to electronic correction.
+- The space behind the stop (surface 16) is called variable, but the table gives only its first
+  value. The values 1.2583 and 0.7993 of positions 2 and 3 come from the printed total length and
+  back focus; with them the focal length of all three positions is right within 0.03 % and the image
+  stays in place.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 10.1226). The
-  patent means something else, or the number was misread.
-- The space after surface 6, 12, 15, 27 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

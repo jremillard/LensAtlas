@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens". It has 10 elements and 5
-aspheric surfaces. The focal length is 4.6 to 43.7 mm at f/3.49 to 5.84, with a half field of 41
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 4.6 to 43.7 mm at f/3.49 to 5.84, with a half field of 41 to
+5.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

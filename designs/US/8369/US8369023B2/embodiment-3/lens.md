@@ -1,25 +1,25 @@
-# Camera lens, 10 elements, 4.45 mm, f/3.16
+# Zoom lens, 10 elements, 4.450 to 41.830 mm, f/3.156 to 5.710
 
 - lens: US8369023B2/embodiment-3
 - source: US8369023B2
 - example: Embodiment 3, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere, conic
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.45
-- f_number: 3.16
-- half_field_deg: 20.62
+- focal_length_mm: 4.450 to 41.830
+- f_number: 3.156 to 5.710
+- half_field_deg: 41.231 to 5.327
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Lens system and image capturing
-device having the same". It has 10 elements and 6 aspheric surfaces. The focal length is 4.45 mm at
-f/3.16, with a half field of 20.62 degrees.
+A zoom lens by Samsung Electronics Co., Ltd. from the patent "Lens system and image capturing device
+having the same". It has 10 elements and 6 aspheric surfaces. The focal length is 4.450 to 41.830 mm
+at f/3.156 to 5.710, with a half field of 41.231 to 5.327 degrees.
 
 ## Conventions
 
@@ -32,10 +32,18 @@ f/3.16, with a half field of 20.62 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.6155 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d11 | d17 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.450 | 3.156 | 41.231 | 0.804 | 13.178 | 4.121 | 3.122 |
+| 2 | 13.350 | 4.824 | 16.285 | 8.548 | 5.753 | 11.039 | 3.000 |
+| 3 | 41.830 | 5.710 | 5.327 | 18.569 | 1.000 | 14.448 | 2.128 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,21 +53,21 @@ f/3.16, with a half field of 20.62 degrees.
 | 2 | 17.548 | 2.84 | 1.496997 / 81.6084 | element 2 |
 | 3 | 55.6 | 0.1 | air |  |
 | 4 | 25.753 | 2.08 | 1.823971 / 44.9902 | element 3, asphere |
-| 5 | 91 | 0.804 | air | asphere |
+| 5 | 91 | d5 | air | asphere |
 | 6 | -277.233 | 0.6 | 1.884126 / 40.5408 | element 4 |
 | 7 | 6.255 | 2.4 | air |  |
 | 8 | -40.582 | 0.5 | 1.792856 / 47.8723 | element 5, asphere |
 | 9 | 9.858 | 0.26 | air | asphere |
 | 10 | 9.32 | 1.72 | 1.92286 / 20.8804 | element 6 |
-| 11 | 99 | 13.178 | air |  |
-| 12 | infinity | 0.3 | air | stop |
-| 13 | 4.617 | 1.61 | 1.582273 / 51.5338 | element 7, asphere |
+| 11 | 99 | d11 | air |  |
+| 12 | infinity | 0.3 | air |  |
+| 13 | 4.617 | 1.61 | 1.582273 / 51.5338 | element 7, asphere, stop |
 | 14 | -14.455 | 0.12 | air | asphere |
 | 15 | 5.622 | 1.33 | 1.660467 / 58.0682 | element 8 |
 | 16 | -100 | 0.47 | 1.852471 / 27.4978 | element 9 |
-| 17 | 3.234 | 4.121 | air |  |
+| 17 | 3.234 | d17 | air |  |
 | 18 | 30.373 | 1.76 | 1.6935 / 53.2008 | element 10, conic |
-| 19 | -14 | 3.122 | air | conic |
+| 19 | -14 | d19 | air | conic |
 | 20 | infinity | 0.3 | 1.516798 / 64.1983 |  |
 | 21 | infinity | 0.3 | air |  |
 | 22 | infinity | 0.5 | 1.516798 / 64.1983 |  |
@@ -82,7 +90,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.45 | mm | 0.0178 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 4.450 | mm | 0.0178 | printed | embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.4 | mm | 0.02 | printed | embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 13.350 | mm | 0.0534 | printed | embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.4 | mm | 0.022 | printed | embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 41.830 | mm | 0.167 | printed | embodiment 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.4 | mm | 0.0221 | printed | embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -90,8 +103,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent names a second state, "single focus", in which other lenses stand in place of surfaces
+  13 to 16. It is not in this file.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 11, 17, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

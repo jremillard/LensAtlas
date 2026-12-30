@@ -1,14 +1,14 @@
-# Optical disc lens or collimator, 4 elements, 2.795 mm, f/2.88
+# Miniature camera lens, 4 elements, 2.795 mm, f/2.88
 
 - lens: US8368786B2/example-2
 - source: US8368786B2
 - example: Example 2, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.795
 - f_number: 2.88
 - half_field_deg: 31
@@ -17,11 +17,10 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens
-including at least one lens block wherein a lens portion or lens portions are formed on a lens
-substrate, image pickup device, digital apparatus and manufacturing method of image pickup lens". It
-has 4 elements and 4 aspheric surfaces. The focal length is 2.795 mm at f/2.88, with a half field of
-31 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens including at
+least one lens block wherein a lens portion or lens portions are formed on a lens substrate, image
+pickup device, digital apparatus and manufacturing method of image pickup lens". It has 4 elements
+and 4 aspheric surfaces. The focal length is 2.795 mm at f/2.88, with a half field of 31 degrees.
 
 ## Conventions
 
@@ -33,7 +32,7 @@ has 4 elements and 4 aspheric surfaces. The focal length is 2.795 mm at f/2.88, 
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1000 from surface 1.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.001 degrees.
@@ -76,8 +75,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.795 | mm | 0.0112 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 0.488 | mm | 0.011 | printed | lens table of Example 2 in text.md |
 | ih | image height of the chief ray, magnitude | 31.001 deg | 1.75 | mm | 0.035 | printed | lens table of Example 2 in text.md |
+| bf | paraxial image distance from the last surface |  | 0.046 | mm | 0.006 | printed | last thickness of table 2 in text.md |
+| f_b1 | focal length of surfaces 1 to 4 |  | 2.105 | mm | 0.00842 | printed | table 2 in text.md |
+| f_b2 | focal length of surfaces 5 to 8 |  | -4.267 | mm | 0.0171 | printed | table 2 in text.md |
 
 ## Printed but not compared
 
@@ -85,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed, the lens is not sharp: 0.011 mm on the axis, 0.1 mm at the edge of the field. Several
+  single changes of the aspheric terms of surfaces 4 and 5 would help, none of them for the whole
+  field, so nothing is changed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

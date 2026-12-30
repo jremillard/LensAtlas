@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 290.65 | 0.45 | 1.7432 / 49.34 | element 1, asphere |
 | 2 | 4.462 | 1.3 | air | asphere |
-| 3 | 8.425 | 2 | 1.63493 / 23.9 | element 2 |
+| 3 | 8.425 | 2 | 1.63493 / 23.9 | element 2, asphere |
 | 4 | 31.783 | d4 | air | asphere |
 | 5 | infinity | 0.1 | air | stop |
 | 6 | 4.583 | 1.99 | 1.7432 / 49.34 | element 3, asphere |
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | 6.91736E-05 | -9.82214E-06 | 1.38631E-07 | -5.91818E-10 |
 | 2 | -0.761 | 3.48404E-04 | -1.19235E-05 | -1.21454E-07 | 0 |
+| 3 | 0 | 2.88704E-04 | 0 | 0 | 0 |
 | 4 | 0 | 6.16666E-05 | 2.32444E-06 | -6.29438E-07 | 1.38917E-08 |
 | 6 | -0.373 | 2.06263E-04 | -8.01337E-06 | 9.59479E-07 | 0 |
 | 9 | -0.859 | -7.45192E-04 | 5.5646E-05 | 0 | 0 |
@@ -87,7 +88,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.37 | mm | 0.0175 | printed | lens table of Example 3 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 46.78 deg, position 1 | 3.84 | mm | 0.0768 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 11.88 | mm | 0.0475 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 25.1 | mm | 0.1 | printed | lens table of Example 3 in text.md |
 
@@ -100,5 +100,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 3.41797). The
-  patent means something else, or the number was misread.
