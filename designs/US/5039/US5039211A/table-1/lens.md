@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 50 to 100 mm
+# Zoom lens, 12 elements, 50 to 100 mm, f/4 to 6.5
 
 - lens: US5039211A/table-1
 - source: US5039211A
@@ -10,16 +10,16 @@
 - configurations: 6
 - object: infinity
 - focal_length_mm: 50 to 100
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4 to 6.5
+- half_field_deg: 23.8 to 12.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens capable of image blur
-compensation". It has 12 elements with spherical surfaces only. The focal length is 50 to 100 mm.
-The table gives 6 positions.
+compensation". It has 12 elements with spherical surfaces only. The focal length is 50 to 100 mm at
+f/4 to 6.5, with a half field of 23.8 to 12.1 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -31,18 +31,18 @@ The table gives 6 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 | d23 |
 |---|---|---|---|---|---|---|
-| 1 | 50 | not given | not given | 30.935 | 6.518 | 33.757573 |
-| 2 | not given | not given | not given | 21.69 | 6.056 | 40.369398 |
-| 3 | not given | not given | not given | 15.085 | 5.644 | 46.979116 |
-| 4 | not given | not given | not given | 10.133 | 5.27 | 53.595397 |
-| 5 | not given | not given | not given | 6.28 | 4.935 | 60.203967 |
-| 6 | 100 | not given | not given | 3.199 | 4.628 | 66.817756 |
+| 1 | 50 | 4.0 | 23.8 | 30.935 | 6.518 | 33.757573 |
+| 2 | 60 | not given | not given | 21.69 | 6.056 | 40.369398 |
+| 3 | 70 | not given | not given | 15.085 | 5.644 | 46.979116 |
+| 4 | 80 | not given | not given | 10.133 | 5.27 | 53.595397 |
+| 5 | 90 | not given | not given | 6.28 | 4.935 | 60.203967 |
+| 6 | 100 | 6.5 | 12.1 | 3.199 | 4.628 | 66.817756 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,6 +81,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 50 | mm | 0.2 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 60 | mm | 0.24 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | lens table of Table 1 in text.md |
+| f_4 | focal length | position 4 | 80 | mm | 0.32 | printed | lens table of Table 1 in text.md |
+| f_5 | focal length | position 5 | 90 | mm | 0.36 | printed | lens table of Table 1 in text.md |
 | f_6 | focal length | position 6 | 100 | mm | 0.4 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
@@ -92,4 +96,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2 and 3 and 4 and 5.

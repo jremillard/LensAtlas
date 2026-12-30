@@ -30,10 +30,9 @@ of 30.55 to 15.55 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: 1.301 behind surface 9, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d17 |
@@ -85,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it between the front and the rear part of the first lens group, in the space
+  behind surface 9. Its place there is not printed, so the middle is taken.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

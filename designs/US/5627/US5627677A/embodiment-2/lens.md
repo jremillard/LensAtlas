@@ -7,8 +7,8 @@
 - elements: 14
 - surfaces: sphere
 - materials: constant index
-- configurations: 1
-- object: finite
+- configurations: 2
+- object: infinity
 - focal_length_mm: 352.8
 - f_number: 3.47
 - half_field_deg: 3.46
@@ -30,11 +30,18 @@ with a half field of 3.46 degrees.
 
 ## System
 
-- Object at a distance of 55435.3 from surface 1.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.46 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | object distance | focal length | F-number | half field (deg) | d24 | d29 |
+|---|---|---|---|---|---|---|
+| 1 | infinity | 352.8 | 3.47 | 3.46 | 23.588 | 52.29 |
+| 2 | 25798.4 | not given | not given | not given | 35.992 | 39.886 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -63,19 +70,20 @@ with a half field of 3.46 degrees.
 | 21 | -269.771 | 5.4 | 1.74 | element 11 |
 | 22 | -66.843 | 33.6 | air |  |
 | 23 | infinity | 2 | 1.5168 |  |
-| 24 | infinity | 23.588 | air |  |
+| 24 | infinity | d24 | air |  |
 | 25 | 11292.241 | 6.7 | 1.61293 | element 12 |
 | 26 | -40 | 1.8 | 1.84042 | element 13 |
 | 27 | -60.918 | 4 | air |  |
 | 28 | -73.775 | 2 | 1.84042 | element 14 |
-| 29 | 563.228 | 54.5672 | air | to the image |
+| 29 | 563.228 | d29 | air | to the image |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 352.8 | mm | 1.41 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 52.29 | mm | 0.209 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 352.8 | mm | 1.41 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial image distance from the last surface | position 1 | 52.29 | mm | 0.209 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial image distance from the last surface | position 2 | 39.886 | mm | 0.16 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,10 +91,10 @@ with a half field of 3.46 degrees.
 
 ## Notes
 
+- The printed magnification at the near setting is -0.00645. The printed spaces give -0.0132. The
+  spaces are taken, since their sum stays the same, as in the two other embodiments.
+- Object distance at position 2: calculated from the printed image distance. The patent does not
+  print it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.00645, like the distance of the
-  image.
-- The space after surface 24 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

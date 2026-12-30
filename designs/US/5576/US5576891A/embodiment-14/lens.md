@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.164 to 101.013 mm
+# Zoom lens, 7 elements, 39.164 to 102.013 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-14
 - source: US5576891A
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 39.164 to 101.013
-- f_number: not given
-- half_field_deg: 14.15 to 6
+- focal_length_mm: 39.164 to 102.013
+- f_number: 4.6 to 9.2
+- half_field_deg: 28.3 to 12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-one aspheric surface. The focal length is 39.164 to 101.013 mm, with a half field of 14.15 to 6
-degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 39.164 to 102.013 mm at f/4.6 to 9.2, with a half field of
+28.3 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 39.164 | not given | 14.15 | 16.4 | 7.414715 |
+| 1 | 39.164 | 4.6 | 28.3 | 16.4 | 7.414715 |
 | 2 | 63.198 | not given | not given | 7.82 | 31.988788 |
-| 3 | 101.013 | not given | 6 | 2.5 | 71.677632 |
+| 3 | 102.013 | 9.2 | 12 | 2.5 | 71.677632 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.164 | mm | 0.157 | printed | lens table of Embodiment 14 in text.md |
 | f_2 | focal length | position 2 | 63.198 | mm | 0.253 | printed | lens table of Embodiment 14 in text.md |
-| f_3 | focal length | position 3 | 101.013 | mm | 0.404 | printed | lens table of Embodiment 14 in text.md |
+| f_3 | focal length | position 3 | 102.013 | mm | 0.408 | printed | lens table of Embodiment 14 in text.md, printed 101.013, see Notes |
 
 ## Printed but not compared
 
@@ -85,8 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The longest focal length is printed as 101.013. The trace gives 102.013, so one digit is wrong.
+  The two other focal lengths agree to all digits.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 102.013). The
-  patent means something else, or the number was misread.

@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.135 to 101.761 mm
+# Zoom lens, 7 elements, 39.135 to 101.761 mm, f/4.6 to 8.9
 
 - lens: US5576891A/embodiment-10
 - source: US5576891A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.135 to 101.761
-- f_number: not given
+- f_number: 4.6 to 8.9
 - half_field_deg: 28.4 to 12
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements
-with spherical surfaces only. The focal length is 39.135 to 101.761 mm, with a half field of 28.4 to
-12 degrees. The table gives 3 positions.
+with spherical surfaces only. The focal length is 39.135 to 101.761 mm at f/4.6 to 8.9, with a half
+field of 28.4 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ with spherical surfaces only. The focal length is 39.135 to 101.761 mm, with a h
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 39.135 | not given | 28.4 | 16.41 | 7.677041 |
-| 2 | 63.125 | not given | not given | 7.82 | 32.041268 |
-| 3 | 101.761 | not given | 12 | 2.5 | 70.906209 |
+| 1 | 39.135 | 4.6 | 28.4 | 16.41 | 7.700808 |
+| 2 | 63.125 | not given | not given | 7.82 | 32.251038 |
+| 3 | 101.761 | 8.9 | 12 | 2.5 | 71.787249 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -56,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 33.098 | 3.37 | 1.48749 / 70.44 | element 4 |
 | 7 | -25.635 | 0.5 | air |  |
 | 8 | infinity | d8 | air | stop |
-| 9 | -59.982 | 3.27 | 1.837 / 35.34 | element 5 |
+| 9 | -59.982 | 3.27 | 1.834 / 37.34 | element 5 |
 | 10 | -18.865 | 1.6 | air |  |
 | 11 | -17.23 | 1.5 | 1.835 / 42.98 | element 6 |
 | 12 | -227.038 | 3.59 | air |  |
@@ -79,8 +79,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The glass of element 5 is printed as 1.83700 / 35.34. With the index 1.83400 all three focal
+  lengths come out to all digits. That is the glass 1.83400 / 37.34 of Embodiment 2, so the Abbe
+  number is taken from there.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 62.771), `f_3`
-  (calculated 100.598). The patent means something else, or the number was misread.

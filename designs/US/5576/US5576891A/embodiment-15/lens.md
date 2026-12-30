@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.097 to 101.568 mm, f/4.6
+# Zoom lens, 7 elements, 39.097 to 101.568 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-15
 - source: US5576891A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.097 to 101.568
-- f_number: 4.6
+- f_number: 4.6 to 9.2
 - half_field_deg: 28.4 to 12
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-one aspheric surface. The focal length is 39.097 to 101.568 mm at f/4.6, with a half field of 28.4
-to 12 degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 39.097 to 101.568 mm at f/4.6 to 9.2, with a half field of
+28.4 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ to 12 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
 | 1 | 39.097 | 4.6 | 28.4 | 16.62 | 7.329651 |
 | 2 | 63.043 | not given | not given | 7.9 | 32.210879 |
-| 3 | 101.568 | not given | 12 | 2.5 | 72.239259 |
+| 3 | 101.568 | 9.2 | 12 | 2.5 | 72.239259 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

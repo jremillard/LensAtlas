@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.164 to 101.891 mm
+# Zoom lens, 7 elements, 39.164 to 101.891 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-12
 - source: US5576891A
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.164 to 101.891
-- f_number: not given
-- half_field_deg: 14.15 to 6
+- f_number: 4.6 to 9.2
+- half_field_deg: 28.3 to 12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-one aspheric surface. The focal length is 39.164 to 101.891 mm, with a half field of 14.15 to 6
-degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 39.164 to 101.891 mm at f/4.6 to 9.2, with a half field of
+28.3 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 39.164 | not given | 14.15 | 16.37 | 7.370842 |
+| 1 | 39.164 | 4.6 | 28.3 | 16.37 | 7.370842 |
 | 2 | 63.161 | not given | not given | 7.81 | 31.969006 |
-| 3 | 101.891 | not given | 6 | 2.5 | 71.972873 |
+| 3 | 101.891 | 9.2 | 12 | 2.5 | 71.972873 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- With the printed aspheric terms of surface 5 the picture is blurred at the longest focal length.
+  It is sharp with the sign of A8 or of A10 changed. The printed values stay.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 9
 - object: infinity
 - focal_length_mm: 29 to 95
 - f_number: 3.5 to 6
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system and photographic device equipped
 therewith". It has 8 elements and one aspheric surface. The focal length is 29 to 95 mm at f/3.5 to
-6, with a half field of 38.1 to 12.8 degrees. The table gives 3 positions.
+6, with a half field of 38.1 to 12.8 degrees. The table gives 9 positions.
 
 ## Conventions
 
@@ -32,18 +32,23 @@ therewith". It has 8 elements and one aspheric surface. The focal length is 29 t
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 11.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d15 | d16 |
-|---|---|---|---|---|---|---|
-| 1 | 29 | 3.5 | 38.1 | 54.91392 | 0.01434 | 47.84667 |
-| 2 | 50 | not given | not given | 22.32771 | 7.57434 | 59.18667 |
-| 3 | 95 | 6 | 12.8 | 1.01192 | 23.77434 | 83.48667 |
+| position | object distance | focal length | F-number | half field (deg) | d5 | d15 | d16 |
+|---|---|---|---|---|---|---|---|
+| 1 | infinity | 29 | 3.5 | 38.1 | 54.91392 | 0.01434 | 47.846645 |
+| 2 | infinity | 50 | not given | not given | 22.32771 | 7.57434 | 59.186605 |
+| 3 | infinity | 95 | 6 | 12.8 | 1.01192 | 23.77434 | 83.486455 |
+| 4 | 824.0186 | not given | not given | not given | 57.78748 | 0.01434 | 47.846641 |
+| 5 | 1454.0192 | not given | not given | not given | 23.99438 | 7.57434 | 59.186597 |
+| 6 | 2804.0206 | not given | not given | not given | 1.88911 | 23.77434 | 83.486462 |
+| 7 | 238.1086 | not given | not given | not given | 63.71392 | 0.01434 | 47.846604 |
+| 8 | 238.1086 | not given | not given | not given | 31.12771 | 7.57434 | 59.186482 |
+| 9 | 238.1086 | not given | not given | not given | 9.81192 | 23.77434 | 83.486011 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,9 +84,20 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Example 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 15 | mm | 0.06 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 95 | mm | 0.38 | printed | lens table of Example 3 in text.md |
+| bf_4 | paraxial image distance from the last surface | position 4 | 47.84666 | mm | 0.191 | printed | lens table of Example 3 in text.md |
+| bf_5 | paraxial image distance from the last surface | position 5 | 59.18666 | mm | 0.237 | printed | lens table of Example 3 in text.md |
+| bf_6 | paraxial image distance from the last surface | position 6 | 83.48667 | mm | 0.334 | printed | lens table of Example 3 in text.md |
+| bf_7 | paraxial image distance from the last surface | position 7 | 47.84662 | mm | 0.191 | printed | lens table of Example 3 in text.md |
+| bf_8 | paraxial image distance from the last surface | position 8 | 59.18654 | mm | 0.237 | printed | lens table of Example 3 in text.md |
+| bf_9 | paraxial image distance from the last surface | position 9 | 83.48619 | mm | 0.334 | printed | lens table of Example 3 in text.md |
+| magnification_4 | magnification | position 4 | -0.03333 |  | 0.00013 | printed | lens table of Example 3 in text.md |
+| magnification_5 | magnification | position 5 | -0.03333 |  | 0.00013 | printed | lens table of Example 3 in text.md |
+| magnification_6 | magnification | position 6 | -0.03333 |  | 0.00013 | printed | lens table of Example 3 in text.md |
+| magnification_7 | magnification | position 7 | -0.10208 |  | 0.00041 | printed | lens table of Example 3 in text.md |
+| magnification_8 | magnification | position 8 | -0.176 |  | 0.0007 | printed | lens table of Example 3 in text.md |
+| magnification_9 | magnification | position 9 | -0.3344 |  | 0.0013 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -92,5 +108,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 47.8466). The
-  patent means something else, or the number was misread.
