@@ -12,7 +12,7 @@
 - focal_length_mm: 7.2 to 133.2
 - f_number: 1.54 to 1.85
 - half_field_deg: 37.4 to 2.35
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description

@@ -90,3 +90,7 @@ Materials are index / Abbe number.
   the focal lengths are 4.832, 8.855 and 13.001, as in the other embodiments, and the image stays in
   place. The change of the radius is likely, not proven.
 - F-number: the patent prints 4.8 without a position; it is used for all three.
+- Index: the patent says that the index is at the d line, but its glasses are known glasses that
+  have this index at the e line (546.1 nm), and none fits the d line. For example, 1.81263 / 25.46
+  is the glass with 1.80518 at the d line. So the line named in the patent is probably wrong. The
+  file keeps the d line, as the patent says.

@@ -113,3 +113,7 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Index: the patent says that the index is at the d line, but its glasses are known glasses that
+  have this index at the e line (546.1 nm), and none fits the d line. For example, 1.76168 / 27.5 is
+  the glass with 1.75520 at the d line. So the line named in the patent is probably wrong. The file
+  keeps the d line, as the patent says.

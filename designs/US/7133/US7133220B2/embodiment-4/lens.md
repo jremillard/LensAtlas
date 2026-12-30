@@ -26,7 +26,8 @@ surface. The focal length is 81.814 mm at f/4.46.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the column "ne" of the patent. The Abbe number is that
+  of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -42,16 +43,16 @@ surface. The focal length is 81.814 mm at f/4.46.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 29.118 | 10 | 1.81661 / 45.7 | element 1, asphere |
+| 1 | 29.118 | 10 | 1.82086 / 45.7 | element 1, asphere |
 | 2 | 271.007 | 0.1 | air |  |
-| 3 | 74.199 | 1.5 | 1.70285 / 32.61 | element 2 |
+| 3 | 74.199 | 1.5 | 1.70795 / 32.61 | element 2 |
 | 4 | 19.049 | 8.347 | air |  |
 | 5 | infinity | 9.502 | air | stop |
-| 6 | -36.761 | 1.5 | 1.593 / 35.5 | element 3 |
-| 7 | 54.704 | 6.927 | 1.816 / 46.6 | element 4 |
+| 6 | -36.761 | 1.5 | 1.59696 / 35.5 | element 3 |
+| 7 | 54.704 | 6.927 | 1.82016 / 46.6 | element 4 |
 | 8 | -33.591 | 0.1 | air |  |
-| 9 | 34.759 | 1.5 | 1.82666 / 34.84 | element 5 |
-| 10 | 31.56 | 81.0066 | air | to the image |
+| 9 | 34.759 | 1.5 | 1.83228 / 34.84 | element 5 |
+| 10 | 31.56 | 80.95949 | air | to the image |
 
 Materials are index / Abbe number.
 

@@ -12,7 +12,7 @@
 - focal_length_mm: see the table
 - f_number: see the table
 - half_field_deg: see the table
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -24,7 +24,8 @@ pattern, by Canon. The color error is so small that the three colors of one dot 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -89,3 +90,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. The glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.48915 / 70.2 is the glass with 1.48749
+  at the d line.

@@ -12,7 +12,7 @@
 - focal_length_mm: 1 to 12.6
 - f_number: 1.85 to 2
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -109,3 +110,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 12.6591). The
   patent means something else, or the number was misread.
+- Index: the patent does not say for which light it is. The glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.76859 / 26.5 is the glass with 1.76182
+  at the d line.

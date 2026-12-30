@@ -12,7 +12,7 @@
 - focal_length_mm: 10 to 100
 - f_number: 1.6
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ variable focal length". It has 21 elements with spherical surfaces only. The foc
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -105,3 +106,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop: the text says that it is between the zoom section and the fixed relay lens.
 - The patent also prints a second rear part, which changes the range to 20 to 200 mm at f/3.15.
+- Index: the patent does not say for which light it is. The glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.81265 / 25.4 is the glass with 1.80519
+  at the d line.

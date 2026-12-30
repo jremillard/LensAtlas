@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,8 @@ elements with spherical surfaces only. The focal length is 1 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -72,3 +73,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   and the sharpest picture.
+- Index: the patent says that its embodiments 6 to 13 are designed for the e line and that their
+  numbers are for that line. 1.81077 / 40.95 is the glass with 1.80610 at the d line.

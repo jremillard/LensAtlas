@@ -131,3 +131,7 @@ Materials are index / Abbe number.
   moves by 0.15 mm there, by 0.01 mm between the other two. Several changes of one digit would cure
   it (for example a radius of -128.18 instead of -128.38 at surface 18), so the table is kept as
   printed.
+- Index: the patent says that the index is at the d line, but its glasses are known glasses that
+  have this index at the e line (546.1 nm), and none fits the d line. For example, 1.69979 / 55.5 is
+  the glass with 1.69680 at the d line. So the line named in the patent is probably wrong. The file
+  keeps the d line, as the patent says.
