@@ -32,7 +32,8 @@ straight (telecentric). It has 6 elements in two groups.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: numerical aperture 0.03.
 - Field: image heights up to 5.5.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image. The printed distance is an
+  expected result.
 
 ## Prescription
 

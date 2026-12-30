@@ -33,7 +33,8 @@ a method of manufacturing". It has 5 elements with spherical surfaces only. The 
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image. The printed distance is an
+  expected result.
 
 | position | focal length | magnification | object distance | d6 | d10 |
 |---|---|---|---|---|---|

@@ -35,7 +35,8 @@ at f/10.5, with a half field of 12.9 degrees.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 46.11.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the calculated paraxial image. The printed distance is an
+  expected result.
 
 ## Prescription
 
