@@ -17,8 +17,9 @@
 
 ## Description
 
-A cheap wide-field eyepiece for microscopes and stereo microscopes. A molded plastic lens with one
-aspheric surface flattens the picture; glass lenses in front and behind protect it from scratches.
+A cheap wide-field eyepiece for microscopes and stereo microscopes, by Olympus. A molded plastic
+lens with one aspheric surface flattens the picture; glass lenses in front and behind protect it
+from scratches.
 
 ## Conventions
 

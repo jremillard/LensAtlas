@@ -15,9 +15,9 @@
 
 ## Description
 
-A lens that projects the picture of a 10.4 inch liquid crystal display onto a large screen. A big
-acrylic Fresnel lens stands right in front of the display and bends its light into a lens of normal
-size.
+A lens that projects the picture of a 10.4 inch liquid crystal display onto a large screen, by
+Samsung Aerospace. A big acrylic Fresnel lens stands right in front of the display and bends its
+light into a lens of normal size.
 
 ## Conventions
 
