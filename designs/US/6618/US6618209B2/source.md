@@ -27,7 +27,6 @@
 - [example-m-far](example-m-far/lens.md)
 - [example-m-near](example-m-near/lens.md)
 - [example-n-standard](example-n-standard/lens.md)
-- [example-n-wide](example-n-wide/lens.md)
 - [example-p-far](example-p-far/lens.md)
 - [example-p-near](example-p-near/lens.md)
 - [example-q-far](example-q-far/lens.md)

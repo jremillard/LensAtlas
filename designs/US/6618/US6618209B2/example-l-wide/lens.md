@@ -5,7 +5,7 @@
 - example: Example L, wide angle, in text.md
 - type: camera lens, folded
 - elements: 2
-- surfaces: sphere, even asphere, mirror, tilted and decentered
+- surfaces: sphere, even asphere, mirror
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
@@ -30,9 +30,6 @@ is different.
 - Thickness is the distance to the next surface along the z axis of the surface, measured to the
   foot of the next one. The axes do not turn around at a mirror, so after a mirror the light runs
   against z and thicknesses can have both signs. The material after a mirror is the one before it.
-- A coordinate break moves and turns the axes for everything after it: first by the decenters,
-  then about x, then about the new y, then about the new z ("tilts first": the reverse). A
-  positive tilt about x turns the z axis towards -y. Its thickness follows the new z axis.
 - The patent gives distances along the light and the tilt of each mirror. The axis is turned by
   twice the tilt at a mirror. The tilts and distances here were calculated from these numbers.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + A4 r⁴ + A6 r⁶ + A8 r⁸ + A10 r¹⁰ and so on,
@@ -68,9 +65,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 2 | -0.66587 | 1.401600E-06 | 5.484100E-09 | -7.204500E-11 | 4.859900E-13 |
 | 3 | -24.76 | 1.523300E-05 | 3.390700E-07 | -2.801200E-08 | 8.095700E-10 |
-
-| coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
-|---|---|---|---|---|---|---|
 
 ## Expected results
 
