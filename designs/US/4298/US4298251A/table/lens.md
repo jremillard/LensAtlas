@@ -104,6 +104,7 @@ Materials are index / Abbe number.
 - The same glass table as in US4230397A, but the spaces are those for a distant object.
 - The table also gives spaces for two macro ranges: S3 4.699, 5.08, 8.509 with S6 33.8328, 33.0708,
   23.2918 and S9 2.6162, 2.9972, 9.3472 beyond the wide-angle end; S3 19.812, 18.288, 8.509 with S6
-  10.541, 12.2936, 23.2918 and S9 10.795, 10.5664, 9.3472 beyond the telephoto end. The object
-  distances are not given, so they are not in the table of positions.
+  10.541, 12.2936, 23.2918 and S9 10.795, 10.5664, 9.3472 beyond the telephoto end. The text says
+  that the closest object at both ends is 6.8 inches away and is pictured 6.8 times smaller; it does
+  not say from where that counts. So these settings are not in the table of positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

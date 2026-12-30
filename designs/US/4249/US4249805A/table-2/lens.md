@@ -1,4 +1,4 @@
-# Studio camera lens, wide angle, 12 elements, 18.491 mm
+# Studio camera lens, wide angle, 12 elements, 18.491 mm, f/2.8
 
 - lens: US4249805A/table-2
 - source: US4249805A
@@ -10,6 +10,7 @@
 - configurations: 2
 - object: finite
 - focal_length_mm: 18.491
+- f_number: 2.8
 - half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: AI
@@ -32,7 +33,7 @@ is the beam splitter of the camera.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -91,4 +92,5 @@ Materials are index / Abbe number.
   the focal length is 0.728 as printed (0.686 before), the image lies on the last surface at both
   object distances, the distortion at the edge is -1.9 % (the text says less than 2 %), and the
   light comes together over the whole field.
+- The aperture f/2.8 is printed in the text, where it describes this lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.

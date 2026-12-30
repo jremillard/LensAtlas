@@ -107,4 +107,5 @@ Materials are index / Abbe number.
 - The patent prints for this example the same focal lengths and variable spaces as for example I.
   They may be a copy: the focal lengths are up to 0.8 % off and the image moves by 0.008.
 - All lengths are for a shortest focal length of 1.
+- The text places the diaphragm between surfaces 15 and 16, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,4 +1,4 @@
-# Zoom lens with 12.6 times range, long back focus, 2
+# Zoom lens with 12.6 times range, long back focus, 2, f/1.6
 
 - lens: US4281906A/embodiment-2
 - source: US4281906A
@@ -10,6 +10,7 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 9.347 to 118.182
+- f_number: 1.6
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -28,7 +29,7 @@ surfaces only. The focal length is 9.347 to 118.182 mm. The table gives 2 positi
 
 - Object at infinity.
 - Stop: surface 19.
-- F-number: not given in the text. No expected value depends on it. Use F/2.8 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -91,4 +92,9 @@ Materials are index / Abbe number.
 - The first variable space at 118 mm is printed as 38.6023. Used here: 44.1841. The three variable
   spaces have the sum 47.870 at the short end, and with this value they have it at the long end too;
   the focal length then fits (118.21, with the printed value 77.1).
+- The patent prints no F-number for the single embodiment. It says that the largest aperture of
+  these lenses "reaches 1.6", and that value is used here.
+- The printed back focal length 79.078 of embodiment 1 is 22 mm longer than the table gives. That
+  fits a color prism of about 65 mm of glass in front of the image, which is not in the tables. With
+  such a block the rays come together at F/1.6; without it the edge rays focus 1 mm short.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -94,4 +94,7 @@ Materials are index / Abbe number.
   with the minus sign all four focal lengths fit.
 - The surface numbers of the file are one higher behind the diaphragm, which has a row of its own
   here.
+- The printed image distances belong to a near object. The patent says that the lenses of tables I
+  to III are focused at a magnification of 1:50 there. That makes the image distance longer by about
+  f/50, which explains the difference: 43.8, 48.6, 53.1 and 58.8 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -101,4 +101,5 @@ Materials are index / Abbe number.
   example II. With it the focal lengths fit within 0.1 % and the light comes together; with 0.2243
   it does not.
 - All lengths are for a shortest focal length of 1.
+- The text places the diaphragm between surfaces 15 and 16, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.
