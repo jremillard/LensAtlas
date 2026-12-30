@@ -83,4 +83,3 @@ The number in the material column is the index at 248 nm. It is that of fused si
   printed, and the whole length is 500 mm as in the first example.
 - The lens works as a condenser for laser light, so sharpness on the axis was not a goal.
 - The table was read by an AI from the text of the patent and traced before it was taken.
-- The table was read by an AI from the text of the patent and traced before it was taken.

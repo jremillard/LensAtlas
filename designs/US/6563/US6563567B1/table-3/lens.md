@@ -83,4 +83,3 @@ The number in the material column is the index at 248 nm. It is that of fused si
 - The focal length and the printed length of 500 mm from the diaphragm to the image plane follow
   from the table at all four positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.
-- The table was read by an AI from the text of the patent and traced before it was taken.
