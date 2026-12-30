@@ -6,13 +6,13 @@
 - type: camera lens
 - elements: 12
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 85
 - f_number: 1.24
 - half_field_deg: 14.28
-- wavelength_um: 0.55
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,14 +25,14 @@ with a half field of 14.28 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.55 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.28 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,16 +59,16 @@ with a half field of 14.28 degrees.
 | 16 | 63.478 | 10.17 | 1.881 / 40.1 | element 9 |
 | 17 | -50.818 | 0.15 | air |  |
 | 18 | 247.394 | 4.15 | 1.854 / 40.4 | element 10 |
-| 19 | -137.022 | 0 | air | asphere |
+| 19 | -137.022 | 0.8 | air | asphere |
 | 20 | 257.38 | 2.03 | 1.71736 / 29.5 | element 11 |
 | 21 | 74.361 | 3.5 | 1.881 / 40.1 | element 12 |
-| 22 | 602.285 | 40.267307 | air | to the image |
+| 22 | 602.285 | 39.694655 | air | to the image |
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 3 | 0 | -4.02307E-07 | -6.39223E-11 | -4.11373E-14 | -1.41683E-17 | 1.44962E-20 | 2.79592E-24 |
-| 4 | 0 | -4.02307E-07 | -6.39223E-11 | -4.11373E-14 | -1.41683E-17 | 1.44962E-20 | 2.79592E-24 |
-| 19 | 7.88575 | 3.04672E-07 | 3.32275E-10 | -1.04662E-12 | 1.27587E-15 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 3 | 0 | -4.02307E-07 | -6.39223E-11 | -4.11373E-14 | -1.41683E-17 | 1.44962E-20 | 2.79592E-24 | -2.72812E-27 |
+| 4 | 0 | -4.02307E-07 | -6.39223E-11 | -4.11373E-14 | -1.41683E-17 | 1.44962E-20 | 2.79592E-24 | -2.72812E-27 |
+| 19 | 7.88575 | 3.04672E-07 | 3.32275E-10 | -1.04662E-12 | 1.27587E-15 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -86,7 +86,5 @@ with a half field of 14.28 degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 40.2673). The
-  patent means something else, or the number was misread.
 - The space after surface 19 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.

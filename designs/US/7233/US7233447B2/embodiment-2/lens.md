@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text says that the stop is between the third and the fourth lens group. The table does not give
+  its place.

@@ -6,13 +6,13 @@
 - type: camera lens
 - elements: 17
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 34.31
 - f_number: 1.45
 - half_field_deg: 32.24
-- wavelength_um: 0.55
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,14 +25,14 @@ with a half field of 32.24 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.55 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 20 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.24 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

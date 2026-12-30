@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 5.943 mm, f/2.78
+# Zoom lens, 10 elements, 5.943 to 16.81 mm, f/2.78 to 4.97
 
 - lens: US7164543B2/example-3
 - source: US7164543B2
@@ -7,18 +7,19 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.943
-- f_number: 2.78
-- half_field_deg: 33.99
+- focal_length_mm: 5.943 to 16.81
+- f_number: 2.78 to 4.97
+- half_field_deg: 33.99 to 12.21
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 10 elements and 2
-aspheric surfaces. The focal length is 5.943 mm at f/2.78, with a half field of 33.99 degrees.
+aspheric surfaces. The focal length is 5.943 to 16.81 mm at f/2.78 to 4.97, with a half field of
+33.99 to 12.21 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +35,16 @@ aspheric surfaces. The focal length is 5.943 mm at f/2.78, with a half field of 
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 33.9905 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d7 | d14 | d18 | d26 |
+|---|---|---|---|---|---|---|---|
+| 1 | 5.9431 | 2.77541 | 33.99051 | 13.43483 | 1.20001 | 3.56874 | 0.621597 |
+| 2 | 9.99999 | 3.6456 | 20.39463 | 6.14406 | 7.56362 | 4.49591 | 0.621537 |
+| 3 | 16.81 | 4.9709 | 12.21416 | 1.19996 | 1.20001 | 15.80361 | 0.621154 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,18 +56,18 @@ aspheric surfaces. The focal length is 5.943 mm at f/2.78, with a half field of 
 | 4 | infinity | 0.3 | air |  |
 | 5 | -28.6229 | 0.8 | 1.883 / 40.77 | element 2 |
 | 6 | 17.6839 | 1.6 | 1.79491 / 25.63 | element 3 |
-| 7 | -22.1275 | 13.38889 | air | asphere |
+| 7 | -22.1275 | d7 | air | asphere |
 | 8 | infinity | 0 | air | stop |
 | 9 | 6.3864 | 2 | 1.58913 / 61.24 | element 4, asphere |
 | 10 | 315.2868 | 0.6 | air |  |
 | 11 | 12.6168 | 1.17 | 1.84666 / 23.78 | element 5 |
 | 12 | 5.7705 | 0.8 | air |  |
 | 13 | 38.2216 | 1.3 | 1.6968 / 55.52 | element 6 |
-| 14 | -24.8002 | 1.20001 | air |  |
+| 14 | -24.8002 | d14 | air |  |
 | 15 | 11.05 | 1.3 | 1.497 / 81.61 | element 7 |
 | 16 | 25.1658 | 0.2 | air |  |
 | 17 | 10.0164 | 2.5 | 1.84666 / 23.78 | element 8 |
-| 18 | 6.9123 | 3.61468 | air |  |
+| 18 | 6.9123 | d18 | air |  |
 | 19 | 11.0455 | 0.8 | 1.883 / 40.77 | element 9 |
 | 20 | 7.3828 | 2 | air |  |
 | 21 | 16.0651 | 1.7 | 1.6968 / 55.52 | element 10 |
@@ -66,7 +75,7 @@ aspheric surfaces. The focal length is 5.943 mm at f/2.78, with a half field of 
 | 23 | infinity | 1.66 | 1.54437 / 70.51 |  |
 | 24 | infinity | 0.5 | air |  |
 | 25 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 26 | infinity | 0.597186 | air | to the image |
+| 26 | infinity | d26 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,8 +88,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.9431 | mm | 0.0238 | printed | lens table of Example 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.6217 | mm | 0.006 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 5.9431 | mm | 0.0238 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.6217 | mm | 0.006 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 9.99999 | mm | 0.04 | printed | lens table of Example 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.6217 | mm | 0.006 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 16.81 | mm | 0.0672 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.6217 | mm | 0.006 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -91,7 +104,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.597186). The
-  patent means something else, or the number was misread.
-- The space after surface 7, 14, 18 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
