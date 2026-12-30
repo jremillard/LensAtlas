@@ -1,0 +1,71 @@
+# Laser scanning lens, 3 elements, 100 to 70 mm
+
+- lens: US4917483A/table-2
+- source: US4917483A
+- example: Table 2, in text.md
+- type: laser scanning lens
+- elements: 3
+- surfaces: sphere
+- materials: constant index
+- configurations: 2
+- object: infinity
+- focal_length_mm: 100 to 70
+- f_number: not given
+- half_field_deg: 29
+- wavelength_um: 0.78
+- reading: program
+
+## Description
+
+A laser scanning lens by Minolta Camera Kabushiki Kaisha from the patent "F.theta lens system with
+variable focal length". It has 3 elements with spherical surfaces only. The focal length is 100 to
+70 mm, with a half field of 29 degrees. The table gives 2 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Materials are the refractive index at 0.78 um.
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table for every position.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d2 | d6 |
+|---|---|---|---|---|---|
+| 1 | 100 | not given | 29 | 1.67 | 124.132984 |
+| 2 | 70 | not given | not given | 4.13 | 93.788054 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -14.794 | 1.67 | 1.7 | element 1 |
+| 2 | -137.81 | d2 | air |  |
+| 3 | -84.203 | 4 | 1.63 | element 2 |
+| 4 | -17.331 | 0.33 | air |  |
+| 5 | 150.575 | 3 | 1.61 | element 3 |
+| 6 | -73.935 | d6 | air | to the image |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Table 2 in text.md |
+| f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | lens table of Table 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

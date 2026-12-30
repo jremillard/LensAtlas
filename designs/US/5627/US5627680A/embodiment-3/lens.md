@@ -1,0 +1,65 @@
+# Eyepiece, 4 elements, 14.5 mm
+
+- lens: US5627680A/embodiment-3
+- source: US5627680A
+- example: Embodiment 3, in text.md
+- type: eyepiece
+- elements: 4
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 14.5
+- f_number: not given
+- half_field_deg: 29.6
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+An eyepiece by Nikon Corporation from the patent "Eyepiece including an aspherical lens surface". It
+has 4 elements with spherical surfaces only. The focal length is 14.5 mm, with a half field of 29.6
+degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Half field: 29.6 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 169.5 | 4.5 | 1.589 / 61.1 | element 1 |
+| 2 | -19.1 | 0.2 | air |  |
+| 3 | -100 | 3 | 1.713 / 53.9 | element 2 |
+| 4 | -23 | 0.2 | air |  |
+| 5 | 20.7 | 7 | 1.62 / 60.1 | element 3 |
+| 6 | -20 | 2 | 1.805 / 25.3 | element 4 |
+| 7 | 40 | 6.907936 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 14.5 | mm | 0.058 | printed | lens table of Embodiment 3 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it. No other printed number was compared by the program.
