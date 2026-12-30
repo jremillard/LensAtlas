@@ -81,8 +81,8 @@ There are **36,264 lenses** from 8,252 sources.
 | gradient index | 731 |
 | mirrors | 1,611 |
 | tilted or decentered parts | 1,014 |
-| several zoom or focus positions | 14,184 |
-| object at a finite distance | 5,810 |
+| several zoom or focus positions | 14,185 |
+| object at a finite distance | 5,814 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 

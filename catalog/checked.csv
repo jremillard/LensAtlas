@@ -36041,3 +36041,65 @@ US/6825/US6825870B2/embodiment-3,corrected,expected values,height from the print
 US/6831/US6831763B2/inner-beams,ok,,numbers compared with the text; second trace
 US/6831/US6831763B2/outer-beams,corrected,y8 term of surface 4,"lost minus sign, proven by focus and height"
 US/6882/US6882453B2/example-1,ok,,"numbers compared with the text; example 2 tried again: several misprints, stays out"
+US/4523/US4523813A/embodiment-4,corrected,thickness of surfaces 10 and 15,"d10 is 3.38 in the claims (description 3.83); with it the thickness behind surface 15 is 5.5, printed focal length of the rear group follows exactly"
+US/4439/US4439017A/embodiment-1,unclear,half field,"one more misprint in surfaces 16 to 19 (printed focal length 59.97, calculated 61.11, spherical aberration four times that of the other examples); not unique, note added; needs the page image"
+US/4472/US4472034A/embodiment-3,corrected,wavelength,"indices are for 780 nm, as in embodiment-1"
+US/4874/US4874231A/embodiment-2,corrected,wavelength,"indices are for the e line, as in the other examples"
+US/5247/US5247394A/table-3,corrected,"wavelength, object",focal length and indices are for the e line; object is at the finite distances of the table
+US/4709/US4709997A/embodiment-2,corrected,object,"object is at the finite distances of the table; third group 0.35 % off the printed focal length, not one clear misprint, see the note"
+US/5216/US5216547A/embodiment-4,corrected,half field,half field from the examples with the same focal lengths
+US/4591/US4591235A/embodiment-6,corrected,half field,"half field told in the text, as in embodiment-1"
+US/5126/US5126884A/embodiment-3,corrected,stop,"stop between surfaces 12 and 13, told in the text"
+US/5442/US5442485A/embodiment-4,corrected,half field,"2 omega at the long end is 18.72, the text lost a digit"
+US/5416/US5416639A/embodiment-5,corrected,half field,2 omega at the short end is 89.7 (text 49.7): image height 21.6 mm as at the long end
+US/4448/US4448495A/embodiment-1,corrected,near position,"near setting added as position 3, as in embodiment-2"
+US/4812/US4812027A/embodiment-2,corrected,near position,"near setting added as position 2, as in embodiments 1 and 3"
+US/4380/US4380376A/example-3,corrected,half field,"half field told in the text, as in example-1"
+US/4730/US4730907A/embodiment-2,corrected,note,note: rounded indices explain 0.4 to 0.6 % of the focal length
+US/4291/US4291951A/embodiment-3,ok,,
+US/4348/US4348082A/example-2,ok,,
+US/4372/US4372654A/embodiment-3,ok,,
+US/4407/US4407568A/example-4,ok,,
+US/4444/US4444473A/embodiment-4,ok,,
+US/4452/US4452512A/embodiment-2,ok,,
+US/4465/US4465343A/embodiment-4,ok,,
+US/4469/US4469412A/example-3,ok,,
+US/4490/US4490017A/example-2,ok,,
+US/4504/US4504124A/embodiment-1,ok,,
+US/4527/US4527868A/embodiment-3-table-3,ok,,
+US/4566/US4566764A/example-3,ok,,
+US/4576/US4576443A/example-6,ok,,
+US/4576/US4576445A/example-6,ok,,
+US/4607/US4607918A/embodiment-3,ok,,
+US/4629/US4629292A/embodiment-5,ok,,
+US/4653/US4653873A/embodiment-4,ok,,
+US/4684/US4684223A/example-6,ok,,
+US/4693/US4693566A/embodiment-2,ok,,
+US/4743/US4743101A/example-3,ok,,
+US/4772/US4772106A/embodiment-3,ok,,
+US/4787/US4787718A/embodiment-3,ok,,
+US/4792/US4792216A/embodiment-1,ok,,
+US/4812/US4812024A/example-2,ok,,
+US/4836/US4836665A/embodiment-2,ok,,
+US/4854/US4854681A/example-3,ok,,
+US/4854/US4854684A/example-1,ok,,
+US/4865/US4865434A/example-2,ok,,
+US/4969/US4969721A/embodiment-11,ok,,
+US/5050/US5050972A/example-7,ok,,
+US/5059/US5059007A/example-2,ok,,
+US/5111/US5111338A/example-6,ok,,
+US/5153/US5153779A/embodiment-2,ok,,
+US/5218/US5218475A/attachment-with-master-lens,ok,,
+US/5257/US5257134A/example-3,ok,,
+US/5267/US5267084A/example-4,ok,,
+US/5270/US5270863A/embodiment-7,ok,,
+US/5272/US5272565A/example-4,ok,,
+US/5272/US5272566A/example-1,ok,,
+US/5325/US5325235A/example-5,ok,,
+US/5329/US5329402A/embodiment-6,ok,,
+US/5331/US5331462A/example-2,ok,,
+US/5339/US5339195A/example-3,ok,,
+US/5418/US5418647A/example-6,ok,,
+US/5479/US5479295A/embodiment-2,ok,,
+US/5493/US5493447A/embodiment-6,ok,,
+US/5517/US5517361A/table-1,ok,,
