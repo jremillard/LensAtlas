@@ -44,7 +44,7 @@ of curvature and c = 1/R.
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
 | Spheres and planes, nothing else | 10,353 | 27% | 2,986 | 1894 to 2026 |
-| Conic constant, on any surface | 18,034 | 48% | 4,476 | 1974 to 2026 |
+| Conic constant, on any surface | 18,035 | 48% | 4,476 | 1974 to 2026 |
 | Even powers of r | 25,361 | 67% | 5,879 | 1975 to 2026 |
 | Odd powers of r | 1,702 | 4% | 466 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
@@ -196,7 +196,7 @@ Round aspheres that packages handle wrong more often than others:
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,682 | [US11635588B2 table-26](designs/US/11635/US11635588B2/table-26/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,630 | [US7345830B2 example-2](designs/US/7345/US7345830B2/example-2/lens.md) |
 | A conic constant above 50 or below -50 | 5,967 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 8,353 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 8,352 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|

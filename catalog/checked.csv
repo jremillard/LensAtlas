@@ -36103,3 +36103,55 @@ US/5418/US5418647A/example-6,ok,,
 US/5479/US5479295A/embodiment-2,ok,,
 US/5493/US5493447A/embodiment-6,ok,,
 US/5517/US5517361A/table-1,ok,,
+US/5543/US5543969A/embodiment-5,ok,,all numbers compared with the text; traced again over the field
+US/5557/US5557472A/embodiment-5,ok,,all numbers compared with the text; traced again over the field
+US/5561/US5561560A/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/5579/US5579171A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5592/US5592334A/example-3,ok,,all numbers compared with the text; traced again over the field
+US/5604/US5604637A/example-2,ok,,all numbers compared with the text; traced again over the field
+US/5630/US5630181A/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/5644/US5644433A/example-2,ok,,"numbers agree; indices are rounded to three decimals, which explains the small differences"
+US/5661/US5661606A/embodiment-2,corrected,K of surface 3,printed k is 1 + K by the formula of the text; K = -1
+US/5668/US5668668A/embodiment-14,ok,,all numbers compared with the text; traced again over the field
+US/5678/US5678071A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5737/US5737127A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5745/US5745300A/example-7,ok,,all numbers compared with the text; traced again over the field
+US/5745/US5745303A/table-2,corrected,"image, note",curved image surface of the text (radius 100) was not mentioned; it explains the unsharp edge. The same in table-iii
+US/5760/US5760958A/embodiment-1,corrected,note,k = 0 with 1 - k(h/r)^2 is left at K = 0; reason given
+US/5764/US5764421A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5781/US5781340A/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/5790/US5790316A/example-2,ok,,all numbers compared with the text; traced again over the field
+US/5790/US5790324A/embodiment-1,corrected,field,"viewing angle 84 degrees is printed for this embodiment, not 82"
+US/5808/US5808810A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5835/US5835286A/embodiment-6,ok,,all numbers compared with the text; traced again over the field
+US/5838/US5838499A/table-1,ok,,all numbers compared with the text; traced again over the field
+US/5844/US5844725A/example-1,ok,,all numbers compared with the text; traced again over the field
+US/5872/US5872660A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5880/US5880892A/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/5900/US5900994A/table-4,ok,,all numbers compared with the text; traced again over the field
+US/5930/US5930056A/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/5949/US5949589A/table-2,ok,,all numbers compared with the text; traced again over the field
+US/5949/US5949589A/table-3,ok,,all numbers compared with the text; traced again over the field
+US/5966/US5966251A/example-2,ok,,"numbers agree; f 6.945 for 7.0 printed: many single digits would fit, none can be proven"
+US/5973/US5973836A/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/6084/US6084720A/embodiment-2,corrected,field,2w (52.0 to 18.5 degrees) is printed; magnifications agree
+US/6226/US6226122B1/example-2,ok,,all numbers compared with the text; traced again over the field
+US/6229/US6229962B1/embodiment-6,ok,,all numbers compared with the text; traced again over the field
+US/6278/US6278544B1/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6278/US6278559B1/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/6282/US6282032B1/embodiment-8,corrected,A4 of surface 24,"printed power 10^-4 is 10^-5, proven by the focus on the axis at both ends"
+US/6317/US6317271B1/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/6388/US6388818B1/example-4,ok,,all numbers compared with the text; traced again over the field
+US/6421/US6421186B2/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6493/US6493157B1/embodiment-1,ok,,"numbers agree; f 3.451 for 3.47 printed, no single digit explains it"
+US/6519/US6519097B2/embodiment-4,ok,,all numbers compared with the text; traced again over the field
+US/6522/US6522476B2/table-1,ok,,all numbers compared with the text; traced again over the field
+US/6542/US6542310B2/embodiment-2,ok,,all numbers compared with the text; traced again over the field
+US/6545/US6545824B2/example-3,ok,,all numbers compared with the text; traced again over the field
+US/6674/US6674581B2/prior-art-example-2,ok,,all numbers compared with the text; traced again over the field
+US/6747/US6747817B2/example-2,ok,,all numbers compared with the text; traced again over the field
+US/6762/US6762887B2/embodiment-3,ok,,all numbers compared with the text; traced again over the field
+US/6781/US6781769B2/embodiment-1,ok,,all numbers compared with the text; traced again over the field
+US/6809/US6809878B2/table-2,corrected,"R2, field, image distance","R2 -31.975 is -34.975 (group focal length, focus at all positions and sister embodiment); 2w is printed in Table 1; printed image distance added"
+US/6833/US6833963B2/embodiment-3,ok,,numbers agree; f 0.2 to 0.5 % small: search over single digits gives no one that fits all; needs page image
+US/6995/US6995924B2/embodiment-1,ok,,all numbers compared with the text; traced again over the field
