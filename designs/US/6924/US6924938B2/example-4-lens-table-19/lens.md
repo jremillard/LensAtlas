@@ -102,3 +102,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text gives the ranges of example 3 for the focal length, F-number and field of this lens. They
+  do not belong to it, so they are left out.
+- The last air space d21 cannot be right as printed at the wide end: with it the image moves by some
+  millimetres against the filter while zooming. The sum of d14 or d13, d19, d21 and the distance to
+  the image is the same at all positions, so only the split between d21 and the last distance is
+  wrong. The focal lengths do not depend on it.

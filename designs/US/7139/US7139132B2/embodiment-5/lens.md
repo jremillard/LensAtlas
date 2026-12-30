@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 5.93 to 11.35 mm
+# Zoom lens, 5 elements, 5.93 to 11.35 mm, f/2.88 to 4.07
 
 - lens: US7139132B2/embodiment-5
 - source: US7139132B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.93 to 11.35
-- f_number: not given
+- f_number: 2.88 to 4.07
 - half_field_deg: 29.5 to 16.45
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
-having the same". It has 5 elements and 3 aspheric surfaces. The focal length is 5.93 to 11.35 mm,
-with a half field of 29.5 to 16.45 degrees. The table gives 3 positions.
+having the same". It has 5 elements and 3 aspheric surfaces. The focal length is 5.93 to 11.35 mm at
+f/2.88 to 4.07, with a half field of 29.5 to 16.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ with a half field of 29.5 to 16.45 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d13 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.93 | not given | 29.5 | 10.05 | 2.25 | 5.32 | 0.425144 |
+| 1 | 5.93 | 2.88 | 29.5 | 10.05 | 2.25 | 5.32 | 0.425144 |
 | 2 | 8.42 | not given | not given | 5.26 | 4.18 | 5.69 | 0.435489 |
-| 3 | 11.35 | not given | 16.45 | 1.87 | 4.62 | 7.55 | 0.443852 |
+| 3 | 11.35 | 4.07 | 16.45 | 1.87 | 4.62 | 7.55 | 0.443852 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

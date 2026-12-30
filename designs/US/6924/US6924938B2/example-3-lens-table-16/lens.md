@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 7.4 to 71.774 mm
+# Zoom lens, 12 elements, 7.4 to 71.774 mm, f/3.2 to 4.4
 
 - lens: US6924938B2/example-3-lens-table-16
 - source: US6924938B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.4 to 71.774
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.2 to 4.4
+- half_field_deg: 33.511 to 3.707
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 12 elements and 5 aspheric surfaces. The focal length is 7.4 to 71.774 mm. The
-table gives 3 positions.
+terminal". It has 12 elements and 5 aspheric surfaces. The focal length is 7.4 to 71.774 mm at f/3.2
+to 4.4, with a half field of 33.511 to 3.707 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d19 | d21 | d25 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 7.4 | not given | not given | 0.804 | 22.644 | 13.349 | 2.851 | 2.407 | 4.649391 |
+| 1 | 7.4 | 3.2 | 33.511 | 0.804 | 22.644 | 13.349 | 2.851 | 2.407 | 4.649391 |
 | 2 | 23.9 | not given | not given | 14.741 | 8.687 | 7.688 | 6.276 | 2.998 | 6.31182 |
-| 3 | 71.774 | not given | not given | 22.227 | 1.221 | 1 | 19.327 | 1.7 | 1.2405 |
+| 3 | 71.774 | 4.4 | 3.707 | 22.227 | 1.221 | 1 | 19.327 | 1.7 | 1.2405 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,3 +102,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The last air space d21 cannot be right as printed: with it the image moves by some millimetres
+  against the filter while zooming. The sum of d14 or d13, d19, d21 and the distance to the image is
+  the same at all positions, so only the split between d21 and the last distance is wrong. The focal
+  lengths do not depend on it.

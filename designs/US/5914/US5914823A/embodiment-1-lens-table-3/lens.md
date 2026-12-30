@@ -12,7 +12,7 @@
 - focal_length_mm: 25.76
 - f_number: 2.5
 - half_field_deg: 17.24
-- wavelength_um: 0.48613
+- wavelength_um: 0.365
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ elements with spherical surfaces only. The focal length is 25.76 mm at f/2.5, wi
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.48613 um.
+- Materials are the refractive index at 0.365 um (i line).
 
 ## System
 
 - Object at infinity.
-- Stop: 13.2004 behind surface 2, the middle of the space.
+- Stop: 24.999 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.24 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -56,11 +56,19 @@ elements with spherical surfaces only. The focal length is 25.76 mm at f/2.5, wi
 | 15 | infinity | 2.55 | 1.47454 |  |
 | 16 | infinity | 11.589918 | air | to the image |
 
+Materials are index / Abbe number.
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 25.76 | mm | 0.103 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_g1 | focal length, first group, surfaces 1 to 4 |  | 66.051 | mm | 0.528 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_g2 | focal length, second group, surfaces 5 to 10 |  | 20.125 | mm | 0.161 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_g3 | focal length, third group, surfaces 11 to 14 |  | -20.608 | mm | 0.165 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_e3 | focal length, element 3, surfaces 5 to 6 |  | 16.496 | mm | 0.132 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_e4 | focal length, element 4, surfaces 7 to 8 |  | -11.5 | mm | 0.092 | printed | lens table of Embodiment 1 lens table 3 in text.md |
+| f_e5 | focal length, element 5, surfaces 9 to 10 |  | 14.273 | mm | 0.114 | printed | lens table of Embodiment 1 lens table 3 in text.md |
 
 ## Printed but not compared
 
@@ -70,3 +78,7 @@ elements with spherical surfaces only. The focal length is 25.76 mm at f/2.5, wi
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the text puts it 1.4018 mm in front of surface 3.
+- The table does not name the wavelength of its indexes. They are those of calcium fluoride and
+  fused silica at the i line (365 nm), where the patent also shows the spherical aberration and
+  distortion.

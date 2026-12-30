@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5.081 to 15.307 mm
+# Zoom lens, 11 elements, 5.081 to 15.307 mm, f/2.87 to 3.53
 
 - lens: US6924938B2/example-1-lens-table-2
 - source: US6924938B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.081 to 15.307
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.87 to 3.53
+- half_field_deg: 42.5 to 16.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.081 to 15.307 mm. The
-table gives 3 positions.
+terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.081 to 15.307 mm at
+f/2.87 to 3.53, with a half field of 42.5 to 16.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 11.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d19 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.081 | not given | not given | 1 | 18.345 | 1 | 1.056302 |
+| 1 | 5.081 | 2.87 | 42.5 | 1 | 18.345 | 1 | 1.056302 |
 | 2 | 8.307 | not given | not given | 6.481 | 8.179 | 3.074 | 1.077445 |
-| 3 | 15.307 | not given | not given | 15.868 | 0.847 | 5.883 | 1.111235 |
+| 3 | 15.307 | 3.53 | 16.9 | 15.868 | 0.847 | 5.883 | 1.111235 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +96,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The lens is not sharp as printed: the rays from a far point spread by 0.05 mm on the axis at the
+  wide end and by up to 0.4 mm at the edge at the long end, ten times more than in the other
+  examples. The focal lengths and image distances are right, so a number of an asphere must be
+  wrong. US 7,031,074 prints the same table. No single change makes it sharp.

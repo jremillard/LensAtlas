@@ -1,14 +1,14 @@
-# Zoom lens, 14 elements, 106 to 214 mm
+# Zoom projection lens, 14 elements, 106 to 214 mm
 
 - lens: US5764419A/embodiment-1
 - source: US5764419A
 - example: Embodiment 1, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 106 to 214
 - f_number: not given
 - half_field_deg: not given
@@ -17,8 +17,9 @@
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Telecentric zoom lens". It has 14 elements with
-spherical surfaces only. The focal length is 106 to 214 mm. The table gives 2 positions.
+A zoom projection lens by Nikon Corporation from the patent "Telecentric zoom lens". It has 14
+elements with spherical surfaces only. The focal length is 106 to 214 mm. The table gives 2
+positions.
 
 ## Conventions
 
@@ -28,16 +29,16 @@ spherical surfaces only. The focal length is 106 to 214 mm. The table gives 2 po
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 10000 from surface 1.
+- Stop: surface 13.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d27 |
-|---|---|---|---|---|---|---|---|
-| 1 | 106 | not given | not given | 3.43 | 40.92 | 3.3 | 22.747383 |
-| 2 | 214 | not given | not given | 42.94 | 2.78 | 1.93 | 19.352407 |
+| position | object distance | focal length | d5 | d10 | d12 |
+|---|---|---|---|---|---|
+| 1 | 10000 | 106 | 3.43 | 40.92 | 3.3 |
+| 2 | 10000 | 214 | 42.94 | 2.78 | 1.93 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,7 +72,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | 554.833 | 20.9 | air |  |
 | 25 | infinity | 110 | 1.5168 / 64.11 |  |
 | 26 | infinity | 185 | 1.5152 / 35.29 |  |
-| 27 | infinity | d27 | air | to the image |
+| 27 | infinity | 23.816 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,8 +80,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 106 | mm | 0.424 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 106 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 214 | mm | 0.856 | printed | lens table of Embodiment 1 in text.md |
+| image_1 | distance from the last surface to the image | position 1 | 23.816 | mm | 0.095 | printed | lens table of Embodiment 1 in text.md |
+| image_2 | distance from the last surface to the image | position 2 | 23.816 | mm | 0.095 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +94,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent puts it at the front focus of the fourth and fifth lens groups together. From the
+  table this is 0.04 mm in front of surface 13.
+- The table is for a screen 10 m away: with it the image lies at the printed 23.816 mm at both ends.
+- The light runs from the screen to the picture tube in this table, against the direction in the
+  projector.
+- The Abbe number of element 8 is printed as "33.&3". Taken as 33.83; embodiment 2 prints 33.85 for
+  the same index.

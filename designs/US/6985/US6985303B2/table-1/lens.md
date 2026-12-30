@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 4.43 to 60.25 mm, f/1.63
+# Zoom lens, 18 elements, 4.43 to 60.25 mm, f/1.63 to 2.43
 
 - lens: US6985303B2/table-1
 - source: US6985303B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.43 to 60.25
-- f_number: 1.63
-- half_field_deg: 35.8
+- f_number: 1.63 to 2.43
+- half_field_deg: 35.8 to 2.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Rear focus zoom lens". It has 18 elements with
-spherical surfaces only. The focal length is 4.43 to 60.25 mm at f/1.63, with a half field of 35.8
-degrees. The table gives 3 positions.
+spherical surfaces only. The focal length is 4.43 to 60.25 mm at f/1.63 to 2.43, with a half field
+of 35.8 to 2.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d19 | d35 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.43 | 1.63 | 35.8 | 1 | 50.4 | 2.57 | 8.25837 |
-| 2 | 17.72 | 1.63 | not given | 21.57 | 22.56 | 9.84 | 8.268908 |
-| 3 | 60.25 | 1.63 | not given | 30.15 | 3.23 | 20.59 | 8.277722 |
+| 2 | 17.72 | 1.96 | 9.1 | 21.57 | 22.56 | 9.84 | 8.268908 |
+| 3 | 60.25 | 2.43 | 2.5 | 30.15 | 3.23 | 20.59 | 8.277722 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

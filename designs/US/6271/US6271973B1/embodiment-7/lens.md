@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length lens system". It has 8
-elements and one aspheric surface. The focal length is 39.9 to 152 mm at f/5 to 12, with a half
-field of 27.47 to 7.87 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 39.9 to 152 mm at f/5 to 12, with a half field
+of 27.47 to 7.87 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -57,19 +57,21 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | 6.6332 | 3.5 | 1.74077 / 27.76 | element 4 |
 | 6 | -31.9168 | 1 | air |  |
 | 7 | infinity | 1.75 | air | stop |
-| 8 | 75.5596 | 3.7 | 1.5145 / 63.05 | element 5 |
+| 8 | 75.5596 | 3.7 | 1.5145 / 63.05 | element 5, asphere |
 | 9 | -7.2147 | 0.8 | 1.69895 / 30.05 | element 6 |
 | 10 | -10.6354 | d10 | air |  |
-| 11 | -216.2687 | 2.9 | 1.68893 / 31.16 | element 7 |
+| 11 | -216.2687 | 2.9 | 1.68893 / 31.16 | element 7, asphere |
 | 12 | -33.118 | 4.45 | air | asphere |
 | 13 | -11.9712 | 1 | 1.755 / 52.32 | element 8 |
 | 14 | 1000 | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 12 | 9.1298 | -3.3257E-05 | 5.7195E-07 | -2.8183E-09 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | 8.1298 | -3.3257E-05 | 5.7195E-07 | -2.8183E-09 | 5.8819E-10 |
+| 11 | 0 | 3.0266E-05 | -2.8135E-07 | 7.8161E-09 | -1.2159E-10 |
+| 12 | 0 | -1.2413E-05 | -4.7288E-07 | 9.4495E-09 | -1.3066E-10 |
 
 ## Expected results
 
@@ -93,3 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The kappa of the patent is 1 + K. The table above has K.
+- A8 of surface 12 is printed as -9.4495E-09. Taken as +9.4495E-09, as in table 10, which prints the
+  same lens once more: only then do the rays come together at the long end (blur 0.006 mm instead of
+  0.21 mm).

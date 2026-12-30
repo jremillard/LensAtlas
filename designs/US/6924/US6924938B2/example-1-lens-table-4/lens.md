@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 5.9 to 23.601 mm
+# Zoom lens, 11 elements, 5.9 to 23.601 mm, f/2.79 to 3.41
 
 - lens: US6924938B2/example-1-lens-table-4
 - source: US6924938B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.9 to 23.601
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.79 to 3.41
+- half_field_deg: 38.2 to 11.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.9 to 23.601 mm. The
-table gives 3 positions.
+terminal". It has 11 elements and 3 aspheric surfaces. The focal length is 5.9 to 23.601 mm at
+f/2.79 to 3.41, with a half field of 38.2 to 11.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 11.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d19 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.9 | not given | not given | 1 | 15.853 | 1.835 | 0.998046 |
+| 1 | 5.9 | 2.79 | 38.2 | 1 | 15.853 | 1.835 | 0.998046 |
 | 2 | 12.301 | not given | not given | 1.87 | 2.751 | 7.225 | 0.998062 |
-| 3 | 23.601 | not given | not given | 19.269 | 1.002 | 6.494 | 0.997482 |
+| 3 | 23.601 | 3.41 | 11.1 | 19.269 | 1.002 | 6.494 | 0.997482 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 5 | 2.46107 | -7.2424E-07 | -9.0307E-09 | 4.96805E-11 | -9.91944E-14 |
 | 12 | 0.97492 | -2.21645E-04 | 4.93689E-07 | -3.04146E-07 | 1.17057E-08 |
-| 18 | -1.91564 | 4.52271E-05 | 0 | 0 | 0 |
+| 18 | -1.91564 | 4.52271E-05 | 2.48651E-06 | 4.43265E-08 | -2.17094E-09 |
 
 ## Expected results
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A6 of surface 18 stands in the text as "2.4865IE-06". It is read as 2.48651E-06.
