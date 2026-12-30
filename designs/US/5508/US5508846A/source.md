@@ -1,0 +1,21 @@
+# Wide field of view objective lens assembly
+
+- source: US5508846A
+- kind: patent
+- country: US
+- number: 5508846
+- inventor: John M. Hall
+- owner: The United States of America as represented by the Secretary of the Army
+- published: 1996-04-16
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5508846)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
