@@ -27,7 +27,7 @@ spherical surfaces only. The focal length is 82.0046 to 102.0048 mm. The table g
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 1.325 behind surface 8, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between lenses L5 and L6. The place in this space is not printed.
 - This is the zoom lens with the conversion lens of embodiment 3 behind it. A small converter behind
   the zoom lens slides in and gives a second, longer zoom range.
 - Surface 1: table 4 prints 18.07, tables 1, 2, 3 and 9 print 18.075 for the same lens.

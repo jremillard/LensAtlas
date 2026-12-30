@@ -31,7 +31,7 @@ gives 3 positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 5.5.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | d5 | d10 | d12 | d20 |

@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 9 | 0 | -1.4335E-04 | 3.6008E-07 | -1.5707E-09 | 0 |
-| 15 | 0 | -8.3514E-06 | 0 | -1.3217E-11 | 0 |
+| 15 | 0 | -8.3514E-06 | -6.4776E-10 | -1.3217E-11 | 0 |
 | 24 | 0 | 2.1082E-05 | 9.2526E-08 | -1.4509E-09 | 6.86E-12 |
 
 ## Expected results
@@ -101,4 +101,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints the label A8 twice for surface 15: -6.4776 x 10^-10 and -1.3217 x 10^-11. The
+  first one is A6; with it the image on the axis is sharper at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.
