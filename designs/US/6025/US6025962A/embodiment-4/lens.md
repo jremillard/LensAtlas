@@ -12,7 +12,7 @@
 - focal_length_mm: 7.8
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ A zoom lens by Nikon Corporation from the patent "Zoom lens with an anti-vibrati
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

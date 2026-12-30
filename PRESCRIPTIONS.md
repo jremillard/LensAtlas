@@ -195,7 +195,7 @@ Round aspheres that packages handle wrong more often than others:
 | An r<sup>1</sup> term, a point in the middle | 0 |  |
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,015 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,224 | [US8692908B2 example-2](designs/US/8692/US8692908B2/example-2/lens.md) |
-| A conic constant above 50 or below -50 | 4,657 | [US4682842A table-1](designs/US/4682/US4682842A/table-1/lens.md) |
+| A conic constant above 50 or below -50 | 4,656 | [US4682842A table-1](designs/US/4682/US4682842A/table-1/lens.md) |
 | Aspheric terms, but no conic constant other than 0 | 5,450 | [US4352541A table-12](designs/US/4352/US4352541A/table-12/lens.md) |
 
 | record | value | lens |
