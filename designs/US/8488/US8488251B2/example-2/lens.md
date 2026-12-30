@@ -32,7 +32,7 @@ including the zoom lens". It has 11 elements and 2 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

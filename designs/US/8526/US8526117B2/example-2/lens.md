@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The third printed position (47.75 mm) is left out: its spaces do not add up to those of the other
+  two, and the space after surface 26 (2.68) repeats that after surface 13. The printed back focus
+  wants 4.93 there.

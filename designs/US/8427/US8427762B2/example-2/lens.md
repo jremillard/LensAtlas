@@ -32,9 +32,9 @@ at f/1.8.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.64.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,9 +61,9 @@ at f/1.8.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 16 | 0 | -8.12983E-07 | -1.01491E-09 | -2.18565E-15 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 16 | 0 | -8.12983E-07 | -1.01491E-09 | 2.41503E-12 | -2.18565E-15 |
 
 ## Expected results
 

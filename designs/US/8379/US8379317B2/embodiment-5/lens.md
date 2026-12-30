@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 3.987 to 18.122 mm, f/2.61 to 5.46
+# Zoom lens, 11 elements, 3.9875 to 18.122 mm, f/2.60838 to 5.4593
 
 - lens: US8379317B2/embodiment-5
 - source: US8379317B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 3.987 to 18.122
-- f_number: 2.61 to 5.46
-- half_field_deg: 46.2 to 11.55
+- focal_length_mm: 3.9875 to 18.122
+- f_number: 2.60838 to 5.4593
+- half_field_deg: 46.1998 to 12.2314
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 11 elements and 5 aspheric surfaces. The focal length is 3.987 to 18.122 mm at f/2.61 to
-5.46, with a half field of 46.2 to 11.55 degrees. The table gives 3 positions.
+It has 11 elements and 5 aspheric surfaces. The focal length is 3.9875 to 18.122 mm at f/2.60838 to
+5.4593, with a half field of 46.1998 to 12.2314 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 11 elements and 5 aspheric surfaces. The focal length is 3.987 to 18.122 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ It has 11 elements and 5 aspheric surfaces. The focal length is 3.987 to 18.122 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d19 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 3.9875 | 2.60838 | 46.1998 | 0.2508 | 23.2415 | 4.3874 | 3.589457 |
-| 2 | 8.1352 | 3.50685 | 23.0999 | 1.7775 | 8.3095 | 8.895 | 4.49887 |
-| 3 | 18.122 | 5.4593 | 11.55 | 4.8058 | 0.5008 | 20.3693 | 5.578348 |
+| 2 | 8.1352 | 3.50685 | 26.5603 | 1.7775 | 8.3095 | 8.895 | 4.49887 |
+| 3 | 18.122 | 5.4593 | 12.2314 | 4.8058 | 0.5008 | 20.3693 | 5.578348 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

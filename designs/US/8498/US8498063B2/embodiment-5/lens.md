@@ -1,8 +1,8 @@
 # Camera lens, 11 elements, 84.48 mm, f/1.44
 
-- lens: US8498063B2/lens-table-5
+- lens: US8498063B2/embodiment-5
 - source: US8498063B2
-- example: Lens table 5, in text.md
+- example: Embodiment 5, in text.md
 - type: camera lens
 - elements: 11
 - surfaces: sphere
