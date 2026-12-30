@@ -130,8 +130,8 @@ Materials are index / Abbe number.
   picture is sharp.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.003 to
   0.019 mm (rms diameter).
-- Focal length: the patent prints none for this example. 5.58 mm was traced with a ray close to
-  the axial ray (in y it is 5.07 mm).
+- Focal length: the text says that the focal length corresponds to 5 mm. For this example 5.58 mm
+  was traced with a ray close to the axial ray (in y it is 5.07 mm).
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

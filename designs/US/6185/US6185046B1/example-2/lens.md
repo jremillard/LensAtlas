@@ -46,7 +46,7 @@ the stop between them. By Olympus, from the patent "Multiple prism image forming
 
 - Object at infinity.
 - Stop: surface 12.
-- Entrance pupil diameter 1.191.
+- Entrance pupil diameter 1.15.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 24.9), (0, -24.9), (31.7, 0), (31.7, 24.9),
   (31.7, -24.9).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
@@ -126,10 +126,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.036 to
-  0.153 mm (rms diameter).
-- Focal length: the patent prints none for this example. 2.68 mm was traced with a ray close to
-  the axial ray (in y it is 2.67 mm).
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.031 to
+  0.126 mm (rms diameter).
+- Focal length: 2.68 mm in x is printed. The patent takes it from the height and the angle of the
+  picture. A ray close to the axial ray gives 2.74 mm (in y 2.67 mm).
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

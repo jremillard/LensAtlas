@@ -117,8 +117,8 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.003 to
   0.025 mm (rms diameter).
-- Focal length: the patent prints none for this example. 10.69 mm was traced with a ray close to
-  the axial ray (in y it is 10.61 mm).
+- Focal length: the text prints 11 mm once for Examples 1 to 4. For this example 10.69 mm was traced
+  with a ray close to the axial ray (in y it is 10.61 mm).
 - A face that is used more than once has a row for each pass.
 - The distance of the object is negative, as printed: the user sees a virtual picture in front of
   the eye, so the light traced backwards from the eye runs together towards a point behind surface

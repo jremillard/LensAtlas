@@ -139,9 +139,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The text says 6.0 to 12.0 mm for the focal length. The tables give less: about 5.4 to 8.5 mm in
-  the middle of the picture. The magnifications of the moving group that the patent prints (η) fit
-  the tables better, so the text is taken as a rounded aim.
+- The text says 6.0 to 12.0 mm for the focal length. The tables give less: about 5.2 to 8.1 mm (mean
+  of x and y) in the middle of the picture. The magnifications of the moving group that the patent
+  prints (η) fit the tables better, so the text is taken as a rounded aim.
 - Surface 24: with the radius -2.65 the outer rays almost graze this cemented face. With 80 % of the
   aperture the light meets within 0.02 to 0.04 mm, with the full aperture within 0.02 to 0.4 mm. A
   misprint near there is possible but was not found.

@@ -73,9 +73,8 @@ Materials are index / Abbe number.
 | term | surface 3 | surface 5 | surface 7 | surface 9 |
 |---|---|---|---|---|
 | K | 0 | 0 | 0 | 0 |
-| x^0 y^1 |  |  |  | -0.0037583 |
 | x^2 y^0 | -0.0035979 | -0.0082738 | -0.0035979 | -0.0094815 |
-| x^0 y^2 | -7.076100E-04 | -0.0066776 | -7.076100E-04 |  |
+| x^0 y^2 | -7.076100E-04 | -0.0066776 | -7.076100E-04 | -0.0037583 |
 | x^2 y^1 | -2.841800E-05 | 5.349100E-06 | -2.841800E-05 | -1.935300E-04 |
 | x^4 y^0 | 2.799900E-06 | -5.763900E-07 | 2.799900E-06 | 6.366400E-05 |
 | x^2 y^2 | -2.031600E-07 | -1.896200E-06 | -2.031600E-07 | 1.071900E-04 |
@@ -101,15 +100,20 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.029 to
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.025 to
   0.156 mm (rms diameter).
-- Focal length: the patent prints none for this example. 25.54 mm was traced with a ray close to
-  the axial ray (in y it is 25.67 mm).
+- Focal length: the text prints 25 mm for every example. For this example 25.54 mm was traced with a
+  ray close to the axial ray (in y it is 25.07 mm).
 - A face that is used more than once has a row for each pass.
 - The distance of the object is negative, as printed: the user sees a virtual picture in front of
   the eye, so the light traced backwards from the eye runs together towards a point behind surface
   1.
-- Fields: the patent prints an image height of 20 mm and a focal length of 25 mm. Read as the
-  diagonal of a 4:3 display, this gives the angles used here.
+- Fields: the patent prints an image height of 20 mm and no angle. Read as the diagonal of a 4:3
+  display, it gives the angles used here with the traced focal length.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- The patent names the first coefficient of free-form surface 3 C_3, a tilt term. Its number is the
+  one of C_5 (y^2) in Example 1, and all other surfaces begin with C_5, so it is read as C_5.
+- Except for the x^4 term of free-form surface 1 (2.7999e-6 here, 2.7999e-8 in Example 1) the table
+  is the one of Example 1. One of the two is probably a misprint; both give a sharp picture, so each
+  is kept as printed.

@@ -116,13 +116,13 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.014 to
   0.226 mm (rms diameter).
-- Focal length: the patent prints none for this example. 29.39 mm was traced with a ray close to
-  the axial ray (in y it is 29.95 mm).
+- Focal length: the text prints 25 mm for every example. For this example 29.39 mm was traced with a
+  ray close to the axial ray (in y it is 29.95 mm).
 - A face that is used more than once has a row for each pass.
 - The distance of the object is negative, as printed: the user sees a virtual picture in front of
   the eye, so the light traced backwards from the eye runs together towards a point behind surface
   1.
-- Fields: the patent prints an image height of 18 mm and a focal length of 25 mm. Read as the
-  diagonal of a 4:3 display, this gives the angles used here.
+- Fields: the patent prints an image height of 18 mm and no angle. Read as the diagonal of a 4:3
+  display, it gives the angles used here with the traced focal length.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
