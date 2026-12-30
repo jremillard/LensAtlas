@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 | 2 | -53.035 | -1.7358E-01 | 7.9441E-01 | -1.668E+00 | 2.0857E+00 | -4.0436E+00 | 5.309E+00 | 0 |
 | 4 | -80.205 | -2.6986E-01 | -1.6659E+00 | 1.0381E+01 | -1.6659E+01 | -7.0086E+01 | 1.936E+02 | 0 |
 | 5 | -8.1337 | -4.1368E-01 | 7.2117E-01 | -4.252E-01 | 2.5484E+00 | -1.6687E+01 | 2.8639E+01 | 0 |
-| 6 | 11.801 | -2.9584E-01 | 1.841E-01 | -6.5961E-01 | 6.9006E+00 | -1.548E+00 | 1.5864E+01 | -6.3652E+00 |
+| 6 | 11.801 | -2.9584E-01 | 1.841E-01 | -6.5961E-01 | 6.9006E+00 | -1.548E+01 | 1.5864E+01 | -6.3652E+00 |
 | 7 | 0.26922 | -1.1855E-01 | -6.061E-01 | 1.0291E+00 | -7.7548E-01 | 9.0578E-01 | -3.098E-01 | 0 |
 | 8 | -0.26842 | 1.8343E-01 | -1.5809E+00 | 3.8848E+00 | -5.4758E+00 | 1.0735E+00 | 5.5965E+00 | -4.9032E+00 |
 | 9 | -0.7326 | -3.1414E-01 | 9.4158E-01 | -1.7772E+00 | 2.0374E+00 | -1.4172E+00 | -9.2227E-01 | 1.6034E+00 |
@@ -94,3 +94,8 @@ Materials are index / Abbe number.
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and corrected: refractive indices,
   Abbe numbers, aspheric terms.
+- **Corrected misprint:** the aspheric term A12 of surface 6 is -1.548E+01, not -1.548E+00; the
+  power of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to the
+  edge of the field are now 0.11, 0.34, 0.87, no light micrometers (rms radius); with the printed
+  value they are 1.2, 9.7, 29, no light. No other single wrong digit, sign or power of ten in the
+  table does as well, and the printed focal lengths don't depend on this value.

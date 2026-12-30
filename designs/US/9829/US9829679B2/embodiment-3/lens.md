@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 19.88964 | -1.389285E-03 | -1.019225E-02 | 1.057971E-02 | -7.502058E-03 | 2.823289E-03 | -5.453225E-04 | 3.757486E-05 |
+| 2 | 19.88964 | -4.389285E-03 | -1.019225E-02 | 1.057971E-02 | -7.502058E-03 | 2.823289E-03 | -5.453225E-04 | 3.757486E-05 |
 | 3 | -5.691422 | -1.076361E-02 | 3.766392E-03 | -4.305212E-03 | 1.381834E-03 | -2.477427E-04 | 2.644413E-05 | -2.306551E-06 |
 | 5 | 8.409697 | -6.201521E-02 | 2.912899E-02 | -1.922216E-02 | 8.10536E-03 | -2.489938E-03 | 4.574517E-04 | -3.626002E-05 |
 | 6 | 0.5393334 | -7.171917E-02 | 2.614006E-02 | -1.141198E-02 | 2.974907E-03 | -5.17762E-04 | 6.040088E-05 | -3.423159E-06 |
@@ -101,3 +101,8 @@ Materials are index / Abbe number.
   focal length is at the 555 nm reference wavelength, the indices are d-line values.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
+- **Corrected misprint:** the aspheric term A4 of surface 2 is -4.389285E-03, not -1.389285E-03; one
+  digit is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 1.6, 2.3, 3.5, 7.1 micrometers (rms radius); with the printed value they are 74,
+  86, 103, 158. No other single wrong digit, sign or power of ten in the table does as well, and the
+  printed focal lengths don't depend on this value.

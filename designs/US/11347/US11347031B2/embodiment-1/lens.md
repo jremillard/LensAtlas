@@ -32,7 +32,8 @@ focal length is 4.623 mm at f/2.4, with a half field of 34.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 0.439 behind surface 3, as printed in the patent. The patent counts it from the front of the
+  first lens: 0.749 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.455 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ focal length is 4.623 mm at f/2.4, with a half field of 34.45 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.749 | air | stop in the patent, stop |
+| 1 | infinity | -0.749 | air | printed place of the stop |
 | 2 | -15.227 | 0.31 | 1.5439 / 55.95 | 1 in the patent, element 1, asphere |
 | 3 | -5.143 | 0.202 | air | 2 in the patent, asphere |
 | 4 | 1.964 | 0.423 | 1.5352 / 56.12 | 3 in the patent, element 2, asphere |
@@ -107,3 +108,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- Corrected on 2026-12-30: the stop is 0.439 behind surface 3; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the first and the
+  second lens, and the printed distance of 0.749 leads there.

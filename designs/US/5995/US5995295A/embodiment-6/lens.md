@@ -38,8 +38,8 @@ From Olympus.
 | position | focal length | F-number | half field (deg) | d5 | d11 | d17 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.99 | 2 | 25.5 | 1.5 | 40.187 | 8.242 | 3.195 |
-| 2 | 23.54 | 2 | not given | 23.327 | 18.356 | 5.421 | 6.018 |
-| 3 | 72.01 | 2 | 10 | 39.68 | 2 | 9.347 | 2.092 |
+| 2 | 23.54 | 2 | 10 | 23.327 | 18.356 | 5.421 | 6.018 |
+| 3 | 72.01 | 2 | 3.2 | 39.68 | 2 | 9.347 | 2.092 |
 
 ## Prescription
 
@@ -91,3 +91,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the half field is 10 at position 2 and 3.2 at position 3; LensAtlas had
+  not given and 10 before, because the patent prints full angles of 51, 20 and 6.4 degrees, and the
+  middle one was given to the third position. Text of the patent.

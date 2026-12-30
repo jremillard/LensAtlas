@@ -37,7 +37,7 @@ with spherical surfaces only. The focal length is 20.3 to 9.2 mm at f/1.75 to 1.
 | position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d17 | d19 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 20.3 | 1.75 | not given | 11.334 | 2.6 | 1.5 | 2 | 1.863655 |
-| 2 | not given | not given | not given | 5.601 | 8.333 | 1.415 | 2.085 | 1.863641 |
+| 2 | not given | not given | not given | 5.601 | 8.33 | 1.415 | 2.085 | 1.864195 |
 | 3 | 9.2 | 1.61 | not given | 1 | 12.934 | 1.866 | 1.634 | 1.863301 |
 
 ## Prescription
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
 - Stop: the text says that the diaphragm is in front of the third lens unit. It is the plane surface
   in air.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the distance d8 at position 2 is 8.33; LensAtlas had 8.333 before, while
+  the patent prints 8.33. Text of the patent.

@@ -34,7 +34,7 @@ for a single plastic lens. From Konica.
 
 - Object at a distance of 2.307 from surface 1.
 - Stop: surface 3.
-- Aperture: numerical aperture 0.72.
+- Aperture: numerical aperture 0.72. It is printed for the side of the image.
 - Field: image heights up to 0.02.
 - Image plane at the printed distance, the last thickness.
 
@@ -71,3 +71,6 @@ Materials are the index alone.
 - Table 3 prints the same lens with another aspheric zone outside the aperture, which only spreads
   stray light. It is left out.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.72 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.138889), and the patent
+  gives the numerical aperture where the picture is.

@@ -32,7 +32,8 @@ length is 4.884 mm at f/1.88, with a half field of 45.25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 0.177 behind surface 5, as printed in the patent. The patent counts it from the front of the
+  first lens: 1.175 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 45.25 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ length is 4.884 mm at f/1.88, with a half field of 45.25 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -1.175 | air | stop in the patent, stop |
+| 1 | infinity | -1.175 | air | printed place of the stop |
 | 2 | -3.626 | 0.331 | 1.5444 / 55.82 | 1 in the patent, element 1, asphere |
 | 3 | -3.572 | 0.03 | air | 2 in the patent, asphere |
 | 4 | 2.282 | 0.637 | 1.5444 / 55.82 | 3 in the patent, element 2, asphere |
@@ -124,3 +125,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (calculated 4.99989): IH 5.2 is not reached with the printed surfaces at
   45.25 degrees (ray at the edge of total reflection, about 5.0); coefficients agree with the
   inflexion-point table.
+- Corrected on 2026-12-30: the stop is 0.177 behind surface 5; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the second and the
+  third lens, and the printed distance of 1.175 leads there.

@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 12.0857),
   `bf_2` (calculated 39.3442), `bf_3` (calculated 67.3616). The patent means something else, or the
   number was misread.
+- Surface 3, A6 is printed with both signs in the patent. The minus sign is used: with a plus sign
+  the light spot is 30 times larger.

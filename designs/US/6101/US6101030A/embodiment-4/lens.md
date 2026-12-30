@@ -59,7 +59,7 @@ times as large as the bare eye sees it.
 | 10 | 10.7359 | 29.5 | 1.52542 / 55.78 | prism, drawn straight |
 | 11 | infinity | 1.0862 | air |  |
 | 12 | 10.602 | 2.1 | 1.49241 / 57.66 | element 4, asphere |
-| 13 | 1271.812 | 16.5 | air |  |
+| 13 | 1271.8124 | 16.5 | air |  |
 | 14 | infinity |  | air |  |
 
 Materials are index / Abbe number.
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
   front face of the second prism (surface 10) is curved and belongs to the eyepiece.
 - Surface 9 is the plane of the field frame.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the radius of surface 13 is 1271.8124; LensAtlas had 1271.812 before,
+  because a digit was lost in reading. Text of the patent.

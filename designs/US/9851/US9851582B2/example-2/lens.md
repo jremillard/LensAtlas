@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10.82 to 48.96
 - f_number: 2.06 to 2.62
-- half_field_deg: 36.9
+- half_field_deg: 36.9 to 9.34
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 13 elements and 2 aspheric surfaces. The focal length is 10.82 to 48.96
-mm at f/2.06 to 2.62, with a half field of 36.9 degrees. The table gives 3 positions.
+mm at f/2.06 to 2.62, with a half field of 36.9 to 9.34 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ mm at f/2.06 to 2.62, with a half field of 36.9 degrees. The table gives 3 posit
 | position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 10.82 | 2.06 | 36.9 | 0.98 | 19.47 | 12.48 | 7.6 | 13 |
-| 2 | 26.92 | 2.6 | 18.45 | 11.67 | 8.78 | 3.56 | 7.27 | 22.24 |
-| 3 | 48.96 | 2.62 | 36.9 | 18.8 | 1.65 | 3.11 | 4.75 | 25.21 |
+| 2 | 26.92 | 2.6 | 16.8 | 11.67 | 8.78 | 3.56 | 7.27 | 22.24 |
+| 3 | 48.96 | 2.62 | 9.34 | 18.8 | 1.65 | 3.11 | 4.75 | 25.21 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,8 +93,10 @@ Materials are index / Abbe number.
 | ih_1 | image height of the chief ray, magnitude | 36.9 deg, position 1 | 7.14 | mm | 0.143 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 26.92 | mm | 0.108 | printed | lens table of Example 2 in text.md |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 25.07 | mm | 0.1 | printed | lens table of Example 2 in text.md |
+| ih_2 | image height of the chief ray, magnitude | 16.8 deg, position 2 | 7.93 | mm | 0.159 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 48.96 | mm | 0.196 | printed | lens table of Example 2 in text.md |
 | bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 28.04 | mm | 0.112 | printed | lens table of Example 2 in text.md |
+| ih_3 | image height of the chief ray, magnitude | 9.34 deg, position 3 | 7.93 | mm | 0.159 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -105,3 +107,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the half field is 16.8 at position 2 and 9.34 at position 3; LensAtlas
+  had 18.45 and 36.9 before, because the program halved or repeated the first angle; the patent
+  prints the half angles of all three positions. Text of the patent.

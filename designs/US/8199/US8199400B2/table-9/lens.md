@@ -34,7 +34,7 @@ pictures on its way, both between the mirrors.
 
 - Object at a distance of 35 from surface 1, in a medium 1.00030168.
 - Stop: surface 37.
-- Aperture: numerical aperture 1.2.
+- Aperture: numerical aperture 1.2. It is printed for the side of the image.
 - Field: object heights up to 66.
 - Image plane at the printed distance, the last thickness.
 
@@ -125,3 +125,6 @@ Materials with their indices: LUFTV193 (air) 1.00030168; SIO2V (fused silica) 1.
   tables.
 - The space before the first surface is air of index 1.00030168 by the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 1.2 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.25), and the patent gives
+  the numerical aperture where the picture is.

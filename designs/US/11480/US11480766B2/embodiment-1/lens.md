@@ -114,3 +114,6 @@ Materials are index / Abbe number.
   height, aspheric terms.
 - **Doubtful value** `ih` (calculated 5.7087): the printed height may be that of the image sensor,
   or a rounded field angle.
+- Surface 12, A18 is printed 1.0364E-08 and used as 1.0364E-09, in line with the terms before it. As
+  printed the light spot is 5 times larger. The lens is not sharp with either value, so another
+  number may be wrong too.

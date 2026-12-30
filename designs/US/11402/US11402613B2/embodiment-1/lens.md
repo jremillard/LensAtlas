@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 8 | -13.647 | -1.201E-01 | 8.3428E-02 | -9.8046E-01 | 1.6872E+00 | -2.4765E+00 | 2.3313E+00 | -6.9524E-01 |
 | 9 | 0 | -6.1997E-02 | -4.6101E-01 | 8.1027E-01 | -6.1382E-01 | -2.2317E-01 | 5.1697E-01 | -1.6839E-01 |
 | 10 | 0 | 4.971E-02 | -2.91E-01 | -1.5251E-01 | 1.1695E+00 | -1.6272E+00 | 9.1207E-01 | -1.8141E-01 |
-| 11 | -5.544 | 2.0808E-01 | 4.3709E-01 | 4.3621E-01 | -2.406E-01 | 7.4497E-02 | -1.2052E-02 | 7.8759E-04 |
+| 11 | -5.544 | 2.0808E-01 | -4.3709E-01 | 4.3621E-01 | -2.406E-01 | 7.4497E-02 | -1.2052E-02 | 7.8759E-04 |
 | 12 | 11.319 | -1.37E-01 | -2.1679E-01 | 2.9123E-01 | -1.2141E-01 | 7.9644E-03 | 9.899E-03 | -3.5345E-03 |
 | 13 | -2.9248 | -2.5357E-01 | 2.0141E-01 | -1.3571E-01 | 7.1227E-02 | -2.5905E-02 | 6.0328E-03 | -8.4739E-04 |
 
@@ -108,3 +108,8 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- **Corrected misprint:** the aspheric term A6 of surface 11 is -4.3709E-01, not 4.3709E-01; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 0.52, 3, 28, 210 micrometers (rms radius); with the printed value they are 3.7,
+  no light, no light, no light. No other single wrong digit, sign or power of ten in the table does
+  as well, and the printed focal lengths don't depend on this value.

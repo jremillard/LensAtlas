@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | -1.5057 | -5.6702E-03 | 3.103E-04 | -1.0347E-05 | 1.5386E-07 |
 | 2 | -2.7781 | 2.6087E-03 | -1.6268E-04 | 2.1555E-05 | -7.3796E-07 |
-| 6 | 0 | -9.8803E-05 | -3.2297E-06 | 1.9857E-07 | 8.7236E-09 |
+| 6 | 0 | -9.8803E-05 | -3.2297E-06 | 1.9857E-07 | -8.7236E-09 |
 | 7 | 0 | 2.6671E-04 | -6.0984E-06 | 4.9488E-07 | -1.3612E-08 |
 
 ## Expected results
@@ -85,3 +85,8 @@ Materials are index / Abbe number.
   image height.
 - The focus on the axis is not sharp with the printed numbers and F-number. It gets sharp with A10
   of surface 6 with the opposite sign, so that term may be misprinted. The table has it as printed.
+- **Corrected misprint:** the aspheric term A10 of surface 6 is -8.7236E-09, not 8.7236E-09; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 2.1, 9.7, 9.5, 56 micrometers (rms radius); with the printed value they are 127,
+  396, 828, 1323. No other single wrong digit, sign or power of ten in the table does as well, and
+  the printed focal lengths don't depend on this value.

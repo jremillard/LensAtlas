@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 1.1186 | -1.225E-04 | 2.48E-06 | -1.0975E-07 | -2.2767E-09 |
+| 7 | 1.1186 | -1.225E-04 | 2.48E-06 | -1.0975E-07 | 2.2767E-09 |
 | 8 | -7.6722 | -1.7284E-04 | 3.8696E-06 | -1.1935E-07 | 2.2733E-09 |
 | 10 | -8.587 | 4.1078E-03 | -2.6754E-04 | 1.2906E-05 | -1.1196E-07 |
 | 15 | -9.926 | 1.9632E-03 | -8.5037E-05 | 5.8409E-06 | -2.3851E-07 |
@@ -119,3 +119,9 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih_1` (calculated 3.9478): the printed height may be that of the image sensor,
   or a rounded field angle.
 - **Doubtful value** `ih_2` (calculated 3.8366): the printed height is that without distortion.
+- **Corrected misprint:** the aspheric term A10 of surface 7 is 2.2767E-09, not -2.2767E-09; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 1.2, 2.6, 2.5, 18; at position 2 2.6, 3.3, 4.4, 60; at position 3
+  1.1, 2.6, 4, 21 micrometers (rms radius); with the printed value they are 1.2, 2.8, 8.1, 120; 2.5,
+  19, 90, 347; 1.8, 43, 123, 361. No other single wrong digit, sign or power of ten in the table
+  does as well, and the printed focal lengths don't depend on this value.

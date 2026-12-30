@@ -103,3 +103,5 @@ Materials are index / Abbe number.
   image height, aspheric terms, wavelength.
 - **Doubtful value** `f_element3` (calculated -15.58): printed -15.4513, the table's element gives
   -15.58.
+- Surface 6, A6 and surface 12, A14 are used with a minus sign, which the text does not show. With a
+  plus sign the light spot is 300 and 13 times larger.

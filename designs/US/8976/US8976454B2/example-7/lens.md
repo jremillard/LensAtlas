@@ -38,9 +38,9 @@ positions.
 
 | position | focal length | F-number | half field (deg) | d11 | d13 | d15 | d21 | d39 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 10 | 2.5 | 31.1 | 23.5793 | 2.7621 | 14.3148 | 1.1958 | -0.000829 |
-| 2 | 13.2 | 2.5 | not given | 9.2258 | 7.3108 | 7.905 | 17.4104 | -0.013271 |
-| 3 | 15.16 | 2.5 | 21.5 | 1.0456 | 8.6182 | 6.8364 | 25.3518 | -0.022433 |
+| 1 | 10 | 2.5 | 31.1 | 23.5793 | 2.7621 | 14.3148 | 1.1958 | -0.00115 |
+| 2 | 13.2 | 2.5 | not given | 9.2258 | 7.3108 | 7.905 | 17.4104 | -0.01373 |
+| 3 | 15.16 | 2.5 | 21.5 | 1.0456 | 8.6182 | 6.8364 | 25.3518 | -0.022954 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -59,9 +59,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 27.0783 | 1.1438 | 1.80518 / 25.42 | element 5 |
 | 10 | 18.4794 | 7.7009 | 1.56732 / 42.82 | element 6 |
 | 11 | -27.8512 | d11 | air |  |
-| 12 | -31.5151 | 0.928 | 1.56384 / 60.67 | element 7 |
+| 12 | -31.5151 | 0.9282 | 1.56384 / 60.67 | element 7 |
 | 13 | 69.1095 | d13 | air |  |
-| 14 | -46.9436 | 2.115 | 1.51742 / 52.43 | element 8 |
+| 14 | -46.9436 | 2.1153 | 1.51742 / 52.43 | element 8 |
 | 15 | -31.6058 | d15 | air |  |
 | 16 | 56.6095 | 3.172 | 1.497 / 81.61 | element 9 |
 | 17 | -49.1548 | 0.1465 | air |  |
@@ -107,3 +107,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the thickness of surface 12 is 0.9282; LensAtlas had 0.928 before,
+  because a digit was lost in reading. Text of the patent.
+- Corrected on 2026-12-30: the thickness of surface 14 is 2.1153; LensAtlas had 2.115 before,
+  because a digit was lost in reading. Text of the patent.

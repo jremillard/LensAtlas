@@ -30,7 +30,8 @@ a half field of 2.09 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 11.429 behind surface 9, as printed in the patent. The patent counts it from the front of
+  the first lens: 53.475 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 2.09 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -39,7 +40,7 @@ a half field of 2.09 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -53.475 | air | stop in the patent, stop |
+| 1 | infinity | -53.475 | air | printed place of the stop |
 | 2 | 105.919 | 1 | 1.755 / 52.34 | 1 in the patent, element 1 |
 | 3 | 8.942 | 0 | air | 2 in the patent |
 | 4 | 8.942 | 13.561 | 1.9229 / 18.9 | 3 in the patent, element 2 |
@@ -99,3 +100,7 @@ Materials are index / Abbe number.
   image height.
 - The printed field of view of 3.34° would give an image height of 0.19 mm, not the printed 0.240
   mm; the half field used here is the one that reaches 0.240 mm.
+- Corrected on 2026-12-30: the stop is 11.429 behind surface 9; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The printed distance of 53.475 leads there, and the picture away from
+  its middle is only sharp with the stop at this place, in all examples of the patent.

@@ -33,7 +33,7 @@ wafer.
 
 - Object at a distance of 36.662040112 from surface 1.
 - Stop: surface 31.
-- Aperture: numerical aperture 1.3.
+- Aperture: numerical aperture 1.3. It is printed for the side of the image.
 - Field: object heights up to 56.08.
 - Image plane at the printed distance, the last thickness.
 
@@ -120,3 +120,6 @@ Materials are given by index: fused silica, purge gas (nitrogen) and the immersi
   liquid of index 1.435.
 - The light on the axis meets within a tenth of a wave at full aperture.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 1.3 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.2), and the patent gives the
+  numerical aperture where the picture is.

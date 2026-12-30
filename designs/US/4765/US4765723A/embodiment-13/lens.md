@@ -34,7 +34,7 @@ table. From Minolta.
 
 - Object at a distance of 0.077 from surface 1, in a medium 1.49.
 - Stop: not given in the text. Use surface 2. No expected value depends on it.
-- Aperture: numerical aperture 0.45.
+- Aperture: numerical aperture 0.45. It is printed for the side of the image.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -74,3 +74,6 @@ Materials are the index alone.
 - The table of the aspheric surface names r_1, but the star stands at the thin layer ra. On ra the
   light comes to a sharp point (0.01 waves), on r_1 it does not (3 waves).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.45 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.2), and the patent gives the
+  numerical aperture where the picture is.

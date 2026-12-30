@@ -32,7 +32,8 @@ length is 4.454 mm at f/1.9, with a half field of 47.8 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 0.149 behind surface 5, as printed in the patent. The patent counts it from the front of the
+  first lens: 1.185 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ length is 4.454 mm at f/1.9, with a half field of 47.8 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -1.185 | air | stop in the patent, stop |
+| 1 | infinity | -1.185 | air | printed place of the stop |
 | 2 | -3.413 | 0.461 | 1.5444 / 55.82 | 1 in the patent, element 1, asphere |
 | 3 | -3.248 | 0.03 | air | 2 in the patent, asphere |
 | 4 | 2.358 | 0.545 | 1.5444 / 55.82 | 3 in the patent, element 2, asphere |
@@ -123,3 +124,8 @@ Materials are index / Abbe number.
   1.6700 gives.
 - **Doubtful value** `ih` (calculated 5.3268): above about 46 degrees the chief ray passes the
   height where surface R10 (k 25.014, r −13.026, as printed) stops being defined.
+- Corrected on 2026-12-30: the stop is 0.149 behind surface 5; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the second and the
+  third lens, and the printed distance of 1.185 leads there. At half to two thirds of the field the
+  light spot is now 3.5 micrometers (rms radius); before, it was 223.

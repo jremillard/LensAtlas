@@ -40,9 +40,9 @@ aspheric surfaces. The focal length is 28.798 to 82.5 mm at f/3.71 to 4.9, with 
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d19 | d22 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.7984 | 3.71 | 38.65 | 53.2968 | 0.5 | 20.4 | 42.697491 |
-| 2 | 50.0048 | not given | not given | 17.5403 | 5.7138 | 16.9199 | 52.705952 |
-| 3 | 82.4996 | 4.9 | 14.25 | 1 | 12.3317 | 4.0561 | 65.893677 |
+| 1 | 28.7984 | 3.71 | 38.65 | 53.2968 | 0.5 | 20.4 | 42.69745 |
+| 2 | 50.0048 | not given | not given | 17.5403 | 5.7138 | 16.9199 | 52.705901 |
+| 3 | 82.4996 | 4.9 | 14.25 | 1 | 12.3317 | 4.0561 | 65.893601 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,9 +65,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 257.2868 | d13 | air |  |
 | 14 | infinity | 0.6 | air | stop |
 | 15 | 32.9818 | 2.282 | 1.86074 / 23.01 | element 8 |
-| 16 | -371.748 | 1 | 1.58144 / 40.75 | element 9 |
+| 16 | -371.7484 | 1 | 1.58144 / 40.75 | element 9 |
 | 17 | 27.7177 | 1.3386 | air |  |
-| 18 | -114.688 | 1 | 1.80454 / 39.61 | element 10 |
+| 18 | -114.6883 | 1 | 1.80454 / 39.61 | element 10 |
 | 19 | 25.2292 | d19 | air |  |
 | 20 | 74.2932 | 1 | 1.86074 / 23.01 | element 11, asphere |
 | 21 | 41.2352 | 7.5636 | 1.6228 / 57.03 | element 12 |
@@ -105,3 +105,9 @@ Materials are index / Abbe number.
   does not follow from the table. A program tried every single wrong digit, lost sign and shifted
   decimal point and pairs of them. This is the change that gives the printed focal length at every
   position and the sharpest picture.
+- Corrected on 2026-12-30: the radius of surface 16 is -371.7484; LensAtlas had -371.748 before,
+  because a digit was lost in reading (the minus sign is a corrected misprint, see above). Text of
+  the patent.
+- Corrected on 2026-12-30: the radius of surface 18 is -114.6883; LensAtlas had -114.688 before,
+  because a digit was lost in reading (the minus sign is a corrected misprint, see above). Text of
+  the patent.

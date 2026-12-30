@@ -37,9 +37,9 @@ f/4.9 to 6.5, with a half field of 9.7 to 2 degrees. The table gives 3 positions
 
 | position | focal length | F-number | half field (deg) | d5 | d18 | d28 | d33 | d38 | d40 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 123.5 | 4.9 | 9.7 | 30.404 | 33.465 | 30.133 | 14.688 | 54.774 | 3.774572 |
-| 2 | 250 | 5.7 | 4.8 | 89.736 | 28.444 | 16.798 | 8.887 | 78.931 | 12.603097 |
-| 3 | 592.46 | 6.5 | 2 | 125.249 | 3.5 | 22.956 | 1.998 | 104.606 | 93.905652 |
+| 1 | 123.5 | 4.9 | 9.7 | 30.404 | 33.465 | 30.133 | 14.688 | 54.774 | 1.006183 |
+| 2 | 250 | 5.7 | 4.8 | 89.736 | 28.444 | 16.798 | 8.887 | 78.931 | 1.005963 |
+| 3 | 592.46 | 6.5 | 2 | 125.249 | 3.5 | 22.956 | 1.998 | 104.606 | 1.005944 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 256.694 | 3 | 1.8061 / 40.7 | element 1 |
 | 2 | 125.679 | 11.8 | 1.437 / 95.1 | element 2 |
-| 3 | 4747.869 | 0.15 | air |  |
+| 3 | -4747.869 | 0.15 | air |  |
 | 4 | 129.531 | 9.8 | 1.497 / 81.6 | element 3 |
 | 5 | -11397.768 | d5 | air |  |
 | 6 | 38.561 | 2 | 1.74 / 28.3 | element 4 |
@@ -108,6 +108,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** `f_2` (calculated 255.6), `f_3` (calculated 863.8). The first group
-  calculates to 251.29, the patent prints 240.26; all other groups agree. A number of surfaces 1 to
-  5 is misprinted, but the text does not show which.
+- **Corrected misprint:** the radius of surface 3 is -4747.869, not 4747.869; the minus sign is
+  missing in the patent. With the minus sign the first lens group has 240.26 mm and the whole lens
+  250.0 and 592.5 mm at positions 2 and 3, as printed. As printed they are 251.3, 255.6 and 863.8.
+  The paraxial focus now stays at one place (1.006 mm behind the last surface at all three
+  positions; as printed 3.8, 12.6 and 93.9 mm). The light spot at the long end shrinks from 440 to 4
+  micrometers. No other single change does this.

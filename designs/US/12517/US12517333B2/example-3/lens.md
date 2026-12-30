@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 3 | 0 | 1.84216E-06 | 8.01311E-10 | 5.12283E-11 | -2.30863E-13 | 5.59343E-16 |
 | 17 | 0 | -4.3685E-05 | -1.04709E-07 | 1.10943E-09 | -6.81115E-12 | 1.19305E-14 |
-| 18 | 0 | -4.39901E-05 | 9.00326E-08 | 9.46107E-10 | -5.2884E-12 | 9.00245E-15 |
+| 18 | 0 | -4.39901E-05 | -9.00326E-08 | 9.46107E-10 | -5.2884E-12 | 9.00245E-15 |
 
 ## Expected results
 
@@ -103,3 +103,12 @@ Materials are index / Abbe number.
   height.
 - **Doubtful values** `ih_2` (calculated 22.8003), `ih_3` (calculated 23.7506): the printed height
   is that without distortion.
+- **Corrected misprint:** the aspheric term A6 of surface 18 is -9.00326E-08, not 9.00326E-08; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 7.6, 7.6, 10, 39; at position 2 3.8, 5.1, 8.3, 21; at position 3
+  2.3, 5.5, 8.2, 20 micrometers (rms radius); with the printed value they are 7.6, 45, 172, 809;
+  3.8, 113, 416, 2167; 3.6, 176, 611, 3024. No other single wrong digit, sign or power of ten in the
+  table does as well, and the printed focal lengths don't depend on this value. With it the
+  distortion is also like that of the other five examples: the image heights come out 13, 7 and 5 %
+  smaller than printed in all of them, with the printed value 0.5 % smaller, 15 and 15 % larger. The
+  printed heights are those of the corrected picture.
