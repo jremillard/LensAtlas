@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 27 | 0 | 9.61768E-06 | 1.56877E-08 | -4.92862E-11 | -1.29299E-13 | -7.4654E-17 |
+| 27 | 0 | 9.61768E-06 | 1.56877E-08 | -4.92862E-11 | 1.29299E-13 | -7.4654E-17 |
 
 ## Expected results
 
@@ -95,3 +95,9 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
 - **Doubtful value** `ih` (calculated 22.9945): the printed height is that without distortion.
+- Corrected on 2026-12-30: the aspheric term A10 of surface 27 is 1.29299E-13; the patent prints a
+  minus sign. Traced with TrueRay, the light spots from the middle to the edge of the field are then
+  3.8, 6.9, 14, 38 micrometers (rms radius); with the printed value they are 3.8, 14, 133, 1910. The
+  printed height of the picture, 21.7, comes out too (21.71 instead of 22.99). No other single wrong
+  digit, sign or power of ten in the table does as well, and the printed focal length does not
+  depend on this value.

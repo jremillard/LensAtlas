@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | 1.597 | 0.5 | air |  |
 | 9 | -4.863 | 0.15 | 1.834 / 37.2 | element 5 |
 | 10 | 4.907 | 0.27 | air |  |
-| 11 | 3.779 | 0.62 | 1.846659 / 23.8 | element 6 |
+| 11 | 3.799 | 0.62 | 1.846659 / 23.8 | element 6 |
 | 12 | -4.675 | 0.03 | air |  |
 | 13 | -3.804 | 0.17 | 1.785896 / 44.2 | element 7 |
 | 14 | 217.759 | d14 | air |  |
@@ -99,3 +99,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the radius of surface 11 is 3.799; the patent prints 3.779. US5847882A
+  prints the same lens with 3.799. Only then do the printed focal lengths 7.66 and 19.7 come out
+  (7.660 and 19.72 instead of 7.672 and 19.77).

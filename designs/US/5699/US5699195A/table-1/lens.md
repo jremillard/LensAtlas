@@ -58,9 +58,9 @@ display and sends its light into the others. Two spaces change with the distance
 | 3 | 417.45 | 2 | 1.744 / 44.72 | element 2 |
 | 4 | 35.49 | d4 | air |  |
 | 5 | infinity | 0.16769 | air | stop |
-| 6 | 91.6 | 3.181673 | 1.7552 / 22.58 | element 3 |
+| 6 | 91.6 | 3.181673 | 1.7552 / 27.58 | element 3 |
 | 7 | 378.06 | 1.322511 | air |  |
-| 8 | -99.8 | 2.920215 | 1.7552 / 22.58 | element 4 |
+| 8 | -99.8 | 2.920215 | 1.7552 / 27.58 | element 4 |
 | 9 | 72.58 | 15.165019 | 1.65844 / 50.88 | element 5 |
 | 10 | -73.33 | 138 | air |  |
 | 11 | infinity | 2 | 1.491 / 61.38 | element 6 |
@@ -97,3 +97,7 @@ Materials are index / Abbe number.
 - Half field: 37 degrees is the number the text names for the angle that such a lens needs.
 - The table was read by a program and compared with the text by an AI.
 - The first aspheric term is printed as 0.291669E-.07, with a stray point. It is 2.91669E-08 here.
+- Corrected on 2026-12-30: the Abbe number of surface 6 and 8 is 27.58, not 22.58. The patent prints
+  22.58. Of 720 patents in LensAtlas with this index, 715 print an Abbe number within 0.25 of 27.58.
+  The focus for blue and red light (486 and 656 nm) then differs by 0.3 % of the focal length
+  instead of 2 %.

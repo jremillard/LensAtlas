@@ -73,7 +73,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 21 | -17.94 | 0.15 | air |  |
 | 22 | -20.79 | 1.3 | 1.83481 / 42.7 | element 13 |
 | 23 | -171.17 | 4.39 | air |  |
-| 24 | -17.91 | 1.5 | 1.7859 / 14 | element 14 |
+| 24 | -17.91 | 1.5 | 1.7859 / 44.2 | element 14 |
 | 25 | -73.32 | d25 | air | to the image |
 
 Materials are index / Abbe number.
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the Abbe number of surface 24 is 44.2, not 14. The text prints "N14 =
+  1.78590  14 = 44.2"; the letter nu is lost there, and 14 is its number.

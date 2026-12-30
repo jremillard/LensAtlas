@@ -42,7 +42,7 @@ half field of 38.7 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | -0.2 | air | stop |
-| 2 | 2.0341 | 0.498 | 1.544 / 55.9 | element 1, asphere |
+| 2 | 2.03641 | 0.498 | 1.544 / 55.9 | element 1, asphere |
 | 3 | -23.5516 | 0.03 | air | asphere |
 | 4 | 2.62798 | 0.22 | 1.65 / 21.4 | element 2, asphere |
 | 5 | 1.62205 | 0.426 | air | asphere |
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- Corrected on 2026-12-30: the radius of surface 2 is 2.03641; the patent prints 2.0341. USRE46711E
+  prints the same lens with 2.03641. Only then does the printed focal length 3.74 come out (3.740
+  instead of 3.734), and the light spots are less than half as large.

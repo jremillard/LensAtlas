@@ -49,7 +49,7 @@ the cover glass of the display.
 | 2 | 7.386 | 0.01 | air |  |
 | 3 | 2.109 | 0.069 | 1.6968 / 55.5 | element 2 |
 | 4 | 0.923 | 0.449 | air |  |
-| 5 | -2.51 | 0.053 | 1.62041 / 63.4 | element 3 |
+| 5 | -2.51 | 0.053 | 1.62041 / 60.4 | element 3 |
 | 6 | 1.688 | d6 | air |  |
 | 7 | -4.843 | 0.057 | 1.84666 / 23.8 | element 4 |
 | 8 | 1.538 | 0.344 | 1.7495 / 33.8 | element 5 |
@@ -91,3 +91,7 @@ Materials are index / Abbe number.
 - Surface 14 is next to the place where the chief rays cross the axis at the first position, when
   the light falls on the display in the direction that gives the sharpest picture.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 5 is 60.4, not 63.4. The patent prints 63.4.
+  The other lenses of this patent print 60.4 for the same index. Of 688 patents in LensAtlas with
+  this index, 620 print an Abbe number within 0.25 of 60.4. The focus for blue and red light (486
+  and 656 nm) then differs by 0.083 % of the focal length instead of 0.13 %.

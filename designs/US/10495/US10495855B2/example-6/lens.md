@@ -51,7 +51,7 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 | 9 | 20.788 | 0.503 | air | asphere |
 | 10 | -3.693 | 1.224 | 1.5346 / 56.16 | element 5, asphere |
 | 11 | -1.929 | 0.053 | air | asphere |
-| 12 | 16.832 | 0.829 | 1.6112 / 25.58 | element 6, asphere |
+| 12 | 16.832 | 0.829 | 1.6142 / 25.58 | element 6, asphere |
 | 13 | 7.928 | 0.537 | air | asphere |
 | 14 | 6.4006 | 1 | 1.5346 / 56.16 | element 7, asphere |
 | 15 | 2.3387 | 0.8 | air | asphere |
@@ -94,3 +94,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the index of surface 12 is 1.6142; the patent prints 1.6112. US9110271B2
+  prints the same lens with 1.6142. The other lenses of the same plastic in this patent have 1.6142
+  too, and only then does the printed focal length 6.784 come out (6.7836 instead of 6.7777).

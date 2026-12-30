@@ -43,7 +43,7 @@ mm at f/8.13, with a half field of 79.2 degrees.
 | 2 | 1.1757 | 0.58 | air |  |
 | 3 | infinity | 0.35 | 2.001 / 29.13 |  |
 | 4 | infinity | 0.035 | air |  |
-| 5 | infinity | 0.33 | 1.91082 / 32.25 | element 2 |
+| 5 | infinity | 0.33 | 1.91082 / 35.25 | element 2 |
 | 6 | 0.8922 | 1.23 | 1.69895 / 30.13 | element 3 |
 | 7 | -1.6608 | 0.645 | air |  |
 | 8 | infinity | 0.035 | air | stop |
@@ -75,3 +75,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the Abbe number of surface 5 is 35.25, not 32.25. The patent prints
+  32.25. Of 381 patents in LensAtlas with this index, 378 print an Abbe number within 0.25 of 35.25.
+  The focus for blue and red light (486 and 656 nm) then differs by 0.12 % of the focal length
+  instead of 0.6 %.

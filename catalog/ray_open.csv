@@ -30,7 +30,6 @@ US/10012/US10012822B2/example-1,bf_3,14.08741,0.68205506,-95.16 %,yes
 US/10025/US10025070B2/embodiment-10,f_element3,-379.1,-379.22302,not settled,no
 US/10025/US10025072B2/embodiment-1,f_element6,20.91,20.4749937,-2.08 %,yes
 US/10025/US10025072B2/embodiment-2,f_element6,-8.95,-9.0242234,0.83 %,yes
-US/10025/US10025075B2/lens-table-1,focal length of surfaces 11 to 23,26.07,25.4772,2.33 %,no
 US/10031/US10031317B2/embodiment-2,f_element3,105.84,107.881191,1.93 %,yes
 US/10031/US10031319B2/embodiment-4,f_element3,-52.79,-53.243759,0.86 %,yes
 US/10031/US10031319B2/embodiment-4,f_element6,151.26,153.087429,1.21 %,yes
@@ -108,7 +107,6 @@ US/10078/US10078199B2/embodiment-5,f_element3,56.097,57.2935791,2.13 %,yes
 US/10078/US10078199B2/embodiment-5,f_element7,-9.52,-9.6048140,0.89 %,yes
 US/10078/US10078199B2/embodiment-6,f_element3,49.708,50.2996479,1.19 %,yes
 US/10078/US10078202B2/data-4,ih_3,21.64,22.2411632,2.78 %,yes
-US/10078/US10078202B2/data-6,focal length of surfaces 23 to 42,185.55,104.011,78.40 %,no
 US/10078/US10078202B2/data-6,ih_3,21.64,22.0760970,2.02 %,yes
 US/10082/US10082646B2/embodiment-5,f_element3,288.98,292.381095,1.18 %,yes
 US/10082/US10082650B2/example-1,light through the lens,,,light of 1 of 4 places in the field does not get through,no
@@ -164,19 +162,15 @@ US/10095/US10095010B2/embodiment-3,ih_1,6.45,5.79233677,-10.20 %,yes
 US/10095/US10095010B2/embodiment-3,ih_2,7.41,7.66788582,3.48 %,yes
 US/10095/US10095010B2/embodiment-3,ih_3,7.41,7.66381099,3.43 %,yes
 US/10095/US10095010B2/embodiment-4,ih_1,6.29,5.58908908,-11.14 %,yes
-US/10095/US10095010B2/embodiment-5,focal length of surfaces 8 to 13,-11.37,-7.60405,49.53 %,no
 US/10095/US10095010B2/embodiment-5,ih_1,6.45,5.66437725,-12.18 %,yes
 US/10095/US10095010B2/embodiment-5,ih_2,7.41,7.60918062,2.69 %,yes
 US/10095/US10095010B2/embodiment-5,ih_3,7.41,7.56147586,2.04 %,yes
-US/10095/US10095010B2/embodiment-6,focal length of surfaces 8 to 13,-9.78,-7.04313,38.86 %,no
 US/10095/US10095010B2/embodiment-6,ih_1,6.45,5.74539422,-10.92 %,yes
 US/10095/US10095010B2/embodiment-6,ih_2,7.41,7.64722136,3.20 %,yes
 US/10095/US10095010B2/embodiment-6,ih_3,7.41,7.60991733,2.70 %,yes
-US/10095/US10095010B2/embodiment-7,focal length of surfaces 8 to 9,-10.27,-14.3828,-28.60 %,no
 US/10095/US10095010B2/embodiment-7,ih_1,6.45,5.73429735,-11.10 %,yes
 US/10095/US10095010B2/embodiment-7,ih_2,7.41,7.67245459,3.54 %,yes
 US/10095/US10095010B2/embodiment-7,ih_3,7.41,7.63717842,3.07 %,yes
-US/10095/US10095010B2/embodiment-8,focal length of surfaces 8 to 9,-10.61,-15.2505,-30.43 %,no
 US/10095/US10095010B2/embodiment-8,ih_1,6.45,5.76340307,-10.64 %,yes
 US/10095/US10095010B2/embodiment-8,ih_2,7.41,7.61667590,2.79 %,yes
 US/10095/US10095010B2/embodiment-8,ih_3,7.41,7.61503134,2.77 %,yes
@@ -293,7 +287,6 @@ US/10162/US10162157B2/embodiment-3,f_element6,22.355,22.5510618,0.88 %,yes
 US/10162/US10162157B2/embodiment-6,f_element2,-18.829,-18.985942,0.83 %,yes
 US/10162/US10162157B2/embodiment-6,f_element3,7579.87,8129.65568,7.25 %,yes
 US/10168/US10168507B2/example-2,sharpness,,,light spots up to 317 um inside the field,no
-US/10168/US10168546B2/example-2,focal length of surfaces 28 to 53,-37.29,54.1535,-31.14 %,no
 US/10168/US10168546B2/example-3,ih_2,15.55,15.9602443,2.64 %,yes
 US/10168/US10168546B2/example-3,ih_3,15.55,16.0060802,2.93 %,yes
 US/10168/US10168546B2/example-4,ih_1,5.5,5.04526140,-8.27 %,yes
@@ -340,6 +333,7 @@ US/10203/US10203486B2/embodiment-5,f_element2,-528.028,-517.88203,-1.92 %,yes
 US/10203/US10203488B2/embodiment-2,focal length of surfaces 16 to 23,40.08868,27.3547,46.55 %,no
 US/10209/US10209485B2/example-3,ih,2.3,2.24565320,-2.36 %,yes
 US/10209/US10209488B2/embodiment-10,f_element1,201.96,205.499635,1.75 %,yes
+US/10209/US10209491B1/embodiment-3,Abbe number of surface 4 (index 1.6355),65.05,23.9,-63.3 %,no
 US/10209/US10209492B1/embodiment-1,ih,3.512,5.51842732,57.13 %,no
 US/10209/US10209492B1/embodiment-2,ih,3.512,3.18145305,-9.41 %,no
 US/10209/US10209492B1/embodiment-2,sharpness,,,light spots up to 212 um inside the field,no
@@ -559,7 +553,6 @@ US/10295/US10295799B2/example-4,sharpness,,,light spots up to 425 um inside the 
 US/10295/US10295799B2/example-5,sharpness,,,light spots up to 65 um inside the field,no
 US/10295/US10295799B2/example-9,sharpness,,,light spots up to 255 um inside the field,no
 US/10295/US10295802B2/example-1,sharpness,,,light spots up to 524 um inside the field,no
-US/10295/US10295802B2/example-2,focal length of surfaces 18 to 24,-16.7221,32.9557,-49.26 %,no
 US/10295/US10295802B2/example-2,ih_1,3.86,3.56662287,-7.60 %,yes
 US/10295/US10295802B2/example-2,sharpness,,,light spots up to 171 um inside the field,no
 US/10295/US10295802B2/example-3,sharpness,,,light spots up to 675 um inside the field,no
@@ -822,9 +815,9 @@ US/10451/US10451850B2/embodiment-1,f_element4,-13.937,-14.060140,0.88 %,yes
 US/10451/US10451850B2/embodiment-1,sharpness,,,light spots up to 456 um inside the field,no
 US/10451/US10451850B2/embodiment-3,f_element1,-36.315,-36.617316,0.83 %,yes
 US/10451/US10451850B2/embodiment-3,f_element4,-8.446,-8.5243430,0.93 %,yes
-US/10451/US10451854B2/example-1,f,1,-0.9999209,-0.01 %,no
-US/10451/US10451854B2/example-2,f,1,-0.9999085,-0.01 %,no
-US/10451/US10451854B2/example-3,f,1,-0.9999451,-0.01 %,no
+US/10451/US10451854B2/example-1,f,1,-0.9999209,-0.01 %,yes
+US/10451/US10451854B2/example-2,f,1,-0.9999085,-0.01 %,yes
+US/10451/US10451854B2/example-3,f,1,-0.9999451,-0.01 %,yes
 US/10451/US10451856B2/table-1,sharpness,,,light spots up to 557 um inside the field,no
 US/10451/US10451962B2/example-3,sharpness,,,light spots up to 105 um inside the field,no
 US/10459/US10459194B2/embodiment-5,sharpness,,,light spots up to 13.6 um inside the field,yes
@@ -942,12 +935,6 @@ US/10571/US10571661B2/embodiment-6,sharpness,,,light spots up to 162 um inside t
 US/10578/US10578836B2/embodiment-3,f_element1,-24.731,-24.961164,0.93 %,yes
 US/10578/US10578836B2/embodiment-3,f_element4,-18.864,-19.035578,0.91 %,yes
 US/10585/US10585264B2/embodiment-1,ih,3.512,3.60162343,2.55 %,yes
-US/10585/US10585267B2/example-2,focal length of surfaces 6 to 11,-12.032,-26.0017,-53.73 %,no
-US/10585/US10585267B2/example-3,focal length of surfaces 6 to 11,-12.132,-28.6229,-57.61 %,no
-US/10585/US10585267B2/example-4,focal length of surfaces 6 to 11,-12.818,-30.952,-58.59 %,no
-US/10585/US10585267B2/example-6,focal length of surfaces 6 to 11,-14.696,-19.6636,-25.26 %,no
-US/10585/US10585267B2/example-7,focal length of surfaces 6 to 11,-13.922,-25.5219,-45.45 %,no
-US/10585/US10585267B2/example-8,focal length of surfaces 6 to 11,-12.502,-24.2685,-48.48 %,no
 US/10585/US10585268B2/data-4,ih_1,21.64,21.0670322,-2.65 %,yes
 US/10585/US10585268B2/data-4,ih_3,21.64,22.3746216,3.39 %,yes
 US/10594/US10594944B2/embodiment-1,ih_1,21.64,20.8615768,-3.60 %,yes
@@ -1057,6 +1044,11 @@ US/10663/US10663703B2/data-4,ih_3,21.64,22.1126529,2.18 %,yes
 US/10663/US10663703B2/data-4,sharpness,,,light spots up to 626 um inside the field,no
 US/10663/US10663703B2/data-5,ih_1,21.64,20.9102358,-3.37 %,yes
 US/10663/US10663703B2/data-5,ih_3,21.64,22.2387928,2.77 %,yes
+US/10663/US10663704B2/example-5,Abbe number of surface 14 (index 1.785897),28.71,44.2,54.0 %,no
+US/10663/US10663704B2/example-6,Abbe number of surface 14 (index 1.7725),25.19,49.6,96.9 %,no
+US/10663/US10663704B2/example-6,Abbe number of surface 18 (index 1.65844),24.74,50.9,105.7 %,no
+US/10663/US10663704B2/example-6,Abbe number of surface 4 (index 1.910822),36.55,35.25,-3.6 %,no
+US/10663/US10663704B2/example-7,Abbe number of surface 2 (index 1.72916),22.71,54.68,140.8 %,no
 US/10663/US10663704B2/example-7,focal length of surfaces 12 to 22,22.921,17.9213,27.90 %,no
 US/10663/US10663704B2/example-7,sharpness,,,light spots up to 341 um inside the field,no
 US/10663/US10663842B2/table-2,bf_1,72.5,9.88202958,-86.37 %,yes
@@ -1104,6 +1096,7 @@ US/10690/US10690889B2/embodiment-4,f_element2,-4.07354,-4.1087437,0.86 %,yes
 US/10690/US10690889B2/embodiment-5,f_element2,-4.77414,-4.8163547,0.88 %,yes
 US/10690/US10690889B2/embodiment-5,f_element4,7.96414,8.03519429,0.89 %,yes
 US/10690/US10690889B2/embodiment-6,sharpness,,,light spots up to 77.5 um inside the field,yes
+US/10690/US10690894B2/example-1,Abbe number of surface 62 (index 1.53515),57.9,56.09,-3.1 %,no
 US/10690/US10690896B2/example-1,ih_1,14.25,14.7493588,3.50 %,yes
 US/10690/US10690896B2/example-2,ih_1,14.25,14.7504749,3.51 %,yes
 US/10690/US10690896B2/example-3,ih_1,14.25,14.7502923,3.51 %,yes
@@ -1180,6 +1173,7 @@ US/10775/US10775587B2/table-2,f_element3,-53.779,-54.231701,0.84 %,yes
 US/10775/US10775587B2/table-2,sharpness,,,light spots up to 214 um inside the field,no
 US/10775/US10775588B2/embodiment-1,ih,3.512,NaN,not settled,yes
 US/10775/US10775588B2/embodiment-1,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/10775/US10775588B2/embodiment-2,Abbe number of surface 6 (index 1.6613),24.32,20.37,-16.2 %,no
 US/10775/US10775588B2/embodiment-2,ih,3.512,3.21900229,-8.34 %,yes
 US/10775/US10775590B2/embodiment-1,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/10775/US10775590B2/embodiment-2,ih,3.512,NaN,not settled,yes
@@ -1296,6 +1290,7 @@ US/10877/US10877247B2/embodiment-1,light through the lens,,,light of 1 of 4 plac
 US/10877/US10877247B2/embodiment-3,ih,3.512,NaN,not settled,yes
 US/10877/US10877247B2/embodiment-3,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/10877/US10877359B2/green,sharpness,,,light spots up to 71 um inside the field,no
+US/10895/US10895709B2/example-2,Abbe number of surface 12 (index 1.6223),64.7,53.2,-17.8 %,no
 US/10895/US10895716B2/embodiment-3,f_element6,-41.9,-42.696974,1.90 %,yes
 US/10895/US10895716B2/embodiment-3,sharpness,,,light spots up to 153 um inside the field,no
 US/10895/US10895718B2/embodiment-2,f_element1,239.88,241.913610,0.85 %,yes
@@ -1516,6 +1511,7 @@ US/11054/US11054610B2/embodiment-1,light through the lens,,,light of 1 of 4 plac
 US/11054/US11054610B2/embodiment-2,ih,3.512,NaN,not settled,yes
 US/11054/US11054610B2/embodiment-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/11054/US11054611B2/embodiment-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/11054/US11054615B2/embodiment-6,Abbe number of surface 11 (index 1.595511),30,39.2,30.7 %,no
 US/11054/US11054617B2/embodiment-1,f_element2,-19.462,-19.678587,1.11 %,yes
 US/11054/US11054617B2/embodiment-1,f_element4,-16.356,-16.506239,0.92 %,yes
 US/11054/US11054617B2/embodiment-2,f_element2,-19.542,-19.744433,1.04 %,yes
@@ -1811,9 +1807,6 @@ US/11194/US11194126B2/embodiment-4,light through the lens,,,light of 1 of 4 plac
 US/11194/US11194130B2/embodiment-2,sharpness,,,light spots up to 309 um inside the field,no
 US/11194/US11194130B2/embodiment-3,sharpness,,,light spots up to 443 um inside the field,no
 US/11194/US11194137B2/data-1,sharpness,,,light spots up to 873 um inside the field,no
-US/11194/US11194137B2/data-2,focal length of surfaces 11 to 28,17.4,23.8839,-27.15 %,no
-US/11194/US11194138B2/example-2,focal length of surfaces 15 to 22,61.18,74.9621,-18.39 %,no
-US/11194/US11194138B2/example-4,focal length of surfaces 15 to 23,59.43,65.5135,-9.29 %,no
 US/11199/US11199684B2/embodiment-1,ih,3.9,3.99921670,2.54 %,yes
 US/11199/US11199684B2/embodiment-1,sharpness,,,light spots up to 158 um inside the field,no
 US/11199/US11199684B2/embodiment-3,sharpness,,,light spots up to 86.1 um inside the field,no
@@ -2149,6 +2142,7 @@ US/11391/US11391925B2/table-5,light through the lens,,,light of 2 of 4 places in
 US/11391/US11391932B2/reference-example,bf_2,5.86,5.89045085,0.52 %,yes
 US/11391/US11391932B2/reference-example,sharpness,,,light spots up to 286 um inside the field,no
 US/11402/US11402601B2/embodiment-3,sharpness,,,light spots up to 381 um inside the field,no
+US/11402/US11402609B2/example-2,Abbe number of surface 3 (index 1.6172),25,54,116.0 %,no
 US/11402/US11402610B2/embodiment-2,sharpness,,,light spots up to 121 um inside the field,no
 US/11402/US11402611B2/embodiment-10,f,3.49,3.51801478,0.80 %,yes
 US/11402/US11402611B2/embodiment-10,f_element1,9.2,9.28023910,0.87 %,yes
@@ -2165,6 +2159,7 @@ US/11402/US11402611B2/table-19,sharpness,,,light spots up to 300 um inside the f
 US/11402/US11402613B2/embodiment-2,ih,3.238,4.09423662,26.44 %,yes
 US/11402/US11402614B2/embodiment-1,light through the lens,,,light of 2 of 4 places in the field does not get through,no
 US/11402/US11402615B2/table-5,sharpness,,,light spots up to 101 um inside the field,no
+US/11402/US11402621B2/example-2,Abbe number of surface 14 (index 1.5168),69.89,64.2,-8.1 %,no
 US/11402/US11402621B2/example-2,bf,1.97,1.98401427,0.71 %,yes
 US/11409/US11409077B2/embodiment-1,f_element2,-8.15,-8.2213056,0.87 %,yes
 US/11409/US11409077B2/embodiment-1,f_element6,-5.556,-5.6087703,0.95 %,yes
@@ -2320,6 +2315,8 @@ US/11474/US11474329B2/embodiment-1,sharpness,,,light spots up to 351 um inside t
 US/11478/US11478134B2/example-1,sharpness,,,light spots up to 98.5 um inside the field,no
 US/11478/US11478134B2/example-2,sharpness,,,light spots up to 215 um inside the field,no
 US/11480/US11480758B2/embodiment-2,f_element2,-4.399,-4.4377657,0.88 %,yes
+US/11480/US11480759B2/embodiment-1,Abbe number of surface 4 (index 1.6668),20.53,33,60.7 %,no
+US/11480/US11480759B2/embodiment-1,Abbe number of surface 6 (index 1.6668),20.53,33,60.7 %,no
 US/11480/US11480759B2/embodiment-1,sharpness,,,light spots up to 68.8 um inside the field,no
 US/11480/US11480759B2/embodiment-3,sharpness,,,light spots up to 60 um inside the field,no
 US/11480/US11480766B2/embodiment-1,ih,6.05,5.86190797,-3.11 %,yes
@@ -2473,6 +2470,7 @@ US/11561/US11561371B2/example-7,ih,4.48,4.61949670,3.11 %,yes
 US/11561/US11561371B2/example-7,sharpness,,,light spots up to 222 um inside the field,no
 US/11567/US11567294B2/example-1,bf,3.77,4.36655240,15.82 %,yes
 US/11567/US11567294B2/example-3,bf,3.76,4.36051830,15.97 %,yes
+US/11567/US11567294B2/example-4,Abbe number of surface 10 (index 1.82114),36.63,24.06,-34.3 %,no
 US/11567/US11567294B2/example-4,bf,3.76,4.32531887,15.04 %,yes
 US/11567/US11567299B2/embodiment-2,f_element4,-27.518,-27.759175,0.88 %,yes
 US/11567/US11567299B2/embodiment-3,f_element2,-15.818,-15.955611,0.87 %,yes
@@ -2513,6 +2511,7 @@ US/11592/US11592647B2/embodiment-5,ih,2.95,NaN,not settled,yes
 US/11592/US11592647B2/embodiment-5,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/11592/US11592647B2/embodiment-6,ih,2.95,NaN,not settled,yes
 US/11592/US11592651B2/example-2,ih_1,21.7,20.3646117,-6.15 %,yes
+US/11592/US11592651B2/example-5,Abbe number of surface 19 (index 1.74319),44.91,49.34,9.9 %,no
 US/11592/US11592651B2/example-5,ih_1,21.7,20.2063139,-6.88 %,yes
 US/11598/US11598935B2/embodiment-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/11609/US11609407B2/example-5,ih,2.04,NaN,not settled,yes
@@ -2691,6 +2690,7 @@ US/11714/US11714262B2/embodiment-2,sharpness,,,light spots up to 633 um inside t
 US/11714/US11714262B2/embodiment-4,sharpness,,,light spots up to 63.1 um inside the field,no
 US/11719/US11719911B2/embodiment-15,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/11719/US11719913B2/example-4,f_element5,-69.99,-71.071030,1.54 %,yes
+US/11726/US11726301B2/table-4,Abbe number of surface 2 (index 1.5441),60,56.12,-6.5 %,no
 US/11726/US11726301B2/table-4,sharpness,,,light spots up to 71.6 um inside the field,no
 US/11733/US11733480B2/embodiment-2,sharpness,,,light spots up to 78.2 um inside the field,no
 US/11733/US11733482B2/embodiment-1,f_element2,-24.438,-24.705041,1.09 %,yes
@@ -2725,6 +2725,8 @@ US/11740/US11740437B2/embodiment-1,f_element3,599.72,615.570369,2.64 %,yes
 US/11740/US11740437B2/embodiment-1,f_element4,-8.48,-8.5580784,0.92 %,yes
 US/11740/US11740437B2/embodiment-1,f_element5,-5.85,-5.9349110,1.45 %,yes
 US/11740/US11740440B2/example-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/11740/US11740443B2/example-2,Abbe number of surface 41 (index 1.72047),55.48,34.7,-37.5 %,no
+US/11740/US11740443B2/example-3,Abbe number of surface 55 (index 1.4585),86.38,67.8,-21.5 %,no
 US/11747/US11747591B2/embodiment-1,f_element2,-7.56,-7.6527682,1.23 %,yes
 US/11747/US11747591B2/embodiment-1,ih_d,3.47,3.33054188,-4.02 %,yes
 US/11747/US11747591B2/embodiment-2,f_element2,-9.432,-9.5509834,1.26 %,yes
@@ -3037,9 +3039,11 @@ US/11841/US11841489B2/example-2,ih_3,21.64,22.3782621,3.41 %,yes
 US/11841/US11841489B2/example-3,ih_1,20.4,18.9005580,-7.35 %,yes
 US/11841/US11841489B2/example-3,ih_2,21.64,22.4150492,3.58 %,yes
 US/11841/US11841489B2/example-3,ih_3,21.64,22.0963692,2.11 %,yes
+US/11841/US11841489B2/example-4,Abbe number of surface 41 (index 1.72047),29,34.7,19.7 %,no
 US/11841/US11841489B2/example-4,ih_1,20.4,18.5397773,-9.12 %,yes
 US/11841/US11841489B2/example-4,ih_2,21.64,22.2808687,2.96 %,yes
 US/11841/US11841489B2/example-4,ih_3,21.64,22.2012035,2.59 %,yes
+US/11841/US11841489B2/example-5,Abbe number of surface 41 (index 1.72047),40,34.7,-13.2 %,no
 US/11841/US11841489B2/example-5,ih_1,20.4,19.2928750,-5.43 %,yes
 US/11841/US11841489B2/example-5,ih_2,21.64,22.2856032,2.98 %,yes
 US/11846/US11846756B2/embodiment-5,f_element2,20.41,20.2282224,-0.89 %,yes
@@ -3092,7 +3096,6 @@ US/11860/US11860347B2/example-6,ih_2,14.8,15.2868466,3.29 %,yes
 US/11860/US11860347B2/example-6,ih_3,14.8,15.3560145,3.76 %,yes
 US/11860/US11860347B2/example-6,ih_4,14.8,15.3150834,3.48 %,yes
 US/11860/US11860347B2/example-6,ih_5,14.8,15.2887195,3.30 %,yes
-US/11860/US11860348B2/example-5,focal length of surfaces 23 to 40,121.17,164.602,-26.39 %,no
 US/11860/US11860447B2/embodiment-9,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/11867/US11867880B2/example-1,light through the lens,,,light of 3 of 4 places in the field does not get through,no
 US/11867/US11867880B2/example-2,f_element1,5.47,5.42617215,-0.80 %,yes
@@ -3176,7 +3179,7 @@ US/11899/US11899191B2/example-8,focal length of surfaces 23 to 27,125.05,125.197
 US/11899/US11899191B2/example-8,focal length of surfaces 28 to 33,274.74,271.54,1.18 %,no
 US/11899/US11899191B2/example-8,focal length of surfaces 34 to 44,155.58,157.484,-1.21 %,no
 US/11899/US11899191B2/example-9,sharpness,,,light spots up to 568 um inside the field,no
-US/11899/US11899280B2/embodiment-1,sharpness,,,light spots up to 323 um inside the field,no
+US/11899/US11899280B2/embodiment-1,sharpness,,,light spots up to 317 um inside the field,no
 US/11899/US11899281B2/embodiment-1,f_element1,49.45,49.0246227,-0.86 %,yes
 US/11899/US11899281B2/embodiment-1,f_element5,4.05,4.01642094,-0.83 %,yes
 US/11899/US11899281B2/embodiment-1,f_element7,-7.3,-7.3662021,0.91 %,yes
@@ -3986,12 +3989,15 @@ US/12276/US12276777B2/embodiment-2,f_element5,-2.75,-2.7751347,0.91 %,yes
 US/12276/US12276777B2/embodiment-4,f_element5,-2.73,-2.7557582,0.94 %,yes
 US/12276/US12276777B2/embodiment-6,f_element5,-2.38,-2.4023250,0.94 %,yes
 US/12282/US12282143B2/example-2,sharpness,,,light spots up to 683 um inside the field,no
+US/12282/US12282143B2/example-29,Abbe number of surface 14 (index 1.43875),89.42,94.66,5.9 %,no
 US/12287/US12287457B2/example-10,sharpness,,,light spots up to 2.57e+03 um inside the field,no
 US/12287/US12287457B2/example-11,sharpness,,,light spots up to 3.16e+03 um inside the field,no
 US/12287/US12287457B2/example-13,sharpness,,,light spots up to 734 um inside the field,no
 US/12287/US12287457B2/example-3,sharpness,,,light spots up to 2.46e+03 um inside the field,no
 US/12287/US12287457B2/example-4,sharpness,,,light spots up to 4.92e+03 um inside the field,no
 US/12287/US12287457B2/example-7,sharpness,,,light spots up to 363 um inside the field,no
+US/12287/US12287457B2/example-8,Abbe number of surface 11 (index 1.5927),61.44,35.3,-42.5 %,no
+US/12287/US12287457B2/example-8,Abbe number of surface 3 (index 1.5247),64.05,56.2,-12.3 %,no
 US/12287/US12287457B2/table-1,sharpness,,,light spots up to 3.67e+03 um inside the field,no
 US/12287/US12287458B2/embodiment-3,f_element4,3414.06,3564.63241,4.41 %,yes
 US/12287/US12287458B2/embodiment-4,f_element5,-1548.01,-1508.6798,-2.54 %,yes
@@ -4053,6 +4059,8 @@ US/12321/US12321040B2/example-3,light through the lens,,,light of 1 of 2 places 
 US/12321/US12321040B2/example-5,ih_d,2.52,2.46481234,-2.19 %,yes
 US/12321/US12321040B2/example-6,ih_d,2.52,NaN,not settled,yes
 US/12321/US12321040B2/example-6,light through the lens,,,light of 1 of 2 places in the field does not get through,no
+US/12326/US12326610B2/example-1,Abbe number of surface 7 (index 1.59269),65.3,35.3,-45.9 %,no
+US/12326/US12326610B2/example-5,Abbe number of surface 5 (index 1.6355),33,23.9,-27.6 %,no
 US/12332/US12332410B2/embodiment-1,sharpness,,,light spots up to 452 um inside the field,no
 US/12332/US12332410B2/embodiment-10,ih,8.17,9.82796810,20.29 %,yes
 US/12332/US12332410B2/embodiment-2,ih,8.16,7.80667617,-4.33 %,yes
@@ -4065,6 +4073,7 @@ US/12332/US12332410B2/embodiment-9,f_element3,-14234.03,-15172.135,6.59 %,yes
 US/12332/US12332410B2/embodiment-9,ih,8,9.86479703,23.31 %,yes
 US/12339/US12339424B2/table-1,bf,2.1833,2.16591854,-0.80 %,yes
 US/12339/US12339424B2/table-1,ih,7.145,NaN,not settled,yes
+US/12339/US12339428B2/example-7,Abbe number of surface 17 (index 1.801392),35.28,45.45,28.8 %,no
 US/12339/US12339428B2/example-7,f_2,50,50.2490879,0.50 %,yes
 US/12339/US12339428B2/example-7,f_3,105,105.724639,0.69 %,yes
 US/12339/US12339428B2/example-7,f_4,194,195.506023,0.78 %,yes
@@ -4155,10 +4164,8 @@ US/12386/US12386161B2/example-5,ih,21.64,22.8448043,5.57 %,yes
 US/12392/US12392994B2/embodiment-1,sharpness,,,light spots up to 264 um inside the field,yes
 US/12392/US12392994B2/embodiment-2,ih,4.595,4.69087770,2.09 %,yes
 US/12392/US12392994B2/embodiment-2,sharpness,,,light spots up to 313 um inside the field,no
-US/12399/US12399345B2/example-4,focal length of surfaces 36 to 52,324.38,-143.137,126.62 %,no
 US/12399/US12399345B2/example-4,ih_2,21.64,22.1913991,2.55 %,yes
 US/12399/US12399345B2/example-4,ih_3,21.64,22.2153106,2.66 %,yes
-US/12399/US12399345B2/example-5,focal length of surfaces 34 to 50,221.0,-188.541,17.22 %,no
 US/12399/US12399345B2/example-5,ih_2,21.64,22.1550155,2.38 %,yes
 US/12399/US12399345B2/example-5,ih_3,21.64,22.1705771,2.45 %,yes
 US/12399/US12399353B2/example-4,bf,33.4999,32.9547134,-1.63 %,yes
@@ -4269,7 +4276,6 @@ US/12449/US12449641B2/embodiment-4,sharpness,,,light spots up to 74.6 um inside 
 US/12449/US12449646B2/example-1,bf,17.45,17.3696846,-0.46 %,yes
 US/12449/US12449646B2/example-2,sharpness,,,light spots up to 668 um inside the field,no
 US/12449/US12449646B2/example-3,ih,21.64,22.3009098,3.05 %,yes
-US/12455/US12455430B2/example-9,bf,13.707,13.6272161,-0.58 %,yes
 US/12455/US12455431B2/example-3,bf,3.07,3.08639383,0.53 %,yes
 US/12455/US12455434B2/example-1,sharpness,,,light spots up to 196 um inside the field,no
 US/12455/US12455434B2/example-10,sharpness,,,light spots up to 297 um inside the field,no
@@ -4329,6 +4335,7 @@ US/12461/US12461351B2/example-4,focal length of surfaces 24 to 26,65.73,66.1435,
 US/12461/US12461351B2/example-4,ih_1,23.2,22.7344049,-2.01 %,yes
 US/12461/US12461351B2/example-4,ih_2,23.2,24.4009559,5.18 %,yes
 US/12461/US12461351B2/example-4,ih_3,23.2,24.6880709,6.41 %,yes
+US/12461/US12461351B2/example-5,Abbe number of surface 38 (index 1.51815),78.9,58.9,-25.3 %,no
 US/12461/US12461351B2/example-5,focal length of surfaces 15 to 21,-44.22,-44.3048,-0.19 %,no
 US/12461/US12461351B2/example-5,focal length of surfaces 22 to 23,-105.03,-105.339,-0.29 %,no
 US/12461/US12461351B2/example-5,focal length of surfaces 24 to 26,64.56,65.034,-0.73 %,no
@@ -4442,6 +4449,7 @@ US/12535/US12535661B2/example-1,ih,8,7.42481142,-7.19 %,yes
 US/12535/US12535661B2/example-2,ih,8,7.45541923,-6.81 %,yes
 US/12535/US12535661B2/example-3,ih,21.63,19.9903616,-7.58 %,yes
 US/12535/US12535661B2/example-4,ih,8,7.58247100,-5.22 %,yes
+US/12541/US12541088B2/table-21,Abbe number of surface 17 (index 1.72916),43.22,54.68,26.5 %,no
 US/12554/US12554099B2/embodiment-5,ih,8.27,7.78217797,-5.90 %,yes
 US/12554/US12554099B2/embodiment-5,sharpness,,,light spots up to 159 um inside the field,no
 US/12554/US12554099B2/embodiment-6,ih,6.13,NaN,not settled,yes
@@ -4802,7 +4810,6 @@ US/12687/US12687704B2/embodiment-2,ih,7.899,NaN,not settled,yes
 US/12687/US12687704B2/embodiment-2,light through the lens,,,light of 2 of 4 places in the field does not get through,no
 US/12687/US12687704B2/embodiment-3,ih,7.915,NaN,not settled,yes
 US/12687/US12687704B2/embodiment-3,light through the lens,,,light of 1 of 4 places in the field does not get through,no
-US/12687/US12687709B2/example-1,ih,21.7,22.9945169,5.97 %,yes
 US/12687/US12687709B2/example-5,bf,16.67,16.9931409,1.94 %,yes
 US/12693/US12693497B2/table-1,f_element2,-66.279,-66.810054,0.80 %,yes
 US/12693/US12693497B2/table-1,f_element4,-32.391,-32.685044,0.91 %,yes
@@ -4918,6 +4925,8 @@ US/12736/US12736780B2/embodiment-4,f_element6,8.019,8.41987807,5.00 %,yes
 US/12736/US12736780B2/embodiment-4,f_element7,-6.815,-6.3133187,-7.36 %,yes
 US/12736/US12736780B2/embodiment-4,ih,8,NaN,not settled,yes
 US/12736/US12736780B2/embodiment-4,light through the lens,,,light of 2 of 4 places in the field does not get through,no
+US/12736/US12736782B2/table-5,Abbe number of surface 12 (index 1.6393),23.35,44.9,92.3 %,no
+US/12736/US12736782B2/table-5,Abbe number of surface 5 (index 1.6393),23.35,44.9,92.3 %,no
 US/12736/US12736787B2/embodiment-2,f_element2,-12.01,-11.913622,-0.80 %,yes
 US/12736/US12736787B2/embodiment-2,f_element3,3.2191,3.26007729,1.27 %,yes
 US/12736/US12736787B2/embodiment-2,ih,0.93,0.98151382,5.54 %,yes
@@ -5125,6 +5134,7 @@ US/12838/US12838425B2/example-4,sharpness,,,light spots up to 1.36e+03 um inside
 US/1478/US1478704A/example-2,f,100,100.499044,0.50 %,yes
 US/1759/US1759529A/example-1,bf,6.6,6.66462138,0.98 %,yes
 US/1759/US1759529A/example-2,f,15.75,15.6812877,-0.44 %,yes
+US/1975/US1975678A/library-1,Abbe number of surface 3 (index 1.6727),47.3,32.1,-32.1 %,no
 US/1975/US1975678A/library-1,f,100,96.9600287,-3.04 %,yes
 US/20120056/US20120056976A1/embodiment-1,bf,0.46,0.48823498,6.14 %,yes
 US/20130057/US20130057972A1/embodiment-3,bf,0.52,0.53059552,2.04 %,yes
@@ -5181,17 +5191,22 @@ US/2663/US2663223A/example-1,f,230,227.970042,-0.88 %,yes
 US/2687/US2687063A/example-2,sharpness,,,light spots up to 4.36 um inside the field,no
 US/2696/US2696758A/example-1,bf,135.08,134.368216,-0.53 %,yes
 US/2696/US2696758A/example-1,f,100,101.007234,1.01 %,yes
+US/2718/US2718174A/example-1,Abbe number of surface 1 (index 1.6713),47,19.24,-59.1 %,no
+US/2718/US2718174A/example-1,Abbe number of surface 3 (index 1.6713),47,19.24,-59.1 %,no
 US/2732/US2732762A/example-1,f,100,100.636724,0.64 %,yes
 US/2760/US2760406A/example-1,f,100,100.894744,0.89 %,yes
 US/2772/US2772601A/example-2,f,100,100.544584,0.54 %,yes
 US/2777/US2777363A/example-1,f,100,100.740486,0.74 %,yes
 US/2792/US2792749A/example-1,f,94,94.4806068,0.51 %,yes
+US/2827/US2827835A/example-1,Abbe number of surface 7 (index 1.5725),42.5,57.76,35.9 %,no
 US/2828/US2828671A/example-1,sharpness,,,light spots up to 1.36e+03 um inside the field,no
 US/2959/US2959100A/example-2,sharpness,,,light spots up to 1.39e+03 um inside the field,no
 US/2968/US2968221A/example-1,f,100,100.761873,0.76 %,yes
 US/3006/US3006249A/example-1,f,100,101.433100,1.43 %,yes
 US/3045/US3045547A/example-1,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/3376/US3376091A/table-1,bf,68.46,67.8272827,-0.92 %,yes
+US/3490/US3490825A/example-1,Abbe number of surface 1 (index 1.45854),69.6,67.8,-2.6 %,no
+US/3490/US3490825A/example-1,Abbe number of surface 7 (index 1.45854),69.6,67.8,-2.6 %,no
 US/3545/US3545845A/example-1,f,100,98.5649413,-1.44 %,yes
 US/3615/US3615126A/embodiment-1,bf,0.7658,0.79029778,3.20 %,yes
 US/3653/US3653749A/embodiment,magnification_2,1,0.97131354,-2.87 %,no
@@ -5204,6 +5219,7 @@ US/3893/US3893752A/lens-1,f,1,1.00479522,0.48 %,yes
 US/3912/US3912378A/example-1,f,1.753,1.76118174,0.47 %,yes
 US/3915/US3915558A/example-1,sharpness,,,light spots up to 36.6 um inside the field,no
 US/3915/US3915558A/example-2,sharpness,,,light spots up to 52 um inside the field,no
+US/3942/US3942875A/table-6,Abbe number of surface 13 (index 1.71736),20.5,29.5,43.9 %,no
 US/3942/US3942876A/table-1,f,300,298.538428,-0.49 %,yes
 US/3942/US3942876A/table-4,f,200,183.363598,-8.32 %,yes
 US/3942/US3942876A/table-4,sharpness,,,light spots up to 1.63e+03 um inside the field,no
@@ -5211,15 +5227,15 @@ US/3944/US3944337A/example-i,sharpness,,,light spots up to 73.3 um inside the fi
 US/3944/US3944337A/example-ii,sharpness,,,light spots up to 106 um inside the field,no
 US/3944/US3944337A/example-iii,sharpness,,,light spots up to 96.3 um inside the field,no
 US/3944/US3944337A/example-iv,sharpness,,,light spots up to 107 um inside the field,no
-US/3958/US3958866A/embodiment-2,f2,-52,-29.888418,-42.52 %,no
+US/3955/US3955883A/table-1,Abbe number of surface 9 (index 1.62041),57,60.3,5.8 %,no
 US/3967/US3967884A/example-1,sharpness,,,light spots up to 343 um inside the field,no
-US/3970/US3970367A/example-1,focal length of surfaces 18 to 26,-109.54327,-169.605,-35.41 %,no
 US/3972/US3972591A/example-4,sharpness,,,light spots up to 79.1 um inside the field,no
 US/3975/US3975090A/table-1,sharpness,,,light spots up to 1.84e+03 um inside the field,no
 US/3982/US3982823A/table-1,sharpness,,,light spots up to 16 um inside the field,no
 US/3984/US3984155A/claim-2,sharpness,,,light spots up to 8.94 um inside the field,no
 US/3984/US3984155A/embodiment-2,sharpness,,,light spots up to 8.92 um inside the field,no
 US/3994/US3994576A/example-1-b,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/3997/US3997248A/embodiment-2,Abbe number of surface 3 (index 1.62041),53.2,60.3,13.3 %,no
 US/3998/US3998527A/embodiment-2,bf,0.446,0.50317217,12.82 %,yes
 US/4013/US4013346A/embodiment-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/4025/US4025155A/embodiment,f_a,1.155,-1.1537722,-0.11 %,no
@@ -5278,12 +5294,11 @@ US/4110/US4110007A/embodiment-2,sharpness,,,light spots up to 946 um inside the 
 US/4110/US4110007A/embodiment-3,sharpness,,,light spots up to 1.5e+03 um inside the field,no
 US/4110/US4110007A/embodiment-4,sharpness,,,light spots up to 1.23e+03 um inside the field,no
 US/4110/US4110007A/embodiment-5,sharpness,,,light spots up to 928 um inside the field,no
-US/4113/US4113356A/embodiment-10,focal length of surfaces 1 to 8,-209.341,119.999,74.45 %,no
 US/4113/US4113357A/example-2,f_c,40.222,39.9982915,-0.56 %,no
 US/4113/US4113357A/example-2,focal length of surfaces 12 to 13,40.222,39.9983,0.56 %,no
-US/4139/US4139266A/embodiment-2,magnification,-20,20.0061313,0.03 %,no
-US/4139/US4139266A/embodiment-3,magnification,-20,19.9936711,-0.03 %,no
-US/4139/US4139266A/embodiment-4,magnification,-20,20.0005719,0.00 %,no
+US/4139/US4139266A/embodiment-2,magnification,-20,20.0061313,0.03 %,yes
+US/4139/US4139266A/embodiment-3,magnification,-20,19.9936711,-0.03 %,yes
+US/4139/US4139266A/embodiment-4,magnification,-20,20.0005719,0.00 %,yes
 US/4139/US4139266A/embodiment-6,f,1,0.95742239,-4.26 %,yes
 US/4143/US4143944A/example-1,sharpness,,,light spots up to 1.58e+03 um inside the field,no
 US/4145/US4145115A/table-i,f_1,90,90.6608340,0.73 %,yes
@@ -5305,31 +5320,31 @@ US/4145/US4145115A/table-iii,f_9,175,177.425739,1.39 %,yes
 US/4145/US4145115A/table-vii,f_1,89,89.4454726,0.50 %,yes
 US/4159/US4159865A/embodiment-ii,f_2,1.1574,1.18124460,2.06 %,no
 US/4163/US4163604A/table-4,f,300,302.954860,0.98 %,yes
-US/4168/US4168900A/table-ii,magnification,1,NaN,not settled,no
+US/4168/US4168900A/table-ii,magnification,1,NaN,not settled,yes
+US/4170/US4170402A/embodiment-1,Abbe number of surface 7 (index 1.6485),45.8,53,15.7 %,no
+US/4170/US4170402A/embodiment-2,Abbe number of surface 8 (index 1.6485),45.8,53,15.7 %,no
 US/4176/US4176920A/table-1,sharpness,,,light spots up to 1.57e+04 um inside the field,no
 US/4176/US4176920A/table-2,sharpness,,,light spots up to 2.48e+04 um inside the field,no
 US/4182/US4182550A/embodiment-1,sharpness,,,light spots up to 1.21e+03 um inside the field,no
+US/4184/US4184747A/embodiment-2,Abbe number of surface 8 (index 1.57501),31.3,41.5,32.6 %,no
+US/4184/US4184747A/embodiment-9,Abbe number of surface 1 (index 1.6223),50,53.2,6.4 %,no
+US/4184/US4184747A/embodiment-9,Abbe number of surface 5 (index 1.80741),27.7,31.59,14.0 %,no
 US/4185/US4185893A/example-iii,f_2,39.1,39.2690458,0.43 %,yes
-US/4189/US4189213A/example-1,focal length of surfaces 16 to 23,-73.861,-179.762,-58.91 %,no
 US/4190/US4190323A/example-3,f_2,1.62,1.62656636,0.41 %,yes
 US/4223/US4223981A/embodiment-1,focal length of surfaces 1 to 5,121.605,121.698,-0.08 %,no
 US/4223/US4223981A/embodiment-1,focal length of surfaces 14 to 21,107.181,112.52,-4.74 %,no
-US/4223/US4223981A/embodiment-2,focal length of surfaces 14 to 21,102.791,114.874,-10.52 %,no
 US/4223/US4223981A/embodiment-3,focal length of surfaces 11 to 13,110.664,110.579,0.08 %,no
 US/4223/US4223981A/embodiment-4,bf_1,43.453,42.6180302,-1.92 %,yes
 US/4223/US4223981A/embodiment-4,bf_2,43.453,41.3716465,-4.79 %,yes
 US/4223/US4223981A/embodiment-4,bf_3,43.453,38.3581375,-11.72 %,yes
 US/4223/US4223981A/embodiment-4,f_3,200,195.136264,-2.43 %,yes
 US/4223/US4223981A/embodiment-4,focal length of surfaces 1 to 5,121.605,119.718,1.58 %,no
-US/4223/US4223981A/embodiment-4,focal length of surfaces 14 to 21,107.255,112.522,-4.68 %,no
 US/4223/US4223981A/embodiment-5,bf_1,45.881,45.3558738,-1.14 %,yes
 US/4223/US4223981A/embodiment-5,bf_2,45.881,44.5412321,-2.92 %,yes
 US/4223/US4223981A/embodiment-5,bf_3,45.881,42.7516538,-6.82 %,yes
 US/4223/US4223981A/embodiment-5,f_3,196.785,194.070498,-1.38 %,yes
-US/4223/US4223981A/embodiment-6,focal length of surfaces 16 to 23,107.088,128.797,-16.86 %,no
 US/4230/US4230398A/example-2,sharpness,,,light spots up to 17.8 um inside the field,no
-US/4230/US4230398A/example-3,f_2,3.436,3.42210085,-0.40 %,yes
-US/4230/US4230398A/example-3,f_3,7.609,7.55586316,-0.70 %,yes
+US/4230/US4230398A/example-3,Abbe number of surface 12 (index 1.6935),43.3,53.2,22.9 %,no
 US/4231/US4231636A/embodiment-2,bf_1,1.2,1.18384997,-1.35 %,yes
 US/4231/US4231636A/embodiment-2,bf_2,1.2,1.18650219,-1.12 %,yes
 US/4269/US4269484A/fig-6,f_1,10,9.93374619,-0.66 %,yes
@@ -5363,14 +5378,15 @@ US/4329/US4329022A/example-3,f_2,140,141.152555,0.82 %,yes
 US/4329/US4329022A/example-4,f_2,140,141.173352,0.84 %,yes
 US/4329/US4329022A/example-5,f_2,140,141.111266,0.79 %,yes
 US/4345/US4345822A/example-2,f_2,400,401.867729,0.47 %,yes
+US/4348/US4348085A/embodiment-1,Abbe number of surface 19 (index 1.72342),47,38,-19.1 %,no
 US/4348/US4348085A/embodiment-1,sharpness,,,light spots up to 21.5 um inside the field,no
+US/4348/US4348085A/embodiment-2,Abbe number of surface 9 (index 1.80218),46.6,44.7,-4.1 %,no
 US/4354/US4354734A/embodiment-3,f,1,1.04992977,4.99 %,yes
 US/4364/US4364643A/embodiment-3,sharpness,,,light spots up to 8.8 um inside the field,no
-US/4368/US4368954A/example-3,focal length of surfaces 11 to 24,41.986,20.4296,105.52 %,no
 US/4368/US4368955A/table,f_1,18,18.9591440,5.33 %,no
 US/4368/US4368955A/table,f_2,50,50.1096112,0.22 %,no
-US/4368/US4368955A/table,f_3,120,120.111062,0.09 %,no
-US/4368/US4368955A/table,f_4,270,268.038164,-0.73 %,no
+US/4368/US4368955A/table,f_3,120,120.111062,0.09 %,yes
+US/4368/US4368955A/table,f_4,270,268.038164,-0.73 %,yes
 US/4380/US4380374A/example-1,bf,285,274.109588,-3.82 %,yes
 US/4380/US4380376A/example-3,f_2,61,61.2673824,0.44 %,no
 US/4381/US4381888A/example-1,sharpness,,,light spots up to 75.9 um inside the field,no
@@ -5383,11 +5399,11 @@ US/4398/US4398786A/telescope,gamma,7,0.14126776,-97.98 %,no
 US/4411/US4411488A/table-1,sharpness,,,light spots up to 5.32e+03 um inside the field,no
 US/4412/US4412726A/embodiment-1,bf,2.324,2.30732741,-0.72 %,yes
 US/4415/US4415241A/embodiment-1,magnification,-0.10395,NaN,not settled,no
-US/4416/US4416518A/table-v,f,7,6.95814223,-0.60 %,no
+US/4416/US4416518A/table-v,f,7,6.95814223,-0.60 %,yes
 US/4426/US4426136A/example-2,magnification,0.02,0.02039324,1.97 %,no
 US/4427/US4427268A/example-3-x2,ang,-2,-2.1026937,5.13 %,no
+US/4431/US4431273A/embodiment-3,Abbe number of surface 7 (index 1.6935),48.3,53.2,10.1 %,no
 US/4432/US4432596A/example-3,gamma,6,5.59233771,-6.79 %,no
-US/4437/US4437733A/embodiment-4,focal length of surfaces 13 to 24,23.4,33.885,-30.94 %,no
 US/4437/US4437750A/embodiment-1,dioptre_3,-2.075,-1.7549268,-15.43 %,no
 US/4443/US4443055A/table-1,sharpness,,,light spots up to 1.93e+03 um inside the field,no
 US/4443/US4443055A/table-2,sharpness,,,light spots up to 1.88e+03 um inside the field,no
@@ -5416,11 +5432,12 @@ US/4468/US4468098A/example-1,f_2,204,204.914774,0.45 %,yes
 US/4469/US4469412A/example-3,f_3,1.893,1.88119174,-0.62 %,no
 US/4486/US4486069A/table-ix,sharpness,,,light spots up to 5.27e+03 um inside the field,no
 US/4486/US4486069A/table-xiii,sharpness,,,light spots up to 5.29e+03 um inside the field,no
-US/4490/US4490017A/example-2,f,12.9,12.8021245,-0.76 %,no
+US/4490/US4490017A/example-2,f,12.9,12.8021245,-0.76 %,yes
 US/4491/US4491394A/embodiment-2,f,100,99.5796583,-0.42 %,no
 US/4491/US4491394A/embodiment-3,f,100,100.620735,0.62 %,no
 US/4501/US4501475A/embodiment-5,focal length of surfaces 1 to 5,91.59,91.9513,-0.39 %,no
 US/4504/US4504124A/embodiment-2,f_3,101.35,105.098584,3.70 %,yes
+US/4506/US4506958A/embodiment-2,Abbe number of surface 8 (index 1.48749),46.35,70.2,51.5 %,no
 US/4525/US4525036A/example-1,sharpness,,,light spots up to 11.9 um inside the field,no
 US/4525/US4525036A/example-4,bf_3,0.632,0.63840477,1.01 %,yes
 US/4525/US4525036A/example-5,bf_3,0.642,0.65051836,1.33 %,yes
@@ -5435,14 +5452,14 @@ US/4527/US4527867A/embodiment-1,focal length of surfaces 15 to 19,-24.4,-24.9999
 US/4527/US4527867A/embodiment-1,focal length of surfaces 25 to 27,169.0,222,-23.87 %,no
 US/4527/US4527867A/embodiment-1,focal length of surfaces 8 to 14,30.4,30.2,0.66 %,no
 US/4527/US4527867A/embodiment-2,focal length of surfaces 25 to 26,200.0,166.999,19.76 %,no
-US/4527/US4527868A/embodiment-3-table-3,f_g1,148.9,65.1548954,-56.24 %,no
-US/4527/US4527868A/embodiment-3-table-3,f_g2,-184.5,-45.160852,-75.52 %,no
 US/4537/US4537476A/lens-table-1,bf,0.6824,0.68938699,1.02 %,yes
+US/4540/US4540249A/embodiment-2,Abbe number of surface 7 (index 1.6727),57.6,32.1,-44.3 %,no
 US/4542/US4542954A/basic-lens-data,sharpness,,,light spots up to 7.82e+03 um inside the field,no
 US/4545/US4545652A/appendix-1e,sharpness,,,light spots up to 9.96 um inside the field,no
+US/4568/US4568150A/embodiment-2,Abbe number of surface 15 (index 1.50048),68.86,65.9,-4.3 %,no
 US/4568/US4568151A/embodiment-3,sharpness,,,light spots up to 136 um inside the field,no
 US/4571/US4571033A/example-2,f_2,100,98.9854954,-1.01 %,yes
-US/4573/US4573769A/table-3,f_picture,168.32,167.412233,-0.54 %,no
+US/4573/US4573769A/table-3,f_picture,168.32,167.412233,-0.54 %,yes
 US/4588/US4588265A/standard-objective,sharpness,,,light spots up to 142 um inside the field,no
 US/4591/US4591235A/embodiment-2,f_3,82.5,82.0049349,-0.60 %,yes
 US/4591/US4591235A/embodiment-4,focal length of surfaces 1 to 8,-41.667,-41.7688,-0.24 %,no
@@ -5482,7 +5499,7 @@ US/4634/US4634237A/embodiment-1,f_3,134,133.032969,-0.72 %,no
 US/4634/US4634237A/embodiment-1,f_g1,64.44,64.5248743,0.13 %,no
 US/4634/US4634237A/embodiment-1,f_g2,-13.16,-13.146819,-0.10 %,no
 US/4634/US4634237A/embodiment-2,f_2,35,35.0940047,0.27 %,no
-US/4634/US4634237A/embodiment-2,f_3,134,131.596403,-1.79 %,no
+US/4634/US4634237A/embodiment-2,f_3,134,131.596403,-1.79 %,yes
 US/4634/US4634237A/embodiment-2,f_g1,64.9,65.0149619,0.18 %,no
 US/4634/US4634237A/embodiment-2,f_g2,-13.25,-13.243793,-0.05 %,no
 US/4634/US4634237A/embodiment-3,f_2,35,35.0135546,0.04 %,no
@@ -5547,7 +5564,7 @@ US/4682/US4682862A/table-6,sharpness,,,light spots up to 1.9e+03 um inside the f
 US/4682/US4682862A/table-7,sharpness,,,light spots up to 2.67e+03 um inside the field,no
 US/4687/US4687303A/table-1,f_3,11.41,11.4338306,0.21 %,no
 US/4687/US4687303A/table-1,sharpness,,,light spots up to 18 um inside the field,no
-US/4687/US4687303A/table-2,f_2,1.94,1.92899402,-0.57 %,no
+US/4687/US4687303A/table-2,f_2,1.94,1.92899402,-0.57 %,yes
 US/4687/US4687303A/table-2,sharpness,,,light spots up to 48.1 um inside the field,no
 US/4690/US4690513A/example-4,f,36.3,36.0199588,-0.77 %,yes
 US/4695/US4695119A/table-i,sharpness,,,light spots up to 5.5e+03 um inside the field,no
@@ -5570,12 +5587,12 @@ US/4705/US4705364A/table-1,f_L3,102.4,102.383797,-0.02 %,no
 US/4705/US4705364A/table-1,f_front,-107.76,-107.71875,-0.04 %,no
 US/4705/US4705364A/table-2,f_front,-125.79,-125.85891,0.05 %,no
 US/4708/US4708443A/embodiment-1,f_3,130,130.653542,0.50 %,yes
-US/4708/US4708443A/embodiment-2,f_1,36,36.2207020,0.61 %,no
-US/4708/US4708443A/embodiment-3,f_1,36,36.2195815,0.61 %,no
+US/4708/US4708443A/embodiment-2,f_1,36,36.2207020,0.61 %,yes
+US/4708/US4708443A/embodiment-3,f_1,36,36.2195815,0.61 %,yes
 US/4709/US4709997A/embodiment-2,f_1,98,98.6455583,0.66 %,no
 US/4709/US4709997A/embodiment-2,f_4,231.6,232.773362,0.51 %,no
 US/4712/US4712883A/example-2,sharpness,,,light spots up to 213 um inside the field,no
-US/4717/US4717245A/numerical-example-1,f,100,99.1109233,-0.89 %,no
+US/4717/US4717245A/numerical-example-1,f,100,99.1109233,-0.89 %,yes
 US/4717/US4717245A/numerical-example-2,sharpness,,,light spots up to 910 um inside the field,no
 US/4720/US4720181A/embodiment-2,sharpness,,,light spots up to 136 um inside the field,no
 US/4720/US4720181A/embodiment-3,sharpness,,,light spots up to 105 um inside the field,no
@@ -5621,11 +5638,12 @@ US/4763/US4763998A/example-5,sharpness,,,light spots up to 39.9 um inside the fi
 US/4763/US4763998A/example-7,sharpness,,,light spots up to 155 um inside the field,no
 US/4763/US4763998A/example-8,sharpness,,,light spots up to 252 um inside the field,no
 US/4763/US4763998A/example-9,sharpness,,,light spots up to 594 um inside the field,no
-US/4765/US4765722A/embodiment-1,f_1,24,24.1839999,0.77 %,no
-US/4765/US4765722A/embodiment-1,f_4,275,273.041915,-0.71 %,no
-US/4765/US4765722A/embodiment-2,f_1,24,24.3232041,1.35 %,no
+US/4765/US4765722A/embodiment-1,f_1,24,24.1839999,0.77 %,yes
+US/4765/US4765722A/embodiment-1,f_4,275,273.041915,-0.71 %,yes
+US/4765/US4765722A/embodiment-2,f_1,24,24.3232041,1.35 %,yes
 US/4765/US4765722A/embodiment-2,f_2,50,50.2585719,0.52 %,no
 US/4765/US4765722A/embodiment-2,f_3,120,120.655297,0.55 %,no
+US/4767/US4767201A/embodiment-32,Abbe number of surface 7 (index 1.63636),3.5,35.4,911.4 %,no
 US/4770/US4770512A/embodiment-3,sharpness,,,light spots up to 3.09e+03 um inside the field,no
 US/4770/US4770512A/embodiment-7,sharpness,,,light spots up to 2.44e+03 um inside the field,no
 US/4776/US4776681A/table-11,sharpness,,,light spots up to 1.23e+03 um inside the field,no
@@ -5666,7 +5684,7 @@ US/4810/US4810075A/table-10,sharpness,,,light spots up to 2.3e+03 um inside the 
 US/4810/US4810075A/table-11,sharpness,,,light spots up to 1.68e+03 um inside the field,no
 US/4810/US4810075A/table-12,sharpness,,,light spots up to 1.57e+03 um inside the field,no
 US/4810/US4810075A/table-8,sharpness,,,light spots up to 2.01e+03 um inside the field,no
-US/4812/US4812024A/example-2,f_1,1,1.00678283,0.68 %,no
+US/4812/US4812024A/example-2,f_1,1,1.00678283,0.68 %,yes
 US/4812/US4812024A/example-3,f_2,5.6,5.54988514,-0.89 %,yes
 US/4812/US4812027A/embodiment-2,f_1,85,85.4463552,0.53 %,no
 US/4824/US4824226A/embodiment-9,f_1,10.2,10.2992130,0.97 %,yes
@@ -5676,6 +5694,7 @@ US/4828/US4828374A/embodiment-2,angular_magnification,0.55,0.57376874,4.32 %,no
 US/4832/US4832471A/numerical-example-3,sharpness,,,light spots up to 11.2 um inside the field,no
 US/4836/US4836660A/example-1,bf_2,25.59,25.2870751,-1.18 %,yes
 US/4838/US4838666A/example-1,sharpness,,,light spots up to 375 um inside the field,no
+US/4838/US4838670A/embodiment-8,Abbe number of surface 3 (index 1.59201),31,67.02,116.2 %,no
 US/4840/US4840472A/example-2,f,800,808.792729,1.10 %,yes
 US/4842/US4842385A/example-1,f_1,76.84,76.3465687,-0.64 %,yes
 US/4842/US4842385A/example-1,f_2,102.25,101.630098,-0.61 %,yes
@@ -5724,6 +5743,7 @@ US/4906/US4906079A/embodiment-23,sharpness,,,light spots up to 95.8 um inside th
 US/4906/US4906079A/embodiment-25,sharpness,,,light spots up to 103 um inside the field,no
 US/4907/US4907866A/example-5,f_2,170,170.783774,0.46 %,no
 US/4907/US4907866A/example-5,f_3,286,286.994897,0.35 %,no
+US/4907/US4907868A/example-3,Abbe number of surface 13 (index 1.7725),37.4,49.6,32.6 %,no
 US/4909/US4909613A/example-2,f_3,131,101.997337,-22.14 %,yes
 US/4911/US4911540A/embodiment-5,f_2,14,14.1483439,1.06 %,yes
 US/4911/US4911540A/embodiment-5,sharpness,,,light spots up to 195 um inside the field,no
@@ -5810,6 +5830,7 @@ US/4999/US4999007A/embodiment-1,sharpness,,,light spots up to 170 um inside the 
 US/4999/US4999007A/embodiment-10,f_2,7.8,7.49995478,-3.85 %,yes
 US/4999/US4999007A/embodiment-12,sharpness,,,light spots up to 105 um inside the field,no
 US/4999/US4999007A/embodiment-2,sharpness,,,light spots up to 432 um inside the field,no
+US/5000/US5000550A/example-6,Abbe number of surface 10 (index 1.71299),55.8,53.9,-3.4 %,no
 US/5001/US5001510A/embodiment-6,f,11.6,11.5518903,-0.41 %,no
 US/5005/US5005957A/embodiment-15,f_element2,1.535,1.55836744,1.52 %,yes
 US/5005/US5005957A/embodiment-18,sharpness,,,light spots up to 17.2 um inside the field,no
@@ -5840,8 +5861,6 @@ US/5050/US5050974A/embodiment-13,ih,0.8287,0.49341244,-40.46 %,yes
 US/5050/US5050974A/embodiment-23,ih,1.1371,1.16079083,2.08 %,yes
 US/5050/US5050974A/embodiment-7,ih,0.9779,0.79373931,-18.83 %,yes
 US/5050/US5050974A/embodiment-9,ih,1.0171,0.82370384,-19.01 %,yes
-US/5052/US5052787A/example-1,focal length of surfaces 5 to 11,-41.443,69.4708,-40.34 %,no
-US/5052/US5052787A/example-2,focal length of surfaces 5 to 11,-57.162,53.7507,6.35 %,no
 US/5054/US5054898A/example-12,f_3,570,571.903789,0.33 %,no
 US/5054/US5054898A/example-8,sharpness,,,light spots up to 1.34e+03 um inside the field,no
 US/5055/US5055868A/example-7,f_1,-389,-400.73713,3.02 %,yes
@@ -5949,6 +5968,7 @@ US/5157/US5157550A/embodiment-23,sharpness,,,light spots up to 208 um inside the
 US/5157/US5157550A/embodiment-26,sharpness,,,light spots up to 121 um inside the field,no
 US/5157/US5157550A/embodiment-28,sharpness,,,light spots up to 98.6 um inside the field,no
 US/5157/US5157550A/embodiment-5,sharpness,,,light spots up to 108 um inside the field,no
+US/5159/US5159493A/embodiment-1,Abbe number of surface 7 (index 1.85026),41.7,32.35,-22.4 %,no
 US/5159/US5159493A/embodiment-1,f,5,5.07104255,1.42 %,no
 US/5159/US5159493A/embodiment-3,f,8,8.03968130,0.50 %,no
 US/5170/US5170292A/embodiment-1,f_2,37.8,38.0065194,0.55 %,yes
@@ -5967,9 +5987,9 @@ US/5191/US5191475A/example-2,sharpness,,,light spots up to 111 um inside the fie
 US/5191/US5191475A/example-3,sharpness,,,light spots up to 212 um inside the field,no
 US/5191/US5191475A/example-4,sharpness,,,light spots up to 415 um inside the field,no
 US/5191/US5191475A/example-5,sharpness,,,light spots up to 106 um inside the field,no
-US/5200/US5200850A/embodiment-4,magnification_x,-0.818,-0.9336971,14.14 %,no
-US/5200/US5200850A/embodiment-5,magnification_x,-0.322,-0.2366829,-26.50 %,no
-US/5200/US5200850A/embodiment-6,magnification_x,-0.818,-6.8839016,741.55 %,no
+US/5200/US5200850A/embodiment-4,magnification_x,-0.818,-0.9336971,14.14 %,yes
+US/5200/US5200850A/embodiment-5,magnification_x,-0.322,-0.2366829,-26.50 %,yes
+US/5200/US5200850A/embodiment-6,magnification_x,-0.818,-6.8839016,741.55 %,yes
 US/5200/US5200861A/table-1,sharpness,,,light spots up to 2.04e+03 um inside the field,no
 US/5200/US5200861A/table-11,sharpness,,,light spots up to 1.54e+03 um inside the field,no
 US/5200/US5200861A/table-12,sharpness,,,light spots up to 1.54e+04 um inside the field,no
@@ -5980,7 +6000,7 @@ US/5221/US5221994A/example-1,sharpness,,,light spots up to 16 um inside the fiel
 US/5221/US5221994A/example-3,sharpness,,,light spots up to 16.7 um inside the field,no
 US/5225/US5225937A/example-1,f_2,2.4,2.42941161,1.23 %,no
 US/5225/US5225937A/example-1,sharpness,,,light spots up to 12.7 um inside the field,no
-US/5225/US5225937A/example-2,f_1,1,1.00676717,0.68 %,no
+US/5225/US5225937A/example-2,f_1,1,1.00676717,0.68 %,yes
 US/5225/US5225937A/example-2,f_2,2.4,2.46685040,2.79 %,no
 US/5225/US5225937A/example-2,f_3,7.5,7.54529380,0.60 %,no
 US/5225/US5225937A/example-2,sharpness,,,light spots up to 13.8 um inside the field,no
@@ -6009,6 +6029,9 @@ US/5260/US5260834A/example-7,sharpness,,,light spots up to 560 um inside the fie
 US/5262/US5262897A/example-3,bf_2,10.1,10.1511689,0.51 %,yes
 US/5267/US5267086A/example-1,sharpness,,,light spots up to 1.09e+03 um inside the field,no
 US/5270/US5270825A/embodiment-1,sharpness,,,light spots up to 2.39 um inside the field,no
+US/5270/US5270857A/example-3,Abbe number of surface 13 (index 1.66446),38.3,35.8,-6.5 %,no
+US/5270/US5270857A/example-3,Abbe number of surface 20 (index 1.59270),32.8,35.3,7.6 %,no
+US/5270/US5270857A/example-4,Abbe number of surface 1 (index 1.69680),47.5,55.5,16.8 %,no
 US/5270/US5270861A/example-1,sharpness,,,light spots up to 1.19e+03 um inside the field,no
 US/5270/US5270861A/example-2,sharpness,,,light spots up to 1.24e+03 um inside the field,no
 US/5270/US5270861A/example-3,sharpness,,,light spots up to 1.22e+03 um inside the field,no
@@ -6028,6 +6051,7 @@ US/5299/US5299064A/example-4,f_3,7.6,7.57856404,-0.28 %,no
 US/5299/US5299064A/example-5,f_3,7.61,7.63549097,0.33 %,no
 US/5299/US5299064A/example-6,f_3,7.88,7.85950130,-0.26 %,no
 US/5305/US5305147A/embodiment-21,sharpness,,,light spots up to 11.5 um inside the field,no
+US/5311/US5311364A/example-45,Abbe number of surface 8 (index 1.81639),24.73,22.8,-7.8 %,no
 US/5313/US5313328A/embodiment-3,sharpness,,,light spots up to 123 um inside the field,no
 US/5315/US5315438A/example-10,f_2,16.5,16.6049572,0.64 %,yes
 US/5315/US5315438A/example-11,f_2,12.3,12.4534332,1.25 %,yes
@@ -6040,6 +6064,15 @@ US/5319/US5319405A/photographic-lens-200-2,sharpness,,,light spots up to 177 um 
 US/5319/US5319405A/photographic-lens-200-3,sharpness,,,light spots up to 173 um inside the field,no
 US/5319/US5319495A/table-i,f_3,131.65,129.881988,-1.34 %,yes
 US/5321/US5321552A/embodiment-3,f_2,2.63,2.64685900,0.64 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 1 (index 1.67025),46.44,57.5,23.8 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 10 (index 1.79504),21.79,28.6,31.3 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 12 (index 1.80454),30.98,39.6,27.8 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 14 (index 1.59319),54.6,67.9,24.4 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 18 (index 1.7481),42.04,52.3,24.4 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 20 (index 1.7481),42.04,52.3,24.4 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 3 (index 1.86074),17.24,23,33.4 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 7 (index 1.75692),24.34,31.7,30.2 %,no
+US/5321/US5321553A/embodiment-6,Abbe number of surface 8 (index 1.58913),49.49,61.2,23.7 %,no
 US/5321/US5321554A/embodiment-3,sharpness,,,light spots up to 1.98e+04 um inside the field,no
 US/5325/US5325235A/example-6,sharpness,,,light spots up to 704 um inside the field,no
 US/5331/US5331464A/example-1,bf_1,43.5,43.9765346,1.10 %,yes
@@ -6072,11 +6105,12 @@ US/5359/US5359456A/embodiment-4,sharpness,,,light spots up to 23 um inside the f
 US/5359/US5359456A/embodiment-5,sharpness,,,light spots up to 20.8 um inside the field,no
 US/5359/US5359456A/embodiment-7,sharpness,,,light spots up to 24.1 um inside the field,no
 US/5363/US5363242A/example-7,sharpness,,,light spots up to 16.5 um inside the field,no
-US/5363/US5363243A/example-2,f_3,77.3,76.9409279,-0.46 %,no
+US/5363/US5363243A/example-2,f_3,77.3,76.9409279,-0.46 %,yes
 US/5371/US5371630A/example-1,sharpness,,,light spots up to 62.4 um inside the field,no
 US/5371/US5371630A/example-2,sharpness,,,light spots up to 115 um inside the field,no
 US/5371/US5371630A/example-3,sharpness,,,light spots up to 113 um inside the field,no
 US/5371/US5371630A/example-4,sharpness,,,light spots up to 162 um inside the field,no
+US/5381/US5381270A/example-3,Abbe number of surface 14 (index 1.8042),49.5,46.5,-6.1 %,no
 US/5410/US5410430A/embodiment-1,gamma_2,0.87,0.87573677,0.66 %,no
 US/5416/US5416639A/embodiment-8,light through the lens,,,light of 1 of 8 places in the field does not get through,no
 US/5418/US5418646A/embodiment-3,sharpness,,,light spots up to 369 um inside the field,no
@@ -6099,7 +6133,7 @@ US/5442/US5442484A/embodiment-25,focal length of surfaces 7 to 8,135.66,140.478,
 US/5448/US5448411A/example-1-panorama,angular_magnification_3,0.76,0.75119138,-1.16 %,no
 US/5471/US5471271A/embodiment-1-ordinary,gamma_2,0.53,0.52416752,-1.10 %,no
 US/5471/US5471271A/embodiment-2-ordinary,gamma_2,0.53,0.52448064,-1.04 %,no
-US/5471/US5471271A/embodiment-3-ordinary,angular_magnification_1,0.42,0.40407413,-3.79 %,no
+US/5471/US5471271A/embodiment-3-ordinary,angular_magnification_1,0.42,0.40407413,-3.79 %,yes
 US/5471/US5471271A/embodiment-3-ordinary,angular_magnification_2,0.57,0.53462664,-6.21 %,no
 US/5471/US5471271A/embodiment-3-ordinary,angular_magnification_3,0.77,0.73845108,-4.10 %,no
 US/5471/US5471271A/embodiment-3-panoramic,angular_magnification_1,0.5,0.48419276,-3.16 %,no
@@ -6141,8 +6175,6 @@ US/5521/US5521758A/example-4,sharpness,,,light spots up to 21.2 um inside the fi
 US/5523/US5523888A/example-16,f_2,64.17,53.9529552,-15.92 %,yes
 US/5523/US5523888A/example-16,f_3,101.9,101.163887,-0.72 %,yes
 US/5523/US5523888A/example-5,f_3,101.28,101.831691,0.54 %,yes
-US/5526/US5526186A/table-1,focal length of surfaces 19 to 29,-136.83738,127.116,7.65 %,no
-US/5526/US5526186A/table-2,focal length of surfaces 19 to 29,-137.07619,127.851,7.22 %,no
 US/5526/US5526187A/embodiment-1,bf_2,53.9,54.1317355,0.43 %,yes
 US/5526/US5526187A/embodiment-3,bf_2,45.54,45.8112985,0.60 %,yes
 US/5526/US5526187A/embodiment-3,f_2,74.866,75.2744012,0.55 %,yes
@@ -6172,7 +6204,7 @@ US/5548/US5548445A/table-3,sharpness,,,light spots up to 46 um inside the field,
 US/5548/US5548445A/table-9,sharpness,,,light spots up to 53.6 um inside the field,no
 US/5548/US5548447A/table-vi,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/5550/US5550674A/embodiment-1,gamma_2,0.59,0.59745831,1.26 %,no
-US/5550/US5550674A/embodiment-3,dioptre,-1,-1.1570882,15.71 %,no
+US/5550/US5550674A/embodiment-3,dioptre,-1,-1.1570882,15.71 %,yes
 US/5550/US5550679A/example-2,f_3,166.84,167.981386,0.68 %,yes
 US/5557/US5557472A/embodiment-3,sharpness,,,light spots up to 177 um inside the field,no
 US/5557/US5557472A/embodiment-4,sharpness,,,light spots up to 183 um inside the field,no
@@ -6190,11 +6222,13 @@ US/5572/US5572277A/example-4,sharpness,,,light spots up to 98.6 um inside the fi
 US/5572/US5572277A/example-5,sharpness,,,light spots up to 99.1 um inside the field,no
 US/5576/US5576891A/embodiment-12,f_3,101.891,102.764017,0.86 %,yes
 US/5576/US5576891A/embodiment-4,sharpness,,,light spots up to 688 um inside the field,yes
+US/5576/US5576891A/embodiment-7,Abbe number of surface 1 (index 1.54814),42.82,45.8,7.0 %,no
 US/5576/US5576891A/embodiment-7,sharpness,,,light spots up to 851 um inside the field,yes
 US/5579/US5579172A/embodiment-7,bf_1,1.32,1.32899109,0.68 %,yes
 US/5579/US5579172A/embodiment-7,bf_3,1.32,1.19810609,-9.23 %,yes
 US/5579/US5579174A/embodiment-5,bf,2,1.15351144,-42.32 %,yes
 US/5583/US5583699A/embodiment-7,f_2,3.11,3.19867912,2.85 %,yes
+US/5596/US5596453A/table-1,Abbe number of surface 13 (index 1.73077),37.99,40.5,6.6 %,no
 US/5600/US5600488A/embodiment-5,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/5600/US5600489A/embodiment-5,f_1,210.1,209.472350,-0.30 %,yes
 US/5602/US5602680A/embodiment-3,f_3,34.2,34.8797626,1.99 %,yes
@@ -6220,7 +6254,7 @@ US/5630/US5630181A/embodiment-3,bf_3,65.8801,65.5401110,-0.52 %,yes
 US/5632/US5632718A/embodiment-2,image_height,3.27,3.32317216,1.63 %,no
 US/5632/US5632718A/embodiment-3,sharpness,,,light spots up to 38.2 um inside the field,no
 US/5636/US5636065A/embodiment-7,bf,74.975,78.0819071,4.14 %,yes
-US/5636/US5636066A/table-4,na_image,0.45,0.44372348,-1.39 %,no
+US/5636/US5636066A/table-4,na_image,0.45,0.44372348,-1.39 %,yes
 US/5638/US5638216A/example-1,sharpness,,,light spots up to 12.4 um inside the field,no
 US/5638/US5638216A/example-15,sharpness,,,light spots up to 11.6 um inside the field,no
 US/5638/US5638216A/example-2,sharpness,,,light spots up to 15.8 um inside the field,no
@@ -6232,12 +6266,14 @@ US/5638/US5638216A/example-3,sharpness,,,light spots up to 12.8 um inside the fi
 US/5638/US5638216A/example-4,sharpness,,,light spots up to 19.5 um inside the field,no
 US/5638/US5638216A/example-6,sharpness,,,light spots up to 11.3 um inside the field,no
 US/5638/US5638216A/example-7,sharpness,,,light spots up to 12.7 um inside the field,no
-US/5642/US5642209A/tail-442nm,f,40.7275,-40.734353,0.02 %,no
+US/5642/US5642209A/tail-442nm,f,40.7275,-40.734353,0.02 %,yes
 US/5642/US5642209A/tail-442nm,sharpness,,,light spots up to 719 um inside the field,no
 US/5644/US5644396A/table-1,sharpness,,,light spots up to 1.82e+03 um inside the field,no
 US/5644/US5644433A/example-1,focal length of surfaces 11 to 17,12.472,12.483,-0.09 %,no
 US/5644/US5644433A/example-1,focal length of surfaces 18 to 22,18.65,18.7483,-0.52 %,no
 US/5644/US5644435A/embodiment-4,focal length of surfaces 1 to 8,-117.19,-119.721,-2.11 %,no
+US/5644/US5644436A/example-3,Abbe number of surface 2 (index 1.4971),65.5,81.56,24.5 %,no
+US/5644/US5644436A/example-3,Abbe number of surface 5 (index 1.4971),65.5,81.56,24.5 %,no
 US/5648/US5648871A/master-lens-1,f,1,0.99264450,-0.74 %,yes
 US/5652/US5652678A/embodiment-2,bf_1,41.107,40.8955252,-0.51 %,yes
 US/5652/US5652678A/embodiment-2,bf_2,57.546,71.3359689,23.96 %,yes
@@ -6257,6 +6293,10 @@ US/5666/US5666229A/embodiment-30,f_3,146.8528,145.167172,-1.15 %,yes
 US/5668/US5668666A/embodiment-2,bf_1,1.8046,1.91423699,6.08 %,yes
 US/5668/US5668666A/embodiment-2,f_3,94,92.9428999,-1.12 %,yes
 US/5668/US5668668A/embodiment-15,f_2,35,40.3093351,15.17 %,yes
+US/5668/US5668669A/embodiment-13,Abbe number of surface 10 (index 1.84042),29.2,43.3,48.3 %,no
+US/5668/US5668669A/embodiment-13,Abbe number of surface 3 (index 1.79668),27.8,45.4,63.3 %,no
+US/5668/US5668669A/embodiment-13,Abbe number of surface 5 (index 1.6727),40.5,32.1,-20.7 %,no
+US/5668/US5668669A/embodiment-13,Abbe number of surface 9 (index 1.64831),38.4,33.8,-12.0 %,no
 US/5671/US5671080A/embodiment-7,sharpness,,,light spots up to 128 um inside the field,no
 US/5677/US5677792A/embodiment-3,sharpness,,,light spots up to 19.9 um inside the field,no
 US/5678/US5678071A/embodiment-2,bf_1,9.3896,9.34838684,-0.44 %,yes
@@ -6286,6 +6326,7 @@ US/5687/US5687028A/embodiment-2,f_3,90,90.8859627,0.98 %,yes
 US/5687/US5687028A/embodiment-3,bf_1,9.28,11.2804996,21.56 %,yes
 US/5687/US5687028A/embodiment-3,bf_2,23.76,25.7433101,8.35 %,yes
 US/5687/US5687028A/embodiment-3,bf_3,66.29,68.3160655,3.06 %,yes
+US/5687/US5687413A/embodiment-6-viewfinder,Abbe number of surface 24 (index 1.58423),3.49,30.49,773.6 %,no
 US/5691/US5691802A/table-4,na_image,0.6,0.63429387,5.72 %,no
 US/5691/US5691835A/embodiment-3,sharpness,,,light spots up to 3.12e+04 um inside the field,no
 US/5691/US5691835A/embodiment-4,sharpness,,,light spots up to 1.1e+04 um inside the field,no
@@ -6302,11 +6343,7 @@ US/5694/US5694244A/embodiment-8,gamma_2,1.33,1.33923742,0.69 %,no
 US/5694/US5694251A/table-20,f,1,1.00437849,0.44 %,yes
 US/5694/US5694253A/embodiment-3,f_3,194.05,189.988468,-2.09 %,yes
 US/5696/US5696632A/embodiment-1,bf_5,34.913,34.6801847,-0.67 %,yes
-US/5699/US5699202A/table-2,f_over_fc,2.23,1.18291969,-46.95 %,no
-US/5699/US5699202A/table-2,f_over_fd,1.67,0.70981702,-57.50 %,no
 US/5699/US5699202A/table-3,sharpness,,,light spots up to 15.2 um inside the field,no
-US/5699/US5699202A/table-4,f_over_fa,1.55,0.96020920,-38.05 %,no
-US/5699/US5699202A/table-4,f_over_fb,1.07,0.46802667,-56.26 %,no
 US/5699/US5699202A/table-5,sharpness,,,light spots up to 13.1 um inside the field,no
 US/5699/US5699202A/table-8,sharpness,,,light spots up to 9.79 um inside the field,no
 US/5701/US5701199A/embodiment-4,angular_magnification_1,0.4,0.39378275,-1.55 %,no
@@ -6322,7 +6359,7 @@ US/5726/US5726808A/embodiment-1,f,18.3,18.2264685,-0.40 %,yes
 US/5726/US5726808A/embodiment-1,sharpness,,,light spots up to 294 um inside the field,no
 US/5731/US5731908A/table-1,sharpness,,,light spots up to 653 um inside the field,no
 US/5731/US5731912A/embodiment-4,sharpness,,,light spots up to 108 um inside the field,no
-US/5731/US5731914A/table-1,f_1,35,35.1810754,0.52 %,no
+US/5731/US5731914A/table-1,f_1,35,35.1810754,0.52 %,yes
 US/5737/US5737128A/example-2,f_3,34,34.1459786,0.43 %,yes
 US/5737/US5737128A/example-2,f_4,68,68.4182076,0.62 %,yes
 US/5737/US5737128A/example-2,f_5,127.5,128.681183,0.93 %,yes
@@ -6361,7 +6398,7 @@ US/5760/US5760967A/example-10,sharpness,,,light spots up to 115 um inside the fi
 US/5760/US5760967A/example-12,sharpness,,,light spots up to 115 um inside the field,no
 US/5764/US5764399A/table-1,sharpness,,,light spots up to 2.59e+04 um inside the field,no
 US/5764/US5764399A/table-2,sharpness,,,light spots up to 2e+04 um inside the field,no
-US/5771/US5771123A/embodiment-1,f_1,1,0.99484512,-0.52 %,no
+US/5771/US5771123A/embodiment-1,f_1,1,0.99484512,-0.52 %,yes
 US/5771/US5771123A/embodiment-1,f_2,5.98,5.93892890,-0.69 %,no
 US/5771/US5771123A/embodiment-2,sharpness,,,light spots up to 12.4 um inside the field,no
 US/5771/US5771123A/embodiment-3,f_2,7.33,7.36643934,0.50 %,no
@@ -6372,6 +6409,7 @@ US/5774/US5774267A/embodiment-4,magnification_6,-0.1118,-0.1127379,0.84 %,no
 US/5774/US5774275A/example-7,angular_magnification_2,0.71,0.71663523,0.93 %,no
 US/5774/US5774279A/example-7,light through the lens,,,light of 2 of 4 places in the field does not get through,no
 US/5777/US5777797A/table-i,image_height,0.8728,0.88059763,0.89 %,no
+US/5777/US5777797A/table-ii,Abbe number of surface 1 (index 1.79950),44.4,42.2,-5.0 %,no
 US/5777/US5777797A/table-ii,image_height,0.8732,0.88039571,0.82 %,no
 US/5777/US5777799A/example-1,sharpness,,,light spots up to 980 um inside the field,no
 US/5777/US5777799A/example-4,sharpness,,,light spots up to 1e+03 um inside the field,no
@@ -6482,7 +6520,9 @@ US/5933/US5933283A/example-5,f_2,5.04,5.01206697,-0.55 %,yes
 US/5933/US5933283A/example-5,sharpness,,,light spots up to 13.6 um inside the field,no
 US/5936/US5936776A/table-1,sharpness,,,light spots up to 1.89e+03 um inside the field,no
 US/5936/US5936776A/table-2,sharpness,,,light spots up to 2.25e+03 um inside the field,no
-US/5946/US5946505A/embodiment-1,bf,82.14,NaN,not settled,no
+US/5940/US5940221A/example-1,Abbe number of surface 11 (index 1.66547),63.5,55.2,-13.1 %,no
+US/5940/US5940221A/example-2,Abbe number of surface 11 (index 1.66547),63.5,55.2,-13.1 %,no
+US/5946/US5946505A/embodiment-1,bf,82.14,NaN,not settled,yes
 US/5956/US5956185A/example-6,sharpness,,,light spots up to 1.35e+03 um inside the field,no
 US/5956/US5956185A/example-7,sharpness,,,light spots up to 625 um inside the field,no
 US/5956/US5956185A/example-8,sharpness,,,light spots up to 1.62e+03 um inside the field,no
@@ -6502,9 +6542,9 @@ US/5969/US5969873A/numerical-example-12,light through the lens,,,light of 3 of 4
 US/5969/US5969873A/numerical-example-2,light through the lens,,,light of 3 of 4 places in the field does not get through,no
 US/5969/US5969873A/numerical-example-3,light through the lens,,,light of 3 of 4 places in the field does not get through,no
 US/5969/US5969873A/numerical-example-7,light through the lens,,,light of 3 of 4 places in the field does not get through,no
-US/5973/US5973849A/embodiment-11,f_1,38.9,38.7984675,-0.26 %,no
-US/5973/US5973849A/embodiment-11,f_2,75.5,75.2593519,-0.32 %,no
-US/5973/US5973849A/embodiment-11,f_3,133.2,132.656776,-0.41 %,no
+US/5973/US5973849A/embodiment-11,f_1,38.9,38.7984675,-0.26 %,yes
+US/5973/US5973849A/embodiment-11,f_2,75.5,75.2593519,-0.32 %,yes
+US/5973/US5973849A/embodiment-11,f_3,133.2,132.656776,-0.41 %,yes
 US/5973/US5973850A/embodiment-46,sharpness,,,light spots up to 63.9 um inside the field,no
 US/5973/US5973850A/embodiment-49,sharpness,,,light spots up to 113 um inside the field,no
 US/5978/US5978145A/embodiment-6,angular_magnification_1,0.41,NaN,not settled,no
@@ -6516,6 +6556,8 @@ US/5991/US5991088A/example-1,sharpness,,,light spots up to 737 um inside the fie
 US/5991/US5991088A/example-2,sharpness,,,light spots up to 837 um inside the field,no
 US/5991/US5991088A/example-3,sharpness,,,light spots up to 576 um inside the field,no
 US/5991/US5991088A/example-4,sharpness,,,light spots up to 739 um inside the field,no
+US/5995/US5995299A/embodiment-1,Abbe number of surface 7 (index 1.75211),26.7,25.05,-6.2 %,no
+US/5995/US5995299A/embodiment-2,Abbe number of surface 7 (index 1.75211),28.21,25.05,-11.2 %,no
 US/5999/US5999327A/embodiment-16,f,0.87,0.82922765,-4.69 %,yes
 US/5999/US5999329A/embodiment-1,focal length of surfaces 12 to 15,11.886,11.8166,0.59 %,no
 US/5999/US5999329A/table-4,focal length of surfaces 7 to 11,-5.241,-4.36331,20.12 %,no
@@ -6528,8 +6570,8 @@ US/6008/US6008948A/example-5,sharpness,,,light spots up to 6.79e+03 um inside th
 US/6008/US6008950A/embodiment-2,magnification_1,-0.068,-0.0671186,-1.30 %,no
 US/6008/US6008950A/embodiment-2,magnification_2,-0.097,-0.0956286,-1.41 %,no
 US/6008/US6008953A/example-7,sharpness,,,light spots up to 734 um inside the field,no
-US/6011/US6011648A/table-2,gamma_2,1,0.97487579,-2.51 %,no
-US/6011/US6011648A/table-3,gamma_2,1,0.97106917,-2.89 %,no
+US/6011/US6011648A/table-2,gamma_2,1,0.97487579,-2.51 %,yes
+US/6011/US6011648A/table-3,gamma_2,1,0.97106917,-2.89 %,yes
 US/6011/US6011660A/table-5,bf,2.98,3.00989907,1.00 %,yes
 US/6016/US6016224A/example-11,sharpness,,,light spots up to 52.2 um inside the field,no
 US/6021/US6021004A/embodiment-11,sharpness,,,light spots up to 51.4 um inside the field,no
@@ -6560,13 +6602,14 @@ US/6057/US6057952A/example-3,sharpness,,,light spots up to 6.26 um inside the fi
 US/6058/US6058095A/table-13,sharpness,,,light spots up to 0.324 um inside the field,no
 US/6061/US6061183A/example-4,f34,2.0104,2.00091203,-0.47 %,no
 US/6061/US6061186A/example-1,f_2,102.51,97.6540551,-4.74 %,yes
+US/6064/US6064531A/example-4,Abbe number of surface 7 (index 1.60311),55.78,60.7,8.8 %,no
 US/6069/US6069748A/embodiment-1,sharpness,,,light spots up to 5.12e+03 um inside the field,no
 US/6069/US6069748A/embodiment-2,sharpness,,,light spots up to 4.95e+03 um inside the field,no
 US/6069/US6069748A/embodiment-3,sharpness,,,light spots up to 3.52e+03 um inside the field,no
 US/6069/US6069748A/embodiment-4,sharpness,,,light spots up to 1.92e+03 um inside the field,no
 US/6075/US6075650A/diverger-2000,sharpness,,,light spots up to 6.31 um inside the field,no
-US/6075/US6075658A/embodiment-3,f,4.58,4.60374215,0.52 %,no
-US/6075/US6075658A/embodiment-4,f,4.56,4.51545027,-0.98 %,no
+US/6075/US6075658A/embodiment-3,f,4.58,4.60374215,0.52 %,yes
+US/6075/US6075658A/embodiment-4,f,4.56,4.51545027,-0.98 %,yes
 US/6078/US6078411A/example-1,sharpness,,,light spots up to 6.27e+03 um inside the field,no
 US/6078/US6078411A/example-2,sharpness,,,light spots up to 2.03e+04 um inside the field,no
 US/6078/US6078411A/example-3,sharpness,,,light spots up to 2.19e+04 um inside the field,no
@@ -6651,7 +6694,7 @@ US/6163/US6163401A/embodiment-7,sharpness,,,light spots up to 47 um inside the f
 US/6166/US6166859A/example-1,sharpness,,,light spots up to 4.68e+03 um inside the field,no
 US/6166/US6166859A/example-2,sharpness,,,light spots up to 4.67e+03 um inside the field,no
 US/6166/US6166863A/example-11,focal length of surfaces 15 to 20,84.4339,80.6439,4.70 %,no
-US/6166/US6166863A/example-2,bf_2,59.9569,60.5110422,0.92 %,yes
+US/6166/US6166863A/example-2,bf_2,59.9569,60.5139405,0.93 %,yes
 US/6166/US6166864A/example-3,f_2,8.47,8.51093933,0.48 %,yes
 US/6166/US6166864A/example-3,f_3,19.99,20.0797808,0.45 %,yes
 US/6166/US6166864A/example-4,sharpness,,,light spots up to 13.2 um inside the field,no
@@ -6700,6 +6743,7 @@ US/6236/US6236518B1/embodiment-1,f_3,116,116.499692,0.43 %,yes
 US/6236/US6236813B1/example-5,magnification,-0.3,-0.2754776,-8.17 %,no
 US/6236/US6236813B1/example-6,magnification,-0.36,-0.3343873,-7.11 %,no
 US/6239/US6239920B1/embodiment-3,f_3,13,13.0870640,0.67 %,yes
+US/6243/US6243207B1/lens-table-16,Abbe number of surface 4 (index 1.748102),36.2474,52.3,44.3 %,no
 US/6249/US6249391B1/example-14,sharpness,,,light spots up to 72.8 um inside the field,no
 US/6249/US6249391B1/example-4,sharpness,,,light spots up to 138 um inside the field,no
 US/6249/US6249391B1/example-5,sharpness,,,light spots up to 72.9 um inside the field,no
@@ -6729,8 +6773,6 @@ US/6278/US6278108B1/example-1,f,21.66,-inf,not settled,no
 US/6278/US6278108B1/example-2,f,19.6,-inf,not settled,no
 US/6278/US6278544B1/embodiment-2,dioptre,-1,-0.9137987,-8.62 %,no
 US/6282/US6282032B1/embodiment-1,f_3,18.5,18.7411394,1.30 %,yes
-US/6285/US6285502B1/embodiment-18,f_2,47.2,46.8925960,-0.65 %,yes
-US/6285/US6285502B1/embodiment-18,f_3,80.7,79.6106861,-1.35 %,yes
 US/6285/US6285509B1/example-4,sharpness,,,light spots up to 1.1e+03 um inside the field,no
 US/6295/US6295155B1/embodiment-1,sharpness,,,light spots up to 35 um inside the field,no
 US/6295/US6295155B1/embodiment-2,sharpness,,,light spots up to 61.9 um inside the field,no
@@ -6768,16 +6810,12 @@ US/6327/US6327101B1/example-2,light through the lens,,,light of 1 of 4 places in
 US/6331/US6331917B1/example-23,bf_3,4.54,4.52177525,-0.40 %,yes
 US/6333/US6333822B1/example-3,sharpness,,,light spots up to 755 um inside the field,yes
 US/6333/US6333823B1/embodiment-6,sharpness,,,light spots up to 258 um inside the field,no
-US/6335/US6335833B1/embodiment-1,focal length of surfaces 16 to 27,-79.7,-113.384,-29.71 %,no
 US/6335/US6335833B1/embodiment-2,focal length of surfaces 16 to 27,-79.773,-112.491,-29.08 %,no
-US/6335/US6335833B1/embodiment-5,focal length of surfaces 16 to 27,-76.903,-107.382,-28.38 %,no
-US/6335/US6335833B1/embodiment-6,focal length of surfaces 16 to 27,-80.324,-114.987,-30.15 %,no
-US/6335/US6335833B1/embodiment-7,focal length of surfaces 16 to 27,-78.882,-111.65,-29.35 %,no
 US/6335/US6335835B1/example-v,f,23.58,23.4658739,-0.48 %,no
 US/6337/US6337776B1/example-1,sharpness,,,light spots up to 69.9 um inside the field,no
-US/6342/US6342973B1/example-1,f_1,1,0.99579275,-0.42 %,no
+US/6342/US6342973B1/example-1,f_1,1,0.99579275,-0.42 %,yes
 US/6342/US6342973B1/example-1,f_3,9.73,9.65756548,-0.74 %,no
-US/6342/US6342973B1/example-2,f_1,1,0.99505327,-0.49 %,no
+US/6342/US6342973B1/example-2,f_1,1,0.99505327,-0.49 %,yes
 US/6342/US6342973B1/example-2,f_2,4.07,4.04080265,-0.72 %,no
 US/6342/US6342973B1/example-2,f_3,9.56,9.44525526,-1.20 %,no
 US/6342/US6342973B1/example-3,f_2,34.7895,34.6015950,-0.54 %,no
@@ -6789,12 +6827,15 @@ US/6344/US6344932B1/example-10,sharpness,,,light spots up to 12.4 um inside the 
 US/6344/US6344932B1/example-2,sharpness,,,light spots up to 14.1 um inside the field,no
 US/6344/US6344932B1/example-6,f_3,11.74,11.6474245,-0.79 %,yes
 US/6344/US6344932B1/example-7,f_3,11.74,11.8204305,0.69 %,yes
+US/6344/US6344932B1/example-8,Abbe number of surface 15 (index 1.84666),20.4,23.8,16.7 %,no
 US/6351/US6351332B1/embodiment-12,sharpness,,,light spots up to 125 um inside the field,yes
+US/6353/US6353504B1/example-5,Abbe number of surface 13 (index 1.7985),27.0,22.6,-16.3 %,no
 US/6362/US6362923B1/table-1,light through the lens,,,light of 1 of 20 places in the field does not get through,no
 US/6366/US6366411B1/embodiment-1,sharpness,,,light spots up to 66 um inside the field,no
 US/6366/US6366411B1/embodiment-6,sharpness,,,light spots up to 111 um inside the field,no
 US/6366/US6366411B1/embodiment-8,sharpness,,,light spots up to 93.3 um inside the field,no
 US/6366/US6366411B1/embodiment-9,sharpness,,,light spots up to 72.3 um inside the field,no
+US/6373/US6373638B1/embodiment-3,Abbe number of surface 27 (index 1.48749),42.83,70.2,63.9 %,no
 US/6373/US6373640B1/table-12,sharpness,,,light spots up to 78 um inside the field,no
 US/6373/US6373640B1/table-4,gamma,0.57893,NaN,not settled,no
 US/6373/US6373640B1/table-7,light through the lens,,,light of 1 of 4 places in the field does not get through,no
@@ -6812,7 +6853,7 @@ US/6404/US6404562B1/example-4,light through the lens,,,light of 2 of 8 places in
 US/6404/US6404562B1/example-6,light through the lens,,,light of 2 of 8 places in the field does not get through,no
 US/6414/US6414800B1/example-11,f_2,3.82,3.84984505,0.78 %,no
 US/6414/US6414800B1/example-11,f_3,7.81,7.85582676,0.59 %,no
-US/6414/US6414800B1/example-2,f_3,22.55,22.8283122,1.23 %,no
+US/6414/US6414800B1/example-2,f_3,22.55,22.8283122,1.23 %,yes
 US/6414/US6414800B1/example-2,sharpness,,,light spots up to 55 um inside the field,no
 US/6414/US6414800B1/example-4,sharpness,,,light spots up to 15.4 um inside the field,no
 US/6414/US6414800B1/example-5,f_2,4.23,4.24530348,0.36 %,no
@@ -6824,10 +6865,14 @@ US/6417/US6417973B2/example-1,bf_2,1.2022,1.19593068,-0.52 %,yes
 US/6417/US6417973B2/example-1,bf_3,1.2022,1.19183885,-0.86 %,yes
 US/6417/US6417973B2/example-10,bf_3,1.1864,1.17207235,-1.21 %,yes
 US/6418/US6418108B1/example-1,sharpness,,,light spots up to 1.44e+03 um inside the field,no
+US/6424/US6424468B1/embodiment-6,Abbe number of surface 10 (index 1.72000),40.07,50.2,25.3 %,no
+US/6424/US6424468B1/embodiment-6,Abbe number of surface 9 (index 1.79631),32.16,40.9,27.2 %,no
+US/6433/US6433937B1/embodiment-9,Abbe number of surface 19 (index 1.6223),57.05,53.2,-6.7 %,no
 US/6437/US6437923B1/embodiment-1,sharpness,,,light spots up to 3.06e+03 um inside the field,no
 US/6441/US6441967B2/example-2,bf_4,38.29481,38.3337785,0.10 %,no
 US/6441/US6441967B2/example-2,bf_5,46.49762,46.5655443,0.15 %,no
 US/6441/US6441967B2/example-2,bf_6,57.85554,57.9826450,0.22 %,no
+US/6441/US6441968B1/example-2,Abbe number of surface 14 (index 1.60602),64.1,57.4,-10.5 %,no
 US/6441/US6441968B1/example-3,sharpness,,,light spots up to 58.1 um inside the field,no
 US/6441/US6441968B1/example-5,sharpness,,,light spots up to 62.2 um inside the field,no
 US/6441/US6441968B1/example-8,sharpness,,,light spots up to 55.3 um inside the field,no
@@ -6845,12 +6890,12 @@ US/6473/US6473231B2/example-1,sharpness,,,light spots up to 12.7 um inside the f
 US/6473/US6473231B2/example-8,f_2,5.36,5.38509525,0.47 %,yes
 US/6473/US6473238B1/case-3,sharpness,,,light spots up to 2.23 um inside the field,no
 US/6473/US6473238B1/case-9,f,1.68,1.72156408,2.47 %,no
-US/6473/US6473387B1/embodiment-1-cd,f,2.765,2.68790749,-2.79 %,no
-US/6473/US6473387B1/embodiment-1-dvd,f,2.739,2.66368307,-2.75 %,no
-US/6473/US6473387B1/embodiment-2-cd,f,2.6213,2.55488093,-2.53 %,no
-US/6473/US6473387B1/embodiment-2-dvd,f,2.6045,2.53909368,-2.51 %,no
-US/6473/US6473387B1/embodiment-3-cd,f,2.9057,2.81953580,-2.97 %,no
-US/6473/US6473387B1/embodiment-3-dvd,f,2.8884,2.80340265,-2.94 %,no
+US/6473/US6473387B1/embodiment-1-cd,f,2.765,2.68790749,-2.79 %,yes
+US/6473/US6473387B1/embodiment-1-dvd,f,2.739,2.66368307,-2.75 %,yes
+US/6473/US6473387B1/embodiment-2-cd,f,2.6213,2.55488093,-2.53 %,yes
+US/6473/US6473387B1/embodiment-2-dvd,f,2.6045,2.53909368,-2.51 %,yes
+US/6473/US6473387B1/embodiment-3-cd,f,2.9057,2.81953580,-2.97 %,yes
+US/6473/US6473387B1/embodiment-3-dvd,f,2.8884,2.80340265,-2.94 %,yes
 US/6476/US6476977B1/example-1,sharpness,,,light spots up to 54.2 um inside the field,no
 US/6476/US6476977B1/example-2,f_3,80.96,81.1090396,0.18 %,no
 US/6476/US6476977B1/example-2,sharpness,,,light spots up to 46.7 um inside the field,no
@@ -6859,7 +6904,7 @@ US/6476/US6476977B1/example-3,sharpness,,,light spots up to 48.6 um inside the f
 US/6487/US6487023B2/embodiment-2,bf_3,64.08,63.8007418,-0.44 %,yes
 US/6487/US6487024B2/example-2,light through the lens,,,light of 2 of 8 places in the field does not get through,no
 US/6496/US6496310B2/example-3,f_3,35,34.8835836,-0.33 %,no
-US/6498/US6498902B2/table-1,f,18.99,-18.990247,0.00 %,no
+US/6498/US6498902B2/table-1,f,18.99,-18.990247,0.00 %,yes
 US/6507/US6507434B2/table-2,f,16,15.9547829,-0.28 %,yes
 US/6507/US6507444B2/example-9,f,31.29,30.5867418,-2.25 %,yes
 US/6510/US6510007B1/embodiment,sharpness,,,light spots up to 105 um inside the field,no
@@ -6905,8 +6950,6 @@ US/6552/US6552857B2/embodiment-5,bf_1,57.09,57.5138504,0.74 %,yes
 US/6552/US6552857B2/embodiment-5,bf_2,65.63,66.0503665,0.64 %,yes
 US/6556/US6556791B1/table-6,light through the lens,,,light of 12 of 24 places in the field does not get through,no
 US/6560/US6560036B2/embodiment-1,sharpness,,,light spots up to 6.91e+03 um inside the field,no
-US/6560/US6560036B2/embodiment-6,focal length of surfaces 7 to 16,17.8146,-14.4777,23.05 %,no
-US/6560/US6560036B2/embodiment-7,focal length of surfaces 7 to 16,20.5304,-15.7236,30.57 %,no
 US/6560/US6560036B2/embodiment-8,sharpness,,,light spots up to 4.76e+03 um inside the field,no
 US/6560/US6560041B2/table-5,sharpness,,,light spots up to 184 um inside the field,yes
 US/6560/US6560043B1/example-1,sharpness,,,light spots up to 50.2 um inside the field,no
@@ -6960,6 +7003,7 @@ US/6621/US6621645B2/example-2,sharpness,,,light spots up to 848 um inside the fi
 US/6624/US6624952B2/example-1,sharpness,,,light spots up to 325 um inside the field,no
 US/6624/US6624952B2/example-2,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/6624/US6624952B2/example-4,light through the lens,,,light of 2 of 4 places in the field does not get through,no
+US/6633/US6633337B1/example-14,Abbe number of surface 3 (index 1.8061),50.9,40.9,-19.6 %,no
 US/6637/US6637882B1/table-1,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/6643/US6643044B1/embodiment-1,magnification_t,-0.5134,NaN,not settled,no
 US/6643/US6643044B1/embodiment-2,magnification_t,-0.3934,NaN,not settled,no
@@ -6968,16 +7012,13 @@ US/6643/US6643044B1/embodiment-4,magnification_t,-0.7328,NaN,not settled,no
 US/6646/US6646814B2/example-10,sharpness,,,light spots up to 129 um inside the field,no
 US/6646/US6646815B2/example-2,sharpness,,,light spots up to 110 um inside the field,yes
 US/6646/US6646815B2/example-6,sharpness,,,light spots up to 144 um inside the field,no
-US/6654/US6654180B2/embodiment-1,focal length of surfaces 5 to 11,13.981,11.8429,18.05 %,no
-US/6654/US6654180B2/embodiment-2,focal length of surfaces 5 to 11,13.368,11.4504,16.75 %,no
-US/6654/US6654180B2/embodiment-3,focal length of surfaces 5 to 11,12.144,8.656,40.30 %,no
 US/6657/US6657792B2/embodiment-1,bf_4,86.95,86.5428014,-0.47 %,yes
 US/6665/US6665130B2/example-11,f,1.39,1.33393044,-4.03 %,yes
 US/6665/US6665130B2/example-4,f,1.58,1.57211579,-0.50 %,yes
 US/6665/US6665130B2/example-5,f,1.58,1.57260191,-0.47 %,yes
 US/6665/US6665130B2/example-7,f,1.58,1.52951636,-3.20 %,yes
 US/6665/US6665130B2/example-9,f,1.67,1.64314899,-1.61 %,yes
-US/6665/US6665131B2/example-6,m,-1.254,-1.2947688,3.25 %,no
+US/6665/US6665131B2/example-6,m,-1.254,-1.2947688,3.25 %,yes
 US/6670/US6670980B1/example-1,sharpness,,,light spots up to 2.76e+03 um inside the field,no
 US/6670/US6670980B1/example-2,sharpness,,,light spots up to 2.73e+03 um inside the field,no
 US/6670/US6670980B1/example-3,sharpness,,,light spots up to 2.76e+03 um inside the field,no
@@ -6986,6 +7027,7 @@ US/6671/US6671461B2/example-7,sharpness,,,light spots up to 1.31e+04 um inside t
 US/6674/US6674473B1/example-2,sharpness,,,light spots up to 155 um inside the field,no
 US/6674/US6674580B2/example-1,f_2,5.49,5.52327606,0.61 %,yes
 US/6674/US6674580B2/example-1,sharpness,,,light spots up to 21.2 um inside the field,no
+US/6674/US6674580B2/example-2,Abbe number of surface 17 (index 1.51633),95.1,64.1,-32.6 %,no
 US/6674/US6674580B2/example-2,f_3,9.52,9.59841053,0.82 %,yes
 US/6674/US6674580B2/example-2,sharpness,,,light spots up to 41 um inside the field,no
 US/6677/US6677972B2/embodiment-1,bf,125,128.223637,2.58 %,no
@@ -7031,9 +7073,9 @@ US/6771/US6771432B2/example-3,sharpness,,,light spots up to 165 um inside the fi
 US/6771/US6771432B2/example-4,sharpness,,,light spots up to 639 um inside the field,no
 US/6771/US6771432B2/example-5,sharpness,,,light spots up to 180 um inside the field,no
 US/6775/US6775074B2/example-1,sharpness,,,light spots up to 29.8 um inside the field,no
-US/6781/US6781755B2/embodiment-1,gamma,10,9.68355084,-3.16 %,no
-US/6781/US6781755B2/embodiment-2,gamma,10,9.68372602,-3.16 %,no
-US/6781/US6781755B2/embodiment-3,gamma,10,9.68392568,-3.16 %,no
+US/6781/US6781755B2/embodiment-1,gamma,10,9.68355084,-3.16 %,yes
+US/6781/US6781755B2/embodiment-2,gamma,10,9.68372602,-3.16 %,yes
+US/6781/US6781755B2/embodiment-3,gamma,10,9.68392568,-3.16 %,yes
 US/6781/US6781768B2/embodiment-2,bf_3,4.58,4.60077726,0.45 %,yes
 US/6781/US6781768B2/embodiment-3,bf_3,3.52,3.54393880,0.68 %,yes
 US/6781/US6781768B2/embodiment-4,bf_2,4.12,4.14233726,0.54 %,yes
@@ -7046,7 +7088,7 @@ US/6795/US6795042B1/example-19,sharpness,,,light spots up to 213 um inside the f
 US/6795/US6795042B1/example-23,sharpness,,,light spots up to 131 um inside the field,no
 US/6795/US6795042B1/example-24,sharpness,,,light spots up to 235 um inside the field,yes
 US/6795/US6795042B1/example-27,sharpness,,,light spots up to 178 um inside the field,no
-US/6795/US6795223B2/example-6,center,0,0.03511915,differs,no
+US/6795/US6795223B2/example-6,center,0,0.03511915,differs,yes
 US/6795/US6795253B2/embodiment-1,light through the lens,,,light of 1 of 4 places in the field does not get through,yes
 US/6801/US6801358B2/table-1,bf,14.453,-14.454125,0.01 %,no
 US/6801/US6801358B2/table-2,bf,18.25,-18.249147,-0.00 %,no
@@ -7131,6 +7173,8 @@ US/6903/US6903878B2/example-4,light through the lens,,,light of 1 of 8 places in
 US/6922/US6922290B2/embodiment-4,bf_2,33.44,34.1020902,1.98 %,yes
 US/6922/US6922290B2/embodiment-4,f_2,70,70.8239309,1.18 %,yes
 US/6924/US6924936B2/table-2,sharpness,,,light spots up to 3.5e+03 um inside the field,no
+US/6924/US6924938B2/example-1-lens-table-2,Abbe number of surface 16 (index 1.7552),33.3,27.5,-17.4 %,no
+US/6924/US6924938B2/example-1-lens-table-2,Abbe number of surface 18 (index 1.64769),81.6,33.8,-58.6 %,no
 US/6924/US6924938B2/example-1-lens-table-2,sharpness,,,light spots up to 188 um inside the field,yes
 US/6927/US6927920B2/embodiment-7,f_3,11.93,12.1953150,2.22 %,no
 US/6929/US6929373B2/example-3,sharpness,,,light spots up to 53.4 um inside the field,no
@@ -7187,19 +7231,20 @@ US/6995/US6995924B2/embodiment-1,f_3,13.8,13.7527547,-0.34 %,no
 US/6995/US6995925B2/embodiment-1,f_2,14.6,14.6727204,0.50 %,yes
 US/6995/US6995925B2/embodiment-5,f_2,14.2,14.2696654,0.49 %,yes
 US/6995/US6995928B2/example-2,f,1.6,1.60800253,0.50 %,no
-US/7006/US7006300B2/embodiment-3,f_1,1,0.99479795,-0.52 %,no
-US/7006/US7006300B2/embodiment-3,f_2,3.45,3.43340870,-0.48 %,no
+US/7006/US7006300B2/embodiment-3,f_1,1,0.99479795,-0.52 %,yes
+US/7006/US7006300B2/embodiment-3,f_2,3.45,3.43340870,-0.48 %,yes
 US/7006/US7006302B2/example-10,sharpness,,,light spots up to 841 um inside the field,no
 US/7006/US7006302B2/example-7,sharpness,,,light spots up to 496 um inside the field,no
 US/7006/US7006305B2/embodiment-1,f,4.6,4.63914185,0.85 %,no
-US/7006/US7006305B2/embodiment-2,f,4.6,4.65243072,1.14 %,no
+US/7006/US7006305B2/embodiment-2,f,4.6,4.65243072,1.14 %,yes
 US/7006/US7006305B2/embodiment-3,f,4.5,4.47834055,-0.48 %,no
 US/7006/US7006305B2/embodiment-4,f,4.65,4.69934371,1.06 %,no
 US/7009/US7009783B2/table-3,sharpness,,,light spots up to 52.6 um inside the field,no
 US/7009/US7009784B2/embodiment-1,f,4.3,4.23888030,-1.42 %,no
 US/7009/US7009784B2/embodiment-2,f,4.9,4.92730334,0.56 %,no
 US/7009/US7009784B2/embodiment-3,f,4.9,4.93291325,0.67 %,no
-US/7009/US7009784B2/embodiment-4,f,4.34,4.55588140,4.97 %,no
+US/7009/US7009784B2/embodiment-4,Abbe number of surface 1 (index 1.5831),56.4,59.4,5.3 %,no
+US/7009/US7009784B2/embodiment-4,f,4.34,4.55588140,4.97 %,yes
 US/7012/US7012759B2/fig-6,sharpness,,,light spots up to 784 um inside the field,no
 US/7016/US7016119B2/embodiment-1,sharpness,,,light spots up to 19.2 um inside the field,no
 US/7016/US7016119B2/embodiment-2,sharpness,,,light spots up to 17.3 um inside the field,no
@@ -7216,7 +7261,7 @@ US/7023/US7023624B2/embodiment-4,f_2,4.38,4.39147559,0.26 %,no
 US/7023/US7023624B2/embodiment-4,f_3,9.57,9.55593921,-0.15 %,no
 US/7023/US7023624B2/embodiment-5,f_3,9.57,9.60014937,0.32 %,no
 US/7023/US7023628B1/embodiment-1,bf,0.55,0.60840367,10.62 %,yes
-US/7027/US7027234B2/embodiment-5,f,2.6,2.61303173,0.50 %,no
+US/7027/US7027234B2/embodiment-5,f,2.6,2.61303173,0.50 %,yes
 US/7035/US7035023B2/example-11,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/7035/US7035023B2/example-12,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/7035/US7035023B2/example-3,light through the lens,,,light of 1 of 4 places in the field does not get through,no
@@ -7258,10 +7303,10 @@ US/7050/US7050240B2/embodiment-2,sharpness,,,light spots up to 189 um inside the
 US/7050/US7050241B2/example-1,sharpness,,,light spots up to 79 um inside the field,no
 US/7054/US7054072B2/table-3,bf_3,14.225,14.1483715,-0.54 %,yes
 US/7054/US7054072B2/table-5,bf_1,7.253,7.28204721,0.40 %,yes
-US/7057/US7057781B2/embodiment-1,h,107,NaN,not settled,no
-US/7057/US7057781B2/embodiment-2,h,107,NaN,not settled,no
-US/7057/US7057781B2/embodiment-3,h,107,NaN,not settled,no
-US/7057/US7057781B2/embodiment-4,h,107,NaN,not settled,no
+US/7057/US7057781B2/embodiment-1,h,107,NaN,not settled,yes
+US/7057/US7057781B2/embodiment-2,h,107,NaN,not settled,yes
+US/7057/US7057781B2/embodiment-3,h,107,NaN,not settled,yes
+US/7057/US7057781B2/embodiment-4,h,107,NaN,not settled,yes
 US/7057/US7057828B2/example-2,f_3,15.79,15.8714297,0.52 %,no
 US/7061/US7061687B2/embodiment-2,f_3,6.44,6.42435178,-0.24 %,no
 US/7061/US7061695B2/example-2,bf,0.025,0.08724822,248.99 %,no
@@ -7270,20 +7315,18 @@ US/7061/US7061695B2/example-5,bf,0.025,0.10719212,328.77 %,no
 US/7064/US7064903B2/example-1,f_3,12.6,12.6800683,0.64 %,yes
 US/7064/US7064903B2/example-2,f_3,12.6,12.6591431,0.47 %,yes
 US/7068/US7068429B1/embodiment-3,sharpness,,,light spots up to 144 um inside the field,no
-US/7072/US7072119B2/numerical-data-1,focal length of surfaces 19 to 31,-71.0,-112.118,-36.67 %,no
-US/7072/US7072119B2/numerical-data-2,focal length of surfaces 19 to 31,-106.95,-231.142,-53.73 %,no
-US/7072/US7072119B2/numerical-data-3,focal length of surfaces 19 to 31,-39.8076,-50.8892,-21.78 %,no
-US/7072/US7072119B2/numerical-data-5,focal length of surfaces 20 to 32,-77.0173,-127.447,-39.57 %,no
 US/7072/US7072123B2/embodiment-1,sharpness,,,light spots up to 1.33e+03 um inside the field,no
 US/7075/US7075729B2/embodiment-1,f_1,22.3,22.6059525,1.37 %,no
 US/7075/US7075729B2/embodiment-1,f_2,26.7,26.9907162,1.09 %,no
 US/7075/US7075730B2/embodiment-2,f_2,15.5,15.3129376,-1.21 %,yes
+US/7075/US7075730B2/embodiment-6,Abbe number of surface 21 (index 1.48749),96,70.2,-26.9 %,no
+US/7079/US7079325B2/example-3,Abbe number of surface 7 (index 1.62004),39.29,36.3,-7.6 %,no
 US/7085/US7085069B2/embodiment-1,sharpness,,,light spots up to 164 um inside the field,no
 US/7085/US7085069B2/embodiment-6,sharpness,,,light spots up to 167 um inside the field,no
 US/7085/US7085071B2/data-5,sharpness,,,light spots up to 71.2 um inside the field,no
 US/7095/US7095570B2/embodiment-1,f,4.5,4.57432384,1.65 %,no
-US/7095/US7095570B2/embodiment-2,f,4.78,4.83027042,1.05 %,no
-US/7095/US7095570B2/embodiment-4,f,4.65,4.67829379,0.61 %,no
+US/7095/US7095570B2/embodiment-2,f,4.78,4.83027042,1.05 %,yes
+US/7095/US7095570B2/embodiment-4,f,4.65,4.67829379,0.61 %,yes
 US/7101/US7101052B2/embodiment-3,sharpness,,,light spots up to 38.6 um inside the field,no
 US/7102/US7102827B2/example-1,sharpness,,,light spots up to 1.34e+03 um inside the field,no
 US/7102/US7102827B2/example-2,sharpness,,,light spots up to 1.4e+03 um inside the field,no
@@ -7313,7 +7356,6 @@ US/7145/US7145732B2/example-9,f_2,7.9,7.85825385,-0.53 %,no
 US/7149/US7149038B2/embodiment,sharpness,,,light spots up to 1.81e+03 um inside the field,no
 US/7154/US7154681B2/embodiment-1,bf,0.385585,0.40691634,5.53 %,yes
 US/7154/US7154683B1/example-2,sharpness,,,light spots up to 240 um inside the field,no
-US/7164/US7164542B2/embodiment-2,light through the lens,,,light of 3 of 8 places in the field does not get through,no
 US/7167/US7167318B2/embodiment-1,sharpness,,,light spots up to 758 um inside the field,no
 US/7173/US7173766B2/comparative-example-1,f_1,23.94,23.9940066,0.23 %,no
 US/7177/US7177096B2/embodiment-3,f_3,13.2,13.1421909,-0.44 %,yes
@@ -7335,7 +7377,10 @@ US/7227/US7227700B2/table-1,sharpness,,,light spots up to 189 um inside the fiel
 US/7236/US7236305B2/embodiment-1,sharpness,,,light spots up to 228 um inside the field,no
 US/7236/US7236305B2/embodiment-2,sharpness,,,light spots up to 1.09e+03 um inside the field,no
 US/7236/US7236305B2/embodiment-4,sharpness,,,light spots up to 219 um inside the field,no
+US/7239/US7239452B2/example-4,Abbe number of surface 11 (index 1.59201),46.803,67.02,43.2 %,no
 US/7239/US7239456B2/example-5,sharpness,,,light spots up to 974 um inside the field,no
+US/7242/US7242529B2/embodiment-2-lens-table-6,Abbe number of surface 3 (index 1.90366),28.3,31.3,10.6 %,no
+US/7242/US7242529B2/embodiment-2-lens-table-6,Abbe number of surface 4 (index 1.90366),28.3,31.3,10.6 %,no
 US/7248/US7248418B2/example-12,sharpness,,,light spots up to 171 um inside the field,no
 US/7248/US7248418B2/example-8,sharpness,,,light spots up to 81.2 um inside the field,no
 US/7251/US7251080B2/embodiment-5,sharpness,,,light spots up to 146 um inside the field,no
@@ -7352,7 +7397,9 @@ US/7289/US7289275B2/example-9,sharpness,,,light spots up to 83.9 um inside the f
 US/7295/US7295387B1/example-5,sharpness,,,light spots up to 126 um inside the field,no
 US/7295/US7295387B1/example-6,sharpness,,,light spots up to 4.53e+03 um inside the field,no
 US/7301/US7301707B2/library-spherical,sharpness,,,light spots up to 344 um inside the field,no
+US/7307/US7307794B2/embodiment-5,Abbe number of surface 3 (index 1.57135),65.5,53,-19.1 %,no
 US/7312/US7312932B2/embodiment-2,f_3,20.11,20.2412273,0.65 %,yes
+US/7324/US7324293B2/table-2,Abbe number of surface 7 (index 1.75692),26.8,31.7,18.3 %,no
 US/7339/US7339744B2/embodiment-1,bf_1,0.62,0.59658720,-3.78 %,yes
 US/7339/US7339744B2/embodiment-1,bf_2,0.62,0.58161292,-6.19 %,yes
 US/7339/US7339744B2/embodiment-1,bf_3,0.62,0.56199178,-9.36 %,yes
@@ -7394,6 +7441,7 @@ US/7463/US7463429B2/embodiment-3,sharpness,,,light spots up to 49.9 um inside th
 US/7466/US7466495B2/embodiment-1,bf_1,0.6,0.53878525,-10.20 %,yes
 US/7466/US7466495B2/embodiment-1,bf_2,0.6,0.69808765,16.35 %,yes
 US/7466/US7466495B2/embodiment-1,bf_3,0.6,0.73085861,21.81 %,yes
+US/7468/US7468841B2/embodiment-4,Abbe number of surface 1 (index 1.76802),46.6,49.2,5.6 %,no
 US/7477/US7477455B2/example-2,light through the lens,,,light of 1 of 12 places in the field does not get through,no
 US/7486/US7486328B2/example-5,bf,0.83,0.83677077,0.82 %,yes
 US/7492/US7492526B2/example-1,bf_1,2.865,2.89356738,1.00 %,yes
@@ -7420,11 +7468,15 @@ US/7542/US7542215B2/example-5,bf_1,2.27388,2.06796960,-9.06 %,yes
 US/7542/US7542215B2/example-5,bf_2,2.27388,2.06776870,-9.06 %,yes
 US/7542/US7542215B2/example-5,bf_3,2.27388,2.06736585,-9.08 %,yes
 US/7551/US7551367B2/table-1,ih,21.6,21.1627366,-2.02 %,yes
+US/7558/US7558002B2/example-3,Abbe number of surface 12 (index 1.6968),60.3,55.5,-8.0 %,no
+US/7558/US7558002B2/example-3,Abbe number of surface 13 (index 1.68893),37.2,31.1,-16.4 %,no
 US/7558/US7558005B2/library-a,f_3_4,-5.67,-5.7286589,1.03 %,no
 US/7558/US7558005B2/library-b,f_3_4,-5.79,-5.8498120,1.03 %,no
 US/7558/US7558005B2/library-c,f_3_4,-5.99,-6.0532919,1.06 %,no
 US/7561/US7561339B2/embodiment-2,f,100,80.0000670,-20.00 %,yes
 US/7567/US7567389B2/example-2,sharpness,,,light spots up to 67.3 um inside the field,no
+US/7576/US7576927B2/example-1,Abbe number of surface 8 (index 1.66895),42.79,45,5.2 %,no
+US/7583/US7583449B2/example-5,Abbe number of surface 33 (index 1.51633),38,64.1,68.7 %,no
 US/7583/US7583449B2/example-5,f_2,257.23,255.351558,-0.73 %,yes
 US/7583/US7583449B2/example-5,f_3,440,435.806670,-0.95 %,yes
 US/7583/US7583449B2/example-5,sharpness,,,light spots up to 130 um inside the field,no
@@ -7489,6 +7541,7 @@ US/7639/US7639433B1/table-1,f,5.148,5.11411595,-0.66 %,yes
 US/7643/US7643216B2/library-d,f,65.59,67.2469591,2.53 %,yes
 US/7643/US7643224B2/example-2,bf_4,4.99,5.03534674,0.91 %,yes
 US/7643/US7643225B1/embodiment-1,bf,0.386,0.39939999,3.47 %,yes
+US/7643/US7643228B2/embodiment-3,Abbe number of surface 29 (index 1.5348),49.2,55.66,13.1 %,no
 US/7646/US7646547B2/example-10,bf_3,2.67,2.65152285,-0.69 %,yes
 US/7646/US7646547B2/example-11,bf_2,4.12,4.09969453,-0.49 %,yes
 US/7646/US7646547B2/example-11,bf_3,2.67,2.64786739,-0.83 %,yes
@@ -7827,6 +7880,7 @@ US/7982/US7982967B2/example-7,bf_5,3.43,3.44981608,0.58 %,yes
 US/7982/US7982967B2/example-7,ih_1,3.49,3.04394409,-12.78 %,yes
 US/7982/US7982967B2/example-7,ih_4,3.88,3.56731131,-8.06 %,yes
 US/7986/US7986467B2/embodiment-2,f_3,11.43,11.3782050,-0.45 %,yes
+US/7995/US7995284B2/embodiment-5,Abbe number of surface 19 (index 1.7174),26.5,29.5,11.3 %,no
 US/8000/US8000031B1/embodiment-1,f,5.27,5.24405149,-0.49 %,yes
 US/8000/US8000035B2/example-2,ih,21.6,21.1197556,-2.22 %,yes
 US/8000/US8000035B2/example-3,ih,21.6,21.1277812,-2.19 %,yes
@@ -8093,6 +8147,7 @@ US/8184/US8184384B2/example-6,bf,1.81,1.86956363,3.29 %,yes
 US/8184/US8184384B2/example-6,f,1.03,1.03721476,0.70 %,yes
 US/8189/US8189271B2/example-4,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/8189/US8189271B2/example-6,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/8199/US8199411B2/example-2,Abbe number of surface 12 (index 1.53389),61.7,56,-9.2 %,no
 US/8199/US8199412B2/example-1,ih_1,3.84,3.45950580,-9.91 %,yes
 US/8199/US8199412B2/example-2,ih_1,3.84,3.45717185,-9.97 %,yes
 US/8199/US8199412B2/example-3,ih_1,3.84,3.46399487,-9.79 %,yes
@@ -8188,6 +8243,7 @@ US/8218/US8218238B2/embodiment-4,ih_6,3.03,3.14905290,3.93 %,yes
 US/8218/US8218238B2/embodiment-5,ih_1,3.03,2.86620511,-5.41 %,yes
 US/8218/US8218238B2/embodiment-5,ih_4,3.03,3.16203060,4.36 %,yes
 US/8218/US8218238B2/embodiment-5,ih_6,3.03,3.15938007,4.27 %,yes
+US/8218/US8218247B2/embodiment-3,Abbe number of surface 13 (index 1.5168),41.98,64.2,52.9 %,no
 US/8223/US8223224B2/embodiment-1,focal length of surfaces 1 to 20,27.1,27.1912,-0.34 %,no
 US/8223/US8223224B2/embodiment-1,focal length of surfaces 30 to 32,-46.0,-45.9582,0.09 %,no
 US/8223/US8223224B2/embodiment-1,ih_1,5.5,5.12190516,-6.87 %,yes
@@ -8301,7 +8357,7 @@ US/8264/US8264780B2/table-9,bf_2,0.59,0.60182827,2.00 %,yes
 US/8269/US8269878B2/example-7,bf,0.81,0.79637142,-1.68 %,yes
 US/8270/US8270090B2/example-2,bf_2,4.99,4.95758620,-0.65 %,yes
 US/8270/US8270090B2/example-2,bf_3,4.98,5.00443837,0.49 %,yes
-US/8270/US8270091B2/example-1,f_3,1,1.00404671,0.40 %,no
+US/8270/US8270091B2/example-1,f_3,1,1.00404671,0.40 %,yes
 US/8284/US8284497B2/example-3,focal length of surfaces 17 to 18,17.547,17.5984,-0.29 %,no
 US/8284/US8284498B2/example-4,ih_1,3.47,3.28916579,-5.21 %,yes
 US/8284/US8284498B2/example-5,ih_1,3.47,3.38631764,-2.41 %,yes
@@ -8314,6 +8370,7 @@ US/8314/US8314996B2/embodiment-5,ih_1,3.41,2.99396946,-12.20 %,yes
 US/8320/US8320050B2/example-1,ih_1,21.64,19.8478387,-8.28 %,yes
 US/8320/US8320050B2/example-1,ih_2,21.64,20.8186238,-3.80 %,yes
 US/8320/US8320050B2/example-1,sharpness,,,light spots up to 1.47e+03 um inside the field,no
+US/8320/US8320052B2/example-6,Abbe number of surface 1 (index 1.7725),45,49.6,10.2 %,no
 US/8325/US8325427B2/table-1,sharpness,,,light spots up to 128 um inside the field,no
 US/8325/US8325427B2/table-5,sharpness,,,light spots up to 278 um inside the field,no
 US/8325/US8325427B2/table-9,sharpness,,,light spots up to 385 um inside the field,no
@@ -8327,9 +8384,6 @@ US/8331/US8331034B2/embodiment-3,bf_1,2.03,2.01984549,-0.50 %,yes
 US/8331/US8331034B2/embodiment-3,bf_2,2.03,2.00724231,-1.12 %,yes
 US/8331/US8331034B2/embodiment-3,bf_3,2.03,2.00519385,-1.22 %,yes
 US/8335/US8335043B2/table-7,f_element1,-25.46,-25.957345,1.95 %,yes
-US/8339/US8339713B2/example-1,focal length of surfaces 11 to 29,36.07,38.3679,-5.99 %,no
-US/8339/US8339713B2/example-4,focal length of surfaces 11 to 23,35.53,43.884,-19.04 %,no
-US/8339/US8339713B2/example-7,focal length of surfaces 11 to 27,33.81,38.6887,-12.61 %,no
 US/8339/US8339714B2/example-1,sharpness,,,light spots up to 774 um inside the field,no
 US/8351/US8351128B2/example-1,bf_5,4.13,4.14961725,0.47 %,yes
 US/8351/US8351128B2/example-1,ih_1,3.4,2.98247981,-12.28 %,yes
@@ -8533,10 +8587,11 @@ US/8462/US8462441B2/example-1,bf_3,0.613,0.56478649,-7.87 %,yes
 US/8462/US8462441B2/example-2,bf_3,0.603,0.51843522,-14.02 %,yes
 US/8467/US8467135B2/embodiment-2,ih_1,13.66,13.1385020,-3.82 %,yes
 US/8467/US8467135B2/embodiment-2,ih_2,13.66,14.0224499,2.65 %,yes
-US/8472/US8472125B2/example-11,ih_1,3.45,NaN,not settled,no
+US/8472/US8472125B2/example-11,ih_1,3.45,NaN,not settled,yes
 US/8472/US8472125B2/example-11,light through the lens,,,light of 1 of 12 places in the field does not get through,no
 US/8472/US8472125B2/example-3,bf_1,0.798,0.80437925,0.80 %,yes
 US/8472/US8472125B2/example-4,bf_1,0.798,0.80777961,1.23 %,yes
+US/8472/US8472125B2/example-6,Abbe number of surface 7 (index 1.56909),61.33,71.3,16.3 %,no
 US/8477/US8477429B2/embodiment-1,focal length of surfaces 1 to 11,68.2,68.3451,-0.21 %,no
 US/8477/US8477429B2/embodiment-1,focal length of surfaces 21 to 23,-42.8,-42.8275,-0.06 %,no
 US/8477/US8477429B2/embodiment-1,ih_1,5.5,5.08511057,-7.54 %,yes
@@ -8684,6 +8739,7 @@ US/8570/US8570663B2/example-2,bf_4,5.38,5.47108217,1.69 %,yes
 US/8570/US8570663B2/example-2,ih_1,3,2.87345561,-4.22 %,yes
 US/8570/US8570663B2/example-3,ih_1,3,2.85612109,-4.80 %,yes
 US/8570/US8570663B2/example-4,ih_1,3,2.89692424,-3.44 %,yes
+US/8573/US8573788B2/example-1,Abbe number of surface 11 (index 1.72825),55.53,28.5,-48.7 %,no
 US/8576/US8576494B2/embodiment-1,focal length of surfaces 1 to 12,56.43,56.5783,-0.26 %,no
 US/8576/US8576494B2/embodiment-1,ih_1,5.5,5.15502962,-6.27 %,yes
 US/8576/US8576494B2/embodiment-1,ih_2,5.5,5.77539527,5.01 %,yes
@@ -8692,6 +8748,7 @@ US/8576/US8576494B2/embodiment-3,focal length of surfaces 1 to 13,56.43,56.5834,
 US/8576/US8576494B2/embodiment-3,ih_1,5.5,5.10392347,-7.20 %,yes
 US/8576/US8576494B2/embodiment-3,ih_2,5.5,5.68321262,3.33 %,yes
 US/8576/US8576501B2/example-21,light through the lens,,,light of 1 of 4 places in the field does not get through,no
+US/8576/US8576501B2/example-4,Abbe number of surface 10 (index 1.5168),47,64.2,36.6 %,no
 US/8587/US8587876B2/example-10,f_3,24.44,24.2388577,-0.82 %,yes
 US/8587/US8587876B2/example-4,f_3,24.97,24.7765365,-0.77 %,yes
 US/8587/US8587876B2/example-9,f_3,24.51,24.1966950,-1.28 %,yes
@@ -8759,7 +8816,6 @@ US/8630/US8630047B2/example-5,sharpness,,,light spots up to 123 um inside the fi
 US/8649/US8649105B2/example-1,ih_1,3.37,3.00464395,-10.84 %,yes
 US/8649/US8649105B2/example-1,ih_2,3.88,3.77872326,-2.61 %,yes
 US/8649/US8649105B2/example-1,ih_5,3.49,3.17269925,-9.09 %,yes
-US/8649/US8649105B2/example-2,focal length of surfaces 16 to 24,22.65,15.4975,46.15 %,no
 US/8649/US8649105B2/example-2,ih_1,3.6,3.34239992,-7.16 %,yes
 US/8649/US8649105B2/example-2,ih_5,3.88,3.70981311,-4.39 %,yes
 US/8649/US8649105B2/example-3,bf_2,5.31,5.28119672,-0.54 %,yes
@@ -9051,6 +9107,7 @@ US/8817/US8817390B2/embodiment-6,ih,1.61,1.56680151,-2.68 %,yes
 US/8824/US8824058B2/example-3,sharpness,,,light spots up to 192 um inside the field,no
 US/8824/US8824058B2/example-4,sharpness,,,light spots up to 145 um inside the field,no
 US/8824/US8824058B2/example-5,sharpness,,,light spots up to 203 um inside the field,no
+US/8824/US8824059B2/table-17,Abbe number of surface 3 (index 1.7725),42.8,49.6,15.9 %,no
 US/8824/US8824062B2/example-5,light through the lens,,,light of 4 of 12 places in the field does not get through,no
 US/8824/US8824062B2/example-6,light through the lens,,,light of 1 of 12 places in the field does not get through,no
 US/8824/US8824062B2/example-7,light through the lens,,,light of 2 of 8 places in the field does not get through,no
@@ -9078,7 +9135,6 @@ US/8854/US8854504B2/example-2,ih_2,13.66,13.3453686,-2.30 %,yes
 US/8854/US8854504B2/example-3,ih_1,13.66,12.4477636,-8.87 %,yes
 US/8854/US8854504B2/example-4,ih_1,13.66,12.2766796,-10.13 %,yes
 US/8854/US8854504B2/example-4,ih_2,13.66,13.2400619,-3.07 %,yes
-US/8854/US8854504B2/example-5,focal length of surfaces 7 to 12,48.0,22.2796,115.44 %,no
 US/8854/US8854504B2/example-5,ih_1,13.66,12.4554094,-8.82 %,yes
 US/8854/US8854504B2/example-5,ih_2,13.66,13.3341197,-2.39 %,yes
 US/8861/US8861085B2/example-1,ih,21.64,21.1638015,-2.20 %,yes
@@ -9089,7 +9145,6 @@ US/8861/US8861085B2/example-5,ih,21.64,21.1831394,-2.11 %,yes
 US/8867/US8867143B2/example-1,ih_3,21.64,22.1511734,2.36 %,yes
 US/8867/US8867143B2/example-2,ih_3,21.64,22.1871645,2.53 %,yes
 US/8867/US8867143B2/example-3,ih_3,21.64,22.2106444,2.64 %,yes
-US/8867/US8867143B2/example-4,focal length of surfaces 14 to 37,78.46,36.944,112.38 %,no
 US/8867/US8867143B2/example-4,ih_1,21.64,20.5411999,-5.08 %,yes
 US/8867/US8867143B2/example-4,ih_3,21.64,22.4257022,3.63 %,yes
 US/8867/US8867143B2/example-5,ih_1,21.64,20.5636403,-4.97 %,yes
@@ -9104,6 +9159,9 @@ US/8873/US8873158B2/embodiment-2,bf_2,4.02,3.99288916,-0.67 %,yes
 US/8873/US8873158B2/embodiment-2,bf_3,3.9,3.80274299,-2.49 %,yes
 US/8873/US8873158B2/embodiment-3,bf_3,3.94,3.91635166,-0.60 %,yes
 US/8873/US8873158B2/embodiment-4,bf_3,4.02,3.97314975,-1.17 %,yes
+US/8873/US8873160B2/example-9,Abbe number of surface 11 (index 1.63934),41.67,44.9,7.8 %,no
+US/8873/US8873160B2/example-9,Abbe number of surface 3 (index 1.62409),40.42,36.1,-10.7 %,no
+US/8873/US8873162B2/table-4,Abbe number of surface 7 (index 1.62409),33.5,36.1,7.8 %,no
 US/8878/US8878911B2/embodiment-1,bf_3,4.99,5.01059894,0.41 %,yes
 US/8878/US8878911B2/embodiment-1,focal length of surfaces 28 to 30,-34.6,-34.6231,-0.07 %,no
 US/8878/US8878911B2/embodiment-1,ih_1,3,1.62175505,-45.94 %,yes
@@ -9161,6 +9219,7 @@ US/8908/US8908284B2/embodiment-6,ih_1,13.66,13.0306641,-4.61 %,yes
 US/8908/US8908284B2/embodiment-7,ih_1,13.66,12.5767145,-7.93 %,yes
 US/8908/US8908288B2/embodiment-4,f_element1,110.46,108.997382,-1.32 %,yes
 US/8908/US8908291B1/embodiment-2,f_element3,1.34,1.35173527,0.88 %,yes
+US/8908/US8908298B2/embodiment-1,Abbe number of surface 8 (index 1.64853),57.9,53,-8.5 %,no
 US/8908/US8908298B2/embodiment-2,ih_1,4.65,4.98772475,7.26 %,yes
 US/8908/US8908298B2/embodiment-2,ih_2,4.65,5.01850135,7.92 %,yes
 US/8908/US8908298B2/embodiment-2,ih_3,4.65,4.98184718,7.14 %,yes
@@ -9271,7 +9330,6 @@ US/8958/US8958007B2/example-3,ih_1,13.66,12.9294981,-5.35 %,yes
 US/8958/US8958007B2/example-4,ih_1,13.66,12.8297342,-6.08 %,yes
 US/8958/US8958007B2/example-5,ih_1,13.66,12.8816499,-5.70 %,yes
 US/8958/US8958007B2/example-5,ih_2,13.66,13.3841029,-2.02 %,yes
-US/8958/US8958007B2/example-6,focal length of surfaces 7 to 19,66.13,32.8568,101.27 %,no
 US/8958/US8958007B2/example-6,ih_1,13.66,12.9081677,-5.50 %,yes
 US/8958/US8958161B2/example-1,bf_3,1.24,1.31209529,5.81 %,yes
 US/8958/US8958161B2/example-1,focal length of surfaces 11 to 14,-100.771,-102.499,-1.69 %,no
@@ -9283,7 +9341,10 @@ US/8958/US8958161B2/example-2,focal length of surfaces 1 to 5,134.409,134.865,-0
 US/8958/US8958161B2/example-2,focal length of surfaces 15 to 18,-124.527,-127.037,-1.98 %,no
 US/8958/US8958161B2/example-2,focal length of surfaces 19 to 20,86.288,87.1031,-0.94 %,no
 US/8958/US8958161B2/example-2,focal length of surfaces 33 to 44,72.178,72.7899,-0.84 %,no
+US/8964/US8964096B2/embodiment-2,Abbe number of surface 5 (index 1.761818),37.2,26.5,-28.8 %,no
 US/8964/US8964096B2/embodiment-2,sharpness,,,light spots up to 639 um inside the field,no
+US/8964/US8964096B2/embodiment-4,Abbe number of surface 3 (index 1.90366),35.5,31.3,-11.8 %,no
+US/8964/US8964096B2/embodiment-4,Abbe number of surface 5 (index 1.761818),40.1,26.5,-33.9 %,no
 US/8964/US8964096B2/embodiment-6,bf,37.255,33.4691788,-10.16 %,yes
 US/8964/US8964301B2/example-3,bf_1,1.94,1.92842423,-0.60 %,yes
 US/8964/US8964301B2/example-3,bf_2,1.94,1.92416735,-0.82 %,yes
@@ -9307,7 +9368,7 @@ US/8970/US8970967B2/example-3,ih_1,21.64,21.0959000,-2.51 %,yes
 US/8970/US8970967B2/example-4,ih_1,13.66,13.3457394,-2.30 %,yes
 US/8970/US8970967B2/example-6,ih_3,20.23,20.7275170,2.46 %,yes
 US/8970/US8970967B2/example-7,ih_1,13.66,12.9749750,-5.01 %,yes
-US/8975/US8975571B2/embodiment-1,f,136.719,138.770193,1.50 %,no
+US/8975/US8975571B2/embodiment-1,f,136.719,138.770193,1.50 %,yes
 US/8976/US8976228B2/example-1,ih_1,10.34,9.01565719,-12.81 %,yes
 US/8976/US8976228B2/example-1,ih_2,11.57,11.1279683,-3.82 %,yes
 US/8976/US8976228B2/example-1,ih_3,11.75,11.4904614,-2.21 %,yes
@@ -9464,6 +9525,7 @@ US/9086/US9086560B2/example-2,bf_2,45.76,45.5241579,-0.52 %,yes
 US/9086/US9086560B2/example-2,bf_3,45.76,45.4162901,-0.75 %,yes
 US/9086/US9086560B2/example-4,bf_2,45.78,45.5225754,-0.56 %,yes
 US/9086/US9086560B2/example-4,bf_3,45.78,45.4082675,-0.81 %,yes
+US/9088/US9088724B2/example-2,Abbe number of surface 16 (index 1.90366),34,31.3,-7.9 %,no
 US/9091/US9091801B2/embodiment-4,f_element2,1922.33,2017.73334,4.96 %,yes
 US/9091/US9091801B2/embodiment-8,f_element5,3987.11,6592.31540,65.34 %,yes
 US/9091/US9091836B2/embodiment-2,f_element2,-5.5,-5.5609849,1.11 %,yes
@@ -9477,6 +9539,10 @@ US/9097/US9097880B2/example-4,bf_3,0.5,0.43287900,-13.42 %,yes
 US/9097/US9097880B2/example-4,ih_1,13.6,11.6909574,-14.04 %,yes
 US/9097/US9097880B2/example-5,ih_1,13.6,11.8172077,-13.11 %,yes
 US/9097/US9097880B2/example-6,ih_1,13.6,11.8027218,-13.22 %,yes
+US/9097/US9097883B2/example-1,Abbe number of surface 30 (index 1.8044),37.17,39.59,6.5 %,no
+US/9097/US9097883B2/example-3,Abbe number of surface 15 (index 1.8042),40.34,46.5,15.3 %,no
+US/9097/US9097883B2/example-3,Abbe number of surface 28 (index 1.6393),53.55,44.9,-16.2 %,no
+US/9097/US9097883B2/example-3,Abbe number of surface 5 (index 1.8042),40.34,46.5,15.3 %,no
 US/9104/US9104017B2/embodiment-2,focal length of surfaces 1 to 18,65.11,65.2724,-0.25 %,no
 US/9104/US9104017B2/embodiment-2,focal length of surfaces 31 to 51,37.95,54.976,-30.97 %,no
 US/9104/US9104018B2/table-1,sharpness,,,light spots up to 395 um inside the field,no
@@ -9565,6 +9631,7 @@ US/9158/US9158095B2/example-1,sharpness,,,light spots up to 52.1 um inside the f
 US/9158/US9158098B2/example-8,f_3,174.87,174.091784,-0.45 %,yes
 US/9158/US9158099B2/example-2,light through the lens,,,light of 1 of 12 places in the field does not get through,no
 US/9170/US9170403B2/example-5,sharpness,,,light spots up to 265 um inside the field,no
+US/9170/US9170406B2/example-3,Abbe number of surface 8 (index 1.59522),64.68,67.7,4.7 %,no
 US/9170/US9170407B2/example-2,bf_3,4.66,4.69373471,0.72 %,yes
 US/9170/US9170407B2/example-3,bf_1,4.97,4.99481658,0.50 %,yes
 US/9170/US9170407B2/example-3,bf_3,4.56,4.59669594,0.80 %,yes
@@ -9663,6 +9730,7 @@ US/9229/US9229199B2/example-3,ih_1,21.6,14.2509584,-34.02 %,yes
 US/9229/US9229199B2/example-4,ih_1,21.6,14.2507652,-34.02 %,yes
 US/9229/US9229199B2/table-1,ih_1,21.6,14.2482088,-34.04 %,yes
 US/9229/US9229206B2/example-2,ratio,1.667,1.31953722,-20.84 %,no
+US/9229/US9229206B2/example-4,Abbe number of surface 4 (index 1.49171),74.92,57.4,-23.4 %,no
 US/9235/US9235025B2/example-2,ih,21.64,21.1316319,-2.35 %,yes
 US/9235/US9235025B2/example-2,sharpness,,,light spots up to 797 um inside the field,no
 US/9235/US9235025B2/example-4,ih,21.64,21.1785796,-2.13 %,yes
@@ -9731,7 +9799,6 @@ US/9274/US9274324B2/embodiment-2,bf_2,3.53508,3.55147172,0.46 %,yes
 US/9274/US9274324B2/embodiment-2,bf_3,3.53508,3.51970528,-0.43 %,yes
 US/9274/US9274324B2/embodiment-3,bf_2,3.53184,3.55308323,0.60 %,yes
 US/9274/US9274324B2/embodiment-3,bf_3,3.53184,3.51729404,-0.41 %,yes
-US/9274/US9274325B2/example-1,focal length of surfaces 24 to 29,-33.93,-35.3414,-3.99 %,no
 US/9274/US9274325B2/example-1,ih_2,13.66,13.9381974,2.04 %,yes
 US/9274/US9274325B2/example-1,ih_3,13.66,13.9522811,2.14 %,yes
 US/9274/US9274325B2/example-10,ih_2,13.66,14.0020489,2.50 %,yes
@@ -9872,8 +9939,6 @@ US/9372/US9372327B2/example-3,ih_1,3.41,3.01675229,-11.53 %,yes
 US/9377/US9377605B2/embodiment-10,f_element3,-5.2221,-5.3129965,1.74 %,yes
 US/9377/US9377605B2/embodiment-10,f_element4,-210.7608,-212.54165,0.84 %,yes
 US/9377/US9377606B2/example-1,ih_1,13.63,13.1796401,-3.30 %,yes
-US/9377/US9377606B2/example-2,focal length of surfaces 11 to 26,21.1,28.0502,-24.78 %,no
-US/9377/US9377606B2/example-3,focal length of surfaces 11 to 21,33.64,19.4138,73.28 %,no
 US/9377/US9377606B2/example-3,ih_1,13.63,13.1257926,-3.70 %,yes
 US/9377/US9377606B2/example-4,ih_1,13.63,13.3460762,-2.08 %,yes
 US/9383/US9383546B2/example-10,sharpness,,,light spots up to 113 um inside the field,no
@@ -9931,6 +9996,7 @@ US/9411/US9411134B1/embodiment-3,f_element5,-107.7,-109.77386,1.93 %,yes
 US/9411/US9411134B1/embodiment-4,f_element1,-51.73,-50.947182,-1.51 %,yes
 US/9417/US9417434B1/embodiment-8,f_element4,48.67,47.8560000,-1.67 %,yes
 US/9429/US9429737B2/embodiment-4,f_element2,109.36,111.783438,2.22 %,yes
+US/9429/US9429740B2/fig-1,Abbe number of surface 16 (index 1.88815),30.5,40.8,33.8 %,no
 US/9429/US9429740B2/fig-1,f_1,-806.05,-824.38980,2.28 %,yes
 US/9429/US9429740B2/fig-1,sharpness,,,light spots up to 119 um inside the field,no
 US/9429/US9429740B2/fig-13,f_1,-822.5,-836.67496,1.72 %,yes
@@ -10037,7 +10103,6 @@ US/9509/US9509912B2/embodiment-2,f_3,241.99,246.984905,2.06 %,yes
 US/9509/US9509912B2/embodiment-2,sharpness,,,light spots up to 321 um inside the field,no
 US/9509/US9509912B2/embodiment-4,ih_1,13.66,13.3391948,-2.35 %,yes
 US/9509/US9509912B2/embodiment-4,ih_2,13.66,16.2456853,18.93 %,yes
-US/9509/US9509912B2/embodiment-7,focal length of surfaces 6 to 12,-22.31,-26.9843,-17.32 %,no
 US/9509/US9509912B2/embodiment-7,ih_1,13.66,13.3442884,-2.31 %,yes
 US/9513/US9513467B2/example-1,sharpness,,,light spots up to 67.9 um inside the field,no
 US/9519/US9519124B2/example-1,ih,11.45,11.2187576,-2.02 %,yes
@@ -10046,20 +10111,12 @@ US/9519/US9519124B2/example-5,ih,11.45,11.1535686,-2.59 %,yes
 US/9523/US9523842B2/embodiment-1-example-1,sharpness,,,light spots up to 7.69e+04 um inside the field,yes
 US/9523/US9523842B2/embodiment-1-example-2,sharpness,,,light spots up to 5.92e+04 um inside the field,yes
 US/9523/US9523842B2/embodiment-2-example-2,sharpness,,,light spots up to 1.21e+05 um inside the field,yes
-US/9523/US9523843B2/example-2,focal length of surfaces 15 to 24,31.13029,42.775,-27.22 %,no
-US/9523/US9523843B2/example-6,f_2,104.651,105.179039,0.50 %,yes
-US/9523/US9523843B2/example-6,f_3,291.425,293.688996,0.78 %,yes
-US/9523/US9523843B2/example-6,focal length of surfaces 16 to 23,40.44471,27.3547,47.85 %,no
-US/9523/US9523843B2/table-1,focal length of surfaces 16 to 23,39.50539,26.5669,48.70 %,no
-US/9523/US9523843B2/table-12,focal length of surfaces 16 to 28,36.15068,39.5402,-8.57 %,no
-US/9523/US9523843B2/table-3,focal length of surfaces 16 to 23,39.12629,26.3856,48.29 %,no
-US/9523/US9523843B2/table-5,focal length of surfaces 16 to 28,39.55369,44.7665,-11.64 %,no
-US/9523/US9523843B2/table-7,focal length of surfaces 16 to 23,40.08868,27.1746,47.52 %,no
 US/9531/US9531942B2/example-1,sharpness,,,light spots up to 950 um inside the field,no
 US/9531/US9531942B2/example-2,sharpness,,,light spots up to 7.6e+03 um inside the field,no
 US/9531/US9531942B2/example-3,sharpness,,,light spots up to 7.21e+03 um inside the field,no
 US/9531/US9531942B2/example-4,sharpness,,,light spots up to 633 um inside the field,no
 US/9531/US9531942B2/example-5,sharpness,,,light spots up to 622 um inside the field,no
+US/9535/US9535239B2/example-2,Abbe number of surface 35 (index 1.6485),56.38,53,-6.0 %,no
 US/9541/US9541746B2/example-2,ih,21.64,21.1533923,-2.25 %,yes
 US/9541/US9541746B2/example-3,ih,21.64,21.1544086,-2.24 %,yes
 US/9541/US9541746B2/example-4,ih,21.64,21.1654825,-2.19 %,yes
@@ -10421,7 +10478,6 @@ US/9798/US9798122B2/table-19,bf_3,37.8,46.8125759,23.84 %,yes
 US/9798/US9798122B2/table-22,bf_1,38.05,41.5495531,9.20 %,yes
 US/9798/US9798122B2/table-22,bf_2,38.05,41.5420054,9.18 %,yes
 US/9798/US9798122B2/table-22,bf_3,38.06,41.5635264,9.21 %,yes
-US/9798/US9798122B2/table-22,focal length of surfaces 16 to 22,72.45,81.2001,-10.78 %,no
 US/9798/US9798122B2/table-25,bf_1,38.53,45.5294239,18.17 %,yes
 US/9798/US9798122B2/table-25,bf_2,38.53,45.5424131,18.20 %,yes
 US/9798/US9798122B2/table-25,bf_3,38.53,45.5290223,18.17 %,yes
@@ -10807,8 +10863,6 @@ US/9989/US9989741B1/embodiment-5,f_element4,5542.47,4207.55494,-24.09 %,yes
 US/9989/US9989742B2/table-13,ih_1,8,7.34218222,-8.22 %,yes
 US/9989/US9989742B2/table-13,ih_2,8,7.49873039,-6.27 %,yes
 US/9989/US9989742B2/table-13,ih_3,8,7.52735069,-5.91 %,yes
-US/9989/US9989744B2/example-4,focal length of surfaces 18 to 23,58.41425,-81.4824,-28.31 %,no
-US/9989/US9989744B2/example-5,focal length of surfaces 18 to 23,71.07089,-112.214,-36.66 %,no
 US/9989/US9989744B2/example-6,focal length of surfaces 18 to 23,70.96006,-160.912,-55.90 %,no
 US/9995/US9995906B2/embodiment-5,sharpness,,,light spots up to 30.9 um inside the field,no
 US/9995/US9995908B2/embodiment-4,sharpness,,,light spots up to 89.7 um inside the field,no

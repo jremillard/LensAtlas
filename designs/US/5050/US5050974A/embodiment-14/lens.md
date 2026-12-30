@@ -41,7 +41,7 @@ field of 66.55 degrees.
 |---|---|---|---|---|
 | 1 | infinity | 0.3038 | 1.883 / 40.78 | element 1 |
 | 2 | 0.5711 | 0.2248 | air |  |
-| 3 | 2.9769 | 0.322 | 1.84666 / 83.78 | element 2 |
+| 3 | 2.9769 | 0.322 | 1.84666 / 23.78 | element 2 |
 | 4 | -1.1896 | 0.0608 | air |  |
 | 5 | infinity | 0.0608 | air | stop |
 | 6 | -1.2284 | 0.1823 | 1.80518 / 25.43 | element 3 |
@@ -79,3 +79,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the Abbe number of surface 3 is 23.78, not 83.78. The patent prints
+  83.78. The other lenses of this patent print 23.78 for the same index. Of 2368 patents in
+  LensAtlas with this index, 2365 print an Abbe number within 0.25 of 23.78. The focus for blue and
+  red light (486 and 656 nm) then differs by 3 % of the focal length instead of 9.3 %.

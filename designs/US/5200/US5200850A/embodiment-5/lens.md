@@ -76,3 +76,6 @@ Materials are given by their refractive index.
 - The drum stands 0.5 mm in front of the paraxial focus along the scan line. That evens out the
   field curvature over the scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The printed `magnification_x` counts from the line that the cylinder lens makes, not from the
+  mirror itself. That line lies 30.85 mm behind surface 1 (a virtual object): -0.324, as printed
+  within the rounding.

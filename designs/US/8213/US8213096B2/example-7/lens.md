@@ -46,7 +46,7 @@ A camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging 
 | 6 | 45.773 | 2.61 | air |  |
 | 7 | -279.675 | 5 | 1.72046 / 34.7 | element 4 |
 | 8 | 10.869 | 4.98 | air |  |
-| 9 | infinity | 1 | air | stop |
+| 9 | infinity | 5.33 | air | stop |
 | 10 | -14.762 | 2 | 1.48749 / 70.2 | element 5 |
 | 11 | 14.547 | 8.3 | 1.497 / 81.6 | element 6 |
 | 12 | -22.939 | 5.17 | air |  |
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - Field: the plots of the patent are labelled up to this angle.
 - Aperture: the plots of the patent are labelled with this F-number.
+- Corrected on 2026-12-30: the distance behind surface 9 is 5.33, not 1. The row of the stop reads
+  "9 (APERTURE -- 5.33 1.00000 STOP)": 5.33 is the distance, 1.00000 the index of air.

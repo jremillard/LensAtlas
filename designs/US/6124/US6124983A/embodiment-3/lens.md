@@ -61,7 +61,7 @@ positions.
 | 14 | -26.432 | 2.3 | 1.59551 / 39.2 | element 8 |
 | 15 | 72.996 | d15 | air |  |
 | 16 | -38.436 | 0.7 | 1.84665 / 23.8 | element 9 |
-| 17 | 27.541 | 2.65 | 1.71299 / 23.8 | element 10 |
+| 17 | 27.541 | 2.65 | 1.71299 / 53.8 | element 10 |
 | 18 | -23.174 | 0.15 | air |  |
 | 19 | 27.4725 | 2.02 | 1.5938 / 61.4 | element 11, asphere |
 | 20 | -36.652 | d20 | air |  |
@@ -95,3 +95,7 @@ Materials are index / Abbe number.
   is 1/C.
 - The number K of the patent is 1 + the usual conic constant.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 17 is 53.8, not 23.8. The patent prints 23.8.
+  The other lenses of this patent print 53.8 for the same index. Of 182 patents in LensAtlas with
+  this index, 181 print an Abbe number within 0.25 of 53.8. The focus for blue and red light (486
+  and 656 nm) then differs by 0.41 % of the focal length instead of 6.6 %.

@@ -42,7 +42,7 @@ length is 5.31 mm at f/1.7, with a half field of 38 degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | -0.459 | air | stop |
-| 2 | 2.599 | 0.734 | 1.545 / 56.1 | element 1, asphere |
+| 2 | 2.599 | 0.754 | 1.545 / 56.1 | element 1, asphere |
 | 3 | 17.569 | 0.03 | air | asphere |
 | 4 | 3.356 | 0.3 | 1.669 / 19.5 | element 2, asphere |
 | 5 | 2.323 | 0.437 | air | asphere |
@@ -102,3 +102,6 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the thickness of surface 2 is 0.754; the patent prints 0.734.
+  US10838173B2 prints the same lens with 0.754. Only then does the printed focal length 5.31 come
+  out (5.315 instead of 5.322).

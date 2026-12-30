@@ -20,6 +20,8 @@ path as here. Three lists hold what came out:
 | Printed focal lengths of single lenses and of the groups of a zoom lens | the same, and in which group |
 | Printed total lengths with the sum of the thicknesses | wrong thicknesses |
 | Half field angles of the positions of a zoom lens against each other | full angles taken as half angles |
+| Abbe numbers with those that all other patents print for the same index, and with the color of the lens | wrong Abbe numbers, which no other check sees |
+| Lenses that two patents print, number by number | misprints in one of the two |
 | Rays through the whole aperture, over the whole field, at every zoom position | wrong aspheric terms, a stop in the wrong place |
 
 ## What the columns of ray_checked.csv mean
@@ -47,6 +49,11 @@ A value was changed only when the patent itself speaks for it: the text prints a
 of ten makes printed numbers of the same lens agree to their last digit, or makes the light sharp over the whole field and at
 every zoom position while no other single change comes close. A lens was never changed only because TrueRay disagrees.
 
+An Abbe number was changed only when it is rare for its index, one digit away from the usual one, and the lens has less color with
+the usual one. The other rare Abbe numbers are in `ray_open.csv`: some are misprints, others are plastics or made-up glasses. Where
+two patents print the same lens with different numbers, the number was taken with which the printed focal lengths come out or the
+light is sharper; if neither speaks clearly, both stay as printed.
+
 To test the check itself, 1,500 lenses that agree were broken on purpose, one fault each. These shares of the faults show, first
 by the printed values alone, then by the rays alone (a light spot more than doubles, or light is stopped), then by either:
 
@@ -60,3 +67,8 @@ by the printed values alone, then by the rays alone (a light spot more than doub
 | power of ten of an aspheric term | 12 % | 81 % | 82 % |
 
 The shares for the rays are an upper limit: here the sharp lens was known, while a real table can only be compared with what is usual.
+
+## Corrections made before this check
+
+`corrections.csv` begins with this check. What the second check of each lens corrected before is in `checked.csv`: one line per
+lens, with the names of the corrected fields and a remark, but without the old numbers.

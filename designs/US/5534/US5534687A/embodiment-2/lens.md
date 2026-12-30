@@ -48,7 +48,7 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.3338 | -7.8781E-07 | -5.2652E-09 | -1.3717E-11 | -2.4369E-12 |
+| 1 | -0.3338 | -7.8781E-05 | -5.2652E-09 | -1.3717E-11 | -2.4369E-12 |
 
 ## Expected results
 
@@ -62,11 +62,12 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
-- Doubtful: the formula of the asphere is lost in the text. With K = k - 1 the lens is far from
-  sharp at full aperture. With K = -k it would be sharper.
 - The lens of the lamp has an outer diameter of 13 mm.
 - The printed distance to the diode is 12.9 mm. The paraxial focus for a far subject lies at 12.84
   mm, for one at 4 m at 12.90 mm.
 - The table prints the light projecting lens too. It has the same numbers in the other direction, so
   it has no file of its own.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the aspheric term A4 of surface 1 is -7.8781E-05; the patent prints
+  -7.8781E-07. US5496994A prints the same lens with -7.8781E-05. The light spot then shrinks from 58
+  to 10 micrometers.

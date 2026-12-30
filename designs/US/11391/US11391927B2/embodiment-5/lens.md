@@ -70,13 +70,13 @@ Materials are index / Abbe number.
 | 6 | -6.8347 | -3.1996E-02 | -2.0165E-02 | -6.6237E-03 | -1.1782E-03 | 0 | 0 |
 | 7 | -2.2884 | -5.5759E-02 | 1.6019E-03 | -8.9913E-03 | 1.7552E-03 | 0 | 0 |
 | 8 | -19.782 | -2.5055E-02 | 1.1191E-03 | -1.0895E-03 | -2.4391E-04 | 1.9517E-04 | 4.3996E-05 |
-| 9 | -20 | 2.4901E-02 | -5.6742E-02 | 1.0915E-02 | 1.4093E-03 | -1.5342E-04 | 4.6618E-06 |
+| 9 | -20 | 2.4901E-02 | -5.6742E-02 | 1.0915E-02 | 1.4093E-03 | -1.5342E-04 | -7.6618E-06 |
 | 10 | -12.279 | 8.7468E-02 | -1.1241E-01 | 6.7537E-02 | -2.8202E-02 | 7.9735E-03 | -1.0523E-03 |
 | 11 | -1 | -1.4278E-03 | -3.0796E-02 | 2.0747E-02 | -7.4854E-03 | 1.6382E-03 | -1.614E-04 |
 | 12 | -7.4621 | 3.6249E-02 | -2.1733E-02 | -3.3241E-04 | 1.2865E-03 | -2.8909E-04 | 1.9534E-05 |
 | 13 | -6.1424 | -8.3522E-04 | 1.1932E-02 | -1.1756E-02 | 3.3281E-03 | -4.1769E-04 | 2.3168E-05 |
 | 14 | -1.1322 | -2.8848E-02 | -1.3697E-02 | 5.3934E-03 | -9.0001E-04 | 1.0536E-04 | -5.9314E-06 |
-| 15 | -6.056 | -2.9529E-02 | 4.1553E-03 | -3.9542E-04 | 1.6252E-06 | -2.1557E-07 | 2.4365E-09 |
+| 15 | -6.056 | -2.9529E-02 | 4.1553E-03 | -3.9542E-04 | 1.6252E-05 | -2.1557E-07 | 2.4365E-09 |
 
 ## Expected results
 
@@ -103,3 +103,11 @@ Materials are index / Abbe number.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the aspheric term A14 of surface 9 is -7.6618E-06; the patent prints
+  4.6618E-06. US9671591B2 prints the same lens with -7.6618E-06. With both corrections of this lens
+  the light spots from the middle to the edge of the field are 1.3, 3.2, 3.3, 6.3 micrometers; with
+  the printed values 1.3, 2.5, 10, 110.
+- Corrected on 2026-12-30: the aspheric term A10 of surface 15 is 1.6252E-05; the patent prints
+  1.6252E-06. US9671591B2 prints the same lens with 1.6252E-05. With both corrections of this lens
+  the light spots from the middle to the edge of the field are 1.3, 3.2, 3.3, 6.3 micrometers; with
+  the printed values 1.3, 2.5, 10, 110.

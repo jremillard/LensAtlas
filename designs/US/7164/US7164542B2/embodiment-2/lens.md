@@ -42,7 +42,7 @@ gives 3 positions.
 | position | focal length | F-number | half field (deg) | d6 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.33 | 2.75 | 40.3 | 10.38 | 1.45 | 3.442 | 0.984083 |
-| 2 | 6.6576 | not given | not given | 5.12 | 5.6 | 2.939 | 0.963391 |
+| 2 | 6.64 | not given | not given | 5.12 | 5.6 | 2.939 | 0.963391 |
 | 3 | 10.28 | 4.08 | 19.03 | 1.4 | 10.98 | 2.873 | 0.912792 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 18.152 | 1 | 1.7725 / 49.62 | element 1 |
+| 1 | 18.512 | 1 | 1.7725 / 49.62 | element 1 |
 | 2 | 6.948 | 0.99 | air |  |
 | 3 | 13.261 | 1 | 1.7433 / 49.33 | element 2 |
 | 4 | 4.13 | 1.63 | air | asphere |
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -1.36732E-03 | -6.93407E-05 | -7.84082E-06 | 2.83825E-07 | -5.7812E-06 | -7.22128E-10 | 4.13152E-10 |
+| 4 | 0 | -1.36732E-03 | -6.93407E-05 | -7.84082E-07 | 2.83825E-07 | -5.78120E-08 | -7.22128E-10 | 4.13152E-10 |
 | 8 | 0 | -4.08236E-04 | -7.50989E-06 | 7.45071E-07 | -9.85596E-08 | 0 | 0 | 0 |
 | 14 | 0 | 6.16408E-05 | 4.52472E-06 | 2.22316E-07 | -1.94698E-08 | 0 | 0 | 0 |
 | 15 | 0 | -2.44412E-04 | 1.88531E-05 | -1.48017E-06 | 4.92294E-08 | 0 | 0 | 0 |
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.33 | mm | 0.0173 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 6.6576 | mm | 0.0266 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 6.64 | mm | 0.0266 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 10.28 | mm | 0.0411 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
@@ -103,6 +103,14 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Doubtful: A12 of surface 4 is printed as -5.78120E-06, far larger than its neighbours, and at the
-  long end the image is 0.09 mm wide. Several other values and signs of A6 to A12 make it sharp, so
-  the right one is not known. The table keeps the printed numbers.
+- Corrected on 2026-12-30: the radius of surface 1 is 18.512; the patent prints 18.152. US6771433B2
+  prints the same lens with 18.512. Only then do the printed focal lengths 4.33, 6.64 and 10.28 come
+  out (4.326, 6.635, 10.276 instead of 4.346, 6.658, 10.296).
+- Corrected on 2026-12-30: the aspheric term A8 of surface 4 is -7.84082E-07; the patent prints
+  -7.84082E-06. US6771433B2 prints the same lens with -7.84082E-07. With the three corrections of
+  this lens the light spots at the long end are 7 to 9 micrometers; with the printed values up to
+  103.
+- Corrected on 2026-12-30: the aspheric term A12 of surface 4 is -5.78120E-08; the patent prints
+  -5.78120E-06. US6771433B2 prints the same lens with -5.78120E-08. With the three corrections of
+  this lens the light spots at the long end are 7 to 9 micrometers; with the printed values up to
+  103.

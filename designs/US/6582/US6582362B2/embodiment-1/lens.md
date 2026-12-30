@@ -59,7 +59,7 @@ lens, it changes the voltage on a layer of liquid crystal.
 | 19 | infinity | 0.2161 | 1.52287 / 59.89 | plate |
 | 20 | infinity | 0.5272 | air |  |
 | 21 | infinity | 0.3782 | 1.51633 / 64.15 | plate |
-| 22 | infinity | 0.7675 | 1.52287 / 56.89 | plate |
+| 22 | infinity | 0.7675 | 1.52287 / 59.89 | plate |
 | 23 | infinity | 0.02224025 | air | to the image |
 
 Materials are index / Abbe number.
@@ -80,3 +80,6 @@ Materials are index / Abbe number.
 - In the near setting (f = 0.84, object at 1.08) the voltage on the liquid crystal changes its
   index. The patent does not print the new index, so only the normal setting is given.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the Abbe number of surface 22 is 59.89, not 56.89. The patent prints
+  56.89. The other lenses of this patent print 59.89 for the same index. Of 41 patents in LensAtlas
+  with this index, 28 print an Abbe number within 0.25 of 59.89.
