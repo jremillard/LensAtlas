@@ -18,3 +18,4 @@
 ## Lenses in this file
 
 - [table-3](table-3/lens.md)
+- [claim-1](claim-1/lens.md)

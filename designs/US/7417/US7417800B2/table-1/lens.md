@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 6.28 to 16.6 mm, f/2.9 to 5.5
+# Zoom lens, 9 elements, 6.28 to 16.60 mm, f/2.9 to 5.5
 
 - lens: US7417800B2/table-1
 - source: US7417800B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.28 to 16.6
+- focal_length_mm: 6.28 to 16.60
 - f_number: 2.9 to 5.5
 - half_field_deg: 31 to 12.1
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 9 elements and 5 aspheric
-surfaces. The focal length is 6.28 to 16.6 mm at f/2.9 to 5.5, with a half field of 31 to 12.1
+surfaces. The focal length is 6.28 to 16.60 mm at f/2.9 to 5.5, with a half field of 31 to 12.1
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.5 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d7 | d14 | d16 | d18 | d22 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 6.28 | 2.9 | 31 | 12.6 | 3.5 | 1.93 | 3.31 | 0.619481 |
-| 2 | 10.2 | 4.1 | 19.6 | 6.92 | 6.67 | 6.79 | 0.97 | 0.625142 |
-| 3 | 16.6 | 5.5 | 12.1 | 0.5 | 4.71 | 14.46 | 1.67 | 0.651586 |
+| 2 | 10.20 | 4.1 | 19.6 | 6.92 | 6.67 | 6.79 | 0.97 | 0.625142 |
+| 3 | 16.60 | 5.5 | 12.1 | 0.5 | 4.71 | 14.46 | 1.67 | 0.651586 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,20 +76,22 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | 0 | -2.4193E-04 | -4.5186E-06 | -1.4441E-08 |
-| 8 | 0 | -5.2281E-05 | 3.3736E-07 | 0 |
-| 9 | 0 | 1.7982E-04 | 0 | 0 |
-| 17 | 0 | -6.7128E-04 | 0 | 0 |
-| 18 | 0 | -3.1484E-04 | -4.8228E-06 | 3.5895E-07 |
+| 2 | 0 | -0.00024193 | -4.5186e-06 | -1.4441e-08 |
+| 8 | 0 | -5.2281e-05 | 3.3736e-07 |  |
+| 9 | 0 | 0.00017982 |  |  |
+| 17 | 0 | -0.00067128 |  |  |
+| 18 | 0 | -0.00031484 | -4.8228e-06 | 3.5895e-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.28 | mm | 0.0251 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.038 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 10.2 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 16.6 | mm | 0.0664 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 10.20 | mm | 0.0408 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 16.60 | mm | 0.0664 | printed | lens table of Table 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.0383 | printed | lens table of Table 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.0457 | printed | lens table of Table 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.0801 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
 

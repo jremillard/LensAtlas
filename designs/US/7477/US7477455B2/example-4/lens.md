@@ -31,7 +31,7 @@ apparatus". It has 8 elements and 6 aspheric surfaces. The focal length is 5.06 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 4, 8, 14, 16 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The other settings are left out because their printed focal lengths do not follow from the printed
+  spaces. No single digit explains it.

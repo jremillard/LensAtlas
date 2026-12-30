@@ -5,21 +5,21 @@
 - example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 27
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
 - focal_length_mm: 3.85 to 53.9
 - f_number: 1.9 to 2.78
-- half_field_deg: not given
+- half_field_deg: 55.01 to 5.83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
-including the same". It has 27 elements and 4 aspheric surfaces. The focal length is 3.85 to 53.9 mm
-at f/1.9 to 2.78. The table gives 5 positions.
+including the same". It has 27 elements and 3 aspheric surfaces. The focal length is 3.85 to 53.9 mm
+at f/1.9 to 2.78, with a half field of 55.01 to 5.83 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,18 +32,18 @@ at f/1.9 to 2.78. The table gives 5 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 32 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 32.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d19 | d28 | d31 | d52 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.85 | 1.9 | not given | 0.49 | 41.77 | 11.7 | 6.600712 |
-| 2 | 8.08 | 1.9 | not given | 19.89 | 20.1 | 13.98 | 6.602188 |
-| 3 | 15.4 | 1.9 | not given | 31.14 | 8.49 | 14.34 | 6.591349 |
-| 4 | 27.72 | 1.9 | not given | 38.1 | 4.16 | 11.7 | 6.599361 |
-| 5 | 53.9 | 2.78 | not given | 42.85 | 7.29 | 3.83 | 6.593075 |
+| 1 | 3.85 | 1.9 | 55.01 | 0.49 | 41.77 | 11.7 | 6.600712 |
+| 2 | 8.08 | 1.9 | 34.23 | 19.89 | 20.1 | 13.98 | 6.602188 |
+| 3 | 15.4 | 1.9 | 19.65 | 31.14 | 8.49 | 14.34 | 6.591349 |
+| 4 | 27.72 | 1.9 | 11.22 | 38.1 | 4.16 | 11.7 | 6.599361 |
+| 5 | 53.9 | 2.78 | 5.83 | 42.85 | 7.29 | 3.83 | 6.593075 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 148.91537 | 2.25 | 1.882997 / 40.76 | element 1, asphere |
-| 2 | 32.00289 | 19.18937 | air | asphere |
+| 2 | 32.00289 | 19.18937 | air |  |
 | 3 | 101.28248 | 1.8 | 1.696797 / 55.53 | element 2 |
 | 4 | 49.39466 | 16.06047 | air |  |
 | 5 | -73.30027 | 1.7 | 1.696797 / 55.53 | element 3 |
@@ -60,10 +60,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 88.68896 | 6.39879 | 1.84666 / 23.78 | element 4 |
 | 8 | 388.70383 | 1.90684 | air |  |
 | 9 | 326.72064 | 6.85086 | 1.603112 / 60.64 | element 5 |
-| 10 | -113.5101 | 4.27187 | air |  |
-| 11 | 166.54947 | 7.66954 | 1.43875 / 94.99 | element 6, asphere |
-| 12 | -92.2305 | 0.135 | air |  |
-| 13 | 128.41169 | 1.7 | 1.84666 / 23.78 | element 7, asphere |
+| 10 | -113.5101 | 4.27187 | air | asphere |
+| 11 | 166.54947 | 7.66954 | 1.43875 / 94.99 | element 6 |
+| 12 | -92.2305 | 0.135 | air | asphere |
+| 13 | 128.41169 | 1.7 | 1.84666 / 23.78 | element 7 |
 | 14 | 56.76114 | 14.66533 | 1.43875 / 94.99 | element 8 |
 | 15 | -143.72107 | 0.162 | air |  |
 | 16 | 164.57698 | 13.21487 | 1.496999 / 81.54 | element 9 |
@@ -106,19 +106,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | -3.70766 | -5.49042E-06 | 1.17206E-06 | 2.597E-08 | -2.10878E-10 | -9.25794E-12 | 1.10236E-12 | -5.79758E-14 |
-| 2 | 5.31002 | -2.9341E-05 | 3.43635E-06 | -3.55248E-08 | -2.83495E-10 | 1.32522E-11 | -3.90687E-13 | 5.61324E-15 |
-| 11 | 2.65305 | -5.49042E-06 | 1.00167E-06 | 2.597E-08 | -6.30003E-10 | -9.25794E-12 | 3.10208E-13 | -5.79758E-14 |
-| 13 | -3.70766 | 1.38034E-06 | 1.17206E-06 | -1.52397E-09 | -2.10878E-10 | 2.13635E-11 | 1.10236E-12 | -9.48024E-15 |
-
-| surface | A10 | A11 |
-|---|---|---|
-| 1 | -6.4579E-16 | -2.28424E-17 |
-| 2 | -9.82135E-18 | 0 |
-| 11 | 2.64339E-15 | -2.28424E-17 |
-| 13 | -6.4579E-16 | -1.45634E-17 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 5.31002 | -2.9341E-05 | 3.43635E-06 | -3.55248E-08 | -2.83495E-10 | 1.32522E-11 | -3.90687E-13 | 5.61324E-15 | -9.82135E-18 | 0 | 0 |
+| 10 | 2.65305 | -5.49042E-06 | 1.00167E-06 | 2.597E-08 | -6.30003E-10 | -9.25794E-12 | 3.10208E-13 | -5.79758E-14 | 2.64339E-15 | -2.28424E-17 | -2.6475E-19 |
+| 12 | -3.70766 | 1.38034E-06 | 1.17206E-06 | -1.52397E-09 | -2.10878E-10 | 2.13635E-11 | 1.10236E-12 | -9.48024E-15 | -6.4579E-16 | -1.45634E-17 | 5.37441E-19 |
 
 ## Expected results
 
@@ -141,6 +133,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives the aspheric terms to surfaces 2, 11, 13. They belong to the surfaces before
+  them, 1, 10, 12: with K of the second surface its radius of 32 mm could not even be drawn to the
+  edge of the lens, and only the earlier surfaces give a sharp picture on the axis at all five zoom
+  positions (3 to 14 micrometers instead of up to 5 mm).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

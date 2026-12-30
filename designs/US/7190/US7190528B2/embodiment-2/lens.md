@@ -1,4 +1,4 @@
-# Zoom projection lens, 11 elements, 20.55 to 20.53 mm, f/1.75
+# Zoom projection lens, 11 elements, 20.55 to 32.05 mm, f/1.75
 
 - lens: US7190528B2/embodiment-2
 - source: US7190528B2
@@ -17,7 +17,7 @@
 ## Description
 
 A zoom projection lens by Canon for a projector. The rows run from the screen side to the display.
-It has 11 elements and 4 aspheric surfaces. The focal length is 20.55 to 20.53 mm at f/1.75. The
+It has 11 elements and 4 aspheric surfaces. The focal length is 20.55 to 32.05 mm at f/1.75. The
 last block of glass stands for the prism and the cover glass of the display.
 
 ## Conventions

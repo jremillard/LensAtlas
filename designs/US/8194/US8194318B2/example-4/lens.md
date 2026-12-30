@@ -1,9 +1,9 @@
-# Camera lens, 7 elements
+# Telescope objective, 7 elements
 
 - lens: US8194318B2/example-4
 - source: US8194318B2
 - example: Example 4, in text.md
-- type: camera lens
+- type: telescope objective
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Nikon Vision Co., Ltd. from the patent "Telescope optical system". It has 7
+A telescope objective by Nikon Vision Co., Ltd. from the patent "Telescope optical system". It has 7
 elements with spherical surfaces only. The patent prints no focal length; the table gives 420 mm.
 
 ## Conventions
@@ -63,6 +63,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 31.4 | mm | 8.4 | printed | last thickness of the lens table in text.md |
+| f_g1 | focal length of surfaces 1 to 5 |  | 240 | mm | 0.4 | printed | focal length data under the table in text.md |
+| f_g2 | focal length of surfaces 6 to 8 |  | -100 | mm | 0.4 | printed | focal length data under the table in text.md |
 
 ## Printed but not compared
 
@@ -70,5 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is the objective of a telescope with the plates of its erecting prism. The eyepiece is not in
+  the patent.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 420 mm follows from the table.

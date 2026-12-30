@@ -32,7 +32,7 @@ the same". It has 26 elements and 3 aspheric surfaces. The focal length is 9 to 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 27 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 27.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

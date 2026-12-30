@@ -32,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d9 | d14 | d16 | d20 | d22 | d28 |
+| position | focal length | F-number | half field (deg) | d9 | d14 | d17 | d21 | d23 | d29 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 6.4 | not given | not given | 0.6 | 16.604 | 8.01 | 5.971 | 2.289 | 0.616813 |
-| 2 | 17.6 | not given | not given | 8.686 | 8.518 | 2.826 | 10.208 | 3.235 | 0.613675 |
-| 3 | 48.6 | not given | not given | 15.204 | 2 | 0.7 | 4.468 | 11.102 | 0.612699 |
+| 1 | 6.4 | not given | not given | 0.6 | 16.004 | 8.01 | 5.971 | 2.289 | 0.616813 |
+| 2 | 17.6 | not given | not given | 8.686 | 7.918 | 2.826 | 10.208 | 3.235 | 0.613675 |
+| 3 | 48.6 | not given | not given | 15.204 | 1.4 | 0.7 | 4.468 | 11.102 | 0.612699 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,37 +63,38 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -15.011 | 0.5 | 1.72916 / 54.7 | element 6 |
 | 13 | 10.854 | 1.21 | 1.92286 / 20.9 | element 7 |
 | 14 | 232.903 | d14 | air |  |
-| 15 | 13.427 | 1.3 | 1.58913 / 61.2 | element 8, asphere |
-| 16 | 60.851 | d16 | air |  |
-| 17 | 7.701 | 2.9 | 1.48749 / 70.2 | element 9 |
-| 18 | 18.359 | 2.95 | 1.80518 / 25.4 | element 10 |
-| 19 | 6.223 | 2.9 | 1.58313 / 59.4 | element 11 |
-| 20 | 57.297 | d20 | air | asphere |
-| 21 | 14.357 | 2.5 | 1.607 / 27 | element 12, asphere |
-| 22 | 5.627 | d22 | air | asphere |
-| 23 | 9.216 | 2.3 | 1.5318 / 56.66 | element 13, asphere |
-| 24 | -31.074 | 0.87 | air | asphere |
-| 25 | infinity | 1.48 | 1.51633 / 64.1 |  |
-| 26 | infinity | 0.4 | air |  |
-| 27 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 28 | infinity | d28 | air | to the image |
+| 15 | infinity | 0.6 | air | stop |
+| 16 | 13.427 | 1.3 | 1.58913 / 61.2 | element 8, asphere |
+| 17 | 60.851 | d17 | air |  |
+| 18 | 7.701 | 2.9 | 1.48749 / 70.2 | element 9 |
+| 19 | 18.359 | 2.95 | 1.80518 / 25.4 | element 10 |
+| 20 | 6.223 | 2.9 | 1.58313 / 59.4 | element 11 |
+| 21 | 57.297 | d21 | air | asphere |
+| 22 | 14.357 | 2.5 | 1.607 / 27 | element 12, asphere |
+| 23 | 5.627 | d23 | air | asphere |
+| 24 | 9.216 | 2.3 | 1.5318 / 56.66 | element 13, asphere |
+| 25 | -31.074 | 0.87 | air | asphere |
+| 26 | infinity | 1.48 | 1.51633 / 64.1 |  |
+| 27 | infinity | 0.4 | air |  |
+| 28 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 15 | 0 | -5.6512E-05 | -5.6604E-07 | 7.3281E-08 | -2.518E-09 |
-| 20 | 4.7848 | 6.7809E-04 | 1.2186E-05 | -3.1637E-08 | 3.4212E-08 |
-| 21 | 0 | -5.6187E-04 | -3.4494E-05 | 2.1728E-06 | -9.8922E-09 |
-| 22 | 0 | -1.1485E-03 | -6.6794E-05 | 3.4933E-06 | -9.8922E-09 |
-| 23 | 0 | -4.248E-04 | 4.4914E-05 | 3.6968E-08 | -9.8922E-09 |
-| 24 | 0 | -9.6982E-04 | 1.0156E-04 | -7.7594E-07 | -3.4681E-08 |
+| 16 | 0 | -5.6512e-05 | -5.6604e-07 | 7.3281e-08 | -2.518e-09 |
+| 21 | 4.7848 | 0.00067809 | 1.2186e-05 | -3.1637e-08 | 3.4212e-08 |
+| 22 | 0 | -0.00056187 | -3.4494e-05 | 2.1728e-06 |  |
+| 23 | 0 | -0.0011485 | -6.6794e-05 | 3.4933e-06 |  |
+| 24 | 0 | -0.0004248 | 4.4914e-05 | 3.6968e-08 | -9.8922e-09 |
+| 25 | 0 | -0.00096982 | 0.00010156 | -7.7594e-07 | -3.4681e-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.4 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
+| f_1 | focal length | position 1 | 6.4 | mm | 0.05 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 17.6 | mm | 0.0704 | printed | lens table of Embodiment 4 in text.md |
 | f_3 | focal length | position 3 | 48.6 | mm | 0.194 | printed | lens table of Embodiment 4 in text.md |
 
@@ -106,3 +107,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent gives the stop only in words, 0.6 in front of its surface 15. It is surface 15 here, so
+  the later surfaces have a number that is higher by one than in the patent.

@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 6.33 to 56.99 mm, f/3
+# Zoom lens, 13 elements, 6.33 to 56.99 mm, f/3 to 3.4
 
 - lens: US7315424B2/example-3
 - source: US7315424B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.33 to 56.99
-- f_number: 3
+- f_number: 3 to 3.4
 - half_field_deg: 29.45 to 3.6
 - wavelength_um: 0.436
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
-the same". It has 13 elements and one aspheric surface. The focal length is 6.33 to 56.99 mm at f/3,
-with a half field of 29.45 to 3.6 degrees. The table gives 3 positions.
+the same". It has 13 elements and one aspheric surface. The focal length is 6.33 to 56.99 mm at f/3
+to 3.4, with a half field of 29.45 to 3.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ with a half field of 29.45 to 3.6 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d20 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 6.33 | 3 | 29.45 | 0.7 | 20.48 | 1.5 | 6.74 | 3 | 4.264638 |
 | 2 | 18.99 | not given | not given | 10.38 | 7.67 | 4.6 | 6.6 | 3.17 | 4.270946 |
-| 3 | 56.99 | not given | 3.6 | 19.17 | 1.48 | 1.98 | 9.62 | 0.17 | 4.277314 |
+| 3 | 56.99 | 3.4 | 3.6 | 19.17 | 1.48 | 1.98 | 9.62 | 0.17 | 4.277314 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,9 +75,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | infinity | 1.3 | 1.51633 / 64.1 |  |
 | 25 | infinity | d25 | air | to the image |
 
+Materials are index / Abbe number.
+
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 14 | -169.741 | -1.57759E-04 | 1.38087E-05 | -3.93944E-07 |
+| 14 | -169.741 | -0.000157759 | 1.38087e-05 | -3.93944e-07 |
 
 ## Expected results
 

@@ -129,6 +129,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The coefficient of x^4 y^1 of free-form surface 2 is printed with a plus in examples 1 and 2 and
+  with a minus in examples 3 and 4, though the prism is the same. The sign changes the light spots
+  by less than 0.003 mm; it is kept as printed.
 - The patent prints the coefficient of x^0 y^4 of free-form surface 1 as 1.498e-06. With it the
   picture is not sharp. With -1.498e-06 it is, and so this is used.
 - The distance of the object is negative: the user sees a virtual picture 1 m in front of the eye.

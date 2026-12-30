@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | 0.0796038 | 3.97652E-05 | -1.14829E-07 | 1.25128E-09 | -7.25279E-12 | -2.31217E-14 |
+| 3 | 0.0796038 | 3.97652E-05 | -1.14829E-07 | 1.25128E-09 | -7.25279E-12 | 2.31217E-14 |
 | 19 | 8.42575 | 2.56255E-05 | 1.41394E-08 | -2.1301E-11 | 0 | 0 |
 
 ## Expected results
@@ -98,6 +98,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 3 (211), A12: the patent prints -2.31217E-14, used is 2.31217E-14. With the printed sign
+  the picture at the wide end is blurred by 0.2 mm at 0.7 of the field and by 0.8 mm near the edge.
+  With plus it is sharp to about 0.01 mm at 0.7 of the field, as in the sister tables. They
+  have a positive term of this size at this surface (2.77E-14 in table 9). No other single change does this.
 - Surface 13 is where the chief rays cross the axis at the wide end when the light falls on the
   display as the lens needs it for a sharp picture.
 - The rows are numbered in order. The patent also prints group numbers such as 101.

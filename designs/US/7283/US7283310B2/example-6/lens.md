@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.048 to 38.757
 - f_number: 2.88 to 4.32
-- half_field_deg: 15.33 to 3.23
+- half_field_deg: 30.66 to 6.46
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and imaging system incorporating it".
 It has 10 elements and 3 aspheric surfaces. The focal length is 8.048 to 38.757 mm at f/2.88 to
-4.32. The table gives 3 positions.
+4.32, with a half field of 30.66 to 6.46 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ It has 10 elements and 3 aspheric surfaces. The focal length is 8.048 to 38.757 
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.048 | 2.88 | 15.33 | 0.8 | 18.15 | 8.62 | 3.58 |
-| 2 | 17.491 | 3.29 | 7.235 | 10.1 | 6.59 | 9.6 | 6.73 |
-| 3 | 38.757 | 4.32 | 3.23 | 18.34 | 1.71 | 19.76 | 4.4 |
+| 1 | 8.048 | 2.88 | 30.66 | 0.8 | 18.15 | 8.62 | 3.58 |
+| 2 | 17.491 | 3.29 | 14.47 | 10.1 | 6.59 | 9.6 | 6.73 |
+| 3 | 38.757 | 4.32 | 6.46 | 18.34 | 1.71 | 19.76 | 4.4 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,9 +76,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 11 | 1.826 | -1.43848E-04 | 3.29825E-07 | 1.52442E-07 | 0 |
-| 12 | 0 | 3.01488E-05 | 8.1503E-07 | 2.16546E-07 | 0 |
-| 18 | 0 | 3.59845E-05 | -1.74722E-05 | 7.23073E-07 | -1.56839E-08 |
+| 11 | 1.826 | -0.000143848 | 3.29825e-07 | 1.52442e-07 |  |
+| 12 | 0 | 3.01488e-05 | 8.1503e-07 | 2.16546e-07 |  |
+| 18 | 0 | 3.59845e-05 | -1.74722e-05 | 7.23073e-07 | -1.56839e-08 |
 
 ## Expected results
 
@@ -97,3 +97,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A6 of surface 18 (-1.74722 x 10^-5 as printed) or one of its neighbors is misprinted: rays at the
+  edge of the picture scatter over 0.06 to 0.13 mm, in the other examples over 0.005 mm. They would
+  meet with A6 near -9 x 10^-6. The printed value stays, because the true digits are not known.

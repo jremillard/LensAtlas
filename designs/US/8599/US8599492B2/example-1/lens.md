@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens". It has 12 elements and 5
 aspheric surfaces. The focal length is 4.7 to 44.7 mm at f/3.48 to 5.81, with a half field of 40.5
-degrees. The table gives 3 positions.
+to 5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,12 +28,11 @@ degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -76,11 +75,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 4 | -1 | 2.099E-05 | -1.023E-08 | -4.469E-10 | 5.242E-12 | -2.257E-14 |
-| 16 | -1 | -6.147E-03 | -7.521E-04 | 1.299E-05 | -8.256E-06 | 0 |
-| 17 | -1 | -4.454E-03 | -6.724E-04 | 3.996E-05 | 0 | 0 |
-| 18 | -1 | -1.158E-03 | 3.294E-05 | -4.467E-06 | 0 | 0 |
-| 19 | -1 | -1.11E-03 | 2.548E-05 | -3.541E-06 | 1.106E-08 | 0 |
+| 4 | 0 | 2.099E-05 | -1.023E-08 | -4.469E-10 | 5.242E-12 | -2.257E-14 |
+| 16 | 0 | -6.147E-03 | -7.521E-04 | 1.299E-05 | -8.256E-06 | 0 |
+| 17 | 0 | -4.454E-03 | -6.724E-04 | 3.996E-05 | 0 | 0 |
+| 18 | 0 | -1.158E-03 | 3.294E-05 | -4.467E-06 | 0 | 0 |
+| 19 | 0 | -1.11E-03 | 2.548E-05 | -3.541E-06 | 1.106E-08 | 0 |
 
 ## Expected results
 

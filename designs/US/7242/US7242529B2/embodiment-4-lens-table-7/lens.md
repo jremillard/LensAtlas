@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens and image pickup apparatus". It
-has 11 elements and 5 aspheric surfaces. The focal length is 6.49 to 18.5 mm. The table gives 3
-positions.
+has 11 elements and 5 aspheric surfaces. The focal length is 6.49 to 18.5 mm, with a half field of
+30.3 to 10.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -82,11 +82,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 14 | -0.71144 | -1.2613E-05 | 1.007E-07 | -1.3841E-08 | 0 | 0 |
-| 21 | 1.0788 | -3.2958E-05 | 1.019E-05 | -2.2416E-06 | 1.1743E-07 | 0 |
-| 22 | 0.64119 | 1.2035E-03 | -1.0692E-05 | 3.1632E-06 | -2.2666E-07 | 1.3318E-08 |
-| 23 | 1.0237 | -1.8873E-03 | -5.1911E-05 | 5.541E-06 | -6.8991E-07 | 1.1048E-08 |
-| 24 | 0.021971 | -1.7664E-03 | 4.0635E-05 | -1.1093E-06 | -6.986E-09 | -8.5621E-10 |
+| 14 | -0.71144 | -1.2613e-05 | 1.007e-07 | -1.3841e-08 |  |  |
+| 21 | 1.0788 | -3.2958e-05 | 1.019e-05 | -2.2416e-06 | 1.1743e-07 |  |
+| 22 | 0.64119 | 0.0012035 | -1.0692e-05 | 3.1632e-06 | -2.2666e-07 | 1.3318e-08 |
+| 23 | 1.0237 | -0.0018873 | -5.1911e-05 | 5.541e-06 | -6.8991e-07 | 1.1048e-08 |
+| 24 | 0.021971 | -0.0017664 | 4.0635e-05 | -1.1093e-06 | -6.986e-09 | -8.5621e-10 |
 
 ## Expected results
 

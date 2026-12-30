@@ -57,11 +57,11 @@ backwards, from the eye to the display. By Olympus, from the patent "Image displ
 | 2 | coordinate break |  | 0 |  |  |
 | 3 | sphere | 57.1853 | 22.3175009 | 1.5163 / 64.15 | surface 2 in the patent |
 | 4 | coordinate break |  | 0 |  |  |
-| 5 | anamorphic asphere | y: 868.4538, x: 1000000000000000160622113193984 | -20.0063097 | mirror | mirror inside the prism, surface 3 in the patent |
+| 5 | anamorphic asphere | y: 868.4538, x: infinity | -20.0063097 | mirror | mirror inside the prism, surface 3 in the patent |
 | 6 | coordinate break |  | 0 |  |  |
 | 7 | sphere | 147.3754 | 20.3637527 | mirror | mirror inside the prism, surface 4 in the patent |
 | 8 | coordinate break |  | 0 |  |  |
-| 9 | anamorphic asphere | y: 868.4538, x: 1000000000000000160622113193984 | 18.7137032 | mirror | mirror inside the prism, surface 5 in the patent |
+| 9 | anamorphic asphere | y: 868.4538, x: infinity | 18.7137032 | mirror | mirror inside the prism, surface 5 in the patent |
 | 10 | coordinate break |  | 0 |  |  |
 | 11 | sphere | -79.53881 | -21.172173 | air | surface 6 in the patent |
 | 12 | coordinate break |  | 0 |  |  |

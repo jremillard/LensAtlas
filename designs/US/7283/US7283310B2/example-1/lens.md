@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and imaging system incorporating it".
-It has 10 elements and 4 aspheric surfaces. The focal length is 8.026 to 38.83 mm at f/2.88 to 4.39.
-The table gives 3 positions.
+It has 10 elements and 4 aspheric surfaces. The focal length is 8.026 to 38.83 mm at f/2.88 to 4.39,
+with a half field of 30.46 to 6.43 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -76,10 +76,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 11 | -0.392 | -5.42519E-05 | -7.99687E-06 | 6.60675E-07 | -1.95317E-08 | -1.43708E-10 | 6.12273E-12 |
-| 12 | 0 | 4.18583E-06 | -9.94224E-06 | 8.61195E-07 | -2.49912E-08 | -1.43708E-10 | 6.12273E-12 |
-| 17 | 0 | -2.11365E-04 | -2.70713E-06 | 3.4836E-07 | -1.13679E-08 | -1.43708E-10 | 6.12273E-12 |
-| 18 | 0 | -2.44874E-04 | 6.46769E-06 | -2.13764E-07 | -7.27999E-11 | 3.7289E-11 | -6.98251E-13 |
+| 11 | -0.392 | -5.42519e-05 | -7.99687e-06 | 6.60675e-07 | -1.95317e-08 |  |  |
+| 12 | 0 | 4.18583e-06 | -9.94224e-06 | 8.61195e-07 | -2.49912e-08 |  |  |
+| 17 | 0 | -0.000211365 | -2.70713e-06 | 3.4836e-07 | -1.13679e-08 | -1.43708e-10 | 6.12273e-12 |
+| 18 | 0 | -0.000244874 | 6.46769e-06 | -2.13764e-07 | -7.27999e-11 | 3.7289e-11 | -6.98251e-13 |
 
 ## Expected results
 

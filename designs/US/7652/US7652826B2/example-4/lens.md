@@ -32,7 +32,7 @@ apparatus using the same". It has 5 elements and 4 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.743 | 2.11 | air | asphere |
 | 3 | 13.925 | 1.48 | 2.00069 / 25.46 | element 2 |
 | 4 | 67.476 | d4 | air |  |
-| 5 | infinity | 0 | air |  |
+| 5 | infinity | 0 | air | stop |
 | 6 | 3.809 | 3.42 | 1.497 / 81.54 | element 3, asphere |
 | 7 | -13.13 | 1.14 | 2.00069 / 25.46 | element 4 |
 | 8 | -19.141 | 0.1 | air | asphere |

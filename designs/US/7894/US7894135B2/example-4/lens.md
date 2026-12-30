@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 6.6 to 64.6 mm
+# Zoom lens, 13 elements, 6.6 to 64.6 mm, f/3.61 to 5.67
 
 - lens: US7894135B2/example-4
 - source: US7894135B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.6 to 64.6
-- f_number: not given
+- f_number: 3.61 to 5.67
 - half_field_deg: 26.9 to 2.95
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
-including the lens". It has 13 elements and 2 aspheric surfaces. The focal length is 6.6 to 64.6 mm,
-with a half field of 26.9 to 2.95 degrees. The table gives 3 positions.
+including the lens". It has 13 elements and 2 aspheric surfaces. The focal length is 6.6 to 64.6 mm
+at f/3.61 to 5.67, with a half field of 26.9 to 2.95 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,16 @@ with a half field of 26.9 to 2.95 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d21 | d24 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 6.6 | not given | 26.9 | 0.7 | 20.08 | 1.5 | 6.73 | 5.62 | 1.511157 |
+| 1 | 6.6 | 3.61 | 26.9 | 0.7 | 20.08 | 1.5 | 6.73 | 5.62 | 1.511157 |
 | 2 | 31.9 | not given | not given | 14.46 | 3.81 | 4 | 4.97 | 7.38 | 1.520847 |
-| 3 | 64.6 | not given | 2.95 | 19.3 | 1.48 | 1.5 | 9.69 | 2.66 | 1.519171 |
+| 3 | 64.6 | 5.67 | 2.95 | 19.3 | 1.48 | 1.5 | 9.69 | 2.66 | 1.519171 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

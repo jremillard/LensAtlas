@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.894
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 31.82
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device, portable
 terminal, and method for manufacturing imaging lens". It has 6 elements and 6 aspheric surfaces. The
-focal length is 2.894 mm at f/2.8.
+focal length is 2.894 mm at f/2.8, with a half field of 31.82 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 2.894 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 31.82 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table prints f = 2.874 mm, and that of example 8 prints 2.894 mm. The two numbers are
+  exchanged: example 17 is the lens of example 9 with a shifted stop and prints 2.897 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

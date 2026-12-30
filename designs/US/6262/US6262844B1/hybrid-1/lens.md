@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 204.2
-- f_number: 10.25
+- f_number: 10.24
 - wavelength_um: 0.6328
 - reading: AI
 
@@ -25,9 +25,8 @@ gains.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at 0.6328 um. The patent names only acrylic. 1.4898 is the usual value for
-  acrylic at this wavelength. It gives the printed focal length, and it fits the ring radii of Table
-  3.
+- Refractive index is at 0.6328 um. The material is acrylic; index and wavelength are printed below
+  Table 3.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ + C6 r⁶ in mm at the design
@@ -74,9 +73,8 @@ Materials are index / Abbe number.
 
 - The steps are written as a diffractive surface on the base sphere of -59.5 mm. The coefficients
   are calculated: they cancel the refraction of the sphere, because every ring is flat. The
-  wavelength of 632.8 nm is not printed. It follows from the ring radii of Table 3 (0.39211, 0.55452
-  mm ...): they need steps of 1.292 um, which is one wave of red helium-neon light in acrylic,
-  0.6328 / (1.4898 - 1).
+  wavelength of 632.8 nm, the index 1.4898 and the step height of 1.292 um are printed below Table 3;
+  the step is one wave in acrylic, 0.6328 / (1.4898 - 1).
 - This holds at 632.8 nm and 20 degrees. The change with temperature is printed but cannot be
   written in this file.
 - The table was read by an AI from the text of the patent and traced before it was taken.

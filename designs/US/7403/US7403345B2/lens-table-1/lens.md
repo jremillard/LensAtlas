@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.42 to 18.49 mm, f/1.86 to 3.4
+# Zoom lens, 7 elements, 6.42001 to 18.4896 mm, f/1.8604 to 3.404
 
 - lens: US7403345B2/lens-table-1
 - source: US7403345B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.42 to 18.49
-- f_number: 1.86 to 3.4
+- focal_length_mm: 6.42001 to 18.4896
+- f_number: 1.8604 to 3.404
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom optical system and electronic imaging
-apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal length is 6.42 to
-18.49 mm at f/1.86 to 3.4. The table gives 3 positions.
+apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal length is 6.42001 to
+18.4896 mm at f/1.8604 to 3.404. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -71,13 +71,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -2.8817 | 0 | 3.6881E-06 | -5.5124E-08 | 0 |
-| 3 | -2.9323 | 3.6856E-05 | 5.0066E-06 | -5.9251E-08 | 0 |
-| 5 | -1.827 | -3.4535E-04 | -2.1823E-05 | -7.8527E-08 | 0 |
-| 6 | -5.3587 | -3.76E-04 | -4.8554E-06 | -2.1415E-07 | 0 |
-| 7 | 0.1274 | 8.304E-05 | 1.9928E-05 | 5.0707E-07 | 8.1677E-09 |
-| 10 | 57.7596 | -1.7412E-04 | -4.6146E-06 | 1.1872E-06 | 0 |
-| 12 | 0 | -4.1049E-04 | 3.1634E-06 | 0 | 0 |
+| 1 | -2.8817 |  | 3.6881e-06 | -5.5124e-08 |  |
+| 3 | -2.9323 | 3.6856e-05 | 5.0066e-06 | -5.9251e-08 |  |
+| 5 | -1.827 | -0.00034535 | -2.1823e-05 | -7.8527e-08 |  |
+| 6 | -5.3587 | -0.000376 | -4.8554e-06 | -2.1415e-07 |  |
+| 7 | 0.1274 | 8.304e-05 | 1.9928e-05 | 5.0707e-07 | 8.1677e-09 |
+| 10 | 57.7596 | -0.00017412 | -4.6146e-06 | 1.1872e-06 |  |
+| 12 | 0 | -0.00041049 | 3.1634e-06 |  |  |
 
 ## Expected results
 

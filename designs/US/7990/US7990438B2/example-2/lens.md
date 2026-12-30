@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Imaging apparatus adapted to implement
 electrical image restoration processing". It has 7 elements and 8 aspheric surfaces. The focal
-length is 6.55 to 31.34 mm at f/3.25 to 5.05. The table gives 3 positions.
+length is 6.55 to 31.34 mm at f/3.25 to 5.05, with a half field of 34.555 to 6.465 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -72,13 +73,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0.519 | 5.04557E-05 | 4.78766E-08 | -3.29005E-09 | 7.61743E-11 |
-| 2 | 0.519 | 1.02541E-04 | -6.32316E-07 | 4.94778E-09 | -4.47738E-12 |
-| 3 | 0.519 | 4.38031E-04 | 6.87497E-06 | -5.54821E-07 | 1.06885E-08 |
-| 4 | 0.519 | -2.46251E-04 | 1.68652E-05 | -1.46504E-06 | -2.60311E-09 |
+| 1 | 0 | 5.04557E-05 | 4.78766E-08 | -3.29005E-09 | 7.61743E-11 |
+| 2 | 0 | 1.02541E-04 | -6.32316E-07 | 4.94778E-09 | -4.47738E-12 |
+| 3 | 0 | 4.38031E-04 | 6.87497E-06 | -5.54821E-07 | 1.06885E-08 |
+| 4 | 0 | -2.46251E-04 | 1.68652E-05 | -1.46504E-06 | -2.60311E-09 |
 | 8 | 0.519 | -1.40739E-03 | -5.08831E-05 | -9.03189E-07 | -1.12315E-06 |
 | 9 | 0 | -7.27152E-04 | -4.73951E-05 | -7.52743E-07 | -8.73382E-07 |
-| 13 | 0 | 5.21208E-04 | -8.23673E-06 | 8.01285E-08 | -3.51319E-09 |
+| 13 | 0 | 5.21208E-04 | -8.23673E-06 | 0 | 0 |
 | 14 | 0 | 1.01251E-03 | -1.72933E-05 | 8.01285E-08 | -3.51319E-09 |
 
 ## Expected results

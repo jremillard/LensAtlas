@@ -32,7 +32,7 @@ has 10 elements and 5 aspheric surfaces. The focal length is 6.49 to 18.52 mm, w
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,7 +40,7 @@ has 10 elements and 5 aspheric surfaces. The focal length is 6.49 to 18.52 mm, w
 | position | focal length | F-number | half field (deg) | d7 | d12 | d15 | d20 | d26 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 6.49 | not given | 30.2 | 0.5 | 10.2 | 5.95 | 3.75 | 0.797833 |
-| 2 | 14.33 | not given | 17.7 | 7.16 | 3.54 | 2.55 | 7.15 | 0.801747 |
+| 2 | 14.33 | not given | not given | 7.16 | 3.54 | 2.55 | 7.15 | 0.801747 |
 | 3 | 18.52 | not given | 10.6 | 9 | 1.7 | 1.58 | 8.12 | 0.798571 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -80,11 +80,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 14 | 0 | -1.4114E-04 | 1.0772E-06 | -6.7295E-08 | 0 |
-| 19 | 0 | -1.2281E-04 | -2.3454E-05 | 8.7984E-07 | -1.4301E-08 |
-| 20 | 0 | 1.3807E-03 | -3.2809E-05 | 3.9492E-06 | 0 |
-| 21 | 0 | -2.0327E-03 | -7.0278E-05 | -5.4471E-06 | 1.1988E-07 |
-| 22 | 0 | -1.5727E-03 | 6.9178E-06 | -2.5869E-07 | 5.4665E-09 |
+| 14 | 0 | -0.00014114 | 1.0772e-06 | -6.7295e-08 |  |
+| 19 | 0 | -0.00012281 | -2.3454e-05 | 8.7984e-07 | -1.4301e-08 |
+| 20 | 0 | 0.0013807 | -3.2809e-05 | 3.9492e-06 |  |
+| 21 | 0 | -0.0020327 | -7.0278e-05 | -5.4471e-06 | 1.1988e-07 |
+| 22 | 0 | -0.0015727 | 6.9178e-06 | -2.5869e-07 | 5.4665e-09 |
 
 ## Expected results
 
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Half field at position 2: the text prints 2ω = 35.4 degrees for 14.33 mm, but that is the value of
+  a lens of 10.95 mm (example 6) and does not fit the picture size at the other positions. It is
+  left out.

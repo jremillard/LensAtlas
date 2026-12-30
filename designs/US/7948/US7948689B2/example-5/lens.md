@@ -1,14 +1,14 @@
-# Optical disc lens or collimator, 2 elements, 2.802 mm, f/2.8
+# Miniature camera lens, 2 elements, 2.802 mm, f/2.8
 
 - lens: US7948689B2/example-5
 - source: US7948689B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 2.802
 - f_number: 2.8
 - half_field_deg: 31.23
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup device, and mobile terminal device". It has 2 elements and 4 aspheric surfaces. The
-focal length is 2.802 mm at f/2.8, with a half field of 31.23 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup device, and mobile terminal device". It has 2 elements and 4 aspheric surfaces. The focal
+length is 2.802 mm at f/2.8, with a half field of 31.23 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ focal length is 2.802 mm at f/2.8, with a half field of 31.23 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1000 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.235 degrees.
@@ -64,8 +64,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.802 | mm | 0.0112 | printed | lens table of Example 5 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 0.66 | mm | 0.0088 | printed | lens table of Example 5 in text.md |
 | ih | image height of the chief ray, magnitude | 31.235 deg | 1.75 | mm | 0.035 | printed | lens table of Example 5 in text.md |
+| bf | paraxial image distance from the last surface |  | 0.113 | mm | 0.006 | printed | last thickness of table 5 in text.md |
+| f_e1 | focal length of surfaces 3 to 4 |  | 2.511 | mm | 0.01 | printed | table 5 in text.md |
+| f_e2 | focal length of surfaces 5 to 6 |  | -13.314 | mm | 0.0533 | printed | table 5 in text.md |
 
 ## Printed but not compared
 

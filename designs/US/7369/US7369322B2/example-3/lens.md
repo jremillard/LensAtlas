@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 5.944 to 17.832 mm, f/3.22 to 5.1
+# Zoom lens, 10 elements, 5.944 to 17.832 mm, f/3.22 to 5.097
 
 - lens: US7369322B2/example-3
 - source: US7369322B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.944 to 17.832
-- f_number: 3.22 to 5.1
+- f_number: 3.22 to 5.097
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Imaging optical system and image pickup
 apparatus". It has 10 elements and 6 aspheric surfaces. The focal length is 5.944 to 17.832 mm at
-f/3.22 to 5.1. The table gives 3 positions.
+f/3.22 to 5.097. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/3.22 to 5.1. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,12 +77,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | -2.65539E-04 | -3.71485E-06 | -7.13538E-08 | -5.84592E-10 |
-| 13 | 0 | -2.08802E-04 | -5.01986E-06 | 6.01192E-07 | -1.88329E-08 |
-| 18 | 0 | 7.8252E-04 | -1.03934E-04 | 3.86834E-06 | -1.273E-08 |
-| 19 | 0 | 9.39722E-04 | -1.26571E-04 | 2.3415E-06 | 5.29475E-08 |
-| 20 | 0 | -1.46721E-05 | 5.2704E-07 | -1.11171E-08 | 0 |
-| 21 | 0 | 3.61472E-05 | -1.40651E-07 | 4.94206E-09 | 0 |
+| 2 | 0 | -0.000265539 | -3.71485e-06 | -7.13538e-08 | -5.84592e-10 |
+| 13 | 0 | -0.000208802 | -5.01986e-06 | 6.01192e-07 | -1.88329e-08 |
+| 18 | 0 | 0.00078252 | -0.000103934 | 3.86834e-06 | -1.273e-08 |
+| 19 | 0 | 0.000939722 | -0.000126571 | 2.3415e-06 | 5.29475e-08 |
+| 20 | 0 | -1.46721e-05 | 5.2704e-07 | -1.11171e-08 |  |
+| 21 | 0 | 3.61472e-05 | -1.40651e-07 | 4.94206e-09 |  |
 
 ## Expected results
 

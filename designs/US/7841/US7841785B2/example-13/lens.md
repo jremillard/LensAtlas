@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.03
+- focal_length_mm: 2.998
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 30.78
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device, portable
 terminal, and method for manufacturing imaging lens". It has 4 elements and 4 aspheric surfaces. The
-focal length is 3.03 mm at f/3.5.
+focal length is 2.998 mm at f/3.5, with a half field of 30.78 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 3.03 mm at f/3.5.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.78 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.03 | mm | 0.0121 | printed | lens table of Example 13 in text.md |
+| f | focal length |  | 2.998 | mm | 0.0304 | printed | table 25 in text.md |
 
 ## Printed but not compared
 
@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table gives 3.020 mm, 0.7 % more than the printed 2.998 mm. The rays focus; the reason is not
+  known.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

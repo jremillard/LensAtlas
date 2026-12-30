@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 2 elements, 2.79 mm, f/2.88
+# Miniature camera lens, 2 elements, 2.79 mm, f/2.88
 
 - lens: US8274745B2/example-9
 - source: US8274745B2
 - example: Example 9, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup device, and mobile terminal device". It has 2 elements and 4 aspheric surfaces. The
-focal length is 2.79 mm at f/2.88, with a half field of 31.61 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup device, and mobile terminal device". It has 2 elements and 4 aspheric surfaces. The focal
+length is 2.79 mm at f/2.88, with a half field of 31.61 degrees.
 
 ## Conventions
 
@@ -66,6 +66,8 @@ Materials are index / Abbe number.
 | f | focal length |  | 2.79 | mm | 0.0112 | printed | lens table of Example 9 in text.md |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 0.706 | mm | 0.006 | printed | lens table of Example 9 in text.md |
 | ih | image height of the chief ray, magnitude | 31.612 deg | 1.75 | mm | 0.035 | printed | lens table of Example 9 in text.md |
+| f_e1 | focal length of surfaces 3 to 4 |  | 2.281 | mm | 0.00912 | printed | table 9 in text.md |
+| f_e2 | focal length of surfaces 5 to 6 |  | -7.444 | mm | 0.0298 | printed | table 9 in text.md |
 
 ## Printed but not compared
 

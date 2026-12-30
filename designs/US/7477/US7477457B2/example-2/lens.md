@@ -32,7 +32,7 @@ apparatus using the same". It has 9 elements and 6 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -76,9 +76,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 5.36 | 1.91532E-04 | -6.16585E-06 | 9.93129E-08 | -6.19551E-10 |
-| 6 | 5.36 | 8.5678E-05 | 2.37196E-05 | -1.32112E-06 | 1.29769E-08 |
-| 10 | 5.36 | -2.35672E-04 | -2.32986E-06 | 3.46565E-08 | 3.3887E-07 |
+| 5 | 0 | 1.91532E-04 | -6.16585E-06 | 9.93129E-08 | -6.19551E-10 |
+| 6 | 0 | 8.5678E-05 | 2.37196E-05 | -1.32112E-06 | 1.29769E-08 |
+| 10 | 5.36 | -2.35672E-04 | -2.32986E-06 | 3.46565E-08 | 0 |
 | 12 | 0 | -9.12531E-04 | -2.10029E-06 | -2.33162E-06 | 3.3887E-07 |
 | 13 | 0 | 5.13813E-04 | 9.307E-06 | -3.76459E-06 | 5.2084E-07 |
 | 17 | 0 | 1.5524E-05 | 1.05486E-05 | -3.44689E-07 | 5.43477E-09 |

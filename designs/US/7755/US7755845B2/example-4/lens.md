@@ -107,5 +107,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 5.5665). The
-  patent means something else, or the number was misread.
+- **Doubtful values:** `bf_3` is printed as 5.77 and calculates to 5.57. The focal length is more
+  than 130 mm there, so the rounding of the table and a slight refocus move the image by this much.
+  The two other positions agree.

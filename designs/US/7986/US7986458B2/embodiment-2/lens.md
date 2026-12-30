@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 1 to 10.921 mm, f/1.85
+# Zoom lens, 14 elements, 1 to 10.921 mm, f/1.85 to 3.18
 
 - lens: US7986458B2/embodiment-2
 - source: US7986458B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 10.921
-- f_number: 1.85
-- half_field_deg: 31.15
+- f_number: 1.85 to 3.18
+- half_field_deg: 31.15 to 2.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup apparatus". It has 14
-elements and 6 aspheric surfaces. The focal length is 1 to 10.921 mm at f/1.85, with a half field of
-31.15 degrees. The table gives 3 positions.
+elements and 6 aspheric surfaces. The focal length is 1 to 10.921 mm at f/1.85 to 3.18, with a half
+field of 31.15 to 2.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -42,7 +42,7 @@ elements and 6 aspheric surfaces. The focal length is 1 to 10.921 mm at f/1.85, 
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.85 | 31.15 | 0.133 | 3.928 | 0.987 | 0.206 | 0.153687 |
 | 2 | 5.844 | not given | not given | 3.077 | 0.984 | 0.296 | 0.897 | 0.151521 |
-| 3 | 10.921 | not given | not given | 3.827 | 0.234 | 0.783 | 0.41 | 0.153789 |
+| 3 | 10.921 | 3.18 | 2.9 | 3.827 | 0.234 | 0.783 | 0.41 | 0.153789 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

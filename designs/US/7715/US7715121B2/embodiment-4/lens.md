@@ -6,13 +6,13 @@
 - type: zoom lens
 - elements: 14
 - surfaces: sphere, even asphere
-- materials: constant index
+- materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 14 to 18
 - f_number: 4.06 to 4.68
 - half_field_deg: 57.8 to 49.6
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ mm at f/4.06 to 4.68, with a half field of 57.8 to 49.6 degrees. The table gives
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -77,6 +77,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | -125.9912 | 5 | 1.58313 / 59.4 | element 14 |
 | 27 | -29.9698 | d27 | air | asphere, to the image |
 
+Materials are index / Abbe number.
+
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 4 | -0.721435 | -7.44819E-06 | 5.03521E-09 | 2.13935E-11 | -1.27243E-13 |
@@ -103,5 +105,6 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 40.232). The
-  patent means something else, or the number was misread.
+- **Doubtful values:** `bf_2` is printed as 40.03 and calculates to 40.23. The back focus should lie
+  near 40.3 as in the first position, so 40.03 is most likely a misprint of 40.23. The printed
+  number is kept.

@@ -32,7 +32,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,18 +81,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 0 | 1.9404962E-03 | -7.2306807E-05 | 1.7014805E-06 | -1.8473122E-08 |
-| 6 | 0 | 1.7248932E-03 | -6.7033494E-05 | 1.4953168E-06 | -1.5314923E-08 |
-| 12 | 0 | 1.2962356E-04 | -6.4502263E-07 | 5.7374965E-08 | 0 |
-| 22 | 0 | 1.4398755E-03 | -3.487604E-04 | 3.9600244E-05 | -1.8945983E-06 |
-| 23 | 0 | 3.1105119E-03 | -1.0368421E-04 | 9.2555931E-06 | 0 |
+| 5 | 0 | 0.0019404962 | -7.2306807e-05 | 1.7014805e-06 | -1.8473122e-08 |
+| 6 | 0 | 0.0017248932 | -6.7033494e-05 | 1.4953168e-06 | -1.5314923e-08 |
+| 12 | 0 | 0.00012962356 | -6.4502263e-07 | 5.7374965e-08 |  |
+| 22 | 0 | 0.0014398755 | -0.0003487604 | 3.9600244e-05 | -1.8945983e-06 |
+| 23 | 0 | 0.0031105119 | -0.00010368421 | 9.2555931e-06 |  |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.65 | mm | 0.0186 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 10.7 | mm | 0.051 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 10.7 | mm | 0.05 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 21.39 | mm | 0.0856 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared

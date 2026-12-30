@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -12.939 | -1.66609E-04 | -2.7421E-06 | -1.8573E-07 | 3.30742E-06 |
-| 3 | -12.939 | -1.39316E-03 | 9.75592E-05 | -2.56373E-06 | 3.30742E-06 |
+| 1 | 0 | -1.66609E-04 | -2.7421E-06 | -1.8573E-07 | 0 |
+| 3 | -12.939 | -1.39316E-03 | 9.75592E-05 | -2.56373E-06 | 0 |
 | 8 | -0.005 | -3.06313E-03 | -2.32293E-04 | -7.53412E-05 | 3.30742E-06 |
 | 11 | -1.189 | 1.28018E-02 | 1.75616E-03 | -7.21525E-05 | 0 |
 | 12 | -4.764 | 3.80909E-03 | -1.52897E-04 | 5.78542E-06 | 0 |
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Real rays at the wide-angle end do not meet well at the edge of the field; A8 of surface 11 with
+  the other sign would be sharper. The printed number is kept.

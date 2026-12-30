@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 5.944 to 16.941 mm, f/3.39 to 5.1
+# Zoom lens, 12 elements, 5.944 to 16.941 mm, f/3.391 to 5.1
 
 - lens: US7369322B2/example-2
 - source: US7369322B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.944 to 16.941
-- f_number: 3.39 to 5.1
+- f_number: 3.391 to 5.1
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Imaging optical system and image pickup
 apparatus". It has 12 elements and 5 aspheric surfaces. The focal length is 5.944 to 16.941 mm at
-f/3.39 to 5.1. The table gives 3 positions.
+f/3.391 to 5.1. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/3.39 to 5.1. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -80,11 +80,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | -3.19946E-04 | -5.88319E-06 | 4.51498E-08 | -4.0197E-09 |
-| 16 | 0 | -3.00499E-04 | -4.55811E-06 | 3.9936E-07 | -1.25251E-08 |
-| 21 | 0 | 1.24801E-04 | 1.72332E-05 | 1.78258E-07 | 0 |
-| 22 | 0 | 4.33081E-04 | 1.12608E-05 | 5.2685E-07 | 0 |
-| 23 | 0 | -7.58543E-05 | 1.57758E-06 | -1.20798E-08 | 0 |
+| 2 | 0 | -0.000319946 | -5.88319e-06 | 4.51498e-08 | -4.0197e-09 |
+| 16 | 0 | -0.000300499 | -4.55811e-06 | 3.9936e-07 | -1.25251e-08 |
+| 21 | 0 | 0.000124801 | 1.72332e-05 | 1.78258e-07 |  |
+| 22 | 0 | 0.000433081 | 1.12608e-05 | 5.2685e-07 |  |
+| 23 | 0 | -7.58543e-05 | 1.57758e-06 | -1.20798e-08 |  |
 
 ## Expected results
 

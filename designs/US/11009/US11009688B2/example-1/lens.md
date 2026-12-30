@@ -46,7 +46,7 @@ down to 0.4 times their size.
 | 6 | 9.35 | 3.47 | air |  |
 | 7 | infinity | 3.03 | air | aperture stop |
 | 8 | -13.124 | 4.5 | 1.69895 / 30.13 | S-TIM35 |
-| 9 | 20.191 | 6.17 | 1.71300 / 58.87 | S-LAL8 |
+| 9 | 20.191 | 6.17 | 1.71300 / 53.87 | S-LAL8 |
 | 10 | -18.997 | 0.3 | air |  |
 | 11 | 39.694 | 2.21 | 1.83481 / 42.72 | S-LAL55V |
 | 12 | -89.77 | 2 | air |  |
@@ -74,6 +74,8 @@ Materials are index / Abbe number; the glass names of Ohara stand in the notes c
 
 ## Notes
 
+- Abbe number of surface 9: the patent prints 58.87, used is 53.87, the one of the named glass S-LAL8.
+  The other three examples print 53.87 for it.
 - The table is for an object at infinity. For a magnification of -0.2 the thickness of surface 12 is
   6.64354, for -0.4 it is 11.2871; the first group moves, the second one stands still.
 - The distance behind the filter is not printed; it is calculated.

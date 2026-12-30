@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.7
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 34
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image-formation optical system, and
 imaging system incorporating the same". It has 4 elements and 6 aspheric surfaces. The focal length
-is 4.7 mm.
+is 4.7 mm, with a half field of 34 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 4.7 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 34 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,18 +57,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | 4.6395 | -3.0854E-02 | 5.3138E-02 | -2.6513E-02 | 9.0609E-03 |
-| 5 | -62.6728 | 1.8267E-02 | -1.7899E-02 | 3.1652E-03 | 0 |
-| 6 | 771.1171 | 5.7657E-02 | -3.0982E-02 | 6.6834E-03 | 0 |
-| 7 | -1.0467 | 2.2897E-02 | -4.7964E-03 | 2.9245E-03 | 1.6877E-04 |
-| 8 | -2.821 | -2.1878E-02 | -2.9258E-03 | 1.1735E-03 | -7.1091E-05 |
-| 9 | -2.5376 | -3.6646E-02 | 5.01E-03 | -6.5295E-04 | 5.2524E-05 |
+| 4 | 4.6395 | -0.030854 | 0.053138 | -0.026513 | 0.0090609 |
+| 5 | -62.6728 | 0.018267 | -0.017899 | 0.0031652 |  |
+| 6 | 771.1171 | 0.057657 | -0.030982 | 0.0066834 |  |
+| 7 | -1.0467 | 0.022897 | -0.0047964 | 0.0029245 | 0.00016877 |
+| 8 | -2.821 | -0.021878 | -0.0029258 | 0.0011735 | -7.1091e-05 |
+| 9 | -2.5376 | -0.036646 | 0.00501 | -0.00065295 | 5.2524e-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.7 | mm | 0.051 | printed | lens table of Example 2 lens table 28 in text.md |
+| f | focal length |  | 4.7 | mm | 0.05 | printed | lens table of Example 2 lens table 28 in text.md |
 
 ## Printed but not compared
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 3.17 mm.

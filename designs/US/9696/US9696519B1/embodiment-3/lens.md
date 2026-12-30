@@ -66,9 +66,9 @@ Materials are index / Abbe number.
 | 6 | -3.231 | -1.2722E+00 | 5.4884E+00 | -1.0259E+01 | 8.8313E+00 | -3.3043E+00 | 4.0348E-01 | 0 |
 | 7 | -0.19457 | -7.8879E-01 | 1.5941E+00 | -1.6685E+00 | 1.0163E+00 | -4.0366E-01 | 7.6169E-02 | 0 |
 | 8 | -2.6496 | -4.2643E-02 | -6.2078E-02 | 4.4639E-02 | 1.5325E-02 | -1.595E-02 | 4.2082E-03 | -4.557E-04 |
-| 9 | -0.93538 | 8.8807E-01 | -2.2363E+00 | 3.6782E+00 | -3.5168E+00 | 1.7078E+00 | -3.191E-01 | 8.089E-04 |
+| 9 | -0.93538 | 8.8807E-01 | -2.2363E+00 | 3.6782E+00 | -3.5168E+00 | 1.7078E+00 | -3.191E-01 | 0 |
 | 10 | -34.941 | -1.0295E-01 | -1.3177E+00 | 2.3456E+00 | -2.1004E+00 | 9.328E-01 | -1.5584E-01 | 0 |
-| 11 | -4.2829 | -3.7312E-01 | 2.576E-01 | -1.0807E-01 | 8.743E-03 | 1.3967E-02 | -6.1205E-03 | 0 |
+| 11 | -4.2829 | -3.7312E-01 | 2.576E-01 | -1.0807E-01 | 8.743E-03 | 1.3967E-02 | -6.1205E-03 | 8.089E-04 |
 
 ## Expected results
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table in the patent text leaves out its empty cells. The terms A16 of surfaces 9, 11 are
+  placed where the picture is sharp over the whole field.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.

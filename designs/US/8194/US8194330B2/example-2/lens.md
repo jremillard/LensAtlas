@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 0.817
 - f_number: 2.8
-- half_field_deg: 100
-- wavelength_um: 0.5876
+- half_field_deg: 110.9
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A wide-angle lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It
 has 4 elements and 6 aspheric surfaces. The focal length is 0.817 mm at f/2.8, with a half field of
-100 degrees.
+110.9 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 546.1 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
@@ -35,7 +35,7 @@ has 4 elements and 6 aspheric surfaces. The focal length is 0.817 mm at f/2.8, w
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 100.0 degrees.
+- Half field: 110.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.817 | mm | 0.006 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 2.041 | mm | 0.01 | printed | table 13 in text.md, a length in air |
 
 ## Printed but not compared
 
@@ -95,4 +96,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The field is the one the patent names for the invention as a whole, not next to the table.

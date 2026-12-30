@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 2.999 mm, f/2.9
+# Miniature camera lens, 6 elements, 2.999 mm, f/2.9
 
 - lens: US8064147B2/example-3
 - source: US8064147B2
 - example: Example 3, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.999
 - f_number: 2.9
-- half_field_deg: not given
+- half_field_deg: 30.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device, portable
-terminal, and method for manufacturing imaging lens". It has 6 elements and 6 aspheric surfaces. The
-focal length is 2.999 mm at f/2.9.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device,
+portable terminal, and method for manufacturing imaging lens". It has 6 elements and 6 aspheric
+surfaces. The focal length is 2.999 mm at f/2.9, with a half field of 30.3 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 2.999 mm at f/2.9.
 - Object at infinity.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 30.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

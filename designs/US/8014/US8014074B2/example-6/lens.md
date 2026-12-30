@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 51.11 to 48.73
 - f_number: not given
 - half_field_deg: not given
@@ -31,11 +31,10 @@ apparatus using the same". It has 4 elements and 4 aspheric surfaces. The focal 
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- Object at a distance of 0 from surface 1.
+- Stop: surface 14, diameter 10.
+- Field: object heights up to 13.1.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | focal length | F-number | half field (deg) | d7 | d9 |
 |---|---|---|---|---|---|
@@ -62,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | -43.017 | 2.92 | air |  |
 | 12 | -58.747 | 2.97 | 1.49171 / 57.4 | element 4, asphere |
 | 13 | 13.398 | 22 | air |  |
-| 14 | infinity | 10 | air | to the image |
+| 14 | infinity |  | air | stop, pupil of the eye |
 
 Materials are index / Abbe number.
 
@@ -87,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Seen from the pupil of the eye, the plane of surface 1 appears at -1.00, -3.18 and 1.06 dioptres
+  in the three positions. The patent prints -1, -3 and +1.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 82
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup optical system". It has 4
-elements and 4 aspheric surfaces. The focal length is 1 mm.
+elements and 4 aspheric surfaces. The focal length is 1 mm, with a half field of 82 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ elements and 4 aspheric surfaces. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.451495 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 82 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

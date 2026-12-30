@@ -94,6 +94,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The heading prints 50.78 as the shortest focal length, the table 50.51. The table is right: it
+  follows from the surfaces.
 - The coefficients are printed for the d line (587.56 nm), though the patent does not say so: with
   them scaled to the e line by 546.07/587.56 = 0.92941, the printed focal lengths of all groups and
   settings follow to 4 digits, and the image lies on the printed plane within 0.02 mm. Divide by

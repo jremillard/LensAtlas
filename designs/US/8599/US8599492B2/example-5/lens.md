@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.7 to 14.5 mm, f/3.47 to 4.83
+# Zoom lens, 12 elements, 4.7 to 14.5 mm, f/3.47 to 5.82
 
 - lens: US8599492B2/example-5
 - source: US8599492B2
@@ -7,19 +7,19 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.7 to 14.5
-- f_number: 3.47 to 4.83
-- half_field_deg: 40.5 to 15.5
+- focal_length_mm: 4.7 to 44.7
+- f_number: 3.47 to 5.82
+- half_field_deg: 40.5 to 5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens". It has 12 elements and 5
-aspheric surfaces. The focal length is 4.7 to 14.5 mm at f/3.47 to 4.83, with a half field of 40.5
-degrees. The table gives 2 positions.
+aspheric surfaces. The focal length is 4.7 to 44.7 mm at f/3.47 to 5.82, with a half field of 40.5
+to 5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,6 +41,7 @@ degrees. The table gives 2 positions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.7 | 3.47 | 40.5 | 0.6 | 13.29 | 2.18 | 3.1 | 1.022851 |
 | 2 | 14.5 | 4.83 | 15.5 | 6.63 | 3.96 | 2.67 | 8.54 | 1.056365 |
+| 3 | 44.7 | 5.82 | 5 | 15.53 | 1.09 | 12.04 | 3.24 | 1.20209 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,6 +88,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 4.7 | mm | 0.051 | printed | lens table of Example 5 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1.001 | mm | 0.028 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 14.5 | mm | 0.058 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 44.7 | mm | 0.266 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -94,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 3: the table gives a focal length of 44.50 mm (printed 44.67) and the image 0.2 mm behind
+  the printed place. The aspheric terms do not change this; the cause is not known.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
