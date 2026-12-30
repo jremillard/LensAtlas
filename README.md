@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **30,079 lenses** from 7,290 sources.
+There are **30,111 lenses** from 7,297 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,16 +26,16 @@ There are **30,079 lenses** from 7,290 sources.
 | &emsp;6 elements | 1,485 | 2 | 1,483 | 6 | 0.84 to 9.9 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 9,600 | 2,475 | 7,125 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 4,663 | 1,567 | 3,096 | 1 to 32 | 0.47 to 1,700 |
-| &emsp;3x to 6x | 2,471 | 557 | 1,914 | 3 to 30 | 0.4 to 980 |
-| &emsp;6x to 12x | 1,260 | 130 | 1,130 | 5 to 34 | 0.27 to 968 |
-| &emsp;over 12x | 1,206 | 221 | 985 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 4,068 | 2,089 | 1,979 | 1 to 45 | 0.12 to 3,000 |
+| **Zoom lenses for cameras** | 9,625 | 2,478 | 7,147 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 4,677 | 1,570 | 3,107 | 1 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 2,473 | 557 | 1,916 | 3 to 30 | 0.4 to 980 |
+| &emsp;6x to 12x | 1,263 | 130 | 1,133 | 5 to 34 | 0.27 to 968 |
+| &emsp;over 12x | 1,212 | 221 | 991 | 7 to 37 | 1 to 2,945 |
+| **Camera lenses, normal field** | 4,068 | 2,090 | 1,978 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 220 | 112 | 108 | 1 to 17 | 1 to 250 |
 | &emsp;f/2 or faster | 1,592 | 775 | 817 | 2 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 1,814 | 911 | 903 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 442 | 291 | 151 | 1 to 45 | 1 to 3,000 |
+| &emsp;slower than f/4 | 442 | 292 | 150 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,582 | 317 | 2,265 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,477 | 112 | 1,365 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,105 | 205 | 900 | 2 to 23 | 0.23 to 103 |
@@ -60,17 +60,17 @@ There are **30,079 lenses** from 7,290 sources.
 | **Endoscopes** | 551 | 408 | 143 | 1 to 45 | 0.15 to 59 |
 | **Telescopes** | 42 | 28 | 14 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 1,285 | 404 | 881 | 1 to 31 | 0.6 to 530 |
+| **Projection, with anamorphic** | 1,289 | 405 | 884 | 1 to 31 | 0.6 to 530 |
 | **Lithography** | 649 | 246 | 403 | 1 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 20 | 19 | 1 | 3 to 34 | 25 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 557 | 177 | 380 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 724 | 508 | 216 | 1 to 9 | 1 to 1,176 |
-| **Other** | 2,828 | 1,340 | 1,488 | 1 to 40 | 0.2 to 15,602 |
+| **Other** | 2,831 | 1,343 | 1,488 | 1 to 40 | 0.2 to 15,602 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 18,558 |
+| even aspheres | 18,582 |
 | odd aspheres | 1,341 |
 | conics | 488 |
 | Forbes polynomials | 27 |
@@ -81,12 +81,12 @@ There are **30,079 lenses** from 7,290 sources.
 | gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 10,903 |
-| object at a finite distance | 4,484 |
+| several zoom or focus positions | 10,935 |
+| object at a finite distance | 4,494 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,932 by a program from patent tables, 77 from the LensLibrary, 7070 by an AI from the source.
+How they were read: 22,932 by a program from patent tables, 77 from the LensLibrary, 7102 by an AI from the source.
 
 <!-- end of lenses -->
 
@@ -120,17 +120,17 @@ the numbers that the source prints, and they are compared.
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14985 | 74310 | 68082 | 6228 | 0 | 812 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14985 | 74310 | 68468 | 5804 | 38 | 403 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14984 | 74309 | 68081 | 6228 | 0 | 812 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14984 | 74309 | 68467 | 5804 | 38 | 403 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
-| spheres only | 8162 of 8763 | 8160 of 8763 |
-| aspheres | 59843 of 65461 | 60263 of 65461 |
+| spheres only | 8165 of 8766 | 8163 of 8766 |
+| aspheres | 59839 of 65457 | 60259 of 65457 |
 | several zoom or focus positions | 27207 of 30202 | 27221 of 30202 |
-| a field of 90 degrees or more | 14899 of 16248 | 14930 of 16248 |
+| a field of 90 degrees or more | 14898 of 16247 | 14929 of 16247 |
 | cylinders or toroids | 13 of 15 | 13 of 15 |
 | diffractive surfaces or gratings | 93 of 95 | 49 of 91 |
 | gradient index | 6 of 8 | not supported |
