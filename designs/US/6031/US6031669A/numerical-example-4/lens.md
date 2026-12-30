@@ -67,9 +67,9 @@ surface. The focal length is 38.8037 to 121.8076 mm at f/4.1 to 9.1, with a half
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 14 | 0 | 1.8526E-05 | 9.159E-08 | 4.8462E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 14 | 0 | 1.8526E-05 | 9.159E-08 | -4.5208E-10 | 4.8462E-12 |
 
 ## Expected results
 

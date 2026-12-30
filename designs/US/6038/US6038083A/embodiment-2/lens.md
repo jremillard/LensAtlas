@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 8 | 3.86023 | 1.81501E-04 | 3.44959E-06 | -5.71433E-08 | -9.89506E-11 |
 | 9 | 2.63039 | 6.80936E-04 | -5.65432E-07 | -4.2517E-08 | 1.3441E-09 |
 | 10 | 7.30717 | 4.92557E-04 | -3.06237E-06 | -1.20873E-08 | 7.5423E-10 |
-| 13 | -0.21906 | 4.43607E-05 | -2.45463E-06 | 3.25195E-08 | -5.34292E-10 |
+| 13 | -0.21906 | -4.43607E-05 | -2.45463E-06 | 3.25195E-08 | -5.34292E-10 |
 
 ## Expected results
 
@@ -88,10 +88,10 @@ Materials are index / Abbe number.
 - The index of the glass of surface 9 is printed as 1.49700 with the Abbe number 57.5. It is taken
   as 1.49023, as the other two embodiments print it for this Abbe number; with it both focal lengths
   follow within 0.1 % (1.4 % off with the printed one).
-- **Doubtful:** at the long end the outermost rays from the axis meet 3.7 mm in front of the focus
-  of the inner ones, seven times worse than in the other two embodiments. A digit of the aspheric
-  terms or the unusual glass 1.74186 / 87.1 of surface 5 is probably misprinted. No single change is
-  clearly right, so these numbers are kept as printed.
+- A4 of surface 13 is printed as 4.43607E-05 without a minus sign. It is taken as -4.43607E-05: with
+  it the picture is as sharp as in embodiments 1 and 3 on the axis and over the field at both ends
+  of the zoom range; with the printed sign the outermost rays from the axis meet 3.7 mm off at the
+  long end.
 - The patent says that the diaphragm lies between the first and the second lens group (surfaces 4
   and 5). It does not print the place.
 - The patent's formula has 1 - k in place of 1 + K, so K here is k - 1.
