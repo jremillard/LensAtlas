@@ -75,6 +75,5 @@ Materials are index / Abbe number.
   magnification.
 - The patent prints the magnification as 8, from the tube to the screen. Here the light comes from
   the screen.
-- Wavelength: the patent does not say it. The indices are those of the same makers' patent
-  US4704009A for 546 nm.
+- Wavelength: the text says that the indices are those for the e line, 546 nm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -31,7 +31,7 @@ mirror and goes through the last groups. Lenses of quartz.
 ## System
 
 - Object at a distance of 2.2 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 29. No expected value depends on it.
 - Numerical aperture at the object 0.125.
 - Field: object heights up to 22.
 - Image: surface 46, plane.
@@ -102,6 +102,8 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is in this embodiment. In the first one, which has the same
+  lenses there, it lies behind the lens L36. That is surface 29 here.
 - Aperture: the patent gives the numerical aperture at the image, 0.5. The one at the object is
   calculated with the magnification.
 - Field: the object height is printed.

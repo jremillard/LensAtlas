@@ -31,7 +31,7 @@ devices". Telecentric on both sides.
 - Object at a distance of 85.84542 from surface 1.
 - Stop: surface 43.
 - Numerical aperture at the object 0.123.
-- Field: not given in the text.
+- Field: image heights up to 15.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -116,6 +116,7 @@ The number in the material column is the index at 365 nm.
 
 ## Notes
 
+- Field: the patent prints 15.6 mm for the radius of the exposure area on the wafer.
 - Aperture: the patent gives the numerical aperture at the image, 0.615. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints the index 1.612652 for the glass behind surface 62. With 1.615481,

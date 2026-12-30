@@ -30,7 +30,7 @@ all of fused silica. The last lens has an aspheric surface.
 ## System
 
 - Object at a distance of 80.374 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 31. No expected value depends on it.
 - Numerical aperture at the object 0.15.
 - Field: image heights up to 11.65.
 - Image plane at the printed distance, the last thickness.
@@ -86,7 +86,7 @@ The number in the material column is the index at 248.4 nm.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 42 | -0.24035 | 2.796584E-07 | -2.375848E-10 | 1.012624E-12 | -9.704745E-16 |
+| 42 | -1.24035 | 2.796584E-07 | -2.375848E-10 | 1.012624E-12 | -9.704745E-16 |
 
 ## Expected results
 
@@ -102,7 +102,10 @@ The number in the material column is the index at 248.4 nm.
 
 ## Notes
 
-- Stop: the text only says that the stop lies at the pupil. The drawings may show where.
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 31 the middle rays reach the image nearly straight, so that is the best guess.
+- The conic constant k of the patent is 1 + K here: it prints -0.24035, and K is -1.24035. Read as K
+  itself, the blur at the edge of the field would be 13 micrometers instead of 0.5.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the patent gives the diameter of the exposure area on the wafer, 23.3 mm.

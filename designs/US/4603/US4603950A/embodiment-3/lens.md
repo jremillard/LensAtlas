@@ -34,7 +34,7 @@ the field.
 ## System
 
 - Object at a distance of 1421.9986 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 3. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -75,6 +75,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that the second lens lies at or near the entrance pupil, seen from the
+  screen. So its front, surface 3, is the best guess.
 - The object is the screen. The patent does not print its distance. It is calculated from the
   magnification.
 - Radius 6: the patent prints 152.328 without the sign. With -152.328 the printed focal length

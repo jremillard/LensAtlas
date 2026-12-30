@@ -1,4 +1,4 @@
-# Projection television lens of two lenses for a curved tube, 168.35 mm F/1.0
+# Projection television lens of two lenses for a curved tube, 168.32 mm F/1.0
 
 - lens: US4573769A/table-3
 - source: US4573769A
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
   surface with air behind it, which follows from the table. The light never leaves the glass there.
   The lens as it is used has a focal length of 157.80 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Focal length: the heading of the table prints 16.835 cm, the table of the element values 168.32
+  mm. The second one follows from the table.

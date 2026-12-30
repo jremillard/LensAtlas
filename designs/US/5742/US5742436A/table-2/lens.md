@@ -30,7 +30,7 @@ light to a concave mirror and lets it through on the way back. All lenses are of
 ## System
 
 - Object at a distance of 46.25 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 8 behind surface 25, as printed in the patent.
 - Numerical aperture at the object 0.175.
 - Field: not given in the text.
 - Image: surface 36, plane.
@@ -91,6 +91,8 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text puts the diaphragm behind the first lens of the third group, 8 mm from the vertex
+  of surface 25.
 - Aperture: the patent gives the numerical aperture at the image, 0.7. The one at the object is
   calculated with the magnification.
 - Straight drawing: the patent folds the light with a beam splitter cube. The table is drawn

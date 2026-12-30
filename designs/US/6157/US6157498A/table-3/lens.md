@@ -136,3 +136,5 @@ material in front of it.
   without the angles.
 - With NA 0.6 the path difference on the axis is 0.064 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Look again: the blur grows from 1 micrometer on the axis to about 4 at the edge of the field. A
+  term of the aspheric plane mirror may be misprinted. No single change was found that proves it.

@@ -1,4 +1,4 @@
-# Projection television lens, 105.529 mm F/1.5, embodiment 2
+# Projection television lens, 105.529 mm F/1.15, embodiment 2
 
 - lens: US4704009A/embodiment-2
 - source: US4704009A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 105.529
-- f_number: 1.5
+- f_number: 1.15
 - half_field_deg: 28.9
 - magnification: -0.13
 - wavelength_um: 0.546
@@ -76,6 +76,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Aperture: the description prints 1:1.5, the claim with the same table 1:1.15, as in the
+  embodiments 3 to 8. 1.15 is used.
 - The object is the screen. The patent does not print its distance. It is calculated from the
   magnification.
 - With this magnification the paraxial image lies 11.71 behind the last surface. The table ends at

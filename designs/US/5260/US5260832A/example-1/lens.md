@@ -1,4 +1,4 @@
-# Lithography lens for 248 nm, NA 0.2, example 1
+# Lithography lens for 436 nm, NA 0.2, example 1
 
 - lens: US5260832A/example-1
 - source: US5260832A
@@ -17,8 +17,8 @@
 
 ## Description
 
-A reduction lens for wafer steppers with light of 248 nm, by Olympus Optical, from the patent
-"Projection lens system". All lenses are of quartz.
+A reduction lens for wafer steppers with light of 436 nm, by Olympus Optical, from the patent
+"Projection lens system". Several kinds of glass are used.
 
 ## Conventions
 
@@ -29,7 +29,7 @@ A reduction lens for wafer steppers with light of 248 nm, by Olympus Optical, fr
 ## System
 
 - Object at a distance of 363.015 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Numerical aperture at the object 0.1.
 - Field: image heights up to 37.5.
 - Image plane at the printed distance, the last thickness.
@@ -81,6 +81,8 @@ The number in the material column is the index at 436 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 8 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.2. The one at the object is
   calculated with the magnification.
 - Magnification: not printed in the table. It follows from the table and is used for the numerical
