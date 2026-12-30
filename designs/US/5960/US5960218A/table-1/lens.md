@@ -1,0 +1,70 @@
+# Wide-angle lens for a simple two-lens camera, f 41.5 mm, F/14.2
+
+- lens: US5960218A/table-1
+- source: US5960218A
+- example: Table 1 in text.md
+- type: camera lens
+- elements: 1
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 41.5098
+- f_number: 14.25
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A wide-angle lens of one plastic element, for a cheap film camera with a wide-angle and a telephoto
+lens side by side. Mirrors fold the long path of the telephoto lens.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is as printed, without a wavelength; the Abbe numbers (57.4 for acrylic, 30.9 for
+  styrene) are usual values and not from the patent.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 18288 from surface 1.
+- Stop: surface 3.
+- F-number 14.25 (printed).
+- Field: image heights up to 21.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 6.83978409 | 2.5 | 1.491757 / 57.4 |  |
+| 2 | 9.04711519 | 7.09541261 | air | asphere |
+| 3 | infinity | 29.52348275 | air | aperture stop |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 2 | -0.839863 | 2.97237E-04 | 3.93371E-06 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 41.5098 | mm | 0.166 | printed | Table 1 in text.md |
+| length | length from the first lens to the last mirror surface, 16.6 mm before the film |  | 22.5213 | mm | 0.01 | printed | Table 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The film lies at the paraxial image of the middle of the picture.
+- The image height of 21 mm is printed in Tables 6 and 7 (GIH) and fits 35 mm film.
+- The patent folds the light with mirrors. They are left out here and their distances are added up;
+  the light path is drawn straight.
+- The table was read by an AI from the text of the patent and traced before it was taken.
