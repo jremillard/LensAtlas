@@ -30,7 +30,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given.
@@ -102,3 +102,5 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The stop is not in the table: the text puts it on the object side of the third lens group and
+  prints no distance. The first surface of that group is used here.

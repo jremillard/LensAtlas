@@ -100,3 +100,6 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The table prints the half angles 59, 13.8 and 7.97 degrees with an image height of 3.2. The next
+  example prints the same angles, and there they fit. Here traced rays reach 3.2 mm at 19.2 and 11.5
+  degrees in positions 2 and 3. So the angles are doubtful, and the field is given as image height.

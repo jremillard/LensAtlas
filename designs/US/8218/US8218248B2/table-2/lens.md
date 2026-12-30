@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.15 to 24.26
 - f_number: 2.88 to 6.07
+- half_field_deg: 40.21 to 8.96
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and imaging optical device
 including the same". It has 6 elements and 6 aspheric surfaces. The focal length is 5.15 to 24.26 mm
-at f/2.88 to 6.07. The table gives 3 positions.
+at f/2.88 to 6.07, with a half field of 40.21 to 8.96 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ at f/2.88 to 6.07. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d10 | d12 | d14 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 5.15 | 2.88 | 15.144 | 5.167 | 2.35 | 0.45409 |
-| 2 | 14.57 | 5.08 | 3.206 | 16.051 | 1.91 | 0.41546 |
-| 3 | 24.26 | 6.07 | 0.636 | 26.344 | 1.33 | 0.40342 |
+| 1 | 5.15 | 2.88 | 40.21 | 15.144 | 5.167 | 2.35 |
+| 2 | 14.57 | 5.08 | 14.72 | 3.206 | 16.051 | 1.91 |
+| 3 | 24.26 | 6.07 | 8.96 | 0.636 | 26.344 | 1.33 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,11 +58,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 8.092 | 1.969 | 1.83481 / 42.72 | element 4 |
 | 8 | -5.976 | 0.4 | 1.67270 / 32.17 | element 5 |
 | 9 | 3.617 | 1.08 | air |  |
-| 10 | infinity | d10 | air |  |
+| 10 | infinity | d10 | air | stop |
 | 11 | 18.762 | 1.845 | 1.58313 / 59.46 | element 6, asphere |
 | 12 | -17.649 | d12 | air | asphere |
-| 13 | infinity | 0.8 | air |  |
-| 14 | infinity | d14 | air | to the image |
+| 13 | infinity | 0.8 | 1.5168 / 64.20 | prism, filter or cover glass |
+| 14 | infinity | 0.7 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -79,8 +80,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.15 | mm | 0.0206 | printed | TABLE-US-00002 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.7 | mm | 0.0293 | printed | TABLE-US-00002 or the text next to it |
 | f_2 | focal length | position 2 | 14.57 | mm | 0.0583 | printed | TABLE-US-00002 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.7 | mm | 0.0132 | printed | TABLE-US-00002 or the text next to it |
 | f_3 | focal length | position 3 | 24.26 | mm | 0.097 | printed | TABLE-US-00002 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.7 | mm | 0.0264 | printed | TABLE-US-00002 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,6 +95,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.7 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The table prints the index 1.15168 for the filter. This is a misprint of 1.5168, the glass with
+  the Abbe number 64.20. Only so does the image lie at the printed 0.7 mm.

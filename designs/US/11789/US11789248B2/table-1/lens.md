@@ -7,8 +7,8 @@
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 12.4002 to 48.4948
 - f_number: 4.1032 to 4.1091
 - half_field_deg: 52.4982 to 16.1929
@@ -19,7 +19,7 @@
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging apparatus". It has 18
 elements and 5 aspheric surfaces. The focal length is 12.4002 to 48.4948 mm at f/4.1032 to 4.1091,
-with a half field of 52.4982 to 16.1929 degrees. The table gives 3 positions.
+with a half field of 52.4982 to 16.1929 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -31,17 +31,20 @@ with a half field of 52.4982 to 16.1929 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d2 | d11 | d27 | d29 |
-|---|---|---|---|---|---|---|---|
-| 1 | 12.4002 | 4.1032 | 52.4982 | 1 | 41.2343 | 2.2994 | 4.6331 |
-| 2 | 23.9969 | 4.1014 | 30.4487 | 18.688 | 14.8729 | 3.1401 | 14.4578 |
-| 3 | 48.4948 | 4.1091 | 16.1929 | 39.8788 | 1.8 | 2.3042 | 35.708 |
+| position | focal length | F-number | half field (deg) | object distance | d2 | d11 | d27 | d29 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 12.4002 | 4.1032 | 52.4982 | infinity | 1 | 41.2343 | 2.2994 | 4.6331 |
+| 2 | 23.9969 | 4.1014 | 30.4487 | infinity | 18.688 | 14.8729 | 3.1401 | 14.4578 |
+| 3 | 48.4948 | 4.1091 | 16.1929 | infinity | 39.8788 | 1.8 | 2.3042 | 35.708 |
+| 4 | not given | not given | not given | 117.9999 | 1 | 41.2343 | 3.027 | 3.9055 |
+| 5 | not given | not given | not given | 116.0079 | 13.638 | 14.8729 | 4.7519 | 12.846 |
+| 6 | not given | not given | not given | 87.4758 | 39.8738 | 1.8 | 5.6427 | 32.3695 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,6 +111,9 @@ Materials are index / Abbe number.
 | f_3 | focal length | position 3 | 48.4948 | mm | 0.194 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0242 | printed | TABLE-US-00001 or the text next to it |
 | ih_3 | image height of the chief ray, magnitude | 16.1929 deg, position 3 | 14.2 | mm | 0.284 | printed | TABLE-US-00001 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 117.9999 mm | 1 | mm | 0.0834 | printed | TABLE-US-00001 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 116.0079 mm | 1 | mm | 0.0835 | printed | TABLE-US-00001 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 87.4758 mm | 1 | mm | 0.134 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -118,5 +124,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.

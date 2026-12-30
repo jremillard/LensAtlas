@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.2 to 12.19
 - f_number: 2.87 to 5.55
+- half_field_deg: 37.62 to 13.92
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 7 elements
-and 5 aspheric surfaces. The focal length is 4.2 to 12.19 mm at f/2.87 to 5.55. The table gives 3
-positions.
+and 5 aspheric surfaces. The focal length is 4.2 to 12.19 mm at f/2.87 to 5.55, with a half field of
+37.62 to 13.92 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d4 | d8 | d13 | d17 |
-|---|---|---|---|---|---|---|
-| 1 | 4.2 | 2.87 | 0.816 | 9.133 | 3.848 | 0.95183 |
-| 2 | 7.99 | 4.29 | 3.275 | 2.196 | 8.326 | 0.97992 |
-| 3 | 12.19 | 5.55 | 0.716 | 0.793 | 12.288 | 1.00612 |
+| position | focal length | F-number | half field (deg) | d4 | d8 | d13 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.2 | 2.87 | 37.62 | 0.816 | 9.133 | 3.848 | 0.95183 |
+| 2 | 7.99 | 4.29 | 20.79 | 3.275 | 2.196 | 8.326 | 0.97992 |
+| 3 | 12.19 | 5.55 | 13.92 | 0.716 | 0.793 | 12.288 | 1.00612 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,6 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.9 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The text gives the place of the stop: on the image side of the third lens group. No distance is
+  printed, so the last face of that group is used.
+- The table prints 0.9 for the last distance, behind the cover glass. The calculated foci lie 0.05
+  to 0.11 mm behind it, so the calculated ones are used here.

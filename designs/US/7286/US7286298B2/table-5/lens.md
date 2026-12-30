@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 8.12 to 20.36 mm
+# Zoom lens, 11 elements, 8.12 to 53.51 mm
 
 - lens: US7286298B2/table-5
 - source: US7286298B2
@@ -7,16 +7,16 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.12 to 20.36
+- focal_length_mm: 8.12 to 53.51
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens". It has 11 elements and 5
-aspheric surfaces. The focal length is 8.12 to 20.36 mm. The table gives 2 positions.
+aspheric surfaces. The focal length is 8.12 to 53.51 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +29,17 @@ aspheric surfaces. The focal length is 8.12 to 20.36 mm. The table gives 2 posit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 10, at the distance s10 in the table, as printed in the patent.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d3 | d10 | d17 | d19 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 8.12 | 0.5 | 24.551 | 4.422 | 5.91 | 1.03961 |
-| 2 | 20.36 | 14.95 | 11.112 | 7.414 | 7.571 | 1.04692 |
+| position | focal length | d3 | d10 | s10 | d17 | d19 | d23 |
+|---|---|---|---|---|---|---|---|
+| 1 | 8.12 | 0.5 | 24.551 | 24.251 | 4.422 | 5.91 | 1.03961 |
+| 2 | 20.36 | 14.95 | 11.112 | 10.812 | 7.414 | 7.571 | 1.04692 |
+| 3 | 53.51 | 22.651 | 2.2 | 1.9 | 22.99 | 4.533 | 1.05057 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.12 | mm | 0.0325 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 20.36 | mm | 0.0814 | printed | TABLE-US-00005 or the text next to it |
+| f_3 | focal length | position 3 | 53.51 | mm | 0.214 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -96,3 +98,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The text gives the place of the stop: 0.30 mm forward of the 11th surface.

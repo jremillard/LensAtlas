@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.366 to 247.941
 - f_number: 3.6 to 6.55
+- half_field_deg: 38.32 to 3.14
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 17
-elements and 5 aspheric surfaces. The focal length is 18.366 to 247.941 mm at f/3.6 to 6.55. The
-table gives 3 positions.
+elements and 5 aspheric surfaces. The focal length is 18.366 to 247.941 mm at f/3.6 to 6.55, with a
+half field of 38.32 to 3.14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d13 | d23 | d28 | d32 | d34 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 18.366 | 3.6 | 0.9 | 44.713 | 11.185 | 3.245 | 34.996 | 1.99816 |
-| 2 | 67.481 | 5.26 | 33.799 | 17.634 | 6.816 | 4.848 | 63.954 | 1.99926 |
-| 3 | 247.941 | 6.55 | 63.266 | 3.566 | 4.357 | 1.97 | 86.941 | 1.99241 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d23 | d28 | d32 | d34 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 18.366 | 3.6 | 38.32 | 0.9 | 44.713 | 11.185 | 3.245 | 34.996 | 1.99816 |
+| 2 | 67.481 | 5.26 | 11.34 | 33.799 | 17.634 | 6.816 | 4.848 | 63.954 | 1.99926 |
+| 3 | 247.941 | 6.55 | 3.14 | 63.266 | 3.566 | 4.357 | 1.97 | 86.941 | 1.99241 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,8 +111,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.9 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- The printed angle is the full field; half of it is given here.

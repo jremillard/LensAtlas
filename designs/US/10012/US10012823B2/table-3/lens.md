@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 2.4 to 11.85 mm, f/12.1 to 10.21
+# Zoom lens, 8 elements, 2.4 to 11.85 mm, f/1.49 to 2.5
 
 - lens: US10012823B2/table-3
 - source: US10012823B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.4 to 11.85
-- f_number: 12.1 to 10.21
+- f_number: 1.49 to 2.5
 - half_field_deg: 43.2 to 7.7
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 8 elements and 4 aspheric surfaces. The focal length is 2.4 to 11.85 mm
-at f/12.1 to 10.21, with a half field of 43.2 to 7.7 degrees. The table gives 3 positions.
+at f/1.49 to 2.5, with a half field of 43.2 to 7.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ at f/12.1 to 10.21, with a half field of 43.2 to 7.7 degrees. The table gives 3 
 
 | position | focal length | F-number | half field (deg) | d2 | d7 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 2.4 | 12.1 | 43.2 | 0.47 | 14.78 | 1.5 | 2.62733 |
-| 2 | 7.58 | 32.55 | 12.1 | 8.22 | 4.25 | 4.28 | 2.62156 |
-| 3 | 11.85 | 10.21 | 7.7 | 8.56 | 1.13 | 7.05 | 2.63012 |
+| 1 | 2.4 | 1.49 | 43.2 | 0.47 | 14.78 | 1.5 | 2.62733 |
+| 2 | 7.58 | 2 | 12.1 | 8.22 | 4.25 | 4.28 | 2.62156 |
+| 3 | 11.85 | 2.5 | 7.7 | 8.56 | 1.13 | 7.05 | 2.63012 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

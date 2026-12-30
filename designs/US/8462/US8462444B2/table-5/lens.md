@@ -7,18 +7,19 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 20.6 to 48.5
 - f_number: 3.57 to 5.82
+- half_field_deg: 37.1 to 16.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 9 elements
-and 1 aspheric surface. The focal length is 20.6 to 48.5 mm at f/3.57 to 5.82. The table gives 3
-positions.
+and 1 aspheric surface. The focal length is 20.6 to 48.5 mm at f/3.57 to 5.82, with a half field of
+37.1 to 16.25 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -30,17 +31,20 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d6 | d12 | d14 | d18 |
-|---|---|---|---|---|---|---|
-| 1 | 20.6 | 3.57 | 21.471 | 2.745 | 7.153 | 20.834 |
-| 2 | 34 | 4.62 | 7.605 | 4.607 | 5.291 | 30.759 |
-| 3 | 48.5 | 5.82 | 1.5 | 6.604 | 3.293 | 40.73 |
+| position | focal length | F-number | half field (deg) | object distance | d6 | d12 | d14 | d18 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 20.6 | 3.57 | 37.1 | infinity | 21.471 | 2.745 | 7.153 | 20.834 |
+| 2 | 34 | 4.62 | 22.9 | infinity | 7.605 | 4.607 | 5.291 | 30.759 |
+| 3 | 48.5 | 5.82 | 16.25 | infinity | 1.5 | 6.604 | 3.293 | 40.73 |
+| 4 | not given | not given | not given | 200 | 24.827 | 2.745 | 7.153 | 20.834 |
+| 5 | not given | not given | not given | 200 | 10.962 | 4.607 | 5.291 | 30.759 |
+| 6 | not given | not given | not given | 200 | 4.856 | 6.604 | 3.293 | 40.73 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,6 +89,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.049 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | TABLE-US-00005 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0545 | printed | TABLE-US-00005 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 200 mm | 1 | mm | 0.04 | printed | TABLE-US-00005 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 200 mm | 1 | mm | 0.0538 | printed | TABLE-US-00005 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 200 mm | 1 | mm | 0.0674 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,8 +102,9 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 9, 10, 11, none, 13, 14, 15, 16, 17, 18, 19, 20.
+- The printed angle is the full field; half of it is given here.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.

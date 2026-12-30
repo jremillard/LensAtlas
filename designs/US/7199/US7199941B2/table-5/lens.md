@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 9.1
 - f_number: 1.85 to 2.9
+- half_field_deg: 33.21 to 3.335
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens". It has 10 elements and 2 aspheric
-surfaces. The focal length is 1 to 9.1 mm at f/1.85 to 2.9. The table gives 3 positions.
+surfaces. The focal length is 1 to 9.1 mm at f/1.85 to 2.9, with a half field of 33.21 to 3.335
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +34,14 @@ surfaces. The focal length is 1 to 9.1 mm at f/1.85 to 2.9. The table gives 3 po
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d10 | d16 | d18 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.85 | 0.145 | 3.026 | 0.984 | 1.126 | 0.58792 |
-| 2 | 4.09 | 2.18 | 2.199 | 0.973 | 0.257 | 1.853 | 0.58674 |
-| 3 | 9.1 | 2.9 | 3.026 | 0.145 | 1.085 | 1.026 | 0.59249 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d16 | d18 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.85 | 33.21 | 0.145 | 3.026 | 0.984 | 1.126 | 0.58792 |
+| 2 | 4.09 | 2.18 | 7.9 | 2.199 | 0.973 | 0.257 | 1.853 | 0.58674 |
+| 3 | 9.1 | 2.9 | 3.335 | 3.026 | 0.145 | 1.085 | 1.026 | 0.59249 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +94,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The printed angle is the full field; half of it is given here.

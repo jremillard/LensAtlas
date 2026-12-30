@@ -119,6 +119,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 32.02 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The patent prints the back focus 38.90, 91.95 and 92.55 mm for the three positions. The calculated
+  foci differ from it by 0.07 to 0.64 mm, so the calculated ones are used here. The number in the
+  last row of the surface table is the effective diameter of the last surface.

@@ -29,17 +29,17 @@ aspheric surfaces. The focal length is 8.12 to 53.51 mm. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 10, at the distance s10 in the table, as printed in the patent.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d3 | d10 | d17 | d19 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 8.12 | 0.5 | 24.361 | 5.351 | 4.992 | 1.0393 |
-| 2 | 20.37 | 14.258 | 10.603 | 8.812 | 6.766 | 1.03372 |
-| 3 | 53.51 | 22.661 | 2.2 | 23.67 | 3.673 | 1.0108 |
+| position | focal length | d3 | d10 | s10 | d17 | d19 | d23 |
+|---|---|---|---|---|---|---|---|
+| 1 | 8.12 | 0.5 | 24.361 | 24.061 | 5.351 | 4.992 | 1.0393 |
+| 2 | 20.37 | 14.258 | 10.603 | 10.303 | 8.812 | 6.766 | 1.03372 |
+| 3 | 53.51 | 22.661 | 2.2 | 1.9 | 23.67 | 3.673 | 1.0108 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The text gives the place of the stop: 0.30 mm forward of the 11th surface.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.602 to 193.945
 - f_number: 3.61 to 5.77
+- half_field_deg: 37.455 to 4.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Techwin Co., Ltd. from the patent "High magnification zoom lens". It has 18
-elements and 3 aspheric surfaces. The focal length is 18.602 to 193.945 mm at f/3.61 to 5.77. The
-table gives 3 positions.
+elements and 3 aspheric surfaces. The focal length is 18.602 to 193.945 mm at f/3.61 to 5.77, with a
+half field of 37.455 to 4.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d14 | d22 | d32 | d34 |
-|---|---|---|---|---|---|---|---|
-| 1 | 18.602 | 3.61 | 2.376 | 23.912 | 7.504 | 34.411 | 2.1301 |
-| 2 | 60.053 | 5.4 | 29.289 | 10.05 | 2.916 | 61.254 | 2.14124 |
-| 3 | 193.945 | 5.77 | 53.248 | 1 | 1.6 | 75.899 | 2.13675 |
+| position | focal length | F-number | half field (deg) | d5 | d14 | d22 | d32 | d34 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 18.602 | 3.61 | 37.455 | 2.376 | 23.912 | 7.504 | 34.411 | 2.1301 |
+| 2 | 60.053 | 5.4 | 13.35 | 29.289 | 10.05 | 2.916 | 61.254 | 2.14124 |
+| 3 | 193.945 | 5.77 | 4.2 | 53.248 | 1 | 1.6 | 75.899 | 2.13675 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,3 +109,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The printed angle is the full field; half of it is given here.

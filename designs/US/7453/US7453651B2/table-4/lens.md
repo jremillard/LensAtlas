@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.45 to 18.4
 - f_number: 2.88 to 5.23
+- half_field_deg: 36.575 to 13.715
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Casio Computer Co., Ltd. from the patent "Zoom lens and camera with zoom lens". It
-has 7 elements and 4 aspheric surfaces. The focal length is 6.45 to 18.4 mm at f/2.88 to 5.23. The
-table gives 3 positions.
+has 7 elements and 4 aspheric surfaces. The focal length is 6.45 to 18.4 mm at f/2.88 to 5.23, with
+a half field of 36.575 to 13.715 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d4 | d12 | d14 | d18 |
-|---|---|---|---|---|---|---|
-| 1 | 6.45 | 2.88 | 17.1 | 4.98 | 0.63 | 0.49717 |
-| 2 | 10.9 | 3.74 | 7.64 | 4.53 | 4.19 | 0.50853 |
-| 3 | 18.4 | 5.23 | 2.14 | 3.66 | 10.62 | 0.5352 |
+| position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 6.45 | 2.88 | 36.575 | 17.1 | 4.98 | 0.63 | 0.49717 |
+| 2 | 10.9 | 3.74 | 22.585 | 7.64 | 4.53 | 4.19 | 0.50853 |
+| 3 | 18.4 | 5.23 | 13.715 | 2.14 | 3.66 | 10.62 | 0.5352 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.505 | 2.87 | air | asphere |
 | 3 | 9.515 | 1.52 | 1.92110 / 22.4 | element 2 |
 | 4 | 15.050 | d4 | air |  |
-| 5 | 8.796 | 1.27 | 1.51823 / 9.07 | element 3 |
+| 5 | 8.796 | 1.27 | 1.51823 / 58.96 | element 3 |
 | 6 | -32.115 | 0.2 | air |  |
 | 7 | 4.342 | 1.38 | 1.49700 / 81.61 | element 4, asphere |
 | 8 | 8.547 | 0.58 | air | asphere |
@@ -93,3 +94,7 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The printed angle is the full field; half of it is given here.
+- The text gives the place of the stop: right in front of the third lens element.
+- The table prints 9.07 for the Abbe number of element 3. This is a misprint of 58.96: the other
+  examples print 58.96 with the same index 1.51823.

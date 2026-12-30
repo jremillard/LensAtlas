@@ -8,17 +8,18 @@
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 8.246 to 230.055
 - f_number: 1.97 to 4.01
+- half_field_deg: 34.7 to 1.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 19
-elements and 2 aspheric surfaces. The focal length is 8.246 to 230.055 mm at f/1.97 to 4.01. The
-table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 8.246 to 230.055 mm at f/1.97 to 4.01, with a
+half field of 34.7 to 1.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ table gives 3 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | object distance | magnification | d8 | d10 | d17 | d28 | d33 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 8.246 | 1.97 | infinity | 0 | 0.12 | 0.9 | 70.229 | 17.993 | 6.312 |
-| 2 | 247.372 | 4.01 | infinity | 0 | 22.993 | 42.292 | 5.964 | 23.561 | 0.744 |
-| 3 | 230.055 | 4.01 | 1454.143 | -0.1 | 22.993 | 42.292 | 5.964 | 9.49 | 14.815 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d8 | d10 | d17 | d28 | d33 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 8.246 | 1.97 | 34.7 | infinity | 0 | 0.12 | 0.9 | 70.229 | 17.993 | 6.312 |
+| 2 | 247.372 | 4.01 | 1.3 | infinity | 0 | 22.993 | 42.292 | 5.964 | 23.561 | 0.744 |
+| 3 | 230.055 | 4.01 | 1.3 | 1454.143 | -0.1 | 22.993 | 42.292 | 5.964 | 9.49 | 14.815 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,10 +102,17 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.246 | mm | 0.033 | printed | TABLE-US-00025 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8.626 | mm | 0.006 | printed | TABLE-US-00025 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 34.7 deg, position 1 | 5.5 | mm | 0.11 | printed | TABLE-US-00025 or the text next to it |
 | f_2 | focal length | position 2 | 247.372 | mm | 0.989 | printed | TABLE-US-00025 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 8.626 | mm | 0.124 | printed | TABLE-US-00025 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 1.3 deg, position 2 | 5.5 | mm | 0.11 | printed | TABLE-US-00025 or the text next to it |
 | f_3 | focal length | position 3 | 230.055 | mm | 0.92 | printed | TABLE-US-00025 or the text next to it |
+<<<<<<< HEAD
 | m_3 | magnification | position 3 | -0.1 |  | 0.0012 | printed | TABLE-US-00025 or the text next to it |
+=======
+| bf_3 | paraxial image distance from the last surface | position 3, object at 1454.143 mm | 8.626 | mm | 0.115 | printed | TABLE-US-00025 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 1.3 deg, position 3 | 5.5 | mm | 0.11 | printed | TABLE-US-00025 or the text next to it |
+>>>>>>> origin/check-part-169
 
 ## Printed but not compared
 
@@ -119,3 +127,4 @@ Materials are index / Abbe number.
   the rays meet.
 - Near positions: the object distance follows from the printed image distance. The magnification
   that belongs to it is printed in the patent.
+- The printed angle is the full field; half of it is given here.

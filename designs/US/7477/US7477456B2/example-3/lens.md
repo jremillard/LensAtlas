@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.5 to 11 mm
+# Zoom lens, 8 elements, 6.5 to 18.54 mm, f/3.18 to 5.66
 
 - lens: US7477456B2/example-3
 - source: US7477456B2
@@ -7,16 +7,19 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.5 to 11
+- focal_length_mm: 6.5 to 18.54
+- f_number: 3.18 to 5.66
+- half_field_deg: 31 to 11.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens". It has 8 elements and 8
-aspheric surfaces. The focal length is 6.5 to 11 mm. The table gives 2 positions.
+aspheric surfaces. The focal length is 6.5 to 18.54 mm at f/3.18 to 5.66, with a half field of 31 to
+11.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +32,16 @@ aspheric surfaces. The focal length is 6.5 to 11 mm. The table gives 2 positions
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given.
+- Stop: behind surface 6, at the distance s6 in the table, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d6 | d13 | d15 | d19 |
-|---|---|---|---|---|---|
-| 1 | 6.5 | 13.87 | 6.72 | 1.97 | 0.38994 |
-| 2 | 11 | 6.6 | 11.68 | 2.07 | 0.36928 |
+| position | focal length | F-number | half field (deg) | d6 | s6 | d13 | d15 | d19 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 6.5 | 3.18 | 31 | 13.87 | 13.37 | 6.72 | 1.97 | 0.38994 |
+| 2 | 11 | not given | not given | 6.6 | 6.1 | 11.68 | 2.07 | 0.36928 |
+| 3 | 18.54 | 5.66 | 11.1 | 2.11 | 1.61 | 20.17 | 2.64 | 0.31912 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,6 +88,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.5 | mm | 0.026 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 11 | mm | 0.044 | printed | TABLE-US-00003 or the text next to it |
+| f_3 | focal length | position 3 | 18.54 | mm | 0.0742 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,6 +99,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints -0.8997 for the last distance. The rays do not meet there at every position, so
-  the paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- F-number (3.18 to 5.66) and full field (62.0 to 22.2 degrees) are printed only for the two ends of
+  the zoom range.
+- The table puts the stop 0.50 mm forward from the 5th surface, the same words as in the other
+  examples. There this is the first surface of the second lens group, which contains the stop. Here
+  that group begins with surface 7, and only from there do the rays of the field meet (at 15.5
+  degrees within 6 micrometers, else more than 100). So the stop is set 0.5 mm in front of surface
+  7.

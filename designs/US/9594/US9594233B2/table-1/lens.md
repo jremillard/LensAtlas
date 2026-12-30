@@ -28,7 +28,7 @@ length is 21.92 to 24.064 mm at f/2.413 to 2.526. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 20.042, 21.358 for the last distance. The rays do not meet there at every
-  position, so the paraxial focus is used here. The printed distance may be one of a cover glass, of
-  one position only or of another focus setting.
+- The text gives the place of the stop: on surface S7.
+- The patent prints 20.042 and 21.358 mm for the distance D2 from the last lens to the image unit.
+  The calculated foci lie 1.5 to 1.7 mm behind it, and the focal lengths come out up to 0.35 % too
+  short. A number of the table seems to be misprinted; it was not found. The calculated foci are
+  used here.

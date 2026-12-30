@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.47 to 15.6
 - f_number: 1.2 to 2.3
+- half_field_deg: 40.9 to 16.43
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,8 @@
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens optical system and image
 pickup apparatus having the same". It has 11 elements and 9 aspheric surfaces. The focal length is
-5.47 to 15.6 mm at f/1.2 to 2.3. The table gives 3 positions.
+5.47 to 15.6 mm at f/1.2 to 2.3, with a half field of 40.9 to 16.43 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -33,14 +35,14 @@ pickup apparatus having the same". It has 11 elements and 9 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d3 | d9 | d18 | d20 | d24 |
-|---|---|---|---|---|---|---|---|
-| 1 | 5.47 | 1.2 | 0.821 | 13.169 | 4.356 | 2.008 | 0.61326 |
-| 2 | 9.31 | 1.8 | 4.981 | 4.501 | 6.663 | 2.956 | 0.62362 |
-| 3 | 15.6 | 2.3 | 13.692 | 0.774 | 10.274 | 2.515 | 0.65142 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | d18 | d20 | d24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5.47 | 1.2 | 40.9 | 0.821 | 13.169 | 4.356 | 2.008 | 0.61326 |
+| 2 | 9.31 | 1.8 | 27.86 | 4.981 | 4.501 | 6.663 | 2.956 | 0.62362 |
+| 3 | 15.6 | 2.3 | 16.43 | 13.692 | 0.774 | 10.274 | 2.515 | 0.65142 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

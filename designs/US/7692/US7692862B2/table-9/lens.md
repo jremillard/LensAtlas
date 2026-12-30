@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.4 to 32.68
 - f_number: 1.85 to 1.93
+- half_field_deg: 29.41 to 3.115
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A zoom lens by Fujinon Corporation from the patent "Zoom lens capable of image stabilization and
 imaging apparatus". It has 12 elements and 4 aspheric surfaces. The focal length is 3.4 to 32.68 mm
-at f/1.85 to 1.93. The table gives 3 positions.
+at f/1.85 to 1.93, with a half field of 29.41 to 3.115 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ at f/1.85 to 1.93. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d10 | d17 | d22 | d24 |
-|---|---|---|---|---|---|---|---|
-| 1 | 3.4 | 1.85 | 0.75 | 17.41 | 4.87 | 3.05 | 0.99972 |
-| 2 | 10.55 | 2.06 | 10.11 | 8.05 | 2.85 | 5.07 | 1.00003 |
-| 3 | 32.68 | 1.93 | 15.91 | 2.25 | 3.96 | 3.96 | 0.99485 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d17 | d22 | d24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 3.4 | 1.85 | 29.41 | 0.75 | 17.41 | 4.87 | 3.05 | 0.99972 |
+| 2 | 10.55 | 2.06 | 9.6 | 10.11 | 8.05 | 2.85 | 5.07 | 1.00003 |
+| 3 | 32.68 | 1.93 | 3.115 | 15.91 | 2.25 | 3.96 | 3.96 | 0.99485 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,8 +100,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.75 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- The printed angle is the full field; half of it is given here.

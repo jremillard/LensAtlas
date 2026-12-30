@@ -34,13 +34,13 @@ at f/1.3 to 2.6. The table gives 3 positions.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 3.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d7 | d8 | d20 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 2.85 | 1.3 | 19.09 | 7.25 | 0.5 | 0.67566 |
-| 2 | 7.22 | 2.1 | 1.85 | 2.88 | 6.3 | 0.71478 |
-| 3 | 9.81 | 2.6 | 0.5 | 0.5 | 9.83 | 0.65979 |
+| position | focal length | F-number | d7 | d8 | d20 |
+|---|---|---|---|---|---|
+| 1 | 2.85 | 1.3 | 19.09 | 7.25 | 0.5 |
+| 2 | 7.22 | 2.1 | 1.85 | 2.88 | 6.3 |
+| 3 | 9.81 | 2.6 | 0.5 | 0.5 | 9.83 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,9 +68,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | 37.265 | 3.3 | 1.59522 / 67.74 | element 10 |
 | 19 | -7.959 | 0.8 | 1.61340 / 44.27 | element 11 |
 | 20 | 35.632 | d20 | air | asphere |
-| 21 | infinity | 2.78 | air |  |
-| 22 | infinity | 3.4 | 1.51633 / 64.14 | prism, filter or cover glass |
-| 23 | infinity | d23 | air | to the image |
+| 21 | infinity | 2.78 | 1.51633 / 64.14 | prism, filter or cover glass |
+| 22 | infinity | 3.4 | air |  |
+| 23 | infinity | 0.5 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,8 +85,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 2.85 | mm | 0.0114 | printed | TABLE-US-00005 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5 | mm | 0.039 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 7.22 | mm | 0.0289 | printed | TABLE-US-00005 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.5 | mm | 0.006 | printed | TABLE-US-00005 or the text next to it |
 | f_3 | focal length | position 3 | 9.81 | mm | 0.0392 | printed | TABLE-US-00005 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.5 | mm | 0.0565 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,6 +100,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.5 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The table puts the glass 1.51633 / 64.14 in the row of the 3.40 mm space. The other examples of
+  the patent have the glass in the row of 2.78 mm, and so it is set here. Then the image lies at the
+  printed 0.50 mm; as printed it lies 0.2 mm behind it.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.14 to 38.8
 - f_number: 3.33 to 6.05
+- half_field_deg: 41.21 to 5.34
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 9 elements
-and 4 aspheric surfaces. The focal length is 4.14 to 38.8 mm at f/3.33 to 6.05. The table gives 3
-positions.
+and 4 aspheric surfaces. The focal length is 4.14 to 38.8 mm at f/3.33 to 6.05, with a half field of
+41.21 to 5.34 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d10 | d15 | d17 |
-|---|---|---|---|---|---|---|
-| 1 | 4.14 | 3.33 | 0.3 | 13.7 | 4.444 | 2.798 |
-| 2 | 15.87 | 4.54 | 9.334 | 2.344 | 4.682 | 7.431 |
-| 3 | 38.8 | 6.05 | 15.386 | 0.37 | 15.039 | 2 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d15 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.14 | 3.33 | 41.21 | 0.3 | 13.7 | 4.444 | 2.798 |
+| 2 | 15.87 | 4.54 | 12.86 | 9.334 | 2.344 | 4.682 | 7.431 |
+| 3 | 38.8 | 6.05 | 5.34 | 15.386 | 0.37 | 15.039 | 2 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +98,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The text gives the place of the stop: on the image side of the third lens group. No distance is
+  printed, so the last face of that group is used.

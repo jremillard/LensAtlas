@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.76 to 45.9
 - f_number: 3.29 to 5.99
+- half_field_deg: 37.1 to 4.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 9 elements
-and 6 aspheric surfaces. The focal length is 4.76 to 45.9 mm at f/3.29 to 5.99. The table gives 3
-positions.
+and 6 aspheric surfaces. The focal length is 4.76 to 45.9 mm at f/3.29 to 5.99, with a half field of
+37.1 to 4.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d10 | d16 | d18 |
-|---|---|---|---|---|---|---|
-| 1 | 4.76 | 3.29 | 0.363 | 16.345 | 4.303 | 3.387 |
-| 2 | 18.7 | 4.61 | 7.382 | 2.712 | 3.298 | 9.613 |
-| 3 | 45.9 | 5.99 | 10.541 | 0.635 | 21.78 | 2.505 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d16 | d18 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.76 | 3.29 | 37.1 | 0.363 | 16.345 | 4.303 | 3.387 |
+| 2 | 18.7 | 4.61 | 10.73 | 7.382 | 2.712 | 3.298 | 9.613 |
+| 3 | 45.9 | 5.99 | 4.4 | 10.541 | 0.635 | 21.78 | 2.505 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 6.613 | 1.621 | 1.59282 / 68.62 | element 7 |
 | 14 | -6.953 | 0.4 | 1.60342 / 38.01 | element 8 |
 | 15 | 3.448 | 0.863 | air |  |
-| 16 | infinity | d16 | air |  |
+| 16 | infinity | d16 | air | stop |
 | 17 | 13.582 | 1.571 | 1.51470 / 63.80 | element 9, asphere |
 | 18 | -66.936 | d18 | air | asphere |
 | 19 | infinity | 0.8 | 1.51680 / 64.20 | prism, filter or cover glass |
@@ -100,3 +101,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The text gives the place of the stop: on the image side of the third lens group.

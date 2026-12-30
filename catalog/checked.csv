@@ -41588,3 +41588,423 @@ US/9568/US9568714B2/embodiment-3,corrected,half field 32.2 degrees from the prin
 US/9568/US9568714B2/embodiment-4,corrected,half field 24.7 degrees from the printed ratio ImgH/D,
 US/9568/US9568714B2/embodiment-5,corrected,half field 22.8 degrees from the printed ratio ImgH/D,
 US/9568/US9568714B2/embodiment-6,corrected,half field 27.9 degrees from the printed ratio ImgH/D,
+US/12044/US12044824B2/example-7,ok,,
+US/12044/US12044826B2/table-1,ok,,
+US/12044/US12044826B2/table-19,corrected,"F-number, field",
+US/12044/US12044826B2/table-22,ok,,
+US/12044/US12044826B2/table-4,ok,,
+US/12044/US12044827B2/example-1,corrected,field,
+US/12044/US12044827B2/example-3,corrected,field,
+US/12044/US12044827B2/example-7,corrected,field,
+US/12044/US12044827B2/example-8,corrected,field,
+US/12044/US12044827B2/example-9,corrected,field,
+US/12055/US12055687B2/table-1,ok,,
+US/12055/US12055688B2/table-1,corrected,"field, aspheric terms",
+US/12055/US12055688B2/table-10,unclear,aspheric terms,"outer field does not meet, more than one term may be misprinted"
+US/12055/US12055688B2/table-13,corrected,aspheric terms,
+US/12055/US12055688B2/table-7,corrected,aspheric terms,
+US/12061/US12061316B2/table-1,corrected,"focal length, F-number, field, stop",
+US/12061/US12061316B2/table-11,corrected,"field, stop",
+US/12061/US12061316B2/table-3,corrected,"focal length, F-number, field, stop",
+US/12061/US12061316B2/table-5,corrected,"focal length, F-number, field, stop",
+US/12061/US12061316B2/table-9,corrected,"field, stop",
+US/12105/US12105265B2/table-1,corrected,field,
+US/12105/US12105265B2/table-4,corrected,field,
+US/12105/US12105265B2/table-7,corrected,field,
+US/12117/US12117602B2/table-17,corrected,"focal length, F-number, field, object, surface table, object distance",
+US/12117/US12117669B2/table-11,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12117/US12117669B2/table-3,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12117/US12117669B2/table-5,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12124/US12124006B2/table-11,ok,,
+US/12124/US12124008B2/table-10,corrected,field,
+US/12124/US12124008B2/table-13,corrected,field,
+US/12124/US12124008B2/table-16,corrected,field,
+US/12124/US12124008B2/table-19,corrected,field,
+US/12124/US12124008B2/table-22,corrected,field,
+US/12124/US12124008B2/table-25,corrected,field,
+US/12124/US12124008B2/table-28,corrected,field,
+US/12124/US12124008B2/table-4,corrected,field,
+US/12124/US12124008B2/table-7,corrected,field,
+US/12124/US12124012B2/example-1,unclear,,"outer field does not meet, more than one term may be misprinted"
+US/12130/US12130498B2/table-1,corrected,field,
+US/12130/US12130498B2/table-10,corrected,field,
+US/12130/US12130498B2/table-16,corrected,field,
+US/12130/US12130498B2/table-4,corrected,field,
+US/12130/US12130498B2/table-7,corrected,field,
+US/12135/US12135410B2/table-13,unclear,field,"outer field does not meet, more than one term may be misprinted"
+US/12135/US12135410B2/table-4,ok,,
+US/12135/US12135467B2/table-8,corrected,object distance,
+US/12140/US12140735B2/table-1,unclear,,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12140/US12140735B2/table-3,unclear,,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12140/US12140735B2/table-5,unclear,,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12140/US12140735B2/table-7,unclear,,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12140/US12140735B2/table-9,unclear,,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12147/US12147017B2/table-1,ok,,
+US/12147/US12147017B2/table-7,ok,,"outer field blurred, no single misprint found"
+US/12164/US12164082B2/table-11,corrected,"F-number, field",
+US/12164/US12164084B2/table-13,ok,,
+US/12164/US12164084B2/table-5,corrected,"focal length, F-number, field",
+US/12164/US12164084B2/table-7,corrected,"focal length, field",
+US/12210/US12210215B2/table-11,corrected,"F-number, field",
+US/12210/US12210215B2/table-21,corrected,"focal length, F-number, field",
+US/12210/US12210215B2/table-33,corrected,"F-number, field",
+US/12216/US12216335B2/example-3,ok,,
+US/12216/US12216336B2/table-1,corrected,focal length,
+US/12216/US12216336B2/table-11,ok,,
+US/12216/US12216336B2/table-3,ok,,
+US/12216/US12216336B2/table-5,ok,,
+US/12216/US12216336B2/table-7,ok,,
+US/12216/US12216336B2/table-9,ok,,
+US/12222/US12222471B2/table-1,ok,,
+US/12222/US12222471B2/table-5,corrected,"field, aspheric terms",
+US/12222/US12222471B2/table-9,ok,,
+US/12228/US12228699B2/table-15,ok,,
+US/12235/US12235419B2/table-1,ok,,
+US/12235/US12235419B2/table-13,corrected,field,
+US/12235/US12235419B2/table-16,ok,,
+US/12242/US12242029B2/table-5,corrected,field,"outer field blurred, no single misprint found"
+US/12242/US12242032B2/table-35,corrected,"focal length, F-number, field, stop",
+US/12242/US12242034B2/table-3,corrected,"focal length, stop",
+US/12242/US12242034B2/table-5,corrected,stop,
+US/12242/US12242034B2/table-7,corrected,stop,
+US/12253/US12253655B2/table-1,ok,,
+US/12253/US12253655B2/table-11,ok,,
+US/12253/US12253655B2/table-13,ok,,
+US/12253/US12253655B2/table-3,ok,,
+US/12253/US12253655B2/table-5,ok,,
+US/12253/US12253655B2/table-7,ok,,
+US/12253/US12253655B2/table-9,ok,,
+US/12259/US12259528B2/table-1,corrected,"field, aspheric terms",
+US/12270/US12270972B2/table-1,corrected,field,
+US/12270/US12270972B2/table-4,corrected,field,
+US/12276/US12276864B2/table-1,ok,,
+US/12276/US12276864B2/table-11,ok,,
+US/12276/US12276864B2/table-13,ok,,
+US/12276/US12276864B2/table-15,ok,,
+US/12276/US12276864B2/table-3,ok,,
+US/12276/US12276864B2/table-7,ok,,
+US/12276/US12276864B2/table-9,ok,,
+US/12287/US12287461B2/table-1,ok,,
+US/12287/US12287461B2/table-11,ok,,
+US/12287/US12287461B2/table-13,ok,,
+US/12287/US12287461B2/table-15,ok,,
+US/12287/US12287461B2/table-3,ok,,
+US/12287/US12287461B2/table-9,ok,,
+US/12320/US12320958B2/table-13,ok,,
+US/12320/US12320958B2/table-7-b,ok,,
+US/12379/US12379574B2/table-1,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12379/US12379574B2/table-10,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12399/US12399348B2/table-15,corrected,focal length,"outer field blurred, no single misprint found"
+US/12399/US12399348B2/table-17,ok,,
+US/12399/US12399348B2/table-3,ok,,
+US/12399/US12399348B2/table-9,ok,,
+US/12416/US12416787B2/table-29,corrected,"stop, surface table",
+US/12422/US12422649B2/table-22,corrected,"focal length, stop, surface table",
+US/12422/US12422649B2/table-26,corrected,"focal length, field, stop, surface table",
+US/12422/US12422649B2/table-33,corrected,"focal length, field, stop, surface table",
+US/12422/US12422649B2/table-35,corrected,"stop, surface table",
+US/12422/US12422649B2/table-37,corrected,"focal length, field, stop, surface table",
+US/12422/US12422649B2/table-4,corrected,"focal length, field",
+US/12443/US12443009B2/table-11,corrected,focal length,
+US/12443/US12443009B2/table-13,corrected,focal length,
+US/12443/US12443009B2/table-15,ok,,note added
+US/12443/US12443009B2/table-17,ok,,note added
+US/12443/US12443009B2/table-19,corrected,"focal length, field",
+US/12443/US12443009B2/table-3,ok,,note added
+US/12443/US12443009B2/table-5,ok,,note added
+US/12443/US12443009B2/table-7,corrected,focal length,
+US/12443/US12443010B2/table-1,corrected,field,
+US/12443/US12443010B2/table-16,unclear,field,"printed back focus 3.4, rays meet at 5.7"
+US/12443/US12443010B2/table-19,corrected,field,
+US/12443/US12443010B2/table-22,corrected,field,
+US/12443/US12443010B2/table-28,corrected,field,
+US/12443/US12443010B2/table-31,corrected,field,
+US/12443/US12443010B2/table-4,corrected,field,
+US/12449/US12449637B2/example-3,corrected,"focal length, F-number, field, aspheric terms","A8 of surface 4 found by tracing, printed value is A10 once more"
+US/12449/US12449637B2/example-4,corrected,"focal length, F-number, field, aspheric terms","A8 of surface 4 found by tracing, printed value is A10 once more"
+US/12449/US12449640B2/table-1,ok,,
+US/12449/US12449640B2/table-4,ok,,
+US/12449/US12449640B2/table-7,ok,,
+US/12461/US12461337B2/table-1,corrected,"focal length, field",
+US/12461/US12461337B2/table-3,ok,,
+US/12461/US12461337B2/table-5,ok,,
+US/12461/US12461337B2/table-7,ok,,
+US/12461/US12461430B2/table-11,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12461/US12461430B2/table-7,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12487/US12487433B2/table-9,corrected,surface table,
+US/12504/US12504606B2/table-3,corrected,field,
+US/12504/US12504606B2/table-9,corrected,field,
+US/12510/US12510733B2/table-1,ok,,note added
+US/12510/US12510733B2/table-11,ok,,note added
+US/12510/US12510733B2/table-13,ok,,"outer field blurred, no single misprint found"
+US/12510/US12510733B2/table-3,ok,,note added
+US/12510/US12510733B2/table-9,ok,,note added
+US/12529/US12529868B2/table-17,unclear,aspheric terms,"aspheric terms seem to be for a normalized height, radius not told"
+US/12535/US12535659B2/table-1,ok,,
+US/12535/US12535659B2/table-4,ok,,
+US/12535/US12535659B2/table-7,ok,,
+US/12554/US12554104B2/example-3,ok,,
+US/12554/US12554104B2/example-4,ok,,
+US/12554/US12554104B2/example-6,corrected,aspheric terms,
+US/12566/US12566314B2/table-5,corrected,field,
+US/12566/US12566314B2/table-9,corrected,field,
+US/12566/US12566317B2/table-11,unclear,field,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12566/US12566317B2/table-3,unclear,"focal length, F-number, field","field does not meet in any example, terms above A20 may be missing in the patent"
+US/12566/US12566317B2/table-5,unclear,field,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12566/US12566317B2/table-7,unclear,field,"field does not meet in any example, terms above A20 may be missing in the patent"
+US/12578/US12578548B2/example-3,corrected,field,
+US/12578/US12578548B2/example-4,corrected,field,
+US/12578/US12578548B2/example-5,corrected,field,
+US/12578/US12578554B2/table-1,ok,,
+US/12578/US12578554B2/table-5,ok,,
+US/12578/US12578554B2/table-9,corrected,aspheric terms,
+US/12601/US12601897B2/table-1,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12601/US12601897B2/table-3,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12601/US12601897B2/table-5,unclear,,"aspheric terms seem to be for a normalized height, radius not told"
+US/12638/US12638661B2/table-1,corrected,field,
+US/12674/US12674962B2/example-2,ok,,
+US/12674/US12674962B2/example-3,ok,,
+US/12674/US12674962B2/example-7,ok,,
+US/12681/US12681269B2/table-11,ok,,note added
+US/12681/US12681269B2/table-13,ok,,note added
+US/12681/US12681269B2/table-3,ok,,note added
+US/12681/US12681269B2/table-5,ok,,note added
+US/12681/US12681269B2/table-7,ok,,note added
+US/12681/US12681275B2/table-1,ok,,note added
+US/12681/US12681275B2/table-13,corrected,field,
+US/12681/US12681275B2/table-17,ok,,note added
+US/12681/US12681275B2/table-21,ok,,note added
+US/12681/US12681275B2/table-25,ok,,note added
+US/12681/US12681275B2/table-5,corrected,field,
+US/12693/US12693505B2/example-2,ok,,
+US/12693/US12693505B2/example-3,ok,,
+US/12693/US12693505B2/example-4,ok,,
+US/12693/US12693505B2/example-5,ok,,
+US/12693/US12693505B2/example-6,ok,,
+US/12699/US12699255B2/table-2,corrected,stop,
+US/12699/US12699255B2/table-3,corrected,stop,
+US/12717/US12717119B2/table-2,ok,,
+US/12717/US12717119B2/table-5,ok,,
+US/12717/US12717119B2/table-8,ok,,
+US/12724/US12724239B2/table-5,corrected,"focal length, field",
+US/12754/US12754395B2/table-5,ok,,"outer field blurred, no single misprint found"
+US/12754/US12754399B2/table-1,corrected,"focal length, stop, surface table",
+US/12823/US12823948B2/table-27,corrected,"F-number, stop","outer field blurred, no single misprint found"
+US/12823/US12823948B2/table-3,corrected,stop,
+US/12823/US12823948B2/table-37,corrected,"focal length, F-number, field, stop",
+US/12823/US12823948B2/table-5,corrected,stop,
+US/12831/US12831099B2/table-9,corrected,field,
+US/12838/US12838419B2/table-17,ok,,
+US/10007/US10007099B2/table-6,corrected,yes,field; numbers in the tables
+US/10007/US10007099B2/table-7,corrected,yes,field; numbers in the tables
+US/10012/US10012823B2/table-1,corrected,yes,F-number; numbers in the tables
+US/10012/US10012823B2/table-2,corrected,yes,F-number; numbers in the tables
+US/10012/US10012823B2/table-3,corrected,yes,F-number; numbers in the tables
+US/10012/US10012823B2/table-4,corrected,yes,F-number; numbers in the tables
+US/10606/US10606044B2/table-1,ok,,
+US/10606/US10606044B2/table-10,ok,,
+US/10606/US10606044B2/table-13,ok,,
+US/10606/US10606044B2/table-16,ok,,
+US/10606/US10606044B2/table-19,ok,,
+US/10606/US10606044B2/table-22,ok,,
+US/10606/US10606044B2/table-25,ok,,
+US/10606/US10606044B2/table-4,ok,,
+US/10606/US10606044B2/table-7,ok,,
+US/10627/US10627609B2/table-19,ok,,
+US/10627/US10627609B2/table-22,ok,,
+US/10627/US10627609B2/table-25,ok,,
+US/10809/US10809504B2/example-1,ok,,
+US/10809/US10809504B2/example-2,ok,,
+US/11487/US11487092B2/table-1,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11487/US11487092B2/table-2,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11487/US11487092B2/table-3,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11487/US11487092B2/table-4,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11487/US11487092B2/table-5,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11487/US11487092B2/table-6,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11789/US11789248B2/table-1,corrected,yes,positions 3 to 6; numbers in the tables; near object
+US/11789/US11789248B2/table-3,corrected,yes,F-number; field; positions 2 to 6; numbers in the tables; near object
+US/11789/US11789248B2/table-4,corrected,yes,F-number; field; positions 2 to 6; numbers in the tables; near object
+US/11966/US11966031B2/example-1,corrected,yes,F-number; field; numbers in the tables; near object
+US/11966/US11966031B2/example-2,corrected,yes,F-number; field; numbers in the tables; near object
+US/12158/US12158567B2/table-1,corrected,yes,F-number; field; positions 2 to 6; numbers in the tables; near object
+US/12158/US12158567B2/table-21,corrected,yes,F-number; field; positions 2 to 6; numbers in the tables; near object
+US/12158/US12158567B2/table-6,corrected,yes,F-number; field; positions 2 to 6; numbers in the tables; near object
+US/12292/US12292554B2/example-10,corrected,yes,field; numbers in the tables; near object
+US/12292/US12292554B2/example-11,corrected,yes,near object
+US/12292/US12292554B2/example-4,corrected,yes,near object
+US/12292/US12292554B2/example-5,corrected,yes,field; numbers in the tables; near object
+US/12292/US12292554B2/example-6,corrected,yes,near object
+US/12292/US12292554B2/example-7,corrected,yes,field; numbers in the tables; near object
+US/12292/US12292554B2/example-8,corrected,yes,field; numbers in the tables; near object
+US/12292/US12292554B2/example-9,corrected,yes,field; numbers in the tables; near object
+US/12416/US12416794B2/table-3,corrected,yes,field; numbers in the tables; near object
+US/12468/US12468132B2/example-4,ok,,
+US/12468/US12468132B2/example-5,ok,,
+US/12468/US12468132B2/example-7,ok,,
+US/12468/US12468132B2/example-8,ok,,
+US/12498/US12498549B2/example-6,corrected,yes,near object
+US/12498/US12498549B2/example-7,corrected,yes,near object
+US/12498/US12498549B2/example-8,corrected,yes,near object
+US/12498/US12498549B2/example-9,corrected,yes,near object
+US/12831/US12831103B2/table-1,ok,,
+US/12831/US12831103B2/table-2,ok,,
+US/7199/US7199941B2/table-1,corrected,yes,field; numbers in the tables
+US/7199/US7199941B2/table-13,corrected,yes,field; numbers in the tables
+US/7199/US7199941B2/table-5,corrected,yes,field; numbers in the tables
+US/7212/US7212351B2/table-16,corrected,yes,F-number; field; numbers in the tables
+US/7215/US7215485B2/example-1,corrected,yes,stop
+US/7215/US7215485B2/example-3,corrected,yes,positions 2 to 3; stop; numbers in the tables
+US/7215/US7215485B2/example-4,corrected,yes,stop
+US/7286/US7286298B2/table-1,corrected,yes,stop; numbers in the tables
+US/7286/US7286298B2/table-3,corrected,yes,positions 2 to 3; stop; numbers in the tables
+US/7286/US7286298B2/table-5,corrected,yes,positions 2 to 3; stop; numbers in the tables
+US/7286/US7286298B2/table-7,corrected,yes,stop; numbers in the tables
+US/7286/US7286300B2/table-1,corrected,yes,F-number; field; positions 2 to 8; numbers in the tables; near object
+US/7286/US7286300B2/table-5,corrected,yes,F-number; field; positions 2 to 8; numbers in the tables; near object
+US/7327/US7327953B2/table-1,corrected,yes,notes
+US/7327/US7327953B2/table-3,corrected,yes,notes
+US/7327/US7327953B2/table-4,corrected,yes,notes
+US/7342/US7342727B2/table-4,ok,,
+US/7342/US7342727B2/table-7,ok,,
+US/7342/US7342730B2/table-1,ok,,
+US/7417/US7417800B2/table-4,corrected,yes,field; stop; numbers in the tables
+US/7453/US7453651B2/table-4,corrected,yes,field; stop; numbers in the tables
+US/7457/US7457049B2/table-1,ok,,
+US/7457/US7457049B2/table-13,corrected,yes,field; numbers in the tables
+US/7457/US7457049B2/table-16,ok,,
+US/7457/US7457049B2/table-19,ok,,
+US/7457/US7457049B2/table-4,ok,,
+US/7457/US7457049B2/table-7,ok,,
+US/7477/US7477456B2/example-3,corrected,yes,F-number; field; positions 2 to 3; stop; numbers in the tables
+US/7477/US7477456B2/example-4,corrected,yes,F-number; field; positions 2 to 3; stop; numbers in the tables
+US/7525/US7525729B2/table-4,corrected,yes,field; numbers in the tables
+US/7535/US7535657B2/table-1,ok,,
+US/7535/US7535657B2/table-7,ok,,
+US/7545/US7545579B2/table-1,ok,,
+US/7649/US7649693B2/table-1,ok,,
+US/7649/US7649693B2/table-10,ok,,
+US/7649/US7649693B2/table-4,ok,,
+US/7649/US7649693B2/table-7,ok,,
+US/7692/US7692862B2/table-3,corrected,yes,field; numbers in the tables
+US/7692/US7692862B2/table-5,corrected,yes,field; numbers in the tables
+US/7692/US7692862B2/table-7,corrected,yes,field; numbers in the tables
+US/7692/US7692862B2/table-9,corrected,yes,field; numbers in the tables
+US/7746/US7746562B2/table-1,ok,,
+US/7746/US7746562B2/table-5,ok,,
+US/7782/US7782543B2/example-1,ok,,
+US/7782/US7782543B2/example-2,ok,,
+US/7782/US7782543B2/example-4,ok,,
+US/7782/US7782543B2/example-6,ok,,
+US/7859/US7859766B2/table-2,ok,,
+US/7859/US7859766B2/table-3,ok,,
+US/7864/US7864441B2/table-19,corrected,yes,F-number; numbers in the tables
+US/7944/US7944620B2/table-4,corrected,yes,F-number; numbers in the tables
+US/8045/US8045275B2/table-1,corrected,yes,F-number; field; positions 3 to 6; numbers in the tables; near object
+US/8045/US8045275B2/table-3,corrected,yes,F-number; field; positions 3 to 6; stop; numbers in the tables; near object
+US/8085/US8085480B2/table-1,corrected,yes,field; stop; numbers in the tables
+US/8085/US8085480B2/table-2,corrected,yes,field; stop; numbers in the tables
+US/8149/US8149519B2/example-1,ok,,
+US/8149/US8149519B2/example-2,ok,,
+US/8149/US8149519B2/example-3,ok,,
+US/8159/US8159759B1/table-10,corrected,yes,field; numbers in the tables
+US/8218/US8218248B2/table-1,corrected,yes,F-number; numbers in the tables
+US/8218/US8218248B2/table-2,corrected,yes,field; stop; numbers in the tables
+US/8462/US8462444B2/table-1,corrected,yes,field; positions 3 to 6; stop; numbers in the tables; near object
+US/8462/US8462444B2/table-3,corrected,yes,field; positions 3 to 6; stop; numbers in the tables; near object
+US/8462/US8462444B2/table-4,corrected,yes,field; positions 3 to 6; stop; numbers in the tables; near object
+US/8462/US8462444B2/table-5,corrected,yes,field; positions 3 to 6; numbers in the tables; near object
+US/8488/US8488254B2/table-1,corrected,yes,field; numbers in the tables
+US/8488/US8488254B2/table-5,corrected,yes,field; numbers in the tables
+US/8503/US8503100B2/table-11,ok,,
+US/8503/US8503100B2/table-5,ok,,
+US/8503/US8503101B2/table-2,ok,,
+US/8503/US8503101B2/table-4,ok,,
+US/8526/US8526119B2/table-11,corrected,yes,field; stop; numbers in the tables
+US/8526/US8526119B2/table-14,corrected,yes,field; stop; numbers in the tables
+US/8547/US8547646B2/table-2,corrected,yes,field; numbers in the tables
+US/8547/US8547646B2/table-3,corrected,yes,field; numbers in the tables
+US/8564/US8564887B2/example-1,corrected,yes,F-number; numbers in the tables
+US/8564/US8564887B2/example-3,corrected,yes,F-number; numbers in the tables
+US/8564/US8564887B2/example-4,corrected,yes,F-number; numbers in the tables
+US/8643/US8643959B2/table-1,ok,,
+US/8643/US8643959B2/table-2,ok,,
+US/8643/US8643959B2/table-3,ok,,
+US/8643/US8643959B2/table-4,ok,,
+US/8643/US8643959B2/table-5,ok,,
+US/8922/US8922904B2/example-1,corrected,yes,field; numbers in the tables
+US/8922/US8922904B2/example-2,corrected,yes,field; numbers in the tables
+US/8922/US8922904B2/example-3,corrected,yes,field; numbers in the tables
+US/8922/US8922904B2/example-4,corrected,yes,field; numbers in the tables
+US/8928/US8928794B2/table-2,corrected,yes,field; numbers in the tables
+US/8928/US8928794B2/table-3,ok,,
+US/8928/US8928794B2/table-4,corrected,yes,field; numbers in the tables
+US/8928/US8928794B2/table-5,corrected,yes,field; numbers in the tables
+US/9030/US9030754B2/table-1,ok,,
+US/9030/US9030754B2/table-10,ok,,"blur up to 0.2 mm at the edge of the field, no single term explains it; all numbers as printed"
+US/9030/US9030754B2/table-16,ok,,
+US/9030/US9030754B2/table-4,ok,,
+US/9030/US9030754B2/table-7,ok,,
+US/9148/US9148576B2/table-13,ok,,
+US/9148/US9148576B2/table-17,ok,,
+US/9148/US9148576B2/table-21,ok,,
+US/9229/US9229202B2/example-3,ok,,
+US/9256/US9256058B2/table-9,ok,,
+US/9279/US9279966B2/example-1,ok,,
+US/9279/US9279966B2/example-2,ok,,
+US/9279/US9279966B2/example-3,ok,,
+US/9285/US9285572B2/example-11,ok,,
+US/9285/US9285572B2/example-2,ok,,
+US/9285/US9285572B2/example-5,ok,,
+US/9291/US9291803B2/table-1,ok,,
+US/9291/US9291803B2/table-2,ok,,
+US/9291/US9291803B2/table-4,ok,,
+US/9453/US9453990B2/example-1,ok,,
+US/9453/US9453990B2/example-3,ok,,
+US/9453/US9453990B2/example-4,ok,,
+US/9453/US9453990B2/example-5,ok,,
+US/9465/US9465203B2/table-1,ok,,
+US/9465/US9465203B2/table-2,ok,,
+US/9465/US9465203B2/table-4,corrected,yes,F-number; numbers in the tables
+US/9575/US9575391B2/table-1,corrected,yes,notes
+US/9575/US9575391B2/table-2,ok,,
+US/9575/US9575391B2/table-3,corrected,yes,notes
+US/9575/US9575391B2/table-4,ok,,
+US/9594/US9594233B2/table-1,unclear,yes,"stop; rays focus 1.5 to 1.7 mm behind the printed last distance, one number seems misprinted, not found"
+US/9594/US9594233B2/table-4,unclear,yes,"stop; rays focus 1.5 to 1.7 mm behind the printed last distance, one number seems misprinted, not found"
+US/9606/US9606337B2/example-1,ok,,
+US/9606/US9606337B2/example-2,ok,,
+US/9606/US9606337B2/example-3,ok,,
+US/9606/US9606337B2/example-4,ok,,
+US/9606/US9606337B2/example-6,corrected,yes,numbers in the tables
+US/9606/US9606337B2/example-7,ok,,
+US/9606/US9606337B2/example-8,ok,,
+US/9645/US9645368B2/table-1,corrected,yes,F-number; field; stop; numbers in the tables
+US/9664/US9664885B2/table-2,ok,,
+US/9664/US9664885B2/table-3,ok,,
+US/9664/US9664885B2/table-5,ok,,
+US/9696/US9696525B2/table-1,corrected,yes,notes
+US/9696/US9696525B2/table-2,ok,,
+US/9696/US9696525B2/table-3,ok,,
+US/9715/US9715093B2/example-1,corrected,yes,numbers in the tables
+US/9715/US9715093B2/example-10,ok,,
+US/9715/US9715093B2/example-11,ok,,
+US/9715/US9715093B2/example-12,ok,,
+US/9715/US9715093B2/example-2,corrected,yes,numbers in the tables
+US/9715/US9715093B2/example-3,corrected,yes,numbers in the tables
+US/9715/US9715093B2/example-5,ok,,
+US/9715/US9715093B2/example-6,ok,,
+US/9715/US9715093B2/example-7,ok,,
+US/9715/US9715093B2/example-8,ok,,
+US/9715/US9715093B2/example-9,ok,,
+US/9784/US9784955B2/table-1,ok,,
+US/9784/US9784955B2/table-2,ok,,
+US/9784/US9784955B2/table-3,ok,,
+US/9784/US9784955B2/table-4,ok,,
+US/9791/US9791677B2/table-1,corrected,yes,near object
+US/9791/US9791677B2/table-2,corrected,yes,field; numbers in the tables; near object
+US/9791/US9791677B2/table-3,corrected,yes,field; numbers in the tables; near object
+US/9791/US9791677B2/table-4,corrected,yes,field; numbers in the tables; near object
+US/9791/US9791677B2/table-5,corrected,yes,field; numbers in the tables; near object
+US/9791/US9791677B2/table-6,corrected,yes,field; numbers in the tables; near object
+US/9880/US9880375B2/table-5,corrected,yes,numbers in the tables
+US/9880/US9880375B2/table-7,ok,,

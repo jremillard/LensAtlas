@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 2.9 to 9.35 mm
+# Zoom lens, 7 elements, 2.9 to 9.35 mm, f/1.25 to 2.21
 
 - lens: US8564887B2/example-4
 - source: US8564887B2
@@ -10,13 +10,15 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.9 to 9.35
+- f_number: 1.25 to 2.21
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
-7 elements and 2 aspheric surfaces. The focal length is 2.9 to 9.35 mm. The table gives 3 positions.
+7 elements and 2 aspheric surfaces. The focal length is 2.9 to 9.35 mm at f/1.25 to 2.21. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +32,15 @@ A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image picku
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d6 | d7 | d13 | d15 | d17 |
-|---|---|---|---|---|---|---|
-| 1 | 2.9 | 22.2 | 7.92 | 3.35 | 2.9 | 1.98745 |
-| 2 | 5.96 | 5.82 | 4.56 | 2.4 | 7.21 | 1.98876 |
-| 3 | 9.35 | 2.88 | 1.2 | 1.45 | 11.52 | 1.99511 |
+| position | focal length | F-number | d6 | d7 | d13 | d15 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 2.9 | 1.25 | 22.2 | 7.92 | 3.35 | 2.9 | 1.98745 |
+| 2 | 5.96 | 1.69 | 5.82 | 4.56 | 2.4 | 7.21 | 1.98876 |
+| 3 | 9.35 | 2.21 | 2.88 | 1.2 | 1.45 | 11.52 | 1.99511 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,3 +91,6 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The table prints the angles of view 63.4, 14.5 and 9.1 degrees with an image height of 3.0. The
+  first is the half angle. In positions 2 and 3 traced rays reach 3.0 mm at a half angle of 29.2 and
+  18.4 degrees, twice the printed ones. So the field is given as image height.

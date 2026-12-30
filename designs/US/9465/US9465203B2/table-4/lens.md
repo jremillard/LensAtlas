@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 102.76 to 388.91 mm, f/5.86 to 21.64
+# Zoom lens, 19 elements, 102.76 to 388.91 mm, f/5.11 to 5.86
 
 - lens: US9465203B2/table-4
 - source: US9465203B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 102.76 to 388.91
-- f_number: 5.86 to 21.64
+- f_number: 5.11 to 5.86
 - half_field_deg: 11.89 to 3.18
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
-including the same". It has 19 elements. The focal length is 102.76 to 388.91 mm at f/5.86 to 21.64,
+including the same". It has 19 elements. The focal length is 102.76 to 388.91 mm at f/5.11 to 5.86,
 with a half field of 11.89 to 3.18 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -37,9 +37,9 @@ with a half field of 11.89 to 3.18 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d16 | d26 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 102.76 | 5.86 | 11.89 | 4 | 25.6 | 1.02 | 5.13 | 14.86 | 62.38 |
-| 2 | 199.93 | 3.18 | 6.18 | 48.01 | 12.22 | 9.2 | 10.33 | 11.7 | 65.52 |
-| 3 | 388.91 | 21.64 | 3.18 | 76 | 3.13 | 9.49 | 19.13 | 1.2 | 76.03 |
+| 1 | 102.76 | 5.11 | 11.89 | 4 | 25.6 | 1.02 | 5.13 | 14.86 | 62.38 |
+| 2 | 199.93 | 5.2 | 6.18 | 48.01 | 12.22 | 9.2 | 10.33 | 11.7 | 65.52 |
+| 3 | 388.91 | 5.86 | 3.18 | 76 | 3.13 | 9.49 | 19.13 | 1.2 | 76.03 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

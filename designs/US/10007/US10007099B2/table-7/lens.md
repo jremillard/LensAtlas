@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 14 to 100
 - f_number: 3.6 to 5.7
+- half_field_deg: 37.686 to 6.173
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,8 @@
 
 A zoom lens by Konica Minolta, Inc. from the patent "Variable-magnification optical system, imaging
 optical device, and digital appliance". It has 15 elements and 6 aspheric surfaces. The focal length
-is 14 to 100 mm at f/3.6 to 5.7. The table gives 3 positions.
+is 14 to 100 mm at f/3.6 to 5.7, with a half field of 37.686 to 6.173 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -33,14 +35,14 @@ is 14 to 100 mm at f/3.6 to 5.7. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 10.98.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d5 | d14 | d20 | d22 | d25 | d29 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 14 | 3.6 | 1.416 | 20.604 | 8.209 | 3.68 | 0.916 | 1.076 |
-| 2 | 37.42 | 5.003 | 12.773 | 9.508 | 8.158 | 3.732 | 14.482 | 1.056 |
-| 3 | 100 | 5.7 | 24.705 | 1.97 | 9.517 | 2.373 | 19.948 | 0.991 |
+| position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d22 | d25 | d29 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 14 | 3.6 | 37.686 | 1.416 | 20.604 | 8.209 | 3.68 | 0.916 | 1.076 |
+| 2 | 37.42 | 5.003 | 16.12 | 12.773 | 9.508 | 8.158 | 3.732 | 14.482 | 1.056 |
+| 3 | 100 | 5.7 | 6.173 | 24.705 | 1.97 | 9.517 | 2.373 | 19.948 | 0.991 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,10 +97,13 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14 | mm | 0.056 | printed | TABLE-US-00007 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1.076 | mm | 0.007 | printed | TABLE-US-00007 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 37.686 deg, position 1 | 9.699 | mm | 0.194 | printed | TABLE-US-00007 or the text next to it |
 | f_2 | focal length | position 2 | 37.42 | mm | 0.15 | printed | TABLE-US-00007 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1.056 | mm | 0.0187 | printed | TABLE-US-00007 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 16.12 deg, position 2 | 10.857 | mm | 0.217 | printed | TABLE-US-00007 or the text next to it |
 | f_3 | focal length | position 3 | 100 | mm | 0.4 | printed | TABLE-US-00007 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 0.991 | mm | 0.05 | printed | TABLE-US-00007 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 6.173 deg, position 3 | 10.98 | mm | 0.22 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 

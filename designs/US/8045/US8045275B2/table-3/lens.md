@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 12 to 23.19 mm
+# Zoom lens, 11 elements, 12 to 23.19 mm, f/4.1
 
 - lens: US8045275B2/table-3
 - source: US8045275B2
@@ -7,17 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 12 to 23.19
+- f_number: 4.1
+- half_field_deg: 50.9 to 31.55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and image pickup device
-having the same". It has 11 elements and 2 aspheric surfaces. The focal length is 12 to 23.19 mm.
-The table gives 3 positions.
+having the same". It has 11 elements and 2 aspheric surfaces. The focal length is 12 to 23.19 mm at
+f/4.1, with a half field of 50.9 to 31.55 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -29,18 +31,20 @@ The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d9 | d20 |
-|---|---|---|---|
-| 1 | 12 | 20.58763 | 22.24374 |
-| 2 | 16.55 | 9.85571 | 28.58584 |
-| 3 | 23.19 | 1.74991 | 37.8417 |
+| position | focal length | F-number | half field (deg) | object distance | d9 | d11 | d20 |
+|---|---|---|---|---|---|---|---|
+| 1 | 12 | 4.1 | 50.9 | infinity | 20.58763 | 3.95531 | 22.24374 |
+| 2 | 16.55 | 4.1 | 40.95 | infinity | 9.85571 | 3.95531 | 28.58584 |
+| 3 | 23.19 | 4.1 | 31.55 | infinity | 1.74991 | 3.95531 | 37.8417 |
+| 4 | not given | not given | not given | 165.30458 | 22.39294 | 2.15 | 22.24374 |
+| 5 | not given | not given | not given | 168.3542 | 11.66102 | 2.15 | 28.58584 |
+| 6 | not given | not given | not given | 180 | 3.55522 | 2.15 | 37.8417 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,7 +54,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 31.10000 | 2.5 | 1.80470 / 40.95 | element 1 |
 | 2 | 15.02500 | 6.6 | air | asphere |
-| 3 | 40.84000 | 1.5 | 1.90366 / 313200.0 | element 2 |
+| 3 | 40.84000 | 1.5 | 1.90366 / 31.32 | element 2 |
 | 4 | 13.00000 | 5.17 | air |  |
 | 5 | -141.40000 | 4.9 | 1.56732 / 42.84 | element 3 |
 | 6 | -15.38000 | 1.2 | 1.77250 / 49.62 | element 4 |
@@ -58,8 +62,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | 37.71600 | 4.28 | 1.72825 / 28.32 | element 5 |
 | 9 | -48.47000 | d9 | air |  |
 | 10 | 52.71000 | 2.17 | 1.74330 / 49.22 | element 6 |
-| 11 | -247.80000 | 3.95531 | air |  |
-| 12 | infinity | 1.92 | air |  |
+| 11 | -247.80000 | d11 | air |  |
+| 12 | infinity | 1.92 | air | stop |
 | 13 | 14.27000 | 5 | 1.51823 / 58.96 | element 7 |
 | 14 | -27.05000 | 0.92 | 1.77250 / 49.62 | element 8 |
 | 15 | 71.38000 | 3.52 | air |  |
@@ -88,6 +92,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.00828 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 23.19 | mm | 0.0928 | printed | TABLE-US-00003 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0116 | printed | TABLE-US-00003 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 165.30458 mm | 1 | mm | 0.006 | printed | TABLE-US-00003 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 168.3542 mm | 1 | mm | 0.00781 | printed | TABLE-US-00003 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 180 mm | 1 | mm | 0.0108 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -98,8 +105,11 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 9, 10, 11, none, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22.
+- The printed angle is the full field; half of it is given here.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.
+- The table prints 313200 for the Abbe number of element 2. The decimal point is lost: element 9 has
+  the same index and 31.32.
