@@ -8,11 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 195
 - f_number: 1.84
 - half_field_deg: 6.27
-- magnification: -0.126
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,7 +29,7 @@ f/1.84, with a half field of 6.27 degrees.
 
 ## System
 
-- Object at a distance of 1593.75 from surface 1.
+- Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.27 degrees.
@@ -60,7 +59,7 @@ f/1.84, with a half field of 6.27 degrees.
 | 18 | -40.904 | 3 | 1.80518 / 25.4 | element 11 |
 | 19 | -92.849 | 7 | air |  |
 | 20 | -316.419 | 5 | 1.64 / 60 | element 12 |
-| 21 | -48.897 | 83.3538 | air | to the image |
+| 21 | -48.897 | 58.783343 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,3 +83,5 @@ Materials are index / Abbe number.
   image.
 - The space after surface 9, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The spaces are those for an object at infinity. For the closest distance (magnification -0.1260)
+  the patent prints 29.0970 and 4.8758 for the two variable spaces, and a back focus of 58.8254.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103 to 388
 - f_number: 4.62 to 5.93
-- half_field_deg: 12 to 30.5
+- half_field_deg: 12 to 3.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and method
 for manufacturing the zoom optical system". It has 27 elements with spherical surfaces only. The
-focal length is 103 to 388 mm at f/4.62 to 5.93, with a half field of 12 to 30.5 degrees. The table
+focal length is 103 to 388 mm at f/4.62 to 5.93, with a half field of 12 to 3.05 degrees. The table
 gives 3 positions.
 
 ## Conventions
@@ -40,7 +40,7 @@ gives 3 positions.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 103 | 4.62 | 12 | 1.5 | 1.5 | 44.06594 | 4.73843 | 2.41181 | 5.52851 | 30.27159 |
 | 2 | 200 | 5.1 | 6.1 | 36.73173 | 17.74391 | 24.88658 | 3.68455 | 4.74774 | 3.22742 | 34.22471 |
-| 3 | 388 | 5.93 | 30.5 | 53.24263 | 26.98619 | 1.5 | 7.9723 | 3.02499 | 5.84898 | 43.1858 |
+| 3 | 388 | 5.93 | 3.05 | 53.24263 | 26.98619 | 1.5 | 7.9723 | 3.02499 | 5.84898 | 43.1858 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,7 +95,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 45 | 81.9535 | 6.6 | 1.54814 / 45.51 | element 26 |
 | 46 | -63.9939 | 0.2 | air |  |
 | 47 | -85.5518 | 1.4 | 1.63854 / 55.34 | element 27 |
-| 48 | 200 | 31.498 | air | to the image |
+| 48 | 200 | 33 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -119,3 +119,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints a full field of 61.00 degrees for position 3. That is a misprint for 6.10
+  degrees: 61 degrees is impossible at this focal length, and with 6.10 degrees the image height is
+  the same as in the other positions.
+- The surface table prints 31.498 for the last thickness, the number of example 2. The table of
+  general data prints 33.00 for the back focus, and the paraxial focus is at 32.99. The lens uses
+  33.00.

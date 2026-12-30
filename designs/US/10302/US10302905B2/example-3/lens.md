@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 104.99
 - f_number: 1.45
-- half_field_deg: not given
+- half_field_deg: 11.63
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Optical system, image-capturing device
 comprising optical system and method for manufacturing optical system". It has 10 elements and one
-aspheric surface. The focal length is 104.99 mm at f/1.45.
+aspheric surface. The focal length is 104.99 mm at f/1.45, with a half field of 11.63 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ aspheric surface. The focal length is 104.99 mm at f/1.45.
 - Object at infinity.
 - Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 11.63 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 8, 20 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- Field: the patent prints 11.63 behind the sign for the full angle. It is the half field, as the
+  image height of 21.6 mm shows.

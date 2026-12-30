@@ -5,35 +5,36 @@
 - example: Example 4, in text.md
 - type: telephoto lens
 - elements: 10
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 105.025
 - f_number: 1.45
-- half_field_deg: 11.5
+- half_field_deg: 11.59
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Nikon Corporation from the patent "Optical system, image-capturing device
-comprising optical system and method for manufacturing optical system". It has 10 elements with
-spherical surfaces only. The focal length is 105.025 mm at f/1.45, with a half field of 11.5
-degrees.
+comprising optical system and method for manufacturing optical system". It has 10 elements and one
+aspheric surface. The focal length is 105.025 mm at f/1.45, with a half field of 11.59 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
 - Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 11.5 degrees.
+- Half field: 11.59 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -47,7 +48,7 @@ degrees.
 | 5 | 55.6397 | 7 | 1.433852 / 95.25 | element 3 |
 | 6 | 64.6481 | 6.2 | air |  |
 | 7 | 10767.5395 | 3 | 1.57501 / 41.51 | element 4 |
-| 8 | 39.8759 | 17.5667 | air |  |
+| 8 | 39.8759 | 17.5667 | air | asphere |
 | 9 | 50.7155 | 5 | 1.49782 / 82.57 | element 5 |
 | 10 | 150.0671 | 5.8796 | air |  |
 | 11 | infinity | 2 | air | stop |
@@ -64,6 +65,10 @@ degrees.
 | 22 | infinity | 0.68846 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 8 | -0.19 | 4.80154E-07 | 5.46322E-11 |
 
 ## Expected results
 

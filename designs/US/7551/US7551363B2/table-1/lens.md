@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 5.193 mm
+# Projection lens, 7 elements, 5.193 mm
 
 - lens: US7551363B2/table-1
 - source: US7551363B2
 - example: Table 1, in text.md
-- type: camera lens
+- type: projection lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Young Optics Inc. from the patent "Fixed-focus lens". It has 7 elements with
+A projection lens by Young Optics Inc. from the patent "Fixed-focus lens". It has 7 elements with
 spherical surfaces only. The focal length is 5.193 mm.
 
 ## Conventions

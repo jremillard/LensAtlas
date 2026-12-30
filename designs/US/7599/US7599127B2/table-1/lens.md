@@ -40,9 +40,9 @@ to 12.35 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 5.95 | 2.91 | 33.95 | 12.61817 | 7.6598 | 1.861618 |
-| 2 | 9 | 3.46 | 23.1 | 6.60987 | 10.31884 | 1.861647 |
-| 3 | 17.2 | 4.98 | 12.35 | 1.0219 | 17.46775 | 1.861649 |
+| 1 | 5.95 | 2.91 | 33.95 | 12.61817 | 7.6598 | 1.961618 |
+| 2 | 9 | 3.46 | 23.1 | 6.60987 | 10.31884 | 1.961647 |
+| 3 | 17.2 | 4.98 | 12.35 | 1.0219 | 17.46775 | 1.961649 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -62,7 +62,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 8.7802 | 1.4 | 1.618 / 63.38 | element 5 |
 | 11 | -9.6008 | d11 | air |  |
 | 12 | infinity | 0.6 | 1.5168 / 64.2 |  |
-| 13 | infinity | 0.5 | air |  |
+| 13 | infinity | 0.4 | air |  |
 | 14 | infinity | 0.5 | 1.5168 / 64.2 |  |
 | 15 | infinity | d15 | air | to the image |
 
@@ -94,6 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.86162),
-  `bf_2` (calculated 1.86165), `bf_3` (calculated 1.86165). The patent means something else, or the
-  number was misread.
+- Surface 13: the patent prints a thickness of 0.5. The printed back focus and the printed total
+  length both follow with 0.4 and are 0.1 off with 0.5, in all three positions. The lens uses 0.4.

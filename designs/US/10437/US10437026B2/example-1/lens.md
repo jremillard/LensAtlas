@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.5 to 53.4
 - f_number: 3.5 to 5.8
-- half_field_deg: 1.49
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, imaging apparatus, and method
 for zooming the zoom lens system". It has 12 elements and one aspheric surface. The focal length is
-18.5 to 53.4 mm at f/3.5 to 5.8, with a half field of 1.49 degrees. The table gives 3 positions.
+18.5 to 53.4 mm at f/3.5 to 5.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,12 +34,12 @@ for zooming the zoom lens system". It has 12 elements and one aspheric surface. 
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d15 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.5 | 1.49 | 30.53 | 1.85 | 12.04 | 38.07973 |
+| 1 | 18.5 | 3.5 | not given | 30.53 | 1.85 | 12.04 | 38.07973 |
 | 2 | 35.1 | 4.5 | not given | 9.36 | 7.24 | 6.64 | 51.376356 |
 | 3 | 53.4 | 5.8 | not given | 2.64 | 11.5 | 2.38 | 65.899148 |
 
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 1.1497E-05 | 3.7742E-09 | 2.1846E-11 | -9.3974E-15 |
+| 3 | -1 | 1.1497E-05 | 3.7742E-09 | 2.1846E-11 | -9.3974E-15 |
 
 ## Expected results
 
@@ -96,3 +96,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conic of surface 3: the table prints 1 for the conical coefficient, which would be a sphere (K =
+  0) in the equation of the patent. With it the lens is far from sharp at the long focal lengths.
+  With K = -1 all positions are sharp. Example 11, whose surface 3 is alike, prints 0, which is K =
+  -1.

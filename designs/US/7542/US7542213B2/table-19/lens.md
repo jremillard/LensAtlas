@@ -5,20 +5,21 @@
 - example: Table 19, in text.md
 - type: zoom projection lens
 - elements: 12
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom projection lens by Fujinon Corporation from the patent "Projecting zoom lens and projection
-display device". It has 12 elements and 12 aspheric surfaces. The focal length is 1 mm.
+display device". It has 12 elements and 4 aspheric surfaces. The focal length is 1 mm, with a half
+field of 30 degrees.
 
 ## Conventions
 
@@ -33,23 +34,23 @@ display device". It has 12 elements and 12 aspheric surfaces. The focal length i
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.4957 | 0.182 | 1.713 / 53.9 | element 1, asphere |
-| 2 | 1.0952 | 0.4774 | air | asphere |
-| 3 | -3.8819 | 0.0936 | 1.51633 / 64.1 | element 2, asphere |
-| 4 | 3.1649 | 0.0104 | air | asphere |
+| 1 | 2.4957 | 0.182 | 1.713 / 53.9 | element 1 |
+| 2 | 1.0952 | 0.4774 | air |  |
+| 3 | -3.8819 | 0.0936 | 1.51633 / 64.1 | element 2 |
+| 4 | 3.1649 | 0.0104 | air |  |
 | 5 | 2.2711 | 0.1559 | 1.51007 / 56.2 | element 3, asphere |
 | 6 | 1.5854 | 0.9492 | air | asphere |
-| 7 | 2.8617 | 0.2953 | 1.834 / 37.2 | element 4, asphere |
-| 8 | -6.8726 | 0.5191 | air | asphere |
-| 9 | 2.0155 | 0.3349 | 1.801 / 35 | element 5, asphere |
-| 10 | -1.9491 | 0.078 | 1.84666 / 23.8 | element 6, asphere |
+| 7 | 2.8617 | 0.2953 | 1.834 / 37.2 | element 4 |
+| 8 | -6.8726 | 0.5191 | air |  |
+| 9 | 2.0155 | 0.3349 | 1.801 / 35 | element 5 |
+| 10 | -1.9491 | 0.078 | 1.84666 / 23.8 | element 6 |
 | 11 | 4.4562 | 0.8837 | air |  |
 | 12 | 1.8522 | 0.1743 | 1.6398 / 34.5 | element 7 |
 | 13 | -12.2936 | 0.0517 | air |  |
@@ -67,35 +68,12 @@ display device". It has 12 elements and 12 aspheric surfaces. The focal length i
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A9 | A10 | A11 | A12 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 0 | 0 | 1.47E+00 | 2.67E+00 | 7.6E-01 | 5.1E-01 | 1.01E+02 |
-| 2 | 0 | 0 | 0 | 1.38E+00 | 2.92E+00 | 5.7E-01 | 9.2E-01 | 1.01E+02 |
-| 3 | 0 | 0 | 0 | 1.4E+00 | 1.95E+00 | 7.9E-01 | 3.8E-01 | 1.01E+02 |
-| 4 | 0 | 0 | 0 | 1.47E+00 | 3.07E+00 | 7.1E-01 | 8.2E-01 | 1.01E+02 |
-| 5 | 0.9961 | -2.3694E-02 | 5.9007E-02 | -5.278E-02 | 0 | -5.7817E-02 | 0 | 6.2859E-02 |
-| 6 | 0.4199 | -8.8695E-02 | 8.5342E-02 | -1.0288E-01 | 0 | -5.2627E-02 | 0 | 1.3814E-01 |
-| 7 | 0 | 0 | 0 | 1.32E+00 | 1.36E+00 | 5.8E-01 | 3.4E-01 | 1.01E+02 |
-| 8 | 0 | 0 | 0 | 1.32E+00 | 1.47E+00 | 6E-01 | 4E-01 | 1.01E+02 |
-| 9 | 0 | 0 | 0 | 1.32E+00 | 1.42E+00 | 6.3E-01 | 3.5E-01 | 1.01E+02 |
-| 10 | 0 | 0 | 0 | 1.36E+00 | 1.68E+00 | 7.3E-01 | 6.8E-01 | 1.07E+02 |
-| 14 | 1 | -7.5105E-01 | 1.5202E+00 | -4.5495E+00 | 0 | 7.7522E+00 | 0 | 0 |
-| 15 | 1 | -6.2422E-01 | 1.4641E+00 | -3.6696E+00 | 0 | 4.4768E+00 | 0 | 0 |
-
-| surface | A13 | A14 |
-|---|---|---|
-| 1 | 3.73E+00 | 5.96E+01 |
-| 2 | 6.58E+00 | 7.5E+01 |
-| 3 | 6.18E+00 | 5.98E+01 |
-| 4 | 6.31E+00 | 6.86E+01 |
-| 5 | 0 | 7.496E-05 |
-| 6 | 0 | -5.7287E-02 |
-| 7 | 3.32E+00 | 6.04E+01 |
-| 8 | 3.33E+00 | 6.02E+01 |
-| 9 | 3.78E+00 | 6E+01 |
-| 10 | 5.45E+00 | 6E+01 |
-| 14 | 0 | 0 |
-| 15 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 5 | -0.0039 | -2.3694E-02 | 5.9007E-02 | -5.278E-02 | -5.7817E-02 | 6.2859E-02 | 7.496E-05 |
+| 6 | -0.5801 | -8.8695E-02 | 8.5342E-02 | -1.0288E-01 | -5.2627E-02 | 1.3814E-01 | -5.7287E-02 |
+| 14 | 0 | -7.5105E-01 | 1.5202E+00 | -4.5495E+00 | 7.7522E+00 | 0 | 0 |
+| 15 | 0 | -6.2422E-01 | 1.4641E+00 | -3.6696E+00 | 4.4768E+00 | 0 | 0 |
 
 ## Expected results
 

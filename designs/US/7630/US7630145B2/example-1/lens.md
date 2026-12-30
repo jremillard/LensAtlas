@@ -5,7 +5,7 @@
 - example: Example 1, in text.md
 - type: zoom lens
 - elements: 28
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -50,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 91.51 | 2.5 | 1.7725 / 49.6 | element 1, asphere |
+| 1 | 91.51 | 2.5 | 1.7725 / 49.6 | element 1 |
 | 2 | 33.03 | 18.2 | air |  |
 | 3 | 211.83 | 1.8 | 1.816 / 46.6 | element 2 |
 | 4 | 54.2 | 13.7 | air |  |
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 110.1 | 6.61 | 1.80518 / 25.4 | element 4 |
 | 8 | -1149.21 | 5.2 | air |  |
 | 9 | -134.5 | 8.2 | 1.60311 / 60.6 | element 5 |
-| 10 | -52.47 | 5.18 | air |  |
+| 10 | -52.47 | 5.18 | air | asphere |
 | 11 | -461.39 | 9.91 | 1.43875 / 95 | element 6 |
 | 12 | -55.55 | 1.65 | 1.80518 / 25.4 | element 7 |
 | 13 | -85.34 | 3.06 | air |  |
@@ -106,9 +106,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | -0.1776 | 6.807E-08 | 5.634E-12 | -1.221E-15 | -8.064E-18 | -4.864E-20 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 10 | -0.1776 | 1.442E-07 | 6.807E-08 | 1.526E-09 | 5.634E-12 | 1.692E-12 | -1.221E-15 | 7.685E-17 | -8.064E-18 |
+
+| surface | A11 | A12 |
+|---|---|---|
+| 10 | 6.959E-19 | -4.864E-20 |
 
 ## Expected results
 
@@ -127,3 +131,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aspheres: A', B', C', D', E' of the patent are the odd terms A3, A5, A7, A9, A11. The printed
+  amounts of asphericity at the rim follow only with them.
+- The table says that the asphere is R1. That is a misprint for R10: the printed reference sphere of
+  -54.047 mm meets the asphere at the rim (32.04 mm) only for the radius of surface 10, and only
+  then is the lens sharp at the long focal length.

@@ -34,7 +34,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -42,8 +42,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 | d22 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 7.004 | 3.65 | 31.95 | 1.2 | 18.18384 | 5.19542 | 2.63847 | 0.616752 |
-| 2 | 14 | 4.26 | 15.85 | 6.44583 | 8.93704 | 6.88247 | 4.13847 | 0.633577 |
-| 3 | 32.883 | 5.96 | 6.75 | 11.21094 | 2 | 15.66922 | 3.13847 | 0.506603 |
+| 2 | 14 | 4.26 | 15.85 | 6.65747 | 8.93704 | 6.88247 | 4.13847 | 0.599671 |
+| 3 | 32.883 | 5.96 | 6.75 | 11.12631 | 2 | 15.66922 | 3.13847 | 0.582468 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 7.004 | mm | 0.028 | printed | lens table of Example 4 in text.md |
 | f_2 | focal length | position 2 | 14 | mm | 0.056 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 32.883 | mm | 0.132 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.61701 | mm | 0.00247 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.60001 | mm | 0.0024 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.583 | mm | 0.00233 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -99,5 +102,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 13.8652), `f_3`
-  (calculated 33.0305). The patent means something else, or the number was misread.
+- Space d3: for positions 2 and 3 the patent prints 6.44583 and 11.21094, the numbers of example 3.
+  The printed total lengths (49.68146 and 54.983) give 6.65747 and 11.12631. With these the printed
+  focal lengths and back focuses follow exactly. The lens uses them.

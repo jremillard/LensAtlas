@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 1 mm, f/2.4
+# Projection lens, 7 elements, 1 mm, f/2.4
 
 - lens: US10310239B2/example-1
 - source: US10310239B2
 - example: Example 1, in text.md
-- type: camera lens
+- type: projection lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 19.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by FUJIFILM Corporation from the patent "Imaging lens and optical apparatus". It has 7
-elements with spherical surfaces only. The focal length is 1 mm at f/2.4.
+A projection lens by FUJIFILM Corporation from the patent "Imaging lens and optical apparatus". It has 7
+elements with spherical surfaces only. The focal length is 1 mm at f/2.4, with a half field of 19.2
+degrees
 
 ## Conventions
 
@@ -31,7 +32,7 @@ elements with spherical surfaces only. The focal length is 1 mm at f/2.4.
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 19.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,3 +75,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The last thickness is 0.053 longer than the paraxial focus. Probably the screen is at a finite
+  distance, which the patent does not print. The printed back focus is the paraxial one, for an
+  object at infinity.
