@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 294
 - f_number: 4.08
 - half_field_deg: not given
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Internal focusing type telephoto lens". It has 9
-elements with spherical surfaces only. The focal length is 294 mm at f/4.08.
+elements with spherical surfaces only. The focal length is 294 mm at f/4.08. The table gives it
+focused at infinity and at one near distance, to a magnification of -0.14.
 
 ## Conventions
 
@@ -28,11 +29,18 @@ elements with spherical surfaces only. The focal length is 294 mm at f/4.08.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d6 | d11 |
+|---|---|---|---|
+| 1 | infinity | 28.67945 | 11.92087 |
+| 2 | 2230.9761 | 35.90653 | 4.69379 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,12 +51,12 @@ elements with spherical surfaces only. The focal length is 294 mm at f/4.08.
 | 3 | 648.8858 | 65.6 | air |  |
 | 4 | 52.3582 | 2.9 | 1.79631 / 40.9 | element 3 |
 | 5 | 36.4283 | 12.7 | 1.49782 / 82.52 | element 4 |
-| 6 | 490.6807 | 28.67945 | air |  |
+| 6 | 490.6807 | d6 | air |  |
 | 7 | -169.6578 | 2 | 1.796681 / 45.37 | element 5 |
 | 8 | 159.2144 | 2 | air |  |
 | 9 | -369.6737 | 6 | 1.80384 / 33.89 | element 6 |
 | 10 | -34.8865 | 2 | 1.64 / 60.03 | element 7 |
-| 11 | 48.7079 | 11.92087 | air |  |
+| 11 | 48.7079 | d11 | air |  |
 | 12 | infinity | 1.5 | air | stop |
 | 13 | 91.502 | 5.5 | 1.48749 / 70.41 | element 8 |
 | 14 | -66.3533 | 3 | 1.79504 / 28.56 | element 9 |
@@ -60,8 +68,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 294 | mm | 1.18 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 109.3912 | mm | 0.438 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 294 | mm | 1.18 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 109.3912 | mm | 0.438 | printed | lens table of Embodiment 2 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 109.392 | mm | 0.44 | printed | lens table of Embodiment 2 in text.md |
+| magnification_2 | magnification | position 2 | -0.13601 |  | 0.0014 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,5 +82,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 6, 11 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 6, 11 of the patent change with the object distance. The table gives all
+  printed settings.

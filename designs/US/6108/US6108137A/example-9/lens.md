@@ -95,8 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 10 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 4, 10 of the patent change from position to position.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 7.831), `bf_2`
   (calculated 30.2054), `bf_3` (calculated 49.7895), `bf_4` (calculated 73.6402). The patent means
   something else, or the number was misread.

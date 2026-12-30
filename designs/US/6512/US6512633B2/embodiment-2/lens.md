@@ -7,8 +7,8 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 235
 - f_number: 2.88
 - half_field_deg: not given
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Minolta Co., LTD from the patent "Optical system for compensation of image shake".
-It has 13 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88.
+It has 13 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88. The table gives it
+focused at infinity and at one near distance, to a magnification of -0.14.
 
 ## Conventions
 
@@ -30,11 +31,18 @@ It has 13 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d10 | d15 |
+|---|---|---|---|
+| 1 | infinity | 2.39 | 16.33 |
+| 2 | 1774.95 | 11.331 | 7.39 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,12 +57,12 @@ It has 13 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88
 | 7 | -5074.082 | 1.992 | 1.65446 / 33.86 | element 4 |
 | 8 | -342.859 | 1.075 | air |  |
 | 9 | 65.7 | 3.186 | 1.60331 / 60.74 | element 5 |
-| 10 | 127.711 | 2.39 | air |  |
+| 10 | 127.711 | d10 | air |  |
 | 11 | -581.189 | 5.178 | 1.71736 / 29.42 | element 6 |
 | 12 | -56.751 | 1.474 | 1.60311 / 60.74 | element 7 |
 | 13 | 97.769 | 3 | air |  |
 | 14 | -171.507 | 1.354 | 1.67 / 57.07 | element 8 |
-| 15 | 70.351 | 16.33 | air |  |
+| 15 | 70.351 | d15 | air |  |
 | 16 | infinity | 1 | air | stop |
 | 17 | 180.137 | 2.5 | 1.6968 / 56.47 | element 9 |
 | 18 | -285.988 | 2 | air |  |
@@ -79,7 +87,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 235 | mm | 0.94 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 235 | mm | 0.94 | printed | lens table of Embodiment 2 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 62.6661 | mm | 0.25 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -93,5 +102,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 10, 15 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 10, 15 of the patent change with the object distance. The table gives all
+  printed settings.

@@ -7,7 +7,7 @@
 - elements: 18
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 6
 - object: finite
 - focal_length_mm: 14.9 to 98.1
 - f_number: 2 to 4
@@ -19,7 +19,7 @@
 
 A camera lens by Nikon Corporation from the patent "Zoom lens". It has 18 elements with spherical
 surfaces only. The focal length is 14.9 to 98.1 mm at f/2 to 4, with a half field of 20.24 to 3.35
-degrees. The table gives 2 positions.
+degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -38,7 +38,11 @@ degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d24 | d33 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 14.9 | 2 | 20.24 | 1.089 | 41.25 | 1.129 | 11.595 | 39.72 |
-| 2 | 98.1 | 4 | 3.35 | 14.87 | 4.549 | 30.75 | 1.893 | 39.72 |
+| 2 | not given | not given | not given | 9.5 | 25.551 | 10.793 | 9.219 | 39.72 |
+| 3 | not given | not given | not given | 11.611 | 20.929 | 14.258 | 8.264 | 39.72 |
+| 4 | not given | not given | not given | 15.771 | 10.971 | 21.807 | 6.512 | 39.72 |
+| 5 | not given | not given | not given | 16.638 | 7.716 | 26.386 | 4.322 | 39.72 |
+| 6 | 98.1 | 4 | 3.35 | 16.87 | 5.549 | 30.75 | 1.893 | 39.72 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +91,13 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 17 in text.md |
-| f_2 | focal length | position 2 | 98.1 | mm | 0.392 | printed | lens table of Embodiment 17 in text.md |
+| f_6 | focal length | position 6 | 98.1 | mm | 0.392 | printed | lens table of Embodiment 17 in text.md |
+| magnification_1 | magnification | position 1 | -0.02 |  | 0.0006 | printed | lens table of Embodiment 17 in text.md |
+| magnification_2 | magnification | position 2 | -0.04 |  | 0.0006 | printed | lens table of Embodiment 17 in text.md |
+| magnification_3 | magnification | position 3 | -0.05 |  | 0.0006 | printed | lens table of Embodiment 17 in text.md |
+| magnification_4 | magnification | position 4 | -0.08 |  | 0.0008 | printed | lens table of Embodiment 17 in text.md |
+| magnification_5 | magnification | position 5 | -0.1 |  | 0.001 | printed | lens table of Embodiment 17 in text.md |
+| magnification_6 | magnification | position 6 | -0.12 |  | 0.0012 | printed | lens table of Embodiment 17 in text.md |
 
 ## Printed but not compared
 
@@ -97,9 +107,10 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 7, 14, 19, 24 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
-- The patent prints the spaces also for some magnifications in between. Their focal lengths are not
-  printed, so only the two ends are given here.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 90.0254). The
-  patent means something else, or the number was misread.
+- The spaces after surface 7, 14, 19, 24 of the patent change from position to position. The object
+  stays where it is.
+- Position 6: the table prints 14.870 for d7 and 4.549 for d14. These are misprints of 16.870 and
+  5.549. The four spaces of every other position add up to 55.06, these only to 52.06. With both,
+  the object distance, the magnification of -0.120 and the focal length of 98.1 mm follow.
+- The patent prints the focal length only for the two ends. The positions in between are named by
+  their magnification.

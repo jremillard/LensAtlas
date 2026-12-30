@@ -7,8 +7,8 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 5.99
 - f_number: 1.99
 - half_field_deg: 39.3
@@ -19,7 +19,8 @@
 
 A camera lens by Ricoh Company, Ltd from the patent "Imaging optical system, camera apparatus, and
 personal digital assistant". It has 8 elements and 3 aspheric surfaces. The focal length is 5.99 mm
-at f/1.99, with a half field of 39.3 degrees.
+at f/1.99, with a half field of 39.3 degrees. The table gives it focused at infinity and at 2 near
+distances, to a magnification of -0.045.
 
 ## Conventions
 
@@ -31,11 +32,19 @@ at f/1.99, with a half field of 39.3 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d7 | d13 | d15 |
+|---|---|---|---|---|
+| 1 | infinity | 4.19 | 3.45 | 5.37 |
+| 2 | 300 | 4.03 | 3.58 | 5.4 |
+| 3 | 125 | 3.84 | 3.68 | 5.49 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,15 +56,15 @@ at f/1.99, with a half field of 39.3 degrees.
 | 4 | 5 | 10.95 | air | asphere |
 | 5 | 17.371 | 1.65 | 1.6935 / 53.18 | element 3 |
 | 6 | -33.957 | 3.81 | air | asphere |
-| 7 | infinity | 4.19 | air | stop |
+| 7 | infinity | d7 | air | stop |
 | 8 | 27.431 | 2.24 | 1.43875 / 94.94 | element 4 |
 | 9 | -9 | 1 | 1.71736 / 29.52 | element 5 |
 | 10 | -18.032 | 0.2 | air |  |
 | 11 | 20.912 | 1 | 1.71736 / 29.52 | element 6 |
 | 12 | 8.886 | 2.34 | 1.603 / 65.44 | element 7 |
-| 13 | -82.844 | 3.45 | air |  |
+| 13 | -82.844 | d13 | air |  |
 | 14 | 21.208 | 1.25 | 1.51633 / 64.06 | element 8, asphere |
-| 15 | 132.896 | 5.37 | air |  |
+| 15 | 132.896 | d15 | air |  |
 | 16 | infinity | 1.24 | 1.5 / 64 |  |
 | 17 | infinity | 0.899901 | air | to the image |
 
@@ -71,7 +80,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.99 | mm | 0.024 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 5.99 | mm | 0.024 | printed | lens table of Example 1 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 0.8999 | mm | 0.05 | printed | lens table of Example 1 in text.md |
+| image_3 | paraxial image behind the last surface | position 3 | 0.8999 | mm | 0.05 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -82,5 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 7, 13, 15 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces after surface 7, 13, 15 of the patent change with the object distance. The table gives
+  all printed settings.

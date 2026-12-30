@@ -93,8 +93,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 15, 18, 20 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces after surface 15, 18, 20 of the patent change with the object distance. The patent
+  prints a second value for each of these spaces, but not how far away the object is. The lens is
+  given at infinity only.
 - For a near object three spaces change: d15 2.00 to 6.92, d18 10.71 to 4.44, d20 2.00 to 3.35. The
   distance of that object is not printed.
 - Abbe number of element 3: the text has "22,8", a comma instead of the point.
