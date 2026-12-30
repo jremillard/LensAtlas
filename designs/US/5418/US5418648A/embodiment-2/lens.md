@@ -1,4 +1,4 @@
-# Copying lens with a variable focal length, 7 elements, 141.93 to 106.36 mm, f/8 to 6.9
+# Copying lens with a variable focal length, 7 elements, 141.88 to 106.25 mm, f/8 to 6.9
 
 - lens: US5418648A/embodiment-2
 - source: US5418648A
@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 141.88 to 106.25
 - f_number: 8 to 6.9
 - half_field_deg: not given
@@ -33,13 +33,13 @@ to 106.25 mm at f/8 to 6.9. The table gives 3 positions.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 48.8.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | object distance | focal length | F-number | image height | d6 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 426.43 | 141.88 | 8 | 48.8 | 1.909 | 198.02610 |
-| 2 | 442.14 | 120.09 | 7.3 | 44.2 | 19.373 | 164.87970 |
-| 3 | 443.78 | 106.25 | 6.9 | 34.6 | 35.822 | 146.82179 |
+| 1 | 426.43 | 141.88 | 8 | 48.8 | 1.909 | 198.03 |
+| 2 | 442.14 | 120.09 | 7.3 | 44.2 | 19.373 | 164.88 |
+| 3 | 443.78 | 106.25 | 6.9 | 34.6 | 35.822 | 146.82 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
