@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 8.72 mm, f/2
+# Camera lens, 5 elements, 8.6 mm, f/2
 
 - lens: US7746572B2/example-4
 - source: US7746572B2
@@ -9,15 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 8.72
+- focal_length_mm: 8.6
 - f_number: 2
+- half_field_deg: 29.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fujinon Corporation from the patent "Imaging lens and image pickup apparatus". It
-has 5 elements. The focal length is 8.72 mm at f/2.
+has 5 elements. The focal length is 8.6 mm at f/2, with a half field of 29.8 degrees.
 
 ## Conventions
 
@@ -28,9 +29,9 @@ has 5 elements. The focal length is 8.72 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 29.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,11 +42,12 @@ has 5 elements. The focal length is 8.72 mm at f/2.
 | 2 | 3.83 | 1.9 | air |  |
 | 3 | 10.82 | 0.82 | 1.7550 / 52.3 | element 2 |
 | 4 | 16.66 | 2.39 | air |  |
-| 5 | -5.99 | 3.5 | 1.8340 / 37.2 | element 3 |
-| 6 | -6.15 | 1 | air |  |
-| 7 | 11.51 | 3.91 | 1.7725 / 49.6 | element 4 |
-| 8 | -5.60 | 1.5 | 1.8467 / 23.8 | element 5 |
-| 9 | -44.10 | 8.28 | air | to the image |
+| 5 | infinity | 0.72 | air | stop |
+| 6 | -5.99 | 3.5 | 1.8340 / 37.2 | element 3 |
+| 7 | -6.15 | 1 | air |  |
+| 8 | 11.51 | 3.91 | 1.7725 / 49.6 | element 4 |
+| 9 | -5.60 | 1.5 | 1.8467 / 23.8 | element 5 |
+| 10 | -44.10 | 8.28 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -53,7 +55,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8.72 | mm | 0.0349 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 8.6 | mm | 0.07 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -63,6 +65,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
-  numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 6, 7,
-  8, 9, 10.
+- The table gives a focal length of 8.66 mm, 0.7 percent off the printed 8.6 mm. The picture is
+  sharp at the printed image plane, so the table is taken as right and the tolerance is wider here.

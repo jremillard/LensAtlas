@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.29 mm
+# Miniature camera lens, 6 elements, 4.29 mm, f/2.05
 
 - lens: US10007091B2/table-1
 - source: US10007091B2
@@ -10,13 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.29
+- f_number: 2.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AO ETHER OPTRONICS (SHENZHEN) LIMITED from the patent "Lens assembly". It
-has 6 elements and 12 aspheric surfaces. The focal length is 4.29 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.29 mm at f/2.05.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 4.29 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 

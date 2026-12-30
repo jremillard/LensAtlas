@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.135 mm, f/2.4
+# Miniature camera lens, 5 elements, 5.135 mm, f/3.1
 
 - lens: US9279957B2/example-11
 - source: US9279957B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.135
-- f_number: 2.4
-- half_field_deg: 34
+- f_number: 3.1
+- half_field_deg: 33.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
 including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 5.135
-mm at f/2.4, with a half field of 34 degrees.
+mm at f/3.1, with a half field of 33.7 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ mm at f/2.4, with a half field of 34 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number 2.4 (focal length divided by entrance pupil diameter).
-- Half field: 34 degrees.
+- F-number 3.1 (focal length divided by entrance pupil diameter).
+- Half field: 33.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,8 +84,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 0.92 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.

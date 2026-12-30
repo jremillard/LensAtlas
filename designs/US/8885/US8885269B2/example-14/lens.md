@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.73 mm, f/1.95
+# Miniature camera lens, 5 elements, 3.73 mm, f/2.03
 
 - lens: US8885269B2/example-14
 - source: US8885269B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.73
-- f_number: 1.95
+- f_number: 2.03
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
 including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.73 mm
-at f/1.95.
+at f/2.03.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ at f/1.95.
 
 - Object at infinity.
 - Stop: 0.179 behind surface 1, as printed in the patent.
-- F-number 1.95 (focal length divided by entrance pupil diameter).
+- F-number 2.03 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 7 | -32.15963 | 3.991555E-02 | -1.177844E-01 | 2.18317E-01 | -1.08076E-01 | -1.461332E-01 | 1.035059E-01 | 7.609126E-02 | -4.75369E-02 | -4.571381E-02 | 1.471373E-02 | 1.7638527E-02 | -2.436621E-03 | -3.739281E-03 | 5.225142E-04 | 1.53221E-04 |
 | 8 | -5.136747 | -5.116556E-02 | 5.765151E-02 | 1.808513E-02 | 2.224663E-01 | -6.656642E-01 | 1.095462E+00 | -1.125741E+00 | 7.14572E-01 | -3.374718E-01 | 1.555436E-01 | -4.943574E-02 | -4.717152E-03 | 1.028116E-02 | -3.225343E-03 | 3.417115E-04 |
 | 9 | -21.62039 | -1.937724E-02 | -4.352936E-01 | 3.067742E-01 | 2.013301E-01 | -3.25345E-01 | 7.807287E-02 | 5.898815E-02 | -2.017679E-02 | -1.179468E-02 | 6.765866E-03 | -1.143694E-03 | 7.88388E-05 | 9.458581E-05 | -5.940209E-05 | 9.192803E-06 |
-| 10 | -5.541915 | 7.527775E-02 | -2.938922E-01 | 2.034613E-01 | -3.407885E-02 | 1.876451E-03 | -2.363616E-02 | 1.104883E-02 | 4.402067E-03 | -3.114234E-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | -5.541915 | 7.527775E-02 | -2.938922E-01 | 2.034613E-01 | -3.407885E-02 | 1.876451E-03 | -2.363616E-02 | 1.104883E-02 | 4.402067E-03 | -3.114234E-03 | -5.183118E-04 | 5.525324E-04 | 4.17532E-05 | -9.700765E-05 | 2.513806E-05 | -2.125558E-06 |
 
 ## Expected results
 
@@ -82,8 +82,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 1.5 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- Unclear: off the axis the rays do not meet although the values agree with the text of the patent.
+  At least two aspheric terms must be misprinted; it is not settled which. The page image is needed.

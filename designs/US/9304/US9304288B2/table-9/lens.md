@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.99 mm
+# Miniature camera lens, 5 elements, 3.99 mm, f/1.88
 
 - lens: US9304288B2/table-9
 - source: US9304288B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.99
+- f_number: 1.88
+- half_field_deg: 36.26
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens and
-photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.99 mm.
+photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.99 mm at
+f/1.88, with a half field of 36.26 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal 
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.88 (focal length divided by entrance pupil diameter).
+- Half field: 36.26 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,16 +59,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | -1 | -6.4499E-02 | -9.3821E-04 | -4.2203E-03 | -4.2463E-04 | 0 | 0 |
-| 3 | -1 | -1.0335E-02 | -9.5764E-03 | 0 | 0 | 0 | 0 |
-| 4 | -1 | -2.5198E-02 | -3.7425E-03 | 3.5455E-03 | -2.7334E-03 | 0 | 0 |
-| 5 | -1 | -8.402E-02 | -1.4339E-02 | 7.0059E-03 | -7.2815E-03 | 0 | 0 |
-| 6 | -1 | 3.815E-03 | -1.6258E-02 | 1.1113E-02 | -3.9473E-03 | 0 | 0 |
-| 7 | -1 | -1.7439E-02 | -1.5577E-02 | 0 | 0 | 0 | 0 |
-| 8 | -1 | 2.2402E-02 | 5.7969E-03 | -4.3128E-02 | 2.8025E-02 | -1.0223E-02 | 0 |
-| 9 | -6.7658 | -3.2961E-02 | 5.4978E-02 | -2.6799E-02 | 6.2984E-03 | -6.2531E-04 | 0 |
-| 10 | -1 | -8.8498E-02 | 2.8903E-02 | -3.571E-03 | 1.3307E-04 | -8.3141E-06 | 0 |
-| 11 | -6.4602 | -6.3348E-02 | 2.6823E-02 | -8.4636E-03 | 1.6536E-03 | -1.6991E-04 | 6.7061E-06 |
+| 2 | 0 | -6.4499E-02 | -9.3821E-04 | -4.2203E-03 | -4.2463E-04 | 0 | 0 |
+| 3 | 0 | -1.0335E-02 | -9.5764E-03 | 0 | 0 | 0 | 0 |
+| 4 | 0 | -2.5198E-02 | -3.7425E-03 | 3.5455E-03 | -2.7334E-03 | 0 | 0 |
+| 5 | 0 | -8.402E-02 | -1.4339E-02 | 7.0059E-03 | -7.2815E-03 | 0 | 0 |
+| 6 | 0 | 3.815E-03 | -1.6258E-02 | 1.1113E-02 | -3.9473E-03 | 0 | 0 |
+| 7 | 0 | -1.7439E-02 | -1.5577E-02 | 0 | 0 | 0 | 0 |
+| 8 | 0 | 2.2402E-02 | 5.7969E-03 | -4.3128E-02 | 2.8025E-02 | -1.0223E-02 | 0 |
+| 9 | -5.7658 | -3.2961E-02 | 5.4978E-02 | -2.6799E-02 | 6.2984E-03 | -6.2531E-04 | 0 |
+| 10 | 0 | -8.8498E-02 | 2.8903E-02 | -3.571E-03 | 1.3307E-04 | -8.3141E-06 | 0 |
+| 11 | -5.4602 | -6.3348E-02 | 2.6823E-02 | -8.4636E-03 | 1.6536E-03 | -1.6991E-04 | 6.7061E-06 |
 
 ## Expected results
 
@@ -81,5 +84,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

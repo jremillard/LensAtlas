@@ -1,4 +1,4 @@
-# Wide-angle lens, 3 elements, 0.48 mm, f/3.3
+# Wide-angle lens, 3 elements, 0.48 mm, f/3.25
 
 - lens: US8437091B2/example-4
 - source: US8437091B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.48
-- f_number: 3.3
-- half_field_deg: 70.2
+- f_number: 3.25
+- half_field_deg: 69.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Largan Precision Co., Ltd. from the patent "Wide viewing angle optical lens
-assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.48 mm at f/3.3, with a
-half field of 70.2 degrees.
+assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.48 mm at f/3.25, with a
+half field of 69.7 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 70.2 degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number 3.3 (focal length divided by entrance pupil diameter).
-- Half field: 70.2 degrees.
+- F-number 3.25 (focal length divided by entrance pupil diameter).
+- Half field: 69.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | 3 | -3.44716 | 6.40921E+00 | -7.62168E+00 | 2.47696E+02 | -1.73869E+03 |
 | 4 | -1 | 4.53199E+00 | 9.17692E+01 | -1.61235E+04 | 4.19083E+05 |
 | 6 | 99 | -4.01893E+00 | -6.7838E+01 | 1.86686E+03 | -1.23798E+04 |
-| 7 | 0 | 1.12115E-01 | 0 | 2.56988E+01 | 0 |
+| 7 | -0.856091 | 1.12115E-01 | -9.89508E+00 | 2.56988E+01 | -2.61339E+02 |
 
 ## Expected results
 
@@ -76,6 +76,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 0.63 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

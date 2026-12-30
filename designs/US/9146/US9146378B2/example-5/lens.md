@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 1.16 mm, f/2.3
+# Miniature camera lens, 3 elements, 1.16 mm, f/2.5
 
 - lens: US9146378B2/example-5
 - source: US9146378B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.16
-- f_number: 2.3
-- half_field_deg: 44.8
+- f_number: 2.5
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by LARGAN PRECISION CO., LTD. from the patent "Image capturing lens
 assembly, image capturing device and mobile terminal". It has 3 elements and 6 aspheric surfaces.
-The focal length is 1.16 mm at f/2.3, with a half field of 44.8 degrees.
+The focal length is 1.16 mm at f/2.5, with a half field of 39.1 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ The focal length is 1.16 mm at f/2.3, with a half field of 44.8 degrees.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number 2.3 (focal length divided by entrance pupil diameter).
-- Half field: 44.8 degrees.
+- F-number 2.5 (focal length divided by entrance pupil diameter).
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +76,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 1.5 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

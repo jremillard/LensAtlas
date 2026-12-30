@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.997 mm, f/2.2
+# Miniature camera lens, 7 elements, 4.052 mm, f/2.05
 
 - lens: US10222590B1/table-1
 - source: US10222590B1
@@ -9,15 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.997
-- f_number: 2.2
+- focal_length_mm: 4.052
+- f_number: 2.05
+- half_field_deg: 36.455
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 13 aspheric surfaces. The focal length is 3.997 mm at f/2.2.
+7 elements and 13 aspheric surfaces. The focal length is 4.052 mm at f/2.05, with a half field of
+36.455 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 
 - Object at infinity.
 - Stop: 0.076 behind surface 1, as printed in the patent.
-- F-number 2.2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 2.9935.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
+- Half field: 36.455 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.997 | mm | 0.0221 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 4.052 | mm | 0.04 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 

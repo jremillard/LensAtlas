@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.4 mm, f/2
+# Miniature camera lens, 4 elements, 4.4 mm, f/2.85
 
 - lens: US7907353B2/example-7
 - source: US7907353B2
@@ -10,14 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.4
-- f_number: 2
+- f_number: 2.85
+- half_field_deg: 32.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Image pickup lens and image pickup
-apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 4.4 mm at f/2.
+apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 4.4 mm at f/2.85, with a
+half field of 32.65 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ apparatus". It has 4 elements and 8 aspheric surfaces. The focal length is 4.4 m
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- F-number 2.85 (focal length divided by entrance pupil diameter).
+- Half field: 32.65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,8 +63,8 @@ Materials are index / Abbe number.
 | 5 | 0.173 | 1.133E-04 | -8.589E-02 | 6.315E-02 | 6.474E-03 |
 | 6 | 0 | 2.258E-01 | -1.718E-01 | 7.945E-02 | -8.773E-03 |
 | 7 | -3.391 | -2.712E-02 | 1.766E-02 | -9.12E-03 | 2.322E-03 |
-| 8 | -2.202 | -7.389E-02 | 1.54E-02 | 0 | 0 |
-| 9 | -6.501 | -3.431E-02 | 3.945E-03 | 0 | 0 |
+| 8 | -2.202 | -7.389E-02 | 1.54E-02 | -1.736E-03 | 9.395E-05 |
+| 9 | -6.501 | -3.431E-02 | 3.945E-03 | -5.062E-04 | 2.915E-05 |
 
 ## Expected results
 
@@ -78,6 +80,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 5.3 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

@@ -1,9 +1,9 @@
-# Wide-angle lens, 6 elements, 3.87 mm, f/2.8
+# Miniature camera lens, 6 elements, 3.87 mm, f/2.8
 
 - lens: US8477431B2/example-1
 - source: US8477431B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: wide-angle lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.87
 - f_number: 2.8
-- half_field_deg: 69
+- half_field_deg: 35.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by Largan Precision Co., Ltd. from the patent "Image capturing lens assembly". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.87 mm at f/2.8, with a half field of
-69 degrees.
+A miniature camera lens by Largan Precision Co., Ltd. from the patent "Image capturing lens
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.87 mm at f/2.8, with a
+half field of 35.7 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.87 mm at f/2.8, w
 - Object at infinity.
 - Stop: surface 3.
 - F-number 2.8 (focal length divided by entrance pupil diameter).
-- Half field: 69 degrees.
+- Half field: 35.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,13 +66,13 @@ Materials are index / Abbe number.
 | 4 | -12.1404 | -5.01679E-02 | -8.15397E-02 | 2.88822E-01 | -1.03025E+00 | 1.41232E+00 | -6.99005E-01 |
 | 5 | -1 | -1.51877E-01 | -1.28738E-01 | 8.80583E-02 | -4.02823E-01 | 4.54029E-01 | -1.16216E-01 |
 | 6 | -1 | -2.06738E-01 | -1.38152E-01 | 2.60074E-01 | -5.05031E-01 | 3.50501E-01 | 0 |
-| 7 | 50 | -1.26479E-01 | -3.70087E-02 | 0 | -8.89162E-02 | 0 | 0 |
+| 7 | 50 | -1.26479E-01 | -3.70087E-02 | 1.03657E-01 | -8.89162E-02 | 1.39116E-02 | 0 |
 | 8 | -50 | -7.00177E-02 | 4.93941E-02 | -2.0558E-01 | 2.74126E-01 | -1.94034E-01 | 4.73734E-02 |
 | 9 | 0.564394 | -4.89152E-02 | 1.18427E-02 | -5.76545E-03 | -7.1606E-03 | 0 | 0 |
 | 10 | 0.202874 | 4.87853E-02 | 8.2637E-03 | 2.67704E-03 | 3.26837E-03 | 0 | 0 |
 | 11 | -3.51178 | -1.17333E-01 | 1.53898E-01 | -1.35653E-01 | 6.94703E-02 | -1.46465E-02 | 7.42093E-04 |
 | 12 | -1 | -6.4368E-02 | -1.85155E-02 | 7.33201E-03 | -1.79664E-03 | -8.6873E-05 | 1.16993E-04 |
-| 13 | -6.87251 | -6.52552E-02 | 0 | -7.8296E-03 | 1.58772E-03 | -1.92529E-04 | 1.05196E-05 |
+| 13 | -6.87251 | -6.52552E-02 | 2.29997E-02 | -7.8296E-03 | 1.58772E-03 | -1.92529E-04 | 1.05196E-05 |
 
 ## Expected results
 

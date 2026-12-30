@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.4 mm
+# Miniature camera lens, 5 elements, 3.4 mm, f/2.88
 
 - lens: US9304288B2/table-11
 - source: US9304288B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.4
+- f_number: 2.88
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens and
-photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.4 mm.
+photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.4 mm at
+f/2.88, with a half field of 42 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal 
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.88 (focal length divided by entrance pupil diameter).
+- Half field: 42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

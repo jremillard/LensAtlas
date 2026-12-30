@@ -31,7 +31,7 @@ at f/2.77.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.13 behind surface 1, as printed in the patent.
 - F-number 2.77 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image: surface 13, plane.

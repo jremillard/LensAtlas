@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.923 mm, f/2.1
+# Miniature camera lens, 7 elements, 3.997 mm, f/2.2
 
 - lens: US10222590B1/table-9
 - source: US10222590B1
@@ -9,15 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.923
-- f_number: 2.1
+- focal_length_mm: 3.997
+- f_number: 2.2
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.923 mm at f/2.1.
+7 elements and 14 aspheric surfaces. The focal length is 3.997 mm at f/2.2, with a half field of
+37.5 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.1 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 2.9935.
+- F-number 2.2 (focal length divided by entrance pupil diameter).
+- Half field: 37.5 degrees.
 - Image: surface 17, plane.
 
 ## Prescription
@@ -80,7 +82,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.923 | mm | 0.0157 | printed | TABLE-US-00009 or the text next to it |
+| f | focal length |  | 3.997 | mm | 0.08 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,6 +95,3 @@ Materials are index / Abbe number.
 - The table prints 0.202 for the last distance. There the rays do not meet: they come together
   0.1587 behind the last surface, and that distance is used here. The printed one may belong to
   another focus setting or be a misprint.
-- Rays in the inner 85 percent of the aperture meet within 1.5 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

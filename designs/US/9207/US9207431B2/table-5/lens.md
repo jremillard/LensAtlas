@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 7.04 mm
+# Miniature camera lens, 6 elements, 7.04 mm, f/2.07
 
 - lens: US9207431B2/table-5
 - source: US9207431B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.04
+- f_number: 2.07
 - half_field_deg: 33.07
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Imaging lens system and
 electronic apparatus employing the same". It has 6 elements and 9 aspheric surfaces. The focal
-length is 7.04 mm, with a half field of 33.07 degrees.
+length is 7.04 mm at f/2.07, with a half field of 33.07 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ length is 7.04 mm, with a half field of 33.07 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.07 (focal length divided by entrance pupil diameter).
 - Half field: 33.07 degrees.
 - Image plane at the printed distance, the last thickness.
 

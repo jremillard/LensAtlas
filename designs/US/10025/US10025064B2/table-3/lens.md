@@ -1,25 +1,25 @@
-# Telephoto lens, 7 elements, 5.51 mm, f/5.51
+# Miniature camera lens, 7 elements, 5.51 mm, f/2.1
 
 - lens: US10025064B2/table-3
 - source: US10025064B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.51
-- f_number: 5.51
-- half_field_deg: 5.51
+- f_number: 2.1
+- half_field_deg: 28.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by RICOH COMPANY, LTD. from the patent "Optical imaging system, camera, and
-in-vehicle camera". It has 7 elements. The focal length is 5.51 mm at f/5.51, with a half field of
-5.51 degrees.
+A miniature camera lens by RICOH COMPANY, LTD. from the patent "Optical imaging system, camera, and
+in-vehicle camera". It has 7 elements. The focal length is 5.51 mm at f/2.1, with a half field of
+28.7 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ in-vehicle camera". It has 7 elements. The focal length is 5.51 mm at f/5.51, wi
 ## System
 
 - Object at infinity.
-- Stop: surface 18.
-- F-number 5.51 (focal length divided by entrance pupil diameter).
-- Half field: 5.51 degrees.
+- Stop: surface 7.
+- F-number 2.1 (focal length divided by entrance pupil diameter).
+- Half field: 28.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

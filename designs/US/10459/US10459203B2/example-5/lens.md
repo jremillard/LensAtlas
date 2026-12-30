@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.082
 - f_number: 1.783
+- half_field_deg: 40.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.082 mm at f/1.783.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.082 mm at f/1.783, with a
+half field of 40.8 degrees.
 
 ## Conventions
 
@@ -30,9 +32,9 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.082 m
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 5. No expected value depends on it.
 - F-number 1.783 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 40.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +91,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The text puts the stop between the second and the third lens without its distance. Surface 5, the
+  smallest printed effective radius (0.935 mm), is used for it.

@@ -1,4 +1,4 @@
-# Wide-angle lens, 7 elements, 0.89 mm, f/2.4
+# Wide-angle lens, 7 elements, 0.89 mm, f/2.05
 
 - lens: US8385008B2/example-2
 - source: US8385008B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.89
-- f_number: 2.4
-- half_field_deg: 59.9
+- f_number: 2.05
+- half_field_deg: 60.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Largan Precision Co., Ltd. from the patent "Optical lens system with a wide
-field of view". It has 7 elements and 10 aspheric surfaces. The focal length is 0.89 mm at f/2.4,
-with a half field of 59.9 degrees.
+field of view". It has 7 elements and 10 aspheric surfaces. The focal length is 0.89 mm at f/2.05,
+with a half field of 60.3 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ with a half field of 59.9 degrees.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number 2.4 (focal length divided by entrance pupil diameter).
-- Half field: 59.9 degrees.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
+- Half field: 60.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

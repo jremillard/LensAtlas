@@ -1,25 +1,25 @@
-# Telephoto lens, 5 elements, 3.98 mm, f/2.44
+# Miniature camera lens, 5 elements, 3.98 mm, f/1.9
 
 - lens: US9304288B2/table-13
 - source: US9304288B2
 - example: TABLE-US-00013 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.98
-- f_number: 2.44
-- half_field_deg: 5.46
+- f_number: 1.9
+- half_field_deg: 36.34
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens and
+A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens and
 photographing apparatus". It has 5 elements and 10 aspheric surfaces. The focal length is 3.98 mm at
-f/2.44, with a half field of 5.46 degrees.
+f/1.9, with a half field of 36.34 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ f/2.44, with a half field of 5.46 degrees.
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number 2.44 (focal length divided by entrance pupil diameter).
-- Half field: 5.46 degrees.
+- F-number 1.9 (focal length divided by entrance pupil diameter).
+- Half field: 36.34 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

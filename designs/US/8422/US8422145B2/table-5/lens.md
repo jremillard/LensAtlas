@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.7 mm
+# Miniature camera lens, 5 elements, 5.7 mm, f/2.8
 
 - lens: US8422145B2/table-5
 - source: US8422145B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.7
+- f_number: 2.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens for solid-state
-image pickup element". It has 5 elements and 9 aspheric surfaces. The focal length is 5.7 mm.
+image pickup element". It has 5 elements and 9 aspheric surfaces. The focal length is 5.7 mm at
+f/2.8.
 
 ## Conventions
 
@@ -29,8 +31,8 @@ image pickup element". It has 5 elements and 9 aspheric surfaces. The focal leng
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -55,7 +57,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0.26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0.26 | -6.011E-03 | 4.555E-03 | -1.14E-02 | 5.896E-03 | -7.66E-03 | 5.633E-03 | -3.706E-03 |
 | 2 | 0 | 3.346E-02 | -2.148E-02 | -1.342E-02 | -1.061E-02 | 3.525E-03 | 0 | 0 |
 | 3 | 1.248 | 1.407E-01 | -1.057E-01 | 4.976E-02 | -1.79E-02 | -1.431E-02 | 1.182E-02 | 0 |
 | 4 | 0 | 1E-01 | -4.704E-02 | 1.326E-02 | 1.542E-02 | -1.468E-02 | 5.766E-03 | 0 |

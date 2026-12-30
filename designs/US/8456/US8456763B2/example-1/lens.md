@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.66
 - f_number: 2.05
-- half_field_deg: 60
+- half_field_deg: 65.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Largan Precision Co., Ltd. from the patent "Imaging optical lens assembly". It
-has 6 elements. The focal length is 2.66 mm at f/2.05, with a half field of 60 degrees.
+has 6 elements. The focal length is 2.66 mm at f/2.05, with a half field of 65.9 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ has 6 elements. The focal length is 2.66 mm at f/2.05, with a half field of 60 d
 - Object at infinity.
 - Stop: surface 9.
 - F-number 2.05 (focal length divided by entrance pupil diameter).
-- Half field: 60 degrees.
+- Half field: 65.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

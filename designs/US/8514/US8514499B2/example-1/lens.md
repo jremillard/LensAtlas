@@ -1,25 +1,25 @@
-# Telephoto lens, 6 elements, 5.04 mm, f/5.04
+# Miniature camera lens, 6 elements, 5.04 mm, f/2.08
 
 - lens: US8514499B2/example-1
 - source: US8514499B2
 - example: Example 1, TABLE-US-00001 in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.04
-- f_number: 5.04
-- half_field_deg: 5.04
+- f_number: 2.08
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Largan Precision Co., Ltd. from the patent "Optical image capturing lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.04 mm at f/5.04, with a
-half field of 5.04 degrees.
+A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical image capturing lens
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.04 mm at f/2.08, with a
+half field of 37.5 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 5.04 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number 5.04 (focal length divided by entrance pupil diameter).
-- Half field: 5.04 degrees.
+- F-number 2.08 (focal length divided by entrance pupil diameter).
+- Half field: 37.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 4 | -49.2878 | -9.20451E-02 | 1.36569E-01 | -7.89929E-02 | -2.55422E-03 | 1.90111E-02 | -4.96023E-03 |
 | 5 | -11.817 | -3.68393E-02 | 8.61941E-02 | -5.33325E-02 | 9.85458E-03 | 3.73897E-03 | -1.01823E-03 |
 | 6 | -1 | -6.13928E-02 | 1.57614E-03 | -1.20789E-02 | 9.16038E-03 | -4.79202E-03 | -1.24296E-04 |
-| 7 | -1 | -3.84187E-02 | -1.23875E-02 | -1.19347E-03 | 1.41105E-03 | 1.09611E-04 | 0 |
+| 7 | -1 | -3.84187E-02 | -1.23875E-02 | -1.19347E-03 | 1.41105E-03 | 1.09611E-04 | -2.69876E-04 |
 | 8 | -1.6904 | 1.1783E-01 | -1.82575E-01 | 1.27286E-01 | -5.81879E-02 | 1.67284E-02 | -2.0798E-03 |
 | 9 | -0.633449 | 8.50613E-02 | -5.65013E-02 | 3.41485E-02 | -1.47911E-02 | 3.88805E-03 | -3.57253E-04 |
 | 10 | -50 | -8.66474E-02 | 4.18113E-02 | -1.39313E-02 | 1.98771E-03 | -1.41318E-04 | 4.68519E-06 |

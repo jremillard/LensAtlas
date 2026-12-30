@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.493
 - f_number: 2.22
+- half_field_deg: 37.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus
 provided with the imaging lens". It has 6 elements and 12 aspheric surfaces. The focal length is
-4.493 mm at f/2.22.
+4.493 mm at f/2.22, with a half field of 37.7 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ provided with the imaging lens". It has 6 elements and 12 aspheric surfaces. The
 - Object at infinity.
 - Stop: surface 1.
 - F-number 2.22 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 37.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | -0.1360019 | 3.614714E-02 | -1.403008E-01 | 1.687145E-02 | 2.926884E-02 | -1.490104E-02 | -1.821825E-03 | 2.114654E-03 | -2.657447E-05 |
 | 11 | -42.95532 | -1.095485E-02 | -3.726687E-02 | -1.2227E-02 | 3.224105E-03 | 2.185727E-03 | 1.375439E-04 | -4.334456E-05 | -1.949607E-05 |
 | 12 | -2.685485 | 8.474411E-03 | -3.802511E-01 | 2.097975E-01 | 1.021217E-03 | -2.830821E-02 | 1.058191E-02 | -2.181499E-03 | 2.130987E-04 |
-| 13 | -6.579507 | 4.597701E-02 | -2.292901E-01 | 1.730937E-01 | -4.972236E-02 | -1.068775E+00 | 4.728265E-03 | -1.355649E-03 | 1.383361E-04 |
+| 13 | -6.579507 | 4.597701E-02 | -2.292901E-01 | 1.730937E-01 | -4.972236E-02 | -1.068775E-03 | 4.728265E-03 | -1.355649E-03 | 1.383361E-04 |
 
 ## Expected results
 

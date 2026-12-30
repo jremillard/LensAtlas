@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.76 mm
+# Miniature camera lens, 4 elements, 4.76 mm, f/2.47
 
 - lens: US8315000B2/table-3
 - source: US8315000B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.76
+- f_number: 2.47
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +18,7 @@
 
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
 pickup apparatus and mobile terminal". It has 4 elements and 8 aspheric surfaces. The focal length
-is 4.76 mm.
+is 4.76 mm at f/2.47.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ is 4.76 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.47 (focal length divided by entrance pupil diameter).
+- Field: image heights up to 3.57.
 - Image: surface 12, plane.
 
 ## Prescription

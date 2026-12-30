@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.301
 - f_number: 2
-- half_field_deg: 35
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Optical lens system with a
 wide field of view". It has 3 elements and 6 aspheric surfaces. The focal length is 1.301 mm at f/2,
-with a half field of 35 degrees.
+with a half field of 42 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ with a half field of 35 degrees.
 - Object at infinity.
 - Stop: surface 2.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Half field: 35 degrees.
+- Half field: 42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 1.7 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Unclear: off the axis the rays do not meet although the values agree with the text of the patent.
+  At least two aspheric terms must be misprinted; it is not settled which. The page image is needed.

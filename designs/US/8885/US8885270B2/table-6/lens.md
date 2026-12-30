@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.09
 - f_number: 2.4
+- half_field_deg: 34.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Konica Minolta Advanced Layers, Inc. from the patent "Imaging lens
 system, imaging optical device, and digital appliance". It has 4 elements and 8 aspheric surfaces.
-The focal length is 4.09 mm at f/2.4.
+The focal length is 4.09 mm at f/2.4, with a half field of 34.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ The focal length is 4.09 mm at f/2.4.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 34.5 degrees.
 - Image: surface 12, plane.
 
 ## Prescription
@@ -80,6 +81,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 2.86 for the last distance. There the rays do not meet: they come together 0.3602
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- The table gives no distance from the cover glass to the image. The 2.86 in its last row is the
+  effective radius of that surface. The image plane is where the rays on the axis meet.

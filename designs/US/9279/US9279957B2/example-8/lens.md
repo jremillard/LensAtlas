@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.39 mm
+# Miniature camera lens, 5 elements, 4.39 mm, f/2.9
 
 - lens: US9279957B2/example-8
 - source: US9279957B2
@@ -10,14 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.39
+- f_number: 2.9
+- half_field_deg: 39.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
-including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 4.39
-mm.
+including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 4.39 mm
+at f/2.9, with a half field of 39.4 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.9 (focal length divided by entrance pupil diameter).
+- Half field: 39.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

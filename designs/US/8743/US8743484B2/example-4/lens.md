@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.13
 - f_number: 2.2
+- half_field_deg: 35.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Newmax Technology Co., Ltd. from the patent "Five-piece optical lens
-system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.13 mm at f/2.2.
+system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.13 mm at f/2.2, with a
+half field of 35.75 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.13 mm
 - Object at infinity.
 - Stop: surface 3.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 35.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
