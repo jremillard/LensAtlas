@@ -87,14 +87,13 @@ Materials are index / Abbe number.
 - This is the version with the first collector (FIG. 2, Table II). The one with the second collector
   (FIG. 3, Table IV) is [transmitted-light](../transmitted-light/lens.md).
 - Misprint: the radius of surface 1 is printed as 32.717, without its minus sign. Table I prints
-  -3.38335 times the focal length of the condenser, 9.67 mm, which is -32.717, and the text calls
-  this lens concavo-convex. With the minus sign the collector magnifies 3.03 times, close to the
-  printed 3; as printed it would be 2.43.
-- Misprint: the conic constant of surface 4 is printed as k = 1.0, for a formula with (k + 1). With
-  +1 the light of a point on the filament misses its image behind the collector by 0.74 mm at a
-  numerical aperture of 0.3; with -1 it is 0.06 mm. US4027944A of the same maker has the same
-  misprint: 1 in the description, -1 in the claim.
-- Misprint: surface 4, the last term is printed as +0.743223 x 10^-9. It is taken with a minus sign,
-  as this term has in the second collector. At a numerical aperture of 0.5 the light then misses the
-  image by 0.23 mm instead of 1.66 mm.
+  -3.38335 times the focal length of the condenser, 9.67 mm, which is -32.717. US4113344A, a second
+  patent with the same tables, prints -32.717. With it the collector magnifies 3.03 times, close to
+  the printed 3; as printed it would be 2.43.
+- Misprint: the conic constant of surface 4 is printed as k = 1.0, for a formula with (k + 1). The
+  claims of US4113344A print k = -1.0. With +1 the light of a point on the filament misses its image
+  behind the collector by 0.74 mm at a numerical aperture of 0.3; with -1 it is 0.06 mm.
+- Misprint: surface 4, the last term is printed as +0.743223 x 10^-9. US4113344A prints it with a
+  minus sign, which is used here. At a numerical aperture of 0.5 the light then misses the image by
+  0.23 mm instead of 1.66 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

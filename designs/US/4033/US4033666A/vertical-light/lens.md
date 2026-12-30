@@ -67,8 +67,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Misprint: R206 is printed as 108.583 in Table VI. Table V has the minus sign (-11.2289 Q), and so
-  does this file.
+- Misprint: R206 is printed as 108.583 in Table VI. Table V has the minus sign (-11.2289 Q), Table
+  VI of US4113344A, a second patent with the same tables, has it too, and so does this file.
 - S205 is printed as S209 = 94.04 in Table VI. Table V has S205 = 9.7248 Q, which is 94.04 mm.
 - The first element is a prism. It is written as a block of glass with the length of the light path.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -44,7 +44,7 @@ makes the picture gray. The first, the tenth and the eleventh lens are plastic w
 | 1 | 66.415 | 4.55 | 1.49345/58 | asphere |
 | 2 | 38 | 11.14 | air | asphere |
 | 3 | 75 | 3 | 1.51877/64.2 |  |
-| 4 | 25.86 | 6.15 | air |  |
+| 4 | 25.84 | 6.15 | air |  |
 | 5 | 36.21 | 3 | 1.51877/64.2 |  |
 | 6 | 20.5 | 11.51 | air |  |
 | 7 | -88.188 | 2.7 | 1.51877/64.2 |  |
@@ -94,4 +94,8 @@ Materials are index / Abbe number.
   the panel, so all radii and all aspheric terms have the other sign.
 - The cooling liquid touches the last lens: the printed focal length follows only in this way. The
   liquid is entered as a layer of thickness 0 in front of the flat surface 22 of the table.
+- Radius 4: 25.84 is used, the text has -25.860. US6299313B1 and US6542308B2, two patents with the
+  same table, print -25.840. With it the second lens has a focal length of -77.6, which is the
+  printed one (Tables 15 and 14), and the whole lens has 21.8505 instead of 21.857 (printed
+  21.850).
 - The table was read by an AI from the text of the patent and traced before it was taken.

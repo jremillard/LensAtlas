@@ -121,5 +121,6 @@ Materials are index / Abbe number.
 - The prism face next to the eye is used twice, first to let the light in and then as a mirror by
   total reflection. It has a row for each pass.
 - Fields: the patent prints the full angles 40 and 30 degrees.
+- US5995291A, a second patent with the same tables, prints CR as +0.107474 x 10^-9.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
