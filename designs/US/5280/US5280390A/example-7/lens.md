@@ -32,7 +32,7 @@ to 24.3 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.1185 behind surface 7, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | 0 | -2.1526709E-05 | 1.5131036E-07 | 2.7716102E-09 |
+| 2 | 0 | 2.1526709E-05 | 1.5131036E-07 | 2.7716102E-09 |
 | 9 | 0 | 7.3223433E-05 | 6.8860501E-07 | -7.8205791E-09 |
 
 ## Expected results
@@ -89,3 +89,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint: A4 of surface 2 is printed with a minus sign, -2.1526709E-05. With it the light on the
+  axis does not come to a sharp focus (rms radius 0.021 and 0.051 at the two positions), with a plus
+  sign it does (0.005 and 0.003). Example 6, nearly the same lens, has a plus sign there.
+- Stop: the text says that it is between the cemented lens and the positive lens of the second half
+  of the first group.

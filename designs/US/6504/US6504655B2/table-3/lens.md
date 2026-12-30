@@ -1,9 +1,9 @@
-# Converter lens, 9 elements, 5.93 mm, f/2.39
+# Camera lens, 9 elements, 5.93 mm, f/2.39
 
 - lens: US6504655B2/table-3
 - source: US6504655B2
 - example: Table 3, in text.md
-- type: converter lens
+- type: camera lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A converter lens by Nikon Corporation from the patent "Wide converter lens". It has 9 elements and
-one aspheric surface. The focal length is 5.93 mm at f/2.39, with a half field of 32.15 degrees.
+A camera lens by Nikon Corporation from the patent "Wide converter lens". It has 9 elements and one
+aspheric surface. The focal length is 5.93 mm at f/2.39, with a half field of 32.15 degrees.
 
 ## Conventions
 
@@ -85,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- This is the camera ("master lens B") for which the wide converters of the patent are made. The
+  patent prints K = 1 in a formula with 1 - K y²/r², which is a sphere with added terms.

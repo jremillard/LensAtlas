@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 22.5 to 215 mm at f/4.6 to 7.2. The table
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 6 | 0 | 2.4332E-06 | 5.7078E-08 | -9.4297E-10 | 6.0023E-12 | -1.1892E-14 |
-| 19 | 0 | -3.1582E-05 | 2.413E-07 | 3.0837E-10 | -2.0857E-11 | -3.2724E-13 |
+| 19 | 0 | -3.1582E-05 | 2.413E-07 | 3.0837E-10 | -2.0857E-11 | 3.2724E-13 |
 | 20 | 0 | 5.7423E-05 | 4.7102E-07 | 1.819E-09 | 4.4363E-11 | 1.1794E-12 |
 | 24 | 0 | -4.7924E-05 | -6.3526E-07 | -7.0042E-09 | 1.3014E-11 | -2.0401E-13 |
 | 25 | 0 | -2.6464E-05 | -5.8484E-07 | -2.1942E-09 | -5.4208E-11 | 2.3108E-13 |
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint: A12 of surface 19 is printed with a minus sign, -3.27240E-13. With it the light on the
+  axis does not come to a sharp focus at the long position (rms radius 0.063), with a plus sign it
+  does (0.002). Embodiment 2, nearly the same lens, has a plus sign there.

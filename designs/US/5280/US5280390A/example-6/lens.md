@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 25.8 to 48.7 mm at f/3.9 to 7.3, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.1475 behind surface 7, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the cemented lens and the positive lens of the second half
+  of the first group.

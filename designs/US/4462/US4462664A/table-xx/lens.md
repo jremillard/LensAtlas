@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 38
 - f_number: 2.95
-- half_field_deg: not given
+- half_field_deg: 29.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Vivitar Corporation from the patent "Zoom lens". It has 14 elements with spherical
-surfaces only. The focal length is 38 mm at f/2.95.
+surfaces only. The focal length is 38 mm at f/2.95, with a half field of 29.6 degrees.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ surfaces only. The focal length is 38 mm at f/2.95.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -81,3 +81,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the iris is between elements 6 and 7 and moves with the group behind it. The text does not
+  say where.
+- This is the setting for the shortest focal length. Table XXI prints spaces for 38, 70, 110 and 146
+  mm at f/2.95 to f/4.1, but they do not fit this table: its first value behind surface 10 is 28.58
+  instead of 27.789, and with its values the focal lengths come out 37.3, 68.2, 106.1 and 138.8 mm.
+  If the space behind surface 10 were 0.791 smaller at every position, they would come out 38.1,
+  70.2, 109.9 and 144.6 mm. So the other positions are left out.

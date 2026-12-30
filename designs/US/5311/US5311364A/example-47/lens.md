@@ -19,8 +19,7 @@
 ## Description
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Reading lens for scanner". It has 6
-elements and one aspheric surface. The focal length is 43 mm at f/3, with a half field of 20
-degrees.
+elements and 2 aspheric surfaces. The focal length is 43 mm at f/3, with a half field of 20 degrees.
 
 ## Conventions
 
@@ -33,7 +32,7 @@ degrees.
 ## System
 
 - Object at a distance of 411.85 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 4.819 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -44,7 +43,7 @@ degrees.
 |---|---|---|---|---|
 | 1 | 18.221 | 6.722 | 1.72916 / 54.68 | element 1 |
 | 2 | 81.984 | 3.083 | 1.78472 / 25.71 | element 2 |
-| 3 | 42.237 | 0.1 | air |  |
+| 3 | 42.237 | 0.1 | air | asphere |
 | 4 | 17.517 | 3.44 | 1.84666 / 23.89 | element 3 |
 | 5 | 11.326 | 9.638 | air | asphere |
 | 6 | -8.455 | 2.519 | 1.74077 / 27.79 | element 4 |
@@ -59,7 +58,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 0.144502 | 3.62575E-07 | 1.50066E-09 | 1.99823E-10 | -4.09608E-13 |
+| 3 | 0.144502 | 3.62575E-07 | 1.50066E-09 | 1.99823E-10 | -4.09608E-13 |
+| 5 | 0.048302 | 1.05777E-05 | 3.15461E-08 | 1.12625E-10 | -8.09483E-11 |
 
 ## Expected results
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object distance: calculated from the printed magnification, -0.1102, like the distance of the
   image.
+- Stop: the text says that it is between the third and the fourth lens.

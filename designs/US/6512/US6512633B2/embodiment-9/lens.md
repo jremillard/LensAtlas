@@ -29,7 +29,7 @@ It has 8 elements with spherical surfaces only. The focal length is 80 mm.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,5 +72,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 8, 13 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- Focusing: the table is for an object at infinity. For an object at 209.774 in front of surface 1
+  (magnification -0.5) the patent prints 16.66 behind surface 8 and 17.473 behind surface 13.
+- Focusing: the table is for an object at infinity. For an object at 129.885 in front of surface 1
+  (magnification -1) the patent prints 27.605 behind surface 8 and 1.25 behind surface 13.

@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 35 to 70
 - f_number: 4.5 to 5.6
-- half_field_deg: 31.7
+- half_field_deg: 31.7 to 17.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 7
-elements and one aspheric surface. The focal length is 35 to 70 mm at f/4.5 to 5.6, with a half
-field of 31.7 degrees. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 35 to 70 mm at f/4.5 to 5.6, with a half field
+of 31.7 to 17.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ field of 31.7 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
 | 1 | 35 | 4.5 | 31.7 | 12.607 | 5.930192 |
 | 2 | 50 | not given | not given | 5.612 | 21.96588 |
-| 3 | 70 | 5.6 | not given | 0.949 | 43.345656 |
+| 3 | 70 | 5.6 | 17.15 | 0.949 | 43.345656 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,9 +67,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 8 | -2.8287 | -1.9498E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 8 | -2.8287 | -1.0425E-05 | 9.8086E-08 | 1.2854E-09 | -1.9498E-11 |
 
 ## Expected results
 

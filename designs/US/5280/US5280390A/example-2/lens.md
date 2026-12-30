@@ -32,7 +32,7 @@ to 24.3 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.097 behind surface 9, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,10 +68,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | 0 | -2.4093905E-05 | 7.8354397E-08 |
-| 11 | 0 | 7.9716066E-05 | 2.3533852E-06 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | 0 | -2.4093905E-05 | 7.8354397E-08 | -1.1477075E-09 |
+| 11 | 0 | 7.9716066E-05 | 2.3533852E-06 | -1.5660346E-08 |
 
 ## Expected results
 
@@ -91,5 +91,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- With 7.600 instead of 7.556 behind surface 11 the focal length and the back focus of position 1
+  would both be as printed.
+- Stop: the text says that it is between the cemented lens and the positive lens of the second half
+  of the first group.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 9.47452). The
   patent means something else, or the number was misread.

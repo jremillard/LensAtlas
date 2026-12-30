@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 12
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,18 +18,20 @@
 ## Description
 
 A camera lens by Minolta Co., LTD from the patent "Optical system for compensation of image shake".
-It has 12 elements with spherical surfaces only. The focal length is 235 mm at f/2.88.
+It has 12 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -66,6 +68,11 @@ It has 12 elements with spherical surfaces only. The focal length is 235 mm at f
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 19 | 0 | 9.8497E-07 | -3.4633E-10 |
+| 20 | 0 | -3.5028E-08 | -2.5074E-10 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -80,5 +87,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 10, 15 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- Focusing: the table is for an object at infinity. For an object at 1774.67 in front of surface 1
+  the patent prints 16.062 behind surface 10 and 2.658 behind surface 15.

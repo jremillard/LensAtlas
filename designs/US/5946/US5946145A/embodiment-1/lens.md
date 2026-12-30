@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
-elements and one aspheric surface. The focal length is 38.81 to 183.37 mm at f/3.88 to 11, with a
-half field of 14.72 to 3.3 degrees. The table gives 4 positions.
+elements and one aspheric surface. The focal length is 38.81 to 183.37 mm at f/3.88 to 11, with a half
+field of 14.72 to 3.3 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -74,9 +74,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 12 | 0 | 1.41918E-05 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 12 | 0 | 1.41918E-05 | -3.06586E-08 | 5.44479E-10 |
 
 ## Expected results
 

@@ -31,7 +31,7 @@ It has 15 elements and 2 aspheric surfaces. The focal length is 235 mm at f/2.88
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -94,5 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 10, 15 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- Focusing: the table is for an object at infinity. For an object at 1775.48 in front of surface 1
+  the patent prints 13.565 behind surface 10 and 5.155 behind surface 15.

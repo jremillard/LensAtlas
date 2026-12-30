@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 39.18 mm, f/4
+# Zoom lens, 4 elements, 39.18 to 102 mm, f/4 to 8.3
 
 - lens: US5434711A/example-4
 - source: US5434711A
@@ -7,19 +7,19 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 39.18
-- f_number: 4
-- half_field_deg: 29.5
+- focal_length_mm: 39.18 to 102
+- f_number: 4 to 8.3
+- half_field_deg: 29.5 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 4
-elements and 5 aspheric surfaces. The focal length is 39.18 mm at f/4, with a half field of 29.5
-degrees.
+elements and 5 aspheric surfaces. The focal length is 39.18 to 102 mm at f/4 to 8.3, with a half
+field of 29.5 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ degrees.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 29.5 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d6 | d8 |
+|---|---|---|---|---|---|---|
+| 1 | 39.18 | 4 | 29.5 | 4.02 | 19.37 | 9.0302 |
+| 2 | 70.5 | 6 | 17.1 | 13.06 | 10.31 | 30.330587 |
+| 3 | 102 | 8.3 | 12 | 17.32 | 6.05 | 50.940819 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,11 +52,11 @@ degrees.
 | 1 | -909.905 | 1.5 | 1.58547 / 29.9 | element 1, asphere |
 | 2 | 36.538 | 2.57 | air |  |
 | 3 | 19.265 | 6.42 | 1.49176 / 57.4 | element 2, asphere |
-| 4 | -63.275 | 4.02 | air |  |
+| 4 | -63.275 | d4 | air |  |
 | 5 | -23.95 | 7 | 1.56907 / 71.3 | element 3, asphere |
-| 6 | -13.365 | 19.37 | air | asphere |
+| 6 | -13.365 | d6 | air | asphere |
 | 7 | -13.993 | 1.5 | 1.72916 / 54.7 | element 4 |
-| 8 | -66.591 | 9.0302 | air | asphere, to the image |
+| 8 | -66.591 | d8 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -64,8 +72,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 39.18 | mm | 0.157 | printed | lens table of Example 4 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 9.03 | mm | 0.0361 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 39.18 | mm | 0.157 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 70.5 | mm | 0.282 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 102 | mm | 0.408 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.03 | mm | 0.0361 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 30.3 | mm | 0.121 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 50.9 | mm | 0.204 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 6 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The patent prints d6 = 9.31 and 5.05 for the second and third position. Both are 1.00 too small:
+  with the values here the printed focal lengths and back focus follow, and the first and third lens
+  group stay at the same distance, as at the first position. With the printed values the focal
+  lengths come out 8 to 25 percent too long. Examples 4 to 9 of the patent have the same mistake.

@@ -1,16 +1,16 @@
-# Zoom lens, 6 elements, 39.14 to 121.37 mm, f/5.1
+# Zoom lens, 6 elements, 39.14 to 121.37 mm, f/5.1 to 10.7
 
 - lens: US5760970A/embodiment-3
 - source: US5760970A
 - example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere, odd asphere
+- surfaces: sphere, odd asphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.14 to 121.37
-- f_number: 5.1
+- f_number: 5.1 to 10.7
 - half_field_deg: 28.3 to 10.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens of high magnification". It has 6
-elements and 4 aspheric surfaces. The focal length is 39.14 to 121.37 mm at f/5.1, with a half field
-of 28.3 to 10.2 degrees. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 39.14 to 121.37 mm at f/5.1 to 10.7, with a
+half field of 28.3 to 10.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ of 28.3 to 10.2 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
 |---|---|---|---|---|---|---|
 | 1 | 39.14 | 5.1 | 28.3 | 3.346 | 16.592 | 8.500607 |
-| 2 | 68 | not given | 17.9 | 11.676 | 8.07 | 33.169979 |
-| 3 | 121.37 | not given | 10.2 | 18.391 | 2.395 | 77.061253 |
+| 2 | 68 | 6.9 | 17.9 | 11.676 | 8.07 | 33.169979 |
+| 3 | 121.37 | 10.7 | 10.2 | 18.391 | 2.395 | 77.061253 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -66,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | -0.17499 | -3.35963E-06 | -4.2207E-08 | 3.81779E-10 | -3.85675E-12 |
 | 7 | -1.38792 | 6.65074E-07 | 1.84431E-06 | -8.77544E-08 | 1.86468E-09 |

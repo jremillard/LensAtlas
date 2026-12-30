@@ -5,7 +5,7 @@
 - example: Embodiment 9, in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere, odd asphere
+- surfaces: sphere, odd asphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 7
-elements and one aspheric surface. The focal length is 35 to 70 mm at f/4.5 to 5.6, with a half
-field of 31.7 to 17.15 degrees. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 35 to 70 mm at f/4.5 to 5.6, with a half field
+of 31.7 to 17.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,9 +33,8 @@ field of 31.7 to 17.15 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
@@ -68,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 8 | -0.0085 | 3.6829E-05 | 9.259E-08 | 1.4435E-09 | -1.5887E-11 |
 

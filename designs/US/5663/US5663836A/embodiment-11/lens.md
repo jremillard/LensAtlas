@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 35 to 70
 - f_number: 4.6 to 6.58
-- half_field_deg: 31.68 to 23.5
+- half_field_deg: 31.68 to 17.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system comprising two
 lens units". It has 6 elements and 4 aspheric surfaces. The focal length is 35 to 70 mm at f/4.6 to
-6.58, with a half field of 31.68 to 23.5 degrees. The table gives 3 positions.
+6.58, with a half field of 31.68 to 17.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ lens units". It has 6 elements and 4 aspheric surfaces. The focal length is 35 t
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 |
 |---|---|---|---|---|---|
 | 1 | 35 | 4.6 | 31.68 | 32.119 | 36.49117 |
-| 2 | 49.5 | 5.42 | not given | 14.747 | 45.576642 |
-| 3 | 70 | 6.58 | 23.5 | 2.466 | 58.422527 |
+| 2 | 49.5 | 5.42 | 23.575 | 14.747 | 45.576642 |
+| 3 | 70 | 6.58 | 17.15 | 2.466 | 58.422527 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,10 +76,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 35 | mm | 0.14 | printed | lens table of Embodiment 11 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 36.5 | mm | 0.146 | printed | lens table of Embodiment 11 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 31.68 deg, position 1 | 6.646 | mm | 0.133 | printed | lens table of Embodiment 11 in text.md |
 | f_2 | focal length | position 2 | 49.5 | mm | 0.198 | printed | lens table of Embodiment 11 in text.md |
 | f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | lens table of Embodiment 11 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 36.5 | mm | 0.146 | printed | lens table of Embodiment 11 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 45.6 | mm | 0.182 | printed | lens table of Embodiment 11 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 58.4 | mm | 0.234 | printed | lens table of Embodiment 11 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +91,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 20.8163). The
-  patent means something else, or the number was misread.

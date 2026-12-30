@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 39.13 to 126.1 mm, f/4.8
+# Zoom lens, 6 elements, 39.13 to 126.1 mm, f/4.8 to 11.4
 
 - lens: US5760970A/embodiment-2
 - source: US5760970A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.13 to 126.1
-- f_number: 4.8
+- f_number: 4.8 to 11.4
 - half_field_deg: 28.3 to 9.8
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens of high magnification". It has 6
-elements and 4 aspheric surfaces. The focal length is 39.13 to 126.1 mm at f/4.8, with a half field
-of 28.3 to 9.8 degrees. The table gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 39.13 to 126.1 mm at f/4.8 to 11.4, with a
+half field of 28.3 to 9.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ of 28.3 to 9.8 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
 |---|---|---|---|---|---|---|
 | 1 | 39.13 | 4.8 | 28.3 | 3.401 | 16.849 | 8.494327 |
-| 2 | 68 | not given | 17.9 | 11.758 | 8.3 | 33.519505 |
-| 3 | 126.1 | not given | 9.8 | 19.1 | 2.369 | 81.947231 |
+| 2 | 68 | 6.9 | 17.9 | 11.758 | 8.3 | 33.519505 |
+| 3 | 126.1 | 11.4 | 9.8 | 19.1 | 2.369 | 81.947231 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

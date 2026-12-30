@@ -29,7 +29,7 @@ position". It has 11 elements with spherical surfaces only. The focal length is 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 21 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 21.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -79,5 +79,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 9, 14 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- Focusing: the table is for an object at infinity. For an object at 2500 in front of surface 1 the
+  patent prints 17.84835 behind surface 9 and 3.7125 behind surface 14.
