@@ -100,7 +100,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 12 | 0 | 8.27789E-08 | -1.49973E-11 | 4.85422E-15 | -5.95615E-19 | 0 | 0 | 0 |
-| 19 | 1.35528 | -6.45504E-06 | -5.00746E-09 | -1.21703E-10 | 4.12728E-12 | -6.25642E-14 | 4.60921E-16 | 1.33684E-18 |
+| 19 | 1.35528 | -6.45504E-06 | -5.00746E-09 | -1.21703E-10 | 4.12728E-12 | -6.25642E-14 | 4.60921E-16 | -1.33684E-18 |
 | 23 | 1.9293 | -4.90734E-06 | 5.95339E-09 | -1.41239E-10 | 2.19152E-12 | -1.73996E-14 | 6.52571E-17 | -8.36889E-20 |
 
 ## Expected results
@@ -130,3 +130,6 @@ Materials are index / Abbe number.
   height.
 - **Doubtful values** `ih_1` (calculated 8.13607), `ih_2` (calculated 9.64837), `ih_3` (calculated
   9.51981): the printed height is that without distortion.
+- A16 of surface 19: the patent prints 1.33684e-18. With that number rays don't focus. With the
+  opposite sign they do, at all positions, so the printed number is a misprint and -1.33684e-18 is
+  used.

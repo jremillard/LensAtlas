@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system and optical device using
-thereof". It has 13 elements and 4 aspheric surfaces. The focal length is 6.51 to 30.717 mm at f/3.6
-to 4.47, with a half field of 31.67 to 6.83 degrees. The table gives 3 positions.
+thereof". It has 13 elements and 4 aspheric surfaces. The focal length is 6.51 to 30.717 mm at
+f/3.6 to 4.47, with a half field of 31.67 to 6.83 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,14 @@ to 4.47, with a half field of 31.67 to 6.83 degrees. The table gives 3 positions
 
 - Object at infinity.
 - Stop: surface 16.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d15 | d21 | d28 | d32 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 6.51005 | 3.6 | 31.67 | 1.2007 | 12.28671 | 8.98726 | 2.99322 | 0.69976 |
-| 2 | 17.7513 | not given | 11.76 | 8.2833 | 5.20438 | 3.72651 | 8.25388 | 0.700014 |
+| 2 | 17.7513 | 4.53 | 11.76 | 8.2833 | 5.20438 | 3.72651 | 8.25388 | 0.700014 |
 | 3 | 30.7166 | 4.47 | 6.83 | 12.28707 | 1.20026 | 3.98924 | 7.99128 | 0.700231 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

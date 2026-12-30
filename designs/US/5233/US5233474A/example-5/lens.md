@@ -17,8 +17,9 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo K.K. from the patent "Wide-angle lens system". It has 6 elements
-and one aspheric surface. The focal length is 100 mm at f/2.8, with a half field of 37.6 degrees.
+A camera lens by Asahi Kogaku Kogyo K.K. from the patent "Wide-angle lens system". It has 6
+elements and one aspheric surface. The focal length is 100 mm at f/2.8, with a half field of 37.6
+degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ and one aspheric surface. The focal length is 100 mm at f/2.8, with a half field
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 8.775 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -74,3 +75,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it in the space in front of the fourth lens, without a distance. The middle
+  of the space is taken.

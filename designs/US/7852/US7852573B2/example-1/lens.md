@@ -1,4 +1,4 @@
-# Miniature camera lens, 2 elements, 1.063 mm
+# Miniature camera lens, 2 elements, 1.063 mm, f/3.2
 
 - lens: US7852573B2/example-1
 - source: US7852573B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.063
-- f_number: not given
+- f_number: 3.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Komatsulite Mfg. Co., Ltd. from the patent "Image taking lens". It has 2
-elements and 4 aspheric surfaces. The focal length is 1.063 mm.
+elements and 4 aspheric surfaces. The focal length is 1.063 mm at f/3.2.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ elements and 4 aspheric surfaces. The focal length is 1.063 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.02 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

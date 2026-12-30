@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 5 | 0 | 8.3801E-04 | 5.4288E-06 | 3.0505E-06 |
+| 5 | 0 | 8.3801E-04 | 5.4288E-06 | 3.0505E-08 |
 | 8 | 0 | -7.1878E-04 | -4.2828E-06 | -2.4556E-07 |
 | 14 | 0 | 9.5034E-04 | -2.9226E-05 | 1.0814E-05 |
 
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   printed focal length seems to be rounded, or a printed space is slightly off.
 - Aperture: the patent prints f/2 once for all positions. At position 3 the outer rays of f/2 do not
   get through the table, so the lens is slower there.
+- A8 of surface 5: the patent prints 3.0505e-06. With that number rays don't focus. With 3.0505e-08
+  they do, at all positions, so the printed number is a misprint and 3.0505e-08 is used.

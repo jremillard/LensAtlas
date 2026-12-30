@@ -34,15 +34,14 @@ f/3.61 to 4.49, with a half field of 31.67 to 6.83 degrees. The table gives 3 po
 
 - Object at infinity.
 - Stop: surface 16.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d15 | d21 | d28 | d32 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 6.51005 | 3.61 | 31.67 | 1.1995 | 12.28609 | 8.98739 | 2.97987 | 0.699706 |
-| 2 | 17.7513 | not given | 11.76 | 8.2821 | 5.20376 | 3.72664 | 8.24053 | 0.699877 |
+| 2 | 17.7513 | 4.55 | 11.76 | 8.2821 | 5.20376 | 3.72664 | 8.24053 | 0.699877 |
 | 3 | 30.7166 | 4.49 | 6.83 | 12.28587 | 1.19964 | 3.98937 | 7.97793 | 0.699925 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

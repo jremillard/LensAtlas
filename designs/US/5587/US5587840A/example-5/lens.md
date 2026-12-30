@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 11 | 0 | 1.0266E-04 | -2.28136E-07 | 2.60121E-08 | -2.72152E-10 |
-| 12 | -49.3741 | 5.5037E-05 | 4.3806E-07 | -4.16066E-09 | 1.24369E-11 |
+| 12 | -0.493741 | 5.5037E-05 | 4.3806E-07 | -4.16066E-09 | 1.24369E-11 |
 
 ## Expected results
 
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: with these terms the image on the axis stays less sharp than in the other examples. One
   of them may be a misprint.
+- K of surface 12: the patent prints -49.3741. With that number rays don't focus. With -0.493741
+  they do, at all positions, so the printed number is a misprint and -0.493741 is used.

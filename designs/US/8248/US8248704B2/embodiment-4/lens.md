@@ -103,6 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- At the longest focal length the table gives 96.43 instead of 99.73 and an image 0.18 behind the
-  printed place. All numbers are as printed; the spaces have two decimals only, with the shortest
-  focal length scaled to 1.
+- **Doubtful value** `f_3` (calculated 96.4277). At the longest focal length the table gives 96.43
+  instead of 99.73 and an image 0.18 behind the printed place. All numbers are as printed; the
+  spaces have two decimals only, with the shortest focal length scaled to 1.

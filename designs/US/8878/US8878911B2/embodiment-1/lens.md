@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Three-dimensional image pickup optical system
-and three-dimensional image pickup apparatus". It has 23 elements and 2 aspheric surfaces. The focal
+and three-dimensional image pickup apparatus". It has 23 elements and 3 aspheric surfaces. The focal
 length is 4 to 20 mm at f/2.8, with a half field of 36.87 to 8.53 degrees. The table gives 5
 positions.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 80.506 | 1.5 | 1.883 / 40.8 | element 1, asphere |
-| 2 | 21.15 | 10.85 | air |  |
+| 2 | 21.15 | 10.85 | air | asphere |
 | 3 | -34.304 | 1.2 | 1.816 / 46.6 | element 2 |
 | 4 | 37447.662 | 6.06 | air |  |
 | 5 | 57.379 | 3.36 | 1.84666 / 23.8 | element 3 |
@@ -107,6 +107,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 1 | 10.7042 | 5.17206E-06 | -7.92727E-09 | -1.4171E-12 | -7.07556E-15 | 5.64853E-18 |
+| 2 | 3.2431 | 0 | 0 | 0 | 0 | 0 |
 | 10 | 3.2431 | 2.28446E-06 | -1.00527E-09 | 8.75699E-13 | -1.56762E-14 | -6.00437E-17 |
 
 ## Expected results

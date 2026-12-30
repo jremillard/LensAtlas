@@ -11,16 +11,16 @@
 - object: infinity
 - focal_length_mm: 3.219 to 8.487
 - f_number: 2.8 to 4.84
-- half_field_deg: 3
+- half_field_deg: 38.1 to 14.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Optical filter, method of manufacturing optical
-filter, optical system, and imaging apparatus". It has 4 elements and 5 aspheric surfaces. The focal
-length is 3.219 to 8.487 mm at f/2.8 to 4.84, with a half field of 3 degrees. The table gives 3
-positions.
+filter, optical system, and imaging apparatus". It has 4 elements and 6 aspheric surfaces. The
+focal length is 3.219 to 8.487 mm at f/2.8 to 4.84, with a half field of 38.1 to 14.4 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ positions.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d7 | d11 |
 |---|---|---|---|---|---|---|
-| 1 | 3.219 | 2.8 | 3 | 5.83321 | 0.65023 | 0.502912 |
-| 2 | 5.073 | 3.52 | not given | 3.29698 | 2.25107 | 0.504151 |
-| 3 | 8.487 | 4.84 | not given | 1.52569 | 5.19828 | 0.50677 |
+| 1 | 3.219 | 2.8 | 38.1 | 5.83321 | 0.65023 | 0.502912 |
+| 2 | 5.073 | 3.52 | 24.7 | 3.29698 | 2.25107 | 0.504151 |
+| 3 | 8.487 | 4.84 | 14.4 | 1.52569 | 5.19828 | 0.50677 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -7.898 | 0.67 | 1.52542 / 55.78 | element 1 |
+| 1 | -7.898 | 0.67 | 1.52542 / 55.78 | element 1, asphere |
 | 2 | 6.245 | d2 | air | asphere |
 | 3 | infinity | 0.75 | air | stop |
 | 4 | 2.581 | 1.4 | 1.52542 / 55.78 | element 2, asphere |
@@ -66,6 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
+| 1 | 0 | -4.4963E-03 | 1.1928E-03 | -6.1456E-05 |
 | 2 | 0 | -5.9954E-03 | 1.8182E-03 | 5.4713E-06 |
 | 4 | -1.992 | 6.8196E-03 | -4.6381E-04 | 0 |
 | 5 | 0 | 1.1181E-02 | -1.202E-03 | 8.4288E-05 |

@@ -26915,3 +26915,127 @@ US/12000/US12000998B2/example-6,corrected,half field,
 US/12000/US12000998B2/example-8,corrected,"half field, aspheric terms",
 US/12025/US12025775B2/embodiment-5,corrected,half field,
 US/12032/US12032129B2/embodiment-3,corrected,"stop, half field, F-number; renamed from table-9",
+US/4333/US4333714A/table-ii,ok,,
+US/4639/US4639095A/example-1,ok,,
+US/4659/US4659189A/table-1,corrected,positions,middle position (f 200) added
+US/4674/US4674844A/embodiment-6,corrected,asphere,asphere of the plane first surface added (E = 0.058567)
+US/4781/US4781447A/example-10,corrected,positions; note,"focal lengths 39.1/53.7/73.7 above the spaces belong to another example, explained"
+US/4806/US4806003A/embodiment-3,corrected,stop,stop between the second and third group (text)
+US/4824/US4824226A/embodiment-3,corrected,positions,middle position (f 22.0) added
+US/4906/US4906079A/embodiment-13,corrected,positions,middle and long position added
+US/4984/US4984878A/lens-table-2,corrected,stop,stop between lens 1 and 2 (text)
+US/5000/US5000550A/example-11,corrected,positions; asphere,"aspheric terms put on A4 to A10; middle focal length added, its misprinted space 7.7 corrected to 7.2"
+US/5000/US5000550A/example-12,corrected,asphere,"asphere is surface 1, not 7; its terms put on A4 to A10"
+US/5000/US5000550A/example-3,corrected,positions,middle and long position added
+US/5000/US5000550A/example-4,corrected,positions,middle and long position added
+US/5000/US5000550A/example-9,corrected,asphere,aspheric terms put on A4 to A10; middle focal length added
+US/5168/US5168402A/embodiment-2,ok,,
+US/5227/US5227920A/embodiment-1,corrected,stop,stop after the first group (text)
+US/5233/US5233474A/example-2,corrected,stop; positions,stop in the space after surface 6 (text)
+US/5233/US5233474A/example-3,corrected,stop; positions,stop in the space after surface 6 (text)
+US/5233/US5233474A/example-5,corrected,stop; positions,stop in the space after surface 6 (text)
+US/5247/US5247394A/example-2,corrected,object distance; positions; example,three positions with magnification and object distance; order of d10 turned (misprint); it is Example 3
+US/5272/US5272564A/embodiment-3,corrected,stop; positions,space after surface 15 was the magnification; stop at the fourth group (text)
+US/5331/US5331463A/embodiment-1,ok,,
+US/5347/US5347399A/example-9,corrected,field; positions,half field at every position
+US/5434/US5434710A/embodiment-4,corrected,field,half field 32.5 to 12 (text)
+US/5483/US5483380A/example-1,ok,,
+US/5523/US5523888A/example-5,corrected,asphere,"asphere is surface 20, not 8"
+US/5710/US5710669A/example-10,corrected,stop; asphere,flare stop 28 and its variable distance added (it was taken as the image distance); A14 of surface 27 added
+US/5719/US5719708A/embodiment-8,corrected,positions; asphere,long position added; space 15 for the far object (the near one was taken); A8 of surface 13 added
+US/5760/US5760958A/embodiment-2,ok,,
+US/5898/US5898525A/example-2,corrected,field; aperture; object distance; positions,three positions; object distance 455 and image distance as printed; aperture from the printed NA; half field was the back focus
+US/5930/US5930056A/embodiment-2,corrected,field; aperture; object distance,object distance from the magnification; F/4 and half field 17.6
+US/5978/US5978150A/table-18,corrected,field; object distance; positions,"long position, object distance 850 and image distance added; half field was the focal length"
+US/6061/US6061180A/example-4,ok,,
+US/6061/US6061180A/example-5,ok,,
+US/6404/US6404564B1/table-2,corrected,stop; field,stop at the last surface (table); half field 27.3
+US/6417/US6417973B2/example-17,corrected,field; positions,half field at every position
+US/6496/US6496308B2/embodiment-1,corrected,type; example; note,type microscope relay lens; it is Embodiment 3; exit pupil distance and intermediate image explained
+US/6496/US6496308B2/lens-table-1,corrected,type; example; note,type microscope relay lens; it is Embodiment 1; exit pupil distance and intermediate image explained
+US/6507/US6507444B2/example-9,corrected,asphere,"two toroidal surfaces with their real K and D terms (the value A had been taken for K); f 31.29 as printed, the table gives 30.59"
+US/6542/US6542316B2/table-1,corrected,object distance,printed object distance 592.07 used
+US/6556/US6556356B2/example-2,ok,,
+US/6606/US6606202B2/example-4,corrected,note,middle focal lengths 5.31 and 17.70 added
+US/6744/US6744564B2/example-7,corrected,field; positions,three positions and the half field added
+US/6867/US6867924B2/embodiment-1,corrected,field; glass,glass block 4 mm of 1.51633 (thickness and index had slipped); half field
+US/7068/US7068429B1/embodiment-10,ok,,
+US/7068/US7068429B1/embodiment-11,ok,,
+US/7068/US7068429B1/embodiment-12,ok,,
+US/7068/US7068429B1/embodiment-3,corrected,asphere,A7 of surfaces 5 and 6 added
+US/7068/US7068429B1/embodiment-4,ok,,
+US/7068/US7068429B1/embodiment-5,ok,,
+US/7068/US7068429B1/embodiment-6,ok,,
+US/7068/US7068429B1/embodiment-7,ok,,
+US/7068/US7068429B1/embodiment-8,ok,,
+US/7068/US7068429B1/embodiment-9,ok,,
+US/7180/US7180684B1/embodiment-2,corrected,stop,stop is surface 11 (text)
+US/7180/US7180684B1/table-4,corrected,stop,stop is surface 12 (text)
+US/7199/US7199940B2/example-3,ok,,
+US/7218/US7218461B2/example-7,corrected,stop; field; asphere; type,"all six aspheres (only the first was there, with a wrong conic constant); stop surface 3; image height 2.2; type"
+US/7236/US7236314B2/embodiment-1,corrected,field; aperture,F-number and image height 2.3 (text)
+US/7236/US7236314B2/embodiment-2,corrected,field; aperture; asphere,"F-number and image height 2.3 (text); A8 belongs to surface 4, surface 5 is a sphere"
+US/7236/US7236314B2/embodiment-3,corrected,field; aperture,F-number and image height 2.3 (text)
+US/7245/US7245442B2/embodiment-3,corrected,aperture; asphere,"F-numbers; the asphere given is surface 19, the one of surface 24 added"
+US/7251/US7251081B2/example-3,corrected,field,field: image heights up to 3.52 (text)
+US/7251/US7251081B2/example-4,corrected,field,field: image heights up to 3.52 (text)
+US/7251/US7251081B2/example-5,corrected,field,field: image heights up to 3.75 (text); shortest focal length 6.75 as in the heading (6.78 stands only above the spaces)
+US/7253/US7253965B2/example-2,ok,,
+US/7253/US7253965B2/example-3,corrected,asphere; note,"conic constant of surface 6 printed as 914152 (decimal point lost), explained"
+US/7253/US7253965B2/example-4,ok,,
+US/7253/US7253965B2/example-5,ok,,
+US/7253/US7253965B2/example-6,ok,,
+US/7274/US7274519B2/example-2,ok,,
+US/7274/US7274519B2/example-3,ok,,
+US/7274/US7274519B2/example-4,ok,,
+US/7274/US7274519B2/table-1,ok,,
+US/7307/US7307799B2/embodiment-3,corrected,stop; asphere,"stop 0.1 in front of the lens; conic constants are 0, not -1; A8 and A10 added"
+US/7359/US7359125B2/example-2,ok,,
+US/7359/US7359125B2/example-3,ok,,
+US/7369/US7369324B2/example-2,ok,,
+US/7369/US7369324B2/table-i,ok,,
+US/7369/US7369325B2/example-2,corrected,field,field: image heights up to 3.75 (text)
+US/7369/US7369325B2/example-3,corrected,field,field: image heights up to 3.75 (text)
+US/7369/US7369325B2/example-4,corrected,field,field: image heights up to 3.75 (text)
+US/7369/US7369325B2/example-5,corrected,field,field: image heights up to 3.75 (text)
+US/7369/US7369325B2/table-1,corrected,field,field: image heights up to 3.75 (text)
+US/7382/US7382552B2/embodiment-2,corrected,stop; object distance; positions,"five zoom positions, object distance, stop with 40 mm diameter, object height and curved image surface added"
+US/7403/US7403329B2/embodiment-2,ok,,
+US/7403/US7403329B2/embodiment-3,corrected,glass; asphere,cover glass and printed image distance added; false terms A11 to A18 of surface 16 removed
+US/7411/US7411729B2/example-2,corrected,field; positions; asphere,half field at every position; asphere of surface 1 added
+US/7471/US7471462B2/embodiment-3,corrected,positions; note,"focal lengths above the spaces belong to another example, explained"
+US/7492/US7492526B2/example-2,corrected,field,field: image heights up to 3.75 (text)
+US/7492/US7492526B2/example-3,corrected,field,field: image heights up to 3.75 (text)
+US/7492/US7492526B2/example-4,corrected,field,field: image heights up to 3.75 (text)
+US/7515/US7515352B2/example-2,corrected,aperture,middle F-number added
+US/7515/US7515352B2/example-3,corrected,aperture,middle F-number added
+US/7515/US7515353B2/embodiment-5,ok,,
+US/7525/US7525737B2/embodiment-4,ok,,
+US/7529/US7529035B2/example-3,corrected,stop; field; positions,stop at surface 9; half field at every position
+US/7535/US7535659B2/example-2,corrected,stop; field; asphere; type,all eight aspheres (only the first was there); stop 0.05 in front; image height; type
+US/7535/US7535659B2/example-4,corrected,stop; field; asphere; type,all eight aspheres (only the first was there); stop 0.05 in front; image height; type
+US/7576/US7576924B2/example-1,corrected,stop; field; positions,stop is surface 5; half field at every position
+US/7576/US7576924B2/example-2,corrected,stop; field; positions,stop is surface 5; half field at every position
+US/7576/US7576924B2/example-3,corrected,stop; field; positions,stop is surface 5; half field at every position
+US/7589/US7589907B2/example-3,corrected,stop; field; positions,stop is surface 7; half field at the middle and long position
+US/7656/US7656590B2/example-10,corrected,stop; positions; asphere,two more zoom positions (18 and 23.5 mm); stop is surface 4; false A10 terms removed
+US/7656/US7656590B2/example-11,corrected,stop; positions; asphere,two more zoom positions (18 and 23.5 mm); stop is surface 4; false A10 terms removed
+US/7656/US7656590B2/example-8,corrected,stop; positions; asphere,two more zoom positions (18 and 23.5 mm); stop is surface 4; false A10 terms removed
+US/7656/US7656590B2/example-9,corrected,stop; positions; asphere,two more zoom positions (18 and 23.5 mm); stop is surface 4; false A10 terms removed; conic constants of surfaces 10 to 12 put right
+US/7663/US7663814B2/example-1,corrected,stop; field; aperture,stop is surface 9 (the image distance had been taken for the stop space); F/1.45; half field 12.84
+US/7679/US7679838B2/example-1,corrected,stop; glass,"stop at the second lens unit (text); index is at the d line, not the g line"
+US/7679/US7679838B2/example-2,corrected,stop; glass,"stop at the second lens unit (text); index is at the d line, not the g line"
+US/7679/US7679838B2/example-5,corrected,stop; glass,"stop at the second lens unit (text); index is at the d line, not the g line"
+US/7692/US7692871B2/example-1,ok,,
+US/7692/US7692871B2/example-2,corrected,positions,"long position added; two misprinted spaces corrected (7.23 to 7.73, 38.49 to 39.49), proven by focal length and image place"
+US/7692/US7692871B2/example-3,ok,,
+US/7692/US7692871B2/example-6,corrected,positions,"long position added; its space 21 corrected from 70.77 to 40.77 (misprint), proven by focal length and image place"
+US/7706/US7706082B2/example-1,corrected,stop; positions; asphere,two more zoom positions (34 and 59 mm); all seven aspheres; stop is surface 9
+US/7729/US7729058B2/embodiment-2,corrected,stop; field; positions; asphere,three positions and the half field; stop is surface 5; A10 of surface 2 added
+US/7738/US7738185B2/embodiment-2,ok,,
+US/7755/US7755843B2/table-3,ok,,
+US/7768/US7768716B2/table-4,corrected,stop; field; aperture; positions,middle position added; F-number and half field of the long position were those of the middle; stop is surface 3
+US/7852/US7852573B2/example-1,corrected,stop; aperture,stop 0.02 in front of the lens; F/3.2
+US/7869/US7869135B2/example-5,ok,,
+US/7869/US7869143B2/example-1,corrected,stop; asphere,stop is surface 7; A8 of surface 14 added
+US/7869/US7869143B2/example-2,corrected,stop,stop is surface 7

@@ -31,7 +31,7 @@ elements and 12 aspheric surfaces. The focal length is 1.76 mm at f/2.2.
 ## System
 
 - Object at infinity.
-- Stop: 0.02495 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
