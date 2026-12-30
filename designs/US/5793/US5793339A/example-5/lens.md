@@ -78,8 +78,8 @@ Materials are index / Abbe number.
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 3 | 0.158972 | 0.042534 | 1.949990E-07 | -1.214010E-11 | 0 | 0 | -0.716898 | -1.87289 | 0 | 0 |
-| 5 | -1.76136 | -1.88163 | -3.304560E-06 | 3.059230E-14 | 0 | 0 | -1.90466 | 18.9389 | 0 | 0 |
-| 7 | 0 | -0.433533 | -1.887930E-05 | -2.542360E-09 | 0 | 0 | -0.36487 | 1.26182 | 0 | 0 |
+| 5 | -1.761358 | -1.881629 | -3.304560E-06 | 3.059230E-14 | 0 | 0 | -1.90466 | 18.9389 | 0 | 0 |
+| 7 | 8.516905 | -0.433533 | -1.887930E-05 | -2.542360E-09 | 0 | 0 | -0.36487 | 1.26182 | 0 | 0 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
@@ -107,7 +107,9 @@ Materials are index / Abbe number.
   nose, 60 degrees towards the temple and 33.75 degrees up and down for examples 1 to 4. The same
   is used here.
 - Check: rays were traced from the eye to the display for all fields. With a pupil of 4 mm they
-  meet within 0.04 to 0.16 mm (rms diameter), with the full 10 mm within 0.14 to 0.49 mm.
+  meet within 0.04 to 0.11 mm (rms diameter), with the full 10 mm within 0.09 to 0.36 mm.
+- The text lost the name of a number of surface 4: 8.516905 behind K_y is K_x. In examples 6 to 12
+  K_x stands there with about the same value.
 - The table is the one for 0 diopters. The patent also prints how parts move for -3, -6 and +2
   diopters. That was not read.
 - The numbers were read by a program from the text of the patent and traced before they were

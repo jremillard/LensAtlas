@@ -110,5 +110,7 @@ Materials are index / Abbe number.
   meet within 0.03 to 0.10 mm (rms diameter), with the full 10 mm within 0.07 to 0.30 mm.
 - The table is the one for 0 diopters. The patent also prints how parts move for -3, -6 and +2
   diopters. That was not read.
+- The decimal point of the radius of surface 7 is missing in the text (-43477). It is -43.477,
+  close to the other examples.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

@@ -121,5 +121,7 @@ Materials are index / Abbe number.
 - Check: rays were traced to the image for all fields. They meet within 0.02 to 0.04 mm (rms
   diameter).
 - A face that is used more than once has a row for each pass.
+- The decimal point of C_12 of one free-form surface is missing in the text (16621 x 10^-6). It is
+  1.6621E-06; with it the picture is sharp.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
