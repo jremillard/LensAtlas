@@ -21,3 +21,7 @@
 - [embodiment-1-panoramic](embodiment-1-panoramic/lens.md)
 - [embodiment-2-ordinary](embodiment-2-ordinary/lens.md)
 - [embodiment-2-panoramic](embodiment-2-panoramic/lens.md)
+- [embodiment-3-ordinary](embodiment-3-ordinary/lens.md)
+- [embodiment-3-panoramic](embodiment-3-panoramic/lens.md)
+- [embodiment-4-ordinary](embodiment-4-ordinary/lens.md)
+- [embodiment-4-panoramic](embodiment-4-panoramic/lens.md)
