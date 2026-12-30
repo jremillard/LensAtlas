@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.2 mm
+# Miniature camera lens, 7 elements, 6.3 mm, f/1.71
 
 - lens: US11867880B2/example-1
 - source: US11867880B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 6.2
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 6.3
+- f_number: 1.71
+- half_field_deg: 43.92
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 6.3 mm at f/1.71, with a half field
+of 43.92 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 6.2 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.8238 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.8238 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 43.92 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,14 +98,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.2 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 6.3 | mm | 0.1 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 6.13 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The indices are printed with two decimals only. The calculated focal length is therefore 6.208 mm,
+  not the printed 6.30 mm; with the usual third decimals of these plastics the difference gets
+  smaller.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

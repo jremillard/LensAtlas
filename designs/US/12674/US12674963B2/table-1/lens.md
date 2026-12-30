@@ -2,7 +2,7 @@
 
 - lens: US12674963B2/table-1
 - source: US12674963B2
-- example: Table 1, in text.md
+- example: Example 1 (Table 1), in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
@@ -32,8 +32,8 @@ elements and 8 aspheric surfaces. The focal length is 3.325 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

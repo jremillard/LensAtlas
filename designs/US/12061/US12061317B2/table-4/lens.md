@@ -1,8 +1,8 @@
-# Camera lens, 6 elements, 4.881 mm, f/6.22
+# Camera lens, 6 elements, 4.881 mm
 
 - lens: US12061317B2/table-4
 - source: US12061317B2
-- example: Table 4, in text.md
+- example: Example 2 (Table 4), in text.md
 - type: camera lens
 - elements: 6
 - surfaces: sphere, even asphere
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.881
-- f_number: 6.22
-- half_field_deg: not given
+- f_number: not given
+- half_field_deg: 60.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly". It
-has 6 elements and 5 aspheric surfaces. The focal length is 4.881 mm at f/6.22.
+has 6 elements and 5 aspheric surfaces. The focal length is 4.881 mm, with a half field of 60.1
+degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 6 elements and 5 aspheric surfaces. The focal length is 4.881 mm at f/6.22.
 
 - Object at infinity.
 - Stop: surface 7.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Half field: 60.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,6 +75,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 4.489 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

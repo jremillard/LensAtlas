@@ -31,10 +31,10 @@ system, vehicle". It has 8 elements and 4 aspheric surfaces. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: 0.244 behind surface 6, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Stop: surface 7.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,27 +46,26 @@ system, vehicle". It has 8 elements and 4 aspheric surfaces. The focal length is
 | 4 | -13.952 | 0.12 | air |  |
 | 5 | 14.682 | 1.519 | 1.871 / 40.7 | element 3 |
 | 6 | -52.714 | 0.488 | air |  |
-| 7 | infinity | 2.791 | air |  |
+| 7 | infinity | 2.791 | air | stop |
 | 8 | 14.904 | 1.728 | 1.773 / 49.6 | element 4 |
 | 9 | -84.411 | 0.12 | air |  |
 | 10 | 9.021 | 3.601 | 1.593 / 68.6 | element 5 |
 | 11 | -9.172 | 0.005 | 1.517 / 43 | element 6 |
 | 12 | -9.172 | 0.55 | 1.87 / 20 | element 7 |
-| 13 | 13.245 | 0.873 | air | asphere |
+| 13 | 13.245 | 0.873 | air |  |
 | 14 | 8.421 | 1.901 | 1.619 / 63.9 | element 8, asphere |
-| 15 | -49.122 | 0.3 | air |  |
+| 15 | -49.122 | 0.3 | air | asphere |
 | 16 | infinity | 0.3 | 1.517 / 64.2 |  |
-| 17 | infinity | 3.778 | air |  |
-| 18 | infinity | -0.007069 | air | to the image |
+| 17 | infinity | 3.778 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.238 | 2.46494E-04 | 1.15045E-05 | 8.6943E-07 | 4.8159E-10 |
-| 2 | -1.706 | -8.92675E-04 | 7.3067E-06 | -1.24302E-06 | 5.5988E-09 |
-| 13 | 0 | 2.31995E-04 | -2.39824E-05 | 9.65739E-07 | 0 |
-| 14 | 0 | 0 | 0 | 0 | -1.85082E-08 |
+| 1 | -15.598 | 2.15384E-04 | -1.97135E-06 | -9.09837E-09 | 1.64347E-10 |
+| 2 | -0.238 | 2.46494E-04 | 1.15045E-05 | 8.6943E-07 | 4.48159E-09 |
+| 14 | -1.706 | -8.92675E-04 | 7.3067E-06 | -1.24302E-06 | 2.55988E-08 |
+| 15 | 0 | 2.31995E-04 | -2.39824E-05 | 9.65739E-07 | -1.85082E-08 |
 
 ## Expected results
 

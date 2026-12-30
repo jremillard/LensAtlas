@@ -1,17 +1,17 @@
-# Endoscope objective, 2 elements, 0.586 mm
+# Endoscope objective, 2 elements, 0.586 mm, f/2.822
 
-- lens: US12019232B2/embodiment-1
+- lens: US12019232B2/embodiment-2
 - source: US12019232B2
-- example: Embodiment 1, in text.md
+- example: Embodiment 2 (Table 2-1), in text.md
 - type: endoscope objective
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: near
 - focal_length_mm: 0.586
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.822
+- half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Endoscope lens,
 camera module and endoscope". It has 2 elements and 4 aspheric surfaces. The focal length is 0.586
-mm.
+mm at f/2.822, with a half field of 65 degrees.
 
 ## Conventions
 
@@ -31,10 +31,10 @@ mm.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.009672 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Object at a distance of 10.047714 from surface 1.
+- Stop: 0.047714 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.586 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 0.586 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

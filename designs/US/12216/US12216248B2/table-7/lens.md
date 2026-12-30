@@ -1,24 +1,25 @@
-# Miniature camera lens, 3 elements, 0.86 mm
+# Miniature camera lens, 3 elements, 0.87 mm, f/2.244
 
 - lens: US12216248B2/table-7
 - source: US12216248B2
-- example: Table 7, in text.md
+- example: Embodiment 4 (Table 7), in text.md
 - type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 0.86
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 0.87
+- f_number: 2.244
+- half_field_deg: 61.25
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens
-assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.86 mm.
+assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.87 mm at f/2.244, with a
+half field of 61.25 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.86 m
 
 - Object at a distance of 350 from surface 1.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 61.25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,13 +75,16 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.86 | mm | 0.006 | printed | lens table of Table 7 in text.md |
+| f | focal length |  | 0.87 | mm | 0.01 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 1.6 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- F-number: calculated from the printed product of image height and F-number, 3.59 mm, and the image
+  height 1.60 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
