@@ -30,7 +30,7 @@ close to the intensifier. A mirror in the 24 mm space folds the path; the file k
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 5. No expected value depends on it.
-- F-number: 1.2.
+- F-number: 1.2 is printed, but use F/1.7, see the notes.
 - Field: image heights up to 9.
 - Image plane at the printed distance, the last thickness.
 
