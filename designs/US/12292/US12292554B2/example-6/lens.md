@@ -105,11 +105,7 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 210.176 | mm | 0.841 | printed | TABLE-US-00019 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 17.508 | mm | 0.105 | printed | TABLE-US-00019 or the text next to it |
 | f_3 | focal length | position 3 | 212.066 | mm | 0.848 | printed | TABLE-US-00019 or the text next to it |
-<<<<<<< HEAD
-| m_3 | magnification | position 3 | -0.1 |  | 0.0012 | printed | TABLE-US-00019 or the text next to it |
-=======
 | bf_3 | paraxial image distance from the last surface | position 3, object at 1568.312 mm | 17.508 | mm | 0.106 | printed | TABLE-US-00019 or the text next to it |
->>>>>>> origin/check-part-169
 
 ## Printed but not compared
 

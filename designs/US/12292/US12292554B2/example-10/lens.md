@@ -103,12 +103,8 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 5.822 | mm | 0.147 | printed | TABLE-US-00031 or the text next to it |
 | ih_2 | image height of the chief ray, magnitude | 1.1 deg, position 2 | 5.5 | mm | 0.11 | printed | TABLE-US-00031 or the text next to it |
 | f_3 | focal length | position 3 | 257.352 | mm | 1.03 | printed | TABLE-US-00031 or the text next to it |
-<<<<<<< HEAD
-| m_3 | magnification | position 3 | -0.1 |  | 0.0012 | printed | TABLE-US-00031 or the text next to it |
-=======
 | bf_3 | paraxial image distance from the last surface | position 3, object at 1781.043 mm | 5.822 | mm | 0.129 | printed | TABLE-US-00031 or the text next to it |
 | ih_3 | image height of the chief ray, magnitude | 1.1 deg, position 3 | 5.5 | mm | 0.11 | printed | TABLE-US-00031 or the text next to it |
->>>>>>> origin/check-part-169
 
 ## Printed but not compared
 
