@@ -109,6 +109,8 @@ Materials are index / Abbe number.
 - The table prints the index of surface 9 as 1.46700. This is a misprint for 1.49700: the Abbe
   number 81.5 belongs to that glass, which the same table uses three more times, and only with it do
   the focal lengths (36.97 and 51.76 mm) and the image distance agree and the image is sharp.
-- Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
-  crosses the axis near this surface at the first position.
+- Stop: the text does not give its place, and it does not say that the display side is telecentric.
+  The stop is put where a ray that leaves the display parallel to the axis crosses the axis.
+  Projectors with a prism in front of the display are usually built so, and the picture is sharp
+  with it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

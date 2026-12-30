@@ -33,8 +33,8 @@ mm at f/1.6 to 1.74, with a half field of 29.54 to 25.69 degrees. The table give
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/1.6 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
 

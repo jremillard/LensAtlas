@@ -32,7 +32,7 @@ It has 10 elements with 4 aspheric surfaces. The focal length is 9.166 mm at f/1
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 8.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,6 +83,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Traced, the picture is blurred off the axis, to about 0.04 mm at 30 degrees and 0.17 mm at the
+  edge of the field, more than the curves the text describes would allow. The aspheric table
+  probably has a misprint. No single digit or sign cures it, so the table is kept as printed.
 - The patent prints most indices with two or three decimals only. The Abbe numbers name the glasses,
   so the five-digit indices of these glasses are used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

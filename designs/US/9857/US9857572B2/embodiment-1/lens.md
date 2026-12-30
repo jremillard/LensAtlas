@@ -32,7 +32,7 @@ elements with 4 aspheric surfaces. The focal length is 16.735 mm at f/1.4.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 18.95.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +76,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the table prints 18.95 mm as half of the effective aperture of the image source.
+- Traced at full aperture for an object at infinity, the image is sharpest about 0.17 mm in front of
+  the printed place, over the whole field.
 - Table 2 (second embodiment) prints the same radii, distances and indices as this table but other
   focal lengths, so its own numbers are missing. It is left out.
 - The table was read by an AI from the text of the patent and traced before it was taken.

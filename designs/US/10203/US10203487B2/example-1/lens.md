@@ -81,7 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- At 80 degrees the picture is less sharp than in the other examples (about 0.12 mm). A conic
-  constant of surface 16 near -9.9 instead of the printed -0.9870 would make it sharper, but nothing
-  else in the patent proves such a misprint, so the printed number is kept.
+- At 80 degrees the picture is less sharp than in the other examples (about 0.1 mm). No change of
+  one digit or one sign cures it. The conic constant -0.987 of surface 16 is right: with it the
+  image heights agree with the distortion in table 12 of the patent (2.84 % at 60 degrees, 2.37 % at
+  80 degrees). With -9.87 the lens would be sharper, but the distortion would be 2.3 % and 0.9 %.
 - The table was read by an AI from the text of the patent and traced before it was taken.

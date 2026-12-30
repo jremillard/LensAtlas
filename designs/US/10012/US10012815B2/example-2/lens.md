@@ -33,15 +33,15 @@ display apparatus using the same". It has 16 elements with 3 aspheric surfaces. 
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/2.6 for drawings.
+- Field: image heights up to 13.54.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d8 | d11 | d13 | d15 | d16 | d19 | d22 | d27 | object distance |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 17.07 | 2.6 | 38.3 | 12.086 | 4.402 | 70.017 | 4.662 | 13.959 | 12.125 | 2 | 3.226 | 2.962 | 1534 |
-| 2 | not given | not given | not given | 12.086 | 4.402 | 52.272 | 10.552 | 20.722 | 7.871 | 2 | 4.055 | 11.479 | 1534 |
+| 2 | not given | 2.6 | not given | 12.086 | 4.402 | 52.272 | 10.552 | 20.722 | 7.871 | 2 | 4.055 | 11.479 | 1534 |
 | 3 | 22.18 | 2.6 | 31.3 | 12.086 | 4.402 | 33.214 | 20.951 | 26.339 | 1.5 | 5.3 | 3.408 | 18.239 | 1534 |
 
 ## Prescription
@@ -103,4 +103,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field, F-number: the patent prints one F-number, 2.6, and an image circle of 27.08 for all
+  positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

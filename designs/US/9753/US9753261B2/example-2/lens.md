@@ -27,7 +27,7 @@ apparatus". It has 8 elements with spherical surfaces only. The focal length is 
 ## System
 
 - Object at a distance of 12.32 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 10. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: chosen by ray tracing. With the stop at this surface the picture is about as sharp off the
+  axis as on it.
 - The patent scales all lengths so that the focal length is 1.
 - All lengths are printed with two or three decimals at a focal length of 1, so the focal length and
   the image distance fit only within about 1 %.
