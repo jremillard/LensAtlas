@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 1 to 14.1 mm
+# Zoom lens, 12 elements, 1 to 14.1 mm, f/2.87 to 4.57
 
 - lens: US7742231B2/embodiment-1
 - source: US7742231B2
@@ -10,7 +10,7 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 1 to 14.1
-- f_number: not given
+- f_number: 2.87 to 4.57
 - half_field_deg: 35.65 to 2.69
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 12
-elements and 3 aspheric surfaces. The focal length is 1 to 14.1 mm, with a half field of 35.65 to
-2.69 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 1 to 14.1 mm at f/2.87 to 4.57, with a half
+field of 35.65 to 2.69 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -32,17 +32,17 @@ elements and 3 aspheric surfaces. The focal length is 1 to 14.1 mm, with a half 
 ## System
 
 - Object at infinity.
-- Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 12.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d15 | d18 | d25 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 35.645 | 0.1678 | 4.0083 | 1.5177 | 1.9383 | 0.2797 | 0.174278 |
-| 2 | 3.01 | not given | 12.2 | 2.8643 | 1.6946 | 1.1371 | 1.3766 | 1.7783 | 0.174609 |
-| 3 | 7.25 | not given | 5.19 | 4.4582 | 0.6643 | 0.9978 | 1.5101 | 2.5404 | 0.174791 |
-| 4 | 14.1 | not given | 2.685 | 5.2298 | 0.4848 | 0.2238 | 2.2643 | 2.6895 | 0.173921 |
+| 1 | 1 | 2.87 | 35.645 | 0.1678 | 4.0083 | 1.5177 | 1.9383 | 0.2797 | 0.174278 |
+| 2 | 3.01 | 3.39 | 12.2 | 2.8643 | 1.6946 | 1.1371 | 1.3766 | 1.7783 | 0.174609 |
+| 3 | 7.25 | 3.8 | 5.19 | 4.4582 | 0.6643 | 0.9978 | 1.5101 | 2.5404 | 0.174791 |
+| 4 | 14.1 | 4.57 | 2.685 | 5.2298 | 0.4848 | 0.2238 | 2.2643 | 2.6895 | 0.173921 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,11 +78,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 13 | 0 | -6.53874E-03 | 2.1774E-03 |
-| 16 | 0 | -6.50301E-03 | -1.52271E-02 |
-| 19 | 0 | -7.6559E-03 | 1.69151E-02 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 13 | 0 | -6.53874E-03 | 2.1774E-03 | -2.74308E-03 | 1.46361E-03 |
+| 16 | 0 | -6.50301E-03 | -1.52271E-02 | 2.6766E-02 | -1.5891E-02 |
+| 19 | 0 | -7.6559E-03 | 1.69151E-02 | -2.65411E-02 | 1.48085E-02 |
 
 ## Expected results
 

@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.24
-- f_number: not given
+- f_number: 2
 - half_field_deg: 33.9
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Ricoh Company, Ltd. from the patent "Imaging lens, camera,
 vehicle-mounted camera, sensing device, and vehicle-mounted sensing device". It has 6 elements and 8
-aspheric surfaces. The focal length is 5.24 mm, with a half field of 33.9 degrees.
+aspheric surfaces. The focal length is 5.24 mm at f/2, with a half field of 33.9 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 5.24 mm, with a half field of 33.9 degree
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

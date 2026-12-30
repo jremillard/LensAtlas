@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 20.373
 - f_number: 5.6
 - half_field_deg: not given
+- magnification: -0.11102
 - wavelength_um: 0.5461
 - reading: program
 
@@ -25,34 +26,34 @@ f/5.6.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index is at the e line (546.1 nm), the Abbe number as printed (d line).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 205.805 from surface 1.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- Field: object heights up to 152.4.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 12.899 | 3.114 | 1.6935 / 53.18 | element 1, asphere |
-| 2 | 42.428 | 1.5 | 1.84666 / 23.77 | element 2 |
+| 1 | 12.899 | 3.114 | 1.69661 / 53.18 | element 1, asphere |
+| 2 | 42.428 | 1.5 | 1.85504 / 23.77 | element 2 |
 | 3 | 10.714 | 1.448 | air | asphere |
 | 4 | infinity | 0.131 | air | stop |
-| 5 | -18.208 | 2.79 | 1.68893 / 31.08 | element 3, asphere |
+| 5 | -18.208 | 2.79 | 1.69417 / 31.08 | element 3, asphere |
 | 6 | -12.864 | 0.1 | air |  |
-| 7 | -21.737 | 4.079 | 1.618 / 63.33 | element 4 |
+| 7 | -21.737 | 4.079 | 1.62033 / 63.33 | element 4 |
 | 8 | -6.052 | 6.151 | air |  |
-| 9 | -8.7 | 1.5 | 1.68893 / 31.08 | element 5 |
+| 9 | -8.7 | 1.5 | 1.69417 / 31.08 | element 5 |
 | 10 | -47.557 | 7.971 | air | asphere |
-| 11 | -189.311 | 1.577 | 1.52861 / 55.53 | element 6 |
-| 12 | 74.483 | 0.7 | air | asphere, to the image |
+| 11 | -189.311 | 1.577 | 1.53088 / 55.53 | element 6 |
+| 12 | 74.483 | 2.4436 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -69,7 +70,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 20.373 | mm | 0.0815 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.483 | mm | 0.0102 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -80,5 +80,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.196366). The
-  patent means something else, or the number was misread.
+- Index: the patent prints indices at the d and the e line. The focal length is that of the e line,
+  so those are used.
+- Object distance: calculated from the printed magnification, -0.11102, like the distance of the
+  image.
+- Between the last surface and the image the patent has a cover glass 0.7 mm thick (index 1.51825 at
+  the e line), and before the object a contact glass 3.2 mm thick. Both are left out. The printed
+  back focus of 1.483 mm is the air before the cover glass.

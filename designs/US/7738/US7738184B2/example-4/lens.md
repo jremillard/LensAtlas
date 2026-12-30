@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 8.66 mm, f/4.07
+# Zoom lens, 13 elements, 8.66 to 16.69 mm, f/4.07 to 5.71
 
 - lens: US7738184B2/example-4
 - source: US7738184B2
@@ -7,19 +7,19 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.66
-- f_number: 4.07
-- half_field_deg: 105.92
+- focal_length_mm: 8.66 to 16.69
+- f_number: 4.07 to 5.71
+- half_field_deg: 52.96 to 33.76
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus incorporating
-the same". It has 13 elements and 6 aspheric surfaces. The focal length is 8.66 mm at f/4.07, with a
-half field of 105.92 degrees.
+the same". It has 13 elements and 6 aspheric surfaces. The focal length is 8.66 to 16.69 mm at
+f/4.07 to 5.71, with a half field of 52.96 to 33.76 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,10 +32,18 @@ half field of 105.92 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 105.92 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d23 |
+|---|---|---|---|---|---|---|
+| 1 | 8.66 | 4.07 | 52.96 | 5.66 | 20.77 | 33.33196 |
+| 2 | 12.01 | 4.82 | 42.68 | 5.66 | 10 | 40.594674 |
+| 3 | 16.69 | 5.71 | 33.755 | 5.66 | 2.2 | 50.655337 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,13 +52,13 @@ half field of 105.92 degrees.
 | 1 | 325.73 | 3.2 | 1.583 / 59.4 | element 1, asphere |
 | 2 | 11.63 | 10.9 | air | asphere |
 | 3 | 140.43 | 2.8 | 1.5254 / 55.8 | element 2, asphere |
-| 4 | 97.75 | 3.24 | air | asphere |
+| 4 | 97.75 | d4 | air | asphere |
 | 5 | infinity | 1.3 | 1.618 / 63.3 | element 3 |
 | 6 | 20.28 | 3.4 | air |  |
 | 7 | -70.55 | 1.2 | 1.618 / 63.3 | element 4 |
 | 8 | 50.38 | 0.2 | air |  |
 | 9 | 23.56 | 3.6 | 1.699 / 30.1 | element 5 |
-| 10 | -277.89 | 22.79 | air |  |
+| 10 | -277.89 | d10 | air |  |
 | 11 | infinity | 0.5 | air | stop |
 | 12 | 16.68 | 3.5 | 1.6034 / 38 | element 6 |
 | 13 | -20.93 | 1.2 | 1.4875 / 70.2 | element 7 |
@@ -63,7 +71,7 @@ half field of 105.92 degrees.
 | 20 | -10.06 | 1 | 1.7859 / 44.2 | element 12 |
 | 21 | 65.76 | 0.4 | air |  |
 | 22 | 47.73 | 6.9 | 1.4964 / 81.5 | element 13, asphere |
-| 23 | -11.64 | 32.844298 | air | asphere, to the image |
+| 23 | -11.64 | d23 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -80,7 +88,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8.66 | mm | 0.0346 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 8.66 | mm | 0.0346 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 33.48 | mm | 0.134 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 12.01 | mm | 0.048 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 40.85 | mm | 0.163 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 16.69 | mm | 0.0668 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 51.13 | mm | 0.205 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -91,5 +104,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 10 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 33.332), `f_2`
+  (calculated 11.9583), `bf_2` (calculated 40.5947), `f_3` (calculated 16.5427), `bf_3` (calculated
+  50.6553). The sum of the printed spaces is also 0.33 mm longer than the printed total length, so
+  one number of the table is probably misprinted; which one was not found.
+- The program had taken the spaces for an object at 250 mm. They are now those for an object at
+  infinity.

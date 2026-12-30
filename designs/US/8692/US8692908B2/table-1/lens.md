@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 3.52 to 8.88 mm
+# Zoom lens, 8 elements, 3.52 to 8.88 mm, f/2.1 to 3.5
 
 - lens: US8692908B2/table-1
 - source: US8692908B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.52 to 8.88
-- f_number: not given
-- half_field_deg: 65.2 to 28.4
+- f_number: 2.1 to 3.5
+- half_field_deg: 32.6 to 14.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Image-pickup apparatus and a zoom lens for
 the image-pickup apparatus, with distortion correction". It has 8 elements and one aspheric surface.
-The focal length is 3.52 to 8.88 mm, with a half field of 65.2 to 28.4 degrees. The table gives 3
-positions.
+The focal length is 3.52 to 8.88 mm at f/2.1 to 3.5, with a half field of 32.6 to 14.2 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d12 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.52 | not given | 65.2 | 11.5 | 7.75 | 2.4 | 3.454542 |
-| 2 | 6.47 | not given | 38.4 | 3.23 | 4.15 | 6 | 3.456906 |
-| 3 | 8.88 | not given | 28.4 | 2.33 | 1.2 | 8.95 | 3.458507 |
+| 1 | 3.52 | 2.1 | 32.6 | 11.5 | 7.75 | 2.4 | 3.454542 |
+| 2 | 6.47 | 2.7 | 19.2 | 3.23 | 4.15 | 6 | 3.456906 |
+| 3 | 8.88 | 3.5 | 14.2 | 2.33 | 1.2 | 8.95 | 3.458507 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -12,7 +12,7 @@
 - focal_length_mm: 67.107
 - f_number: 4.99
 - half_field_deg: not given
-- magnification: -0.2362
+- magnification: -0.23622
 - wavelength_um: 0.5461
 - reading: program
 
@@ -26,33 +26,33 @@ surface. The focal length is 67.107 mm at f/4.99.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Index is at the e line (546.1 nm), the Abbe number as printed (d line).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
-- Object at a distance of 293.269 from surface 1.
+- Object at a distance of 292.917 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: object heights up to 152.4.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 37.597 | 11.104 | 1.8061 / 33.27 | element 1 |
+| 1 | 37.597 | 11.104 | 1.81184 / 33.27 | element 1 |
 | 2 | 92.691 | 5.284 | air |  |
-| 3 | 23.384 | 8.43 | 1.744 / 44.9 | element 2 |
-| 4 | 354.805 | 1.5 | 1.80518 / 25.46 | element 3 |
+| 3 | 23.384 | 8.43 | 1.74794 / 44.9 | element 2 |
+| 4 | 354.805 | 1.5 | 1.81263 / 25.46 | element 3 |
 | 5 | 13.374 | 6.93 | air |  |
 | 6 | infinity | 4.784 | air | stop |
-| 7 | -26.593 | 1.532 | 1.84666 / 23.78 | element 4, asphere |
+| 7 | -26.593 | 1.532 | 1.85505 / 23.78 | element 4, asphere |
 | 8 | -29.058 | 4.202 | air |  |
-| 9 | -45.905 | 1.5 | 1.80518 / 25.46 | element 5 |
-| 10 | -79.405 | 12.137 | 1.7433 / 49.22 | element 6 |
-| 11 | -20.646 | 52.7214 | air | to the image |
+| 9 | -45.905 | 1.5 | 1.81263 / 25.46 | element 5 |
+| 10 | -79.405 | 12.137 | 1.7469 / 49.22 | element 6 |
+| 11 | -20.646 | 52.6218 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,5 +75,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.2362, like the distance of the
+- Object distance: calculated from the printed magnification, -0.23622, like the distance of the
   image.
+- Index: the patent prints indices at the d and the e line. The focal length is that of the e line,
+  so those are used.

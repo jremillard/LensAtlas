@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.06
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Subminiature imaging
-optical system". It has 4 elements and 4 aspheric surfaces. The focal length is 2.06 mm, with a half
-field of 30 degrees.
+optical system". It has 4 elements and 4 aspheric surfaces. The focal length is 2.06 mm at f/2.8,
+with a half field of 30 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ field of 30 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 3.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
