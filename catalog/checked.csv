@@ -25809,3 +25809,127 @@ US/7453/US7453650B2/embodiment-7,corrected,"it is Embodiment 7, renamed from emb
 US/7463/US7463426B2/example-2,ok,,
 US/7463/US7463427B2/embodiment-1,corrected,fields of view from the text,
 US/7463/US7463427B2/embodiment-3,corrected,"fields of view from the text; misprint: A4 of surface 8 is -0.54E-5, not E-3, proven with real rays",
+US/7463/US7463429B2/embodiment-3,ok,,"k printed 0.22784 is 1+K, right in the file"
+US/7466/US7466495B2/embodiment-3,corrected,stop,stop is marked in the table
+US/7486/US7486328B2/example-5,corrected,"type, field",2Y = 6.4 mm had been read as an angle
+US/7486/US7486448B2/example-1,ok,,
+US/7486/US7486448B2/example-2,corrected,focal lengths,printed end values added
+US/7486/US7486448B2/example-3,corrected,focal lengths,printed end values added
+US/7489/US7489451B2/example-1,corrected,"stop, field",diaphragm surface; f1/fw had been read as the half field
+US/7489/US7489451B2/example-2,corrected,"stop, field",diaphragm surface; f1/fw had been read as the half field
+US/7489/US7489451B2/example-3,corrected,"stop, field",diaphragm surface; f1/fw had been read as the half field
+US/7489/US7489451B2/example-5,corrected,"stop, field",diaphragm surface; f1/fw had been read as the half field
+US/7508/US7508592B2/example-3,ok,,
+US/7508/US7508592B2/example-1,corrected,name,was table-1
+US/7508/US7508599B2/example-6,corrected,stop,aperture plane with diameter
+US/7508/US7508599B2/example-8,corrected,stop,aperture plane with diameter
+US/7515/US7515353B2/embodiment-4,corrected,note,"heading 47.99, table 49.99"
+US/7515/US7515353B2/embodiment-8,corrected,d11,"position 2: 9.52 is a misprint for 9.25, proven by f and image"
+US/7538/US7538957B2/example-4,corrected,wavelength,"0.4358 was wrong, d line"
+US/7542/US7542219B2/embodiment-2,ok,,
+US/7542/US7542219B2/embodiment-3,ok,,
+US/7542/US7542219B2/embodiment-4,corrected,field,had been halved twice
+US/7542/US7542219B2/embodiment-5,ok,,
+US/7548/US7548385B2/embodiment-2,ok,,
+US/7548/US7548385B2/embodiment-3,ok,,
+US/7548/US7548385B2/embodiment-4,ok,,
+US/7548/US7548385B2/embodiment-5,ok,,
+US/7548/US7548385B2/embodiment-6,corrected,name,was embodiment-5-lens-table-6
+US/7548/US7548385B2/embodiment-7,ok,,
+US/7548/US7548385B2/embodiment-1,corrected,"name, stop","printed 5.00 is longer than the space, taken as 0.50; was table-1"
+US/7554/US7554744B2/embodiment-2,corrected,"K, A8, A10, field","C and D left out, K was -1; the third aspheric surface and two positions do not fit, see notes"
+US/7567/US7567392B2/table-1,corrected,"stop, A16, A18",two terms of surface 4 had been left out
+US/7583/US7583449B2/example-4,corrected,"diffractive surface, asphere, position",phase coefficients had been filed as aspheric terms; third position added; the first order tool leaves the grooves out and lists f
+US/7583/US7583449B2/example-5,corrected,"diffractive surface, asphere, position",phase coefficients had been filed as aspheric terms; third position added; the first order tool leaves the grooves out and lists f
+US/7589/US7589906B2/example-3,corrected,field,
+US/7589/US7589906B2/example-4,corrected,note,third aspheric surface not printed
+US/7589/US7589906B2/example-5,ok,,
+US/7589/US7589906B2/example-2,corrected,name,was lens-table-2
+US/7593/US7593168B2/example-1,corrected,"A10, field",A10 came from a later surface
+US/7593/US7593168B2/example-2,corrected,"A8, A10, field","A8 of surface 2 is a misprint, proven by image height; A10 of surfaces 2 and 13 came from later surfaces"
+US/7593/US7593168B2/example-3,corrected,"A10, field",A10 came from a later surface
+US/7593/US7593171B2/example-2,ok,,
+US/7593/US7593171B2/example-3,corrected,field,heading and table disagree for the middle position
+US/7593/US7593629B2/example-1,ok,,
+US/7593/US7593629B2/example-2,ok,,
+US/7602/US7602560B2/example-1,corrected,"type, stop, field",2Y had been read as an angle
+US/7602/US7602560B2/example-5,corrected,"type, stop, field",2Y had been read as an angle
+US/7616/US7616385B2/example-4,corrected,"diffractive surface, wavelength, position","C2 filed on the wrong surface; positions 2 and 3 do not give the printed focal lengths, see note"
+US/7619/US7619832B2/example-1,ok,,
+US/7619/US7619832B2/example-2,ok,,
+US/7619/US7619832B2/example-3,ok,,
+US/7619/US7619832B2/example-4,ok,,
+US/7619/US7619832B2/example-5,ok,,
+US/7619/US7619832B2/example-6,ok,,
+US/7619/US7619832B2/example-8,ok,,
+US/7623/US7623299B2/embodiment-1,corrected,positions,three positions instead of one
+US/7623/US7623299B2/embodiment-2,corrected,positions,three positions instead of one
+US/7623/US7623299B2/embodiment-3,corrected,note,two more printed positions do not fit; embodiments 4 and 5 of the patent are not in LensAtlas (table 14 repeats the spaces of table 10)
+US/7630/US7630141B2/example-1,ok,,
+US/7630/US7630146B2/example-1,corrected,"field, stop, asphere",terms A8 and A10 came from later surfaces
+US/7630/US7630146B2/example-2,corrected,"field, stop, asphere",terms A8 and A10 came from later surfaces
+US/7630/US7630146B2/example-3,corrected,"field, stop, asphere",terms A8 and A10 came from later surfaces
+US/7630/US7630146B2/example-4,corrected,"field, stop, asphere",terms A8 and A10 came from later surfaces
+US/7630/US7630146B2/example-5,corrected,"field, stop, asphere",terms A8 and A10 came from later surfaces
+US/7633/US7633688B2/example-2,corrected,"stop, F-number",
+US/7633/US7633688B2/example-6,corrected,"stop, F-number",
+US/7639/US7639433B1/table-1,corrected,note,indexes have two decimals only
+US/7643/US7643219B2/example-2,corrected,"field, stop, A10",A10 came from a later surface
+US/7643/US7643228B2/embodiment-7,corrected,wavelength,"0.4358 was wrong, d line"
+US/7646/US7646547B2/example-1,corrected,"field, stop",
+US/7646/US7646547B2/example-12,corrected,"field, stop",
+US/7646/US7646547B2/example-2,corrected,"field, stop",
+US/7646/US7646547B2/example-3,corrected,"field, stop",
+US/7646/US7646547B2/example-4,corrected,"field, stop",
+US/7646/US7646547B2/example-5,corrected,"field, stop",
+US/7646/US7646547B2/example-8,corrected,"field, stop",
+US/7646/US7646547B2/example-9,corrected,"field, stop",
+US/7646/US7646552B2/embodiment-1,corrected,"stop, A14",last term of surfaces 7 and 8 had been left out
+US/7646/US7646553B2/example-1,corrected,"type, stop, field",2Y had been read as an angle
+US/7646/US7646553B2/example-3,corrected,"type, stop, field",2Y had been read as an angle
+US/7646/US7646553B2/example-4,corrected,"type, stop, field",2Y had been read as an angle
+US/7656/US7656591B2/example-2,corrected,positions,infinity and near had been mixed
+US/7656/US7656591B2/example-3,corrected,positions,infinity and near had been mixed
+US/7663/US7663816B2/example-2,corrected,positions,near positions with magnification added
+US/7663/US7663816B2/example-3,corrected,positions,near positions with magnification added
+US/7663/US7663816B2/example-4,corrected,positions,near positions with magnification added
+US/7663/US7663816B2/example-1,corrected,"name, positions",near positions with magnification added; was table-1
+US/7667/US7667898B2/example-1,corrected,object,"projector, printed distance 2000"
+US/7667/US7667898B2/example-2,corrected,object,"projector, printed distance 2000"
+US/7667/US7667898B2/example-3,corrected,object,"projector, printed distance 2000"
+US/7667/US7667898B2/example-4,corrected,object,"projector, printed distance 2000"
+US/7667/US7667898B2/example-5,corrected,object,"projector, printed distance 2000"
+US/7667/US7667900B2/example-3,ok,,
+US/7672/US7672063B2/embodiment-2,corrected,note,"position 2 does not fit exactly, see note"
+US/7672/US7672063B2/embodiment-3,ok,,
+US/7672/US7672063B2/embodiment-4,corrected,note,"position 2 does not fit exactly, see note"
+US/7675/US7675688B2/example-1,corrected,"name, field, stop",was table-1
+US/7675/US7675688B2/example-2,corrected,"name, field, stop",was table-2
+US/7675/US7675688B2/example-3,corrected,"name, field, stop",was table-3
+US/7675/US7675688B2/example-5,corrected,"name, field, stop",was table-5
+US/7679/US7679837B2/example-1,ok,,
+US/7688/US7688519B2/example-1,ok,,
+US/7688/US7688519B2/example-2,ok,,
+US/7688/US7688519B2/example-3,ok,,
+US/7688/US7688519B2/example-4,corrected,d5,"position 2: 5.54 is a misprint for 6.54, proven by f and image"
+US/7688/US7688519B2/example-6,ok,,
+US/7710/US7710665B2/embodiment-1,corrected,"F-number, last row, A10",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out
+US/7710/US7710665B2/embodiment-10,corrected,"F-number, last row, A10, K",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out; a K printed with its exponent cut off (E+0 for E+01)
+US/7710/US7710665B2/embodiment-12,corrected,"F-number, field, A10",32 degrees; A10 of surfaces 1 and 2 had been left out
+US/7710/US7710665B2/embodiment-14,corrected,"F-number, focal length, A10","5.637, the file had the one of the 15th; A10 of surfaces 1 and 2 had been left out"
+US/7710/US7710665B2/embodiment-2,corrected,"F-number, last row, A10, A14",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out; lost minus sign
+US/7710/US7710665B2/embodiment-3,corrected,"F-number, last row, A10",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out
+US/7710/US7710665B2/embodiment-7,corrected,"F-number, last row, A10",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out
+US/7710/US7710665B2/embodiment-8,corrected,"F-number, last row, A10, K",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out; a K printed with its exponent cut off (E+0 for E+01) and A12 E-08 for E-06
+US/7710/US7710665B2/embodiment-9,corrected,"F-number, last row, A10, K",F from the text; image row had been read as a surface; A10 of surfaces 1 and 2 had been left out; a K printed with its exponent cut off (E+0 for E+01)
+US/7715/US7715116B2/embodiment-2,corrected,positions,"near positions, magnifications agree"
+US/7715/US7715116B2/embodiment-3,corrected,positions,"near positions, magnifications agree"
+US/7715/US7715116B2/embodiment-4,corrected,positions,"near positions, magnifications agree"
+US/7715/US7715116B2/embodiment-6,corrected,positions,"near positions, magnifications agree"
+US/7715/US7715116B2/embodiment-1,corrected,"name, positions","near positions, magnifications agree; was table-1"
+US/7715/US7715116B2/embodiment-5,corrected,"name, positions","near positions, magnifications agree; was table-5"
+US/7715/US7715118B2/embodiment-2,corrected,positions,"half and life size, magnifications agree"
+US/7715/US7715118B2/embodiment-3,corrected,positions,"half and life size, magnifications agree"
+US/7715/US7715118B2/embodiment-4,corrected,positions,"half and life size, magnifications agree"
+US/7715/US7715118B2/embodiment-5,corrected,positions,"half and life size, magnifications agree"
+US/7715/US7715118B2/embodiment-6,corrected,positions,"half and life size, magnifications agree"
