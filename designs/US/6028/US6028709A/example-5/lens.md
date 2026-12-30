@@ -106,5 +106,8 @@ Materials are index / Abbe number.
 - Focal length: the patent prints none for this example. 36.02 mm was traced with a ray close to
   the axial ray (in y it is 36.45 mm).
 - A face that is used more than once has a row for each pass.
+- Sharpness: the lens is probably made for a picture 1 m in front of the eye. With it the spots
+  measure 0.028 mm on average, with an object at infinity 0.104 mm. The patent does not print an
+  object distance.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

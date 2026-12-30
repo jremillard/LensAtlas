@@ -131,7 +131,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent prints an image size of 4 x 3 mm for this one, but the traced picture measures 7.4 x
-  5.7 mm. It is sharp, so the printed size is probably that of another embodiment.
+  5.7 mm at the wide end and 7.5 x 5.7 mm at the other end. It is sharp, so 4 x 3 mm is probably
+  half of the size.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.010 to
   0.019 mm (rms diameter), at the wide end.
 - Focal length: the patent prints none for it. 11.09 mm was traced with a ray close to the middle
