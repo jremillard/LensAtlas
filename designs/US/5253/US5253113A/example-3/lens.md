@@ -5,9 +5,9 @@
 - example: Example 3, in text.md
 - type: zoom lens
 - elements: 12
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 5.15 to 14.55
 - f_number: 1.6 to 2.7
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle zoom lens having five lens units".
-It has 12 elements with spherical surfaces only. The focal length is 5.15 to 14.55 mm at f/1.6 to
-2.7, with a half field of 37.85 to 15.35 degrees. The table gives 2 positions.
+It has 12 elements and 1 aspheric surface. The focal length is 5.15 to 14.55 mm at f/1.6 to 2.7,
+with a half field of 37.85 to 15.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -38,7 +40,8 @@ It has 12 elements with spherical surfaces only. The focal length is 5.15 to 14.
 | position | focal length | F-number | half field (deg) | d4 | d7 | d12 | d16 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 5.15 | 1.6 | 37.85 | 12.92 | 14.68 | 2.74 | 14.8 | 2 | 10.675564 |
-| 2 | 14.55 | 2.7 | 15.35 | 15.02 | 1.57 | 13.75 | 1.45 | 15.35 | 10.708446 |
+| 2 | 9.38 | not given | not given | 19.33 | 1.67 | 9.35 | 6.79 | 10.01 | 10.685812 |
+| 3 | 14.55 | 2.7 | 15.35 | 15.02 | 1.57 | 13.75 | 1.45 | 15.35 | 10.708446 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,14 +75,20 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 1.541E-05 | 5.353E-08 | -4.13E-10 | 2.303E-12 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.15 | mm | 0.0206 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 9.38 | mm | 0.0375 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 14.55 | mm | 0.0582 | printed | lens table of Example 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 10.67 | mm | 0.0427 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 14.55 | mm | 0.0582 | printed | lens table of Example 3 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 10.67 | mm | 0.0427 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 10.67 | mm | 0.0427 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A6: the patent prints 5.353 x 10^8. The minus sign of the exponent is lost: A4 and A8 allow only
+  10^-8.

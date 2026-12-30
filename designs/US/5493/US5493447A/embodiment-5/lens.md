@@ -75,9 +75,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39 | mm | 0.156 | printed | lens table of Embodiment 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.2966 | mm | 0.0292 | printed | lens table of Embodiment 5 in text.md |
 | f_2 | focal length | position 2 | 70.4 | mm | 0.282 | printed | lens table of Embodiment 5 in text.md |
 | f_3 | focal length | position 3 | 107 | mm | 0.428 | printed | lens table of Embodiment 5 in text.md |
+| bf_1 | back focus | position 1 | 7.2966 | mm | 0.0292 | printed | lens table of Embodiment 5 in text.md |
+| bf_2 | back focus | position 2 | 25.6158 | mm | 0.102 | printed | lens table of Embodiment 5 in text.md |
+| bf_3 | back focus | position 3 | 45.5701 | mm | 0.182 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 

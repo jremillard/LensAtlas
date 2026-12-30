@@ -75,6 +75,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.3 | mm | 0.145 | printed | lens table of Example 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 8.97 | mm | 0.0359 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 70.2 | mm | 0.281 | printed | lens table of Example 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 42.1 | mm | 0.168 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 

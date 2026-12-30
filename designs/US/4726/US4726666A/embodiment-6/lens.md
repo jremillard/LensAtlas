@@ -33,9 +33,8 @@ field of 38 to 17.5 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
@@ -76,7 +75,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 19 | -59.6686 | -3.98098E-06 | -7.66004E-08 | -5.65091E-10 | -1.09887E-11 | 7.38007E-14 |
-| 20 | -8.22236 | 2.38031E-05 | -5.63324E-08 | -1.24439E-09 | -7.39359E-12 | -4.08079E-14 |
+| 20 | -8.22236 | 2.38031E-05 | -5.63324E-08 | -1.24439E-09 | 7.39359E-12 | -4.08079E-14 |
 
 ## Expected results
 
@@ -86,6 +85,8 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 36.17 | mm | 0.145 | printed | lens table of Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 43.81 | mm | 0.175 | printed | lens table of Embodiment 6 in text.md |
 | f_3 | focal length | position 3 | 68.38 | mm | 0.274 | printed | lens table of Embodiment 6 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 47.52 | mm | 0.19 | printed | lens table of Embodiment 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 66.13 | mm | 0.265 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +97,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A10 of surface 20: the patent prints -7.39359 x 10^-12. The sign is wrong: with plus the rays on
+  the axis meet within 0.006 mm at every position, with minus within 0.15 mm at 68 mm, and only plus
+  gives the printed displacement of the aspheric surfaces, -6.33 x 10^-4 fII.

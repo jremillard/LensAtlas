@@ -7,10 +7,10 @@
 - elements: 11
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 67 to 194
-- f_number: not given
+- f_number: 4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system having three lens
 groups". It has 11 elements with spherical surfaces only. The focal length is 67 to 194 mm. The
-table gives 2 positions.
+table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: not given. Use surface 11. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d20 |
 |---|---|---|---|---|---|---|
-| 1 | 67 | not given | not given | 2.28 | 40.93 | 38.493193 |
-| 2 | 194 | not given | not given | 41.299 | 1.912 | 38.49428 |
+| 1 | 67 | 4 | not given | 2.28 | 40.93 | 38.493193 |
+| 2 | 114 | 4 | not given | 26.86 | 26.49 | 38.49408 |
+| 3 | 194 | 4 | not given | 41.299 | 1.912 | 38.49428 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,7 +75,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 67 | mm | 0.268 | printed | lens table of Embodiment 4 in text.md |
-| f_2 | focal length | position 2 | 194 | mm | 0.776 | printed | lens table of Embodiment 4 in text.md |
+| f_2 | focal length | position 2 | 114 | mm | 0.456 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 194 | mm | 0.776 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +87,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is fixed just before the third lens group.

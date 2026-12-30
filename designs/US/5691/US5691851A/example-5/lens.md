@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.84 to 89.41
 - f_number: 3.8 to 8.2
-- half_field_deg: 36.9
+- half_field_deg: 36.9 to 13.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,16 +33,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d5 | d10 | d19 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 28.84 | 3.8 | 36.9 | 1.53 | 5.87 | 2.6 | 11.67 | 4.285763 |
 | 2 | 50.48 | not given | not given | 4.05 | 3.35 | 11.33 | 5.58 | 20.47072 |
-| 3 | 89.41 | 8.2 | not given | 6.28 | 1.12 | 24.44 | 1.12 | 42.502966 |
+| 3 | 89.41 | 8.2 | 13.6 | 6.28 | 1.12 | 24.44 | 1.12 | 42.502966 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

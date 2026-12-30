@@ -28,11 +28,12 @@ degrees. The table gives 4 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -85,8 +86,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 0 | 4.8957E-07 | -1.1938E-09 | 2.0657E-12 | -1.3126E-15 |
-| 21 | 0 | -4.7924E-06 | -2.5779E-09 | -6.2679E-13 | -6.4833E-15 |
+| 7 | 10 | 4.8957E-07 | -1.1938E-09 | 2.0657E-12 | -1.3126E-15 |
+| 21 | -0.4296 | -4.7924E-06 | -2.5779E-09 | -6.2679E-13 | -6.4833E-15 |
 
 ## Expected results
 
@@ -97,6 +98,9 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 70 | mm | 0.28 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 140 | mm | 0.56 | printed | lens table of Example 4 in text.md |
 | f_4 | focal length | position 4 | 194 | mm | 0.776 | printed | lens table of Example 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 63.385 | mm | 0.254 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 71.2605 | mm | 0.285 | printed | lens table of Example 4 in text.md |
+| bf_4 | paraxial focus from the last surface of the table | position 4 | 71.9208 | mm | 0.288 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -107,3 +111,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the aperture stop is between the third and the fourth lens group and
+  moves with the fourth.

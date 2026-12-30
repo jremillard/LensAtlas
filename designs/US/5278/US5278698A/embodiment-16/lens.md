@@ -7,7 +7,7 @@
 - elements: 7
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 80 to 120
 - f_number: 7
@@ -19,7 +19,7 @@
 
 A zoom projection lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Magnifying projecting
 lens". It has 7 elements with spherical surfaces only. The focal length is 80 to 120 mm at f/7. The
-table gives 2 positions.
+table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 6, at the distance s6 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 |
-|---|---|---|---|---|---|
-| 1 | 80 | 7 | not given | 87.348 | 150.080397 |
-| 2 | 120 | 7 | not given | 43.788 | 193.424524 |
+| position | focal length | F-number | half field (deg) | d6 | s6 | d14 |
+|---|---|---|---|---|---|---|
+| 1 | 80 | 7 | not given | 87.348 | 66.882 | 150.080397 |
+| 2 | 100 | 7 | not given | 61.25 | 47.646 | 171.720895 |
+| 3 | 120 | 7 | not given | 43.788 | 38.788 | 193.424524 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,8 +69,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Embodiment 16 in text.md |
+| f_2 | focal length | position 2 | 100 | mm | 0.4 | printed | lens table of Embodiment 16 in text.md |
+| f_3 | focal length | position 3 | 120 | mm | 0.48 | printed | lens table of Embodiment 16 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 150.08 | mm | 0.6 | printed | lens table of Embodiment 16 in text.md |
-| f_2 | focal length | position 2 | 120 | mm | 0.48 | printed | lens table of Embodiment 16 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 171.721 | mm | 0.687 | printed | lens table of Embodiment 16 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 193.424 | mm | 0.774 | printed | lens table of Embodiment 16 in text.md |
 
 ## Printed but not compared
 
@@ -80,3 +84,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent prints d0 = 79.393, 72.531 and 63.927, the distance from the aperture diaphragm
+  to the last surface. s6 follows from it.
+- Close objects: the patent also prints d6 for a screen at 4.25 m and 2.25 m.

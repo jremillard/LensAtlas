@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 39.26 | mm | 0.157 | printed | lens table of Embodiment 12 in text.md |
 | f_2 | focal length | position 2 | 44.37 | mm | 0.177 | printed | lens table of Embodiment 12 in text.md |
 | f_3 | focal length | position 3 | 68.25 | mm | 0.273 | printed | lens table of Embodiment 12 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 50.95 | mm | 0.204 | printed | lens table of Embodiment 12 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 68.99 | mm | 0.276 | printed | lens table of Embodiment 12 in text.md |
 
 ## Printed but not compared
 

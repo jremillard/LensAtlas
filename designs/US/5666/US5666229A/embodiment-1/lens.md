@@ -74,9 +74,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 38.6798 | mm | 0.155 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.5748 | mm | 0.0383 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 63.0106 | mm | 0.252 | printed | lens table of Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 110.059 | mm | 0.44 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.5748 | mm | 0.0383 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 25.2882 | mm | 0.101 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 55.687 | mm | 0.223 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +89,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- bf_3: the patent prints 55.6870. Its condition (1), (Bft - Bfw)/(ft - fw) = 0.624, gives 54.11,
+  the calculated value.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 54.1025). The
+  patent means something else, or the number was misread.

@@ -33,9 +33,8 @@ field of 31.5 to 17.5 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 |
@@ -72,7 +71,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 15 | 36.6089 | -6.92527E-06 | 4.9E-12 | 1.00873E-10 | -8.08702E-13 | 1.78098E-12 |
-| 16 | -23.0781 | 4.36914E-06 | -7.3E-12 | -5.53275E-09 | 5.45593E-13 | 0 |
+| 16 | -23.0781 | 4.36914E-06 | -7.3E-12 | -5.53275E-09 | 0 | 5.45593E-13 |
 
 ## Expected results
 
@@ -81,6 +80,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 49.86 | mm | 0.199 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 68.19 | mm | 0.273 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 36.07 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 44.37 | mm | 0.177 | printed | lens table of Embodiment 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 55.36 | mm | 0.221 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

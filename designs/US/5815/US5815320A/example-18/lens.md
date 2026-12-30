@@ -31,9 +31,8 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d12 | d18 |
@@ -86,3 +85,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- The patent prints 39.26, 64.17 and 106.32 as focal lengths over the variable spaces. They belong
+  to another example: 39.04 to 111.52 in the heading fits.

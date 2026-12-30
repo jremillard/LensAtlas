@@ -7,7 +7,7 @@
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 7.406 to 34.806
 - f_number: 2.79 to 4.01
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera apparatus and portable
 information terminal apparatus". It has 15 elements and 6 aspheric surfaces. The focal length is
-7.406 to 34.806 mm at f/2.79 to 4.01, with a half field of 32.12 to 7.61 degrees. The table gives 2
+7.406 to 34.806 mm at f/2.79 to 4.01, with a half field of 32.12 to 7.61 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -41,7 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d6 | d12 | d16 | d23 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 7.406 | 2.793 | 32.123 | 1 | 11.59 | 6.594 | 3.589 | 2.113 |
-| 2 | 34.806 | 4.014 | 7.61 | 11.61 | 1 | 1 | 9.555 | 1.71 |
+| 2 | 15.94 | not given | not given | 6.514 | 6.075 | 2.908 | 6.538 | 2.662 |
+| 3 | 34.806 | 4.014 | 7.61 | 11.61 | 1 | 1 | 9.555 | 1.71 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,7 +96,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.406 | mm | 0.0296 | printed | lens table of Example 11 in text.md |
-| f_2 | focal length | position 2 | 34.806 | mm | 0.139 | printed | lens table of Example 11 in text.md |
+| f_2 | focal length | position 2 | 15.94 | mm | 0.0638 | printed | lens table of Example 11 in text.md |
+| f_3 | focal length | position 3 | 34.806 | mm | 0.139 | printed | lens table of Example 11 in text.md |
 
 ## Printed but not compared
 

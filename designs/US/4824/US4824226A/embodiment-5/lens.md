@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 9.25 to 52.5
 - f_number: 1.65 to 2.09
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system for video
 camera". It has 14 elements with spherical surfaces only. The focal length is 9.25 to 52.5 mm at
-f/1.65 to 2.09, with a half field of 24.16 to 4.51 degrees. The table gives 2 positions.
+f/1.65 to 2.09, with a half field of 24.16 to 4.51 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,14 @@ f/1.65 to 2.09, with a half field of 24.16 to 4.51 degrees. The table gives 2 po
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d33 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.25 | 1.65 | 24.16 | 1 | 24.338 | 1.593 | -0.095686 |
-| 2 | 52.5 | 2.09 | 4.515 | 21.27 | 4.117 | 1.5 | -0.006932 |
+| 2 | 22 | not given | not given | 13.582 | 10.035 | 3.27 | -0.010157 |
+| 3 | 52.5 | 2.09 | 4.515 | 21.27 | 4.117 | 1.5 | -0.006932 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +88,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.25 | mm | 0.037 | printed | lens table of Embodiment 5 in text.md |
-| f_2 | focal length | position 2 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 5 in text.md |
+| f_2 | focal length | position 2 | 22 | mm | 0.088 | printed | lens table of Embodiment 5 in text.md |
+| f_3 | focal length | position 3 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -98,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- d5 of position 2: the patent prints 12.902, the same as in Embodiment 4. With it the focal length
+  is 21.10 mm and the image moves by 0.2 mm. 13.582 keeps the sum of the three spaces as in position
+  3 and gives 22.00 mm, as printed.

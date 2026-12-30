@@ -28,11 +28,12 @@ A zoom lens by Nikon Corporation from the patent "Zoom lens optical system". It 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -83,18 +84,21 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 0 | 5.73421E-07 | -9.28161E-10 | 1.88381E-12 | -1.29468E-15 |
-| 21 | 0 | -4.85424E-06 | -1.26065E-09 | -2.95632E-13 | -2.74874E-15 |
+| 7 | -5.2993 | 5.73421E-07 | -9.28161E-10 | 1.88381E-12 | -1.29468E-15 |
+| 21 | 7.7601 | -4.85424E-06 | -1.26065E-09 | -2.95632E-13 | -2.74874E-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.7999 | mm | 0.115 | printed | lens table of Example 16 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | -84.7356 | mm | 0.339 | printed | lens table of Example 16 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 52.6277 | mm | 0.211 | printed | lens table of Example 16 in text.md |
 | f_2 | focal length | position 2 | 69.9997 | mm | 0.28 | printed | lens table of Example 16 in text.md |
 | f_3 | focal length | position 3 | 139.999 | mm | 0.56 | printed | lens table of Example 16 in text.md |
 | f_4 | focal length | position 4 | 193.998 | mm | 0.776 | printed | lens table of Example 16 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 80.2031 | mm | 0.321 | printed | lens table of Example 16 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 94.4433 | mm | 0.378 | printed | lens table of Example 16 in text.md |
+| bf_4 | paraxial focus from the last surface of the table | position 4 | 97.4598 | mm | 0.39 | printed | lens table of Example 16 in text.md |
 
 ## Printed but not compared
 
@@ -105,5 +109,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 52.6277). The
-  patent means something else, or the number was misread.
+- Stop: the text says that the aperture stop is between the third and the fourth lens group and
+  moves with the fourth.

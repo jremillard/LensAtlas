@@ -7,7 +7,7 @@
 - elements: 19
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 16 to 192
 - f_number: not given
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system with high zooming ratio".
-It has 19 elements with spherical surfaces only. The focal length is 16 to 192 mm. The table gives 2
+It has 19 elements with spherical surfaces only. The focal length is 16 to 192 mm. The table gives 3
 positions.
 
 ## Conventions
@@ -32,13 +32,14 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d16 | d34 |
-|---|---|---|---|---|---|---|
-| 1 | 16 | not given | not given | 1.83 | 67.7 | 36.62873 |
-| 2 | 192 | not given | not given | 65.33 | 4.19 | 36.642365 |
+| position | focal length | F-number | half field (deg) | d8 | d16 | d19 | d34 |
+|---|---|---|---|---|---|---|---|
+| 1 | 16 | not given | not given | 1.83 | 67.7 | 2.09 | 36.62873 |
+| 2 | 55.43 | not given | not given | 44.55 | 14.17 | 12.9 | 36.624952 |
+| 3 | 192 | not given | not given | 65.33 | 4.19 | 2.09 | 36.642365 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | 88.891 | d16 | air |  |
 | 17 | -36.025 | 1.1 | 1.51823 / 58.96 | element 10 |
 | 18 | 29.786 | 2.8 | 1.54072 / 47.2 | element 11 |
-| 19 | -930.498 | 2.09 | air |  |
+| 19 | -930.498 | d19 | air |  |
 | 20 | 238.319 | 3.2 | 1.48749 / 70.15 | element 12 |
 | 21 | -50.267 | 0.2 | air |  |
 | 22 | 79.743 | 2.8 | 1.48749 / 70.15 | element 13 |
@@ -88,7 +89,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 16 | mm | 0.064 | printed | lens table of Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 192 | mm | 0.768 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 55.43 | mm | 0.222 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 192 | mm | 0.768 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -99,3 +101,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent calls the variable spaces behind surfaces 16 and 19 d15 and d18.

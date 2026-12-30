@@ -7,7 +7,7 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 5.97 to 16.88
 - f_number: 2.81 to 4.66
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, and camera and portable information
 terminal for utilizing zoom lens". It has 9 elements and 4 aspheric surfaces. The focal length is
-5.97 to 16.88 mm at f/2.81 to 4.66, with a half field of 39.21 to 15.54 degrees. The table gives 2
+5.97 to 16.88 mm at f/2.81 to 4.66, with a half field of 39.21 to 15.54 degrees. The table gives 3
 positions.
 
 ## Conventions
@@ -41,7 +41,8 @@ positions.
 | position | focal length | F-number | half field (deg) | d6 | d15 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.97 | 2.81 | 39.21 | 19.62 | 5.13 | 3.985 | 1.001549 |
-| 2 | 16.88 | 4.66 | 15.54 | 1.5 | 19.82 | 3.162 | 1.001258 |
+| 2 | 10.04 | not given | not given | 8 | 10.26 | 4.068 | 1.001795 |
+| 3 | 16.88 | 4.66 | 15.54 | 1.5 | 19.82 | 3.162 | 1.001258 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,12 +72,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -3.95793E-04 | -5.46578E-06 | 2.4677E-08 | -4.03062E-09 | 8.48853E-11 | -3.59858E-12 | 9.71936E-14 |
-| 8 | 0 | -7.11513E-05 | 2.25641E-07 | -2.93083E-08 | 5.82303E-10 | -1.82438E-10 | 0 | 0 |
-| 15 | 0 | -6.85138E-05 | -6.23316E-06 | 4.84453E-08 | -2.39206E-08 | -1.82438E-10 | 0 | 0 |
-| 16 | 0 | -4.26984E-05 | 6.66642E-06 | -4.21681E-07 | 1.42976E-08 | -1.82438E-10 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | 0 | -3.95793E-04 | -5.46578E-06 | 2.4677E-08 | -4.03062E-09 | 8.48853E-11 | -3.59858E-12 | 9.71936E-14 | -1.29965E-15 |
+| 8 | 0 | -7.11513E-05 | 2.25641E-07 | -2.93083E-08 | 5.82303E-10 | 0 | 0 | 0 | 0 |
+| 15 | 0 | -6.85138E-05 | -6.23316E-06 | 4.84453E-08 | -2.39206E-08 | 0 | 0 | 0 | 0 |
+| 16 | 0 | -4.26984E-05 | 6.66642E-06 | -4.21681E-07 | 1.42976E-08 | -1.82438E-10 | 0 | 0 | 0 |
 
 | surface | A18 |
 |---|---|
@@ -90,7 +91,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.97 | mm | 0.0239 | printed | lens table of Embodiment 15 in text.md |
-| f_2 | focal length | position 2 | 16.88 | mm | 0.0675 | printed | lens table of Embodiment 15 in text.md |
+| f_2 | focal length | position 2 | 10.04 | mm | 0.0402 | printed | lens table of Embodiment 15 in text.md |
+| f_3 | focal length | position 3 | 16.88 | mm | 0.0675 | printed | lens table of Embodiment 15 in text.md |
 
 ## Printed but not compared
 

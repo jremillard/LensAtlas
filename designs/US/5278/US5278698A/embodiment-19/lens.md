@@ -32,7 +32,7 @@ lens". It has 4 elements with spherical surfaces only. The focal length is 80 to
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d7 |
@@ -63,6 +63,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Embodiment 19 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 169.99 | mm | 0.68 | printed | lens table of Embodiment 19 in text.md |
 | f_2 | focal length | position 2 | 120 | mm | 0.48 | printed | lens table of Embodiment 19 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 208.22 | mm | 0.833 | printed | lens table of Embodiment 19 in text.md |
 
 ## Printed but not compared
 
@@ -73,3 +74,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm moves independently of the third group. In the wide
+  position it lies 0.64 times the focal length in front of the last surface (condition 10).
+- Close objects: the patent also prints d4 for a magnification of -0.017 in the wide and -0.067 in
+  the tele position.

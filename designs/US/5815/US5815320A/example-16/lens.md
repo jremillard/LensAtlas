@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36.11 to 101.58
-- f_number: 3.87
+- f_number: 3.87 to 8.28
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -33,14 +33,14 @@ aspheric surface. The focal length is 36.11 to 101.58 mm at f/3.87. The table gi
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d7 | d14 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 36.11 | 3.87 | not given | 0.8 | 3.2 | 14.1 | 6.23293 |
-| 2 | not given | 3.87 | not given | 5.94 | 6.26 | 6.77 | 24.922701 |
-| 3 | 101.58 | 3.87 | not given | 13.98 | 5.49 | 0.87 | 54.134363 |
+| 2 | not given | 5.73 | not given | 5.94 | 6.26 | 6.77 | 24.922701 |
+| 3 | 101.58 | 8.28 | not given | 13.98 | 5.49 | 0.87 | 54.134363 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- The patent prints 39.26, 64.17 and 106.32 as focal lengths over the variable spaces. They belong
+  to another example: 36.11 to 101.58 in the heading fits.

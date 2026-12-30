@@ -28,15 +28,13 @@ to 11 degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d12 | d18 |
@@ -74,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 12 | -1.801946 | 4.98881E-07 | 7.41598E-18 | -2.3447E-09 | 2.25125E-111 |
+| 12 | -0.801946 | 4.98881E-07 | 7.41598E-08 | -2.3447E-09 | 2.25125E-11 |
 
 ## Expected results
 
@@ -93,3 +91,7 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- Surface 12: the patent prints C = 7.41598 x 10^-18 and E = 2.25125 x 10^-111. A digit 1 was added:
+  Example 20, almost the same lens, has 7.94711 x 10^-8 and 1.23435 x 10^-11.
+- The patent prints 39.26, 64.17 and 106.32 as focal lengths over the variable spaces. They belong
+  to another example: 39.9 to 111.53 in the heading fits.

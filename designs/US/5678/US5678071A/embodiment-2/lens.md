@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 38.62 to 73.12 mm, f/4.23 to 8
+# Zoom lens, 5 elements, 38.624 to 73.123 mm, f/4.23 to 8
 
 - lens: US5678071A/embodiment-2
 - source: US5678071A
@@ -7,9 +7,9 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 38.62 to 73.12
+- focal_length_mm: 38.624 to 73.123
 - f_number: 4.23 to 8
 - half_field_deg: 29.25 to 16.6
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system capable of
-shifting image". It has 5 elements and 2 aspheric surfaces. The focal length is 38.62 to 73.12 mm at
-f/4.23 to 8, with a half field of 29.25 to 16.6 degrees. The table gives 2 positions.
+shifting image". It has 5 elements and 2 aspheric surfaces. The focal length is 38.624 to 73.123 mm
+at f/4.23 to 8, with a half field of 29.25 to 16.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ f/4.23 to 8, with a half field of 29.25 to 16.6 degrees. The table gives 2 posit
 
 | position | focal length | F-number | half field (deg) | d7 | d11 |
 |---|---|---|---|---|---|
-| 1 | 38.62 | 4.23 | 29.25 | 11.0342 | 9.348387 |
-| 2 | 73.12 | 8 | 16.6 | 1.8616 | 44.028463 |
+| 1 | 38.6244 | 4.23 | 29.25 | 11.0342 | 9.348387 |
+| 2 | 56.2488 | not given | not given | 4.9424 | 27.07373 |
+| 3 | 73.1231 | 8 | 16.6 | 1.8616 | 44.028463 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,14 +66,18 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | -4.958E-05 | 2.762E-07 | -9.759E-09 | 5.499E-11 |
-| 8 | 0 | 6.367E-05 | 8.47E-08 | 0 | 1.735E-11 |
+| 8 | 0 | 6.367E-05 | 8.47E-08 | 2.768E-09 | 1.735E-11 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 38.62 | mm | 0.154 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 73.12 | mm | 0.292 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 38.6244 | mm | 0.154 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 56.2488 | mm | 0.225 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 73.1231 | mm | 0.292 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.3896 | mm | 0.0376 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 27.1614 | mm | 0.109 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 44.1768 | mm | 0.177 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 8: the patent prints two terms C6. The second, 0.2768 x 10^-8, is C8.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 9.34839). The
+  patent means something else, or the number was misread.

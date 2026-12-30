@@ -8,18 +8,18 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 26.05 to 32.45
 - f_number: not given
-- half_field_deg: 1.66
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom projection lens by Nittoh Kogaku K.K. from the patent "Projection zoom lens system and
-projector". It has 10 elements and 4 aspheric surfaces. The focal length is 26.05 to 32.45 mm, with
-a half field of 1.66 degrees. The table gives 3 positions.
+projector". It has 10 elements and 4 aspheric surfaces. The focal length is 26.05 to 32.45 mm. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -31,17 +31,18 @@ a half field of 1.66 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2000 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | F-number | half field (deg) | d6 | d8 | d14 | d18 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 26.05 | not given | 1.66 | 13.58 | 8.67 | 1 | 34 | -0.286983 |
-| 2 | 29.25 | not given | not given | 12.66 | 4.76 | 3.26 | 36.57 | -0.380152 |
-| 3 | 32.45 | not given | not given | 12.25 | 0.8 | 5.71 | 38.49 | -0.495805 |
+| 1 | 26.05 | not given | not given | 13.58 | 8.67 | 1 | 34 | 0.047852 |
+| 2 | 29.25 | not given | not given | 12.66 | 4.76 | 3.26 | 36.57 | 0.041902 |
+| 3 | 32.45 | not given | not given | 12.25 | 0.8 | 5.71 | 38.49 | 0.023427 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,12 +75,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 3 | 0 | 3.1677E-06 | -8.707E-09 |
-| 4 | 0 | 4.1576E-07 | -1.7513E-08 |
-| 15 | 0 | -9.01E-06 | -8.5555E-09 |
-| 16 | 0 | -3.4934E-06 | 2.8671E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | 3.1677E-06 | -8.707E-09 | 1.5563E-11 | -9.508E-15 |
+| 4 | 0 | 4.1576E-07 | -1.7513E-08 | 6.1085E-12 | -5.5556E-14 |
+| 15 | 0 | -9.01E-06 | -8.5555E-09 | -7.2886E-10 | -4.6879E-13 |
+| 16 | 0 | -3.4934E-06 | 2.8671E-08 | -1.5456E-09 | 4.2795E-12 |
 
 ## Expected results
 
@@ -98,3 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Object: the text says that the values are for a screen 2 m away. The image then lies at the last
+  surface of the table, the end of the cover glass.

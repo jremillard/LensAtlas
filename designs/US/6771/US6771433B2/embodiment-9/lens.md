@@ -7,7 +7,7 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 4.33 to 10.3
 - f_number: 2.71 to 4.04
@@ -20,7 +20,7 @@
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, variable magnification group, camera
 unit and portable information terminal unit". It has 7 elements and 4 aspheric surfaces. The focal
 length is 4.33 to 10.3 mm at f/2.71 to 4.04, with a half field of 40.29 to 18.95 degrees. The table
-gives 2 positions.
+gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,8 @@ gives 2 positions.
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.33 | 2.71 | 40.29 | 11.7 | 1.45 | 3.52 | 0.999949 |
-| 2 | 10.3 | 4.04 | 18.95 | 1.3 | 10.74 | 2.651 | 1.000026 |
+| 2 | 6.64 | not given | not given | 5.41 | 5.04 | 3.254 | 0.999642 |
+| 3 | 10.3 | 4.04 | 18.95 | 1.3 | 10.74 | 2.651 | 1.000026 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,12 +70,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -1.27929E-03 | -4.75375E-05 | 1.7864E-06 | -2.09707E-07 | -3.99557E-09 | 8.29203E-10 | -2.46067E-11 |
-| 8 | 0 | -2.23927E-04 | -9.69866E-06 | 1.89347E-06 | -1.48145E-07 | 0 | 0 | 0 |
-| 13 | 0 | 8.10959E-04 | 4.46654E-05 | -1.33415E-06 | 0 | 0 | 0 | 0 |
-| 14 | 0 | -2.22347E-04 | 2.09486E-05 | -1.79477E-06 | 6.82978E-08 | 0 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | 0 | -1.27929E-03 | -4.75375E-05 | 1.7864E-06 | -2.09707E-07 | -3.99557E-09 | 8.29203E-10 | -2.46067E-11 | -3.28212E-18 |
+| 8 | 0 | -2.23927E-04 | -9.69866E-06 | 1.89347E-06 | -1.48145E-07 | 0 | 0 | 0 | 0 |
+| 13 | 0 | 8.10959E-04 | 4.46654E-05 | -1.33415E-06 | 3.10407E-07 | 0 | 0 | 0 | 0 |
+| 14 | 0 | -2.22347E-04 | 2.09486E-05 | -1.79477E-06 | 6.82978E-08 | 0 | 0 | 0 | 0 |
 
 | surface | A18 |
 |---|---|
@@ -88,7 +89,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.33 | mm | 0.0173 | printed | lens table of Embodiment 9 in text.md |
-| f_2 | focal length | position 2 | 10.3 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 6.64 | mm | 0.0266 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 10.3 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -99,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A10 of surface 13: the patent prints the exponent as "--7" here and as -7 where it lists the
+  coefficients again.

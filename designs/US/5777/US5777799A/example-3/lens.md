@@ -76,16 +76,18 @@ Materials are index / Abbe number.
 | 11 | -3.6194 | -8.6967E-06 | 1.756E-06 | -3.6618E-08 | 1.1187E-10 |
 | 12 | -0.1399 | 3.8232E-05 | 2.1833E-06 | -4.719E-08 | 2.4712E-10 |
 | 16 | 0.5256 | 1.2519E-05 | -1.5347E-07 | 6.898E-10 | 0 |
-| 18 | -0.8268 | 1.2225E-05 | 2.9926E-07 | -1.1295E-09 | 0 |
+| 18 | -0.8268 | -1.2225E-05 | 2.9926E-07 | -1.1295E-09 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39 | mm | 0.156 | printed | lens table of Example 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.88 | mm | 0.0395 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 82.61 | mm | 0.33 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 175 | mm | 0.7 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.88 | mm | 0.0395 | printed | lens table of Example 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 39.52 | mm | 0.158 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 98.16 | mm | 0.393 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A4 of surface 18: the patent prints +1.2225 x 10^-5. The minus sign is lost: with it the rays on
+  the axis meet within 0.003 mm at every position, without it within 0.14 mm at 175 mm. The other
+  examples also have a negative term there.
