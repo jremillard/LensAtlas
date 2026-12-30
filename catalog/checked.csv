@@ -20979,3 +20979,33 @@ US/7116/US7116496B1/embodiment-7,corrected,yes,field: 66 mm belongs to NA 0.34
 US/7116/US7116496B1/embodiment-8,corrected,yes,field: 57 mm belongs to NA 0.365
 US/7116/US7116496B1/embodiment-9,corrected,yes,field: 57 mm belongs to NA 0.365
 US/7130/US7130129B2/table-7,corrected,yes,numerical aperture 0.19 (0.18 belongs to another embodiment); stop diameter added; index is printed
+US/6867/US6867922B1/example-1,corrected,"stop,note",stop calculated; at the edge of the picture a small misprint is left (1 um rms)
+US/6867/US6867922B1/example-11,corrected,"asphere,stop",A12 of surface 47 ten times larger; stop calculated
+US/6867/US6867922B1/example-12,corrected,"asphere,stop",A8 of surface 8 ten times larger; stop calculated
+US/6867/US6867922B1/example-13,corrected,stop,stop calculated from the telecentric wafer side
+US/6867/US6867922B1/example-14,corrected,"asphere,stop",sign of A12 of surface 13; stop calculated
+US/6867/US6867922B1/example-17,ok,,
+US/6867/US6867922B1/example-18,corrected,stop,stop calculated from the telecentric wafer side
+US/6867/US6867922B1/example-19,corrected,"asphere,stop",A14 of surface 2 had the exponent -128; stop calculated
+US/6867/US6867922B1/example-2,corrected,stop,stop calculated from the telecentric wafer side
+US/6867/US6867922B1/example-20,corrected,note,"at the edge of the picture a small misprint is left (1 um rms), no single digit explains it"
+US/6867/US6867922B1/example-21,corrected,note,"at the edge of the picture a small misprint is left (1 um rms), no single digit explains it"
+US/6867/US6867922B1/example-22,ok,,
+US/6867/US6867922B1/example-23,corrected,radius,"surface 16: 294.953, not 294.593"
+US/6867/US6867922B1/example-26,ok,,
+US/6867/US6867922B1/example-4,corrected,"asphere,stop","A16 of surface 10, a lost digit, settled by US6621555B1; stop calculated"
+US/6867/US6867922B1/example-7,corrected,stop,stop calculated from the telecentric wafer side
+US/6867/US6867922B1/example-9,corrected,stop,stop calculated from the telecentric wafer side
+US/6891/US6891596B2/table-1,corrected,radius,lost digit of surface 31 found
+US/6891/US6891596B2/table-3,corrected,asphere,A10 of surface 25
+US/6891/US6891596B2/table-5,ok,,
+US/6891/US6891596B2/table-7,ok,,
+US/7030/US7030965B2/table-1,ok,,"all numbers as printed, but rays from the edge of the picture meet only within 15 um (rms); the other eight lenses are sharp. No single digit explains it"
+US/7030/US7030965B2/table-2,ok,,
+US/7030/US7030965B2/table-3,ok,,
+US/7030/US7030965B2/table-4,ok,,
+US/7030/US7030965B2/table-5,ok,,
+US/7030/US7030965B2/table-6,ok,,
+US/7030/US7030965B2/table-7,corrected,stop,stop calculated from the telecentric wafer side
+US/7030/US7030965B2/table-8,corrected,stop,stop calculated from the telecentric wafer side
+US/7030/US7030965B2/table-9,corrected,stop,stop calculated from the telecentric wafer side
