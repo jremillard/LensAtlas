@@ -30714,3 +30714,104 @@ US/4682/US4682860A/example-2,ok,,"numbers, stop, field and F-number compared wit
 US/4682/US4682860A/example-3,ok,,"numbers, stop, field and F-number compared with the text"
 US/4682/US4682860A/example-4,ok,,"numbers, stop, field and F-number compared with the text"
 US/4682/US4682860A/example-5,ok,,"numbers, stop, field and F-number compared with the text"
+US/4705/US4705364A/table-1,corrected,"radius, object, field",underwater lens: with water (1.33306) in front the printed radius of surface 1 is right; the reader had replaced it by a calculated one
+US/4705/US4705364A/table-2,corrected,"radius, object, field",underwater lens: with water (1.33306) in front the printed radius of surface 1 is right; the reader had replaced it by a calculated one
+US/4836/US4836664A/example-2,corrected,"missing surface, object, magnification","surface 13 (radius +147.066, space 0.047) was left out; with it f is 100.003 as printed; object at the printed magnification"
+US/4836/US4836664A/example-3,corrected,"missing surface, object, magnification","surface 13 (radius +158.572, space 0.047) was left out; with it f is 99.989 as printed; object at the printed magnification"
+US/4789/US4789226A/embodiment-1,corrected,stop,the text puts the stop 2.00 in front of surface 18
+US/4789/US4789226A/embodiment-2,corrected,stop,the text puts the stop 2.00 in front of surface 18
+US/4789/US4789226A/embodiment-3,corrected,stop,the text puts the stop 2.00 in front of surface 18
+US/4840/US4840469A/embodiment-1,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-2,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-3,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-4,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-5,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-6,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4840/US4840469A/embodiment-7,corrected,stop,the text puts the stop between surfaces 17 and 18
+US/4765/US4765722A/embodiment-1,corrected,stop,the text puts the stop between the third and fourth group
+US/4765/US4765722A/embodiment-2,corrected,stop,the text puts the stop between the third and fourth group
+US/4749/US4749263A/objective-lens,corrected,field,the field angle 63.4 degrees is in table 3
+US/4758/US4758073A/table-1,corrected,field,film format 24 x 36 mm is in the text
+US/4758/US4758073A/table-4,corrected,field,film format 24 x 36 mm is in the text
+US/4758/US4758073A/table-6,corrected,field,film format 24 x 36 mm is in the text
+US/4758/US4758073A/table-8,corrected,"field, stop",film format 24 x 36 mm is in the text; stop nearer to its likely place
+US/4781/US4781449A/example-1,corrected,magnification,printed magnification added as expected value; field range from the text in the notes
+US/4781/US4781449A/example-2,corrected,magnification,printed magnification added as expected value; field range from the text in the notes
+US/4781/US4781449A/example-3,corrected,magnification,printed magnification added as expected value; field range from the text in the notes
+US/4781/US4781449A/example-4,corrected,magnification,printed magnification added as expected value; field range from the text in the notes
+US/4781/US4781449A/example-5,corrected,magnification,printed magnification added as expected value; field range from the text in the notes
+US/4720/US4720181A/embodiment-5,corrected,Abbe number,"Abbe number of element 9 was missing (printed as ""v 53.93"")"
+US/4720/US4720181A/embodiment-1,corrected,,second printed value of the radius of surface 25 noted
+US/4696/US4696553A/table-9,corrected,,negative thickness marked as printed
+US/4682/US4682863A/example-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4687/US4687303A/table-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4687/US4687303A/table-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4691/US4691996A/example-1,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4691/US4691996A/example-2,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4691/US4691996A/example-3,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4696/US4696553A/table-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-10,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-15,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-3,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-4,ok,,"numbers, stop, field and F-number compared with the text"
+US/4696/US4696553A/table-8,ok,,"numbers, stop, field and F-number compared with the text"
+US/4711/US4711536A/table-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4717/US4717245A/numerical-example-1,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4717/US4717245A/numerical-example-2,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4717/US4717245A/numerical-example-3,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4720/US4720180A/table-3,ok,,"numbers, stop, field and F-number compared with the text"
+US/4720/US4720181A/embodiment-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4720/US4720181A/embodiment-3,ok,,"numbers, stop, field and F-number compared with the text"
+US/4720/US4720181A/embodiment-4,ok,,"numbers, stop, field and F-number compared with the text"
+US/4720/US4720181A/embodiment-6,ok,,"numbers, stop, field and F-number compared with the text"
+US/4720/US4720181A/embodiment-7,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-3,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-4,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-5,ok,,"numbers, stop, field and F-number compared with the text"
+US/4729/US4729643A/example-6,ok,,"numbers, stop, field and F-number compared with the text"
+US/4749/US4749263A/embodiment-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4749/US4749263A/embodiment-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4767/US4767201A/embodiment-1,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-10,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-11,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-12,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-13,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-15,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-16,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-17,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-18,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-19,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-2,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-20,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-21,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-22,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-23,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-24,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-25,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-26,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-27,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-28,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-29,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-3,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-30,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-31,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-32,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-4,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-5,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-6,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-7,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-8,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4767/US4767201A/embodiment-9,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4773/US4773745A/embodiment-1,ok,,"numbers, stop, field and F-number compared with the text"
+US/4773/US4773745A/embodiment-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4781/US4781446A/numerical-example-3,ok,,"numbers, stop, field and F-number compared with the text"
+US/4781/US4781446A/numerical-example-4,ok,,"numbers, stop, field and F-number compared with the text"
+US/4810/US4810072A/example-2,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4810/US4810072A/example-5,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4810/US4810072A/example-6,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4810/US4810072A/example-8,ok,,"numbers, stop, field and F-number compared with the text; real rays traced"
+US/4832/US4832471A/numerical-example-2,ok,,"numbers, stop, field and F-number compared with the text"
+US/4832/US4832471A/numerical-example-3,ok,,"numbers, stop, field and F-number compared with the text"
