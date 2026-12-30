@@ -80,7 +80,8 @@ Materials are index / Abbe number.
   straight.
 - The patent also prints where the surfaces of the two tilting groups move when the groups are
   turned by some degrees against hand shake. That state is not given here.
-- The stop is the pupil of the eye.
+- The stop is the first lens surface, as the text says; its light bundle of 32 mm leaves through the
+  pupil of the eye.
 - Calculated, the light leaves with a convergence of 0.01 dioptres (1/m; negative: as from a picture
   in front of the eye) and the angular magnification is 12.018. One wrong radius would change that
   by much more, so it checks the whole table.
