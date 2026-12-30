@@ -12,7 +12,7 @@
 - focal_length_mm: 1 to 20.5
 - f_number: 2.87 to 5.74
 - half_field_deg: 37.7 to 2.1
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ to 5.74, with a half field of 37.7 to 2.1 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -33,15 +33,14 @@ to 5.74, with a half field of 37.7 to 2.1 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d14 | d21 | d24 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 2.87 | 37.7 | 0.17 | 3.98 | 1.55 | 1.08 | 1.51 | 0.345323 |
-| 2 | not given | not given | not given | 5.83 | 0.49 | 0.24 | 2.38 | 3.01 | 0.357127 |
+| 2 | 8.46 | 4.20 | 5.07 | 5.83 | 0.49 | 0.24 | 2.38 | 3.01 | 0.357127 |
 | 3 | 20.5 | 5.74 | 2.095 | 7.01 | 0.26 | 0.21 | 5.72 | 0.79 | 0.361783 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -86,6 +85,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 8.46 | mm | 0.0846 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 20.5 | mm | 0.082 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
@@ -97,4 +97,3 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.

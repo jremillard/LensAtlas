@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and electronic image pickup
 apparatus using the same". It has 9 elements and 6 aspheric surfaces. The focal length is 6.63 to
-44.37 mm at f/3.41 to 4.78. The table gives 3 positions.
+44.37 mm at f/3.41 to 4.78, with a half field of 33.66 to 4.87 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -103,4 +103,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 4.55995). The
-  patent means something else, or the number was misread.
+  printed values are about 0.04 mm longer than the sum of the printed spaces behind the last lens;
+  the calculated paraxial focus agrees with that sum.

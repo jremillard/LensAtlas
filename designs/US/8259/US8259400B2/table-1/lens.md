@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 2.5491E-05 | 5.9408E-08 | -1.065E-10 | 7.2775E-13 |
+| 3 | -1.0 | 2.5491E-05 | 5.9408E-08 | -1.065E-10 | 7.2775E-13 |
 
 ## Expected results
 
@@ -96,8 +96,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 1 for the conical coefficient of surface 3, which would be a sphere by its own
+  formula. With a sphere the lens is far from sharp at every position, even on the axis; with a
+  parabola (conical coefficient 0, K = -1) it is sharp over the whole field at every position, and
+  the image height at the printed field is right. The parabola is used here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 11.6445). The
-  patent means something else, or the number was misread.

@@ -32,16 +32,16 @@ with a half field of 30 to 38 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d8 | d11 |
-|---|---|---|---|---|---|---|
-| 1 | 17.5 | not given | 30 | 20.15 | 20 | 18.756599 |
-| 2 | 12.1 | not given | not given | 32.74 | 11.14 | 16.670889 |
-| 3 | 8.75 | not given | 38 | 44.87 | 0.74 | 17.134339 |
+| position | focal length | F-number | half field (deg) | d1 | d4 | d9 | d12 |
+|---|---|---|---|---|---|---|---|
+| 1 | 17.5 | not given | 30 | 18 | 20 | 20.15 | -11.442623 |
+| 2 | 12.1 | not given | not given | 15.6 | 11.14 | 32.74 | -14.725638 |
+| 3 | 8.75 | not given | 38 | 16.4 | 0.74 | 44.87 | -16.904853 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,23 +49,24 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -32 | 1.5 | 1.7 / 48.1 | element 1 |
-| 2 | 15 | 5.5 | 1.8052 / 25.4 | element 2 |
-| 3 | 36.1 | d3 | air |  |
-| 4 | -1000 | 6 | 1.6204 / 60.3 | element 3 |
-| 5 | -48.5 | 0.2 | air |  |
-| 6 | 70 | 11.5 | 1.7292 / 54.7 | element 4 |
-| 7 | -34.5 | 1.5 | 1.8052 / 25.4 | element 5 |
-| 8 | -68.77 | d8 | air |  |
-| 9 | 24.468 | 8.2 | 1.6935 / 53.2 | element 6, conic |
-| 10 | -56.5 | 1.5 | 1.8052 / 25.4 | element 7 |
-| 11 | 131.88 | d11 | air | to the image |
+| 1 | infinity | d1 | air | eye |
+| 2 | -131.88 | 1.5 | 1.8052 / 25.4 | element 1 |
+| 3 | 56.5 | 8.2 | 1.6935 / 53.2 | element 2 |
+| 4 | -24.468 | d4 | air | conic |
+| 5 | 68.77 | 1.5 | 1.8052 / 25.4 | element 3 |
+| 6 | 34.5 | 11.5 | 1.7292 / 54.7 | element 4 |
+| 7 | -70 | 0.2 | air |  |
+| 8 | 48.5 | 6 | 1.6204 / 60.3 | element 5 |
+| 9 | 1000 | d9 | air |  |
+| 10 | -36.1 | 5.5 | 1.8052 / 25.4 | element 6 |
+| 11 | -15 | 1.5 | 1.7 / 48.1 | element 7 |
+| 12 | 32 | d12 | air |  |
 
 Materials are index / Abbe number.
 
 | surface | K |
 |---|---|
-| 9 | -0.78 |
+| 4 | -0.78 |
 
 ## Expected results
 
@@ -74,6 +75,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 17.5 | mm | 0.07 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 12.1 | mm | 0.051 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 8.75 | mm | 0.035 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | -11.44 | mm | 0.06 | printed | column Ff of Table 8 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | -14.73 | mm | 0.06 | printed | column Ff of Table 8 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | -16.9 | mm | 0.06 | printed | column Ff of Table 8 in text.md |
 
 ## Printed but not compared
 
@@ -81,6 +85,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The focus lies behind the last surface as seen from the eye by a negative distance, that is,
+  inside the eyepiece. The patent prints it as Ff.
+- The table is turned around: it starts at the eye, and the light runs from the eye to the focus of
+  the telescope or microscope. The patent lists the surfaces from the objective side. The first
+  space is the printed eye relief ER.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

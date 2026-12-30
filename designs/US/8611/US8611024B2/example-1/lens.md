@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 0.808 mm, f/2.8
+# Wide-angle lens, 4 elements, 0.808 mm, f/2.8
 
 - lens: US8611024B2/example-1
 - source: US8611024B2
 - example: Example 1, in text.md
-- type: optical disc lens or collimator
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 0.808
 - f_number: 2.8
-- half_field_deg: not given
-- wavelength_um: 0.5876
+- half_field_deg: 107.8
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Fujifilm Corporation from the patent "Image pickup lens and
-image pickup apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.808 mm at
-f/2.8.
+A wide-angle lens by Fujifilm Corporation from the patent "Image pickup lens and image pickup
+apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.808 mm at f/2.8, with a
+half field of 107.8 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.5461 um (the Abbe numbers are at the d line).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,7 +34,7 @@ f/2.8.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 107.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,12 +55,12 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0 | 3.43295E-01 | -9.78649E-02 | 8.70702E-03 | -5.6043E-04 | -2.99867E-03 | 1.43484E-03 | 1.11984E-04 |
-| 4 | 0 | 7.28296E-01 | -5.32331E-01 | 3.77955E-01 | 2.84719E-01 | -1.92696E-01 | -2.36531E-01 | -2.96579E-02 |
-| 5 | 0 | 3.04161E-01 | -2.73038E-01 | 2.70846E-01 | 3.9901E-02 | -3.58624E-01 | 3.05399E-01 | -9.97328E-02 |
-| 6 | 0 | 2.73701E-02 | 1.56332E-01 | -3.38766E-01 | 8.59187E-02 | 5.41637E-01 | -4.28278E-01 | -8.97063E-02 |
-| 8 | 0 | 8.89421E-02 | -1.2304E+00 | 2.6843E+00 | 1.68284E+01 | -1.15965E+02 | 2.59907E+02 | -2.60492E+02 |
-| 9 | 0 | 9.90101E-02 | -8.75626E-01 | 2.82533E+00 | -4.02792E+00 | 1.60063E+00 | 9.17438E-01 | 1.26086E+00 |
+| 3 | -1.0 | 3.43295E-01 | -9.78649E-02 | 8.70702E-03 | -5.6043E-04 | -2.99867E-03 | 1.43484E-03 | 1.11984E-04 |
+| 4 | -1.0 | 7.28296E-01 | -5.32331E-01 | 3.77955E-01 | 2.84719E-01 | -1.92696E-01 | -2.36531E-01 | -2.96579E-02 |
+| 5 | -1.0 | 3.04161E-01 | -2.73038E-01 | 2.70846E-01 | 3.9901E-02 | -3.58624E-01 | 3.05399E-01 | -9.97328E-02 |
+| 6 | -1.0 | 2.73701E-02 | 1.56332E-01 | -3.38766E-01 | 8.59187E-02 | 5.41637E-01 | -4.28278E-01 | -8.97063E-02 |
+| 8 | -1.0 | 8.89421E-02 | -1.2304E+00 | 2.6843E+00 | 1.68284E+01 | -1.15965E+02 | 2.59907E+02 | -2.60492E+02 |
+| 9 | -1.0 | 9.90101E-02 | -8.75626E-01 | 2.82533E+00 | -4.02792E+00 | 1.60063E+00 | 9.17438E-01 | 1.26086E+00 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.808 | mm | 0.006 | printed | lens table of Example 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.847 | mm | 0.0074 | printed | table 17 in text.md |
 
 ## Printed but not compared
 
@@ -92,6 +93,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The formula of the patent has 1 - K C² h² under the root, so its printed K = 0 is a parabola: K =
+  -1 here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
-- The field is the one the patent names for the invention as a whole, not next to the table.
+  length follows from it.

@@ -19,7 +19,7 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
 It has 6 elements and 5 aspheric surfaces. The focal length is 4.89 to 8.94 mm at f/3.33 to 4.22,
-with a half field of 35 degrees. The table gives 2 positions.
+with a half field of 35 to 21 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 35 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 4.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -51,8 +51,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 70.965 | 1 | 1.8047 / 41 | element 1 |
 | 2 | 5.427 | 1.81 | air | asphere |
 | 3 | 9.148 | 1.86 | 1.9972 / 20.6 | element 2 |
-| 4 | 17.107 | d4 | air | stop, asphere |
-| 5 | infinity | 0 | air |  |
+| 4 | 17.107 | d4 | air | asphere |
+| 5 | infinity | 0 | air | stop |
 | 6 | 4.114 | 2.125 | 1.8047 / 41 | element 3, asphere |
 | 7 | -387.635 | 0.4 | 1.78472 / 25.7 | element 4 |
 | 8 | 3.5 | 0.43 | air |  |
@@ -84,6 +84,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints a third position (d4 1.79, d10 17.97, d12 2.48, f 16.82). It is left out: the
+  table gives a focal length of 16.26 there, and the image distance does not fit either.
+- The patent mentions two plane plates in front of the image and gives no dimensions, so the last
+  thickness here is longer than the printed d12 (4.14, 3.56).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

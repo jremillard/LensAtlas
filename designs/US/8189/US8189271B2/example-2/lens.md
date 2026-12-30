@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 0.81
 - f_number: 2.8
-- half_field_deg: 100
-- wavelength_um: 0.5876
+- half_field_deg: 109.9
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A wide-angle lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It
 has 4 elements and 6 aspheric surfaces. The focal length is 0.81 mm at f/2.8, with a half field of
-100 degrees.
+109.9 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.5461 um (the Abbe numbers are at the d line).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,7 +34,7 @@ has 4 elements and 6 aspheric surfaces. The focal length is 0.81 mm at f/2.8, wi
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 100.0 degrees.
+- Half field: 109.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,12 +55,12 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0 | 3.50294E-01 | -9.72821E-02 | 8.65927E-03 | -6.10211E-04 | -2.99113E-03 | 1.40933E-03 | 1.13704E-04 |
-| 4 | 0 | 6.43251E-01 | -6.50208E-01 | 4.62908E-01 | 3.17922E-01 | -1.52932E-01 | -2.42588E-01 | -7.0101E-02 |
-| 5 | 0 | 1.7768E-01 | -2.14842E-01 | 2.92142E-01 | 3.49672E-02 | -3.55096E-01 | 2.93952E-01 | -8.86525E-02 |
-| 6 | 0 | -5.05897E-02 | 3.36147E-01 | -2.90104E-01 | -2.10587E-01 | 5.49449E-01 | -2.67797E-01 | 2.51945E-01 |
-| 8 | 0 | -1.41831E-01 | 1.44314E+00 | -9.40466E+00 | 3.24715E+01 | -7.01874E+01 | 1.18628E+02 | -2.49235E+02 |
-| 9 | 0 | 8.70918E-02 | -8.37384E-01 | 2.79326E+00 | -4.09048E+00 | 1.63382E+00 | 1.07367E+00 | 0 |
+| 3 | -1.0 | 3.50294E-01 | -9.72821E-02 | 8.65927E-03 | -6.10211E-04 | -2.99113E-03 | 1.40933E-03 | 1.13704E-04 |
+| 4 | -1.0 | 6.43251E-01 | -6.50208E-01 | 4.62908E-01 | 3.17922E-01 | -1.52932E-01 | -2.42588E-01 | -7.0101E-02 |
+| 5 | -1.0 | 1.7768E-01 | -2.14842E-01 | 2.92142E-01 | 3.49672E-02 | -3.55096E-01 | 2.93952E-01 | -8.86525E-02 |
+| 6 | -1.0 | -5.05897E-02 | 3.36147E-01 | -2.90104E-01 | -2.10587E-01 | 5.49449E-01 | -2.67797E-01 | 2.51945E-01 |
+| 8 | -1.0 | -1.41831E-01 | 1.44314E+00 | -9.40466E+00 | 3.24715E+01 | -7.01874E+01 | 1.18628E+02 | -2.49235E+02 |
+| 9 | -1.0 | 8.70918E-02 | -8.37384E-01 | 2.79326E+00 | -4.09048E+00 | 1.63382E+00 | 1.07367E+00 | 1.10332E+00 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.81 | mm | 0.006 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 2.040 | mm | 0.0082 | printed | table 13 in text.md |
 
 ## Printed but not compared
 
@@ -92,6 +93,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The formula of the patent has 1 - K C² h² under the root, so its printed K = 0 is a parabola: K =
+  -1 here.
+- The exponent of A9 of surface 9 is broken in the patent text (1.10332E-400); the sister examples
+  have E+00 there.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
-- The field is the one the patent names for the invention as a whole, not next to the table.
+  length follows from it. 

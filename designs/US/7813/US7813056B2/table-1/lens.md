@@ -1,4 +1,4 @@
-# Wide-angle lens, 3 elements, 2.24 mm, f/2.4
+# Wide-angle lens, 3 elements, 2.22 mm, f/2.4
 
 - lens: US7813056B2/table-1
 - source: US7813056B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.24
+- focal_length_mm: 2.22
 - f_number: 2.4
 - half_field_deg: 64
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Fujinon Corporation from the patent "Imaging lens and camera system including
-the same lens". It has 3 elements and 4 aspheric surfaces. The focal length is 2.24 mm at f/2.4,
+the same lens". It has 3 elements and 4 aspheric surfaces. The focal length is 2.22 mm at f/2.4,
 with a half field of 64 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ with a half field of 64 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.325 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 64.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.24 | mm | 0.00896 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 2.22 | mm | 0.03 | printed | table 3 in text.md |
 | f_element1 | focal length of element 1 in air |  | -4.92 | mm | 0.0394 | printed | lens table of Table 1 in text.md |
 | bf | paraxial focus from the last surface of the table |  | 4.34 | mm | 0.0174 | printed | lens table of Table 1 in text.md |
 
@@ -91,4 +91,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 4.3894). The
-  patent means something else, or the number was misread.
+  table gives a focal length of 2.245 mm and an image distance 0.05 mm longer than printed; the
+  printed focal length (2.22) is 1 % shorter too. The radii are printed with two decimals only,
+  which explains both.

@@ -19,8 +19,8 @@
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, image pickup apparatus using the
 same, image transmission apparatus, and image transmission system". It has 13 elements and 6
-aspheric surfaces. The focal length is 3.93 to 45.19 mm at f/1.83 to 2.98. The table gives 3
-positions.
+aspheric surfaces. The focal length is 3.93 to 45.19 mm at f/1.83 to 2.98, with a half field of
+38.91 to 3.665 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

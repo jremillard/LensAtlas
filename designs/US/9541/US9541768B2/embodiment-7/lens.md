@@ -32,7 +32,7 @@ with a half field of 43.47 to 16.42 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -103,4 +103,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 20.4489),
-  `bf_2` (calculated 20.0991). The patent means something else, or the number was misread.
+  `bf_2` (calculated 20.0991). The printed values are the sum of the last printed spaces, that is,
+  the place of the image plane; the paraxial focus lies about 0.1 mm behind it, as usual for a
+  best-focus image plane.

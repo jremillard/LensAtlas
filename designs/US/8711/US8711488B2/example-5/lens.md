@@ -102,4 +102,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 6.02337). The
-  patent means something else, or the number was misread.
+  printed value is one number for all three positions; at position 2 the paraxial focus lies 0.04 mm
+  behind the image plane, within the depth of focus of about 0.08 mm at f/4. The printed spaces add
+  up to the same length as at the other positions.

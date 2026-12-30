@@ -32,7 +32,7 @@ f/2.88 to 5.77, with a half field of 46.3 to 15.36 degrees. The table gives 3 po
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 5.44 | 2.88 | air | asphere |
 | 3 | 14.709 | 1.5 | 2.14352 / 17.8 | element 2, asphere |
 | 4 | 27.425 | d4 | air |  |
-| 5 | 4.618 | 1.56 | 1.73077 / 40.5 | element 3, asphere |
+| 5 | 4.618 | 1.56 | 1.73077 / 40.5 | element 3, asphere, stop |
 | 6 | 17.334 | 0.3 | air |  |
 | 7 | 9.369 | 0.8 | 1.84666 / 23.8 | element 4 |
 | 8 | 3.609 | 0.3 | air |  |
@@ -97,6 +97,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it belongs to the second lens unit. The printed entrance pupil position
+  (6.70, 4.41, 3.34 mm behind the first surface) puts it at surface 5 at all three positions.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

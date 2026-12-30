@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5 to 49
 - f_number: 4.31 to 7.21
-- half_field_deg: 84.24 to 8.78
+- half_field_deg: 42.12 to 4.39
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and electronic imaging apparatus
 incorporating the same". It has 12 elements and 7 aspheric surfaces. The focal length is 5 to 49 mm
-at f/4.31 to 7.21, with a half field of 84.24 to 8.78 degrees. The table gives 3 positions.
+at f/4.31 to 7.21, with a half field of 42.12 to 4.39 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ at f/4.31 to 7.21, with a half field of 84.24 to 8.78 degrees. The table gives 3
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5 | 4.31 | 84.24 | 0.34 | 9.12 | 8.32 | 1.77 | 6.94 |
-| 2 | 15.65 | 5.57 | 27.06 | 5.54 | 3.92 | 3.85 | 8.76 | 4.45 |
-| 3 | 49 | 7.21 | 8.78 | 9.16 | 0.3 | 0.47 | 9.67 | 6.95 |
+| 1 | 5 | 4.31 | 42.12 | 0.34 | 9.12 | 8.32 | 1.77 | 6.94 |
+| 2 | 15.65 | 5.57 | 13.53 | 5.54 | 3.92 | 3.85 | 8.76 | 4.45 |
+| 3 | 49 | 7.21 | 4.39 | 9.16 | 0.3 | 0.47 | 9.67 | 6.95 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,5 +110,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.72196),
-  `bf_2` (calculated 1.70874), `bf_3` (calculated 1.70684). The patent means something else, or the
-  number was misread.
+  `bf_2` (calculated 1.70874), `bf_3` (calculated 1.70684). The printed values are the sum of the
+  last printed spaces, that is, the place of the image plane; the paraxial focus lies a few
+  hundredths of a millimetre behind it, as usual for a best-focus image plane.

@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 2.75 to 9.47 mm
+# Zoom lens, 12 elements, 2.75 to 9.47 mm, f/1.49 to 2.95
 
 - lens: US8947786B2/example-7
 - source: US8947786B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.75 to 9.47
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.49 to 2.95
+- half_field_deg: 68.405 to 19.805
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujifilm Corporation from the patent "Variable magnification optical system and
-imaging apparatus". It has 12 elements and 2 aspheric surfaces. The focal length is 2.75 to 9.47 mm.
-The table gives 3 positions.
+imaging apparatus". It has 12 elements and 2 aspheric surfaces. The focal length is 2.75 to 9.47 mm
+at f/1.49 to 2.95, with a half field of 68.405 to 19.805 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d14 | d15 | d23 |
 |---|---|---|---|---|---|---|
-| 1 | 2.75 | not given | not given | 16.22 | 11.71 | 5 |
-| 2 | 6.11 | not given | not given | 2.44 | 6.53 | 10.18 |
-| 3 | 9.47 | not given | not given | 2.13 | 1.35 | 15.37 |
+| 1 | 2.75 | 1.49 | 68.405 | 16.22 | 11.71 | 5 |
+| 2 | 6.11 | 1.97 | 30.615 | 2.44 | 6.53 | 10.18 |
+| 3 | 9.47 | 2.95 | 19.805 | 2.13 | 1.35 | 15.37 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 2.08 mm, f/1.89
+# Miniature camera lens, 6 elements, 2.07 mm, f/1.95
 
 - lens: US9817215B2/table-13
 - source: US9817215B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.08
-- f_number: 1.89
-- half_field_deg: not given
+- focal_length_mm: 2.07
+- f_number: 1.95
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens system
 and photographing apparatus including the same". It has 6 elements and 12 aspheric surfaces. The
-focal length is 2.08 mm at f/1.89.
+focal length is 2.07 mm at f/1.95, with a half field of 45 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 2.08 mm at f/1.89.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.08 | mm | 0.00832 | printed | lens table of Table 13 in text.md |
+| f | focal length |  | 2.07 | mm | 0.00828 | printed | lens table of Table 13 in text.md |
 
 ## Printed but not compared
 
@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The row "IMG" of the table has 0.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

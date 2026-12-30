@@ -32,7 +32,7 @@ f/3.28 to 5.02, with a half field of 30.87 to 6.38 degrees. The table gives 5 po
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -75,10 +75,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 3.49833E-05 | 3.98834E-08 | -1.82376E-09 | 0 |
-| 4 | 0 | -6.79627E-04 | 3.88489E-05 | -9.82633E-07 | 0 |
-| 5 | -0.189 | -1.20535E-03 | -5.1887E-06 | 2.25356E-06 | 0 |
-| 11 | 0 | 5.36678E-03 | 4.09335E-04 | 4.72834E-05 | 0 |
+| 3 | 0 | 3.49833E-05 | 3.98834E-08 | -1.82376E-09 | 6.97442E-12 |
+| 4 | 0 | -6.79627E-04 | 3.88489E-05 | -9.82633E-07 | 9.67102E-09 |
+| 5 | -0.189 | -1.20535E-03 | -5.1887E-06 | 2.25356E-06 | -1.29403E-07 |
+| 11 | 0 | 5.36678E-03 | 4.09335E-04 | 4.72834E-05 | 7.84408E-06 |
 | 13 | 0 | -5.3608E-04 | -2.27156E-04 | 2.87891E-05 | -3.15985E-06 |
 | 14 | -2.346 | 4.5887E-04 | -5.48752E-06 | 1.83974E-07 | -1.85925E-09 |
 

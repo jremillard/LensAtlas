@@ -32,16 +32,16 @@ aspheric surfaces. The focal length is 6.36 to 18.6 mm at f/2.8 to 5.6, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d15 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.36 | 2.8 | 31.2 | 12.44 | 3.93 | 2.92 | 0.304316 |
-| 2 | 10.7 | 3.9 | 19 | 6.31 | 9.11 | 1.94 | 0.309658 |
-| 3 | 18.6 | 5.6 | 11.2 | 1.7 | 16.1 | 1.5 | 0.297025 |
+| 1 | 6.36 | 2.8 | 31.2 | 11.84 | 3.93 | 2.92 | 0.304316 |
+| 2 | 10.7 | 3.9 | 19 | 5.71 | 9.11 | 1.94 | 0.309658 |
+| 3 | 18.6 | 5.6 | 11.2 | 1.1 | 16.1 | 1.5 | 0.297025 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,28 +53,29 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 6.763 | 1.4 | air |  |
 | 3 | 11.321 | 1.6 | 1.60641 / 27.2 | element 2, asphere |
 | 4 | 49.534 | d4 | air | asphere |
-| 5 | 5.264 | 1.4 | 1.76802 / 49.3 | element 3, asphere |
-| 6 | -27.91 | 0.1 | air | asphere |
-| 7 | 16.818 | 1.5 | 1.8061 / 40.9 | element 4 |
-| 8 | -6.061 | 0.9 | 1.71736 / 29.5 | element 5 |
-| 9 | 3.304 | d9 | air |  |
-| 10 | 19.838 | 1.9 | 1.54358 / 55.7 | element 6, asphere |
-| 11 | -13.242 | d11 | air | asphere |
-| 12 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 13 | infinity | 0.5 | air |  |
-| 14 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 15 | infinity | d15 | air | to the image |
+| 5 | infinity | 0.6 | air | stop |
+| 6 | 5.264 | 1.4 | 1.76802 / 49.3 | element 3, asphere |
+| 7 | -27.91 | 0.1 | air | asphere |
+| 8 | 16.818 | 1.5 | 1.8061 / 40.9 | element 4 |
+| 9 | -6.061 | 0.9 | 1.71736 / 29.5 | element 5 |
+| 10 | 3.304 | d10 | air |  |
+| 11 | 19.838 | 1.9 | 1.54358 / 55.7 | element 6, asphere |
+| 12 | -13.242 | d12 | air | asphere |
+| 13 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 14 | infinity | 0.5 | air |  |
+| 15 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 16 | infinity | d16 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | 0 | -1.0045E-04 | -2.4056E-05 | 1.4601E-06 |
-| 4 | 0 | -4.4351E-04 | -1.6507E-05 | -9.1367E-07 |
-| 5 | -1 | 1.3059E-04 | 7.0136E-06 | 1.6071E-06 |
-| 6 | 0 | 5.2414E-04 | 1.0338E-05 | 1.0924E-06 |
-| 10 | 0 | 8.8153E-05 | 8.6423E-06 | 8.3515E-07 |
-| 11 | 0 | 3.2272E-04 | -8.708E-06 | 1.6425E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | -1.0045E-04 | -2.4056E-05 | 1.4601E-06 | -4.4492E-08 |
+| 4 | 0 | -4.4351E-04 | -1.6507E-05 | 9.1367E-07 | -3.5404E-08 |
+| 6 | -1 | 1.3059E-04 | 7.0136E-06 | 1.6071E-06 | 0 |
+| 7 | 0 | 5.2414E-04 | 1.0338E-05 | 1.0924E-06 | 0 |
+| 11 | 0 | 8.8153E-05 | 8.6423E-06 | 8.3515E-07 | 5.599E-09 |
+| 12 | 0 | 3.2272E-04 | -8.708E-06 | 1.6425E-06 | 0 |
 
 ## Expected results
 
@@ -90,6 +91,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A8 of surface 4 is 9.1367E-07, the patent text has -9.1367E-07. With the
+  printed sign the wide position does not focus away from the axis; with the plus sign, which the
+  sister examples have too, it is sharp over the whole field at every position.
+- Stop: the text says that the diaphragm is 0.60 mm in front of the second lens group. It is surface
+  5 here, so the surface numbers behind it are one higher than in the patent.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

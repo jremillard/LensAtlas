@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 4.76 mm, f/2.47
+# Miniature camera lens, 4 elements, 4.76 mm, f/2.47
 
 - lens: US8315000B2/example-5
 - source: US8315000B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup apparatus and mobile terminal". It has 4 elements and 8 aspheric surfaces. The focal
-length is 4.76 mm at f/2.47.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus and mobile terminal". It has 4 elements and 8 aspheric surfaces. The focal length
+is 4.76 mm at f/2.47.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ length is 4.76 mm at f/2.47.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.57.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

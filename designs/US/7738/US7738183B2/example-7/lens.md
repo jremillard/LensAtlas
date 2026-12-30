@@ -40,7 +40,7 @@ to 5.97, with a half field of 32.76 to 7.95 degrees. The table gives 3 positions
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.69 | 2.56 | 32.76 | 20.65 | 3.81 | 4.9 | 0.497618 |
-| 2 | 12.67 | 4.13 | 3.39 | 5.29 | 14.56 | 4.43 | 0.490899 |
+| 2 | 12.67 | 4.13 | 13.39 | 5.29 | 14.56 | 4.43 | 0.490899 |
 | 3 | 21.6 | 5.97 | 7.95 | 1.81 | 26.19 | 3.09 | 0.451511 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -88,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: the half field at position 2 is 13.39 degrees, the patent text has 3.39. The
+  printed image height (3.02) and focal length (12.67) give 13.4 degrees, as in the other examples.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

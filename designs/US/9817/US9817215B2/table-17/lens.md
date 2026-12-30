@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.76 mm, f/2
+# Miniature camera lens, 6 elements, 1.76 mm, f/1.99
 
 - lens: US9817215B2/table-17
 - source: US9817215B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.76
-- f_number: 2
-- half_field_deg: not given
+- f_number: 1.99
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Photographing lens system
 and photographing apparatus including the same". It has 6 elements and 12 aspheric surfaces. The
-focal length is 1.76 mm at f/2.
+focal length is 1.76 mm at f/1.99, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.76 mm at f/2.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,7 +55,7 @@ focal length is 1.76 mm at f/2.
 | 12 | 4.588 | 0.3 | 1.535 / 55.8 | element 6, asphere |
 | 13 | 0.713 | 0.257 | air | asphere |
 | 14 | infinity | 0.11 | 1.517 / 64.2 |  |
-| 15 | infinity | 0.306 | air | to the image |
+| 15 | infinity | 0.35 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table has a last row "IMG" with 0.044 mm. It belongs to the image space: the picture is sharp
+  at 0.306 + 0.044 mm behind the filter.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
