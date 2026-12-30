@@ -33,7 +33,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0.258878 | -1.286995E-04 | 3.754987E-06 | 0 | 0 |
+| 1 | 0.258878 | -1.286995E-04 | 3.754987E-06 | -5.714172E-10 | -3.407478E-10 |
 | 2 | 0.031273 | -5.969693E-05 | 2.782567E-06 | 3.331902E-08 | -7.266404E-10 |
 | 9 | -0.3936861 | -1.560224E-04 | -4.096215E-06 | -2.393804E-08 | -7.476841E-11 |
 | 10 | -0.2076911 | -4.92133E-05 | -1.204118E-06 | 3.382548E-08 | 1.068403E-10 |
@@ -74,6 +74,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the shutter diaphragm is between the third and the fourth lens element,
+  that is in front of surface 7. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

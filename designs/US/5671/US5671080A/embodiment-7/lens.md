@@ -1,9 +1,9 @@
-# Laser scanning lens, 6 elements, 24 mm, f/4
+# Camera lens, 6 elements, 24 mm, f/4
 
 - lens: US5671080A/embodiment-7
 - source: US5671080A
 - example: Embodiment 7, in text.md
-- type: laser scanning lens
+- type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A laser scanning lens by Olympus Optical Co., Ltd. from the patent "Optical system scanning with a
+A camera lens by Olympus Optical Co., Ltd. from the patent "Optical system scanning with a
 mirror for electronic image pickup apparatus". It has 6 elements with spherical surfaces only. The
 focal length is 24 mm at f/4.
 
@@ -32,7 +32,7 @@ focal length is 24 mm at f/4.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Fields, real image height in mm, in y: 5.4.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -73,5 +73,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints the image height IH = 5.4 mm.
+- A turning mirror in front of the lens moves the picture over the sensor.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

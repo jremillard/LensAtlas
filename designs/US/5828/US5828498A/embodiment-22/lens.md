@@ -1,8 +1,8 @@
 # Endoscope objective, 4 elements, 0.32 mm, f/2.9
 
-- lens: US5828498A/embodiment-2
+- lens: US5828498A/embodiment-22
 - source: US5828498A
-- example: Embodiment 2, in text.md
+- example: Embodiment 22 (Table 22), in text.md
 - type: endoscope objective
 - elements: 4
 - surfaces: sphere, even asphere
@@ -36,7 +36,7 @@ half field of 50 degrees.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ half field of 50 degrees.
 | 2 | 11.562 | 0.07 | air |  |
 | 3 | 72.072 | 0.25 | 1.88969 / 40.3 | element 2 |
 | 4 | 1.341 | 0.06 | air |  |
-| 5 | infinity | 0.03 | air | stop in the patent, stop |
+| 5 | infinity | 0.03 | air | stop |
 | 6 | 0.792 | 0.6 | 1.883 / 40.8 | 5 in the patent, element 3 |
 | 7 | -0.39 | 0.05 | 1.5201 / 50.8 | 6 in the patent, element 4 |
 | 8 | -0.25 | 0.288807 | air | 7 in the patent, asphere, to the image |
@@ -61,8 +61,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.32 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.29 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 0.32 | mm | 0.006 | printed | lens table of Embodiment 22 (Table 22) in text.md |
+| bf | paraxial image of the object from the last surface of the table |  | 0.29 | mm | 0.006 | printed | lens table of Embodiment 22 (Table 22) in text.md |
 
 ## Printed but not compared
 
@@ -73,7 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.276407). The
-  patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.039, like the distance of the
   image.

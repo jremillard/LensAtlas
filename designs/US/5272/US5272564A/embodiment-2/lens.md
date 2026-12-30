@@ -1,8 +1,8 @@
 # Zoom lens, 13 elements, 100 to 299.698 mm, f/4.5
 
-- lens: US5272564A/table-2
+- lens: US5272564A/embodiment-2
 - source: US5272564A
-- example: Table 2, in text.md
+- example: Table 2 (Second Embodiment), in text.md
 - type: zoom lens
 - elements: 13
 - surfaces: sphere
@@ -30,7 +30,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,9 +77,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Table 2 in text.md |
-| f_2 | focal length | position 2 | 199.697 | mm | 0.799 | printed | lens table of Table 2 in text.md |
-| f_3 | focal length | position 3 | 299.698 | mm | 1.2 | printed | lens table of Table 2 in text.md |
+| f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Table 2 (Second Embodiment) in text.md |
+| f_2 | focal length | position 2 | 199.697 | mm | 0.799 | printed | lens table of Table 2 (Second Embodiment) in text.md |
+| f_3 | focal length | position 3 | 299.698 | mm | 1.2 | printed | lens table of Table 2 (Second Embodiment) in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture diaphragm is fixed in front of the fourth lens group, which
+  begins with surface 16. Its distance is not printed.
+- The printed back distance is 66.055 mm at all positions, the calculated one 66.005 mm. One of the
+  numbers has a small misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

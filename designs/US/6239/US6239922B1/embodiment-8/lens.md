@@ -1,24 +1,23 @@
-# Camera lens, 2 elements, 1.98 mm, f/5
+# Endoscope objective, 2 elements, 1.98 mm, f/4.7
 
-- lens: US6239922B1/table-8
+- lens: US6239922B1/embodiment-8
 - source: US6239922B1
-- example: Table 8, in text.md
-- type: camera lens
+- example: Embodiment 8 (Table 8), in text.md
+- type: endoscope objective
 - elements: 2
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.98
-- f_number: 5
-- half_field_deg: not given
+- f_number: 4.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Objective lens". It has 2 elements with
-spherical surfaces only. The focal length is 1.98 mm at f/5.
+An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective lens". It has 2 elements with
+spherical surfaces only. The focal length is 1.98 mm at f/4.7.
 
 ## Conventions
 
@@ -28,11 +27,11 @@ spherical surfaces only. The focal length is 1.98 mm at f/5.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 12.398 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,7 +51,7 @@ spherical surfaces only. The focal length is 1.98 mm at f/5.
 | 12 | -1.2362 | 0.4069 | air |  |
 | 13 | infinity | 1 | 1.494 / 75 |  |
 | 14 | infinity | 0.4 | 1.51633 / 64.14 |  |
-| 15 | infinity | -0.294845 | air | to the image |
+| 15 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,7 +59,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.98 | mm | 0.00792 | printed | lens table of Table 8 in text.md |
+| f | focal length |  | 1.98 | mm | 0.00792 | printed | lens table of Embodiment 8 (Table 8) in text.md |
 
 ## Printed but not compared
 
@@ -68,6 +67,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Object distance: calculated. The patent prints no object distance, but it puts the image on the
+  last surface (distance 0.0000). That is so for an object 12.398 mm in front of surface 1.
+- Field: the patent prints an image height of 0.9 mm and no angle.
+- The Abbe numbers of surfaces 7 (40.76) and 11 (64.14) are those of the other glass in each case,
+  so they look exchanged. They are kept as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

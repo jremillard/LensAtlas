@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 4.5 mm
+# Optical disc lens or collimator, 3 elements, 4.5 mm
 
 - lens: US4556296A/example-1
 - source: US4556296A
 - example: Example 1, in text.md
-- type: camera lens
+- type: optical disc lens or collimator
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Objective lens for use with
+An optical disc lens or collimator by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Objective lens for use with
 information storage disks". It has 3 elements with spherical surfaces only. The focal length is 4.5
 mm.
 
@@ -34,7 +34,8 @@ mm.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.5. The patent prints the
   numerical aperture, 0.5, and no F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the back of the cover glass. The last thickness is what is left to the paraxial
+  focus.
 
 ## Prescription
 
@@ -45,7 +46,9 @@ mm.
 | 3 | -4.236 | 1.5 | 1.78569 | element 2 |
 | 4 | -4.819 | 0.3 | air |  |
 | 5 | 3.834 | 1.5 | 1.8689 | element 3 |
-| 6 | 8.915 | 2.802789 | air | to the image |
+| 6 | 8.915 | 2 | air |  |
+| 7 | infinity | 1.2 | 1.49 | cover glass of the disc |
+| 8 | infinity | -0.00258 | air | to the image |
 
 Materials are index / Abbe number.
 

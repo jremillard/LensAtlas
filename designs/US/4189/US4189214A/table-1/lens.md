@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 250 mm, f/3
+# Camera lens, 6 elements, 250 mm
 
 - lens: US4189214A/table-1
 - source: US4189214A
@@ -10,15 +10,13 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 250
-- f_number: 3
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Fourier transform lens system". It has 6
-elements with spherical surfaces only. The focal length is 250 mm at f/3.
+elements with spherical surfaces only. The focal length is 250 mm.
 
 ## Conventions
 
@@ -30,8 +28,8 @@ elements with spherical surfaces only. The focal length is 250 mm at f/3.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,6 +62,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- It is a Fourier transform lens. The object, 50 mm in diameter, lies in the front focal plane, and
+  its spectrum is formed in the back focal plane, where the aperture is.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

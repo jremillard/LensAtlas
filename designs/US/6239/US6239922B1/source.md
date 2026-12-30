@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [table-8](table-8/lens.md)
+- [embodiment-8](embodiment-8/lens.md)

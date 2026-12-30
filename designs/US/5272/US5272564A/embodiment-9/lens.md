@@ -1,8 +1,8 @@
 # Zoom lens, 13 elements, 135 to 405 mm, f/5.6
 
-- lens: US5272564A/claim-27
+- lens: US5272564A/embodiment-9
 - source: US5272564A
-- example: Claim 27, in text.md
+- example: Table 9 (Ninth Embodiment), in text.md
 - type: zoom lens
 - elements: 13
 - surfaces: sphere
@@ -30,7 +30,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,9 +77,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 135 | mm | 0.54 | printed | lens table of Claim 27 in text.md |
-| f_2 | focal length | position 2 | 270 | mm | 1.08 | printed | lens table of Claim 27 in text.md |
-| f_3 | focal length | position 3 | 405 | mm | 1.62 | printed | lens table of Claim 27 in text.md |
+| f_1 | focal length | position 1 | 135 | mm | 0.54 | printed | lens table of Table 9 (Ninth Embodiment) in text.md |
+| f_2 | focal length | position 2 | 270 | mm | 1.08 | printed | lens table of Table 9 (Ninth Embodiment) in text.md |
+| f_3 | focal length | position 3 | 405 | mm | 1.62 | printed | lens table of Table 9 (Ninth Embodiment) in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture diaphragm is fixed in front of the fourth lens group, which
+  begins with surface 16. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

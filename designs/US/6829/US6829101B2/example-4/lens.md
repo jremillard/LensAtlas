@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 6.396 to 62.695 mm, f/2.79 to 3.61
+# Zoom lens, 11 elements, 6.39642 to 62.69469 mm, f/2.791 to 3.6078
 
 - lens: US6829101B2/example-4
 - source: US6829101B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.396 to 62.695
-- f_number: 2.79 to 3.61
-- half_field_deg: not given
+- focal_length_mm: 6.39642 to 62.69469
+- f_number: 2.791 to 3.6078
+- half_field_deg: 30.3 to 3.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and image pickup apparatus". It has
-11 elements and 3 aspheric surfaces. The focal length is 6.396 to 62.695 mm at f/2.79 to 3.61. The
-table gives 3 positions.
+11 elements and 3 aspheric surfaces. The focal length is 6.39642 to 62.69469 mm at f/2.791 to
+3.6078, with a half field of 30.3 to 3.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d12 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.39642 | 2.791 | not given | 1 | 23.39496 | 5.18696 | 3.94257 | 4.87221 |
-| 2 | 19.90012 | 3.4716 | not given | 13.02304 | 11.37193 | 0.97626 | 5.33431 | 7.69115 |
-| 3 | 62.69469 | 3.6078 | not given | 22.19501 | 2.2 | 0.8 | 10.93395 | 2.26774 |
+| 1 | 6.39642 | 2.791 | 30.3 | 1 | 23.39496 | 5.18696 | 3.94257 | 4.87221 |
+| 2 | 19.90012 | 3.4716 | 10.3 | 13.02304 | 11.37193 | 0.97626 | 5.33431 | 7.69115 |
+| 3 | 62.69469 | 3.6078 | 3.3 | 22.19501 | 2.2 | 0.8 | 10.93395 | 2.26774 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

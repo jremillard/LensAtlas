@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 8.711 to 24.779 mm, f/1 to 2.5
+# Zoom lens, 13 elements, 8.711 to 24.779 mm, f/1
 
 - lens: US4506970A/example-2
 - source: US4506970A
@@ -10,16 +10,15 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.711 to 24.779
-- f_number: 1 to 2.5
-- half_field_deg: not given
+- f_number: 1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Focus detection device". It has 13 elements
-with spherical surfaces only. The focal length is 8.711 to 24.779 mm at f/1 to 2.5. The table gives
-3 positions.
+with spherical surfaces only. The focal length is 8.711 to 24.779 mm at f/1. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,16 +29,16 @@ with spherical surfaces only. The focal length is 8.711 to 24.779 mm at f/1 to 2
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d26 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.711 | 1 | not given | 1.296 | 14.343 | 4.35 | 7.945954 |
-| 2 | 14.682 | 2 | not given | 9.511 | 9.478 | 1 | 7.94685 |
-| 3 | 24.779 | 2.5 | not given | 14.394 | 1.245 | 4.35 | 7.949707 |
+| 2 | 14.682 | 1 | not given | 9.511 | 9.478 | 1 | 7.94685 |
+| 3 | 24.779 | 1 | not given | 14.394 | 1.245 | 4.35 | 7.949707 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,10 +80,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.711 | mm | 0.0348 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.95 | mm | 0.0318 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 14.682 | mm | 0.0587 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.95 | mm | 0.0318 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 24.779 | mm | 0.0991 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.95 | mm | 0.0318 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 7.95 | mm | 0.0318 | printed | lens table of Example 2 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 7.95 | mm | 0.0318 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
@@ -93,6 +92,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Aperture: the patent prints 1:1 for the whole range. The 1:2 to 1:2.5 next to it belongs to the
+  focus detecting system.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

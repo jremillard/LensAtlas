@@ -5,7 +5,7 @@
 - example: Example 9, in text.md
 - type: zoom lens
 - elements: 7
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Ricoh Company, Ltd. from the patent "Ultra compact zoom lens". It has 7 elements with
-spherical surfaces only. The focal length is 39.1 to 73.7 mm at f/3.6 to 6.8. The table gives 3
+A zoom lens by Ricoh Company, Ltd. from the patent "Ultra compact zoom lens". It has 7 elements and
+one aspheric surface. The focal length is 39.1 to 73.7 mm at f/3.6 to 6.8. The table gives 3
 positions.
 
 ## Conventions
@@ -26,6 +26,8 @@ positions.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -33,7 +35,7 @@ positions.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d11 | d13 |
@@ -59,10 +61,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -17.76 | 2.5 | air |  |
 | 10 | -14.873 | 1.33 | 1.7725 / 49.6 | element 6 |
 | 11 | 137.758 | d11 | air |  |
-| 12 | 252.847 | 8.08 | 1.491 / 61.4 | element 7 |
+| 12 | 252.847 | 8.08 | 1.491 / 61.4 | element 7, asphere |
 | 13 | -44.727 | d13 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 12 | -704.8483 | 1.71158E-06 | -1.33957E-09 |
 
 ## Expected results
 
@@ -78,6 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent calls the last aspheric term C12 and prints no B12. It is taken as the power 6: with
+  the power 8 it would bend surface 12 by more than 10 mm at its edge.
+- Field: the patent prints an image height of 21.6 mm and no angle.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

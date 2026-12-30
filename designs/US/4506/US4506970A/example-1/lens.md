@@ -30,13 +30,13 @@ with spherical surfaces only. The focal length is 1 to 4.753 mm at f/1.8 to 2, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d23 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d24 |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1.8 | 21 | 0.125 | 1.489 | 0.55 | 1.623958 |
 | 2 | 2.18 | not given | not given | 1.081 | 1.051 | 0.033 | 1.623392 |
@@ -62,15 +62,16 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -1.374 | 0.068 | 1.80518 / 25.4 | element 8 |
 | 13 | -3.288 | d13 | air |  |
 | 14 | infinity | 0.563 | 1.51633 / 64.1 |  |
-| 15 | infinity | 0.397 | air |  |
-| 16 | 4.211 | 0.203 | 1.72342 / 38 | element 9 |
-| 17 | -3.553 | 0.061 | air |  |
-| 18 | -1.671 | 0.103 | 1.80518 / 25.4 | element 10 |
-| 19 | -2.615 | 0.85 | air |  |
-| 20 | 4.574 | 0.103 | 1.84666 / 23.9 | element 11 |
-| 21 | 1.19 | 0.123 | air |  |
-| 22 | 1.526 | 0.357 | 1.7725 / 49.6 | element 12 |
-| 23 | -2.272 | d23 | air | to the image |
+| 15 | infinity | 0.187 | air |  |
+| 16 | infinity | 0.21 | air | stop |
+| 17 | 4.211 | 0.203 | 1.72342 / 38 | element 9 |
+| 18 | -3.553 | 0.061 | air |  |
+| 19 | -1.671 | 0.103 | 1.80518 / 25.4 | element 10 |
+| 20 | -2.615 | 0.85 | air |  |
+| 21 | 4.574 | 0.103 | 1.84666 / 23.9 | element 11 |
+| 22 | 1.19 | 0.123 | air |  |
+| 23 | 1.526 | 0.357 | 1.7725 / 49.6 | element 12 |
+| 24 | -2.272 | d24 | air | to the image |
 
 Materials are index / Abbe number.
 

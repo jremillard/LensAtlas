@@ -1,23 +1,23 @@
-# Camera lens, 3 elements, 10 mm
+# Optical disc lens or collimator, 3 elements, 10 mm
 
 - lens: US4139267A/example-2
 - source: US4139267A
 - example: Example 2, in text.md
-- type: camera lens
+- type: optical disc lens or collimator
 - elements: 3
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 10
-- f_number: not given
+- numerical_aperture: 0.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Lens having high resolving power". It has 3
+An optical disc lens or collimator by Canon Kabushiki Kaisha from the patent "Lens having high resolving power". It has 3
 elements with spherical surfaces only. The focal length is 10 mm.
 
 ## Conventions
@@ -29,8 +29,9 @@ elements with spherical surfaces only. The focal length is 10 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 15 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 10. The patent prints the
+  numerical aperture, 0.5, and no F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

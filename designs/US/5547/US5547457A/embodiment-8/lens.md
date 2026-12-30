@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.019
 - f_number: 4.25
 - half_field_deg: not given
@@ -28,11 +28,11 @@ endoscopes". It has 6 elements with spherical surfaces only. The focal length is
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 9.4307 from surface 1.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ endoscopes". It has 6 elements with spherical surfaces only. The focal length is
 | 11 | -0.8794 | 0.3176 | 1.84738 / 23.86 | element 6 |
 | 12 | -1.6511 | 0.3899 | air |  |
 | 13 | infinity | 0.6431 | 1.5163 / 64.46 |  |
-| 14 | infinity | -0.04249 | air | to the image |
+| 14 | infinity | 0.057 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.019 | mm | 0.006 | printed | lens table of Embodiment 8 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.057 | mm | 0.006 | printed | lens table of Embodiment 8 in text.md |
+| bf | paraxial image of the object from the last surface of the table |  | 0.057 | mm | 0.001 | printed | text.md, fB |
 
 ## Printed but not compared
 
@@ -68,7 +68,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints an image height of 0.4984 and no angle.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.04249). The
-  patent means something else, or the number was misread.

@@ -32,7 +32,7 @@ and one aspheric surface. The focal length is 18.4 to 27.3 mm at f/4.1, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -75,9 +75,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0 | 8.9224E-06 | -4.7558E-09 | 8.2136E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 8.9224E-06 | -4.7558E-09 | 8.2136E-12 | 3.3662E-15 |
 
 ## Expected results
 
@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture stop is on the object side of the third lens group, which
+  begins with surface 12. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

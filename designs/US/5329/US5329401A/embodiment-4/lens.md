@@ -32,7 +32,7 @@ of 50.75 to 38.2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 13. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture stop is on the object side of the third lens group, which
+  begins with surface 13. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
