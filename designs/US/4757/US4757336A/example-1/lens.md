@@ -29,13 +29,13 @@ without it. The patent's title is "View finder of variable magnification".
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.9 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel.
 
-| position | angular magnification | d2 | d4 |
-|---|---|---|---|
-| 1 | 0.63 | 24.44 | 1.66 |
-| 2 | 0.95 | 12.97 | 12.87 |
+| position | angular magnification | half field (deg) | d2 | d4 |
+|---|---|---|---|---|
+| 1 | 0.63 | 24.1 | 24.44 | 1.66 |
+| 2 | 0.95 | 16.3 | 12.97 | 12.87 |
 
 ## Prescription
 
@@ -63,9 +63,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.01 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of -0.01 to 0.00 dioptres (1/m; negative: as from an object in
+  front of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.01 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Field: the head of the table prints 48.2 degrees at the magnification 0.63 and 32.6 degrees at
+  0.95 as full angles; the order of the print is reversed.
 - The table was read by a program and not by a person.

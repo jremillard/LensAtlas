@@ -29,14 +29,14 @@ are listed as plane blocks of glass, so the light path is unfolded.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 36 mm for drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel.
 
-| position | angular magnification | d7 | d9 | d14 |
-|---|---|---|---|---|
-| 1 | 5.991611744 | 23.27 | 7.03 | 12.28 |
-| 2 | 8.918109188 | 14.41 | 21.13 | 7.04 |
-| 3 | 11.89595808 | 10.3 | 31.71 | 0.57 |
+| position | angular magnification | half field (deg) | d7 | d9 | d14 |
+|---|---|---|---|---|---|
+| 1 | 5.992 | 3.5 | 23.27 | 7.03 | 12.28 |
+| 2 | 8.918 | 2.56 | 14.41 | 21.13 | 7.04 |
+| 3 | 11.896 | 2.08 | 10.3 | 31.71 | 0.57 |
 
 ## Prescription
 
@@ -65,9 +65,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 5.9916117436 |  | 0.081 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 8.9181091877 |  | 0.076 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 11.8959580838 |  | 0.051 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 5.992 |  | 0.081 | printed | table 2, f0 / fe |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 8.918 |  | 0.076 | printed | table 2, f0 / fe |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 11.896 |  | 0.051 | printed | table 2, f0 / fe |
+| f0_1 | focal length of surfaces 1 to 9 | position 1 | 100 | mm | 0.2 | printed | table 2 |
+| fe_1 | focal length of surfaces 10 to 16 | position 1 | 16.69 | mm | 0.03 | printed | table 2 |
+| f0_2 | focal length of surfaces 1 to 9 | position 2 | 133.95 | mm | 0.2679 | printed | table 2 |
+| fe_2 | focal length of surfaces 10 to 16 | position 2 | 15.02 | mm | 0.03 | printed | table 2 |
+| f0_3 | focal length of surfaces 1 to 9 | position 3 | 158.93 | mm | 0.31786 | printed | table 2 |
+| fe_3 | focal length of surfaces 10 to 16 | position 3 | 13.36 | mm | 0.03 | printed | table 2 |
 
 ## Printed but not compared
 
@@ -81,4 +87,5 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.71 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- The angular magnification is f0 divided by fe, both printed in table 2.
 - The table was read by a program and not by a person.

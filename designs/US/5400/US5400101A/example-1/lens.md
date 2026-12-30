@@ -1,8 +1,8 @@
 # Zoom viewfinder, angular magnification 0.37 to 0.65
 
-- lens: US5400101A/table-1
+- lens: US5400101A/example-1
 - source: US5400101A
-- example: Table 1, in text.md
+- example: Example 1, in text.md
 - type: viewfinder
 - elements: 5
 - surfaces: sphere, even asphere
@@ -27,11 +27,11 @@ without it. The patent's title is "Zooming finder".
 
 ## System
 
-- Object at a distance of 1000 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.9 mm for
   drawings.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: none, the light leaves nearly parallel.
 
 | position | angular magnification | d2 | d4 |
@@ -79,12 +79,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 1000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -1.15 to -1.06 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.06 to -0.79 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.02 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with the printed dioptres, -1.08 and -0.80.
 - The table was read by a program and not by a person.

@@ -1,8 +1,8 @@
 # Zoom viewfinder, angular magnification 0.34 to 0.86
 
-- lens: US5410430A/table-13
+- lens: US5410430A/embodiment-5
 - source: US5410430A
-- example: Table 13, in text.md
+- example: Embodiment 5, in text.md
 - type: viewfinder
 - elements: 9
 - surfaces: sphere, even asphere
@@ -28,17 +28,17 @@ glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 2500 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 19.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.6 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d6 | d10 |
-|---|---|---|---|---|
-| 1 | 0.34 | 0.55 | 13.96 | 13.15 |
-| 2 | 0.84 | 1.54 | 2.3 | 23.83 |
+| position | angular magnification | half field (deg) | d2 | d6 | d10 |
+|---|---|---|---|---|---|
+| 1 | 0.34 | 32 | 0.55 | 13.96 | 13.15 |
+| 2 | 0.84 | 13 | 1.54 | 2.3 | 23.83 |
 
 ## Prescription
 
@@ -61,7 +61,8 @@ glass, so the light path is unfolded.
 | 15 | 13.434 | 2.71 | 1.49176 / 57.4 |  |
 | 16 | -28.054 | 1.7 | air | asphere |
 | 17 | 14.602 | 2.21 | 1.58547 / 29.9 |  |
-| 18 | 10 |  | air |  |
+| 18 | 10 | 10 | air |  |
+| 19 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -80,9 +81,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.34 |  | 0.0055 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.84 |  | 0.022 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface, every position | -1 | 1/m | 0.06 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.34 |  | 0.0055 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.84 |  | 0.022 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -90,13 +91,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2500 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -1.04 to -1.00 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
+- The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.02 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with the printed dioptres at every position.
 - The table was read by a program and not by a person.

@@ -81,9 +81,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.00 to 0.04 dioptres (1/m; negative: as from an object in
+- The light leaves with a convergence of 0.00 to 0.04 dioptres (1/m; negative: as from an object in
   front of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.15 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Aperture: the head of the table prints an exit pupil of 4 mm diameter. Its place, the eye, is not
+  printed.
 - The table was read by a program and not by a person.

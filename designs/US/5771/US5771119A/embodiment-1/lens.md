@@ -32,14 +32,14 @@ as plane blocks of glass, so the light path is unfolded.
 - Stop: surface 14.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.3 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.36 | 2.575 | 17.436 | 4.75 |
-| 2 | not given | 7.476 | 10.047 | 7.237 |
-| 3 | 1.09 | 6.254 | 2.866 | 15.635 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.36 | 24.65 | 2.575 | 17.436 | 4.75 |
+| 2 | not given | 14 | 7.476 | 10.047 | 7.237 |
+| 3 | 1.09 | 8.35 | 6.254 | 2.866 | 15.635 |
 
 ## Prescription
 
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of 0.00 dioptres (1/m; negative: as from an object in front of
-  the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of 0.00 to 0.01 dioptres (1/m; negative: as from an object in
+  front of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.07 dioptres of that.
 - The table was read by a program and not by a person.

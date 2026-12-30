@@ -32,14 +32,14 @@ glass, so the light path is unfolded.
 - Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.2 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d8 |
-|---|---|---|---|---|
-| 1 | 0.31 | 2.4 | 13 | 0.8 |
-| 2 | not given | 7.12 | 3.96 | 5.12 |
-| 3 | 1.0794 | 4.02 | 0.33 | 11.85 |
+| position | angular magnification | half field (deg) | d2 | d4 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.31 | 33.29 | 2.4 | 13 | 0.8 |
+| 2 | 0.58 | not given | 7.12 | 3.96 | 5.12 |
+| 3 | 1.0794 | 10.68 | 4.02 | 0.33 | 11.85 |
 
 ## Prescription
 
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.31 |  | 0.0055 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.0794 |  | 0.0043 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.58 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -89,4 +90,6 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.07 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- The table of the aspheric surfaces ends with A10 = -5.00 x 10^-10 and does not show if it belongs
+  to surface 9 or 14. It is left out; it changes the rays very little.
 - The table was read by a program and not by a person.

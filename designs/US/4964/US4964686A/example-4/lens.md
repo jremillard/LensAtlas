@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - wavelength_um: 0.5876
 - reading: program
 
@@ -25,12 +25,11 @@ patent's title is "Finder optical device".
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.6 mm for
-  drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 15.
+- Aperture: 3 mm diameter at the stop.
+- Field: not given in the text.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -49,7 +48,8 @@ patent's title is "Finder optical device".
 | 11 | infinity | 1.5 | 1.49171 / 57.4 |  |
 | 12 | -20 | 0.15 | air |  |
 | 13 | 20 | 1.5 | 1.49171 / 57.4 |  |
-| 14 | infinity |  | air |  |
+| 14 | infinity | 16 | air |  |
+| 15 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -66,9 +66,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.97 dioptres (1/m; negative: as from an object in front
+- The light leaves with a convergence of -1.06 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.49 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
+- Aperture: the table prints an exit pupil of 3 mm diameter at the eye and 0.17 as the largest
+  tangent of the light leaving the finder, an apparent half field of 9.6 degrees.
+- The plots of the aberrations are drawn for an object at 3 m, as the text says.
 - The table was read by a program and not by a person.

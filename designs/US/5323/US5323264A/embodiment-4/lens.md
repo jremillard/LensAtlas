@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5876
 - reading: program
 
@@ -28,12 +28,12 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.7 mm for
   drawings.
 - Half field: see the table.
-- Image plane: none, the light leaves nearly parallel.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | angular magnification | half field (deg) | d2 | d4 |
 |---|---|---|---|---|
@@ -54,7 +54,8 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 | 7 | 10.3382 | 31.273 | 1.49241 / 57.66 | asphere |
 | 8 | infinity | 1.19 | air |  |
 | 9 | 14.07 | 4 | 1.49241 / 57.66 | asphere |
-| 10 | -52.429 |  | air |  |
+| 10 | -52.429 | 16.5 | air |  |
+| 11 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -70,8 +71,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.4 |  | 0.055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.57 |  | 0.011 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.57 |  | 0.011 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -79,10 +80,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.95 to -0.39 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.00 to -0.46 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
-- Real rays through a pupil of 2 mm diameter leave within 0.11 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
+- Real rays through a pupil of 2 mm diameter leave within 0.10 dioptres of that.
+- Object: The distance of the object is not printed. 3000 mm is taken as for embodiments 1 and 2,
+  where the light then leaves with the same convergence at every position. Here position 2 differs
+  from the others by 0.5 dioptres; one of its two spaces is probably misprinted.
 - The table was read by a program and not by a person.

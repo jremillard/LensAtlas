@@ -1,14 +1,14 @@
 # Zoom viewfinder, angular magnification 0.48 to 0.83
 
-- lens: US5471271A/lens-table-2
+- lens: US5471271A/embodiment-1-panoramic
 - source: US5471271A
-- example: lens table 2, in text.md
+- example: Embodiment 1, panoramic photography, in text.md
 - type: viewfinder
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5876
 - reading: program
 
@@ -28,12 +28,12 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 13.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.5 mm for
   drawings.
 - Half field: see the table.
-- Image plane: none, the light leaves nearly parallel.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | angular magnification | half field (deg) | d2 | d4 | d6 |
 |---|---|---|---|---|---|
@@ -56,7 +56,8 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 | 9 | infinity | 23.5 | 1.49241 / 57.66 |  |
 | 10 | infinity | 2.8 | air |  |
 | 11 | 22.0089 | 3.207 | 1.49241 / 57.66 |  |
-| 12 | -18.5397 |  | air | asphere |
+| 12 | -18.5397 | 20 | air | asphere |
+| 13 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -71,9 +72,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.48 |  | 0.0055 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.64 |  | 0.011 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.83 |  | 0.0055 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.48 |  | 0.0055 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.64 |  | 0.011 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.83 |  | 0.0055 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -81,12 +82,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.39 to -0.24 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
+- The light leaves with a convergence of -0.47 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.10 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
 - The table was read by a program and not by a person.

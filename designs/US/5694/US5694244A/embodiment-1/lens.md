@@ -1,8 +1,8 @@
 # Zoom viewfinder, angular magnification 0.44 to 1.37
 
-- lens: US5694244A/table-1
+- lens: US5694244A/embodiment-1
 - source: US5694244A
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: viewfinder
 - elements: 10
 - surfaces: sphere, even asphere
@@ -29,16 +29,15 @@ plane blocks of glass, so the light path is unfolded.
 ## System
 
 - Object at a distance of 3000 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.1 mm for
-  drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Stop: surface 21.
+- Aperture: 3 mm diameter at the stop.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d6 | d8 |
-|---|---|---|---|---|
-| 1 | 0.44 | 1.52 | 14.98 | 1.5 |
-| 2 | 1.37 | 6.95 | 2.39 | 8.65 |
+| position | angular magnification | half field (deg) | d4 | d6 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.44 | 23.7 | 1.52 | 14.98 | 1.5 |
+| 2 | 1.37 | 7.4 | 6.95 | 2.39 | 8.65 |
 
 ## Prescription
 
@@ -63,7 +62,8 @@ plane blocks of glass, so the light path is unfolded.
 | 17 | 18.113 | 2.6 | 1.49176 / 57.4 | asphere |
 | 18 | -54.3 | 2 | air |  |
 | 19 | infinity | 1.2 | 1.49176 / 57.4 |  |
-| 20 | infinity |  | air |  |
+| 20 | infinity | 12 | air |  |
+| 21 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -79,10 +79,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.44 |  | 0.0055 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.37 |  | 0.0055 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface, every position | -1 | 1/m | 0.06 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.44 |  | 0.0055 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 1.37 |  | 0.0055 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
 | fe | focal length of surfaces 13 to 18 |  | 27.95 | mm | 0.11 | printed | printed with the table |
+| fo_1 | focal length of surfaces 1 to 12 | position 1 | 12.24 | mm | 0.05 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -90,11 +91,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 3000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -1.04 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of -1.04 to -1.03 dioptres (1/m; negative: as from an object
+  in front of the eye). One wrong radius would change that by much more, so it checks the whole
+  table.
 - Real rays through a pupil of 2 mm diameter leave within 0.05 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
+- Object: the head of the table prints -1.0 dioptres for an object 3 m in front of the finder.
+- The focal length of the objective in position 2 is printed as 8.21, a misprint for 38.21.
 - The table was read by a program and not by a person.
