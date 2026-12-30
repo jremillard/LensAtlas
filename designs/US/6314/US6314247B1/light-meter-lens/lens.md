@@ -42,7 +42,8 @@ glass. The focal length is 6.73 mm (calculated).
 |---|---|---|---|---|
 | 1 | 3.94 | 2.5 | 1.58547 | element 1, asphere |
 | 2 | infinity | 4.91 | air |  |
-| 3 | infinity | 0 | 1.51633 / 64.1 | cover glass of the sensor, to the image |
+| 3 | infinity | 1.6 | 1.51633 | cover glass of the sensor |
+| 4 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 

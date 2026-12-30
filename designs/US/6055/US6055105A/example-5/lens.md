@@ -34,7 +34,7 @@ focal length is 3.8 mm at f/2.7, with a half field of 30 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 3. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,3 +81,5 @@ Diffractive terms, in mm of light path at 0.5876 µm:
   printed radii differ only in the last digits, so the power of the grating is known only to one or
   two digits.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Stop: the text does not name one. With the stop at the front of the second lens the light spots stay
+  small up to 0.7 of the field; with the stop at surface 1 the rays of the field miss the second lens.

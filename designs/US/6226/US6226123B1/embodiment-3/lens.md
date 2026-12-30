@@ -94,4 +94,6 @@ Materials are index / Abbe number.
   0.253 belongs to a focal length of 106.6, the one of the first two embodiments. The printed ratio
   f0/f1 of 1.53 does follow, and the eyepiece shows the picture at the same -1 dioptre as in the
   other two embodiments.
+- The Abbe number of surface 6 is printed as 0.0; 56.3 is used, the one of the same
+  plastic in the third lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.
