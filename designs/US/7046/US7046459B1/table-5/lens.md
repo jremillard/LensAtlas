@@ -109,7 +109,7 @@ material in front of it.
 | 18 | 0 | 6.40869565E-09 | -1.22587415E-13 | 6.09118908E-19 | 7.01223838E-23 | -6.87334245E-27 |
 | 20 | 0 | -3.75825637E-10 | 4.71635546E-14 | 9.6097705E-19 | -4.45399898E-23 | 5.78346662E-28 |
 | 23 | 0 | 8.50480567E-10 | 8.98169429E-15 | 3.37190756E-18 | -2.82915328E-22 | 1.33135574E-26 |
-| 27 | 0 | 9.23427232E-09 | 1.07124765E-13 | 4.81193386E-18 | -1.77351539E-22 | 9.82371797E-26 |
+| 27 | 0 | 9.23427232E-09 | 1.07124765E-13 | 4.81193386E-18 | -1.77351539E-22 | 9.82371797E-27 |
 | 29 | 0 | 1.56983387E-09 | -2.14062391E-14 | 8.09568422E-20 | -8.86706024E-23 | -2.56167279E-27 |
 | 33 | 0 | -2.41774338E-10 | -3.87939578E-13 | 3.42721958E-18 | -1.05836179E-22 | 1.25053872E-26 |
 | 37 | 0 | 7.63364548E-09 | 1.34366755E-13 | -2.83778485E-18 | 1.47596012E-22 | -2.94427311E-26 |
@@ -136,5 +136,8 @@ material in front of it.
   they are plane mirror rows without the angle.
 - Stop: neither text nor table marks it. Surface 41 is a plane without glass in the second part,
   where the light beam is widest, so it is taken.
-- With NA 0.85 the path difference on the axis is 0.03 of a wavelength, so the table is right.
+- Misprint: the patent prints the term A12 of surface 27 with the exponent e-026. e-027 is used.
+  The whole picture is sharp with it (rays traced from object points up to the edge); as printed
+  it is blurred away from the axis.
+- With NA 0.85 the path difference on the axis is 0.03 of a wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

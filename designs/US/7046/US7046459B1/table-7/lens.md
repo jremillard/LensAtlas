@@ -46,7 +46,7 @@ second part of lenses. A picture is made in between. All lenses are of calcium f
 | 3 | sphere | infinity | 75 | air |  |
 | 4 | sphere | infinity | 0 | mirror | plane mirror |
 | 5 | sphere | infinity | -30 | air |  |
-| 6 | sphere | 879.406688064 | -10.05 | 1.55040983 |  |
+| 6 | sphere | 879.406688064 | -10.05 | 1.55840983 |  |
 | 7 | even asphere | 1000 | -59.850818837 | air |  |
 | 8 | sphere | -319.617400328 | -33.615258304 | 1.55840983 |  |
 | 9 | even asphere | 2809.76635731 | -438.648649357 | air |  |
@@ -129,15 +129,16 @@ material in front of it.
 
 - Aperture: the patent gives the numerical aperture at the image, 0.85. The one at the object is
   calculated with the magnification.
-- Misprints: the patent prints the index 1.8 for the space behind surface 29, which is air, and
-  1.55840883 for the lens at surface 30 (all other lenses have 1.55840983). 1 and 1.55840983 are
-  used.
+- Misprints: the patent prints the index 1.8 for the space behind surface 29, which is air,
+  1.55840883 for the lens at surface 30 and 1.55040983 for the lens at surface 6 (all other lenses
+  have 1.55840983). 1 and 1.55840983 are used.
 - Field: 26 mm x 5.5 mm on the wafer. Half the diagonal is 13.29 mm.
 - Field and numerical aperture: the text gives them for the first embodiment.
 - Straight drawing: the patent folds the light with plane mirrors. The table is drawn straight, so
   they are plane mirror rows without the angle.
 - Stop: neither text nor table marks it. Surface 40 is a plane without glass in the second part,
   where the light beam is widest, so it is taken.
-- With this correction the path difference on the axis at NA 0.85 is 0.6 of a wavelength, so the
-  rest of the table is right.
+- With these corrections the path difference on the axis at NA 0.85 is 0.08 of a wavelength, and
+  rays traced from object points up to the edge give a sharp picture, so the rest of the table is
+  right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

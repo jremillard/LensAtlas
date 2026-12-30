@@ -32,7 +32,7 @@ light to a concave mirror and back. All lenses are of calcium fluoride.
 ## System
 
 - Object at a distance of 34 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 35.
 - Numerical aperture at the object 0.16.
 - Field: image heights up to 11.54.
 - Image: surface 48, plane.
@@ -75,7 +75,7 @@ light to a concave mirror and back. All lenses are of calcium fluoride.
 | 32 | sphere | 446.489459129 | -0.1 | air |  |
 | 33 | sphere | -174.59350705 | -25.90031378 | 1.5597099 |  |
 | 34 | even asphere | -392.239615259 | -14.064505431 | air |  |
-| 35 | sphere | infinity | -2.045119392 | air |  |
+| 35 | sphere | infinity | -2.045119392 | air | stop |
 | 36 | sphere | -7497.306838492 | -16.759051656 | 1.5597099 |  |
 | 37 | sphere | -318.210831711 | -8.891640764 | air |  |
 | 38 | sphere | -428.724465129 | -41.295806263 | 1.5597099 |  |
@@ -123,6 +123,8 @@ material in front of it.
 - Field: 7 mm x 22 mm on the wafer. Half the diagonal is 11.54 mm.
 - Straight drawing: the patent folds the light with plane mirrors. The table is drawn straight, so
   they are plane mirror rows without the angle.
+- Stop: neither text nor table marks it. Surface 35 is a plane without glass in the second part,
+  where the light beam is widest, so it is taken.
 - Magnification: not printed. It is calculated from the table.
 - With NA 0.8 the path difference on the axis is 0.01 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
