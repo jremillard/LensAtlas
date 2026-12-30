@@ -22,4 +22,4 @@
 - [embodiment-9](embodiment-9/lens.md)
 - [embodiment-10](embodiment-10/lens.md)
 
-Embodiments 1 to 5 are not here: they are the same lenses as the embodiments 1 to 5 of US6366411B1.
+Embodiments 1 to 5 and 7 are not here: they are the same lenses as the same embodiments of US6366411B1.
