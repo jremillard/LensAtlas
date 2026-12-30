@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 40.64 to 151.91 mm, f/3.5 to 9
+# Zoom lens, 11 elements, 40.64 to 151.91 mm, f/3.5 to 9
 
 - lens: US5319405A/photographic-lens-101
 - source: US5319405A
 - example: Photographic Lens 101, f 40.64 to 151.91, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 11 elements with
+A zoom lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 11 elements with
 spherical surfaces only. The focal length is 40.64 to 151.91 mm at f/3.5 to 9, with a half field of
 28.05 to 8.1 degrees. The table gives 3 positions.
 

@@ -1,9 +1,9 @@
-# Converter lens, 5 elements, 400 mm, f/4.5
+# Telephoto lens, 5 elements, 400 mm, f/4.5
 
 - lens: US4253736A/embodiment-ii
 - source: US4253736A
 - example: Embodiment II, in text.md
-- type: converter lens
+- type: telephoto lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A converter lens by Canon Kabushiki Kaisha from the patent "Combination lens system with attachment
+A telephoto lens by Canon Kabushiki Kaisha from the patent "Combination lens system with attachment
 lens". It has 5 elements with spherical surfaces only. The focal length is 400 mm at f/4.5, with a
 half field of 3.1 degrees.
 
@@ -67,5 +67,4 @@ Materials are index / Abbe number.
 - Correction: r2 is printed as -165.16. Used here: -167.16. With it the focal length is 399.98 mm
   instead of 391.9 mm, and the Petzval term of surface 2 becomes the printed 0.724 (TABLE 4) instead
   of 0.733.
-- Left out: the lens with the attachment (800 mm). With the printed spaces its focal length does not
-  come out; the misprinted space was not found.
+- The same lens with the attachment (800 mm) is embodiment-ii-with-attachment.

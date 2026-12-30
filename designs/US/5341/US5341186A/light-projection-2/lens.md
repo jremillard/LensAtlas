@@ -1,4 +1,4 @@
-# Projection lens of a rangefinder, 1 elements, 10 mm, f/1.11
+# Projection lens of a rangefinder, 1 element, 10 mm, f/1.11
 
 - lens: US5341186A/light-projection-2
 - source: US5341186A
@@ -18,7 +18,7 @@
 ## Description
 
 A lens that sends out the light of an autofocus rangefinder, by Olympus Optical Co., Ltd. from the
-patent "Active autofocusing type rangefinder optical system". It has 1 elements and 2 aspheric
+patent "Active autofocusing type rangefinder optical system". It has 1 element and 2 aspheric
 surfaces. The focal length is 10 mm at f/1.11.
 
 ## Conventions

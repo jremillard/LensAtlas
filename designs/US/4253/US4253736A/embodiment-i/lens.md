@@ -1,9 +1,9 @@
-# Converter lens, 6 elements, 400 mm, f/4.5
+# Telephoto lens, 6 elements, 400 mm, f/4.5
 
 - lens: US4253736A/embodiment-i
 - source: US4253736A
 - example: Embodiment I, in text.md
-- type: converter lens
+- type: telephoto lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A converter lens by Canon Kabushiki Kaisha from the patent "Combination lens system with attachment
+A telephoto lens by Canon Kabushiki Kaisha from the patent "Combination lens system with attachment
 lens". It has 6 elements with spherical surfaces only. The focal length is 400 mm at f/4.5, with a
 half field of 3.1 degrees.
 
@@ -69,5 +69,4 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - The diaphragm lies between the front group (surfaces 1 to 6) and the rear group (text and FIG. 4).
   The place within this space is not printed, the middle is used.
-- Left out: the lens with the attachment (800 mm). With the printed spaces its focal length does not
-  come out; the misprinted space was not found.
+- The same lens with the attachment (800 mm) is embodiment-i-with-attachment.

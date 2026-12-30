@@ -1,9 +1,9 @@
-# Camera lens, 11 elements, 29 to 130 mm, f/3.5 to 8
+# Zoom lens, 11 elements, 29 to 130 mm, f/3.5 to 8
 
 - lens: US5319405A/numerical-example-1
 - source: US5319405A
 - example: Numerical Example 1, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 11
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 11 elements with
+A zoom lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 11 elements with
 spherical surfaces only. The focal length is 29 to 130 mm at f/3.5 to 8, with a half field of 36.7
 to 9.45 degrees. The table gives 3 positions.
 

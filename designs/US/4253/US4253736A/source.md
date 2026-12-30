@@ -18,4 +18,6 @@
 ## Lenses in this file
 
 - [embodiment-i](embodiment-i/lens.md)
+- [embodiment-i-with-attachment](embodiment-i-with-attachment/lens.md)
 - [embodiment-ii](embodiment-ii/lens.md)
+- [embodiment-ii-with-attachment](embodiment-ii-with-attachment/lens.md)
