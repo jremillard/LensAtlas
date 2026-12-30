@@ -18,3 +18,10 @@
 ## Lenses in this file
 
 - [example-11](example-11/lens.md)
+- [table-2](table-2/lens.md)
+- [table-4](table-4/lens.md)
+- [table-6](table-6/lens.md)
+- [table-8](table-8/lens.md)
+- [table-9](table-9/lens.md)
+- [table-10](table-10/lens.md)
+- [table-12](table-12/lens.md)
