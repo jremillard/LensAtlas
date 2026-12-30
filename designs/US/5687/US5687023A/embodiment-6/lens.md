@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 2H' = 4.0 for the pupil of the eye, 15 mm behind the last lens, and calls it a
+  radius.
 - Calculated for an object at infinity: magnifications 0.367, 0.489, 0.652 in the positions 1 to 3;
   the light reaches the eye with -1.01 diopters. The picture is upside down in the calculation
   (minus sign); the prism of the real finder turns it upright.

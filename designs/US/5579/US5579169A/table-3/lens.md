@@ -30,7 +30,7 @@ A camera lens, underwater by Nikon Corporation from the patent "Underwater wide 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 83.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the fourth and the fifth lens group, surfaces 10 and 11, and does
+  not print its distance.
 - Surface 1 is not a part of the lens: it is a plane with water behind it, because the object lies
   in water. The surfaces of the patent begin at 2 here.
 - The printed focal length is the one on the picture side with water in front. The printed field

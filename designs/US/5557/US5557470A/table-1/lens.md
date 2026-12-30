@@ -32,7 +32,7 @@ aspheric surface. The focal length is 36.0001 to 103.1251 mm at f/3.59 to 4.6, w
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -95,6 +95,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop in the third lens group, in front of its cemented lens (surface 13), and
+  does not print its distance. It moves with this group.
 - The conic constant is printed as 1 for a sphere; K = 0 here.
 - The radius of surface 21 is printed as -83.032, the same as surface 22. Used here: 83.032. The
   other two examples have a lens with two convex surfaces there, and with the plus sign all three

@@ -32,7 +32,7 @@ It has 8 elements and 1 aspheric surface. The focal length is 6.2 mm at f/0.75, 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the diaphragm in the long space between the front group (four lenses) and the rear
+  group, surfaces 8 and 9, and does not print its distance.
 - The image lies on the back of the last block (surface 17), a window or filter in front of the
   picture tube or sensor.
 - The table was read by an AI from the text of the patent and traced before it was taken.

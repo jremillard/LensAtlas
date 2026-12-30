@@ -30,7 +30,7 @@ field of 28.9 to 8.9 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 14. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the aperture stop right behind the second lens group (surface 14), between the
+  second and the third group, and does not print its distance.
 - The columns of the table are shifted against each other: thickness and index stand in the line of
   the surface behind the glass. Here they are counted by their numbers (d1 is the space behind r1).
 - The table was read by an AI from the text of the patent and traced before it was taken.

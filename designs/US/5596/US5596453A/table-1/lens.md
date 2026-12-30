@@ -32,7 +32,7 @@ half field of 37.205 to 14.84 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -57,7 +57,7 @@ half field of 37.205 to 14.84 degrees. The table gives 2 positions.
 | 9 | -14.323 | 0.1 | air |  |
 | 10 | -40.155 | 1.92 | 1.5168 / 64.2 | element 6 |
 | 11 | -11.908 | 1 | air |  |
-| 12 | infinity | d12 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | -38.268 | 3.15 | 1.73077 / 37.99 | element 7, asphere |
 | 14 | -15.851 | 1.54 | air | asphere |
 | 15 | -11.334 | 1.4 | 1.72 / 50.34 | element 8 |

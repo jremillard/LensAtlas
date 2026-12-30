@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle camera lens by Nikon with a long back focus, for reflex cameras. The focal length is
-24.7 mm at f/1.44, with a half field of 42 degrees. It has 10 elements and two aspheric surfaces.
+24.7008 mm at f/1.44, with a half field of 42 degrees. It has 10 elements and two aspheric surfaces.
 Its two front lenses stay behind when the rest moves forward for near objects. The table gives the
 settings for a distant object and for two near ones.
 
@@ -33,7 +33,7 @@ settings for a distant object and for two near ones.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

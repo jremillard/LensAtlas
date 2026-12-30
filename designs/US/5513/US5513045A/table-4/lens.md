@@ -32,7 +32,7 @@ of 34.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -78,6 +78,8 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The text puts the diaphragm in the long space between the front group (four lenses) and the rear
+  group, surfaces 8 and 9, and does not print its distance.
 - The patent prints 1.80000 and 1.84000 with an Abbe number of 0 for surfaces 5 and 7. These are not
   real glasses; the lens is not corrected for color there.
 - The radii of surfaces 4, 9, 10 and 13 have lost their minus signs in the text. They have them

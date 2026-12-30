@@ -31,7 +31,7 @@ of 4.7 to 6.0 mm.
 - Object at infinity.
 - Stop: not given in the text. Use surface 24. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | d8 | d16 | d29 |
