@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 38.81 to 183.37
 - f_number: 3.88 to 11
-- half_field_deg: 14.72 to 3.3
+- half_field_deg: 29.44 to 6.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
 elements and one aspheric surface. The focal length is 38.81 to 183.37 mm at f/3.88 to 11, with a half
-field of 14.72 to 3.3 degrees. The table gives 4 positions.
+field of 29.44 to 6.6 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -39,10 +39,10 @@ field of 14.72 to 3.3 degrees. The table gives 4 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d9 | d15 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 38.81 | 3.88 | 14.72 | 1.507 | 2.929 | 4.6059 | 19.9499 | 7.927123 |
-| 2 | 75.35 | 6.13 | 7.755 | 13.7188 | 4.2541 | 3.2808 | 11.5156 | 28.752808 |
-| 3 | 125.59 | 8.54 | 4.755 | 22.8284 | 5.3555 | 2.1794 | 6.7485 | 52.137893 |
-| 4 | 183.37 | 11 | 3.3 | 28.1015 | 6.2791 | 1.2558 | 3.893 | 76.462165 |
+| 1 | 38.81 | 3.88 | 29.44 | 1.507 | 2.929 | 4.6059 | 19.9499 | 7.927123 |
+| 2 | 75.35 | 6.13 | 15.51 | 13.7188 | 4.2541 | 3.2808 | 11.5156 | 28.752808 |
+| 3 | 125.59 | 8.54 | 9.51 | 22.8284 | 5.3555 | 2.1794 | 6.7485 | 52.137893 |
+| 4 | 183.37 | 11 | 6.6 | 28.1015 | 6.2791 | 1.2558 | 3.893 | 76.462165 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Half field: the patent prints "2 omega = 29.44 to 6.6", but these are half angles, as in embodiments
+  2 and 4: they give the half diagonal of 35 mm film at all positions.
