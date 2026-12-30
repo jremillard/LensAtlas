@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.24 mm, f/3
+# Miniature camera lens, 4 elements, 4.24 mm, f/2.2
 
 - lens: US10921557B2/table-8
 - source: US10921557B2
@@ -10,7 +10,8 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 4.24
-- f_number: 3
+- f_number: 2.2
+- half_field_deg: 23.906
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
 of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.24 mm at
-f/3.
+f/2.2, with a half field of 23.906 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ f/3.
 
 - Object at a distance of 300 from surface 1.
 - Stop: 0.4466 behind surface 1, as printed in the patent.
-- F-number 3 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 1.965.
+- F-number 2.2 (focal length divided by entrance pupil diameter).
+- Half field: 23.906 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,3 +79,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 7 prints the F-number 2.2, the half field 23.906 degrees and an image height of 1.965 mm.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.229 mm, f/2
+# Miniature camera lens, 4 elements, 4.229 mm, f/2.19
 
 - lens: US10921557B2/table-5
 - source: US10921557B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 4.229
-- f_number: 2
+- f_number: 2.19
+- half_field_deg: 23.985
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
-of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.229 mm at
-f/2.
+of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.229 mm
+at f/2.19, with a half field of 23.985 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ f/2.
 
 - Object at a distance of 300 from surface 1.
 - Stop: 0.4456 behind surface 1, as printed in the patent.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 1.965.
+- F-number 2.19 (focal length divided by entrance pupil diameter).
+- Half field: 23.985 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.229 | mm | 0.0169 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 23.985 deg | 1.965 | mm | 0.0098 | printed | Table 4 in text.md |
 
 ## Printed but not compared
 
@@ -78,3 +80,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 4 prints the F-number 2.19, the half field 23.985 degrees and an image height of 1.965 mm.
