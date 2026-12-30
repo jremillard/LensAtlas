@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 4.69 mm, f/2.08
+# Camera lens, 4 elements, 4.69 mm, f/2.8
 
 - lens: US7095570B2/embodiment-3
 - source: US7095570B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.69
-- f_number: 2.08
+- f_number: 2.8
 - half_field_deg: 33
 - wavelength_um: 0.5876
 - reading: AI
@@ -19,7 +19,7 @@
 
 A camera lens by Olympus Corporation from the patent "Imaging optical system and electronic
 apparatus using the same". It has 4 elements and 8 aspheric surfaces. The focal length is 4.69 mm at
-f/2.08, with a half field of 33 degrees.
+f/2.8, with a half field of 33 degrees.
 
 ## Conventions
 
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The F-number is printed as 2.08. The condition value Fno/P = 1.17 of table 1 with the pixel pitch
+  P = 2.4 micrometers gives 2.8, and only up to F/2.8 does the light come together; so 2.8 is used.
 - The radii are printed with two decimals, which leaves the focal length uncertain by up to 3
   percent. The table gives 4.71 mm, the patent prints 4.69 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

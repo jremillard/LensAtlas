@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 | 4 | 0.82622 | -9.7733E-02 | 1.4302E-02 |
 | 5 | -0.72104 | 3.7885E-02 | -2.0112E-02 |
 | 6 | 576.89 | 3.4088E-03 | 0 |
-| 7 | -0.16741 | -2.4078E-02 | 1.3122E-03 |
+| 7 | -16.741 | -2.4078E-02 | 1.3122E-03 |
 
 ## Expected results
 
@@ -74,6 +74,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- K of surface 7 is printed as -1.6741 x 10^-1; 10^1 is used, the size in the three other
+  embodiments (-13.3, -15.2, -11.9): the light spot at 1.5 mm height falls from 75 to 4 micrometers.
 - The focal length is printed with two digits after rounding; the table gives a slightly different
   value.
 - The table was read by an AI from the text of the patent and traced before it was taken.

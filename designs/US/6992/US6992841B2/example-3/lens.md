@@ -52,7 +52,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 1 | 0.153769 | -5.188658E-02 | -9.123322E-03 |
+| 1 | 0.153769 | -5.188658E-03 | -9.123322E-03 |
 | 2 | 3.987563 | 1.629469E-02 | -2.269491E-01 |
 | 4 | 0 | -2.189219E-01 | -2.241663E+00 |
 | 5 | 0.3749068 | 1.780739E-03 | -1.419786E-02 |
@@ -70,5 +70,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A4 of surface 1 is printed as -5.188658 x 10^-2; 10^-3 is used, the size in the related examples
+  1, 4 and 5: the light spot on the axis falls from 83 to 4 micrometers.
 - The patent prints the curvatures; the radii here are calculated from them.
 - The table was read by an AI from the text of the patent and traced before it was taken.

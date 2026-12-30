@@ -53,8 +53,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.779536 | -9.48019E-05 | 9.9631E-07 | -1.93949E-08 | 1.46781E-10 |
-| 6 | -1.237599 | -7.3778E-05 | 5.14361E-06 | -1.24331E-07 | 1.52522E-09 |
+| 1 | 0.220464 | -9.48019E-05 | 9.9631E-07 | -1.93949E-08 | 1.46781E-10 |
+| 6 | -0.237599 | -7.3778E-05 | 5.14361E-06 | -1.24331E-07 | 1.52522E-09 |
 
 ## Expected results
 
@@ -69,6 +69,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
-  less.
 - The table was read by an AI from the text of the patent and traced before it was taken.

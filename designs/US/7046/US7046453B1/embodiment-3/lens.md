@@ -79,6 +79,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is not sharp: at f/4 light on the axis misses the focus by up to 3 mm at the
+  first position. A12 of surfaces 7 and 8 are the very numbers of embodiment 1, and A4 and A6 of
+  surface 8 are ten times larger than in the other embodiments, so the aspheric table is doubtful;
+  no single change makes the lens sharp.
 - The patent prints no focal lengths of the whole lens, only their ratio z=1.680; the table gives
   1.676.
 - The table was read by an AI from the text of the patent and traced before it was taken.

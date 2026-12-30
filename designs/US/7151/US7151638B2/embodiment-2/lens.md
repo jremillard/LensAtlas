@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 4.737 to 21.575 mm
+# Zoom lens, 9 elements, 4.737 to 21.575 mm, f/3.56 to 5
 
 - lens: US7151638B2/embodiment-2
 - source: US7151638B2
@@ -10,14 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.737 to 21.575
+- f_number: 3.56 to 5
+- half_field_deg: 39.15 to 9.57
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zooming lens system and device using the zooming
-lens system". It has 9 elements and 5 aspheric surfaces. The focal length is 4.737 to 21.575 mm. The
-table gives 3 positions.
+lens system". It has 9 elements and 5 aspheric surfaces. The focal length is 4.737 to 21.575 mm at
+f/3.56 to 5, with a half field of 39.15 to 9.57 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +33,15 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d3 | d8 | d9 | d14 | d16 | d18 |
-|---|---|---|---|---|---|---|---|
-| 1 | 4.737 | 0.6 | 7.709 | 3.108 | 2 | 3.652 | 0.7996165 |
-| 2 | 10.117 | 5.225 | 4.171 | 1.2 | 8.52 | 2.578 | 0.800285 |
-| 3 | 21.575 | 15.097 | 1.269 | 1 | 11.831 | 2.368 | 0.8003694 |
+| position | focal length | d3 | d8 | d9 | d14 | d16 | d18 | F-number | half field (deg) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 4.737 | 0.6 | 7.709 | 3.108 | 2 | 3.652 | 0.7996165 | 3.56 | 39.15 |
+| 2 | 10.117 | 5.225 | 4.171 | 1.2 | 8.52 | 2.578 | 0.800285 | not given | not given |
+| 3 | 21.575 | 15.097 | 1.269 | 1 | 11.831 | 2.368 | 0.8003694 | 5 | 9.57 |
 
 ## Prescription
 
@@ -71,8 +73,8 @@ Materials are index / Abbe number.
 | 4 | 0 | 1.98102E-04 | -3.68668E-06 | 4.52405E-08 | -2.67683E-10 |
 | 8 | 0 | -4.56912E-04 | -2.43635E-06 | -7.31048E-07 | -1.13163E-08 |
 | 10 | 0 | -7.28261E-04 | 5.77887E-06 | 1.03208E-06 | -1.81386E-07 |
-| 11 | 0 | 4.65357E-04 | 1.34799E-05 | -4.37956E-07 | 6.85503E+00 |
-| 15 | 0 | -6.8055E+00 | 1.42409E+00 | -6.37766E-07 | 1.29041E-08 |
+| 11 | 0 | 4.65357E-04 | 1.34799E-05 | -4.37956E-07 | 6.85503E-08 |
+| 15 | 0 | -6.8055E-05 | 1.42409E-05 | -6.37766E-07 | 1.29041E-08 |
 
 ## Expected results
 
