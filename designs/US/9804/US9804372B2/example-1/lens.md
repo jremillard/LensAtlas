@@ -32,10 +32,10 @@ f/3.6, with a half field of 26.33 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 26.33 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -57,7 +57,7 @@ f/3.6, with a half field of 26.33 degrees.
 | 14 | -14.663 | 1.21 | air | asphere |
 | 15 | 91.971 | 1.04 | 1.92286 / 18.9 | element 8 |
 | 16 | -698.423 | 0.7 | 1.6968 / 55.5 | element 9 |
-| 17 | 16.49 | 39.368892 | air | to the image |
+| 17 | 16.49 | 39.32 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -83,5 +83,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 14 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The patent also prints spaces for -0.5x and -1.0x. With them the image distances come out as
+  printed only for a parallel beam, so the printed image distances are not those of a near object.
+  These positions are left out.
+- Surface 17 has the star of an asphere in the table, but no aspheric data are printed for it.

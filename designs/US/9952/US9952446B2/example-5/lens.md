@@ -32,7 +32,7 @@ mm at f/1.85 to 3.91, with a half field of 9.64 to 1.27 degrees. The table gives
 ## System
 
 - Object at infinity.
-- Stop: 3.66 behind surface 4, the middle of the space.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

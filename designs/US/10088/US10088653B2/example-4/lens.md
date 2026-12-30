@@ -32,10 +32,10 @@ of 44.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.23 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 44.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,8 +52,7 @@ of 44.1 degrees.
 | 9 | -0.7813 | 0.24 | 1.54 / 56.1 | element 5, asphere |
 | 10 | -315.5912 | 0.2053 | air | asphere |
 | 11 | infinity | 0.21 | 1.52 / 64.2 |  |
-| 12 | infinity | 0.3336 | air |  |
-| 13 | infinity | -0.027032 | air | to the image |
+| 12 | infinity | 0.3336 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -93,3 +92,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 3.14567),
   `f_element2` (calculated 35.4081), `f_element4` (calculated 1.87311), `f_element5` (calculated
   -1.45083). The patent means something else, or the number was misread.
+- The paraxial focus is up to 0.07 mm in front of the printed image plane. The indices are printed
+  with two decimals only, which explains it.

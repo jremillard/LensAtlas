@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.03
 - f_number: 2.09
-- half_field_deg: 35
+- half_field_deg: 38.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and
-9 aspheric surfaces. The focal length is 4.03 mm at f/2.09, with a half field of 35 degrees.
+10 aspheric surfaces. The focal length is 4.03 mm at f/2.09, with a half field of 38.4 degrees.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0 degrees.
+- Half field: 38.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.309 | air |  |
+| 1 | infinity | -0.309 | air | stop |
 | 2 | 1.454 | 0.599 | 1.5438 / 55.57 | element 1, asphere |
 | 3 | 6.011 | 0.052 | air | asphere |
 | 4 | 11.135 | 0.235 | 1.6503 / 21.54 | element 2, asphere |
@@ -50,7 +50,7 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 | 8 | 45.466 | 0.659 | 1.5438 / 55.57 | element 4, asphere |
 | 9 | -2.257 | 0.081 | air | asphere |
 | 10 | 6.204 | 0.58 | 1.5348 / 55.66 | element 5, asphere |
-| 11 | 1.184 | 0.5 | air |  |
+| 11 | 1.184 | 0.5 | air | asphere |
 | 12 | infinity | 0.21 | 1.5168 / 64.2 |  |
 | 13 | infinity | 0.465 | air | to the image |
 
@@ -67,6 +67,7 @@ Materials are index / Abbe number.
 | 8 | 99 | 1.309E-01 | -1.855E-01 | 7.032E-02 | 6.241E-03 | -2.256E-02 | 8.945E-03 | -1.048E-03 |
 | 9 | -7.086 | 3.258E-01 | -3.346E-01 | 1.834E-01 | -6.511E-02 | 1.433E-02 | -1.731E-03 | 8.623E-05 |
 | 10 | 0 | -7.647E-02 | -4.924E-02 | 4.319E-02 | -1.258E-02 | 1.806E-03 | -1.275E-04 | 3.445E-06 |
+| 11 | -6.504 | -8.871E-02 | 3.026E-02 | -9.753E-03 | 2.056E-03 | -2.336E-04 | 1.156E-05 | -1.005E-07 |
 
 ## Expected results
 

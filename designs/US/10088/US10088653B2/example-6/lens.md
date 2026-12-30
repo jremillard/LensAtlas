@@ -32,10 +32,10 @@ of 43.8 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 43.8 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,8 +52,7 @@ of 43.8 degrees.
 | 9 | 4.5206 | 0.3473 | 1.54 / 56.1 | element 5, asphere |
 | 10 | 0.7353 | 0.21 | air | asphere |
 | 11 | infinity | 0.21 | 1.52 / 64.2 |  |
-| 12 | infinity | 0.5 | air |  |
-| 13 | infinity | 0.00435 | air | to the image |
+| 12 | infinity | 0.5 | air | to the image |
 
 Materials are index / Abbe number.
 

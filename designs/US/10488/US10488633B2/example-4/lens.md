@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 6.63 mm, f/2
+# Miniature camera lens, 5 elements, 6.63 mm, f/2.2
 
 - lens: US10488633B2/example-4
 - source: US10488633B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.63
-- f_number: 2
+- f_number: 2.2
 - half_field_deg: 40.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Nikon Corporation from the patent "Imaging lens and image capturing
-device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.63 mm at f/2, with a half
-field of 40.4 degrees.
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 6.63 mm at f/2.2, with a
+half field of 40.4 degrees.
 
 ## Conventions
 
@@ -83,3 +83,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The image is curved: the patent prints a radius of -28.43542 for the image surface.
