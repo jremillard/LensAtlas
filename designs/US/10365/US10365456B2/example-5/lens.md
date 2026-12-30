@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Lens module". It has 7
-elements with spherical surfaces only. The focal length is 4.522 mm, with a half field of 36.8
+elements with 14 aspheric surfaces. The focal length is 4.522 mm, with a half field of 36.8
 degrees.
 
 ## Conventions
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
   three real rays focus sharply over the whole field.
 - The focal length is printed in the text; the half field is half of the angle ANG that follows from
   condition 8 of Table 15 (ANG divided by the focal length).
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1 to 14 were missing or had been read wrongly.

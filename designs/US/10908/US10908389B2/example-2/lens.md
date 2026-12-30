@@ -87,3 +87,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1 to 12 were missing or had been read wrongly.
+- Unclear: the patent prints the aspheric values of surface S5 a second time for S6. They are kept
+  as printed.

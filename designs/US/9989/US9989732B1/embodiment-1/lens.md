@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.25298). The
   patent means something else, or the number was misread.
 - The field was added in the second check from the text of the patent.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 3, 4, 5, 6, 10, 11, 15 and 16 were missing or had been read wrongly.

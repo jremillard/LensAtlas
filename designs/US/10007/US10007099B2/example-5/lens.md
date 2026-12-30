@@ -18,9 +18,9 @@
 ## Description
 
 A zoom lens by Konica Minolta, Inc. from the patent "Variable-magnification optical system, imaging
-optical device, and digital appliance". It has 14 elements and 4 aspheric surfaces. The focal length
-is 14 to 100 mm at f/3.6 to 5.7, with a half field of 37.69 to 6.17 degrees. The table gives 3
-positions.
+optical device, and digital appliance". It has 14 elements and 6 aspheric surfaces. The focal
+length is 14 to 100 mm at f/3.6 to 5.7, with a half field of 37.69 to 6.17 degrees. The table gives
+3 positions.
 
 ## Conventions
 

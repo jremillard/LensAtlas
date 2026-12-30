@@ -96,3 +96,6 @@ Materials are index / Abbe number.
   patent. The table gives 4.140 mm with the d line indices; the printed 4.127 mm fits light of about
   550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
   same way.
+- Unclear: many minus signs of the aspheric table seem to be lost in print, because the sister
+  patent US10641992B2 has them for similar lenses. They cannot be proved one by one, so the table is
+  kept as printed. The table is not sharp as printed.

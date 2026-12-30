@@ -138,3 +138,5 @@ Diffractive surface:
   agrees or real rays focus.
 - The positions were added in the second check: the printed focal length follows from the spaces at
   each of them.
+- `f_3` follows from the table as 346.1 mm, 0.4 % more than printed: at the long end the focal
+  length depends strongly on the printed spaces, which are rounded.

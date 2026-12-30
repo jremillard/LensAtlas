@@ -125,3 +125,5 @@ Materials are index / Abbe number.
   the sensor.
 - The patent prints A10 of surface 10 as 1.2196E+00. The minus sign is missing: with it the blur is
   5 to 30 times smaller over the whole field.
+- The conic constant of surface 2 was read again from the text of the patent in the second check:
+  the thickness in front of the stop had been taken for it.

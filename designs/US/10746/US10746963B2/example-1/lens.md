@@ -86,3 +86,5 @@ Materials are index / Abbe number.
 - The F-number and the field were added in the second check from the text of the patent.
 - In the aspheric table K and A6 of surface 3 and A6 of surface 12 were misread and were corrected
   in the second check.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 3 and 12 were missing or had been read wrongly.

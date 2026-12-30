@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements with spherical surfaces only. The patent prints no focal length; the table gives 2.92 mm, with a half
-field of 45.5 degrees.
+assembly". It has 5 elements with 10 aspheric surfaces. The patent prints no focal length; the
+table gives 2.92 mm, with a half field of 45.5 degrees.
 
 ## Conventions
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.92 mm follows from the table.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 2 to 11 were missing or had been read wrongly.

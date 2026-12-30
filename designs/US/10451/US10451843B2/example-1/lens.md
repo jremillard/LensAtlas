@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and electronic
-device including the same". It has 5 elements with spherical surfaces only. The focal length is 2.57
-mm at f/1.77, with a half field of 40 degrees.
+A camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
+electronic device including the same". It has 5 elements with 9 aspheric surfaces. The focal length
+is 2.57 mm at f/1.77, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The F-number and the field were added in the second check from the text of the patent. The text
   gives the half field as "approximately 40 degrees".
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1, 2, 4, 5, 6, 8, 9, 10 and 11 were missing or had been read wrongly.

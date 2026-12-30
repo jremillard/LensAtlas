@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by KOLEN CO., LTD. from the patent "Wide angle lens system and imaging
-device having the same". It has 6 elements and 7 aspheric surfaces. The focal length is 4.3 mm at
+device having the same". It has 6 elements and 12 aspheric surfaces. The focal length is 4.3 mm at
 f/2.2, with a half field of 40.56 degrees.
 
 ## Conventions
@@ -107,3 +107,7 @@ Materials are index / Abbe number.
 - Surfaces 13 and 14 are the filter VII, whose material the table does not print. The index 1.517 of
   ordinary filter glass is taken: with it the paraxial focus lies at the printed 0.72 mm, without it
   at 0.65 mm.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 2, 3, 6, 7 and 8 were missing or had been read wrongly.
+- The high terms of surface 11 are printed with few digits (A16 as 0.0003), so rays at the edge of
+  the field miss the focus.

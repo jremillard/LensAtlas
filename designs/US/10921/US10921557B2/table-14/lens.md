@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
-of camera lens assembly". It has 4 elements and 7 aspheric surfaces. The focal length is 4.256 mm at
-f/2.24, with a half field of 22.529 degrees.
+of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.256 mm
+at f/2.24, with a half field of 22.529 degrees.
 
 ## Conventions
 
@@ -81,3 +81,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number, the field and the focal length were added in the second check from the text of the
   patent.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1 to 8 were missing or had been read wrongly.

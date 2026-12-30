@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The patent prints K = +4.2189 for surface 13. This is a misprint for -4.2189: with the printed
   sign light from the outer half of the field does not get through, with the minus sign it focuses
   sharply over the whole field.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1 to 14 were missing or had been read wrongly.

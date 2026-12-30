@@ -122,3 +122,5 @@ Materials are index / Abbe number.
   the sensor.
 - The patent prints A14 of surface 6 as 1.2640E-01. This is a misprint for 1.2640E+01, the power of
   ten of its neighbors: with it the blur is 20 to 70 times smaller over the whole field.
+- The conic constant of surface 2 was read again from the text of the patent in the second check:
+  the thickness in front of the stop had been taken for it.

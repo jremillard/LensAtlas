@@ -17,8 +17,8 @@
 
 ## Description
 
-A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens assembly". It
-has 7 elements with spherical surfaces only. The patent prints no focal length; the table gives
+A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens assembly".
+It has 7 elements with 14 aspheric surfaces. The patent prints no focal length; the table gives
 3.997 mm at f/1.56, with a half field of 39.35 degrees.
 
 ## Conventions
@@ -108,3 +108,5 @@ Materials are index / Abbe number.
 - Focal length: 3.997 mm follows from the table.
 - The F-number was added in the second check from the text of the patent. The F-number is f/EPD in
   the table of conditions.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 1 to 14 were missing or had been read wrongly.

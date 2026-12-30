@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   F-number, 2.1.
 - Stop, field and focal length were added in the second check from the tables and the text of the
   patent.
+- Unclear: the patent prints a focal length of 3.923 mm, 1.3 % more than the table gives, and the
+  printed focal lengths of elements 5 and 7 do not follow either. The misprint could not be found.

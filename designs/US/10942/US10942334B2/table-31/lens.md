@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 11 aspheric surfaces. The focal length is 3.91 mm at f/1.76.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.91 mm at f/1.76.
 
 ## Conventions
 
@@ -123,3 +123,5 @@ Materials are index / Abbe number.
 - The patent prints A12 of surface 5 as -1.1373E+01. This is a misprint for -1.3373E+01: this one
   digit makes the blur 25 to 100 times smaller over the whole field, and no other single change
   does.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 2, 12, 13 and 14 were missing or had been read wrongly.

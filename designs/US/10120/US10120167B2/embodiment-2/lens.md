@@ -84,6 +84,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Stop, field and focal length were added in the second check from the tables and the text of the
-  patent. The table gives 3.910 mm with the d line indices; the printed 3.868 mm fits light of about
-  550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
-  same way.
+  patent. Unclear: the table gives 3.910 mm;
+  the printed 3.868 mm is the value of embodiment 1 and seems to be copied from there.

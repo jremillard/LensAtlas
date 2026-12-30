@@ -113,3 +113,5 @@ Materials are index / Abbe number.
   plane. The tolerance of the expected value is wide enough for this.
 - The field was added in the second check from the text of the patent. The image height is ImgH,
   half of the diagonal of the sensor.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 2 to 15 were missing or had been read wrongly.

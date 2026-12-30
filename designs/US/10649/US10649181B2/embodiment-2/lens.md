@@ -90,3 +90,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop, field and focal length were added in the second check from the tables and the text of the
   patent.
+- Unclear: the patent prints the same A4 for surfaces 10 and 11, to the last digit, in every
+  embodiment of this family. One of them must be a copying fault, most likely the one of surface 11,
+  and the true value is lost. The table is kept as printed; light from the edge of the field is not
+  focused sharply.

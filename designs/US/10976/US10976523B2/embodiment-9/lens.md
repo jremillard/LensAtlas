@@ -112,3 +112,5 @@ Materials are index / Abbe number.
   plane. The tolerance of the expected value is wide enough for this.
 - The F-number was added in the second check from the text of the patent. The F-number is f/EPD in
   the table of conditions.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surface 4 were missing or had been read wrongly.

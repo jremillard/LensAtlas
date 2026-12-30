@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   for this.
 - The stop was added in the second check from the text of the patent. The text says only that the
   stop lies between the first and the second lens.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 11 and 12 were missing or had been read wrongly.

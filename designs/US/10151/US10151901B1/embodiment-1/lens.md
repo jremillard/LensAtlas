@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 10 aspheric surfaces. The focal length is 3.871 mm at f/2.13, with a half field of
+7 elements and 14 aspheric surfaces. The focal length is 3.871 mm at f/2.13, with a half field of
 37.395 degrees.
 
 ## Conventions
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop, field and focal length were added in the second check from the tables and the text of the
   patent.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 11, 12, 13 and 14 were missing or had been read wrongly.

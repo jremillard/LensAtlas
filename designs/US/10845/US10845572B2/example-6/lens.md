@@ -79,3 +79,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The coefficient A10 of surface 11 was lost and was added in the second check.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surface 11 were missing or had been read wrongly.

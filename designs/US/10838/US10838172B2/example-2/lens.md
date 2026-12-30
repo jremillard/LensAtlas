@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly,
-device, and image forming method". It has 4 elements and 7 aspheric surfaces. The focal length is
+device, and image forming method". It has 4 elements and 8 aspheric surfaces. The focal length is
 5.415 mm, with a half field of 28 degrees.
 
 ## Conventions
@@ -81,3 +81,8 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The field was added in the second check from the text of the patent.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 7 and 8 were missing or had been read wrongly.
+- Unclear: the patent prints the same A12 and A14 for surface 3 as in example 1, which looks like a
+  copying fault. They are kept as printed. Light from the edge of the field is not focused by this
+  table.

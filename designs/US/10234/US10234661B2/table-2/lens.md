@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number, the field and the focal length were added in the second check from the text of the
   patent.
+- The aspheric table was read again from the text of the patent in the second check: values of
+  surfaces 7 to 16 were missing or had been read wrongly.

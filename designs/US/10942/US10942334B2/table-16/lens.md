@@ -120,3 +120,5 @@ Materials are index / Abbe number.
 - The F-number and the field were added in the second check from the text of the patent. The
   F-number is f/EPD in the table of conditions; the image height is ImgH, half of the diagonal of
   the sensor.
+- The conic constant of surface 2 was read again from the text of the patent in the second check:
+  the thickness in front of the stop had been taken for it.
