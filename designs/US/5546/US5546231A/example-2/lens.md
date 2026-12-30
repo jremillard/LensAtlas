@@ -91,6 +91,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A4 of surface 17 is printed as "1.52.08" x 10^-4 and read as 1.5208 x 10^-4.
 - Surface 12 as the stop is a choice, not from the patent: with it the picture is sharp up to the
   edge, with the first surface as the stop it is not.
 - The F-number of 1.4 is told for the wide end; the patent prints none for the other positions, and
