@@ -99,7 +99,7 @@ Materials are index / Abbe number.
   embodiments 14 to 21. The table gives a focal length of 1.0096 instead of 1, so another digit may
   be wrong; it could not be found.
 - The patent prints P = 1 + K for the aspheric surfaces.
-- Surface 1 is plane with a term in r², which acts like a radius: A2 = 0.05 is a radius of 10.
+- Surface 1 is plane with a term in r², which acts like a radius: A2 = 0.095 is a radius of 5.3.
 - The last printed surface is the back of the last plate. The picture of a distant object lies 0.18
   in front of it (paraxial).
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -28,7 +28,7 @@ Asahi Kogaku (Pentax): the light of a red laser diode is made parallel by four l
 
 - Object at a distance of -0.0005 from surface 1.
 - Stop: not given. Use surface 9. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.5.
 - Field: not given in the text.
 - Image plane: none, the light leaves parallel. The last thickness is a free choice.
 
@@ -69,4 +69,6 @@ Materials are index / Abbe number, glasses of Ohara.
 - The distance from the laser diode to its cover glass is not printed. -0.0005 mm is calculated so
   that the light leaves the collimating lens parallel.
 - It is the lens of Table 3 and the expander of Table 4 with 20 mm between them.
+- The numerical aperture of 0.50 is printed in the text for the collimating lens in general. Rays up to
+  0.5 leave this lens parallel within half a minute of arc.
 - The table was read by an AI from the text of the patent and traced before it was taken.
