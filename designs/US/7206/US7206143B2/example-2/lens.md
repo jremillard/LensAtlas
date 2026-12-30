@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.14
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 32.76
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image-formation optical system, and
 imaging system incorporating the same". It has 4 elements and 6 aspheric surfaces. The focal length
-is 5.14 mm.
+is 5.14 mm, with a half field of 32.76 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 5.14 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 32.76 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,12 +57,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | 4.2272 | -8.4154E-04 | 3.3644E-02 | -1.6878E-02 | 7.1535E-03 |
-| 5 | -1.5523 | 2.2157E-02 | -1.1749E-02 | 3.7361E-03 | -9.484E-04 |
-| 6 | -19420 | 8.3063E-02 | -3.2821E-02 | 7.9071E-03 | -9.484E-04 |
-| 7 | -11.829 | -2.858E-02 | 2.6824E-02 | -4.6918E-03 | 1.1729E-04 |
-| 8 | -2.8662 | -3.4945E-02 | 6.4171E-03 | -3.8843E-04 | 0 |
-| 9 | -3.1664 | -3.0308E-02 | 3.7325E-03 | -1.6144E-04 | 0 |
+| 4 | 4.2272 | -0.00084154 | 0.033644 | -0.016878 | 0.0071535 |
+| 5 | -1.5523 | 0.022157 | -0.011749 | 0.0037361 |  |
+| 6 | -19420 | 0.083063 | -0.032821 | 0.0079071 | -0.0009484 |
+| 7 | -11.829 | -0.02858 | 0.026824 | -0.0046918 | 0.00011729 |
+| 8 | -2.8662 | -0.034945 | 0.0064171 | -0.00038843 |  |
+| 9 | -3.1664 | -0.030308 | 0.0037325 | -0.00016144 |  |
 
 ## Expected results
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 3.3 mm.

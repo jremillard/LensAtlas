@@ -32,7 +32,7 @@ has 10 elements and 5 aspheric surfaces. The focal length is 6.25 to 17.94 mm, w
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -80,11 +80,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 7 | 0 | 5.679E-05 | -3.6862E-07 | 6.2781E-09 |
-| 19 | 0 | 4.2158E-04 | 6.4306E-05 | -4.263E-06 |
-| 20 | 0 | 2.1373E-03 | 1.2709E-04 | -5.4797E-06 |
-| 21 | 0 | -8.469E-05 | 8.931E-06 | -6.5207E-07 |
-| 22 | 0 | 2.7739E-06 | -2.5641E-06 | -8.241E-07 |
+| 7 | 0 | 5.679e-05 | -3.6862e-07 | 6.2781e-09 |
+| 19 | 0 | 0.00042158 | 6.4306e-05 | -4.263e-06 |
+| 20 | 0 | 0.0021373 | 0.00012709 | -5.4797e-06 |
+| 21 | 0 | -8.469e-05 | 8.931e-06 | -6.5207e-07 |
+| 22 | 0 | 2.7739e-06 | -2.5641e-06 | -8.241e-07 |
 
 ## Expected results
 

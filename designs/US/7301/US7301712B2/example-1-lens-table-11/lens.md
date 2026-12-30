@@ -5,13 +5,13 @@
 - example: Example 1 lens table 11, in text.md
 - type: miniature camera lens
 - elements: 3
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.73
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 32.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image-formation optical system, and
 imaging system incorporating the same". It has 3 elements and 6 aspheric surfaces. The focal length
-is 3.73 mm.
+is 3.73 mm, with a half field of 32.7 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 3.73 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 32.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,12 +55,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 20.6298 | -1.4605E-01 | 8.1598E-02 | -4.1554E-01 | 2.6589E-01 |
-| 3 | -3.0962 | -1.4289E-01 | -1.4452E-02 | 3.5563E-02 | -3.3357E-02 |
-| 4 | 0 | -3.8125E-03 | 1.7604E-02 | 2.0635E-02 | -1.2278E-02 |
-| 5 | -4.8586 | 4.7243E-03 | 1.4633E-02 | 5.7255E-03 | -4.4597E-03 |
-| 6 | 0 | -5.0546E-02 | 2.1779E-02 | -6.0043E-03 | 3.638E-04 |
-| 7 | -27.4772 | -1.773E-02 | 5.1424E-03 | -2.5695E-04 | -4.1667E-04 |
+| 2 | 20.6298 | -0.14605 | 0.081598 | -0.41554 | 0.26589 |
+| 3 | -3.0962 | -0.14289 | -0.014452 | 0.035563 | -0.033357 |
+| 4 | 0 | -0.0038125 | 0.017604 | 0.020635 | -0.012278 |
+| 5 | -4.8586 | 0.0047243 | 0.014633 | 0.0057255 | -0.0044597 |
+| 6 | 0 | -0.050546 | 0.021779 | -0.0060043 | 0.0003638 |
+| 7 | -27.4772 | -0.01773 | 0.0051424 | -0.00025695 | -0.00041667 |
 
 ## Expected results
 
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 2.4 mm.

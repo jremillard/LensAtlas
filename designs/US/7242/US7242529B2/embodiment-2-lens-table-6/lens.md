@@ -5,7 +5,7 @@
 - example: Embodiment 2 lens table 6, in text.md
 - type: zoom lens
 - elements: 10
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens and image pickup apparatus". It
-has 10 elements and 3 aspheric surfaces. The focal length is 6.49 to 18.49 mm. The table gives 3
-positions.
+has 10 elements and 4 aspheric surfaces. The focal length is 6.49 to 18.49 mm, with a half field of
+30.2 to 10.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -80,10 +80,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 19 | -0.028742 | 0 | 0 | 0 | 0 |
-| 20 | 0 | 2.0015E-03 | 8.0313E-05 | -2.1351E-06 | 1.8651E-07 |
-| 21 | 6.9717 | -3.8668E-04 | 1.1494E-04 | 1.0948E-06 | -2.6828E-07 |
-| 22 | 0.7941 | 3.0321E-04 | 9.8154E-05 | -1.5922E-06 | -7.0176E-08 |
+| 19 | -0.028742 |  |  |  |  |
+| 20 | 0 | 0.0020015 | 8.0313e-05 | -2.1351e-06 | 1.8651e-07 |
+| 21 | 6.9717 | -0.00038668 | 0.00011494 | 1.0948e-06 | -2.6828e-07 |
+| 22 | 0.7941 | 0.00030321 | 9.8154e-05 | -1.5922e-06 | -7.0176e-08 |
 
 ## Expected results
 

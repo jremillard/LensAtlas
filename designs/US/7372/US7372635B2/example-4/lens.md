@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Optical path bending type zoom lens system and
 image taking apparatus including the same". It has 10 elements and 6 aspheric surfaces. The focal
-length is 6.818 to 19.653 mm at f/3.57 to 5.1. The table gives 3 positions.
+length is 6.818 to 19.653 mm at f/3.57 to 5.1, with a half field of 30.5 to 10.9 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ length is 6.818 to 19.653 mm at f/3.57 to 5.1. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -79,12 +80,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 0 | -8.88876E-05 | -2.05062E-08 | -4.57479E-08 | -3.03644E-10 |
-| 6 | 0 | 2.05704E-06 | 7.72185E-09 | -1.95829E-08 | -8.0847E-10 |
-| 13 | 0 | -2.57739E-04 | -3.58372E-06 | 2.27081E-07 | -1.65528E-08 |
-| 14 | 0 | 1.53919E-04 | 3.18624E-06 | -2.93908E-07 | -3.53209E-09 |
-| 20 | 0 | 5.82785E-04 | -2.69526E-05 | 3.96147E-07 | -5.0716E-08 |
-| 21 | 0 | 4.65781E-04 | -1.31534E-06 | -1.58552E-06 | 0 |
+| 5 | 0 | -8.88876e-05 | -2.05062e-08 | -4.57479e-08 | -3.03644e-10 |
+| 6 | 0 | 2.05704e-06 | 7.72185e-09 | -1.95829e-08 | -8.0847e-10 |
+| 13 | 0 | -0.000257739 | -3.58372e-06 | 2.27081e-07 | -1.65528e-08 |
+| 14 | 0 | 0.000153919 | 3.18624e-06 | -2.93908e-07 | -3.53209e-09 |
+| 20 | 0 | 0.000582785 | -2.69526e-05 | 3.96147e-07 | -5.0716e-08 |
+| 21 | 0 | 0.000465781 | -1.31534e-06 | -1.58552e-06 |  |
 
 ## Expected results
 

@@ -31,16 +31,16 @@ aspheric surfaces. The focal length is 8.14 to 22.93 mm. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d17 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d14 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.14 | not given | not given | 15.567 | 6.933 | 4.578 | 0.63371 |
-| 2 | 13.64 | not given | not given | 6.804 | 13.199 | 3.935 | 0.603473 |
-| 3 | 22.93 | not given | not given | 1.911 | 23.052 | 2.1 | 0.58663 |
+| 1 | 8.14 | not given | not given | 15.067 | 6.933 | 4.578 | 0.63371 |
+| 2 | 13.64 | not given | not given | 6.304 | 13.199 | 3.935 | 0.603473 |
+| 3 | 22.93 | not given | not given | 1.411 | 23.052 | 2.1 | 0.58663 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,27 +53,28 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 3 | 6.92 | 2.33 | air | asphere |
 | 4 | 11.631 | 1.73 | 1.84666 / 23.8 | element 3 |
 | 5 | 27.306 | d5 | air |  |
-| 6 | 8.232 | 1.71 | 1.76802 / 49.2 | element 4, asphere |
-| 7 | -47.856 | 0.45 | 1.60342 / 38 | element 5 |
-| 8 | 4.928 | 2.14 | 1.72916 / 54.7 | element 6 |
-| 9 | -58.967 | 0.2 | air |  |
-| 10 | 9.918 | 0.55 | 1.71736 / 29.5 | element 7 |
-| 11 | 4.389 | d11 | air |  |
-| 12 | 30.106 | 1.9 | 1.6935 / 53.2 | element 8, asphere |
-| 13 | -33.255 | d13 | air | asphere |
-| 14 | infinity | 0.43 | 1.5488 / 67 |  |
-| 15 | infinity | 0.39 | air |  |
-| 16 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 17 | infinity | d17 | air | to the image |
+| 6 | infinity | 0.5 | air | stop |
+| 7 | 8.232 | 1.71 | 1.76802 / 49.2 | element 4, asphere |
+| 8 | -47.856 | 0.45 | 1.60342 / 38 | element 5 |
+| 9 | 4.928 | 2.14 | 1.72916 / 54.7 | element 6 |
+| 10 | -58.967 | 0.2 | air |  |
+| 11 | 9.918 | 0.55 | 1.71736 / 29.5 | element 7 |
+| 12 | 4.389 | d12 | air |  |
+| 13 | 30.106 | 1.9 | 1.6935 / 53.2 | element 8, asphere |
+| 14 | -33.255 | d14 | air | asphere |
+| 15 | infinity | 0.43 | 1.5488 / 67 |  |
+| 16 | infinity | 0.39 | air |  |
+| 17 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 18 | infinity | d18 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 3 | 0 | -3.3744E-04 | -2.0616E-06 | -7.8255E-08 | -4.1031E-09 | 1.0916E-10 | -1.3842E-12 |
-| 6 | 0 | -3.2997E-04 | 1.7339E-06 | -6.3546E-07 | 2.7596E-08 | -3.681E-10 | -1.9222E-11 |
-| 12 | 0 | -5.481E-05 | 8.1102E-06 | -5.5235E-07 | -1.8134E-08 | 1.1391E-09 | -1.9222E-11 |
-| 13 | 0 | -2.1439E-05 | 9.0505E-06 | -1.0394E-06 | 1.8183E-08 | -1.2164E-10 | -9.5739E-13 |
+| 3 | 0 | -0.00033744 | -2.0616e-06 | -7.8255e-08 | -4.1031e-09 | 1.0916e-10 | -1.3842e-12 |
+| 7 | 0 | -0.00032997 | 1.7339e-06 | -6.3546e-07 | 2.7596e-08 | -3.681e-10 |  |
+| 13 | 0 | -5.481e-05 | 8.1102e-06 | -5.5235e-07 | -1.8134e-08 | 1.1391e-09 | -1.9222e-11 |
+| 14 | 0 | -2.1439e-05 | 9.0505e-06 | -1.0394e-06 | 1.8183e-08 | -1.2164e-10 | -9.5739e-13 |
 
 ## Expected results
 
@@ -92,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent gives the stop only in words, 0.5 in front of its surface 6. It is surface 6 here, so
+  the later surfaces have a number that is higher by one than in the patent.

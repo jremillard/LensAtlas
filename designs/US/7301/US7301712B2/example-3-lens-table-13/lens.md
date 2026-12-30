@@ -5,13 +5,13 @@
 - example: Example 3 lens table 13, in text.md
 - type: miniature camera lens
 - elements: 3
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.3
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 36
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image-formation optical system, and
 imaging system incorporating the same". It has 3 elements and 6 aspheric surfaces. The focal length
-is 3.3 mm.
+is 3.3 mm, with a half field of 36 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 3.3 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 36 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,18 +55,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 17.3876 | -1.3148E-01 | 1.8184E-01 | -7.5355E-01 | 5.6174E-01 |
-| 3 | -3.7592 | -1.2454E-01 | 3.701E-03 | 8.2207E-04 | -5.9303E-03 |
-| 4 | 0 | 4.8721E-02 | -6.8012E-02 | 3.9588E-02 | -4.4794E-03 |
-| 5 | -7.7969 | 3.9472E-03 | 4.5689E-02 | -4.3324E-02 | 1.5076E-02 |
-| 6 | 0 | -1.2224E-01 | 1.0558E-01 | -3.9962E-02 | 2.0606E-03 |
-| 7 | -72.0657 | -3.5925E-02 | 1.8804E-02 | -4.8241E-04 | -1.9351E-03 |
+| 2 | 17.3876 | -0.13148 | 0.18184 | -0.75355 | 0.56174 |
+| 3 | -3.7592 | -0.12454 | 0.003701 | 0.00082207 | -0.0059303 |
+| 4 | 0 | 0.048721 | -0.068012 | 0.039588 | -0.0044794 |
+| 5 | -7.7969 | 0.0039472 | 0.045689 | -0.043324 | 0.015076 |
+| 6 | 0 | -0.12224 | 0.10558 | -0.039962 | 0.0020606 |
+| 7 | -72.0657 | -0.035925 | 0.018804 | -0.00048241 | -0.0019351 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.3 | mm | 0.051 | printed | lens table of Example 3 lens table 13 in text.md |
+| f | focal length |  | 3.3 | mm | 0.05 | printed | lens table of Example 3 lens table 13 in text.md |
 
 ## Printed but not compared
 
@@ -77,3 +77,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 2.4 mm.

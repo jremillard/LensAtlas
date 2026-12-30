@@ -32,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d8 | d13 | d15 | d19 | d21 | d27 |
+| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d20 | d22 | d28 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 6.45 | not given | not given | 0.589 | 16.434 | 9.813 | 3.861 | 5.164 | 0.635833 |
-| 2 | 16.7 | not given | not given | 8.36 | 8.663 | 4.084 | 5.905 | 8.851 | 0.620519 |
-| 3 | 42.85 | not given | not given | 15.023 | 2 | 0.7 | 8.513 | 9.627 | 0.607217 |
+| 1 | 6.45 | not given | not given | 0.589 | 15.834 | 9.813 | 3.861 | 5.164 | 0.635833 |
+| 2 | 16.7 | not given | not given | 8.36 | 8.063 | 4.084 | 5.905 | 8.851 | 0.620519 |
+| 3 | 42.85 | not given | not given | 15.023 | 1.4 | 0.7 | 8.513 | 9.627 | 0.607217 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -62,32 +62,33 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | -11.698 | 0.5 | 1.7725 / 49.6 | element 5 |
 | 12 | 15.775 | 1.43 | 1.92286 / 20.9 | element 6 |
 | 13 | -29.69 | d13 | air |  |
-| 14 | 13.913 | 1.47 | 1.58913 / 61.2 | element 7, asphere |
-| 15 | 58.613 | d15 | air |  |
-| 16 | 7.916 | 2.26 | 1.497 / 81.6 | element 8 |
-| 17 | 12.587 | 3.15 | 1.92286 / 20.9 | element 9 |
-| 18 | 6.371 | 3.12 | 1.58313 / 59.4 | element 10 |
-| 19 | 927.306 | d19 | air | asphere |
-| 20 | 14.888 | 2.18 | 1.607 / 27 | element 11, asphere |
-| 21 | 6.584 | d21 | air | asphere |
-| 22 | 106.993 | 2.21 | 1.53175 / 56.66 | element 12, asphere |
-| 23 | -11.545 | 0.2 | air | asphere |
-| 24 | infinity | 1.48 | 1.51633 / 64.1 |  |
-| 25 | infinity | 0.4 | air |  |
-| 26 | infinity | 0.5 | 1.51633 / 64.1 |  |
-| 27 | infinity | d27 | air | to the image |
+| 14 | infinity | 0.6 | air | stop |
+| 15 | 13.913 | 1.47 | 1.58913 / 61.2 | element 7, asphere |
+| 16 | 58.613 | d16 | air |  |
+| 17 | 7.916 | 2.26 | 1.497 / 81.6 | element 8 |
+| 18 | 12.587 | 3.15 | 1.92286 / 20.9 | element 9 |
+| 19 | 6.371 | 3.12 | 1.58313 / 59.4 | element 10 |
+| 20 | 927.306 | d20 | air | asphere |
+| 21 | 14.888 | 2.18 | 1.607 / 27 | element 11, asphere |
+| 22 | 6.584 | d22 | air | asphere |
+| 23 | 106.993 | 2.21 | 1.53175 / 56.66 | element 12, asphere |
+| 24 | -11.545 | 0.2 | air | asphere |
+| 25 | infinity | 1.48 | 1.51633 / 64.1 |  |
+| 26 | infinity | 0.4 | air |  |
+| 27 | infinity | 0.5 | 1.51633 / 64.1 |  |
+| 28 | infinity | d28 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 10 | 0 | -5.0244E-05 | -1.5307E-06 | 1.285E-07 | -4.0856E-09 | 0 |
-| 14 | 0 | -5.5905E-05 | -6.0911E-07 | 8.734E-08 | -2.9149E-09 | 0 |
-| 19 | 0.00000000023816 | 6.1836E-04 | 1.1095E-05 | 2.4367E-09 | 2.0725E-08 | 0 |
-| 20 | 0 | -3.6524E-04 | 3.1197E-06 | 5.6824E-07 | 0 | 0 |
-| 21 | 0 | -6.487E-04 | 1.3313E-05 | 8.978E-07 | 0 | 0 |
-| 22 | 0 | -1.4557E-03 | 2.2915E-05 | 6.0145E-07 | -1.412E-08 | -5.3338E-09 |
-| 23 | 0 | -1.9963E-03 | 1.1688E-04 | -4.1738E-06 | 4.4477E-08 | -1.9095E-09 |
+| 10 | 0 | -5.0244e-05 | -1.5307e-06 | 1.285e-07 | -4.0856e-09 |  |
+| 15 | 0 | -5.5905e-05 | -6.0911e-07 | 8.734e-08 | -2.9149e-09 |  |
+| 20 | 2.3816e-10 | 0.00061836 | 1.1095e-05 | 2.4367e-09 | 2.0725e-08 |  |
+| 21 | 0 | -0.00036524 | 3.1197e-06 | 5.6824e-07 |  |  |
+| 22 | 0 | -0.0006487 | 1.3313e-05 | 8.978e-07 |  |  |
+| 23 | 0 | -0.0014557 | 2.2915e-05 | 6.0145e-07 | -1.412e-08 | -5.3338e-09 |
+| 24 | 0 | -0.0019963 | 0.00011688 | -4.1738e-06 | 4.4477e-08 | -1.9095e-09 |
 
 ## Expected results
 
@@ -106,3 +107,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent gives the stop only in words, 0.6 in front of its surface 14. It is surface 14 here, so
+  the later surfaces have a number that is higher by one than in the patent.

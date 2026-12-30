@@ -1,8 +1,8 @@
-# Zoom lens, 6 elements, 6.25 to 17.19 mm
+# Zoom lens, 6 elements, 6.25 to 17.19 mm, f/2.9 to 4.9
 
 - lens: US7164539B2/embodiment-1-lens-table-3
 - source: US7164539B2
-- example: Embodiment 1 lens table 3, in text.md
+- example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 6
 - surfaces: sphere, odd asphere
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.25 to 17.19
-- f_number: not given
-- half_field_deg: 8
+- f_number: 2.9 to 4.9
+- half_field_deg: 31.2 to 12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Three-group zoom lens". It has 6 elements and 4
-aspheric surfaces. The focal length is 6.25 to 17.19 mm, with a half field of 8 degrees. The table
-gives 3 positions.
+aspheric surfaces. The focal length is 6.25 to 17.19 mm at f/2.9 to 4.9, with a half field of 31.2
+to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 |
 |---|---|---|---|---|---|
-| 1 | 6.25 | not given | 8 | 16.96 | 6.44 |
+| 1 | 6.25 | 2.9 | 31.2 | 16.96 | 6.44 |
 | 2 | 8.75 | not given | not given | 10.8 | 8.93 |
-| 3 | 17.19 | not given | not given | 3.25 | 17.34 |
+| 3 | 17.19 | 4.9 | 12 | 3.25 | 17.34 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -66,19 +66,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 0.375999 | 2.4508838E-05 | 1.0295678E-03 | -2.1404924E-04 | -1.0032605E-05 | 7.7873474E-06 | 1.772572E-07 | -2.53584E-07 |
-| 2 | 0.1871898 | -1.3637633E-04 | 1.2262327E-03 | -3.9829346E-04 | 1.3298525E-05 | 8.0117067E-06 | 3.0152659E-07 | -2.401798E-07 |
-| 9 | -1.0756257 | 0 | 2.7158589E-04 | 0 | -7.1240365E-05 | 0 | -8.6191785E-06 | 0 |
-| 10 | -4.3388315 | 0 | 3.5778934E-03 | 0 | -4.5225427E-05 | 0 | -6.2148798E-06 | 0 |
-
-| surface | A10 |
-|---|---|
-| 1 | 2.025085E-08 |
-| 2 | -9.0939892E-09 |
-| 9 | -2.9501283E-08 |
-| 10 | -2.3872097E-08 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0.375999 | 2.4508838e-05 | 0.0010295678 | -0.00021404924 | -1.0032605e-05 | 7.7873474e-06 | 1.772572e-07 | -2.53584e-07 | 2.025085e-08 |
+| 2 | 0.1871898 | -0.00013637633 | 0.0012262327 | -0.00039829346 | 1.3298525e-05 | 8.0117067e-06 | 3.0152659e-07 | -2.401798e-07 | -9.0939892e-09 |
+| 9 | -1.0756257 |  | 0.00027158589 |  | -7.1240365e-05 |  | -8.6191785e-06 |  | -2.9501283e-08 |
+| 10 | -4.3388315 |  | 0.0035778934 |  | -4.5225427e-05 |  | -6.2148798e-06 |  | -2.3872097e-08 |
 
 ## Expected results
 
@@ -97,3 +90,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The formula of the patent has 1 - K Y²/R² under the root, so its K is 1 + K of this file.
