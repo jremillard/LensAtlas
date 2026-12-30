@@ -1,8 +1,8 @@
 # Zoom lens, 14 elements, 102.6 to 390.4 mm, f/4.6 to 6.6
 
-- lens: US5633759A/embodiment-6
+- lens: US5633759A/table-1
 - source: US5633759A
-- example: Embodiment 6, in text.md
+- example: Table 1 in text.md
 - type: zoom lens
 - elements: 14
 - surfaces: sphere

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 50
 - f_number: 2.8
 - half_field_deg: 23.7
@@ -31,7 +31,7 @@ and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field 
 
 ## System
 
-- Object at a distance of 524.466 from surface 1.
+- Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.705 degrees.
@@ -58,7 +58,7 @@ and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field 
 | 15 | -622.9217 | 4.8 | 1.51009 / 63.63 | element 8 |
 | 16 | -25.9229 | 0.929 | air |  |
 | 17 | -25.4089 | 1.15 | 1.6228 / 57.06 | element 9 |
-| 18 | -113.0229 | 43.5038 | air | to the image |
+| 18 | -113.0229 | 38.503577 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,9 +78,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent also prints the spaces for close objects: d4 1.467 and 0.4, d8 1.292 and 2, d14 7.7494
+  and 55.0738 at the magnifications -0.10 and -1.00.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.1, like the distance of the image.
 - The space after surface 4, 8, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
