@@ -8,7 +8,7 @@
 - surfaces: sphere, anamorphic asphere, mirror, diffractive, tilted
 - materials: index and Abbe number
 - configurations: 1
-- object: infinity
+- object: finite
 - half_field_deg: 27.5
 - wavelength_um: 0.58756
 - reading: AI
@@ -45,7 +45,8 @@ the eye to the display.
 
 ## System
 
-- Object at infinity. It is the eye's side: the table runs from the eye to the display.
+- Object at a distance of -1000 from surface 1. It is the eye's side: the table runs from the eye to
+  the display.
 - Stop: surface 1.
 - Entrance pupil diameter 4.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 17.2), (0, -17.2), (22.7, 0), (22.7, 17.2), (22.7, -17.2).
@@ -102,7 +103,11 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays from the 4 mm pupil were traced through all surfaces to the display. At the middle
-  and the edges of the field they meet within 0.02 to 0.05 mm (rms diameter).
+  and the edges of the field they meet within 0.02 to 0.07 mm (rms diameter).
+- Object: the text says "The object position is a virtual image position which is -1 m away from
+  the pupil", and so does the sister patent US5790312A for its seven examples. The light that
+  enters the pupil comes together 1 m behind it. With it the picture is sharper than with an
+  object at infinity.
 - Surface 4 of the patent: CR is printed as 0.1529474 x 10^-13. It is the same face as surface 2,
   which has 0.152974 x 10^-13, so that value is used.
 - The prism is the same in the examples 8 to 13. Only the added part and the place of the display
