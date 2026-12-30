@@ -1,4 +1,4 @@
-# Projection lens with an image of the display inside, 16 elements, None mm
+# Projection lens with an image of the display inside, 16 elements
 
 - lens: US9348122B2/example-1
 - source: US9348122B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: None
+- focal_length_mm: not given
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -17,7 +17,7 @@
 
 A projection lens with an image of the display inside by Young Optics from the patent "Projection
 lens including first lens group and second lens group and projection device including planar
-reflector". It has 16 elements with 8 aspheric surfaces. The focal length is None mm.
+reflector". It has 16 elements with 8 aspheric surfaces.
 
 ## Conventions
 

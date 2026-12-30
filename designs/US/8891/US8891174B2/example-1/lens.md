@@ -1,4 +1,4 @@
-# Projection zoom lens, 16 elements, None mm, f/2.28 to 3.1
+# Projection zoom lens, 16 elements, 53.5995 to 105.6409 mm, f/2.28 to 3.1
 
 - lens: US8891174B2/example-1
 - source: US8891174B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
-- focal_length_mm: None
+- focal_length_mm: 53.5995 to 105.6409
 - f_number: 2.28 to 3.1
 - half_field_deg: 13.7442 to 7.0742
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A projection zoom lens by Canon from the patent "Zoom lens and projector using the same". It has 16
-elements with spherical surfaces only. The focal length is None mm at f/2.28 to 3.1, with a half
-field of 13.7442 to 7.0742 degrees. The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 53.5995 to 105.6409 mm at f/2.28 to 3.1,
+with a half field of 13.7442 to 7.0742 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,9 +37,9 @@ field of 13.7442 to 7.0742 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d16 | d26 | object distance |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | not given | 2.28 | 13.74425 | 23.38 | 28.13 | 2.77 | 17.63 | 8.83 | 5390 |
-| 2 | not given | 2.8 | 9.87865 | 35.23 | 15.01 | 2.83 | 8.78 | 17.77 | 8460 |
-| 3 | not given | 3.1 | 7.0742 | 45.63 | 3.65 | 1.26 | 1.59 | 27.13 | 10500 |
+| 1 | 53.5995 | 2.28 | 13.74425 | 23.38 | 28.13 | 2.77 | 17.63 | 8.83 | 5390 |
+| 2 | 75.2824 | 2.8 | 9.87865 | 35.23 | 15.01 | 2.83 | 8.78 | 17.77 | 8460 |
+| 3 | 105.6409 | 3.1 | 7.0742 | 45.63 | 3.65 | 1.26 | 1.59 | 27.13 | 10500 |
 
 ## Prescription
 

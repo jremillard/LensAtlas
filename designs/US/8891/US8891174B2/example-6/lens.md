@@ -1,4 +1,4 @@
-# Projection zoom lens, 19 elements, None mm, f/2.045 to 2.8
+# Projection zoom lens, 19 elements, 54.1236 to 106.09 mm, f/2.045 to 2.8
 
 - lens: US8891174B2/example-6
 - source: US8891174B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
-- focal_length_mm: None
+- focal_length_mm: 54.1236 to 106.09
 - f_number: 2.045 to 2.8
 - half_field_deg: 13.6161 to 7.0446
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A projection zoom lens by Canon from the patent "Zoom lens and projector using the same". It has 19
-elements with spherical surfaces only. The focal length is None mm at f/2.045 to 2.8, with a half
-field of 13.6161 to 7.0446 degrees. The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 54.1236 to 106.09 mm at f/2.045 to 2.8,
+with a half field of 13.6161 to 7.0446 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,9 +37,9 @@ field of 13.6161 to 7.0446 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d32 | object distance |
 |---|---|---|---|---|---|---|---|---|
-| 1 | not given | 2.04502 | 13.61615 | 3.07 | 20.43 | 21.9 | 1.14 | 5390 |
-| 2 | not given | 2.5 | 12.3096 | 5.56 | 18.54 | 15.76 | 6.15 | 8460 |
-| 3 | not given | 2.8 | 7.04455 | 19.08 | 5.62 | 3.52 | 17.6 | 10500 |
+| 1 | 54.1236 | 2.04502 | 13.61615 | 3.07 | 20.43 | 21.9 | 1.14 | 5390 |
+| 2 | 60.0793 | 2.5 | 12.3096 | 5.56 | 18.54 | 15.76 | 6.15 | 8460 |
+| 3 | 106.09 | 2.8 | 7.04455 | 19.08 | 5.62 | 3.52 | 17.6 | 10500 |
 
 ## Prescription
 
@@ -108,6 +108,7 @@ Materials are index / Abbe number.
 
 - The patent prints the focal lengths 54.1236, 60.0793 and 106.09. The focal lengths calculated from
   the table are about 2 mm longer at every position. At the printed screen distances the picture is
-  sharp and lies at the printed place, so the table is taken as right. The printed values are the
-  image height divided by the tangent of half the viewing angle.
+  sharp and lies at the printed place, so the table is taken as right.
+- The table is for a screen a few meters away. The printed focal lengths probably belong to the setting
+  for a far screen, as in example 1 (see US8958161B2/example-1).
 - The table was read by an AI from the text of the patent and traced before it was taken.

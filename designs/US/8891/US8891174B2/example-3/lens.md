@@ -1,4 +1,4 @@
-# Projection zoom lens, 19 elements, None mm, f/2.045 to 2.8
+# Projection zoom lens, 19 elements, 53.7698 to 105.816 mm, f/2.045 to 2.8
 
 - lens: US8891174B2/example-3
 - source: US8891174B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
-- focal_length_mm: None
+- focal_length_mm: 53.7698 to 105.816
 - f_number: 2.045 to 2.8
 - half_field_deg: 13.7023 to 7.0626
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A projection zoom lens by Canon from the patent "Zoom lens and projector using the same". It has 19
-elements with spherical surfaces only. The focal length is None mm at f/2.045 to 2.8, with a half
-field of 13.7023 to 7.0626 degrees. The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 53.7698 to 105.816 mm at f/2.045 to 2.8,
+with a half field of 13.7023 to 7.0626 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,9 +37,9 @@ field of 13.7023 to 7.0626 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d18 | d20 | d32 | object distance |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | not given | 2.04502 | 13.70235 | 10.84 | 28.39 | 1.89 | 12.5 | 2.2 | 5390 |
-| 2 | not given | 2.5 | 9.48885 | 20.19 | 12.8 | 2.16 | 5.21 | 14.57 | 8460 |
-| 3 | not given | 2.8 | 7.06265 | 27.08 | 1.7 | 1.04 | 0.9 | 23.9 | 10500 |
+| 1 | 53.7698 | 2.04502 | 13.70235 | 10.84 | 28.39 | 1.89 | 12.5 | 2.2 | 5390 |
+| 2 | 78.4359 | 2.5 | 9.48885 | 20.19 | 12.8 | 2.16 | 5.21 | 14.57 | 8460 |
+| 3 | 105.816 | 2.8 | 7.06265 | 27.08 | 1.7 | 1.04 | 0.9 | 23.9 | 10500 |
 
 ## Prescription
 

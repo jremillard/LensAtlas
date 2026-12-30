@@ -1,4 +1,4 @@
-# Projection lens, 6 elements, None mm
+# Projection lens, 6 elements
 
 - lens: US9013798B2/example-1
 - source: US9013798B2
@@ -9,14 +9,14 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: None
+- focal_length_mm: not given
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A projection lens by Coretronic from the patent "Projection lens and optical engine". It has 6
-elements with 4 aspheric surfaces. The focal length is None mm.
+elements with 4 aspheric surfaces.
 
 ## Conventions
 

@@ -1,4 +1,4 @@
-# Projection zoom lens, 15 elements, None mm
+# Projection zoom lens, 15 elements
 
 - lens: US8760772B2/example-1
 - source: US8760772B2
@@ -9,14 +9,14 @@
 - materials: model glass
 - configurations: 2
 - object: infinity
-- focal_length_mm: None
+- focal_length_mm: not given
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A projection zoom lens by Delta Electronics from the patent "Projection zoom lens". It has 15
-elements with spherical surfaces only. The focal length is None mm. The table gives 2 positions.
+elements with spherical surfaces only. The table gives 2 positions.
 
 ## Conventions
 
