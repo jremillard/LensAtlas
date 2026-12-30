@@ -630,7 +630,7 @@ US/10185/US10185131B2/example-9,agrees,sharp,4,0,0,3,0,0,0,3,12,0,3.48,5.76,22.8
 US/10185/US10185134B2/table-1,agrees,sharp,2,0,0,0,0,0,0,1,4,0,2.04,4.06,6.06,31.9
 US/10185/US10185134B2/table-2,agrees,sharp,2,0,0,0,0,0,0,1,4,0,0.937,6.52,4.93,50
 US/10185/US10185134B2/table-3,agrees,not traced,1,0,0,0,0,0,0,0,0,0,,,,
-US/10185/US10185134B2/table-5,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/10185/US10185134B2/table-5,agrees,sharp,1,0,0,0,0,0,0,1,4,0,2.87,2.56,1.43,0
 US/10185/US10185134B2/table-7,nothing to compare,not traced,0,0,0,0,0,0,0,0,0,0,,,,
 US/10191/US10191246B2/example-1,agrees,sharp,3,0,0,0,0,0,0,3,12,0,7.83,16.3,226,6.01
 US/10191/US10191246B2/example-2,agrees,sharp,3,0,0,0,0,0,0,3,12,0,8.38,51.4,268,0
@@ -5798,8 +5798,8 @@ US/11808/US11808928B2/embodiment-3,agrees,sharp,2,0,0,0,0,0,0,1,4,0,12.5,12.4,36
 US/11808/US11808928B2/embodiment-5,differs,light stopped,1,1,0,0,0,0,0,1,4,1,3.74,4.18,,0
 US/11808/US11808928B2/embodiment-6,differs,sharp,1,1,0,0,0,0,0,1,4,0,2.74,3.18,44.7,39.5
 US/11808/US11808930B2/table-1,differs,sharp,4,2,0,0,0,0,0,1,4,0,7,7.27,7.57,0
-US/11808/US11808933B2/embodiment-1-liquid-2-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/11808/US11808933B2/embodiment-2-liquid-2-5,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/11808/US11808933B2/embodiment-1-liquid-2-2,agrees,sharp,2,0,0,0,0,0,0,1,4,0,0.389,0.474,0.524,0
+US/11808/US11808933B2/embodiment-2-liquid-2-5,agrees,sharp,2,0,0,0,0,0,0,1,4,0,0.608,0.633,0.693,0
 US/11815/US11815661B2/embodiment-1,differs,sharp,10,1,0,0,0,0,1,1,4,0,1.43,3.86,250,1.39
 US/11815/US11815661B2/embodiment-3,agrees,light stopped,9,0,2,0,0,0,1,1,4,1,1.44,19.4,,0
 US/11815/US11815661B2/embodiment-5,agrees,sharp,11,0,0,0,0,0,1,1,4,0,6.37,16.6,202,11.9
@@ -18203,8 +18203,8 @@ US/5526/US5526186A/table-2,agrees,sharp,6,0,0,3,0,0,0,6,18,0,55,49.9,56.3,0
 US/5526/US5526187A/embodiment-1,differs,"light stopped, stop not given",3,1,0,0,0,0,0,2,8,1,24.2,2.31e+03,3.05e+03,43.4
 US/5526/US5526187A/embodiment-2,agrees,"light stopped, stop not given",4,0,0,0,0,0,0,2,8,1,29.3,2.47e+03,2.14e+03,48.7
 US/5526/US5526187A/embodiment-3,differs,"light stopped, stop not given",2,2,0,0,0,0,0,2,8,1,25.8,1.85e+03,3.81e+03,44.8
-US/5528/US5528364A/table-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/5528/US5528364A/table-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/5528/US5528364A/table-1,agrees,line focus,5,0,0,0,0,0,0,0,0,0,,,,
+US/5528/US5528364A/table-2,agrees,line focus,5,0,0,0,0,0,0,0,0,0,,,,
 US/5528/US5528423A/embodiment-1,agrees,sharp,3,0,0,0,0,0,0,3,3,0,17.9,,,0
 US/5528/US5528423A/embodiment-2,agrees,sharp,3,0,0,0,0,0,0,3,3,0,11,,,0
 US/5528/US5528423A/embodiment-3,agrees,sharp,3,0,0,0,0,0,0,3,3,0,28.6,,,0
@@ -22768,7 +22768,7 @@ US/6052/US6052235A/embodiment-6,agrees,sharp,1,0,0,0,0,0,0,1,4,0,17.1,26.5,57.5,
 US/6052/US6052236A/table-1,nothing to compare,blurred,0,0,0,0,0,0,0,1,1,0,1.21e+03,,,0
 US/6052/US6052236A/table-2,nothing to compare,blurred,0,0,0,0,0,0,0,1,1,0,1.08e+03,,,0
 US/6052/US6052236A/table-3,nothing to compare,blurred,0,0,0,0,0,0,0,1,1,0,1.05e+03,,,0
-US/6052/US6052236A/table-4,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6052/US6052236A/table-4,agrees,blurred,2,0,0,0,0,0,0,1,1,0,235,,,0
 US/6052/US6052237A/annular-part,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.316,,,0
 US/6052/US6052355A/example-cd,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,10.7,,,0
 US/6052/US6052355A/example-dvd,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,0.75,,,0
@@ -22867,7 +22867,7 @@ US/6067/US6067196A/embodiment-21,agrees,sharp,3,0,0,0,0,0,0,3,3,0,13.1,,,0
 US/6069/US6069651A/embodiment-3,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6069/US6069651A/embodiment-4,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6069/US6069651A/embodiment-5,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
-US/6069/US6069723A/third-embodiment,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6069/US6069723A/third-embodiment,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6069/US6069736A/embodiment-3,agrees,sharp,3,0,0,0,0,0,0,1,1,0,8.18,,,0
 US/6069/US6069736A/table-1,agrees,sharp,2,0,0,0,0,0,0,1,4,0,16.2,22.2,33.4,0
 US/6069/US6069736A/table-2,agrees,sharp,3,0,0,0,0,0,0,1,1,0,25.5,,,0
@@ -23124,9 +23124,9 @@ US/6091/US6091903A/embodiment-2,differs,sharp,3,1,0,0,0,0,0,2,2,0,8.85,,,0
 US/6091/US6091903A/embodiment-3,differs,sharp,3,1,0,0,0,0,0,2,2,0,8.67,,,0
 US/6091/US6091910A/embodiment-1,nothing to compare,aperture not given,0,0,0,0,0,0,0,0,0,0,,,,
 US/6091/US6091910A/embodiment-2,nothing to compare,aperture not given,0,0,0,0,0,0,0,0,0,0,,,,
-US/6094/US6094286A/embodiment-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6094/US6094286A/embodiment-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6094/US6094286A/embodiment-3,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6094/US6094286A/embodiment-1,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
+US/6094/US6094286A/embodiment-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
+US/6094/US6094286A/embodiment-3,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6094/US6094312A/example-17,agrees,light stopped,2,0,0,0,0,0,0,2,8,1,3.89,10.7,47.3,0
 US/6094/US6094312A/example-19,differs,light stopped,1,2,0,0,0,0,0,2,8,1,1.41,10.8,5.63,21.6
 US/6094/US6094312A/lens-table-13,agrees,sharp,3,0,0,0,0,0,0,2,8,0,1.97,6.02,17.7,2.02
@@ -23185,8 +23185,8 @@ US/6097/US6097551A/table-4,agrees,blurred,3,0,0,0,0,0,0,1,4,0,2.03,23.6,82.7,0.6
 US/6097/US6097892A/example-1,agrees,not traced,1,0,0,0,0,0,0,0,0,0,,,,
 US/6097/US6097892A/example-2,agrees,not traced,2,0,0,0,0,0,0,0,0,0,,,,
 US/6097/US6097892A/example-3,agrees,not traced,2,0,0,0,0,0,0,0,0,0,,,,
-US/6101/US6101020A/collimator-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6101/US6101020A/collimator-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6101/US6101020A/collimator-1,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
+US/6101/US6101020A/collimator-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6101/US6101020A/scan-lens-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6101/US6101030A/embodiment-1,agrees,aperture not given,7,0,0,1,1,0,0,0,0,0,,,,
 US/6101/US6101030A/embodiment-2,agrees,aperture not given,7,0,0,1,1,0,0,0,0,0,,,,
@@ -23247,8 +23247,8 @@ US/6101/US6101334A/table-7,agrees,sharp,1,0,0,0,0,0,0,1,4,0,32.1,177,324,0
 US/6104/US6104520A/example-1,agrees,aperture not given,2,0,0,0,0,0,0,0,0,0,,,,
 US/6104/US6104520A/example-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6104/US6104520A/prior-art,agrees,aperture not given,2,0,0,0,0,0,0,0,0,0,,,,
-US/6104/US6104521A/fifth-embodiment,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6104/US6104521A/second-embodiment,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6104/US6104521A/fifth-embodiment,agrees,aperture not given,2,0,0,0,0,0,0,0,0,0,,,,
+US/6104/US6104521A/second-embodiment,agrees,aperture not given,2,0,0,0,0,0,0,0,0,0,,,,
 US/6104/US6104537A/example-1,agrees,sharp,4,0,0,0,0,0,0,2,6,0,12.5,10.3,53.1,0
 US/6104/US6104537A/example-2,agrees,sharp,4,0,0,0,0,0,0,2,6,0,8.65,12.8,10.7,0
 US/6104/US6104537A/example-3,agrees,sharp,4,0,0,0,0,0,0,2,6,0,3.47,16.2,9.37,0
@@ -23898,7 +23898,7 @@ US/6195/US6195210B1/embodiment-4,agrees,sharp,3,0,0,0,0,0,0,3,3,0,22,,,0
 US/6195/US6195210B1/embodiment-5,agrees,sharp,3,0,0,0,0,0,0,3,3,0,17.7,,,0
 US/6195/US6195210B1/embodiment-6,agrees,sharp,3,0,0,0,0,0,0,3,3,0,17,,,0
 US/6195/US6195210B1/embodiment-7,agrees,sharp,3,0,0,0,0,0,0,3,3,0,16.7,,,0
-US/6198/US6198562B1/example-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6198/US6198562B1/example-1,nothing to compare,aperture not given,0,0,0,0,0,0,0,0,0,0,,,,
 US/6198/US6198575B1/embodiment-1,agrees,sharp,1,0,0,0,0,0,0,1,4,0,1.07e+03,1.09e+03,2.49e+03,0
 US/6198/US6198575B1/embodiment-2,agrees,sharp,1,0,0,0,0,0,0,1,4,0,1.09e+03,975,3.38e+03,0
 US/6198/US6198575B1/embodiment-3,agrees,sharp,1,0,0,0,0,0,0,1,4,0,901,838,2.92e+03,0
@@ -24888,7 +24888,7 @@ US/6362/US6362924B1/embodiment-2,agrees,aperture not given,6,0,0,0,0,0,0,0,0,0,,
 US/6362/US6362924B1/embodiment-3,agrees,aperture not given,6,0,0,0,0,0,0,0,0,0,,,,
 US/6362/US6362925B1/example-1,agrees,blurred,6,0,0,1,0,0,0,3,12,0,9.61,21.6,37.2,0
 US/6362/US6362925B1/example-2,agrees,blurred,6,0,0,1,0,0,0,3,12,0,13.9,34.2,64.2,0
-US/6366/US6366386B1/embodiment-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6366/US6366386B1/embodiment-1,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6366/US6366398B1/table-1,agrees,sharp,1,0,0,0,0,0,1,1,4,0,24.4,100,184,0
 US/6366/US6366398B1/table-2,agrees,sharp,1,0,0,0,0,0,1,1,4,0,32,48.3,79.6,0
 US/6366/US6366398B1/table-3,agrees,sharp,1,0,0,0,0,0,1,1,4,0,8.25,114,208,0
@@ -26247,7 +26247,7 @@ US/6621/US6621555B1/example-7,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.622,0.803,1.04,
 US/6621/US6621555B1/example-8,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.291,0.301,1.42,0
 US/6621/US6621555B1/example-9,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.748,0.832,1.94,0
 US/6621/US6621557B2/table-1,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.0251,0.124,0.158,0
-US/6621/US6621606B2/example-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6621/US6621606B2/example-1,nothing to compare,sharp,0,0,0,0,0,0,0,1,6,0,62.3,70.6,50.9,0
 US/6621/US6621641B2/embodiment-1,agrees,sharp,2,0,0,0,0,0,0,1,4,0,3.61,6.05,18.8,0
 US/6621/US6621641B2/embodiment-2,agrees,sharp,2,0,0,0,0,0,0,1,4,0,3.86,6.39,25.8,0
 US/6621/US6621641B2/embodiment-3,agrees,sharp,2,0,0,0,0,0,0,1,4,0,3.53,4.31,14.9,0
@@ -26305,8 +26305,8 @@ US/6633/US6633337B1/example-8,nothing to compare,sharp,0,0,0,0,0,0,0,1,5,0,7.81,
 US/6633/US6633337B1/example-9,nothing to compare,sharp,0,0,0,0,0,0,0,1,5,0,4.14,27.9,35.2,0
 US/6633/US6633365B2/table-1,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.083,0.395,0.806,0
 US/6633/US6633365B2/table-2,agrees,sharp,1,0,0,0,0,0,0,1,4,0,0.0293,0.0666,0.142,0
-US/6633/US6633423B2/embodiment-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6633/US6633423B2/embodiment-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6633/US6633423B2/embodiment-1,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
+US/6633/US6633423B2/embodiment-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6633/US6633436B2/embodiment-1,agrees,sharp,3,0,0,0,0,0,3,2,8,0,21.5,79.8,123,0
 US/6633/US6633436B2/embodiment-10,agrees,sharp,3,0,0,0,0,0,3,2,8,0,15.7,32.5,47.3,0
 US/6633/US6633436B2/embodiment-11,agrees,sharp,3,0,0,0,0,0,3,2,8,0,15.8,21.3,32,0
@@ -26602,15 +26602,15 @@ US/6687/US6687056B2/embodiment-1,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,0.
 US/6687/US6687056B2/embodiment-2,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,0.134,,,0
 US/6687/US6687056B2/embodiment-3,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,0.528,,,0
 US/6687/US6687056B2/embodiment-4,nothing to compare,sharp,0,0,0,0,0,0,0,1,1,0,0.697,,,0
-US/6687/US6687057B1/embodiment-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-1,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
 US/6687/US6687057B1/embodiment-11,nothing to compare,aperture not given,0,0,0,0,0,0,0,0,0,0,,,,
 US/6687/US6687057B1/embodiment-12,nothing to compare,aperture not given,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-3,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-4,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-6,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-7,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6687/US6687057B1/embodiment-9,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-2,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-3,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-4,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-6,agrees,aperture not given,6,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-7,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
+US/6687/US6687057B1/embodiment-9,agrees,aperture not given,4,0,0,0,0,0,0,0,0,0,,,,
 US/6687/US6687059B2/example-4,agrees,sharp,3,0,0,0,0,0,0,3,12,0,10.4,24.5,92.1,0
 US/6687/US6687061B2/embodiment-1,agrees,sharp,3,0,0,0,0,0,0,1,4,0,6.72,54.1,327,0
 US/6687/US6687061B2/embodiment-2,agrees,sharp,3,0,0,0,0,0,0,1,4,0,8.4,50.1,270,0
@@ -26880,16 +26880,16 @@ US/6747/US6747818B2/example-9,agrees,not traced,1,0,0,0,0,0,1,0,0,0,,,,
 US/6750/US6750948B2/embodiment-1,agrees,"light stopped, stop not given",1,0,0,0,0,0,0,1,4,3,3.57,,,0
 US/6750/US6750948B2/embodiment-2,agrees,sharp,1,0,0,0,0,0,0,1,4,0,11.5,3.77,0.0146,0
 US/6750/US6750948B2/embodiment-3,agrees,"light stopped, stop not given",1,0,0,0,0,0,0,1,4,2,1.66,2.49e+05,,14.5
-US/6751/US6751021B2/example-1-cd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-1-dvd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-2-cd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-2-dvd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-3-cd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-3-dvd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-4-cd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-4-dvd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-5-cd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6751/US6751021B2/example-5-dvd,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6751/US6751021B2/example-1-cd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.873,,,0
+US/6751/US6751021B2/example-1-dvd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.163,,,0
+US/6751/US6751021B2/example-2-cd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,1.17,,,0
+US/6751/US6751021B2/example-2-dvd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.126,,,0
+US/6751/US6751021B2/example-3-cd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.68,,,0
+US/6751/US6751021B2/example-3-dvd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.0878,,,0
+US/6751/US6751021B2/example-4-cd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,1.08,,,0
+US/6751/US6751021B2/example-4-dvd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,0.203,,,0
+US/6751/US6751021B2/example-5-cd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,1.6,,,0
+US/6751/US6751021B2/example-5-dvd,agrees,sharp,2,0,0,0,0,0,0,1,1,0,1.17,,,0
 US/6751/US6751028B1/example-1,agrees,blurred,3,0,0,0,0,0,0,2,8,0,3.4,6.01,14.5,0
 US/6751/US6751028B1/example-2,differs,blurred,2,1,0,0,0,0,0,2,8,0,3.59,7.94,18.2,0
 US/6751/US6751028B1/example-3,agrees,blurred,3,0,0,0,0,0,0,2,8,0,2.26,5.59,13.8,0
@@ -28104,9 +28104,9 @@ US/6926/US6926409B2/example-1,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6926/US6926409B2/example-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6926/US6926409B2/example-4,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6926/US6926409B2/example-5,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
-US/6927/US6927883B1/example-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6927/US6927883B1/example-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/6927/US6927883B1/example-3,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/6927/US6927883B1/example-1,agrees,sharp,1,0,0,0,0,0,0,1,1,0,1.19e+03,,,0
+US/6927/US6927883B1/example-2,agrees,sharp,1,0,0,0,0,0,0,1,1,0,1.21e+03,,,0
+US/6927/US6927883B1/example-3,agrees,sharp,1,0,0,0,0,0,0,1,1,0,1.2e+03,,,0
 US/6927/US6927907B2/embodiment-2,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6927/US6927907B2/embodiment-5,agrees,aperture not given,1,0,0,0,0,0,0,0,0,0,,,,
 US/6927/US6927920B2/embodiment-1,agrees,sharp,2,0,0,0,0,0,0,4,12,0,4.15,5.22,6.66,0
@@ -29294,7 +29294,7 @@ US/7133/US7133215B2/example-2,agrees,sharp,6,0,0,0,0,0,0,3,12,0,0.543,1.1,4.11,0
 US/7133/US7133215B2/example-3,agrees,sharp,6,0,0,0,0,0,0,3,12,0,1.19,1.77,3.82,0
 US/7133/US7133217B2/embodiment-1,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
 US/7133/US7133217B2/embodiment-2,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
-US/7133/US7133217B2/embodiment-3,nothing to compare,no TrueRay file yet,0,0,0,0,0,0,0,0,0,0,,,,
+US/7133/US7133217B2/embodiment-3,agrees,aperture not given,2,0,0,0,0,0,0,0,0,0,,,,
 US/7133/US7133220B2/embodiment-1,agrees,sharp,1,0,0,0,0,0,0,1,4,0,7.82,12,11.3,0
 US/7133/US7133220B2/embodiment-2,agrees,sharp,1,0,0,0,0,0,0,1,4,0,18.6,18.6,15.6,0
 US/7133/US7133220B2/embodiment-3,agrees,sharp,1,0,0,0,0,0,0,1,4,0,8.15,12.2,10.5,0
@@ -35159,7 +35159,7 @@ US/8879/US8879164B2/embodiment-2,agrees,light stopped,6,0,0,4,0,3,0,3,12,1,8.59,
 US/8879/US8879164B2/embodiment-3,agrees,sharp,6,0,0,4,0,3,0,3,12,0,8.48,82.9,405,40.5
 US/8879/US8879164B2/embodiment-4,agrees,sharp,6,0,0,4,0,3,0,3,12,0,8.74,122,156,33.5
 US/8879/US8879166B2/embodiment-6,agrees,sharp,7,0,0,0,0,0,1,1,4,0,1.24,1.9,3.86,0
-US/8879/US8879166B2/embodiment-8,agrees,sharp,7,0,0,0,0,0,1,1,4,0,0.807,10.4,43.6,0
+US/8879/US8879166B2/embodiment-8,agrees,sharp,7,0,0,0,0,0,1,1,4,0,0.701,1.67,4.62,0
 US/8879/US8879166B2/embodiment-9,differs,sharp,6,1,0,0,0,0,1,1,4,0,1.22,1.97,6.48,0
 US/8879/US8879168B1/embodiment-1,agrees,sharp,5,0,0,0,0,0,0,1,4,0,0.749,1.5,16.1,0
 US/8879/US8879168B1/embodiment-2,agrees,sharp,5,0,0,0,0,0,0,1,4,0,0.992,1.77,4.01,0
