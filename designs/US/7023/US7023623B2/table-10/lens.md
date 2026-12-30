@@ -69,11 +69,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 2 | -0.742687 | 1.70813E-06 | -6.25193E-08 | 7.91262E-10 |
-| 6 | -0.604891 | 1.37873E-06 | -8.55598E-08 | 8.5368E-10 |
-| 13 | 0.682611 | 8.92286E-06 | -4.14031E-07 | 7.67921E-09 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -0.742687 | 1.45088E-05 | 1.70813E-06 | -6.25193E-08 | 7.91262E-10 |
+| 6 | -0.604891 | -8.66906E-06 | 1.37873E-06 | -8.55598E-08 | 8.5368E-10 |
+| 13 | 0.682611 | -1.27919E-04 | 8.92286E-06 | -4.14031E-07 | 7.67921E-09 |
 
 ## Expected results
 
@@ -89,6 +89,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The letters D, E, F and G of the patent are A4, A6, A8 and A10.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

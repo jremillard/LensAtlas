@@ -76,7 +76,7 @@ Conic constant of surface 4 across the scan line (no diffraction here):
 
 | surface | C0 | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | C9 | C10 | C11 | C12 | C13 | C14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4 | -0.7256 | -0.00234 | -3.996e-05 | -2.734e-06 | 2.895e-07 | 4.709e-09 | -2.764e-10 | -2.204e-12 | 1.077e-13 | 4.557e-16 | -0.2004 | -4.392e-20 | 1.79e-21 | 1.616e-24 | -6.192e-26 |
+| 4 | -0.7256 | -0.00234 | -3.996e-05 | -2.734e-06 | 2.895e-07 | 4.709e-09 | -2.764e-10 | -2.204e-12 | 1.077e-13 | 4.557e-16 | -2.004e-17 | -4.392e-20 | 1.79e-21 | 1.616e-24 | -6.192e-26 |
 
 Higher terms of surface 4 across the scan line:
 
@@ -112,6 +112,8 @@ Higher terms of surface 4 across the scan line:
 | x^6 y^12 | 1.027e-28 |
 | x^6 y^13 | 3.782e-31 |
 | x^6 y^14 | -5.255e-33 |
+| x^6 y^15 | -1.068e-35 |
+| x^6 y^16 | 9.556e-38 |
 
 ## Expected results
 
@@ -132,8 +134,9 @@ Higher terms of surface 4 across the scan line:
 - D8 (B8 in the patent) of surface 2: the patent prints -1.383 × 10^-15. With it the focus across
   the scan line is 120 mm off at 38 degrees. With -1.383E-16 it stays on the drum everywhere, so
   that is taken.
-- C10 of surface 4: the patent prints -2.004e-1. That cannot be right next to its neighbors; the
-  exponent is not known. It only matters for the wide spread of a beam across the scan line.
+- C10 of surface 4: the patent prints -2.004e-1, an exponent that has lost its last digit. With
+  -2.004e-17 the conic constant across the scan line stays between -0.8 and -0.2 up to 90 mm from
+  the middle; with e-16 or e-18 it runs away to hundreds or thousands.
 - Check from -38 to 38 degrees: the focus stays within 0.6 mm of the drum along the scan line and
   within 1.6 mm across it; the magnification from the mirror to the drum stays between 0.674 and
   0.705.

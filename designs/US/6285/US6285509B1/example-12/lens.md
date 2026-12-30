@@ -80,8 +80,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.9999349736 | 6.06193E-07 | 7.46606E-11 | 7.71536E-14 | -1.12405E-17 |
-| 23 | -1.0128036 | 5.09749E-07 | 5.33821E-10 | -6.16053E-13 | 4.24068E-16 |
+| 1 | 6.50264e-05 | 6.06193E-07 | 7.46606E-11 | 7.71536E-14 | -1.12405E-17 |
+| 23 | -0.0128036 | 5.09749E-07 | 5.33821E-10 | -6.16053E-13 | 4.24068E-16 |
 
 ## Expected results
 
@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent's k is the conic constant K itself: with k as 1 + K the light on the axis would be
+  spread four to fourteen times as far.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

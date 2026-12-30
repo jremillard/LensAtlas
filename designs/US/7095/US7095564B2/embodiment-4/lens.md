@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 6 | 0 | 1.84029E-04 | -4.83681E-06 | 1.03688E-07 | -1.32922E-09 |
 | 10 | 0 | -5.53512E-04 | -2.57934E-05 | 1.05288E-06 | -1.31801E-07 |
-| 12 | 0 | -2.23709E-04 | -8.7769E-07 | 3.19167E-07 | 0 |
+| 12 | 0 | -2.23709E-04 | -8.7769E-07 | 3.19167E-07 | -1.93115E-08 |
 | 18 | 0 | 8.00477E-04 | 2.50817E-06 | 5.14171E-07 | -1.09665E-07 |
 
 ## Expected results
@@ -92,4 +92,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A10 of surface 12 is printed as "A.sub.10--1.93115", with a dash instead of the equals sign.
 - The table was read by an AI from the text of the patent and traced before it was taken.
