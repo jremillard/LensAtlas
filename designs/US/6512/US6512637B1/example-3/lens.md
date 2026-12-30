@@ -25,7 +25,8 @@ half field of 47.75 to 6.3 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -123,3 +124,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent does not say at which line the indices are given. They are those of common glasses at
+  the e line (546.1 nm), and the Abbe numbers those of the d line: 1.48915 / 70.2 is the glass with
+  1.48749 at the d line, 1.49845 / 81.5 the one with 1.497.

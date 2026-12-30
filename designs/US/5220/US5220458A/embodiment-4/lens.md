@@ -30,8 +30,7 @@ blocks of glass, so the light path is unfolded.
 
 - Object at infinity.
 - Stop: surface 11.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.9 mm for
-  drawings.
+- Aperture: 4 mm diameter at the stop.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
@@ -84,4 +83,6 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.07 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- Aperture: h' = 2.0 in the head of the table is the radius of the pupil at the eye, as the text
+  says.
 - The table was read by a program and not by a person.

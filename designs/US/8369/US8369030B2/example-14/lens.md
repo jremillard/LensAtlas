@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.95
 - f_number: 1.95
-- half_field_deg: 19.45
+- half_field_deg: 38.89
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Ricoh Company, Limited from the patent "Image forming lens, camera device, and
 handheld terminal". It has 8 elements and 2 aspheric surfaces. The focal length is 5.95 mm at
-f/1.95, with a half field of 19.45 degrees.
+f/1.95, with a half field of 38.89 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/1.95, with a half field of 19.45 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 19.445 degrees.
+- Half field: 38.89 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

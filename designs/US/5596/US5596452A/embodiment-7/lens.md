@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - numerical_aperture: 0.42
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.78
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ system". It has 3 elements with spherical surfaces only. The focal length is 1 m
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 780 nm.
 
 ## System
 
@@ -60,5 +60,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The image distance contains the window of the laser diode, thickness 0.0185. The patent does not
+  print its index, so it is not in the table here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

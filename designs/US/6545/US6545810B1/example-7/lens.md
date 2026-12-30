@@ -1,4 +1,4 @@
-# Folded camera lens, one prism with three reflections, 7.8 mm, 43 x 33 degrees
+# Folded camera lens, one prism with three reflections, 5.1 mm, 43 x 33 degrees
 
 - lens: US6545810B1/example-7
 - source: US6545810B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.75
+- focal_length_mm: 5.12
 - f_number: 4.3
 - half_field_deg: 26.0
 - wavelength_um: 0.58756
@@ -115,6 +115,6 @@ Materials are index / Abbe number.
 
 - Check: rays with the printed aperture were traced to the image for all fields. They meet within
   0.007 to 0.014 mm (rms diameter).
-- Focal length: 7.81 mm in x and 7.70 mm in y, traced with rays close to the middle ray.
+- Focal length: 5.15 mm in x and 5.10 mm in y, traced with rays close to the middle ray.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

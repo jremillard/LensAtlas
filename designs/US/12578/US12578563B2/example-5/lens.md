@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103 to 388
 - f_number: 4.72 to 5.83
-- half_field_deg: 12 to 30.5
+- half_field_deg: 12 to 3.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom optical system, optical apparatus and method
 for manufacturing the zoom optical system". It has 21 elements with spherical surfaces only. The
-focal length is 103 to 388 mm at f/4.72 to 5.83, with a half field of 12 to 30.5 degrees. The table
+focal length is 103 to 388 mm at f/4.72 to 5.83, with a half field of 12 to 3.05 degrees. The table
 gives 3 positions.
 
 ## Conventions
@@ -40,7 +40,7 @@ gives 3 positions.
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 103 | 4.72 | 12 | 1.5 | 2.96781 | 45.17538 | 1.5 | 2.24588 | 2.45752 | 11.49365 | 31.59668 |
 | 2 | 200 | 4.81 | 6.1 | 55.44587 | 20.63888 | 22.60012 | 7.15032 | 1.5 | 7.49567 | 4.20368 | 33.84837 |
-| 3 | 388 | 5.83 | 30.5 | 84.89443 | 36.57284 | 1.5 | 1.5 | 12.31617 | 2.15559 | 11.07534 | 32.31708 |
+| 3 | 388 | 5.83 | 3.05 | 84.89443 | 36.57284 | 1.5 | 1.5 | 12.31617 | 2.15559 | 11.07534 | 32.31708 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -112,3 +112,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints a full field of 61.00 degrees for position 3. That is a misprint for 6.10
+  degrees: 61 degrees is impossible at this focal length, and with 6.10 degrees the image height is
+  the same as in the other positions.

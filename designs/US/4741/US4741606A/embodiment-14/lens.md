@@ -1,11 +1,11 @@
-# Reproduction lens, 3 elements, 1 mm
+# Optical disc lens, 3 elements, 1 mm
 
 - lens: US4741606A/embodiment-14
 - source: US4741606A
 - example: Embodiment 14, in text.md
-- type: reproduction lens
+- type: optical disc lens or collimator
 - elements: 3
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: constant index
 - configurations: 1
 - object: finite
@@ -18,15 +18,17 @@
 
 ## Description
 
-A reproduction lens by Minolta Camera Kabushiki Kaisha from the patent "Objective lens system for
-optical recording and reading device". It has 3 elements with spherical surfaces only. The focal
-length is 1 mm.
+An optical disc lens by Minolta Camera Kabushiki Kaisha from the patent "Objective lens system for
+optical recording and reading device". It has 3 elements and one aspheric surface. The focal length
+is 1 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Materials are the refractive index at 0.87 um.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -35,24 +37,31 @@ length is 1 mm.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1.1. The patent prints the
   numerical aperture, 0.55, and no F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the rear face of the cover glass, the last surface.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 42.659 | 0.636 | 1.78866 | element 1 |
+| 1 | 42.659 | 0.636 | 1.78866 | element 1, asphere |
 | 2 | -1.35 | 0.523 | air |  |
 | 3 | 38.564 | 0.341 | 1.7 | element 2 |
 | 4 | -1.765 | 0.114 | air |  |
 | 5 | 1.598 | 0.386 | 1.51 | element 3 |
-| 6 | -5.462 | 0.582313 | air | to the image |
+| 6 | -5.462 | 0.409 | air |  |
+| 7 | infinity | 0.273 | 1.56923 | cover glass |
+| 8 | infinity | 0 | air | to the image |
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | -2.6456E-01 | -6.333E-03 | -1.33E-01 | -2.1656E-02 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 14 in text.md |
+| bf | paraxial image of the object from the last surface of the table |  | 0 | mm | 0.004 | printed | lens table |
 
 ## Printed but not compared
 

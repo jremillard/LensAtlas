@@ -61,8 +61,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- This is only the projection lens. The patent also prints a cylinder lens and a slanted convex
-  mirror behind it, which take away each other's astigmatism. They are not in the table here, see
-  [text.md](../text.md).
+- In use the lens stands 330 in front of a convex mirror with a radius of 660, turned by 35 degrees;
+  the magnification is then 22.9 (18.8 with a plane mirror). The mirror and the cylindrical lens in
+  front of it (radius 1351.35, thickness 5, index 1.51633) are not in the table here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

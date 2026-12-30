@@ -93,3 +93,7 @@ Materials are index / Abbe number.
   patent means something else, or the number was misread.
 - The space after surface 7, 12, 17 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- Conic of surface 3: the table prints 1 for the conical coefficient, which would be a sphere (K =
+  0) in the equation of the patent. With it the lens is far from sharp at the long focal lengths.
+  With K = -1 all positions are sharp. Example 11, whose surface 3 is alike, prints 0, which is K =
+  -1.

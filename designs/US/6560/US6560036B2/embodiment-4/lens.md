@@ -29,17 +29,16 @@ so the light path is unfolded.
 ## System
 
 - Object at a distance of 3000 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.6 mm for
-  drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Stop: surface 16.
+- Aperture: 5 mm diameter at the stop.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.4 | 0.7908 | 2.2947 | 9.3593 |
-| 2 | not given | 5.0016 | 1.179 | 6.2643 |
-| 3 | 1.54 | 6.3473 | 5.0483 | 1.0492 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.4 | 25.1 | 0.7908 | 2.2947 | 9.3593 |
+| 2 | not given | not given | 5.0016 | 1.179 | 6.2643 |
+| 3 | 1.54 | 6.2 | 6.3473 | 5.0483 | 1.0492 |
 
 ## Prescription
 
@@ -59,7 +58,8 @@ so the light path is unfolded.
 | 12 | 29.8896 | 27.4991 | 1.52542 / 55.78 |  |
 | 13 | infinity | 0.6991 | air |  |
 | 14 | 19.8152 | 2.3505 | 1.49241 / 57.66 |  |
-| 15 | -22.7187 |  | air | asphere |
+| 15 | -22.7187 | 16.5 | air | asphere |
+| 16 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -75,11 +75,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.4 |  | 0.055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.54 |  | 0.0062 | printed | head of the table |
-| f1 | focal length of surfaces 3 to 4 |  | 15.6586 | mm | 38 | printed | printed with the table |
-| f2 | focal length of surfaces 7 to 8 |  | -9.0288 | mm | 22 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.54 |  | 0.0062 | printed | head of the table |
 | fe | focal length of surfaces 9 to 15 |  | 21 | mm | 0.084 | printed | printed with the table |
+| f1 | focal length of surfaces 1 to 2 |  | 16.7819 | mm | 0.067128 | printed | printed with the table |
+| f2 | focal length of surfaces 3 to 4 |  | -15.6625 | mm | 0.06265 | printed | printed with the table |
+| f3 | focal length of surfaces 5 to 6 |  | -8.9912 | mm | 0.035965 | printed | printed with the table |
+| f4 | focal length of surfaces 7 to 8 |  | 9.0092 | mm | 0.036037 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -92,6 +94,4 @@ Materials are index / Abbe number.
 - The light leaves with a convergence of -0.50 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.15 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The table was read by a program and not by a person.

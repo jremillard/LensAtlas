@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 28.3 to 49.8 mm, f/3.3 to 5.1
+# Zoom lens, 11 elements, 28.2951 to 85.4017 mm, f/3.3 to 8
 
 - lens: US5666229A/embodiment-28
 - source: US5666229A
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 28.3 to 49.8
-- f_number: 3.3 to 5.1
-- half_field_deg: 28.1 to 23
+- focal_length_mm: 28.2951 to 85.4017
+- f_number: 3.3 to 8
+- half_field_deg: 28.1 to 13.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
-elements and one aspheric surface. The focal length is 28.3 to 49.8 mm at f/3.3 to 5.1, with a half
-field of 28.1 to 23 degrees. The table gives 2 positions.
+elements and one aspheric surface. The focal length is 28.2951 to 85.4017 mm at f/3.3 to 8, with a
+half field of 28.1 to 13.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,12 +35,13 @@ field of 28.1 to 23 degrees. The table gives 2 positions.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d15 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 28.3 | 3.3 | 28.1 | 1.8837 | 3.1101 | 1.2558 | 6.7027 | 7.595101 |
-| 2 | 49.8 | 5.1 | 23 | 6.3575 | 2.5346 | 1.8314 | 3.0018 | 22.57671 |
+| 1 | 28.2951 | 3.3 | 28.1 | 1.8837 | 3.1101 | 1.2558 | 6.7027 | 7.5972 |
+| 2 | 49.8197 | 5.1 | 23 | 6.3575 | 2.5346 | 1.8314 | 3.0018 | 22.5827 |
+| 3 | 85.4017 | 8 | 13.9 | 8.6717 | 1.2558 | 3.1101 | 1.2558 | 43.9649 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,16 +73,17 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 10 | -1 | -1.413E-04 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | -1 | -1.413E-04 | 4.318E-08 | -3.409E-08 | 5.802E-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.3 | mm | 0.113 | printed | lens table of Embodiment 28 in text.md |
-| f_2 | focal length | position 2 | 49.8 | mm | 0.199 | printed | lens table of Embodiment 28 in text.md |
+| f_1 | focal length | position 1 | 28.2951 | mm | 0.113 | printed | lens table of Embodiment 28 in text.md |
+| f_2 | focal length | position 2 | 49.8197 | mm | 0.199 | printed | lens table of Embodiment 28 in text.md |
+| f_3 | focal length | position 3 | 85.4017 | mm | 0.342 | printed | lens table of Embodiment 28 in text.md |
 
 ## Printed but not compared
 
@@ -92,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The printed field of 56.2 degrees at position 1 does not fit the image height of the other
+  positions (about 21 mm). Embodiment 27 has 75.8 at the same focal length. It stays as printed.

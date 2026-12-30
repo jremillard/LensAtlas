@@ -10,8 +10,8 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 1 to 1.8
-- f_number: 3.61
-- half_field_deg: not given
+- f_number: 2.5 to 3.61
+- half_field_deg: 30.8 to 18.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom projection lens by Fujinon Corporation from the patent "Projection zoom lens and projection
 display device which uses same". It has 15 elements with spherical surfaces only. The focal length
-is 1 to 1.8 mm at f/3.61. The table gives 4 positions.
+is 1 to 1.8 mm at f/2.5 to 3.61, with a half field of 30.8 to 18.2 degrees. The table gives 4
+positions.
 
 ## Conventions
 
@@ -31,16 +32,17 @@ is 1 to 1.8 mm at f/3.61. The table gives 4 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d11 | d16 | d19 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 3.61 | not given | 0.7926 | 0.964 | 1.1542 | 0.0213 | 0.0213 | 0.002675 |
-| 2 | 1.215 | 3.61 | not given | 0.7016 | 0.3828 | 1.1378 | 0.3779 | 0.3533 | 0.002698 |
-| 3 | 1.48 | 3.61 | not given | 0.5806 | 0.0531 | 0.9389 | 0.9385 | 0.4423 | 0.003288 |
-| 4 | 1.8 | 3.61 | not given | 0.3894 | 0.1011 | 0.5166 | 1.7511 | 0.1952 | 0.003766 |
+| 1 | 1 | 2.5 | 30.8 | 0.7926 | 0.964 | 1.1542 | 0.0213 | 0.0213 | 0.002675 |
+| 2 | 1.215 | not given | not given | 0.7016 | 0.3828 | 1.1378 | 0.3779 | 0.3533 | 0.002698 |
+| 3 | 1.48 | not given | not given | 0.5806 | 0.0531 | 0.9389 | 0.9385 | 0.4423 | 0.003288 |
+| 4 | 1.8 | 3.61 | 18.2 | 0.3894 | 0.1011 | 0.5166 | 1.7511 | 0.1952 | 0.003766 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -104,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-numbers and half fields are from the text about the aberration plots. It gives those of the two
+  ends of the zoom range only.

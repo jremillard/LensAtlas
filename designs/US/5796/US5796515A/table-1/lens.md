@@ -65,4 +65,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Image: at the edge of the field, 15.5 degrees, the rays in the plane of the drawing are sharpest 4.1 mm
+  from the plane through the middle of the image. The printed sphere with the radius -130 is 3.0 mm from it
+  there; a radius of about -95 would fit these rays. The printed radius is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.

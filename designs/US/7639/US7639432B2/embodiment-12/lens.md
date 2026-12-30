@@ -30,7 +30,7 @@ half field of 20 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 1.3 behind surface 4, the middle of the space.
+- Stop: 2.6 behind surface 4, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 20.0 degrees.
 - Image plane at the printed distance, the last thickness.

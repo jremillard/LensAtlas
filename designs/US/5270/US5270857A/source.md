@@ -1,0 +1,20 @@
+# Optical system for stabilizing an image
+
+- source: US5270857A
+- kind: patent
+- country: US
+- number: 5270857
+- inventor: Kouji Oizumi and others
+- owner: Canon Kabushiki Kaisha
+- published: 1993-12-14
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5270857)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)

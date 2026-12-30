@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 4 | -0.4314704 | -1.54363E-04 | -2.95368E-07 | -6.05464E-07 |
+| 4 | -0.04314704 | -1.54363E-04 | -2.95368E-07 | -6.05464E-07 |
 | 8 | 0.815864 | -1.04246E-03 | -3.91678E-06 | -4.8294E-06 |
 
 ## Expected results
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 4: the patent prints k = -4.314704e-01. With e-02 the image is up to twenty times sharper
+  at the edge of the field in all three positions, so the exponent is taken for a misprint.

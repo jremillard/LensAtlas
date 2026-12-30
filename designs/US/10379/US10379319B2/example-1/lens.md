@@ -33,7 +33,7 @@ manufacturing zoom lens". It has 17 elements and 7 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -79,7 +79,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 27 | 19.07512 | 7.749 | 1.49782 / 82.6 | element 16 |
 | 28 | 83.0593 | d28 | air |  |
 | 29 | -135 | 5.076 | 1.7725 / 49.5 | element 17, asphere |
-| 30 | -44.25074 | d30 | air | asphere, to the image |
+| 30 | -44.25074 | d30 | air | to the image, asphere |
 
 Materials are index / Abbe number.
 
@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 | 9 | 0 | -2.9735E-06 | -1.01164E-09 | 5.03482E-12 | -6.96957E-15 |
 | 21 | 0.278 | -2.19664E-07 | -2.34247E-08 | 1.80346E-10 | -4.74051E-13 |
 | 25 | 0 | 1.15418E-05 | 5.82895E-09 | -4.75474E-12 | -1.24299E-13 |
-| 29 | 0 | 1.07645E-05 | -4.55699E-08 | 1.3169E-10 | 1.37085E-13 |
+| 29 | 0 | 1.07645E-05 | -4.55699E-08 | 1.3169E-10 | -1.37085E-13 |
 | 30 | 0 | 1.60203E-05 | -5.49184E-08 | 1.40358E-10 | -1.3575E-13 |
 
 ## Expected results
@@ -113,3 +113,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 29: the patent prints A10 = 1.37085E-13. With the minus sign, which was lost and which the
+  other examples have, the lens is as sharp over the field as they are; with the plus sign the edge
+  of the image is blurred by several mm.

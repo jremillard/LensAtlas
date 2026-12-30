@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: zoom lens
 - elements: 28
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -106,10 +106,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 6.522 | 4.276E-07 | -1.497E-11 | 9.452E-16 | -1.647E-18 |
-| 10 | -1.57 | -9.177E-08 | -1.443E-10 | 9.726E-13 | -1.192E-17 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 6.522 | -3.403E-06 | 4.276E-07 | 4.238E-09 | -1.497E-11 | -2.566E-12 | 9.452E-16 | 2.51E-16 | -1.647E-18 |
+| 10 | -1.57 | -1.049E-08 | -9.177E-08 | 1.183E-08 | -1.443E-10 | -1.921E-11 | 9.726E-13 | -1.346E-14 | -1.192E-17 |
 
 ## Expected results
 
@@ -128,3 +128,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aspheres: A', B', C', D', E' of the patent are the odd terms A3, A5, A7, A9, A11. The printed
+  amounts of asphericity at the rim follow only with them.

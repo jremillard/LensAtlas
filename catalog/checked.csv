@@ -20755,7 +20755,7 @@ US/6366/US6366411B1/embodiment-1,ok,,
 US/6366/US6366411B1/embodiment-2,ok,,
 US/6366/US6366411B1/embodiment-3,ok,,
 US/6366/US6366411B1/embodiment-4,ok,,
-US/6366/US6366411B1/embodiment-5,ok,,
+US/6366/US6366411B1/embodiment-5,corrected,focal length,The image lies in the glass; the old value was 1.57 times too long
 US/6426/US6426841B1/embodiment-1,ok,,
 US/6426/US6426841B1/embodiment-2,ok,,
 US/6426/US6426841B1/embodiment-7,corrected,"note on the printed picture size: 4 x 3 mm is about half of the traced size, so the half size is the likely reading",
@@ -22383,3 +22383,958 @@ US/6995/US6995918B2/example-10,ok,,
 US/4711/US4711533A/embodiment-1,corrected,what the text says about the stop,
 US/4711/US4711533A/embodiment-2,corrected,what the text says about the stop,
 US/4711/US4711533A/embodiment-3,corrected,what the text says about the stop,
+US/4595/US4595270A/example-2,corrected,eye point 16 mm behind the last surface added,
+US/4757/US4757336A/example-1,corrected,half field,
+US/4854/US4854680A/embodiment-1,corrected,last row is the eye point; the radius of the last row was the number 1/φ1 printed beside it,
+US/4854/US4854680A/embodiment-2,corrected,last row is the eye point; the radius of the last row was the number 1/φ1 printed beside it,
+US/4854/US4854680A/embodiment-3,corrected,eye point 15 mm behind the last surface added,
+US/4854/US4854680A/embodiment-4,corrected,last row is the eye point; the radius of the last row was the number 1/φ1 printed beside it,
+US/4906/US4906078A/embodiment-1,corrected,eye point 16.3 mm behind the last surface added; fi_1; fi_3,
+US/4906/US4906078A/embodiment-3,corrected,eye point 15 mm behind the last surface added; fi_1; fi_3,
+US/4906/US4906078A/embodiment-4,corrected,eye point 16.3 mm behind the last surface added; fi_1; fi_3,
+US/4964/US4964686A/example-1,corrected,eye point 16 mm behind the last surface added; pupil 3 mm; object distance 3000,
+US/4964/US4964686A/example-4,corrected,eye point 16 mm behind the last surface added; pupil 3 mm; object distance 3000,
+US/4964/US4964686A/example-5,corrected,object distance 3000,
+US/4992/US4992809A/example-2,corrected,exit pupil of 4 mm noted,
+US/4992/US4992809A/example-3,corrected,exit pupil of 4 mm noted,
+US/4992/US4992809A/example-4,corrected,exit pupil of 4 mm noted,
+US/4992/US4992809A/example-7,corrected,exit pupil of 4 mm noted,
+US/5144/US5144480A/embodiment-1,corrected,last row is the eye point,
+US/5173/US5173806A/embodiment-1,corrected,eye point 13.5 mm behind the last surface added,
+US/5173/US5173806A/embodiment-2,corrected,eye point 13.5 mm behind the last surface added,
+US/5173/US5173806A/embodiment-3,corrected,eye point 13.5 mm behind the last surface added,
+US/5173/US5173806A/embodiment-4,corrected,eye point 13.5 mm behind the last surface added,
+US/5173/US5173806A/embodiment-5,corrected,eye point 13.5 mm behind the last surface added,
+US/5220/US5220458A/embodiment-1,corrected,pupil 4 mm,
+US/5220/US5220458A/embodiment-2,corrected,pupil 4 mm,
+US/5220/US5220458A/embodiment-3,corrected,pupil 4 mm,
+US/5220/US5220458A/embodiment-4,corrected,pupil 4 mm,
+US/5220/US5220458A/embodiment-5,corrected,half field; pupil 4 mm,
+US/5225/US5225927A/example-1,corrected,exit pupil of 4 mm noted,
+US/5225/US5225927A/example-6,corrected,exit pupil of 4 mm noted,
+US/5381/US5381265A/embodiment-1,ok,,
+US/5381/US5381265A/embodiment-2,ok,,
+US/5381/US5381265A/embodiment-3,ok,,
+US/5400/US5400101A/example-1,corrected,example name: was table-1; object distance 3000,
+US/5400/US5400101A/example-3,corrected,object distance 3000,
+US/5410/US5410430A/embodiment-1,corrected,example name: was table-1; eye point 10 mm behind the last surface added; half field; object distance 3000,
+US/5410/US5410430A/embodiment-2,corrected,example name: was table-4; eye point 10 mm behind the last surface added; half field; object distance 3000,
+US/5410/US5410430A/embodiment-5,corrected,example name: was table-13; eye point 10 mm behind the last surface added; half field; object distance 3000,
+US/5410/US5410430A/embodiment-6,corrected,example name: was table-16; eye point 10.7 mm behind the last surface added; half field; object distance 3000,
+US/5410/US5410430A/embodiment-7,corrected,example name: was table-19; eye point 10.7 mm behind the last surface added; half field; object distance 3000,
+US/5410/US5410430A/embodiment-8,corrected,example name: was table-22; eye point 10 mm behind the last surface added; half field; object distance 3000,
+US/5309/US5309278A/example-2,corrected,eye point 9 mm behind the last surface added; half field; object distance 3000,
+US/5311/US5311355A/example-1,corrected,half field; f0_1; fe_1; f0_2; fe_2; f0_3; fe_3,
+US/5323/US5323264A/embodiment-1,corrected,eye point 15 mm behind the last surface added; object distance 3000,
+US/5323/US5323264A/embodiment-2,corrected,eye point 20 mm behind the last surface added; object distance 3000,
+US/5323/US5323264A/embodiment-4,corrected,eye point 16.5 mm behind the last surface added; object distance 3000,
+US/5471/US5471271A/embodiment-1-ordinary,corrected,example name: was lens-table-1; eye point 20 mm behind the last surface added; object distance 3000,
+US/5471/US5471271A/embodiment-1-panoramic,corrected,example name: was lens-table-2; eye point 20 mm behind the last surface added; object distance 3000,
+US/5471/US5471271A/embodiment-2-ordinary,corrected,example name: was embodiment-2; eye point 20 mm behind the last surface added; object distance 3000,
+US/5471/US5471271A/embodiment-2-panoramic,corrected,example name: was lens-table-4; eye point 20 mm behind the last surface added; object distance 3000,
+US/5483/US5483381A/embodiment-3,corrected,half field,
+US/5550/US5550674A/embodiment-1,corrected,example name: was table-1; eye point 12 mm behind the last surface added; half field; pupil 3 mm; object distance 3000,
+US/5550/US5550674A/embodiment-3,corrected,example name: was example-2; eye point 11 mm behind the last surface added; half field; pupil 3 mm; object distance 3000,
+US/5550/US5550674A/embodiment-4,corrected,example name: was example-3; eye point 11 mm behind the last surface added; half field; pupil 3 mm; object distance 3000,
+US/5576/US5576889A/embodiment-1,corrected,half field; object distance 3000,
+US/5598/US5598296A/embodiment-2,corrected,eye point 11 mm behind the last surface added; entrance pupil 20 mm; magnification 7; half field,
+US/5576/US5576889A/embodiment-4,corrected,"K was the printed ε, which is 1 + K; half field; object distance 3000","A8 of surface 1 probably misprinted, noted"
+US/5694/US5694244A/embodiment-1,corrected,example name: was table-1; eye point 12 mm behind the last surface added; pupil 3 mm; half field; fo_1,
+US/5694/US5694244A/embodiment-2,corrected,eye point 13.59 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_2,
+US/5694/US5694244A/embodiment-3,corrected,eye point 12 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_2,
+US/5694/US5694244A/embodiment-4,corrected,eye point 15.65 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_2,
+US/5694/US5694244A/embodiment-5,corrected,eye point 13.01 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_3,
+US/5694/US5694244A/embodiment-6,corrected,eye point 14.28 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_2,
+US/5694/US5694244A/embodiment-7,corrected,eye point 12 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_3,
+US/5694/US5694244A/embodiment-8,corrected,eye point 12.73 mm behind the last surface added; pupil 3 mm; half field; fo_1; fo_2,
+US/5771/US5771119A/embodiment-1,corrected,half field,
+US/5771/US5771119A/embodiment-2,corrected,half field; aspheric surface 2 was missing,
+US/5771/US5771119A/embodiment-3,corrected,half field,
+US/5815/US5815312A/example-1,corrected,eye point 18.5 mm behind the last surface added; half field; object distance 3000,
+US/5815/US5815312A/example-3,corrected,eye point 18.5 mm behind the last surface added; half field; object distance 3000,
+US/5815/US5815312A/example-4,corrected,eye point 18.5 mm behind the last surface added; half field; object distance 3000,
+US/5815/US5815312A/example-5,corrected,eye point 16.5 mm behind the last surface added; half field; object distance 3000; A8 of surface 3: misprint corrected,
+US/5861/US5861986A/embodiment-1,corrected,half field; magnification of position 2,
+US/5861/US5861986A/embodiment-2,corrected,half field; magnification of position 2,
+US/5861/US5861986A/embodiment-3,corrected,half field; magnification of position 2; asphere of surface 3; asphere of surface 4; asphere of surface 8,
+US/5889/US5889620A/embodiment-1,corrected,example name: was table-1; aspheric surface 13 was missing; pupil 4 mm; magnification of position 2,
+US/5889/US5889620A/embodiment-4,corrected,example name: was table-4; aspheric surface 13 was missing; pupil 4 mm; magnification of position 2,
+US/5956/US5956178A/embodiment-4,corrected,pupil 4 mm; magnification of position 1; magnification of position 2; magnification of position 3,
+US/5956/US5956178A/embodiment-5,corrected,aspheric surface 13 was missing; pupil 4 mm; magnification of position 2,
+US/5920/US5920427A/embodiment-2,corrected,eye point 17 mm behind the last surface added; half field; pupil 4 mm; fo_1; fo_2; fo_3,
+US/5920/US5920427A/embodiment-3,corrected,half field; pupil 4 mm; fo_1; fo_2; fo_3,
+US/6035/US6035145A/embodiment-1,corrected,example name: was table-1; half field; object distance 3000; fo_1; fo_2,
+US/6035/US6035145A/embodiment-2,corrected,example name: was table-2; half field; object distance 3000; fo_1; fo_2,
+US/6052/US6052225A/example-1,corrected,object distance 3000; magnification of position 2,
+US/6052/US6052225A/example-2,corrected,object distance 3000; magnification of position 2,
+US/6052/US6052225A/example-3,corrected,object distance 3000; magnification of position 2,
+US/6052/US6052225A/example-4,corrected,object distance 3000; magnification of position 2,
+US/6052/US6052225A/example-6,corrected,object distance 3000; magnification of position 2; aspheric surface 20 was missing,
+US/6084/US6084720A/embodiment-1,corrected,object distance 3000; A6 of surface 7 was missing,
+US/6084/US6084720A/embodiment-3,corrected,object distance 3000,
+US/6084/US6084720A/embodiment-4,corrected,object distance 3000,
+US/6256/US6256144B1/embodiment-1,corrected,example name: was lens-table-1; half field; object distance 3000,
+US/6256/US6256144B1/embodiment-2,corrected,half field; object distance 3000,
+US/6278/US6278544B1/embodiment-1,corrected,example name: was table-1; eye point 14.9 mm behind the last surface added; half field; object distance 3000,
+US/6310/US6310732B1/example-2,corrected,example name: was table-2; half field,
+US/6310/US6310732B1/example-3,corrected,example name: was table-3; half field,
+US/6362/US6362924B1/embodiment-1,corrected,example name: was table-1; half field; fo_1; fo_2; fo_3,
+US/6529/US6529334B2/example-1,corrected,example name: was table-1; eye distance per position; half field; fe_1; fe_2; fe_3,
+US/6278/US6278544B1/embodiment-3,corrected,example name: was table-3; eye point 15.5 mm; half field; object distance 3000,"K of surface 11 is probably misprinted, noted"
+US/6577/US6577449B1/embodiment-1,corrected,example name: was table-1; eye distance per position; half field,
+US/6577/US6577449B1/embodiment-2,corrected,"example name: was table-2; eye distance per position; half field; K of surface 11 is -1 as printed, not -2",
+US/6560/US6560036B2/embodiment-2,corrected,eye point 16.5 mm behind the last surface added; pupil 5 mm; half field; object distance 3000; sign of A6 of surface 7,
+US/6560/US6560036B2/embodiment-4,corrected,eye point 16.5 mm behind the last surface added; pupil 5 mm; half field; f1; f2; f3; f4,
+US/6560/US6560036B2/embodiment-5,corrected,eye point 16.5 mm behind the last surface added; pupil 5 mm; half field,
+US/6560/US6560036B2/embodiment-6,corrected,eye point 15.765 mm behind the last surface added; pupil 4 mm; half field,
+US/6560/US6560036B2/embodiment-7,corrected,eye point 15.765 mm behind the last surface added; pupil 5 mm; half field,
+US/6867/US6867917B1/embodiment-1,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-12,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-13,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-14,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-15,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-2,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-6,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-7,corrected,object distance 3000,
+US/6867/US6867917B1/embodiment-10,corrected,example name: was table-10; object distance 3000,
+US/6867/US6867917B1/embodiment-11,corrected,example name: was table-11; object distance 3000,
+US/6867/US6867917B1/embodiment-16,corrected,example name: was table-16; object distance 3000,
+US/6867/US6867917B1/embodiment-17,corrected,example name: was table-17; object distance 3000,
+US/6867/US6867917B1/embodiment-18,corrected,example name: was table-18; object distance 3000,
+US/6867/US6867917B1/embodiment-3,corrected,example name: was table-3; object distance 3000,
+US/6867/US6867917B1/embodiment-4,corrected,example name: was table-4; object distance 3000,
+US/6867/US6867917B1/embodiment-5,corrected,example name: was table-5; object distance 3000,
+US/6867/US6867917B1/embodiment-8,corrected,example name: was table-8; object distance 3000,
+US/4964/US4964686A/example-2,corrected,"object distance 3000; fe is 18.61 (surfaces 10 to 13), not 20.37; ft 11.34",
+US/4964/US4964686A/example-3,corrected,object distance 3000; fe 18.66,
+US/6560/US6560036B2/embodiment-3,corrected,eye point 16.5 mm; pupil 5 mm; half field; sign of A8 of surface 14,
+US/4009/US4009942A/table-1,ok,,
+US/4009/US4009942A/table-2,ok,,
+US/4033/US4033675A/example-1,ok,,
+US/4033/US4033675A/example-2,ok,,
+US/4033/US4033675A/example-3,ok,,
+US/4331/US4331390A/figure-13,ok,,
+US/4331/US4331390A/figure-2,ok,,
+US/4331/US4331390A/figure-7,ok,,
+US/4392/US4392710A/example-3-collimator,ok,,
+US/4392/US4392710A/example-3-telescope,ok,,
+US/4681/US4681407A/table-1,ok,,
+US/4704/US4704011A/table-1,ok,,
+US/4704/US4704011A/table-2,ok,,
+US/4704/US4704011A/table-3,ok,,
+US/4712/US4712886A/table-1,ok,,
+US/4712/US4712886A/table-2,ok,,
+US/4770/US4770477A/example-1,ok,,
+US/4770/US4770477A/example-2,ok,,
+US/4832/US4832472A/table-i,ok,,
+US/4832/US4832472A/table-iii,ok,,
+US/4832/US4832472A/table-iv,ok,,
+US/4867/US4867549A/table-2,ok,,
+US/4867/US4867549A/table-3,ok,,
+US/4948/US4948238A/embodiment-2,corrected,stop,"Stop line: image side telecentric instead of surface 1. With surface 1 the picture edge gets no sharp light, telecentric it is sharp to under 1 um."
+US/4948/US4948238A/embodiment-3,corrected,stop,"Stop line: image side telecentric instead of surface 1. With surface 1 the picture edge gets no sharp light, telecentric it is sharp to under 1 um."
+US/4948/US4948238A/embodiment-4,corrected,stop,"Stop line: image side telecentric instead of surface 1. With surface 1 the picture edge gets no sharp light, telecentric it is sharp to under 1 um."
+US/5114/US5114238A/table-1,ok,,
+US/5191/US5191470A/magnification-10,ok,,
+US/5191/US5191470A/magnification-4,ok,,
+US/5446/US5446581A/table-i,ok,,
+US/5446/US5446581A/table-iii,ok,,
+US/5446/US5446581A/table-ix,ok,,
+US/5446/US5446581A/table-v,corrected,"asphere K, A-D; surface","Aspheric terms belong to surface 3 as printed (not 4), and A, B, D have lost their minus signs (D 1.5874e-13 as printed). Spots 5.7 to 13 um rms over the field; before 58 to 88 um with the stop-limited beam; printed 9.6 to 16.6 um."
+US/5446/US5446581A/table-vii,ok,,
+US/5483/US5483382A/table-1,ok,,
+US/5496/US5496994A/example-1-projector,ok,,
+US/5496/US5496994A/example-1-receiver,ok,,
+US/5496/US5496994A/example-2-receiver,ok,,
+US/5596/US5596386A/embodiment-1,ok,,
+US/5596/US5596386A/embodiment-2,ok,,
+US/5596/US5596386A/embodiment-3,ok,,
+US/5596/US5596386A/embodiment-4,ok,,
+US/5596/US5596386A/embodiment-5,ok,,
+US/5627/US5627674A/table-1,ok,,
+US/5627/US5627674A/table-11,ok,,
+US/5627/US5627674A/table-3,ok,,
+US/5627/US5627674A/table-5,ok,,
+US/5627/US5627674A/table-7,ok,,
+US/5627/US5627674A/table-9,ok,,
+US/5673/US5673135A/embodiment-1,ok,,
+US/5673/US5673135A/embodiment-2,ok,,
+US/5673/US5673135A/embodiment-3,ok,,
+US/5682/US5682263A/table-i,ok,,
+US/5682/US5682263A/table-iv,ok,,
+US/5682/US5682263A/table-vii,ok,,
+US/5682/US5682263A/table-x,ok,,
+US/5682/US5682263A/table-xiii,ok,,
+US/5682/US5682263A/table-xvi,ok,,
+US/5781/US5781281A/embodiment-2,ok,,
+US/5796/US5796515A/table-1,ok,,Note added: the printed image radius -130 does not quite fit the edge of the field (about -95 would for tangential rays).
+US/5796/US5796515A/table-3,ok,,
+US/5796/US5796515A/table-5,ok,,
+US/5796/US5796515A/table-7,ok,,
+US/5805/US5805365A/table-ii,ok,,
+US/5805/US5805365A/table-iii,ok,,
+US/5805/US5805365A/table-iv,ok,,
+US/5805/US5805365A/table-v,ok,,
+US/5852/US5852508A/embodiment-1,ok,,
+US/5852/US5852508A/embodiment-2,ok,,
+US/5852/US5852508A/embodiment-3,ok,,
+US/5940/US5940222A/table-1,ok,,"Focus 2.4 mm off at 3200 mm, explained in the note (three-decimal indexes); refocused the edge is sharp."
+US/5940/US5940222A/table-2,ok,,
+US/5982/US5982538A/table-10,ok,,
+US/5982/US5982538A/table-11,ok,,
+US/5982/US5982538A/table-12,ok,,
+US/5982/US5982538A/table-2,ok,,
+US/5982/US5982538A/table-3,ok,,
+US/5982/US5982538A/table-4,ok,,
+US/5982/US5982538A/table-5,ok,,
+US/5982/US5982538A/table-6,ok,,
+US/5982/US5982538A/table-7,ok,,
+US/5982/US5982538A/table-8,ok,,
+US/5982/US5982538A/table-9,ok,,
+US/6057/US6057952A/example-1,ok,,
+US/6057/US6057952A/example-2,ok,,
+US/6057/US6057952A/example-3,ok,,"Full stop traced: outer rays up to 0.018 mm off, as the note says."
+US/6057/US6057952A/example-5,ok,,
+US/6057/US6057952A/example-6,ok,,
+US/6057/US6057952A/example-7,ok,,
+US/6057/US6057952A/example-8,ok,,
+US/6081/US6081387A/example-1,corrected,stop,"Stop not told: surface 6 instead of 1, sharp on the printed curved phosphor up to 39 degrees. This also supports the added 7 mm."
+US/6081/US6081387A/example-2,corrected,stop,"Stop not told: surface 6 instead of 1, sharp on the printed curved phosphor up to 39 degrees. This also supports the added 7 mm."
+US/6081/US6081387A/example-3,corrected,stop,"Stop not told: surface 6 instead of 1, sharp on the printed curved phosphor up to 39 degrees. This also supports the added 7 mm."
+US/6091/US6091545A/embodiment-1,ok,,
+US/6091/US6091545A/embodiment-2,ok,,
+US/6091/US6091545A/embodiment-3,ok,,
+US/6510/US6510007B1/embodiment,ok,,
+US/6617/US6617570B2/embodiment-1,ok,,
+US/6617/US6617570B2/embodiment-2,ok,,
+US/6617/US6617570B2/embodiment-3,ok,,
+US/6795/US6795247B2/embodiment-1,ok,,
+US/6795/US6795247B2/embodiment-2,ok,,
+US/6798/US6798585B2/embodiment-1,ok,,
+US/6798/US6798585B2/embodiment-2,ok,,
+US/6798/US6798585B2/embodiment-3,ok,,
+US/6847/US6847482B2/embodiment-1,ok,,
+US/6847/US6847482B2/embodiment-2,ok,,
+US/6847/US6847482B2/embodiment-3,ok,,
+US/6863/US6863403B2/table-2,ok,,
+US/6863/US6863403B2/table-3,ok,,
+US/6863/US6863403B2/table-4,ok,,
+US/6863/US6863403B2/table-5,ok,,
+US/6863/US6863403B2/table-6,ok,,
+US/6863/US6863403B2/table-7,ok,,
+US/6896/US6896374B2/table-1,ok,,
+US/6896/US6896374B2/table-4,ok,,
+US/4478/US4478496A/example-1,ok,,
+US/4478/US4478496A/example-2,ok,,
+US/4478/US4478496A/example-3,ok,,
+US/4478/US4478496A/example-4,ok,,
+US/4478/US4478496A/example-6,ok,,
+US/4726/US4726668A/example-1,ok,,
+US/4726/US4726668A/example-2,ok,,
+US/4726/US4726668A/example-3,ok,,
+US/4726/US4726668A/example-4,ok,,
+US/4726/US4726668A/example-5,ok,,
+US/4726/US4726668A/example-7,ok,,
+US/4938/US4938572A/table-1,ok,,
+US/5157/US5157550A/embodiment-2,ok,,
+US/5157/US5157550A/embodiment-3,ok,,
+US/5157/US5157550A/embodiment-4,ok,,
+US/5157/US5157550A/embodiment-5,ok,,
+US/5157/US5157550A/embodiment-6,ok,,
+US/5157/US5157550A/embodiment-7,ok,,
+US/5157/US5157550A/embodiment-8,ok,,
+US/5157/US5157550A/embodiment-9,ok,,
+US/5321/US5321553A/embodiment-6,ok,,
+US/5671/US5671080A/embodiment-1,ok,,
+US/5671/US5671080A/embodiment-2,ok,,
+US/5671/US5671080A/embodiment-3,ok,,
+US/5671/US5671080A/embodiment-4,ok,,
+US/5978/US5978159A/example-1,ok,,
+US/5978/US5978159A/example-11,ok,,
+US/5978/US5978159A/example-12,ok,,
+US/5978/US5978159A/example-13,ok,,
+US/5978/US5978159A/example-15,ok,,
+US/5978/US5978159A/example-16,ok,,
+US/5978/US5978159A/example-2,ok,,
+US/5978/US5978159A/example-3,ok,,
+US/5978/US5978159A/example-7,ok,,
+US/5978/US5978159A/example-8,ok,,
+US/5978/US5978159A/example-9,ok,,
+US/6002/US6002519A/embodiment-2,ok,,
+US/6002/US6002519A/embodiment-3,ok,,
+US/6002/US6002519A/embodiment-4,ok,,
+US/6002/US6002519A/embodiment-5,ok,,
+US/6124/US6124986A/embodiment-1,ok,,"Picture smaller than printed, as the note says; no single misprint found."
+US/6124/US6124986A/embodiment-2,ok,,
+US/6154/US6154323A/example-1,ok,,
+US/6154/US6154323A/example-2,ok,,
+US/6154/US6154323A/example-3,ok,,
+US/6154/US6154323A/example-4,corrected,A6 of surface 9,"Power of ten: 4.14E-07 instead of the printed E-08. Sharp at all three positions, and the image height is right at the short end."
+US/6154/US6154323A/example-5,ok,,
+US/6154/US6154323A/example-6,ok,,
+US/6154/US6154323A/example-7,ok,,
+US/6154/US6154323A/example-8,ok,,"Note added: corner at the short end is off; A10 of surface 9 seems to have a wrong digit, not proven."
+US/6163/US6163400A/embodiment-1,ok,,
+US/6163/US6163400A/embodiment-3,ok,,
+US/6166/US6166859A/example-1,ok,,
+US/6166/US6166859A/example-2,ok,,
+US/6233/US6233097B1/embodiment-1,ok,,
+US/6233/US6233097B1/embodiment-2,ok,,
+US/6233/US6233097B1/embodiment-3,ok,,
+US/6233/US6233097B1/embodiment-4,ok,,
+US/6259/US6259564B1/example-1,ok,,
+US/6259/US6259564B1/example-2,ok,,
+US/6259/US6259564B1/example-3,ok,,
+US/6473/US6473249B1/example-1,ok,,
+US/6473/US6473249B1/example-2,ok,,
+US/6473/US6473249B1/example-3,ok,,
+US/6473/US6473249B1/example-4,ok,,
+US/6473/US6473249B1/example-5,ok,,
+US/6487/US6487374B1/embodiment-1,ok,,
+US/6487/US6487374B1/embodiment-2,ok,,
+US/6487/US6487374B1/embodiment-3,ok,,
+US/6522/US6522479B2/table-1,ok,,
+US/6545/US6545810B1/example-10,corrected,tilt of surface 1; focal length,"The tilt of the first surface (12.42 degrees) was missing, so the picture lay 1.1 mm off the middle; added as surface 1. Focal length was too long by the index of the filter glass (image lies in glass): 5.2 instead of 7.9 mm."
+US/6545/US6545810B1/example-2,corrected,focal length,Focal length was too long by the index of the filter glass (image lies in glass): 5.25 instead of 7.96 mm. The printed image size fits.
+US/6545/US6545810B1/example-3,corrected,C_10 of surface 3 (x^2 y),Lost minus sign: -1.3115E-02. Blur 0.005 to 0.044 mm instead of 0.035 to 0.24. Focal length 4.03 mm.
+US/6545/US6545810B1/example-5,corrected,focal length,Focal length was too long by the index of the filter glass (image lies in glass): 5.28 instead of 8.02 mm. The printed image size fits.
+US/6545/US6545810B1/example-6,ok,,
+US/6545/US6545810B1/example-7,corrected,focal length,Focal length was too long by the index of the filter glass (image lies in glass): 5.12 instead of 7.75 mm. The printed image size fits.
+US/6545/US6545810B1/example-8,corrected,focal length,Focal length was too long by the index of the filter glass (image lies in glass): 5.29 instead of 8.02 mm. The printed image size fits.
+US/6545/US6545810B1/example-9,corrected,focal length,Focal length was too long by the index of the filter glass (image lies in glass): 5.32 instead of 8.07 mm. The printed image size fits.
+US/6639/US6639729B2/embodiment-13,ok,,
+US/6639/US6639729B2/embodiment-15,ok,,
+US/6639/US6639729B2/embodiment-5,ok,,
+US/6639/US6639729B2/embodiment-9,ok,,
+US/6775/US6775073B2/example-1,ok,,Blur at the edge of the field at the short end; a partial search for single misprints found none that explains it.
+US/6775/US6775073B2/example-2,ok,,
+US/6775/US6775073B2/example-3,ok,,"Blur at the edge of the field: single misprints searched, none is right at all three zoom positions, so as printed."
+US/6775/US6775073B2/example-4,ok,,
+US/6807/US6807014B2/embodiment-1,ok,,
+US/6807/US6807014B2/embodiment-2,ok,,
+US/6807/US6807014B2/embodiment-3,ok,,
+US/6807/US6807014B2/embodiment-4,ok,,
+US/6807/US6807014B2/embodiment-5,ok,,
+US/6807/US6807014B2/embodiment-6,ok,,
+US/6807/US6807014B2/embodiment-7,ok,,
+US/6826/US6826358B2/table-2,ok,,
+US/6842/US6842290B2/table-1,ok,,
+US/6850/US6850370B2/example-1,ok,,
+US/6850/US6850370B2/example-2,ok,,
+US/6850/US6850370B2/example-3,ok,,
+US/6850/US6850370B2/example-4,ok,,
+US/6850/US6850370B2/example-5,ok,,
+US/6850/US6850370B2/example-6,ok,,
+US/6850/US6850370B2/example-7,ok,,
+US/6850/US6850370B2/example-8,ok,,
+US/10025/US10025075B2/lens-table-1,corrected,back focus rows,Printed back focus added.
+US/10025/US10025075B2/lens-table-2,corrected,back focus rows,Printed back focus added.
+US/10302/US10302905B2/example-3,corrected,half field,11.63 degrees.
+US/10302/US10302905B2/example-4,corrected,half field; asphere of surface 8,Asphere was lost.
+US/10310/US10310239B2/example-1,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-2,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-3,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-4,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10409/US10409043B2/example-1,ok,,
+US/10409/US10409043B2/example-2,ok,,
+US/10409/US10409043B2/example-3,ok,,
+US/10409/US10409043B2/example-6,ok,,
+US/10437/US10437026B2/example-1,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-11,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-2,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-3,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-4,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-6,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-8,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10551/US10551600B2/example-1,ok,,
+US/10551/US10551600B2/example-2,ok,,
+US/10551/US10551600B2/example-3,ok,,
+US/10551/US10551600B2/example-4,ok,,
+US/10551/US10551600B2/example-5,ok,,
+US/10698/US10698189B2/example-2,ok,,
+US/10698/US10698189B2/example-3,ok,,
+US/10698/US10698189B2/example-4,ok,,
+US/10739/US10739558B2/embodiment-2,corrected,"F-number, half field, stop",From the text.
+US/11333/US11333867B2/embodiment-2,corrected,stop,"Surface 14, from the text."
+US/11333/US11333867B2/embodiment-4,ok,,
+US/12256/US12256135B2/example-2,ok,,
+US/12270/US12270975B2/example-3,corrected,"three first surfaces, stop, image height",Stop and phase plate were lost.
+US/12455/US12455436B2/example-10,corrected,stop,Surface 7.
+US/12455/US12455436B2/example-11,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12455/US12455436B2/example-5,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12455/US12455436B2/example-9,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12578/US12578563B2/example-1,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-2,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-3,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-4,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-5,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-6,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12601/US12601895B2/example-2,corrected,"aspheres, F-number",They were on the wrong surfaces.
+US/7196/US7196851B2/example-7,corrected,middle focal length,100 mm.
+US/7209/US7209299B2/example-1,corrected,stop,Surface 15.
+US/7209/US7209299B2/example-2,corrected,stop,Surface 15.
+US/7209/US7209299B2/example-3,corrected,stop,Surface 15.
+US/7359/US7359126B2/embodiment-1,corrected,"F-number, half field",From the text.
+US/7359/US7359126B2/embodiment-2,corrected,"F-number, half field",From the text.
+US/7411/US7411745B2/example-2,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-3,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-4,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-5,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-6,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/table-1,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7492/US7492527B2/example-6,unclear,"K, A11, A12",Odd terms on a second line were lost. Still 1 mm unsharp at the rim at the long end as printed; misprint not found.
+US/7532/US7532412B2/example-2,ok,,
+US/7532/US7532412B2/example-4,ok,,
+US/7542/US7542213B2/table-1,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-11,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-19,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-5,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7551/US7551363B2/table-1,corrected,type,Projection lens.
+US/7561/US7561344B2/example-4,ok,,
+US/7599/US7599127B2/example-2,ok,,
+US/7599/US7599127B2/example-3,ok,,
+US/7599/US7599127B2/example-5,ok,,
+US/7599/US7599127B2/table-1,corrected,d13,0.4 for the printed 0.5: total length and back focus prove it.
+US/7630/US7630145B2/example-1,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-2,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-3,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-4,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-5,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-6,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7667/US7667900B2/example-2,corrected,stop,From the text.
+US/7667/US7667900B2/example-4,corrected,stop,From the text.
+US/7667/US7667900B2/example-5,corrected,stop,From the text.
+US/7667/US7667900B2/table-1,corrected,stop,From the text.
+US/7755/US7755851B2/embodiment-2,unclear,"aspheres, F-number, Abbe number of element 4","Most terms were lost, and 15.972 is a focal length (55.9). As printed not sharp at the rim and the edge; the equation is only an image."
+US/7782/US7782544B2/embodiment-1,ok,,
+US/7782/US7782544B2/embodiment-2,ok,,
+US/7782/US7782544B2/embodiment-3,ok,,
+US/7859/US7859771B2/example-2,ok,,
+US/8040/US8040613B2/example-3-lens-table-5,corrected,example number,It is Example 5 (Table 5).
+US/8040/US8040613B2/example-3,corrected,example number,It is Example 4 (Table 4).
+US/8040/US8040613B2/table-3,ok,,
+US/8189/US8189269B2/example-2,ok,,
+US/8189/US8189269B2/example-3,ok,,
+US/8189/US8189269B2/table-1,ok,,
+US/8238/US8238040B2/example-3,ok,,
+US/8238/US8238040B2/example-4,ok,,
+US/8238/US8238040B2/table-1,ok,,
+US/8248/US8248707B2/example-1,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-2,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-3,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-4,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8369/US8369030B2/example-14,corrected,half field,38.89 degrees; was halved twice.
+US/8390/US8390937B2/example-1,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-2,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-3,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-4,corrected,stop; d3 at positions 2 and 3,"6.65747 and 11.12631; the printed numbers are those of example 3. Total length, focal length and back focus prove it."
+US/8390/US8390937B2/example-5,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8395/US8395849B2/table-1,ok,,
+US/8395/US8395849B2/table-2,ok,,
+US/8395/US8395849B2/table-3,ok,,
+US/8395/US8395849B2/table-4,ok,,
+US/8395/US8395849B2/table-5,ok,,
+US/8395/US8395849B2/table-6,ok,,
+US/8503/US8503110B2/example-2,ok,,
+US/8503/US8503110B2/example-3,ok,,
+US/8503/US8503110B2/example-4,ok,,
+US/8503/US8503110B2/example-5,ok,,
+US/8503/US8503110B2/table-1,ok,,
+US/8730/US8730584B2/example-2,ok,,
+US/8730/US8730584B2/example-3,ok,,
+US/8730/US8730584B2/table-1,ok,,
+US/8830/US8830592B2/embodiment-2,ok,,
+US/8830/US8830592B2/example-2,corrected,K of surface 5,Printed 0 means -1 here.
+US/8830/US8830592B2/example-3,ok,,
+US/8830/US8830592B2/example-4,corrected,K and A8 of surface 5,"A8 = 1.25579E-10, printed as ""A81.25579E-10=""."
+US/8830/US8830592B2/example-8,corrected,K of surface 5,Printed 0 means -1 here.
+US/8830/US8830592B2/example-9,unclear,K of surface 4,"A8 of surface 4 is printed equal to A10, probably a misprint (about +1.3E-10 fits); kept."
+US/9229/US9229199B2/example-3,ok,,
+US/9229/US9229199B2/example-4,ok,,
+US/9229/US9229199B2/table-1,ok,,
+US/9329/US9329367B2/example-1,ok,,
+US/9329/US9329367B2/example-2,ok,,
+US/9329/US9329367B2/example-3,ok,,
+US/9329/US9329367B2/example-4,ok,,
+US/9690/US9690072B2/example-1,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-2,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-3,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-4,corrected,stop,Surface 9.
+US/9759/US9759898B2/example-2,ok,,
+US/9759/US9759898B2/example-3,ok,,
+US/9759/US9759898B2/example-4,ok,,
+US/3975/US3975095A/lens-table-1,corrected,,stop right; use with a convex mirror noted
+US/4161/US4161350A/example-1,corrected,field,field from the text
+US/4161/US4161350A/example-2,corrected,field,field from the text
+US/4183/US4183624A/example-5,corrected,"aperture, field, type",F-number and field of the table instead of those of the invention as a whole
+US/4213/US4213674A/embodiment-3,corrected,"name, paraxial focus from the last surface of the table, stop",was claim-6
+US/4213/US4213674A/embodiment-1,corrected,stop,
+US/4213/US4213674A/embodiment-2,corrected,stop,
+US/4268/US4268128A/embodiment-3,corrected,name,was claim-4; false image distance removed
+US/4273/US4273424A/embodiment-1,ok,,
+US/4273/US4273424A/embodiment-2,ok,,
+US/4331/US4331388A/embodiment-2,corrected,"object, image, field, magnification, absolute value, object at the given distance, paraxial image, object at the given distance",the half field 10 was half of the printed half field 20; printed object distance used
+US/4389/US4389097A/example-4,corrected,"positions, image, focal length",all three settings and the screen distance
+US/4436/US4436383A/embodiment-1,corrected,"aperture, wavelength",F-number and laser line printed under the table
+US/4436/US4436383A/embodiment-2,corrected,"aperture, wavelength",F-number and laser line printed under the table
+US/4436/US4436383A/embodiment-3,corrected,"aperture, wavelength",F-number and laser line printed under the table
+US/4436/US4436383A/embodiment-4,corrected,"aperture, wavelength",F-number and laser line printed under the table
+US/4436/US4436383A/embodiment-5,corrected,"aperture, wavelength",F-number and laser line printed under the table
+US/4436/US4436383A/embodiment-6,corrected,"aperture, wavelength, field",F-number and laser line printed under the table
+US/4527/US4527858A/embodiment-1,corrected,"stop, wavelength, paraxial focus from the last surface of the table",d0 is the distance of the pupil (turning mirror)
+US/4527/US4527858A/embodiment-2,corrected,"stop, wavelength, paraxial focus from the last surface of the table, object",d0 is the distance of the pupil (turning mirror)
+US/4527/US4527858A/embodiment-4,corrected,"stop, wavelength, paraxial focus from the last surface of the table",d0 is the distance of the pupil (turning mirror)
+US/4572/US4572623A/embodiment-1,corrected,"cover glass, paraxial image from the last surface of the table, wavelength",
+US/4572/US4572623A/embodiment-2,corrected,"cover glass, paraxial image from the last surface of the table, wavelength",
+US/4572/US4572623A/embodiment-3,corrected,"cover glass, paraxial image from the last surface of the table, wavelength",
+US/4572/US4572623A/embodiment-4,corrected,"cover glass, paraxial image from the last surface of the table, wavelength",
+US/4721/US4721372A/embodiment-1,corrected,"object, image, aperture, stop, field, magnification","object at the cover glass, not at infinity"
+US/4721/US4721372A/embodiment-3,corrected,"object, image, aperture, stop, field, magnification","object at the cover glass, not at infinity"
+US/4735/US4735491A/lens-2,ok,,
+US/4741/US4741606A/embodiment-1,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-2,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-3,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-4,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-5,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-6,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-7,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-9,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-10,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-11,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-12,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-14,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4741/US4741606A/embodiment-15,corrected,"aspheric terms, image, cover glass, paraxial image of the object from the last surface of the table, wavelength checked, type",
+US/4844/US4844602A/example-1,ok,,stop not told in the text
+US/4844/US4844602A/example-3,ok,,stop not told in the text
+US/4907/US4907868A/example-1,ok,,stop not told in the text
+US/4907/US4907868A/example-2,ok,,stop not told in the text
+US/4907/US4907868A/example-3,ok,,stop not told in the text
+US/4907/US4907868A/example-4,ok,,stop not told in the text
+US/4907/US4907868A/example-5,ok,,stop not told in the text
+US/4907/US4907868A/example-6,ok,,stop not told in the text
+US/4871/US4871243A/embodiment-3,corrected,,second focus position in the notes
+US/4874/US4874232A/embodiment-1,corrected,"image distance, object, field, image",the object is a virtual one; proved by the constant image distance
+US/4874/US4874232A/embodiment-2,corrected,"image distance, object, field, image",the object is a virtual one; proved by the constant image distance
+US/4874/US4874232A/embodiment-3,corrected,"image distance, object, field, image",the object is a virtual one; proved by the constant image distance
+US/4874/US4874232A/embodiment-3-prime,corrected,"image distance, object, field, image, name",was embodiment-3-lens-table-4; the object is a virtual one; proved by the constant image distance
+US/4902/US4902115A/embodiment-1,corrected,"object, image, aperture, stop",
+US/4900/US4900141A/table-1,corrected,stop,
+US/4911/US4911538A/embodiment-1,corrected,"inches to mm, conic constants, stop, aperture, name",was table-i
+US/4911/US4911538A/embodiment-2,corrected,"inches to mm, conic constants, stop, aperture",
+US/4911/US4911538A/embodiment-3,corrected,"inches to mm, conic constants, stop, aperture",
+US/4917/US4917483A/table-1,corrected,"aperture, F-number, name",was embodiment-8
+US/4917/US4917483A/table-2,corrected,"aperture, F-number",
+US/4917/US4917483A/table-3,corrected,"aperture, F-number",
+US/4917/US4917483A/table-4,corrected,"aperture, F-number",
+US/4917/US4917483A/table-6,corrected,"aperture, F-number",
+US/4917/US4917483A/table-8,corrected,"aperture, F-number, stop distance, stop",
+US/4917/US4917483A/table-9,corrected,"aperture, F-number, stop distance, stop",
+US/4917/US4917483A/table-10,corrected,"aperture, F-number, stop distance, stop",
+US/4950/US4950041A/embodiment-1,corrected,"inches to mm, stop, aperture, name",was table-i
+US/4950/US4950041A/embodiment-2,corrected,"inches to mm, stop, aperture",
+US/4950/US4950041A/embodiment-3,corrected,"inches to mm, stop, aperture, name",was claim-10
+US/5034/US5034763A/embodiment-7,corrected,"object, stop, aperture, field, type, image","eyepiece with the object on surface 1, not a lens for a far object"
+US/5042/US5042926A/embodiment-3,corrected,aspheric terms,aspheric surface 15 was missing
+US/5042/US5042926A/embodiment-2,ok,,stop not told in the text
+US/5043/US5043566A/table-10,corrected,"name, stop",was lens-f
+US/5043/US5043566A/table-5,corrected,paraxial focus from the last surface of the table,printed image distance added
+US/5055/US5055663A/example-1,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5055/US5055663A/example-2,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5055/US5055663A/example-3,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5055/US5055663A/example-4,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5055/US5055663A/example-6,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5055/US5055663A/lens-table-2,corrected,"object, stop, wavelength",the program took the distance of the turning mirror for an object
+US/5175/US5175650A/embodiment-7,ok,,
+US/5175/US5175650A/embodiment-8,ok,,
+US/5175/US5175650A/embodiment-10,ok,,
+US/5305/US5305147A/embodiment-20,corrected,"object, image, field",
+US/5305/US5305147A/embodiment-22,corrected,"object, image, field",
+US/5305/US5305147A/embodiment-24,corrected,"object, image, field",
+US/5305/US5305147A/embodiment-3,corrected,"object, image, field",
+US/5305/US5305147A/embodiment-5,corrected,"false aspheric term removed, object, image, field","A8 was the marginal ray height, printed next to it"
+US/5305/US5305147A/embodiment-6,corrected,"false aspheric term removed, object, image, field","A8 was the marginal ray height, printed next to it"
+US/5305/US5305147A/embodiment-7,corrected,"false aspheric term removed, object, image, field","A8 was the marginal ray height, printed next to it"
+US/5424/US5424877A/embodiment-10,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-11,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-17,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-18,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-19,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-22,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-23,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-26,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-28,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-29,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-3,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-31,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-32,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-4,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-5,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-6,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-7,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-8,corrected,"object, image, field",
+US/5424/US5424877A/embodiment-9,corrected,"object, image, field",
+US/4917/US4917483A/table-5,corrected,,all three focal lengths
+US/5576/US5576882A/embodiment-16,corrected,"object, image, aperture, field","object at infinity and F/0.66 were not from the table; object distance 10, field 95 degrees added"
+US/5585/US5585969A/embodiment-5,ok,,
+US/5585/US5585969A/embodiment-2,corrected,"name, focal length",was lens-table-2; focal lengths were those of embodiment 1
+US/5596/US5596452A/embodiment-4,corrected,wavelength,780 nm; window noted
+US/5596/US5596452A/embodiment-5,corrected,wavelength,780 nm; window noted
+US/5596/US5596452A/embodiment-6,corrected,wavelength,780 nm; window noted
+US/5596/US5596452A/embodiment-7,corrected,wavelength,780 nm; window noted
+US/5652/US5652678A/embodiment-2,corrected,field,second field
+US/5652/US5652678A/embodiment-3,corrected,"field, missing asphere added",asphere of the table was missing
+US/5652/US5652678A/embodiment-4,corrected,"field, missing asphere added",asphere of the table was missing
+US/5715/US5715088A/embodiment-1,corrected,field,second field
+US/5764/US5764418A/embodiment-1,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-2,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-3,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-4,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-5,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-6,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-8,ok,,table runs from the eye; eye point distance is not printed
+US/5764/US5764418A/embodiment-9,ok,,table runs from the eye; eye point distance is not printed
+US/5793/US5793539A/embodiment-1,corrected,"aperture, field",F-number and image height printed in the heading
+US/5917/US5917658A/example-1,ok,,
+US/5917/US5917658A/example-2,ok,,
+US/5969/US5969873A/numerical-example-2,corrected,"name, object, stop, aperture, image","was lens-table-2; eye relief is the stop, pupil diameter, object side"
+US/5969/US5969873A/numerical-example-3,corrected,"name, object, stop, aperture, image","was lens-table-3; eye relief is the stop, pupil diameter, object side"
+US/5969/US5969873A/numerical-example-7,corrected,"name, object, field, stop, aperture, image","was lens-table-7; eye relief is the stop, pupil diameter, object side; radius 8 is 16.880, the 48 was the index line"
+US/5969/US5969873A/numerical-example-10,corrected,"name, object, stop, aperture, image","was lens-table-10; eye relief is the stop, pupil diameter, object side"
+US/5969/US5969873A/numerical-example-12,corrected,"name, object, stop, aperture, image","was lens-table-12; eye relief is the stop, pupil diameter, object side"
+US/6181/US6181479B1/embodiment-3,corrected,"name, stop, aperture",was embodiment-1; pupil distance of the table is the stop
+US/6181/US6181479B1/embodiment-1,corrected,"name, stop, aperture",was table-1; pupil distance of the table is the stop
+US/6181/US6181479B1/embodiment-2,corrected,"stop, aperture",pupil distance of the table is the stop
+US/6181/US6181479B1/embodiment-4,corrected,"stop, aperture",pupil distance of the table is the stop
+US/6735/US6735385B2/embodiment-4,corrected,name,was embodiment-3-lens-table-5; 
+US/6735/US6735385B2/embodiment-5,corrected,name,was embodiment-3-lens-table-6; 
+US/6735/US6735385B2/embodiment-1,ok,,
+US/6927/US6927907B2/embodiment-2,corrected,"type, stop","eyepiece, pupil distance is the stop"
+US/6927/US6927907B2/embodiment-5,corrected,"type, stop","eyepiece, pupil distance is the stop"
+US/7106/US7106521B2/embodiment-1,ok,,
+US/7106/US7106521B2/embodiment-2,ok,,
+US/7106/US7106521B2/embodiment-3,ok,,
+US/7106/US7106530B2/embodiment-4,ok,,
+US/5917/US5917658A/example-5,corrected,position,middle position was missing; its printed focal length 129.5 is 1.4 % too large
+US/10131/US10131278B2/example-1,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-2,corrected,"F-number; asphere of surface 13; A10 of surface 4, A14 of surface 9",The blank K had shifted a row. Two minus signs are lost in the patent; the sharpness and example 1 prove them.
+US/10131/US10131278B2/example-3,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-4,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-5,corrected,F-number,"2.00, from the text."
+US/10330/US10330888B2/example-3,corrected,"F-number, stop, note on the curved image",From the text.
+US/10379/US10379319B2/example-1,corrected,stop; A10 of surface 29,"Row ""18) (Diaphragm)"". A10 has lost its minus sign in the patent; the other examples and the sharpness prove it."
+US/10379/US10379319B2/example-10,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-2,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-3,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-4,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-6,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-7,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-8,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-9,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10466/US10466454B2/table-3,ok,,
+US/10466/US10466454B2/table-4,ok,,
+US/10466/US10466454B2/table-5,corrected,three positions,Only the first of the printed positions had been given.
+US/10466/US10466454B2/table-6,corrected,three positions,Only the first of the printed positions had been given.
+US/10466/US10466454B2/table-7,corrected,three positions,Only the first of the printed positions had been given.
+US/10663/US10663704B2/example-5,ok,,
+US/10663/US10663704B2/example-6,ok,,
+US/10663/US10663704B2/example-7,ok,,
+US/10663/US10663704B2/table-1,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/10663/US10663704B2/table-2,ok,,
+US/10663/US10663704B2/table-3,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/10663/US10663704B2/table-4,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/11307/US11307400B2/lens-table-1,corrected,stop,Surface 32.
+US/11835/US11835692B2/example-1,corrected,stop,Surface 6.
+US/11835/US11835692B2/example-2,corrected,stop,Surface 6.
+US/11835/US11835692B2/example-3,corrected,stop,Surface 6.
+US/12339/US12339428B2/example-1,ok,,
+US/12339/US12339428B2/example-10,ok,,
+US/12339/US12339428B2/example-11,corrected,"third position, half field",85 mm position was lost.
+US/12339/US12339428B2/example-12,ok,,
+US/12339/US12339428B2/example-13,ok,,
+US/12339/US12339428B2/example-3,ok,,
+US/12339/US12339428B2/example-4,ok,,
+US/12339/US12339428B2/example-5,ok,,
+US/12339/US12339428B2/example-6,ok,,
+US/12339/US12339428B2/example-7,ok,,
+US/12339/US12339428B2/example-8,ok,,
+US/12339/US12339428B2/example-9,ok,,
+US/7196/US7196853B2/example-1,ok,,
+US/7196/US7196853B2/example-2,ok,,
+US/7196/US7196853B2/example-3,ok,,
+US/7196/US7196853B2/example-4,ok,,
+US/7362/US7362509B2/table-2,corrected,"aspheres, three positions, F-number, half field, stop, cover glasses",Only one false asphere was there.
+US/7385/US7385766B2/table-1,unclear,"A8, A10; three positions","Positions 2 and 3 do not meet the printed f and focus: a number of the first group is misprinted (perhaps radius 5, equal to radius 6). Kept as printed."
+US/7423/US7423687B2/table-1,corrected,image height,"5.5, half of the printed circle."
+US/7443/US7443600B2/embodiment-5,corrected,K of surface 4,Printed e-01 for e-02; the sharpness proves it.
+US/7450/US7450275B2/example-2,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7450/US7450275B2/example-3,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7450/US7450275B2/example-4,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7474/US7474480B2/embodiment-1,corrected,"F-number, stop",From the text.
+US/7474/US7474480B2/embodiment-2,corrected,"F-number, stop, asphere of surface 4, false A8 of surface 1, sign of A4 of surface 8",The sign is a misprint; image height and sharpness prove it.
+US/7474/US7474480B2/embodiment-4,corrected,"F-number, stop, asphere of surface 4, false A8 of surface 1",A blank cell had shifted the rows.
+US/7474/US7474480B2/embodiment-5,corrected,"F-number, stop",From the text.
+US/7542/US7542215B2/example-2,ok,,
+US/7542/US7542215B2/example-3,ok,,
+US/7542/US7542215B2/example-4,ok,,
+US/7542/US7542215B2/example-5,ok,,
+US/7542/US7542215B2/table-1,ok,,
+US/7593/US7593166B2/example-i-lens-table-2,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-3,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-4,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-5,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-6,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-7,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-8,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7639/US7639432B2/embodiment-12,corrected,stop,2.6 behind surface 4.
+US/7646/US7646548B2/example-1,corrected,F-number,"""FN0"" was not read."
+US/7646/US7646548B2/example-2,corrected,F-number,"""FN0"" was not read."
+US/7738/US7738184B2/example-2,corrected,"spaces, half field, stop",Spaces for 250 mm had been used. Total length and focus differ from the print by up to 1 %.
+US/7738/US7738184B2/example-3,corrected,"half field, stop, sign of A8 of surface 4",The minus sign is lost in the patent; image height and sharpness prove it.
+US/7738/US7738184B2/example-4,corrected,"spaces, half field, stop",Spaces for 250 mm had been used. Total length and focus differ from the print by up to 1 %.
+US/7742/US7742231B2/embodiment-1,corrected,"F-number, stop, A8, A10","Terms with a plus sign, and those after them, were lost."
+US/7742/US7742231B2/embodiment-2,corrected,"F-number, stop, A8, A10","Terms with a plus sign, and those after them, were lost."
+US/7800/US7800842B2/example-1,corrected,"aspheres of surfaces 1 to 4, K, stop, half field",Four aspheres were lost.
+US/7843/US7843647B2/example-2,corrected,image height,3.52.
+US/7843/US7843647B2/table-1,corrected,image height,3.52.
+US/7982/US7982965B2/example-2,ok,,
+US/7982/US7982965B2/example-3,ok,,
+US/7982/US7982965B2/example-4,ok,,
+US/8144/US8144403B2/example-2,corrected,K of surface 3,Printed K belongs to 1 - K.
+US/8238/US8238039B2/example-2,ok,,
+US/8238/US8238039B2/example-3,ok,,
+US/8238/US8238039B2/example-4,ok,,
+US/8238/US8238039B2/example-5,ok,,
+US/8238/US8238039B2/table-1,ok,,
+US/8238/US8238039B2/table-21,ok,,
+US/8369/US8369021B2/example-1,ok,,
+US/8369/US8369021B2/example-11,ok,,
+US/8369/US8369021B2/example-12,ok,,
+US/8369/US8369021B2/example-13,ok,,
+US/8369/US8369021B2/example-2,ok,,
+US/8369/US8369021B2/example-3,ok,,
+US/8369/US8369021B2/example-4,ok,,
+US/8369/US8369021B2/example-6,ok,,
+US/8369/US8369021B2/example-8,ok,,
+US/8369/US8369021B2/example-9,ok,,
+US/8477/US8477427B2/example-2,ok,,
+US/8477/US8477427B2/example-3,ok,,
+US/8477/US8477427B2/example-4,ok,,
+US/8477/US8477427B2/example-5,ok,,
+US/8477/US8477427B2/example-6,ok,,
+US/8477/US8477427B2/table-1,ok,,
+US/8593/US8593740B2/example-2,ok,,
+US/8593/US8593740B2/example-3,ok,,
+US/8593/US8593740B2/example-4,ok,,
+US/8593/US8593740B2/example-5,ok,,
+US/8692/US8692908B2/example-2,unclear,"half field, F-number, odd terms, space after surface 19","D20 is the space after surface 19. The equation is only an image; sign of the term of surface 14 changed, because only so the rays focus. Page image needed."
+US/8692/US8692908B2/table-1,corrected,"half field, F-number",Half field was the whole angle.
+US/8792/US8792184B2/example-5,corrected,"material of surface 10, image height, stop",The effective radius 2.50 had been taken for an index.
+US/8804/US8804243B2/embodiment-2,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/embodiment-3,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/embodiment-5,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/example-1,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8854/US8854701B2/embodiment-1,corrected,"indices, object distance, last thickness, object height",Lens for a near object; had been given at infinity with the indices of the d line.
+US/9030/US9030755B2/example-5,ok,,
+US/9170/US9170398B2/example-2,corrected,stop,Surface 6.
+US/9170/US9170398B2/example-3,ok,,
+US/9170/US9170398B2/example-4,corrected,stop,Surface 6.
+US/9304/US9304303B2/example-10,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-2,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-3,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-4,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-5,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-6,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-7,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-8,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-9,corrected,stop,"Row ""(Stop)""."
+US/9971/US9971131B2/embodiment-2,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-3,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-4,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-5,corrected,stop,"Row ""(stop)""."
+US/4035/US4035063A/embodiment-3,corrected,notes,
+US/4035/US4035063A/embodiment-4,corrected,aspheric terms; table rows,
+US/4035/US4035063A/embodiment-7,corrected,aperture or field; aspheric terms; table rows,"F-number: printed as 1 : 45. The other embodiments have 1 : 4.5, which is used here."
+US/4249/US4249798A/table-vi,corrected,"positions, F-number or field; stop; aperture or field","Misprint corrected: d4 of the middle position is printed as 2.20 and taken as 2.28. The first and the last lens group are fixed, so the three spaces add up to 4.71 in the other two positions. With 2.2"
+US/4258/US4258980A/table-4,corrected,stop,
+US/4653/US4653874A/example-1,ok,,
+US/4653/US4653874A/example-3,ok,,
+US/4792/US4792216A/embodiment-2,ok,,
+US/4792/US4792216A/embodiment-3,ok,,
+US/4792/US4792216A/embodiment-4,ok,,
+US/4991/US4991942A/lens-table-504,ok,,
+US/5087/US5087989A/embodiment-7,corrected,image distance; table rows,
+US/5223/US5223982A/embodiment-12,corrected,aspheric terms,
+US/5251/US5251069A/example-12,ok,,
+US/5251/US5251069A/example-14,ok,,
+US/5251/US5251069A/example-4,ok,,
+US/5251/US5251069A/example-5,ok,,
+US/5251/US5251069A/example-6,ok,,
+US/5251/US5251069A/example-9,corrected,stop,
+US/5299/US5299064A/example-3,ok,,
+US/5303/US5303087A/example-3,ok,,
+US/5303/US5303087A/example-4,ok,,
+US/5327/US5327290A/example-1,corrected,aspheric terms; table rows,
+US/5327/US5327290A/example-16,ok,,
+US/5327/US5327290A/example-23,corrected,"positions, F-number or field; aspheric terms; table rows",
+US/5365/US5365376A/example-2,ok,,
+US/5365/US5365376A/example-3,ok,,
+US/5365/US5365376A/example-5,ok,,
+US/5365/US5365376A/example-6,ok,,
+US/5365/US5365376A/example-7,ok,,
+US/5390/US5390048A/embodiment-12,corrected,stop; image distance; aspheric terms; table rows,"A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5390/US5390048A/table-10,corrected,stop; image distance; aspheric terms; table rows,"A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5390/US5390048A/table-6,corrected,stop; image distance; aspheric terms; table rows,"A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5390/US5390048A/table-9,corrected,stop; image distance; aspheric terms; table rows,"A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5406/US5406416A/embodiment-1,corrected,"positions, F-number or field; aspheric terms; table rows",
+US/5430/US5430506A/figure-11,ok,,
+US/5430/US5430506A/figure-15a,ok,,
+US/5430/US5430506A/figure-15b,ok,,
+US/5430/US5430506A/figure-15c,ok,,
+US/5430/US5430506A/figure-15d,ok,,
+US/5430/US5430506A/figure-15e,ok,,
+US/5430/US5430506A/figure-17,ok,,
+US/5430/US5430506A/figure-21,ok,,
+US/5430/US5430506A/figure-23,ok,,
+US/5430/US5430506A/figure-28,ok,,
+US/5430/US5430506A/figure-30,ok,,
+US/5430/US5430506A/figure-5-prior-art,ok,,
+US/5430/US5430506A/lens-130,ok,,
+US/5430/US5430506A/table-1-index-1-523,ok,,
+US/5430/US5430506A/table-1-index-1-600,ok,,
+US/5430/US5430506A/table-1-index-1-734,ok,,
+US/5430/US5430506A/table-1-index-1-883,ok,,
+US/5448/US5448319A/embodiment-14,corrected,aspheric terms,
+US/5448/US5448319A/embodiment-3,corrected,image distance,
+US/5448/US5448319A/embodiment-7,corrected,image distance,
+US/5448/US5448319A/embodiment-8,corrected,image distance,
+US/5528/US5528429A/embodiment-1,ok,,
+US/5528/US5528429A/embodiment-3,ok,,
+US/5576/US5576890A/example-8,ok,,
+US/5638/US5638216A/example-16,ok,,
+US/5638/US5638216A/example-20,ok,,
+US/5638/US5638216A/example-25,ok,,
+US/5638/US5638216A/example-29,corrected,aspheric terms,"The list of aspheric coefficients repeats the radius of surface 13 as 2.450. With 2.539 of the lens table the printed focal lengths follow, so 2.539 is taken."
+US/5638/US5638216A/example-30,ok,,
+US/5638/US5638216A/example-31,ok,,
+US/5666/US5666229A/embodiment-26,corrected,"positions, F-number or field; image distance; aspheric terms",
+US/5666/US5666229A/embodiment-27,corrected,"positions, F-number or field; image distance; aspheric terms",
+US/5666/US5666229A/embodiment-28,corrected,"positions, F-number or field; image distance; aspheric terms",The printed field of 56.2 degrees at position 1 does not fit the image height of the other positions (about 21 mm). Embodiment 27 has 75.8 at the same focal length. It stays as printed.
+US/5668/US5668668A/embodiment-10,ok,,
+US/5668/US5668668A/embodiment-16,corrected,"positions, F-number or field; aperture or field",
+US/5668/US5668668A/embodiment-2,ok,,
+US/5668/US5668668A/embodiment-21,corrected,"positions, F-number or field; aperture or field",
+US/5668/US5668668A/embodiment-3,corrected,"positions, F-number or field; aperture or field","The text prints ""F/2 2.88"". It is read as F/2.88 at every position, as in the sister embodiments 2, 4 and 5: at F/2 the picture at 20.5 mm is blurred."
+US/5668/US5668668A/embodiment-4,ok,,
+US/5668/US5668668A/embodiment-5,ok,,
+US/5668/US5668668A/embodiment-6,ok,,
+US/5691/US5691851A/example-41,corrected,"positions, F-number or field; aperture or field; table rows","D10 is printed as "".2.60"" and read as 2.60. With it all three printed focal lengths follow."
+US/5691/US5691851A/example-60,ok,,
+US/5712/US5712733A/example-2,corrected,"positions, F-number or field; aperture or field",
+US/5786/US5786944A/embodiment-10,corrected,aspheric terms,
+US/5805/US5805269A/table-1,ok,,
+US/5805/US5805269A/table-2,ok,,
+US/5805/US5805269A/table-4,ok,,
+US/5825/US5825557A/table-3,ok,,
+US/5920/US5920435A/table-7,ok,,
+US/5969/US5969875A/example-2,corrected,"positions, F-number or field; table rows","r6 is printed as ""39/17"" and read as 39.17."
+US/6008/US6008953A/example-1,corrected,aspheric terms,
+US/6008/US6008953A/example-2,corrected,aspheric terms,
+US/6008/US6008953A/example-3,corrected,"positions, F-number or field; aperture or field; aspheric terms",
+US/6008/US6008953A/example-5,ok,,
+US/6008/US6008953A/example-6,ok,,
+US/6010/US6010537A/embodiment-2,corrected,aperture or field,
+US/6010/US6010537A/embodiment-3,corrected,aperture or field,
+US/6011/US6011648A/table-6,corrected,stop; aperture or field; aspheric terms; table rows,"The list of aspheric terms counts the aspheric surfaces and not the surfaces of the lens: its ""r3* r4*"" are the surfaces 4 and 5. A16 is printed once for both and given to the first."
+US/6064/US6064531A/example-1,corrected,notes,The heading prints fB = 11.860 to 6.829. The second number has lost a digit: the table gives 36.829.
+US/6064/US6064531A/example-11,ok,,
+US/6064/US6064531A/example-13,ok,,
+US/6064/US6064531A/example-3,ok,,
+US/6064/US6064531A/example-5,ok,,
+US/6064/US6064531A/example-6,corrected,"positions, F-number or field; aperture or field; table rows","Misprint corrected: d3 at the second position is printed as 19.06592. With 9.72583 the printed focal length (54.890) and the printed back focal length fB (31.246) both follow, so this number is taken."
+US/6064/US6064531A/example-9,ok,,
+US/6108/US6108136A/example-2,corrected,aperture or field; aspheric terms; table rows,
+US/6108/US6108136A/example-4,corrected,aperture or field; aspheric terms; table rows,
+US/6108/US6108136A/example-5,corrected,"positions, F-number or field; aperture or field; aspheric terms; table rows",
+US/6111/US6111703A/embodiment-1,ok,,
+US/6111/US6111703A/embodiment-2,ok,,
+US/6111/US6111703A/embodiment-3,ok,,
+US/6111/US6111703A/embodiment-9,ok,,
+US/6253/US6253033B1/embodiment-2,corrected,"positions, F-number or field; stop; aperture or field; image distance; table rows",
+US/6253/US6253033B1/table-1,corrected,"positions, F-number or field; stop; aperture or field; image distance; table rows",
+US/6285/US6285509B1/example-7,corrected,stop; aperture or field,
+US/6396/US6396643B1/example-5,corrected,"positions, F-number or field; image distance",
+US/6449/US6449433B2/example-4,corrected,"positions, F-number or field; aperture or field; aspheric terms","Misprints corrected: d14 at the second position is printed as 4.444. With 1.444 the printed focal length (35.9) follows and the image stays at its place. A6 of surface 18 is printed as ""-0.96168e6""; t"
+US/6449/US6449433B2/example-9,ok,,
+US/6512/US6512637B1/example-3,corrected,notes,
+US/6538/US6538824B1/example-2,corrected,"positions, F-number or field; aperture or field; image distance",
+US/6538/US6538824B1/example-6,corrected,"positions, F-number or field; aperture or field; image distance",
+US/6538/US6538824B1/example-8,corrected,"positions, F-number or field; aperture or field; image distance",
+US/6583/US6583940B2/embodiment-3,corrected,"positions, F-number or field; aperture or field; table rows",
+US/6646/US6646814B2/example-10,corrected,"positions, F-number or field; image distance","Even at the best focus the rays on the axis spread over about 9 micrometers, more than in the other examples. With A6 of surface 16 as -4.0e-9 the picture would be sharper, but this is not proven, so "
+US/6646/US6646814B2/example-2,ok,,
+US/6646/US6646814B2/example-6,ok,,
+US/6646/US6646814B2/example-8,ok,,
+US/6646/US6646814B2/example-9,ok,,
+US/6687/US6687061B2/embodiment-7,corrected,stop; aspheric terms,
+US/6747/US6747814B2/table-2,corrected,image distance; table rows,"The image distance fits the printed back focus of 7.31 mm, converted to air, as well."
+US/6850/US6850373B2/example-1,corrected,"positions, F-number or field; aperture or field; aspheric terms; table rows","The patent prints the angles under ""2ω"", but they are half angles: with the printed picture diagonal of 7.3 mm the half field at the shortest focal length is 31 degrees."
+US/7012/US7012756B2/example-6,ok,,
+US/7012/US7012756B2/example-7,ok,,
+US/7012/US7012756B2/example-9,ok,,
+US/7019/US7019909B2/example-1,ok,,
+US/7019/US7019909B2/example-10,ok,,
+US/7019/US7019909B2/example-12,ok,,
+US/7019/US7019909B2/example-16,ok,,
+US/7019/US7019909B2/example-3,ok,,
+US/7019/US7019909B2/example-4,ok,,
+US/7019/US7019909B2/example-5,ok,,
+US/7019/US7019909B2/example-6,ok,,
+US/7019/US7019909B2/example-7,corrected,notes,"A misprint in the shape of FFS4: c11 is printed ""-10037e-005"" and read as -1.0037e-005, as in FFS6, which is the same surface."
+US/7019/US7019909B2/example-8,ok,,
+US/4035/US4035063A/embodiment-1,ok,,new: numbers as printed
+US/4035/US4035063A/embodiment-2,ok,,"new: Misprint corrected: the radius of surface 3 is printed as 0.4423, with one digit less than the other radii, and taken as 0.44423. With it the printed focal lengths of the lens (1) and of the first com"
+US/4035/US4035063A/embodiment-5,ok,,"new: Misprint corrected: the index of element 4 is printed as 0.0434. The glass with the Abbe number 64.2 in the other embodiments has 1.51633, which is used here."
+US/4035/US4035063A/embodiment-6,ok,,new: numbers as printed
+US/4525/US4525038A/example-1,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/4525/US4525038A/example-2,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/4525/US4525038A/example-3,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/4525/US4525038A/example-5,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/4525/US4525038A/example-6,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/4525/US4525038A/example-9,ok,,new: The minus sign of the last radii is lost in the text (examples 4 and 8 have it). With it the printed focal length and image distance come out.
+US/5390/US5390048A/table-11,ok,,"new: A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5390/US5390048A/table-12,ok,,"new: A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5390/US5390048A/table-7,ok,,"new: A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is left out."
+US/5448/US5448319A/embodiment-13,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-1,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-13,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-14,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-15,ok,,new: In the table the glass N3 and the variable space stand one row too high. They belong to d5 and d6: only so the printed focal lengths and the printed lengths of the lens follow.
+US/5786/US5786944A/embodiment-17,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-2,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-3,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-5,ok,,new: Misprint corrected: r5 is printed as 29.970. With 26.970 all three printed focal lengths follow.
+US/5786/US5786944A/embodiment-7,ok,,new: numbers as printed
+US/5786/US5786944A/embodiment-8,ok,,new: Misprint corrected: d11 at the second position is printed as 5.328. The printed length of the lens (43.96) and the printed focal length (120.0) both ask for 7.239.
+US/6010/US6010537A/embodiment-1,ok,,new: numbers as printed
+US/6011/US6011648A/table-5,ok,,new: numbers as printed
+US/6011/US6011648A/table-7,ok,,new: A14 is printed once for two surfaces. It is given to the first of them. It changes the picture by less than a micrometer.
+US/6064/US6064531A/example-10,ok,,new: Misprint corrected: r15 is printed as -212.414. With 212.414 both printed focal lengths and both printed back focal lengths fB follow.
+US/6064/US6064531A/example-2,ok,,new: Misprint corrected: r10 is printed as -455.8349. With 455.8349 both printed focal lengths and both printed back focal lengths fB follow exactly.
+US/6064/US6064531A/example-4,ok,,new: Misprint corrected: d11 is printed as 19.000. With 1.9000 both printed focal lengths and both printed back focal lengths fB follow.
+US/6064/US6064531A/example-7,ok,,new: Misprint corrected: d11 is printed as 19.000. With 1.9000 both printed focal lengths and both printed back focal lengths fB follow.
+US/6108/US6108136A/example-1,ok,,new: numbers as printed
+US/6108/US6108136A/example-3,ok,,new: numbers as printed
+US/6111/US6111703A/embodiment-10,ok,,new: numbers as printed
+US/6253/US6253033B1/embodiment-3,ok,,"new: The distance d0 of the object is printed as 76.69. With 78.69 the three printed dioptres come out, with 76.69 they would be -1.34, -2.34 and +0.66. So 78.69 is taken."
+US/6396/US6396643B1/example-3,ok,,"new: The index of element 8 is printed as 1.17250. With 1.77250, as in the sister patent US6717741B2, the printed focal lengths and image distances come out."
+US/6512/US6512637B1/example-1,ok,,new: The aspheric surface 28 is printed with the radius 108.536 in the table and -108.536 in the list of aspheric terms. Only -108.536 gives the printed focal lengths.
+US/6512/US6512637B1/example-2,ok,,"new: The coefficient C (A6) of surface 28 is printed as 3.992e-11. With the minus sign the rays on the axis meet within 2 micrometers instead of 11 (wide) and 17 (long end), so the sign is taken as lost in"
+US/6538/US6538824B1/example-11,ok,,"new: The printed image distance F_B is 1.0313. The table gives 0.34 to 0.37, so one of the plane plates is probably misprinted. The focal lengths do not depend on them. The last thickness is the paraxial f"
+US/6538/US6538824B1/example-3,ok,,new: numbers as printed
+US/6538/US6538824B1/example-4,ok,,new: numbers as printed
+US/6538/US6538824B1/example-5,ok,,"new: Misprint corrected: r3 is printed as 0.0973, a digit is missing. With 60.0973 the three printed focal lengths and the image distance follow."
+US/6747/US6747814B2/table-11,ok,,"new: The image distance fits the printed back focus of 7.71 mm, converted to air, as well."
+US/6747/US6747814B2/table-5,ok,,"new: The image distance fits the printed back focus of 7.54 mm, converted to air, as well."
+US/6747/US6747814B2/table-8,ok,,"new: The image distance fits the printed back focus of 7.52 mm, converted to air, as well."
+US/6850/US6850373B2/example-2,ok,,"new: The patent prints the angles under ""2ω"", but they are half angles: with the printed picture diagonal of 7.3 mm the half field at the shortest focal length is 31 degrees."

@@ -1,4 +1,4 @@
-# Laser scanning lens, 4 elements, 1 mm
+# Laser scanning lens, 4 elements, 1 mm, f/19.7
 
 - lens: US4436383A/embodiment-3
 - source: US4436383A
@@ -10,27 +10,28 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 19.7
 - half_field_deg: 30.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.6327999999999999
 - reading: program
 
 ## Description
 
 A laser scanning lens by Olympus Optical Co., Ltd. from the patent "F-.theta. lens system". It has 4
-elements with spherical surfaces only. The focal length is 1 mm, with a half field of 30.1 degrees.
+elements with spherical surfaces only. The focal length is 1 mm at f/19.7, with a half field of 30.1
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 632.8 nm.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -61,5 +62,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The stop is the turning mirror in front of the lens; its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

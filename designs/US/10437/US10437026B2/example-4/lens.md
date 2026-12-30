@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.5 to 53.6
 - f_number: 3.7 to 6
-- half_field_deg: 1.64
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, imaging apparatus, and method
 for zooming the zoom lens system". It has 13 elements and one aspheric surface. The focal length is
-18.5 to 53.6 mm at f/3.7 to 6, with a half field of 1.64 degrees. The table gives 3 positions.
+18.5 to 53.6 mm at f/3.7 to 6. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,12 +34,12 @@ for zooming the zoom lens system". It has 13 elements and one aspheric surface. 
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d12 | d18 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.7 | 1.64 | 29.72 | 1 | 11.32 | 45.174344 |
+| 1 | 18.5 | 3.7 | not given | 29.72 | 1 | 11.32 | 45.174344 |
 | 2 | 35.7 | 4.7 | not given | 8.84 | 9.3 | 5.31 | 56.501514 |
 | 3 | 53.6 | 6 | not given | 2.02 | 13.87 | 1.5 | 71.375565 |
 
@@ -105,3 +105,7 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 45.1743),
   `bf_2` (calculated 56.5015), `bf_3` (calculated 71.3756). The patent means something else, or the
   number was misread.
+- Conic of surface 3: the table prints 1 for the conical coefficient, which would be a sphere (K =
+  0) in the equation of the patent. With it the lens is far from sharp at the long focal lengths.
+  With K = -1 all positions are sharp. Example 11, whose surface 3 is alike, prints 0, which is K =
+  -1.

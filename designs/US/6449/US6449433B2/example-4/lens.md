@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 7.4 to 49.6
 - f_number: 2.88 to 3.63
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,13 +33,13 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d24 | d28 | d32 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 7.4 | 2.88 | not given | 1 | 22.063 | 1.81 | 1 | 2.035429 |
-| 2 | not given | 3.04 | not given | 32.186 | 4.444 | 6.45 | 5.337 | -0.93447 |
+| 2 | 35.9 | 3.04 | not given | 32.186 | 1.444 | 6.45 | 5.337 | 2.040433 |
 | 3 | 49.6 | 3.63 | not given | 36.134 | 1.3 | 1 | 17.559 | 2.041405 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -87,13 +86,14 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 11 | 0 | 4.0063E-05 | 3.9528E-07 | -2.9922E-09 |
-| 18 | 0 | -1.1545E-04 | 0 | 1.6989E-08 |
+| 18 | 0 | -1.1545E-04 | -9.6168E-07 | 1.6989E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 7.4 | mm | 0.051 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 7.4 | mm | 0.0296 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 35.9 | mm | 0.144 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 49.6 | mm | 0.198 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
@@ -105,4 +105,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- Misprints corrected: d14 at the second position is printed as 4.444. With 1.444 the printed focal
+  length (35.9) follows and the image stays at its place. A6 of surface 18 is printed as
+  "-0.96168e6"; the minus sign of the exponent is missing.

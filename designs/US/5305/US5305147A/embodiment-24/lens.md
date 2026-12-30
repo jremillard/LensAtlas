@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 1.99
 - half_field_deg: not given
@@ -30,11 +30,11 @@ has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.99.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 54.6055 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 0.0985.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.99.
 | 9 | 6.2047 | 0.2702 | 1.5868 / 52.34 | element 4, asphere |
 | 10 | -0.8147 | 0.2244 | air |  |
 | 11 | infinity | 0.1094 | 1.51633 / 64.15 |  |
-| 12 | infinity | 0.036415 | air | to the image |
+| 12 | infinity | 0.0547486 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table runs from the eye to the fiber bundle; the printed object distance is on the eye side.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

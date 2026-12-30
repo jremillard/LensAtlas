@@ -28,18 +28,17 @@ so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 2000 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.8 mm for
-  drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 16.
+- Aperture: 5 mm diameter at the stop.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.4 | 0.7237 | 2.9842 | 8.7131 |
-| 2 | not given | 4.518 | 1.7016 | 6.2015 |
-| 3 | 1.59 | 6.6291 | 4.7725 | 1.0193 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.4 | 25.3 | 0.7237 | 2.9842 | 8.7131 |
+| 2 | not given | not given | 4.518 | 1.7016 | 6.2015 |
+| 3 | 1.59 | 6 | 6.6291 | 4.7725 | 1.0193 |
 
 ## Prescription
 
@@ -59,7 +58,8 @@ so the light path is unfolded.
 | 12 | 20.1127 | 29.35 | 1.52542 / 55.78 |  |
 | 13 | infinity | 1.2 | air |  |
 | 14 | 13.5416 | 2.1105 | 1.49235 / 57.86 | asphere |
-| 15 | -44.0049 |  | air |  |
+| 15 | -44.0049 | 16.5 | air |  |
+| 16 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 2 | -5.1981 | 1.1712E-04 | 1.508E-07 | -6.9821E-08 | 1.2409E-09 |
 | 4 | -1.0357 | -2.1676E-03 | 7.9331E-05 | -4.3248E-06 | -4.2958E-08 |
 | 5 | -0.1064 | -8.1432E-04 | -6.6535E-05 | 4.9274E-06 | -2.1903E-07 |
-| 7 | -1.4125 | -2.0404E-05 | 1.5401E-05 | 1.2201E-06 | 3.3333E-09 |
+| 7 | -1.4125 | -2.0404E-05 | -1.5401E-05 | 1.2201E-06 | 3.3333E-09 |
 | 8 | -0.9964 | 4.592E-04 | -2.3832E-05 | 1.3183E-06 | 1.9887E-09 |
 | 14 | 4.7904 | -3.5083E-04 | -3.911E-06 | 3.533E-08 | -1.0187E-08 |
 
@@ -76,8 +76,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.4 |  | 0.055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.59 |  | 0.0064 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.59 |  | 0.0064 | printed | head of the table |
 | f4 | focal length of surfaces 7 to 8 |  | 9.1412 | mm | 0.037 | printed | printed with the table |
 | fe | focal length of surfaces 9 to 15 |  | 21.02 | mm | 0.084 | printed | printed with the table |
 | f1 | focal length of surfaces 1 to 2 |  | 15.9203 | mm | 0.064 | printed | printed with the table |
@@ -88,12 +88,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -1.33 to -1.08 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.23 to -0.79 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
-- Real rays through a pupil of 2 mm diameter leave within 0.26 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
+- Real rays through a pupil of 2 mm diameter leave within 0.24 dioptres of that.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with a constant convergence in the other examples of this patent. Here the convergence drifts a
+  little, also at other distances, so one of the printed numbers may be slightly wrong.
+- The patent prints A6 of surface 7 as +1.5401E-05. The sign must be a misprint: with it the beams
+  of the field are blurred by more than 10 dioptres at 9 degrees behind the eyepiece, with the minus
+  sign by less than 1. Example 4 has the minus sign as well.
 - The table was read by a program and not by a person.

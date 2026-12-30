@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - numerical_aperture: 0.5
 - half_field_deg: not given
+- magnification: -40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -28,12 +29,11 @@ endoscope". It has 10 elements with spherical surfaces only. The focal length is
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: 2 × focal length × numerical aperture = 1. The patent prints the
-  numerical aperture, 0.5, and no F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 0.133724 from surface 1.
+- Stop: 0.587 behind surface 12, the middle of the space.
+- Numerical aperture at the object 0.5.
+- Field: image heights up to 1.4176.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -56,7 +56,7 @@ endoscope". It has 10 elements with spherical surfaces only. The focal length is
 | 15 | 14.1672 | 0.1337 | air |  |
 | 16 | 2.0963 | 1.1649 | 1.7618 / 27.11 | element 9 |
 | 17 | -1.7501 | 0.7362 | 1.6935 / 53.23 | element 10 |
-| 18 | 1.2259 | -1.429213 | air | to the image |
+| 18 | 1.2259 | 38.5559 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,6 +65,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| m | magnification |  | -40 |  | 0.16 | printed | lens table |
 
 ## Printed but not compared
 
@@ -72,5 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A contact microscope for endoscopes: the front of the cover glass touches the tissue. The object
+  distance is calculated from the printed magnification. The text puts the pupil between the fourth
+  and the fifth component.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

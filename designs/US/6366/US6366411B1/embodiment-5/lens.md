@@ -1,4 +1,4 @@
-# Folded camera lens with 6 mirrors in one block, 5.44 mm, 56.8 x 44 degrees
+# Folded camera lens with 6 mirrors in one block, 3.46 mm, 56.8 x 44 degrees
 
 - lens: US6366411B1/embodiment-5
 - source: US6366411B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.44
+- focal_length_mm: 3.46
 - half_field_deg: 34.0
 - wavelength_um: 0.58756
 - reading: AI
@@ -129,7 +129,7 @@ Materials are index / Abbe number.
   With 1.08452e+01 it is, and has the printed size, so this is used.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.033 to
   0.064 mm (rms diameter).
-- Focal length: the patent prints none for it. 5.44 mm was traced with a ray close to the middle
-  ray (in y it is 6.23 mm).
+- Focal length: the patent prints none for it. 3.46 mm was traced with a ray close to the middle
+  ray (in y it is 3.93 mm).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

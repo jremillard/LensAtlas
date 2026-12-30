@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.62
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 38.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by SONY CORPORATION from the patent "Imaging device and electronic apparatus". It has
-4 elements and 2 aspheric surfaces. The focal length is 2.62 mm, with a half field of 38.2 degrees.
+4 elements and 2 aspheric surfaces. The focal length is 2.62 mm at f/2.8, with a half field of 38.2
+degrees.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ A camera lens by SONY CORPORATION from the patent "Imaging device and electronic
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 4.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -69,3 +70,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The image surface is a sphere with a radius of -3.343, not a plane.
+- Stop: the patent says that the glass substrate carries the diaphragm. Its front surface is taken;
+  there the image on the curved surface is sharp over the whole field, at the back of the glass it
+  is not. No expected value depends on it.

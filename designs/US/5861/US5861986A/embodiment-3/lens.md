@@ -32,14 +32,14 @@ glass, so the light path is unfolded.
 - Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.2 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d8 |
-|---|---|---|---|---|
-| 1 | 0.31 | 1.6 | 12 | 0.5 |
-| 2 | not given | 5.44 | 3.54 | 5.13 |
-| 3 | 1.0794 | 1.57 | 0.6 | 11.93 |
+| position | angular magnification | half field (deg) | d2 | d4 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.31 | 33.29 | 1.6 | 12 | 0.5 |
+| 2 | 0.58 | not given | 5.44 | 3.54 | 5.13 |
+| 3 | 1.0794 | 10.68 | 1.57 | 0.6 | 11.93 |
 
 ## Prescription
 
@@ -65,9 +65,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | 8.05 | 1.58E-04 | -4.55E-06 | 0 |
-| 4 | -2.74 | -2.2E-04 | 2.86E-07 | 0 |
-| 8 | 2.83 | 2.64E-04 | 6.82E-07 | 0 |
+| 3 | 8.05 | 1.58E-04 | -4.55E-06 | 7.35E-09 |
+| 4 | -2.74 | -2.2E-04 | 2.86E-07 | -6.369999999999999E-08 |
+| 8 | 2.83 | 2.64E-04 | 6.82E-07 | 2.03E-08 |
 | 9 | -38.92 | 3.11E-04 | 2.23E-06 | 0 |
 | 14 | -1.7 | 5.78E-05 | 5.97E-06 | -1.07E-08 |
 
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.31 |  | 0.0055 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.0794 |  | 0.0043 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.58 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -90,4 +91,5 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.11 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- A8 of surface 3 is printed as "7.35 x 110^-9", read as 10^-9.
 - The table was read by a program and not by a person.

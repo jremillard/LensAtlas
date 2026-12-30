@@ -73,3 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between surfaces 8 and 9 (behind element L4), but does not print the
+  distance.

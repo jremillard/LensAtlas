@@ -1,4 +1,4 @@
-# Folded camera lens, one prism with three reflections, 4.1 mm, 58 x 45 degrees
+# Folded camera lens, one prism with three reflections, 4.0 mm, 58 x 45 degrees
 
 - lens: US6545810B1/example-3
 - source: US6545810B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.06
+- focal_length_mm: 4.03
 - f_number: 3
 - half_field_deg: 34.7
 - wavelength_um: 0.58756
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 | K | 0 | 0 | 0 | 0 |
 | x^2 y^0 | 0.054447 | 0.026055 | -0.04461 | 0.026055 |
 | x^0 y^2 | 0.037924 | 0.0064342 | -0.034481 | 0.0064342 |
-| x^2 y^1 | 0.013115 | -0.0069334 | -0.0029202 | -0.0069334 |
+| x^2 y^1 | -0.013115 | -0.0069334 | -0.0029202 | -0.0069334 |
 | x^0 y^3 | -0.0020761 | -0.0010043 | 1.709500E-04 | -0.0010043 |
 | x^4 y^0 | 0.0038112 | 0.0023354 | -5.848800E-04 | 0.0023354 |
 | x^2 y^2 | -0.0025577 | -0.0038133 | 0.0025151 | -0.0038133 |
@@ -111,7 +111,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays with the printed aperture were traced to the image for all fields. They meet within
-  0.035 to 0.240 mm (rms diameter).
-- Focal length: 4.12 mm in x and 4.00 mm in y, traced with rays close to the middle ray.
+  0.005 to 0.044 mm (rms diameter).
+- Misprint: C_10 of surface 3, the term x^2 y, is printed as +1.3115 x 10^-2. -1.3115 x 10^-2 is used. With
+  the printed sign the points are blurred by 0.04 to 0.24 mm, five times as much, and no other single change
+  of a sign, a digit or a power of ten comes close.
+- Focal length: 4.07 mm in x and 4.00 mm in y, traced with rays close to the middle ray.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

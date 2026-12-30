@@ -46,7 +46,7 @@ degrees.
 | 3 | 40.68 | 2.5 | 1.51633 / 64.2 | element 2, asphere |
 | 4 | 24.91 | 15.54 | air |  |
 | 5 | -44.69 | 2 | 1.60311 / 60.7 | element 3 |
-| 6 | 39 | 24.07 | air |  |
+| 6 | 39.17 | 24.07 | air |  |
 | 7 | 2312.97 | 2 | 1.72 / 50.3 | element 4 |
 | 8 | 42.57 | 6.41 | air |  |
 | 9 | 58.23 | 7.21 | 1.84666 / 23.8 | element 5 |
@@ -58,7 +58,7 @@ degrees.
 | 15 | -260.05 | 25 | air |  |
 | 16 | infinity | 59 | air | stop |
 | 17 | 30.46 | 6.5 | 1.51633 / 64.2 | element 9, conic |
-| 18 | infinity | 5.880296 | air | to the image |
+| 18 | infinity | 5.842377 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -82,3 +82,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- r6 is printed as "39/17" and read as 39.17.

@@ -29,17 +29,17 @@ the light path is unfolded.
 ## System
 
 - Object at a distance of 3000 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.2 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d6 | d8 |
-|---|---|---|---|---|
-| 1 | 0.4 | 14.08 | 0.79 | 1 |
-| 2 | not given | 3.89 | 5.49 | 6.48 |
-| 3 | 1.4 | 0.79 | 10.48 | 4.6 |
+| position | angular magnification | half field (deg) | d4 | d6 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.4 | 26 | 14.08 | 0.79 | 1 |
+| 2 | not given | 17.3 | 3.89 | 5.49 | 6.48 |
+| 3 | 1.4 | 7.4 | 0.79 | 10.48 | 4.6 |
 
 ## Prescription
 
@@ -58,7 +58,8 @@ the light path is unfolded.
 | 11 | 13.146 | 29.5 | 1.52542 / 55.78 |  |
 | 12 | infinity | 1.25 | air |  |
 | 13 | 14.857 | 2.2 | 1.52542 / 55.78 |  |
-| 14 | -42.24 |  | air | asphere |
+| 14 | -42.24 | 18.5 | air | asphere |
+| 15 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -74,8 +75,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.4 |  | 0.055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.4 |  | 0.055 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.4 |  | 0.055 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -83,14 +84,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 3000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
 - The light leaves with a convergence of -0.54 to -0.48 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.09 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
-- The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
-  together this way. 1 is subtracted here.
+- The patent prints P = 1 for every aspheric surface, which is 1 + K. K is 0.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
 - The table was read by a program and not by a person.

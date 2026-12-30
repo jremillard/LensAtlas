@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -1.0538 | 3.2841E-05 | -4.8812E-08 | 8.7157E-11 | -8.7141E-14 |
+| 3 | -2.0538 | 3.2841E-05 | -4.8812E-08 | 8.7157E-11 | -8.7141E-14 |
 
 ## Expected results
 
@@ -98,5 +98,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 12.7141). The
-  patent means something else, or the number was misread.

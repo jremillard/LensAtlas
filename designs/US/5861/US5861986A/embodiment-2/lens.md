@@ -32,14 +32,14 @@ glass, so the light path is unfolded.
 - Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.7 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d8 |
-|---|---|---|---|---|
-| 1 | 0.31 | 1.6 | 12.8 | 0.3 |
-| 2 | not given | 6.18 | 3.31 | 5.22 |
-| 3 | 1.24 | 1.56 | 0.23 | 12.92 |
+| position | angular magnification | half field (deg) | d2 | d4 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.31 | 33.29 | 1.6 | 12.8 | 0.3 |
+| 2 | 0.62 | not given | 6.18 | 3.31 | 5.22 |
+| 3 | 1.24 | 9.32 | 1.56 | 0.23 | 12.92 |
 
 ## Prescription
 
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.31 |  | 0.0055 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.24 |  | 0.014 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.62 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 

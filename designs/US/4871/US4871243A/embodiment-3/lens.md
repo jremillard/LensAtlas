@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The lens is given for an infinitely distant object. At life size the spaces after surfaces 14 and
+  17 are 26.150 and 27.850 instead of 0.800 and 2.500.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 14, 17 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.

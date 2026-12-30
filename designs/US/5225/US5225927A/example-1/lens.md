@@ -83,9 +83,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of 0.01 dioptres (1/m; negative: as from an object in front of
-  the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of 0.01 to 0.02 dioptres (1/m; negative: as from an object in
+  front of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.18 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Aperture: the head of the table prints an exit pupil ("eye ring") of 4 mm diameter. Its place, the
+  eye, is not printed.
+- K of surface 15 is printed as -0.66340567 x 10^1. US4992809A has the same example with 10^-1. Rays
+  come together with both.
 - The table was read by a program and not by a person.

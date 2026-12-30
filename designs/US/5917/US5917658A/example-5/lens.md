@@ -7,7 +7,7 @@
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 82 to 194.9
 - f_number: 2.87
@@ -38,7 +38,8 @@ spherical surfaces only. The focal length is 82 to 194.9 mm at f/2.87, with a ha
 | position | focal length | F-number | half field (deg) | d9 | d15 | d17 | d22 | d33 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 82 | 2.87 | 14.96 | 4.414 | 9.0204 | 43.2449 | 10.5361 | 60.002936 |
-| 2 | 194.9 | 2.87 | 6.18 | 44.7483 | 5.1854 | 7.5425 | 9.733 | 60.006406 |
+| 2 | 129.5 | 2.87 | 9.48 | 30.3891 | 6.4894 | 28.8392 | 1.5 | 60.004296 |
+| 3 | 194.9 | 2.87 | 6.18 | 44.7483 | 5.1854 | 7.5425 | 9.733 | 60.006406 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,7 +88,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 82 | mm | 0.328 | printed | lens table of Example 5 in text.md |
-| f_2 | focal length | position 2 | 194.9 | mm | 0.78 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 129.5 | mm | 0.78 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 194.9 | mm | 0.78 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -95,6 +97,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 127.698). The
+  spaces of this position fit the others: their sum and the image distance are the same.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

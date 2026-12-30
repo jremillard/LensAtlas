@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5461
 - reading: program
 
@@ -28,18 +28,18 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.6 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 |
-|---|---|---|---|
-| 1 | 0.283 | 14.77 | 0.38 |
-| 2 | not given | 9.75 | 2.84 |
-| 3 | 0.531 | 6.09 | 6.21 |
+| position | angular magnification | half field (deg) | d2 | d4 |
+|---|---|---|---|---|
+| 1 | 0.283 | 37.45 | 14.77 | 0.38 |
+| 2 | not given | not given | 9.75 | 2.84 |
+| 3 | 0.531 | 20.19 | 6.09 | 6.21 |
 
 ## Prescription
 
@@ -79,9 +79,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.98 to -0.92 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.01 to -1.00 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.04 dioptres of that.
-- The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- The patent prints ε = 1 + K for the conic constant. 1 is subtracted here.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
+- The patent prints ε = 1 + K for the conic constant. 1 is subtracted here.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
 - The table was read by a program and not by a person.

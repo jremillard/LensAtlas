@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 60.345
 - f_number: 4
 - half_field_deg: 30.6
+- magnification: -0.0651
 - wavelength_um: 0.5461
 - reading: program
 
@@ -19,7 +20,8 @@
 
 A projection lens by Matsushita Electric Industrial Co., Ltd. from the patent "Projection lens
 assembly and projection display apparatus". It has 10 elements and one aspheric surface. The focal
-length is 60.345 mm at f/4, with a half field of 30.6 degrees.
+length is 60.345 mm at f/4, with a half field of 30.6 degrees. It is used at a magnification of
+-0.0651.
 
 ## Conventions
 
@@ -31,11 +33,11 @@ length is 60.345 mm at f/4, with a half field of 30.6 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 860.1493 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.6 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -58,13 +60,13 @@ length is 60.345 mm at f/4, with a half field of 30.6 degrees.
 | 15 | 422.296 | 8 | 1.51825 / 63.8 | element 9 |
 | 16 | -120.257 | 165 | air |  |
 | 17 | infinity | 7 | 1.49383 / 57.2 | element 10 |
-| 18 | -89.525 | 4.515184 | air | asphere, to the image |
+| 18 | -89.525 | 8.443928 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 18 | -40.8925 | 3.07179E-10 | -2.07551E-13 | 1.21892E-16 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 18 | -39.8925 | -9.86547E-07 | 3.07179E-10 | -2.07551E-13 | 1.21892E-16 |
 
 ## Expected results
 
@@ -81,3 +83,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Object: the patent prints the magnification 15.36 from the liquid crystal panel to the screen, but
+  no distance. The distance is calculated from it. In all embodiments it is close to 860 mm.
+- Stop: the text puts it between the second and the third lens group (surfaces 9 and 10), close to
+  surface 9, but does not print the distance.
+- A plane plate of 1.51825 / 63.8 stands before the image. Its distance is not printed, so it is
+  left out.

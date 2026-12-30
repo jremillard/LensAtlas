@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 41.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 4 elements and 8 aspheric surfaces. The focal length is 2 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 2 mm at f/2, with a half field of 41.5
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 4 elements and 8 aspheric surfaces. The focal length is 2 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.036 behind surface 2, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 | f_element2 | focal length of element 2 in air |  | -5.77 | mm | 0.0462 | printed | lens table of Embodiment 2 in text.md |
 | f_element3 | focal length of element 3 in air |  | 1.37 | mm | 0.011 | printed | lens table of Embodiment 2 in text.md |
 | f_element4 | focal length of element 4 in air |  | -2.08 | mm | 0.0166 | printed | lens table of Embodiment 2 in text.md |
+| ih | image height of the chief ray, magnitude | 41.5 deg | 1.814 | mm | 0.0363 | printed | text of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the table prints -0.4 for the distance from the stop S1 to surface 1. The stop is then 0.4
+  mm behind surface 1, which is 0.036 mm behind surface 2.

@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 1 mm, f/1.85
+# Zoom lens, 15 elements, 1 to 12.44 mm, f/1.85 to 3.48
 
 - lens: US8804243B2/example-1
 - source: US8804243B2
@@ -7,18 +7,19 @@
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1
-- f_number: 1.85
-- half_field_deg: not given
+- focal_length_mm: 1 to 12.44
+- f_number: 1.85 to 3.48
+- half_field_deg: 36.97 to 2.96
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 15
-elements and 12 aspheric surfaces. The focal length is 1 mm at f/1.85.
+elements and 12 aspheric surfaces. The focal length is 1 to 12.44 mm at f/1.85 to 3.48, with a half
+field of 36.97 to 2.96 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ elements and 12 aspheric surfaces. The focal length is 1 mm at f/1.85.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d21 | d29 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.85 | 36.97 | 0.224 | 5.518 | 1.726 | 0.695 | 0.252105 |
+| 2 | 3.53 | 2.72 | 10.48 | 3.369 | 2.372 | 0.798 | 1.623 | 0.252435 |
+| 3 | 12.44 | 3.48 | 2.96 | 5.294 | 0.447 | 1.011 | 1.41 | 0.256622 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,28 +56,28 @@ elements and 12 aspheric surfaces. The focal length is 1 mm at f/1.85.
 | 5 | -33.1179 | 0.8 | 1.72916 / 54.7 | element 4 |
 | 6 | -7.2805 | 0.048 | air |  |
 | 7 | 7.1434 | 0.872 | 1.85135 / 40.1 | element 5 |
-| 8 | -32.0626 | 0.224 | air | asphere |
+| 8 | -32.0626 | d8 | air | asphere |
 | 9 | -38.3212 | 0.208 | 1.88202 / 37.2 | element 6, asphere |
-| 10 | 2.0542 | 0.46411 | air | asphere |
+| 10 | 2.0542 | 0.464 | air | asphere |
 | 11 | -2.4133 | 0.144 | 1.883 / 40.8 | element 7 |
 | 12 | 3.0122 | 0.486 | 1.94595 / 18 | element 8 |
-| 13 | -7.9896 | 5.518 | air |  |
+| 13 | -7.9896 | d13 | air |  |
 | 14 | infinity | 0.495 | air | stop |
 | 15 | 3.6892 | 0.767 | 1.88202 / 37.2 | element 9, asphere |
-| 16 | -7.9507 | 0.22417 | air | asphere |
+| 16 | -7.9507 | 0.224 | air | asphere |
 | 17 | 4.1823 | 0.744 | 1.48749 / 70.4 | element 10 |
 | 18 | -4.0352 | 0.144 | 2.0006 / 25.5 | element 11 |
-| 19 | 3.3975 | 1.726 | air |  |
+| 19 | 3.3975 | d19 | air |  |
 | 20 | 2.662 | 0.677 | 1.55332 / 71.7 | element 12, asphere |
-| 21 | -3.9843 | 0.695 | air | asphere |
+| 21 | -3.9843 | d21 | air | asphere |
 | 22 | -3.4775 | 0.224 | 1.88202 / 37.2 | element 13, asphere |
-| 23 | 2.3331 | 0.44724 | air | asphere |
+| 23 | 2.3331 | 0.447 | air | asphere |
 | 24 | 2.0237 | 1.455 | 1.5346 / 56.3 | element 14, asphere |
-| 25 | -2.0641 | 0.31626 | air | asphere |
+| 25 | -2.0641 | 0.316 | air | asphere |
 | 26 | -7.6599 | 0.479 | 1.5346 / 56.3 | element 15 |
-| 27 | -2.8741 | 0.43528 | air | asphere |
+| 27 | -2.8741 | 0.435 | air | asphere |
 | 28 | infinity | 0.54 | 1.5168 / 64.2 |  |
-| 29 | infinity | 0.255 | air | to the image |
+| 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -91,7 +100,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.004 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 3.53 | mm | 0.0141 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 12.44 | mm | 0.0498 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -102,5 +113,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 8, 13, 19, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

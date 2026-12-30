@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.17 to 17.72
 - f_number: 4.07 to 5.71
-- half_field_deg: 102.8 to 32.35
+- half_field_deg: 51.4 to 32.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus incorporating
 the same". It has 13 elements and 6 aspheric surfaces. The focal length is 9.17 to 17.72 mm at
-f/4.07 to 5.71, with a half field of 102.8 to 32.35 degrees. The table gives 3 positions.
+f/4.07 to 5.71, with a half field of 51.4 to 32.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ f/4.07 to 5.71, with a half field of 102.8 to 32.35 degrees. The table gives 3 p
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d23 |
 |---|---|---|---|---|---|
-| 1 | 9.17 | 4.07 | 102.8 | 21.99 | 33.609039 |
+| 1 | 9.17 | 4.07 | 51.4 | 21.99 | 33.609039 |
 | 2 | 12.75 | 4.82 | 41.6 | 10.51 | 41.169738 |
 | 3 | 17.72 | 5.71 | 32.35 | 2.26 | 51.676047 |
 
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 1 | 92.742 | 9.961E-06 | -4.189E-09 | 1.708E-12 | 3.195E-15 | -8.084E-18 |
 | 2 | -1.312 | -2.87E-07 | 1.001E-08 | -3.825E-11 | 2.327E-13 | -3.265E-15 |
 | 3 | 0 | -8.405E-05 | 4.895E-07 | -4.181E-11 | -4.41E-12 | 0 |
-| 4 | 0 | -5.25E-08 | 8.808E-07 | 2.746E-09 | 2.641E-11 | 0 |
+| 4 | 0 | -5.25E-08 | 8.808E-07 | -2.746E-09 | 2.641E-11 | 0 |
 | 19 | 0 | 4.839E-06 | 8.16E-08 | 2.152E-09 | -5.264E-11 | 0 |
 | 20 | 0 | 8.345E-05 | 1.723E-08 | 2.143E-09 | -6.931E-11 | 0 |
 
@@ -101,3 +101,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Half field at position 1: the patent prints the whole angle of 102.8 degrees.
+- Surface 4: the patent prints A8 = 2.746E-09. With the minus sign, which was lost, the lens is as
+  sharp at the edge of the field as examples 2 and 4, and the image height becomes the printed 11.15
+  mm in all positions.

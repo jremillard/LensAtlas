@@ -68,19 +68,19 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 3 | -1.1203895 | -8.4272221E-04 | 1.663646E-03 | -1.2361451E-03 | 4.9995601E-04 | -8.4437325E-05 | -1.5335565E-07 | 9.2552379E-07 |
-| 4 | -2.0136145 | -1.3852223E-03 | 2.325889E-03 | -2.2180528E-03 | 1.0189926E-03 | -2.4297693E-04 | 1.8994798E-05 | 2.1106089E-06 |
-| 9 | -2.0113311 | -2.6835406E-03 | 1.9301562E-03 | -1.2220252E-03 | -9.1894272E-05 | -1.2324106E-05 | -9.3557688E-08 | -5.2108175E-09 |
-| 10 | 2.1747806 | -2.4301499E-03 | 3.1374254E-03 | -1.3514997E-03 | -2.8295996E-05 | -1.9371384E-06 | -7.0336493E-09 | -1.3662537E-10 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | -0.1203895 | -8.4272221E-04 | 1.663646E-03 | -1.2361451E-03 | 4.9995601E-04 | -8.4437325E-05 | -1.5335565E-07 | 9.2552379E-07 | 1.4639216E-07 |
+| 4 | -1.0136145 | -1.3852223E-03 | 2.325889E-03 | -2.2180528E-03 | 1.0189926E-03 | -2.4297693E-04 | 1.8994798E-05 | 2.1106089E-06 | -1.378388E-07 |
+| 9 | -1.0113311 | -2.6835406E-03 | 1.9301562E-03 | -1.2220252E-03 | -9.1894272E-05 | -1.2324106E-05 | -9.3557688E-08 | -5.2108175E-09 | -2.7919542E-11 |
+| 10 | 3.1747806 | -2.4301499E-03 | 3.1374254E-03 | -1.3514997E-03 | -2.8295996E-05 | -1.9371384E-06 | -7.0336493E-09 | -1.3662537E-10 | 1.245968E-12 |
 
-| surface | A10 | A12 | A13 | A14 |
+| surface | A11 | A12 | A13 | A14 |
 |---|---|---|---|---|
-| 3 | 1.4639216E-07 | -2.4340824E-09 | -7.807121E-12 | -1.6427577E-12 |
-| 4 | -1.378388E-07 | 4.0648415E-09 | 6.9331766E-11 | 1.0051424E-11 |
-| 9 | -2.7919542E-11 | 0 | 0 | 0 |
-| 10 | 1.245968E-12 | 0 | 0 | 0 |
+| 3 | -1.5183261E-08 | -2.4340824E-09 | -7.807121E-12 | -1.6427577E-12 |
+| 4 | -5.9916673E-08 | 4.0648415E-09 | 6.9331766E-11 | 1.0051424E-11 |
+| 9 | -1.2530334E-12 | -9.1359365E-15 | 0 | 0 |
+| 10 | -3.825542E-16 | 2.3902578E-15 | 0 | 0 |
 
 ## Expected results
 
@@ -99,3 +99,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conics: the patent calls KA an eccentricity and does not say its equation in the text. K = KA - 1,
+  because examples 1, 3 and 7 are sharp with it and not otherwise.
+- With the printed numbers this example is not quite sharp at the long focal length (the rim of the
+  beam crosses the axis 1 mm in front of the focus). Probably an aspheric number is misprinted. It
+  was not found.

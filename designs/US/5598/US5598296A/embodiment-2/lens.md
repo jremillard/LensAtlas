@@ -27,10 +27,10 @@ glass, so the light path is unfolded.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 21 mm for drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Stop: surface 13.
+- Entrance pupil diameter 20.
+- Half field: 3.49 degrees.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -47,7 +47,8 @@ glass, so the light path is unfolded.
 | 9 | 11.1726 | 6 | 1.58313 / 59.38 |  |
 | 10 | -13.7884 | 0.25 | air |  |
 | 11 | 13.6542 | 4 | 1.58913 / 61.18 |  |
-| 12 | -37.7519 |  | air |  |
+| 12 | -37.7519 | 11 | air |  |
+| 13 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -57,6 +58,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | fob | focal length of surfaces 1 to 3 |  | 79.45 | mm | 0.32 | printed | printed with the table |
 | foc | focal length of surfaces 4 to 12 |  | 11.35 | mm | 0.045 | printed | printed with the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 7 |  | 0.05 | printed | text |
 
 ## Printed but not compared
 
@@ -66,7 +68,7 @@ Materials are index / Abbe number.
 
 - The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.70 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
+- Real rays through a pupil of 2 mm diameter leave within 0.71 dioptres of that.
+- Field: the patent prints an apparent field of 48.82 degrees at the eye. Half of it divided by the
+  magnification 7 gives 3.49 degrees in front of the telescope; it is calculated.
 - The table was read by a program and not by a person.

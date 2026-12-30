@@ -2,7 +2,7 @@
 
 - lens: US8040613B2/example-3-lens-table-5
 - source: US8040613B2
-- example: Example 3 lens table 5, in text.md
+- example: Example 5, in text.md
 - type: zoom lens
 - elements: 12
 - surfaces: sphere, even asphere
@@ -93,12 +93,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.94219 | mm | 0.0278 | printed | lens table of Example 3 lens table 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59998 | mm | 0.006 | printed | lens table of Example 3 lens table 5 in text.md |
-| f_2 | focal length | position 2 | 11.99998 | mm | 0.048 | printed | lens table of Example 3 lens table 5 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59998 | mm | 0.006 | printed | lens table of Example 3 lens table 5 in text.md |
-| f_3 | focal length | position 3 | 19.61565 | mm | 0.0785 | printed | lens table of Example 3 lens table 5 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59998 | mm | 0.00981 | printed | lens table of Example 3 lens table 5 in text.md |
+| f_1 | focal length | position 1 | 6.94219 | mm | 0.0278 | printed | lens table of Example 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59998 | mm | 0.006 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 11.99998 | mm | 0.048 | printed | lens table of Example 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59998 | mm | 0.006 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 19.61565 | mm | 0.0785 | printed | lens table of Example 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59998 | mm | 0.00981 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -109,3 +109,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- This is Example 5 of the patent (Table 5). The folder has the name of an earlier example.

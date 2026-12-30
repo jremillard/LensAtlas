@@ -33,7 +33,7 @@ manufacturing zoom lens". It has 17 elements and 8 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 18 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 29.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom projection lens by Fujinon Corporation from the patent "Projecting zoom lens and projection
-display device". It has 12 elements and 4 aspheric surfaces. The focal length is 1 mm.
+display device". It has 12 elements and 4 aspheric surfaces. The focal length is 1 mm, with a half
+field of 29.9 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ display device". It has 12 elements and 4 aspheric surfaces. The focal length is
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 29.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

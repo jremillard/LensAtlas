@@ -166,11 +166,14 @@ def known_lenses(again: set[str]) -> dict:
         moving = atlas.tables(atlas.section(body, "System"))
         first = moving[0][0] if moving else {}
         radii = [row["radius"] for row in rows]
-        key = same_lens(
-            [0.0 if r == "infinity" else 1 / float(r) for r in radii],
-            [1.0 if r["material"] == "air" else float(r["material"].split(" / ")[0]) for r in rows],
-            [float(first.get(r["thickness"], r["thickness"])) for r in rows[:-1]],
-        )
+        try:
+            key = same_lens(
+                [0.0 if r == "infinity" else 1 / float(r) for r in radii],
+                [1.0 if r["material"] == "air" else float(r["material"].split(" / ")[0]) for r in rows],
+                [float(first.get(r["thickness"], r["thickness"])) for r in rows[:-1]],
+            )
+        except ValueError:  # a toroid, a mirror or a glass name: not one of the program's own lenses
+            continue
         seen[key] = f"{patent} {name.split('/')[-1]}"
     return seen
 

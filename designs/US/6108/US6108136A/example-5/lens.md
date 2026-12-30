@@ -34,7 +34,7 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d7 | d12 | d16 | d20 |
@@ -50,8 +50,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 36.3638 | 7 | 1.84666 / 23.78 | element 1, asphere |
-| 2 | 53.8382 | 0.5 | air | asphere |
-| 3 | 58.2565 | 1.7 | 1.7725 / 49.6 | element 2 |
+| 2 | 53.8382 | 0.5 | air |  |
+| 3 | 58.2565 | 1.7 | 1.7725 / 49.6 | element 2, asphere |
 | 4 | 20.5135 | d4 | air |  |
 | 5 | -60.9835 | 4.7 | 1.6727 / 32.1 | element 3 |
 | 6 | -27.4245 | 1.35 | 1.788 / 47.37 | element 4 |
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 1 | 0 | 6.0788E-07 | -1.372E-09 | -2.4116E-12 | 4.6638E-16 | 0 |
-| 2 | 0 | 1.332E-06 | 6.667E-09 | -4.8886E-12 | 5.3241E-15 | 0 |
+| 3 | 0 | 1.332E-06 | 6.667E-09 | -4.8886E-12 | 5.3241E-15 | 0 |
 | 18 | 0 | 2.9838E-05 | 1.8633E-07 | -2.9434E-09 | 4.456E-11 | -1.9302E-13 |
 
 ## Expected results
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The list of aspheric terms prints "2rd surface". It is the 3rd: the table marks surface 3 as
+  aspheric, and only so the picture is sharp.

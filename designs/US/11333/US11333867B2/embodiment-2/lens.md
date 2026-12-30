@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 8.01 mm at f/2.06, wi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -84,3 +84,6 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - The space after surface 4, 24 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- Stop: the table does not mark it. The text puts it between the second and third lens group, where
+  the table has the planes 13, 14 and 15. In embodiment 4, which has the same three planes, the
+  middle one is marked as the aperture.

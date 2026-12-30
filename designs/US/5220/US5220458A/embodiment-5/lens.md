@@ -29,16 +29,15 @@ without it. The patent's title is "Keplerian zoomfinder optical system".
 
 - Object at infinity.
 - Stop: surface 9.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.6 mm for
-  drawings.
-- Field: not given in the lens table.
+- Aperture: 4 mm diameter at the stop.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 |
-|---|---|---|---|
-| 1 | 0.485 | 9.09 | 19.032 |
-| 2 | 0.654 | 4.638 | 22.326 |
-| 3 | 0.883 | 1.325 | 26.792 |
+| position | angular magnification | half field (deg) | d2 | d4 |
+|---|---|---|---|---|
+| 1 | 0.485 | 20.35 | 9.09 | 19.032 |
+| 2 | 0.654 | not given | 4.638 | 22.326 |
+| 3 | 0.883 | 10.7 | 1.325 | 26.792 |
 
 ## Prescription
 
@@ -81,4 +80,8 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.08 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- Field: the head of the table prints the full angles 40.7 and 21.4 degrees after "2∞", a misprint
+  for 2ω.
+- Aperture: h' = 2.0 in the head of the table is the radius of the pupil at the eye, as the text
+  says.
 - The table was read by a program and not by a person.
