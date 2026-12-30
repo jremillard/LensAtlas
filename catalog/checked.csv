@@ -26427,3 +26427,125 @@ US/6891/US6891680B2/example-3,corrected,"object, positions, magnification",three
 US/6927/US6927926B2/embodiment-2,corrected,"object, positions, focal length, magnification, field","second position, for the closest distance, added"
 US/7023/US7023624B2/embodiment-1,corrected,"aperture, field",aperture and field lines; the doubtful focal length is explained by rounding
 US/7023/US7023624B2/embodiment-3,corrected,"aperture, field",aperture and field lines; the doubtful focal length is explained by rounding
+US/9804/US9804364B2/example-1,corrected,"stop, K, A4, field, type","1 had been taken off K; A4 of surfaces 8 to 13 is printed as ""M"" and was lost"
+US/9804/US9804372B2/example-1,corrected,"stop, image plane","near positions do not fit, see note"
+US/9804/US9804372B2/example-4,corrected,"stop, image plane","near positions do not fit, see note"
+US/9810/US9810885B2/example-1,ok,,
+US/9810/US9810885B2/example-2,ok,,
+US/9810/US9810885B2/example-3,ok,,
+US/9810/US9810885B2/example-4,ok,,
+US/9823/US9823439B2/example-9,corrected,"stop, asphere, field",the last aspheric surface was missing
+US/9829/US9829681B2/embodiment-1,corrected,"stop, asphere, positions","the asphere of surface 19 (""Ninteenth"" in the text) was missing"
+US/9829/US9829685B2/example-1,corrected,"name, stop, F-number, positions",was example-2; the table is that of Example 1; the table of Example 2 of the patent is not in LensAtlas
+US/9851/US9851582B2/example-1,corrected,stop,
+US/9851/US9851582B2/example-2,corrected,stop,
+US/9851/US9851582B2/example-3,corrected,stop,
+US/9851/US9851582B2/example-4,corrected,stop,
+US/9866/US9866758B2/example-5,corrected,stop row,"the stop had the radius 16; third position does not fit, see note"
+US/9880/US9880376B2/embodiment-2,corrected,stop,
+US/9880/US9880376B2/embodiment-3,corrected,stop,
+US/9880/US9880376B2/embodiment-4,corrected,stop,
+US/9880/US9880376B2/embodiment-5,corrected,stop,
+US/9880/US9880376B2/embodiment-7,corrected,stop,
+US/9897/US9897775B2/example-3,corrected,"stop, field, F-number, object",positions 2 to 4 are for near objects
+US/9904/US9904044B2/embodiment-1,corrected,stop,
+US/9904/US9904044B2/embodiment-2,corrected,"stop, field",
+US/9904/US9904044B2/embodiment-3,corrected,field,
+US/9904/US9904044B2/embodiment-5,corrected,field,
+US/9904/US9904044B2/embodiment-6,corrected,field,
+US/9904/US9904044B2/embodiment-7,corrected,field,
+US/9904/US9904044B2/embodiment-8,corrected,field,
+US/9904/US9904044B2/embodiment-9,corrected,field,
+US/9918/US9918003B2/example-1,corrected,"stop, field",
+US/9918/US9918003B2/example-2,corrected,stop,
+US/9918/US9918003B2/example-3,corrected,stop,
+US/9918/US9918003B2/example-4,corrected,"stop, field",
+US/9918/US9918003B2/example-3-wide-middle,corrected,"name, stop, field",was lens-table-10
+US/9918/US9918003B2/example-3-tele,corrected,"name, stop, field",was lens-table-12
+US/9918/US9918003B2/example-4-tele,corrected,"name, stop, aspheres, field",was lens-table-14; all twelve aspheric surfaces were missing
+US/9918/US9918003B2/example-1-wide-middle,corrected,"name, stop, field",was lens-table-2
+US/9918/US9918003B2/example-1-tele-middle,corrected,"name, stop, field",was lens-table-3
+US/9918/US9918003B2/example-1-tele,corrected,"name, stop, field",was lens-table-4
+US/9918/US9918003B2/example-2-wide-middle,corrected,"name, stop, field",was lens-table-6
+US/9918/US9918003B2/example-2-tele-middle,corrected,"name, stop, field",was lens-table-7
+US/9918/US9918003B2/example-2-tele,corrected,"name, stop, field",was lens-table-8
+US/9939/US9939610B2/embodiment-7,corrected,"stop, field",
+US/9946/US9946065B2/example-1,corrected,stop,
+US/9946/US9946065B2/example-2,corrected,"name, stop",was lens-table-2
+US/9946/US9946065B2/example-3,corrected,"name, stop",was lens-table-3
+US/9952/US9952446B2/example-2,corrected,stop,
+US/9952/US9952446B2/example-5,corrected,stop,
+US/9964/US9964743B2/embodiment-2,corrected,"stop, field",
+US/9964/US9964744B2/example-6,corrected,stop,
+US/9989/US9989742B2/table-10,corrected,positions,spaces of the under-water state had been mixed with the focal length in air
+US/9989/US9989744B2/example-2,ok,,
+US/10031/US10031323B2/example-2,corrected,"stop, field, asphere","the ""Twenty-sixth"" surface had been filed as surface 6"
+US/10031/US10031323B2/example-3,corrected,"stop, field",
+US/10031/US10031323B2/example-4,corrected,"stop, field, asphere","the ""Twenty-eighth"" surface had been filed as surface 8"
+US/10031/US10031323B2/example-5,corrected,"stop, field",
+US/10050/US10050071B2/example-1,corrected,field,picture height
+US/10067/US10067322B2/example-1,corrected,"field, positions",
+US/10067/US10067322B2/example-2,corrected,positions,
+US/10067/US10067322B2/example-3,corrected,positions,
+US/10088/US10088653B2/example-1,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-2,corrected,"stop, image row, A14","misprint E-02 for E-07 in A14 of surface 10, proven by examples 4 and 9"
+US/10088/US10088653B2/example-3,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-4,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-5,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-6,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-7,corrected,"stop, image row",the image plane had been filed as a surface
+US/10088/US10088653B2/example-8,corrected,"stop, image row",the image plane had been filed as a surface
+US/10101/US10101575B2/example-13,corrected,field,
+US/10101/US10101575B2/example-14,corrected,field,
+US/10101/US10101575B2/example-15,corrected,field,
+US/10101/US10101575B2/example-7,corrected,field,
+US/10101/US10101575B2/example-9,ok,,
+US/10120/US10120172B2/data-4,corrected,"name, stop, position 2",was lens-table-4; the flare cut stop had been taken as the stop
+US/10133/US10133036B1/embodiment-2,corrected,"focal length, F-number, field, stop, A16",the values of embodiment 1 had been taken from the table of all embodiments; A16 of surface 11 was 1 instead of 1.8116E-03; the patent prints the same aspheric table for embodiments 1 and 2
+US/10197/US10197778B2/data-4,corrected,"name, stop",was lens-table-4
+US/10197/US10197778B2/data-5,corrected,"name, stop",was lens-table-5
+US/10197/US10197778B2/data-6,corrected,"name, stop",was lens-table-6
+US/10197/US10197780B2/data-1,corrected,"name, stop",was lens-table-1
+US/10197/US10197780B2/data-3,corrected,"name, stop",was lens-table-3
+US/10197/US10197780B2/data-4,corrected,"name, stop, field",was lens-table-4
+US/10215/US10215978B2/embodiment-15,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10215/US10215978B2/embodiment-19,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10215/US10215978B2/embodiment-5,corrected,"K, K of surface 6",conic constants of the table were missing; the patent prints no higher terms
+US/10241/US10241297B1/embodiment-3,corrected,"focal length, F-number, field, stop",the values of embodiment 1 had been taken from the table of all embodiments
+US/10257/US10257408B2/example-3-tele-middle,corrected,"name, stop, field",was lens-table-11
+US/10281/US10281735B2/embodiment-3,corrected,"stop, position 2",printed magnification -0.16 follows
+US/10302/US10302904B2/example-3,corrected,"filter, stop, F-number, image",the row of the filter had been read as a surface with radius 0.21; aspheric data only in figure 9
+US/10302/US10302906B2/embodiment-1,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10302/US10302906B2/embodiment-2,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10302/US10302906B2/embodiment-3,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10302/US10302906B2/embodiment-4,corrected,K,conic constants of the table were missing; the patent prints no higher terms
+US/10310/US10310255B2/embodiment-3,corrected,stop,
+US/10310/US10310255B2/embodiment-4,corrected,stop,
+US/10338/US10338359B2/data-1,corrected,"name, stop, position 3",was table-1
+US/10353/US10353185B2/embodiment-3,ok,,
+US/10353/US10353185B2/embodiment-4,ok,,
+US/10401/US10401544B2/example-3,corrected,"stop, positions",
+US/10409/US10409037B2/embodiment-3,corrected,"focal length, F-number, field, stop",the values of embodiment 1 had been taken from the table of all embodiments
+US/10459/US10459207B2/example-2,ok,,
+US/10459/US10459207B2/example-3,corrected,BF,"printed BF is wrong, the printed total length proves the calculated one"
+US/10459/US10459207B2/example-4,corrected,BF,"printed BF is wrong, the printed total length proves the calculated one"
+US/10459/US10459207B2/example-5,corrected,name,was example-4-lens-table-5
+US/10466/US10466454B2/table-2,ok,,
+US/10488/US10488621B2/embodiment-3,corrected,"focal length, F-number, field, stop",the values of embodiment 1 had been taken from the table of all embodiments
+US/10488/US10488633B2/example-4,corrected,"F-number, image","2.2, not 2.0; image surface is curved"
+US/10502/US10502937B2/example-15,corrected,"stop, F-number","printed as ""ENO."""
+US/10514/US10514527B2/embodiment-2,corrected,"focal length, F-number, field, stop",the values of embodiment 1 had been taken from the table of all embodiments
+US/10527/US10527822B2/embodiment-3,corrected,"focal length, F-number, field, stop",the values of embodiment 1 had been taken from the table of all embodiments
+US/10534/US10534159B2/example-4,corrected,"stop, field, note","not sharp at the edge as printed, misprint not found"
+US/10534/US10534159B2/example-7,corrected,"stop, field, A16 of surfaces 8 to 13","the row was lost because of the misprint ""E-.03""; with it the edge of the picture is sharp"
+US/10545/US10545335B2/data-1,corrected,"name, diffractive surface, positions",was lens-table-1; the diffractive terms of surface 2 were missing; three zoom positions instead of one
+US/10551/US10551599B2/embodiment-8,corrected,stop,
+US/10551/US10551599B2/embodiment-9,corrected,"stop, field",
+US/10558/US10558025B2/example-1,corrected,stop,
+US/10571/US10571651B2/data-4,corrected,"name, stop, object",was lens-table-4; position 2 is for a near object at -1.1x
+US/10591/US10591702B2/example-2,corrected,"stop, K, field","KA = 1 is 1+K, so K is 0, the file had -1"
+US/10591/US10591702B2/example-3,corrected,"stop, K, field","KA = 1 is 1+K, so K is 0, the file had -1"
+US/10591/US10591702B2/example-4,corrected,"stop, K, field","KA = 1 is 1+K, so K is 0, the file had -1"
+US/10591/US10591702B2/example-5,corrected,"stop, K, field","KA = 1 is 1+K, so K is 0, the file had -1"
+US/10642/US10642005B2/example-11,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
+US/10642/US10642005B2/example-6,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
