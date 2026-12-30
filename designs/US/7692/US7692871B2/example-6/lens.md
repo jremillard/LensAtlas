@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 4.92 to 31.07 mm, f/2.78 to 5.87
+# Zoom lens, 14 elements, 4.92 to 104.23 mm, f/2.78 to 5.87
 
 - lens: US7692871B2/example-6
 - source: US7692871B2
@@ -7,9 +7,9 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.92 to 31.07
+- focal_length_mm: 4.92 to 104.23
 - f_number: 2.78 to 5.87
 - half_field_deg: 39.8 to 2.15
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens device and image pickup apparatus
-including the same". It has 14 elements and 2 aspheric surfaces. The focal length is 4.92 to 31.07
-mm at f/2.78 to 5.87, with a half field of 39.8 to 2.15 degrees. The table gives 2 positions.
+including the same". It has 14 elements and 2 aspheric surfaces. The focal length is 4.92 to 104.23
+mm at f/2.78 to 5.87, with a half field of 39.8 to 2.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,16 @@ mm at f/2.78 to 5.87, with a half field of 39.8 to 2.15 degrees. The table gives
 
 - Object at infinity.
 - Stop: surface 14.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/4 for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d21 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.92 | 2.78 | 39.8 | 0.8 | 34.11 | 6.73 | 6.6 | 0.936478 |
-| 2 | 31.07 | 5.87 | 2.15 | 28.38 | 4.7 | 11.35 | 16.19 | 0.922614 |
+| 2 | 31.07 | not given | not given | 28.38 | 4.7 | 11.35 | 16.19 | 0.922614 |
+| 3 | 104.23 | 5.87 | 2.15 | 40.09 | 1.77 | 40.77 | 4.13 | 0.928826 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,6 +93,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.92 | mm | 0.0197 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 31.07 | mm | 0.124 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 104.23 | mm | 0.417 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -101,3 +104,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The space 21 at the last position is printed as 70.77. 40.77 is used: with it the focal length
+  is 104.22 as printed and the image stays in place; with 70.77 the focal length is 350.
