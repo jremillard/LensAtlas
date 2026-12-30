@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 9.7 to 53.4 mm
+# Zoom lens, 11 elements, 9.7 to 53.4 mm, f/1.8
 
 - lens: US5048939A/example-2
 - source: US5048939A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 9.7 to 53.4
-- f_number: not given
+- f_number: 1.8
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Hitachi, Ltd. from the patent "Zoom lens system". It has 11 elements and one aspheric
-surface. The focal length is 9.7 to 53.4 mm. The table gives 3 positions.
+surface. The focal length is 9.7 to 53.4 mm at f/1.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ surface. The focal length is 9.7 to 53.4 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9.7 | not given | not given | 0.71 | 13.99 | 5.62 | 4.364785 |
-| 2 | not given | not given | not given | 13.9 | 1.6 | 4.82 | 4.370936 |
-| 3 | 53.4 | not given | not given | 16.58 | 2.74 | 1 | 4.37153 |
+| 1 | 9.7 | 1.8 | not given | 0.71 | 13.99 | 5.62 | 4.364785 |
+| 2 | 34.2 | 1.8 | not given | 13.9 | 1.6 | 4.82 | 4.370936 |
+| 3 | 53.4 | 1.8 | not given | 16.58 | 2.74 | 1 | 4.37153 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.7 | mm | 0.051 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 53.4 | mm | 0.214 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 34.2 | mm | 0.137 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -94,4 +95,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.

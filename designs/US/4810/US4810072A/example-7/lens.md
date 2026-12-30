@@ -7,19 +7,19 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 29 to 48.4
+- focal_length_mm: 29 to 67.8
 - f_number: 3.6 to 4.6
-- half_field_deg: 36.7
+- half_field_deg: 36.7 to 17.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 10 elements and one
-aspheric surface. The focal length is 29 to 48.4 mm at f/3.6 to 4.6, with a half field of 36.7
-degrees. The table gives 2 positions.
+aspheric surface. The focal length is 29 to 67.8 mm at f/3.6 to 4.6, with a half field of 36.7 to
+17.7 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -35,13 +35,14 @@ degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d17 | d18 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 29 | 3.6 | 36.7 | 30.439 | 0.434 | 2.15 | 36.705574 |
-| 2 | 48.4 | 4.6 | not given | 9.615 | 9.379 | 11.0752 | 33.439927 |
+| 1 | 29 | 3.6 | 36.7 | 30.439 | 0.434 | 2.15 | 36.678771 |
+| 2 | 48.4 | not given | not given | 9.615 | 6.379 | 11.075 | 36.693029 |
+| 3 | 67.8 | 4.6 | 17.7 | 0.707 | 12.324 | 20 | 36.711779 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 53.94 | 1.85 | 1.834 / 37.2 | element 1 |
+| 1 | 53.94 | 1.85 | 1.834 / 37.2 | element 1, asphere |
 | 2 | 19.04 | 7 | air |  |
 | 3 | -182.25 | 1.5 | 1.7725 / 49.6 | element 2 |
 | 4 | 59.52 | 2.2 | air |  |
@@ -73,9 +74,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A4 | A6 |
-|---|---|---|---|---|
-| 21 | -0.9729 | 1.69E-05 | 1.48E-08 | 5.17E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 9.78E-07 | 5.86E-10 | 3.1E-12 | -6.28E-16 |
 
 ## Expected results
 
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Example 7 in text.md |
 | f_2 | focal length | position 2 | 48.4 | mm | 0.194 | printed | lens table of Example 7 in text.md |
+| f_3 | focal length | position 3 | 67.8 | mm | 0.271 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -90,6 +92,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Aspheric surface: the table marks no surface for this example. Ray tracing gives the sharpest
+  picture with the terms on surface 1.
+- The space D17 at the middle position is printed as 9.379. With 6.379 the focal length is the
+  printed one and the image stays in its place, so one digit is wrong.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

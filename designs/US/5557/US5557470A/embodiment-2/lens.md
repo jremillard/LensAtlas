@@ -1,16 +1,16 @@
-# Zoom lens, 14 elements, 36 to 103.125 mm
+# Zoom lens, 14 elements, 36 to 103.125 mm, f/3.58 to 4.71
 
-- lens: US5557470A/embodiment-1
+- lens: US5557470A/embodiment-2
 - source: US5557470A
-- example: Embodiment 1, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 36 to 103.125
-- f_number: not given
+- focal_length_mm: 36.0001 to 103.1247
+- f_number: 3.58 to 4.71
 - half_field_deg: 32.05 to 11.3
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 14 elements and one
-aspheric surface. The focal length is 36 to 103.125 mm, with a half field of 32.05 to 11.3 degrees.
-The table gives 3 positions.
+aspheric surface. The focal length is 36.0001 to 103.1247 mm at f/3.58 to 4.71, with a half field of
+32.05 to 11.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 13.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d15 | d24 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36.0001 | not given | 32.05 | 2.5903 | 16.0884 | 4.4408 | 40.800743 |
+| 1 | 36.0001 | 3.58 | 32.05 | 2.5903 | 16.0884 | 4.4408 | 40.800743 |
 | 2 | 62.5 | not given | not given | 10.5946 | 9.5081 | 3.5345 | 52.39311 |
-| 3 | 103.1247 | not given | 11.3 | 17.3498 | 3.9342 | 2.7827 | 62.01408 |
+| 3 | 103.1247 | 4.71 | 11.3 | 17.3498 | 3.9342 | 2.7827 | 62.01408 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,9 +84,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36.0001 | mm | 0.144 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 62.5 | mm | 0.25 | printed | lens table of Embodiment 1 in text.md |
-| f_3 | focal length | position 3 | 103.1247 | mm | 0.412 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 36.0001 | mm | 0.144 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 62.5 | mm | 0.25 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 103.1247 | mm | 0.412 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.7956 | mm | 0.163 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 52.3835 | mm | 0.21 | printed | lens table of Embodiment 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 61.9974 | mm | 0.248 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -94,6 +97,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the stop S is the first part of the third lens group, in front of surface
+  13. The distance is not printed, so surface 13 is taken.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

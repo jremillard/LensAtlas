@@ -1,16 +1,16 @@
-# Zoom lens, 7 elements, 39.144 to 101.899 mm, f/4.6
+# Zoom lens, 7 elements, 39.135 to 101.834 mm, f/4.6 to 8.9
 
-- lens: US5576891A/embodiment-2-lens-table-32
+- lens: US5576891A/embodiment-26
 - source: US5576891A
-- example: Embodiment 2 lens table 32, in text.md
+- example: Embodiment 26, in text.md
 - type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 39.144 to 101.899
-- f_number: 4.6
+- focal_length_mm: 39.135 to 101.834
+- f_number: 4.6 to 8.9
 - half_field_deg: 28.4 to 12
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-3 aspheric surfaces. The focal length is 39.144 to 101.899 mm at f/4.6, with a half field of 28.4 to
-12 degrees. The table gives 3 positions.
+2 aspheric surfaces. The focal length is 39.135 to 101.834 mm at f/4.6 to 8.9, with a half field of
+28.4 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ positive focal length and a second lens group having a negative focal length". I
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 39.144 | 4.6 | 28.4 | 15.69 | 7.004147 |
-| 2 | 63.142 | not given | not given | 7.55 | 30.276329 |
-| 3 | 101.899 | not given | 12 | 2.5 | 67.860831 |
+| 1 | 39.135 | 4.6 | 28.4 | 15.99 | 7.000752 |
+| 2 | 63.14 | not given | not given | 7.66 | 30.813511 |
+| 3 | 101.834 | 8.9 | 12 | 2.5 | 69.196709 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,36 +50,35 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 15.487 | 2.18 | 1.56732 / 42.84 | element 1 |
-| 2 | 34.102 | 1.43 | air |  |
-| 3 | -17.955 | 1.5 | 1.835 / 42.98 | element 2 |
-| 4 | 15.669 | 3.58 | 1.58913 / 61.25 | element 3 |
-| 5 | -21.711 | 1.45 | air |  |
-| 6 | 59.65 | 3.37 | 1.58313 / 59.46 | element 4 |
-| 7 | -18.281 | 0.5 | air | asphere |
+| 1 | 14.953 | 2.17 | 1.56732 / 42.84 | element 1 |
+| 2 | 29.138 | 1.82 | air |  |
+| 3 | -17.728 | 1.5 | 1.835 / 42.98 | element 2 |
+| 4 | 14.462 | 4.18 | 1.58913 / 61.25 | element 3 |
+| 5 | -21.904 | 0.7 | air | asphere |
+| 6 | 57.954 | 3.5 | 1.58313 / 59.46 | element 4 |
+| 7 | -17.41 | 0.5 | air |  |
 | 8 | infinity | d8 | air | stop |
-| 9 | -129.2 | 3.33 | 1.702 / 40.2 | element 5, asphere |
-| 10 | -22.505 | 2.64 | air | asphere |
-| 11 | -13.068 | 1.5 | 1.7433 / 49.22 | element 6 |
-| 12 | -430.928 | 2.5 | air |  |
-| 13 | -24.78 | 1.8 | 1.48749 / 70.44 | element 7 |
-| 14 | -48.116 | d14 | air | to the image |
+| 9 | -83.199 | 3.36 | 1.70154 / 41.15 | element 5 |
+| 10 | -19.983 | 2.46 | air | asphere |
+| 11 | -13.845 | 1.5 | 1.7433 / 49.22 | element 6 |
+| 12 | -426.128 | 2.94 | air |  |
+| 13 | -21.051 | 1.8 | 1.5168 / 64.2 | element 7 |
+| 14 | -42.895 | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | -0.4388 | 4.76022E-06 | -1.64739E-07 | 4.38222E-09 | -5.48323E-11 |
-| 9 | -62.65354 | 1.52319E-05 | 1.76511E-07 | -1.40022E-09 | 1.54275E-11 |
-| 10 | 0.27526 | -5.56274E-06 | 7.50615E-08 | -2.48742E-09 | 1.65569E-11 |
+| 5 | -0.45927 | 1.15156E-05 | -6.4269E-08 | 2.95151E-09 | -1.90111E-11 |
+| 10 | 0.5294 | -9.19464E-06 | -4.02511E-08 | -7.62756E-10 | 2.3735E-12 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.144 | mm | 0.157 | printed | lens table of Embodiment 2 lens table 32 in text.md |
-| f_2 | focal length | position 2 | 63.142 | mm | 0.253 | printed | lens table of Embodiment 2 lens table 32 in text.md |
-| f_3 | focal length | position 3 | 101.899 | mm | 0.408 | printed | lens table of Embodiment 2 lens table 32 in text.md |
+| f_1 | focal length | position 1 | 39.135 | mm | 0.157 | printed | lens table of Embodiment 26 in text.md |
+| f_2 | focal length | position 2 | 63.14 | mm | 0.253 | printed | lens table of Embodiment 26 in text.md |
+| f_3 | focal length | position 3 | 101.834 | mm | 0.407 | printed | lens table of Embodiment 26 in text.md |
 
 ## Printed but not compared
 
