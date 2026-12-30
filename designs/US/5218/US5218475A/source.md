@@ -18,3 +18,4 @@
 ## Lenses in this file
 
 - [lens-table-2](lens-table-2/lens.md)
+- [attachment-with-master-lens](attachment-with-master-lens/lens.md)
