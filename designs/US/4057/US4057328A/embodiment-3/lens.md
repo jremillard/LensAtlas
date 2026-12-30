@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.3825 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it lies between the third and the fourth lens component. The middle of
+  that space is taken, as in Embodiment 2.
 - The lens is made for enlarging: the picture that is enlarged lies behind the last surface. The
   table gives no magnification, so the focus here is for an object at infinity, and the spherical
   aberration there is not that of the use.

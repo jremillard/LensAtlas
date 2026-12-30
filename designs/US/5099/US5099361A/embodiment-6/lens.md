@@ -33,7 +33,7 @@ length is 50.15 mm at f/2.8, with a half field of 34.1 degrees.
 ## System
 
 - Object at a distance of 849.8253 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.1 degrees.
 - Image plane: the last thickness is calculated, the paraxial image of the object.
@@ -86,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints no stop. It says that the lens is telecentric on the side of the picture and that
+  the rear group has its front focal point near the exit pupil of the front group. That is so with
+  the stop near surfaces 8 to 10, and only there rays pass the lens over the whole field.
 - The patent prints the projection magnification 18.09 and counts from the screen. Here it is
   1/-18.09. The object distance and the last thickness are calculated from it.
 - The text of the patent leaves out the index of element 9. It is 1.62059, as for the same glass

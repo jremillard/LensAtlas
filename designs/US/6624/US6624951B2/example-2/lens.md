@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.754658
-- wavelength_um: 405
+- wavelength_um: 0.405
 - reading: AI
 
 ## Description
