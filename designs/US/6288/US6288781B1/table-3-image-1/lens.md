@@ -140,6 +140,8 @@ Materials are the index at 1.6 um.
   dispersion of the similar glass LF5. The indices of silica and fluorite are those of Malitson.
 - The patent prints the numbers of the telescope mirrors as conic constants 5.8109 and 0.18032 and
   calls the shapes oblate spheroids. That is the sign of K used here.
+- The two telescope mirrors have a focal length of 57.3 mm by the table. The printed 56 mm is
+  probably a rounded design value. The tolerance allows for this.
 - Single numbers in the columns tilt and decentration of TABLE 3 are decentrations. With them the
   light passes the slit and is sharp on the detector.
 - The systems of TABLE 1 and TABLE 2 are left out. Traced with the printed numbers, their spectrum

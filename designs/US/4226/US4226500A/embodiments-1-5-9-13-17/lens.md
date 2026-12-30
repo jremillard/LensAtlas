@@ -3,7 +3,7 @@
 - lens: US4226500A/embodiments-1-5-9-13-17
 - source: US4226500A
 - example: Embodiments 1, 5, 9, 13, 17, TABLE 2
-- type: scanning
+- type: laser scanning lens, folded
 - elements: 1
 - surfaces: sphere, mirror
 - materials: model glass
@@ -75,5 +75,7 @@ Materials are the index alone. The patent prints no Abbe number.
 ## Notes
 
 - Position k of the table is embodiment 1 (k = 1), 5 (k = 2), 9 (k = 3), 13 (k = 4), 17 (k = 5).
+- The printed coma at t1 = 120, -0.24, is probably a misprint of 0.24: the other places give an
+  even row from -0.61 to 0.53.
 - Petzval sum for the focal length 1: printed 0.49, from the table 0.49.
 - The table was read by an AI from the text of the patent and traced before it was taken.
