@@ -95,6 +95,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is not sharp, also on the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed. K = -1 on
+  the conic surface fits better than the printed -2.
 - A program found the lens in the text of the patent with the help of the Zemax file
   `US20150185495_Example01P.zmx` from the page
   [primes](https://www.lens-designs.com/photographic-primes) of lens-designs.com by Daniel J.

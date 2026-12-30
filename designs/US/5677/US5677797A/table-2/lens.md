@@ -45,8 +45,8 @@ makes it smaller on the display. A lens near the middle has the task to make the
 | 1 | infinity | 20 | air | stop, the pupil of the eye |
 | 2 | -18.1187 | 8 | 1.491 / 57 |  |
 | 3 | -14.7612 | 64.32226 | air | asphere |
-| 4 | 119.263 | 5 | 1.491 / 57 |  |
-| 5 | -40.9946 | 114.3322 | air | asphere |
+| 4 | 119.263 | 5 | 1.491 / 57 | Fresnel surface |
+| 5 | -40.9946 | 114.3322 | air | asphere, Fresnel surface |
 | 6 | 15.5581 | 11 | 1.491 / 57 |  |
 | 7 | -23.5326 | 1.38349 | air | asphere |
 | 8 | -24.6896 | 2 | 1.595 / 30.8 | asphere |
@@ -77,6 +77,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surfaces 4 and 5 are marked "f" in the patent, Fresnel surfaces, which this file did not say
+  before: light meets each at its vertex plane and is bent as if it had the slope of the curve at
+  that height. The curve is given by the radius and the aspheric terms.
 - The focal length is negative because there is a picture inside the lens.
 - The plane surface 1 is the pupil where the eye is. The table starts there.
 - Conic constant: the patent prints it as CONST. It is used as the usual K.

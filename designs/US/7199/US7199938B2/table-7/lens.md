@@ -87,6 +87,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Look again: with the numbers of this file the picture is not sharp, also on the axis. A number in
+  the patent is probably misprinted. No single change is proven, so nothing was changed. A thickness
+  of 0.9 instead of 0.6 on surface 20 would make it as sharp as the other lenses of the patent.
 - The positions are settings of the correction collar for different cover glasses. The printed focal
   length has no setting next to it. It is compared at position 2, the setting for the usual glass.
 - The table was read by a program. The lens was only taken if the printed focal length follows from

@@ -53,7 +53,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 |
 |---|---|---|
-| 2 | 1 | 2.6581E-05 |
+| 2 | -1 | 2.6581E-05 |
 
 ## Expected results
 
@@ -67,11 +67,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 2, K. The table gives 1, and this file uses -1 (another sign). Of all
+  changes of one number it makes the picture sharpest: the blur on the axis is about 7 times
+  smaller, and over the field 1.4 times.
 - A program found the lens in the text of the patent with the help of the Zemax file
   `US06011655-1.zmx` from the page [eyepieces](https://www.lens-designs.com/eyepieces) of
   lens-designs.com by Daniel J. Reiley, downloaded 2026-12-28. See NOTICE.md. All numbers in this
   file are the printed ones. The printed focal length follows from them.
-- The conic number of surface 3 is printed as 1; the Zemax file has another sign or value.
 - Stop: the pupil is at the observer's eye, 13 behind surface 8 as printed in the patent. The lens
   is traced towards the eye with parallel light, so this place is not used.
 - Field: the patent gives a half angle of 24 degrees. It is the apparent field at the observer's

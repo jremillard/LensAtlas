@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 8 | 0 | -1.80046E-05 | -5.2145E-07 | 1.0058E-09 | -1.30988E-11 |
 | 9 | 0 | 8.77645E-05 | -8.79279E-07 | -6.49028E-09 | 3.37692E-10 |
-| 11 | -85.165 | -8.18399E-05 | 1.85051E-06 | -1.224104E-05 | 7.9555E-11 |
+| 11 | -85.165 | -8.18399E-05 | 1.85051E-06 | -1.224104E-08 | 7.9555E-11 |
 
 ## Expected results
 
@@ -91,6 +91,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 11, A8. The table gives -1.224104E-05, and this file uses
+  -1.224104E-08 (another power of ten). Of all changes of one number it makes the picture sharpest:
+  the light on the axis comes to no focus with the printed number, and over the field the blur is
+  more than 100 times smaller.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 10 | 0 | -3.784E-05 | -6.94E-07 | -4.462E-09 | -5.012E-11 |
+| 10 | 0 | 3.784E-05 | 6.94E-07 | -4.462E-09 | 5.012E-11 |
 
 ## Expected results
 
@@ -84,6 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 10, A4, A6 and A10. The table prints them with a minus sign, the
+  claims of the patent print them positive. With the claims the blur on the axis is about 21 times
+  smaller, and over the field about 20 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

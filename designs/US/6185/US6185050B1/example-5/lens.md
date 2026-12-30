@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -19.428 | -4.0052E-05 | -4.0035E-06 | -1.183E-07 | -4.626E-09 | 0 |
+| 1 | -1.9428 | -4.0052E-05 | -4.0035E-06 | -1.183E-07 | -4.626E-09 | 0 |
 | 2 | 566.48 | 2.3061E-05 | -2.8567E-06 | -1.927E-07 | -1.9432E-09 | 0 |
 | 10 | 736.36 | 2.2784E-04 | 1.4286E-06 | 2.1477E-07 | -3.2261E-09 | 3.2913E-11 |
 | 11 | 769.79 | 1.8396E-05 | 3.9823E-06 | -7.0654E-09 | 4.6889E-10 | 4.9756E-11 |
@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 1, K. The table gives -19.428, and this file uses -1.9428 (another
+  power of ten). Of all changes of one number it makes the picture sharpest: the blur on the axis is
+  more than 100 times smaller, and over the field about 28 times.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

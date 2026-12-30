@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms belong to surface 3 ("Third Plane" in the patent). This file had them on
+  surface 1 before. The patent prints κ = 1 in a formula with the root of 1 - κ c²y², which is K =
+  0.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

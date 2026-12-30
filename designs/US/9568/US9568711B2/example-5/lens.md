@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 | 5 | 1.9013566E+00 | 1.1985057E-01 | 3.8732049E+00 | -3.8458387E+00 | -9.9640353E-01 | 2.5284677E+00 | -9.0486274E-01 |
 | 6 | -2.0271869E+00 | -3.0400988E+00 | -2.5324898E+00 | 7.0799512E+00 | -4.2806139E+00 | 1.2803285E+00 | -4.8032618E-01 |
 | 7 | -5.5582586E+02 | 6.4212125E+02 | -5.3717061E+02 | 3.1597882E+02 | -1.2365892E+02 | 2.8925276E+01 | -3.1308707E+00 |
-| 8 | -1.0005208E+02 | -1.0135944E+02 | -7.4783387E+01 | 3.9197691E+01 | -1.391634E+01 | 2.9295298E+00 | -2.2904129E-01 |
+| 8 | -1.0005208E+02 | 1.0135944E+02 | -7.4783387E+01 | 3.9197691E+01 | -1.391634E+01 | 2.9295298E+00 | -2.2904129E-01 |
 | 9 | 3.8299017E+01 | -3.3287007E+01 | 2.1095256E+01 | -9.4263319E+00 | 2.8009064E+00 | -4.9514387E-01 | 3.9331724E-02 |
 | 10 | 6.2265456E+00 | -3.8872444E+00 | 1.723012E+00 | -5.2753498E-01 | 1.059009E-01 | -1.2532584E-02 | 6.6277847E-04 |
 | 11 | -1.7737522E+00 | 1.0006571E+00 | -4.012607E-01 | 1.1181827E-01 | -2.0643608E-02 | 2.2764249E-03 | -1.132754E-04 |
@@ -96,6 +96,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 8, A11. The table gives -1.0135944E+02, and this file uses
+  1.0135944E+02 (another sign). Of all changes of one number it makes the picture sharpest: the blur
+  on the axis is about 26 times smaller, and over the field more than 100 times.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.

@@ -55,7 +55,7 @@ elements and 5 aspheric surfaces. The focal length is 66.85 mm.
 | 12 | -381.68 | 16.98 | 1.62041 / 60.3 | element 7 |
 | 13 | -61.632 | 109.78 | air |  |
 | 14 | infinity | 2 | 1.49018 / 57.8 | element 8 |
-| 15 | -84.14 | 8 | air | asphere |
+| 15 | -84.14 | 8 | air | asphere, Fresnel surface |
 | 16 | infinity | 3 | 1.51633 / 64.1 |  |
 | 17 | infinity | 0 | air | to the image |
 
@@ -81,6 +81,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 15 is the Fresnel lens of the patent (its lens L6), which this file did not say before:
+  light meets it at its vertex plane and is bent as if the surface had the slope of the curve at
+  that height. The curve is given by the radius and the aspheric terms.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Object distance: calculated, so that the image of the screen falls on the last surface, where the
