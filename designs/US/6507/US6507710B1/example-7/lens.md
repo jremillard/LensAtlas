@@ -1,0 +1,65 @@
+# Lens that prints the date on film in a camera, 6.78 mm, 1 to 1
+
+- lens: US6507710B1/example-7
+- source: US6507710B1
+- example: Example 7 in text.md
+- type: projection lens
+- elements: 1
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 6.78
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A single plastic lens by Fuji Photo Film for a one-time-use camera. It projects a tiny display with
+the date onto the film, about 1 to 1. The front face is spherical, the rear face aspheric.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- The index and the Abbe number are those of the d line.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 11.63 from surface 1.
+- Stop: 1.7 in front of surface 1.
+- Aperture: 1.31 mm diameter at the stop.
+- Field: not given in the text.
+- Image plane: at the paraxial focus of the table, compared below with the printed distance.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 12.657 | 3 | 1.492 / 57.5 | plastic |
+| 2 | -4.176 | 13.37253 | air | asphere |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 2 | -0.261168 | 2.52613E-03 | -8.92276E-05 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 6.78 | mm | 0.0271 | printed | text before the table in text.md |
+| bf | paraxial image distance |  | 13.37 | mm | 0.0535 | printed | table in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- Surface 0, the object, is a small liquid crystal display (long side 3.0 mm, its center 2.15 mm
+  beside the axis). The image is about the same size.
+- The table was read by an AI from the text of the patent and traced before it was taken.
