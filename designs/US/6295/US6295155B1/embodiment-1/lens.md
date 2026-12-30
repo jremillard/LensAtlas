@@ -5,7 +5,7 @@
 - example: Embodiment 1 in text.md
 - type: endoscope objective
 - elements: 4
-- surfaces: sphere, xy polynomial
+- surfaces: sphere, XY polynomial
 - materials: model glass
 - configurations: 1
 - object: finite
