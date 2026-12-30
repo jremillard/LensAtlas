@@ -1,4 +1,4 @@
-# Endoscope objective, 3 elements, 0.5 mm
+# Endoscope objective, 3 elements, 0.5 mm, f/3.06
 
 - lens: US7027231B2/embodiment-1
 - source: US7027231B2
@@ -8,17 +8,18 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.5
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.06
+- half_field_deg: 45.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by Fujinon Corporation from the patent "Endoscope objective lens". It has 3
-elements with spherical surfaces only. The focal length is 0.5 mm.
+elements with spherical surfaces only. The focal length is 0.5 mm at f/3.06, with a half field of
+45.05 degrees.
 
 ## Conventions
 
@@ -28,11 +29,12 @@ elements with spherical surfaces only. The focal length is 0.5 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.093 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 10 from surface 1.
+- Stop: surface 3.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 45.045 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus of
+  the object at this distance.
 
 ## Prescription
 
@@ -40,10 +42,10 @@ elements with spherical surfaces only. The focal length is 0.5 mm.
 |---|---|---|---|---|
 | 1 | infinity | 0.275 | 1.9068 / 21.2 | element 1 |
 | 2 | 1.1 | 0.186 | air |  |
-| 3 | infinity | 0.55 | 1.883 / 40.9 | element 2 |
+| 3 | infinity | 0.55 | 1.883 / 40.9 | element 2, stop |
 | 4 | -0.62 | 0.192 | air |  |
 | 5 | 1.237 | 1.1506 | 1.883 / 40.9 | element 3 |
-| 6 | infinity | -0.024619 | air | to the image |
+| 6 | infinity | 0.000016 | air | to the image |
 
 Materials are index / Abbe number.
 

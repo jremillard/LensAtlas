@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.39 to 27.16
 - f_number: 2.88 to 4.57
-- half_field_deg: not given
+- half_field_deg: 37.6 to 9.56
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length lens system". It has 9
-elements and 3 aspheric surfaces. The focal length is 6.39 to 27.16 mm at f/2.88 to 4.57. The table
-gives 3 positions.
+elements and 3 aspheric surfaces. The focal length is 6.39 to 27.16 mm at f/2.88 to 4.57, with a
+half field of 37.6 to 9.56 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.39 | 2.88 | not given | 0.7 | 12.668 | 6.2413 | 6.030425 |
-| 2 | 14.4 | 4.07 | not given | 10.3807 | 3.6276 | 11.1178 | 7.701683 |
-| 3 | 27.16 | 4.57 | not given | 17.4976 | 0.5852 | 21.0512 | 6.030177 |
+| 1 | 6.39 | 2.88 | 37.605 | 0.7 | 12.668 | 6.2413 | 6.030425 |
+| 2 | 14.4 | 4.07 | 17.745 | 10.3807 | 3.6276 | 11.1178 | 7.701683 |
+| 3 | 27.16 | 4.57 | 9.56 | 17.4976 | 0.5852 | 21.0512 | 6.030177 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,8 +74,8 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 5 | -3.5765 | 1.1581E-03 | -9.55E-06 | 2.2307E-08 | 4.0283E-09 |
-| 15 | 7.117 | 0 | 3.9143E-04 | -1.0685E-05 | -3.0515E-08 |
-| 16 | -10 | 0 | 4.2205E-04 | -1.0964E-05 | 1.0713E-06 |
+| 15 | 7.117 | 7.3841E-04 | 3.9143E-04 | -1.0685E-05 | -3.0515E-08 |
+| 16 | -10 | 7.9978E-04 | 4.2205E-04 | -1.0964E-05 | 1.0713E-06 |
 
 ## Expected results
 

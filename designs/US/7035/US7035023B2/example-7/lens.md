@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 2 | 11.5337 | -8.57102E-02 | 4.08806E-02 | -4.04333E-01 | 3.80692E-01 |
 | 3 | -4.47773 | -2.8143E-01 | 2.437E-01 | -2.19842E-01 | 7.15971E-02 |
-| 4 | -1.94984 | -7.92771E-02 | 1.90049E-01 | -1.90377E-01 | 2.19811E-03 |
+| 4 | -1.94984 | -7.92771E-02 | 1.90049E-01 | -1.90377E-01 | 8.24546E-02 |
 | 5 | -3.3598 | 2.24381E-02 | 3.06595E-02 | -1.34054E-02 | 2.19811E-03 |
 | 6 | -5.72559 | 5.29837E-03 | -3.20106E-04 | 5.79967E-05 | -2.83865E-06 |
 | 7 | -23.5691 | 0 | 0 | 0 | 0 |
@@ -76,3 +76,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the term A10 of surface 4 as 8.24.546e-02. It is taken as 8.24546E-02.

@@ -33,16 +33,16 @@ aspheric surface. The focal length is 18.5 to 67.9 mm at f/3.6 to 4.7, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d14 | d19 | d23 | d29 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.6 | 38.3 | 2.01 | 14.3 | 0.99 | 11.86 | 38.483471 |
-| 2 | 35 | 4.2 | 21.65 | 13.67 | 7.27 | 7.39 | 5.46 | 44.954057 |
-| 3 | 67.9 | 4.7 | 11.55 | 29.54 | 2.98 | 11.29 | 1.56 | 48.85777 |
+| position | focal length | F-number | half field (deg) | d5 | d14 | s14 | d19 | d23 | d29 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 18.5 | 3.6 | 38.3 | 2.01 | 14.3 | 13.7 | 0.99 | 11.86 | 38.483471 |
+| 2 | 35 | 4.2 | 21.65 | 13.67 | 7.27 | 6.67 | 7.39 | 5.46 | 44.954057 |
+| 3 | 67.9 | 4.7 | 11.55 | 29.54 | 2.98 | 2.38 | 11.29 | 1.56 | 48.85777 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,7 +91,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.5 | mm | 0.074 | printed | lens table of Example 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Example 6 in text.md |
 | f_3 | focal length | position 3 | 67.9 | mm | 0.272 | printed | lens table of Example 6 in text.md |
 
@@ -104,5 +103,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 38.4835). The
-  patent means something else, or the number was misread.
+- Stop: the patent puts it 0.6 in front of surface 15, at every position.

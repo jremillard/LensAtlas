@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 7.27 to 34.94 mm
+# Zoom lens, 15 elements, 7.27 to 34.94 mm, f/2.44 to 3.57
 
 - lens: US7151637B2/embodiment-2
 - source: US7151637B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.27 to 34.94
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.44 to 3.57
+- half_field_deg: 38.21 to 8.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and a camera providing the same". It
-has 15 elements and 3 aspheric surfaces. The focal length is 7.27 to 34.94 mm. The table gives 3
-positions.
+has 15 elements and 3 aspheric surfaces. The focal length is 7.27 to 34.94 mm at f/2.44 to 3.57,
+with a half field of 38.21 to 8.84 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d21 | d25 | d29 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.27 | not given | not given | 0.5 | 18.61 | 1.44 | 2.42 | 4.14 |
-| 2 | 15.95 | not given | not given | 13.75 | 7.21 | 3.91 | 4.01 | 7.03 |
-| 3 | 34.94 | not given | not given | 25.05 | 2 | 7.22 | 14.16 | 5.18 |
+| 1 | 7.27 | 2.44 | 38.21 | 0.5 | 18.61 | 1.44 | 2.42 | 4.14 |
+| 2 | 15.95 | 2.83 | 18.85 | 13.75 | 7.21 | 3.91 | 4.01 | 7.03 |
+| 3 | 34.94 | 3.57 | 8.84 | 25.05 | 2 | 7.22 | 14.16 | 5.18 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

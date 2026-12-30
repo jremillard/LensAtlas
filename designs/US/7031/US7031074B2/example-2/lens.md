@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 5.8 to 17.3 mm
+# Zoom lens, 12 elements, 5.8 to 17.3 mm, f/2.89 to 4.02
 
 - lens: US7031074B2/example-2
 - source: US7031074B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.8 to 17.3
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.89 to 4.02
+- half_field_deg: 39.93 to 14.65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera, and mobile information
-terminal". It has 12 elements and 3 aspheric surfaces. The focal length is 5.8 to 17.3 mm. The table
-gives 3 positions.
+terminal". It has 12 elements and 3 aspheric surfaces. The focal length is 5.8 to 17.3 mm at f/2.89
+to 4.02, with a half field of 39.93 to 14.65 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d11 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.8 | not given | not given | 1.2 | 14.94 | 7.68 | 2 | 1.151258 |
+| 1 | 5.8 | 2.89 | 39.93 | 1.2 | 14.94 | 7.68 | 2 | 1.151258 |
 | 2 | 11.6 | not given | not given | 8.17 | 7.97 | 1.71 | 8.01 | 1.066282 |
-| 3 | 17.3 | not given | not given | 15.14 | 1 | 1 | 6.61 | 3.218658 |
+| 3 | 17.3 | 4.02 | 14.65 | 15.14 | 1 | 1 | 6.61 | 3.218658 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 6 | 0 | 1.10558E-04 | -1.0197E-06 | 7.9349E-09 | -3.49749E-11 |
 | 12 | 0 | -7.70888E-05 | 2.55732E-07 | -7.9445E-10 | -6.13339E-11 |
-| 20 | 0 | -1.76923E-05 | 3.83822E-07 | -8.16788E-09 | 1.40087E-08 |
+| 20 | 0 | -1.76923E-05 | 3.83822E-07 | -8.16788E-09 | 1.40087E-10 |
 
 ## Expected results
 
@@ -98,3 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the term A10 of surface 20 as 1.40087x10^-8. It is taken as 1.40087E-10: with it
+  the picture is sharp over the whole field at the longest focal length (about 0.002 mm), with the
+  printed power it is not (about 0.4 mm).

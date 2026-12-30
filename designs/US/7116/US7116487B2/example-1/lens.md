@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 14.871 to 74.184 mm
+# Zoom lens, 14 elements, 14.871 to 74.184 mm, f/3.5 to 4.5
 
 - lens: US7116487B2/example-1
 - source: US7116487B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 14.871 to 74.184
-- f_number: not given
+- f_number: 3.5 to 4.5
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Image pickup system". It has 14 elements and 4
-aspheric surfaces. The focal length is 14.871 to 74.184 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 14.871 to 74.184 mm at f/3.5 to 4.5. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ aspheric surfaces. The focal length is 14.871 to 74.184 mm. The table gives 3 po
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d21 | d25 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.871 | not given | not given | 1 | 11.15 | 11.13 | 4.1 | 1 |
-| 2 | 33.685 | not given | not given | 10.96 | 3.93 | 8.95 | 8.92 | 12.55 |
-| 3 | 74.184 | not given | not given | 28.03 | 1 | 8.58 | 11.19 | 14.96 |
+| 1 | 14.871 | 3.5 | not given | 1 | 11.15 | 11.13 | 4.1 | 1 |
+| 2 | 33.685 | 4 | not given | 10.96 | 3.93 | 8.95 | 8.92 | 12.55 |
+| 3 | 74.184 | 4.5 | not given | 28.03 | 1 | 8.58 | 11.19 | 14.96 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.6 to 16.8
 - f_number: 2.8 to 5.33
-- half_field_deg: not given
+- half_field_deg: 29.43 to 9.68
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Path-bending zoom optical system". It has 8
-elements and 4 aspheric surfaces. The focal length is 5.6 to 16.8 mm at f/2.8 to 5.33. The table
-gives 3 positions.
+elements and 4 aspheric surfaces. The focal length is 5.6 to 16.8 mm at f/2.8 to 5.33, with a half
+field of 29.43 to 9.68 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d22 |
-|---|---|---|---|---|---|---|---|
-| 1 | 5.6 | 2.8 | not given | 13.1802 | 3.4399 | 3.4089 | 1.225613 |
-| 2 | 9.699 | 3.944 | not given | 6.5072 | 3.9506 | 9.5712 | 1.192083 |
-| 3 | 16.8 | 5.334 | not given | 0.1 | 13.6367 | 6.2923 | 1.212163 |
+| position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
+|---|---|---|---|---|---|---|
+| 1 | 5.6 | 2.8 | 29.43 | 13.1802 | 3.4399 | 3.4089 |
+| 2 | 9.699 | 3.944 | 16.87 | 6.5072 | 3.9506 | 9.5712 |
+| 3 | 16.8 | 5.334 | 9.68 | 0.1 | 13.6367 | 6.2923 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | infinity | 1.34 | 1.5477 / 62.8 |  |
 | 20 | infinity | 0.3 | air |  |
 | 21 | infinity | 0.75 | 1.5163 / 64.1 |  |
-| 22 | infinity | d22 | air | to the image |
+| 22 | infinity | 1.19 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints 56.36 degrees as the full field of position 3. It is taken as 19.36, as in its
+  other examples with the same focal length.

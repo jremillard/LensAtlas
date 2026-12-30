@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.65
 - f_number: 2.8
-- half_field_deg: 3
+- half_field_deg: 33
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Olympus Corporation from the patent "Image forming optical system and electronic
 instrument using the same". It has 4 elements and 4 aspheric surfaces. The focal length is 4.65 mm
-at f/2.8, with a half field of 3 degrees.
+at f/2.8, with a half field of 33 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ at f/2.8, with a half field of 3 degrees.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Half field: 33 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
