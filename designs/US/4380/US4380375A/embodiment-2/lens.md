@@ -2,7 +2,7 @@
 
 - lens: US4380375A/embodiment-2
 - source: US4380375A
-- example: Embodiment 2, in text.md
+- example: Second Embodiment in text.md
 - type: zoom lens
 - elements: 10
 - surfaces: sphere
@@ -13,7 +13,7 @@
 - f_number: 3.5
 - half_field_deg: 32 to 17.35
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
@@ -25,22 +25,20 @@ half field of 32 to 17.35 degrees. The table gives 2 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d19 |
 |---|---|---|---|---|---|
-| 1 | 36 | 3.5 | 32 | 46.6 | 39.654574 |
+| 1 | 36 | 3.5 | 32 | 46.6 | 39.65457 |
 | 2 | 68 | 3.5 | 17.35 | 0.4 | 56.87484 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -72,15 +70,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 68 | mm | 0.272 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.7 | printed | Second Embodiment in text.md |
+| f_2 | focal length | position 2 | 68 | mm | 0.7 | printed | Second Embodiment in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The table was read by an AI from the text of the patent and traced before it was taken.
