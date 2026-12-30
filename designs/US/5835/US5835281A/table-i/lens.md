@@ -83,3 +83,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop: the aperture stop is immediately in front of the first lens. The distance is not printed. It
   does not say at what distance, so surface 1 next to it is used.
+- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 44.424). The
+  patent means something else, or the number was misread.

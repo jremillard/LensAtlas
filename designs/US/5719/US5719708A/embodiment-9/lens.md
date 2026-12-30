@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - Settings: the patent prints two rows for the space after surface 16. The row D3 keeps the image
   plane in place for an object at infinity and is used here. The row D3' (14.1731, 10.2522, 6.0955)
   is for a close object.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 20.9143) and `f_3` (calculated 71.718). The
+  patent means something else, or the number was misread.

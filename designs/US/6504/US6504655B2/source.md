@@ -1,0 +1,20 @@
+# Wide converter lens
+
+- source: US6504655B2
+- kind: patent
+- country: US
+- number: 6504655
+- inventor: Atsushi Shibayama
+- owner: Nikon Corporation
+- published: 2003-01-07
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6504655)
+
+## Lenses in this file
+
+- [table-3](table-3/lens.md)

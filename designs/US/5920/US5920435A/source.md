@@ -22,3 +22,4 @@
 - [table-1](table-1/lens.md)
 - [table-2](table-2/lens.md)
 - [table-3](table-3/lens.md)
+- [table-7](table-7/lens.md)

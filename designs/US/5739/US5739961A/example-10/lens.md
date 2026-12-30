@@ -97,3 +97,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Field: the printed 2w = 3.6 degrees of position 3 is probably a misprint for 6.3, as in the other
   examples.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 3.7495) and `f_3` (calculated 12.5211). The
+  patent means something else, or the number was misread.

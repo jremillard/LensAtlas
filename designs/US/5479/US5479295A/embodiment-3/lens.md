@@ -91,3 +91,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: the patent does not say what its k means. As 1 + K it gives a spot in the tele position 3
   to 5 times smaller, so it is read that way.
+- **Doubtful values:** a ray tracer gives other values than these: `f_1` (calculated 36.1776) and `f_2` (calculated 50.247) and `f_3` (calculated 68.4647). The
+  patent means something else, or the number was misread.

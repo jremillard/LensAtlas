@@ -120,3 +120,5 @@ Materials are index / Abbe number.
 - Index: the patent does not say for which light it is. 16 of the 17 glasses are in the glass
   catalogs with this index at the e line (546.1 nm), none at the d line: 1.43985 is the glass with
   1.43875 at the d line.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 34.146) and `f_4` (calculated 68.4182) and `f_5` (calculated 128.681). The
+  patent means something else, or the number was misread.
