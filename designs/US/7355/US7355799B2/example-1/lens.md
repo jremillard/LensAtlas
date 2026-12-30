@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.5
 - half_field_deg: 43.5
@@ -31,7 +31,7 @@ degrees. The last block of glass stands for the prism and the cover glass of the
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 9.7
 - f_number: 2
 - half_field_deg: 50.7
@@ -31,7 +31,7 @@ has 14 elements and 4 aspheric surfaces. The focal length is 9.7 mm at f/2, with
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

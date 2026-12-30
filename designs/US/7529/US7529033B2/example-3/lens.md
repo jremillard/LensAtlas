@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - half_field_deg: 56.15
 - wavelength_um: 0.5876
@@ -30,7 +30,7 @@ The last block of glass stands for the prism and the cover glass of the display.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Half field: see the table.
