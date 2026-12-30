@@ -85,7 +85,7 @@ Materials are index / Abbe number.
 | 16 | 0 | 3.8418E-04 | -8.7877E-07 | -2.5688E-07 | 4.5783E-09 |
 | 19 | 0 | 6.5781E-05 | 1.6308E-07 | 3.3452E-08 | -5.3648E-10 |
 | 20 | 0 | 4.4479E-04 | -1.209E-06 | -5.4574E-12 | -9.2936E-11 |
-| 23 | 0 | -1.1586E-04 | 7.7442E-07 | 0 | 1.9423E-10 |
+| 23 | 0 | -1.1586E-04 | 7.7442E-07 | -6.212E-09 | 1.9423E-10 |
 
 ## Expected results
 
@@ -107,3 +107,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 23 is printed as "-6.2120 x -9", without the 10. It is read as -6.2120e-9.

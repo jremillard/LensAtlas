@@ -12,7 +12,7 @@
 - focal_length_mm: 22.1
 - f_number: 1.2
 - half_field_deg: not given
-- wavelength_um: 10
+- wavelength_um: 4
 - reading: program
 
 ## Description
@@ -24,12 +24,12 @@ elements with spherical surfaces only. The focal length is 22.1 mm at f/1.2.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 10 um (assumed, the table does not give one).
+- Materials are the refractive index at 4 um.
 
 ## System
 
 - Object at infinity.
-- Stop: 7.872585 behind surface 2, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -66,3 +66,6 @@ elements with spherical surfaces only. The focal length is 22.1 mm at f/1.2.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The indices at 3 and 5 micrometers are printed too: silicon 3.4360 and 3.4256, germanium 4.0446
+  and 4.01705.
+- The diameters are printed: stop 31.76 mm, cold shield (surface 12) 14.32 mm.
