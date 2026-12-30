@@ -1,4 +1,4 @@
-# Zoom lens for measuring light in a photo printer, with a close-up lens
+# Zoom lens for measuring light in a photo printer, with a close-up lens, f/1.81 to 2.1
 
 - lens: US5303086A/embodiment-2
 - source: US5303086A
@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: -111.54 to 75.866
+- f_number: 1.81 to 2.1
 - magnification: -1/14.3 to -1/2.5
 - wavelength_um: 0.5461
 - reading: AI
@@ -18,7 +19,7 @@
 
 A zoom lens for photo printing by Fuji Photo Optical Co., Ltd. from the patent "Zoom lens with
 close-up lens". It has 18 elements with spherical surfaces only. The focal length is -111.54 to
-75.866 mm. The table gives 3 positions.
+75.866 mm at f/1.81 to 2.1. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ close-up lens". It has 18 elements with spherical surfaces only. The focal lengt
 
 - The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 6. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Aperture: see the table.
 - Field: image heights up to 48.83.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
   the object.
 
-| position | focal length | object distance | d5 | d10 | d15 | d17 | d33 |
-|---|---|---|---|---|---|---|---|
-| 1 | 16.88 | 144.2 | 14.65 | 1.25 | 29.36 | 4.39 | 15.65412 |
-| 2 | 75.866 | 143.74 | 1 | 18.32 | 9.1 | 7.58 | 15.66409 |
-| 3 | -111.54 | 143.91 | 1 | 30.86 | 2.85 | 1.29 | 15.65857 |
+| position | focal length | object distance | d5 | d10 | d15 | d17 | d33 | F-number |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 16.88 | 144.2 | 14.65 | 1.25 | 29.36 | 4.39 | 15.65412 | 1.81 |
+| 2 | 75.866 | 143.74 | 1 | 18.32 | 9.1 | 7.58 | 15.66409 | 2.1 |
+| 3 | -111.54 | 143.91 | 1 | 30.86 | 2.85 | 1.29 | 15.65857 | not given |
 
 ## Prescription
 
@@ -111,4 +112,5 @@ Materials are index / Abbe number.
   and -111.54 mm. The first focal length, the focal lengths of all five groups and the constant
   place of the image fit, so the table is taken as right and these two values are not compared.
 - The printed effective F-number is 2.0 at any magnification.
+- The third F-number is printed as "--", because the focal length is negative there.
 - The table was read by an AI from the text of the patent and traced before it was taken.

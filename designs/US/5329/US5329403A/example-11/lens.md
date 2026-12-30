@@ -1,4 +1,4 @@
-# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 11
+# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 11, f/5.6
 
 - lens: US5329403A/example-11
 - source: US5329403A
@@ -53,7 +53,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | -1 | -1.984E+01 | -2.435E+02 | -2.102E+04 | -6.634E+05 |
-| 3 | 0 | -1.897E+00 | -7.325E+01 | 1.473E+03 | 5.582E+04 |
+| 3 | 0 | -1.897E+00 | -7.325E+01 | 1.473E+03 | -5.582E+04 |
 | 5 | 0 | 8.329E-01 | -7.557E-01 | -6.544E+00 | -6.825E+01 |
 
 ## Expected results

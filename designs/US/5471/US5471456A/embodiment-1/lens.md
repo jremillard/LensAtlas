@@ -56,10 +56,10 @@ rotatable optical beam deflector".
 | 15 | 180.77 | 1.5 | 1.78565 / 25.4 | element 8 |
 | 16 | 24.5 | 2 | 1.68468 / 53.2 | element 9 |
 | 17 | -34 | 38.075 | air |  |
-| 18 | infinity | 56 | 1.51072 / 64.1 | element 10 |
+| 18 | infinity | 56 | 1.51072 / 64.1 | rotating prism, unfolded |
 | 19 | infinity | 10 | air |  |
 | 20 | 7.056 | 1.17 | 1.76203 / 49.6 | element 11 |
-| 21 | -80.922 | 0.43 | air | rotating prism, unfolded |
+| 21 | -80.922 | 0.43 | air |  |
 | 22 | -6.667 | 0.8 | 1.82484 / 23.8 | element 12 |
 | 23 | 4.194 | 1.42 | 1.76203 / 49.6 | element 13 |
 | 24 | -65.76 | 0.78 | air |  |

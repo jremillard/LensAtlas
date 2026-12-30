@@ -1,4 +1,4 @@
-# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 6
+# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 6, f/5.6
 
 - lens: US5329403A/example-6
 - source: US5329403A
@@ -52,7 +52,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1 | -1.404E+01 | -1.935E+02 | -1.047E+03 | 1.857E+05 |
+| 2 | -1 | -1.404E+01 | -1.935E+02 | -1.047E+04 | 1.857E+05 |
 | 3 | 0 | 1.717E+00 | 8.927E+00 | -1.677E+02 | 6.694E+03 |
 | 5 | 0 | -1.611E+00 | -2.942E+00 | 7.261E+01 | -5.097E+02 |
 
@@ -74,4 +74,6 @@ Materials are index / Abbe number.
   the table. A cover glass 0.024 thick (index 1.52) in front of the image is left out, since its
   place is not printed.
 - R01, R02 and R04 in the table are radii of reference spheres, not of the surfaces.
+- D of surface R1 is printed as -1.047 x 10^+3. Used here: -1.047 x 10^+4, the size of the other
+  examples. The light at the edge of the field then spreads over 0.002 instead of 0.017.
 - The table was read by an AI from the text of the patent and traced before it was taken.

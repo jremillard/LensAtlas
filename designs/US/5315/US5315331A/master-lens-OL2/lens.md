@@ -30,7 +30,7 @@ mm at f/4, with a half field of 37.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -62,4 +62,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the light passes the photographing lens and then the diaphragm S. So the stop
+  lies behind the master lens (surface 7); the distance is only drawn.
 - The table was read by an AI from the text of the patent and traced before it was taken.

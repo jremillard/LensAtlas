@@ -30,7 +30,7 @@ mm at f/4.6, with a half field of 31.85 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.85 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -65,4 +65,6 @@ Materials are index / Abbe number.
 
 - Surfaces 1 to 6 are the master lens OL3. The other surfaces are the auxiliary lens, which is put
   behind it for panorama pictures.
+- The text says that the light passes the photographing lens and then the diaphragm S. So the stop
+  lies behind the master lens (surface 6); the distance is only drawn.
 - The table was read by an AI from the text of the patent and traced before it was taken.

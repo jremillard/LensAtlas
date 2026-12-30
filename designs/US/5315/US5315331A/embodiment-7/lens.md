@@ -32,7 +32,7 @@ f/4.6, with a half field of 32 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -73,4 +73,6 @@ Materials are index / Abbe number.
   behind it for panorama pictures.
 - k of surface 8 is printed as +148.0, in a formula in which k = 1 is a sphere. The conic constant
   is 147.
+- The text says that the light passes the photographing lens and then the diaphragm S. So the stop
+  lies behind the master lens (surface 6); the distance is only drawn.
 - The table was read by an AI from the text of the patent and traced before it was taken.

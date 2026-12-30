@@ -1,4 +1,4 @@
-# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 8
+# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 8, f/5.6
 
 - lens: US5329403A/example-8
 - source: US5329403A
@@ -76,4 +76,7 @@ Materials are index / Abbe number.
 - R01, R02 and R04 in the table are radii of reference spheres, not of the surfaces.
 - B of surface R2 is printed as 6.923 x 10^+1. Used here: 6.923 x 10^-1. As printed the light does
   not come to a focus; with the change the axis rays meet within 0.012 at f/5.6.
+- There is another misprint: with the printed values some rays at 24 degrees are lost. A plus sign
+  for E of surface R1 (printed as -8.663 x 10^+5) makes the spots eight times smaller, but they stay
+  ten times larger than in the other examples. The printed value is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.
