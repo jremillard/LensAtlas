@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | 3.79018 | 1.47147E-04 | -1.66166E-06 | 1.5922E-07 | -3.48523E-09 |
-| 12 | -2.38795 | 1.75179E-04 | 4.15425E-07 | 1.26254E-07 | -7.3691E-10 |
+| 12 | -2.38795 | 1.75179E-04 | 4.15425E-06 | 1.26254E-07 | -7.3691E-10 |
 
 ## Expected results
 
@@ -78,3 +78,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected misprint:** the aspheric term A6 of surface 12 is 4.15425E-06, not 4.15425E-07; the
+  power of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to the
+  edge of the field are now 4.7, 7, 9, 15 micrometers (rms radius); with the printed value they are
+  9, 63, 130, 366. No other single wrong digit, sign or power of ten in the table does as well, and
+  the printed focal lengths don't depend on this value.

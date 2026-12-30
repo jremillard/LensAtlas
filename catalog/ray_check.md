@@ -33,7 +33,11 @@ path as here. Three lists hold what came out:
 - `values_...`, `groups_...`, `lengths_...`: how many printed numbers agree and how many don't. `lengths_other` are mostly other
   definitions of the length, such as with or without a glass plate.
 - `spot_middle_um`, `spot_inside_um`, `spot_edge_um`: radius (root mean square) of the light spot in micrometers in the middle, at
-  half and 0.7 of the field, and at its edge; the largest of all zoom positions whose aperture and field are printed.
+  half and 0.7 of the field, and at its edge; the largest of all zoom positions whose aperture and field are printed. Near settings
+  of a lens count only if their own aperture and field are printed, because most lenses are stopped down there.
+
+Known reasons for `blurred` that are no fault of the table: most patents do not print how wide each lens is, so rays count that the
+real lens cuts off at a rim. About 50 phone lenses with the stop close to the first lens look this way.
 
 `sharp` does not prove a table. A wrong last digit is often too small to see.
 
@@ -43,14 +47,16 @@ A value was changed only when the patent itself speaks for it: the text prints a
 of ten makes printed numbers of the same lens agree to their last digit, or makes the light sharp over the whole field and at
 every zoom position while no other single change comes close. A lens was never changed only because TrueRay disagrees.
 
-To test the check itself, 1,500 lenses that agree were broken on purpose, one fault each. The printed values alone show these
-shares of the faults:
+To test the check itself, 1,500 lenses that agree were broken on purpose, one fault each. These shares of the faults show, first
+by the printed values alone, then by the rays alone (a light spot more than doubles, or light is stopped), then by either:
 
-| fault | first digit | second | third | fourth |
-|---|---|---|---|---|
-| radius | 100 % | 85 % | 53 % | 4 % |
-| thickness | 74 % | 48 % | 21 % | 0 % |
-| index | 95 % | 85 % | 46 % | 6 % |
+| fault | printed values | rays | either |
+|---|---|---|---|
+| sign of a radius | 98 % | 97 % | 99 % |
+| radius, 1st, 2nd, 3rd, 4th digit | 100, 85, 54, 4 % | 100, 80, 54, 13 % | 100, 92, 63, 15 % |
+| thickness, 1st, 2nd, 3rd, 4th digit | 74, 47, 21, 0 % | 83, 55, 21, 5 % | 88, 65, 30, 5 % |
+| index, 1st, 2nd, 3rd, 4th decimal | 94, 84, 46, 6 % | 94, 78, 44, 7 % | 98, 87, 58, 10 % |
+| sign of an aspheric term | 6 % | 88 % | 88 % |
+| power of ten of an aspheric term | 12 % | 81 % | 82 % |
 
-A wrong sign of a radius shows in 99 % of the lenses, a wrong sign or power of ten of an aspheric term only in 7 to 12 %. For the
-aspheric terms the rays are needed.
+The shares for the rays are an upper limit: here the sharp lens was known, while a real table can only be compared with what is usual.

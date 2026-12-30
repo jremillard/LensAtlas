@@ -120,8 +120,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
-| height_x | image height in x | (17.5, 0) | 4.45 | mm | 0.22 | printed | text, description of the examples |
-| height_y | image height in y, sign left out | (0, 13.3) | 3.35 | mm | 0.27 | printed | text, description of the examples |
+| height_x | image height of the chief ray, field in x | (17.5, 0) | 4.45 | mm | 0.22 | printed | text, description of the examples |
+| height_y | image height of the chief ray, field in y | (0, 13.3) | 3.35 | mm | 0.27 | printed | text, description of the examples |
 
 ## Printed but not compared
 
@@ -144,3 +144,5 @@ Materials are index / Abbe number.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- The prism turns the picture by 90 degrees: a field along x ends along the y axis of the last
+  surface. So the two printed heights are compared as distances from the middle.
