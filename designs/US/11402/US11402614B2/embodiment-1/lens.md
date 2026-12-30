@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 3.114 mm, f/1
+# Camera lens, 6 elements, 3.114 mm, f/2.2
 
 - lens: US11402614B2/embodiment-1
 - source: US11402614B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.114
-- f_number: 1
+- f_number: 2.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 6
-elements with spherical surfaces only. The focal length is 3.114 mm at f/1.
+elements with spherical surfaces only. The focal length is 3.114 mm at f/2.2.
 
 ## Conventions
 

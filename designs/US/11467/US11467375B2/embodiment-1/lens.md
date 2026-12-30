@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 4.925 mm, f/1
+# Camera lens, 7 elements, 4.925 mm, f/1.55
 
 - lens: US11467375B2/embodiment-1
 - source: US11467375B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.925
-- f_number: 1
+- f_number: 1.55
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 7
-elements with spherical surfaces only. The focal length is 4.925 mm at f/1.
+elements with spherical surfaces only. The focal length is 4.925 mm at f/1.55.
 
 ## Conventions
 

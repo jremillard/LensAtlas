@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 4.098 mm, f/1
+# Camera lens, 6 elements, 4.098 mm, f/1.75
 
 - lens: US11372212B2/embodiment-2
 - source: US11372212B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.098
-- f_number: 1
+- f_number: 1.75
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens including six
 lenses of +-+-+- refractive powers". It has 6 elements and 2 aspheric surfaces. The focal length is
-4.098 mm at f/1.
+4.098 mm at f/1.75.
 
 ## Conventions
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.183 mm, f/1
+# Miniature camera lens, 6 elements, 4.183 mm, f/2
 
 - lens: US10656379B2/embodiment-1
 - source: US10656379B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.183
-- f_number: 1
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 4.183 mm at f/1.
+6 elements and 12 aspheric surfaces. The focal length is 4.183 mm at f/2.
 
 ## Conventions
 

@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Optical filter, method of manufacturing optical
-filter, optical system, and imaging apparatus". It has 4 elements and 5 aspheric surfaces. The focal
+filter, optical system, and imaging apparatus". It has 4 elements and 6 aspheric surfaces. The focal
 length is 3.219 to 8.487 mm at f/2.8 to 4.84, with a half field of 3 degrees. The table gives 3
 positions.
 
@@ -50,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -7.898 | 0.67 | 1.52542 / 55.78 | element 1 |
+| 1 | -7.898 | 0.67 | 1.52542 / 55.78 | element 1, asphere |
 | 2 | 6.245 | d2 | air | asphere |
 | 3 | infinity | 0.75 | air | stop |
 | 4 | 2.581 | 1.4 | 1.52542 / 55.78 | element 2, asphere |
@@ -66,11 +66,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | 0 | -5.9954E-03 | 1.8182E-03 | 5.4713E-06 |
-| 4 | -1.992 | 6.8196E-03 | -4.6381E-04 | 0 |
-| 5 | 0 | 1.1181E-02 | -1.202E-03 | 8.4288E-05 |
-| 7 | 3.1471 | -1.3938E-02 | 4.6177E-03 | -1.5879E-03 |
-| 9 | -0.7915 | 6.563E-03 | -1.163E-03 | 7.055E-05 |
+| 1 | 0 | -0.0044963 | 0.0011928 | -6.1456E-05 |
+| 2 | 0 | -0.0059954 | 0.0018182 | 5.4713E-06 |
+| 4 | -1.992 | 0.0068196 | -4.6381E-04 | 0 |
+| 5 | 0 | 0.011181 | -0.001202 | 8.4288E-05 |
+| 7 | 3.1471 | -0.013938 | 0.0046177 | -0.0015879 |
+| 9 | -0.7915 | 0.006563 | -0.001163 | 7.055E-05 |
 
 ## Expected results
 

@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 4.29 mm, f/1
+# Camera lens, 8 elements, 4.29 mm, f/1.48
 
 - lens: US11487087B2/embodiment-2
 - source: US11487087B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.29
-- f_number: 1
+- f_number: 1.48
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 8
-elements and 3 aspheric surfaces. The focal length is 4.29 mm at f/1.
+elements and 3 aspheric surfaces. The focal length is 4.29 mm at f/1.48.
 
 ## Conventions
 
