@@ -1,4 +1,4 @@
-# Fisheye lens, 5 elements, 14.385 mm, f/1
+# Fisheye lens, 5 elements, 14.385 mm, f/4
 
 - lens: US4525038A/example-8
 - source: US4525038A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.385
-- f_number: 1
+- f_number: 4
 - half_field_deg: 85.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A fisheye lens from the patent "Fish eye lens system". It has 5 elements with spherical surfaces
-only. The focal length is 14.385 mm at f/1.
+only. The focal length is 14.385 mm at f/4.
 
 ## Conventions
 
