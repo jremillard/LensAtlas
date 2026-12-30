@@ -19,7 +19,6 @@
 
 - [example-1](example-1/lens.md)
 - [example-2](example-2/lens.md)
-- [example-3](example-3/lens.md)
 - [example-4](example-4/lens.md)
 - [example-7](example-7/lens.md)
 - [example-9](example-9/lens.md)
@@ -27,7 +26,6 @@
 - [example-12](example-12/lens.md)
 - [example-13](example-13/lens.md)
 - [example-14](example-14/lens.md)
-- [example-15](example-15/lens.md)
 - [example-17](example-17/lens.md)
 - [example-18](example-18/lens.md)
 - [example-19](example-19/lens.md)
@@ -36,4 +34,3 @@
 - [example-22](example-22/lens.md)
 - [example-23](example-23/lens.md)
 - [example-26](example-26/lens.md)
-- [example-27](example-27/lens.md)
