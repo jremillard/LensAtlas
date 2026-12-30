@@ -29,7 +29,7 @@ its focal length. A glass block behind it mirrors in a bright frame.
 ## System
 
 - Object at infinity.
-- Stop: 15 behind surface 8, the pupil of the eye.
+- Stop: 15 behind surface 8, as printed in the patent. It is the pupil of the eye.
 - F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
 - Half field: 27 degrees.
 - Image plane at the printed distance, the last thickness.

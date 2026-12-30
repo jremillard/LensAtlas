@@ -29,7 +29,7 @@ around the stop, so only one kind of lens has to be made. It images the bar code
 
 - Object at a distance of 63.34 from surface 1.
 - Stop: surface 3.
-- F-number: 10.3.
+- F-number 10.3 (printed, for an object at infinity).
 - Field: image heights up to 14.35.
 - Image plane at the printed distance, the last thickness.
 

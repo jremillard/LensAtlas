@@ -29,7 +29,7 @@ its focal length. A bright frame is mirrored in from a coated lens surface.
 ## System
 
 - Object at infinity.
-- Stop: 15 behind surface 10, the pupil of the eye.
+- Stop: 15 behind surface 10, as printed in the patent. It is the pupil of the eye.
 - F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
 - Half field: 27 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -31,7 +31,7 @@ aspheric surface.
 ## System
 
 - Object at infinity.
-- Stop: 19.52 behind surface 10, the exit pupil.
+- Stop: 19.52 behind surface 10, as printed in the patent. It is the exit pupil.
 - Entrance pupil diameter: 137.
 - Half field: 2.73 degrees.
 - Image plane at the printed distance, the last thickness.
