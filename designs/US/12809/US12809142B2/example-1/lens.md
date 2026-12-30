@@ -4,7 +4,7 @@
 - source: US12809142B2
 - example: Numerical Example 1, in text.md
 - type: headset eyepiece
-- elements: 5
+- elements: 2
 - surfaces: sphere, even asphere, mirror
 - materials: model glass
 - configurations: 1
