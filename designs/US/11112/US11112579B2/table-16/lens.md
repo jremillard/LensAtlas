@@ -5,7 +5,7 @@
 - example: Table 16, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 12.39 | mm | 0.0496 | printed | lens table of Table 16 in text.md |
+| f | focal length |  | 12.39 | mm | 0.0496 | printed | Table 16 in text.md |
 
 ## Printed but not compared
 

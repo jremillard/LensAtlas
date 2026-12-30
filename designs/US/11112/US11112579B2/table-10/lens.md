@@ -5,20 +5,20 @@
 - example: Table 10, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 12.43
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 14.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens assembly". It has 4
-elements and 8 aspheric surfaces. The focal length is 12.43 mm.
+elements and 8 aspheric surfaces. The focal length is 12.43 mm, with a half field of 14.2 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ elements and 8 aspheric surfaces. The focal length is 12.43 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 14.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 12.43 | mm | 0.0497 | printed | lens table of Table 10 in text.md |
+| f | focal length |  | 12.43 | mm | 0.0497 | printed | Table 10 in text.md |
 
 ## Printed but not compared
 

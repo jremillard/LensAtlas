@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.16 mm
+# Miniature camera lens, 7 elements, 6.16 mm, f/1.84
 
 - lens: US11543634B2/example-11
 - source: US11543634B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.16
-- f_number: not given
+- f_number: 1.84
 - half_field_deg: 24.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-group". It has 7 elements and 14 aspheric surfaces. The focal length is 6.16 mm, with a half field
-of 24.1 degrees.
+group". It has 7 elements and 14 aspheric surfaces. The focal length is 6.16 mm at f/1.84, with a
+half field of 24.1 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 24.1 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -99,7 +99,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.16 | mm | 0.15 | printed | lens table of Example 11 in text.md |
+| f | focal length |  | 6.16 | mm | 0.142 | printed | Example 11 in text.md |
 
 ## Printed but not compared
 
@@ -107,6 +107,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.8 %
+  short (6.046 instead of 6.16 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 6.146 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 6.046 mm and the patent prints 6.16. The indices are printed with

@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 3.319
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 41.595
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
-comprising six lenses of −++−+− refractive powers". It has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 3.348 mm at f/2.
+comprising six lenses of −++−+− refractive powers". It has 6 elements and 12 aspheric surfaces. The
+patent prints no focal length; the table gives 3.348 mm at f/2.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ comprising six lenses of −++−+− refractive powers". It has 6 elements and 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.062 behind surface 2, as printed in the patent.
 - Entrance pupil diameter 1.674.
-- Field: not given in the lens table.
+- Half field: 41.595 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +42,7 @@ comprising six lenses of −++−+− refractive powers". It has 6 elements and 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 7.181 | 0.215 | 1.5352 / 56.09 | element 1, asphere |
-| 2 | 2.412 | 0.062 | air | asphere |
+| 2 | 2.412 | 0.092 | air | asphere |
 | 3 | 1.379 | 0.215 | 1.6613 / 20.37 | element 2, asphere |
 | 4 | 1.305 | 0.035 | air | asphere |
 | 5 | 1.393 | 0.53 | 1.5352 / 56.09 | element 3, asphere |
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.1 | mm | 0.067 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 3.319 | mm | 0.0133 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -84,6 +86,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Real rays do not meet: the spot is about 50 µm at f/2 on the axis and larger in the field. R5 and
+  R6 print the same A6 (1.0023E-01); in embodiment 3 the two differ, so one of them is probably a
+  copy. With 0.07 for R6 or 0.13 for R5 the spot on the axis is below 20 µm, but the value cannot be
+  proved. The aspheric terms are given as printed.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
 - Focal length: 3.348 mm follows from the table. The entrance pupil is this divided by the printed

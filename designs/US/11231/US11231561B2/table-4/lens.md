@@ -32,7 +32,7 @@ length is 1.601 mm at f/2, with a half field of 99 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.24 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 99.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 3 | 0 | -3.222183E-03 | 9.48562E-05 | -1.143585E-06 | -7.335783E-09 | 0 | 0 |
-| 4 | -0.576599838 | 1.859319E-03 | -1.000232E-03 | 1.643372E-05 | 0 | 0 | 0 |
+| 4 | -0.57659984 | 1.859319E-03 | -1.000232E-03 | 1.643372E-05 | 0 | 0 | 0 |
 | 5 | 0 | 4.747473E-03 | -3.395912E-04 | 1.442903E-04 | 0 | 0 | 0 |
 | 6 | 0 | 8.022545E-03 | -2.035585E-03 | 9.170244E-04 | -1.001551E-04 | 0 | 0 |
 | 9 | 0 | -8.321899E-03 | -1.895069E-03 | -2.310353E-05 | 0 | 0 | 0 |

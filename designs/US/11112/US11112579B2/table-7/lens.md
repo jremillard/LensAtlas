@@ -5,20 +5,20 @@
 - example: Table 7, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 12.55
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 14.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens assembly". It has 4
-elements and 8 aspheric surfaces. The focal length is 12.55 mm.
+elements and 8 aspheric surfaces. The focal length is 12.55 mm, with a half field of 14.1 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ elements and 8 aspheric surfaces. The focal length is 12.55 mm.
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 14.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | -0.4606 | -9.6E-04 | -2E-04 | -1E-05 | -4.3E-06 | 0 | 0 |
+| 2 | -0.4606 | -9.5776E-04 | -1.3906E-04 | -1.7316E-05 | -3.9531E-06 | 0 | 0 |
 | 3 | -60.7129 | -3.2613E-04 | -1.591E-03 | 2.6821E-04 | -1.6899E-05 | 0 | 0 |
 | 4 | -27.2086 | 4.5629E-03 | -1.3099E-03 | 2.7187E-04 | -1.5392E-05 | 0 | 0 |
 | 5 | -87.2996 | -5.6317E-03 | 8.5925E-03 | -1.7499E-03 | 1.1178E-04 | 0 | 0 |
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 12.55 | mm | 0.0502 | printed | lens table of Table 7 in text.md |
+| f | focal length |  | 12.55 | mm | 0.0502 | printed | Table 7 in text.md |
 
 ## Printed but not compared
 
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints two rows for S1 (-9.6000E-04, ... and -9.5776E-04, ...). The second one is used:
+  the first is the row of table 5, and the rays meet better with the second.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

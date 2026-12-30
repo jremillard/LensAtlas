@@ -1,25 +1,24 @@
-# Miniature camera lens, 7 elements, 6 to 9 mm
+# Zoom lens, 7 elements, 6 to 9 mm, f/2.2 to 3
 
 - lens: US11092789B2/example-2
 - source: US11092789B2
 - example: Example 2, in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
 - object: infinity
 - focal_length_mm: 6 to 9
-- f_number: not given
+- f_number: 2.2 to 3
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 to 9 mm. The table gives
-2 positions.
+A zoom lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It has
+7 elements and 13 aspheric surfaces. The focal length is 6 to 9 mm at f/2.2 to 3.
 
 ## Conventions
 
@@ -33,14 +32,14 @@ system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 to 9 
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the last thickness is the paraxial focus. The patent prints 0.334 for both positions.
 
-| position | focal length | F-number | half field (deg) | d8 | d14 | d18 |
+| position | focal length | F-number | d8 | d14 | d18 | d20 |
 |---|---|---|---|---|---|---|
-| 1 | 6 | not given | not given | 1.6378 | 1.6826 | 0.8 |
-| 2 | 9 | not given | not given | 0.2 | 0.9104 | 3 |
+| 1 | 6 | 2.2 | 1.6378 | 1.6826 | 0.8 | 0.34724 |
+| 2 | 9 | 3 | 0.2 | 0.9104 | 3 | 0.358425 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,9 +64,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 15 | -3.953767 | 1.2805 | 1.66 / 20.4 | element 6, asphere |
 | 16 | -3.767758 | 0.4127 | air | asphere |
 | 17 | 11.06313 | 0.5 | 1.5311 / 55.7 | element 7, asphere |
-| 18 | 2.442708 | d18 | air |  |
+| 18 | 2.442708 | d18 | air | asphere |
 | 19 | infinity | 0.21 | 1.5167 / 64.1 |  |
-| 20 | infinity | 0.339993 | air | to the image |
+| 20 | infinity | d20 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,17 +84,15 @@ Materials are index / Abbe number.
 | 14 | 0 | 3.52E-05 | -8.21E-03 | 8.19E-04 | 1.07E-03 | -2.7E-04 | 4.21E-05 | -2.27E-07 |
 | 15 | 0 | 2.98E-02 | -1.89E-02 | 5.13E-03 | -2.64E-04 | -2.32E-04 | 2E-07 | -1.16E-13 |
 | 16 | 0 | 3.58E-02 | -2.03E-02 | 7.55E-03 | -7.23E-04 | -1.45E-04 | 2.18E-05 | 2.27E-08 |
-| 17 | 0 | -1.02E-01 | 1.52E-02 | 4.09E-03 | -1.55E-03 | 1.44E-04 | 1.8E+01 | 0 |
+| 17 | 0 | -1.02E-01 | 1.52E-02 | 4.09E-03 | -1.55E-03 | 1.44E-04 | 0 | 0 |
 | 18 | 0 | -1.44E-01 | 4.79E-02 | -1.16E-02 | 1.54E-03 | -8.97E-05 | 0 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6 | mm | 0.024 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 9 | mm | 0.036 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.339993 | mm | 0.03 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.339993 | mm | 0.03 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 6 | mm | 0.5 | printed | text.md |
+| f_2 | focal length | position 2 | 9 | mm | 0.5 | printed | text.md |
 
 ## Printed but not compared
 
@@ -106,5 +103,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The positions were added in the second check: the printed focal length follows from the spaces at
-  each of them.

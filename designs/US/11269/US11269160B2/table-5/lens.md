@@ -1,4 +1,4 @@
-# Camera lens, 7 elements
+# Camera lens, 7 elements, f/1.45
 
 - lens: US11269160B2/table-5
 - source: US11269160B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
+- f_number: 1.45
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -33,7 +33,7 @@ surfaces. The patent prints no focal length; the table gives 23.73 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

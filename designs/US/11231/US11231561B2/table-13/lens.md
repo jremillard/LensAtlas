@@ -32,7 +32,7 @@ length is 1.561 mm at f/2, with a half field of 99 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.311 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 99.0 degrees.
 - Image plane at the printed distance, the last thickness.

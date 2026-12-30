@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.04
+- focal_length_mm: 3.06
 - f_number: 1.9
 - half_field_deg: 43.8
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 A miniature camera lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens including
 six lenses of +−++0− refractive powers". It has 5 elements and 12 aspheric surfaces. The focal
-length is 3.04 mm at f/1.9, with a half field of 43.8 degrees.
+length is 3.06 mm at f/1.9, with a half field of 43.8 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 3.04 mm at f/1.9, with a half field of 43.8 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.105 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 43.8 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -93,7 +93,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.04 | mm | 0.0122 | printed | lens table of Example 2 in text.md |
+| f | focal length |  | 3.06 | mm | 0.0367 | printed | Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -101,6 +101,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 3.031 mm, 1.0 % below the printed 3.06 mm. The rounded indices of
+  the table are the reason: with 1.546 for 1.55, 1.666 for 1.67 and so on it is 3.067 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,4 +1,4 @@
-# Wide-angle lens, 8 elements, 1.574 mm, f/4
+# Wide-angle lens, 8 elements, 1.574 mm, f/2
 
 - lens: US11231561B2/table-1
 - source: US11231561B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.574
-- f_number: 4
+- f_number: 2
 - half_field_deg: 99
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A wide-angle lens by MAXELL, LTD. from the patent "Imaging lens system and imaging device comprising
 seven lenses of −−++−+− refractive powers". It has 8 elements and 12 aspheric surfaces. The focal
-length is 1.574 mm at f/4, with a half field of 99 degrees.
+length is 1.574 mm at f/2, with a half field of 99 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ length is 1.574 mm at f/4, with a half field of 99 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.2725 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 99.0 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 3 | 0 | -3.212063E-03 | 9.51408E-05 | -1.138907E-06 | -1.86512E-08 | 0 | 0 |
-| 4 | -0.584698029 | 1.537786E-03 | -1.067514E-03 | 3.593001E-06 | 0 | 0 | 0 |
+| 4 | -0.58469803 | 1.537786E-03 | -1.067514E-03 | 3.593001E-06 | 0 | 0 | 0 |
 | 5 | 0 | 5.00712E-03 | -2.332544E-04 | 1.323046E-04 | 0 | 0 | 0 |
 | 6 | 0 | 8.551587E-03 | -2.371804E-03 | 1.184827E-03 | -1.454256E-04 | 0 | 0 |
 | 9 | 0 | -8.17323E-03 | -1.237787E-03 | -1.891273E-04 | 0 | 0 | 0 |

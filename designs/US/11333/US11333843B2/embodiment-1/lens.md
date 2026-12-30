@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.06
+- focal_length_mm: 1.04
 - f_number: 2.07
 - half_field_deg: 37.84
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Four-piece dual waveband
-optical lens system". It has 4 elements and 8 aspheric surfaces. The focal length is 1.06 mm at
+optical lens system". It has 4 elements and 8 aspheric surfaces. The focal length is 1.04 mm at
 f/2.07, with a half field of 37.84 degrees.
 
 ## Conventions
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.06 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 1.04 | mm | 0.0214 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 1.057 mm, 1.6 % above the printed 1.04 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

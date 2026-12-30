@@ -1,16 +1,16 @@
-# Wide-angle lens, 5 elements
+# Wide-angle lens, 5 elements, f/1.2
 
 - lens: US10996439B2/embodiment-4
 - source: US10996439B2
 - example: Embodiment 4, in text.md
 - type: wide-angle lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 2.19
+- f_number: 1.2
 - half_field_deg: 54.55
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Imaging lens assembly". It has
-5 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 2.169 mm, with a half field of 54.55
-degrees.
+5 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 2.169 mm,
+with a half field of 54.55 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.6124 behind surface 4, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 54.55 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.3499 | mm | 0.043 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 2.19 | mm | 0.026 | printed | Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +82,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.0 %
+  short (2.169 instead of 2.19 mm).
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.169 mm follows from the table.

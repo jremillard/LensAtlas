@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 1.703
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system and camera module". It has 6 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 1.703 mm.
+system and camera module". It has 6 elements and 10 aspheric surfaces. The focal length is 1.703 mm.
 
 ## Conventions
 
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 1.312 | mm | 0.034 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 1.703 | mm | 0.00681 | printed | Table 3 in text.md |
 
 ## Printed but not compared
 

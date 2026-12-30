@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.996 mm
+# Miniature camera lens, 6 elements, 5.996 mm, f/1.816
 
 - lens: US11163135B2/table-10
 - source: US11163135B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.996
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 5.98
+- f_number: 1.816
+- half_field_deg: 24.85
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and
 electronic device including the same". It has 6 elements and 9 aspheric surfaces. The focal length
-is 5.996 mm.
+is 5.98 mm at f/1.816, with a half field of 24.85 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ is 5.996 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 24.85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.996 | mm | 0.024 | printed | lens table of Table 10 in text.md |
+| f | focal length |  | 5.98 | mm | 0.0239 | printed | Table 10 in text.md |
 
 ## Printed but not compared
 

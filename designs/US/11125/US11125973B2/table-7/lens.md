@@ -1,16 +1,16 @@
-# Miniature camera lens, 4 elements, 3.02 mm
+# Miniature camera lens, 4 elements, 3.02 mm, f/0.95
 
 - lens: US11125973B2/table-7
 - source: US11125973B2
 - example: Table 7, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.02
-- f_number: not given
+- f_number: 0.95
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system comprising four lenses of ++++ refractive powers". It has 4 elements and 8 aspheric surfaces.
-The focal length is 3.02 mm.
+The focal length is 3.02 mm at f/0.95.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ The focal length is 3.02 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

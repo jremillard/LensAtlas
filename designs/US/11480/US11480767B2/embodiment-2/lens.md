@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 6.752
 - f_number: 1.6
-- half_field_deg: not given
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +32,9 @@ The patent prints no focal length; the table gives 6.807 mm at f/1.6.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.791 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 4.254.
-- Field: not given in the lens table.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,6 +105,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.226 | mm | 0.14 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 6.752 | mm | 0.0685 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -112,6 +113,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The calculated focal length is 6.807 mm, 0.8 % above the printed 6.752 mm.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
 - Focal length: 6.807 mm follows from the table. The entrance pupil is this divided by the printed

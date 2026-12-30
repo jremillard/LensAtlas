@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.4 mm
+# Miniature camera lens, 7 elements, 4.4 mm, f/1.45
 
 - lens: US11531190B2/table-7
 - source: US11531190B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.4
-- f_number: not given
+- focal_length_mm: 4.45
+- f_number: 1.45
 - half_field_deg: 39.9
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.4 mm, with a half field
-of 39.9 degrees.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.45 mm at f/1.45, with a
+half field of 39.9 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ of 39.9 degrees.
 ## System
 
 - Object at infinity.
-- Stop: -0.5204 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.5204 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -98,7 +98,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.4 | mm | 0.051 | printed | lens table of Table 7 in text.md |
+| f | focal length |  | 4.45 | mm | 0.0548 | printed | Table 7 in text.md |
 
 ## Printed but not compared
 
@@ -106,5 +106,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Real rays do not meet with the terms as printed. The terms of table 8 are of the size of a sag in
+  mm (A4 of S14 is -1.9577) and seem to belong to a height divided by a radius that the patent does
+  not print. The formula of the text does not say so. The terms are given as printed; use only the
+  values near the axis.
+- The patent prints the indices with two decimals only. That makes the calculated focal length 1.0 %
+  short (4.406 instead of 4.45 mm). With the usual indices of these plastics, 1.546 for 1.55 and
+  1.666 for 1.67, it is 4.463 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

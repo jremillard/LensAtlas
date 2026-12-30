@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by KYOCERA Corporation from the patent "Imaging lens with five lenses of --+-+
-refractive powers". It has 5 elements and 5 aspheric surfaces. The patent prints no focal length; the table gives 4.306 mm.
+refractive powers". It has 5 elements and 5 aspheric surfaces. The patent prints no focal length;
+the table gives 4.306 mm.
 
 ## Conventions
 
@@ -40,7 +41,7 @@ refractive powers". It has 5 elements and 5 aspheric surfaces. The patent prints
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 10.373 | 3.5 | 1.53996 / 59.5 | element 1, asphere |
+| 1 | 10.373 | 3.5 | 1.53996 / 59.5 | element 1 |
 | 2 | 3.116 | 3.32 | air |  |
 | 3 | -6.975 | 3 | 1.804 / 46.6 | element 2 |
 | 4 | -8.529 | 2.89 | air |  |
@@ -58,7 +59,6 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | 0 | 0 | 0 | 0 |
 | 6 | -2.77738 | 6.7421E-04 | 1.392E-06 | 8.2409E-07 | -3.4151E-07 |
 | 7 | 0 | 5.0177E-03 | -3.5934E-04 | 2.852E-05 | -1.1782E-06 |
 | 10 | 1.84502 | 5.3352E-03 | -6.7097E-04 | 5.2956E-05 | -3.1954E-06 |

@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 3.597
 - f_number: 1.76
-- half_field_deg: not given
+- half_field_deg: 38.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +32,9 @@ The patent prints no focal length; the table gives 3.618 mm at f/1.76.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.396 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 2.056.
-- Field: not given in the lens table.
+- Half field: 38.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,9 +52,9 @@ The patent prints no focal length; the table gives 3.618 mm at f/1.76.
 | 9 | -1.451 | 0.26 | 1.7002 / 22.96 | element 5, asphere |
 | 10 | -1.899 | 0.04 | air | asphere |
 | 11 | 2.725 | 0.42 | 1.5439 / 55.9 | element 6, asphere |
-| 12 | -3.863 | 0.28 | air |  |
-| 13 | -15.617 | 0.262 | 1.5348 / 55.71 | element 7 |
-| 14 | 1.412 | 0.42 | air |  |
+| 12 | -3.863 | 0.28 | air | asphere |
+| 13 | -15.617 | 0.262 | 1.5348 / 55.71 | element 7, asphere |
+| 14 | 1.412 | 0.42 | air | asphere |
 | 15 | infinity | 0.21 | 1.5168 / 64.17 |  |
 | 16 | infinity | 0.337 | air | to the image |
 
@@ -82,6 +82,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.337 | mm | 0.072 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 3.597 | mm | 0.0258 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 

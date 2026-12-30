@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 16.439
 - f_number: 2.5
-- half_field_deg: not given
+- half_field_deg: 9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera lens". It has 5 elements and
-10 aspheric surfaces. The focal length is 16.439 mm at f/2.5.
+10 aspheric surfaces. The focal length is 16.439 mm at f/2.5, with a half field of 9 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera lens". I
 - Object at infinity.
 - Stop: 0.373 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

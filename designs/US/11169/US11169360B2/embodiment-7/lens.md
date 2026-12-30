@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.03 mm
+# Miniature camera lens, 7 elements, 4.03 mm, f/2
 
 - lens: US11169360B2/embodiment-7
 - source: US11169360B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.03
-- f_number: not given
+- f_number: 2
 - half_field_deg: 37.1
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly
 comprising four lenses of +-+-, five lenses of +-+-, six lenses of +-+-+-, or seven lenses of
-+-++++-, refractive powers". It has 7 elements and 12 aspheric surfaces. The focal length is 4.03
-mm, with a half field of 37.1 degrees.
++-++++-, refractive powers". It has 7 elements and 12 aspheric surfaces. The focal length is 4.03 mm
+at f/2, with a half field of 37.1 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ mm, with a half field of 37.1 degrees.
 
 - Object at infinity.
 - Stop: 0.03 behind surface 6, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.03 | mm | 0.038 | printed | lens table of Embodiment 7 in text.md |
+| f | focal length |  | 4.03 | mm | 0.0247 | printed | Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the indices with two decimals only. That makes the calculated focal length 0.5 %
+  short (4.010 instead of 4.03 mm).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - Focal length: the table gives 4.01 mm and the patent prints 4.03. The indices are printed with two
