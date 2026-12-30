@@ -32,7 +32,7 @@ half field of 31.36 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.36 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -61,6 +61,15 @@ Materials are index / Abbe number.
 | 5 | 0.2491 | -1.891E-02 | 4.271E-02 | -1.483E-02 | 4.421E-03 | 0 | 0 |
 | 6 | -51.7785 | -9.479E-03 | 4.576E-03 | -5.753E-04 | 2.747E-05 | 0 | 0 |
 | 7 | -21.2052 | -1.964E-02 | 9.486E-04 | 6.228E-05 | -1.252E-06 | 0 | 0 |
+
+| surface | A16 | A18 |
+|---|---|---|
+| 1 | 0 | 0 |
+| 2 | 0 | 0 |
+| 4 | -2.727E-02 | 3.67E-02 |
+| 5 | 0 | 0 |
+| 6 | 0 | 0 |
+| 7 | 0 | 0 |
 
 ## Expected results
 

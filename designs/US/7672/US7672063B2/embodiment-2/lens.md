@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 10.51 to 107.09
 - f_number: 3.35 to 5.97
-- half_field_deg: 40.52 to 4.51
+- half_field_deg: 40.515 to 4.51
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus equipped with the
 zoom lens and method for forming an image of an object and varying a focal length". It has 15
 elements and 3 aspheric surfaces. The focal length is 10.51 to 107.09 mm at f/3.35 to 5.97, with a
-half field of 40.52 to 4.51 degrees. The table gives 4 positions.
+half field of 40.515 to 4.51 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -115,3 +115,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 26.7492). The
   patent means something else, or the number was misread.
+- Position 2: the spaces agree with the printed total length of 107.82 mm, and the image height of
+  8.5 mm follows from them. The focal length is 26.75 mm; the printed 26.5 mm is a rounded name of
+  the setting.

@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The heading of the example prints 47.99 mm for the longest focal length, the table of the spaces
+  49.99 mm. The lens gives 47.97 mm.

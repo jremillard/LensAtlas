@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.686 mm
+# Miniature camera lens, 5 elements, 5.686 mm, f/2.8
 
 - lens: US7710665B2/embodiment-1
 - source: US7710665B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.686
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging optical
-system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.686 mm, with a half field
-of 32 degrees.
+system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.686 mm at f/2.8, with a
+half field of 32 degrees.
 
 ## Conventions
 
@@ -33,9 +33,9 @@ of 32 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,15 +51,14 @@ of 32 degrees.
 | 8 | -4.628 | 0.7 | 1.53 / 55.8 | element 5, asphere |
 | 9 | 2.775 | 0.6 | air | asphere |
 | 10 | infinity | 0.145 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.82 | air |  |
-| 12 | infinity | -0.008839 | air | to the image |
+| 11 | infinity | 0.82 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -0.69117234 | -1.8853279E-04 | -1.2652153E-03 | 1.5392294E-03 | 0 | 0 | 0 |
-| 2 | 5.0546153 | 3.9975578E-03 | -6.4048439E-03 | 4.8814698E-03 | 0 | 0 | 0 |
+| 1 | -0.69117234 | -1.8853279E-04 | -1.2652153E-03 | 1.5392294E-03 | -2.7466579E-03 | 0 | 0 |
+| 2 | 5.0546153 | 3.9975578E-03 | -6.4048439E-03 | 4.8814698E-03 | -3.8993474E-03 | 0 | 0 |
 | 6 | -30.965193 | -9.7251149E-04 | -1.8413714E-02 | -2.4845336E-03 | 2.9357524E-03 | -7.3399888E-04 | 0 |
 | 7 | -7.957998 | -7.2312563E-02 | 2.4649754E-02 | -1.0068218E-02 | 1.6019546E-03 | 9.6125115E-05 | 0 |
 | 8 | -111.15667 | -7.7440323E-02 | 9.8133269E-03 | 5.582738E-03 | -2.0210129E-03 | 2.5215715E-04 | -1.1173052E-05 |

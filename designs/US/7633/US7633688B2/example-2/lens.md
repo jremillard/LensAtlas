@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 1.28 mm
+# Wide-angle lens, 6 elements, 1.28 mm, f/2.404
 
 - lens: US7633688B2/example-2
 - source: US7633688B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.28
-- f_number: not given
+- f_number: 2.404
 - half_field_deg: 91.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Olympus Imaging Corp. from the patent "Image forming optical system". It has 6
-elements with spherical surfaces only. The focal length is 1.28 mm, with a half field of 91.5
-degrees.
+elements with spherical surfaces only. The focal length is 1.28 mm at f/2.404, with a half field of
+91.5 degrees.
 
 ## Conventions
 
@@ -30,8 +30,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 91.5 degrees.
 - Image plane at the printed distance, the last thickness.
 

@@ -1,24 +1,26 @@
 # Telephoto lens, 8 elements, 291.01 mm, f/4.1
 
-- lens: US7715116B2/table-5
+- lens: US7715116B2/embodiment-5
 - source: US7715116B2
-- example: Table 5, in text.md
+- example: Embodiment 5, in text.md
 - type: telephoto lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
 - focal_length_mm: 291.01
 - f_number: 4.1
 - half_field_deg: 4.2
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -0.26
 
 ## Description
 
 A telephoto lens by Hoya Corporation from the patent "Telephoto lens system". It has 8 elements with
 spherical surfaces only. The focal length is 291.01 mm at f/4.1, with a half field of 4.2 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -28,11 +30,19 @@ spherical surfaces only. The focal length is 291.01 mm at f/4.1, with a half fie
 
 ## System
 
-- Object at infinity.
+- Object: see the table.
 - Stop: 4 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.2 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d9 | d12 | d14 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 291.01 | 4.1 | 4.2 | infinity | 0 | 8 | 56.67 | 80.862368 |
+| 2 | not given | not given | not given | 14598 | -0.02 | 9.06 | 55.61 | 80.862564 |
+| 3 | not given | not given | not given | 1165 | -0.26 | 22.49 | 42.18 | 80.864489 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,12 +56,12 @@ spherical surfaces only. The focal length is 291.01 mm at f/4.1, with a half fie
 | 6 | 240.885 | 39.64 | air |  |
 | 7 | 59.222 | 2.5 | 1.74999 / 43.8 | element 4 |
 | 8 | 32.298 | 9.31 | 1.497 / 81.6 | element 5 |
-| 9 | 434.058 | 8 | air |  |
+| 9 | 434.058 | d9 | air |  |
 | 10 | -905.46 | 5.71 | 1.80518 / 25.4 | element 6 |
 | 11 | -104.036 | 2.2 | 1.57517 / 54.6 | element 7 |
-| 12 | 40.921 | 56.67 | air |  |
+| 12 | 40.921 | d12 | air |  |
 | 13 | -52.885 | 3.5 | 1.76867 / 26.7 | element 8 |
-| 14 | -47.477 | 80.862368 | air | to the image |
+| 14 | -47.477 | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,8 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 291.01 | mm | 1.16 | printed | lens table of Table 5 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 80.85 | mm | 0.323 | printed | lens table of Table 5 in text.md |
+| f_1 | focal length | position 1 | 291.01 | mm | 1.16 | printed | lens table of Table 5 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 9, 12 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- Object distances of positions 2 and 3: calculated here so that the image stays on the film. The
+  printed magnifications then follow, which confirms the spaces.
