@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 6
-- object: infinity
+- object: finite
 - focal_length_mm: 8.9514 to 50.7
 - f_number: 1.6
 - wavelength_um: 0.5876
@@ -29,11 +29,12 @@ has 11 elements, 2 aspheric surfaces and a quartz plate. The focal length is 9 t
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | d5 | d10 | d12 | d15 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|

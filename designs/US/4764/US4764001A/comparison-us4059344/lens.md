@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 0.97974 to 1.0046
 - wavelength_um: 0.5876
 - reading: AI
@@ -27,11 +27,12 @@ mm. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 3.
 - Aperture: not given in the text.
-- Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 0.58281.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | magnification | object distance | d5 | d10 | d11 |
 |---|---|---|---|---|---|---|

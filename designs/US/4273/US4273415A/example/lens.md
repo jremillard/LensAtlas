@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 6
-- object: infinity
+- object: finite
 - focal_length_mm: 0.98418 to 1
 - f_number: 3.5
 - wavelength_um: 0.5461
@@ -28,11 +28,12 @@ elements. The focal length is 1 at f/3.5; the patent gives 150 mm as an example.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 0.069 behind surface 5, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | d3 | d5 | d12 |
 |---|---|---|---|---|---|

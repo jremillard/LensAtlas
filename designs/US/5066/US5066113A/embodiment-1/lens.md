@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 175.4 mm at f/1.25, with a half field of 
 ## System
 
 - Object at a distance of 5275.18 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 14.4 behind surface 6, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
   1/28.65. The object distance is calculated from it; the picture tube then lies exactly on the last
   surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Stop: the text says that the diaphragm is between the first and the second lens group, but this
+  embodiment has no number for it. The fourth embodiment, which has nearly the same lens, prints
+  14.4 mm behind surface 6.

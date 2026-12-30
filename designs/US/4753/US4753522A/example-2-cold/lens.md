@@ -30,7 +30,7 @@ with a half field of 22 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.658 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,4 +70,5 @@ Materials are the refractive index. The patent prints no Abbe numbers.
   shape and index; elements 1 and 6 are glass.
 - Misprint corrected: the radius of surface 9 is printed as -17.233 and taken as -17.333. The lens
   is symmetric, surface 4 has 17.333, and the focal length is then exactly 99.910 mm.
+- Stop: the text says that the lens is symmetric about the aperture stop, so it is in the middle.
 - The table was read by an AI from the text of the patent and traced before it was taken.

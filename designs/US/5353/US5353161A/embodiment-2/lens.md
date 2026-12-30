@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 170.11 to 144.54
 - f_number: 8.9 to 8
 - half_field_deg: not given
@@ -33,7 +33,8 @@ A copying lens with a variable focal length by Fuji Photo Optical Co., Ltd. from
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 48.8.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | object distance | focal length | F-number | image height | d4 | d13 |
 |---|---|---|---|---|---|---|
