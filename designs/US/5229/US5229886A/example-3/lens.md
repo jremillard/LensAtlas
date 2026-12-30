@@ -30,7 +30,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 13. No expected value depends on it.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -57,7 +57,7 @@ degrees. The table gives 3 positions.
 | 10 | -14.9 | 0.06 | air |  |
 | 11 | 9.98 | 1.44 | 1.6968 / 55.5 | element 6 |
 | 12 | 19.93 | d12 | air |  |
-| 13 | infinity | 0.6 | air |  |
+| 13 | infinity | 0.6 | air | stop |
 | 14 | -15.97 | 1.2 | 1.78472 / 25.7 | element 7 |
 | 15 | -8.87 | 0.72 | 1.60311 / 60.7 | element 8 |
 | 16 | 12.82 | d16 | air |  |

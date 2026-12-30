@@ -32,7 +32,7 @@ elements and 2 aspheric surfaces. The focal length is 16 to 21.19 mm at f/3.5, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 17. No expected value depends on it.
+- Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -63,7 +63,7 @@ elements and 2 aspheric surfaces. The focal length is 16 to 21.19 mm at f/3.5, w
 | 14 | -16.882 | 1.57 | air |  |
 | 15 | -14.071 | 0.9 | 1.804 / 46.6 | element 9 |
 | 16 | -34.056 | 0.9 | air |  |
-| 17 | infinity | 0.9 | air |  |
+| 17 | infinity | 0.9 | air | stop |
 | 18 | 62.516 | 9.52 | 1.65426 / 31.4 | element 10 |
 | 19 | -8.425 | 2.1 | 1.64769 / 33.8 | element 11 |
 | 20 | 234.408 | 0.74 | air |  |

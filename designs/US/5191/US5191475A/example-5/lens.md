@@ -31,7 +31,7 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 16. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -60,7 +60,7 @@ table gives 2 positions.
 | 13 | -33.968 | 1.55 | 1.76651 / 40.1 | element 8 |
 | 14 | 43.779 | 3.83 | 1.81265 / 25.4 | element 9 |
 | 15 | infinity | d15 | air |  |
-| 16 | infinity | 2 | air |  |
+| 16 | infinity | 2 | air | stop |
 | 17 | 1095.587 | 4.14 | 1.62409 / 36.3 | element 10 |
 | 18 | -45.562 | 0.16 | air |  |
 | 19 | 57.118 | 9.07 | 1.57124 / 56.3 | element 11 |
