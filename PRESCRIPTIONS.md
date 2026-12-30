@@ -43,10 +43,10 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 11,059 | 26% | 3,169 | 1894 to 2026 |
-| Conic constant, on any surface | 20,883 | 49% | 5,090 | 1974 to 2026 |
-| Even powers of r | 28,768 | 68% | 6,609 | 1975 to 2026 |
-| Odd powers of r | 2,178 | 5% | 564 | 1983 to 2026 |
+| Spheres and planes, nothing else | 11,061 | 26% | 3,170 | 1894 to 2026 |
+| Conic constant, on any surface | 20,978 | 50% | 5,108 | 1974 to 2026 |
+| Even powers of r | 28,869 | 68% | 6,631 | 1975 to 2026 |
+| Odd powers of r | 2,182 | 5% | 565 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 944 | 2% | 240 | 1983 to 2026 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 805 | 2% | 86 | 1978 to 2003 |
 | Ideal lens (stands for unknown optics) | 43 | under 1% | 18 | 1936 to 2022 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 38,667 of 42,219 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 38,770 of 42,322 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -85,11 +85,11 @@ polynomials, Zernike terms and off-axis conics.
 | 1990 to 1994 | 1,359 | 57 | 1,627 | 31 | 413 | 0 | 1 | 3,488 |
 | 1995 to 1999 | 1,721 | 85 | 2,421 | 45 | 659 | 0 | 55 | 4,986 |
 | 2000 to 2004 | 1,141 | 41 | 2,495 | 44 | 816 | 0 | 507 | 5,044 |
-| 2005 to 2009 | 625 | 22 | 2,487 | 166 | 158 | 0 | 138 | 3,596 |
-| 2010 to 2014 | 696 | 11 | 3,598 | 435 | 18 | 0 | 16 | 4,774 |
-| 2015 to 2019 | 912 | 17 | 4,883 | 794 | 37 | 0 | 82 | 6,725 |
-| 2020 to 2024 | 694 | 9 | 4,960 | 341 | 57 | 3 | 118 | 6,182 |
-| since 2025 | 305 | 10 | 1,715 | 206 | 6 | 24 | 49 | 2,315 |
+| 2005 to 2009 | 625 | 22 | 2,492 | 166 | 158 | 0 | 138 | 3,601 |
+| 2010 to 2014 | 696 | 11 | 3,603 | 435 | 18 | 0 | 16 | 4,779 |
+| 2015 to 2019 | 914 | 17 | 4,898 | 798 | 37 | 0 | 82 | 6,746 |
+| 2020 to 2024 | 694 | 9 | 5,000 | 341 | 57 | 3 | 118 | 6,222 |
+| since 2025 | 305 | 10 | 1,747 | 206 | 6 | 24 | 49 | 2,347 |
 
 <!-- end of kinds -->
 
@@ -109,11 +109,11 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 1990 to 1994 | 702 | 754 | 241 | 29 | 4 | 2 | r<sup>10</sup> | r<sup>40</sup> | 2 |
 | 1995 to 1999 | 934 | 1,563 | 279 | 59 | 38 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 2000 to 2004 | 1,278 | 1,541 | 636 | 104 | 45 | 4 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 561 | 1,527 | 622 | 131 | 73 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
-| 2010 to 2014 | 473 | 1,574 | 1,110 | 748 | 158 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
-| 2015 to 2019 | 705 | 1,220 | 1,431 | 1,990 | 447 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 346 | 582 | 637 | 1,479 | 2,287 | 137 | r<sup>16</sup> | r<sup>32</sup> | 10 |
-| since 2025 | 82 | 285 | 386 | 280 | 549 | 418 | r<sup>16</sup> | r<sup>32</sup> | 8 |
+| 2005 to 2009 | 561 | 1,527 | 622 | 136 | 73 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 2010 to 2014 | 473 | 1,575 | 1,112 | 750 | 158 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
+| 2015 to 2019 | 706 | 1,222 | 1,440 | 1,994 | 450 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
+| 2020 to 2024 | 346 | 586 | 646 | 1,491 | 2,301 | 138 | r<sup>16</sup> | r<sup>32</sup> | 10 |
+| since 2025 | 84 | 285 | 391 | 282 | 562 | 428 | r<sup>16</sup> | r<sup>32</sup> | 8 |
 
 <!-- end of orders -->
 
@@ -140,22 +140,22 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Olympus | 4,505 | r<sup>10</sup> | 0 | 0 | 44% |
-| Canon | 3,912 | r<sup>10</sup> | 0 | 292 | 59% |
-| Largan | 3,559 | r<sup>16</sup> | 332 | 5 | 99% |
+| Canon | 3,916 | r<sup>10</sup> | 0 | 292 | 59% |
+| Largan | 3,563 | r<sup>16</sup> | 332 | 5 | 99% |
 | Fujifilm and Fujinon | 2,520 | r<sup>12</sup> | 6 | 1,586 | 71% |
-| Konica Minolta | 2,110 | r<sup>12</sup> | 1 | 65 | 47% |
-| AAC and Raytech | 1,701 | r<sup>16</sup> | 48 | 0 | 99% |
+| Konica Minolta | 2,111 | r<sup>12</sup> | 1 | 66 | 47% |
+| AAC and Raytech | 1,705 | r<sup>16</sup> | 48 | 0 | 99% |
 | Nikon | 1,561 | r<sup>10</sup> | 0 | 35 | 66% |
-| Sunny | 1,093 | r<sup>20</sup> | 61 | 0 | 98% |
-| Samsung | 804 | r<sup>14</sup> | 76 | 2 | 91% |
+| Sunny | 1,111 | r<sup>20</sup> | 62 | 0 | 98% |
+| Samsung | 840 | r<sup>14</sup> | 83 | 2 | 91% |
 | Ricoh | 748 | r<sup>10</sup> | 2 | 2 | 64% |
-| Panasonic | 687 | r<sup>12</sup> | 0 | 18 | 55% |
+| Panasonic | 692 | r<sup>12</sup> | 0 | 18 | 56% |
 | Hoya and Pentax | 541 | r<sup>10</sup> | 0 | 12 | 49% |
-| Sony | 467 | r<sup>10</sup> | 0 | 43 | 50% |
+| Sony | 471 | r<sup>10</sup> | 0 | 46 | 50% |
 | Kantatsu | 369 | r<sup>16</sup> | 0 | 0 | 95% |
 | Zeiss | 254 | r<sup>12</sup> | 5 | 0 | 56% |
-| Tamron | 117 | r<sup>10</sup> | 0 | 2 | 50% |
-| others | 4,587 | r<sup>10</sup> | 32 | 116 | 75% |
+| Tamron | 118 | r<sup>10</sup> | 0 | 2 | 50% |
+| others | 4,611 | r<sup>10</sup> | 35 | 116 | 75% |
 
 <!-- end of owners -->
 
@@ -191,13 +191,13 @@ Round aspheres that packages handle wrong more often than others:
 
 | what | lenses | a short example |
 |---|---:|---:|
-| An r<sup>3</sup> term | 1,716 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
+| An r<sup>3</sup> term | 1,720 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
 | An r<sup>2</sup> term, which changes the focal length | 233 | [US7136226B2 example-2](designs/US/7136/US7136226B2/example-2/lens.md) |
 | An r<sup>1</sup> term, a point in the middle | 6 | [US6229782B1 focusing-device-2050](designs/US/6229/US6229782B1/focusing-device-2050/lens.md) |
-| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 3,388 | [US11726301B2 table-13](designs/US/11726/US11726301B2/table-13/lens.md) |
-| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 2,092 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
-| A conic constant above 50 or below -50 | 7,000 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 9,020 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
+| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 3,429 | [US11726301B2 table-13](designs/US/11726/US11726301B2/table-13/lens.md) |
+| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 2,096 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
+| A conic constant above 50 or below -50 | 7,040 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 9,026 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|

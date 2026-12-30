@@ -31,3 +31,4 @@
 - [table-51](table-51/lens.md)
 - [table-55](table-55/lens.md)
 - [table-57](table-57/lens.md)
+- [table-9](table-9/lens.md)
