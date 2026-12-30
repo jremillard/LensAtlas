@@ -35,8 +35,7 @@ mirrors turn the light to seven more lenses, which make the reduced picture on t
 - Object at a distance of 20 from surface 1.
 - Stop: surface 22.
 - Numerical aperture at the object 0.1625.
-- Field: not given in the text. The table is sharp up to image heights of 17.5 mm. A strip away from
-  the axis is used.
+- Field: image heights up to 16.4.
 - Image: surface 31, plane.
 
 ## Prescription
@@ -119,3 +118,5 @@ All lenses are of calcium fluoride. The number is the index at 157.6 nm.
 - Path difference with these numbers: 0.016 waves rms on the axis, 0.029 at 10.5 mm and 0.11 at 17.5
   mm image height.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Field: the text gives an exposed area of 25 x 6.6 mm on the wafer whose near edge is 4 mm away
+  from the axis. Its corners are 16.4 mm away from the axis. The table is sharp up to 17.5 mm.

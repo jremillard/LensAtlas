@@ -39,7 +39,7 @@ degrees.
 
 - Object at a distance of 129.7 from surface 1.
 - Stop: surface 8.
-- Aperture: 12 mm diameter at the stop.
+- Aperture: 20 mm diameter at the stop.
 - Fields, object height in mm as (x, y): (0, 0), (0, 20), (0, -20), (20, 0), (20, 20), (20, -20).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Image: surface 25, plane.
@@ -100,8 +100,6 @@ Materials are the refractive index. The patent prints no Abbe number.
   the magnification in x for small heights. The traced values are the same within 0.0005 for the
   point at the side.
 - The stop goes with the group behind it and is tilted with it.
-- Aperture: the printed radius of the stop is 10 mm. Here 6 mm is used for the check, since the
-  outermost rays are less sharp.
 - Position (A), screen at the reference place.
 - Index 7: printed as 1.175600. The same lens has 1.75600 in table 12.
 - The middle ray lands 9.8 mm beside the point that the table gives for the screen, but in its
@@ -110,3 +108,5 @@ Materials are the refractive index. The patent prints no Abbe number.
   0.01 to 1.37 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Aperture: the printed radius of the stop is 10 mm. The check with rays was made with a narrower
+  stop.

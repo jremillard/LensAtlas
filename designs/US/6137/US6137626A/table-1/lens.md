@@ -28,7 +28,7 @@ with a cone of light of NA 1.3.
 
 - Object at infinity.
 - Stop: surface 1.
-- Entrance pupil diameter 25.01.
+- Entrance pupil diameter 26.01.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -68,5 +68,4 @@ Materials are index / Abbe number.
   polarizations small. Its layers are in Tables 2 to 4 and 8 to 10 of the text.
 - Stop: not given in the text. The front face is a choice. The aperture is twice the focal length
   times 1.3.
-- Aperture used here: NA 1.25. The outermost rays at 1.3 are a choice of the maker.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -39,7 +39,7 @@ while the picture stays rectangular.
 
 - Object at a distance of 43 from surface 1.
 - Stop: surface 16.
-- Aperture: 6 mm diameter at the stop.
+- Aperture: 8 mm diameter at the stop.
 - Fields, object height in mm as (x, y): (0, 0), (0, 7), (0, -7), (7, 0), (7, 7), (7, -7).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Image: surface 33, plane.
@@ -114,10 +114,11 @@ Materials are the refractive index. The patent prints no Abbe number.
   it the sums of the changing distances stay the same.
 - Positions: this is the narrow end. The middle position has the magnification -11.67; it was
   traced too and fits.
-- Aperture: the printed radius of the stop is 4 mm. Here 6 mm in diameter is used for the check.
 - The middle ray lands 12.7 mm beside the printed middle of the screen: the picture gets smaller
   towards one side.
 - Check: rays were traced through the 6 mm wide stop from six object points. They meet within 0.03
   to 0.17 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Aperture: the printed radius of the stop is 4 mm. The check with rays was made with a narrower
+  stop.
