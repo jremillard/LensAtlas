@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- With -1.7207E-11 instead of -1.7207E-12 for A10 of surface 1 the light spots at the edge of the
+  picture would be up to four times smaller. This is not proven, so the printed number is kept.
 - The focal lengths in the head of the table are the design values; the calculated ones are up to
   1.3 percent off, in most examples alike. The printed back focal distances follow to 0.02 mm, which
   proves the table.

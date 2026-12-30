@@ -30,7 +30,7 @@ flat filter stands in front. 19 elements, all surfaces spherical.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -109,6 +109,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the first seven embodiments have their stop close to the object side of the
+  third lens group, which begins with surface 15. It gives no distance.
 - The patent prints a longest focal length of 112.4 mm at f/3.7. The spaces of position 6, for the
   magnification of -0.12, give 99.2 mm, so the zoom goes on beyond the printed positions.
 - The printed focal lengths of the five groups and the printed magnifications prove the table: all

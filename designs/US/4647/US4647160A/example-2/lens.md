@@ -30,7 +30,7 @@ shortest focal length of 100.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- Stop: 2.78 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,8 +81,8 @@ Materials are index / Abbe number.
 - The printed focal lengths of the first and the third group (-133.33 and -687.9 mm) follow from the
   table to about four digits. The focal length at the long end is 0.1 percent shorter than printed,
   as in the other examples.
-- Stop: the text prefers a place inside or next to the second unit, which begins with surface 7. It
-  gives no distance.
+- Stop: the text puts it in the space between the first and the second lens of the second unit, which
+  begins with surface 7. It gives no distance.
 - The patent does not print the distance of the image. The last thickness is calculated: 109.887,
   109.894, 109.896 mm at the 3 positions. It stays the same, which supports the table.
 - The F-number of the middle position is not printed.
