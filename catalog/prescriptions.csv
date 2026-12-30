@@ -20502,6 +20502,9 @@ US/5920/US5920435A/table-5,1999-07-06,spheres only,sphere,0,,,,
 US/5920/US5920435A/table-7,1999-07-06,spheres only,sphere,0,,,,
 US/5920/US5920435A/table-8,1999-07-06,spheres only,sphere,0,,,,
 US/5920/US5920436A/example-1,1999-07-06,spheres only,sphere,0,,,,
+US/5923/US5923477A/example-1,1999-07-13,other,"even asphere, anamorphic asphere",6,6,2,4 6,
+US/5923/US5923477A/example-2,1999-07-13,other,"even asphere, anamorphic asphere",6,6,2,4 6,
+US/5923/US5923477A/example-3,1999-07-13,other,"even asphere, anamorphic asphere",5,6,2,4 6,
 US/5923/US5923478A/embodiment-3,1999-07-13,other,"even asphere, gradient index",4,12,5,4 6 8 10 12,
 US/5923/US5923479A/example-1,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
 US/5923/US5923479A/example-2,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
@@ -25830,6 +25833,7 @@ US/6856/US6856377B2/embodiment-4,2005-02-15,even asphere,even asphere,3,10,4,4 6
 US/6856/US6856467B2/example-1,2005-02-15,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-14.647
 US/6856/US6856467B2/example-2,2005-02-15,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-14.968
 US/6856/US6856467B2/example-3,2005-02-15,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-15.372
+US/6859/US6859277B2/table-1,2005-02-22,other,"conic, even asphere, cylinder or toroid, ideal lens",2,10,4,4 6 8 10,-0.481104
 US/6859/US6859295B2/example-1,2005-02-22,other,"even asphere, cylinder or toroid",3,8,3,4 6 8,
 US/6859/US6859295B2/example-2,2005-02-22,other,"even asphere, cylinder or toroid",3,14,6,4 6 8 10 12 14,
 US/6859/US6859295B2/example-3,2005-02-22,other,"even asphere, cylinder or toroid",3,8,3,4 6 8,
@@ -26246,6 +26250,9 @@ US/6922/US6922290B2/embodiment-3,2005-07-26,even asphere,even asphere,2,8,3,4 6 
 US/6922/US6922290B2/embodiment-4,2005-07-26,even asphere,even asphere,1,8,3,4 6 8,
 US/6922/US6922290B2/embodiment-5,2005-07-26,even asphere,even asphere,1,8,3,4 6 8,
 US/6922/US6922290B2/embodiment-6,2005-07-26,even asphere,even asphere,1,8,3,4 6 8,
+US/6924/US6924936B2/table-1,2005-08-02,other,"conic, even asphere, cylinder or toroid",1,10,4,4 6 8 10,-101.13
+US/6924/US6924936B2/table-2,2005-08-02,other,cylinder or toroid,0,,,,
+US/6924/US6924936B2/table-3,2005-08-02,other,"conic, even asphere, cylinder or toroid",1,6,2,4 6,-0.51035
 US/6924/US6924938B2/example-1,2005-08-02,even asphere,"conic, even asphere",2,10,4,4 6 8 10,-3.57231
 US/6924/US6924938B2/example-1-lens-table-2,2005-08-02,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-109723
 US/6924/US6924938B2/example-1-lens-table-3,2005-08-02,even asphere,"conic, even asphere",2,10,4,4 6 8 10,8.90458
