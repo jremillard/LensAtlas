@@ -32,7 +32,7 @@ length is 3.83 mm at f/3.6.
 ## System
 
 - Object at infinity.
-- Stop: 0.055 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

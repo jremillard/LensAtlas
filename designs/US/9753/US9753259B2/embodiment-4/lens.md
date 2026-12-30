@@ -67,9 +67,9 @@ Materials are index / Abbe number.
 | 8 | 0.287252 | 4.118629E-04 | -1.136292E-05 | -2.276806E-06 | 9.598033E-08 |
 | 9 | -1.07238133 | 8.346616E-05 | 3.769059E-06 | -9.982125E-07 | 7.401288E-08 |
 | 10 | -2.102549 | -3.694356E-04 | -6.297694E-05 | 2.259523E-06 | -4.631574E-07 |
-| 11 | -1.03507269 | -3.892551E-04 | 4.799095E-05 | 8.167494E-06 | -3.644669E-07 |
-| 12 | -0.91842196 | 2.276216E-03 | 1.211605E-04 | -4.236754E-07 | 3.715526E-07 |
-| 13 | -17.79229 | 1.527674E-03 | 6.710888E-05 | -4.237391E-06 | 4.259586E-08 |
+| 11 | -1.03507269 | 3.892551E-04 | 4.799095E-05 | 8.167494E-06 | -3.644669E-07 |
+| 12 | -0.91842196 | 0.002276216 | 1.211605E-04 | -4.236754E-07 | 3.715526E-07 |
+| 13 | -17.79229 | 0.001527674 | 6.710888E-05 | -4.237391E-06 | 4.259586E-08 |
 
 ## Expected results
 
@@ -105,3 +105,5 @@ Materials are index / Abbe number.
   prescription puts the chief ray at 70 degrees at 2.22.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
+- A4 of surface 11: the patent prints -0.000389255. With that number rays don't focus. With the
+  opposite sign they do, so the printed number is a misprint and 0.000389255 is used.

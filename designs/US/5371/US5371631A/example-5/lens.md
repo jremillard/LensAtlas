@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 14 | 0 | 5.8865E-05 | 1.8619E-07 | 1E-09 |
-| 16 | 0 | 2.2549E-05 | 3.6012E-08 | 1.8034E-09 |
+| 16 | 0 | -2.2549E-05 | 3.6012E-08 | 1.8034E-09 |
 
 ## Expected results
 
@@ -92,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A4 of surface 16: the patent prints 2.2549e-05. With that number rays don't focus. With the
+  opposite sign they do, at all positions, so the printed number is a misprint and -2.2549e-05 is
+  used.
