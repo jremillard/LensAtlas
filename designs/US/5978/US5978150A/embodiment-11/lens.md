@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | infinity | 2 | 1.5168 / 64.1 |  |
 | 2 | infinity | 2 | air |  |
 | 3 | 85.41 | 1.5 | 1.80518 / 25.3 | element 1 |
-| 4 | 36.5 | 6.5 | 1.6935 / 53.7 | element 2 |
+| 4 | 36 | 6.5 | 1.6935 / 53.7 | element 2 |
 | 5 | 527.982 | 0.2 | air |  |
 | 6 | 35.131 | 4.5 | 1.67025 / 57.5 | element 3 |
 | 7 | 92.773 | d7 | air |  |
@@ -90,6 +90,12 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.9 | mm | 0.0596 | printed | lens table of Embodiment 11 in text.md |
 | f_6 | focal length | position 6 | 84.6 | mm | 0.338 | printed | lens table of Embodiment 11 in text.md |
+| magnification_1 | magnification | position 1 | -0.02 |  | 0.0006 | printed | lens table of Embodiment 11 in text.md |
+| magnification_2 | magnification | position 2 | -0.025 |  | 0.0006 | printed | lens table of Embodiment 11 in text.md |
+| magnification_3 | magnification | position 3 | -0.04 |  | 0.0006 | printed | lens table of Embodiment 11 in text.md |
+| magnification_4 | magnification | position 4 | -0.05 |  | 0.0006 | printed | lens table of Embodiment 11 in text.md |
+| magnification_5 | magnification | position 5 | -0.08 |  | 0.0008 | printed | lens table of Embodiment 11 in text.md |
+| magnification_6 | magnification | position 6 | -0.1 |  | 0.001 | printed | lens table of Embodiment 11 in text.md |
 
 ## Printed but not compared
 
@@ -99,10 +105,10 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 7, 14, 19, 24 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
-- The patent prints the spaces also for some magnifications in between. Their focal lengths are not
-  printed, so only the two ends are given here.
-- **Doubtful values:** a ray tracer gives other values than these: `f_6` (calculated 85.1723). The
-  patent means something else, or the number was misread.
-- The patent prints no focal length for position 2 and 3 and 4 and 5.
+- The spaces after surface 7, 14, 19, 24 of the patent change from position to position. The object
+  stays where it is.
+- Surface 4: the patent prints a radius of 36.500. This is a misprint of 36.000: only then does the
+  first group have the printed focal length of 58.837 mm, and the printed object distance and
+  magnifications follow at all six positions.
+- The patent prints the focal length only for the two ends. The positions in between are named by
+  their magnification.

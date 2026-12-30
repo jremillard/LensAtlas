@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 25
 - f_number: 1.81
 - half_field_deg: 17.75
@@ -19,7 +19,8 @@
 
 A camera lens by Ricoh Company, Ltd. from the patent "Image forming lens and image capturing
 device". It has 9 elements with spherical surfaces only. The focal length is 25 mm at f/1.81, with a
-half field of 17.75 degrees.
+half field of 17.75 degrees. The table gives it focused at infinity and at 2 near distances, to a
+magnification of -0.2.
 
 ## Conventions
 
@@ -29,11 +30,19 @@ half field of 17.75 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.75 degrees.
 - Image plane at the printed distance, the last thickness.
+
+| position | object distance | d14 |
+|---|---|---|
+| 1 | infinity | 2.5 |
+| 2 | 247.7 | 5.36268 |
+| 3 | 122.98 | 8.22537 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -52,7 +61,7 @@ half field of 17.75 degrees.
 | 11 | 25.503 | 6.93 | 1.804 / 46.58 | element 6 |
 | 12 | -25.503 | 0.2 | air |  |
 | 13 | 37.602 | 3.34 | 1.804 / 46.58 | element 7 |
-| 14 | -129.435 | 2.5 | air |  |
+| 14 | -129.435 | d14 | air |  |
 | 15 | 70.773 | 1.25 | 1.64769 / 33.79 | element 8 |
 | 16 | 18.143 | 0.6 | air |  |
 | 17 | 22.865 | 3.37 | 1.804 / 46.58 | element 9 |
@@ -66,7 +75,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 25 | mm | 0.1 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 25 | mm | 0.1 | printed | lens table of Example 1 in text.md |
+| magnification_2 | magnification | position 2 | -0.1 |  | 0.001 | printed | lens table of Example 1 in text.md |
+| magnification_3 | magnification | position 3 | -0.2 |  | 0.002 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -77,5 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 14 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 14 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The object distance of the near settings is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

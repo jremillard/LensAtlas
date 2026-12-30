@@ -7,8 +7,8 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 199.997
 - f_number: 4
 - half_field_deg: 6.16
@@ -19,7 +19,8 @@
 
 A telephoto lens by Nikon Corporation from the patent "Lens capable of short distance photographing
 with vibration reduction function". It has 13 elements with spherical surfaces only. The focal
-length is 199.997 mm at f/4, with a half field of 6.16 degrees.
+length is 199.997 mm at f/4, with a half field of 6.16 degrees. The table gives it focused at
+infinity and at 2 near distances, to a magnification of -1.
 
 ## Conventions
 
@@ -29,11 +30,19 @@ length is 199.997 mm at f/4, with a half field of 6.16 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.16 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d5 | d8 | d14 |
+|---|---|---|---|---|
+| 1 | infinity | 6.6433 | 5.14048 | 45.12495 |
+| 2 | 480.36 | 14.2099 | 17.75138 | 32.51405 |
+| 3 | 272.36 | 6.6433 | 37.14078 | 13.12465 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,16 +52,16 @@ length is 199.997 mm at f/4, with a half field of 6.16 degrees.
 | 2 | 85.6098 | 7 | 1.49782 / 82.52 | element 2 |
 | 3 | -206.2828 | 0.3 | air |  |
 | 4 | 71.6067 | 6 | 1.49782 / 82.52 | element 3 |
-| 5 | 431.0537 | 6.6433 | air |  |
+| 5 | 431.0537 | d5 | air |  |
 | 6 | 79.0168 | 2.5 | 1.79631 / 40.9 | element 4 |
 | 7 | 39.9554 | 8.8 | 1.60311 / 60.64 | element 5 |
-| 8 | 478.742 | 5.14048 | air |  |
+| 8 | 478.742 | d8 | air |  |
 | 9 | 196.4322 | 2 | 1.6228 / 57.03 | element 6 |
 | 10 | 31.4573 | 5 | 1.80384 / 33.89 | element 7 |
 | 11 | 62.3232 | 3.7 | air |  |
 | 12 | -105.6139 | 4 | 1.80518 / 25.41 | element 8 |
 | 13 | -58.945 | 2 | 1.62041 / 60.14 | element 9 |
-| 14 | 49.1628 | 45.12495 | air |  |
+| 14 | 49.1628 | d14 | air |  |
 | 15 | 1206.1834 | 2 | 1.68893 / 31.08 | element 10 |
 | 16 | 69.6055 | 6 | 1.62041 / 60.14 | element 11 |
 | 17 | -59.1728 | 46.5 | air |  |
@@ -67,8 +76,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 199.997 | mm | 0.8 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 58.8087 | mm | 0.235 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 199.997 | mm | 0.8 | printed | lens table of Embodiment 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 58.8087 | mm | 0.235 | printed | lens table of Embodiment 7 in text.md |
+| magnification_2 | magnification | position 2 | -0.5 |  | 0.005 | printed | lens table of Embodiment 7 in text.md |
+| magnification_3 | magnification | position 3 | -1 |  | 0.01 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 8, 14 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 5, 8, 14 of the patent change with the object distance. The table gives
+  all printed settings.
+- The object distance of the near settings is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

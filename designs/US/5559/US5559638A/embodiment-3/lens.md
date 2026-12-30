@@ -7,8 +7,8 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 28.35
 - f_number: 2.03
 - half_field_deg: 37.95
@@ -19,7 +19,8 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Wide-angle lens system #6". It has 10
 elements and 2 aspheric surfaces. The focal length is 28.35 mm at f/2.03, with a half field of 37.95
-degrees.
+degrees. The table gives it focused at infinity and at one near distance, to a magnification of
+-0.18.
 
 ## Conventions
 
@@ -31,11 +32,18 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.955 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d4 | d11 | d19 |
+|---|---|---|---|---|
+| 1 | infinity | 2.325 | 1.824 | 36.979415 |
+| 2 | 150.6 | 0.543 | 0.547 | 42.185613 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,14 +52,14 @@ degrees.
 | 1 | 53.7486 | 2.0612 | 1.816 / 46.62 | element 1 |
 | 2 | 21.6395 | 8.881 | air |  |
 | 3 | 93.1872 | 3.7731 | 1.80518 / 25.43 | element 2 |
-| 4 | -245.6779 | 2.325 | air |  |
+| 4 | -245.6779 | d4 | air |  |
 | 5 | 80.3218 | 1.6552 | 1.60311 / 60.7 | element 3 |
 | 6 | 25.5832 | 6.5382 | air |  |
 | 7 | -75.5025 | 1.6914 | 1.59551 / 39.21 | element 4, asphere |
 | 8 | 56.713 | 0.15 | air |  |
 | 9 | 31.5499 | 7.175 | 1.83481 / 42.72 | element 5 |
 | 10 | -32.1637 | 1.6819 | 1.7552 / 27.51 | element 6 |
-| 11 | -94.4425 | 1.824 | air |  |
+| 11 | -94.4425 | d11 | air |  |
 | 12 | 25.9405 | 2.9364 | 1.7725 / 49.66 | element 7 |
 | 13 | 46.4368 | 6.9646 | air |  |
 | 14 | infinity | 5.3095 | air | stop |
@@ -59,7 +67,7 @@ degrees.
 | 16 | 53.8952 | 3.9452 | 1.6779 / 55.33 | element 9 |
 | 17 | -46.0711 | 1.7874 | air | asphere |
 | 18 | -914.6193 | 5.7503 | 1.7725 / 49.66 | element 10 |
-| 19 | -22.5627 | 36.979415 | air | to the image |
+| 19 | -22.5627 | d19 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,7 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 28.35 | mm | 0.113 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 28.35 | mm | 0.113 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +91,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 11 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 4, 11 of the patent change with the object distance. The table gives all
+  printed settings.
+- The patent prints neither the object distance nor the image distance of the near setting. Both
+  were calculated from the printed magnification of -1/5.6.

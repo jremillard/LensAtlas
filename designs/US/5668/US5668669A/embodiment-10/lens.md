@@ -7,8 +7,8 @@
 - elements: 7
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 28.9
 - f_number: 2.88
 - half_field_deg: 36.9
@@ -19,7 +19,8 @@
 
 A camera lens by Nikon Corporation from the patent "Compact wide-angle objective lens". It has 7
 elements with spherical surfaces only. The focal length is 28.9 mm at f/2.88, with a half field of
-36.9 degrees.
+36.9 degrees. The table gives it focused at infinity and at one near distance, to a magnification of
+-0.1.
 
 ## Conventions
 
@@ -29,11 +30,18 @@ elements with spherical surfaces only. The focal length is 28.9 mm at f/2.88, wi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d5 | d13 |
+|---|---|---|---|
+| 1 | infinity | 2.6 | 21.956961 |
+| 2 | 300 | 2.369 | 24.848961 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,7 +51,7 @@ elements with spherical surfaces only. The focal length is 28.9 mm at f/2.88, wi
 | 2 | 9.3309 | 3.1 | air |  |
 | 3 | 13.9124 | 3.9 | 1.79668 / 45.4 | element 2 |
 | 4 | -29.757 | 1.1 | 1.60342 / 38.1 | element 3 |
-| 5 | 17.4563 | 2.6 | air |  |
+| 5 | 17.4563 | d5 | air |  |
 | 6 | infinity | 2.4 | air | stop |
 | 7 | 49.4089 | 3.6 | 1.79668 / 45.4 | element 4 |
 | 8 | -10.5646 | 1 | 1.6727 / 32.2 | element 5 |
@@ -51,7 +59,7 @@ elements with spherical surfaces only. The focal length is 28.9 mm at f/2.88, wi
 | 10 | -47.3829 | 3.3 | 1.79668 / 45.4 | element 6 |
 | 11 | -13.1267 | 1.6 | air |  |
 | 12 | -9.9212 | 2 | 1.60432 / 38.1 | element 7 |
-| 13 | -15.672 | 21.956961 | air | to the image |
+| 13 | -15.672 | d13 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,8 +67,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 28.9 | mm | 0.116 | printed | lens table of Embodiment 10 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 21.94 | mm | 0.0878 | printed | lens table of Embodiment 10 in text.md |
+| f_1 | focal length | position 1 | 28.9 | mm | 0.116 | printed | lens table of Embodiment 10 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 21.94 | mm | 0.0878 | printed | lens table of Embodiment 10 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 24.849 | mm | 0.099 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 5 of the patent changes with the object distance. The table gives all
+  printed settings.

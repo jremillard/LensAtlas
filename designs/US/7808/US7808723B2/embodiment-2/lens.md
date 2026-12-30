@@ -73,8 +73,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The space after surface 15 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 15 of the patent changes with the object distance. The patent prints this
+  space as a range for the nearest object, but not how far away the object is. The lens is given at
+  infinity only.
 - Surfaces 18 and 19 are a plane plate of 2.00. The patent prints no glass for it. This file takes
   1.51633 / 64.1 (BK7 type): with it the image falls at the printed fB = 0.0. In air it would be
   missed by 0.68 mm.

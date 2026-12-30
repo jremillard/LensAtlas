@@ -7,8 +7,8 @@
 - elements: 11
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 5
+- object: finite
 - focal_length_mm: 45.003
 - f_number: 2.83
 - half_field_deg: 14.05
@@ -19,7 +19,8 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Lens system". It has 11 elements with
 spherical surfaces only. The focal length is 45.003 mm at f/2.83, with a half field of 14.05
-degrees.
+degrees. The table gives it focused at infinity and at 4 near distances, to a magnification of
+-0.19.
 
 ## Conventions
 
@@ -29,11 +30,21 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.055 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d18 |
+|---|---|---|
+| 1 | infinity | 9.847 |
+| 2 | 4493.69 | 11.171 |
+| 3 | 1345 | 14.235 |
+| 4 | 440 | 22.939 |
+| 5 | 220 | 35.128 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -56,7 +67,7 @@ degrees.
 | 15 | 52.5152 | 5.799 | 1.48915 / 70.2 | element 9 |
 | 16 | -52.5152 | 5.31 | air |  |
 | 17 | 104.4296 | 8.033 | 1.49845 / 81.61 | element 10 |
-| 18 | -46.7552 | 9.847 | air |  |
+| 18 | -46.7552 | d18 | air |  |
 | 19 | 70.4321 | 4.499 | 1.48915 / 70.2 | element 11 |
 | 20 | infinity | 8 | air |  |
 | 21 | infinity | 19 | 1.51825 / 64.15 |  |
@@ -70,7 +81,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 45.003 | mm | 0.18 | printed | lens table of Embodiment 8 in text.md |
+| f_1 | focal length | position 1 | 45.003 | mm | 0.18 | printed | lens table of Embodiment 8 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 1.09977 | mm | 0.05 | printed | lens table of Embodiment 8 in text.md |
+| image_3 | paraxial image behind the last surface | position 3 | 1.09977 | mm | 0.05 | printed | lens table of Embodiment 8 in text.md |
+| image_4 | paraxial image behind the last surface | position 4 | 1.09977 | mm | 0.05 | printed | lens table of Embodiment 8 in text.md |
+| image_5 | paraxial image behind the last surface | position 5 | 1.09977 | mm | 0.05 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 18 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 18 of the patent changes with the object distance. The table gives all
+  printed settings.

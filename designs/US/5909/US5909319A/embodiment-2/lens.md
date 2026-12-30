@@ -7,8 +7,8 @@
 - elements: 17
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 180
 - f_number: 4
 - half_field_deg: 6.85
@@ -19,7 +19,8 @@
 
 A telephoto lens by Nikon Corporation from the patent "Long focal length macrolens system". It has
 17 elements with spherical surfaces only. The focal length is 180 mm at f/4, with a half field of
-6.85 degrees.
+6.85 degrees. The table gives it focused at infinity and at 2 near distances, to a magnification of
+-1.
 
 ## Conventions
 
@@ -29,11 +30,19 @@ A telephoto lens by Nikon Corporation from the patent "Long focal length macrole
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.85 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d8 | d12 | d16 |
+|---|---|---|---|---|
+| 1 | infinity | 6.2309 | 3.3368 | 40.421 |
+| 2 | 431.7529 | 14.6676 | 11.7735 | 23.5476 |
+| 3 | 241.791 | 35.3034 | 3.3368 | 11.3485 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,15 +55,15 @@ A telephoto lens by Nikon Corporation from the patent "Long focal length macrole
 | 5 | 293.751 | 5.85 | air |  |
 | 6 | 71.9 | 2.8 | 1.79631 / 40.9 | element 4 |
 | 7 | 36 | 7.9 | 1.603 / 65.5 | element 5 |
-| 8 | -4542.586 | 6.2309 | air |  |
+| 8 | -4542.586 | d8 | air |  |
 | 9 | 227.315 | 1.6 | 1.6228 / 57 | element 6 |
 | 10 | 28.26 | 2.5 | 1.80411 / 46.4 | element 7 |
 | 11 | 38 | 2.3 | 1.80454 / 39.6 | element 8 |
-| 12 | 59.148 | 3.3368 | air |  |
+| 12 | 59.148 | d12 | air |  |
 | 13 | -113.4 | 1.35 | 1.80411 / 46.4 | element 9 |
 | 14 | 140 | 4.3 | 1.79504 / 28.6 | element 10 |
 | 15 | -59.4 | 1.55 | 1.64 / 60 | element 11 |
-| 16 | 44.484 | 40.421 | air |  |
+| 16 | 44.484 | d16 | air |  |
 | 17 | 884.167 | 1.8 | 1.72825 / 28.3 | element 12 |
 | 18 | 77 | 5.5 | 1.62041 / 60.3 | element 13 |
 | 19 | -53.636 | 31.1 | air |  |
@@ -73,7 +82,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 180 | mm | 0.72 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 180 | mm | 0.72 | printed | lens table of Embodiment 2 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 54.3809 | mm | 0.22 | printed | lens table of Embodiment 2 in text.md |
+| magnification_2 | magnification | position 2 | -0.5 |  | 0.005 | printed | lens table of Embodiment 2 in text.md |
+| image_3 | paraxial image behind the last surface | position 3 | 54.3809 | mm | 0.22 | printed | lens table of Embodiment 2 in text.md |
+| magnification_3 | magnification | position 3 | -1 |  | 0.01 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +96,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 8, 12, 16 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces after surface 8, 12, 16 of the patent change with the object distance. The table gives
+  all printed settings.

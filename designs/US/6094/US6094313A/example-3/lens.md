@@ -1,25 +1,25 @@
-# Camera lens, 10 elements, 36.77 to 166.478 mm, f/3.2 to 10.13
+# Zoom lens, 10 elements, 36.77 to 184.996 mm, f/3.2 to 11.16
 
 - lens: US6094313A/example-3
 - source: US6094313A
 - example: Example 3, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
-- focal_length_mm: 36.77 to 166.478
-- f_number: 3.2 to 10.13
+- focal_length_mm: 36.77 to 184.996
+- f_number: 3.2 to 11.16
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 10 elements
-and 6 aspheric surfaces. The focal length is 36.77 to 166.478 mm at f/3.2 to 10.13. The table gives
-3 positions.
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 10 elements and
+6 aspheric surfaces. The focal length is 36.77 to 184.996 mm at f/3.2 to 11.16. The table gives 5
+positions.
 
 ## Conventions
 
@@ -34,14 +34,16 @@ and 6 aspheric surfaces. The focal length is 36.77 to 166.478 mm at f/3.2 to 10.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d16 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 36.7699 | 3.2 | not given | 0.52205 | 3.3554 | 19.6442 | 9.284882 |
-| 2 | 86.4994 | 5.77 | not given | 17.66806 | 2.5876 | 7.79543 | 40.934407 |
-| 3 | 166.4784 | 10.13 | not given | 21.94833 | 2.2 | 2.10922 | 95.905079 |
+| 2 | 38.8997 | 3.3 | not given | 1.60767 | 3.3554 | 18.67493 | 10.891131 |
+| 3 | 86.4994 | 5.77 | not given | 17.66806 | 2.5876 | 7.79543 | 40.934407 |
+| 4 | 166.4784 | 10.13 | not given | 21.94833 | 2.2 | 2.10922 | 95.905079 |
+| 5 | 184.9965 | 11.16 | not given | 22.37488 | 2.1701 | 1.45 | 108.702289 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,8 +88,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.7699 | mm | 0.147 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 86.4994 | mm | 0.346 | printed | lens table of Example 3 in text.md |
-| f_3 | focal length | position 3 | 166.4784 | mm | 0.666 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 38.8997 | mm | 0.156 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 86.4994 | mm | 0.346 | printed | lens table of Example 3 in text.md |
+| f_4 | focal length | position 4 | 166.4784 | mm | 0.666 | printed | lens table of Example 3 in text.md |
+| f_5 | focal length | position 5 | 184.9965 | mm | 0.74 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -98,6 +102,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 8, 16 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
-- The patent also prints f = 38.8997 and, beyond the long end, 184.9965 mm.
+- The spaces after surface 4, 8, 16 of the patent change from position to position. The zoom range
+  is 38.9 to 166.48 mm, positions 2 to 4. Positions 1 and 5 are the extended ends that the patent
+  adds.

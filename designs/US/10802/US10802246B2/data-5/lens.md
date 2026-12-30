@@ -7,8 +7,8 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 36
 - f_number: 1.85
 - half_field_deg: 31
@@ -19,7 +19,8 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus".
 It has 10 elements and one aspheric surface. The focal length is 36 mm at f/1.85, with a half field
-of 31 degrees.
+of 31 degrees. The table gives it focused at infinity and at one near distance, to a magnification
+of -0.5.
 
 ## Conventions
 
@@ -31,11 +32,18 @@ of 31 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d15 |
+|---|---|---|
+| 1 | infinity | 2.52 |
+| 2 | 73.902 | 20.02 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -55,7 +63,7 @@ of 31 degrees.
 | 12 | -12 | 0.8 | 1.85478 / 24.8 | element 7 |
 | 13 | 77.309 | 5.41 | air |  |
 | 14 | 608.518 | 6.96 | 1.91082 / 35.3 | element 8 |
-| 15 | -27.871 | 2.52 | air |  |
+| 15 | -27.871 | d15 | air |  |
 | 16 | -86.302 | 2.23 | 2.001 / 29.1 | element 9 |
 | 17 | -54.807 | 11.58 | air |  |
 | 18 | -30.478 | 1.6 | 1.85478 / 24.8 | element 10 |
@@ -71,8 +79,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 36 | mm | 0.144 | printed | lens table of Numerical Data 5 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 35.68 | mm | 0.143 | printed | lens table of Numerical Data 5 in text.md |
+| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Numerical Data 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 11.57 | mm | 0.05 | printed | lens table of Numerical Data 5 in text.md |
+| magnification_2 | magnification | position 2 | -0.5 |  | 0.005 | printed | lens table of Numerical Data 5 in text.md |
 
 ## Printed but not compared
 
@@ -83,7 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 11.5579). The
-  patent means something else, or the number was misread.
-- The space after surface 15 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 15 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The object distance of the near setting is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.
