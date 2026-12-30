@@ -10,8 +10,8 @@ The search for more patents was stopped on 2026-12-30. This page says how to go 
 
 They are complete, but only on the branch
 [`unchecked-lenses`](https://github.com/jremillard/LensAtlas/tree/unchecked-lenses), which is otherwise the same as
-`main` of 2026-12-30 before the benchmark run. They come from 138 patents after 2006, mostly zoom lenses. Merge `main`
-into the branch first, then list them:
+`main` of 2026-12-30. They come from 142 patents after 2006, mostly zoom lenses, and have no models or Zemax files yet.
+If `main` has changed since, merge it into the branch first. This lists them:
 
 ```
 python - <<'END'
