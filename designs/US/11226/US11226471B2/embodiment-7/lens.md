@@ -1,4 +1,4 @@
-# Wide-angle lens, 5 elements, 1.92 mm
+# Wide-angle lens, 5 elements, 1.92 mm, f/1
 
 - lens: US11226471B2/embodiment-7
 - source: US11226471B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.92
-- f_number: not given
+- f_number: 1
 - half_field_deg: 61.1
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly". It has
-5 elements and 10 aspheric surfaces. The focal length is 1.92 mm, with a half field of 61.1 degrees.
+5 elements and 10 aspheric surfaces. The focal length is 1.92 mm at f/1, with a half field of 61.1
+degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera le
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 61.1 degrees.
 - Image plane at the printed distance, the last thickness.
 

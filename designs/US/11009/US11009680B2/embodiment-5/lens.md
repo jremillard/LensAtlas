@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.999 mm
+# Miniature camera lens, 4 elements, 5.001 mm
 
 - lens: US11009680B2/embodiment-5
 - source: US11009680B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 4.999
+- focal_length_mm: 5.001
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Iris lens assembly". It
-has 4 elements and 8 aspheric surfaces. The focal length is 4.999 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 5.001 mm.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 4.999 mm.
 - Object at a distance of 260 from surface 1.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 1.965.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.999 | mm | 0.02 | printed | lens table of Embodiment 5 in text.md |
+| f | focal length |  | 5.001 | mm | 0.02 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 

@@ -33,7 +33,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.96 mm at f/1.96.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.58.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The image height is TTL divided by TTL/ImgH of the patent (4.73 / 1.322).

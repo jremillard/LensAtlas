@@ -1,16 +1,16 @@
-# Miniature camera lens, 6 elements, 3.87 mm
+# Miniature camera lens, 6 elements, 3.87 mm, f/1.69
 
 - lens: US10859796B2/embodiment-6
 - source: US10859796B2
 - example: Embodiment 6, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.87
-- f_number: not given
+- f_number: 1.69
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.87 mm.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.87 mm at f/1.69.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 3.87 
 
 - Object at infinity.
 - Stop: 0.4067 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.05.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -2.5787 | 6.1804E-02 | 3.4033E-03 | -3.4696E-02 | 5.895E-02 | -6.009E-02 | 3.0669E-02 | -7.2163E-03 |
-| 2 | -37.6742 | -1.0144E-01 | 1.0806E-01 | 1.4464E-01 | -2.029E-01 | 2.4999E-01 | -1.4087E-01 | 3.0573E-02 |
+| 2 | -37.6742 | -1.0144E-01 | 1.0806E-01 | 1.4464E-02 | -2.029E-01 | 2.4999E-01 | -1.4087E-01 | 3.0573E-02 |
 | 3 | -25.1493 | -1.6119E-01 | 2.5986E-01 | 2.7605E-02 | -3.7524E-01 | 4.3038E-01 | -2.0243E-01 | 3.2002E-02 |
 | 4 | -16.8512 | 3.1557E-02 | 5.7324E-02 | 2.753E-01 | -6.2792E-01 | 7.1338E-01 | -4.1032E-01 | 1.3174E-01 |
 | 5 | -80 | -1.1395E-01 | -1.6726E-01 | 8.015E-01 | -2.1428E+00 | 3.2208E+00 | -2.5841E+00 | 8.8092E-01 |
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 3.88569). The
   patent means something else, or the number was misread.
+- Misprint corrected: A8 of surface 2 is 1.4464E-02 here, the patent prints 0.14464. As printed,
+  real rays do not come together; with the corrected value they do over most of the field, and the
+  other embodiments have the same sign and size there.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 10 to 800
 - f_number: 1.8 to 4.2
-- half_field_deg: not given
+- half_field_deg: 28.81 to 0.39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system". It has 27 elements and 2
-aspheric surfaces. The focal length is 10 to 800 mm at f/1.8 to 4.2. The table gives 3 positions.
+aspheric surfaces. The focal length is 10 to 800 mm at f/1.8 to 4.2, with a half field of 28.81 to
+0.39 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ aspheric surfaces. The focal length is 10 to 800 mm at f/1.8 to 4.2. The table g
 - Object at infinity.
 - Stop: not marked. Surface 32 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d14 | d21 | d28 | d31 | d51 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 10 | 1.8 | not given | 2.65 | 276.48 | 13.66 | 4.83 | 14.949292 |
-| 2 | 89.46 | 1.8 | not given | 136.75 | 107.28 | 9.62 | 43.97 | 14.966353 |
-| 3 | 800 | 4.2 | not given | 177.42 | 4.73 | 8.25 | 107.23 | 15.143846 |
+| 1 | 10 | 1.8 | 28.81 | 2.65 | 276.48 | 13.66 | 4.83 | 14.949292 |
+| 2 | 89.46 | 1.8 | 3.52 | 136.75 | 107.28 | 9.62 | 43.97 | 14.966353 |
+| 3 | 800 | 4.2 | 0.39 | 177.42 | 4.73 | 8.25 | 107.23 | 15.143846 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

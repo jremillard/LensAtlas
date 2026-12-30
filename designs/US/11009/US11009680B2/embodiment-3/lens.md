@@ -31,9 +31,9 @@ has 2 elements and 4 aspheric surfaces. The focal length is 4.3 mm.
 ## System
 
 - Object at a distance of 260 from surface 1.
-- Stop: surface 2.
+- Stop: 0.3527 behind surface 3, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 1.425.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ has 2 elements and 4 aspheric surfaces. The focal length is 4.3 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 0.21 | 1.516 / 58.57 |  |
-| 2 | infinity | 0.4027 | air | stop |
+| 2 | infinity | 0.05 | air |  |
 | 3 | 1.3286 | 0.7905 | 1.537 / 56.11 | element 1, asphere |
 | 4 | 3.6753 | 1.6364 | air | asphere |
 | 5 | -4.7299 | 0.4781 | 1.622 / 23.53 | element 2, asphere |

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.5 to 50
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 43.3 to 17.28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 23 elements and 2 aspheric surfaces. The focal length is 16.5 to 50 mm
-at f/2.8. The table gives 3 positions.
+at f/2.8, with a half field of 43.3 to 17.28 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/2.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: not marked. Surface 30 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d17 | d24 | d29 |
 |---|---|---|---|---|---|---|
-| 1 | 16.5 | 2.8 | not given | 2.51 | 20.04 | 18.4 |
-| 2 | 25 | 2.78 | not given | 19.44 | 15.62 | 5.89 |
-| 3 | 50 | 2.8 | not given | 35.17 | 2.78 | 3 |
+| 1 | 16.5 | 2.8 | 43.3 | 2.51 | 20.04 | 18.4 |
+| 2 | 25 | 2.78 | 31.88 | 19.44 | 15.62 | 5.89 |
+| 3 | 50 | 2.8 | 17.28 | 35.17 | 2.78 | 3 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
