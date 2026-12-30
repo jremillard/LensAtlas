@@ -36,8 +36,8 @@ point. Both curved faces are thin layers on a flat glass plate.
 ## System
 
 - Object at a distance of 0.075 from surface 1. It is the end face of the laser.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/1.5 for drawings.
+- Stop: surface 4.
+- Aperture: 0.37 mm diameter at the stop.
 - Field: not given in the text.
 - Image: the last surface, plane.
 
@@ -68,6 +68,9 @@ point. Both curved faces are thin layers on a flat glass plate.
 
 ## Notes
 
+- The text puts the clear aperture at the last lens surface. The ray at its edge leaves at 11.5
+  degrees (printed). The diameter of 0.37 mm is calculated from that and the place of the virtual
+  image.
 - The light seems to come from 0.879 mm (y) and 0.963 mm (x) in front of the last surface. The
   patent says there is no astigmatism, so one of the printed numbers may be wrong by a little; it
   is not known which one.

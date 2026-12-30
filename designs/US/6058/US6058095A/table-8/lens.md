@@ -54,7 +54,7 @@ Materials are index / Abbe number. No Abbe number is printed for the disc.
 | 1 | -0.110174 | -3.78893E-03 | -5.41195E-04 | -9.60116E-05 | -3.86475E-05 | 2.80669E-05 | -4.34129E-06 |
 | 2 | -4.435096 | 3.33331E-03 | -5.12249E-04 | -2.06223E-04 | -4.96133E-04 | 6.63443E-04 | 2.1113E-04 |
 | 3 | -0.094861 | 8.72481E-03 | -1.49417E-03 | 5.00504E-04 | -1.41032E-02 | -1.17889E-02 | -6.82353E-03 |
-| 4 | -85.005628 | -1.61969E-01 | -7.02663E-01 | -8.14707E+00 | 5.49823E+01 | 3.186E-01 | -3.15831E-18 |
+| 4 | -85.005628 | -1.61969E-01 | -7.02663E-01 | -8.14707E+00 | 5.49823E+01 | 3.186E-17 | -3.15831E-18 |
 
 ## Expected results
 
@@ -70,6 +70,8 @@ Materials are index / Abbe number. No Abbe number is printed for the disc.
 
 ## Notes
 
+- The term E (A12) of surface 4 is printed as "0.3186&8E - 16" and read as 0.3186E-16. Its value
+  does not matter: at the edge of the light it moves the surface by less than 1E-20 mm.
 - How the table was proven: both focal lengths follow, and all rays of the full aperture meet within
   0.06 µm of the axis on the printed image plane.
 - The table was read by an AI from the text of the patent and traced before it was taken.

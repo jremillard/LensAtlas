@@ -15,78 +15,78 @@ The two goals:
 
 <!-- lenses -->
 
-There are **38,309 lenses** from 8,833 sources.
+There are **38,852 lenses** from 8,947 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
-| **Phone and other miniature cameras** | 6,086 | 11 | 6,075 | 1 to 11 | 0.56 to 30 |
+| **Phone and other miniature cameras** | 6,097 | 11 | 6,086 | 1 to 11 | 0.38 to 30 |
 | &emsp;1 to 3 elements | 432 | 1 | 431 | 1 to 3 | 0.56 to 8.2 |
-| &emsp;4 elements | 769 | 0 | 769 | 4 | 0.81 to 30 |
-| &emsp;5 elements | 1,588 | 3 | 1,585 | 5 | 0.89 to 10 |
-| &emsp;6 elements | 1,770 | 7 | 1,763 | 6 | 0.61 to 25 |
-| &emsp;7 elements | 988 | 0 | 988 | 7 | 1.5 to 9.6 |
-| &emsp;8 elements or more | 539 | 0 | 539 | 8 to 11 | 1.8 to 10 |
-| **Zoom lenses for cameras** | 12,486 | 3,143 | 9,343 | 1 to 37 | 0.27 to 31,804 |
-| &emsp;up to 3x | 6,338 | 1,983 | 4,355 | 1 to 32 | 0.47 to 1,700 |
-| &emsp;3x to 6x | 3,051 | 676 | 2,375 | 3 to 30 | 0.4 to 980 |
+| &emsp;4 elements | 770 | 0 | 770 | 4 | 0.81 to 30 |
+| &emsp;5 elements | 1,590 | 3 | 1,587 | 5 | 0.89 to 10 |
+| &emsp;6 elements | 1,772 | 7 | 1,765 | 6 | 0.61 to 25 |
+| &emsp;7 elements | 992 | 0 | 992 | 7 | 1.5 to 9.6 |
+| &emsp;8 elements or more | 541 | 0 | 541 | 8 to 11 | 0.38 to 10 |
+| **Zoom lenses for cameras** | 12,497 | 3,150 | 9,347 | 1 to 37 | 0.27 to 31,804 |
+| &emsp;up to 3x | 6,342 | 1,989 | 4,353 | 1 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 3,058 | 677 | 2,381 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,713 | 200 | 1,513 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,384 | 284 | 1,100 | 7 to 37 | 0.73 to 31,804 |
-| **Camera lenses, normal field** | 5,301 | 2,436 | 2,865 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 5,313 | 2,437 | 2,876 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 462 | 156 | 306 | 1 to 42 | 0.8 to 250 |
 | &emsp;f/2 or faster | 1,768 | 845 | 923 | 1 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 2,448 | 1,077 | 1,371 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 623 | 358 | 265 | 1 to 45 | 1 to 3,000 |
-| **Wide-angle and fisheye** | 2,695 | 331 | 2,364 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,567 | 125 | 1,442 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field over 120 degrees | 1,128 | 206 | 922 | 2 to 23 | 0.23 to 103 |
+| &emsp;f/2 to f/4 | 2,458 | 1,077 | 1,381 | 1 to 37 | 0.19 to 400 |
+| &emsp;slower than f/4 | 625 | 359 | 266 | 1 to 45 | 1 to 3,000 |
+| **Wide-angle and fisheye** | 2,708 | 334 | 2,374 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field 90 to 120 degrees | 1,572 | 126 | 1,446 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field over 120 degrees | 1,136 | 208 | 928 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 940 | 704 | 236 | 2 to 27 | 0.6 to 4,100 |
 | &emsp;F-number not given | 20 | 15 | 5 | 3 to 14 | 3.3 to 4,100 |
 | &emsp;f/2 or faster | 94 | 83 | 11 | 3 to 17 | 1 to 1,000 |
 | &emsp;f/2 to f/4 | 485 | 319 | 166 | 3 to 26 | 0.6 to 693 |
 | &emsp;slower than f/4 | 341 | 287 | 54 | 2 to 27 | 1 to 1,180 |
-| **Infrared** | 273 | 45 | 228 | 2 to 14 | 0.43 to 203 |
-| **Microscopes and stereo microscopes** | 833 | 764 | 69 | 1 to 28 | 0.37 to 1,320 |
-| &emsp;objectives, NA below 0.2 | 87 | 79 | 8 | 1 to 18 | 0.84 to 393 |
-| &emsp;objectives, NA 0.2 to 0.5 | 105 | 89 | 16 | 2 to 15 | 0.78 to 57 |
-| &emsp;objectives, NA 0.5 to 0.8 | 98 | 86 | 12 | 2 to 24 | 0.37 to 20 |
-| &emsp;objectives, NA 0.8 to 1 | 111 | 105 | 6 | 4 to 21 | 0.38 to 20 |
-| &emsp;objectives, NA 1 or more (immersion) | 117 | 108 | 9 | 4 to 27 | 1 to 17 |
+| **Infrared** | 282 | 45 | 237 | 2 to 14 | 0.43 to 203 |
+| **Microscopes and stereo microscopes** | 891 | 796 | 95 | 1 to 39 | 0.37 to 1,320 |
+| &emsp;objectives, NA below 0.2 | 88 | 80 | 8 | 1 to 18 | 0.84 to 393 |
+| &emsp;objectives, NA 0.2 to 0.5 | 111 | 94 | 17 | 2 to 15 | 0.78 to 57 |
+| &emsp;objectives, NA 0.5 to 0.8 | 105 | 93 | 12 | 2 to 24 | 0.37 to 20 |
+| &emsp;objectives, NA 0.8 to 1 | 113 | 107 | 6 | 4 to 21 | 0.38 to 20 |
+| &emsp;objectives, NA 1 or more (immersion) | 122 | 113 | 9 | 4 to 27 | 1 to 17 |
 | &emsp;objectives, NA not given | 59 | 50 | 9 | 1 to 20 | 1 to 100 |
 | &emsp;stereo microscope objectives | 36 | 36 | 0 | 3 to 12 | 30 to 300 |
-| &emsp;tube lenses | 64 | 64 | 0 | 2 to 8 | 100 to 556 |
-| &emsp;whole microscopes, objective with tube lens | 15 | 15 | 0 | 9 to 28 | 1.6 to 46 |
-| &emsp;relay, scan and condenser lenses | 81 | 77 | 4 | 1 to 22 | 8 to 90 |
+| &emsp;tube lenses | 67 | 66 | 1 | 2 to 8 | 100 to 556 |
+| &emsp;whole microscopes, objective with tube lens | 45 | 21 | 24 | 7 to 39 | 1.6 to 46 |
+| &emsp;relay, scan and condenser lenses | 85 | 81 | 4 | 1 to 22 | 8 to 198 |
 | &emsp;zoom lenses and zoom objectives | 60 | 55 | 5 | 5 to 24 | 1 to 1,320 |
 | **Endoscopes** | 786 | 569 | 217 | 1 to 45 | 0.15 to 59 |
 | **Telescopes** | 43 | 28 | 15 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 1,435 | 480 | 955 | 1 to 31 | 0.6 to 538 |
-| **Lithography** | 659 | 251 | 408 | 1 to 64 | 30 to 5,198 |
-| **Inspection and measuring** | 20 | 19 | 1 | 3 to 34 | 25 |
+| **Projection, with anamorphic** | 1,731 | 575 | 1,156 | 1 to 31 | 0.6 to 538 |
+| **Lithography** | 691 | 251 | 440 | 1 to 64 | 30 to 5,198 |
+| **Inspection and measuring** | 26 | 25 | 1 | 3 to 34 | 25 to 35 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
-| **Eyepieces and headset displays** | 781 | 270 | 511 | 1 to 12 | 0.98 to 614 |
-| **Laser scanning** | 954 | 590 | 364 | 1 to 11 | 1 to 1,176 |
-| **Other** | 4,993 | 2,038 | 2,955 | 1 to 42 | 0.072 to 64,433 |
+| **Eyepieces and headset displays** | 815 | 271 | 544 | 1 to 12 | 0.98 to 614 |
+| **Laser scanning** | 955 | 591 | 364 | 1 to 11 | 1 to 1,176 |
+| **Other** | 5,053 | 2,061 | 2,992 | 1 to 42 | 0.072 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 24,076 |
+| even aspheres | 24,419 |
 | odd aspheres | 1,488 |
-| conics | 745 |
+| conics | 750 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 833 |
+| freeform polynomials | 860 |
 | cylinders and toroids | 762 |
-| diffractive surfaces or gratings | 738 |
+| diffractive surfaces or gratings | 762 |
 | splines and superconics | 4 |
-| gradient index | 776 |
-| mirrors | 1,703 |
-| tilted or decentered parts | 1,077 |
-| several zoom or focus positions | 14,615 |
-| object at a finite distance | 5,975 |
-| infrared, beyond 2 um | 164 |
-| extreme ultraviolet | 116 |
+| gradient index | 792 |
+| mirrors | 1,777 |
+| tilted or decentered parts | 1,122 |
+| several zoom or focus positions | 14,831 |
+| object at a finite distance | 6,346 |
+| infrared, beyond 2 um | 173 |
+| extreme ultraviolet | 119 |
 
-How they were read: 24,581 by a program from patent tables, 77 from the LensLibrary, 13651 by an AI from the source.
+How they were read: 24,581 by a program from patent tables, 77 from the LensLibrary, 14194 by an AI from the source.
 
 <!-- end of lenses -->
 

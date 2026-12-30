@@ -16,10 +16,10 @@
 
 ## Description
 
-An f-theta lens for a laser printer, by Asahi Optical (Pentax), with a very short radius across
-the scan line. For small spots the light cone across the scan line must be wide, and then a plain
-toroid blurs it. Here the arc across the scan line is not a circle, which makes the focus sharp
-without a further lens. The table runs from the turning mirror to the drum.
+An f-theta lens for a laser printer, by Asahi Optical (Pentax), with a very short radius across the
+scan line. For small spots the light cone across the scan line must be wide, and then a plain toroid
+blurs it. Here the arc across the scan line is not a circle, which makes the focus sharp without a
+further lens. The table runs from the turning mirror to the drum.
 
 ## Conventions
 
@@ -91,6 +91,8 @@ Term across the scan line:
 
 ## Notes
 
+- In table 5 the radius along the scan line of the first surface is missing. 536.10 is taken from
+  table 2: the text and all other numbers of the first lens are the same.
 - The stop is the turning mirror (polygon). The light goes straight on here, without the fold.
 - Check with real rays: the beam lands at -109.1, -72.0, -36.5, -1.0, 34.5, 69.9, 106.8 mm for
   -45.67, -30, -15, 0, 15, 30 and 45.67 degrees. Its focus stays within 1.4 mm of the drum along

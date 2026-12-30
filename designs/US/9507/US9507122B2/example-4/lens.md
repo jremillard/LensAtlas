@@ -5,7 +5,7 @@
 - example: Example 4, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -27,6 +27,8 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: the table with C2, C4 gives the added path difference C2 r² + C4 r⁴ + … in
+  mm, with r in mm, at the design wavelength. A negative C2 focuses.
 
 ## System
 
@@ -40,13 +42,13 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.493 | 0.774 | 1.5346 / 56.16 | element 1, stop, asphere |
+| 1 | 1.493 | 0.774 | 1.5346 / 56.16 | element 1, stop, asphere, diffractive |
 | 2 | -6.097 | 0.038 | air | asphere |
 | 3 | -6.097 | 0.285 | 1.6142 / 25.58 | element 2, asphere |
 | 4 | 4.195 | 0.691 | air | asphere |
 | 5 | -2.002 | 0.959 | 1.5441 / 55.98 | element 3, asphere |
 | 6 | -0.765 | 0.125 | air | asphere |
-| 7 | -32.81 | 0.4 | 1.5346 / 56.16 | element 4, asphere |
+| 7 | -32.81 | 0.4 | 1.5346 / 56.16 | element 4, asphere, diffractive |
 | 8 | 0.94 | 0.5 | air | asphere |
 | 9 | infinity | 0.3 | 1.5168 / 64.2 |  |
 | 10 | infinity | 0.694 | air | to the image |
@@ -63,6 +65,13 @@ Materials are index / Abbe number.
 | 6 | -4.128 | -2.251E-01 | 1.95E-01 | -1.613E-01 | 5.97E-02 | -1.368E-02 | 5.792E-03 | -2.86E-03 |
 | 7 | 0 | -7.235E-02 | 1.735E-02 | -1.051E-03 | -8.817E-05 | 0 | 0 | 0 |
 | 8 | -8.168 | -9.065E-02 | 4.141E-02 | -1.646E-02 | 4.353E-03 | -7.5E-04 | 7.598E-05 | -3.518E-06 |
+
+Diffractive surfaces:
+
+| surface | C2 | C4 | C6 | C8 | C10 | C12 | C14 |
+|---|---|---|---|---|---|---|---|
+| 1 | -1.609E-04 | -1.841E-02 | 9.302E-02 | -2.477E-01 | 4.070E-01 | -3.866E-01 | 1.598E-01 |
+| 7 | -2.502E-04 | -9.189E-05 | -2.088E-05 | -2.653E-06 | -3.331E-07 | -3.670E-08 | -1.600E-09 |
 
 ## Expected results
 

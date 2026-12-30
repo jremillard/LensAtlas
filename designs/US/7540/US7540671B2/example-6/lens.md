@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3 to 9
 - f_number: 2.8 to 5.3
-- half_field_deg: not given
+- half_field_deg: 45.5 to 15.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Variable-power optical system and electronic
 device using same". It has 7 elements and 5 aspheric surfaces. The focal length is 3 to 9 mm at
-f/2.8 to 5.3. The table gives 3 positions.
+f/2.8 to 5.3, with a half field of 45.5 to 15.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/2.8 to 5.3. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3 | 2.8 | not given | 7.91 | 0.24 | 2.12 | 1.01 | 0.72689 |
-| 2 | 5.2 | 3.7 | not given | 3.24 | 2.88 | 2.25 | 1.07 | 0.727919 |
-| 3 | 9 | 5.3 | not given | 0.91 | 6.07 | 4.11 | 0.18 | 0.724712 |
+| 1 | 3 | 2.8 | 45.5 | 7.91 | 0.24 | 2.12 | 1.01 | 0.72689 |
+| 2 | 5.2 | 3.7 | 25.7 | 3.24 | 2.88 | 2.25 | 1.07 | 0.727919 |
+| 3 | 9 | 5.3 | 15.3 | 0.91 | 6.07 | 4.11 | 0.18 | 0.724712 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

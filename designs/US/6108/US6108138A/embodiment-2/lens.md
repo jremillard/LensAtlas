@@ -28,7 +28,7 @@ for the optics of a disc player.
   then about x, then about the new y, then about the new z ("tilts first": the reverse). A
   positive tilt about x turns the z axis towards -y, about y towards +x.
 - The patent gives curvatures; the radii here are 1/curvature.
-- x is the direction in which the light of the laser is wide, y the one in which it is narrow.
+- x is the direction in which the light of the laser is narrow, y the one in which it is wide.
 - Refractive index is at 780 nm. The text does not name the wavelength; the index of the
   polycarbonate, 1.57, is the usual one for this wavelength and not printed.
 

@@ -37,8 +37,8 @@ are thin layers on a flat glass plate.
 ## System
 
 - Object at a distance of 0.131 from surface 1. It is the end face of the laser.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/1.5 for drawings.
+- Stop: surface 4.
+- Aperture: 0.61 mm diameter at the stop.
 - Field: not given in the text.
 - Image: the last surface, plane.
 
@@ -70,6 +70,8 @@ are thin layers on a flat glass plate.
 
 ## Notes
 
+- The full diameter of the light behind the lens is printed as 0.61 mm (0.50 mm where the brightness
+  falls to 1/e²). The text puts the clear aperture at the last lens surface.
 - Check with real rays: rays up to a numerical aperture of 0.2 leave parallel within 0.014 degrees
   in y and 0.078 degrees in x. At the last surface a ray with a sine of 0.2 stands 0.16 mm from
   the axis in y and 0.39 mm in x: that is how the oval beam becomes round.

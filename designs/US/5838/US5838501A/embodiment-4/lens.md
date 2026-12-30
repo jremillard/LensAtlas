@@ -65,6 +65,6 @@ Materials are index / Abbe number.
 - Light comes from the side of the doctor here, as for the lighting. The patent numbers the surfaces
   from the patient, so the order is turned around and the signs are changed.
 - The patent prints k = 0.07619 in a formula with 1 - k y²/r². So K = k - 1. With it parallel light
-  from the side of the doctor is sharp to about 0.01 mm at F/2.5, which proves the aspheric terms.
+  from the side of the doctor is sharp to about 0.03 mm at F/2.5, which proves the aspheric terms.
 - The printed ratio of the radius of the asphere to the focal length, -0.56, follows too.
 - The table was read by an AI from the text of the patent and traced before it was taken.

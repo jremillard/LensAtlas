@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements
+# Zoom lens, 5 elements, 4.3 to 12.2 mm, f/3 to 6
 
 - lens: US7760439B2/example-5
 - source: US7760439B2
@@ -7,10 +7,10 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 4.3 to 12.2
+- f_number: 3 to 6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,9 @@
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable power optical system, imaging
-lens device and digital apparatus". It has 5 elements and 6 aspheric surfaces. The patent prints no focal length; the table gives 4.279 mm.
+lens device and digital apparatus". It has 5 elements and 6 aspheric surfaces. The patent prints no
+focal length; the table gives 4.279 mm. The focal length is 4.3 to 12.2 mm at f/3 to 6. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,9 +34,17 @@ lens device and digital apparatus". It has 5 elements and 6 aspheric surfaces. T
 
 - Object at infinity.
 - Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d3 | d7 | d9 |
+|---|---|---|---|---|---|---|
+| 1 | 4.3 | 3 | not given | 8.314 | 1.4 | 2.525 |
+| 2 | 8.5 | 4.7 | not given | 3.2 | 6.705 | 1.596 |
+| 3 | 12.2 | 6 | not given | 1.4 | 9.84 | 1 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -42,13 +52,13 @@ lens device and digital apparatus". It has 5 elements and 6 aspheric surfaces. T
 |---|---|---|---|---|
 | 1 | -9.056 | 0.8 | 1.53048 / 55.72 | element 1, asphere |
 | 2 | 6.929 | 1.91 | 1.5834 / 30.23 | element 2 |
-| 3 | 28.038 | 8.314 | air | asphere |
+| 3 | 28.038 | d3 | air | asphere |
 | 4 | infinity | 0.1 | air | stop |
 | 5 | 3.171 | 1.342 | 1.85335 / 39.62 | element 3, asphere |
 | 6 | -6.828 | 1.183 | 1.72284 / 25.43 | element 4 |
-| 7 | 2.898 | 1.4 | air | asphere |
+| 7 | 2.898 | d7 | air | asphere |
 | 8 | 45.88 | 1.926 | 1.53048 / 55.72 | element 5, asphere |
-| 9 | -4.449 | 2.525 | air | asphere |
+| 9 | -4.449 | d9 | air | asphere |
 | 10 | infinity | 0.5 | 1.5168 / 64.2 |  |
 | 11 | infinity | 0.5 | air | to the image |
 
@@ -67,7 +77,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.086 | printed | last thickness of the lens table in text.md |
+| f_1 | focal length | position 1 | 4.3 | mm | 0.0258 | printed | last thickness of the lens table in text.md |
+| f_2 | focal length | position 2 | 8.5 | mm | 0.0536 | printed | last thickness of the lens table in text.md |
+| f_3 | focal length | position 3 | 12.2 | mm | 0.0488 | printed | last thickness of the lens table in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.5 | mm | 0.035 | printed | last thickness of the lens table in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.5 | mm | 0.03 | printed | last thickness of the lens table in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.5 | mm | 0.066 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 
@@ -77,3 +92,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.279 mm follows from the table.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.

@@ -31,16 +31,16 @@ stand still. This one is made of germanium with one lens of zinc selenide.
 - Stop: surface 13.
 - Aperture: not given in the text. No expected value depends on it. Use an exit pupil of 5 mm for
   drawings.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the exit pupil.
 
-| position | angular magnification | d2 | d6 | d8 |
-|---|---|---|---|---|
-| 1 | 20 | 237.0836 | 374.3452 | 24.9936 |
-| 2 | 15 | 236.4486 | 340.9442 | 59.0296 |
-| 3 | 10 | 214.249 | 324.0532 | 98.0948 |
-| 4 | 5 | 109.9312 | 385.445 | 141.0462 |
-| 5 | 3.3333 | 19.05 | 463.2198 | 154.1526 |
+| position | angular magnification | half field (deg) | d2 | d6 | d8 |
+|---|---|---|---|---|---|
+| 1 | 20 | 1.3 | 237.0836 | 374.3452 | 24.9936 |
+| 2 | 15 | 1.73 | 236.4486 | 340.9442 | 59.0296 |
+| 3 | 10 | 2.6 | 214.249 | 324.0532 | 98.0948 |
+| 4 | 5 | 5.2 | 109.9312 | 385.445 | 141.0462 |
+| 5 | 3.3333 | 7.8 | 19.05 | 463.2198 | 154.1526 |
 
 ## Prescription
 
@@ -78,11 +78,14 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Field: the patent prints 1.5 x 2.125 degrees at 20 times, 9 x 12.75 degrees at 3 1/3 times, and
+  always 30 x 42.5 degrees at the exit. The table has half of the diagonal; the three values between
+  are the field at the exit divided by the magnification.
 - The table gives 20.4, 15.3, 10.1, 5.04 and 3.37 times: the printed magnifications are rounded
   numbers, so the tolerance is 3 %.
 - The light leaves parallel within 0.7 dioptres at all five positions, and the three moving spaces
   add up to 25.056 inches each time. One wrong number would break that.
 - The patent prints the smallest magnification as 3 1/3.
-- The patent does not name the wave band of this embodiment. Its indices 4.00 and 2.41 are those of
-  germanium and zinc selenide near 10 µm.
+- The patent names 8 to 12 µm as the wave band. Its indices 4.00 and 2.41 are those of germanium and
+  zinc selenide near 10 µm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

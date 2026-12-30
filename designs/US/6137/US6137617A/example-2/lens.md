@@ -64,7 +64,7 @@ Change of the radius across the scan line:
 
 | surface | D1 | D2 | D3 | D4 | D5 | D6 | D8 |
 |---|---|---|---|---|---|---|---|
-| 3 | -9.1215E-04 | 6.504E-04 | 2.6466E-07 | -6.8376E-07 | -6.7168E-11 | 3.0957E-10 | -2.028E-14 |
+| 3 | -9.1215E-04 | 6.504E-04 | 2.6466E-07 | -6.8376E-07 | -6.7168E-11 | 3.0957E-10 | -2.828E-14 |
 
 ## Expected results
 
@@ -91,10 +91,12 @@ Change of the radius across the scan line:
   beam on the mirror face.
 - Check with the turning polygon traced as described above, over the whole scan: the light point
   lands within 0.24 mm of its place, the focus along the line stays within -0.6 and 0.0 mm of the
-  drum, and across it within -1.9 and 10.6 mm. That proves the table with all odd terms.
-- Five numbers of table 2 are misprinted and corrected here: AE2 is 2.19120 x 10^-9 (printed
-  10^-10), BC 6.50400 x 10^-4 (0.65040), BOC negative, BOE -6.71680 x 10^-11 (10^-10), and BF
-  -2.02800 x 10^-14 (-2.82800). The examples 3 to 5 have nearly the same numbers and show them
-  right. With the printed ones the light misses the drum by up to 54 mm. The change of BF is the
-  least certain; it only moves the focus across the line by 6 mm at the ends.
+  drum, and across it within -6.3 and 0.9 mm. That proves the table along the line.
+- Four numbers of table 2 are misprinted and corrected here: AE2 is 2.19120 x 10^-9 (printed
+  10^-10), BC 6.50400 x 10^-4 (0.65040), BOC negative and BOE -6.71680 x 10^-11 (10^-10). The
+  examples 3 to 5 have nearly the same numbers and show them right. With the printed ones the light
+  misses the drum by up to 54 mm.
+- Across the line the focus runs 6 mm away from the drum at both ends; in examples 3 to 5 it stays
+  within 1.1 mm. One more digit of the terms D2 to D8 is probably misprinted. Several single changes
+  repair it almost as well, for example BD -6.73760 or BF -2.52800, so the numbers are as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
