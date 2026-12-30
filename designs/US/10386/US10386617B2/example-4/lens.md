@@ -5,7 +5,7 @@
 - example: Example 4, in text.md
 - type: camera lens
 - elements: 20
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -28,6 +28,9 @@ apparatus including the same". It has 20 elements and one aspheric surface. The 
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The diffractive surface is written the way of the patent: as a layer without thickness and with the
+  index 1001.00000 and the Abbe number -3.45 (Sweatt model). The small difference of the two radii
+  gives its power.
 
 ## System
 
@@ -45,7 +48,7 @@ apparatus including the same". It has 20 elements and one aspheric surface. The 
 | 2 | -1821.264 | 3.5 | air |  |
 | 3 | 80.252 | 12.99 | 1.48749 / 70.23 | element 2 |
 | 4 | 191.699 | 0.2 | 1.63387 / 23.38 | element 3 |
-| 5 | 191.157 | 0 | air | asphere |
+| 5 | 191.157 | 0 | 1001.00000 / -3.45 | asphere, diffractive layer |
 | 6 | 191.159 | 0.2 | 1.69534 / 36.44 | element 4 |
 | 7 | 190.621 | 46.46 | air |  |
 | 8 | 125.211 | 3.2 | 1.80518 / 25.42 | element 5 |
@@ -97,3 +100,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 15, 18 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The power of the diffractive layer hangs on the third decimal of its two radii, which the patent
+  rounds. The focal length is 397.04 as printed, 393.15 with the layer as printed and 397.42 without it. So
+  the true power of the layer is not known exactly.

@@ -76,7 +76,7 @@ There are **42,787 lenses** from 9,769 sources.
 | Forbes polynomials | 27 |
 | freeform polynomials | 887 |
 | cylinders and toroids | 809 |
-| diffractive surfaces or gratings | 947 |
+| diffractive surfaces or gratings | 958 |
 | splines and superconics | 4 |
 | gradient index | 801 |
 | mirrors | 1,957 |

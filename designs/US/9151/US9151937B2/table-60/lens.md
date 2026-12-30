@@ -5,7 +5,7 @@
 - example: TABLE-US-00060 in text.md
 - type: microscope objective
 - elements: 13
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: finite
@@ -28,6 +28,9 @@ object directly onto a sensor. It has 13 elements. The focal length is 10.62 mm,
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The diffractive surface is written the way of the patent: as a layer without thickness and with the
+  index 1001.00000 and the Abbe number -3.45 (Sweatt model). The small difference of the two radii
+  gives its power.
 
 ## System
 
@@ -48,7 +51,7 @@ object directly onto a sensor. It has 13 elements. The focal length is 10.62 mm,
 | 5 | 12.104 | 6.41 | 1.49700 / 81.61 | element 3, asphere |
 | 6 | -35.889 | 0.3 | air |  |
 | 7 | -49.464 | 0.2 | 1.63762 / 34.21 | element 4 |
-| 8 | -49.078 | 0 | air |  |
+| 8 | -49.078 | 0 | 1001.00000 / -3.45 | diffractive layer |
 | 9 | -49.077 | 0.7 | 1.60999 / 27.48 | element 5 |
 | 10 | -60.906 | 0.3 | air |  |
 | 11 | 16.056 | 4.14 | 1.61800 / 63.33 | element 6 |
@@ -103,3 +106,6 @@ Materials are index / Abbe number.
 - The table does not give the distance of the object. It is calculated from the printed distance of
   the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
   70 and 40 percent of the aperture miss the image point by 22.54, 6.68 and 1.43 micrometers.
+- The power of the diffractive layer hangs on the third decimal of its two radii, which the patent
+  rounds. The focal length is 10.62 as printed, 10.609 with the layer as printed and 10.678 without it. So
+  the true power of the layer is not known exactly.
