@@ -61,8 +61,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.0788 | 1.0537E-02 | 6.8724E-03 | -2.4557E-02 | 1.8127E-02 | -5.7261E-03 | -2.6661E-03 | 2.374E-03 | -6.2774E-04 | 5.9655E-05 |
-| 2 | 2.3295 | 8.1196E-03 | -7.3777E-02 | 9.1975E-02 | -1.887E-01 | 2.4311E-01 | -1.7096E-02 | 6.7207E-02 | -1.4035E-02 | 1.2186E-03 |
+| 1 | 0.0788 | -1.0537E-02 | 6.8724E-03 | -2.4557E-02 | 1.8127E-02 | -5.7261E-03 | -2.6661E-03 | 2.374E-03 | -6.2774E-04 | 5.9655E-05 |
+| 2 | 2.3295 | 8.1196E-03 | -7.3777E-02 | 9.1975E-02 | -1.887E-01 | 2.4311E-01 | -1.7096E-01 | 6.7207E-02 | -1.4035E-02 | 1.2186E-03 |
 | 3 | -86.1242 | -1.1904E-02 | -4.9548E-02 | 7.2705E-02 | -1.5501E-01 | 2.4975E-01 | -2.179E-01 | 1.0417E-01 | -2.6056E-02 | 2.6984E-03 |
 | 4 | -24.3875 | -9.7951E-03 | -8.2367E-02 | 2.1299E-01 | -4.9242E-01 | 8.3103E-01 | -8.6746E-01 | 5.3132E-01 | -1.761E-01 | 2.4559E-02 |
 | 6 | -1.0115 | -5.1276E-02 | 1.7244E-02 | -9.7372E-02 | 1.6591E-01 | -1.9872E-01 | 1.385E-01 | -4.374E-02 | 3.5962E-03 | 5.4649E-04 |
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.05 | mm | 0.0591 | printed | TABLE-US-00016 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.4 deg | 3.4 | mm | 0.0966 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,6 +89,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A4 of surface 1 is -1.0537E-02, the patent text has 1.0537E-02. Only so do the
+  rays of the whole field meet. The other examples of the patent have it so too.
+- Misprint corrected: A14 of surface 2 is -1.7096E-01, the patent text has -1.7096E-02. Only so do
+  the rays of the whole field meet. The other examples of the patent have it so too.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.7, 1.546 for 1.55 / 56.1,

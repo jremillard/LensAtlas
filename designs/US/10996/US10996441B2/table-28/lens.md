@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.48 mm
+# Miniature camera lens, 7 elements, 4.46 mm, f/1.75
 
 - lens: US10996441B2/table-28
 - source: US10996441B2
@@ -9,14 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.48
+- focal_length_mm: 4.46
+- f_number: 1.75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.48 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.46 mm at f/1.75.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.48 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 1.75 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.52.
 - Image plane at the printed distance, the last thickness.
 
@@ -78,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.48 | mm | 0.0748 | printed | TABLE-US-00028 or the text next to it |
+| f | focal length |  | 4.46 | mm | 0.0535 | printed | TABLE-US-00028 or the text next to it |
 
 ## Printed but not compared
 
@@ -89,6 +90,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.535 for 1.54 / 55.7,
-  1.546 for 1.55 / 56.1, 1.669 for 1.67 / 20.4 the focal length is 4.48 mm and the rays meet; with
+  1.546 for 1.55 / 56.1, 1.666 for 1.67 / 20.4 the focal length is 4.466 mm and the rays meet; with
   the printed ones it is 4.413 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.

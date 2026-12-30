@@ -54,9 +54,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 2 | -1.6 | 0 | 0 |
-| 3 | -1 | -8.72553E-02 | -1.37801E-01 |
-| 8 | -1 | 3.74746E-03 | 5.66228E-03 |
+| 2 | -0.6 | 0 | 0 |
+| 3 | 0 | -8.72553E-02 | -1.37801E-01 |
+| 8 | 0 | 3.74746E-03 | 5.66228E-03 |
 
 ## Expected results
 
@@ -72,5 +72,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

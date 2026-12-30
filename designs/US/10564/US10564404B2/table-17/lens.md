@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.17
+- half_field_deg: 97.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and electronic
 apparatus including the same". It has 9 elements and 6 aspheric surfaces. The focal length is 1 mm
-at f/2.17.
+at f/2.17, with a half field of 97.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ at f/2.17.
 - Object at infinity.
 - Stop: surface 12.
 - F-number 2.17 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 97.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

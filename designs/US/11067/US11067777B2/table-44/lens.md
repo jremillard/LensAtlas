@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 0.94 mm
+# Miniature camera lens, 7 elements, 0.94 mm, f/2
 
 - lens: US11067777B2/table-44
 - source: US11067777B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.94
+- f_number: 2
+- half_field_deg: 66.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system".
-It has 7 elements and 14 aspheric surfaces. The focal length is 0.94 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 0.94 mm at f/2, with a half field of
+66.4 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 0.94 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 1.27.
+- F-number 2 (focal length divided by entrance pupil diameter).
+- Half field: 66.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.94 | mm | 0.0138 | printed | TABLE-US-00044 or the text next to it |
+| ih | image height of the chief ray, magnitude | 66.4 deg | 1.27 | mm | 0.0254 | printed | TABLE-US-00044 or the text next to it |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.51 mm, f/1.82
+# Miniature camera lens, 7 elements, 4.43 mm, f/1.82
 
 - lens: US10942336B2/table-4
 - source: US10942336B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.51
+- focal_length_mm: 4.43
 - f_number: 1.82
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Camera lens assembly".
-It has 7 elements and 14 aspheric surfaces. The focal length is 4.51 mm at f/1.82.
+It has 7 elements and 14 aspheric surfaces. The focal length is 4.43 mm at f/1.82.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 4.51 mm at f/1.8
 - Object at infinity.
 - Stop: 0.3038 behind surface 1, as printed in the patent.
 - F-number 1.82 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 6.11.
+- Field: image heights up to 3.26.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.51 | mm | 0.018 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 4.43 | mm | 0.0828 | printed | TABLE-US-00009 |
 
 ## Printed but not compared
 
@@ -87,6 +87,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful values:** the patent prints the lens of embodiment 3 (Table 7) as Table 4, with the
+  focal lengths of Table 9. Table 5 with the aspheric terms and Table 6 with a focal length of 4.32
+  mm belong to another lens, whose radii are not printed. So the rays do not meet here.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table

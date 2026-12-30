@@ -1,4 +1,4 @@
-# Wide-angle lens, 4 elements, 2.12 mm
+# Wide-angle lens, 4 elements, 2.1 mm
 
 - lens: US11073678B2/table-4
 - source: US11073678B2
@@ -9,15 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.12
-- half_field_deg: 47.39
+- focal_length_mm: 2.1
+- half_field_deg: 49.32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system". It
-has 4 elements and 8 aspheric surfaces. The focal length is 2.12 mm, with a half field of 47.39
+has 4 elements and 8 aspheric surfaces. The focal length is 2.1 mm, with a half field of 49.32
 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 47.39 degrees.
+- Half field: 49.32 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.12 | mm | 0.0435 | printed | TABLE-US-00004 or the text next to it |
-| ih | image height of the chief ray, magnitude | 47.39 deg | 2.26 | mm | 0.0452 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 2.1 | mm | 0.0192 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 49.32 deg | 2.4 | mm | 0.048 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,10 +80,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.545 for 1.55 / 56.1,
-  1.639 for 1.64 / 23.5 the focal length is 2.115 mm and the rays meet; with the printed ones it is
-  2.083 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
-  our choice.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10.
+- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,
+  1.642 for 1.64 / 23.5, 1.666 for 1.67 / 20.4 the focal length is 2.103 mm and the rays meet; with
+  the printed ones it is 2.083 mm. These finer indices are those of common plastics and glasses with
+  the same Abbe number, our choice.

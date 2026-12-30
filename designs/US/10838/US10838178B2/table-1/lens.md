@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.048 mm
+# Miniature camera lens, 6 elements, 1.048 mm, f/2.05
 
 - lens: US10838178B2/table-1
 - source: US10838178B2
@@ -10,14 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.048
-- half_field_deg: 42.5
+- f_number: 2.05
+- half_field_deg: 88
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.048 mm, with a half field of 42.5 degrees.
+aspheric surfaces. The focal length is 1.048 mm at f/2.05, with a half field of 88 degrees.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ aspheric surfaces. The focal length is 1.048 mm, with a half field of 42.5 degre
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 42.5 degrees.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
+- Half field: 88 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +64,7 @@ Materials are index / Abbe number.
 | 4 | 0 | -1.7847E-02 | 2.3363E-02 | -2.0352E-02 | -4.556E-04 |
 | 5 | 0 | -4.9349E-02 | -6.3288E-03 | 1.0901E-02 | -2.5169E-03 |
 | 6 | 0 | -2.3074E-02 | 2.3302E-02 | -1.1656E-02 | 2.6173E-03 |
-| 8 | 0 | -1.8412E-02 | -2.0419E-02 | 5.3346E-03 | -4.6833E-03 |
+| 8 | 0 | -1.8412E-02 | -2.0419E-03 | 5.3346E-03 | -4.6833E-03 |
 | 9 | 0 | 3.9091E-02 | -3.031E-03 | 1.9674E-03 | -2.0242E-04 |
 | 10 | 0 | -1.7708E-02 | 2.1824E-02 | -2.7829E-02 | 1.0107E-02 |
 | 11 | 0 | -1.3145E-02 | -4.5882E-03 | 2.5473E-04 | -3.0241E-04 |
@@ -82,5 +83,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A6 of surface 8 is -2.0419E-03, the patent text has -2.0419E-02. Only so do
+  the rays of the whole field meet; example 2 has -9.9704E-04 there.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.

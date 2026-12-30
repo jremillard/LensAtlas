@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.01 mm, f/1.8
+# Miniature camera lens, 5 elements, 3.98 mm, f/1.8
 
 - lens: US11029494B2/table-7
 - source: US11029494B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.01
+- focal_length_mm: 3.98
 - f_number: 1.8
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 4.01 mm at f/1.8.
+assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 3.98 mm at f/1.8.
 
 ## Conventions
 
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.01 | mm | 0.0865 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 3.98 | mm | 0.0547 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.544 for 1.54 / 55.9,
-  1.546 for 1.55 / 56.1, 1.667 for 1.67 / 20.4 the focal length is 4.003 mm and the rays meet; with
+- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.535 for 1.54 / 55.9,
+  1.545 for 1.55 / 56.1, 1.666 for 1.67 / 20.4 the focal length is 3.985 mm and the rays meet; with
   the printed ones it is 3.932 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.

@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.05
 - f_number: 1.48
+- half_field_deg: 39.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.05 mm at f/1.48.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.05 mm at f/1.48, with a
+half field of 39.4 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.05 
 - Object at infinity.
 - Stop: surface 5.
 - F-number 1.48 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.4.
+- Half field: 39.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | 3.4145 | 1.6348E-01 | -5.3235E-01 | 8.2742E-01 | -9.2359E-01 | 7.0216E-01 | -3.4859E-01 | 1.0789E-01 | -1.8877E-02 | 1.4115E-03 |
 | 11 | -81.2665 | 1.8561E-02 | -3.0311E-02 | 4.3829E-02 | -8.0067E-02 | 6.9633E-02 | -3.3104E-02 | 9.162E-03 | -1.4095E-03 | 9.3916E-05 |
 | 12 | -19.3514 | -4.6184E-02 | 4.9343E-02 | -1.7988E-01 | 1.9267E-01 | -1.0735E-01 | 3.3464E-02 | -5.4014E-03 | 3.3295E-04 | 3.5665E-06 |
-| 13 | -7.7879 | 1.5234E-01 | -1.0711E-01 | -5.2731E-02 | 8.2455E-02 | -3.6834E-02 | 7.4803E-03 | -5.4466E-04 | 2.8669E-05 | 4.5505E-06 |
+| 13 | -7.7879 | 1.5234E-01 | -1.0711E-01 | -5.2731E-02 | 8.2455E-02 | -3.6834E-02 | 7.4803E-03 | -5.4466E-04 | -2.8669E-05 | 4.5505E-06 |
 | 14 | -0.0526 | 1.2795E-01 | -1.3266E-01 | -7.4154E-03 | 7.2375E-02 | -4.5152E-02 | 1.3516E-02 | -2.2135E-03 | 1.9072E-04 | -6.7794E-06 |
 | 15 | -32.754 | 7.0656E-02 | -1.7703E-01 | 1.4011E-01 | -6.2515E-02 | 1.7213E-02 | -2.9738E-03 | 3.1358E-04 | -1.8423E-05 | 4.6172E-07 |
 
@@ -86,6 +88,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 3.4 mm as image height at the edge of the field. It is not compared: rays there
+  depend on more digits of the aspheric terms than the patent prints.
+- Misprint corrected: A18 of surface 13 is -2.8669E-05, the patent text has 2.8669E-05. Only so do
+  the rays of the whole field meet.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.7, 1.546 for 1.55 / 56.1,

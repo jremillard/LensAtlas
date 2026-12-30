@@ -54,15 +54,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 2 | -1.5 | 0 | 0 |
-| 3 | -1 | -4.20293E-02 | -7.59411E-02 |
-| 8 | -1 | 1.45942E-03 | -2.48153E-02 |
+| 2 | -0.5 | 0 | 0 |
+| 3 | 0 | -4.20293E-02 | -7.59411E-02 |
+| 8 | 0 | 1.45942E-03 | -2.48153E-02 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.006 | mm | 0.00402 | printed | TABLE-US-00009 or the text next to it |
+| ih | image height of the chief ray, magnitude | 78.7 deg | 1.26 | mm | 0.0252 | printed | TABLE-US-00009 or the text next to it |
 
 ## Printed but not compared
 
@@ -75,5 +76,3 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 0.98 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

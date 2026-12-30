@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.37 mm
+# Miniature camera lens, 7 elements, 4.37 mm, f/1.64
 
 - lens: US10996441B2/table-34
 - source: US10996441B2
@@ -10,13 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.37
+- f_number: 1.64
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.37 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.37 mm at f/1.64.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.37 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 1.64 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.52.
 - Image plane at the printed distance, the last thickness.
 

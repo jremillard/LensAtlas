@@ -8,9 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.8
+- half_field_deg: 82.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus and optical
 apparatus using the same". It has 3 elements and 5 aspheric surfaces. The focal length is 1 mm at
-f/2.8.
+f/2.8, with a half field of 82.35 degrees.
 
 ## Conventions
 
@@ -30,10 +31,10 @@ f/2.8.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 18.10 from surface 1.
 - Stop: surface 3.
 - F-number 2.8 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 1.37.
+- Half field: 82.35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,17 +54,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | -1.5 | -3.3189E-02 | -1.13368E-01 | 1.39055E-04 |
-| 5 | -1 | 1.95876E-02 | -2.12951E-02 | -1.11798E-01 |
-| 6 | -1 | 1.53307E-01 | -6.13653E-02 | 7.22583E-03 |
-| 7 | -1 | -1.16364E-02 | 3.51729E-02 | 4.67815E-03 |
-| 8 | -1 | 3.89194E-02 | 4.37327E-02 | 3.13471E-02 |
+| 2 | -0.5 | -3.3189E-02 | -1.13368E-01 | 1.39055E-04 |
+| 5 | 0 | 1.95876E-02 | -2.12951E-02 | -1.11798E-01 |
+| 6 | 0 | 1.53307E-01 | -6.13653E-02 | 7.22583E-03 |
+| 7 | 0 | -1.16364E-02 | 3.51729E-02 | 4.67815E-03 |
+| 8 | 0 | 3.89194E-02 | 4.37327E-02 | 3.13471E-02 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.0054 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 82.35 deg | 1.37 | mm | 0.0274 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -73,5 +75,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

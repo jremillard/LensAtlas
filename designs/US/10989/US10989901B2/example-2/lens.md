@@ -31,7 +31,7 @@ field of 21.848 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.075 behind surface 6, the middle of the space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 21.848 degrees.
 - Image plane at the printed distance, the last thickness.

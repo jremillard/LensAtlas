@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 0.97
 - f_number: 2.08
+- half_field_deg: 97.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
 electronic apparatus having the same". It has 7 elements and 12 aspheric surfaces. The focal length
-is 0.97 mm at f/2.08.
+is 0.97 mm at f/2.08, with a half field of 97.5 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ is 0.97 mm at f/2.08.
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2.08 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 97.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

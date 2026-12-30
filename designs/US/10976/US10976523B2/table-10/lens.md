@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.0712 | -1.0419E-02 | 6.58E-03 | -2.428E-02 | 1.7703E-02 | -5.1589E-03 | 3.4011E-03 | 2.8552E-03 | -7.8159E-04 | 7.907E-05 |
+| 1 | 0.0712 | -1.0419E-02 | 6.58E-03 | -2.428E-02 | 1.7703E-02 | -5.1589E-03 | -3.4011E-03 | 2.8552E-03 | -7.8159E-04 | 7.907E-05 |
 | 2 | 2.5319 | 8.0457E-03 | -7.36E-02 | 9.3041E-02 | -1.922E-01 | 2.4878E-01 | -1.7606E-01 | 6.9797E-02 | -1.4737E-02 | 1.2977E-03 |
 | 3 | -89.1924 | -1.2298E-02 | -4.9882E-02 | 7.4272E-02 | -1.5806E-01 | 2.5533E-01 | -2.2413E-01 | 1.0811E-01 | -2.734E-02 | 2.8682E-03 |
 | 4 | -24.4014 | -9.8702E-03 | -8.4078E-02 | 2.1831E-01 | -5.1098E-01 | 8.7583E-01 | -9.2974E-01 | 5.8082E-01 | -1.9695E-01 | 2.8178E-02 |
@@ -88,6 +88,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 3.4 mm as image height at the edge of the field. It is not compared: rays there
+  depend on more digits of the aspheric terms than the patent prints.
+- Misprint corrected: A14 of surface 1 is -3.4011E-03, the patent text has 3.4011E-03. Only so do
+  the rays of the whole field meet. The other examples of the patent have it so too.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.7, 1.546 for 1.55 / 56.1,

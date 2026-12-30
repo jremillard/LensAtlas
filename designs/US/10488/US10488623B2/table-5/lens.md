@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.864
 - f_number: 2
+- half_field_deg: 40.165
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.864 mm at f/2.
+7 elements and 14 aspheric surfaces. The focal length is 3.864 mm at f/2, with a half field of
+40.165 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 - Object at infinity.
 - Stop: 0.252 behind surface 1, as printed in the patent.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.261.
+- Half field: 40.165 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,13 +75,14 @@ Materials are index / Abbe number.
 | 11 | 24.556 | -9.004E-03 | -9.6059E-02 | 1.4641E-01 | -1.438E-01 | 7.1047E-02 | -1.7786E-02 | 1.5891E-03 |
 | 12 | -97.274 | 4.4015E-02 | -4.3823E-03 | -4.6309E-02 | 2.9871E-02 | -8.0173E-03 | 1.0374E-03 | -5.3308E-05 |
 | 13 | 5.6558 | -2.5423E-01 | 1.8901E-01 | -8.2801E-02 | 2.4135E-02 | -4.2524E-03 | 3.933E-04 | -1.3975E-05 |
-| 14 | -15.074 | -1.5715E-01 | 9.7324E-02 | -4.5903E-02 | 1.887E-02 | -2.1025E-03 | 1.8216E-04 | -6.5012E-06 |
+| 14 | -15.074 | -1.5715E-01 | 9.7324E-02 | -4.5903E-02 | 1.2887E-02 | -2.1025E-03 | 1.8216E-04 | -6.5012E-06 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.864 | mm | 0.0223 | printed | TABLE-US-00005 or the text next to it |
+| ih | image height of the chief ray, magnitude | 40.165 deg | 3.261 | mm | 0.0652 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -87,5 +90,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A10 of surface 14 is 1.2887E-02, the patent text has 1.887E-02. It has one
+  digit less than the other numbers, so a digit is lost. Only so do the rays of the whole field
+  meet, and only so does the printed image height follow.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.

@@ -1,4 +1,4 @@
-# Telephoto lens, 4 elements, 4.229 mm, f/4
+# Telephoto lens, 4 elements, 4.232 mm, f/2.19
 
 - lens: US10921557B2/table-11
 - source: US10921557B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 4.229
-- f_number: 4
-- half_field_deg: 4
+- focal_length_mm: 4.232
+- f_number: 2.19
+- half_field_deg: 24.022
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system of
-camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.229 mm at
-f/4, with a half field of 4 degrees.
+camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.232 mm at
+f/2.19, with a half field of 24.022 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ f/4, with a half field of 4 degrees.
 
 - Object at a distance of 260 from surface 1.
 - Stop: surface 3.
-- F-number 4 (focal length divided by entrance pupil diameter).
-- Half field: 4 degrees.
+- F-number 2.19 (focal length divided by entrance pupil diameter).
+- Half field: 24.022 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.229 | mm | 0.0169 | printed | TABLE-US-00011 or the text next to it |
+| f | focal length |  | 4.232 | mm | 0.0169 | printed | TABLE-US-00011 or the text next to it |
+| ih | image height of the chief ray, magnitude | 24.022 deg | 1.965 | mm | 0.0518 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 

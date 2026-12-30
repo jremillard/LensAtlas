@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.122
 - f_number: 2.2
+- half_field_deg: 43.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 4.122 mm at f/2.2.
+6 elements and 12 aspheric surfaces. The focal length is 4.122 mm at f/2.2, with a half field of
+43.1 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 - Object at infinity.
 - Stop: 0.2 behind surface 1, as printed in the patent.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.928.
+- Half field: 43.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.122 | mm | 0.0165 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 43.1 deg | 3.928 | mm | 0.0786 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 

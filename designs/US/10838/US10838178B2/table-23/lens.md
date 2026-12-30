@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.407 mm
+# Miniature camera lens, 6 elements, 1.407 mm, f/1.43
 
 - lens: US10838178B2/table-23
 - source: US10838178B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.407
+- f_number: 1.43
+- half_field_deg: 103
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.407 mm.
+aspheric surfaces. The focal length is 1.407 mm at f/1.43, with a half field of 103 degrees.
 
 ## Conventions
 
@@ -30,8 +32,8 @@ aspheric surfaces. The focal length is 1.407 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.43 (focal length divided by entrance pupil diameter).
+- Half field: 103 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,7 +62,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 3 | 0 | 3.1346E-03 | -1.5902E-04 | 1.2542E-06 | 5.3177E-08 | 0 |
 | 4 | 0 | 5.6022E-03 | -1.5964E-04 | -1.434E-05 | 3.9426E-05 | -6.8962E-06 |
-| 5 | 0 | -4.505E-03 | -3.8933E-04 | -1.7346E-04 | 1.3536E-05 | 0 |
+| 5 | 0 | -4.505E-03 | 3.8933E-04 | -1.7346E-04 | 1.3536E-05 | 0 |
 | 6 | 0 | 6.0523E-04 | 1.4028E-04 | -1.799E-05 | 2.4343E-06 | 0 |
 | 8 | 0 | 2.7048E-03 | -1.0313E-04 | 1.7257E-04 | -1.3905E-05 | 0 |
 | 9 | 0 | 2.3799E-02 | -6.2918E-03 | 1.5517E-03 | -1.4574E-04 | 0 |
@@ -81,5 +83,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A6 of surface 5 is 3.8933E-04, the patent text has -3.8933E-04. Only so do the
+  rays of the whole field meet (blur at the edge 89 before, 4 micrometers after).
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.

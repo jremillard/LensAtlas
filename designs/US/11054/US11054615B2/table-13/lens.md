@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 22
 - f_number: 3
-- half_field_deg: 7.6
+- half_field_deg: 7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A telephoto lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and
 electronic device comprising same". It has 10 elements and 20 aspheric surfaces. The focal length is
-22 mm at f/3, with a half field of 7.6 degrees.
+22 mm at f/3, with a half field of 7 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ electronic device comprising same". It has 10 elements and 20 aspheric surfaces.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number 3 (focal length divided by entrance pupil diameter).
-- Half field: 7.6 degrees.
+- Half field: 7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

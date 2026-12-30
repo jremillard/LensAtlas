@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.8
 - half_field_deg: 80.3
@@ -31,7 +31,7 @@ f/2.8, with a half field of 80.3 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 16.94 from surface 1.
 - Stop: surface 3.
 - F-number 2.8 (focal length divided by entrance pupil diameter).
 - Half field: 80.3 degrees.
@@ -72,5 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 1.18 mm as image height at the edge of the field. The chief ray at the half field
+  lands at 1.319 mm.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.

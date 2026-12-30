@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.045 mm
+# Miniature camera lens, 6 elements, 1.045 mm, f/2.05
 
 - lens: US10838178B2/table-13
 - source: US10838178B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.045
+- f_number: 2.05
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.045 mm.
+aspheric surfaces. The focal length is 1.045 mm at f/2.05, with a half field of 105 degrees.
 
 ## Conventions
 
@@ -30,8 +32,8 @@ aspheric surfaces. The focal length is 1.045 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
+- Half field: 105 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +69,7 @@ Materials are index / Abbe number.
 | 10 | 0 | -1.4356E-01 | 8.0078E-02 | -3.04E-02 | 9.7771E-04 |
 | 11 | 0 | -9.4785E-02 | 2.2268E-02 | -8.0751E-03 | 4.6429E-04 |
 | 12 | 0 | -8.0829E-02 | 2.594E-02 | -7.0775E-03 | 4.997E-04 |
-| 13 | 0 | 1.1293E-02 | 1.6412E-02 | 2.0493E-03 | 4.8272E-04 |
+| 13 | 0 | 1.1293E-02 | 1.6412E-03 | 2.0493E-03 | 4.8272E-04 |
 
 ## Expected results
 
@@ -81,5 +83,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A6 of surface 13 is 1.6412E-03, the patent text has 1.6412E-02. Only so do the
+  rays of the whole field meet (blur 387 before, 10 micrometers after, summed over five field
+  angles).
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
