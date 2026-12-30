@@ -1,25 +1,25 @@
-# Optical disc lens or collimator, 4 elements, 4.41 mm
+# Camera lens, 4 elements, 4.41 mm, f/2
 
 - lens: US8508862B2/example-6
 - source: US8508862B2
 - example: Example 6, in text.md
-- type: optical disc lens or collimator
+- type: camera lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.41
-- f_number: not given
+- f_number: 2
 - half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Fujifilm Corporation from the patent "Image pickup lens and
-image pickup apparatus". It has 4 elements and 2 aspheric surfaces. The focal length is 4.41 mm,
-with a half field of 30 degrees.
+A camera lens by Fujifilm Corporation from the patent "Image pickup lens and image pickup
+apparatus". It has 4 elements and 2 aspheric surfaces. The focal length is 4.41 mm at f/2, with a
+half field of 30 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ with a half field of 30 degrees.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 30.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.41 | mm | 0.0176 | printed | lens table of Example 6 in text.md |
+| f_1 | focal length of element 1 |  | -5.24 | mm | 0.006 | printed | table 19 in text.md |
 
 ## Printed but not compared
 
@@ -80,4 +81,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.
+- Aperture: the patent says that each lens has an F-number of about 2.0; the table has none.
+- Field: a total angle of about 60 degrees is told for all lenses together, not next to the table.

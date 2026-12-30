@@ -80,6 +80,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed focal lengths of the four elements follow from the table to all digits, but the
+  printed focal length of the whole lens is 0.4 to 0.9 % longer than the calculated one in
+  embodiments 2 to 5 alike. The patent must mean something slightly different.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

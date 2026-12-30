@@ -5,7 +5,7 @@
 - example: Example 1, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Olympus Corporation from the patent "Image pickup optical system and
-image pickup apparatus using the same". It has 5 elements and 9 aspheric surfaces. The patent prints no focal length; the table gives 4.192 mm.
+image pickup apparatus using the same". It has 5 elements and 9 aspheric surfaces. The patent prints
+no focal length; the table gives 4.192 mm.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ image pickup apparatus using the same". It has 5 elements and 9 aspheric surface
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +41,7 @@ image pickup apparatus using the same". It has 5 elements and 9 aspheric surface
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.24 | air |  |
+| 1 | infinity | -0.24 | air | stop |
 | 2 | 1.856 | 1.08 | 1.53367 / 55.87 | element 1, asphere |
 | 3 | -5.955 | 0.05 | air | asphere |
 | 4 | -14338.301 | 0.35 | 1.6142 / 25.6 | element 2, asphere |
@@ -57,15 +58,15 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | -0.608 | 5.42282E-03 | -1.32665E-02 | 1.94497E-02 | -1.91967E-02 | -5.18466E-03 | 0 |
-| 3 | -1.132 | -4.75171E-02 | -2.13608E-02 | 9.22856E-03 | -6.73286E-03 | -5.18466E-03 | 0 |
-| 4 | -0.638 | -6.15188E-02 | -1.79612E-02 | 1.89328E-02 | 1.80698E-03 | -5.18466E-03 | -1E-06 |
+| 2 | -0.608 | 5.42282E-03 | -1.32665E-02 | 1.94497E-02 | -1.91967E-02 | 0 | 0 |
+| 3 | -1.132 | -4.75171E-02 | -2.13608E-02 | 9.22856E-03 | -6.73286E-03 | 0 | 0 |
+| 4 | -0 | -6.15188E-02 | -1.79612E-02 | 1.89328E-02 | 1.80698E-03 | 0 | 0 |
 | 5 | -0.638 | 1.51281E-03 | -7.49025E-04 | -4.3651E-03 | 1.9349E-02 | -5.18466E-03 | 0 |
 | 6 | 11.806 | -2.53073E-03 | -2.22078E-02 | 9.10678E-03 | -8.28913E-04 | 0 | 0 |
 | 7 | 12.64 | 6.54414E-03 | -1.76564E-02 | -1.90853E-02 | 1.30128E-02 | 0 | 0 |
 | 8 | -3.428 | -6.43549E-02 | 1.07122E-02 | -3.2414E-03 | 2.44934E-03 | 0 | 0 |
-| 9 | -9.434 | -5.06133E-02 | 5.36974E-03 | 2.44905E-03 | -3.5922E-04 | 0 | 0 |
-| 10 | -9.434 | -5.61038E-02 | 1.38799E-02 | -3.24067E-03 | 2.79623E-04 | 1E-06 | 0 |
+| 9 | 0 | -5.06133E-02 | 5.36974E-03 | 2.44905E-03 | -3.5922E-04 | 0 | 0 |
+| 10 | -9.434 | -5.61038E-02 | 1.38799E-02 | -3.24067E-03 | 2.79623E-04 | 1E-06 | -1E-06 |
 
 ## Expected results
 

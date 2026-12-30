@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.44
 - f_number: 2.45
-- half_field_deg: not given
+- half_field_deg: 35.0
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical image capturing lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.44 mm at f/2.45.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.44 mm at f/2.45, with a
+half field of 35.0 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.44 
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

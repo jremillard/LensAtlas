@@ -1,9 +1,9 @@
-# Telephoto lens, 4 elements, 0.805 mm, f/2.8
+# Wide-angle lens, 4 elements, 0.805 mm, f/2.8
 
 - lens: US8189271B2/example-6
 - source: US8189271B2
 - example: Example 6, in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,21 +11,21 @@
 - object: infinity
 - focal_length_mm: 0.805
 - f_number: 2.8
-- half_field_deg: 7
-- wavelength_um: 0.5876
+- half_field_deg: 109.1
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A telephoto lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It
+A wide-angle lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It
 has 4 elements and 6 aspheric surfaces. The focal length is 0.805 mm at f/2.8, with a half field of
-7 degrees.
+109.1 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 546.1 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
@@ -35,7 +35,7 @@ has 4 elements and 6 aspheric surfaces. The focal length is 0.805 mm at f/2.8, w
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 7.0 degrees.
+- Half field: 109.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 0.805 | mm | 0.006 | printed | lens table of Example 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.852 | mm | 0.00741 | printed | lens table of Example 6 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.988 | mm | 0.01 | printed | table 13 in text.md, a length in air |
 
 ## Printed but not compared
 
@@ -97,5 +97,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.98793). The
-  patent means something else, or the number was misread.

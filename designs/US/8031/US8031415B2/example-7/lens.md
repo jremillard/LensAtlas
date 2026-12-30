@@ -1,9 +1,9 @@
-# Camera lens, 2 elements, 1.59 mm, f/2.8
+# Miniature camera lens, 2 elements, 1.59 mm, f/2.8
 
 - lens: US8031415B2/example-7
 - source: US8031415B2
 - example: Example 7, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.59
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 29
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device, portable
-terminal, and method for manufacturing imaging lens". It has 2 elements and 2 aspheric surfaces. The
-focal length is 1.59 mm at f/2.8.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device,
+portable terminal, and method for manufacturing imaging lens". It has 2 elements and 2 aspheric
+surfaces. The focal length is 1.59 mm at f/2.8, with a half field of 29 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ focal length is 1.59 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

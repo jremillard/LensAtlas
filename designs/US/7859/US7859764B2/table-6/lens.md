@@ -1,24 +1,25 @@
-# Miniature camera lens, 5 elements
+# Zoom lens, 5 elements, 4.50 to 12.36 mm, f/3.40 to 5.90
 
 - lens: US7859764B2/table-6
 - source: US7859764B2
 - example: Table 6, in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 4.50 to 12.36
+- f_number: 3.40 to 5.90
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Variable-power optical system,
-image pickup device, and digital apparatus". It has 5 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 4.501 mm.
+A zoom lens by Konica Minolta Opto, Inc. from the patent "Variable-power optical system, image
+pickup device, and digital apparatus". It has 5 elements and 10 aspheric surfaces. The focal length
+is 4.50 to 12.36 mm at f/3.40 to 5.90.
 
 ## Conventions
 
@@ -32,9 +33,17 @@ image pickup device, and digital apparatus". It has 5 elements and 10 aspheric s
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | d4 | d9 |
+|---|---|---|---|---|
+| 1 | 4.50 | 3.40 | 9.609 | 4.522 |
+| 2 | 8.55 | 4.68 | 3.119 | 8.100 |
+| 3 | 12.36 | 5.90 | 0.899 | 11.462 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,16 +52,16 @@ image pickup device, and digital apparatus". It has 5 elements and 10 aspheric s
 | 1 | -20.561 | 0.8 | 1.53048 / 55.72 | element 1, asphere |
 | 2 | 3.465 | 1.634 | air | asphere |
 | 3 | 9.74 | 1.42 | 1.5834 / 30.23 | element 2, asphere |
-| 4 | -650.837 | 9.609 | air | asphere |
+| 4 | -650.837 | d4 | air | asphere |
 | 5 | infinity | 0 | air | stop |
 | 6 | 3.402 | 3.156 | 1.58913 / 61.24 | element 3, asphere |
 | 7 | -3.501 | 0.239 | air | asphere |
 | 8 | -3.676 | 0.917 | 1.5834 / 30.23 | element 4, asphere |
-| 9 | 5.112 | 4.522 | air | asphere |
+| 9 | 5.112 | d9 | air | asphere |
 | 10 | 13.809 | 1.494 | 1.5834 / 30.23 | element 5, asphere |
 | 11 | -21.034 | 0.868 | air | asphere |
 | 12 | infinity | 0.3 | 1.5168 / 64.2 |  |
-| 13 | infinity | 0.54 | air | to the image |
+| 13 | infinity | 0.540 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,7 +82,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 0.54 | mm | 0.09 | printed | last thickness of the lens table in text.md |
+| f_1 | focal length | position 1 | 4.50 | mm | 0.018 | printed | text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.540 | mm | 0.02 | printed | text.md |
+| f_2 | focal length | position 2 | 8.55 | mm | 0.0342 | printed | text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.540 | mm | 0.02 | printed | text.md |
+| f_3 | focal length | position 3 | 12.36 | mm | 0.0494 | printed | text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.540 | mm | 0.0532 | printed | text.md |
 
 ## Printed but not compared
 
@@ -81,5 +95,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.501 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

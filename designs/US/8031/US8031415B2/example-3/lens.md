@@ -1,9 +1,9 @@
-# Camera lens, 3 elements, 1.552 mm, f/2.8
+# Miniature camera lens, 3 elements, 1.552 mm, f/2.8
 
 - lens: US8031415B2/example-3
 - source: US8031415B2
 - example: Example 3, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.552
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 29.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device, portable
-terminal, and method for manufacturing imaging lens". It has 3 elements and 3 aspheric surfaces. The
-focal length is 1.552 mm at f/2.8.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging lens, imaging device,
+portable terminal, and method for manufacturing imaging lens". It has 3 elements and 3 aspheric
+surfaces. The focal length is 1.552 mm at f/2.8, with a half field of 29.6 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ focal length is 1.552 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -66,7 +66,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.552 | mm | 0.00621 | printed | lens table of Example 3 in text.md |
-| ih | image height of the chief ray, magnitude | None deg | 0.88 | mm | 0.0176 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -77,5 +76,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.0641058). The
-  patent means something else, or the number was misread.

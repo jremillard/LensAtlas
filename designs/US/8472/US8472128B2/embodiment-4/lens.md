@@ -5,7 +5,7 @@
 - example: Embodiment 4, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -61,10 +61,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | -20 | -6.1144E-02 | -1.81835E-01 | 1.15774E-01 | -5.68531E-01 | 3.69395E-01 | 0 |
-| 3 | -10.975 | -1.47262E-01 | -1.49279E-01 | 2.47893E-02 | 4.63826E-02 | -1.87289E-01 | 0 |
-| 4 | 3 | -5.02689E-02 | -1.37441E-01 | 3.66561E-01 | -7.67419E-01 | 1.02656E+00 | 0 |
-| 5 | -8.31888 | 2.21456E-02 | -8.53743E-02 | 1.56738E-01 | -3.29701E-01 | 3.51493E-01 | 0 |
+| 2 | -20 | -6.1144E-02 | -1.81835E-01 | 1.15774E-01 | -5.68531E-01 | 3.69395E-01 | -8.68706E-02 |
+| 3 | -10.975 | -1.47262E-01 | -1.49279E-01 | 2.47893E-02 | 4.63826E-02 | -1.87289E-01 | 4.59846E-02 |
+| 4 | 3 | -5.02689E-02 | -1.37441E-01 | 3.66561E-01 | -7.67419E-01 | 1.02656E+00 | -5.07837E-01 |
+| 5 | -8.31888 | 2.21456E-02 | -8.53743E-02 | 1.56738E-01 | -3.29701E-01 | 3.51493E-01 | -1.28533E-01 |
 | 6 | 3 | -1.29568E-01 | -1.28011E-02 | 2.72663E-01 | -3.10029E-01 | 1.20615E-01 | 0 |
 | 7 | -4.61144 | -5.609E-02 | -1.19069E-01 | 9.2115E-02 | -7.74412E-02 | 3.43378E-02 | 0 |
 | 8 | -20 | 4.67698E-02 | 8.72886E-03 | -2.33486E-01 | 2.81228E-01 | -1.8018E-01 | 4.71001E-02 |
@@ -86,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent leaves cells of the aspheric table empty and the text does not show which. The terms
+  stand where the lens is sharp: the blur over the field is then 0.0020 mm, and at least 0.1042 mm
+  with every other choice.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

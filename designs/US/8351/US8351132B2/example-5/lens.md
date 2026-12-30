@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Olympus Corporation from the patent "Image pickup optical system and
-image pickup apparatus using the same". It has 5 elements and 9 aspheric surfaces. The patent prints no focal length; the table gives 4.247 mm.
+image pickup apparatus using the same". It has 5 elements and 9 aspheric surfaces. The patent prints
+no focal length; the table gives 4.247 mm.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ image pickup apparatus using the same". It has 5 elements and 9 aspheric surface
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +41,7 @@ image pickup apparatus using the same". It has 5 elements and 9 aspheric surface
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.24 | air |  |
+| 1 | infinity | -0.24 | air | stop |
 | 2 | 1.788 | 1.03 | 1.53367 / 55.87 | element 1, asphere |
 | 3 | -8.947 | 0.05 | air | asphere |
 | 4 | 37.841 | 0.35 | 1.6142 / 25.6 | element 2, asphere |

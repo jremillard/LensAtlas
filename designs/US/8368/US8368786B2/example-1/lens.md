@@ -1,14 +1,14 @@
-# Optical disc lens or collimator, 6 elements, 3.704 mm, f/2.88
+# Miniature camera lens, 6 elements, 3.704 mm, f/2.88
 
 - lens: US8368786B2/example-1
 - source: US8368786B2
 - example: Example 1, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.704
 - f_number: 2.88
 - half_field_deg: 31.35
@@ -17,11 +17,10 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens
-including at least one lens block wherein a lens portion or lens portions are formed on a lens
-substrate, image pickup device, digital apparatus and manufacturing method of image pickup lens". It
-has 6 elements and 6 aspheric surfaces. The focal length is 3.704 mm at f/2.88, with a half field of
-31.35 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens including at
+least one lens block wherein a lens portion or lens portions are formed on a lens substrate, image
+pickup device, digital apparatus and manufacturing method of image pickup lens". It has 6 elements
+and 6 aspheric surfaces. The focal length is 3.704 mm at f/2.88, with a half field of 31.35 degrees.
 
 ## Conventions
 
@@ -33,7 +32,7 @@ has 6 elements and 6 aspheric surfaces. The focal length is 3.704 mm at f/2.88, 
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1456 from surface 1.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.35 degrees.
@@ -74,7 +73,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.704 | mm | 0.0148 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 0.914 | mm | 0.014 | printed | lens table of Example 1 in text.md |
+| bf | paraxial image distance from the last surface |  | 0.054 | mm | 0.006 | printed | last thickness of table 1 in text.md |
+| f_b1 | focal length of surfaces 1 to 4 |  | 3.00 | mm | 0.012 | printed | table 1 in text.md |
+| f_b2 | focal length of surfaces 5 to 8 |  | -690.94 | mm | 35.5 | printed | table 1 in text.md |
+| f_b3 | focal length of surfaces 9 to 12 |  | -5.98 | mm | 0.0239 | printed | table 1 in text.md |
 
 ## Printed but not compared
 

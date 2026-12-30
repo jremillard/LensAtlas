@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.24
+- focal_length_mm: 4.26
 - f_number: 2.6
 - half_field_deg: 37.7
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.24 mm at f/2.6, with a
+assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.26 mm at f/2.6, with a
 half field of 37.7 degrees.
 
 ## Conventions
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.24 | mm | 0.017 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 4.26 | mm | 0.0256 | printed | table 3 in text.md |
 
 ## Printed but not compared
 
@@ -80,6 +80,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed focal lengths of the four elements follow from the table to all digits, but the
+  printed focal length of the whole lens is 0.4 to 0.9 % longer than the calculated one in
+  embodiments 2 to 5 alike. The patent must mean something slightly different.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
