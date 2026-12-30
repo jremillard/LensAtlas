@@ -36,7 +36,7 @@ tube lens that the view passes too.
 - Object at a distance of 148.0337 from surface 1.
 - Stop: surface 5.
 - F-number: not given. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Field: object heights up to 11.8.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,4 +88,7 @@ Materials are index / Abbe number.
 - Surface 5 has the radius -44 in the row "Diaphragm".
 - Examples 2 to 4 are not in LensAtlas: with the printed tables their picture is not sharp and lies
   2 to 4 mm behind the display.
+- The patent prints an image height H of 23.1 mm at the image surface and 8 mm at the display, and
+  23.69 mm and 8.02 mm as the diameters of the two. They are read as full sizes, so the object
+  heights go up to 11.8 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

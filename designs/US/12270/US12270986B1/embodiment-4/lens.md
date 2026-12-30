@@ -91,4 +91,7 @@ Materials are index / Abbe number.
   gives the distance and the diameter of the pupil of the eye.
 - In one line of the table the cells of thickness, diameter and conic constant are pushed to the
   right in the text. Read as an air space, the focal length follows.
+- Only the middle of the field is sharp with this table: about 10 degrees off the axis the rays no
+  longer meet at the display. The formula of the patent has terms of even powers next to K, but
+  the tables print K only, so terms seem to be missing. The focal length is not touched by this.
 - The table was read by an AI from the text of the patent and traced before it was taken.

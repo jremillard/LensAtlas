@@ -49,17 +49,18 @@ driver of a car in near infrared light.
 | 5 | -1.36 | 0.1 | air | asphere |
 | 6 | 5.686 | 0.83 | 1.82 / 24 | element 3, asphere |
 | 7 | 2.171 | 0.5 | air | asphere |
-| 8 | infinity | 0.37 | air |  |
-| 9 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
-| 10 | infinity | 0.125 | air |  |
+| 8 | infinity | 0.3 | 1.52 / 64.2 | plane plate, filter |
+| 9 | infinity | 0.37 | air |  |
+| 10 | infinity | 0.4 | 1.52 / 64.2 | plane plate |
+| 11 | infinity | 0.125 | air |  |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 4 | -2.676 | -7.7E-02 | 8.605E-03 | -4.3E-02 | 7E-02 | -2.1E-02 |
+| 4 | -2.676 | -7.7E-02 | -8.605E-03 | -4.3E-02 | 7E-02 | -2.1E-02 |
 | 5 | -3.004 | -9E-02 | 2.7E-02 | -9.933E-03 | 2.581E-03 | 6.543E-04 |
-| 6 | 2.388 | -7E-02 | 2E-02 | -1.815E-03 | 6.816E-04 | 1.45E-04 |
+| 6 | 2.388 | -7E-02 | 2E-02 | -1.815E-03 | -6.816E-04 | 1.45E-04 |
 | 7 | -10.057 | -4.7E-02 | 8.943E-03 | -8.531E-04 | -1.236E-04 | 2.592E-05 |
 
 ## Expected results
@@ -67,7 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.62 | mm | 0.109 | printed | Table 13 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.16 | printed | Table 13 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.125 | mm | 0.12 | printed | Table 13 in text.md |
 
 ## Printed but not compared
 
@@ -78,6 +79,9 @@ Materials are index / Abbe number.
 - The index of the glasses is printed with two decimals only, so the focal length is 1 to 3 % off at
   the d line. With full glass values at 940 nm it follows within 0.3 %. The lens is made for 800 to
   1100 nm.
-- The paraxial focus lies 0.1 to 0.2 mm behind the printed image plane. The patent shows a
-  longitudinal aberration of the same size.
+- The paraxial focus lies 0.05 mm behind the last surface with the indices of this table, and 0.10
+  mm with full glass values at 940 nm; the patent prints 0.125 mm.
+- Misprint corrected: A6 of surface 4 (S3) is -8.605E-03 and A10 of surface 6 (S5) is -6.816E-04.
+  The text prints both without the minus sign. With both signs the spot at 27 degrees falls from
+  190 to 8 µm, and the image height follows the printed ratio IH/(f tan θ) = 1.034.
 - The table was read by an AI from the text of the patent and traced before it was taken.

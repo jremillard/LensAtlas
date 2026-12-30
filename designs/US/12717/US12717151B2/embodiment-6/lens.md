@@ -100,4 +100,8 @@ Materials are index / Abbe number.
 - The first optical systems of the patent (Embodiments 1 to 4, folded headset eyepieces) are not in
   LensAtlas: their aspheric terms are given for a scaled height, and the text does not say the
   scale.
+- The table is sharp to about 60 degrees off the axis. Rays from further out miss or blur,
+  although the patent prints a field of 214 degrees. The aspheres of surfaces 4 to 6 and 8 have
+  terms up to the power of 30 that cancel each other. They are printed with five digits, and the
+  surface turns over just outside the used part.
 - The table was read by an AI from the text of the patent and traced before it was taken.
