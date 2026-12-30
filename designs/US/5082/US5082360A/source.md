@@ -19,3 +19,9 @@
 
 - [embodiment-4](embodiment-4/lens.md)
 - [embodiment-5](embodiment-5/lens.md)
+- [embodiments-1-to-3-master](embodiments-1-to-3-master/lens.md)
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
+- [embodiment-4-with-converter](embodiment-4-with-converter/lens.md)
+- [embodiment-5-with-converter](embodiment-5-with-converter/lens.md)
