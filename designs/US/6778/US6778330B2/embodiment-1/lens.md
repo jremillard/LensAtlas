@@ -1,39 +1,46 @@
-# Telephoto lens, 4 elements, 37.1 mm, f/4
+# Zoom lens, 4 elements, 36.872 to 37.309 mm, f/4
 
 - lens: US6778330B2/embodiment-1
 - source: US6778330B2
-- example: Embodiment 1, in text.md
-- type: telephoto lens
+- example: Embodiment 1 in text.md
+- type: zoom lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 37.1
+- configurations: 4
+- object: finite
+- focal_length_mm: 36.872 to 37.309
 - f_number: 4
 - half_field_deg: 4.4
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A telephoto lens by PENTAX Corporation from the patent "Focusing apparatus of a telescopic lens
-system". It has 4 elements with spherical surfaces only. The focal length is 37.1 mm at f/4, with a
-half field of 4.4 degrees.
+A zoom lens by PENTAX Corporation from the patent "Focusing apparatus of a telescopic lens system".
+It has 4 elements with spherical surfaces only. The focal length is 36.872 to 37.309 mm at f/4, with
+a half field of 4.4 degrees. The table gives 4 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- The object distance from surface 1 changes: see the table.
+- Stop: not given. Use surface 4. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | object distance | F-number | half field (deg) | d3 | d7 | d11 |
+|---|---|---|---|---|---|---|---|
+| 1 | 37.1 | infinity | 4 | 4.4 | 11.14 | 11.992 | 0.5 |
+| 2 | 37.102 | 1896.5 | not given | not given | 11.14 | 12.734 | 0.4999976 |
+| 3 | 37.309 | 1906.1 | not given | not given | 12.531 | 11.992 | 0.5000074 |
+| 4 | 36.872 | 1885 | not given | not given | 9.57 | 13.562 | 0.4999885 |
 
 ## Prescription
 
@@ -41,15 +48,15 @@ half field of 4.4 degrees.
 |---|---|---|---|---|
 | 1 | 20.276 | 2.5 | 1.51633 / 64.1 | element 1 |
 | 2 | -20.958 | 1.2 | 1.60342 / 38 | element 2 |
-| 3 | 316.548 | 11.14 | air |  |
+| 3 | 316.548 | d3 | air |  |
 | 4 | 11.057 | 1.5 | 1.51633 / 64.1 | element 3 |
 | 5 | 26.198 | 1.887 | air |  |
 | 6 | 9.813 | 1.2 | 1.60342 / 38 | element 4 |
-| 7 | 6.5 | 11.992 | air |  |
-| 8 | infinity | 2.35 | 1.51633 / 64.1 |  |
+| 7 | 6.5 | d7 | air |  |
+| 8 | infinity | 2.35 | 1.51633 / 64.1 | filter or cover glass |
 | 9 | infinity | 5.2 | air |  |
-| 10 | infinity | 1 | 1.51633 / 64.1 |  |
-| 11 | infinity | 0.500065 | air | to the image |
+| 10 | infinity | 1 | 1.51633 / 64.1 | filter or cover glass |
+| 11 | infinity | d11 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -57,17 +64,19 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 37.1 | mm | 0.148 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.5 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 37.1 | mm | 0.148 | printed | Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface | position 1 | 0.5 | mm | 0.2226 | printed | Embodiment 1 in text.md |
+| magnification_2 | magnification | position 2 | -0.02 |  | 0.0004 | printed | Embodiment 1 in text.md |
+| magnification_3 | magnification | position 3 | -0.02 |  | 0.0004 | printed | Embodiment 1 in text.md |
+| magnification_4 | magnification | position 4 | -0.02 |  | 0.0004 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
-- The space after surface 3, 7 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- Positions 2, 3 and 4 show three ways to focus on the same distance: by moving the whole lens, the
+  first group or the second group. The object distances are calculated from the printed spaces; the
+  magnifications of -0.02 follow.
+- The table was read by an AI from the text of the patent and traced before it was taken.
