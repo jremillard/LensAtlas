@@ -13,7 +13,7 @@ STOP = 1  # not given in the patent
 EPD = 15.06 / 4  # the F-number is not given, and no result depends on it
 
 ASPHERES = {  # surface: conic constant, A4
-    2: (1.0, 2.6581e-05),
+    2: (-1.0, 2.6581e-05),
 }
 
 ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
