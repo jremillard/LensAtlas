@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 28.5 to 118 mm, f/5.6 to 11.2
+# Zoom lens, 6 elements, 28.5 to 118 mm, f/5.6 to 12.8
 
 - lens: US6721107B2/embodiment-2
 - source: US6721107B2
@@ -10,7 +10,7 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 28.5 to 118
-- f_number: 5.6 to 11.2
+- f_number: 5.6 to 12.8
 - half_field_deg: 37.2 to 10.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by PENTAX Corporation from the patent "Zoom lens system". It has 6 elements and 2
-aspheric surfaces. The focal length is 28.5 to 118 mm at f/5.6 to 11.2, with a half field of 37.2 to
+aspheric surfaces. The focal length is 28.5 to 118 mm at f/5.6 to 12.8, with a half field of 37.2 to
 10.4 degrees. The table gives 4 positions.
 
 ## Conventions
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 28.5 to 118 mm at f/5.6 to 11.2, with a h
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,8 +41,8 @@ aspheric surfaces. The focal length is 28.5 to 118 mm at f/5.6 to 11.2, with a h
 |---|---|---|---|---|---|---|
 | 1 | 28.5 | 5.6 | 37.2 | 2.95 | 11.23 | 7.998718 |
 | 2 | 70 | 7.8 | 17 | 1 | 4.43 | 42.017683 |
-| 3 | 105 | 7.7 | 11.6 | 0.45 | 2.78 | 70.269132 |
-| 4 | 118 | 11.2 | 10.4 | 0.3 | 2.43 | 80.528708 |
+| 3 | 105 | 11.2 | 11.6 | 0.45 | 2.78 | 70.269132 |
+| 4 | 118 | 12.8 | 10.4 | 0.3 | 2.43 | 80.528708 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The table prints five F-numbers for four focal lengths, 5.6, 7.8, 7.7, 11.2 and 12.8. The third
+  was left out: the first embodiment has it for a second position at 70 mm, and 12.8 belongs to 118
+  mm there.

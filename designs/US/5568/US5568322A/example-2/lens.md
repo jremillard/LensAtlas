@@ -25,14 +25,14 @@ has 4 elements with spherical surfaces only. The focal length is 30.6 mm at f/4.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
 - Object at a distance of 301.973 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.33 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 14.34.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,3 +65,5 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - Object distance: calculated from the printed magnification, -0.112, like the distance of the
   image.
+- The stop is a thin ring or a coating between the second and the third lens; the text gives only
+  the space.

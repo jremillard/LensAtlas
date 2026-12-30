@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 28 to 33.6
 - f_number: 2 to 2.3
-- half_field_deg: 28
+- half_field_deg: not given
+- magnification: -0.01159 to -0.0139
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A zoom projection lens by Nittoh Kogaku K.K. from the patent "Projection zoom lens system and
 projector". It has 9 elements and one aspheric surface. The focal length is 28 to 33.6 mm at f/2 to
-2.3, with a half field of 28 degrees. The table gives 3 positions.
+2.3. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,18 +32,18 @@ projector". It has 9 elements and one aspheric surface. The focal length is 28 t
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d2 | d4 | d7 | d14 | d18 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 28 | 2 | 28 | 10.92 | 7.78 | 7.27 | 0.6 | 7.216389 |
-| 2 | 30.76 | not given | not given | 8.74 | 5.02 | 10.53 | 2.28 | 7.148484 |
-| 3 | 33.6 | 2.3 | not given | 6.98 | 1.81 | 13.77 | 4 | 7.001373 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d2 | d4 | d7 | d14 | d18 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 28 | 2 | not given | 2400 | -0.01159 | 10.92 | 7.78 | 7.27 | 0.6 | 7.541033 |
+| 2 | 30.76 | not given | not given | 2400 | -0.01273 | 8.74 | 5.02 | 10.53 | 2.28 | 7.540025 |
+| 3 | 33.6 | 2.3 | not given | 2400 | -0.0139 | 6.98 | 1.81 | 13.77 | 4 | 7.468365 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,3 +93,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The distances of the table are for a picture 2.4 m in front of the lens. The object distance is
+  this 2.4 m, counted from surface 1. The magnifications are calculated. The focal lengths follow
+  from the same distances.

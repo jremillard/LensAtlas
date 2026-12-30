@@ -18,3 +18,8 @@
 ## Lenses in this file
 
 - [lens-table-2](lens-table-2/lens.md)
+- [light-projection-2](light-projection-2/lens.md)
+- [finder-1](finder-1/lens.md)
+- [finder-2](finder-2/lens.md)
+- [finder-3](finder-3/lens.md)
+- [light-projection-3](light-projection-3/lens.md)

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39.34 to 110.45
 - f_number: 4.14 to 11.63
-- half_field_deg: not given
+- half_field_deg: 28.11 to 11.085
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system, and image pickup system
 using the same". It has 6 elements and 2 aspheric surfaces. The focal length is 39.34 to 110.45 mm
-at f/4.14 to 11.63. The table gives 3 positions.
+at f/4.14 to 11.63, with a half field of 28.11 to 11.085 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/4.14 to 11.63. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 |
 |---|---|---|---|---|---|
-| 1 | 39.34 | 4.14 | not given | 16.4 | 7.008078 |
-| 2 | 67.88 | 7.12 | not given | 7.77 | 33.961248 |
-| 3 | 110.45 | 11.63 | not given | 3.19 | 74.137999 |
+| 1 | 39.34 | 4.14 | 28.11 | 16.4 | 7.008078 |
+| 2 | 67.88 | 7.12 | 17.635 | 7.77 | 33.961248 |
+| 3 | 110.45 | 11.63 | 11.085 | 3.19 | 74.137999 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 3 | 6.727 | -1.6855E-04 | -1.0574E-06 | -9.4838E-09 | -7.2298E-11 | 0 |
-| 8 | 7.4399 | 7.9041E-06 | 4.5234E-07 | -1.7238E-10 | 6.0203E-11 | -3.1965E-14 |
+| 8 | 7.4399 | 7.9041E-05 | 4.5234E-07 | -1.7238E-10 | 6.0203E-11 | -3.1965E-14 |
 
 ## Expected results
 
@@ -87,3 +87,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A4 of surface 8 is printed as 7.9041e-6. With 7.9041e-5 rays on the axis meet within 6, 11 and 11
+  micrometers at the three positions, against 11, 147 and 696 as printed. The same term is 1.7e-5 to
+  6.6e-5 in the other examples. The number was changed.
+- The patent prints 6.85, 33.37 and 72.45 mm for the back focus. The table gives 7.01, 33.96 and
+  74.14 mm. No single number of the table explains that, so there may be another misprint; the focal
+  lengths fit.

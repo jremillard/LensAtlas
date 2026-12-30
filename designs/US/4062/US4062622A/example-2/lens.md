@@ -30,7 +30,7 @@ at f/4, with a half field of 47 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 4.8785 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -48,13 +48,13 @@ at f/4, with a half field of 47 degrees.
 | 7 | 160.983 | 52.198 | 1.71736 / 29.5 | element 4 |
 | 8 | -157.569 | 9.757 | air |  |
 | 9 | -487.829 | 13.952 | 1.63854 / 55.4 | element 5 |
-| 10 | -81.711 | -0.537 | air |  |
+| 10 | -81.711 | 0.537 | air |  |
 | 11 | -229.279 | 5.854 | 1.80518 / 25.4 | element 6 |
 | 12 | 138.348 | 4.878 | air |  |
 | 13 | 9620.601 | 13.025 | 1.48749 / 70.1 | element 7 |
 | 14 | -58.393 | 0.488 | air |  |
 | 15 | -380.506 | 8.342 | 1.51633 / 64.1 | element 8 |
-| 16 | -156.056 | 181.308469 | air | to the image |
+| 16 | -156.056 | 180.767455 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,6 +63,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 180.77 | mm | 0.723 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,3 +73,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The diaphragm lies between the fourth and the fifth group (text). The place within this space is
+  not printed, the middle is used.
+- d10 is printed as "d10 - 0.537" in the example and as 0.537 in claim 6. The dash is an equals
+  sign: the space is 0.537.
+- Claim 6 prints r12 = 38.348 and d12 = 44.878 by mistake. The numbers of the example give the
+  printed focal length and back focus.

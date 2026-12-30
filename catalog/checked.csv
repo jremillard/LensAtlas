@@ -24983,3 +24983,206 @@ US/7002/US7002741B2/table-6,ok,,
 US/7095/US7095508B2/table-2,ok,,
 US/7095/US7095508B2/table-3,ok,,
 US/7095/US7095508B2/table-4,ok,,
+US/4062/US4062622A/example-2,corrected,"stop, expected values, surface rows",
+US/4143/US4143945A/example-i,ok,,
+US/4206/US4206972A/table-1,corrected,"stop, field",
+US/4206/US4206972A/table-2,corrected,"stop, field",
+US/4206/US4206972A/table-3,corrected,"stop, field",
+US/4206/US4206972A/table-4,corrected,"stop, field",
+US/4253/US4253736A/embodiment-i,corrected,stop,
+US/4348/US4348084A/example-1,ok,,
+US/4348/US4348084A/example-2,ok,,
+US/4348/US4348084A/example-3,ok,,
+US/4348/US4348084A/example-4,ok,,
+US/4348/US4348084A/example-6,ok,,
+US/4348/US4348084A/example-7,ok,,
+US/4415/US4415241A/embodiment-1,corrected,"field, object distance, surface rows",
+US/4420/US4420226A/example-1,corrected,"field, zoom positions, expected values, surface rows",
+US/4464/US4464024A/example-1,corrected,"stop, field, image plane, type, surface rows",
+US/4464/US4464024A/example-2,corrected,"stop, field, object distance, image plane, aperture, type, surface rows",
+US/4464/US4464024A/example-4,corrected,"stop, field, object distance, image plane, aperture, type, surface rows",
+US/4464/US4464024A/example-5,corrected,"stop, field, object distance, image plane, aperture, type, surface rows",
+US/4464/US4464024A/example-6,corrected,"stop, field, object distance, image plane, aperture, type, surface rows",
+US/4560/US4560253A/embodiment-1,corrected,"asphere, surface rows",
+US/4614/US4614409A/embodiment-1,corrected,field,
+US/4614/US4614409A/embodiment-3,corrected,field,
+US/4632/US4632520A/embodiment-i,corrected,"stop, field",
+US/5087/US5087990A/embodiment-2,corrected,"field, surface rows","half fields 1.7 and 1.6 degrees, laser wavelengths"
+US/5087/US5087990A/table-4,corrected,"field, surface rows","half fields 1.7 and 1.6 degrees, laser wavelengths"
+US/5121/US5121978A/example-1,ok,,
+US/5121/US5121978A/example-2,ok,,
+US/5121/US5121978A/example-3,ok,,
+US/5121/US5121978A/example-4,ok,,
+US/5140/US5140462A/example-1,ok,,
+US/5140/US5140462A/example-2,ok,,
+US/5140/US5140462A/example-3,ok,,
+US/5140/US5140462A/example-4,corrected,field,half field 2.06 is 4.12
+US/5179/US5179398A/table-1,ok,,
+US/5270/US5270825A/embodiment-6,ok,,
+US/5270/US5270857A/example-2,corrected,"field, aperture, surface rows",half fields were swapped; first asphere belongs to surface 5
+US/5295/US5295020A/table-1,ok,,
+US/5319/US5319405A/lens-table-5,ok,,
+US/5341/US5341186A/lens-table-2,corrected,"index line, type, expected values","index at 900 nm, type, focus"
+US/5412/US5412510A/embodiment-2,corrected,image plane,image plane
+US/5453/US5453870A/embodiment-1,corrected,"stop, object distance, aperture, index line, asphere, expected values, surface rows","polygon mirror is the stop, toroid terms, a wrong A2, asphere on the right surface"
+US/5453/US5453870A/embodiment-2,corrected,"stop, object distance, aperture, index line, asphere, expected values, surface rows","polygon mirror is the stop, toroid terms, a wrong A2, asphere on the right surface"
+US/5461/US5461513A/table-1,ok,,
+US/5568/US5568322A/example-2,corrected,"stop, field, index line","index line, stop, image height"
+US/5568/US5568322A/table-1,corrected,"stop, field, index line","index line, stop, image height"
+US/5644/US5644435A/embodiment-1,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-2,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-3,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-4,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-5,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-6,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5644/US5644435A/embodiment-7,corrected,"stop, field, object distance, image plane, zoom positions, expected values, surface rows","three zoom positions, screen distances, stop"
+US/5786/US5786945A/example-1,ok,,
+US/5786/US5786945A/example-2,ok,,
+US/5786/US5786945A/example-3,ok,,
+US/5786/US5786945A/example-4,ok,,
+US/5786/US5786945A/example-5,ok,,
+US/5786/US5786945A/example-6,ok,,
+US/5786/US5786945A/example-7,ok,,
+US/5786/US5786945A/example-8,ok,,
+US/5850/US5850312A/example-6,ok,,
+US/5909/US5909307A/embodiment-1,corrected,"stop, index line","stop is surface 5, index at 4 um"
+US/5909/US5909307A/embodiment-2,corrected,"stop, index line","stop is surface 5, index at 4 um"
+US/5909/US5909307A/embodiment-3,corrected,"stop, index line","stop is surface 5, index at 4 um"
+US/5995/US5995298A/embodiment-2,corrected,"stop, field, zoom positions, expected values, surface rows","three zoom positions, stop, image distance"
+US/6101/US6101042A/embodiment-1,corrected,field,half field per position
+US/6101/US6101042A/embodiment-2,corrected,field,half field per position
+US/6181/US6181483B1/example-2,ok,,
+US/6342/US6342972B1/example-1,ok,,
+US/6342/US6342972B1/example-2,corrected,,an aspheric term was missing
+US/6342/US6342972B1/example-4,corrected,,an aspheric term was missing
+US/6359/US6359738B1/example-2,ok,,
+US/6459/US6459536B2/example-1,corrected,"field, expected values",half fields and image distances added
+US/6459/US6459536B2/example-2,corrected,field,"half fields; A4 of surface 8 is 7.9041e-5, printed e-6"
+US/6459/US6459536B2/example-3,corrected,"field, expected values",half fields and image distances added
+US/6459/US6459536B2/example-4,corrected,"field, expected values",half fields and image distances added
+US/6549/US6549343B2/embodiment-1,corrected,"field, object distance, image plane, zoom positions, expected values, surface rows",spaces for infinity were filed with a near object; now three distances
+US/6549/US6549343B2/embodiment-2,corrected,"field, object distance, image plane, zoom positions, expected values, surface rows",spaces for infinity were filed with a near object; now three distances
+US/6549/US6549343B2/embodiment-3,corrected,"field, object distance, image plane, zoom positions, expected values, surface rows",spaces for infinity were filed with a near object; now three distances
+US/6549/US6549343B2/embodiment-4,corrected,"field, object distance, image plane, zoom positions, expected values, surface rows",spaces for infinity were filed with a near object; now three distances
+US/6560/US6560035B2/embodiment-3,ok,,
+US/6587/US6587279B2/embodiment-1,corrected,"field, object distance, image plane",picture distance 2.4 m; the half field 28 was the focal length
+US/6587/US6587279B2/lens-table-1,corrected,"field, object distance, image plane",picture distance 2.4 m; the half field 28 was the focal length
+US/6650/US6650487B2/embodiment-1,ok,,
+US/6650/US6650487B2/embodiment-4,ok,,
+US/6650/US6650487B2/table-2,ok,,
+US/6650/US6650487B2/table-3,ok,,
+US/6721/US6721107B2/embodiment-2,corrected,stop,stop; F-numbers of two positions
+US/6721/US6721107B2/embodiment-3,corrected,stop,stop; F-numbers of two positions
+US/6721/US6721107B2/table-1,corrected,stop,stop; F-numbers of two positions
+US/6785/US6785056B2/example-2,corrected,"field, zoom positions, expected values, surface rows","spaces for 20 cm were filed as infinity; three zoom positions, field"
+US/6785/US6785056B2/example-4,corrected,"field, zoom positions, expected values, surface rows","spaces for 20 cm were filed as infinity; three zoom positions, field"
+US/6785/US6785056B2/example-5,corrected,"field, zoom positions, expected values, surface rows","spaces for 20 cm were filed as infinity; three zoom positions, field"
+US/6809/US6809861B2/table-5,corrected,"stop, aperture, index line, type, expected values","index at 480 nm, stop, aperture"
+US/6809/US6809879B2/example-1,corrected,"field, expected values","half fields, image distances"
+US/6809/US6809879B2/example-3,corrected,"field, expected values","half fields, image distances"
+US/6809/US6809879B2/example-4,corrected,"field, expected values","half fields, image distances"
+US/6809/US6809879B2/example-5,corrected,"field, expected values","half fields, image distances"
+US/6809/US6809879B2/example-6,corrected,"field, expected values","half fields, image distances"
+US/6809/US6809879B2/example-7,corrected,"field, expected values","half fields, image distances"
+US/6829/US6829106B2/embodiment-2,ok,,
+US/6829/US6829106B2/embodiment-3,corrected,"zoom positions, expected values, surface rows",four instead of two zoom positions; two misprints
+US/6829/US6829106B2/embodiment-4,ok,,
+US/6829/US6829106B2/embodiment-5,corrected,name,was filed as embodiment-5-lens-table-5; all F-numbers; doubtful values noted
+US/6853/US6853496B2/embodiment-2,corrected,stop,stop in front of surface 10
+US/6853/US6853496B2/embodiment-4,corrected,stop,stop in front of surface 10
+US/6853/US6853496B2/embodiment-5,corrected,stop,stop in front of surface 10
+US/6853/US6853496B2/table-1,corrected,stop,stop in front of surface 10
+US/4062/US4062622A/example-1,ok,,new: left-out example added
+US/4143/US4143945A/example-ii,ok,,new: left-out example added
+US/4143/US4143945A/example-iii,ok,,new: left-out example added
+US/4253/US4253736A/embodiment-ii,ok,,new: left-out example added
+US/4348/US4348084A/example-5,ok,,new: left-out example added
+US/4420/US4420226A/example-2,ok,,new: left-out example added
+US/4420/US4420226A/example-3,ok,,new: left-out example added
+US/4420/US4420226A/example-4,ok,,new: left-out example added
+US/4420/US4420226A/example-5,ok,,new: left-out example added
+US/4420/US4420226A/example-6,ok,,new: left-out example added
+US/4464/US4464024A/example-7,ok,,new: left-out example added
+US/4560/US4560253A/embodiment-2,ok,,new: left-out example added
+US/4614/US4614409A/embodiment-2,ok,,new: left-out example added
+US/4632/US4632520A/embodiment-ii,ok,,new: left-out example added
+US/4632/US4632520A/embodiment-iii,ok,,new: left-out example added
+US/4632/US4632520A/embodiment-iv,ok,,new: left-out example added
+US/5087/US5087990A/table-1,ok,,new: left-out example added
+US/5087/US5087990A/table-3,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-1,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-2,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-3,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-4,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-5,ok,,new: left-out example added
+US/5270/US5270825A/embodiment-7,ok,,new: left-out example added
+US/5270/US5270857A/example-3,ok,,new: left-out example added
+US/5270/US5270857A/example-4,ok,,new: left-out example added
+US/5319/US5319405A/first-observing-system,ok,,new: left-out example added
+US/5319/US5319405A/master-and-conversion-lens,ok,,new: left-out example added
+US/5319/US5319405A/master-lens,ok,,new: left-out example added
+US/5319/US5319405A/numerical-example-1,ok,,new: left-out example added
+US/5319/US5319405A/photographic-lens-101,ok,,new: left-out example added
+US/5319/US5319405A/photographic-lens-200-1,ok,,new: left-out example added
+US/5319/US5319405A/photographic-lens-200-2,ok,,new: left-out example added
+US/5319/US5319405A/photographic-lens-200-3,ok,,new: left-out example added
+US/5319/US5319405A/zoom-lens-29-to-132,ok,,new: left-out example added
+US/5319/US5319405A/zoom-lens-36-to-107,ok,,new: left-out example added
+US/5341/US5341186A/finder-1,ok,,new: left-out example added
+US/5341/US5341186A/finder-2,ok,,new: left-out example added
+US/5341/US5341186A/finder-3,ok,,new: left-out example added
+US/5341/US5341186A/light-projection-2,ok,,new: left-out example added
+US/5341/US5341186A/light-projection-3,ok,,new: left-out example added
+US/5412/US5412510A/table-5,ok,,new: left-out example added
+US/5453/US5453870A/embodiment-3,ok,,new: left-out example added
+US/5453/US5453870A/embodiment-4,ok,,new: left-out example added
+US/5453/US5453870A/embodiment-5,ok,,new: left-out example added
+US/5568/US5568322A/table-3,ok,,new: left-out example added
+US/5850/US5850312A/example-1,ok,,new: left-out example added
+US/5850/US5850312A/example-2,ok,,new: left-out example added
+US/5850/US5850312A/example-3,ok,,new: left-out example added
+US/5850/US5850312A/example-4,ok,,new: left-out example added
+US/5850/US5850312A/example-5,ok,,new: left-out example added
+US/5850/US5850312A/example-7,ok,,new: left-out example added
+US/5995/US5995298A/embodiment-1,ok,,new: left-out example added
+US/5995/US5995298A/embodiment-3,ok,,new: left-out example added
+US/6181/US6181483B1/example-1,ok,,new: left-out example added
+US/6181/US6181483B1/example-3,ok,,new: left-out example added
+US/6342/US6342972B1/example-3,ok,,new: left-out example added
+US/6359/US6359738B1/example-1,ok,,new: left-out example added
+US/6459/US6459536B2/example-5,ok,,new: left-out example added
+US/6549/US6549343B2/embodiment-5,ok,,new: left-out example added
+US/6560/US6560035B2/embodiment-1,ok,,new: left-out example added
+US/6560/US6560035B2/embodiment-2,ok,,new: left-out example added
+US/6785/US6785056B2/example-1,ok,,new: left-out example added
+US/6785/US6785056B2/example-3,ok,,new: left-out example added
+US/6785/US6785056B2/example-6,ok,,new: left-out example added
+US/6809/US6809861B2/table-1-1-illumination,ok,,new: left-out example added
+US/6809/US6809861B2/table-1-1-objective,ok,,new: left-out example added
+US/6809/US6809861B2/table-2-1,ok,,new: left-out example added
+US/6809/US6809861B2/table-2-2,ok,,new: left-out example added
+US/6809/US6809861B2/table-3,ok,,new: left-out example added
+US/6809/US6809861B2/table-4,ok,,new: left-out example added
+US/6809/US6809861B2/table-6,ok,,new: left-out example added
+US/6809/US6809879B2/example-2,ok,,new: left-out example added
+US/6829/US6829106B2/embodiment-1,corrected,"expected values, surface rows",was filed as embodiment-5
+US/6853/US6853496B2/embodiment-3,ok,,new: left-out example added
+US/4253/US4253736A/embodiment-i-with-attachment,ok,,compared with the text by a third reader; one misprinted space corrected
+US/4253/US4253736A/embodiment-ii-with-attachment,ok,,compared with the text by a third reader; one misprinted space corrected
+US/5418/US5418639A/embodiment-1,corrected,radius,changing cross radius along the line added
+US/5418/US5418639A/embodiment-2,corrected,radius,changing cross radius along the line added
+US/5418/US5418639A/embodiment-6,corrected,radius,changing cross radius along the line added
+US/5557/US5557463A/embodiment-1,ok,,
+US/5557/US5557463A/embodiment-2,ok,,
+US/5572/US5572353A/table-1,ok,,notes made exact
+US/5572/US5572353A/table-2,ok,,notes made exact
+US/5572/US5572353A/table-3,ok,,notes made exact
+US/5572/US5572353A/table-4,ok,,notes made exact
+US/5572/US5572353A/table-6,ok,,notes made exact
+US/5644/US5644396A/table-1,ok,,
+US/5652/US5652670A/example-1,ok,,
+US/5652/US5652670A/example-2,ok,,
+US/5652/US5652670A/example-3,corrected,surface type,surface 4 is an ordinary toroid; printed magnification 1.1 does not fit the table
+US/5657/US5657146A/embodiment,ok,,
+US/5739/US5739955A/table-a,corrected,expected values,image distance and image height added; space 9 is 30.05
+US/7016/US7016093B2/embodiment-1,ok,,note: wavelength is assumed

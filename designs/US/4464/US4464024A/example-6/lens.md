@@ -1,24 +1,25 @@
-# Camera lens, 5 elements, 1 mm
+# Reproduction lens, 5 elements, 1 mm, f/3.8
 
 - lens: US4464024A/example-6
 - source: US4464024A
 - example: Example 6, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.8
+- half_field_deg: 22
+- magnification: -0.04348
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Optical system for microfilm". It has 5
-elements with spherical surfaces only. The focal length is 1 mm.
+A reproduction lens by Canon Kabushiki Kaisha from the patent "Optical system for microfilm". It has 5
+elements with spherical surfaces only. The focal length is 1 mm at f/3.8.
 
 ## Conventions
 
@@ -28,11 +29,11 @@ elements with spherical surfaces only. The focal length is 1 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 23.942 from surface 1.
+- Stop: 0.011 behind surface 2, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 22 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -47,7 +48,9 @@ elements with spherical surfaces only. The focal length is 1 mm.
 | 7 | 0.83289 | 0.1236 | 1.713 / 53.8 | element 4 |
 | 8 | 31.48229 | 0.1426 | air |  |
 | 9 | -2.14226 | 0.0493 | 1.57501 / 41.5 | element 5 |
-| 10 | 1.43408 | 0.54117 | air | to the image |
+| 10 | 1.43408 | 0.508017 | air |  |
+| 11 | infinity | 0.1162 | 1.51633 / 64.1 | glass plate that carries the film |
+| 12 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,6 +59,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
+| magnification | magnification |  | -0.043478 |  | 0.0002 | printed | text (25), 1/23 |
 
 ## Printed but not compared
 
@@ -65,3 +69,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- All examples are calculated for the magnification 1/23, F/3.8 and a half field of 22 degrees (text
+  (25)). The object distance is calculated from the magnification.
+- The glass plate that carries the film (0.1162, index 1.51633) belongs to the calculation (text
+  (25)). The text puts it behind lens IV without a distance. Here the film lies on its rear face.
+  The place of a flat plate does not change the image. Its Abbe number is printed as "6.41", which
+  is 64.1.

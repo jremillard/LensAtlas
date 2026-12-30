@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.522 mm, f/2.52
+# Zoom lens, 7 elements, 4.52161 to 12.89602 mm, f/2.5234 to 4.5401
 
 - lens: US6785056B2/example-4
 - source: US6785056B2
@@ -7,19 +7,20 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.522
-- f_number: 2.52
-- half_field_deg: not given
+- focal_length_mm: 4.52161 to 12.89602
+- f_number: 2.5234 to 4.5401
+- half_field_deg: 28.95 to 10.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Electronic picture taking apparatus having a
-zoom lens system". It has 7 elements and 3 aspheric surfaces. The focal length is 4.522 mm at
-f/2.52.
+zoom lens system". It has 7 elements and 3 aspheric surfaces. The focal length is 4.52161 to
+12.89602 mm at f/2.5234 to 4.5401, with a half field of 28.95 to 10.95 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,8 +35,16 @@ f/2.52.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 4.52161 | 2.5234 | 28.95 | 14.08487 | 2 | 1.2 |
+| 2 | 8.70287 | 3.5716 | 16.05 | 4.78144 | 8.61349 | 0.6 |
+| 3 | 12.89602 | 4.5401 | 10.95 | 1.5 | 14.24568 | 1.2 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,15 +53,15 @@ f/2.52.
 | 1 | -90.526 | 0.7 | 1.6935 / 53.21 | element 1 |
 | 2 | 6.9963 | 2.4 | air | asphere |
 | 3 | 15.5562 | 1.6 | 1.84666 / 23.78 | element 2 |
-| 4 | 35.457 | 14.08487 | air |  |
+| 4 | 35.457 | d4 | air |  |
 | 5 | infinity | 1.2 | air | stop |
 | 6 | 6.8717 | 1.7 | 1.8061 / 40.92 | element 3, asphere |
 | 7 | -32.7562 | 0.2 | air |  |
 | 8 | 10.9848 | 1.5 | 1.7725 / 49.6 | element 4 |
 | 9 | -57.7545 | 0.6 | 1.84666 / 23.78 | element 5 |
-| 10 | 4.8088 | 1.58469 | air |  |
+| 10 | 4.8088 | d10 | air |  |
 | 11 | -23.4086 | 1.5 | 1.48749 / 70.23 | element 6 |
-| 12 | -9.0966 | 1.61531 | air |  |
+| 12 | -9.0966 | d12 | air |  |
 | 13 | 9.0801 | 1.5 | 1.58913 / 61.14 | element 7, asphere |
 | 14 | 50 | 0.5 | air |  |
 | 15 | infinity | 1.6 | 1.54771 / 62.84 |  |
@@ -72,7 +81,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.52161 | mm | 0.0181 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 4.52161 | mm | 0.0181 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 8.70287 | mm | 0.0348 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 12.89602 | mm | 0.0516 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.2048 | mm | 0.05 | printed | lens table of Example 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.2048 | mm | 0.05 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +96,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 10, 12 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces of the zoom had been taken from the row for an object at 20 cm. The rows for an object
+  at infinity were put in their place; only with them the image falls on the printed image plane.
+- The patent also prints the spaces for an object at 20 cm. They are not in the table here.
+- At position 2 the paraxial focus lies 0.16 mm behind the printed image plane. At the other two
+  positions it lies on it. One of the spaces of position 2 may be a misprint; they stay as printed.

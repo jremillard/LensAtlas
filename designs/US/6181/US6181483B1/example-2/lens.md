@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - The field is the one the patent names for the invention as a whole, not next to the table.
+- The printed ratio Bf/f = 5.2 fits: the way from surface 20 to the image, with the glass blocks as
+  air, is 5.17 focal lengths. The image lies on the last glass face.

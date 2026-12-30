@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 1 mm, f/3.8
+# Reproduction lens, 6 elements, 1 mm, f/3.8
 
 - lens: US4464024A/example-1
 - source: US4464024A
 - example: Example 1, in text.md
-- type: camera lens
+- type: reproduction lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -18,7 +18,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Optical system for microfilm". It has 6
+A reproduction lens by Canon Kabushiki Kaisha from the patent "Optical system for microfilm". It has 6
 elements with spherical surfaces only. The focal length is 1 mm at f/3.8, with a half field of 22
 degrees.
 
@@ -31,10 +31,10 @@ degrees.
 ## System
 
 - Object at a distance of 23.8416 from surface 1.
-- Stop: 0.05035 behind surface 4, the middle of the space.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 22.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 22 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +50,9 @@ degrees.
 | 8 | -0.45533 | 0.0497 | 1.6668 / 33 | element 5 |
 | 9 | -6.9689 | 0.1715 | air |  |
 | 10 | 3.71322 | 0.0497 | 1.53996 / 59.5 | element 6 |
-| 11 | 0.66796 | 0.613006 | air | to the image |
+| 11 | 0.66796 | 0.536374 | air |  |
+| 12 | infinity | 0.1162 | 1.51633 / 64.1 | glass plate that carries the film |
+| 13 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -59,6 +61,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| magnification | magnification |  | -0.043478 |  | 0.0002 | printed | text (25), 1/23 |
 
 ## Printed but not compared
 
@@ -68,5 +71,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- Object distance: calculated from the printed magnification, -0.04348, like the distance of the
-  image.
+- All examples are calculated for the magnification 1/23, F/3.8 and a half field of 22 degrees (text
+  (25)). The object distance is calculated from the magnification.
+- The glass plate that carries the film (0.1162, index 1.51633) belongs to the calculation (text
+  (25)). The text puts it behind lens IV without a distance. Here the film lies on its rear face.
+  The place of a flat plate does not change the image. Its Abbe number is printed as "6.41", which
+  is 64.1.

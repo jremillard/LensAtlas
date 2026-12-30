@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 4.522 to 12.894 mm, f/2.67 to 4.52
+# Zoom lens, 6 elements, 4.52153 to 12.8938 mm, f/2.6748 to 4.5245
 
 - lens: US6809879B2/example-1
 - source: US6809879B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.522 to 12.894
-- f_number: 2.67 to 4.52
-- half_field_deg: not given
+- focal_length_mm: 4.52153 to 12.8938
+- f_number: 2.6748 to 4.5245
+- half_field_deg: 33.1 to 12.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and electronic imaging system using
-the same". It has 6 elements and 2 aspheric surfaces. The focal length is 4.522 to 12.894 mm at
-f/2.67 to 4.52. The table gives 3 positions.
+the same". It has 6 elements and 2 aspheric surfaces. The focal length is 4.52153 to 12.8938 mm at
+f/2.6748 to 4.5245, with a half field of 33.1 to 12.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/2.67 to 4.52. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 4.52153 | 2.6748 | not given | 13.11868 | 2.53628 | 1.4 |
-| 2 | 8.69162 | 3.6906 | not given | 5.07598 | 8.72101 | 0.50385 |
-| 3 | 12.8938 | 4.5245 | not given | 1.5 | 13.15846 | 0.9949 |
+| 1 | 4.52153 | 2.6748 | 33.1 | 13.11868 | 2.53628 | 1.4 |
+| 2 | 8.69162 | 3.6906 | 18.2 | 5.07598 | 8.72101 | 0.50385 |
+| 3 | 12.8938 | 4.5245 | 12.5 | 1.5 | 13.15846 | 0.9949 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,6 +81,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 4.52153 | mm | 0.0181 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 8.69162 | mm | 0.0348 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 12.8938 | mm | 0.0516 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.2098 | mm | 0.05 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.2098 | mm | 0.05 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.2098 | mm | 0.05 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +94,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Example 8 of the patent is the same lens with a shutter behind the second group, the stop at
+  surface 6 and other filter plates.
