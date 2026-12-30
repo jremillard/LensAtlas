@@ -17,7 +17,7 @@
 
 ## Description
 
-A wide zoom lens for a projector with a tiny mirror display (DMD), by Pentax. A negative group in
+A wide zoom lens for a projector with a tiny mirror display (DMD), by Casio. A negative group in
 front and a positive group behind move for zooming; a single lens close to the display stays in
 place.
 
