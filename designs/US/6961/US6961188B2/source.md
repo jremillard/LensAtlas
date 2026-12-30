@@ -17,11 +17,4 @@
 
 ## Lenses in this file
 
-- [figures-6](figures-6/lens.md)
-- [figures-7](figures-7/lens.md)
-- [figures-8](figures-8/lens.md)
-- [figure-63](figure-63/lens.md)
 - [figures-67](figures-67/lens.md)
-- [figures-73](figures-73/lens.md)
-- [figures-9](figures-9/lens.md)
-- [figure-10](figure-10/lens.md)
