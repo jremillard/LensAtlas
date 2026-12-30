@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -32,10 +32,10 @@ of 44.2 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.2297 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 44.2 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -52,8 +52,7 @@ of 44.2 degrees.
 | 9 | -0.7922 | 0.24 | 1.54 / 56.1 | element 5, asphere |
 | 10 | 172.8736 | 0.2053 | air | asphere |
 | 11 | infinity | 0.21 | 1.52 / 64.2 |  |
-| 12 | infinity | 0.3336 | air |  |
-| 13 | infinity | -0.02964 | air | to the image |
+| 12 | infinity | 0.3336 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,7 +67,7 @@ Materials are index / Abbe number.
 | 7 | -7.6019 | -2.2896E-01 | 2.1485E-01 | -2.7488E-01 | 1.4744E-01 | -1.8371E-02 | -6.1882E-03 | 1.3253E-03 |
 | 8 | -10.4429 | -3.8139E-01 | 7.2565E-01 | -6.5147E-01 | 3.2064E-01 | -8.856E-02 | 1.2709E-02 | -7.3129E-04 |
 | 9 | -1.1568 | 2.2123E-01 | -5.2748E-02 | 6.0959E-03 | -3.4383E-04 | 8.7118E-06 | 1.253E-08 | 1.4964E-08 |
-| 10 | -0.972 | 1.2951E-02 | -2.7415E-02 | 6.3843E-03 | -6.2065E-04 | 2.7847E-05 | -5.3167E-02 | 2.4002E-08 |
+| 10 | -0.972 | 1.2951E-02 | -2.7415E-02 | 6.3843E-03 | -6.2065E-04 | 2.7847E-05 | -5.3167E-07 | 2.4002E-08 |
 
 ## Expected results
 
@@ -87,9 +86,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A14 of surface 10 is printed as -5.3167E-02. That is a misprint for E-07: the nearly equal
+  examples 4 and 9 of the patent have -5.3377E-07 and -5.2283E-07.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   40.0878), `f_element4` (calculated 1.85846), `f_element5` (calculated -1.45964). The patent means
   something else, or the number was misread.
+- The paraxial focus is up to 0.07 mm in front of the printed image plane. The indices are printed
+  with two decimals only, which explains it.

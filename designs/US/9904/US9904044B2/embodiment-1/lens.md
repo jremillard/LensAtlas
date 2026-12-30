@@ -32,7 +32,8 @@ at f/4, with a half field of 38.66 to 10.48 degrees. The table gives 3 positions
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12, not marked in this table. Surfaces 12 and 18 are plane surfaces in air. The first
+  is taken as the stop, as in the other embodiments of the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

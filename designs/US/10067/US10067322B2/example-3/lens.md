@@ -7,7 +7,7 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 5
 - object: infinity
 - focal_length_mm: 34.4
 - f_number: 1.45
@@ -19,7 +19,7 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system, and optical apparatus
 including the same". It has 11 elements and 2 aspheric surfaces. The focal length is 34.4 mm at
-f/1.45, with a half field of 32.17 degrees.
+f/1.45, with a half field of 32.17 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -31,11 +31,21 @@ f/1.45, with a half field of 32.17 degrees.
 
 ## System
 
-- Object at infinity.
+- Object: see the table.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 32.17 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | d8 | d13 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 34.4 | 1.45 | 32.17 | infinity | 5.66 | 8.15 | 39.05 |
+| 2 | not given | not given | not given | 1624.55 | 5.08 | 7.99 | 39.79 |
+| 3 | not given | not given | not given | 874.55 | 4.61 | 7.84 | 40.41 |
+| 4 | not given | not given | not given | 374.55 | 3.37 | 7.32 | 42.17 |
+| 5 | not given | not given | not given | 174.55 | 1.36 | 6.05 | 45.45 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -48,12 +58,12 @@ f/1.45, with a half field of 32.17 degrees.
 | 5 | 145.725 | 3.43 | 1.58313 / 59.4 | element 3 |
 | 6 | 45.072 | 8.39 | air | asphere |
 | 7 | 81.709 | 5.43 | 1.91082 / 35.3 | element 4 |
-| 8 | -240.566 | 5.66 | air |  |
+| 8 | -240.566 | d8 | air |  |
 | 9 | 43.026 | 5.48 | 1.91082 / 35.3 | element 5 |
 | 10 | 7621.861 | 4.55 | air |  |
 | 11 | 95.284 | 2.96 | 1.59522 / 67.7 | element 6 |
 | 12 | -244.543 | 1.53 | 1.74077 / 27.8 | element 7 |
-| 13 | 33.283 | 8.15 | air |  |
+| 13 | 33.283 | d13 | air |  |
 | 14 | infinity | 7.67 | air | stop |
 | 15 | -19.692 | 1.64 | 1.84666 / 23.8 | element 8 |
 | 16 | -652.845 | 4.03 | 1.881 / 40.1 | element 9 |
@@ -61,7 +71,7 @@ f/1.45, with a half field of 32.17 degrees.
 | 18 | 106.269 | 7.23 | 1.59522 / 67.7 | element 10 |
 | 19 | -33.447 | 0.15 | air |  |
 | 20 | -135.606 | 3.98 | 1.854 / 40.4 | element 11, asphere |
-| 21 | -43.58 | 39.05 | air | to the image |
+| 21 | -43.58 | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,8 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34.4 | mm | 0.138 | printed | lens table of Example 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 39.05 | mm | 0.156 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 34.4 | mm | 0.138 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -86,5 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 8, 13 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The object distances are the printed ones, which count from the image plane, minus the length of
+  the lens. With them the image stays in its plane.
+- For near objects the patent prints the first two spaces only. The first lens group stands still,
+  so the last space grows by what the other two lose. The printed object distances confirm it.

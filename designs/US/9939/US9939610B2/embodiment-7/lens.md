@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.004
 - f_number: 2.07
-- half_field_deg: not given
+- half_field_deg: 75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Single focal
 length lens system, camera, and automobile". It has 4 elements and 3 aspheric surfaces. The focal
-length is 2.004 mm at f/2.07.
+length is 2.004 mm at f/2.07, with a half field of 75 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 2.004 mm at f/2.07.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

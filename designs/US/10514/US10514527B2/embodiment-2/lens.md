@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.93 mm, f/2
+# Miniature camera lens, 7 elements, 3.917 mm, f/2
 
 - lens: US10514527B2/embodiment-2
 - source: US10514527B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.93
+- focal_length_mm: 3.917
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 39.455
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.93 mm at f/2.
+7 elements and 14 aspheric surfaces. The focal length is 3.917 mm at f/2, with a half field of
+39.455 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.249 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.455 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.93 | mm | 0.0157 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.917 | mm | 0.025 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The printed focal lengths of the lens and of its seven elements are all 0.4 to 1 % shorter than
+  those from the table. So the patent probably gives them for a shorter wavelength than that of the
+  indices. The tolerance of the focal length is wider for this reason.

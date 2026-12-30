@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 46.345
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-11 elements and 2 aspheric surfaces. The focal length is 46.345 mm at f/2.88.
+11 elements and 2 aspheric surfaces. The focal length is 46.345 mm at f/2.88, with a half field of
+33 degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 33 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,15 +67,10 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
-|---|---|---|---|---|---|---|---|---|
-| 16 | -1 | 1.7489866E-06 | -8.7233527E-07 | 7.0254484E-08 | 5.3294379E-10 | -2.881537E-10 | 9.5432233E-12 | 1.6172816E-13 |
-| 17 | -1 | 1.0380844E-05 | -1.5845984E-06 | 2.098965E-07 | -9.9900471E-09 | -4.5119082E-10 | 7.101075E-11 | -1.5827675E-12 |
-
-| surface | A11 | A12 |
-|---|---|---|
-| 16 | -1.4351072E-14 | 4.4781065E-16 |
-| 17 | -9.7109551E-14 | 3.9948097E-15 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | 0 | 1.7489866E-06 | -8.7233527E-07 | 7.0254484E-08 | 5.3294379E-10 | -2.881537E-10 | 9.5432233E-12 | 1.6172816E-13 | -1.4351072E-14 | 4.4781065E-16 |
+| 17 | 0 | 1.0380844E-05 | -1.5845984E-06 | 2.098965E-07 | -9.9900471E-09 | -4.5119082E-10 | 7.101075E-11 | -1.5827675E-12 | -9.7109551E-14 | 3.9948097E-15 |
 
 ## Expected results
 

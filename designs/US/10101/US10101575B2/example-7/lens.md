@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.64 to 0.62
 - f_number: 3
-- half_field_deg: not given
+- half_field_deg: 44.075 to 44.935
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Endoscope objective optical system".
-It has 7 elements with spherical surfaces only. The focal length is 0.64 to 0.62 mm at f/3. The
-table gives 2 positions.
+It has 7 elements with spherical surfaces only. The focal length is 0.64 to 0.62 mm at f/3, with a
+half field of 44.075 to 44.935 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ table gives 2 positions.
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d11 | d25 |
 |---|---|---|---|---|---|---|
-| 1 | 0.64 | 3 | not given | 0.01 | 1.18 | -0.017525 |
-| 2 | 0.62 | 3 | not given | 1.41 | 0.01 | -0.059653 |
+| 1 | 0.64 | 3 | 44.075 | 0.01 | 1.18 | -0.017525 |
+| 2 | 0.62 | 3 | 44.935 | 1.41 | 0.01 | -0.059653 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

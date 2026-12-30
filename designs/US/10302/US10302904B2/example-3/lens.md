@@ -1,25 +1,25 @@
-# Camera lens, 6 elements, 4.874 mm
+# Miniature camera lens, 6 elements, 4.874 mm, f/2.08
 
 - lens: US10302904B2/example-3
 - source: US10302904B2
 - example: Example 3, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.874
-- f_number: not given
+- f_number: 2.08
 - half_field_deg: 39.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 6 elements with spherical surfaces only. The focal length is 4.874 mm, with a half field of 39.4
-degrees.
+A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
+system". It has 6 elements with spherical surfaces only. The focal length is 4.874 mm at f/2.08,
+with a half field of 39.4 degrees.
 
 ## Conventions
 
@@ -30,10 +30,10 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.0526 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.4221 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,8 +51,8 @@ degrees.
 | 10 | 12.1587 | 0.1362 | air |  |
 | 11 | 2.4 | 0.8006 | 1.536 / 55.66 | element 6 |
 | 12 | 1.8708 | 0.21 | air |  |
-| 13 | 0.21 | 1.518 | air |  |
-| 14 | 0.7757 | -0.603045 | air | to the image |
+| 13 | infinity | 0.21 | 1.518 / 64.17 |  |
+| 14 | infinity | 0.7957 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -70,3 +70,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The last thickness is the sum of the printed 0.7757 and 0.02 mm.
+- The lens surfaces are aspheres. The patent prints their data only in a drawing (figure 9), so the
+  table here has the radii at the axis only.

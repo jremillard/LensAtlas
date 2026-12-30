@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: eyepiece
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 An eyepiece by Shenzhen NED Optics Co., Ltd. from the patent "Eyepiece optical system for near-eye
-display, and head-mounted display device". It has 4 elements with spherical surfaces only. The focal
+display, and head-mounted display device". It has 4 elements and 6 aspheric surfaces. The focal
 length is 20.2 mm, with a half field of 14 degrees.
 
 ## Conventions
@@ -26,6 +26,8 @@ length is 20.2 mm, with a half field of 14 degrees.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -39,18 +41,27 @@ length is 20.2 mm, with a half field of 14 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 19.08 | 3.8 | 1.69 / 53.2 | element 1 |
-| 2 | -334.89 | 0.1 | air |  |
+| 1 | 19.08 | 3.8 | 1.69 / 53.2 | element 1, asphere |
+| 2 | -334.89 | 0.1 | air | asphere |
 | 3 | infinity | 16 | 1.78 / 25.7 |  |
 | 4 | infinity | 0.1 | air |  |
-| 5 | 12.46 | 1.2 | 1.63 / 23.3 | element 2 |
-| 6 | 4.62 | 1 | air |  |
-| 7 | 6.96 | 5 | 1.53 / 55.7 | element 3 |
-| 8 | -30.06 | 0.2 | air |  |
+| 5 | 12.46 | 1.2 | 1.63 / 23.3 | element 2, asphere |
+| 6 | 4.62 | 1 | air | asphere |
+| 7 | 6.96 | 5 | 1.53 / 55.7 | element 3, asphere |
+| 8 | -30.06 | 0.2 | air | asphere |
 | 9 | 10.5 | 3.4 | 1.7 / 30.1 | element 4 |
 | 10 | 9 | 5.2 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 1 | 2.73 |
+| 2 | 1618.98 |
+| 5 | 0.38 |
+| 6 | -0.87 |
+| 7 | -3.20 |
+| 8 | 0.46 |
 
 ## Expected results
 
@@ -67,3 +78,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent describes these surfaces as aspheres with the terms K, α2, α4, α6, but prints only K
+  ("aspheric coefficient"). With K alone real rays far from the axis do not meet in one point, so
+  the higher terms are missing in the patent.

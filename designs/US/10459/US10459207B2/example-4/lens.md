@@ -87,11 +87,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 82 | mm | 0.328 | printed | lens table of Example 4 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 58.1 | mm | 0.232 | printed | lens table of Example 4 in text.md |
 | f_2 | focal length | position 2 | 200 | mm | 0.8 | printed | lens table of Example 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 70.5 | mm | 0.282 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 390 | mm | 1.56 | printed | lens table of Example 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 82.1 | mm | 0.328 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -102,6 +99,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 67.5213),
-  `bf_2` (calculated 79.976), `bf_3` (calculated 91.5426). The patent means something else, or the
-  number was misread.
+- The printed back focus (BF) does not fit: it is 6.9 to 9.5 mm shorter than the paraxial focus. The
+  printed total length TL is 241.3 mm at position 1 and equals the sum of the spaces with the
+  paraxial focus. So the printed BF is wrong and is not in the table of expected results.

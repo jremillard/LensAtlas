@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 4.25 to 62.41 mm
+# Zoom lens, 14 elements, 4.25 to 62.41 mm, f/1.63 to 3.58
 
 - lens: US10502937B2/example-15
 - source: US10502937B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.25 to 62.41
-- f_number: not given
-- half_field_deg: 41.95 to 3.21
+- f_number: 1.63 to 3.58
+- half_field_deg: 41.955 to 3.205
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Variable magnification optical system and image
 pickup apparatus using the same". It has 14 elements and 8 aspheric surfaces. The focal length is
-4.25 to 62.41 mm, with a half field of 41.95 to 3.21 degrees. The table gives 3 positions.
+4.25 to 62.41 mm at f/1.63 to 3.58, with a half field of 41.955 to 3.205 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ pickup apparatus using the same". It has 14 elements and 8 aspheric surfaces. Th
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 13.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d13 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.25 | not given | 41.955 | 0.6 | 41.65 | 12.89 | 2.33 | 6.78 |
-| 2 | 16.28 | not given | 12 | 23.92 | 18.33 | 3.4 | 6.23 | 12.37 |
-| 3 | 62.41 | not given | 3.205 | 40.98 | 1.27 | 1.2 | 11.51 | 9.29 |
+| 1 | 4.25 | 1.63 | 41.955 | 0.6 | 41.65 | 12.89 | 2.33 | 6.78 |
+| 2 | 16.28 | 2.7 | 12 | 23.92 | 18.33 | 3.4 | 6.23 | 12.37 |
+| 3 | 62.41 | 3.58 | 3.205 | 40.98 | 1.27 | 1.2 | 11.51 | 9.29 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
