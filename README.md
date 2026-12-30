@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **31,532 lenses** from 7,622 sources.
+There are **31,584 lenses** from 7,622 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,15 +26,15 @@ There are **31,532 lenses** from 7,622 sources.
 | &emsp;6 elements | 1,489 | 2 | 1,487 | 6 | 0.84 to 25 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,296 | 2,739 | 7,557 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,114 | 1,744 | 3,370 | 1 to 32 | 0.47 to 1,700 |
-| &emsp;3x to 6x | 2,578 | 601 | 1,977 | 3 to 30 | 0.4 to 980 |
+| **Zoom lenses for cameras** | 10,308 | 2,746 | 7,562 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,124 | 1,751 | 3,373 | 1 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 2,580 | 601 | 1,979 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,357 | 150 | 1,207 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,247 | 244 | 1,003 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 4,246 | 2,172 | 2,074 | 1 to 45 | 0.12 to 3,000 |
-| &emsp;F-number not given | 245 | 137 | 108 | 1 to 17 | 1 to 250 |
-| &emsp;f/2 or faster | 1,619 | 780 | 839 | 2 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 1,905 | 941 | 964 | 1 to 37 | 0.19 to 400 |
+| **Camera lenses, normal field** | 4,232 | 2,159 | 2,073 | 1 to 45 | 0.12 to 3,000 |
+| &emsp;F-number not given | 222 | 114 | 108 | 1 to 17 | 1 to 250 |
+| &emsp;f/2 or faster | 1,621 | 782 | 839 | 2 to 32 | 0.12 to 300 |
+| &emsp;f/2 to f/4 | 1,912 | 949 | 963 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 477 | 314 | 163 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,603 | 325 | 2,278 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,498 | 120 | 1,378 | 2 to 30 | 0.19 to 194 |
@@ -57,36 +57,36 @@ There are **31,532 lenses** from 7,622 sources.
 | &emsp;whole microscopes, objective with tube lens | 13 | 13 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 80 | 76 | 4 | 1 to 22 | 8 to 90 |
 | &emsp;zoom lenses and zoom objectives | 60 | 55 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 558 | 415 | 143 | 1 to 45 | 0.15 to 59 |
+| **Endoscopes** | 564 | 421 | 143 | 1 to 45 | 0.15 to 59 |
 | **Telescopes** | 42 | 28 | 14 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
 | **Projection, with anamorphic** | 1,321 | 424 | 897 | 1 to 31 | 0.6 to 530 |
 | **Lithography** | 649 | 246 | 403 | 1 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 20 | 19 | 1 | 3 to 34 | 25 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
-| **Eyepieces and headset displays** | 614 | 230 | 384 | 1 to 12 | 0.98 to 614 |
-| **Laser scanning** | 734 | 518 | 216 | 1 to 9 | 1 to 1,176 |
-| **Other** | 3,220 | 1,515 | 1,705 | 1 to 40 | 0.2 to 15,602 |
+| **Eyepieces and headset displays** | 638 | 230 | 408 | 1 to 12 | 0.98 to 614 |
+| **Laser scanning** | 742 | 520 | 222 | 1 to 9 | 1 to 1,176 |
+| **Other** | 3,236 | 1,523 | 1,713 | 1 to 40 | 0.2 to 15,602 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 19,326 |
+| even aspheres | 19,368 |
 | odd aspheres | 1,341 |
 | conics | 543 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 660 |
 | cylinders and toroids | 531 |
-| diffractive surfaces or gratings | 277 |
+| diffractive surfaces or gratings | 286 |
 | splines and superconics | 4 |
-| gradient index | 687 |
+| gradient index | 693 |
 | mirrors | 1,351 |
 | tilted or decentered parts | 761 |
-| several zoom or focus positions | 11,844 |
-| object at a finite distance | 4,727 |
+| several zoom or focus positions | 11,863 |
+| object at a finite distance | 4,732 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 23,020 by a program from patent tables, 77 from the LensLibrary, 8435 by an AI from the source.
+How they were read: 22,939 by a program from patent tables, 77 from the LensLibrary, 8568 by an AI from the source.
 
 <!-- end of lenses -->
 
