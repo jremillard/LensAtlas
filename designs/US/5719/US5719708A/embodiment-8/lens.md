@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 8.499 to 19.996 mm, f/2
+# Zoom lens, 13 elements, 8.499 to 50.996 mm, f/2
 
 - lens: US5719708A/embodiment-8
 - source: US5719708A
@@ -7,19 +7,19 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.499 to 19.996
+- focal_length_mm: 8.499 to 50.996
 - f_number: 2
-- half_field_deg: 26.35 to 11.2
+- half_field_deg: 26.35 to 4.35
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 13 elements and
-2 aspheric surfaces. The focal length is 8.499 to 19.996 mm at f/2, with a half field of 26.35 to
-11.2 degrees. The table gives 2 positions.
+2 aspheric surfaces. The focal length is 8.499 to 50.996 mm at f/2, with a half field of 26.35 to
+4.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d15 | d24 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.499 | 2 | 26.35 | 2 | 24.297 | 7.926 | 10.082076 |
-| 2 | 19.996 | 2 | 11.2 | 11.7826 | 6.0932 | 3.526 | 14.938734 |
+| 1 | 8.499 | 2 | 26.35 | 2 | 24.297 | 8.0125 | 10.078508 |
+| 2 | 19.996 | 2 | 11.2 | 11.7826 | 6.0932 | 3.9138 | 14.93846 |
+| 3 | 50.996 | 2 | 4.35 | 34.2599 | 2 | 6.7193 | 9.850725 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +78,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 13 | 0 | -3.5835E-05 | -1.271E-07 | 0 |
+| 13 | 0 | -3.5835E-05 | -1.271E-07 | -7.9115E-10 |
 | 16 | 0 | -1.2087E-04 | -5.2495E-08 | -3.1805E-10 |
 
 ## Expected results
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.499 | mm | 0.034 | printed | lens table of Embodiment 8 in text.md |
 | f_2 | focal length | position 2 | 19.996 | mm | 0.08 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 50.996 | mm | 0.204 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 13 is printed as -7.9115 x 10^9; the minus sign of the power was lost.
+- The space after surface 15 is printed twice, for a far and for a near object. The table has the
+  one for the far object, with which the printed focal lengths follow.

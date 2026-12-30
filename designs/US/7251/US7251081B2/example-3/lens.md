@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 6.36 to 60
 - f_number: 2.8 to 5.2
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -35,7 +34,7 @@ aspheric surfaces. The focal length is 6.36 to 60 mm at f/2.8 to 5.2. The table 
 - Stop: surface 11.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 3.52.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d20 | d26 |

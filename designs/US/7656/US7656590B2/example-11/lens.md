@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 8.16 to 13.39 mm, f/2.88 to 3.78
+# Zoom lens, 6 elements, 8.16 to 23.51 mm, f/2.88 to 5.56
 
 - lens: US7656590B2/example-11
 - source: US7656590B2
@@ -7,19 +7,19 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
-- focal_length_mm: 8.16 to 13.39
-- f_number: 2.88 to 3.78
-- half_field_deg: 32.19 to 16.09
+- focal_length_mm: 8.16 to 23.51
+- f_number: 2.88 to 5.56
+- half_field_deg: 32.19 to 11.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus". It has 6
-elements and 7 aspheric surfaces. The focal length is 8.16 to 13.39 mm at f/2.88 to 3.78, with a
-half field of 32.19 to 16.09 degrees. The table gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 8.16 to 23.51 mm at f/2.88 to 5.56, with a
+half field of 32.19 to 11.03 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ half field of 32.19 to 16.09 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -40,8 +40,10 @@ half field of 32.19 to 16.09 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d3 | d8 | d10 | d12 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.16 | 2.88 | 32.19 | 13.27 | 1.59 | 2.36 | 4.15 |
-| 2 | 10.5 | 3.31 | 32.19 | 9.74 | 4.53 | 1.96 | 3.61 |
-| 3 | 13.39 | 3.78 | 16.095 | 6.63 | 7.88 | 1.04 | 3.37 |
+| 2 | 10.5 | 3.31 | 24.41 | 9.74 | 4.53 | 1.96 | 3.61 |
+| 3 | 13.39 | 3.78 | 18.995 | 6.63 | 7.88 | 1.04 | 3.37 |
+| 4 | 18.08 | 4.63 | 14.14 | 4.15 | 8.34 | 4.72 | 3.01 |
+| 5 | 23.51 | 5.56 | 11.03 | 2.27 | 10.06 | 7.2 | 2.85 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,7 +73,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -3.122 | -3.61952E-05 | 1.00973E-05 | -2.32003E-07 | 2.09996E-09 |
-| 2 | 0.97 | -2.4691E-04 | 1.48213E-05 | -2.65313E-07 | 4.80196E-09 |
+| 2 | 0.97 | -2.4691E-04 | 1.48213E-05 | -2.65313E-07 | 0 |
 | 3 | 0 | -8.54922E-05 | 1.65424E-05 | -3.97467E-07 | 4.80196E-09 |
 | 5 | -1.838 | 8.72041E-04 | 1.55077E-05 | -5.16964E-06 | 5.97515E-07 |
 | 6 | 0 | 4.66902E-04 | 5.33655E-06 | -4.2997E-06 | 6.58448E-07 |
@@ -83,10 +85,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.16 | mm | 0.0326 | printed | lens table of Example 11 in text.md |
+| f_2 | focal length | position 2 | 10.5 | mm | 0.042 | printed | lens table of Example 11 in text.md |
+| f_3 | focal length | position 3 | 13.39 | mm | 0.0536 | printed | lens table of Example 11 in text.md |
+| f_4 | focal length | position 4 | 18.08 | mm | 0.0723 | printed | lens table of Example 11 in text.md |
+| f_5 | focal length | position 5 | 23.51 | mm | 0.094 | printed | lens table of Example 11 in text.md |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.81 | mm | 0.0232 | printed | lens table of Example 11 in text.md |
 | ih_1 | image height of the chief ray, magnitude | 32.19 deg, position 1 | 4.55 | mm | 0.091 | printed | lens table of Example 11 in text.md |
-| f_2 | focal length | position 2 | 10.5 | mm | 0.051 | printed | lens table of Example 11 in text.md |
-| f_3 | focal length | position 3 | 13.39 | mm | 0.0536 | printed | lens table of Example 11 in text.md |
 
 ## Printed but not compared
 

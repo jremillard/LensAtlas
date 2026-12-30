@@ -7,11 +7,11 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 9.25 to 52.5
 - f_number: 1.65 to 2.04
-- half_field_deg: 24.16 to 4.51
+- half_field_deg: 24.16 to 4.515
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system for video
 camera". It has 13 elements with spherical surfaces only. The focal length is 9.25 to 52.5 mm at
-f/1.65 to 2.04, with a half field of 24.16 to 4.51 degrees. The table gives 2 positions.
+f/1.65 to 2.04, with a half field of 24.16 to 4.515 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ f/1.65 to 2.04, with a half field of 24.16 to 4.51 degrees. The table gives 2 po
 
 - Object at infinity.
 - Stop: surface 15.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use
+  F/4 for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d27 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.25 | 1.65 | 24.16 | 1 | 19.769 | 5.388 | 8.454899 |
-| 2 | 52.5 | 2.04 | 4.515 | 20.057 | 4.6 | 1.5 | 8.455275 |
+| 2 | 22 | not given | not given | 12.951 | 6.858 | 6.348 | 8.455267 |
+| 3 | 52.5 | 2.04 | 4.515 | 20.057 | 4.6 | 1.5 | 8.455275 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +83,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.25 | mm | 0.037 | printed | lens table of Embodiment 3 in text.md |
-| f_2 | focal length | position 2 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 22 | mm | 0.088 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

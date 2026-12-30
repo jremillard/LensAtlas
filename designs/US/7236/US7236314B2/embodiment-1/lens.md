@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.88 mm
+# Miniature camera lens, 3 elements, 3.88 mm, f/3.3
 
 - lens: US7236314B2/embodiment-1
 - source: US7236314B2
@@ -10,15 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.88
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Asia Optical Co., Inc. from the patent "Compact lens system". It has 3
-elements and 4 aspheric surfaces. The focal length is 3.88 mm.
+elements and 4 aspheric surfaces. The focal length is 3.88 mm at f/3.3.
 
 ## Conventions
 
@@ -32,8 +31,8 @@ elements and 4 aspheric surfaces. The focal length is 3.88 mm.
 
 - Object at infinity.
 - Stop: 0.35 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 2.3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

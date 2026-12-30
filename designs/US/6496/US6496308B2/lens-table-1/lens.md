@@ -1,24 +1,22 @@
-# Camera lens, 4 elements, 30 mm
+# Microscope relay lens, 4 elements, 30 mm
 
 - lens: US6496308B2/lens-table-1
 - source: US6496308B2
-- example: Lens table 1, in text.md
-- type: camera lens
+- example: Embodiment 1, in text.md
+- type: microscope relay lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 30
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Optical Co., Ltd. from the patent "Relay optical system". It has 4 elements
-with spherical surfaces only. The focal length is 30 mm.
+A microscope relay lens by Olympus Optical Co., Ltd. from the patent "Relay optical system". It has
+4 elements with spherical surfaces only. The focal length is 30 mm.
 
 ## Conventions
 
@@ -30,8 +28,8 @@ with spherical surfaces only. The focal length is 30 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Aperture: not given. No expected value depends on it. Use F/8 for drawings.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,7 +51,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 30 | mm | 0.12 | printed | lens table of Lens table 1 in text.md |
+| f | focal length |  | 30 | mm | 0.12 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -61,6 +59,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The lens takes the intermediate image of the microscope and makes parallel light of it or forms it
+  again. The last distance goes to the exit pupil in the patent. It is also the paraxial focus for
+  parallel light from the other side, which is how the lens is traced here.
+- The table was read by a program. The lens was only taken if the printed focal length follows from
+  it, within 0.6 %.
+- Field: the patent prints 8 as the height of the intermediate image, which is the object of this
+  lens in the microscope. Here the light comes parallel from that side, so it is no field height.
+- Aperture: the patent prints a numerical aperture of 0.04 on the side of the intermediate image.
+  Here the light comes parallel from that side, so it gives no entrance pupil.

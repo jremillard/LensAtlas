@@ -57,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | 27.91 | 2.6 | 1.80518 / 25.4 | element 3 |
 | 6 | 105.55 | d6 | air |  |
 | 7 | 34.52 | 0.9 | 1.84666 / 23.8 | element 4 |
-| 8 | 18.13 | 2.5 | 1.48749 / 70.2 | element 5, asphere |
+| 8 | 18.13 | 2.5 | 1.48749 / 70.2 | element 5 |
 | 9 | 91.8 | 0.3 | air |  |
 | 10 | 29.06 | 2.8 | 1.618 / 63.4 | element 6 |
 | 11 | -50.01 | d11 | air |  |
@@ -69,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -44.26 | 3.43 | air |  |
 | 18 | 46.8 | 1.1 | 1.84666 / 23.8 | element 10 |
 | 19 | 12.37 | 5.6 | 1.58313 / 59.4 | element 11 |
-| 20 | -21.95 | d20 | air |  |
+| 20 | -21.95 | d20 | air | asphere |
 | 21 | -62.18 | 3.6 | 1.84666 / 23.8 | element 12 |
 | 22 | -20.46 | 0.15 | air |  |
 | 23 | -23.83 | 1.3 | 1.8061 / 41 | element 13 |
@@ -79,9 +79,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A6 |
-|---|---|---|
-| 8 | 0 | -4.313E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 20 | -0.9971 | 6.923E-06 | -4.313E-08 | -1.302E-09 | 2.974E-13 |
 
 ## Expected results
 

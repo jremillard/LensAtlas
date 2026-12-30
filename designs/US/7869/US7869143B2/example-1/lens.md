@@ -32,7 +32,7 @@ at f/1.99, with a half field of 39.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 4 | -0.82391 | 8.44238E-05 | -1.00402E-05 | 2.96784E-07 | -1.02358E-08 |
 | 6 | 0 | 3.19453E-05 | -1.90098E-06 | 1.5952E-07 | -4.45055E-09 |
-| 14 | -26.92849 | -1.76448E-05 | -8.17352E-06 | 0 | -1.17272E-09 |
+| 14 | -26.92849 | -1.76448E-05 | -8.17352E-06 | 6.90928E-08 | -1.17272E-09 |
 
 ## Expected results
 
