@@ -32,7 +32,7 @@ weak plastic lens stands near the film.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.715 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 41.4 | mm | 0.2 | printed | embodiment 1 in text.md |
 | telephoto_ratio | front vertex to paraxial focus, divided by the focal length | position 2 | 1.167 |  | 0.006 | printed | embodiment 1 in text.md |
+| f_g2 | focal length of the second group |  | -43.37 | mm | 0.173 | printed | embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -77,9 +78,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the stop stands between the negative lens and the last positive lens of the
+  first group. Its exact place is not printed.
 - The long focal length is printed 64.3 mm. The table gives 62.2 mm. The printed telephoto ratio of
   1.167 fits only this value, and the image stays in place at both ends, so the table is right.
-- The place of the stop is not printed.
 - The exponents of the coefficients of surface 9 are printed in a different order from the other
   surfaces (-10, -4, -7). They are taken as -4, -7 and -10.
 - The spaces 6 and 8 are printed one behind the other: 16.95 and 9.97 for the short end, 7.13 and

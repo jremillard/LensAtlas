@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.073
 - f_number: 2.8
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +34,7 @@ a filter in front of the sensor.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: 31 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,6 +65,8 @@ Materials are the refractive index / Abbe number, where printed.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.073 | mm | 0.0123 | printed | Embodiment 4, table 4 in text.md |
 | bf | paraxial focus from the last surface |  | 0.5 | mm | 0.018438 | printed | Embodiment 4, table 4 in text.md |
+| f_L1 | focal length of lens 1 |  | 4.46 | mm | 0.0178 | printed | description of embodiment 4 in text.md |
+| f_L2 | focal length of lens 2 |  | 3.51 | mm | 0.014 | printed | description of embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -71,6 +74,7 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The text says that the picture height of 1.80 mm corresponds to a half field of 31 degrees.
 - The refractive index of the resins is printed with two decimals, 1.53 and 1.58. With 1.525 for the
   first (the value of the named resin Zeonex E48R) the printed focal length and image distance of
   embodiments 1 to 4 fit to the last digit; with 1.53 the focal lengths are 1 percent too short. So
