@@ -458,3 +458,14 @@ US/6779/US6779897B2/example-8,US/7021/US7021770B2/example-8,,left out
 US/6779/US6779897B2/example-9,US/7021/US7021770B2/example-9,,left out
 US/6779/US6779897B2/example-10,US/7021/US7021770B2/example-10,,left out
 US/6072/US6072637A/embodiment-6,US/6002/US6002526A/embodiment-7,two lost signs,left out
+US/4786/US4786151A/embodiment-7,US/4786/US4786151A/embodiment-1,index of element 2 and one radius across the scan line differ,kept
+US/5087/US5087983A/example-11,US/5087/US5087983A/example-10,radii across the scan line differ,kept
+US/5087/US5087983A/example-9,US/5087/US5087983A/example-10,radii across the scan line differ,kept
+US/5087/US5087983A/example-9,US/5087/US5087983A/example-11,radii across the scan line differ,kept
+US/5148/US5148304A/example-3-beam-shaping,US/5148/US5148304A/example-1-beam-shaping,the first lens differs,kept
+US/5148/US5148304A/example-2-scan,US/5148/US5148304A/example-1-scan,the last lens or its place differs,kept
+US/5148/US5148304A/example-3-scan,US/5148/US5148304A/example-1-scan,the last lens or its place differs,kept
+US/5148/US5148304A/example-4-scan,US/5148/US5148304A/example-1-scan,the last lens or its place differs,kept
+US/5148/US5148304A/example-3-scan,US/5148/US5148304A/example-2-scan,the last lens or its place differs,kept
+US/5148/US5148304A/example-4-scan,US/5148/US5148304A/example-2-scan,the last lens or its place differs,kept
+US/5148/US5148304A/example-4-scan,US/5148/US5148304A/example-3-scan,the last lens or its place differs,kept
