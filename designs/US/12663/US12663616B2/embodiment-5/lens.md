@@ -70,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints no aspheric terms for this lens. With spheres only, the rays at the edge of the
+  F/1.83 cone don't get through; at 70 percent of the opening the spot is about 10 µm.
 - The patent prints d0 = -6.494 mm from the aperture S1 to the front of the first lens. The stop is
   this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
   it.

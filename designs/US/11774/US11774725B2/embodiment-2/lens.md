@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | 3 | 99 | 1.3592E-02 | 3.9773E-03 | 5.7664E-04 | -3.8635E-03 | 4.3431E-03 | -2.4583E-03 | 8.113E-04 |
 | 4 | 3.754 | 1.4918E-03 | 1.4667E-02 | 1.0899E-02 | -2.8632E-02 | 3.0584E-02 | -1.6883E-02 | 3.7727E-03 |
 | 5 | 8.4566 | 1.1413E-02 | 7.0105E-02 | -8.4329E-02 | 7.652E-02 | -5.4104E-02 | 2.7055E-02 | -8.3548E-03 |
-| 6 | -94.101 | -1.7489E-02 | 8.0856E-02 | -9.844E-02 | 9.4344E-02 | -8.2806E-02 | 5.392E-02 | 2.2575E-02 |
+| 6 | -94.101 | -1.7489E-02 | 8.0856E-02 | -9.844E-02 | 9.4344E-02 | -8.2806E-02 | 5.392E-02 | -2.2575E-02 |
 | 7 | -4.3667 | -1.0892E-01 | 3.4802E-03 | 5.8425E-02 | -1.5807E-01 | 2.0773E-01 | -1.7125E-01 | 8.6576E-02 |
 | 8 | -99 | -7.0354E-02 | -9.7664E-04 | 4.4498E-02 | -8.4124E-02 | 8.8048E-02 | -5.5811E-02 | 2.1077E-02 |
 | 9 | -18.726 | -6.4304E-02 | -1.2832E-03 | 6.7147E-03 | -1.9156E-03 | 1.9617E-04 | 8.2072E-06 | -3.5265E-06 |
@@ -100,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A_16 of surface 6 is printed +2.2575E-02. With the minus sign the traced spot shrinks from over 1
+  mm to 5 µm over the whole field, so the sign is taken as a misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

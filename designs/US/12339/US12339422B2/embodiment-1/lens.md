@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -62,7 +62,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 2.233 mm at f/2.3, 
 | 2 | 0 | 2.3182E-01 | -3.1398E-02 | -3.9357E-01 | 1.0592E+00 | -1.3606E+00 | 8.6713E-01 | -2.6361E-01 |
 | 3 | 0 | -3.1783E-02 | -2.3344E-01 | 4.0524E-01 | -1.3705E+00 | 2.8334E+00 | -2.4314E+00 | 7.4634E-01 |
 | 4 | 0 | -1.2338E-02 | 1.9556E-01 | -2.2732E+00 | 1.0321E+01 | -2.0101E+01 | 1.7414E+01 | 0 |
-| 5 | 0 | -4.1217E-02 | -7.5516E-01 | 6.4606E+00 | -3.7728E+01 | 1.235E+02 | -2.1429E+02 | 1.5149E-02 |
+| 5 | 0 | -4.1217E-02 | -7.5516E-01 | 6.4606E+00 | -3.7728E+01 | 1.235E+02 | -2.1429E+02 | 1.5149E+02 |
 | 6 | 0 | -2.7234E-01 | 1.7026E-01 | -4.9972E-01 | 9.6109E-01 | -2.5331E+00 | 3.7326E+00 | -2.6293E+00 |
 | 7 | 0 | -5.5346E-01 | 5.9706E-01 | -1.6248E+00 | 3.9839E+00 | -5.6367E+00 | 4.6147E+00 | -2.1147E+00 |
 | 8 | 0 | -3.3865E-01 | 2.2297E-01 | -1.2094E-01 | 1.0962E-01 | -2.7144E-02 | -6.8871E-02 | 6.8558E-02 |
@@ -98,6 +98,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 2.233 mm at f/2.3, 
 
 ## Notes
 
+- A_16 of surface 5 is printed 1.5149E-02, between -2.1429E+02 for A_14 and zero. It is read as
+  1.5149E+02: the spot shrinks from 181 µm to 1 µm on the axis and from 349 µm to 2 µm in the field.
 - The patent prints d0 = -1.34 mm from the aperture S1 to the front of the first lens. The stop is
   this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
   it.

@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: camera lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -85,7 +85,7 @@ elements and 14 aspheric surfaces. The focal length is 4.735 mm at f/1.62, with 
 | 6 | 2.8461E-02 | -4.4839E-03 |
 | 7 | 1.3022E-01 | -1.5735E-02 |
 | 8 | -5.4037E-03 | 6.1801E-04 |
-| 9 | 4.2428E-04 | -5.9584E-05 |
+| 9 | 6.805E-04 | -5.9584E-05 |
 | 10 | 4.2428E-04 | -2.8803E-05 |
 | 11 | 5.2797E-04 | -3.6606E-05 |
 | 12 | -1.4817E-05 | 3.5949E-07 |
@@ -104,6 +104,10 @@ elements and 14 aspheric surfaces. The focal length is 4.735 mm at f/1.62, with 
 
 ## Notes
 
+- A_18 of surface 9 is printed 4.2428E-04, the same number as A_18 of surface 10 in the next row, so
+  it was copied by mistake. The value here, 6.805E-04, is calculated: a fit of this one number makes
+  the lens sharp (the spot at half the field shrinks from 0.8 mm to 0.1 mm at the full opening and
+  to 2 µm at 80 percent of it).
 - Damaged numbers of the aspheric table in the text, read as they must be: surface 3, "82424E-02" as
   0.082424; surface 6, "-8.195.6E-02" as -0.081956; surface 14, "-4..4508E-01" as -0.44508; surface
   14, "-3:9531E-07" as -3.9531e-07.

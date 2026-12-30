@@ -100,6 +100,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is sharp on the axis (4 µm) but not beyond 40 percent of the field. A misprint
+  in the aspheric terms of the last lens (surface 11 or 12) is likely and could not be found. All
+  numbers are as printed.
 - The patent prints d0 = -1.766 mm from the aperture S1 to the front of the first lens. The stop is
   this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
   it.

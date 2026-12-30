@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -61,12 +61,12 @@ of 37.995 degrees.
 | 1 | 0 | -4.7798E-02 | 5.7753E-02 | -1.1512E+00 | 7.9342E+00 | -3.227E+01 | 7.2125E+01 | -7.2064E+01 |
 | 2 | 0 | -5.873E-02 | 2.0868E-01 | -1.3262E+00 | 4.4556E+00 | -1.1044E+01 | 1.8521E+01 | -1.8045E+01 |
 | 3 | 0 | -1.1682E-01 | 3.3878E-01 | -1.1306E+00 | 4.3123E-01 | 7.0871E+00 | -2.6172E+01 | 4.6183E+01 |
-| 4 | 0 | -1.6344E-01 | 1.6118E-01 | -2.8841E-01 | -2.6661E+00 | 1.6723E+00 | -2.7316E+00 | 2.4492E+00 |
-| 5 | 0 | -1.2274E-01 | -4.1027E-01 | 1.145E+00 | -7.692E-01 | 4.3001E+00 | -4.6859E+00 | 2.6492E+00 |
-| 6 | 0 | 6.3506E-02 | -4.692E-01 | 6.4554E-01 | 4.6594E-01 | 9.6786E-01 | -1.0567E+00 | 7.898E-01 |
-| 7 | 0 | 1.6687E-01 | -2.9756E-02 | -4.7422E-01 | 1.2388E+00 | 3.7906E-01 | -8.5713E-01 | 5.4892E-01 |
-| 8 | 0 | -3.2687E-01 | 6.4225E-01 | -1.0544E+00 | 3.5597E-01 | -1.1126E+00 | 8.03E-01 | -4.1882E-01 |
-| 9 | 0 | 1.4766E-02 | -5.8591E-04 | -2.6992E-01 | -7.9088E-01 | -2.5511E-01 | 1.1254E-01 | -2.9883E-02 |
+| 4 | 0 | -1.6344E-01 | 1.6118E-01 | -2.8841E-01 | -3.705E-01 | 1.6723E+00 | -2.7316E+00 | 2.4492E+00 |
+| 5 | 0 | -1.2274E-01 | -4.1027E-01 | 1.145E+00 | -2.6661E+00 | 4.3001E+00 | -4.6859E+00 | 2.6492E+00 |
+| 6 | 0 | 6.3506E-02 | -4.692E-01 | 6.4554E-01 | -7.692E-01 | 9.6786E-01 | -1.0567E+00 | 7.898E-01 |
+| 7 | 0 | 1.6687E-01 | -2.9756E-02 | -4.7422E-01 | 4.6594E-01 | 3.7906E-01 | -8.5713E-01 | 5.4892E-01 |
+| 8 | 0 | -3.2687E-01 | 6.4225E-01 | -1.0544E+00 | 1.2388E+00 | -1.1126E+00 | 8.03E-01 | -4.1882E-01 |
+| 9 | 0 | 1.4766E-02 | -5.8591E-04 | -2.6992E-01 | 3.5597E-01 | -2.5511E-01 | 1.1254E-01 | -2.9883E-02 |
 | 10 | 0 | 7.4176E-01 | -1.1823E+00 | 1.1327E+00 | -7.9088E-01 | 4.0193E-01 | -1.431E-01 | 3.3287E-02 |
 | 11 | -1.2042 | -3.2779E-01 | -4.8574E-02 | 2.4186E-01 | -1.6615E-01 | 5.5076E-02 | -9.718E-03 | 8.5492E-04 |
 | 12 | -2.972 | -3.0343E-01 | 2.2082E-01 | -1.0357E-01 | 3.1307E-02 | -5.0332E-03 | 2.248E-05 | 1.4002E-04 |
@@ -98,6 +98,11 @@ of 37.995 degrees.
 
 ## Notes
 
+- The column A_10 of the aspheric table has slipped by one row: the numbers printed for surfaces 4
+  to 8 (-2.6661, -0.7692, 0.46594, 1.2388, 0.35597) belong to surfaces 5 to 9, and the number of
+  surface 10 is printed for surface 9 too. The value of surface 4 is lost. The one here, -0.3705, is
+  calculated: with it the spot is 1 µm on the axis and over 70 percent of the field, and as printed
+  it is over 1 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

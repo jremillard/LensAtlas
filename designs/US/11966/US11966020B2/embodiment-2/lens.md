@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 9
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 9 elements and 17 aspheric surfaces. The focal length is 5.326 mm at f/1.58, with a
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.326 mm at f/1.58, with a
 half field of 40.88 degrees.
 
 ## Conventions

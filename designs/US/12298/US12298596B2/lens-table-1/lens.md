@@ -42,7 +42,7 @@ A projection lens by SEIKO EPSON CORPORATION from the patent "Optical system and
 |---|---|---|---|---|
 | 1 | infinity | 0 | air |  |
 | 2 | 341.23 | 2 | 1.5251 / 56.3 | element 1 |
-| 3 | 11.55 | 16.38631 | air | conic |
+| 3 | 11.55 | 16.38631 | air | conic, asphere |
 | 4 | infinity | 12.004 | air |  |
 | 5 | 43.57 | 5.253 | 1.8503 / 32.3 | element 2 |
 | 6 | -74.49 | 9.35832 | air |  |

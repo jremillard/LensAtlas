@@ -70,7 +70,7 @@ field of 41.49 degrees.
 | 8 | -146.87 | -6.6956E-02 | 3.5947E-02 | -3.298E-02 | 1.0551E-02 | 2.5861E-02 | -5.4373E-02 | 5.3901E-02 |
 | 9 | 31.427 | -6.3568E-02 | 5.454E-02 | -7.115E-02 | 9.0956E-02 | -1.0145E-01 | 8.4104E-02 | -4.898E-02 |
 | 10 | -123.98 | -1.3528E-01 | 7.4218E-02 | -2.0205E-02 | -1.9331E-02 | 2.7246E-02 | -1.6224E-02 | 5.6637E-03 |
-| 11 | -9.4513 | 1.6668E-02 | -4.0295E-02 | 3.7455E-02 | 2.5657E-02 | 1.0537E-02 | -2.7429E-03 | 4.8255E-04 |
+| 11 | -9.4513 | 1.6668E-02 | -4.0295E-02 | 3.7455E-02 | -2.5657E-02 | 1.0537E-02 | -2.7429E-03 | 4.8255E-04 |
 | 12 | 2.9018 | 3.5201E-02 | -3.2871E-02 | 3.0455E-02 | -2.2747E-02 | 1.0604E-02 | -3.1853E-03 | 6.4431E-04 |
 | 13 | 0.05306 | -1.5732E-01 | 1.4659E-01 | -8.6554E-02 | 3.8499E-02 | -1.2326E-02 | 2.7912E-03 | -4.5025E-04 |
 | 14 | -89.121 | -6.529E-02 | 3.4991E-02 | -1.0931E-02 | 1.5114E-03 | 1.844E-04 | -1.3269E-04 | 3.0495E-05 |
@@ -104,6 +104,8 @@ field of 41.49 degrees.
 
 ## Notes
 
+- A_10 of surface 11 is printed +2.5657E-02 here and -2.5657E-02 in the five other embodiments. The
+  minus sign is right: with the plus sign no light gets through at half the field.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

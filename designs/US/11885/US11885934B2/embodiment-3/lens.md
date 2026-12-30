@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: miniature camera lens
 - elements: 9
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity

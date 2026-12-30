@@ -77,7 +77,7 @@ field of 90 degrees.
 | 4 | 6.9259E-08 | -1.5587E-09 |
 | 5 | -5.4714E-09 | 6.547E-11 |
 | 6 | -1.929E-08 | 5.1403E-10 |
-| 9 | 9.2522E-08 | 2.4201E-09 |
+| 9 | 9.2522E-08 | -2.4201E-09 |
 | 10 | -1.0224E-07 | 2.5072E-09 |
 | 11 | -1.0224E-07 | 2.5072E-09 |
 | 12 | 1.6213E-09 | -2.5765E-11 |
@@ -96,6 +96,8 @@ field of 90 degrees.
 
 ## Notes
 
+- A_20 of surface 9 is printed +2.4201E-09. With the minus sign the spot shrinks from 0.5 mm to 3
+  µm; a free fit of this one number gives -2.43E-09.
 - The patent prints d0 = -14.305 mm from the aperture S1 to the front of the first lens. The stop is
   this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
   it.

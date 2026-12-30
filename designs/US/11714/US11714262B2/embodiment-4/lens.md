@@ -5,7 +5,7 @@
 - example: Embodiment 4, in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
-elements and 3 aspheric surfaces. The focal length is 3.294 mm at f/2.41, with a half field of
+elements and 10 aspheric surfaces. The focal length is 3.294 mm at f/2.41, with a half field of
 40.785 degrees.
 
 ## Conventions
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | 2 | 473.61 | -6.417E-01 | 3.6662E+00 | -2.2413E+01 | 9.2395E+01 | -2.5516E+02 | 4.6583E+02 | -5.3552E+02 |
 | 3 | -99 | -1.2014E-01 | -9.9078E-01 | 2.9379E+00 | -5.1927E+00 | 1.7152E-01 | 2.4599E+01 | -5.0459E+01 |
 | 4 | -98.79 | 6.6436E-02 | -8.0274E-01 | 2.796E+00 | -6.772E+00 | 1.1163E+01 | -1.1566E+01 | 7.3503E+00 |
-| 5 | -13.733 | -5.4504E-01 | 5.4832E+00 | -2.1579E+00 | 5.2118E+01 | -8.2792E+01 | 8.7151E+01 | -5.8756E+01 |
+| 5 | -13.733 | -5.4504E-01 | 5.4832E+00 | -2.1597E+01 | 5.2118E+01 | -8.2792E+01 | 8.7151E+01 | -5.8756E+01 |
 | 6 | -23.973 | -1.9557E-01 | 1.9805E+00 | -5.159E+00 | 5.1194E+00 | 9.4201E-01 | -6.8101E+00 | 6.3539E+00 |
 | 7 | -6.4085 | 1.6978E-01 | -1.0057E+00 | 3.6857E+00 | -7.6347E+00 | 9.5976E+00 | -7.535E+00 | 3.5991E+00 |
 | 8 | -0.092366 | 3.7504E-01 | -1.2052E+00 | 2.8921E+00 | -3.4123E+00 | 2.262E+00 | -8.9831E-01 | 2.1297E-01 |
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 | 4 | -2.7747E+00 | 5.1404E-01 |
 | 5 | 2.3012E+01 | -3.9873E+00 |
 | 6 | -2.6042E+00 | 4.1474E-01 |
-| 7 | -9.5734E-01 | 1.0879E+01 |
+| 7 | -9.5734E-01 | 1.0879E-01 |
 | 8 | -2.7832E-02 | 1.5428E-03 |
 | 9 | -1.399E-04 | -1.5102E-06 |
 | 10 | 2.4597E-04 | -9.91435E-06 |
@@ -94,6 +94,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Two numbers of the aspheric table have the wrong power of ten: A_8 of surface 5 is printed
+  -2.1579E+00 and A_20 of surface 7 is printed 1.0879E+01. They are read as -2.1597E+01 (two digits
+  exchanged as well; a free fit gives -21.596) and 1.0879E-01. As printed no light gets through at
+  half the field, and with these numbers the spot is 3 µm on the axis and 23 µm there. K of surface
+  6 is printed twice, -23.973 and -23.673; the first is taken, both give the same picture.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

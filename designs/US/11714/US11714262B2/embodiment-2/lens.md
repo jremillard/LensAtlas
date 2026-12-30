@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens". It has 5
-elements and 2 aspheric surfaces. The focal length is 3.304 mm at f/2.48, with a half field of 41
+elements and 10 aspheric surfaces. The focal length is 3.304 mm at f/2.48, with a half field of 41
 degrees.
 
 ## Conventions
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 15.465 | 2.075E-01 | 3.0076E-01 | -8.0666E+00 | 6.286E+01 | -2.8847E+02 | 8.2473E+02 | -1.4396E+03 |
+| 1 | -15.465 | 2.075E-01 | 3.0076E-01 | -8.0666E+00 | 6.286E+01 | -2.8847E+02 | 8.2473E+02 | -1.4396E+03 |
 | 2 | 77.588 | 2.8187E-01 | -4.2428E+00 | 1.8379E+01 | -4.8956E+01 | 9.3188E+01 | -1.2602E+02 | 1.1485E+02 |
 | 3 | 170.66 | 5.5486E-01 | -5.014E+00 | 1.674E+01 | -3.0114E+01 | 2.8534E+01 | -9.7304E-01 | -3.0909E+01 |
 | 4 | 99 | 4.77E-01 | -1.8596E+00 | 2.0866E+00 | 4.565E+00 | -2.7343E+01 | 5.3926E+01 | -5.6915E+01 |
@@ -94,6 +94,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- K of surface 1 is printed twice, 15.465 and -0.15465. The sign of the second and the power of ten
+  of the first are taken: -15.465. The lens is still not sharp: at half the field the spot is over
+  0.1 mm. A_8 of surface 4, printed 2.0866, would have to be about 2.7; another misprint there is
+  likely. All other numbers are as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

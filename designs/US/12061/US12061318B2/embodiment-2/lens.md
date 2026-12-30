@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 3 | 3.0776E-16 | -2.1504E-17 |
 | 4 | -1.5512E-03 | 1.5854E-04 |
 | 5 | 4.5579E-03 | -4.1993E-04 |
-| 6 | 4.06E-03 | 4.0182E-04 |
+| 6 | -4.06E-03 | 4.0182E-04 |
 | 7 | 1.5738E-02 | -2.3755E-03 |
 | 8 | -4.5779E-03 | 5.4329E-04 |
 | 9 | 2.1319E-03 | -1.4468E-04 |
@@ -100,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A_18 of surface 6 is printed +4.0600E-03. With the minus sign the spot shrinks from 0.8 mm to 11
+  µm on the axis; a free fit of this one number gives -0.004062.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

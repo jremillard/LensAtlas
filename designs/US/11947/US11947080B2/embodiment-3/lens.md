@@ -106,5 +106,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is not sharp: the spot is over 0.2 mm even at 90 percent of the opening. The
+  focal lengths of all seven lenses follow from the table, so a misprint in the aspheric terms of
+  the first lens is likely (A_4 of surface 1 would have to be near 0). It could not be found. All
+  numbers are as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

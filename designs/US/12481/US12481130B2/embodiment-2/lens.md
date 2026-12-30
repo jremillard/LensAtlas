@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -67,7 +67,7 @@ field of 39.1 degrees.
 | 5 | 0 | -3.9623E-02 | 4.0987E-03 | 4.2908E-02 | -1.3588E-01 | 2.0544E-01 | -1.7796E-01 | 8.4899E-02 |
 | 6 | 0 | -4.0363E-02 | -3.1864E-02 | 2.2184E-01 | -5.9523E-01 | 9.0854E-01 | -8.3436E-01 | 4.5268E-01 |
 | 7 | 0 | -5.539E-02 | 8.6517E-02 | -3.0371E-01 | 6.3581E-01 | -8.6685E-01 | 7.5373E-01 | -4.0635E-01 |
-| 8 | 0 | -2.0711E-01 | 2.6492E-01 | -3.6363E-01 | 3.049E-01 | -1.7332E-41 | 6.6895E-02 | -1.5351E-02 |
+| 8 | 0 | -2.0711E-01 | 2.6492E-01 | -3.6363E-01 | 3.049E-01 | -1.7332E-01 | 6.6895E-02 | -1.5351E-02 |
 | 9 | 0 | -3.507E-01 | 4.425E-01 | -4.3381E-01 | 2.5531E-01 | -7.9229E-02 | 9.8569E-03 | 8.0548E-04 |
 | 10 | 0 | -3.8042E-01 | 3.9123E-01 | -3.1738E-01 | 1.9458E-01 | -8.2886E-02 | 2.3579E-02 | -4.2571E-03 |
 | 11 | -0.03456 | -1.4006E-01 | 6.3158E-02 | -9.5825E-03 | -1.9454E-02 | 1.6315E-02 | -6.5941E-03 | 1.49E-03 |
@@ -104,6 +104,8 @@ field of 39.1 degrees.
 
 ## Notes
 
+- A_12 of surface 8 is printed -1.7332E-41. It is read as -1.7332E-01: a free fit of this one number
+  gives -0.1733, and the spot shrinks from 1 mm to 7 µm.
 - Damaged numbers of the aspheric table in the text, read as they must be: surface 12, "8.470.5E-03"
   as 0.0084705.
 - The table was read by a program and not by a person. The lens was taken because the printed focal

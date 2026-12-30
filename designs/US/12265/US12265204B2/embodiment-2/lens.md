@@ -68,7 +68,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.895 mm at f/2.8, 
 | 8 | 4.8932 | -3.9149E-01 | 1.6848E+00 | -4.5236E+00 | 7.9982E+00 | -9.2258E+00 | 6.8336E+00 | -3.118E+00 |
 | 9 | -15.471 | 1.3545E-01 | -4.3097E-01 | 4.6692E-01 | -2.3572E-01 | -1.4294E-02 | 7.001E-02 | -3.1048E-02 |
 | 10 | 9.8033 | 4.8606E-01 | -1.1512E+00 | 1.5121E+00 | -1.2404E+00 | 6.5019E-01 | -2.1862E-01 | 4.5684E-02 |
-| 11 | -30 | -3.211E-01 | -3.1401E-02 | 2.4272E+00 | -1.6664E-01 | 5.4982E-02 | -9.7446E-03 | 8.5688E-04 |
+| 11 | -30 | -3.211E-01 | -3.1401E-02 | 2.4272E-01 | -1.6664E-01 | 5.4982E-02 | -9.7446E-03 | 8.5688E-04 |
 | 12 | -5.8166 | -2.6207E-01 | 1.9749E-01 | -1.0041E-01 | 3.1458E-02 | -5.0601E-03 | 1.6953E-05 | 1.4022E-04 |
 
 | surface | A18 | A20 |
@@ -98,6 +98,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.895 mm at f/2.8, 
 
 ## Notes
 
+- A_8 of surface 11 is printed 2.4272E+00. It is read as 2.4272E-01: with the printed value no light
+  gets through beyond the middle of the field, with this one the spot is 1 µm on the axis and 16 µm
+  at 70 percent of the field.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

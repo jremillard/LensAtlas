@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
@@ -104,6 +104,9 @@ has 7 elements and 14 aspheric surfaces. The focal length is 6.518 mm at f/2, wi
 
 ## Notes
 
+- As printed the lens is not sharp: the spot is 60 µm on the axis and over 0.3 mm at half the field.
+  The focal lengths of all seven lenses follow from the table, so there are misprints in the
+  aspheric terms. No change of a single number removes them. All numbers are as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

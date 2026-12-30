@@ -118,6 +118,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the aspheric terms with only three digits. That is not enough for a sharp
+  picture: rounding alone gives spots of 0.1 to 1 mm at the edge of the opening.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

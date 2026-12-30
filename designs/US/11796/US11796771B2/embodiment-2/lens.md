@@ -5,7 +5,7 @@
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 9
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -118,6 +118,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- K of surface 13 is printed twice, -18.535 and -18.935. The first is taken; both give the same
+  picture.
 - Damaged numbers of the aspheric table in the text, read as they must be: surface 3, "-1.6494-01"
   as -0.16494; surface 15, "-E6372E-05" as -1.6372e-05; surface 16, "E9416E-05" as 1.9416e-05.
 - The table was read by a program and not by a person. The lens was taken because the printed focal

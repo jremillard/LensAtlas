@@ -94,6 +94,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is sharp on the axis (1 µm) but not beyond half the field. A_20 of surface 8,
+  printed -1.0886E-01, would have to be about -0.097; a misprint there is likely but not proven. All
+  numbers are as printed. The Abbe number of the first lens is printed 0.00, a misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -42,7 +42,7 @@ elements and one aspheric surface. The focal length is 4.069 mm at f/1.599, with
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 24.318 | 0.8 | 1.6511 / 55.89 | element 1 |
-| 2 | 4.396 | 5.334 | air | asphere |
+| 2 | 4.396 | 5.334 | air |  |
 | 3 | -7.296 | 4.457 | 1.7504 / 44.94 | element 2, asphere |
 | 4 | -11.995 | 0.05 | air | asphere |
 | 5 | 7.404 | 2.752 | 1.744 / 44.9 | element 3 |

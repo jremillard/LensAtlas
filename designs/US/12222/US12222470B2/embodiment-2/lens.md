@@ -64,7 +64,7 @@ of 38.5 degrees.
 | 4 | 0 | -1.5376E-01 | 2.5413E-01 | -6.7289E-01 | 6.0417E-01 | 1.9732E+00 | -7.4225E+00 | 1.056E+01 |
 | 5 | 0 | -1.5095E-01 | -1.4137E-01 | 1.9108E+00 | -8.2455E+00 | 1.9815E+01 | -2.8369E+01 | 2.3752E+01 |
 | 6 | 0 | -1.5843E-01 | 4.0405E-02 | 3.2285E-01 | -1.2301E+00 | 2.4973E+00 | -3.3379E+00 | 2.9066E+00 |
-| 7 | 0.039599 | -2.7641E-01 | 2.335E+00 | -7.4747E+00 | 1.6942E+01 | -2.543E+01 | 2.4686E+01 | -1.4792E+01 |
+| 7 | 0.039599 | -2.7641E-01 | 2.2335E+00 | -7.4747E+00 | 1.6942E+01 | -2.543E+01 | 2.4686E+01 | -1.4792E+01 |
 | 8 | 0.30877 | -4.04E-01 | 1.7278E+00 | -4.5174E+00 | 7.9981E+00 | -9.2253E+00 | 6.8338E+00 | -3.1179E+00 |
 | 9 | 0.4576 | 1.6203E-01 | -4.4773E-01 | 4.6995E-01 | -2.342E-01 | -1.4104E-02 | 7.0003E-02 | -3.1101E-02 |
 | 10 | 15.673 | 4.9548E-01 | -1.143E+00 | 1.5104E+00 | -1.2407E+00 | 6.5019E-01 | -2.1858E-01 | 4.5685E-02 |
@@ -98,6 +98,9 @@ of 38.5 degrees.
 
 ## Notes
 
+- A_6 of surface 7 is printed 2.3350E+00. It is read as 2.2335E+00 (one digit lost, one added): a
+  free fit of this one number gives 2.232, and the spot halfway out in the field shrinks from 176 µm
+  to 2 µm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 7
-elements and 2 aspheric surfaces. The focal length is 2.733 mm at f/2.2, with a half field of 49.24
+elements and 10 aspheric surfaces. The focal length is 2.733 mm at f/2.2, with a half field of 49.24
 degrees.
 
 ## Conventions
@@ -42,7 +42,7 @@ degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 2.694 | 0.796 | 1.7 / 48.11 | element 1 |
-| 2 | 1.225 | 1.006 | air | asphere |
+| 2 | 1.225 | 1.006 | air |  |
 | 3 | -74.076 | 0.244 | 1.661 / 20.53 | element 2, asphere |
 | 4 | -7.716 | 0.281 | air | asphere |
 | 5 | 3.084 | 0.344 | 1.537 / 55.98 | element 3, asphere |
@@ -98,6 +98,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms of surfaces 11 to 14 are far too large as printed (A_4 up to -6.5): no light
+  gets through beyond the middle of the field, in embodiments 2 and 3. They may hold for a
+  height divided by a radius that the patent does not print. The formula in the patent has the plain
+  height, so the numbers are left as printed.
 - The patent prints d0 = -2.473 mm from the aperture S1 to the front of the first lens. The stop is
   this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
   it.
