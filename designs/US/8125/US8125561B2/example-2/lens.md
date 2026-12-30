@@ -118,3 +118,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and found no mistake.
 - **Doubtful value** `bf_2` (calculated 0.800047): one BF (0.79241) printed for all positions; the
   table gives 0.800 here.
+- Index: the patent says that the index is at the d line, but 8 of the 9 materials are known glasses
+  or plastics that have this index at the e line (546.1 nm), and 1 fits the d line. For example,
+  1.49846 is the glass or plastic with 1.49700 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

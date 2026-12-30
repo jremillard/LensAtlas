@@ -5,6 +5,8 @@ NOTE 0 US12504607B2, Table 5, TABLE-US-00005
 NOTE 0 Lens data from LensAtlas, designs/US/12504/US12504607B2/table-5/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Needs the glass catalog US12504607B2.agf, which lies next to this file. Copy it to the glass
+NOTE 0 catalog folder.
 NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
 PFIL 0 0 0
 LANG 0
@@ -12,7 +14,7 @@ UNIT MM X W X CM MR CPMM
 ENPD 5.529152791104588 0
 ENVD 20 1 0
 GFAC 0 0
-GCAT SCHOTT
+GCAT US12504607B2
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
@@ -28,7 +30,7 @@ VCXN 0 0 0 0 0 0 0 0 0 0 0 0
 VCYN 0 0 0 0 0 0 0 0 0 0 0 0
 VANN 0 0 0 0 0 0 0 0 0 0 0 0
 WAVM 1 0.4861327 1
-WAVM 2 0.5875618 1
+WAVM 2 0.555 1
 WAVM 3 0.6562725 1
 WAVM 4 0.55 1
 WAVM 5 0.55 1
@@ -91,7 +93,7 @@ SURF 1
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 3.38E-06 0 0 1 0 0 ""
   DISZ 0.6944
-  GLAS ___BLANK 1 0 1.546 56 0 0 0 0 0 0
+  GLAS N1_546_V56 0 0 1.544226 56 0 0 0 0 0 0
   CONI -4.08
   DIAM 1.65875 0 0 0 1 ""
 SURF 2
@@ -149,7 +151,7 @@ SURF 3
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -2.78E-05 0 0 1 0 0 ""
   DISZ 1.0969
-  GLAS ___BLANK 1 0 1.546 56 0 0 0 0 0 0
+  GLAS N1_546_V56 0 0 1.544226 56 0 0 0 0 0 0
   CONI -4.57
   DIAM 1.47839 0 0 0 1 ""
 SURF 4
@@ -207,7 +209,7 @@ SURF 5
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -4.52E-05 0 0 1 0 0 ""
   DISZ 0.28
-  GLAS ___BLANK 1 0 1.667 20.4 0 0 0 0 0 0
+  GLAS N1_667_V20_4 0 0 1.661172 20.4 0 0 0 0 0 0
   CONI 32.4
   DIAM 1.25216 0 0 0 1 ""
 SURF 6
@@ -265,7 +267,7 @@ SURF 7
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -0.00139 0 0 1 0 0 ""
   DISZ 0.5279
-  GLAS ___BLANK 1 0 1.57 37.4 0 0 0 0 0 0
+  GLAS N1_57_V37_4 0 0 1.567253 37.4 0 0 0 0 0 0
   CONI -11.2
   DIAM 1.12122 0 0 0 1 ""
 SURF 8
@@ -323,7 +325,7 @@ SURF 9
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -0.000327 0 0 1 0 0 ""
   DISZ 0.5774
-  GLAS ___BLANK 1 0 1.667 20.4 0 0 0 0 0 0
+  GLAS N1_667_V20_4 0 0 1.661172 20.4 0 0 0 0 0 0
   CONI 96.4
   DIAM 0.917193 0 0 0 1 ""
 SURF 10
@@ -381,7 +383,7 @@ SURF 11
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -9.25E-06 0 0 1 0 0 ""
   DISZ 0.6136
-  GLAS ___BLANK 1 0 1.644 23.5 0 0 0 0 0 0
+  GLAS N1_644_V23_5 0 0 1.639103 23.5 0 0 0 0 0 0
   CONI 75.7
   DIAM 0.983741 0 0 0 1 ""
 SURF 12
@@ -439,7 +441,7 @@ SURF 13
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 1.86E-07 0 0 1 0 0 ""
   DISZ 0.6907
-  GLAS ___BLANK 1 0 1.57 37.4 0 0 0 0 0 0
+  GLAS N1_57_V37_4 0 0 1.567253 37.4 0 0 0 0 0 0
   CONI -4.88
   DIAM 1.29707 0 0 0 1 ""
 SURF 14
@@ -497,7 +499,7 @@ SURF 15
   XDAT 21 0 0 0 1 0 0 ""
   XDAT 22 -1.68E-08 0 0 1 0 0 ""
   DISZ 0.425
-  GLAS ___BLANK 1 0 1.537 55.7 0 0 0 0 0 0
+  GLAS N1_537_V55_7 0 0 1.535246 55.7 0 0 0 0 0 0
   CONI -30
   DIAM 1.44155 0 0 0 1 ""
 SURF 16
@@ -532,7 +534,7 @@ SURF 17
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.21
-  GLAS ___BLANK 1 0 1.518 64.2 0 0 0 0 0 0
+  GLAS N1_518_V64_2 0 0 1.516527 64.2 0 0 0 0 0 0
   DIAM 2.23256 0 0 0 1 ""
 SURF 18
   TYPE STANDARD

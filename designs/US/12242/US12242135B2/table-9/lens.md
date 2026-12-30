@@ -95,3 +95,7 @@ Materials are index / Abbe number.
   and S12 (row E: S11), which ray tracing supports.
 - **Doubtful value** `ih` (calculated 5.34202): ImgH 5.143 is printed for DFOV 57.33, but the real
   chief ray at 28.665 deg lands at about 5.34.
+- Index: the patent calls the index Nd, but 2 of the 7 materials are known glasses or plastics that
+  have this index for green light (546 to 555 nm), and none fits the d line. For example, 1.519 is
+  the glass or plastic with 1.51680 at the d line. So the line named in the patent is probably
+  wrong. It is kept here as printed.

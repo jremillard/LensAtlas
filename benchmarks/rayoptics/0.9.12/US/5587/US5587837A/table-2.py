@@ -7,21 +7,21 @@ import json
 
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 546.074  # nm
 STOP = 1  # not given in the patent
 EPD = 37.084 / 4  # the F-number is not given, and no result depends on it
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (-21.56765, 7.62, (1.791896, 25.98)),  # 1: stop
+ROWS = [  # radius (0 is flat), thickness, index at the e line
+    (-21.56765, 7.62, 1.791896),  # 1: stop
     (-27.15108, 0.5595163, None),
-    (236.5474, 12.7, (1.723398, 50.62)),
+    (236.5474, 12.7, 1.723398),
     (-44.69333, 0.5595163, None),
-    (-670.814, 12.7, (1.694011, 54.92)),  # 5
-    (-47.60189, 3.429, (1.791896, 25.98)),
+    (-670.814, 12.7, 1.694011),  # 5
+    (-47.60189, 3.429, 1.791896),
     (58.77458, 2.238065, None),
-    (86.04072, 10.16, (1.723398, 50.62)),
+    (86.04072, 10.16, 1.723398),
     (-112.6421, 1.398791, None),
-    (62.72225, 7.62, (1.723398, 50.62)),  # 10
+    (62.72225, 7.62, 1.723398),  # 10
     (0.0, 28.321, None),
 ]
 
@@ -36,7 +36,7 @@ def build():
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
     opm.update_model()

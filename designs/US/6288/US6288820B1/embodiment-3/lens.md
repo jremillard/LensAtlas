@@ -70,3 +70,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the magnification -0.18898 but no object distance. The object distance and the
   last thickness are calculated from it.
+- Index: the patent says that the index is at the d line, but all 4 materials are known glasses or
+  plastics that have this index at the e line (546.1 nm), and none fits the d line. For example,
+  1.5434 is the glass or plastic with 1.54072 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

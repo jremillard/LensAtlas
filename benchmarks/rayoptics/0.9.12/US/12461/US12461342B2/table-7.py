@@ -8,29 +8,29 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 546.074  # nm
 STOP = 9
 EPD = 1.89 / 1.859
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (12.578, 0.845, (1.776, 49.6)),  # 1
+ROWS = [  # radius (0 is flat), thickness, index at the e line
+    (12.578, 0.845, 1.776),  # 1
     (3.671, 1.943, None),
-    (-59.77, 0.857, (1.623, 60.3)),
+    (-59.77, 0.857, 1.623),
     (4.112, 1.37, None),
-    (-5.589, 1.522, (1.613, 26.9)),  # 5
+    (-5.589, 1.522, 1.613),  # 5
     (-3.3, 0.775, None),
-    (-4.479, 1.411, (1.621, 63.9)),
+    (-4.479, 1.411, 1.621),
     (-2.934, 0.115, None),
     (0.0, 0.459, None),  # 9: stop
-    (3.706, 2.003, (1.503, 56.4)),  # 10
+    (3.706, 2.003, 1.503),  # 10
     (-3.4, 0.201, None),
-    (-3.373, 0.8, (1.666, 20.8)),
+    (-3.373, 0.8, 1.666),
     (5.095, 0.226, None),
-    (4.338, 2.373, (1.623, 60.3)),
+    (4.338, 2.373, 1.623),
     (-8.984, 0.6, None),  # 15
-    (0.0, 0.4, (1.519, 64.2)),
+    (0.0, 0.4, 1.519),
     (0.0, 0.5, None),
-    (0.0, 0.4, (1.5, 67)),
+    (0.0, 0.4, 1.5),
     (0.0, 0.2, None),
 ]
 
@@ -63,7 +63,7 @@ def build(table, epd, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

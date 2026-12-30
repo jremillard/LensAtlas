@@ -5,6 +5,8 @@ NOTE 0 US9195029B2, Table 18, TABLE-US-00018
 NOTE 0 Lens data from LensAtlas, designs/US/9195/US9195029B2/table-18/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Needs the glass catalog US9195029B2.agf, which lies next to this file. Copy it to the glass catalog
+NOTE 0 folder.
 NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 NOTE 0 The field is not given in the lens table. Only the axis is set.
 PFIL 0 0 0
@@ -13,7 +15,7 @@ UNIT MM X W X CM MR CPMM
 ENPD 1.11 0
 ENVD 20 1 0
 GFAC 0 0
-GCAT SCHOTT
+GCAT US9195029B2
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
@@ -28,9 +30,9 @@ VDYN 0 0 0 0 0 0 0 0 0 0 0 0
 VCXN 0 0 0 0 0 0 0 0 0 0 0 0
 VCYN 0 0 0 0 0 0 0 0 0 0 0 0
 VANN 0 0 0 0 0 0 0 0 0 0 0 0
-WAVM 1 0.4861327 1
-WAVM 2 0.5875618 1
-WAVM 3 0.6562725 1
+WAVM 1 0.4799914 1
+WAVM 2 0.546074 1
+WAVM 3 0.6438469 1
 WAVM 4 0.55 1
 WAVM 5 0.55 1
 WAVM 6 0.55 1
@@ -83,7 +85,7 @@ SURF 2
   PARM 7 0.001
   PARM 8 0
   DISZ 0.653
-  GLAS ___BLANK 1 0 1.547 56.1 0 0 0 0 0 0
+  GLAS N1_547_V56_1 0 0 1.544687 56.1 0 0 0 0 0 0
   DIAM 0.555 0 0 0 1 ""
 SURF 3
   TYPE EVENASPH
@@ -112,7 +114,7 @@ SURF 4
   PARM 7 0
   PARM 8 0
   DISZ 0.398
-  GLAS ___BLANK 1 0 1.547 56.1 0 0 0 0 0 0
+  GLAS N1_547_V56_1 0 0 1.544687 56.1 0 0 0 0 0 0
   CONI 47.548
   DIAM 0.496203 0 0 0 1 ""
 SURF 5
@@ -142,7 +144,7 @@ SURF 6
   PARM 7 -0.001
   PARM 8 0
   DISZ 0.448
-  GLAS ___BLANK 1 0 1.62 25.6 0 0 0 0 0 0
+  GLAS N1_62_V25_6 0 0 1.614333 25.6 0 0 0 0 0 0
   DIAM 0.446233 0 0 0 1 ""
 SURF 7
   TYPE EVENASPH
@@ -170,7 +172,7 @@ SURF 8
   PARM 7 0
   PARM 8 0
   DISZ 0.726
-  GLAS ___BLANK 1 0 1.547 56.1 0 0 0 0 0 0
+  GLAS N1_547_V56_1 0 0 1.544687 56.1 0 0 0 0 0 0
   CONI -3.97
   DIAM 0.358306 0 0 0 1 ""
 SURF 9
@@ -200,7 +202,7 @@ SURF 10
   PARM 7 0
   PARM 8 0
   DISZ 0.54
-  GLAS ___BLANK 1 0 1.547 56.1 0 0 0 0 0 0
+  GLAS N1_547_V56_1 0 0 1.544687 56.1 0 0 0 0 0 0
   CONI -0.601
   DIAM 0.341806 0 0 0 1 ""
 SURF 11
@@ -222,7 +224,7 @@ SURF 12
   PARM 7 0
   PARM 8 0
   DISZ 0.772
-  GLAS ___BLANK 1 0 1.547 56.1 0 0 0 0 0 0
+  GLAS N1_547_V56_1 0 0 1.544687 56.1 0 0 0 0 0 0
   CONI -4.304
   DIAM 0.260868 0 0 0 1 ""
 SURF 13
@@ -243,7 +245,7 @@ SURF 14
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.3
-  GLAS ___BLANK 1 0 1.519 64.2 0 0 0 0 0 0
+  GLAS N1_519_V64_2 0 0 1.517077 64.2 0 0 0 0 0 0
   DIAM 0.130263 0 0 0 1 ""
 SURF 15
   TYPE STANDARD

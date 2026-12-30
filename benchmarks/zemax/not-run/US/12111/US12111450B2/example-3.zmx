@@ -5,6 +5,8 @@ NOTE 0 US12111450B2, Example 3, TABLE-US-00005
 NOTE 0 Lens data from LensAtlas, designs/US/12111/US12111450B2/example-3/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Needs the glass catalog US12111450B2.agf, which lies next to this file. Copy it to the glass
+NOTE 0 catalog folder.
 NOTE 0 The aperture is not given in the lens table. The one here is a choice.
 PFIL 0 0 0
 LANG 0
@@ -12,7 +14,7 @@ UNIT MM X W X CM MR CPMM
 ENPD 0.375 0
 ENVD 20 1 0
 GFAC 0 0
-GCAT SCHOTT
+GCAT US12111450B2
 RAIM 0 2 1 1 0 1 0 0 0
 PUSH 0 0 0 0 0 0
 SDMA 0 1 0
@@ -28,7 +30,7 @@ VCXN 0 0 0 0 0 0 0 0 0 0 0 0
 VCYN 0 0 0 0 0 0 0 0 0 0 0 0
 VANN 0 0 0 0 0 0 0 0 0 0 0 0
 WAVM 1 0.4861327 1
-WAVM 2 0.5875618 1
+WAVM 2 0.555 1
 WAVM 3 0.6562725 1
 WAVM 4 0.55 1
 WAVM 5 0.55 1
@@ -76,7 +78,7 @@ SURF 1
   PARM 7 -3.3916E-07
   PARM 8 0
   DISZ 0.16
-  GLAS ___BLANK 1 0 1.546 56.09 0 0 0 0 0 0
+  GLAS N1_546_V56_09 0 0 1.544229 56.09 0 0 0 0 0 0
   DIAM 1.32934 0 0 0 1 ""
 SURF 2
   TYPE XOSPHERE
@@ -129,7 +131,7 @@ SURF 3
   PARM 7 -9.1762E-05
   PARM 8 0.00011055
   DISZ 0.4248
-  GLAS ___BLANK 1 0 1.677 19.24 0 0 0 0 0 0
+  GLAS N1_677_V19_24 0 0 1.670735 19.24 0 0 0 0 0 0
   DIAM 0.751127 0 0 0 1 ""
 SURF 4
   TYPE EVENASPH
@@ -157,7 +159,7 @@ SURF 5
   PARM 7 0.00019224
   PARM 8 -5.4931E-05
   DISZ 0.4348
-  GLAS ___BLANK 1 0 1.537 55.71 0 0 0 0 0 0
+  GLAS N1_537_V55_71 0 0 1.535247 55.71 0 0 0 0 0 0
   DIAM 0.551536 0 0 0 1 ""
 SURF 6
   TYPE EVENASPH
@@ -212,7 +214,7 @@ SURF 8
   XDAT 27 0 0 0 1 0 0 ""
   XDAT 28 4.0786E-05 0 0 1 0 0 ""
   DISZ 0.9563
-  GLAS ___BLANK 1 0 1.546 56.09 0 0 0 0 0 0
+  GLAS N1_546_V56_09 0 0 1.544229 56.09 0 0 0 0 0 0
   DIAM 0.299084 0 0 0 1 ""
 SURF 9
   COMM 8 in the patent
@@ -279,7 +281,7 @@ SURF 10
   XDAT 27 0 0 0 1 0 0 ""
   XDAT 28 9.5334E-07 0 0 1 0 0 ""
   DISZ 0.16
-  GLAS ___BLANK 1 0 1.677 19.24 0 0 0 0 0 0
+  GLAS N1_677_V19_24 0 0 1.670735 19.24 0 0 0 0 0 0
   CONI -1
   DIAM 0.588676 0 0 0 1 ""
 SURF 11
@@ -351,7 +353,7 @@ SURF 12
   XDAT 25 0 0 0 1 0 0 ""
   XDAT 26 -4.3426E-06 0 0 1 0 0 ""
   DISZ 1.1489
-  GLAS ___BLANK 1 0 1.537 55.71 0 0 0 0 0 0
+  GLAS N1_537_V55_71 0 0 1.535247 55.71 0 0 0 0 0 0
   DIAM 0.983768 0 0 0 1 ""
 SURF 13
   COMM 12 in the patent
@@ -422,7 +424,7 @@ SURF 14
   XDAT 29 0 0 0 1 0 0 ""
   XDAT 30 -5.3085E-05 0 0 1 0 0 ""
   DISZ 0.3032
-  GLAS ___BLANK 1 0 1.537 55.71 0 0 0 0 0 0
+  GLAS N1_537_V55_71 0 0 1.535247 55.71 0 0 0 0 0 0
   DIAM 1.21638 0 0 0 1 ""
 SURF 15
   COMM 14 in the patent
@@ -463,7 +465,7 @@ SURF 16
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.21
-  GLAS ___BLANK 1 0 1.518 64.17 0 0 0 0 0 0
+  GLAS N1_518_V64_17 0 0 1.516526 64.17 0 0 0 0 0 0
   DIAM 3.16232 0 0 0 1 ""
 SURF 17
   COMM 16 in the patent

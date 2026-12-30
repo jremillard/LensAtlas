@@ -93,3 +93,7 @@ Materials are index / Abbe number.
   image height, aspheric terms.
 - Short coefficient rows lose their column positions in the text; they are read as belonging to S11
   and S12, which ray tracing supports.
+- Index: the patent calls the index Nd, but 3 of the 7 materials are known glasses or plastics that
+  have this index for green light (546 to 555 nm), and none fits the d line. For example, 1.519 is
+  the glass or plastic with 1.51680 at the d line. So the line named in the patent is probably
+  wrong. It is kept here as printed.

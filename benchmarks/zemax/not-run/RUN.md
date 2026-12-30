@@ -22,7 +22,7 @@ only the `.zmx` files. A lens that needs an `.agf` or a coating file says so in 
   it, and the lens uses no other catalog. If the source prints refractive indices, the glass has them, to
   the printed digits. If it only names the glass, the `.agf` has the formula of the maker's catalog.
 - Most sources print only an index and an Abbe number. These two numbers are then in the lens file itself
-  (a Zemax model glass) and no glass is named. If the index is at the e line, the glass is in the `.agf`,
+  (a Zemax model glass) and no glass is named. If the index is at another line, the glass is in the `.agf`,
   because a model glass can only hold an index at the d line.
 - Coatings are included if the source gives the layers. If it only says that a surface is coated, or nothing,
   the surface has no coating.

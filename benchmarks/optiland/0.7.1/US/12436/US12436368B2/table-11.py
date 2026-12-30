@@ -6,33 +6,33 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 STOP = 7
 EPD = 1.908 / 1.85
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (11.15, 0.8, (1.776, 49.6)),  # 1
+ROWS = [  # radius, thickness, index at the e line
+    (11.15, 0.8, 1.776),  # 1
     (3.5, 2.46, None),
-    (-5.844, 0.8, (1.539, 56)),
+    (-5.844, 0.8, 1.539),
     (3.7, 0.732, None),
-    (11.597, 1.172, (1.669, 20.4)),  # 5
+    (11.597, 1.172, 1.669),  # 5
     (-28.998, 0.868, None),
     (INF, 0.171, None),  # 7: stop
-    (-30.86, 1.749, (1.516, 54.1)),
+    (-30.86, 1.749, 1.516),
     (-3.0, 0.11, None),
-    (4.252, 1.834, (1.537, 56.1)),  # 10
+    (4.252, 1.834, 1.537),  # 10
     (-11.322, 0.18, None),
-    (-9.779, 0.8, (1.668, 20.4)),
+    (-9.779, 0.8, 1.668),
     (3.814, 0.13, None),
-    (3.787, 2.304, (1.539, 56)),
+    (3.787, 2.304, 1.539),
     (-4.913, 0.6, None),  # 15
-    (INF, 0.4, (1.519, 64.2)),
+    (INF, 0.4, 1.519),
     (INF, 0.5, None),
-    (INF, 0.4, (1.5, 67)),
+    (INF, 0.4, 1.5),
     (INF, 0.991, None),
 ]
 
@@ -76,7 +76,7 @@ def build(table, epd, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

@@ -97,3 +97,7 @@ Materials are index / Abbe number.
   S12, which is the natural reading but is not certain.
 - **Doubtful value** `ih` (calculated 5.34036): ImgH 5.145 is printed for DFOV 60.12, but the real
   chief ray at 30.06 deg lands at about 5.34.
+- Index: the patent calls the index Nd, but 3 of the 7 materials are known glasses or plastics that
+  have this index at 550 nm, and none fits the d line. For example, 1.519 is the glass or plastic
+  with 1.51680 at the d line. So the line named in the patent is probably wrong. It is kept here as
+  printed.

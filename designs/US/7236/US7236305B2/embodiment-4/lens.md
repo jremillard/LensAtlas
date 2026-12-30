@@ -121,3 +121,7 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: positions,
   thicknesses.
 - The f=51.00 position is left out because its F-number is not printed.
+- Index: the patent says that the index is at the d line, but all 17 materials are known glasses or
+  plastics that have this index at the e line (546.1 nm), and none fits the d line. For example,
+  1.43985 is the glass or plastic with 1.43875 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

@@ -108,3 +108,7 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Index: the patent says that the index is at the d line, but 11 of the 12 materials are known
+  glasses or plastics that have this index at the e line (546.1 nm), and 1 fits the d line. For
+  example, 1.51872 is the glass or plastic with 1.51680 at the d line. So the line named in the
+  patent is probably wrong. It is kept here as printed.
