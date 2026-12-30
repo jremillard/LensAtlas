@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.41 | mm | 0.033 | printed | TABLES 1 and 2 in text.md |
+| f | focal length |  | 5.41 | mm | 0.036 | printed | TABLES 1 and 2 in text.md |
 
 ## Printed but not compared
 
