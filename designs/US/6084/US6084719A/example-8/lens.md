@@ -1,9 +1,9 @@
-# Projection zoom lens, 12 elements, 24.22 to 25.83 mm
+# Zoom projection lens, 12 elements, 24.22 to 25.83 mm
 
 - lens: US6084719A/example-8
 - source: US6084719A
 - example: Numerical Example 8 in text.md
-- type: projection zoom lens
+- type: zoom projection lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -15,7 +15,7 @@
 
 ## Description
 
-A projection zoom lens by Canon Kabushiki Kaisha from the patent "Projection lens". It has 12
+A zoom projection lens by Canon Kabushiki Kaisha from the patent "Projection lens". It has 12
 elements and 1 aspheric surface. The focal length is 24.22 to 25.83 mm. The table gives 2 positions.
 
 ## Conventions
