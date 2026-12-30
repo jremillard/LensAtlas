@@ -94,7 +94,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.004 | printed | Table 2 |
-| image | distance of the paraxial image from surface 32, with the glass plates counted as air (thickness divided by index) |  | 6.57 | mm | 0.02 | printed | Table 2, Bf |
+| bf | distance of the image from surface 32, with the glass plates counted as air (thickness divided by index) |  | 6.57 | mm | 0.02 | printed | Table 2, Bf |
 
 ## Printed but not compared
 
