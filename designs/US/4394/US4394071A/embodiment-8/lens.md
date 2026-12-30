@@ -1,0 +1,75 @@
+# Camera lens, 7 elements, 152.662 mm, f/4.4
+
+- lens: US4394071A/embodiment-8
+- source: US4394071A
+- example: 8th Embodiment in text.md
+- type: camera lens
+- elements: 7
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 152.662
+- f_number: 4.4
+- half_field_deg: 20.45
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A camera lens by Canon with a second lens group that swings in between it and the film and makes the
+focal length half as long again. This is the lens with the added group, seven elements in all. The
+focal length is 152.662 mm at f/4.4.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at infinity.
+- Stop: surface 8.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20.45 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 34.595 | 10.717 | 1.7725 / 49.6 | element 1 |
+| 2 | 109.667 | 3.089 | air |  |
+| 3 | -158.806 | 5.266 | 1.72151 / 29.2 | element 2 |
+| 4 | 32.754 | 3.555 | air |  |
+| 5 | 260.171 | 2.054 | 1.58144 / 40.7 | element 3 |
+| 6 | 38.414 | 8.584 | 1.8061 / 40.9 | element 4 |
+| 7 | -77.985 | 4.213 | air |  |
+| 8 | infinity | 5.182 | air | stop |
+| 9 | -210.971 | 5.319 | 1.68893 / 31.1 | element 5 |
+| 10 | -40.821 | 2.952 | air |  |
+| 11 | -35.784 | 2.098 | 1.7725 / 49.6 | element 6 |
+| 12 | 90.032 | 0.263 | air |  |
+| 13 | 60.857 | 7.215 | 1.49831 / 65 | element 7 |
+| 14 | -290.297 | 88.43 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 152.662 | mm | 0.611 | printed | 8th Embodiment in text.md |
+| bf | paraxial focus from the last surface |  | 88.43 | mm | 0.915972 | printed | 8th Embodiment in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- Radius 0 in the patent means flat.
+- The table of this embodiment prints only the added lens; surfaces 1 to 7 are the main lens,
+  printed once at the head of the tables.
+- The table was read by an AI from the text of the patent and traced before it was taken.
