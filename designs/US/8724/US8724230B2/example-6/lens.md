@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.975
 - f_number: not given
 - half_field_deg: not given
@@ -30,11 +30,11 @@ system". It has 5 elements and one aspheric surface. The focal length is 0.975 m
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 6.933 from surface 1. For close-up observation it is 2.927.
+- Stop: surface 5.
+- Aperture: 0.216 mm diameter at the stop.
+- Field: object heights up to 5.721.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -44,7 +44,7 @@ system". It has 5 elements and one aspheric surface. The focal length is 0.975 m
 | 2 | 0.83 | 0.404 | air |  |
 | 3 | -1.873 | 0.263 | 1.883 / 40.8 | element 2, asphere |
 | 4 | -1.845 | 0.062 | air |  |
-| 5 | infinity | 0.023 | air |  |
+| 5 | infinity | 0.023 | air | stop |
 | 6 | infinity | 0.306 | air |  |
 | 7 | infinity | 0.701 | 1.883 / 40.8 | element 3 |
 | 8 | -1.124 | 0.046 | air |  |
@@ -58,7 +58,7 @@ system". It has 5 elements and one aspheric surface. The focal length is 0.975 m
 | 16 | infinity | 0.385 | 1.516 / 64.1 |  |
 | 17 | infinity | 0.015 | 1.51 / 64.1 |  |
 | 18 | infinity | 0.5 | 1.506 / 50.2 |  |
-| 19 | infinity | -0.287263 | air | to the image |
+| 19 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,5 +78,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The object height is the radius printed for the object surface.
+- The stop is printed as 0.108. The text calls it an inside diameter, but only as a radius it gives
+  the effective F-number: 7.7 is calculated here, and 7.9 is printed for example 4, which has the
+  same stop.
+- The meniscus lens (surfaces 3 and 4) can be taken out of the beam. The focal length is the one
+  with the meniscus, for an object at infinity.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

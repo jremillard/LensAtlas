@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 5 elements, 4.95 mm, f/2.89
+# Miniature camera lens, 5 elements, 4.95 mm, f/2.89
 
 - lens: US8659838B2/example-5
 - source: US8659838B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 4.95
 - f_number: 2.89
-- half_field_deg: not given
+- half_field_deg: 35.453
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup device provided with image pickup lens, and mobile terminal provided with image pickup
-device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.95 mm at f/2.89.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup device provided with image pickup lens, and mobile terminal provided with image pickup
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.95 mm at f/2.89, with a
+half field of 35.453 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.95 mm
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.453 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,6 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.95 | mm | 0.0198 | printed | lens table of Example 5 in text.md |
 | bf | paraxial focus from the last surface with power |  | 0.737 | mm | 0.006 | printed | lens table of Example 5 in text.md |
+| ih | image height of the chief ray, magnitude | 35.453 deg | 3.528 | mm | 0.0706 | printed | "y max" under Example 5 in text.md |
 
 ## Printed but not compared
 

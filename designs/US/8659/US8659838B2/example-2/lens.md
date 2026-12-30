@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 5 elements, 4.748 mm, f/2.88
+# Miniature camera lens, 5 elements, 4.748 mm, f/2.88
 
 - lens: US8659838B2/example-2
 - source: US8659838B2
 - example: Example 2, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 4.748
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 37.952
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup device provided with image pickup lens, and mobile terminal provided with image pickup
-device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.748 mm at f/2.88.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup device provided with image pickup lens, and mobile terminal provided with image pickup
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.748 mm at f/2.88, with a
+half field of 37.952 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.748 m
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.952 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,7 +90,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.748 | mm | 0.019 | printed | lens table of Example 2 in text.md |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.049 | mm | 0.006 | printed | lens table of Example 2 in text.md |
-| ih | image height of the chief ray, magnitude | None deg | 3.528 | mm | 0.0706 | printed | lens table of Example 2 in text.md |
+| ih | image height of the chief ray, magnitude | 37.952 deg | 3.528 | mm | 0.0706 | printed | "y max" under Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -100,5 +101,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.248919). The
-  patent means something else, or the number was misread.

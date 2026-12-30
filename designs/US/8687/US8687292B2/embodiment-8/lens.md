@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | 7 | -7.6897 | -2.9389E-01 | -2.9731E-02 | -8.0225E-02 | 2.1444E-01 | -9.6216E-02 | 1.347E-02 | 0 |
 | 8 | -3.4056 | -3.5926E-01 | 9.8381E-02 | 4.8811E-01 | -7.0095E-01 | 5.1312E-01 | -1.4732E-01 | 0 |
 | 9 | 0.018392 | -2.6585E-01 | 3.0181E-01 | -3.1396E-03 | -1.1924E-01 | 5.3016E-02 | 6.863E-03 | 0 |
-| 10 | -15.1 | 7.6862E-02 | -1.5997E-01 | 9.0526E-02 | -2.2593E-02 | -9.975E-04 | 2.4837E-03 | -9.6081E-05 |
+| 10 | -15.1 | 7.6862E-02 | -1.5997E-01 | 9.0526E-02 | -3.2593E-02 | -9.975E-04 | 2.4837E-03 | -9.6081E-05 |
 | 11 | 2.1574 | 2.2322E-01 | -3.6728E-01 | 3.0769E-01 | -1.7255E-01 | 6.0487E-02 | -1.1517E-02 | 8.7603E-04 |
 | 12 | -11.532 | -1.8406E-01 | 3.3614E-02 | 1.8599E-02 | -1.0054E-02 | 2.2845E-03 | -2.3372E-04 | -9.4301E-06 |
 | 13 | -3.294 | -1.6246E-01 | 9.2535E-02 | -4.2289E-02 | 1.2991E-02 | -2.4528E-03 | 2.5544E-04 | -1.1294E-05 |
@@ -86,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A10 of surface 10 is -3.2593E-02, the patent text has -2.2593E-02. As printed
+  the light spot grows to 0.6 mm at the edge of the field. The sister examples have -3.0E-02 to
+  -3.2E-02 there.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

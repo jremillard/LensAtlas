@@ -1,14 +1,14 @@
-# Optical disc lens or collimator, 5 elements, 6.027 mm, f/3
+# Miniature camera lens, 5 elements, 6.027 mm, f/3
 
 - lens: US8804254B2/embodiment-3
 - source: US8804254B2
 - example: Embodiment 3, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 6.027
 - f_number: 3
 - half_field_deg: 39.04
@@ -17,9 +17,8 @@
 
 ## Description
 
-An optical disc lens or collimator by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 6.027 mm at f/3, with a half field of 39.04
-degrees.
+A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has 5 elements
+and 10 aspheric surfaces. The focal length is 6.027 mm at f/3, with a half field of 39.04 degrees.
 
 ## Conventions
 
@@ -31,7 +30,7 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 450 from surface 1.
 - Stop: 0.2056 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.04 degrees.
@@ -58,7 +57,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0 | -3.3623E-03 | 1.5584E-04 | -4.8736E-05 | 3.90069E-06 | 0 | 0 |
+| 1 | 0 | -3.3623E-03 | 0 | 0 | 0 | 0 | 0 |
 | 2 | -6.4484 | 9.8646E-03 | -8.3812E-03 | 3.3896E-03 | -7.8633E-04 | 8.0759E-05 | 0 |
 | 3 | -9.7224 | 1.081E-02 | -6.1603E-03 | 1.1717E-03 | -2.4139E-06 | 0 | 0 |
 | 4 | -1.5699 | -2.77E-02 | 1.23E-02 | -4.7933E-03 | 1.15E-03 | -1.3477E-04 | 0 |
@@ -86,6 +85,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table gives the object at 450 mm; the printed image distance is the focus for that object.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

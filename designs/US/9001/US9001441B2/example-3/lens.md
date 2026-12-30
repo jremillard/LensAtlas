@@ -33,7 +33,7 @@ The focal length is 10.3 mm at f/2.91, with a half field of 39.31 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.31 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -48,8 +48,8 @@ The focal length is 10.3 mm at f/2.91, with a half field of 39.31 degrees.
 | 4 | 4.5012 | 3.45 | air | asphere |
 | 5 | 9.0325 | 3.05 | 1.7495 / 35.28 | element 3 |
 | 6 | 117.5529 | 0.3 | air |  |
-| 7 | infinity | 1.7 | air | stop |
-| 8 | infinity | 1.6 | air |  |
+| 7 | infinity | 1.7 | air |  |
+| 8 | infinity | 1.6 | air | stop |
 | 9 | infinity | 0.7 | air |  |
 | 10 | -10.0955 | 1 | 1.8081 / 22.76 | element 4 |
 | 11 | 52.5077 | 2.7 | 1.755 / 52.32 | element 5 |

@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 5 elements, 4.549 mm, f/2.88
+# Miniature camera lens, 5 elements, 4.549 mm, f/2.88
 
 - lens: US8659838B2/example-4
 - source: US8659838B2
 - example: Example 4, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 4.549
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 37.602
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup device provided with image pickup lens, and mobile terminal provided with image pickup
-device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.549 mm at f/2.88.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup device provided with image pickup lens, and mobile terminal provided with image pickup
+device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.549 mm at f/2.88, with a
+half field of 37.602 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.549 m
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.602 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,18 +58,18 @@ device". It has 5 elements and 10 aspheric surfaces. The focal length is 4.549 m
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 2 | 0.33237 | 3.4378E-03 | 3.8374E-03 | -3.532E-03 | 6.4216E-03 | 1.0336E-02 | -9.8057E-03 | 0 |
-| 3 | -30 | 3.9813E-02 | -1.6793E-03 | 1.6248E-02 | 1.2872E-02 | -7.6262E-04 | -6.0888E-03 | 0 |
-| 4 | -1.9269 | -4.1546E-02 | 3.6E-02 | -1.4197E-03 | -1.3368E-03 | -1.8049E-03 | -1.4206E-03 | 0 |
-| 5 | -6.492 | 1.6004E-02 | 2.7946E-02 | -1.017E-02 | 8.7064E-04 | -1.4371E-03 | 8.7548E-04 | 0 |
-| 6 | -30 | -2.6372E-02 | -1.285E-03 | 8.6676E-03 | 2.0735E-03 | 3.347E-04 | -5.0924E-04 | 0 |
-| 7 | 1.138 | -1.4195E-02 | -4.0305E-03 | -1.3371E-04 | 7.9556E-04 | 2.8981E-04 | 8.3163E-05 | 0 |
-| 8 | -0.055814 | 1.4907E-02 | 1.1162E-03 | 6.5121E-04 | -2.7243E-04 | -3.9159E-05 | 2.8576E-05 | 0 |
-| 9 | -3.09 | -4.2743E-02 | 1.8426E-02 | -2.2844E-03 | 1.1276E-04 | -1.3921E-05 | 4.8328E-06 | 0 |
-| 10 | 22.413 | -4.6008E-02 | 7.2016E-03 | -1.5438E-04 | -1.1167E-04 | 2.4325E-05 | -1.589E-06 | 0 |
-| 11 | -7.4294 | -3.4065E-02 | 6.2038E-03 | -9.1923E-04 | 7.4308E-05 | -3.1095E-06 | 6.1432E-08 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 2 | 0.33237 | 3.4378E-03 | 3.8374E-03 | -3.532E-03 | 6.4216E-03 | 1.0336E-02 | -9.8057E-03 |
+| 3 | -30 | 3.9813E-02 | -1.6793E-03 | 1.6248E-02 | 1.2872E-02 | -7.6262E-04 | -6.0888E-03 |
+| 4 | -1.9269 | -4.1546E-02 | 3.6E-02 | -1.4197E-03 | -1.3368E-03 | -1.8049E-03 | -1.4206E-03 |
+| 5 | -6.492 | 1.6004E-02 | 2.7946E-02 | -1.017E-02 | 8.7064E-04 | -1.4371E-03 | 8.7548E-04 |
+| 6 | -30 | -2.6372E-02 | -1.285E-03 | 8.6676E-03 | 2.0735E-03 | 3.347E-04 | -5.0924E-04 |
+| 7 | 1.138 | -1.4195E-02 | -4.0305E-03 | -1.3371E-04 | 7.9556E-04 | 2.8981E-04 | 8.3163E-05 |
+| 8 | -0.055814 | 1.4907E-02 | 1.1162E-03 | 6.5121E-04 | -2.7243E-04 | -3.9159E-05 | 2.8576E-05 |
+| 9 | -3.09 | -4.2743E-02 | 1.8426E-02 | -2.2844E-03 | 1.1276E-04 | -1.3921E-05 | 4.8328E-06 |
+| 10 | 22.413 | -4.6008E-02 | 7.2016E-03 | -1.5438E-04 | -1.1167E-04 | 2.4325E-05 | -1.589E-06 |
+| 11 | -7.4294 | -3.4065E-02 | 6.2038E-03 | -9.1923E-04 | 7.4308E-05 | -3.1095E-06 | 6.1432E-08 |
 
 ## Expected results
 
@@ -76,6 +77,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.549 | mm | 0.0182 | printed | lens table of Example 4 in text.md |
 | bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.149 | mm | 0.006 | printed | lens table of Example 4 in text.md |
+| ih | image height of the chief ray, magnitude | 37.602 deg | 3.528 | mm | 0.0706 | printed | "y max" under Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -83,8 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 11: the text gives A4 as "-3.40656-002", a broken exponent. All other terms have four
+  decimals, so it is -3.4065e-002; the picture is only sharp with it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints A4 of surface 11 as "-3.40656-002". All other numbers have four digits after the
-  point, so it is read as -3.4065e-002.

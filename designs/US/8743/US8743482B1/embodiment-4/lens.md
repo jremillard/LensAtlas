@@ -86,9 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A12 of surface 9 is -3.2449E-03, the patent text has -3.2449E-04. As printed
+  the light spot grows to 0.3 mm at half the field, with the corrected number it stays near 0.01 mm.
+  The sister examples have about -4E-03 there.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints A12 of surface 9 as -3.2449E-04. With -0.0032449 the image of a point is 0.3 um
-  wide per mm of focal length in place of 80, so the printed number is a misprint. The table has the
-  corrected number.

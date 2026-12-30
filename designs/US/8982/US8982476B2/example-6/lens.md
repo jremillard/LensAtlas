@@ -5,7 +5,7 @@
 - example: Example 6, in text.md
 - type: zoom lens
 - elements: 9
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -32,7 +32,7 @@ the same". It has 9 elements and one aspheric surface. The focal length is 18.2 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -70,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 | A8 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 18 | 0 | 3.4776E-05 | -2.9562E-09 | 2.636E-09 | -2.9532E-11 | 1.1023E-13 |
 

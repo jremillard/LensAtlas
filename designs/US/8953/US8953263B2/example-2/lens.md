@@ -1,24 +1,25 @@
-# Miniature camera lens, 4 elements
+# Miniature camera lens, 4 elements, f/2.8
 
 - lens: US8953263B2/example-2
 - source: US8953263B2
 - example: Example 2, in text.md
 - type: miniature camera lens
 - elements: 4
-- surfaces: even asphere, conic
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 2.26
+- f_number: 2.8
+- half_field_deg: 38.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Optical unit and image pickup unit". It
-has 4 elements and 7 aspheric surfaces. The patent prints no focal length; the table gives 2.267 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 2.26 mm at f/2.8, with a half field of
+38.7 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 4 elements and 7 aspheric surfaces. The patent prints no focal length; the t
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.45 behind surface 2, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -47,7 +48,7 @@ has 4 elements and 7 aspheric surfaces. The patent prints no focal length; the t
 | 5 | -11.603 | 0.734 | 1.834 / 37.3 | element 3, asphere |
 | 6 | -0.935 | 0.268 | air | asphere |
 | 7 | -0.538 | 0.4 | 1.585 / 29 | element 4, asphere |
-| 8 | -1100 | 0.2 | air | conic |
+| 8 | -1100 | 0.2 | air | asphere |
 | 9 | infinity | 0.1 | 1.517 / 64.2 |  |
 | 10 | infinity | 0.2 | air | to the image |
 
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.2 | mm | 0.045 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 2.26 | mm | 0.012 | printed | Table 7 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +78,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 2.267 mm follows from the table.
+- The stop is between elements 1 and 2; its place is not printed. Just in front of element 2 the
+  field is sharpest.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

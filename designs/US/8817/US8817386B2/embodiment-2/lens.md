@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The A16 row of the patent has six numbers for eight surfaces. They were given to the first six.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

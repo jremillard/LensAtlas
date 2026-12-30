@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 1 mm
+# Camera lens, 4 elements, 1 mm, f/2.8
 
 - lens: US8625210B2/table-1
 - source: US8625210B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Himax Technologies Limited from the patent "Micro-lens module". It has 4 elements
-and 4 aspheric surfaces. The focal length is 1 mm.
+and 4 aspheric surfaces. The focal length is 1 mm at f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ and 4 aspheric surfaces. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ and 4 aspheric surfaces. The focal length is 1 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -5.128 | 0.0563 | 1.52 / 50 | element 1, asphere |
-| 2 | infinity | 0.2567 | 1.51 / 70 |  |
+| 2 | infinity | 0.2567 | 1.51 / 70 | stop |
 | 3 | infinity | 0.1815 | 1.52 / 50 | element 2 |
 | 4 | -0.513 | 0.0428 | air | asphere |
 | 5 | 1.471 | 0.1155 | 1.52 / 50 | element 3, asphere |

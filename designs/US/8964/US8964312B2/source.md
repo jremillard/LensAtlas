@@ -17,5 +17,4 @@
 
 ## Lenses in this file
 
-- [example-1](example-1/lens.md)
 - [example-8](example-8/lens.md)

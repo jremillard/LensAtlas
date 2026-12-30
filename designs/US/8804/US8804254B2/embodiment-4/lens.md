@@ -1,14 +1,14 @@
-# Optical disc lens or collimator, 5 elements, 6.812 mm, f/3
+# Miniature camera lens, 5 elements, 6.812 mm, f/3
 
 - lens: US8804254B2/embodiment-4
 - source: US8804254B2
 - example: Embodiment 4, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 6.812
 - f_number: 3
 - half_field_deg: 36.01
@@ -17,9 +17,8 @@
 
 ## Description
 
-An optical disc lens or collimator by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 6.812 mm at f/3, with a half field of 36.01
-degrees.
+A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has 5 elements
+and 10 aspheric surfaces. The focal length is 6.812 mm at f/3, with a half field of 36.01 degrees.
 
 ## Conventions
 
@@ -31,7 +30,7 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 450 from surface 1.
 - Stop: 0.6896 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.01 degrees.
@@ -86,11 +85,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A6 of surface 7 is -1.404E-03, the patent text has 1.404E-03. All sister
+  examples have a minus there, and only with it the picture is sharp over the field (light spot 6
+  instead of 250 micrometres at half field).
+- The table gives the object at 450 mm; the printed image distance is the focus for that object.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   -9.27036). The patent means something else, or the number was misread.
-- The patent prints A6 of surface 7 as 1.404e-003. With -0.001404 the image of a point is 2.4 um
-  wide per mm of focal length in place of 96, so the printed number is a misprint. The table has the
-  corrected number.
