@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 9.8 to 14.7
 - f_number: 1.87 to 2.12
 - half_field_deg: 44.45 to 33.25
@@ -31,11 +31,10 @@ half field of 44.45 to 33.25 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2000 from surface 1.
 - Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d11 | d17 |
@@ -99,3 +98,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 14.6288). The
   patent means something else, or the number was misread.
 - The patent prints no focal length for position 2.
+- This is a projector lens. The patent prints d0 = 2000 at all positions, the distance to the
+  screen, and the image (the light valve) is then in focus at the printed distance.

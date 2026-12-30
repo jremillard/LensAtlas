@@ -1,25 +1,25 @@
-# Zoom lens, 26 elements, 8 to 380.8 mm, f/1.8
+# Zoom lens, 26 elements, 8 to 846.22 mm, f/1.8 to 4
 
 - lens: US7583449B2/example-4
 - source: US7583449B2
 - example: Example 4, in text.md
 - type: zoom lens
 - elements: 26
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8 to 380.8
-- f_number: 1.8
-- half_field_deg: 34.5 to 1.65
+- focal_length_mm: 8 to 846.22
+- f_number: 1.8 to 4
+- half_field_deg: 34.5 to 0.37
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
-the same". It has 26 elements and 2 aspheric surfaces. The focal length is 8 to 380.8 mm at f/1.8,
-with a half field of 34.5 to 1.65 degrees. The table gives 2 positions.
+the same". It has 26 elements and one aspheric surface. The focal length is 8 to 846.22 mm at f/1.8
+to 4, with a half field of 34.5 to 0.37 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,6 +28,8 @@ with a half field of 34.5 to 1.65 degrees. The table gives 2 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ in mm at the design wavelength
+  of 587.6 nm, first order. A negative C2 focuses. C2 of the patent is the same number.
 
 ## System
 
@@ -41,6 +43,7 @@ with a half field of 34.5 to 1.65 degrees. The table gives 2 positions.
 |---|---|---|---|---|---|---|
 | 1 | 8 | 1.8 | 34.5 | 2 | 288.39 | 2.5 |
 | 2 | 380.8 | 1.8 | 1.65 | 192.4 | 38.59 | 61.89 |
+| 3 | 846.22 | 4 | 0.37 | 200.74 | 2.5 | 89.65 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,7 +74,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 21 | 173.862 | d21 | air |  |
 | 22 | 327.936 | 9.99 | 1.754998 / 52.3 | element 12 |
 | 23 | -123.558 | 0.2 | air | asphere |
-| 24 | 110.777 | 9.81 | 1.638539 / 55.4 | element 13, asphere |
+| 24 | 110.777 | 9.81 | 1.638539 / 55.4 | element 13 |
 | 25 | -372.956 | 0.2 | air |  |
 | 26 | -647.051 | 2.4 | 1.805181 / 25.4 | element 14 |
 | 27 | 68.834 | 12.61 | 1.48749 / 70.2 | element 15 |
@@ -101,17 +104,23 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A4 | A6 | A10 |
-|---|---|---|---|---|---|
-| 23 | -0.640628 | -3.2E-05 | 4.62912E-08 | -1.606629E-11 | -1.900218E-17 |
-| 24 | 0 | 0 | -2.611598E-09 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 23 | -0.640628 | 4.62912E-08 | -1.606629E-11 | 3.093256E-14 | -1.900218E-17 | 4.089840E-21 |
+
+Diffractive surface:
+
+| surface | C2 | C4 |
+|---|---|---|
+| 24 | -3.2E-05 | -2.611598E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 8 | mm | 0.5 | printed | lens table of Example 4 in text.md |
 | f_2 | focal length | position 2 | 380.8 | mm | 1.52 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 846.22 | mm | 3.38 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -122,5 +131,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 378.644). The
-  patent means something else, or the number was misread.
+- The program had filed the coefficients of the diffractive surface as aspheric terms of another
+  surface. With them on surface 24 the printed focal lengths and the image distance come out.

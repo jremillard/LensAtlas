@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 10.51 to 107.09 mm, f/3.33 to 6.05
+# Zoom lens, 16 elements, 10.51 to 107.0901 mm, f/3.33 to 6.05
 
 - lens: US7672063B2/embodiment-4
 - source: US7672063B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 4
 - object: infinity
-- focal_length_mm: 10.51 to 107.09
+- focal_length_mm: 10.51 to 107.0901
 - f_number: 3.33 to 6.05
-- half_field_deg: 40.44 to 4.49
+- half_field_deg: 40.435 to 4.49
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus equipped with the
 zoom lens and method for forming an image of an object and varying a focal length". It has 16
-elements and 3 aspheric surfaces. The focal length is 10.51 to 107.09 mm at f/3.33 to 6.05, with a
-half field of 40.44 to 4.49 degrees. The table gives 4 positions.
+elements and 3 aspheric surfaces. The focal length is 10.51 to 107.0901 mm at f/3.33 to 6.05, with a
+half field of 40.435 to 4.49 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -120,3 +120,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 0.294325). The
   patent means something else, or the number was misread.
+- Position 2: the image misses its plane by 0.2 mm. The printed total length of 105.01 mm wants d29
+  = 24.144 instead of the printed 24.332, and with that the image is in place. The printed number
+  was kept.

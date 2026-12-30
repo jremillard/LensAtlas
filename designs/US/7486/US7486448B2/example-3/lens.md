@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.71 to 16.98 mm, f/2.88 to 5.91
+# Zoom lens, 7 elements, 4.71 to 16.96 mm, f/2.88 to 5.91
 
 - lens: US7486448B2/example-3
 - source: US7486448B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.71 to 16.98
+- focal_length_mm: 4.71 to 16.96
 - f_number: 2.88 to 5.91
 - half_field_deg: 37.15 to 11.9
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
-7 elements and 3 aspheric surfaces. The focal length is 4.71 to 16.98 mm at f/2.88 to 5.91, with a
+7 elements and 3 aspheric surfaces. The focal length is 4.71 to 16.96 mm at f/2.88 to 5.91, with a
 half field of 37.15 to 11.9 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -33,16 +33,15 @@ half field of 37.15 to 11.9 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d11 | d13 | d17 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.71 | 2.88 | 37.15 | 12.3 | 3.22 | 4.02 | 0.539561 |
 | 2 | 10.66 | not given | not given | 3.32 | 10.86 | 3.67 | 0.544911 |
-| 3 | 16.98 | 5.91 | 11.9 | 0.79 | 19.14 | 2.7 | 0.548152 |
+| 3 | 16.96 | 5.91 | 11.9 | 0.79 | 19.14 | 2.7 | 0.548152 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +81,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.71 | mm | 0.0188 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 10.66 | mm | 0.0426 | printed | lens table of Example 3 in text.md |
-| f_3 | focal length | position 3 | 16.98 | mm | 0.0679 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 16.96 | mm | 0.0678 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 

@@ -40,7 +40,7 @@ f/1.85 to 2.29, with a half field of 30 to 3.25 degrees. The table gives 3 posit
 | position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d21 | d25 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.83 | 1.85 | 30 | 0.6 | 17.84 | 4.01 | 3.47 | 2.044892 |
-| 2 | not given | 2.02 | 12.95 | 9.19 | 9.52 | 1.97 | 5.5 | 1.957247 |
+| 2 | 11.6 | 2.02 | 12.95 | 9.19 | 9.25 | 1.97 | 5.5 | 2.050402 |
 | 3 | 46.54 | 2.29 | 3.25 | 17.78 | 0.66 | 6.26 | 1.21 | 2.044621 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -86,6 +86,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.83 | mm | 0.0193 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 11.6 | mm | 0.05 | printed | lens table of Embodiment 8 in text.md |
 | f_3 | focal length | position 3 | 46.54 | mm | 0.186 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
@@ -97,4 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- d11 of position 2 is printed as 9.52. Taken as 9.25: only then the focal length is 11.6 mm as
+  printed (11.44 mm with 9.52), the image stays in place, and d5 + d11 is 18.44 mm as at the two
+  other positions.

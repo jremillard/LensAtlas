@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.624 mm
+# Miniature camera lens, 5 elements, 5.637 mm, f/2.8
 
 - lens: US7710665B2/embodiment-14
 - source: US7710665B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.624
-- f_number: not given
+- focal_length_mm: 5.637
+- f_number: 2.8
 - half_field_deg: 32.3
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging optical
-system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.624 mm, with a half field
-of 32.3 degrees.
+system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.637 mm at f/2.8, with a
+half field of 32.3 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 32.3 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -51,7 +51,7 @@ of 32.3 degrees.
 | 8 | -6.2295 | 0.759 | 1.53 / 55.75 | element 5, asphere |
 | 9 | 1.4829 | 1 | air | asphere |
 | 10 | infinity | 0.145 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.69312 | air | to the image |
+| 11 | infinity | 0.693 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.624 | mm | 0.0225 | printed | lens table of Embodiment 14 in text.md |
+| f | focal length |  | 5.637 | mm | 0.0225 | printed | lens table of Embodiment 14 in text.md |
 
 ## Printed but not compared
 

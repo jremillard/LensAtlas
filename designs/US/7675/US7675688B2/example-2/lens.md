@@ -1,8 +1,8 @@
 # Zoom lens, 8 elements, 4.33 to 17.19 mm, f/2.64 to 6.21
 
-- lens: US7675688B2/table-2
+- lens: US7675688B2/example-2
 - source: US7675688B2
-- example: Table 2, in text.md
+- example: Example 2, in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.33 to 17.19
 - f_number: 2.64 to 6.21
-- half_field_deg: 43.86
+- half_field_deg: 43.86 to 12.73
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, optical device with zoom lens
 system, and method of manufacturing zoom lens system". It has 8 elements and 4 aspheric surfaces.
-The focal length is 4.33 to 17.19 mm at f/2.64 to 6.21, with a half field of 43.86 degrees. The
-table gives 3 positions.
+The focal length is 4.33 to 17.19 mm at f/2.64 to 6.21, with a half field of 43.86 to 12.73 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -34,17 +34,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d20 |
 |---|---|---|---|---|---|---|
 | 1 | 4.33 | 2.64 | 43.86 | 13.5732 | 4.4992 | 0.523917 |
-| 2 | 8.6 | not given | 21.93 | 4.8966 | 9.5387 | 0.523638 |
-| 3 | 17.19 | 6.21 | 43.86 | 0.5 | 19.6767 | 0.522558 |
+| 2 | 8.6 | not given | not given | 4.8966 | 9.5387 | 0.523638 |
+| 3 | 17.19 | 6.21 | 12.73 | 0.5 | 19.6767 | 0.522558 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

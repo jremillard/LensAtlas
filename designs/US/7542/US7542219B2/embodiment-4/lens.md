@@ -1,9 +1,9 @@
-# Telephoto lens, 6 elements, 68.02 mm, f/2.5
+# Camera lens, 6 elements, 68.02 mm, f/2.5
 
 - lens: US7542219B2/embodiment-4
 - source: US7542219B2
 - example: Embodiment 4, in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 68.02
 - f_number: 2.5
-- half_field_deg: 6.25
+- half_field_deg: 12.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Hoya Corporation from the patent "Intermediate telephoto lens system". It has 6
+A camera lens by Hoya Corporation from the patent "Intermediate telephoto lens system". It has 6
 elements with spherical surfaces only. The focal length is 68.02 mm at f/2.5, with a half field of
-6.25 degrees.
+12.5 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements with spherical surfaces only. The focal length is 68.02 mm at f/2.5, wi
 - Object at infinity.
 - Stop: 4.96 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.25 degrees.
+- Half field: 12.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

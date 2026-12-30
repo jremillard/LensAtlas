@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.686 mm
+# Miniature camera lens, 5 elements, 5.686 mm, f/2.8
 
 - lens: US7710665B2/embodiment-1
 - source: US7710665B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.686
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging optical
-system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.686 mm, with a half field
-of 32 degrees.
+system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.686 mm at f/2.8, with a
+half field of 32 degrees.
 
 ## Conventions
 
@@ -33,9 +33,9 @@ of 32 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,8 +51,7 @@ of 32 degrees.
 | 8 | -4.628 | 0.7 | 1.53 / 55.8 | element 5, asphere |
 | 9 | 2.775 | 0.6 | air | asphere |
 | 10 | infinity | 0.145 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.82 | air |  |
-| 12 | infinity | -0.008839 | air | to the image |
+| 11 | infinity | 0.82 | air | to the image |
 
 Materials are index / Abbe number.
 

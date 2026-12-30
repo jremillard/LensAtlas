@@ -7,18 +7,20 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
 - focal_length_mm: 34.41
 - f_number: 2.88
 - half_field_deg: 23.4
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -1
 
 ## Description
 
 A camera lens by Hoya Corporation from the patent "Macro lens system". It has 9 elements with
 spherical surfaces only. The focal length is 34.41 mm at f/2.88, with a half field of 23.4 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -28,11 +30,19 @@ spherical surfaces only. The focal length is 34.41 mm at f/2.88, with a half fie
 
 ## System
 
-- Object at infinity.
+- Object: see the table.
 - Stop: 4.005 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.4 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 34.41 | 2.88 | 23.4 | infinity | 0 | 1 |
+| 2 | not given | not given | not given | 64.05 | -0.5 | 12.57 |
+| 3 | not given | not given | not given | 29.62 | -1 | 24.13 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,7 +60,7 @@ spherical surfaces only. The focal length is 34.41 mm at f/2.88, with a half fie
 | 10 | -76.294 | 3.12 | 1.62041 / 60.3 | element 6 |
 | 11 | -18.874 | 0.2 | air |  |
 | 12 | 46.415 | 3.22 | 1.741 / 52.7 | element 7 |
-| 13 | -46.415 | 1 | air |  |
+| 13 | -46.415 | d13 | air |  |
 | 14 | -265.321 | 1.2 | 1.7725 / 49.6 | element 8 |
 | 15 | 38.543 | 0.62 | air |  |
 | 16 | 61.3 | 2.85 | 1.54814 / 45.8 | element 9 |
@@ -62,8 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34.41 | mm | 0.138 | printed | the lens table of Embodiment 1 |
-| bf | paraxial focus from the last surface of the table |  | 38.72 | mm | 0.155 | printed | the lens table of Embodiment 1 |
+| f_1 | focal length | position 1 | 34.41 | mm | 0.138 | printed | the lens table of Embodiment 1 |
 
 ## Printed but not compared
 
@@ -79,3 +88,5 @@ Materials are index / Abbe number.
 - The patent also prints these spaces for other positions, mostly close focus. Only the first column
   is used here: d13 = 1, 29.593, 3.2, 1.80518, 25.4, 2, 51.8, 0.44.
 - The patent has the diaphragm 4.425 in front of surface 8.
+- Object distances of positions 2 and 3: calculated here so that the image stays on the film. The
+  printed magnifications then follow, which confirms the spaces.

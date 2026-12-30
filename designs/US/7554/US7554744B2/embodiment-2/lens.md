@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2.87
-- half_field_deg: 21.45
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens system and image-pickup apparatus". It
-has 12 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.87, with a half field of
-21.45 degrees.
+has 12 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.87.
 
 ## Conventions
 
@@ -35,7 +34,7 @@ has 12 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.87, wit
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 21.445 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,10 +68,10 @@ has 12 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.87, wit
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 13 | -1 | -6.63762E-03 | 3.09178E-03 |
-| 20 | -1 | -1.42867E-02 | -5.22241E-03 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 13 | 0 | -6.63762E-03 | 3.09178E-03 | -8.00163E-03 | 5.53125E-03 |
+| 20 | 0 | -1.42867E-02 | -5.22241E-03 | 5.11481E-03 | -4.23492E-03 |
 
 ## Expected results
 
@@ -92,3 +91,12 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 5, 11, 14, 17 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- Lengths are divided by the shortest focal length.
+- The text says that this lens also has an aspheric surface at the front of the fourth group
+  (surface 15), and the third example prints one. The table of this example prints only two. Without
+  it rays at the edge of the beam miss by about 0.02 times the focal length.
+- The patent prints spaces for focal lengths of 3.197 and 14.097 too. With them the lens gives 3.135
+  and 13.36 and the image moves, so a number of the first group is probably misprinted. Only the
+  wide position is given here.
+- Field: 42.89 degrees is printed for the wide position. It does not fit the image height at the
+  other positions (about 35 degrees to each side would), so it was left out.
