@@ -32,14 +32,14 @@ gives 4 positions.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | d8 | d15 | d20 | d26 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 20 | 3.6 | 1.9 | 54.2 | 0.82 | 20.2 | 1.02021 |
-| 2 | 55 | not given | 16.7 | 28.86 | 11.21 | 20.35 | 1.16099 |
-| 3 | 105 | not given | 24.96 | 15.81 | 17.39 | 18.96 | 0.9429281 |
-| 4 | 200 | 5 | 29.74 | 2.9 | 18.02 | 26.45 | 0.6354583 |
+| 1 | 20 | 3.6 | 1.9 | 54.2 | 0.82 | 20.2 | 1.27 |
+| 2 | 55 | not given | 16.7 | 28.86 | 11.21 | 20.35 | 1.27 |
+| 3 | 105 | not given | 24.96 | 15.81 | 17.39 | 18.96 | 1.27 |
+| 4 | 200 | 5 | 29.74 | 2.9 | 18.02 | 26.45 | 1.27 |
 
 ## Prescription
 
@@ -101,5 +101,7 @@ Materials are index / Abbe number.
   Table I: with it the image stays in place within 0.6 mm and three focal lengths follow within 0.4
   %, as printed the image moves by 7 mm.
 - The text prints the F-numbers as "1:36- 1:50"; they have lost the decimal point (3.6 and 5.0).
-- Element L17 is a band pass filter. The table puts the picture 1.27 mm behind it.
+- Element L17 is a band pass filter. The table puts the picture 1.27 mm behind it. With this space
+  the printed length from the first surface to the picture (182.6 mm) follows at all four positions;
+  the paraxial focus lies 0.64 to 1.16 mm behind the filter.
 - The table was read by an AI from the text of the patent and traced before it was taken.

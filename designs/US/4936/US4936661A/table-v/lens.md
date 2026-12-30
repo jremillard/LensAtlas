@@ -33,14 +33,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 21.6.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | d3 | d8 | d13 |
 |---|---|---|---|---|---|
-| 1 | 29.6 | 4.2 | 14.58 | 12.4 | 6.254699 |
-| 2 | 50 | not given | 11.23 | 7.25 | 22.81083 |
-| 3 | 83.9 | 5.7 | 0.93 | 7.32 | 37.72309 |
+| 1 | 29.6 | 4.2 | 14.58 | 12.4 | 6 |
+| 2 | 50 | not given | 11.23 | 7.25 | 22.6 |
+| 3 | 83.9 | 5.7 | 0.93 | 7.32 | 38 |
 
 ## Prescription
 
@@ -80,9 +80,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent says that this lens is scaled for a picture diagonal of 43.2 mm; half of that is
+  used.
 - The patent gives refractive indices and Abbe numbers for the e line (546.1 nm).
 - The lenses are scaled for a picture diagonal of 43.2 mm.
 - D to I are taken as the terms of 4th to 14th order of the asphere, without a conic constant.
-- The last printed space (6, 22.6, 38 mm) is the place of best focus. It is up to 0.28 mm away from
-  the paraxial focus, which is used here.
+- The printed image distance is the place of best focus. It is up to 0.28 mm away from the paraxial
+  focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -46,7 +46,7 @@ An afocal attachment by Canon Kabushiki Kaisha from the patent "Conversion lens"
 
 Materials are index / Abbe number.
 
-| surface | K | A6 | A8 |
+| surface | K | A4 | A6 |
 |---|---|---|---|
 | 3 | 0 | 9.96089E-04 | 7.30163E-05 |
 | 4 | 0 | -8.3754E-05 | 6.49051E-05 |

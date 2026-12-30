@@ -28,10 +28,10 @@ same". It has 3 elements with spherical surfaces only. The focal length is 19.53
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 2. No expected value depends on it.
+- Stop: 5.4 behind surface 2, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image: surface 5, sphere with the radius -19.5275.
 
 ## Prescription
 
@@ -40,7 +40,8 @@ same". It has 3 elements with spherical surfaces only. The focal length is 19.53
 | 1 | 10 | 4.6 | 1.80518 / 25.4 | element 1 |
 | 2 | 5.4 | 10.8 | 1.5231 / 50.8 | element 2 |
 | 3 | -5.4 | 4.6 | 1.80518 / 25.4 | element 3 |
-| 4 | -10 | 9.527503 | air | to the image |
+| 4 | -10 | 9.527503 | air |  |
+| 5 | -19.5275 |  |  | image |
 
 Materials are index / Abbe number.
 
@@ -56,8 +57,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the diaphragm on a plane through the centre of the sphere, inside element 2.
 - A sphere of glass inside a shell of another glass, all surfaces with one centre. The radius of the
   sphere is set to 10.
-- The lens has no axis of its own: every direction is treated alike and the image lies on a sphere
-  around the same centre. The image plane here is flat, at the paraxial focus.
+- The lens has no axis of its own: every direction is treated alike. The image lies on a sphere
+  around the same centre with the focal length as its radius, as the patent says, so the image
+  surface is curved here.
 - The table was read by an AI from the text of the patent and traced before it was taken.
