@@ -81,6 +81,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.05 | mm | 0.0402 | printed | TABLES 3 and 4 in text.md |
 | f_2 | focal length | position 2 | 30.16 | mm | 0.121 | printed | TABLES 3 and 4 in text.md |
+| fg2 | focal length of lens group 2, surfaces 6 to 10, divided by the root of the shortest times the longest focal length |  | -0.58 |  | 0.005 | printed | condition values of embodiment 2 in text.md |
+| fg3 | focal length of lens group 3, surfaces 12 to 15, divided by the root of the shortest times the longest focal length |  | 1.94 |  | 0.016 | printed | condition values of embodiment 2 in text.md |
+| fg4 | focal length of lens group 4, surfaces 16 to 20, divided by the root of the shortest times the longest focal length |  | 1.09 |  | 0.0087 | printed | condition values of embodiment 2 in text.md |
 
 ## Printed but not compared
 

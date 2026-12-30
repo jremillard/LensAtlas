@@ -30,7 +30,7 @@ a half field of 29.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 29.3 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the patent does not name it. Surface 1 would be useless for tracing the edge of the picture;
+  with surface 10 the light passes and the picture is sharp.
 - This is the way of the light to the picture sensor. The two flat blocks at the end are the beam
   splitter and the cover glass of the sensor.
 - The beam splitter also sends light to the finder: see embodiment-1-finder.

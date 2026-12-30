@@ -74,6 +74,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 1 | mm | 0.02691 | printed | Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 2.39 | mm | 0.02691 | printed | Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 2.99 | mm | 0.02691 | printed | Embodiment 1 in text.md |
+| fg1 | focal length of lens unit 1, surfaces 1 to 2 |  | 12.09 | mm | 0.0967 | printed | table of the conditions in text.md: |F_1|/F_W = 12.09 |
+| fg2 | focal length of lens unit 2, surfaces 3 to 8 |  | -1.71 | mm | 0.0137 | printed | table of the conditions in text.md: |F_2|/F_W = 1.71 |
+| fg3 | focal length of lens unit 3, surfaces 10 to 17 |  | 2.347 | mm | 0.0188 | printed | table of the conditions in text.md: |F_3|/F_W = 2.347 |
 
 ## Printed but not compared
 

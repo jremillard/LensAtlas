@@ -30,7 +30,7 @@ inner focusing type". It has 29 elements with spherical surfaces only. The focal
 - Object at infinity.
 - Stop: surface 32.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | d21 | d28 | d31 | d52 |
@@ -114,6 +114,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints the shortest focal length divided by the effective diameter of the image
+  plane, 0.444. The diameter is then 11 mm.
 - The patent prints the indices at the d line. The printed focal lengths fit best if the indices are
   changed to the e line (546.1 nm): then the focal length of surfaces 1 to 8 agrees to four digits.
   At the d line they differ by up to 0.4 %.

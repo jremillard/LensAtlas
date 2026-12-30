@@ -32,7 +32,7 @@ a half field of 29.91 to 3.26 degrees. The table gives 3 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -95,6 +95,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the patent does not name it. Surface 1 would be useless for tracing the edge of the picture;
+  with surface 11 the light passes and the picture is sharp.
 - The index of surface 1 is printed as 1.50518 with the Abbe number 25.4. Used here: 1.80518, the
   catalog glass with this Abbe number. With it the focal length of the first group agrees with the
   printed ratio, and with 1.50518 it does not.

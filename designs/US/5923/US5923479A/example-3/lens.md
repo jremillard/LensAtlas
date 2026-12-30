@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 22 | -1 | -3.1088E-10 | -3.8518E-13 | -3.1844E-15 | -6.5823E-18 |
+| 22 | -1 | -3.1088E-10 | -3.8518E-13 | 3.1844E-15 | -6.5823E-18 |
 
 ## Expected results
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 19.9927 | mm | 0.08 | printed | Example 3 in text.md |
 | bf | paraxial focus from the last surface |  | 1.5001 | mm | 0.1199562 | printed | Example 3 in text.md |
+| fg2 | focal length of the rear group, surfaces 10 to 28, with the diffractive surface |  | 39.581 | mm | 0.317 | printed | Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -92,6 +93,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Misprint corrected:** A8 of surface 22 is printed as -3.1844 x 10^-15. Used here: +3.1844 x
+  10^-15. With the printed sign the light of the edge of the picture spreads over 0.7 mm; with the
+  plus sign the lens is as sharp as the other examples over the whole picture. No other single
+  change does that.
+- The focal length of the front group is printed as -181.600. The table gives -187.602, with the
+  printed focal length and back focal length of the whole lens, so the printed number is probably a
+  misprint for -187.600.
 - The index of surface 12 is printed as 1.74400 with the Abbe number 28.28. Used here: 1.74000, the
   index of the catalog glass with this Abbe number. The printed focal length and back focal length
   then follow to four digits.

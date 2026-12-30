@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 1 | mm | 0.004 | printed | Example 3, TABLES 5 and 6 in text.md |
 | m_1 | magnification | position 1 | -0.08333 | 1 | 0.0005 | printed | D (12 x), D (15 x) in text.md |
 | m_2 | magnification | position 2 | -0.06667 | 1 | 0.0005 | printed | D (12 x), D (15 x) in text.md |
+| fg1 | focal length of the first lens group, surfaces 1 to 6 |  | -5.29 | mm | 0.0423 | printed | text of Example 3 in text.md, F_1/F |
 
 ## Printed but not compared
 
@@ -92,6 +93,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it between the third and the fourth lens, so between surfaces 6 and 7, but
+  does not print the distance.
 - All lengths are divided by the focal length at 12 times.
 - The light is traced from the enlarged side, the screen, to the small side.
 - The distance of the screen is not printed. It is chosen so that the picture is 12 or 15 times

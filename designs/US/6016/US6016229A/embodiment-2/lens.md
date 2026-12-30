@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.21
 - f_number: 3.51
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A wide angle lens by Nikon Corporation from the patent "Wide-angle lens". It has 7 elements with
-spherical surfaces only. The focal length is 4.21 mm at f/3.51.
+spherical surfaces only. The focal length is 4.21 mm at f/3.51, with a half field of 37.5 degrees.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ spherical surfaces only. The focal length is 4.21 mm at f/3.51.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 37.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,6 +61,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.21 | mm | 0.0168 | printed | TABLE 2 in text.md |
 | bf | paraxial focus from the last surface |  | 8.2 | mm | 0.02526 | printed | TABLE 2 in text.md |
+| fg1 | focal length of lens group 1, surfaces 1 to 6 |  | -3.538 | mm | 0.0283 | printed | parameters of embodiment 2 in text.md |
+| fg2 | focal length of lens group 2, surfaces 7 to 8 |  | 7.352 | mm | 0.0588 | printed | parameters of embodiment 2 in text.md |
+| fg3 | focal length of lens group 3, surfaces 10 to 14 |  | 8.988 | mm | 0.0719 | printed | parameters of embodiment 2 in text.md |
+| fg23 | focal length of lens groups 2 and 3 together, surfaces 7 to 14 |  | 9.623 | mm | 0.077 | printed | parameters of embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -67,5 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives an angle of view of about 75 degrees for the invention, not for this
+  embodiment alone.
 - The patent also prints the index at the g line (435.84 nm); it is in text.md.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -33,7 +33,7 @@ positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d4 | d8 | d13 | d17 |
@@ -89,4 +89,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: calculated. The patent prints the back focal length at the wide end divided by half the
+  picture diagonal, 0.30; with the back focal length of the table this is the picture of 35 mm film.
 - The table was read by an AI from the text of the patent and traced before it was taken.

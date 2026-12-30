@@ -78,6 +78,9 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface | position 1 | 13.947 | mm | 0.01 | printed | TABLES 1A and 1B in text.md |
 | m_2 | magnification | position 2 | -0.5 |  | 0.004 | printed | TABLE 1B in text.md |
 | m_3 | magnification | position 3 | -1 |  | 0.004 | printed | TABLE 1B in text.md |
+| fg1 | focal length of lens group 1, surfaces 1 to 6 |  | 56.306 | mm | 0.45 | printed | TABLE 1C in text.md |
+| fg2 | focal length of lens group 2, surfaces 8 to 12 |  | 21.96 | mm | 0.176 | printed | TABLE 1C in text.md |
+| fgL | focal length of the lens groups behind the second one, surfaces 13 to 22 |  | 25.406 | mm | 0.203 | printed | TABLE 1C in text.md |
 
 ## Printed but not compared
 

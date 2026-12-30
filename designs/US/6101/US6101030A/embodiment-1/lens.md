@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 | f_e | focal length of surfaces 10 to 13 |  | 21.7 | mm | 0.237 | printed | text of the embodiment in text.md |
 | f_2 | focal length of surfaces 3 to 4 |  | 28.54 | mm | 0.114 | printed | text of the embodiment in text.md |
 | f_3 | focal length of surfaces 5 to 6 |  | 12.29 | mm | 0.049 | printed | text of the embodiment in text.md |
+| f_123W | focal length of the objective, surfaces 1 to 6, position 1 |  | 7.4 | mm | 0.0592 | printed | embodiment 1 in text.md |
 
 ## Printed but not compared
 

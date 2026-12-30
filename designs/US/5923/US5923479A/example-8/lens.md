@@ -83,6 +83,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 18.09953 | mm | 0.0724 | printed | Example 8 in text.md |
 | bf | paraxial focus from the last surface |  | 1.5 | mm | 0.10859718 | printed | Example 8 in text.md |
+| fg1 | focal length of the front group, surfaces 1 to 8 |  | -76.708 | mm | 0.614 | printed | Example 8 in text.md |
+| fg2 | focal length of the rear group, surfaces 10 to 26, with the diffractive surface |  | 40.64 | mm | 0.325 | printed | Example 8 in text.md |
 
 ## Printed but not compared
 

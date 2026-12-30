@@ -7,11 +7,12 @@
 - elements: 19
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 9
+- object: finite
 - focal_length_mm: 29 to 77.6
 - f_number: 2.9
 - half_field_deg: 38 to 15.2
+- magnification: 0 to -0.1791
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,17 +33,23 @@ elements and 2 aspheric surfaces. The focal length is 29 to 77.6 mm at f/2.9, wi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d15 | d23 | d35 |
-|---|---|---|---|---|---|---|---|
-| 1 | 29 | 2.9 | 38 | 1.03304 | 17.68828 | 10.33446 | 40.9636 |
-| 2 | 50 | 2.9 | not given | 19.9229 | 6.97927 | 3.38074 | 60.1886 |
-| 3 | 77.6 | 2.9 | 15.2 | 36.32344 | 1.63342 | 4.51906 | 72.27731 |
+| position | focal length | object distance | F-number | half field (deg) | d5 | d15 | d23 | d35 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 29 | infinity | 2.9 | 38 | 1.03304 | 17.68828 | 10.33446 | 40.9636 |
+| 2 | 50 | infinity | 2.9 | not given | 19.9229 | 6.97927 | 3.38074 | 60.1886 |
+| 3 | 77.6 | infinity | 2.9 | 15.2 | 36.32344 | 1.63342 | 4.51906 | 72.27731 |
+| 4 | 28.326 | 818.918 | not given | not given | 1.03304 | 18.44372 | 9.57902 | 40.9636 |
+| 5 | 48.68 | 1406.8122 | not given | not given | 19.9229 | 7.62691 | 2.7331 | 60.1886 |
+| 6 | 75.063 | 2172.3636 | not given | not given | 36.32344 | 2.33884 | 3.81364 | 72.27731 |
+| 7 | 27.457 | 322.4252 | not given | not given | 1.03304 | 19.45996 | 8.56278 | 40.9636 |
+| 8 | 45.261 | 301.9732 | not given | not given | 19.9229 | 9.44826 | 0.91175 | 60.1886 |
+| 9 | 65.42 | 277.6914 | not given | not given | 36.32344 | 5.43293 | 0.71955 | 72.27731 |
 
 ## Prescription
 
@@ -101,6 +108,18 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface | position 2 | 60.1886 | mm | 0.3 | printed | Embodiment 4, TABLE 4 in text.md |
 | f_3 | focal length | position 3 | 77.6 | mm | 0.31 | printed | Embodiment 4, TABLE 4 in text.md |
 | bf_3 | paraxial focus from the last surface | position 3 | 72.27731 | mm | 0.4656 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_4 | magnification | position 4 | -0.03333 |  | 0.0002 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_4 | paraxial image distance from the last surface | position 4 | 40.9636 | mm | 0.174 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_5 | magnification | position 5 | -0.03333 |  | 0.0002 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_5 | paraxial image distance from the last surface | position 5 | 60.1886 | mm | 0.3 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_6 | magnification | position 6 | -0.03333 |  | 0.0002 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_6 | paraxial image distance from the last surface | position 6 | 72.27731 | mm | 0.4656 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_7 | magnification | position 7 | -0.07764 |  | 0.00031 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_7 | paraxial image distance from the last surface | position 7 | 40.9636 | mm | 0.174 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_8 | magnification | position 8 | -0.12653 |  | 0.00051 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_8 | paraxial image distance from the last surface | position 8 | 60.1886 | mm | 0.3 | printed | Embodiment 4, TABLE 4 in text.md |
+| m_9 | magnification | position 9 | -0.17908 |  | 0.00072 | printed | Embodiment 4, TABLE 4 in text.md |
+| bf_9 | paraxial image distance from the last surface | position 9 | 72.27731 | mm | 0.4656 | printed | Embodiment 4, TABLE 4 in text.md |
 
 ## Printed but not compared
 
@@ -108,4 +127,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Positions 4 to 9 are focused on near objects by moving the third lens group. The object distances
+  and spaces are printed, the focal lengths are calculated.
 - The table was read by an AI from the text of the patent and traced before it was taken.
