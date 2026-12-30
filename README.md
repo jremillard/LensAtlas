@@ -15,14 +15,14 @@ The two goals:
 
 <!-- lenses -->
 
-There are **43,010 lenses** from 9,797 sources.
+There are **43,008 lenses** from 9,797 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
-| **Phone and other miniature cameras** | 7,046 | 14 | 7,032 | 1 to 11 | 0.38 to 30 |
+| **Phone and other miniature cameras** | 7,045 | 14 | 7,031 | 1 to 11 | 0.38 to 30 |
 | &emsp;1 to 3 elements | 501 | 1 | 500 | 1 to 3 | 0.56 to 8.2 |
 | &emsp;4 elements | 857 | 0 | 857 | 4 | 0.81 to 30 |
-| &emsp;5 elements | 1,757 | 3 | 1,754 | 5 | 0.89 to 20 |
+| &emsp;5 elements | 1,756 | 3 | 1,753 | 5 | 0.89 to 20 |
 | &emsp;6 elements | 2,107 | 7 | 2,100 | 6 | 0.61 to 25 |
 | &emsp;7 elements | 1,172 | 3 | 1,169 | 7 | 0.94 to 9.6 |
 | &emsp;8 elements or more | 652 | 0 | 652 | 8 to 11 | 0.38 to 10 |
@@ -39,10 +39,10 @@ There are **43,010 lenses** from 9,797 sources.
 | **Wide-angle and fisheye** | 3,082 | 348 | 2,734 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,735 | 127 | 1,608 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,347 | 221 | 1,126 | 2 to 23 | 0.23 to 103 |
-| **Telephoto and other narrow fields** | 1,004 | 714 | 290 | 2 to 27 | 0.6 to 4,100 |
+| **Telephoto and other narrow fields** | 1,003 | 714 | 289 | 2 to 27 | 0.6 to 4,100 |
 | &emsp;F-number not given | 26 | 15 | 11 | 3 to 14 | 3.3 to 4,100 |
 | &emsp;f/2 or faster | 97 | 83 | 14 | 3 to 17 | 1 to 1,000 |
-| &emsp;f/2 to f/4 | 522 | 319 | 203 | 3 to 26 | 0.6 to 693 |
+| &emsp;f/2 to f/4 | 521 | 319 | 202 | 3 to 26 | 0.6 to 693 |
 | &emsp;slower than f/4 | 359 | 297 | 62 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 333 | 45 | 288 | 2 to 14 | 0.43 to 203 |
 | **Microscopes and stereo microscopes** | 1,003 | 816 | 187 | 1 to 39 | 0.37 to 1,320 |
@@ -70,13 +70,13 @@ There are **43,010 lenses** from 9,797 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 27,736 |
+| even aspheres | 27,734 |
 | odd aspheres | 1,649 |
 | conics | 784 |
 | Forbes polynomials | 46 |
 | freeform polynomials | 887 |
 | cylinders and toroids | 809 |
-| diffractive surfaces or gratings | 965 |
+| diffractive surfaces or gratings | 964 |
 | splines and superconics | 4 |
 | gradient index | 801 |
 | mirrors | 1,962 |
@@ -86,7 +86,7 @@ There are **43,010 lenses** from 9,797 sources.
 | infrared, beyond 2 um | 182 |
 | extreme ultraviolet | 119 |
 
-How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16381 by an AI from the source.
+How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16379 by an AI from the source.
 
 <!-- end of lenses -->
 
