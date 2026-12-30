@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | -4.0971 | 1.4985E-01 | -4.9813E-03 | -1.5785E-01 | 1.3346E-01 | -5.9309E-02 | 1.2086E-02 |
 | 11 | -4.0671 | -2.5498E-02 | 1.4583E-01 | -1.0919E-01 | 3.3649E-02 | -4.4796E-03 | 7.247E-05 |
 | 12 | -1 | -9.5503E-02 | -1.5234E-02 | 2.6629E-02 | -7.7532E-03 | 7.4988E-04 | 8.0095E-07 |
-| 13 | -6.339 | -8.7505E-02 | 2.2305E-02 | -6.7871E-03 | 1.4137E-03 | -1.8027E-04 | 1.0392E-05 |
+| 13 | -6.339 | -6.7505E-02 | 2.2305E-02 | -6.7871E-03 | 1.4137E-03 | -1.8027E-04 | 1.0392E-05 |
 
 ## Expected results
 
@@ -98,3 +98,8 @@ Materials are index / Abbe number.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- Corrected on 2026-12-30: the aspheric term A4 of surface 13 is -6.7505E-02; the patent prints
+  -8.7505E-02. Traced with TrueRay, the light spots from the middle to the edge of the field are
+  then 0.70, 1.4, 1.7, 4.6 micrometers (rms radius); with the printed value they are 0.81, 10.4,
+  8.1, 43.6. No other single wrong digit, sign or power of ten in the table makes them as small, and
+  no printed value of the lens depends on this term.
