@@ -1,0 +1,21 @@
+# Imaging apparatus and electronic device for producing stereoscopic images
+
+- source: US9239514B2
+- kind: patent
+- country: US
+- number: 9239514
+- inventor: Tomohiko Baba
+- owner: Sony Corporation
+- published: 2016-01-19
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9239514)
+
+## Lenses in this file
+
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-3](embodiment-3/lens.md)

@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: endoscope objective
 - elements: 7
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -63,7 +63,7 @@ focal length is 3.849 mm at f/5.
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A5 | A7 |
+| surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 1 | -2.6474 | -2.6149E-04 | 8.879E-04 | -1.2935E-05 |
 | 2 | 0.3418 | 5.1464E-04 | 2.3016E-05 | -2.7431E-05 |
@@ -80,10 +80,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent says that the term a_i is the one of the order i+1, so its a_3, a_5 and a_7 are A4, A6
+  and A8 here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent also has a conical mirror, its surface 1, 4.1 mm in front of the lens. It is an asphere
-  with the radius -0.0001 mm, K = -3.9828 and A3 = -3.4712E-04, A5 = 1.085E-05, A7 = -1.3672E-07, A9
+  with the radius -0.0001 mm, K = -3.9828 and A4 = -3.4712E-04, A6 = 1.085E-05, A8 = -1.3672E-07, A10
   = 6.2392E-10. It is left out here, because the light comes from the side and the printed focal
   length is the one of the lens without it. So surface 1 here is surface 2 of the patent.

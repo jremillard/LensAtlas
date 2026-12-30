@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | -22.25 | 0.7 | 1.883 / 40.8 | element 1, asphere |
 | 2 | 9.755 | 1.8 | 1.94595 / 17.98 | element 2, asphere |
 | 3 | 20.342 | d3 | air | asphere |
-| 4 | infinity | -0.4 | air |  |
+| 4 | infinity | -0.4 | air | stop |
 | 5 | 5.106 | 2.12 | 1.8061 / 40.73 | element 3, asphere |
 | 6 | 13.632 | 1.11 | 1.84666 / 23.78 | element 4 |
 | 7 | 4.258 | 2.49 | 1.58313 / 59.38 | element 5 |
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -1.2913E-04 | 1.65454E-05 | 2.88882E-07 | 1.63836E-09 |
+| 1 | 0 | -1.2913E-04 | 1.65454E-05 | -2.88882E-07 | 1.63836E-09 |
 | 2 | -2.394 | 1.0367E-04 | -2.06447E-05 | 1.96386E-06 | -3.52837E-08 |
 | 3 | 0 | -2.10704E-04 | 1.59927E-05 | 1.31718E-07 | -7.70252E-09 |
 | 5 | -1.712 | 1.57142E-03 | -1.95305E-05 | 5.49869E-06 | -3.82174E-07 |
@@ -102,3 +102,9 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 2.07309),
   `bf_2` (calculated 2.0699), `bf_3` (calculated 2.0881). The patent means something else, or the
   number was misread.
+- **Corrected misprint:** the aspheric term A8 of surface 1 is -2.88882E-07, not 2.88882E-07; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 3, 5.5, 6.6, 11; at position 2 2.7, 5, 5.7, 13; at position 3 2,
+  4.1, 4.6, 47 micrometers (rms radius); with the printed value they are 3, 63, no light, no light;
+  2.7, 3.7, 4.2, 21; 3.5, 4.5, 5.2, 46. No other single wrong digit, sign or power of ten in the
+  table does as well, and the printed focal lengths don't depend on this value.

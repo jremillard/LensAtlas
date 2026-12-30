@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | 1 | -0.6598 | 2.2711E-02 | -1.0369E-02 | 3.1523E-02 | -3.5682E-02 | 2.4398E-02 | -7.5535E-03 | 0 |
 | 2 | -90 | 1.4612E-02 | -1.8379E-02 | 2.9984E-02 | -3.1326E-02 | 7.4403E-03 | 0 | -6.0211E-12 |
 | 4 | 0.05289 | 8.1879E-02 | 5.78E-02 | -1.6272E-01 | 1.5905E-01 | -6.4696E-02 | 2.8283E-12 | 1.1074E-13 |
-| 5 | -39.257 | -1.027E-01 | 2.9585E-01 | -3.3692E-01 | 2.2179E-01 | -7.1204E-02 | 1.0074E-02 | -2.5441E-06 |
+| 5 | -39.257 | -1.027E-01 | 2.9585E-01 | -3.3692E-01 | 2.1279E-01 | -7.1204E-02 | 1.0074E-02 | -2.5441E-06 |
 | 6 | 51.362 | 1.1822E-01 | -2.8148E-01 | 4.1702E-01 | -3.7219E-01 | 1.8845E-01 | -5.059E-02 | 5.6623E-03 |
 | 7 | -37.573 | -1.1371E-01 | 1.0388E-01 | -1.311E-01 | 1.2147E-01 | -6.4204E-02 | 1.7126E-02 | -1.7751E-03 |
 | 8 | -2.4763 | 1.7548E-03 | -5.8216E-02 | 3.6556E-02 | -1.1884E-02 | 2.3426E-03 | -2.4472E-04 | 1.0095E-05 |
@@ -88,3 +88,8 @@ Materials are index / Abbe number.
 - The text of the patent does not show blank cells, so it was not clear to which surfaces some
   aspheric terms belong. The arrangement with the sharpest focus was taken.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- **Corrected misprint:** the aspheric term A10 of surface 5 is 2.1279E-01, not 2.2179E-01; one
+  digit is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 1.6, 4.1, 4.6, 5.5 micrometers (rms radius); with the printed value they are
+  9.1, 62, 160, 332. No other single wrong digit, sign or power of ten in the table does as well,
+  and the printed focal lengths don't depend on this value.

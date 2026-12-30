@@ -40,7 +40,7 @@ f/3.6 to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 3 posit
 | position | focal length | F-number | half field (deg) | d7 | d13 |
 |---|---|---|---|---|---|
 | 1 | 36 | 3.6 | 30.6 | 11.55 | 9.707983 |
-| 2 | 50 | 5.1 | 23.4 | 6.471 | 24.553481 |
+| 2 | 50 | 5.1 | 23.4 | 6.741 | 23.4574 |
 | 3 | 68 | 6.9 | 17.7 | 3.467 | 41.139492 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -89,6 +89,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 51.1192),
-  `bf_2` (calculated 24.5535). A space of 6.471 at this position does not fit: about 6.7 would give
-  the printed focal length and back focus.
+- **Corrected misprint:** the distance d7 at position 2 is 6.741, not 6.471; two digits are swapped
+  in the patent. With 6.741 the focal length at position 2 is 50.00 mm and the back focus 23.46 mm
+  (printed 50.0 and 23.45). As printed they are 51.12 and 24.55.

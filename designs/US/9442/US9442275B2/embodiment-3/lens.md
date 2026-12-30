@@ -32,7 +32,8 @@ f/1.8, with a half field of 40 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 0.01239 behind surface 3, as printed in the patent. The patent counts it from the front of
+  the first lens: 0.40716 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ f/1.8, with a half field of 40 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.40716 | air | stop |
+| 1 | infinity | -0.40716 | air | printed place of the stop |
 | 2 | 2.27307 | 0.394773 | 1.565 / 58 | element 1, asphere |
 | 3 | 4.65508 | 0.136967 | air | asphere |
 | 4 | 3.59593 | 0.453114 | 1.514 / 56.8 | element 2, asphere |
@@ -103,3 +104,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `f_element3` (calculated -13.1516): printed focal lengths are for the 555 nm
   reference wavelength while the indices are d-line values (printed -13.04, d-line calc -13.15;
   high-dispersion element).
+- Corrected on 2026-12-30: the stop is 0.01239 behind surface 3; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the first and the
+  second lens, and the printed distance of 0.40716 leads there.

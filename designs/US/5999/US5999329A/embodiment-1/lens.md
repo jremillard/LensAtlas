@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 3.2042 | 1.187 | air |  |
 | 10 | -104.3257 | 1.3 | 1.56605 / 60.82 | element 5 |
 | 11 | -4.7525 | d11 | air |  |
-| 12 | 2289.1909 | 1.984 | 1.63003 / 35.74 | element 6 |
+| 12 | -2289.1909 | 1.984 | 1.63003 / 35.74 | element 6 |
 | 13 | -7.4666 | 0.5 | air |  |
 | 14 | infinity | 3.05 | 1.51872 / 64.2 |  |
 | 15 | infinity | 1 | air | to the image |
@@ -85,3 +85,7 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Index: The text says that the refractive index is at the e line.
+- **Corrected misprint:** the radius of surface 12 is -2289.1909, not 2289.1909; the minus sign is
+  missing in the patent. With the minus sign the last lens group has 11.886 mm, as printed, and the
+  focal lengths of all three positions are 6.150, 12.000 and 17.500, as printed. As printed the
+  group has 11.817 mm. No other single change does this.

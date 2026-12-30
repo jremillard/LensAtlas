@@ -48,7 +48,7 @@ apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 1.09 
 | 5 | 2.0185 | 2.2 | 1.65181 / 21 | element 3, asphere |
 | 6 | 1000 | 0.22 | air | asphere |
 | 7 | infinity | 0.3094 | air | stop |
-| 8 | -1000 | 1.704 | 1.53391 / 55.9 | element 4, asphere |
+| 8 | -1000 | 1.7047 | 1.53391 / 55.9 | element 4, asphere |
 | 9 | -1.1342 | 1.8 | air | asphere |
 | 10 | infinity | 0.7 | 1.5168 / 64.2 |  |
 | 11 | infinity | 0.0964 | air | to the image |
@@ -102,3 +102,5 @@ Materials are index / Abbe number.
 - Taken from US9036278B2, which prints the same example, where US8896939B2 has another digit: A4 of
   surface 5 is 6.5979357E-02 (here printed 6.5978357E-02). The other examples of both patents show
   that these are printing faults.
+- Corrected on 2026-12-30: the thickness of surface 8 is 1.7047; LensAtlas had 1.704 before, because
+  a digit was lost in reading. Text of the patent.

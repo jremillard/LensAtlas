@@ -32,7 +32,8 @@ elements and 12 aspheric surfaces. The focal length is 11.54 mm at f/2.22, with 
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 1.362 behind surface 9, as printed in the patent. The patent counts it from the front of the
+  first lens: 3.68 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.75 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ elements and 12 aspheric surfaces. The focal length is 11.54 mm at f/2.22, with 
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -3.68 | air | stop in the patent, stop |
+| 1 | infinity | -3.68 | air | printed place of the stop |
 | 2 | 6.686 | 0.869 | 1.5444 / 55.82 | 1 in the patent, element 1, asphere |
 | 3 | -9.31 | 0.053 | air | 2 in the patent, asphere |
 | 4 | 7.968 | 0.37 | 1.64 / 23.54 | 3 in the patent, element 2, asphere |
@@ -104,3 +105,8 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: image height.
+- Corrected on 2026-12-30: the stop is 1.362 behind surface 9; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the fourth and the
+  fifth lens, and the printed distance of 3.68 leads there. At half to two thirds of the field the
+  light spot is now 40 micrometers (rms radius); before, it was 461.

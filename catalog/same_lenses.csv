@@ -1010,7 +1010,9 @@ US/8982/US8982474B2/example-1,US/8705/US8705180B2/embodiment-1,an index is 1.696
 US/8982/US8982474B2/example-4,US/8705/US8705180B2/embodiment-4,,left out
 US/9110/US9110275B2/example-1,US/8792/US8792047B2/example-2,,left out
 US/8830/US8830595B2/table-13,US/9519/US9519122B2/table-13,more digits,left out
+US/11474/US11474330B2/example-1,US/10185/US10185126B2/example-1,,left out
 US/10444/US10444474B2/embodiment-1,US/10228/US10228544B2/embodiment-1,one more plane surface,left out
+US/11899/US11899182B2/table-1,US/11231/US11231561B2/table-1,a thickness is 1.281 against 1.283,left out
 US/12754/US12754403B2/example-1,US/12461/US12461348B2/example-1,a radius is 21.263 against 21.236 and two aspheric terms are missing,left out
 US/7474/US7474472B2/example-15,US/7808/US7808721B2/example-6,two spaces differ,left out
 US/8659/US8659838B2/example-6,US/8427/US8427569B2/example-2,more digits,left out
@@ -1055,9 +1057,14 @@ US/6137/US6137963A/table-1,US/6314/US6314247B1/finder,other direction,kept
 US/12513/US12513380B2/example-3,US/6924/US6924936B2/table-2,Offner relays of different size,kept
 US/12513/US12513380B2/example-3,US/6924/US6924936B2/table-3,Offner relays of different size,kept
 US/7342/US7342731B2/example-2,US/7841/US7841785B2/example-16,other aspheres and diffractive face,kept
+US/6775/US6775064B2/embodiment-1-cd,US/6545/US6545807B2/embodiment-4-cd,"same lens, another wavelength line or rounding",left out
+US/6775/US6775064B2/embodiment-1-dvd,US/6545/US6545807B2/embodiment-4-dvd-inner,"same lens, another wavelength line or rounding",left out
+US/6624/US6624942B2/embodiment-1-dvd,US/6624/US6624941B2/dvd-inner,"same lens, another wavelength line or rounding",left out
 US/8164/US8164838B2/example-1,US/7957/US7957078B2/embodiment-1,,left out
 US/8164/US8164838B2/example-2,US/7957/US7957078B2/embodiment-2,,left out
 US/8164/US8164838B2/example-3,US/7957/US7957078B2/embodiment-3,,left out
+US/8498/US8498066B2/example-2,US/8498/US8498066B2/example-1,air spaces differ,kept
+US/8958/US8958161B2/example-1,US/8891/US8891174B2/example-1,air spaces differ,kept
 US/8730/US8730572B2/table-10,US/8199/US8199400B2/table-10,,left out
 US/8730/US8730572B2/table-11,US/8199/US8199400B2/table-11,,left out
 US/8730/US8730572B2/table-12,US/8199/US8199400B2/table-12,,left out
@@ -1069,6 +1076,9 @@ US/8730/US8730572B2/table-2,US/8199/US8199400B2/table-2,,left out
 US/8730/US8730572B2/table-4,US/8199/US8199400B2/table-4,,left out
 US/8730/US8730572B2/table-7,US/8199/US8199400B2/table-7,,left out
 US/8730/US8730572B2/table-9,US/8199/US8199400B2/table-9,,left out
+US/8599/US8599301B2/z-vga-ll-af-tele,US/8599/US8599301B2/z-vga-ll-af-middle,air spaces differ,kept
+US/8599/US8599301B2/z-vga-ll-af-wide,US/8599/US8599301B2/z-vga-ll-af-middle,air spaces differ,kept
+US/8599/US8599301B2/z-vga-ll-af-wide,US/8599/US8599301B2/z-vga-ll-af-tele,air spaces differ,kept
 US/RE30/USRE30708E/claim-1,US/4045/US4045128A/table-1,,left out
 US/7164/US7164542B2/embodiment-8,US/6771/US6771433B2/embodiment-15,,left out
 US/7167/US7167323B2/example-10,US/6927/US6927927B2/example-10,,left out
@@ -1093,6 +1103,7 @@ US/8369/US8369028B2/example-1,US/8000/US8000038B2/example-1,,left out
 US/8369/US8369028B2/example-3,US/8000/US8000038B2/example-3,,left out
 US/8891/US8891177B2/table-13,US/9519/US9519122B2/table-13,,left out
 US/8891/US8891177B2/table-16,US/10209/US10209490B2/table-16,more digits and term A12 not read,left out
+US/11340/US11340429B2/table-5,US/12140/US12140738B2/table-5,conic constant printed as 1+K in one and terms of surface 4 only in this one,left out
 US/7522/US7522346B2/example-8,US/6728/US6728482B2/example-3,signs of A6 and A8 of surface 6 and one term of surface 15 differ,left out
 US/7164/US7164542B2/embodiment-10,US/6771/US6771433B2/embodiment-10,one digit of A6 of surface 14,left out
 US/7164/US7164542B2/embodiment-6,US/6771/US6771433B2/embodiment-6,power of A4 of surface 4 misprinted here and one digit of surface 8,left out
@@ -1102,3 +1113,10 @@ US/7920/US7920341B2/example-1,US/8908/US8908283B2/example-5,a plane air surface 
 US/7920/US7920341B2/example-4,US/8908/US8908283B2/example-7,a plane air surface more,left out
 US/9939/US9939634B2/embodiment-3,US/8284/US8284498B2/example-1,other filter plates,left out
 US/8369/US8369028B2/example-16,US/7342/US7342731B2/example-2,other aspheres and diffractive face,kept
+US/12210/US12210215B2/table-23,US/12242/US12242032B2/example-17,the same lens with rounded numbers,kept
+US/10754/US10754238B2/example-1,US/10838/US10838179B2/example-1a,the same lens,left out
+US/10754/US10754238B2/example-2,US/10838/US10838179B2/example-1b,the same lens,left out
+US/10754/US10754238B2/example-3,US/10838/US10838179B2/example-1c,the same lens,left out
+US/10754/US10754238B2/example-4,US/10838/US10838179B2/example-2a,the same lens,left out
+US/10754/US10754238B2/example-5,US/10838/US10838179B2/example-2b,the same lens,left out
+US/10754/US10754238B2/example-6,US/10838/US10838179B2/example-2c,the same lens,left out

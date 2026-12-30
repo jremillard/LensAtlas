@@ -87,3 +87,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
+- Surface 8, A16 is printed -1.0905E-04 and used as -1.0905E-03. As printed the light spot is 4
+  times larger.

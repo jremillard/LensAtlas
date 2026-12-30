@@ -1,0 +1,20 @@
+# Image pickup optical system, endoscope, and image pickup apparatus
+
+- source: US11119306B2
+- kind: patent
+- country: US
+- number: 11119306
+- inventor: Tsutomu Igarashi
+- owner: OLYMPUS CORPORATION
+- published: 2021-09-14
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11119306)
+
+## Lenses in this file
+
+- [example-5](example-5/lens.md)

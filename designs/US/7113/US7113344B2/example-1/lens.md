@@ -76,7 +76,7 @@ onto the sensor. By Canon.
 | 32 | -33.683 | 0.2 | air |  |
 | 33 | 43.464 | 6.21 | 1.53430 / 48.8 |  |
 | 34 | -30.063 | 1.2 | 1.80811 / 46.6 |  |
-| 35 | 113.248 | 0.2 | air |  |
+| 35 | 113.246 | 0.2 | air |  |
 | 36 | 56.783 | 2.98 | 1.55098 / 45.8 |  |
 | 37 | -10000 | 3.8 | air |  |
 | 38 | infinity | 30 | 1.60718 / 38.0 |  |
@@ -111,3 +111,5 @@ Materials are index / Abbe number.
   are not printed. The program tested the y direction; the focal lengths in x and the image place in
   both directions were tested too.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the radius of surface 35 is 113.246; LensAtlas had 113.248 before, while
+  the patent prints 113.246. Text of the patent.

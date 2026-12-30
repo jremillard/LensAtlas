@@ -79,11 +79,7 @@ Materials are index / Abbe number.
 
 | surface | A18 | A20 | A22 |
 |---|---|---|---|
-| 5 | 1.070993E-11 | 0 | 0 |
-| 6 | 0 | 0 | 0 |
-| 10 | 0 | 0 | 0 |
-| 11 | 0 | 0 | 0 |
-| 12 | 0 | 0 | 0 |
+| 6 | 1.070993E-11 | 0 | 0 |
 | 13 | 8.005628E-05 | -4.938773E-06 | 0 |
 | 14 | -4.556922E-06 | 0 | 0 |
 | 15 | 7.53691E-05 | -8.784976E-06 | 4.47258E-07 |
@@ -110,6 +106,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table in the patent text leaves out its empty cells. The terms A18 of surfaces 5, 6 are placed
+  where the picture is sharp over the whole field.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.

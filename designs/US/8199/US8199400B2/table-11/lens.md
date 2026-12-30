@@ -34,7 +34,7 @@ pictures on its way, both between the mirrors.
 
 - Object at a distance of 35 from surface 1.
 - Stop: surface 37.
-- Aperture: numerical aperture 1.2.
+- Aperture: numerical aperture 1.2. It is printed for the side of the image.
 - Field: object heights up to 66.
 - Image plane at the printed distance, the last thickness.
 
@@ -124,3 +124,6 @@ Materials with their indices: SIO2 (fused silica) 1.560786; H20 (water) 1.436677
 - The patents US8208198B2, US8208199B2, US8416490B2, US8355201B2 and US8908269B2 print the same
   tables.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 1.2 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.25), and the patent gives
+  the numerical aperture where the picture is.

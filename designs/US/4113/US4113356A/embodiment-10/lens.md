@@ -36,9 +36,9 @@ positions.
 
 | position | focal length | F-number | half field (deg) | d8 | d16 | d19 | d33 |
 |---|---|---|---|---|---|---|---|
-| 1 | 16 | not given | not given | 6.521 | 71.839 | 3.366 | 23.88403 |
+| 1 | 16 | not given | not given | 6.521 | 71.839 | 3.366 | 23.884033 |
 | 2 | 55.43 | not given | not given | 51.296 | 16.4 | 14.031 | 23.88364 |
-| 3 | 192 | not given | not given | 73.202 | 5.161 | 3.363 | 23.88335 |
+| 3 | 192 | not given | not given | 73.202 | 5.161 | 3.363 | 23.883346 |
 
 ## Prescription
 
@@ -70,7 +70,7 @@ positions.
 | 24 | 35.861 | 17 | 1.51633 / 64.15 |  |
 | 25 | -27.784 | 1.8 | 1.783 / 36.15 |  |
 | 26 | -98.518 | 0.5 | air |  |
-| 27 | 32.787 | 13 | 1.51633 / 0 |  |
+| 27 | 32.787 | 13 | 1.51633 / 64.15 |  |
 | 28 | 73.584 | 1.8 | 1.80518 / 25.43 |  |
 | 29 | 19.69 | 18 | air |  |
 | 30 | 61.395 | 5 | 1.51633 / 64.15 |  |
@@ -102,3 +102,6 @@ Materials are index / Abbe number.
   (calculated -21.00), -76.8 (calculated -76.80), 51.665 (calculated 51.67), 57.025 (calculated
   57.02) mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the glass of surface 27 is 1.51633 / 64.15; LensAtlas had 1.51633 / 0
+  before, because the Abbe number was left out in reading; the table prints it without an equals
+  sign. The claim prints 64.15 for the same piece of glass.

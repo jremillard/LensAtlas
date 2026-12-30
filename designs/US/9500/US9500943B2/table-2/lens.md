@@ -34,7 +34,7 @@ field beside the axis.
 
 - Object at a distance of 72.14497 from surface 1.
 - Stop: surface 33.
-- Aperture: numerical aperture 1.04.
+- Aperture: numerical aperture 1.04. It is printed for the side of the image.
 - Field: image heights up to 17.
 - Image plane at the printed distance, the last thickness.
 
@@ -123,3 +123,6 @@ the liquid.
   are sharp to 0.003 and 0.006 waves rms after focusing, and their heights follow within 0.02 µm.
 - On the axis the mirrors stand in the way; the axis is used only to check the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 1.04 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification 0.25), and the patent gives the
+  numerical aperture where the picture is.

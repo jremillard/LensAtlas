@@ -32,7 +32,8 @@ lenses of −++−+− refractive powers". It has 6 elements and 4 aspheric surf
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 7.331 behind surface 3, as printed in the patent. The patent counts it from the front of the
+  first lens: 11.331 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 17.19 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ lenses of −++−+− refractive powers". It has 6 elements and 4 aspheric surf
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -11.331 | air | stop in the patent, stop |
+| 1 | infinity | -11.331 | air | printed place of the stop |
 | 2 | 32.916 | 4 | 1.8017 / 40.63 | 1 in the patent, element 1, asphere |
 | 3 | 20.326 | 7.381 | air | 2 in the patent, asphere |
 | 4 | 20 | 4 | 1.6204 / 60.37 | 3 in the patent, element 2 |
@@ -99,3 +100,8 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- Corrected on 2026-12-30: the stop is 7.331 behind surface 3; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the first and the
+  second lens, and the printed distance of 11.331 leads there. At half to two thirds of the field
+  the light spot is now 2.4 micrometers (rms radius); before, it was 9.9.

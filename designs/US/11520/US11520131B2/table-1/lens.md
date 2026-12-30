@@ -34,7 +34,7 @@ the thickness of the cover glass; the table has the settings for a thin, a norma
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture.
-- Field: object heights up to 0.3125.
+- Field: image heights up to 0.3125.
 - Image plane: the specimen at the rear face of the cover glass, at the printed distance, the last
   thickness.
 
@@ -97,3 +97,7 @@ Materials are index / Abbe number.
   number of lens L3 is printed 98.02 with the index of the glass with 68.02, which the second form
   prints.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the field of 0.3125 is a height at the specimen, which is the image plane
+  of this table; LensAtlas had it as a height at the object, which is infinitely far away. The lens
+  is listed from the camera side to the specimen: the object lies at infinity, and the image plane
+  is the specimen.

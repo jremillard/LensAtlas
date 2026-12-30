@@ -81,19 +81,9 @@ Materials are index / Abbe number.
 
 | surface | A18 | A20 |
 |---|---|---|
-| 2 | 0 | 0 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
-| 5 | 0 | 0 |
-| 7 | 0 | 0 |
-| 8 | 0 | 0 |
-| 9 | 0 | 0 |
-| 10 | 0 | 0 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
-| 13 | -1.9118E-05 | 0 |
+| 13 | -1.9118E-05 | -2.7006E-08 |
 | 14 | -6.3588E-06 | 0 |
-| 15 | 8.4136E-07 | -2.7006E-08 |
+| 15 | 8.4136E-07 | 0 |
 | 16 | 1.4321E-06 | -2.8332E-08 |
 
 ## Expected results
@@ -115,6 +105,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table in the patent text leaves out its empty cells. The terms A20 of surfaces 13, 15 are
+  placed where the picture is sharp over the whole field.
 - The tables were read by a program and not by a person. A lens was only taken if the printed focal
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.

@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 41.42987 | 4.8703E-04 | 2.5363E-05 | -3.0906E-07 | 4.543E-10 |
-| 3 | -5.93953 | 8.2217E-05 | 7.7353E-05 | -6.5852E-06 | -1.8539E-07 |
+| 3 | -5.93953 | 8.2217E-05 | 7.7353E-05 | -6.5852E-06 | 1.8539E-07 |
 
 ## Expected results
 
@@ -89,3 +89,9 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints one distance from surface 2 to the stop, 7.737, and does not say for which
   position.
+- **Corrected misprint:** the aspheric term A10 of surface 3 is 1.8539E-07, not -1.8539E-07; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 3.3, 7.7, 8, 186; at position 2 4.1, 4.7, 5.1, 6.2; at position 3
+  4.3, 4.4, 4.3, 3.9 micrometers (rms radius); with the printed value they are 3.5, 28, 189, 934;
+  4.1, 4.7, 5, 6; 4.3, 4.4, 4.3, 3.9. No other single wrong digit, sign or power of ten in the table
+  does as well, and the printed focal lengths don't depend on this value.
