@@ -32,7 +32,7 @@ same". It has 6 elements and 3 aspheric surfaces. The focal length is 36.1 to 70
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 6 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

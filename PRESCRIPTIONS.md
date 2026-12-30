@@ -45,8 +45,8 @@ of curvature and c = 1/R.
 |---|---:|---:|---:|---:|
 | Spheres and planes, nothing else | 10,702 | 27% | 3,083 | 1894 to 2026 |
 | Conic constant, on any surface | 19,068 | 48% | 4,723 | 1974 to 2026 |
-| Even powers of r | 26,673 | 67% | 6,186 | 1975 to 2026 |
-| Odd powers of r | 1,940 | 5% | 514 | 1983 to 2026 |
+| Even powers of r | 26,675 | 67% | 6,187 | 1975 to 2026 |
+| Odd powers of r | 1,938 | 5% | 513 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 905 | 2% | 226 | 1983 to 2026 |
@@ -82,7 +82,7 @@ polynomials, Zernike terms and off-axis conics.
 | before 1970 | 226 | 0 | 0 | 0 | 1 | 0 | 0 | 227 |
 | 1970 to 1979 | 764 | 19 | 88 | 0 | 5 | 0 | 0 | 876 |
 | 1980 to 1989 | 2,605 | 38 | 858 | 96 | 364 | 0 | 12 | 3,973 |
-| 1990 to 1994 | 1,359 | 57 | 1,625 | 33 | 413 | 0 | 1 | 3,488 |
+| 1990 to 1994 | 1,359 | 57 | 1,627 | 31 | 413 | 0 | 1 | 3,488 |
 | 1995 to 1999 | 1,721 | 85 | 2,423 | 45 | 659 | 0 | 55 | 4,988 |
 | 2000 to 2004 | 1,141 | 41 | 2,494 | 44 | 810 | 0 | 507 | 5,037 |
 | 2005 to 2009 | 599 | 19 | 2,423 | 165 | 151 | 0 | 137 | 3,494 |
@@ -139,7 +139,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
-| Olympus | 4,365 | r<sup>10</sup> | 0 | 2 | 43% |
+| Olympus | 4,365 | r<sup>10</sup> | 0 | 0 | 43% |
 | Canon | 3,735 | r<sup>10</sup> | 0 | 283 | 59% |
 | Largan | 3,501 | r<sup>16</sup> | 332 | 5 | 99% |
 | Fujifilm and Fujinon | 2,280 | r<sup>12</sup> | 2 | 1,395 | 70% |
@@ -190,7 +190,7 @@ Round aspheres that packages handle wrong more often than others:
 
 | what | lenses | a short example |
 |---|---:|---:|
-| An r<sup>3</sup> term | 1,514 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
+| An r<sup>3</sup> term | 1,512 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
 | An r<sup>2</sup> term, which changes the focal length | 215 | [US7136226B2 example-2](designs/US/7136/US7136226B2/example-2/lens.md) |
 | An r<sup>1</sup> term, a point in the middle | 3 | [US6229782B1 focusing-device-2050](designs/US/6229/US6229782B1/focusing-device-2050/lens.md) |
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,706 | [US11635588B2 table-26](designs/US/11635/US11635588B2/table-26/lens.md) |
