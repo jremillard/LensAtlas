@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: near
+- object: finite
 - focal_length_mm: 13.111 to 19.12
 - f_number: 2.35 to 2.49
 - half_field_deg: 41.74 to 31.32

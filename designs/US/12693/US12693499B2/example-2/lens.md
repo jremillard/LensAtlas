@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by MAXELL, LTD. from the patent "Imaging lens system, camera module, in-vehicle
-system, vehicle". It has 8 elements and 3 aspheric surfaces. The focal length is 3.847 mm.
+system, vehicle". It has 8 elements and 4 aspheric surfaces. The focal length is 3.847 mm.
 
 ## Conventions
 

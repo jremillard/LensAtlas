@@ -5,7 +5,7 @@
 - example: Example 4, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: finite

@@ -31,13 +31,13 @@ picture upward. By Texas Instruments.
 
 ## System
 
-- Object: the screen. Its distance d0 from surface 1 is in the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
 - F-number 3 (about, in both positions).
 - Half field: see the table. The text prints the full angles 33.1 and 23.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
-| position | d0 | d7 | d14 | half field (deg) |
+| position | object distance | d7 | d14 | half field (deg) |
 |---|---|---|---|---|
 | 1 | 2009 | 42.0116 | 10.033 | 16.55 |
 | 2 | 1989 | 15.0114 | 33.5026 | 11.7 |
@@ -91,11 +91,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The object is the screen.
 - The patent is in inches. All lengths are multiplied by 25.4.
 - The text prints the two lengths of the lens the other way round: 7.34 inches for the short focal
   length and 7.479 for the long one. The table gives 7.479 and 7.340.
 - The table prints the largest and smallest spaces only. The largest first space goes with the
   smallest second one: only so do both focal lengths and the place of the chip agree.
-- The distances d0 of the screen are calculated from the printed magnifications of 100 and 67. With
+- The distances of the screen are calculated from the printed magnifications of 100 and 67. With
   them the picture lies within 0.05 mm of the printed place of the chip.
 - The table was read by an AI from the text of the patent and traced before it was taken.

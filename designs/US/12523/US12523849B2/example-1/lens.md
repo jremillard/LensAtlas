@@ -5,10 +5,10 @@
 - example: Example 1, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: near
+- object: finite
 - focal_length_mm: 4.32
 - f_number: 2.47
 - half_field_deg: 33.5

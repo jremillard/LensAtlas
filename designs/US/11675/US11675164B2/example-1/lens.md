@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by MAXELL, LTD. from the patent "Imaging lens system and imaging device". It has 7
-elements and 2 aspheric surfaces. The focal length is 3.533 mm at f/1.8, with a half field of 60
+elements and 8 aspheric surfaces. The focal length is 3.533 mm at f/1.8, with a half field of 60
 degrees.
 
 ## Conventions

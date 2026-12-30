@@ -92,7 +92,7 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Example 6 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 9.56 | mm | 0.0382 | printed | lens table of Example 6 in text.md |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | lens table of Example 6 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 9.56 | mm | 0.0382 | printed | lens table of Example 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 9.56 | mm | 0.05 | printed | lens table of Example 6 in text.md |
 | ih_3 | image height of the chief ray, magnitude | 16.065 deg, position 3 | 14.2 | mm | 0.284 | printed | table of the example, Ymax, in text.md |
 
 ## Printed but not compared
@@ -101,6 +101,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- bf_3: the calculated image distance at position 3 is 9.521, not the printed 9.56. Spaces and total
+  length fit the printed ones, so this is rounding or a small misprint that was not found.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

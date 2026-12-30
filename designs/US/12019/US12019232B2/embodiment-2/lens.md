@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: near
+- object: finite
 - focal_length_mm: 0.586
 - f_number: 2.822
 - half_field_deg: 65

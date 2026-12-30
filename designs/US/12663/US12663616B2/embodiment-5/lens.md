@@ -25,7 +25,7 @@ f/1.83, with a half field of 22.045 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.55 um (the Abbe numbers are at the d line).
 
 ## System
 
