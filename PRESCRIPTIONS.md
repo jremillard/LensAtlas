@@ -43,9 +43,9 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 5,438 | 26% | 1,872 | 1894 to 2026 |
-| Conic constant, on any surface | 11,122 | 53% | 2,793 | 1976 to 2026 |
-| Even powers of r | 15,055 | 72% | 3,593 | 1977 to 2026 |
+| Spheres and planes, nothing else | 5,445 | 26% | 1,876 | 1894 to 2026 |
+| Conic constant, on any surface | 11,173 | 53% | 2,808 | 1976 to 2026 |
+| Even powers of r | 15,141 | 72% | 3,616 | 1977 to 2026 |
 | Odd powers of r | 1,228 | 6% | 314 | 1986 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
@@ -60,9 +60,9 @@ of curvature and c = 1/R.
 | Diffractive surface | 63 | under 1% | 15 | 1997 to 2021 |
 | Grating | 13 | under 1% | 10 | 2023 |
 | Gradient index | 38 | under 1% | 4 | 1993 to 2003 |
-| Ideal lens (stands for unknown optics) | 8 | under 1% | 8 | 1936 |
+| Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 20,291 of 20,912 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 20,377 of 21,005 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -82,9 +82,9 @@ polynomials, Zernike terms and off-axis conics.
 | 1970 to 1979 | 297 | 4 | 10 | 0 | 1 | 0 | 0 | 312 |
 | 1980 to 1989 | 1,145 | 4 | 364 | 11 | 0 | 0 | 0 | 1,524 |
 | 1990 to 1994 | 577 | 11 | 530 | 7 | 5 | 0 | 0 | 1,130 |
-| 1995 to 1999 | 788 | 7 | 747 | 16 | 41 | 0 | 14 | 1,613 |
-| 2000 to 2004 | 418 | 2 | 802 | 4 | 54 | 0 | 163 | 1,443 |
-| 2005 to 2009 | 251 | 0 | 553 | 26 | 4 | 0 | 41 | 875 |
+| 1995 to 1999 | 790 | 7 | 764 | 16 | 42 | 0 | 14 | 1,633 |
+| 2000 to 2004 | 423 | 2 | 843 | 4 | 60 | 0 | 163 | 1,495 |
+| 2005 to 2009 | 251 | 0 | 574 | 26 | 4 | 0 | 41 | 896 |
 | 2010 to 2014 | 422 | 5 | 2,479 | 146 | 9 | 0 | 10 | 3,071 |
 | 2015 to 2019 | 614 | 1 | 3,889 | 644 | 19 | 0 | 59 | 5,226 |
 | 2020 to 2024 | 467 | 1 | 3,026 | 242 | 11 | 3 | 114 | 3,864 |
@@ -106,9 +106,9 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 1970 to 1979 | 3 | 6 | 0 | 0 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 3 |
 | 1980 to 1989 | 103 | 208 | 42 | 21 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 3 |
 | 1990 to 1994 | 158 | 263 | 114 | 2 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
-| 1995 to 1999 | 206 | 443 | 139 | 13 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 2000 to 2004 | 407 | 442 | 151 | 6 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 3 |
-| 2005 to 2009 | 133 | 353 | 115 | 14 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 1995 to 1999 | 206 | 443 | 157 | 13 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
+| 2000 to 2004 | 407 | 444 | 192 | 10 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 3 |
+| 2005 to 2009 | 134 | 355 | 127 | 20 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 326 | 976 | 752 | 549 | 39 | 1 | r<sup>12</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 536 | 894 | 1,077 | 1,748 | 355 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
 | 2020 to 2024 | 189 | 371 | 324 | 1,072 | 1,334 | 105 | r<sup>16</sup> | r<sup>30</sup> | 12 |
@@ -139,20 +139,20 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,367 | r<sup>16</sup> | 332 | 5 | 99% |
-| Canon | 1,969 | r<sup>10</sup> | 0 | 152 | 59% |
+| Canon | 1,970 | r<sup>10</sup> | 0 | 152 | 59% |
 | Olympus | 1,913 | r<sup>10</sup> | 0 | 2 | 42% |
 | Fujifilm and Fujinon | 1,334 | r<sup>16</sup> | 2 | 975 | 60% |
 | AAC and Raytech | 1,302 | r<sup>18</sup> | 28 | 0 | 100% |
 | Nikon | 720 | r<sup>10</sup> | 0 | 10 | 59% |
-| Konica Minolta | 675 | r<sup>12</sup> | 1 | 13 | 51% |
+| Konica Minolta | 676 | r<sup>12</sup> | 1 | 13 | 51% |
 | Panasonic | 575 | r<sup>12</sup> | 0 | 0 | 51% |
 | Kantatsu | 337 | r<sup>16</sup> | 0 | 0 | 95% |
-| Samsung | 262 | r<sup>12</sup> | 35 | 0 | 86% |
+| Samsung | 263 | r<sup>12</sup> | 35 | 0 | 86% |
 | Hoya and Pentax | 234 | r<sup>8</sup> | 0 | 12 | 35% |
 | Sony | 214 | r<sup>10</sup> | 0 | 18 | 53% |
 | Ricoh | 188 | r<sup>10</sup> | 0 | 0 | 27% |
 | Sunny | 117 | r<sup>20</sup> | 3 | 0 | 98% |
-| others | 2,169 | r<sup>12</sup> | 21 | 41 | 78% |
+| others | 2,252 | r<sup>12</sup> | 21 | 41 | 78% |
 
 <!-- end of owners -->
 
@@ -177,7 +177,7 @@ Forms that are rare here. They are the best tests for a package that says it sup
 | Diffractive surface | [US5636000A](designs/US/5636/US5636000A/source.md), [US5768025A](designs/US/5768/US5768025A/source.md) (9 lenses), [US5841586A](designs/US/5841/US5841586A/source.md) (2 lenses), [US5880879A](designs/US/5880/US5880879A/source.md), [US6069743A](designs/US/6069/US6069743A/source.md) (6 lenses), [US6081389A](designs/US/6081/US6081389A/source.md) (2 lenses), [US6181481B1](designs/US/6181/US6181481B1/source.md) (3 lenses), [US6785054B1](designs/US/6785/US6785054B1/source.md) (4 lenses), [US7848027B2](designs/US/7848/US7848027B2/source.md) (3 lenses), [US8451546B2](designs/US/8451/US8451546B2/source.md) (5 lenses), [US9030750B2](designs/US/9030/US9030750B2/source.md) (5 lenses), [US9134520B2](designs/US/9134/US9134520B2/source.md) (8 lenses), [US9341832B2](designs/US/9341/US9341832B2/source.md) (2 lenses), [US9366850B2](designs/US/9366/US9366850B2/source.md) (4 lenses), [US11119298B2](designs/US/11119/US11119298B2/source.md) (8 lenses) |
 | Grating | [Montero-Orille2011](designs/collections/LensLibrary/Montero-Orille2011/lens.md), [czt_spect](designs/collections/LensLibrary/czt_spect/lens.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [echelle_spect_amici1](designs/collections/LensLibrary/echelle_spect_amici1/lens.md), [echelle_spect_amici2](designs/collections/LensLibrary/echelle_spect_amici2/lens.md), [echelle_spect_prism](designs/collections/LensLibrary/echelle_spect_prism/lens.md), [echelle_spect_startpoint](designs/collections/LensLibrary/echelle_spect_startpoint/lens.md), [spherical_grating_spectrometer](designs/collections/LensLibrary/spherical_grating_spectrometer/lens.md), [toroidal_grating_spectrometer](designs/collections/LensLibrary/toroidal_grating_spectrometer/lens.md), [US11788958B2](designs/US/11788/US11788958B2/source.md) (4 lenses) |
 | Gradient index | [US5235464A](designs/US/5235/US5235464A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (4 lenses), [US5841586A](designs/US/5841/US5841586A/source.md) (16 lenses), [US6519098B2](designs/US/6519/US6519098B2/source.md) (16 lenses) |
-| Ideal lens (stands for unknown optics) | [US2050024A](designs/US/2050/US2050024A/source.md), [dblamici_prism_spect1](designs/collections/LensLibrary/dblamici_prism_spect1/lens.md), [dblamici_prism_spect2](designs/collections/LensLibrary/dblamici_prism_spect2/lens.md), [echelle_spect_amici1](designs/collections/LensLibrary/echelle_spect_amici1/lens.md), [echelle_spect_amici2](designs/collections/LensLibrary/echelle_spect_amici2/lens.md), [echelle_spect_prism](designs/collections/LensLibrary/echelle_spect_prism/lens.md), [echelle_spect_startpoint](designs/collections/LensLibrary/echelle_spect_startpoint/lens.md), [prism_spect](designs/collections/LensLibrary/prism_spect/lens.md) |
+| Ideal lens (stands for unknown optics) | [US2050024A](designs/US/2050/US2050024A/source.md), [US5991089A](designs/US/5991/US5991089A/source.md), [US6023375A](designs/US/6023/US6023375A/source.md) (3 lenses), [US6324014B1](designs/US/6324/US6324014B1/source.md) (3 lenses), [dblamici_prism_spect1](designs/collections/LensLibrary/dblamici_prism_spect1/lens.md), [dblamici_prism_spect2](designs/collections/LensLibrary/dblamici_prism_spect2/lens.md), [echelle_spect_amici1](designs/collections/LensLibrary/echelle_spect_amici1/lens.md), [echelle_spect_amici2](designs/collections/LensLibrary/echelle_spect_amici2/lens.md), [echelle_spect_prism](designs/collections/LensLibrary/echelle_spect_prism/lens.md), [echelle_spect_startpoint](designs/collections/LensLibrary/echelle_spect_startpoint/lens.md), [prism_spect](designs/collections/LensLibrary/prism_spect/lens.md) |
 
 <!-- end of rare -->
 
@@ -192,8 +192,8 @@ Round aspheres that packages handle wrong more often than others:
 | An r<sup>1</sup> term, a point in the middle | 0 |  |
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 1,988 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,173 | [US8988587B2 example-1](designs/US/8988/US8988587B2/example-1/lens.md) |
-| A conic constant above 50 or below -50 | 4,471 | [US5251063A table-4](designs/US/5251/US5251063A/table-4/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 4,300 | [US4867546A embodiment-10](designs/US/4867/US4867546A/embodiment-10/lens.md) |
+| A conic constant above 50 or below -50 | 4,483 | [US5251063A table-4](designs/US/5251/US5251063A/table-4/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 4,335 | [US4867546A embodiment-10](designs/US/4867/US4867546A/embodiment-10/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|
