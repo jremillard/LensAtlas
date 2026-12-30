@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 2.8
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Nippon Kogaku K. K. from the patent "Wide angle lens". It has 9 elements with
-spherical surfaces only. The focal length is 100 mm at f/2.8.
+spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -27,17 +28,17 @@ spherical surfaces only. The focal length is 100 mm at f/2.8.
 
 ## System
 
-- Object at infinity.
+- Object: at infinity, in a medium of index 1.33306. The lens is for use under water.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 527.63 | 24.992 | 1.5168 / 64.1 | element 1 |
+| 1 | 187.432 | 24.992 | 1.5168 / 64.1 | element 1 |
 | 2 | 105.192 | 49.984 | air |  |
 | 3 | 201.287 | 9.997 | 1.77279 / 49.4 | element 2 |
 | 4 | 91.11 | 55.483 | air |  |
@@ -73,12 +74,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The radius of surface 1 is printed as 187.432 in the description and in the claim. It cannot be
-  right: the focal length is then 113.4 instead of 100, and the power of the first two lenses
-  together does not fit. The value 527.63 is calculated. With this one number the focal length
-  (99.996), the image distance (103.915, printed 103.904) and the power of the first two lenses
-  (-0.00928, printed -0.00928) all fit. In both embodiments the printed radius is about 2.8 times
-  too small.
+- The half field is half of the angle of view of about 80 degrees under water that the text names
+  for the lenses of the patent.
+- The first surface touches the water: the table prints the index 1.33306 (Abbe number 54.0) in
+  front of it. With water there all printed values follow from the printed radii; with air the focal
+  length and the image distance do not.
 - The stop is a row of its own here, so the later surfaces count one higher than in the patent.
 - For an object imaged at -0.1 the patent moves the whole lens and reduces the space behind surface
   6 from 13.496 to 11.8 mm, or moves lenses 2 to 6 only and makes the space behind surface 2 37.676

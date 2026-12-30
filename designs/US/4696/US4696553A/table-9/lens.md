@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The thickness of surface 24 is printed as -1.14 and surface 25 as a plane with nothing behind it.
+  Both stay as printed; the image distance counts from that plane.
 - All lengths are for a shortest focal length of 1, with two or three decimals; the calculated focal
   lengths agree within 1 percent.
 - The image moves when the fourth group moves; the last space of the table is the calculated image

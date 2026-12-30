@@ -89,6 +89,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The radius of surface 25 is printed as -130.240 in one of the two tables and as -130.248 in the
+  other; the difference does not matter.
 - Two numbers of the table are misprints; claim 4 prints the table again with the right ones: the
   radius of surface 4 is 35.574 (not 35.754) and that of surface 23 is 11.655 (not 1.655). The
   F-number is printed as 23; 1.23 is meant.

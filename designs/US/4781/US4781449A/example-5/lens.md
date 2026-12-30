@@ -56,6 +56,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | Example 5 in text.md |
+| m | magnification | paraxial | -0.112 |  | 0.0005 | printed | Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -63,6 +64,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives a half view angle of about 28 to 30 degrees for the lenses of the patent, not one
+  for each example.
 - The object distance is not printed; it follows from the printed magnification -0.112. The image
   then falls on the rear side of the cover glass of the sensor to 0.06 mm.
 - The index of the cover glass is not printed. 1.51633/64.1, the glass of the first element, is

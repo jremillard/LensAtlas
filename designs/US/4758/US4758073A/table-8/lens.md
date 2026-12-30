@@ -29,9 +29,9 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 20. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the last thickness is the paraxial focus.
 
 | position | focal length | F-number | d7 | d12 | d24 |
@@ -85,10 +85,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop 8.264 mm behind surface S20, but there the glass is only 4.8 mm thick. In
+  the other tables the stop is in the long space of the third group, here behind surface 19, so S19
+  may be meant; this is not proven. Surface 20 is used here.
+- The text gives the lenses for a picture of 24 x 36 mm; its half diagonal is 21.6 mm.
 - The indexes are printed with three decimals only. The calculated focal lengths differ from the
   printed ones by up to 1.3 percent and the image distances by up to 3.5 mm at the long end. The
   focal lengths of the three groups agree with table IX of the patent.
-- The text puts the stop 8.264 mm behind surface S20, but there the glass is only 4.8 mm thick. The
-  stop is left open.
 - Surfaces 1 and 2 are printed as "SI" and "L2".
 - The table was read by an AI from the text of the patent and traced before it was taken.

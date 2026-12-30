@@ -28,16 +28,16 @@ spherical surfaces only. The focal length is 51.75 to 241.25 mm at f/5. The tabl
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: behind surface 17, at the distance s17 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d12 | d17 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 51.75 | 5 | 2.733 | 35.896 | 13.443 | 39.68655 |
-| 2 | 100 | 5 | 24.335 | 20.406 | 7.299 | 60.09424 |
-| 3 | 241.25 | 5 | 50.233 | 0.535 | 5.002 | 81.04553 |
+| position | focal length | F-number | d5 | d12 | d17 | d23 | s17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 51.75 | 5 | 2.733 | 35.896 | 13.443 | 39.68655 | 11.443 |
+| 2 | 100 | 5 | 24.335 | 20.406 | 7.299 | 60.09424 | 5.299 |
+| 3 | 241.25 | 5 | 50.233 | 0.535 | 5.002 | 81.04553 | 3.002 |
 
 ## Prescription
 
@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop 2.00 mm in front of surface 18 in all embodiments; s17 is d17 less 2.00.
 - The image distance is not printed; it is calculated. With it the lens is 180.67 mm long at the
   short end; the printed overall length is 180.64 mm.
-- The stop is not in the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
