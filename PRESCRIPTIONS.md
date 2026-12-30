@@ -43,9 +43,9 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 5,797 | 26% | 1,979 | 1894 to 2026 |
-| Conic constant, on any surface | 11,618 | 52% | 2,931 | 1976 to 2026 |
-| Even powers of r | 15,934 | 71% | 3,801 | 1977 to 2026 |
+| Spheres and planes, nothing else | 5,811 | 26% | 1,986 | 1894 to 2026 |
+| Conic constant, on any surface | 11,667 | 52% | 2,950 | 1976 to 2026 |
+| Even powers of r | 16,045 | 71% | 3,833 | 1977 to 2026 |
 | Odd powers of r | 1,248 | 6% | 327 | 1979 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 38 | under 1% | 4 | 1993 to 2003 |
 | Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 21,527 of 22,370 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 21,652 of 22,495 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -81,11 +81,11 @@ polynomials, Zernike terms and off-axis conics.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | before 1970 | 226 | 0 | 0 | 0 | 1 | 0 | 0 | 227 |
 | 1970 to 1979 | 325 | 5 | 14 | 1 | 2 | 0 | 0 | 347 |
-| 1980 to 1989 | 1,224 | 5 | 416 | 14 | 0 | 0 | 2 | 1,661 |
-| 1990 to 1994 | 631 | 11 | 598 | 7 | 7 | 0 | 1 | 1,255 |
-| 1995 to 1999 | 883 | 38 | 932 | 22 | 69 | 0 | 28 | 1,972 |
-| 2000 to 2004 | 503 | 3 | 1,152 | 14 | 84 | 0 | 238 | 1,994 |
-| 2005 to 2009 | 269 | 0 | 717 | 26 | 6 | 0 | 108 | 1,126 |
+| 1980 to 1989 | 1,230 | 5 | 416 | 14 | 0 | 0 | 2 | 1,667 |
+| 1990 to 1994 | 637 | 11 | 622 | 7 | 7 | 0 | 1 | 1,285 |
+| 1995 to 1999 | 884 | 38 | 977 | 22 | 69 | 0 | 28 | 2,018 |
+| 2000 to 2004 | 504 | 3 | 1,177 | 14 | 84 | 0 | 238 | 2,020 |
+| 2005 to 2009 | 269 | 0 | 734 | 26 | 6 | 0 | 108 | 1,143 |
 | 2010 to 2014 | 422 | 5 | 2,479 | 146 | 9 | 0 | 10 | 3,071 |
 | 2015 to 2019 | 614 | 1 | 3,889 | 644 | 19 | 0 | 59 | 5,226 |
 | 2020 to 2024 | 467 | 1 | 3,026 | 242 | 11 | 3 | 114 | 3,864 |
@@ -106,10 +106,10 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1970 to 1979 | 4 | 10 | 0 | 0 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 1980 to 1989 | 116 | 224 | 70 | 21 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 1990 to 1994 | 187 | 294 | 125 | 2 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
-| 1995 to 1999 | 298 | 527 | 184 | 22 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 2000 to 2004 | 556 | 576 | 291 | 26 | 16 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 197 | 412 | 203 | 34 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 1990 to 1994 | 202 | 303 | 125 | 2 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
+| 1995 to 1999 | 328 | 538 | 184 | 26 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
+| 2000 to 2004 | 567 | 590 | 291 | 26 | 16 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
+| 2005 to 2009 | 214 | 412 | 203 | 34 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 326 | 976 | 752 | 549 | 39 | 1 | r<sup>12</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 536 | 894 | 1,077 | 1,748 | 355 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
 | 2020 to 2024 | 189 | 371 | 324 | 1,072 | 1,334 | 105 | r<sup>16</sup> | r<sup>30</sup> | 12 |
@@ -140,21 +140,21 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,367 | r<sup>16</sup> | 332 | 5 | 99% |
-| Canon | 2,215 | r<sup>10</sup> | 0 | 158 | 57% |
-| Olympus | 2,147 | r<sup>10</sup> | 0 | 3 | 42% |
-| Fujifilm and Fujinon | 1,340 | r<sup>16</sup> | 2 | 975 | 60% |
+| Canon | 2,220 | r<sup>10</sup> | 0 | 158 | 56% |
+| Olympus | 2,176 | r<sup>10</sup> | 0 | 3 | 42% |
+| Fujifilm and Fujinon | 1,343 | r<sup>16</sup> | 2 | 975 | 60% |
 | AAC and Raytech | 1,302 | r<sup>18</sup> | 28 | 0 | 100% |
-| Nikon | 819 | r<sup>10</sup> | 0 | 10 | 56% |
-| Konica Minolta | 792 | r<sup>12</sup> | 1 | 18 | 47% |
+| Nikon | 832 | r<sup>10</sup> | 0 | 10 | 57% |
+| Konica Minolta | 797 | r<sup>12</sup> | 1 | 18 | 47% |
 | Panasonic | 575 | r<sup>12</sup> | 0 | 0 | 51% |
 | Kantatsu | 337 | r<sup>16</sup> | 0 | 0 | 95% |
-| Samsung | 267 | r<sup>12</sup> | 35 | 0 | 86% |
-| Hoya and Pentax | 241 | r<sup>8</sup> | 0 | 12 | 34% |
+| Samsung | 270 | r<sup>12</sup> | 35 | 0 | 86% |
+| Hoya and Pentax | 260 | r<sup>8</sup> | 0 | 12 | 32% |
 | Sony | 217 | r<sup>10</sup> | 0 | 18 | 53% |
 | Ricoh | 207 | r<sup>10</sup> | 0 | 2 | 31% |
 | Zeiss | 168 | r<sup>14</sup> | 5 | 0 | 46% |
 | Sunny | 117 | r<sup>20</sup> | 3 | 0 | 98% |
-| others | 2,320 | r<sup>12</sup> | 18 | 47 | 77% |
+| others | 2,354 | r<sup>12</sup> | 18 | 47 | 76% |
 
 <!-- end of owners -->
 
@@ -195,8 +195,8 @@ Round aspheres that packages handle wrong more often than others:
 | An r<sup>1</sup> term, a point in the middle | 0 |  |
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,006 | [US6829102B2 embodiment-13](designs/US/6829/US6829102B2/embodiment-13/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,181 | [US8988587B2 example-1](designs/US/8988/US8988587B2/example-1/lens.md) |
-| A conic constant above 50 or below -50 | 4,529 | [US5251063A table-4](designs/US/5251/US5251063A/table-4/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 4,898 | [US4806001A embodiment-14](designs/US/4806/US4806001A/embodiment-14/lens.md) |
+| A conic constant above 50 or below -50 | 4,530 | [US5251063A table-4](designs/US/5251/US5251063A/table-4/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 4,960 | [US4806001A embodiment-14](designs/US/4806/US4806001A/embodiment-14/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|

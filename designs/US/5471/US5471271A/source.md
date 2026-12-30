@@ -1,0 +1,23 @@
+# Real image mode variable magnification finder optical system
+
+- source: US5471271A
+- kind: patent
+- country: US
+- number: 5471271
+- inventor: Yuji Kamo
+- owner: Olympus Optical Co., Ltd.
+- published: 1995-11-28
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5471271)
+
+## Lenses in this file
+
+- [lens-table-1](lens-table-1/lens.md)
+- [lens-table-2](lens-table-2/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [lens-table-4](lens-table-4/lens.md)
