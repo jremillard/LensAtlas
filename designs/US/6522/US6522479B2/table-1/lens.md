@@ -102,6 +102,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 8.3 | mm | 0.12 | printed | table |
+| f_2 | focal length | position 2 | 120.2 | mm | 1.6 | printed | table |
 
 ## Printed but not compared
 
@@ -112,5 +114,5 @@ Materials are index / Abbe number.
 - Focal length: the patent prints the same range, 8.3 to 120.2, for both embodiments. From the
   tables it follows as 8.19 to 118.8 for embodiment 1 and 8.55 to 124.0 for embodiment 2, although
   the two lenses share the same front part and have the same image distance. The printed range seems
-  to be a common, rounded value, so it is not compared.
+  to be a common, rounded value, so its tolerance is wide.
 - The table was read by an AI from the text of the patent and traced before it was taken.

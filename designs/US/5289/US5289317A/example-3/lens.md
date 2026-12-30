@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 33.13 mm, f/3.6
+# Zoom lens, 12 elements, 36.13 to 130.6 mm, f/3.6 to 8.1
 
 - lens: US5289317A/example-3
 - source: US5289317A
@@ -7,18 +7,18 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 33.13
-- f_number: 3.6
-- half_field_deg: 30.9
+- focal_length_mm: 36.13 to 130.6
+- f_number: 3.6 to 8.1
+- half_field_deg: 30.9 to 9.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Compact zoom lens". It has 12 elements and
-one aspheric surface. The focal length is 33.13 mm at f/3.6, with a half field of 30.9 degrees.
+one aspheric surface. The focal length is 36.13 to 130.6 mm at f/3.6 to 8.1, with a half field of 30.9 to 9.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +33,16 @@ one aspheric surface. The focal length is 33.13 mm at f/3.6, with a half field o
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 30.9 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d18 | d24 |
+|---|---|---|---|---|---|---|
+| 1 | 36.13 | 3.6 | 30.9 | 22.69 | 8.82 | 13.418924 |
+| 2 | 76.09 | not given | not given | 7.04 | 4.14 | 41.058923 |
+| 3 | 130.6 | 8.1 | 9.4 | 1.16 | 1.16 | 78.8236 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,7 +53,7 @@ one aspheric surface. The focal length is 33.13 mm at f/3.6, with a half field o
 | 3 | -183.91 | 1.3 | 1.7725 / 49.6 | element 2 |
 | 4 | 32.19 | 0.15 | air |  |
 | 5 | 19.7 | 3.6 | 1.58347 / 30.2 | element 3, asphere |
-| 6 | 205.2 | 22.69 | air |  |
+| 6 | 105.2 | d6 | air |  |
 | 7 | 289.44 | 2.85 | 1.497 / 81.6 | element 4 |
 | 8 | -31.11 | 0.16 | air |  |
 | 9 | 27.68 | 3.06 | 1.48749 / 70.2 | element 5 |
@@ -57,13 +65,13 @@ one aspheric surface. The focal length is 33.13 mm at f/3.6, with a half field o
 | 15 | -167.1 | 2.04 | 1.834 / 37.2 | element 8 |
 | 16 | 14.07 | 1.22 | air |  |
 | 17 | 26.97 | 2.6 | 1.62606 / 39.2 | element 9 |
-| 18 | -33.53 | 8.82 | air |  |
+| 18 | -33.53 | d18 | air |  |
 | 19 | -28.69 | 2.7 | 1.5927 / 35.3 | element 10 |
 | 20 | -16.21 | 3.7 | air |  |
 | 21 | -15.48 | 1.2 | 1.6968 / 55.5 | element 11 |
 | 22 | -26.35 | 1.34 | air |  |
 | 23 | -16.62 | 1.2 | 1.6968 / 55.5 | element 12 |
-| 24 | -39.59 | 9.538093 | air | to the image |
+| 24 | -39.59 | d24 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,7 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 33.13 | mm | 0.133 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 36.13 | mm | 0.145 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 76.09 | mm | 0.304 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 130.6 | mm | 0.522 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -86,9 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 6, 18 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
-- Misprint corrected: the radius of surface 6 is printed as 105.2 and taken as 205.2. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length and the
-  sharpest picture.
+- Misprint: the zoom table prints the focal length of the first position as 33.13. The head of the
+  example prints 36.13, and this follows from the table. 36.13 is used.

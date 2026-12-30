@@ -37,8 +37,8 @@ half field of 29.6 to 15.7 degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d17 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 38.8 | 4.3 | 29.6 | 2.1349 | 4.7612 | 3.1959 | 15.1723 | 9.535807 |
-| 2 | 75.68 | 6.9 | 15.7 | 10.393 | 3.5057 | 4.4513 | 6.4633 | 33.752204 |
+| 1 | 38.8 | 4.3 | 29.6 | 2.1349 | 4.7612 | 3.1959 | 15.1723 | 9.517798 |
+| 2 | 75.68 | 6.9 | 15.7 | 10.393 | 3.5057 | 4.4513 | 6.4633 | 33.720276 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,8 +57,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | -251.4186 | 1 | air |  |
 | 10 | -26.8968 | 1.26 | 1.79668 / 45.37 | element 6 |
 | 11 | 129.1609 | d11 | air |  |
-| 12 | 360.3996 | 1.88 | 1.53996 / 59.6 | element 7 |
-| 13 | -21.5975 | d13 | air |  |
+| 12 | 2360.3996 | 1.88 | 1.53996 / 59.6 | element 7 |
+| 13 | -20.5975 | d13 | air |  |
 | 14 | infinity | 1.51 | air | stop |
 | 15 | 21.9826 | 3.27 | 1.53996 / 59.6 | element 8 |
 | 16 | -13.3086 | 1.26 | 1.80518 / 25.35 | element 9 |
@@ -88,7 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 13 is printed as -20.5975 and taken as -21.5975. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  and the sharpest picture.
+- Misprint corrected: the radius of surface 12 is printed as 360.3996 and taken as 2360.3996 (one
+  digit lost). As printed, the focal lengths do not follow from the table. With this change they do.

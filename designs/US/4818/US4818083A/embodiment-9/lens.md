@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 12 to 29 mm, f/1.2 to 1.4
+# Zoom lens, 12 elements, 12 to 72 mm, f/1.2 to 1.4
 
 - lens: US4818083A/embodiment-9
 - source: US4818083A
@@ -7,19 +7,18 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 12 to 29
+- focal_length_mm: 12 to 72
 - f_number: 1.2 to 1.4
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Vari-focal lens system". It has 12
-elements with spherical surfaces only. The focal length is 12 to 29 mm at f/1.2 to 1.4. The table
-gives 2 positions.
+elements with spherical surfaces only. The focal length is 12 to 72 mm at f/1.2 to 1.4. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +31,14 @@ gives 2 positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d17 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 12 | 1.2 | not given | 1 | 34.097 | 18.71 | 4.62 | 1.324742 |
-| 2 | 29 | 1.4 | not given | 20.175 | 14.922 | 16.296 | 7.034 | 1.6512 |
+| 1 | 12 | 1.2 | not given | 1 | 34.097 | 18.71 | 4.62 | 1.07366 |
+| 2 | 29 | not given | not given | 20.175 | 14.922 | 16.296 | 7.034 | 1.073838 |
+| 3 | 72 | 1.4 | not given | 34.097 | 1 | 20.33 | 3 | 1.073766 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -54,7 +54,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 79.8595 | 1 | 1.834 / 37.16 | element 4 |
 | 7 | 16.8977 | 6.5 | air |  |
 | 8 | -21.0692 | 1 | 1.6779 / 55.33 | element 5 |
-| 9 | 37.9713 | 3.8 | 1.84666 / 23.78 | element 6 |
+| 9 | 27.9713 | 3.8 | 1.84666 / 23.78 | element 6 |
 | 10 | -85.4768 | d10 | air |  |
 | 11 | 93.5629 | 3.4 | 1.834 / 37.16 | element 7 |
 | 12 | -58.2455 | 0.15 | air |  |
@@ -79,8 +79,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 12 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
-| f_2 | focal length | position 2 | 29 | mm | 0.116 | printed | lens table of Embodiment 9 in text.md |
+| f_1 | focal length | position 1 | 12 | mm | 0.5 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 29 | mm | 0.6 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 72 | mm | 2.9 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -91,7 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 9 is printed as 27.9713 and taken as 37.9713. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  at every position and the sharpest picture.
+- Focal length: the table gives 12.36, 29.40 and 69.80 where the patent prints 12, 29 and 72. The
+  image stays in place in all three positions (within 0.003 mm) with the numbers as printed, and all
+  embodiments of the patent differ in the same way, so the printed focal lengths are nominal values
+  and not a sign of a misprint. The tolerance is wide for this reason.

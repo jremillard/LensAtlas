@@ -36,9 +36,9 @@ spherical surfaces only. The focal length is 210 to 185 mm at f/6.4. The table g
 
 | position | focal length | F-number | half field (deg) | d2 | d6 | d8 | d11 | d13 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 210 | 6.4 | not given | 1.8 | 3.3 | 6.7 | 2.94 | 184.477321 |
-| 2 | 185 | 6.4 | not given | 17.73 | 3.65 | 6.35 | 12.92 | 155.038471 |
-| 3 | 185 | 6.4 | not given | 15.5 | 3.5 | 6.5 | 15 | 151.558839 |
+| 1 | 210 | 6.4 | not given | 1.8 | 3.3 | 6.7 | 2.94 | 184.756533 |
+| 2 | 185 | 6.4 | not given | 17.73 | 3.65 | 6.35 | 12.92 | 155.307384 |
+| 3 | 185 | 6.4 | not given | 15.5 | 3.5 | 6.5 | 15 | 151.820576 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,11 +46,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -147.26 | 2.79 | 1.5168 / 64.2 | element 1 |
+| 1 | -147.26 | 3.79 | 1.5168 / 64.2 | element 1 |
 | 2 | -1684.49 | d2 | air |  |
 | 3 | 53.49 | 6.5 | 1.713 / 53.9 | element 2 |
 | 4 | 145.04 | 0.5 | air |  |
-| 5 | 97 | 5 | 1.624 / 60.3 | element 3 |
+| 5 | 97 | 5 | 1.6204 / 60.3 | element 3 |
 | 6 | 160.84 | d6 | air |  |
 | 7 | -194.71 | 4.25 | 1.5927 / 35.5 | element 4 |
 | 8 | 44.91 | d8 | air |  |
@@ -79,7 +79,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the thickness of surface 1 is printed as 3.79 and taken as 2.79. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Misprint corrected: the index of element 3 is printed as 1.6240 and taken as 1.6204 (two digits
+  swapped). The glass with this Abbe number, 60.3, has 1.6204 in the next embodiment. The focal
+  lengths are then 209.0, 185.0 and 185.0, and 210, 185 and 185 are printed.
