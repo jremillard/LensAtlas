@@ -121,8 +121,7 @@ material in front of it.
 - Misprint: the radius of surface 1 is printed as -138.86.50. -138.8650 is used. US6639734B2, a
   second patent with the same tables, has it so.
 - Surfaces 36 and 39 are the holes in the two mirrors. They have no glass and do nothing.
-- Edge: the aspheric terms have five digits. At the edge of the field, 13.2 mm, the outermost rays
-  of the full opening miss the image by up to 0.2 mm; up to NA 0.6 all rays meet within 0.0003 mm.
+- Edge of the field: at 13.2 mm all rays of the full opening, NA 0.75, meet within 0.001 mm.
 - Field: the image field has a diameter of 26.4 mm.
 - With this correction the path difference on the axis at NA 0.75 is 0.11 of a wavelength, so the
   rest of the table is right.
