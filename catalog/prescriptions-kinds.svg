@@ -92,9 +92,9 @@
 <text x="688" y="351">4,432</text>
 <text x="110" y="381" text-anchor="end">since 2025</text>
 <rect x="120.0" y="366" width="79.6" height="21" fill="#9aa0a6"><title>since 2025, spheres only: 260 of 1,796</title></rect>
-<rect x="201.1" y="366" width="0.8" height="21" fill="#f2a600"><title>since 2025, conic only: 3 of 1,796</title></rect>
-<rect x="202.0" y="366" width="414.1" height="21" fill="#257de0"><title>since 2025, even asphere: 1,333 of 1,796</title></rect>
-<rect x="617.6" y="366" width="42.5" height="21" fill="#f47230"><title>since 2025, odd asphere: 141 of 1,796</title></rect>
+<rect x="201.1" y="366" width="0.8" height="21" fill="#f2a600"><title>since 2025, conic only: 1 of 1,796</title></rect>
+<rect x="201.4" y="366" width="414.1" height="21" fill="#257de0"><title>since 2025, even asphere: 1,333 of 1,796</title></rect>
+<rect x="617.0" y="366" width="43.1" height="21" fill="#f47230"><title>since 2025, odd asphere: 143 of 1,796</title></rect>
 <rect x="661.6" y="366" width="6.0" height="21" fill="#6a4ce2"><title>since 2025, Forbes Q: 24 of 1,796</title></rect>
 <rect x="669.1" y="366" width="9.4" height="21" fill="#00a888"><title>since 2025, freeform: 35 of 1,796</title></rect>
 <text x="688" y="381">1,796</text>

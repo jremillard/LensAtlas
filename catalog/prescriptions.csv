@@ -5844,7 +5844,7 @@ US/12061/US12061376B2/example-4,2024-08-13,even asphere,even asphere,6,10,4,4 6 
 US/12061/US12061378B2/embodiment-9,2024-08-13,even asphere,"conic, even asphere",18,20,9,4 6 8 10 12 14 16 18 20,-65.623
 US/12066/US12066598B2/example-6,2024-08-20,even asphere,even asphere,1,12,5,4 6 8 10 12,
 US/12066/US12066598B2/example-7,2024-08-20,even asphere,even asphere,1,12,5,4 6 8 10 12,
-US/12066/US12066747B2/table-10,2024-08-20,even asphere,"conic, even asphere",10,12,5,4 6 8 10 12,10.7569
+US/12066/US12066747B2/lens-system-1000,2024-08-20,even asphere,"conic, even asphere",10,12,5,4 6 8 10 12,10.7569
 US/12072/US12072469B2/embodiment-1,2024-08-27,even asphere,"conic, even asphere",16,16,7,4 6 8 10 12 14 16,90
 US/12072/US12072474B2/example-1,2024-08-27,even asphere,"conic, even asphere",14,28,13,4 6 8 10 12 14 16 18 20 22 24 26 28,-1
 US/12078/US12078781B2/example-1,2024-09-03,even asphere,even asphere,4,16,7,4 6 8 10 12 14 16,
@@ -5947,9 +5947,9 @@ US/12124/US12124005B2/example-5,2024-10-22,even asphere,"conic, even asphere",10
 US/12124/US12124005B2/example-6,2024-10-22,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,41.914
 US/12124/US12124005B2/example-7,2024-10-22,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,31
 US/12124/US12124005B2/example-8,2024-10-22,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,-50.626
-US/12124/US12124007B2/table-10,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-99
-US/12124/US12124007B2/table-16,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-99
-US/12124/US12124007B2/table-22,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,99
+US/12124/US12124007B2/embodiment-4,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-99
+US/12124/US12124007B2/embodiment-6,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-99
+US/12124/US12124007B2/embodiment-8,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,99
 US/12124/US12124109B2/embodiment-3,2024-10-22,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,200
 US/12130/US12130411B2/embodiment-1,2024-10-29,freeform,"conic, even asphere, XY polynomial",12,20,42,4 6 8 10 12 14 16 18 20,90
 US/12130/US12130411B2/embodiment-2,2024-10-29,freeform,"conic, even asphere, XY polynomial",12,20,25,4 6 8 10 12 14 16 18 20,-89.511
@@ -5971,7 +5971,7 @@ US/12147/US12147089B2/embodiment-2,2024-11-19,even asphere,"conic, even asphere"
 US/12147/US12147089B2/embodiment-3,2024-11-19,even asphere,"conic, even asphere",14,20,9,4 6 8 10 12 14 16 18 20,-5.2036
 US/12153/US12153196B2/embodiment-2,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,99
 US/12153/US12153196B2/embodiment-3,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-87.0978
-US/12153/US12153196B2/embodiment-4,2024-11-26,even asphere,"conic, even asphere",14,20,9,4 6 8 10 12 14 16 18 20,-99
+US/12153/US12153196B2/embodiment-4,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-99
 US/12153/US12153196B2/embodiment-5,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,88.9201
 US/12153/US12153196B2/embodiment-7,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,99
 US/12153/US12153196B2/embodiment-8,2024-11-26,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,99
@@ -6007,9 +6007,9 @@ US/12164/US12164092B2/example-4,2024-12-10,spheres only,sphere,0,,,,
 US/12164/US12164092B2/example-5,2024-12-10,spheres only,sphere,0,,,,
 US/12164/US12164179B2/embodiment-2,2024-12-10,even asphere,"conic, even asphere",14,20,9,4 6 8 10 12 14 16 18 20,-0.6319
 US/12164/US12164179B2/embodiment-3,2024-12-10,even asphere,"conic, even asphere",14,20,9,4 6 8 10 12 14 16 18 20,-0.67859
-US/12174/US12174343B2/table-15,2024-12-24,even asphere,"conic, even asphere",6,14,6,4 6 8 10 12 14,-17.3616
-US/12174/US12174343B2/table-19,2024-12-24,even asphere,"conic, even asphere",6,14,6,4 6 8 10 12 14,-90
-US/12174/US12174343B2/table-21,2024-12-24,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,20
+US/12174/US12174343B2/example-10,2024-12-24,even asphere,"conic, even asphere",6,14,6,4 6 8 10 12 14,-90
+US/12174/US12174343B2/example-11,2024-12-24,even asphere,"conic, even asphere",8,14,6,4 6 8 10 12 14,20
+US/12174/US12174343B2/example-8,2024-12-24,even asphere,"conic, even asphere",6,14,6,4 6 8 10 12 14,-17.3616
 US/12174/US12174348B2/embodiment-1,2024-12-24,even asphere,"conic, even asphere",20,16,7,4 6 8 10 12 14 16,-1
 US/12174/US12174349B2/embodiment-1,2024-12-24,even asphere,"conic, even asphere",16,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,-98.9992
 US/12174/US12174349B2/embodiment-2,2024-12-24,even asphere,"conic, even asphere",16,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,3.21052
@@ -6063,7 +6063,7 @@ US/12189/US12189107B2/example-3,2025-01-07,spheres only,sphere,0,,,,
 US/12189/US12189107B2/example-4,2025-01-07,spheres only,sphere,0,,,,
 US/12189/US12189107B2/example-5,2025-01-07,spheres only,sphere,0,,,,
 US/12189/US12189107B2/example-6,2025-01-07,spheres only,sphere,0,,,,
-US/12196/US12196920B2/table-1,2025-01-14,even asphere,"conic, even asphere",12,20,9,4 6 8 10 12 14 16 18 20,-99
+US/12196/US12196920B2/embodiment-1,2025-01-14,even asphere,"conic, even asphere",12,20,9,4 6 8 10 12 14 16 18 20,-99
 US/12196/US12196926B2/example-1,2025-01-14,even asphere,"conic, even asphere",6,12,5,4 6 8 10 12,-4.96
 US/12196/US12196926B2/example-2,2025-01-14,even asphere,"conic, even asphere",4,12,5,4 6 8 10 12,1
 US/12196/US12196935B2/example-3,2025-01-14,even asphere,even asphere,3,8,3,4 6 8,
@@ -6071,7 +6071,7 @@ US/12197/US12197039B2/embodiment-3,2025-01-14,even asphere,"conic, even asphere"
 US/12197/US12197039B2/embodiment-4,2025-01-14,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,14.1518
 US/12197/US12197039B2/embodiment-5,2025-01-14,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,-98.7768
 US/12197/US12197039B2/embodiment-6,2025-01-14,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,14.3534
-US/12197/US12197039B2/embodiment-7,2025-01-14,even asphere,"conic, even asphere",15,20,9,4 6 8 10 12 14 16 18 20,14.0675
+US/12197/US12197039B2/embodiment-7,2025-01-14,even asphere,"conic, even asphere",16,20,9,4 6 8 10 12 14 16 18 20,14.0675
 US/12197/US12197040B2/embodiment-1,2025-01-14,even asphere,"conic, even asphere",16,26,12,4 6 8 10 12 14 16 18 20 22 24 26,-99
 US/12197/US12197040B2/embodiment-2,2025-01-14,even asphere,"conic, even asphere",16,26,12,4 6 8 10 12 14 16 18 20 22 24 26,-99
 US/12197/US12197040B2/embodiment-3,2025-01-14,even asphere,"conic, even asphere",16,26,12,4 6 8 10 12 14 16 18 20 22 24 26,-99
@@ -6306,11 +6306,11 @@ US/12298/US12298479B2/embodiment-7,2025-05-13,even asphere,"conic, even asphere"
 US/12298/US12298594B2/example-1,2025-05-13,spheres only,sphere,0,,,,
 US/12298/US12298594B2/example-2,2025-05-13,spheres only,sphere,0,,,,
 US/12298/US12298594B2/example-3,2025-05-13,spheres only,sphere,0,,,,
+US/12298/US12298596B2/example-4,2025-05-13,even asphere,"conic, even asphere",4,16,7,4 6 8 10 12 14 16,-36.586
+US/12298/US12298596B2/example-6,2025-05-13,even asphere,"conic, even asphere",4,16,7,4 6 8 10 12 14 16,-0.607331
+US/12298/US12298596B2/example-7,2025-05-13,even asphere,"conic, even asphere",4,16,7,4 6 8 10 12 14 16,-0.414478
+US/12298/US12298596B2/example-8,2025-05-13,even asphere,"conic, even asphere",4,16,7,4 6 8 10 12 14 16,-0.584539
 US/12298/US12298596B2/lens-table-1,2025-05-13,conic only,conic,1,,,,-0.639685
-US/12298/US12298596B2/lens-table-4,2025-05-13,even asphere,"conic, even asphere",4,12,2,10 12,-36.586
-US/12298/US12298596B2/lens-table-6,2025-05-13,even asphere,"conic, even asphere",4,12,2,10 12,-0.607331
-US/12298/US12298596B2/lens-table-7,2025-05-13,even asphere,"conic, even asphere",4,12,2,10 12,-0.414478
-US/12298/US12298596B2/lens-table-8,2025-05-13,even asphere,"conic, even asphere",4,12,1,12,-0.584539
 US/12306/US12306384B2/embodiment-1,2025-05-20,Forbes Q,"conic, Forbes Qcon",18,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,778.764
 US/12306/US12306384B2/embodiment-2,2025-05-20,Forbes Q,"conic, Forbes Qcon",18,20,9,4 6 8 10 12 14 16 18 20,-98.942
 US/12306/US12306384B2/embodiment-3,2025-05-20,Forbes Q,"conic, Forbes Qcon",18,20,9,4 6 8 10 12 14 16 18 20,-98.942
@@ -6478,7 +6478,7 @@ US/12372/US12372754B2/embodiment-1,2025-07-29,even asphere,"conic, even asphere"
 US/12372/US12372754B2/embodiment-2,2025-07-29,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,-99.816
 US/12372/US12372754B2/embodiment-3,2025-07-29,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,-99.807
 US/12372/US12372755B2/embodiment-2,2025-07-29,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-99.8
-US/12372/US12372755B2/embodiment-3,2025-07-29,even asphere,even asphere,10,20,9,4 6 8 10 12 14 16 18 20,
+US/12372/US12372755B2/embodiment-3,2025-07-29,even asphere,"conic, even asphere",10,20,9,4 6 8 10 12 14 16 18 20,-87.251
 US/12372/US12372755B2/embodiment-7,2025-07-29,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-99.8
 US/12372/US12372755B2/embodiment-8,2025-07-29,even asphere,"conic, even asphere",10,22,10,4 6 8 10 12 14 16 18 20 22,-117.5
 US/12372/US12372760B2/example-1,2025-07-29,spheres only,sphere,0,,,,
@@ -6736,8 +6736,8 @@ US/12443/US12443007B2/example-5,2025-10-14,odd asphere,"even asphere, odd aspher
 US/12443/US12443007B2/example-6,2025-10-14,odd asphere,"even asphere, odd asphere",6,12,9,4 5 6 7 8 9 10 11 12,
 US/12443/US12443007B2/example-7,2025-10-14,odd asphere,"conic, even asphere, odd asphere",6,16,13,4 5 6 7 8 9 10 11 12 13 14 15 16,-4
 US/12443/US12443007B2/table-1,2025-10-14,odd asphere,"even asphere, odd asphere",6,12,9,4 5 6 7 8 9 10 11 12,
-US/12443/US12443008B2/example-3,2025-10-14,conic only,conic,4,,,,-100
-US/12443/US12443008B2/lens-table-1,2025-10-14,conic only,conic,2,,,,-101
+US/12443/US12443008B2/example-1,2025-10-14,odd asphere,"conic, even asphere, odd asphere",4,20,18,3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,-100
+US/12443/US12443008B2/example-3,2025-10-14,odd asphere,"conic, even asphere, odd asphere",8,20,18,3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,-100
 US/12443/US12443014B2/embodiment-1,2025-10-14,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,92.3891
 US/12443/US12443014B2/embodiment-2,2025-10-14,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-99
 US/12443/US12443014B2/embodiment-3,2025-10-14,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,18.8216
@@ -6752,7 +6752,7 @@ US/12449/US12449641B2/embodiment-1,2025-10-21,even asphere,"conic, even asphere"
 US/12449/US12449641B2/embodiment-2,2025-10-21,even asphere,"conic, even asphere",12,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,-37.0129
 US/12449/US12449641B2/embodiment-3,2025-10-21,even asphere,"conic, even asphere",12,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,-65.2209
 US/12449/US12449641B2/embodiment-4,2025-10-21,even asphere,"conic, even asphere",12,30,14,4 6 8 10 12 14 16 18 20 22 24 26 28 30,-60.3091
-US/12449/US12449644B2/table-4,2025-10-21,spheres only,sphere,0,,,,
+US/12449/US12449644B2/example-4,2025-10-21,spheres only,sphere,0,,,,
 US/12449/US12449646B2/example-1,2025-10-21,spheres only,sphere,0,,,,
 US/12449/US12449646B2/example-2,2025-10-21,spheres only,sphere,0,,,,
 US/12449/US12449646B2/example-3,2025-10-21,spheres only,sphere,0,,,,
@@ -7096,9 +7096,9 @@ US/12578/US12578557B2/example-3,2026-03-17,even asphere,even asphere,3,12,5,4 6 
 US/12578/US12578557B2/example-5,2026-03-17,even asphere,even asphere,1,12,5,4 6 8 10 12,
 US/12578/US12578561B2/example-1,2026-03-17,even asphere,"conic, even asphere",4,12,5,4 6 8 10 12,-1
 US/12578/US12578561B2/example-4,2026-03-17,even asphere,"conic, even asphere",4,12,5,4 6 8 10 12,-1
+US/12578/US12578562B2/example-5,2026-03-17,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-1
+US/12578/US12578562B2/example-7,2026-03-17,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-1
 US/12578/US12578562B2/table-1,2026-03-17,even asphere,"conic, even asphere",5,10,4,4 6 8 10,-1
-US/12578/US12578562B2/table-5,2026-03-17,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-1
-US/12578/US12578562B2/table-7,2026-03-17,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-1
 US/12578/US12578563B2/example-1,2026-03-17,spheres only,sphere,0,,,,
 US/12578/US12578563B2/example-2,2026-03-17,spheres only,sphere,0,,,,
 US/12578/US12578563B2/example-3,2026-03-17,spheres only,sphere,0,,,,
@@ -7550,11 +7550,11 @@ US/12742/US12742952B2/example-2,2026-09-22,even asphere,even asphere,3,16,7,4 6 
 US/12742/US12742952B2/example-3,2026-09-22,even asphere,even asphere,3,16,7,4 6 8 10 12 14 16,
 US/12742/US12742952B2/example-4,2026-09-22,even asphere,even asphere,2,16,7,4 6 8 10 12 14 16,
 US/12742/US12742952B2/example-5,2026-09-22,even asphere,even asphere,1,8,3,4 6 8,
-US/12742/US12742953B2/claim-10,2026-09-22,spheres only,sphere,0,,,,
-US/12742/US12742953B2/claim-10-lens-table-3,2026-09-22,spheres only,sphere,0,,,,
-US/12742/US12742953B2/claim-10-lens-table-5,2026-09-22,spheres only,sphere,0,,,,
 US/12742/US12742953B2/example-1,2026-09-22,spheres only,sphere,0,,,,
+US/12742/US12742953B2/example-2,2026-09-22,spheres only,sphere,0,,,,
+US/12742/US12742953B2/example-3,2026-09-22,spheres only,sphere,0,,,,
 US/12742/US12742953B2/example-4,2026-09-22,even asphere,even asphere,1,8,3,4 6 8,
+US/12742/US12742953B2/example-5,2026-09-22,spheres only,sphere,0,,,,
 US/12748/US12748284B2/embodiment-5,2026-09-29,even asphere,even asphere,12,10,4,4 6 8 10,
 US/12748/US12748287B2/example-2,2026-09-29,even asphere,"conic, even asphere",12,10,4,4 6 8 10,-87.9701
 US/12748/US12748287B2/example-4,2026-09-29,even asphere,"conic, even asphere",14,10,4,4 6 8 10,-38.1471
