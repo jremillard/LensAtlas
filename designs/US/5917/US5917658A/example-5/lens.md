@@ -97,6 +97,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 127.698). The
+  spaces of this position fit the others: their sum and the image distance are the same.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
