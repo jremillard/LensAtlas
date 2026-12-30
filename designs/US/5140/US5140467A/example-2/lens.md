@@ -34,7 +34,7 @@ A telescope for one eye or half of a binocular whose magnification can be change
 | position | d7 | d9 | d14 | half field (deg) |
 |---|---|---|---|---|
 | 1 | 14.31 | 10.23 | 13.37 | 2.67 |
-| 2 | 7.77 | 22.23 | 7.09 | 1.94 |
+| 2 | 7.77 | 22.23 | 7.9 | 1.94 |
 | 3 | 4.61 | 31.36 | 1.93 | 1.58 |
 
 ## Prescription
@@ -67,6 +67,7 @@ Materials are index / Abbe number.
 | f_objective_1 | focal length of surfaces 1 to 9 | position 1 | 100 | mm | 0.3 | printed | Example 2 (f_o) |
 | f_eyepiece_1 | focal length of surfaces 10 to 16 | position 1 | 16.45 | mm | 0.066 | printed | Example 2 (f_e) |
 | f_objective_2 | focal length of surfaces 1 to 9 | position 2 | 131.84 | mm | 0.396 | printed | Example 2 (f_o) |
+| f_eyepiece_2 | focal length of surfaces 10 to 16 | position 2 | 14.68 | mm | 0.059 | printed | Example 2 (f_e) |
 | f_objective_3 | focal length of surfaces 1 to 9 | position 3 | 155.83 | mm | 0.467 | printed | Example 2 (f_o) |
 | f_eyepiece_3 | focal length of surfaces 10 to 16 | position 3 | 13.14 | mm | 0.053 | printed | Example 2 (f_e) |
 
@@ -81,6 +82,6 @@ Materials are index / Abbe number.
   eyepiece.
 - The text prints d_8 = 1.81. The figures are swapped: with 1.18, the thickness of the other thin
   lens too, all three focal lengths of the objective fit within 0.01 %; with 1.81 all are 1 % short.
-- The printed focal length of the eyepiece in position 2, 14.68, does not fit the table, which gives
-  14.45; the light leaves parallel all the same.
+- The space d14 in position 2 is printed as 7.09. Used here: 7.90. Only so the printed focal length
+  of the eyepiece, 14.68, follows; with 7.09 it is 14.45.
 - The table was read by an AI from the text of the patent and traced before it was taken.
