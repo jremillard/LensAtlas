@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: camera lens
 - elements: 7
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -60,10 +60,10 @@ has 7 elements and 2 aspheric surfaces. The patent prints no focal length; the t
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A5 | A7 |
-|---|---|---|---|---|
-| 14 | -3.814743 | -3.692E-03 | 8.36E-04 | -2.29E-04 |
-| 15 | -29.576662 | -1.3405E-02 | 2.777E-03 | -3.9E-04 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 14 | -3.814743 | -3.692E-03 | 8.36E-04 | -2.29E-04 | 1.7E-05 |
+| 15 | -29.576662 | -1.3405E-02 | 2.777E-03 | -3.9E-04 | 2.1E-05 |
 
 ## Expected results
 

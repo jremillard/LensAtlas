@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: odd asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -60,7 +60,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.77 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A15 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | -13.7389 | 1.7533E-01 | -2.6513E-01 | 3.14E-01 | -2.9342E-01 | 1.6546E-01 | -5.1477E-02 | 8.054E-03 |
 | 3 | -16.7731 | 2.0231E-02 | -1.5049E-01 | 1.831E-01 | -2.2081E-01 | 2.2421E-01 | -1.3529E-01 | 4.5161E-02 |
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
 | 9 | 1.3469E-02 | -1.059E-03 |
 | 10 | 3.5212E-03 | -2.8774E-04 |
 | 11 | -3.1259E-04 | 1.2497E-05 |
-| 12 | -2.34857E-04 | 8.0999E-06 |
+| 12 | -2.3485E-04 | 8.0999E-06 |
 | 13 | -2.3462E-05 | 8.378E-07 |
 | 14 | -1.2252E-08 | 1.2975E-10 |
 | 15 | 5.4835E-08 | -6.4733E-10 |

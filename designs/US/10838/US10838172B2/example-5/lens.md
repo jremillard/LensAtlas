@@ -5,7 +5,7 @@
 - example: Example 5, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -52,7 +52,7 @@ device, and image forming method". It has 6 elements and 11 aspheric surfaces. T
 | 9 | -4.68 | 0.3 | 1.547 / 56.1 | element 5, asphere |
 | 10 | 17.873 | 0.03 | air | asphere |
 | 11 | 12.618 | 0.68 | 1.658 / 21.5 | element 6, asphere |
-| 12 | 174.451 | 0.03 | air |  |
+| 12 | 174.451 | 0.03 | air | asphere |
 | 13 | infinity | 0.11 | 1.517 / 64.2 |  |
 | 14 | infinity | 0.503 | air | to the image |
 
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 | 9 | -15.1 | -3.04E-02 | -1.97E-03 | 6.4E-06 | 1.28E-05 | 7.98E-06 | 2.17E-06 | 0 |
 | 10 | 17.7 | -1.63E-02 | -3.71E-04 | -1.54E-03 | 1.81E-04 | 7.14E-06 | -4.36E-06 | 0 |
 | 11 | -63.1 | -7.64E-02 | 6.25E-02 | -2.85E-02 | 7.54E-03 | -1.15E-03 | 9.51E-05 | -3.37E-06 |
+| 12 | -1.29E+26 | -1.35E-01 | 7.68E-02 | -2.34E-02 | 3.93E-03 | -3.25E-04 | 1.01E-05 | 0 |
 
 ## Expected results
 
