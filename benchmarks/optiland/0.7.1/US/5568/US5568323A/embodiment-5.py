@@ -15,7 +15,7 @@ STOP = 15
 EPD = 29 / 2.8
 
 ASPHERES = {  # surface: conic constant, A4, A6, A8, A10
-    2: (-0.10000000000000009, 2.9616e-06, 6.2403e-10, 1.5674e-12, -2.0023e-16),
+    2: (-1.0, 2.9616e-06, 6.2403e-10, 1.5674e-12, -2.0023e-16),
 }
 
 ROWS = [  # radius, thickness, (index, Abbe number)
