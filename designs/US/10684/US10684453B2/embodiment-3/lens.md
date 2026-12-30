@@ -95,7 +95,7 @@ number.
   other makers). The lens is written with this index.
 - The printed image height of 2.851 mm is the full diagonal of the display.
 - The real picture heights at seven printed field angles agree with the printed table 8 within about
-  0.01 mm; at the outermost field angle (0.9 to 1.0 of the height) the sharpness suffers from the
+  0.02 mm; at the outermost field angle (0.9 to 1.0 of the height) the sharpness suffers from the
   coefficients, which have three digits.
 - Surface 11 is an asphere with a diffractive structure. The terms C1 to C4 of table 7 are those of
   r², r⁴, r⁶ and r⁸ and are called C2, C4, C6 and C8 here. The sign is proved: with it the printed

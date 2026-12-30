@@ -33,8 +33,7 @@ starts at the laser chip; the light leaves the lens nearly parallel. All lens fa
 ## System
 
 - Object at a distance of 0.55 from surface 1.
-- Stop: 0.05 behind surface 4, as in the other examples of the patent. This table has no line for
-  the stop.
+- Stop: 0.05 behind surface 4, as printed in the patent.
 - Numerical aperture at the object 0.2.
 - Half field: 8.9 degrees.
 - Image: the lit scene, at the last thickness.
@@ -73,4 +72,6 @@ Materials are index / Abbe number: the index near 0.94 um and the printed Abbe n
   focal lengths are up to 1 % off and the lens is sharpest with the light source 0.028 mm closer to
   the first surface than printed. With indices calculated from the printed focal lengths of the
   single lenses (1.7918, 1.5257) the difference is +0.016 mm.
+- The table has no line for the stop. The other examples of the patent have it 0.05 behind surface 4, and
+  the printed distance of 1000.05 to the scene contains it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

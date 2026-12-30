@@ -89,6 +89,6 @@ number.
   other makers). The lens is written with this index.
 - The printed image height of 2.851 mm is the full diagonal of the display.
 - The real picture heights at seven printed field angles agree with the printed table 8 within about
-  0.01 mm; at the outermost field angle (0.9 to 1.0 of the height) the sharpness suffers from the
+  0.02 mm; at the outermost field angle (0.9 to 1.0 of the height) the sharpness suffers from the
   coefficients, which have three digits.
 - The table was read by an AI from the text of the patent and traced before it was taken.
