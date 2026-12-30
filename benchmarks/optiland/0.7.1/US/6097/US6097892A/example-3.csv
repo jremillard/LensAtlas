@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_eyepiece,"focal length of the eyepiece, surfaces 1 and 2",,mm,17.742,0.05,printed,17.742,1.21e-05,pass
+ratio,focal length of surfaces 1 and 2 divided by that of surfaces 3 and 4,,,17.742,0.02,printed,,,not calculated

@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,"image distance, the thickness of the cover glass",parallel light,mm,0.17,0.012,printed,0.159351,-0.0106,pass

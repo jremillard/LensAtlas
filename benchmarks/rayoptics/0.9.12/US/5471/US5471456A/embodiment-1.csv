@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,"magnification from laser to spot, absolute value",equal to the movement of the spot when the collimating lens moves sideways by 1,,0.41,0.006,printed,0.408129,-0.00187,pass

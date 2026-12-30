@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,4.35,0.0174,printed,4.34841,-0.00159,pass
+bf,paraxial focus from the last surface,,mm,0.3,0.0261,printed,0.299873,-0.000127,pass
+xp,exit pupil from the image plane,,mm,-4.41,0.02,printed,,,not calculated

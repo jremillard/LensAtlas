@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,104.8,0.419,printed,104.834,0.034,pass
+magnification,magnification,,,-0.134228,0.000537,printed,-0.134228,3.44e-07,pass
+bf,"paraxial image, from the phosphor (last surface)",,mm,0,0.84,printed,,,not calculated

@@ -1,0 +1,12 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,244.96,0.97984,printed,244.968,0.00834,pass
+f_lens_1,focal length of lens 1 (surfaces 1 to 2),,mm,-673.96,10.1094,printed,-682.185,-8.23,pass
+f_lens_2,focal length of lens 2 (surfaces 3 to 4),,mm,178.85,0.7154,printed,178.854,0.00367,pass
+f_lens_3,focal length of lens 3 (surfaces 5 to 6),,mm,212.44,0.84976,printed,212.436,-0.00358,pass
+f_lens_4,focal length of lens 4 (surfaces 7 to 8),,mm,-167.61,0.67044,printed,-167.605,0.00467,pass
+magnification_1,magnification,position 1,,-9.5,0.038,printed,-9.49143,0.00857,pass
+magnification_2,magnification,position 2,,-6,0.024,printed,-6.00274,-0.00274,pass
+magnification_3,magnification,position 3,,-2.5,0.01,printed,-2.49944,0.000563,pass
+image_1,distance from the last surface to the image,position 1,mm,2440,6,printed,2437.92,-2.08,pass
+image_2,distance from the last surface to the image,position 2,mm,1580,4,printed,1583.3,3.3,pass
+image_3,distance from the last surface to the image,position 3,mm,725,4,printed,725.104,0.104,pass

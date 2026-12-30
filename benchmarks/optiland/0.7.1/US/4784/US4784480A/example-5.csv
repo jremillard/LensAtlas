@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,,0.99998981,0.004,printed,0.999975,-1.46e-05,pass
+bf,back focal length,,,0.6146743,0.00246,printed,0.614634,-4.06e-05,pass
+f_a,focal length of the front group,,,1.96851,0.00787,printed,,,not calculated
+f_b,focal length of the rear group,,,1.1141,0.00446,printed,,,not calculated
+pupil,distance of the entrance pupil behind surface 1,,,0.36425634,0.00146,printed,,,not calculated

@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+objective_f,"focal length of the objective, surfaces 1 to 6",,mm,500,2,printed,500.012,0.0123,pass
+eyepiece_f_1,"focal length of the eyepiece, surfaces 11 to 20",position 1,mm,24.4,0.1,printed,24.528,0.128,fail
+eyepiece_f_2,"focal length of the eyepiece, surfaces 11 to 20",position 2,mm,11.9,0.1,printed,11.9415,0.0415,pass
+eyepiece_f_3,"focal length of the eyepiece, surfaces 11 to 20",position 3,mm,8.3,0.1,printed,8.30891,0.00891,pass
+gamma_1,"angular magnification, absolute value","position 1, small angles",,20.5,0.205,printed,,,not calculated
+gamma_2,"angular magnification, absolute value","position 2, small angles",,42,0.42,printed,,,not calculated
+gamma_3,"angular magnification, absolute value","position 3, small angles",,60.2,0.602,printed,,,not calculated
+dioptre,convergence of the light behind the last surface,"at the pupil of the eye, every position",1/m,-1,0.2,printed,,,not calculated

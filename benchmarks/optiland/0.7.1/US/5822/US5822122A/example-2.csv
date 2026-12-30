@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f2,focal length of the moving lens,surfaces 3 and 4,mm,450.2,1.8,printed,450.232,0.0318,pass

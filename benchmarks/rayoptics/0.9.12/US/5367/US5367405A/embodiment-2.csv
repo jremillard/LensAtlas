@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,"focal length, position 1",1,mm,138.81,0.555,printed,138.807,-0.00279,pass
+magnification_1,"magnification, position 1",1,,-0.044,0.0005,printed,-0.0439774,2.26e-05,pass
+bf_1,"paraxial image, from the phosphor (last surface), position 1",1,mm,0,0.08,printed,,,not calculated
+magnification_2,"magnification, position 2",2,,-0.017,6.8e-05,printed,-0.0169999,7.05e-08,pass
+bf_2,"paraxial image, from the phosphor (last surface), position 2",2,mm,0,0.13,printed,,,not calculated
+magnification_3,"magnification, position 3",3,,-0.088,0.000352,printed,-0.0879996,3.88e-07,pass
+bf_3,"paraxial image, from the phosphor (last surface), position 3",3,mm,0,0.63,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,,,-1,0.002,printed,-0.999999,1.2e-06,pass
+image,paraxial image from the last surface,object 1.6672 in front of surface 1,mm,1.6672,0.02,printed,1.66681,-0.00039,pass
+TL,length from object to image,,mm,22.17,0.01,printed,,,not calculated

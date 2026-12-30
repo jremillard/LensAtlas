@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,20.05163,0.0802,printed,20.0518,0.000146,pass
+bf,paraxial focus from the last surface,,mm,1.5018,0.12030978,printed,1.50207,0.00027,pass
+fg1,"focal length of the front group, surfaces 1 to 8",,mm,-95,0.76,printed,-95.0001,-7.49e-05,pass
+fg2,"focal length of the rear group, surfaces 10 to 24, with the diffractive surface",,mm,42.286,0.338,printed,42.2866,0.000619,pass

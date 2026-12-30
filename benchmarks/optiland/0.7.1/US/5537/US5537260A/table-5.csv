@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,paraxial,,0.25,0.001,printed,0.25,-3.58e-07,pass
+bf,paraxial image from the last surface of the table,,mm,-4,0.002,printed,-4.00017,-0.000175,pass
+na_image,numerical aperture at the image,axis,,0.6,0.007,printed,,,not calculated

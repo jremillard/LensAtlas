@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,100,-1.4e-05,pass
+f_I,focal length of the first lens group,surfaces 1 to 4,mm,-764.207,6.11,printed,-764.204,0.00263,pass
+f_In,focal length of its negative lens,surfaces 1 and 2,mm,-228.348,1.83,printed,-228.348,-0.000313,pass

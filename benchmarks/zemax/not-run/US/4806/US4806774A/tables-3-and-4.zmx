@@ -1,0 +1,298 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Fourier inspection lens for patterned wafers, folded, with aspheric plate, 10x, 442.5 nm
+NOTE 0 US4806774A, Tables III and IV,
+NOTE 0 Lens data from LensAtlas, designs/US/4806/US4806774A/tables-3-and-4/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+OBNA 0.3 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 1 0 3 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 1.05 1.5 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.5875618 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 28.5039
+  DIAM 1.5 0 0 0 1 ""
+SURF 1
+  COMM surface b in the patent
+  TYPE STANDARD
+  CURV -3.2396638524786671E-02 0 0 0 0 ""
+  DISZ 4.826
+  GLAS ___BLANK 1 0 1.613605 0 0 0 0 0 0 0
+  DIAM 8.58139 0 0 0 1 ""
+SURF 2
+  COMM surface c in the patent
+  TYPE STANDARD
+  CURV -2.6041259771982732E-02 0 0 0 0 ""
+  DISZ 2.1198
+  DIAM 10.0184 0 0 0 1 ""
+SURF 3
+  COMM surface d in the patent
+  TYPE STANDARD
+  CURV -3.5504303121538329E-02 0 0 0 0 ""
+  DISZ 9.525
+  GLAS ___BLANK 1 0 1.715683 0 0 0 0 0 0 0
+  DIAM 10.484 0 0 0 1 ""
+SURF 4
+  COMM surface e in the patent
+  TYPE STANDARD
+  CURV -2.5769144541708647E-02 0 0 0 0 ""
+  DISZ 0.5
+  DIAM 13.7147 0 0 0 1 ""
+SURF 5
+  COMM surface f in the patent
+  TYPE STANDARD
+  CURV -1.3833535533511049E-02 0 0 0 0 ""
+  DISZ 11.9413
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 14.2575 0 0 0 1 ""
+SURF 6
+  COMM surface g in the patent
+  TYPE STANDARD
+  CURV -1.8020031066533559E-02 0 0 0 0 ""
+  DISZ 0.5
+  DIAM 17.1963 0 0 0 1 ""
+SURF 7
+  COMM surface h in the patent
+  TYPE STANDARD
+  CURV -1.5723752536437830E-03 0 0 0 0 ""
+  DISZ 6.985
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 17.8983 0 0 0 1 ""
+SURF 8
+  COMM surface i in the patent
+  TYPE STANDARD
+  CURV -9.6828011181698745E-03 0 0 0 0 ""
+  DISZ 0.5
+  DIAM 18.6663 0 0 0 1 ""
+SURF 9
+  COMM surface j in the patent
+  TYPE STANDARD
+  CURV 1.1249618919159113E-02 0 0 0 0 ""
+  DISZ 7.2182
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 19.0984 0 0 0 1 ""
+SURF 10
+  COMM surface k in the patent
+  TYPE STANDARD
+  CURV 4.7394712645857226E-03 0 0 0 0 ""
+  DISZ 2.8849
+  DIAM 18.8197 0 0 0 1 ""
+SURF 11
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 3
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 18.7984 0 0 0 1 ""
+SURF 12
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 67.5
+  DIAM 18.7772 0 0 0 1 ""
+SURF 13
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 3
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 18.0752 0 0 0 1 ""
+SURF 14
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 18.054 0 0 0 1 ""
+SURF 15
+  COMM spatial filter
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 5
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 18.054 0 0 0 1 ""
+SURF 16
+  STOP
+  COMM mirror side of the spatial filte
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 5
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 18.0185 0 0 0 1 ""
+SURF 17
+  COMM spatial filter
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 17.983 0 0 0 1 ""
+SURF 18
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 3
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 17.983 0 0 0 1 ""
+SURF 19
+  COMM quarter-wave plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 34
+  DIAM 17.9618 0 0 0 1 ""
+SURF 20
+  COMM beam splitter plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 5
+  GLAS ___BLANK 1 0 1.526025 0 0 0 0 0 0 0
+  DIAM 17.6082 0 0 0 1 ""
+SURF 21
+  COMM beam splitter plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 34.3
+  DIAM 17.5741 0 0 0 1 ""
+SURF 22
+  COMM aspheric corrector plate
+  TYPE EVENASPH
+  CURV 0 0 0 0 0 ""
+  PARM 1 0
+  PARM 2 -7.37706E-07
+  PARM 3 -5.25329E-10
+  PARM 4 5.10552E-13
+  PARM 5 -1.14906E-15
+  PARM 6 0
+  PARM 7 0
+  PARM 8 0
+  DISZ 5
+  GLAS ___BLANK 1 0 1.746868 0 0 0 0 0 0 0
+  DIAM 17.2183 0 0 0 1 ""
+SURF 23
+  COMM aspheric corrector plate
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 1.5
+  DIAM 17.2304 0 0 0 1 ""
+SURF 24
+  COMM surface bb in the patent
+  TYPE STANDARD
+  CURV 2.2339379858815119E-02 0 0 0 0 ""
+  DISZ 5.08
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 17.2512 0 0 0 1 ""
+SURF 25
+  COMM surface cc in the patent
+  TYPE STANDARD
+  CURV 1.9903428564604538E-02 0 0 0 0 ""
+  DISZ 9.2819
+  DIAM 16.4394 0 0 0 1 ""
+SURF 26
+  COMM surface dd in the patent
+  TYPE STANDARD
+  CURV -2.1188550554822196E-02 0 0 0 0 ""
+  DISZ 3.81
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 16.2453 0 0 0 1 ""
+SURF 27
+  COMM surface ee in the patent
+  TYPE STANDARD
+  CURV -1.2357472007236534E-02 0 0 0 0 ""
+  DISZ 123.9232
+  DIAM 16.6405 0 0 0 1 ""
+SURF 28
+  COMM surface ff in the patent
+  TYPE STANDARD
+  CURV -1.3825579257206929E-02 0 0 0 0 ""
+  DISZ 6.35
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 19.0215 0 0 0 1 ""
+SURF 29
+  COMM surface gg in the patent
+  TYPE STANDARD
+  CURV -1.6138663395897552E-02 0 0 0 0 ""
+  DISZ 311.8775
+  DIAM 19.7795 0 0 0 1 ""
+SURF 30
+  COMM surface hh in the patent
+  TYPE STANDARD
+  CURV 2.2919693976246030E-02 0 0 0 0 ""
+  DISZ 5.08
+  GLAS ___BLANK 1 0 1.466149 0 0 0 0 0 0 0
+  DIAM 9.03025 0 0 0 1 ""
+SURF 31
+  COMM surface ii in the patent
+  TYPE STANDARD
+  CURV 2.0188153591472524E-02 0 0 0 0 ""
+  DISZ 13.3624
+  DIAM 8.59034 0 0 0 1 ""
+SURF 32
+  COMM surface jj in the patent
+  TYPE STANDARD
+  CURV -2.7624996201563022E-02 0 0 0 0 ""
+  DISZ 5.08
+  GLAS ___BLANK 1 0 1.844005 0 0 0 0 0 0 0
+  DIAM 8.00131 0 0 0 1 ""
+SURF 33
+  COMM surface kk in the patent
+  TYPE STANDARD
+  CURV -2.3666118401590362E-02 0 0 0 0 ""
+  DISZ 275.6579
+  DIAM 8.39261 0 0 0 1 ""
+SURF 34
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.121435 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

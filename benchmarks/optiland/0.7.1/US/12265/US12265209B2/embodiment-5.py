@@ -1,0 +1,108 @@
+"""Microscope built into a smartphone, 2x, embodiment 5. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 13
+EPD = 0.065  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16
+    3: (-4.1, 0.168, 0.00501, -0.00544, -0.00459, -0.000531, 0.0, 0.0),
+    4: (-4.1, 0.126, 0.0232, -0.00516, -0.00188, -0.00264, 0.0, 0.0),
+    5: (-5.54, 0.211, -0.121, 0.109, -0.0356, -0.000738, 0.00127, 0.0),
+    6: (-7.55, 0.294, -0.352, 0.304, -0.146, -0.0209, 0.0453, 0.0),
+    7: (-1.09, 0.309, -1.05, 0.382, -5.46, 1.9, 6.41, 0.0),
+    8: (-9.88, 0.794, -5.19, 11.3, -11.8, 37.7, -53.4, -112.0),
+    9: (1.0, -0.314, 1.42, -0.161, -8.23, -13.1, -245.0, 479.0),
+    10: (0.479, 0.785, 3.55, 4.56, -12.2, -454.0, -1720.0, 5460.0),
+    11: (1.0, 0.998, 4.93, 3.22, 7.63, 520.0, 2800.0, -51800.0),
+    12: (-2.35, 0.149, 2.61, 9.55, 56.5, 128.0, 901.0, 8230.0),
+    14: (-0.337, 0.00614, 0.00904, -0.0216, 0.0227, -0.0281, 0.00664, -0.0066),
+    15: (0.0, -0.0053, -0.0406, 0.0214, -0.0485, 0.0045, -0.00259, 0.00888),
+    16: (0.0, -0.0174, -0.0177, 0.0222, -0.0367, -0.0322, 0.0715, -0.0185),
+    17: (-1.95, 0.0143, 0.0101, 0.06, -0.113, 0.0813, 0.0176, -0.0175),
+    18: (12.8, -0.0743, -0.00688, 0.0588, -0.105, 0.0502, -0.00933, 0.0159),
+    19: (-29.4, -0.363, 0.411, -0.296, 0.15, -0.0473, -0.00906, 0.0108),
+    20: (-6.57, -0.322, 0.302, -0.0173, -0.0657, -0.0157, 0.035, -0.00988),
+    21: (-3.74, -0.15, 0.102, -0.0139, 0.00237, -0.00286, 0.000757, -5.47e-05),
+    22: (-14.1, -0.146, 0.0438, -0.00363, -0.000438, 0.000103, -6.37e-06, 1.16e-07),
+    23: (-5.52, -0.0782, 0.0238, -0.0055, 0.000672, -1.31e-05, -6.9e-06, 5.82e-07),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (INF, 0.105, 1.52),  # 1
+    (INF, 0.501, None),
+    (-0.58824, 0.23, 1.53),
+    (-0.47393, 0.12, None),
+    (-0.48077, 0.187, 1.53),  # 5
+    (-0.72993, 0.025, None),
+    (0.65359, 0.292, 1.53),
+    (0.78125, 0.192, None),
+    (11.148, 0.15, 1.63),
+    (1.8349, 0.21, None),  # 10
+    (15.244, 0.202, 1.54),
+    (-1.0384, 0.0315, None),
+    (INF, 0.2, None),
+    (1.6863, 0.403, 1.54),
+    (165.84, 0.077, None),  # 15
+    (7.6923, 0.23, 1.64),
+    (2.7174, 0.409, None),
+    (-7.9365, 0.58, 1.54),
+    (-1.9531, 0.254, None),
+    (-0.90909, 0.494, 1.64),  # 20
+    (-1.443, 0.052, None),
+    (1.6667, 0.842, 1.54),
+    (1.4793, 0.5, None),
+    (INF, 0.3, 1.517),
+    (INF, 1.05, None),  # 25
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US12265209B2/embodiment-5")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

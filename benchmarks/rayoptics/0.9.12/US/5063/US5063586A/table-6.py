@@ -1,0 +1,72 @@
+"""Lithography system of four mirrors, 13 nm, NA 0.08. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 3
+EPD = 1.0  # no value depends on it
+DISTANCE = 460.7807  # of the object
+
+ASPHERES = {  # surface: K, A6
+    1: (-1.752716, -1.55889e-14),
+    2: (-0.09439, 0.0),
+    4: (1.06951, -4.36798e-13),
+    5: (0.180827, 0.0),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (392.0200400644, -276.9094, "mirror"),  # 1
+    (448.2134213027, 289.2205, "mirror"),
+    (0.0, -0.1432, None),
+    (250.8182946864, -129.3603, "mirror"),
+    (234.5672351795, 156.4125, "mirror"),  # 5
+]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        glass = ["REFL"] if index == "mirror" else [index] if index else []
+        sm.add_surface([radius, thickness, *glass])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, 0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
+
+
+def magnification(opm):
+    return float(opm["analysis_results"]["parax_data"].fod.m)
+
+
+out = {}
+lens = build(ROWS, distance=DISTANCE)
+# The patent leaves out the minus sign.
+out["magnification"] = abs(magnification(lens))
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

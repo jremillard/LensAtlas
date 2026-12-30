@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+objective,focal length of the objective lens,surfaces 6 to 8 alone,mm,1.763,0.00705,printed,1.76256,-0.000436,pass

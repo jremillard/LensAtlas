@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+angular_magnification_1,angular magnification,"paraxial, position 1",,0.35,0.01,printed,,,not calculated
+angular_magnification_2,angular magnification,"paraxial, position 2",,0.57,0.01,printed,,,not calculated
+angular_magnification_3,angular magnification,"paraxial, position 3",,0.94,0.01,printed,,,not calculated
+f_2,focal length of surfaces 3 to 4,,mm,23.4,0.094,printed,23.3969,-0.0031,pass
+f_3,focal length of surfaces 5 to 6,,mm,12.02,0.048,printed,12.0222,0.00215,pass
+f_123W,"focal length of the objective, surfaces 1 to 6, position 1",,mm,7.4,0.0592,printed,7.40005,4.57e-05,pass

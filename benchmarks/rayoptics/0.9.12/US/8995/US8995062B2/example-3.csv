@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,object at infinity,mm,21.17078,0.13,printed,21.1942,0.0234,pass
+image,distance of the image from the last surface,object at the printed distance,mm,0,0.25,printed,-0.00824756,-0.00825,pass
+m,magnification,object at the printed distance,,-0.01322451,7.9e-05,printed,-0.0132406,-1.61e-05,pass

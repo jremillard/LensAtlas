@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,23.3,0.2,printed,23.1639,-0.136,pass
+height_1,height of the chief ray at the screen,tangent of the angle 0.1 of that of the edge,mm,1.674,0.017,printed,,,not calculated
+height_2,height of the chief ray at the screen,tangent of the angle 0.3 of that of the edge,mm,5.035,0.05,printed,,,not calculated
+height_3,height of the chief ray at the screen,tangent of the angle 0.5 of that of the edge,mm,8.48,0.085,printed,,,not calculated
+height_4,height of the chief ray at the screen,tangent of the angle 0.7 of that of the edge,mm,11.806,0.118,printed,,,not calculated

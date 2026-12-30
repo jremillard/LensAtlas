@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_distance,paraxial distance of the display from surface 6,object at -1000 from surface 1 (virtual),mm,1.02,0.06,printed,,,not calculated
+petzval_radius,"radius of the Petzval surface, absolute value",,mm,57,0.5,printed,,,not calculated
+magnification,"magnification from the display to the picture 1 m in front of the eye, absolute value",,,39,0.8,printed,0.0258339,-39,fail

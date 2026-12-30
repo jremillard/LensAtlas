@@ -1,0 +1,92 @@
+"""Projection television lens, 8 lenses, F/1.17, f = 158.193 mm. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 1  # not given in the patent
+EPD = 1.0  # no value depends on it
+DISTANCE = 3299.4  # of the object
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    3: (2.3504, 7.47775e-08, 2.00363e-11, 5.24934e-15, -9.08616e-19),
+    4: (1.404571, 1.87837e-07, 3.01928e-11, 6.90566e-15, -1.08239e-18),
+    12: (-3.887842, -6.34587e-07, -2.87386e-10, 5.43357e-15, -9.69468e-18),
+    13: (-28.119538, -6.44782e-07, -3.40813e-10, 3.39848e-14, -9.72607e-18),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (136.652, 20.0, 1.59162),  # 1
+    (765.56, 1.38, None),
+    (194.128, 8.08, 1.49425),
+    (249.007, 22.116, None),
+    (INF, 4.62, 1.62442),  # 5
+    (155.87, 36.538, None),
+    (117.025, 32.706, 1.59162),
+    (-107.93, 4.62, 1.62443),
+    (-6000.0, 16.603, None),
+    (204.429, 16.79, 1.59162),  # 10
+    (-816.62, 45.087, None),
+    (3033.538, 8.26, 1.49425),
+    (-300.742, 11.0, None),
+    (-75.0, 3.7, 1.62443),
+    (INF, 14.5, 1.40196),  # 15
+    (INF, 14.5, 1.5398),
+    (-550.0, 0.0, None),  # 17
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US5130850A/table-2")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def magnification(lens):
+    return value(lens.paraxial.magnification())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+lens = build(ROWS, distance=DISTANCE)
+out["magnification"] = magnification(lens)
+out["bf"] = None  # this program cannot calculate it
+print(json.dumps(out))

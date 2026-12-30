@@ -1,0 +1,65 @@
+"""Camera lens, 5 elements, 100 mm, f/2.8. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 5
+EPD = 1.0  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    10: (-0.082, 1.80099e-06, 1.27491e-09, 5.51425e-13, 1.08826e-15),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (37.166, 9.3, 1.734),  # 1
+    (90.483, 3.09, None),
+    (-285.022, 3.02, 1.64769),
+    (44.949, 5.04, None),
+    (0.0, 1.73, None),  # 5
+    (72.512, 8.15, 1.57501),
+    (27.67, 20.96, 1.741),
+    (-135.542, 13.65, None),
+    (-27.688, 6.26, 1.52542),
+    (-45.269, 48.929466, None),  # 10
+]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

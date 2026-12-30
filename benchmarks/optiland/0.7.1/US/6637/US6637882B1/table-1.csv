@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,image distance,the light is meant to be blurred there,mm,26.5,4.5,printed,30.2098,3.71,pass

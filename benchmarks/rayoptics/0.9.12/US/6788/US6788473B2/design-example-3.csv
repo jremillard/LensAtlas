@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.765,0.00706,printed,1.765,8.78e-07,pass
+f23,"focal length of the second lens, in air",surfaces 2 to 3,mm,-2.713,0.002,printed,-2.71342,-0.000422,pass

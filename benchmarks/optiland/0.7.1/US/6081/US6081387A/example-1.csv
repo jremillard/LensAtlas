@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f0,focal length,with the phosphor side of the faceplate (radius -350 mm) as a last surface to air,mm,77.6,0.31,printed,,,not calculated
+f_G1,"focal length of lens group 1, surfaces 1 to 2",in air,mm,444.3,3.55,printed,444.318,0.0177,pass
+f_G2,"focal length of lens group 2, surfaces 3 to 4",in air,mm,104,0.83,printed,104.047,0.047,pass
+f_G34,"focal length of lens groups 3 and 4 together, surfaces 5 to 8",in air,mm,193.5,1.55,printed,193.451,-0.0492,pass

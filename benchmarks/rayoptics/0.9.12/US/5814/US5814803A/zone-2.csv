@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,28.087,0.01,printed,28.513,0.426,fail
+image_distance,paraxial distance of the image from surface 2,object at 76.2 mm,mm,34.85272,0.4,printed,,,not calculated

@@ -247,13 +247,13 @@ SURF 24
   PARM 6 0
   PARM 7 0
   PARM 8 0
-  DISZ 14.729081
+  DISZ 14.949
   DIAM 8.48242 0 0 0 1 ""
 SURF 25
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 10.7587 0 0 0 1 ""
+  DIAM 10.8169 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

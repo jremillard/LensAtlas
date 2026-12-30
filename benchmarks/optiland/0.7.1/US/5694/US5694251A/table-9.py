@@ -1,0 +1,57 @@
+"""f-theta scanning lens for lasers of red, green and blue light, three lenses. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 1
+EPD = 0.05  # no value depends on it
+
+ROWS = [  # radius, thickness, index
+    (INF, 0.09518, None),  # 1
+    (-0.16194, 0.01666, 1.65844),
+    (-0.16505, 0.09968, None),
+    (1.37817, 0.07138, 1.497),
+    (-0.21639, 0.02855, 1.67003),  # 5
+    (-0.50462, 1.01642, None),  # 6
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US5694251A/table-9")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

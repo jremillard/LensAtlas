@@ -1,0 +1,10 @@
+CC US5841586A: glasses with data that the patent prints and no model glass can hold. From LensAtlas (MIT).
+NM SWEATT 1 000034 1000 -3.45 0 0
+GC zero-thickness layer that stands for the diffractive surface (Sweatt model)
+ED 0 0 0 0.000000 1
+CD 1.721345875621E+03 2.892791580632E+06 -1.627750292229E+02 8.937281385647E+00 0.000000000000E+00 0.000000000000E+00 0.000000000000E+00 0.000000000000E+00 0.000000000000E+00 0.000000000000E+00
+TD 0 0 0 0 0 0 20
+OD -1 -1 -1 -1 -1 -1
+LD 0.4 0.75
+IT 0.4 1 1
+IT 0.75 1 1

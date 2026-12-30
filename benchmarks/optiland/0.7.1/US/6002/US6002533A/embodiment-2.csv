@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_attachment,focal length of the attachment,surfaces 1 to 6,mm,220.151,0.11,printed,220.146,-0.00548,pass

@@ -1,0 +1,76 @@
+"""Telescope, 5 elements, angular magnification 10. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 13
+EPD = 1.0  # no value depends on it
+
+ROWS = [  # radius, thickness, index
+    (57.837, 4.2, 1.51633),  # 1
+    (-57.2216, 1.5, 1.6727),
+    (-255.9621, 45.6152, None),
+    (INF, 28.0, None),
+    (INF, 1.9, None),  # 5
+    (INF, 25.0, None),
+    (INF, 15.5, None),
+    (-73.0519, 1.2, 1.80518),
+    (11.2293, 6.0, 1.6968),
+    (-14.378, 0.25, None),  # 10
+    (14.2694, 4.0, 1.58913),
+    (-42.6228, 11.0, None),
+    (INF, -999.6917, None),  # 13
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF, front=1.0):
+    lens = Optic("US5598296A/embodiment-3-fig-13")
+    lens.surfaces.add(index=0, thickness=distance, material=IdealMaterial(front))
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.fields.add(y=1)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    """1 / power, so that it does not depend on the last medium and direction."""
+    y, u = lens.paraxial.marginal_ray()
+    index = value(lens.surfaces.n(WAVELENGTH)[-2])
+    return -value(y[1]) / (value(u[-2]) * index)
+
+
+def angular_magnification(lens):
+    """Paraxial, for the ray through the middle of the stop, the pupil of the eye."""
+    _, u = lens.paraxial.chief_ray()
+    return abs(value(u[-2]) / value(u[0]))
+
+
+out = {}
+out["fob"] = focal_length(build(ROWS[0:3]))
+out["foc"] = focal_length(build(ROWS[7:12]))
+lens = build(ROWS)
+out["gamma"] = angular_magnification(lens)
+print(json.dumps(out))

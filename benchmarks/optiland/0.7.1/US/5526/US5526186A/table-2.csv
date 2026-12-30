@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_1,image distance from the last surface,position 1,mm,166.992,0.03,printed,166.994,0.00169,pass
+image_2,image distance from the last surface,position 2,mm,166.992,0.03,printed,166.997,0.00488,pass
+image_3,image distance from the last surface,position 3,mm,166.992,0.03,printed,167.008,0.0155,pass
+image_4,image distance from the last surface,position 4,mm,166.992,0.03,printed,166.996,0.00418,pass
+image_5,image distance from the last surface,position 5,mm,166.992,0.03,printed,167,0.00825,pass
+image_6,image distance from the last surface,position 6,mm,166.992,0.03,printed,167.014,0.0219,pass

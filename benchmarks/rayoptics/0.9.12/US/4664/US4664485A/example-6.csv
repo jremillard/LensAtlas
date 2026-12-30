@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+diopters_1,vergence of the light at the eye for an object on the focusing plate,position 1,1/m,-3,0.2,printed,,,not calculated
+diopters_2,vergence of the light at the eye for an object on the focusing plate,position 2,1/m,-1,0.2,printed,,,not calculated
+diopters_3,vergence of the light at the eye for an object on the focusing plate,position 3,1/m,1,0.2,printed,,,not calculated
+element_2,focal length of element 2,,mm,239.8,0.959,printed,100.86,-139,fail
+element_4,focal length of element 4,,mm,38.38,0.154,printed,239.767,201,fail

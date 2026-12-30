@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,3.89,0.006,printed,3.89003,2.89e-05,pass
+image,image distance from the back face of the disc,,mm,0,0.012,printed,-0.000917044,-0.000917,pass

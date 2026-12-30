@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,-0.501,0.002,printed,-0.500945,5.48e-05,pass
+f_collimator,"focal length of the collimator, surfaces 3 to 10",,mm,9,0.02,printed,9.00028,0.000281,pass
+f_objective,"focal length of the disc lens, surfaces 11 and 12",,mm,4.509,0.01,printed,4.50865,-0.000349,pass

@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+total,distance from the object to the image,,mm,419.38,0.5,printed,,,not calculated
+magnification,magnification,,,-1,0.002,printed,-0.999958,4.18e-05,pass

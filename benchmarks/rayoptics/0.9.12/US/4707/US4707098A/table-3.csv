@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+gamma,"angular magnification, absolute value","small angles, seen from the pupil of the eye",,0.57,0.0142,printed,0.572386,0.00239,pass
+length,length from the first to the last lens surface,,mm,15,0.06,printed,,,not calculated
+eyepiece_f,focal length of the last lens,,mm,22.967,0.0919,printed,,,not calculated

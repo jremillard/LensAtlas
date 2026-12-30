@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,-500,0.35,printed,-499.993,0.00703,pass
+f_2,focal length,position 2,mm,-1000,0.35,printed,-999.989,0.0114,pass
+f_3,focal length,position 3,mm,-1500,0.35,printed,-1499.95,0.0474,pass
+f1,focal length of the first group of the zoom part (surfaces 19 to 23),,mm,56.7,0.05,printed,56.702,0.002,pass
+f2,focal length of the second group of the zoom part (surfaces 24 to the end),,mm,45,0.05,printed,,,not calculated

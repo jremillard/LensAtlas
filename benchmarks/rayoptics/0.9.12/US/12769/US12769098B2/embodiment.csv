@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_front,focal length of the lens group in front of the stop (surfaces 1 to 6),object at infinity,mm,-43.5,3.5,printed,-43.2804,0.22,pass

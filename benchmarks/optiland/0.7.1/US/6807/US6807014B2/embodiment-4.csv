@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,-45,0.45,printed,-44.8245,0.176,pass
+f_2,focal length,position 2,mm,-144,1.44,printed,-142.817,1.18,pass
+f_3,focal length,position 3,mm,-360,3.6,printed,-357.609,2.39,pass
+bf_1,distance of the image from the last surface,"position 1, object at infinity",mm,33.215,0.7,printed,33.0749,-0.14,pass
+bf_2,distance of the image from the last surface,"position 2, object at infinity",mm,73.491,0.7,printed,72.8659,-0.625,pass
+bf_3,distance of the image from the last surface,"position 3, object at infinity",mm,58.598,0.7,printed,58.1917,-0.406,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,99.9643,-0.0357,pass
+f3,focal length of the third lens component,surfaces 6 to 7,mm,250.9,0.5,printed,250.99,0.09,pass
+f4,focal length of the fourth lens component,surfaces 8 to 9,mm,692.8,0.8,printed,693.049,0.249,pass

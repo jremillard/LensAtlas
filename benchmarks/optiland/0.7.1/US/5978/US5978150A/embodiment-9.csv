@@ -1,0 +1,15 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,14.85,0.0594,printed,14.8503,0.000262,pass
+f_6,focal length,position 6,mm,101.1,0.4044,printed,101.115,0.0147,pass
+bf_1,back focal distance,position 1,mm,37.387,0.075,printed,37.388,0.000979,pass
+bf_2,back focal distance,position 2,mm,37.387,0.075,printed,37.3877,0.000747,pass
+bf_3,back focal distance,position 3,mm,37.387,0.075,printed,37.3873,0.000278,pass
+bf_4,back focal distance,position 4,mm,37.387,0.075,printed,37.3878,0.000805,pass
+bf_5,back focal distance,position 5,mm,37.387,0.075,printed,37.3837,-0.00325,pass
+bf_6,back focal distance,position 6,mm,37.387,0.075,printed,37.3885,0.00149,pass
+magnification_1,magnification,position 1,1,-0.02,8e-05,printed,-0.0200004,-3.77e-07,pass
+magnification_2,magnification,position 2,1,-0.04,0.00016,printed,-0.0400011,-1.09e-06,pass
+magnification_3,magnification,position 3,1,-0.05,0.0002,printed,-0.0500013,-1.27e-06,pass
+magnification_4,magnification,position 4,1,-0.08,0.00032,printed,-0.0799997,2.85e-07,pass
+magnification_5,magnification,position 5,1,-0.1,0.0004,printed,-0.0999747,2.53e-05,pass
+magnification_6,magnification,position 6,1,-0.12,0.00048,printed,-0.120002,-2.34e-06,pass

@@ -1,7 +1,7 @@
 # RayOptics 0.9.12
 
 [github.com/mjhoptics/ray-optics](https://github.com/mjhoptics/ray-optics), version 0.9.12 from PyPI,
-run with Python 3.13 on Linux on 2026-12-29.
+run with Python 3.13 on Linux from 2026-12-29 to 30.
 
 ```
 python -m venv rayoptics-0.9.12
@@ -9,13 +9,15 @@ rayoptics-0.9.12/bin/pip install rayoptics==0.9.12
 rayoptics-0.9.12/bin/python benchmarks/run.py rayoptics 0.9.12
 ```
 
-It takes a few minutes. On a Linux machine without a desktop, the import needs the system
+It takes about ten minutes on four processor cores. On a Linux machine without a desktop, the import needs the system
 libraries `libegl1` and `libgl1`.
 
 The models of the core set were written by hand by Claude (Anthropic) from the `lens.md` files, the
 others by a program, see [INSTRUCTIONS.md](../../INSTRUCTIONS.md).
 
 ## Notes on the models
+
+The faults of the package are described in [SUMMARY.md](SUMMARY.md).
 
 - Glasses given as index and Abbe number use the package's own glass model at the d line. The
   anamorphic lens is given at the e line and uses constant indices.

@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective_1,"focal length of surfaces 1 to 10, the objective",position 1,mm,5.704753,0.0029,printed,5.70475,-3.75e-07,pass
+f_objective_2,"focal length of surfaces 1 to 10, the objective",position 2,mm,20.55027,0.0103,printed,20.5503,4.7e-06,pass
+magnification_1,angular magnification for small angles,position 1,,-0.29,0.008,printed,,,not calculated
+magnification_2,angular magnification for small angles,position 2,,-1.04,0.008,printed,,,not calculated

@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,57.711,0.231,printed,57.7109,-9.31e-05,pass
+f_2,focal length,position 2,mm,58.462,0.234,printed,58.4615,-0.000464,pass
+f_3,focal length,position 3,mm,59.633,0.239,printed,59.6334,0.000382,pass
+dioptre_1,convergence of the light behind the last surface,position 1,1/m,0.462,0.1,printed,,,not calculated
+dioptre_2,convergence of the light behind the last surface,position 2,1/m,-0.537,0.1,printed,,,not calculated
+dioptre_3,convergence of the light behind the last surface,position 3,1/m,-2.075,0.1,printed,,,not calculated
+finder_1,"size of the picture in the finder with a camera lens of 50 mm, which is 50 mm divided by the focal length",position 1,,0.867,0.004,printed,,,not calculated
+finder_2,"size of the picture in the finder with a camera lens of 50 mm, which is 50 mm divided by the focal length",position 2,,0.855,0.004,printed,,,not calculated
+finder_3,"size of the picture in the finder with a camera lens of 50 mm, which is 50 mm divided by the focal length",position 3,,0.839,0.004,printed,,,not calculated

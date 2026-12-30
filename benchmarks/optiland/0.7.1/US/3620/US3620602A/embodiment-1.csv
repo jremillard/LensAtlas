@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+gamma_1,"angular magnification, absolute value","position 1, small angles",,0.6451612903,0.0129,printed,,,not calculated
+gamma_2,"angular magnification, absolute value","position 2, small angles",,1.935483871,0.0387,printed,,,not calculated
+f_group2,"focal length of the second group, surfaces 6 to 10",,mm,-18.88,0.04,printed,-18.8848,-0.00476,pass

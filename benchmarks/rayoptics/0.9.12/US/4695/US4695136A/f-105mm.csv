@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,105,0.42,printed,105.087,0.0871,pass
+bf,distance from the last lens to the image,,mm,28.05,0.6,printed,,,not calculated
+length,"length of the lens, first to last vertex",,mm,98.09,0.4,printed,,,not calculated

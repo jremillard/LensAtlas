@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_front,focal length of the front element,surfaces 1 to 2,mm,-41.69,0.02,printed,-41.6903,-0.000269,pass
+f_rear,focal length of the rear element,surfaces 3 to 4,mm,74.999,0.02,printed,74.9997,0.000706,pass
+beam_magnification,width of the parallel beam behind the lens divided by the width in front,,,1.8,0.02,printed,,,not calculated

@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,103.2,0.413,printed,103.193,-0.0071,pass
+f_att,focal length of the attachment,surfaces 14 to 25,mm,-74.266,0.3,printed,-74.2607,0.00529,pass

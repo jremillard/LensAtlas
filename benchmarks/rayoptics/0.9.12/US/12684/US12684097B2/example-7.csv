@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,-4.05,0.012,printed,-4.05063,-0.000635,pass
+f_2,focal length,position 2,mm,-4.66,0.014,printed,-4.65638,0.00362,pass
+image_1,distance of the image from the last surface,position 1,mm,0.1972,0.07,printed,0.160128,-0.0371,pass
+image_2,distance of the image from the last surface,position 2,mm,0.1972,0.07,printed,0.153415,-0.0438,pass

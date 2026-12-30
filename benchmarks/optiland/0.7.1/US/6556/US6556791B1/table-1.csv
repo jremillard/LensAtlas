@@ -1,0 +1,11 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,3.38,0.0135,printed,3.38113,0.00113,pass
+f_2,focal length,position 2,mm,3.996,0.016,printed,3.99737,0.00137,pass
+f_3,focal length,position 3,mm,4.461,0.0178,printed,4.46262,0.00162,pass
+f_4,focal length,position 4,mm,5.438,0.0218,printed,5.43991,0.00191,pass
+f_5,focal length,position 5,mm,6.354,0.0254,printed,6.3564,0.0024,pass
+f_6,focal length,position 6,mm,7.4,0.0296,printed,7.40301,0.00301,pass
+front_1_to_2,focal length of surfaces 1 to 2,,mm,-11.37,0.0455,printed,-11.3696,0.000447,pass
+front_3_to_4,focal length of surfaces 3 to 4,,mm,9.59,0.0384,printed,9.58737,-0.00263,pass
+lens_3,focal length of the S-LAH58 lens,,mm,3.86,0.0154,printed,,,not calculated
+lens_4,focal length of the S-TIH53 lens,,mm,-6.3,0.0252,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,70.29,0.281,printed,70.4073,0.117,pass
+m,magnification,from the document,,-0.23622,0.00023622,printed,-0.236217,3.13e-06,pass
+bf,"back focus, in air",from the last surface,mm,1.01,0.06,printed,,,not calculated

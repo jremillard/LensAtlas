@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial focus from the last surface,,mm,42.2378,0.006,printed,42.2381,0.00028,pass

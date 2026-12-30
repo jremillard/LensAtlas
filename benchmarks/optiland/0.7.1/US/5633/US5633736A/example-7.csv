@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,54.03,0.108,printed,54.0297,-0.000336,pass
+bf,distance from the last surface to the image,,mm,24.581,0.02,printed,24.5806,-0.000384,pass
+image_height,height of the middle ray at 8.2306 degrees,stop 70 in front of surface 1,mm,7.7573,0.023,printed,,,not calculated

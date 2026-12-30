@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,4.834,0.0193,printed,4.834,-2.2e-06,pass
+bf,"distance from the last surface to the focus, inside the plate: its thickness",,mm,1.2,0.0048,printed,,,not calculated

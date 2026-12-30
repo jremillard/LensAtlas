@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_40,focal length of surfaces 17 to 18,,mm,-5.3,0.02,printed,-5.2997,0.000297,pass
+f_C,focal length of surfaces 19 to 20,,mm,10.29,0.02,printed,10.2865,-0.00347,pass
+f_50,focal length of surfaces 25 to 26,,mm,20.21,0.02,printed,20.2046,-0.00537,pass

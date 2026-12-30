@@ -1,0 +1,165 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Zoom beam expander for a skin laser, spot 1 to 5 mm
+NOTE 0 US5558666A, Table of the zoom positions,
+NOTE 0 Lens data from LensAtlas, designs/US/5558/US5558666A/zoom-table/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 5 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 1 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.5875618 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM zinc selenide
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 2
+  GLAS ___BLANK 1 0 2.4028 0 0 0 0 0 0 0
+  DIAM 2.5 0 0 0 1 ""
+SURF 2
+  TYPE STANDARD
+  CURV 1.7943656917279744E-02 0 0 0 0 ""
+  DISZ 19.961
+  DIAM 2.5 0 0 0 1 ""
+SURF 3
+  COMM zinc selenide
+  TYPE STANDARD
+  CURV 2.5062656641604012E-02 0 0 0 0 ""
+  DISZ 4
+  GLAS ___BLANK 1 0 2.4028 0 0 0 0 0 0 0
+  DIAM 6.33931 0 0 0 1 ""
+SURF 4
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 38.316
+  DIAM 6.10311 0 0 0 1 ""
+SURF 5
+  COMM zinc selenide
+  TYPE STANDARD
+  CURV -4.5045045045045050E-02 0 0 0 0 ""
+  DISZ 2
+  GLAS ___BLANK 1 0 2.4028 0 0 0 0 0 0 0
+  DIAM 2.46779 0 0 0 1 ""
+SURF 6
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 133.723
+  DIAM 2.46449 0 0 0 1 ""
+SURF 7
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 2.05812 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 18 1
+THIC   2   1 19.961 0 0 0 1 1 1 0 0 "" 0
+THIC   2   2 15.542 0 0 0 1 1 1 0 0 "" 0
+THIC   2   3 14.241 0 0 0 1 1 1 0 0 "" 0
+THIC   2   4 15.714 0 0 0 1 1 1 0 0 "" 0
+THIC   2   5 17.49 0 0 0 1 1 1 0 0 "" 0
+THIC   2   6 19.961 0 0 0 1 1 1 0 0 "" 0
+THIC   2   7 22.585 0 0 0 1 1 1 0 0 "" 0
+THIC   2   8 25.324 0 0 0 1 1 1 0 0 "" 0
+THIC   2   9 28.183 0 0 0 1 1 1 0 0 "" 0
+THIC   2  10 31.168 0 0 0 1 1 1 0 0 "" 0
+THIC   2  11 34.284 0 0 0 1 1 1 0 0 "" 0
+THIC   2  12 37.538 0 0 0 1 1 1 0 0 "" 0
+THIC   2  13 40.934 0 0 0 1 1 1 0 0 "" 0
+THIC   2  14 44.48 0 0 0 1 1 1 0 0 "" 0
+THIC   2  15 48.181 0 0 0 1 1 1 0 0 "" 0
+THIC   2  16 52.045 0 0 0 1 1 1 0 0 "" 0
+THIC   2  17 56.08 0 0 0 1 1 1 0 0 "" 0
+THIC   2  18 60.291 0 0 0 1 1 1 0 0 "" 0
+THIC   4   1 38.316 0 0 0 1 1 1 0 0 "" 0
+THIC   4   2 42.238 0 0 0 1 1 1 0 0 "" 0
+THIC   4   3 43.463 0 0 0 1 1 1 0 0 "" 0
+THIC   4   4 41.426 0 0 0 1 1 1 0 0 "" 0
+THIC   4   5 39.428 0 0 0 1 1 1 0 0 "" 0
+THIC   4   6 37.055 0 0 0 1 1 1 0 0 "" 0
+THIC   4   7 34.969 0 0 0 1 1 1 0 0 "" 0
+THIC   4   8 33.151 0 0 0 1 1 1 0 0 "" 0
+THIC   4   9 31.529 0 0 0 1 1 1 0 0 "" 0
+THIC   4  10 30.072 0 0 0 1 1 1 0 0 "" 0
+THIC   4  11 28.758 0 0 0 1 1 1 0 0 "" 0
+THIC   4  12 27.565 0 0 0 1 1 1 0 0 "" 0
+THIC   4  13 26.48 0 0 0 1 1 1 0 0 "" 0
+THIC   4  14 25.488 0 0 0 1 1 1 0 0 "" 0
+THIC   4  15 24.581 0 0 0 1 1 1 0 0 "" 0
+THIC   4  16 23.746 0 0 0 1 1 1 0 0 "" 0
+THIC   4  17 22.977 0 0 0 1 1 1 0 0 "" 0
+THIC   4  18 22.267 0 0 0 1 1 1 0 0 "" 0
+THIC   6   1 133.723 0 0 0 1 1 1 0 0 "" 0
+THIC   6   2 134.22 0 0 0 1 1 1 0 0 "" 0
+THIC   6   3 134.296 0 0 0 1 1 1 0 0 "" 0
+THIC   6   4 134.86 0 0 0 1 1 1 0 0 "" 0
+THIC   6   5 135.082 0 0 0 1 1 1 0 0 "" 0
+THIC   6   6 134.984 0 0 0 1 1 1 0 0 "" 0
+THIC   6   7 134.446 0 0 0 1 1 1 0 0 "" 0
+THIC   6   8 133.525 0 0 0 1 1 1 0 0 "" 0
+THIC   6   9 132.288 0 0 0 1 1 1 0 0 "" 0
+THIC   6  10 130.76 0 0 0 1 1 1 0 0 "" 0
+THIC   6  11 128.958 0 0 0 1 1 1 0 0 "" 0
+THIC   6  12 126.897 0 0 0 1 1 1 0 0 "" 0
+THIC   6  13 124.586 0 0 0 1 1 1 0 0 "" 0
+THIC   6  14 122.032 0 0 0 1 1 1 0 0 "" 0
+THIC   6  15 119.238 0 0 0 1 1 1 0 0 "" 0
+THIC   6  16 116.209 0 0 0 1 1 1 0 0 "" 0
+THIC   6  17 112.943 0 0 0 1 1 1 0 0 "" 0
+THIC   6  18 109.442 0 0 0 1 1 1 0 0 "" 0

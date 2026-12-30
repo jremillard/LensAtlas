@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.547,0.00619,printed,1.54702,2.22e-05,pass
+f_obj,focal length of the objective,surfaces 5 to 8,mm,1.765,0.0141,printed,1.76461,-0.000388,pass
+image,paraxial image distance,in the disc,mm,0.1,0.005,printed,0.100387,0.000387,pass

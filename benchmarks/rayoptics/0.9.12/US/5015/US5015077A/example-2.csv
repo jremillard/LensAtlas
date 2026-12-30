@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,42.3,0.17,printed,42.305,0.00504,pass
+f_2,focal length,position 2,mm,26,0.1,printed,25.963,-0.037,pass
+f_3,focal length,position 3,mm,19.8,0.08,printed,19.823,0.023,pass
+magnification_1,magnification,position 1,,-0.04348,0.0009,printed,-0.0434793,7.12e-07,pass
+magnification_3,magnification,position 3,,-0.02,0.0004,printed,-0.0200058,-5.84e-06,pass
+length,"sum of all thicknesses, surface 1 to the last one",,mm,68.965,0.06,printed,,,not calculated

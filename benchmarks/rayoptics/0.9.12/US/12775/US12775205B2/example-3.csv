@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,"printed as Fno, see the notes; without sign",mm,-1.433,0.002,printed,-1.43415,-0.00115,pass
+fM1,focal length of the first mirror (surface 22),"alone, as in the patent R/2",mm,32.078,0.001,printed,,,not calculated
+fM2,focal length of the second mirror (surface 25),"alone, R/2",mm,230.649,0.001,printed,,,not calculated
+fM3,focal length of the third mirror (surface 28),"alone, R/2",mm,-26.504,0.001,printed,,,not calculated

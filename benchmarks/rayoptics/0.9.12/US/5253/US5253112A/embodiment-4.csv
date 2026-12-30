@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_ML,focal length of the objective,surfaces 1 to 24 alone,mm,294,1.2,printed,293.386,-0.614,pass
+f_R,focal length of the converter lens,surfaces 25 to 37 alone,mm,-84.235,0.05,printed,-84.2354,-0.00037,pass
+fg_1,focal length of a part of the converter lens,surfaces 25 to 30 alone,mm,415.181,0.01,printed,415.181,-0.00049,pass
+fg_2,focal length of a part of the converter lens,surfaces 31 to 33 alone,mm,-37.067,0.01,printed,-37.0669,0.000124,pass
+fg_3,focal length of a part of the converter lens,surfaces 34 to 37 alone,mm,96.902,0.01,printed,96.9016,-0.000381,pass

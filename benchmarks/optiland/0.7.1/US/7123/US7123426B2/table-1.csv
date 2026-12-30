@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,8.806583,0.0352,printed,8.8061,-0.000488,pass
+magnification,magnification,,,-0.01134926,4.54e-05,printed,-0.0113487,6.05e-07,pass
+bfl,"paraxial focus from the last surface, object at infinity",,mm,0.4613371,0.004,printed,0.46224,0.000902,pass

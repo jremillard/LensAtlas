@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,"image distance from the last lens face, in the slide glass",parallel light,mm,1.2,0.06,printed,1.14633,-0.0537,pass

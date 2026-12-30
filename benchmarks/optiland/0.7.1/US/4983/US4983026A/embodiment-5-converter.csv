@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,68,0.272,printed,67.9974,-0.00257,pass
+bf,paraxial focus from the last surface,,mm,36.965,0.408,printed,36.9648,-0.000193,pass
+ratio,power of the first converter lens divided by that of the whole converter,,,-1.24,0.006,printed,,,not calculated

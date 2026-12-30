@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fr,focal length of the first two lenses,surfaces 1 to 4,mm,18.41,0.012,printed,18.3951,-0.0149,fail
+ftheta,focal length of the last lens,surfaces 5 to 6,mm,33.06,0.04,printed,33.0398,-0.0202,pass

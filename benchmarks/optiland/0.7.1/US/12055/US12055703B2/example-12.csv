@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+dioptre_1,convergence of the light behind the last surface,"at the pupil of the eye, position 1",1/m,-1,0.1,printed,,,not calculated
+f_2,focal length,position 2,mm,22.57,0.0903,printed,22.5703,0.000266,pass
+dioptre_2,convergence of the light behind the last surface,"at the pupil of the eye, position 2",1/m,0,0.1,printed,,,not calculated
+dioptre_3,convergence of the light behind the last surface,"at the pupil of the eye, position 3",1/m,1,0.1,printed,,,not calculated

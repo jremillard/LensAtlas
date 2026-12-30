@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fc,focal length of a converter lens,surfaces 7 and 8 alone,mm,-35.66,0.02,printed,-35.6674,-0.00738,pass

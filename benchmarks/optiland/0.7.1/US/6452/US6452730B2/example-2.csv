@@ -1,0 +1,19 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,36,0.144,printed,36.0002,0.000195,pass
+bf_1,paraxial focus from the last surface,position 1,mm,41.43898,0.216,printed,41.4393,0.000326,pass
+f_2,focal length,position 2,mm,50,0.2,printed,50.0003,0.000333,pass
+bf_2,paraxial focus from the last surface,position 2,mm,50.5008,0.3,printed,50.5013,0.000454,pass
+f_3,focal length,position 3,mm,77.6,0.31,printed,77.6007,0.000726,pass
+bf_3,paraxial focus from the last surface,position 3,mm,68.36552,0.4656,printed,68.3663,0.000796,pass
+bf_4,paraxial image from the last surface,position 4,mm,41.43941,0.006,printed,41.4397,0.000316,pass
+m_4,magnification,position 4,,-0.03333,0.00016665,printed,-0.0333458,-1.58e-05,pass
+bf_5,paraxial image from the last surface,position 5,mm,50.50122,0.006,printed,50.5017,0.000455,pass
+m_5,magnification,position 5,,-0.03333,0.00016665,printed,-0.0333424,-1.24e-05,pass
+bf_6,paraxial image from the last surface,position 6,mm,68.36594,0.006,printed,68.3667,0.000788,pass
+m_6,magnification,position 6,,-0.03333,0.00016665,printed,-0.0333394,-9.36e-06,pass
+bf_7,paraxial image from the last surface,position 7,mm,41.44092,0.006,printed,41.4412,0.000319,pass
+m_7,magnification,position 7,,-0.0714,0.000357,printed,-0.0714652,-6.52e-05,pass
+bf_8,paraxial image from the last surface,position 8,mm,50.50454,0.006,printed,50.505,0.000444,pass
+m_8,magnification,position 8,,-0.09917,0.00049585,printed,-0.0992605,-9.05e-05,pass
+bf_9,paraxial image from the last surface,position 9,mm,68.37454,0.006,printed,68.3753,0.000761,pass
+m_9,magnification,position 9,,-0.15392,0.0007696,printed,-0.154063,-0.000143,pass

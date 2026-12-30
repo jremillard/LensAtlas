@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,39.01,0.4,printed,38.9783,-0.0317,pass
+f_2,focal length,position 2,mm,60.02,0.4,printed,59.9849,-0.0351,pass
+f_3,focal length,position 3,mm,82.57,0.4,printed,82.4406,-0.129,pass
+back_1,"back focus as printed, rounded",position 1,mm,15.14,0.6,printed,,,not calculated
+back_2,"back focus as printed, rounded",position 2,mm,38.27,0.6,printed,,,not calculated
+back_3,"back focus as printed, rounded",position 3,mm,63.02,0.6,printed,,,not calculated

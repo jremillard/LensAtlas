@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+diopters_1,vergence of the light at the eye for an object on the focusing screen,position 1,1/m,1,0.05,printed,,,not calculated
+diopters_2,vergence of the light at the eye for an object on the focusing screen,position 2,1/m,0,0.05,printed,,,not calculated
+diopters_3,vergence of the light at the eye for an object on the focusing screen,position 3,1/m,-3,0.05,printed,,,not calculated
+f_2,focal length,position 2,mm,67.097,0.03,printed,67.0964,-0.000557,pass

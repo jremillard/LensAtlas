@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,-1,0.01,printed,-0.99946,0.00054,pass
+f_pupil_relay,focal length of the pupil relay lens,surfaces 1 to 6,mm,87.017,0.696,printed,87.0174,0.000436,pass
+f_image_relay_1,focal length of the first unit of the image relay lens,surfaces 7 to 11,mm,166.558,1.332,printed,166.558,0.000463,pass
+f_image_relay_2,focal length of the second unit of the image relay lens,surfaces 12 to 16,mm,180,1.44,printed,179.991,-0.00888,pass

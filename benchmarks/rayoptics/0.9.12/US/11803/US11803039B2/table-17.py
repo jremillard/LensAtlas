@@ -1,4 +1,4 @@
-"""US11803039B2/table-17: wide-angle lens, 6 elements, 2.347 mm, f/2.04. RayOptics 0.9.12.
+"""Wide-angle lens, 6 elements, 2.347 mm, f/2.04. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -12,65 +12,71 @@ from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 587.5618  # nm
-STOP = 1
-EPD = 2.347 / 2.04
-HALF_FIELD = 60.0
+STOP = 6
+EPD = 1.15049
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (0.0, -2.157, None),  # 1: stop
-    (-3.719, 0.587, (1.5444, 55.82)),
-    (69.794, 1.044, None),
-    (1.918, 0.495, (1.5444, 55.82)),
-    (50.283, 0.29, None),  # 5
-    (-33.707, 0.468, (1.5267, 76.6)),
-    (-4.687, 0.157, None),
-    (10.558, 0.268, (1.67, 19.39)),
-    (4.28, 0.213, None),
-    (-7.604, 1.142, (1.5444, 55.82)),  # 10
-    (-0.773, 0.05, None),
-    (3.851, 0.525, (1.6153, 25.94)),
-    (0.781, 0.738, None),
-    (0.0, 0.21, (1.5168, 64.17)),
-    (0.0, 0.353, None),  # 15
-]
-
-ASPHERES = {  # surface: K, A4, A6, ... A20
-    2: (-30.351, 7.3023e-02, -2.8093e-02, 9.8547e-03, -2.5012e-03, 4.1661e-04, -3.8995e-05, 6.978e-07, 1.9363e-07, -1.192e-08),
-    3: (0.0, 1.9127e-01, -1.3771e-01, 2.0628e-01, -2.7213e-01, 2.665e-01, -1.7238e-01, 6.9535e-02, -1.5761e-02, 1.5112e-03),
-    4: (-0.79791, 4.7188e-02, -3.4172e-02, 2.4496e-02, 7.7836e-01, -3.9677e+00, 9.0851e+00, -1.126e+01, 7.2794e+00, -1.9455e+00),
-    5: (-61.047, 1.5409e-02, -2.3736e-01, 2.243e+00, -1.3382e+01, 4.9474e+01, -1.1559e+02, 1.6508e+02, -1.3142e+02, 4.4592e+01),
-    6: (0.0, -4.9108e-02, 1.0576e-01, -1.529e+00, 7.5059e+00, -2.3684e+01, 4.5965e+01, -5.3096e+01, 3.1481e+01, -6.5593e+00),
-    7: (-0.15878, -9.8232e-02, -7.6435e-01, 5.3422e+00, -2.2674e+01, 5.9819e+01, -9.999e+01, 1.0246e+02, -5.8882e+01, 1.4564e+01),
-    8: (0.0, -3.1889e-01, 2.3329e-01, -1.6578e+00, 6.69e+00, -1.6353e+01, 2.4866e+01, -2.2882e+01, 1.1507e+01, -2.3982e+00),
-    9: (-98.55, -3.384e-02, -2.0006e-01, 3.9649e-01, -4.8058e-01, 4.3824e-01, -2.8694e-01, 1.2275e-01, -3.0029e-02, 3.1507e-03),
-    10: (-14.522, -2.8291e-02, 6.6033e-02, -7.0711e-02, 4.9097e-02, -2.2178e-02, 6.8538e-03, -1.472e-03, 1.9434e-04, -1.1245e-05),
-    11: (-3.5855, -1.4759e-01, 1.0129e-01, -5.3109e-02, 1.6972e-02, 5.0684e-03, -5.7361e-03, 1.7537e-03, -2.4029e-04, 1.2772e-05),
-    12: (-0.035782, -1.126e-01, 3.6471e-02, -9.7231e-03, 2.2072e-03, -3.6885e-04, 4.1379e-05, -2.928e-06, 1.1801e-07, -2.0656e-09),
-    13: (-5.1098, -5.1158e-02, 1.6437e-02, -4.3666e-03, 8.2516e-04, -1.0564e-04, 8.8705e-06, -4.6537e-07, 1.3917e-08, -1.8427e-10),
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16, A18, A20
+    2: (-30.351, 0.073023, -0.028093, 0.0098547, -0.0025012, 0.00041661, -3.8995e-05, 6.978e-07, 1.9363e-07, -1.192e-08),
+    3: (0.0, 0.19127, -0.13771, 0.20628, -0.27213, 0.2665, -0.17238, 0.069535, -0.015761, 0.0015112),
+    4: (-0.79791, 0.047188, -0.034172, 0.024496, 0.77836, -3.9677, 9.0851, -11.26, 7.2794, -1.9455),
+    5: (-61.047, 0.015409, -0.23736, 2.243, -13.382, 49.474, -115.59, 165.08, -131.42, 44.592),
+    7: (0.0, -0.049108, 0.10576, -1.529, 7.5059, -23.684, 45.965, -53.096, 31.481, -6.5593),
+    8: (-0.15878, -0.098232, -0.76435, 5.3422, -22.674, 59.819, -99.99, 102.46, -58.882, 14.564),
+    9: (0.0, -0.31889, 0.23329, -1.6578, 6.69, -16.353, 24.866, -22.882, 11.507, -2.3982),
+    10: (-98.55, -0.03384, -0.20006, 0.39649, -0.48058, 0.43824, -0.28694, 0.12275, -0.030029, 0.0031507),
+    11: (-14.522, -0.028291, 0.066033, -0.070711, 0.049097, -0.022178, 0.0068538, -0.001472, 0.00019434, -1.1245e-05),
+    12: (-3.5855, -0.14759, 0.10129, -0.053109, 0.016972, 0.0050684, -0.0057361, 0.0017537, -0.00024029, 1.2772e-05),
+    13: (-0.035782, -0.1126, 0.036471, -0.0097231, 0.0022072, -0.00036885, 4.1379e-05, -2.928e-06, 1.1801e-07, -2.0656e-09),
+    14: (-5.1098, -0.051158, 0.016437, -0.0043666, 0.00082516, -0.00010564, 8.8705e-06, -4.6537e-07, 1.3917e-08, -1.8427e-10),
 }  # fmt: skip
 
-opm = OpticalModel()
-opm.radius_mode = True
-sm, osp = opm["seq_model"], opm["optical_spec"]
-osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
-osp["fov"] = FieldSpec(
-    osp, key=["object", "angle"], value=HALF_FIELD, flds=[0.0, HALF_FIELD], is_wide_angle=True
-)
-osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
-sm.do_apertures = False
-sm.gaps[0].thi = 1e10
-for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, *(glass or ())])
-    if number == STOP:
-        sm.set_stop()
-    if number in ASPHERES:
-        conic, *terms = ASPHERES[number]
-        sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
-            r=radius,
-            cc=conic,
-            coefs=[0.0, *terms],  # starts with r^2
-        )
-opm.update_model()
+ROWS = [  # radius (0 is flat), thickness, index
+    (0.0, -2.157, None),  # 1
+    (-3.719, 0.587, 1.5444),
+    (69.794, 1.044, None),
+    (1.918, 0.495, 1.5444),
+    (50.283, 0.031, None),  # 5
+    (0.0, 0.259, None),  # 6: stop
+    (-33.707, 0.468, 1.5267),
+    (-4.687, 0.157, None),
+    (10.558, 0.268, 1.67),
+    (4.28, 0.213, None),  # 10
+    (-7.604, 1.142, 1.5444),
+    (-0.773, 0.05, None),
+    (3.851, 0.525, 1.6153),
+    (0.781, 0.738, None),
+    (0.0, 0.21, 1.5168),  # 15
+    (0.0, 0.353, None),  # 16
+]
+
+
+def build(table, epd=EPD, angle=0.0, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle or 1.0, flds=[0.0, angle or 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
 
 
 def chief_ray_height(opm):
@@ -86,7 +92,9 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-lens = opm
-out = {"f": lens["analysis_results"]["parax_data"].fod.efl}
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+lens = build(ROWS, angle=60.0)
 out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

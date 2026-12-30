@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,68.434,0.274,printed,68.4337,-0.000306,pass
+bf,paraxial focus from the last surface,,mm,1.328,0.410604,printed,1.32797,-3e-05,pass

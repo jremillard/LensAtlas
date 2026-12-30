@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length at 546.1 nm,,mm,1.858154,0.0004,printed,,,not calculated
+magnification,lateral magnification,,,-0.00379459,0.00002,printed,-0.00372947,6.51e-05,fail
+ih,"image height of the chief ray, magnitude",40.05 deg,mm,1.542,0.005,printed,1.54363,0.00163,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,21.63,0.0865,printed,21.6301,0.0001,pass
+bf,paraxial focus from the last surface,,mm,19.09,0.012,printed,19.0925,0.0025,pass
+front_focus,"distance from surface 1 to the front focal point, in front of the lens",,mm,16.72,0.012,printed,,,not calculated

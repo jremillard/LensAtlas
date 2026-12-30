@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,4.18,0.017,printed,4.17292,-0.00708,pass
+bf_air,"paraxial image from surface 4, without the filter",air behind surface 4,mm,6.97,0.02,printed,,,not calculated
+f1_over_f,focal length of element 1 divided by that of the lens,,,-1.27,0.015,printed,,,not calculated

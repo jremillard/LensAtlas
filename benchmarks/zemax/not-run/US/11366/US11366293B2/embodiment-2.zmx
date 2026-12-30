@@ -5,6 +5,7 @@ NOTE 0 US11366293B2, Embodiment 2, TABLE-US-00005
 NOTE 0 Lens data from LensAtlas, designs/US/11366/US11366293B2/embodiment-2/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -63,12 +64,11 @@ SURF 0
   DISZ INFINITY
   DIAM 0 0 0 0 1 ""
 SURF 1
-  STOP
-  COMM stop in the patent
+  COMM printed place of the stop
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ -0.772
-  DIAM 0.276364 0 0 0 1 ""
+  DIAM 0.351687 0 0 0 1 ""
 SURF 2
   COMM 1 in the patent, element 1
   TYPE EVENASPH
@@ -84,7 +84,7 @@ SURF 2
   DISZ 0.615
   GLAS ___BLANK 1 0 1.67 19.39 0 0 0 0 0 0
   CONI -13.698
-  DIAM 0.842263 0 0 0 1 ""
+  DIAM 0.820376 0 0 0 1 ""
 SURF 3
   COMM 2 in the patent
   TYPE EVENASPH
@@ -97,10 +97,17 @@ SURF 3
   PARM 6 208050
   PARM 7 -698480
   PARM 8 933580
-  DISZ 0.162
+  DISZ 0.157
   CONI -21.149
-  DIAM 0.326524 0 0 0 1 ""
+  DIAM 0.311934 0 0 0 1 ""
 SURF 4
+  STOP
+  COMM stop, 0.157 behind surface 3
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.005
+  DIAM 0.260945 0 0 0 1 ""
+SURF 5
   COMM 3 in the patent, element 2
   TYPE EVENASPH
   CURV 4.1237113402061859E-01 0 0 0 0 ""
@@ -115,8 +122,8 @@ SURF 4
   DISZ 0.778
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI -104.01
-  DIAM 0.277582 0 0 0 1 ""
-SURF 5
+  DIAM 0.329731 0 0 0 1 ""
+SURF 6
   COMM 4 in the patent
   TYPE EVENASPH
   CURV 1.2376237623762376E+00 0 0 0 0 ""
@@ -130,8 +137,8 @@ SURF 5
   PARM 8 -5450.5
   DISZ 0.04
   CONI -55.171
-  DIAM 0.540935 0 0 0 1 ""
-SURF 6
+  DIAM 0.59235 0 0 0 1 ""
+SURF 7
   COMM 5 in the patent, element 3
   TYPE EVENASPH
   CURV 2.9239766081871341E+00 0 0 0 0 ""
@@ -146,8 +153,8 @@ SURF 6
   DISZ 0.65
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI -6.6483
-  DIAM 0.668188 0 0 0 1 ""
-SURF 7
+  DIAM 0.701121 0 0 0 1 ""
+SURF 8
   COMM 6 in the patent
   TYPE EVENASPH
   CURV -2.0449897750511248E+00 0 0 0 0 ""
@@ -161,8 +168,8 @@ SURF 7
   PARM 8 349.38
   DISZ 0.148
   CONI -0.97475
-  DIAM 0.737894 0 0 0 1 ""
-SURF 8
+  DIAM 0.766941 0 0 0 1 ""
+SURF 9
   COMM 7 in the patent, element 4
   TYPE EVENASPH
   CURV -3.3898305084745766E+00 0 0 0 0 ""
@@ -177,8 +184,8 @@ SURF 8
   DISZ 0.657
   GLAS ___BLANK 1 0 1.67 19.39 0 0 0 0 0 0
   CONI -3.3038
-  DIAM 0.74105 0 0 0 1 ""
-SURF 9
+  DIAM 0.77935 0 0 0 1 ""
+SURF 10
   COMM 8 in the patent
   TYPE EVENASPH
   CURV -1.5060240963855420E+00 0 0 0 0 ""
@@ -192,25 +199,25 @@ SURF 9
   PARM 8 0.25158
   DISZ 0.3
   CONI -4.2379
-  DIAM 1.02253 0 0 0 1 ""
-SURF 10
+  DIAM 1.04515 0 0 0 1 ""
+SURF 11
   COMM 9 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.21
   GLAS ___BLANK 1 0 1.5168 64.17 0 0 0 0 0 0
-  DIAM 1.26259 0 0 0 1 ""
-SURF 11
+  DIAM 1.26575 0 0 0 1 ""
+SURF 12
   COMM 10 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.24
-  DIAM 1.3127 0 0 0 1 ""
-SURF 12
+  DIAM 1.31161 0 0 0 1 ""
+SURF 13
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 1.41957 0 0 0 1 ""
+  DIAM 1.4066 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

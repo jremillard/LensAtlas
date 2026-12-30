@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,5.597,0.035,printed,5.62617,0.0292,pass
+fg1,"focal length of the attachment, surfaces 1 and 2",,mm,-148.534,0.03,printed,-148.528,0.00571,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,paraxial image from the last surface,object 81.9091 in front of surface 1,mm,-1,0.003,printed,-1.00151,-0.00151,pass
+m,magnification,"printed as beta, without sign",,0.25,0.0005,printed,0.249987,-1.26e-05,pass
+h,height of the image,"chief ray from the object height 60.033, printed as semi-diameter of the image",mm,15.01,0.02,printed,,,not calculated

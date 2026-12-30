@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,-20,0.01,printed,-19.9985,0.00152,pass
+magnification_G1,"magnification of lens G1 alone, in its place",,,2.697,0.027,printed,-19.9985,-22.7,fail
+magnification_G2,"magnification of lens G2 alone, in its place",,,-1.396,0.014,printed,-19.9985,-18.6,fail
+magnification_G3,"magnification of lens G3 alone, in its place",,,0.295,0.003,printed,-19.9985,-20.3,fail
+magnification_G4,"magnification of lens G4 alone, in its place",,,-1.357,0.014,printed,-19.9985,-18.6,fail
+magnification_G5,"magnification of lens G5 alone, in its place",,,0.356,0.004,printed,-19.9985,-20.4,fail
+magnification_G6,"magnification of lens G6 alone, in its place",,,-37.176,0.372,printed,-19.9985,17.2,fail

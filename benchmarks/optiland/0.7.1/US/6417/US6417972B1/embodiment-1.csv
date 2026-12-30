@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,49.77,0.15,printed,49.8196,0.0496,pass
+bf,paraxial image behind the last surface,,mm,8,0.13,printed,8.11787,0.118,pass
+f1,focal length of the first group,,mm,-117.48,0.7,printed,,,not calculated
+f2,focal length of the second group,,mm,-364.75,1.5,printed,,,not calculated
+f3,focal length of the third group,,mm,83.67,0.35,printed,,,not calculated

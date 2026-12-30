@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,15.7,0.0628,printed,15.6656,-0.0344,pass
+ratio_5,"focal length of the fifth lens over that of the whole lens, without sign",,,1.5,0.06,printed,,,not calculated

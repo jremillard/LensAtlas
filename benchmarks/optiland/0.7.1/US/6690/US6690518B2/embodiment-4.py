@@ -1,0 +1,82 @@
+"""Telescope objective with camera attachment, 1000 mm, f/12.5, embodiment 4. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 1  # not given in the patent
+EPD = 1.0  # no value depends on it
+
+ROWS = [  # radius, thickness, index
+    (178.4, 16.7, 1.497),  # 1
+    (-198.4, 2.4, None),
+    (-198.4, 6.0, 1.67003),
+    (-1583.3, 218.8, None),
+    (-171.7, 2.6, 1.5168),  # 5
+    (-243.9, 78.0, None),
+    (INF, 47.6, 1.5168),
+    (INF, 7.0, None),
+    (INF, 53.6, 1.5168),
+    (INF, 66.25, None),  # 10
+    (19.359, 6.0, 1.6968),
+    (71.908, 18.0, None),
+    (11.034, 3.0, 1.48749),
+    (15.863, 7.9, None),
+    (-6.5, 2.75, 1.834),  # 15
+    (17.648, 5.25, 1.6968),
+    (-10.589, 2.65, None),
+    (-154.937, 2.27, 1.6968),
+    (-18.633, 107.04, None),  # 19
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF, front=1.0):
+    lens = Optic("US6690518B2/embodiment-4")
+    lens.surfaces.add(index=0, thickness=distance, material=IdealMaterial(front))
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    """1 / power, so that it does not depend on the last medium and direction."""
+    y, u = lens.paraxial.marginal_ray()
+    index = value(lens.surfaces.n(WAVELENGTH)[-2])
+    return -value(y[1]) / (value(u[-2]) * index)
+
+
+def focus(lens):
+    """Paraxial, from the last row of the table."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {}
+lens = build(ROWS)
+out["bf"] = focus(lens)
+out["fo"] = focal_length(build(ROWS[0:10]))
+out["fa"] = focal_length(build(ROWS[10:19]))
+out["m"] = None  # this program cannot calculate it
+print(json.dumps(out))

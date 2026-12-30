@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_distance_1,distance from surface 7 to intermediate image 1,,mm,7,0.021,printed,,,not calculated
+image_distance_2,distance from surface 11 to intermediate image 2,,mm,79.1246,0.237,printed,,,not calculated
+image_distance_3,distance from surface 29 to intermediate image 3,,mm,14.1,0.042,printed,,,not calculated
+f,focal length,,mm,8.13,0.03,printed,8.12988,-0.00012,pass

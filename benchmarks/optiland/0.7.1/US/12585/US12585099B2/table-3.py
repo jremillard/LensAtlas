@@ -1,4 +1,4 @@
-"""US12585099B2/table-3: microscope objective, 12 elements, 6.57 mm, f/1.119. Optiland 0.7.1.
+"""Microscope objective, 12 elements, 6.57 mm, f/1.119. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,74 +6,58 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
-STOP = 1
-EPD = 6.57 / 1.119
-HALF_FIELD = 2.09
+WAVELENGTH = 0.5875618  # um
+STOP = 10
+EPD = 5.87131
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (INF, -53.475, None),  # 1: stop
-    (105.919, 1.0, (1.755, 52.34)),
+ROWS = [  # radius, thickness, index
+    (INF, -53.475, None),  # 1
+    (105.919, 1.0, 1.755),
     (8.942, 0.0, None),
-    (8.942, 13.561, (1.9229, 18.9)),
+    (8.942, 13.561, 1.9229),
     (7.397, 20.855, None),  # 5
-    (48.946, 5.585, (1.5691, 71.3)),
+    (48.946, 5.585, 1.5691),
     (-20.204, 0.0, None),
-    (-20.204, 1.045, (1.713, 53.83)),
-    (23.619, 0.0, None),
-    (23.619, 11.429, (1.5503, 75.5)),  # 10
+    (-20.204, 1.045, 1.713),
+    (23.619, 11.429, None),
+    (INF, -11.429, None),  # 10: stop
+    (23.619, 11.429, 1.5503),
     (-19.013, 2.879, None),
-    (111.823, 7.379, (1.437, 95.1)),
+    (111.823, 7.379, 1.437),
     (-42.672, 0.0, None),
-    (-42.672, 1.017, (1.7433, 49.24)),
-    (21.831, 0.0, None),  # 15
-    (21.831, 4.069, (1.437, 95.1)),
+    (-42.672, 1.017, 1.7433),  # 15
+    (21.831, 0.0, None),
+    (21.831, 4.069, 1.437),
     (-41.007, 26.733, None),
-    (29.26, 5.812, (1.4378, 94.52)),
-    (-29.294, 0.0, None),
-    (-29.294, 7.233, (1.8348, 42.73)),  # 20
+    (29.26, 5.812, 1.4378),
+    (-29.294, 0.0, None),  # 20
+    (-29.294, 7.233, 1.8348),
     (-76.699, 6.953, None),
-    (40.292, 2.433, (1.5928, 68.62)),
+    (40.292, 2.433, 1.5928),
     (600.375, 0.2, None),
-    (18.576, 5.64, (1.6921, 54.54)),
-    (48.665, 15.216, None),  # 25
+    (18.576, 5.64, 1.6921),  # 25
+    (48.665, 15.216, None),  # 26
 ]
-
-ELEMENTS = {
-    1: 2,
-    2: 4,
-    3: 6,
-    4: 8,
-    5: 10,
-    6: 12,
-    7: 14,
-    8: 16,
-    9: 18,
-    10: 20,
-    11: 22,
-    12: 24,
-}  # number: front surface
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle=0.0, first=1, stop=STOP):
-    """Surfaces of the lens from number `first` on."""
+def build(table, epd=EPD, angle=0.0, distance=INF):
     lens = Optic("US12585099B2/table-3")
-    lens.surfaces.add(index=0, thickness=INF)
-    for i, (radius, thickness, glass) in enumerate(table, start=1):
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-            is_stop=i == stop,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
         )
     lens.surfaces.add(index=len(table) + 1)
     lens.set_aperture("EPD", epd)
@@ -84,6 +68,10 @@ def build(table, epd, angle=0.0, first=1, stop=STOP):
     return lens
 
 
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
 def chief_ray_height(lens):
     lens.ray_tracer.set_aiming("robust")
     try:
@@ -92,11 +80,33 @@ def chief_ray_height(lens):
         return np.nan
 
 
-lens = build(ROWS, EPD, HALF_FIELD)
-out = {"f": value(lens.paraxial.f2())}
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[1]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[2][0], 0.0, None)]))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)]))
+radius, thickness, index = ROWS[5]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[6][0], 0.0, None)]))
+radius, thickness, index = ROWS[7]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[8][0], 0.0, None)]))
+radius, thickness, index = ROWS[10]
+out["f_element5"] = focal_length(build([(radius, thickness, index), (ROWS[11][0], 0.0, None)]))
+radius, thickness, index = ROWS[12]
+out["f_element6"] = focal_length(build([(radius, thickness, index), (ROWS[13][0], 0.0, None)]))
+radius, thickness, index = ROWS[14]
+out["f_element7"] = focal_length(build([(radius, thickness, index), (ROWS[15][0], 0.0, None)]))
+radius, thickness, index = ROWS[16]
+out["f_element8"] = focal_length(build([(radius, thickness, index), (ROWS[17][0], 0.0, None)]))
+radius, thickness, index = ROWS[18]
+out["f_element9"] = focal_length(build([(radius, thickness, index), (ROWS[19][0], 0.0, None)]))
+radius, thickness, index = ROWS[20]
+out["f_element10"] = focal_length(build([(radius, thickness, index), (ROWS[21][0], 0.0, None)]))
+radius, thickness, index = ROWS[22]
+out["f_element11"] = focal_length(build([(radius, thickness, index), (ROWS[23][0], 0.0, None)]))
+radius, thickness, index = ROWS[24]
+out["f_element12"] = focal_length(build([(radius, thickness, index), (ROWS[25][0], 0.0, None)]))
+lens = build(ROWS, angle=2.09)
 out["ih"] = chief_ray_height(lens)
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
 print(json.dumps(out))

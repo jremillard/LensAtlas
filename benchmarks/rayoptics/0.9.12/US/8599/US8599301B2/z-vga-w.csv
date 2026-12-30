@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+ftele,focal length in air,"position tele, object at infinity",mm,4.29,0.02,printed,,,not calculated
+fwide,focal length in air,"position wide, object at infinity",mm,2.15,0.02,printed,,,not calculated
+image,distance of the focus from the last surface,"position tele, object at infinity",mm,0.04,0.019,printed,0.0548103,0.0148,pass

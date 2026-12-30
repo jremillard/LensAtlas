@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_tessar,focal length of surfaces 1 to 7,,mm,123,0.6,printed,123.158,0.158,pass
+f_fresnel,"focal length of the Fresnel lens, surfaces 8 to 9",,mm,132,2.3,printed,134.146,2.15,pass

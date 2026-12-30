@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,5.4,0.0216,printed,5.40811,0.00811,pass
+bf,paraxial focus from the last surface,,mm,0.74,0.03,printed,0.724709,-0.0153,pass
+bf_glassfree,paraxial focus from surface 11 without the plates behind it,surfaces 1 to 11 only,mm,6.29,0.03,printed,,,not calculated

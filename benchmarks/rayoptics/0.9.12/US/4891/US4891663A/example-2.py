@@ -1,0 +1,67 @@
+"""Lithography lens for 248 nm, 1:5, NA 0.3. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 13  # not given in the patent
+EPD = 1.0  # no value depends on it
+DISTANCE = 432.831  # of the object
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (-856.71, 8.0, 1.52113),  # 1
+    (195.588, 6.82, None),
+    (256.89, 8.0, 1.52113),
+    (100.855, 75.5, None),
+    (229.819, 24.0, 1.52113),  # 5
+    (-156.275, 1.0, None),
+    (111.478, 15.0, 1.52113),
+    (300.96, 2.75, None),
+    (195.798, 17.0, 1.52113),
+    (451.07, 3.35, None),  # 10
+    (96.357, 42.0, 1.52113),
+    (45.106, 15.0, None),
+    (-117.115, 12.0, 1.52113),
+    (-168.64, 22.0, None),
+    (-43.27, 40.0, 1.52113),  # 15
+    (-79.931, 4.0, None),
+    (-9783.0, 18.0, 1.52113),
+    (-117.93, 1.95, None),
+    (423.48, 16.5, 1.52113),
+    (-270.027, 2.0, None),  # 20
+    (170.348, 18.5, 1.52113),
+    (329.598, 25.0, None),
+    (81.424, 20.0, 1.52113),
+    (107.27, 35.75291, None),  # 24
+]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+    opm.update_model()
+    return opm
+
+
+def magnification(opm):
+    return float(opm["analysis_results"]["parax_data"].fod.m)
+
+
+out = {}
+lens = build(ROWS, distance=DISTANCE)
+out["magnification"] = magnification(lens)
+print(json.dumps(out))

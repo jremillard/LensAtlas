@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_FLD,"focal length of the field lens, surfaces 1 to 3",,mm,23.658,0.0946,printed,23.6577,-0.000278,pass

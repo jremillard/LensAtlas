@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.48,0.00592,printed,1.47959,-0.000408,pass
+bf,image distance,behind the cover glass,mm,0.5,0.05,printed,0.535116,0.0351,pass
+f1_over_f,focal length of the first lens divided by that of the whole lens,,,-3.10727,0.0124,printed,,,not calculated

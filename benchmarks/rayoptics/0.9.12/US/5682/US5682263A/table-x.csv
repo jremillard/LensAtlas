@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,distance from the last surface to the image,best focus of the full aperture,mm,25.3365,0.507,printed,25.4582,0.122,pass

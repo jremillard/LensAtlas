@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_picture,"focal length with the curved picture surface counted as the last refracting surface, air behind it",,mm,137,0.548,printed,,,not calculated
+magnification,magnification,screen at the printed throw,,-0.12107,0.003,printed,-0.121682,-0.000612,pass

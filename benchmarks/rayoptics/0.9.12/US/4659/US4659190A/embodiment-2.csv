@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,99.9998,-0.00019,pass
+f_123,focal length of the first three components,,mm,68.636,0.275,printed,,,not calculated
+f_4,focal length of the fourth component,,mm,-131.001,0.524,printed,,,not calculated

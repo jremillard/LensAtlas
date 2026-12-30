@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,"paraxial image from the last surface, object at the given distance",,mm,0.03,0.075,printed,0.0885037,0.0585,pass

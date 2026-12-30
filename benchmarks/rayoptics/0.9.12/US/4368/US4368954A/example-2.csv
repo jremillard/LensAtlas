@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,9.228,0.0369,printed,9.22685,-0.00115,pass
+f_2,focal length,position 2,mm,20.091,0.0804,printed,20.0884,-0.00258,pass
+f_3,focal length,position 3,mm,43.805,0.175,printed,43.8003,-0.00473,pass
+f_IV,focal length of the group behind the diaphragm,,mm,20.292,0.03,printed,,,not calculated

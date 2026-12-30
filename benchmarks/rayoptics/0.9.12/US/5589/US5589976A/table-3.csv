@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective,focal length of surfaces 1 to 3,,mm,79.97,0.1,printed,79.9661,-0.00386,pass
+f_objective_converter,focal length of surfaces 1 to 9,,mm,104.16,0.12,printed,104.159,-0.000981,pass

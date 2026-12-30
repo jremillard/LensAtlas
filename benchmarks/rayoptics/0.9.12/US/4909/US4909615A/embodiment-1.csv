@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,46,0.184,printed,46.0916,0.0916,pass
+f_2,focal length,position 2,mm,36.5,0.146,printed,36.6231,0.123,pass
+f_3,focal length,position 3,mm,26.2,0.3,printed,26.4101,0.21,pass
+image_1,paraxial image distance behind the front of the film holder,"position 1, screen at 1316.5 mm",mm,3,0.3,printed,,,not calculated
+image_2,paraxial image distance behind the front of the film holder,"position 2, screen at 1316.5 mm",mm,3,0.3,printed,,,not calculated
+image_3,paraxial image distance behind the front of the film holder,"position 3, screen at 1316.5 mm",mm,3,0.3,printed,,,not calculated

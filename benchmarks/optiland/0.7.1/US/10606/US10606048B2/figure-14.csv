@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,x and y,,350,1,printed,-350.853,-701,fail

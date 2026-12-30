@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,4.9,0.0196,printed,4.89996,-3.58e-05,pass
+f_2,focal length,position 2,mm,23.287,0.0931,printed,23.2861,-0.000857,pass
+f_3,focal length,position 3,mm,45.1,0.18,printed,45.1032,0.00322,pass
+fw_f1,"focal length of the whole lens in position 1 divided by that of lens group 1 (surfaces 1 to 5), without sign",,,0.226,0.004,printed,,,not calculated
+fw_f2,"focal length of the whole lens in position 1 divided by that of lens group 2 (surfaces 6 to 10), without sign",,,1.155,0.006,printed,,,not calculated
+fw_f3,"focal length of the whole lens in position 1 divided by that of lens group 3 (surfaces 11 to 15), without sign",,,0.442,0.004,printed,,,not calculated
+fw_f4,"focal length of the whole lens in position 1 divided by that of lens group 4 (surfaces 16 to 17), without sign",,,0.401,0.004,printed,,,not calculated

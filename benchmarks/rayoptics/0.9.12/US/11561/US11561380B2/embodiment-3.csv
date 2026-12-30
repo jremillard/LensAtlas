@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,printed as f0,mm,0.945,0.002,printed,0.944883,-0.000117,pass
+fL1,focal length of the first lens,alone in air,mm,-4.49,0.005,printed,,,not calculated
+fL12,focal length of lenses 1 and 2,alone in air,mm,-1.319,0.003,printed,,,not calculated
+fL56,focal length of the cemented lens 5 and 6,alone in air,mm,6.27,0.05,printed,,,not calculated
+fR,"focal length of lenses 4 to 6, behind the stop",alone in air,mm,2.832,0.005,printed,,,not calculated

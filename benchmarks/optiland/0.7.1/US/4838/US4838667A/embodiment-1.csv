@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,46,0.18,printed,46.0017,0.00168,pass
+f_2,focal length,position 2,mm,39.3,0.16,printed,39.3363,0.0363,pass
+f_3,focal length,position 3,mm,34.3,0.14,printed,34.3277,0.0277,pass
+image_1,distance of the film behind the front of the film holder,position 1,mm,3,0.25,printed,,,not calculated
+image_2,distance of the film behind the front of the film holder,position 2,mm,3,0.25,printed,,,not calculated
+image_3,distance of the film behind the front of the film holder,position 3,mm,3,0.25,printed,,,not calculated

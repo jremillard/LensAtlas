@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,position 1,mm,100,0.4,printed,99.9221,-0.0779,pass
+f_a,focal length of the first group,surfaces 1 to 6,mm,28.125,0.15,printed,28.1241,-0.000919,pass
+f_b,focal length of the diverging group,surfaces 7 to 11,mm,-11.25,0.06,printed,-11.2502,-0.00022,pass
+f_c,focal length of the third group,surfaces 12 to 16,mm,40,0.15,printed,39.9991,-0.000928,pass

@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,30.6,0.122,printed,30.5992,-0.000782,pass
+f_2,focal length,position 2,mm,44.7,0.179,printed,44.7078,0.00776,pass
+f_3,focal length,position 3,mm,58.8,0.235,printed,58.8193,0.0193,pass
+bf_1,back focal length,position 1,mm,10.011,0.04,printed,10.0094,-0.00162,pass
+bf_2,back focal length,position 2,mm,24.529,0.0981,printed,24.5321,0.00313,pass
+bf_3,back focal length,position 3,mm,39.044,0.156,printed,39.0579,0.0139,pass
+lens_2_f,focal length of the second lens,,mm,19.386,0.0775,printed,,,not calculated
+lens_3_f,focal length of the third lens,,mm,-20.192,0.0808,printed,,,not calculated
+group_1_f,focal length of surfaces 1 to 5,,mm,19.611,0.0784,printed,19.6091,-0.00186,pass

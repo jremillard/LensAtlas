@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial image from the last surface of the table,,mm,11,1.5,printed,11.94,0.94,pass
+f0_over_f1,focal length of the whole lens divided by that of the first lens,paraxial,,0.276,0.002,printed,,,not calculated
+f2_over_f45,focal length of the second lens divided by that of the fourth and fifth together,paraxial,,-2.97,0.02,printed,,,not calculated

@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_shift,image distance in position 1 less that in position 2,,mm,4.85,0.2,printed,47.7812,42.9,fail

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,31.765,0.127,printed,31.7665,0.00147,pass
+bf_infinity,paraxial focus from the last surface,object at infinity,mm,12.91,0.06,printed,12.9097,-0.000282,pass
+image_distance,paraxial image from the last surface,object at the printed distance,mm,16.533,0.03,printed,16.5323,-0.000668,pass

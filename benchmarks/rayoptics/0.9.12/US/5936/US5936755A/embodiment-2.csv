@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,1.5,0.003,printed,,,not calculated
+bf,image distance from the last surface,,mm,431.57,0.5,printed,-350.608,-782,fail

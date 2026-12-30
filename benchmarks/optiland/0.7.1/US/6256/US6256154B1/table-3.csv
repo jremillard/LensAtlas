@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_glass,"focal length on the image side, in the glass",,mm,0.7546,0.004,printed,,,not calculated
+magnification,magnification,,,0.0666,0.000266,printed,0.0666703,7.03e-05,pass
+track,distance from object to image,,mm,8.677,0.001,printed,,,not calculated
+na,numerical aperture at the image,,,1.5,0.01,printed,,,not calculated

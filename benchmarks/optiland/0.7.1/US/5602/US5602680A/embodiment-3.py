@@ -1,0 +1,87 @@
+"""Zoom projection lens, 10 elements, 90 to 34.2 mm, f/11 to 4.2. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 4
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # d4, d18, d20
+    1: (1.0, 36.03, -0.009496155),
+    2: (11.52, 15.79, -0.09885147),
+    3: (30.35, 3.74, -0.005637944),
+}
+
+
+def rows(d4, d18, d20):
+    """Surfaces 1 to 20: radius, thickness, index."""
+    return [
+        (-39.41, 1.2, 1.72),  # 1
+        (178.4, 0.85, 1.7985),
+        (-446.62, 0.45, None),
+        (INF, d4, None),
+        (71.47, 3.92, 1.5014),  # 5
+        (-87.91, 0.3, None),
+        (17.82, 7.8, 1.4952),
+        (-163.34, 0.23, None),
+        (16.3, 6.5, 1.4983),
+        (-37.88, 1.52, 1.9135),  # 10
+        (14.36, 2.68, None),
+        (30.85, 6.0, 1.6734),
+        (-12.05, 1.58, 1.9326),
+        (-40.12, 6.34, None),
+        (-14.76, 1.99, 1.7725),  # 15
+        (89.95, 2.4, None),
+        (74.66, 5.68, 1.6734),
+        (-44.0, d18, None),
+        (INF, 3.0, 1.5168),
+        (INF, d20, None),  # 20
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US5602680A/embodiment-3")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["f_1"] = focal_length(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["f_2"] = focal_length(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["f_3"] = focal_length(lens)
+print(json.dumps(out))

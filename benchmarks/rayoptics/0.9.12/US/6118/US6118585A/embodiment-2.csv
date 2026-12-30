@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective,"focal length of the objective, surfaces 1 to 6",,mm,106.689,0.43,printed,106.686,-0.00254,pass
+fl_1,"focal length of lens 1, surfaces 1 to 2",,mm,49.458,0.37,printed,49.4576,-0.000408,pass
+fl_2,"focal length of lens 2, surfaces 3 to 4",,mm,-34.506,0.25,printed,-34.5066,-0.000611,pass
+fl_3,"focal length of lens 3, surfaces 5 to 6",,mm,86.09,0.5,printed,86.0901,9.79e-05,pass

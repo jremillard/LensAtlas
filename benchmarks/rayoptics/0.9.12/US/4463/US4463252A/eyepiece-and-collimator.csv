@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial image of parallel light,,mm,0,0.05,printed,0.0133119,0.0133,pass

@@ -5,6 +5,7 @@ NOTE 0 US12782690B2, Table 1, TABLE-US-00001
 NOTE 0 Lens data from LensAtlas, designs/US/12782/US12782690B2/table-1/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -63,25 +64,24 @@ SURF 0
   DISZ INFINITY
   DIAM 0 0 0 0 1 ""
 SURF 1
-  STOP
-  COMM stop in the patent
+  COMM printed place of the stop
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ -4.322
-  DIAM 0.508042 0 0 0 1 ""
+  DIAM 14.0389 0 0 0 1 ""
 SURF 2
   COMM 1 in the patent, element 1
   TYPE STANDARD
   CURV 1.1904761904761904E-01 0 0 0 0 ""
   DISZ 0.6
   GLAS ___BLANK 1 0 1.8707 40.73 0 0 0 0 0 0
-  DIAM 0.508042 0 0 0 1 ""
+  DIAM 3.64008 0 0 0 1 ""
 SURF 3
   COMM 2 in the patent
   TYPE STANDARD
   CURV 3.6859565057132326E-01 0 0 0 0 ""
   DISZ 1.077
-  DIAM 0.490303 0 0 0 1 ""
+  DIAM 2.32695 0 0 0 1 ""
 SURF 4
   COMM 3 in the patent, element 2
   TYPE XOSPHERE
@@ -119,7 +119,7 @@ SURF 4
   DISZ 0.418
   GLAS ___BLANK 1 0 1.5346 55.69 0 0 0 0 0 0
   CONI -0.89513
-  DIAM 0.623857 0 0 0 1 ""
+  DIAM 1.79263 0 0 0 1 ""
 SURF 5
   COMM 4 in the patent
   TYPE XOSPHERE
@@ -158,7 +158,7 @@ SURF 5
   XDAT 32 -0.00070092 0 0 1 0 0 ""
   DISZ 0.933
   CONI -4.4076
-  DIAM 0.559947 0 0 0 1 ""
+  DIAM 1.29839 0 0 0 1 ""
 SURF 6
   COMM 5 in the patent, element 3
   TYPE XOSPHERE
@@ -198,7 +198,7 @@ SURF 6
   DISZ 0.789
   GLAS ___BLANK 1 0 1.6613 20.37 0 0 0 0 0 0
   CONI 5.0035
-  DIAM 0.790215 0 0 0 1 ""
+  DIAM 1.33743 0 0 0 1 ""
 SURF 7
   COMM 6 in the patent
   TYPE XOSPHERE
@@ -229,23 +229,30 @@ SURF 7
   XDAT 24 10.404 0 0 1 0 0 ""
   XDAT 25 0 0 0 1 0 0 ""
   XDAT 26 -1.7719 0 0 1 0 0 ""
-  DISZ 0.795
+  DISZ 0.505
   CONI 41.729
-  DIAM 0.801675 0 0 0 1 ""
+  DIAM 1.07737 0 0 0 1 ""
 SURF 8
+  STOP
+  COMM stop, 0.505 behind surface 7
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.29
+  DIAM 0.927032 0 0 0 1 ""
+SURF 9
   COMM 7 in the patent, element 4
   TYPE STANDARD
   CURV -5.6138775051928373E-02 0 0 0 0 ""
   DISZ 1.631
   GLAS ___BLANK 1 0 1.5928 68.35 0 0 0 0 0 0
-  DIAM 1.00548 0 0 0 1 ""
-SURF 9
+  DIAM 1.21523 0 0 0 1 ""
+SURF 10
   COMM 8 in the patent
   TYPE STANDARD
   CURV -5.0000000000000000E-01 0 0 0 0 ""
   DISZ 0.05
-  DIAM 1.25591 0 0 0 1 ""
-SURF 10
+  DIAM 1.66957 0 0 0 1 ""
+SURF 11
   COMM 9 in the patent, element 5
   TYPE XOSPHERE
   CURV 2.5634452704434763E-01 0 0 0 0 ""
@@ -274,8 +281,8 @@ SURF 10
   DISZ 1.87
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI -2.8324
-  DIAM 1.16289 0 0 0 1 ""
-SURF 11
+  DIAM 1.96877 0 0 0 1 ""
+SURF 12
   COMM 10 in the patent
   TYPE XOSPHERE
   CURV -2.3132084200786487E-01 0 0 0 0 ""
@@ -303,8 +310,8 @@ SURF 11
   XDAT 22 3.5479E-06 0 0 1 0 0 ""
   DISZ 0.03
   CONI -88.275
-  DIAM 0.861298 0 0 0 1 ""
-SURF 12
+  DIAM 1.97424 0 0 0 1 ""
+SURF 13
   COMM 11 in the patent, element 6
   TYPE XOSPHERE
   CURV -2.0096463022508038E-01 0 0 0 0 ""
@@ -333,8 +340,8 @@ SURF 12
   DISZ 0.569
   GLAS ___BLANK 1 0 1.661 20.53 0 0 0 0 0 0
   CONI -68.59
-  DIAM 0.834843 0 0 0 1 ""
-SURF 13
+  DIAM 1.94765 0 0 0 1 ""
+SURF 14
   COMM 12 in the patent
   TYPE XOSPHERE
   CURV 3.5536602700781805E-01 0 0 0 0 ""
@@ -362,8 +369,8 @@ SURF 13
   XDAT 22 -8.1247E-07 0 0 1 0 0 ""
   DISZ 0.313
   CONI -26.82
-  DIAM 0.716802 0 0 0 1 ""
-SURF 14
+  DIAM 2.0188 0 0 0 1 ""
+SURF 15
   COMM 13 in the patent, element 7
   TYPE XOSPHERE
   CURV 5.8997050147492625E-01 0 0 0 0 ""
@@ -392,8 +399,8 @@ SURF 14
   DISZ 1.337
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI -6.5675
-  DIAM 0.647438 0 0 0 1 ""
-SURF 15
+  DIAM 2.19564 0 0 0 1 ""
+SURF 16
   COMM 14 in the patent
   TYPE XOSPHERE
   CURV -5.4954113315381657E-02 0 0 0 0 ""
@@ -421,25 +428,25 @@ SURF 15
   XDAT 22 5.2035E-08 0 0 1 0 0 ""
   DISZ 0.375
   CONI -23.323
-  DIAM 0.371523 0 0 0 1 ""
-SURF 16
+  DIAM 2.17682 0 0 0 1 ""
+SURF 17
   COMM 15 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.21
   GLAS ___BLANK 1 0 1.5168 64.17 0 0 0 0 0 0
-  DIAM 0.231722 0 0 0 1 ""
-SURF 17
+  DIAM 2.22279 0 0 0 1 ""
+SURF 18
   COMM 16 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.501
-  DIAM 0.182416 0 0 0 1 ""
-SURF 18
+  DIAM 2.28131 0 0 0 1 ""
+SURF 19
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 0.00276577 0 0 0 1 ""
+  DIAM 2.50464 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

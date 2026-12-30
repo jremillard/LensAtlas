@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,without its sign,mm,0.834,0.003336,printed,0.834208,0.000208,pass
+image_height,image height,"half field 50 degrees, without its sign",mm,0.7351,0.0074,printed,,,not calculated
+distortion,distortion,half field 50 degrees,%,-25,1.5,printed,,,not calculated

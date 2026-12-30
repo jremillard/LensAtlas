@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,2.265,0.00906,printed,2.26493,-7.17e-05,pass
+f_2,focal length,position 2,mm,3.748,0.00906,printed,3.74794,-5.54e-05,pass
+image_height_2,image height,"position 2, half field 21.75 degrees",mm,1.54,0.0308,printed,,,not calculated

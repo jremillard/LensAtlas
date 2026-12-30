@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+eyepiece,focal length of the eyepiece,surfaces 3 to 6 alone,mm,19.6,0.0784,printed,19.5999,-7.46e-05,pass
+angle,half of the exit field angle,object height 3.36,deg,9.96,0.2,printed,,,not calculated
+diopter,convergence of the light at the eye,,1/m,-0.8,0.2,printed,,,not calculated

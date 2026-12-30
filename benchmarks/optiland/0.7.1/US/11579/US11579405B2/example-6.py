@@ -1,0 +1,94 @@
+"""Miniature camera lens, 7 elements, 9.03 mm, f/2. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 1
+EPD = 0.44  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16, A18, A20
+    2: (-4.6789, 0.020376, -0.0026179, 0.0005077, 2.5738e-05, -7.0612e-05, 2.9513e-05, -6.5181e-06, 7.7127e-07, -3.9937e-08),
+    3: (15.5228, -0.0017575, 0.00076316, -0.00095871, 0.00080298, -0.00042689, 0.00014007, -2.7639e-05, 2.9961e-06, -1.381e-07),
+    4: (71.7797, 0.00037808, 0.0012387, -0.00034138, 0.00028638, -0.00017993, 7.5165e-05, -1.8327e-05, 2.3944e-06, -1.2876e-07),
+    5: (5.6527, 0.0014843, 0.00163, -6.7376e-05, -0.00024893, 0.00041675, -0.00027067, 9.7327e-05, -1.8343e-05, 1.4455e-06),
+    6: (56.7579, -0.0073318, -0.00019947, 0.00014781, -0.00040028, 0.00036721, -0.00017853, 4.8358e-05, -6.8046e-06, 3.6259e-07),
+    7: (98.979, -0.0077452, 0.0020604, -0.0027312, 0.0021067, -0.0011206, 0.00039727, -9.1893e-05, 1.2501e-05, -7.846e-07),
+    8: (51.7163, -0.021553, 0.0043468, -0.0040015, 0.0023906, -0.0011597, 0.00041758, -0.00010254, 1.4813e-05, -9.3271e-07),
+    9: (32.7294, -0.024261, 0.0083101, -0.0066586, 0.0039075, -0.0016644, 0.00048278, -8.8894e-05, 9.3334e-06, -4.1968e-07),
+    10: (29.3212, -0.020046, 0.006078, -0.0018679, 0.00037205, -5.2012e-05, 4.5805e-06, -1.5554e-07, -5.5113e-09, 3.7086e-10),
+    11: (-71.8662, -0.020802, 0.0052419, -0.0010476, 0.00014558, -1.4492e-05, 1.0501e-06, -4.9506e-08, 1.2292e-09, -1.1612e-11),
+    12: (-3.056, -0.010249, 0.00010802, 0.00016066, -4.1776e-05, 5.7766e-06, -6.1101e-07, 4.3825e-08, -1.6871e-09, 2.5725e-11),
+    13: (92.0059, -0.0012066, -0.0011167, 0.00024827, -1.798e-05, -9.571e-07, 2.2738e-07, -1.4092e-08, 3.8902e-10, -4.1126e-12),
+    14: (-4.8845, -0.022112, 0.0037542, -0.00031779, 1.679e-05, -5.8228e-07, 1.3252e-08, -1.9025e-10, 1.5559e-12, -5.4904e-15),
+    15: (-96.0167, -0.01238, 0.0017041, -0.00012769, 5.0631e-06, -7.6841e-08, -1.6929e-09, 9.4388e-11, -1.5397e-12, 8.9542e-15),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (INF, -0.962, None),  # 1
+    (3.0803, 1.1292, 1.55),
+    (13.2493, 0.2522, None),
+    (23.2788, 0.4507, 1.67),
+    (7.6437, 0.3892, None),  # 5
+    (15.0629, 0.4, 1.55),
+    (20.5668, 0.4103, None),
+    (331.1218, 0.4307, 1.67),
+    (25.4028, 0.5305, None),
+    (17.9065, 0.7388, 1.65),  # 10
+    (20.4586, 0.9104, None),
+    (6.1564, 0.9297, 1.55),
+    (-121.0868, 1.6784, None),
+    (-4.4112, 0.6779, 1.54),
+    (11.4105, 0.5361, None),  # 15
+    (INF, 0.21, 1.52),
+    (INF, 0.3259, None),  # 17
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US11579405B2/example-6")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

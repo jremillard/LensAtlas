@@ -1,0 +1,61 @@
+"""Endoscope objective, 5 elements, 1 mm. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 3
+EPD = 0.05  # no value depends on it
+
+ROWS = [  # radius, thickness, index
+    (75.582, 0.523, 1.58913),  # 1
+    (0.872, 1.264, None),
+    (INF, 0.376, None),
+    (-31.949, 1.076, 1.6968),
+    (-2.309, 0.125, None),  # 5
+    (10.102, 1.139, 1.51728),
+    (-2.963, 0.125, None),
+    (3.074, 1.965, 1.69249),
+    (-1.602, 0.439, 1.92286),
+    (-36.333, 0.853, None),  # 10
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4493537A/embodiment-10")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

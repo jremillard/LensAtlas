@@ -1,0 +1,225 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Mirror telephoto lens, 292.5 mm, f/4
+NOTE 0 US9151932B2, Embodiment 4 (tables 7 and 8)
+NOTE 0 Lens data from LensAtlas, designs/US/9151/US9151932B2/embodiment-4/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Field angles of positions with a close object are chosen so that the real chief ray has the printed
+NOTE 0 half field.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 73.13725 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 3 3 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 1.96 2.8 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.4861327 1
+WAVM 2 0.5875618 1
+WAVM 3 0.6562725 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 2
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  COMM lens at the front; the small mir
+  TYPE STANDARD
+  CURV 4.2312639631710783E-03 0 0 0 0 ""
+  DISZ 6.75
+  GLAS ___BLANK 1 0 1.5168 64.2 0 0 0 0 0 0
+  DIAM 60.1163 0 0 0 1 ""
+SURF 2
+  COMM semi-diameter 37.27
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 51
+  DIAM 60.2401 0 0 0 1 ""
+SURF 3
+  COMM main mirror, silvered on its bac
+  TYPE STANDARD
+  CURV -6.8154246691111324E-03 0 0 0 0 ""
+  DISZ 6
+  GLAS ___BLANK 1 0 1.5168 64.2 0 0 0 0 0 0
+  DIAM 52.5965 0 0 0 1 ""
+SURF 4
+  COMM main mirror, silvered on its bac
+  TYPE STANDARD
+  CURV -4.6686212627686796E-03 0 0 0 0 ""
+  DISZ -6
+  GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
+  DIAM 52.733 0 0 0 1 ""
+SURF 5
+  COMM main mirror, silvered on its bac
+  TYPE STANDARD
+  CURV -6.8154246691111324E-03 0 0 0 0 ""
+  DISZ -48.75
+  DIAM 48.6879 0 0 0 1 ""
+SURF 6
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV -1.8414849734826162E-02 0 0 0 0 ""
+  DISZ -3.75
+  GLAS ___BLANK 1 0 1.497 81.61 0 0 0 0 0 0
+  DIAM 20.8408 0 0 0 1 ""
+SURF 7
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV -3.4403511910495823E-03 0 0 0 0 ""
+  DISZ -0.525
+  DIAM 20.6608 0 0 0 1 ""
+SURF 8
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV 1.1909539898745092E-03 0 0 0 0 ""
+  DISZ -3
+  GLAS ___BLANK 1 0 1.7725 49.62 0 0 0 0 0 0
+  DIAM 21.1027 0 0 0 1 ""
+SURF 9
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV -6.3191153238546603E-03 0 0 0 0 ""
+  DISZ 3
+  GLAS MIRROR 0 0 1.5 40 0 0 0 0 0 0
+  DIAM 19.3241 0 0 0 1 ""
+SURF 10
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV 1.1909539898745092E-03 0 0 0 0 ""
+  DISZ 0.525
+  DIAM 18.7254 0 0 0 1 ""
+SURF 11
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV -3.4403511910495823E-03 0 0 0 0 ""
+  DISZ 3.75
+  GLAS ___BLANK 1 0 1.497 81.61 0 0 0 0 0 0
+  DIAM 18.7919 0 0 0 1 ""
+SURF 12
+  COMM small mirror group, light passes
+  TYPE STANDARD
+  CURV -1.8414849734826162E-02 0 0 0 0 ""
+  DISZ 19.875
+  DIAM 18.6581 0 0 0 1 ""
+SURF 13
+  STOP
+  COMM semi-diameter 8.65
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.945
+  DIAM 8.65273 0 0 0 1 ""
+SURF 14
+  COMM focusing group, semi-diameter 8.
+  TYPE STANDARD
+  CURV -1.8759156813419552E-03 0 0 0 0 ""
+  DISZ 3
+  GLAS ___BLANK 1 0 1.834 37.34 0 0 0 0 0 0
+  DIAM 8.65308 0 0 0 1 ""
+SURF 15
+  COMM focusing group, semi-diameter 8.
+  TYPE STANDARD
+  CURV -2.2723141247045990E-02 0 0 0 0 ""
+  DISZ 1.13
+  GLAS ___BLANK 1 0 1.618 63.39 0 0 0 0 0 0
+  DIAM 8.66987 0 0 0 1 ""
+SURF 16
+  COMM focusing group, semi-diameter 8
+  TYPE STANDARD
+  CURV 3.6780932764454911E-02 0 0 0 0 ""
+  DISZ 18.438041
+  DIAM 8.60802 0 0 0 1 ""
+SURF 17
+  COMM semi-diameter 8.5
+  TYPE STANDARD
+  CURV 2.9402252212519478E-02 0 0 0 0 ""
+  DISZ 3
+  GLAS ___BLANK 1 0 1.48749 70.44 0 0 0 0 0 0
+  DIAM 12.1853 0 0 0 1 ""
+SURF 18
+  COMM semi-diameter 8.5
+  TYPE STANDARD
+  CURV 8.5603978872938018E-03 0 0 0 0 ""
+  DISZ 49.944011
+  DIAM 12.1749 0 0 0 1 ""
+SURF 19
+  COMM filter, semi-diameter 14
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 2
+  GLAS ___BLANK 1 0 1.5168 64.2 0 0 0 0 0 0
+  DIAM 14.1464 0 0 0 1 ""
+SURF 20
+  COMM filter, semi-diameter 14.15
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 1.023017
+  DIAM 14.1991 0 0 0 1 ""
+SURF 21
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 14.253 0 0 0 1 ""
+SURF 22
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 14.253 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 2 1
+APER   0   1 73.13725 0 0 0 1 1 1 0 0 "" 0
+APER   0   2 49.56694560669456 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   1 1.96 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   2 1.596154 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   1 2.8 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   2 2.280394 0 0 0 1 1 1 0 0 "" 0
+THIC   0   1 10000000000 0 0 0 1 1 1 0 0 "" 0
+THIC   0   2 2831.156394 0 0 0 1 1 1 0 0 "" 0
+THIC  13   1 0.945 0 0 0 1 1 1 0 0 "" 0
+THIC  13   2 14.011863 0 0 0 1 1 1 0 0 "" 0
+THIC  16   1 18.438041 0 0 0 1 1 1 0 0 "" 0
+THIC  16   2 5.371177 0 0 0 1 1 1 0 0 "" 0
+THIC  20   1 1.023017 0 0 0 1 1 1 0 0 "" 0
+THIC  20   2 1.011356 0 0 0 1 1 1 0 0 "" 0

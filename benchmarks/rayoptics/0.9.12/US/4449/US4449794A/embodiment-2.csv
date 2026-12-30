@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,62.4,0.25,printed,62.3899,-0.0101,pass
+magnification,magnification,,,-1.9,0.03,printed,-1.90742,-0.00742,pass
+front_lens,focal length of element 1,,mm,42,0.2,printed,41.9996,-0.000376,pass
+rear_group,focal length of elements 2 to 4,,mm,45.8,0.3,printed,,,not calculated

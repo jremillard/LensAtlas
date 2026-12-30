@@ -1,0 +1,78 @@
+"""Camera lens, 7 elements. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 7
+EPD = 1.0  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    5: (0.0, -0.000158, 4.68e-07, -7.44e-10, 0.0),
+    6: (0.0, -0.000263, 3.57e-07, -1.16e-08, 0.0),
+    14: (0.0, -8.26e-06, -5.61e-09, 5.07e-11, 0.0),
+    15: (0.0, 2.18e-05, -3.94e-09, 6.69e-11, 1.01e-13),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (36.734, 8.0, 1.773),  # 1
+    (189.071, 0.2, None),
+    (18.422, 8.0, 1.785),
+    (10.55, 2.981, None),
+    (23.783, 3.345, 1.81),  # 5
+    (9.58, 8.505, None),
+    (0.0, 3.62, None),
+    (-57.018, 5.561, 1.729),
+    (-24.7, 0.2, None),
+    (31.009, 4.235, 1.729),  # 10
+    (-31.148, 0.2, None),
+    (-35.897, 1.2, 1.785),
+    (25.276, 6.638, None),
+    (31.303, 8.0, 1.67),
+    (-22.378, 1.0, None),  # 15
+    (0.0, 0.4, 1.517),
+    (0.0, 19.556, None),
+    (0.0, 0.5, 1.498),
+    (0.0, 1.208, None),  # 19
+]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focus(opm):
+    """Paraxial, from the last row of the table."""
+    height, slope, *_ = opm["analysis_results"]["parax_data"].ax_ray[-2]
+    return -float(height) / float(slope)
+
+
+out = {}
+lens = build(ROWS)
+out["bf"] = focus(lens)
+print(json.dumps(out))

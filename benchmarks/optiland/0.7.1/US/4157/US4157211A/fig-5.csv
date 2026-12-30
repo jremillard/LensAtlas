@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,15.3,0.0612,printed,15.2901,-0.00992,pass
+group_front_f,focal length of surfaces 1 to 14,,mm,-11.649,0.0466,printed,-11.6479,0.0011,pass
+group_middle_f,focal length of surfaces 15 to 21,,mm,30.095,0.12,printed,30.096,0.001,pass
+group_rear_f,focal length of surfaces 22 to 25,,mm,59.241,0.237,printed,59.1719,-0.0691,pass

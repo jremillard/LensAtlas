@@ -1,0 +1,74 @@
+"""Projection television lens, 5 lenses, F/1, f = 86.39 mm. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 546.074  # nm
+STOP = 1  # not given in the patent
+EPD = 1.0  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    1: (-1.006, -9.464e-07, 8.1e-10, -2.905e-13, 7.635e-18),
+    2: (0.0, 2.212e-06, -3.631e-10, -1.13e-13, 7.683e-18),
+    3: (0.0, 3.87e-06, -3.185e-09, 8.07e-13, -6.082e-17),
+    4: (0.0, 1.382e-06, -2.376e-09, 7.996e-13, -8.13e-17),
+    7: (0.0, -1.249e-08, -1.552e-09, 1.025e-12, -9.037e-16),
+    8: (0.0, 5.111e-07, -1.346e-09, 7.013e-13, -6.797e-16),
+    9: (-1.0, 6.202e-07, -3.808e-09, 3.019e-12, -1.197e-15),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (129.014, 11.0, 1.492),  # 1
+    (-185.983, 6.286, None),
+    (312.244, 3.0, 1.596),
+    (91.275, 27.423, None),
+    (72.22, 21.271, 1.519),  # 5
+    (-179.623, 21.411, None),
+    (343.591, 6.609, 1.492),
+    (-313.07, 37.0, None),
+    (-31.873, 4.0, 1.491),
+    (-48.0, 5.0, 1.438),  # 10
+    (0.0, 10.3, 1.542),
+    (0.0, 0.0, None),  # 12
+]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+out["bf"] = None  # this program cannot calculate it
+print(json.dumps(out))

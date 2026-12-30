@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,unit: focal length of the rear lens,mm,1.4703,0.006,printed,1.47401,0.00371,pass

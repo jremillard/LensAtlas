@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,image distance from the last surface,object 3.075 in front,mm,0.8855,0.0075,printed,0.597656,-0.288,fail

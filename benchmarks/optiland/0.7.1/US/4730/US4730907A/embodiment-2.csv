@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,100,0.4,printed,100.375,0.375,pass
+f_2,focal length,position 2,mm,138,0.552,printed,138.71,0.71,fail
+f_3,focal length,position 3,mm,186.5,0.746,printed,187.638,1.14,fail
+f_g1,"focal length, surfaces 1 to 6",,mm,-139.077,0.5563,printed,-138.956,0.121,pass
+f_g2,"focal length, surfaces 7 to 15",,mm,91.301,0.3652,printed,91.4884,0.187,pass

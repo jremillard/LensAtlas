@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf_1,paraxial focus from the last surface,position 1,mm,45.51,0.1,printed,45.5787,0.0687,pass
+fa,focal length of the attachment lens,surfaces 1 to 6 alone,mm,94.83,0.3,printed,94.8329,0.0029,pass
+m_1,magnification,position 1,,-1.057,0.006,printed,-1.05579,0.00121,pass
+m_2,magnification,position 2,,-2.088,0.006,printed,-2.08453,0.00347,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_1,paraxial image behind the last surface,position 1,mm,42.203,0.17,printed,42.2026,-0.000404,pass
+image_2,paraxial image behind the last surface,position 2,mm,60.213,0.3,printed,60.2078,-0.00523,pass
+magnification_2,magnification,position 2,,-1,0.004,printed,-0.999882,0.000118,pass

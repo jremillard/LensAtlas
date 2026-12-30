@@ -1,4 +1,4 @@
-"""US9310592B2/embodiment-3: zoom lens, 25 elements, 16 to 89.97 mm, f/2.8. Optiland 0.7.1.
+"""Zoom lens, 25 elements, 16 to 89.97 mm, f/2.8. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,17 +6,17 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.5875618  # um
 STOP = 30
 
-POSITIONS = {  # focal length, F-number, half field, d18, d24, d26, d29
-    1: (16.0, 2.8, 42.77, 0.8, 2.47, 63.7, 11.24),
-    2: (50.02, 2.8, 16.48, 51.76, 5.87, 9.31, 11.27),
-    3: (89.97, 2.8, 9.34, 68.3, 4.97, 3.49, 1.45),
+POSITIONS = {  # entrance pupil diameter, d18, d24, d26, d29
+    1: (5.71429, 0.8, 2.47, 63.7, 11.24),
+    2: (17.8643, 51.76, 5.87, 9.31, 11.27),
+    3: (32.1321, 68.3, 4.97, 3.49, 1.45),
 }
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
@@ -26,54 +26,54 @@ ASPHERES = {  # surface: K, A4, A6, A8, A10, A12
 
 
 def rows(d18, d24, d26, d29):
-    """Surfaces 1 to 46: radius, thickness, (index, Abbe number)."""
+    """Surfaces 1 to 46: radius, thickness, index."""
     return [
-        (216.287, 3.0, (1.7725, 49.6)),  # 1
+        (216.287, 3.0, 1.7725),  # 1
         (39.958, 28.38, None),
-        (-79.457, 2.4, (1.7725, 49.6)),
+        (-79.457, 2.4, 1.7725),
         (225.141, 2.65, None),
-        (161.71, 7.92, (1.95906, 17.5)),  # 5
+        (161.71, 7.92, 1.95906),  # 5
         (-539.12, 1.05, None),
-        (192.358, 11.71, (1.60311, 60.6)),
+        (192.358, 11.71, 1.60311),
         (-110.902, 5.81, None),
-        (7672.24, 9.44, (1.497, 81.5)),
-        (-102.536, 2.4, (1.84666, 23.8)),  # 10
+        (7672.24, 9.44, 1.497),
+        (-102.536, 2.4, 1.84666),  # 10
         (-174.749, 0.15, None),
-        (171.919, 2.2, (1.84666, 23.8)),
-        (60.157, 13.86, (1.43875, 94.9)),
+        (171.919, 2.2, 1.84666),
+        (60.157, 13.86, 1.43875),
         (494.129, 0.15, None),
-        (196.393, 6.2, (1.43387, 95.1)),  # 15
+        (196.393, 6.2, 1.43387),  # 15
         (-1430.611, 0.15, None),
-        (217.892, 10.62, (1.7725, 49.6)),
+        (217.892, 10.62, 1.7725),
         (-110.503, d18, None),
-        (156.195, 1.0, (2.001, 29.1)),
+        (156.195, 1.0, 2.001),
         (32.989, 7.04, None),  # 20
-        (-76.134, 1.0, (1.72916, 54.7)),
+        (-76.134, 1.0, 1.72916),
         (130.038, 2.33, None),
-        (61.404, 7.31, (1.78472, 25.7)),
+        (61.404, 7.31, 1.78472),
         (-56.016, d24, None),
-        (-43.041, 1.0, (1.83481, 42.7)),  # 25
+        (-43.041, 1.0, 1.83481),  # 25
         (-113.471, d26, None),
-        (-46.947, 1.0, (1.72916, 54.7)),
-        (142.105, 2.8, (1.92286, 18.9)),
+        (-46.947, 1.0, 1.72916),
+        (142.105, 2.8, 1.92286),
         (-2478.248, d29, None),
-        (INF, 1.46, None),  # 30: stop
-        (-1036.033, 4.54, (1.6968, 55.5)),
+        (INF, 1.46, None),  # 30
+        (-1036.033, 4.54, 1.6968),
         (-45.818, 0.15, None),
-        (80.552, 7.96, (1.48749, 70.2)),
-        (-44.216, 1.0, (2.00069, 25.5)),
+        (80.552, 7.96, 1.48749),
+        (-44.216, 1.0, 2.00069),
         (-162.325, 0.15, None),  # 35
-        (29.403, 4.9, (1.58913, 61.1)),
+        (29.403, 4.9, 1.58913),
         (89.616, 23.68, None),
-        (1339.409, 1.0, (1.883, 40.8)),
-        (42.722, 3.25, (1.92286, 18.9)),
+        (1339.409, 1.0, 1.883),
+        (42.722, 3.25, 1.92286),
         (-81.385, 2.24, None),  # 40
-        (-39.062, 1.0, (2.00069, 25.5)),
+        (-39.062, 1.0, 2.00069),
         (27.764, 1.78, None),
-        (36.649, 5.56, (1.48749, 70.2)),
+        (36.649, 5.56, 1.48749),
         (-35.62, 0.19, None),
-        (37.586, 5.38, (1.48749, 70.2)),  # 45
-        (461.019, 46.0, None),
+        (37.586, 5.38, 1.48749),  # 45
+        (461.019, 46.0, None),  # 46
     ]
 
 
@@ -81,10 +81,10 @@ def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle):
+def build(table, epd=1.0, angle=0.0, distance=INF):
     lens = Optic("US9310592B2/embodiment-3")
-    lens.surfaces.add(index=0, thickness=INF)
-    for i, (radius, thickness, glass) in enumerate(table, start=1):
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
         extra = {}
         if i in ASPHERES:
             conic, *terms = ASPHERES[i]
@@ -97,8 +97,8 @@ def build(table, epd, angle):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-            is_stop=i == STOP,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
             **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
@@ -110,8 +110,12 @@ def build(table, epd, angle):
     return lens
 
 
-def paraxial_focus(lens):
-    """Distance from the last surface of the table, for light parallel to the axis."""
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def focus(lens):
+    """Paraxial, from the last row of the table."""
     y, u = lens.paraxial.marginal_ray()
     return -value(y[-2]) / value(u[-2])
 
@@ -125,10 +129,25 @@ def chief_ray_height(lens):
 
 
 out = {}
-for position, (focal, f_number, angle, *spaces) in POSITIONS.items():
-    table = rows(*spaces)
-    lens = build(table, focal / f_number, angle)
-    out[f"f_{position}"] = value(lens.paraxial.f2())
-    out[f"bf_{position}"] = paraxial_focus(lens)
-    out[f"ih_{position}"] = chief_ray_height(lens)
+epd, *spaces = POSITIONS[1]
+table = rows(*spaces)
+lens = build(table, epd=epd)
+out["f_1"] = focal_length(lens)
+out["bf_1"] = focus(lens)
+lens = build(table, epd=epd, angle=42.77)
+out["ih_1"] = chief_ray_height(lens)
+epd, *spaces = POSITIONS[2]
+table = rows(*spaces)
+lens = build(table, epd=epd)
+out["f_2"] = focal_length(lens)
+out["bf_2"] = focus(lens)
+lens = build(table, epd=epd, angle=16.48)
+out["ih_2"] = chief_ray_height(lens)
+epd, *spaces = POSITIONS[3]
+table = rows(*spaces)
+lens = build(table, epd=epd)
+out["f_3"] = focal_length(lens)
+out["bf_3"] = focus(lens)
+lens = build(table, epd=epd, angle=9.34)
+out["ih_3"] = chief_ray_height(lens)
 print(json.dumps(out))

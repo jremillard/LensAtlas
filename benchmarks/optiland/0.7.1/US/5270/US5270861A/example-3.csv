@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,49.18,0.295,printed,49.3225,0.142,pass
+f_2,focal length,position 2,mm,34.64,0.208,printed,34.6949,0.0549,pass
+f_3,focal length,position 3,mm,26.06,0.156,printed,26.1046,0.0446,pass
+front_f,focal length of surfaces 1 to 7,,mm,15.1,0.091,printed,15.1119,0.0119,pass
+front_bf,back focus of the front group alone,,mm,12.82,0.12,printed,,,not calculated
+rear_f,focal length of surfaces 8 to 9,,mm,-16.95,0.15,printed,-16.9536,-0.00361,pass

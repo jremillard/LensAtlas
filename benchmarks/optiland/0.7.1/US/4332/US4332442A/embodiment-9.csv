@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.004,printed,1.00008,8.12e-05,pass
+f_element1,focal length of element 1 in air,,mm,2.473,0.009892,printed,2.47282,-0.000181,pass
+f_element2,focal length of element 2 in air,,mm,-4.776,0.019104,printed,-4.77608,-8.39e-05,pass
+f_element3,focal length of element 3 in air,,mm,2.473,0.009892,printed,2.47282,-0.000181,pass
+f_element4,focal length of element 4 in air,,mm,1.454,0.005816,printed,1.45392,-7.67e-05,pass
+image_air,distance from the last surface to the image in air (working distance 0.531 plus the disc of 0.15 with index 1.5),,mm,0.631,0.003,printed,0.630434,-0.000566,pass

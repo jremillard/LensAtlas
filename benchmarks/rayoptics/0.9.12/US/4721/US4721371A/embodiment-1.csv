@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,41.4,0.2,printed,41.4089,0.00888,pass
+telephoto_ratio,"front vertex to paraxial focus, divided by the focal length",position 2,,1.167,0.006,printed,,,not calculated
+f_g2,focal length of the second group,,mm,-43.37,0.173,printed,,,not calculated

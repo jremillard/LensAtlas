@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,object at infinity,mm,20.075,0.05,printed,20.0713,-0.00375,pass
+f3,focal length of the lenses behind the mirrors (surfaces 10 to 13),alone in air,mm,-33.801,0.01,printed,-33.8039,-0.0029,pass
+IH,image height,"half field 5.635 degrees, distortion included",mm,2.04,0.06,printed,,,not calculated

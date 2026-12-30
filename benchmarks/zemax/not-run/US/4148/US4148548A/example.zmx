@@ -1,0 +1,172 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Infrared zoom lens, 5 elements, 130 to 455 mm, f/2.5
+NOTE 0 US4148548A, Example of FIG. 1
+NOTE 0 Lens data from LensAtlas, designs/US/4148/US4148548A/example/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 The field is not given for every position. Those positions have only the axis.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 52 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 3 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 9.59 13.7 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.5875618 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM element 1, germanium
+  TYPE STANDARD
+  CURV 2.6535404863939709E-03 0 0 0 0 ""
+  DISZ 12.86
+  GLAS ___BLANK 1 0 4.003 0 0 0 0 0 0 0
+  DIAM 91 0 0 0 1 ""
+SURF 2
+  TYPE STANDARD
+  CURV 2.2217285047767162E-03 0 0 0 0 ""
+  DISZ 24.43
+  DIAM 89.2011 0 0 0 1 ""
+SURF 3
+  COMM element 2, germanium
+  TYPE STANDARD
+  CURV 8.8494635455198712E-04 0 0 0 0 ""
+  DISZ 8.71
+  GLAS ___BLANK 1 0 4.003 0 0 0 0 0 0 0
+  DIAM 75.4786 0 0 0 1 ""
+SURF 4
+  TYPE STANDARD
+  CURV 4.1236263169831545E-04 0 0 0 0 ""
+  DISZ 18.83
+  DIAM 74.9787 0 0 0 1 ""
+SURF 5
+  COMM element 3, germanium
+  TYPE STANDARD
+  CURV -1.0594836500483124E-03 0 0 0 0 ""
+  DISZ 4.83
+  GLAS ___BLANK 1 0 4.003 0 0 0 0 0 0 0
+  DIAM 61.1313 0 0 0 1 ""
+SURF 6
+  TYPE STANDARD
+  CURV 1.3121637580370030E-03 0 0 0 0 ""
+  DISZ 279.53
+  DIAM 61.1712 0 0 0 1 ""
+SURF 7
+  COMM element 4, germanium
+  TYPE STANDARD
+  CURV 2.4914170682000508E-03 0 0 0 0 ""
+  DISZ 7.3
+  GLAS ___BLANK 1 0 4.003 0 0 0 0 0 0 0
+  DIAM 177.649 0 0 0 1 ""
+SURF 8
+  TYPE STANDARD
+  CURV 3.1988228331973834E-04 0 0 0 0 ""
+  DISZ 9.755
+  DIAM 185.424 0 0 0 1 ""
+SURF 9
+  COMM element 5, zinc selenide
+  TYPE STANDARD
+  CURV -4.8022436082137574E-03 0 0 0 0 ""
+  DISZ 6.26
+  GLAS ___BLANK 1 0 2.4065 0 0 0 0 0 0 0
+  DIAM 132.183 0 0 0 1 ""
+SURF 10
+  TYPE STANDARD
+  CURV -4.4275998866534433E-03 0 0 0 0 ""
+  DISZ 200
+  DIAM 134.918 0 0 0 1 ""
+SURF 11
+  COMM silicon window
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.45
+  GLAS ___BLANK 1 0 3.418 0 0 0 0 0 0 0
+  DIAM 60.4368 0 0 0 1 ""
+SURF 12
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 26.62
+  DIAM 60.3983 0 0 0 1 ""
+SURF 13
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 52.2967 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 4 1
+APER   0   1 52 0 0 0 1 1 1 0 0 "" 0
+APER   0   2 95.64 0 0 0 1 1 1 0 0 "" 0
+APER   0   3 140.35999999999999 0 0 0 1 1 1 0 0 "" 0
+APER   0   4 182 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   1 9.59 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   2 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   3 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   2   4 2.66 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   1 13.7 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   2 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   3 0 0 0 0 1 1 1 0 0 "" 0
+YFIE   3   4 3.8 0 0 0 1 1 1 0 0 "" 0
+THIC   2   1 24.43 0 0 0 1 1 1 0 0 "" 0
+THIC   2   2 46.849 0 0 0 1 1 1 0 0 "" 0
+THIC   2   3 122.773 0 0 0 1 1 1 0 0 "" 0
+THIC   2   4 198.595 0 0 0 1 1 1 0 0 "" 0
+THIC   4   1 18.83 0 0 0 1 1 1 0 0 "" 0
+THIC   4   2 89.259 0 0 0 1 1 1 0 0 "" 0
+THIC   4   3 92.764 0 0 0 1 1 1 0 0 "" 0
+THIC   4   4 79.384 0 0 0 1 1 1 0 0 "" 0
+THIC   6   1 279.53 0 0 0 1 1 1 0 0 "" 0
+THIC   6   2 186.682 0 0 0 1 1 1 0 0 "" 0
+THIC   6   3 107.253 0 0 0 1 1 1 0 0 "" 0
+THIC   6   4 44.811 0 0 0 1 1 1 0 0 "" 0

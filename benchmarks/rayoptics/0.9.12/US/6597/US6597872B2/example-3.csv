@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_g1,focal length of surfaces 1 to 2,,mm,-30.79,0.123,printed,-30.7864,0.00356,pass
+f_g2,focal length of surfaces 3 to 4,,mm,45.28,0.181,printed,45.2805,0.000476,pass
+gamma,angular magnification,"small angles, seen from 20 mm behind the last surface",,0.7,0.01,printed,,,not calculated

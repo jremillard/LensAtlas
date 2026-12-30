@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+gamma_1,"angular magnification, absolute value","position 1, small angles, seen from the pupil of the eye",,0.485,0.0019,printed,0.484721,-0.000279,pass
+gamma_2,"angular magnification, absolute value","position 2, small angles, seen from the pupil of the eye",,0.654,0.0026,printed,0.653808,-0.000192,pass
+gamma_3,"angular magnification, absolute value","position 3, small angles, seen from the pupil of the eye",,0.883,0.0035,printed,0.88304,4.03e-05,pass
+dioptre,convergence of the light behind the last surface,"at the pupil of the eye, every position",1/m,-0.7,0.06,printed,-0.700472,-0.000472,pass

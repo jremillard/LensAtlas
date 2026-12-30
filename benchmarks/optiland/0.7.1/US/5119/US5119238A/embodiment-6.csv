@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,object at infinity,mm,1,0.004,printed,0.999486,-0.000514,pass
+image_height,image height,half field 66.4 degrees,mm,1.2587,0.0063,printed,,,not calculated

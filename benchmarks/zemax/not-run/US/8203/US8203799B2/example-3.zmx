@@ -5,8 +5,8 @@ NOTE 0 US8203799B2, Example 3, TABLE-US-00003
 NOTE 0 Lens data from LensAtlas, designs/US/8203/US8203799B2/example-3/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
-NOTE 0 Needs the glass catalog US8203799B2.agf, which lies next to this file. Copy it to the
-NOTE 0 glass catalog folder.
+NOTE 0 Needs the glass catalog US8203799B2.agf, which lies next to this file. Copy it to the glass catalog
+NOTE 0 folder.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -215,25 +215,25 @@ SURF 13
   DIAM 3.49082 0 0 0 1 ""
 SURF 14
   TYPE STANDARD
-  CURV 4.7372293687774979E-05 0 0 0 0 ""
+  CURV 4.7372294361015251E-04 0 0 0 0 ""
   DISZ 0.3
-  DIAM 3.65236 0 0 0 1 ""
+  DIAM 3.65271 0 0 0 1 ""
 SURF 15
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.5
   GLAS N1_51633_V64_14 0 0 1.51633 64.144 0 0 0 0 0 0
-  DIAM 3.71026 0 0 0 1 ""
+  DIAM 3.71033 0 0 0 1 ""
 SURF 16
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.33456
-  DIAM 3.7733 0 0 0 1 ""
+  DIAM 3.77365 0 0 0 1 ""
 SURF 17
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 3.85956 0 0 0 1 ""
+  DIAM 3.86031 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 3 1

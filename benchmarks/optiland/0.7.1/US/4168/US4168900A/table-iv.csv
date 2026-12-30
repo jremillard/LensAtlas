@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,"image distance from the last surface, close to the axis",,mm,20,1.5,printed,21.3821,1.38,pass

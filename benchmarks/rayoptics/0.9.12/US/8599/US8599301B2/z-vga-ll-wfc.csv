@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,distance of the focus from the last surface,"position tele, object at infinity",mm,0.96631,0.028,printed,7.03106,6.06,fail

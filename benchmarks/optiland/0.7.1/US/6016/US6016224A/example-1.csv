@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,object at the given distance,,-0.1586,0.0012,printed,-0.158434,0.000166,pass
+f_array,focal length of one lens of the array,surface 3 to 4,mm,15.86,0.02,printed,15.8477,-0.0123,pass
+image,distance of the image from the last surface,"paraxial, object at the given distance",mm,15.174733,0.02,printed,15.1738,-0.000958,pass

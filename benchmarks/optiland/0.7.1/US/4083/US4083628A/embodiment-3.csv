@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.004,printed,1.00116,0.00116,pass
+f_g1,"focal length, cemented pair, surfaces 1 to 3",,mm,-8.795,0.07036,printed,-8.69596,0.099,fail
+f_e3,"focal length, element 3, surfaces 4 to 5",,mm,1.259,0.010072,printed,1.25877,-0.000232,pass

@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,1,0.02628,printed,1.00137,0.00137,pass
+f_2,focal length,position 2,mm,2.34,0.02628,printed,2.35436,0.0144,pass
+f_3,focal length,position 3,mm,2.92,0.02628,printed,2.9186,-0.0014,pass
+fg1,"focal length of lens unit 1, surfaces 1 to 2",,mm,8.237,0.0659,printed,8.25147,0.0145,pass
+fg2,"focal length of lens unit 2, surfaces 3 to 8",,mm,-1.58,0.0126,printed,-1.57995,5.07e-05,pass
+fg3,"focal length of lens unit 3, surfaces 10 to 17",,mm,1.935,0.0155,printed,1.93338,-0.00162,pass

@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,32.1,0.128,printed,32.1041,0.00408,pass
+m_1,"magnification, absolute value, object at the given distance",position 1,,0.096,0.00096,printed,0.0965148,0.000515,pass
+f_2,focal length,position 2,mm,50.2,0.201,printed,50.1978,-0.00219,pass
+m_2,"magnification, absolute value, object at the given distance",position 2,,0.158,0.00158,printed,0.157549,-0.000451,pass

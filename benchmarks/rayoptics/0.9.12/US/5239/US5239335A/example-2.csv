@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_lens,focal length of the front lens,surfaces 1 and 2,mm,18.7,0.0748,printed,18.7017,0.0017,pass

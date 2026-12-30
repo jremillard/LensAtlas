@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,292.549,0.05,printed,292.548,-0.0012,pass
+image_1,paraxial image from the last surface,position 1,mm,1.023017,0.06,printed,1.02237,-0.000647,pass
+image_2,paraxial image from the last surface,position 2,mm,1.011356,0.06,printed,1.0104,-0.000953,pass
+m_2,magnification,"position 2, printed without sign",,0.105,0.0003,printed,0.104983,-1.7e-05,pass

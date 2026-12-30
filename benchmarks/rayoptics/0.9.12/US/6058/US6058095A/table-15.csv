@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,2.4732,0.0025,printed,2.4732,3.94e-06,pass
+f1,focal length of the first lens,surfaces 1 and 2,mm,4.3923,0.0044,printed,4.39235,4.6e-05,pass
+image_distance,paraxial distance of the image from the last surface,,mm,0,0.001,printed,,,not calculated

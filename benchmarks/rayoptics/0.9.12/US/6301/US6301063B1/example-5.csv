@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,57.1,0.2,printed,57.0201,-0.0799,pass
+f_lens2,focal length of lens 2 alone in air,surfaces 3 and 4,mm,19.72,0.14,printed,19.712,-0.00803,pass
+f_lens5,focal length of lens 5 alone in air,surfaces 8 and 9,mm,21.83,0.15,printed,21.8393,0.00931,pass
+f_lens7,focal length of lens 7 alone in air,surfaces 12 and 13,mm,-57.47,0.51,printed,-57.6022,-0.132,pass
+f_lens3,focal length of lens 3 alone in air,surfaces 4 and 5,mm,-16.95,0.12,printed,-16.9388,0.0112,pass

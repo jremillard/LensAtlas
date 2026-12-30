@@ -5,6 +5,7 @@ NOTE 0 US11966016B2, Embodiment 3, TABLE-US-00009
 NOTE 0 Lens data from LensAtlas, designs/US/11966/US11966016B2/embodiment-3/lens.md,
 NOTE 0 github.com/jremillard/LensAtlas
 NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
 PFIL 0 0 0
 LANG 0
 UNIT MM X W X CM MR CPMM
@@ -63,12 +64,11 @@ SURF 0
   DISZ INFINITY
   DIAM 0 0 0 0 1 ""
 SURF 1
-  STOP
-  COMM stop in the patent
+  COMM printed place of the stop
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ -0.785
-  DIAM 0.40625 0 0 0 1 ""
+  DIAM 0.839218 0 0 0 1 ""
 SURF 2
   COMM 1 in the patent, element 1
   TYPE EVENASPH
@@ -84,7 +84,7 @@ SURF 2
   DISZ 0.231
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI 32.174
-  DIAM 0.882743 0 0 0 1 ""
+  DIAM 1.00834 0 0 0 1 ""
 SURF 3
   COMM 2 in the patent
   TYPE EVENASPH
@@ -97,10 +97,17 @@ SURF 3
   PARM 6 -22.604
   PARM 7 18.569
   PARM 8 -2.4306
-  DISZ 0.532
+  DISZ 0.554
   CONI -16.683
-  DIAM 0.665984 0 0 0 1 ""
+  DIAM 0.711248 0 0 0 1 ""
 SURF 4
+  STOP
+  COMM stop, 0.554 behind surface 3
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ -0.022
+  DIAM 0.475827 0 0 0 1 ""
+SURF 5
   COMM 3 in the patent, element 2
   TYPE EVENASPH
   CURV 3.8565368299267261E-01 0 0 0 0 ""
@@ -115,8 +122,8 @@ SURF 4
   DISZ 0.735
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI -6.0619
-  DIAM 0.4786 0 0 0 1 ""
-SURF 5
+  DIAM 0.506661 0 0 0 1 ""
+SURF 6
   COMM 4 in the patent
   TYPE EVENASPH
   CURV -1.0319917440660475E+00 0 0 0 0 ""
@@ -130,8 +137,8 @@ SURF 5
   PARM 8 14.893
   DISZ 0.02
   CONI -10.78
-  DIAM 0.509412 0 0 0 1 ""
-SURF 6
+  DIAM 0.711782 0 0 0 1 ""
+SURF 7
   COMM 5 in the patent, element 3
   TYPE EVENASPH
   CURV 2.0729684908789386E-01 0 0 0 0 ""
@@ -146,8 +153,8 @@ SURF 6
   DISZ 0.222
   GLAS ___BLANK 1 0 1.64 23.54 0 0 0 0 0 0
   CONI 34.898
-  DIAM 0.524229 0 0 0 1 ""
-SURF 7
+  DIAM 0.77636 0 0 0 1 ""
+SURF 8
   COMM 6 in the patent
   TYPE EVENASPH
   CURV 6.2617407639323730E-01 0 0 0 0 ""
@@ -161,8 +168,8 @@ SURF 7
   PARM 8 11.432
   DISZ 0.248
   CONI -17.037
-  DIAM 0.600828 0 0 0 1 ""
-SURF 8
+  DIAM 0.767617 0 0 0 1 ""
+SURF 9
   COMM 7 in the patent, element 4
   TYPE EVENASPH
   CURV -3.3277870216306160E-01 0 0 0 0 ""
@@ -177,8 +184,8 @@ SURF 8
   DISZ 0.58
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI 7.4282
-  DIAM 0.681714 0 0 0 1 ""
-SURF 9
+  DIAM 0.82282 0 0 0 1 ""
+SURF 10
   COMM 8 in the patent
   TYPE EVENASPH
   CURV -6.4977257959714108E-01 0 0 0 0 ""
@@ -192,8 +199,8 @@ SURF 9
   PARM 8 0.95482
   DISZ 0.183
   CONI -4.3594
-  DIAM 0.878943 0 0 0 1 ""
-SURF 10
+  DIAM 0.912438 0 0 0 1 ""
+SURF 11
   COMM 9 in the patent, element 5
   TYPE EVENASPH
   CURV -7.4889537931550967E-02 0 0 0 0 ""
@@ -208,8 +215,8 @@ SURF 10
   DISZ 0.528
   GLAS ___BLANK 1 0 1.5444 55.82 0 0 0 0 0 0
   CONI 83.434
-  DIAM 1.05613 0 0 0 1 ""
-SURF 11
+  DIAM 1.07181 0 0 0 1 ""
+SURF 12
   COMM 10 in the patent
   TYPE EVENASPH
   CURV -6.9060773480662985E-01 0 0 0 0 ""
@@ -223,8 +230,8 @@ SURF 11
   PARM 8 0.11833
   DISZ 0.16
   CONI -1.3579
-  DIAM 1.24206 0 0 0 1 ""
-SURF 12
+  DIAM 1.2561 0 0 0 1 ""
+SURF 13
   COMM 11 in the patent, element 6
   TYPE EVENASPH
   CURV 2.4987506246876562E-01 0 0 0 0 ""
@@ -239,8 +246,8 @@ SURF 12
   DISZ 0.343
   GLAS ___BLANK 1 0 1.64 23.54 0 0 0 0 0 0
   CONI -0.15542
-  DIAM 1.25621 0 0 0 1 ""
-SURF 13
+  DIAM 1.26991 0 0 0 1 ""
+SURF 14
   COMM 12 in the patent
   TYPE EVENASPH
   CURV 1.2738853503184713E+00 0 0 0 0 ""
@@ -254,25 +261,25 @@ SURF 13
   PARM 8 -0.00037334
   DISZ 0.312
   CONI -1.9471
-  DIAM 1.84233 0 0 0 1 ""
-SURF 14
+  DIAM 1.8515 0 0 0 1 ""
+SURF 15
   COMM 13 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.21
   GLAS ___BLANK 1 0 1.5168 64.17 0 0 0 0 0 0
-  DIAM 2.07273 0 0 0 1 ""
-SURF 15
+  DIAM 2.07898 0 0 0 1 ""
+SURF 16
   COMM 14 in the patent
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0.214
-  DIAM 2.15487 0 0 0 1 ""
-SURF 16
+  DIAM 2.1589 0 0 0 1 ""
+SURF 17
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 2.29671 0 0 0 1 ""
+  DIAM 2.29602 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

@@ -1,4 +1,4 @@
-"""US9696519B1/embodiment-6: wide-angle lens, 5 elements, 1.88 mm, f/2.2. Optiland 0.7.1.
+"""Wide-angle lens, 5 elements, 1.88 mm, f/2.2. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,59 +6,56 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.5875618  # um
 STOP = 3
-EPD = 1.88 / 2.2
+EPD = 0.094  # no value depends on it
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (-2.929, 0.3, (1.544, 55.9)),  # 1
-    (90.818, 0.551, None),
-    (INF, 0.025, None),  # 3: stop
-    (36.192, 0.891, (1.544, 55.9)),
-    (-0.898, 0.031, None),  # 5
-    (2.476, 0.25, (1.639, 23.5)),
-    (1.204, 0.217, None),
-    (-5.475, 1.161, (1.544, 55.9)),
-    (-0.863, 0.156, None),
-    (1.371, 0.3, (1.639, 23.5)),  # 10
-    (0.603, 0.45, None),
-    (INF, 0.21, (1.517, 64.2)),
-    (INF, 0.429, None),
-]
-
-ASPHERES = {  # surface: K, A4, A6, ... A16
-    1: (-51.42, 2.1127e-01, -1.6122e-01, 9.2565e-02, -3.3359e-02, 0.0, 0.0, 0.0),
-    2: (20.0, 5.5573e-01, -6.258e-01, 7.4185e-01, -3.945e-01, 4.9157e-03, 0.0, 0.0),
-    4: (-74.85, -1.1867e-01, -3.2695e-01, 6.0112e-01, -2.51e+00, 0.0, 0.0, 0.0),
-    5: (-1.3649, -4.4062e-02, 5.5863e-02, -7.9819e-01, 1.3323e+00, -1.1085e+00, 0.0, 0.0),
-    6: (-1.2954, -3.9805e-01, 3.9835e-01, -2.4878e-01, 3.6988e-02, 1.6968e-02, 0.0, 0.0),
-    7: (-1.5056, -3.9659e-01, 4.444e-01, -3.1225e-01, 1.2478e-01, -2.2626e-02, 4.535e-04, 1.1733e-03),
-    8: (-4.9986, 3.0712e-01, -4.2682e-01, 4.462e-01, -2.9023e-01, 1.0817e-01, -1.9819e-02, -3.2311e-05),
-    9: (-0.92503, 3.3264e-01, -4.0747e-01, 3.6777e-01, -2.1223e-01, 7.2987e-02, -1.0387e-02, 0.0),
-    10: (-15.125, -2.29e-01, 9.5703e-03, 3.3828e-02, -2.2585e-02, 8.5888e-03, -1.2336e-03, 0.0),
-    11: (-3.9176, -2.1423e-01, 1.4216e-01, -7.1977e-02, 2.465e-02, -5.3438e-03, 6.4719e-04, 0.0),
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16
+    1: (-51.42, 0.21127, -0.16122, 0.092565, -0.033359, 0.0049157, 0.0, 0.0),
+    2: (20.0, 0.55573, -0.6258, 0.74185, -0.3945, 0.0, 0.0, 0.0),
+    4: (-74.85, -0.11867, -0.32695, 0.60112, -2.51, 0.0, 0.0, 0.0),
+    5: (-1.3649, -0.044062, 0.055863, -0.79819, 1.3323, -1.1085, 0.0, 0.0),
+    6: (-1.2954, -0.39805, 0.39835, -0.24878, 0.036988, 0.016968, 0.0, 0.0),
+    7: (-1.5056, -0.39659, 0.4444, -0.31225, 0.12478, -0.022626, 0.0004535, 0.0),
+    8: (-4.9986, 0.30712, -0.42682, 0.4462, -0.29023, 0.10817, -0.019819, 0.0011733),
+    9: (-0.92503, 0.33264, -0.40747, 0.36777, -0.21223, 0.072987, -0.010387, 0.0),
+    10: (-15.125, -0.229, 0.0095703, 0.033828, -0.022585, 0.0085888, -0.0012336, 0.0),
+    11: (-3.9176, -0.21423, 0.14216, -0.071977, 0.02465, -0.0053438, 0.00064719, -3.2311e-05),
 }  # fmt: skip
 
-ELEMENTS = {1: 1, 2: 4, 3: 6, 4: 8, 5: 10}  # number: front surface
+ROWS = [  # radius, thickness, index
+    (-2.929, 0.3, 1.544),  # 1
+    (90.818, 0.551, None),
+    (INF, 0.025, None),
+    (36.192, 0.891, 1.544),
+    (-0.898, 0.031, None),  # 5
+    (2.476, 0.25, 1.639),
+    (1.204, 0.217, None),
+    (-5.475, 1.161, 1.544),
+    (-0.863, 0.156, None),
+    (1.371, 0.3, 1.639),  # 10
+    (0.603, 0.45, None),
+    (INF, 0.21, 1.517),
+    (INF, 0.429, None),  # 13
+]
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, first=1, stop=STOP):
-    """Surfaces of the lens from number `first` on."""
+def build(table, distance=INF, first=1):
+    """first: number of the first row in the lens."""
     lens = Optic("US9696519B1/embodiment-6")
-    lens.surfaces.add(index=0, thickness=INF)
-    for i, (radius, thickness, glass) in enumerate(table, start=1):
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
         extra = {}
-        number = first + i - 1  # in the lens
-        if number in ASPHERES:
-            conic, *terms = ASPHERES[number]
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
             extra = {
                 "surface_type": "even_asphere",
                 "conic": conic,
@@ -68,22 +65,33 @@ def build(table, epd, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-            is_stop=i == stop,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
             **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
-    lens.set_aperture("EPD", epd)
+    lens.set_aperture("EPD", EPD)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD)
-out = {"f": value(lens.paraxial.f2())}
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[0]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[1][0], 0.0, None)], first=1))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)], first=4))
+radius, thickness, index = ROWS[5]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[6][0], 0.0, None)], first=6))
+radius, thickness, index = ROWS[7]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[8][0], 0.0, None)], first=8))
+radius, thickness, index = ROWS[9]
+out["f_element5"] = focal_length(build([(radius, thickness, index), (ROWS[10][0], 0.0, None)], first=10))
 print(json.dumps(out))

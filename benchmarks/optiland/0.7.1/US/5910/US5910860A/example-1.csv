@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,6,0.024,printed,5.9974,-0.0026,pass
+f_2,focal length,position 2,mm,8.5,0.034,printed,8.49691,-0.00309,pass
+f_3,focal length,position 3,mm,12,0.048,printed,11.9952,-0.00477,pass
+fg1,"focal length of group 1, surfaces 1 to 8",,mm,-15.878,0.05,printed,-15.8754,0.00258,pass
+fg2,"focal length of group 2, surfaces 10 to 19",,mm,11.507,0.05,printed,11.5067,-0.000265,pass
+fe1,"focal length of the first element, surfaces 1 and 2",,mm,29.115,0.1,printed,29.1148,-0.000182,pass
+ex_1,distance from the exit pupil to the image,position 1,mm,156.45,1.56,printed,,,not calculated
+ex_2,distance from the exit pupil to the image,position 2,mm,55.53,0.555,printed,,,not calculated
+ex_3,distance from the exit pupil to the image,position 3,mm,34.07,0.341,printed,,,not calculated

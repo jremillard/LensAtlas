@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fe,"focal length of the eyepiece, surfaces 9 and 10",,mm,27.296,0.02,printed,27.2959,-7.53e-05,pass

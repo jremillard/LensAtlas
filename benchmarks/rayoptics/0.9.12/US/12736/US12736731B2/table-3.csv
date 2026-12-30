@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f1,focal length of element 1 (surfaces 1 to 2),alone in air,mm,-2.19,0.0131,printed,-2.19108,-0.00108,pass
+f2,focal length of element 2 (surfaces 3 to 4),alone in air,mm,2.32,0.0139,printed,2.32006,5.94e-05,pass
+f3,focal length of element 3 (surfaces 5 to 6),alone in air,mm,2.03,0.0122,printed,2.02706,-0.00294,pass
+f4,focal length of element 4 (surfaces 7 to 8),alone in air,mm,-2.41,0.0145,printed,-2.40927,0.000734,pass
+f5,focal length of element 5 (surfaces 9 to 10),alone in air,mm,1.19,0.0071,printed,1.19308,0.00308,pass
+f6,focal length of element 6 (surfaces 11 to 12),alone in air,mm,1.17,0.007,printed,1.16977,-0.000234,pass

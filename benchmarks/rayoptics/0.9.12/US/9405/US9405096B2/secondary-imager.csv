@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length at 600 nm,,mm,0.7519028,0.0004,printed,,,not calculated
+magnification,lateral magnification,,,-0.001502971,0.0001,printed,-0.00150297,-9.38e-10,pass

@@ -1,0 +1,107 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Single aspheric condenser lens for the lamp of a projector, NA 0.917, f = 50.29 mm
+NOTE 0 US5662400A, Table 7,
+NOTE 0 Lens data from LensAtlas, designs/US/5662/US5662400A/table-7/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 Needs the glass catalog US5662400A.agf, which lies next to this file. Copy it to the glass catalog
+NOTE 0 folder.
+NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 92.08 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT US5662400A
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 1 3 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.4799914 1
+WAVM 2 0.546074 1
+WAVM 3 0.6438469 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 2
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  TYPE EVENASPH
+  CURV 2.9669839954949317E-02 0 0 0 0 ""
+  PARM 1 0
+  PARM 2 5.71806E-07
+  PARM 3 -4.96779E-10
+  PARM 4 1.7469E-13
+  PARM 5 -2.26709E-17
+  PARM 6 0
+  PARM 7 0
+  PARM 8 0
+  DISZ 67.25
+  GLAS N1_47439_V66_6 0 0 1.472694 66.6 0 0 0 0 0 0
+  CONI -0.466251
+  DIAM 46.04 0 0 0 1 ""
+SURF 2
+  TYPE EVENASPH
+  CURV -3.4222092482467166E-02 0 0 0 0 ""
+  PARM 1 0
+  PARM 2 5.62262E-06
+  PARM 3 -3.68196E-09
+  PARM 4 1.41795E-12
+  PARM 5 -2.26534E-16
+  PARM 6 0
+  PARM 7 0
+  PARM 8 0
+  DISZ 18
+  CONI -24.108959
+  DIAM 39.4379 0 0 0 1 ""
+SURF 3
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.418676 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

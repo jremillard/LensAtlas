@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,198.018,0.792,printed,198.009,-0.00945,pass
+bf,paraxial focus from the last surface,,mm,7.493,1.188108,printed,7.49458,0.00158,pass
+f_a,"focal length of the first doublet (1, 2)",surfaces 1 to 3,mm,310.49,0.62,printed,310.495,0.00515,pass
+f_b,"focal length of the triplet (3, 4, 5)",surfaces 4 to 7,mm,319.964,0.64,printed,319.958,-0.00574,pass
+f_c,focal length of the lens 6,surfaces 8 to 9,mm,-151.46,0.3,printed,-151.47,-0.00955,pass
+f_d,focal length of the lens 7,surfaces 10 to 11,mm,166.065,0.33,printed,166.072,0.00686,pass
+f_e,focal length of the lens 8,surfaces 12 to 13,mm,-168.808,0.34,printed,-168.812,-0.00353,pass

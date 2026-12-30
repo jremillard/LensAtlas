@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_y,focal length in the y plane,,mm,68.9,0.276,printed,,,not calculated
+f_x,focal length in the x plane,,mm,90,0.36,printed,,,not calculated
+bf_y,"paraxial focus in the y plane, from the last surface",,mm,78,0.3,printed,74.1484,-3.85,fail
+bf_x,"paraxial focus in the x plane, from the last surface",,mm,78,0.3,printed,74.1484,-3.85,fail

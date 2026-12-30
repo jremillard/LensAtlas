@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_group1,focal length of the first group divided by that of the lens,"surfaces 1 to 10, at infinity",,0.629,0.004,printed,,,not calculated
+f_group2a,focal length of the front part of the second group divided by that of the lens,"surfaces 11 to 15, at infinity",,-0.244,0.002,printed,,,not calculated
+magnification_2,magnification,position 2,,-1,0.01,printed,-0.999969,3.1e-05,pass

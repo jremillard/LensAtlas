@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,1,0.004,printed,0.999932,-6.78e-05,pass
+m_1,magnification,position 1,1,-0.08333,0.0005,printed,-0.0833337,-3.68e-06,pass
+m_2,magnification,position 2,1,-0.06667,0.0005,printed,-0.0666666,3.43e-06,pass
+fg1,"focal length of the first lens group, surfaces 1 to 6",,mm,-5.35,0.0428,printed,-5.35247,-0.00247,pass

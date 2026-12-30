@@ -1,0 +1,72 @@
+"""Telephoto lens, 10 elements, 1000 mm, f/2. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 11
+EPD = 1.0  # no value depends on it
+
+ROWS = [  # radius, thickness, index
+    (1927.867, 93.759, 1.4565),  # 1
+    (-1648.146, 283.367, None),
+    (2595.537, 87.508, 1.4565),
+    (-846.041, 2.937, None),
+    (-818.691, 37.504, 1.6968),  # 5
+    (-8142.226, 25.522, None),
+    (-1209.561, 37.504, 1.6968),
+    (8985.894, 13.345, None),
+    (811.63, 87.508, 1.4565),
+    (-2010.034, 616.91, None),  # 10
+    (INF, 261.426, None),
+    (286.573, 50.005, 1.4565),
+    (-513.71, 15.006, None),
+    (-324.409, 25.002, 1.6968),
+    (-706.264, 19.622, None),  # 15
+    (3455.771, 25.002, 1.6968),
+    (603.169, 12.772, None),
+    (386.595, 50.005, 1.4565),
+    (-303.879, 71.919, None),
+    (-243.729, 25.002, 1.6968),  # 20
+    (388.414, 13.633, None),  # 21
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4929071A/table-i")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

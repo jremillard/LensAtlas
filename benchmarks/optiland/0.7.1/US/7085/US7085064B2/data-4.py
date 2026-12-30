@@ -1,4 +1,4 @@
-"""US7085064B2/data-4: wide-angle lens, 4 elements, 1 mm, f/5.02. Optiland 0.7.1.
+"""Wide-angle lens, 4 elements, 1 mm, f/5.02. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -6,57 +6,52 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
-OBJECT_DISTANCE = 9.3606
+WAVELENGTH = 0.5875618  # um
 STOP = 8
-EPD = 1 / 5.02
-HALF_FIELD = 58.35
+EPD = 0.199203
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (INF, 0.208, (1.7682, 71.79)),  # 1
+ROWS = [  # radius, thickness, index
+    (INF, 0.208, 1.7682),  # 1
     (0.7696, 0.3432, None),
     (INF, 0.1352, None),
-    (INF, 0.416, (1.52287, 59.89)),
+    (INF, 0.416, 1.52287),
     (INF, 0.0416, None),  # 5
-    (1.765, 0.7072, (1.84666, 23.78)),
+    (1.765, 0.7072, 1.84666),
     (INF, 0.104, None),
-    (INF, 0.0312, None),  # 8: stop
-    (INF, 0.5512, (1.72916, 54.68)),
+    (INF, 0.0312, None),
+    (INF, 0.5512, 1.72916),
     (-1.324, 0.0208, None),  # 10
     (INF, 0.0312, None),
-    (INF, 1.0401, (1.494, 75)),
+    (INF, 1.0401, 1.494),
     (INF, 0.624, None),
     (INF, 0.0312, None),
-    (6.3007, 0.7072, (1.883, 40.76)),  # 15
-    (INF, 0.0104, (1.56384, 60.7)),
-    (INF, 0.416, (1.511, 64.14)),
-    (INF, 0.0088, (1.56384, 60.7)),
+    (6.3007, 0.7072, 1.883),  # 15
+    (INF, 0.0104, 1.56384),
+    (INF, 0.416, 1.511),
+    (INF, 0.0088, 1.56384),
     (INF, 0.0, None),
-    (INF, -0.035197, None),  # 20
+    (INF, 0.0674, None),  # 20
 ]
-
-ELEMENTS = {1: 1, 2: 6}  # number: front surface
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, angle=0.0, distance=INF, first=1, stop=STOP):
-    """Surfaces of the lens from number `first` on."""
+def build(table, epd=EPD, angle=0.0, distance=INF):
     lens = Optic("US7085064B2/data-4")
     lens.surfaces.add(index=0, thickness=distance)
-    for i, (radius, thickness, glass) in enumerate(table, start=1):
+    for i, (radius, thickness, index) in enumerate(table, start=1):
         lens.surfaces.add(
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
-            is_stop=i == stop,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
         )
     lens.surfaces.add(index=len(table) + 1)
     lens.set_aperture("EPD", epd)
@@ -67,6 +62,10 @@ def build(table, epd, angle=0.0, distance=INF, first=1, stop=STOP):
     return lens
 
 
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
 def chief_ray_height(lens):
     lens.ray_tracer.set_aiming("robust")
     try:
@@ -75,14 +74,13 @@ def chief_ray_height(lens):
         return np.nan
 
 
-lens = build(ROWS, EPD, HALF_FIELD, distance=OBJECT_DISTANCE)
-out = {"f": value(lens.paraxial.f2())}
-# The half field is the angle of the chief ray. The same ray is traced with the object at
-# infinity. A close object point would be placed with the paraxial entrance pupil, and its
-# chief ray has another angle.
-out["ih"] = chief_ray_height(build(ROWS, EPD, HALF_FIELD))
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[0]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[1][0], 0.0, None)]))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)]))
+lens = build(ROWS, angle=58.35)
+out["ih"] = chief_ray_height(lens)
 print(json.dumps(out))

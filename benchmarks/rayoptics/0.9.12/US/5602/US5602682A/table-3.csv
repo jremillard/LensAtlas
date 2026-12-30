@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_plate,focal length of surfaces 17 and 18,,mm,-501.5,0.2,printed,-501.49,0.0105,pass

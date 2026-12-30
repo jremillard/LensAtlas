@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,28.9,0.116,printed,28.8687,-0.0313,pass
+f_2,focal length,position 2,mm,47.98,0.192,printed,47.9339,-0.0461,pass
+f_3,focal length,position 3,mm,77.19,0.309,printed,77.1179,-0.0721,pass
+f1,focal length of group 1,d line,mm,81.61,0.98,printed,,,not calculated
+f2,focal length of group 2,d line,mm,-18.93,0.23,printed,,,not calculated
+f3,focal length of group 3,d line,mm,28.67,0.34,printed,,,not calculated
+f4,focal length of group 4,d line,mm,146.52,1.76,printed,,,not calculated

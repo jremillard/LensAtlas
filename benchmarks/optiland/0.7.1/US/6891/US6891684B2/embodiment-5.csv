@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_2,magnification,position 2,,-0.5,0.005,printed,-0.500003,-2.56e-06,pass
+m_3,magnification,position 3,,-1,0.005,printed,-1.00001,-5.72e-06,pass
+bf_3,image distance,"position 3, object at the distance that gives the magnification -1",mm,41.62772,0.03,printed,41.6255,-0.00223,pass

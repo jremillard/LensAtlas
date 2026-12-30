@@ -68,7 +68,7 @@ MICROSCOPE = {
 
 def microscope_group(lens):
     """Objectives by numerical aperture, everything else by what it is."""
-    if lens["type"] not in ("microscope objective", "miniature microscope objective"):
+    if "microscope objective" not in lens["type"] or lens["type"] in MICROSCOPE:
         return MICROSCOPE.get(lens["type"], "relay, scan and condenser lenses")
     aperture = max(numbers(lens["numerical_aperture"]), default=0)
     if not aperture:
@@ -99,8 +99,40 @@ USES = [
     ("Inspection and measuring", ["inspection lens", "inspection lens, mirrors and lenses"], None),
     ("Spectrometers", ["spectrometer"], None),
     ("Eyepieces and headset displays", ["eyepiece", "headset eyepiece"], None),
-    ("Laser scanning", ["laser scanning lens"], None),
+    ("Laser scanning, collimators and beam shaping", ["laser scanning lens"], None),
+    ("Optical disc lenses", ["optical disc lens"], None),
+    ("Viewfinders", ["viewfinder"], None),
+    ("Copying and document scanning", ["copying lens"], None),
 ]  # fmt: skip
+
+# Types that are not in the lists above, by the first of these words that they have.
+WORDS = [
+    ("microscope", "Microscopes and stereo microscopes"),
+    ("endoscop", "Endoscopes"),
+    ("lithograph", "Lithography"),
+    ("interferomet|inspection|measur|gauge|profil", "Inspection and measuring"),
+    ("spectro|monochromator", "Spectrometers"),
+    ("telescop", "Telescopes"),
+    ("viewfinder|finder", "Viewfinders"),
+    ("disc|pickup", "Optical disc lenses"),
+    ("copy|copier|reproduction|document|scanner|enlarger", "Copying and document scanning"),
+    ("project", "Projection, with anamorphic"),
+    ("eyepiece|head-mounted|head-up|loupe|magnifier|reading lens", "Eyepieces and headset displays"),
+    ("laser|collimator|scanning|beam", "Laser scanning, collimators and beam shaping"),
+    ("infrared|night vision", "Infrared"),
+    ("zoom", "Zoom lenses for cameras"),
+    ("wide.angle|fisheye", "Wide-angle and fisheye"),
+    ("telephoto", "Telephoto and other narrow fields"),
+    ("phone|camera module", "Phone and other miniature cameras"),
+    ("camera|photographic|macro|video|cinema", "Camera lenses, normal field"),
+]
+
+
+def use(lens):
+    for name, types, _ in USES:
+        if lens["type"] in types:
+            return name
+    return next((name for word, name in WORDS if re.search(word, lens["type"])), "Other")
 
 
 def span(values):
@@ -133,10 +165,12 @@ def lens_tables(lenses):
         "| use | lenses | no aspheres | aspheric | elements | focal length (mm) |",
         "|---|---:|---:|---:|---|---|",
     ]
-    left = list(lenses)
-    for name, types, divide in USES:
-        group = [x for x in left if x["type"] in types]
-        left = [x for x in left if x["type"] not in types]
+    uses = {}
+    for x in lenses:
+        uses.setdefault(use(x), []).append(x)
+    left = uses.get("Other", [])
+    for name, _, divide in USES:
+        group = uses.get(name, [])
         lines.append(lens_row(f"**{name}**", group))
         if divide:
             parts = {}
@@ -210,8 +244,8 @@ def share(rows):
 def result_tables(lenses):
     lenses = {x["path"]: x for x in lenses}
     titles, all_rows, lines = [], [], [
-        "| package | lenses | values | match | miss | not supported | misses caused by the package |",
-        "|---|---:|---:|---:|---:|---:|---:|",
+        "| package | lenses | values | match | miss | not supported | not calculated | misses caused by the package |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]  # fmt: skip
     for package, folder in versions():
         rows = results(folder, lenses)
@@ -229,7 +263,7 @@ def result_tables(lenses):
             counts["pass"],
             counts["fail"] + counts["error"],
         ]
-        cells += [counts["unsupported"], causes["package"]]
+        cells += [counts["unsupported"], counts["not calculated"], causes["package"]]
         lines.append("| " + " | ".join(map(str, cells)) + " |")
     lines += ["", "Matching values by kind of lens:", "", "| lenses with | " + " | ".join(titles) + " |"]
     lines.append("|---|" + "---|" * len(titles))

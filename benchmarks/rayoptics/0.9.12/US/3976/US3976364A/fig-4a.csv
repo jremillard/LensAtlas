@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial focus inside the last piece of plastic,,mm,0.417673,0.0004,printed,0.417657,-1.64e-05,pass
+lsa_0.1,"longitudinal spherical aberration of the ray at height 0.1, toward the lens",real ray,mm,0.0002,3e-05,printed,,,not calculated
+lsa_0.2,"longitudinal spherical aberration of the ray at height 0.2, toward the lens",real ray,mm,0.00075,3e-05,printed,,,not calculated
+lsa_0.3,"longitudinal spherical aberration of the ray at height 0.3, toward the lens",real ray,mm,0.00165,3e-05,printed,,,not calculated
+lsa_0.4,"longitudinal spherical aberration of the ray at height 0.4, toward the lens",real ray,mm,0.00287,3e-05,printed,,,not calculated

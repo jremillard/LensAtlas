@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,"magnification, absolute value",,,4.73,0.0189,printed,4.73028,0.000285,pass
+image,paraxial image behind the last surface of the table,,mm,60,1,printed,60.9034,0.903,pass
+length,distance from the object to the image,,mm,1200,0.01,printed,,,not calculated

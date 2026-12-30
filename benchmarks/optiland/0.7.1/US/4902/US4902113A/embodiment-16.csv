@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,image distance from the back face of the disc,,mm,0,0.012,printed,1.02629e-05,1.03e-05,pass

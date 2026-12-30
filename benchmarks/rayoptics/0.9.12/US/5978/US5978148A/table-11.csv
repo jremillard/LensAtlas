@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_front,focal length of the front element of the expander,surfaces 10 to 11,mm,-41.69,0.02,printed,-41.6903,-0.000269,pass
+f_rear,focal length of the rear element of the expander,surfaces 12 to 13,mm,74.999,0.02,printed,74.9997,0.000706,pass
+f_collimator,focal length of the collimating lens,surfaces 1 to 9,mm,6,0.01,printed,6.0002,0.000204,pass

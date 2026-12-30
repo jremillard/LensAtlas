@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,lateral magnification,,,-0.8,0.005,printed,-0.797094,0.00291,pass

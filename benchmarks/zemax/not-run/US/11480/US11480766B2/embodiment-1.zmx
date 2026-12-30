@@ -372,7 +372,7 @@ SURF 16
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 5.7087 0 0 0 1 ""
+  DIAM 5.86191 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

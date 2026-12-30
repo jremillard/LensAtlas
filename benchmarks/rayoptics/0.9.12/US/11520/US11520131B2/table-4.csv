@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_2,focal length,"position 2, normal cover glass",mm,4.12,0.02,printed,4.17537,0.0554,fail
+bf_1,paraxial focus from the last surface,position 1,mm,0.14,0.006,printed,0.14098,0.00098,pass
+bf_2,paraxial focus from the last surface,position 2,mm,0.17,0.006,printed,0.170183,0.000183,pass
+bf_3,paraxial focus from the last surface,position 3,mm,0.19,0.006,printed,0.190383,0.000383,pass

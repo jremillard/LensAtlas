@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100.005,0.4,printed,100.003,-0.00206,pass
+bf,paraxial focus from the last surface,,mm,53.713,0.60003,printed,53.7119,-0.00114,pass
+f_F,"focal length of the front lens group, surfaces 1 to 6",,mm,62.552,0.02,printed,62.5511,-0.000874,pass

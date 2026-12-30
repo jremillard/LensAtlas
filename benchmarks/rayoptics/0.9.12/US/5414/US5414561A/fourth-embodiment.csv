@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification_1,magnification,position 1,,-0.5,0.01,printed,-0.500002,-2.44e-06,pass
+image_1,distance from the last surface to the paraxial image,position 1,mm,182.163,0.7,printed,182.163,-4.1e-05,pass
+magnification_2,magnification,position 2,,-1,0.01,printed,-1,-8.52e-09,pass
+image_2,distance from the last surface to the paraxial image,position 2,mm,182,0.7,printed,182.001,0.000836,pass
+magnification_3,magnification,position 3,,-2,0.01,printed,-2,2.93e-06,pass
+image_3,distance from the last surface to the paraxial image,position 3,mm,130.559,0.7,printed,130.559,-0.000156,pass
