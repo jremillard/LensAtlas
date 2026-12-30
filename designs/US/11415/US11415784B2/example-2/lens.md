@@ -58,7 +58,7 @@ with a half field of 15.3 degrees.
 | 17 | 8 | 0.7225 | 1.8044 / 39.58 |  |
 | 18 | 14.2038 | 2.087 | air |  |
 | 19 | 15.7562 | 2.087 | 1.48749 / 70.24 |  |
-| 20 | 55.9333 | 24.2578 | air |  |
+| 20 | 55.9333 | 24.5278 | air |  |
 
 Materials are index / Abbe number.
 
@@ -74,4 +74,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: the last distance is printed 24.2578 and taken as 24.5278 (two digits
+  exchanged). The printed focal length of 33.00 and back focus of 20.65 come out exactly from the
+  table, and for the printed object distance of 300 the picture then lies 24.53 mm behind the last
+  surface. As printed it is 0.27 mm out of focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.

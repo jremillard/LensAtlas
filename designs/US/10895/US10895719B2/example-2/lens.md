@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 18.51 to 29.64
 - f_number: 1.49 to 1.98
 - wavelength_um: 0.5876
@@ -30,7 +30,7 @@ table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1550 from surface 1.
 - Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
@@ -97,4 +97,7 @@ Materials are index / Abbe number.
 
 - Stop: the text says that the display side is telecentric. A ray that is parallel to the axis there
   crosses the axis near this surface at the first position.
+- The patent does not print the distance of the screen. For a screen at infinity the picture is 0.14
+  to 0.54 mm in front of the printed image place. With the screen at about 1550 mm it is sharp at
+  the printed place at both ends of the zoom, so this calculated distance is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

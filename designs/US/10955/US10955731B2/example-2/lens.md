@@ -122,4 +122,6 @@ Materials are index / Abbe number.
   rule makes the focal length negative. The patent prints its absolute value.
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
 - Printed with a fault: "2.7027727 IE" is read as 2.70277271.
+- Two flat mirrors fold the light. They are left out here and the path is drawn straight: the
+  thickness of surface 16 is the sum 4.1328 + 3.8817, that of surface 26 the sum 10.4459 + 6.3542.
 - The table was read by an AI from the text of the patent and traced before it was taken.

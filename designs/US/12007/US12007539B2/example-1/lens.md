@@ -33,7 +33,7 @@ at f/2.501 to 2.512, with a half field of 10.338 to 6.47 degrees. The table give
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d16 | d33 |
 |---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ at f/2.501 to 2.512, with a half field of 10.338 to 6.47 degrees. The table give
 | 32 | 93.576 | 9.258 | 1.59282 / 68.6 |  |
 | 33 | -604.424 | d33 | air |  |
 | 34 | infinity | 95 | 1.5168 / 64.2 | plane plate |
-| 35 | infinity | 0 | air |  |
+| 35 | infinity | 3 | air |  |
 
 Materials are index / Abbe number.
 
@@ -97,4 +97,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table ends with the glass block and prints no distance behind it. At all three zoom positions
+  of all three examples the light comes to a focus 3.00 mm behind the block (2.995 to 3.005 mm), so
+  3 mm is used here. The table prints no other number for it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

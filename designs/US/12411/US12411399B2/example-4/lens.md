@@ -33,7 +33,7 @@ faces share one axis; only one half of the field is used. The table gives 3 scre
 ## System
 
 - Object at a distance of 5.1 from surface 1.
-- Stop: surface 7.
+- Stop: surface 15.
 - Numerical aperture at the object 0.25.
 - Fields, object height in mm as (x, y): (0, 3.9), (0, 7.8), (0, 11.7).
 - Image: the screen, at the last thickness.
@@ -54,7 +54,7 @@ faces share one axis; only one half of the field is used. The table gives 3 scre
 | 4 | sphere | -160.5725 | 0.1403 | air |  |
 | 5 | sphere | 19.8009 | 3.453 | 1.48749 / 70.24 |  |
 | 6 | sphere | 42.1883 | 0 | air |  |
-| 7 | sphere | infinity | 0.1846 | air | stop |
+| 7 | sphere | infinity | 0.1846 | air |  |
 | 8 | sphere | 26.7793 | 5.8661 | 1.51633 / 64.14 |  |
 | 9 | sphere | -23.4816 | 0.7 | 1.90366 / 31.32 |  |
 | 10 | sphere | 23.8348 | 0.2 | air |  |
@@ -62,7 +62,7 @@ faces share one axis; only one half of the field is used. The table gives 3 scre
 | 12 | even asphere | 23.2921 | 8.5134 | air |  |
 | 13 | sphere | 33.2276 | 4.4787 | 1.48749 / 70.24 |  |
 | 14 | sphere | -16.5041 | 0 | air |  |
-| 15 | sphere | infinity | 0.1 | air |  |
+| 15 | sphere | infinity | 0.1 | air | stop |
 | 16 | sphere | 846.5448 | 2.2054 | 1.84666 / 23.78 |  |
 | 17 | sphere | -40.447 | 0.2313 | air |  |
 | 18 | even asphere | -25.5044 | 3.6042 | 1.7432 / 49.29 |  |
@@ -126,4 +126,7 @@ Materials are index / Abbe number.
   field: A10 at surface 12, A12 at surface 27, A12 at surface 28, A14 at surface 28, A16 at surface
   32, A16 at surface 33. All other placings were tried and are clearly blurred.
 - The focal length is not printed. The table gives 3.28 mm.
+- Stop: the table marks surface 15 with the number 51, which the text gives to the diaphragm.
+  Surface 7 is a flat dummy face. With the stop at surface 15 the main rays of the whole field reach
+  the screen and the picture is sharp; with it at surface 7 the outer half of the field is lost.
 - The table was read by an AI from the text of the patent and traced before it was taken.
