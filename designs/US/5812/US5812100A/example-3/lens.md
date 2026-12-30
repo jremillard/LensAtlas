@@ -4,12 +4,13 @@
 - source: US5812100A
 - example: Example 3 in text.md
 - type: headset eyepiece
-- elements: 3
+- elements: 1
 - surfaces: sphere, even asphere, mirror
 - materials: model glass
 - configurations: 1
 - object: finite
 - focal_length_mm: 25.01
+- half_field_deg: 35.8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +34,7 @@ mirror to the eye. The focal length is 25.0 mm (calculated).
 - Object at a distance of -1000 from surface 1.
 - Stop: surface 1.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the text.
+- Half field: 35.8 degrees.
 - Image: surface 6, plane.
 
 ## Prescription
@@ -72,4 +73,7 @@ Materials are index / Abbe number.
 - The light goes through the half mirror again between surfaces 4 and 5.
 - The paraxial image lies 3.223 mm behind the last surface; the display stands 3.526 mm behind it, a
   compromise for the whole field.
+- Field: the text prints a field of view of 60 by 46.8 degrees with a 1.3-inch display; the half field
+  is that of the corner. The picture is meant to be good within 40 by 30.6 degrees; the rays
+  of the edge are cut off or left unsharp on purpose.
 - The table was read by an AI from the text of the patent and traced before it was taken.
