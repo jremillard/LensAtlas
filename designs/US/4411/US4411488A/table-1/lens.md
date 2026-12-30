@@ -29,15 +29,15 @@ size at all magnifications. Six lenses, five of germanium and one of chalcogenid
 
 - Object at infinity.
 - Stop: 33.29 behind surface 12, as printed in the patent. It is the exit pupil.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the text.
+- Aperture: see the table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | angular magnification | d2 | d6 | d8 |
-|---|---|---|---|---|
-| 1 | 3.1 | 30.6 | 240.46 | 66 |
-| 2 | 7 | 108.12 | 193.53 | 35.42 |
-| 3 | 9.7 | 109.86 | 210.27 | 16.93 |
+| position | angular magnification | d2 | d6 | d8 | entrance pupil diameter | half field (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 3.1 | 30.6 | 240.46 | 66 | 47.43 | 7.87 |
+| 2 | 7 | 108.12 | 193.53 | 35.42 | 107.1 | 3.5 |
+| 3 | 9.7 | 109.86 | 210.27 | 16.93 | 148.4 | 2.53 |
 
 ## Prescription
 
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
   values; the printed ones seem to be rounded design targets.
 - The table runs from the exit pupil to the scene. Here it is turned around, so that the light
   enters at surface 1; the signs of the radii are changed.
-- The printed field of 46.4 degrees is the full angle at the exit pupil; on the side of the scene it
-  is smaller by the magnification.
-- The exit pupil has a diameter of 15.30 mm; the entrance pupil is larger by the magnification.
+- The printed field of 46.4 degrees is the full angle at the exit pupil. The half field on the side
+  of the scene is calculated with the printed magnification.
+- The entrance pupil is the printed magnification times the printed exit pupil of 15.3 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

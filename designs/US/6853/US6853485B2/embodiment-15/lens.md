@@ -34,8 +34,8 @@ where a prism can turn the view. Long glass rods fill the relays.
 
 - Object at a distance of 8.6 from surface 1.
 - Stop: surface 4.
-- Aperture: 0.7 mm diameter at the stop.
-- Field: object heights up to 4.3.
+- Aperture: 0.611 mm diameter at the stop.
+- Field: object heights up to 13.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,4 +99,5 @@ Materials are index / Abbe number.
 - Total field of view 110 degrees, numerical aperture 0.057 at the image (Table 20).
 - The printed image distance is some tenths of a mm off the paraxial one. It is a compromise for the
   curved field, on a system about 195 mm long.
+- The largest object height is half of the diameter of the object plane in the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.

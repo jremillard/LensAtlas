@@ -34,7 +34,7 @@ lies in front of the first lens, which leaves room for a prism that turns the vi
 - Object at a distance of 6.51 from surface 1.
 - Stop: surface 1.
 - Aperture: 0.26 mm diameter at the stop.
-- Field: object heights up to 3.255.
+- Field: object heights up to 3.7585.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,4 +77,5 @@ Materials are index / Abbe number.
   prints them with four decimals. The table of indexes here has three.
 - The aperture is the diameter of the entrance pupil in the table.
 - Total field of view 60 degrees, numerical aperture 0.02 at the image (Table 20).
+- The largest object height is half of the diameter of the object plane in the table.
 - The table was read by an AI from the text of the patent and traced before it was taken.

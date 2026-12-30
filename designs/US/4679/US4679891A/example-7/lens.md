@@ -28,16 +28,16 @@ materials in the front group are chosen so that their changes cancel. Two groups
 
 - Object at infinity.
 - Stop: 23.114 behind surface 28, as printed in the patent. It is the exit pupil.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the text.
+- Aperture: see the table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | angular magnification | d8 | d12 | d14 |
-|---|---|---|---|---|
-| 1 | 3.5 | 48.414 | 102.238 | 8.795 |
-| 2 | 9 | 71.37 | 53.489 | 34.588 |
-| 3 | 14.5 | 77.606 | 24.891 | 56.949 |
-| 4 | 20 | 81.277 | 3.809 | 74.361 |
+| position | angular magnification | d8 | d12 | d14 | entrance pupil diameter | half field (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 3.5 | 48.414 | 102.238 | 8.795 | 38.85 | 11.7 |
+| 2 | 9 | 71.37 | 53.489 | 34.588 | 99.9 | 4.62 |
+| 3 | 14.5 | 77.606 | 24.891 | 56.949 | 160.9 | 2.87 |
+| 4 | 20 | 81.277 | 3.809 | 74.361 | 222 | 2.08 |
 
 ## Prescription
 
@@ -92,9 +92,9 @@ Materials are index / Abbe number.
 - There is no image: the light leaves parallel, the calculated convergence at the four positions is
   -0.09, -2.33, -4.26, -3.77 dioptres (negative: as from an object in front of the eye). A shift of
   one zoom group by a few hundredths of a millimeter would bring them to zero.
-- The printed field of 72 degrees is the full angle at the exit pupil; on the side of the scene it
-  is smaller by the magnification.
-- The exit pupil has a diameter of 11.1 mm; the entrance pupil is larger by the magnification.
 - Wrong element number: the lens with the radii R19 and R20 is called 59 in the table, 56 in the
   text.
+- The printed field of 72 degrees is the full angle at the exit pupil. The half field on the side of
+  the scene is calculated with the printed magnification.
+- The entrance pupil is the printed magnification times the printed exit pupil of 11.1 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

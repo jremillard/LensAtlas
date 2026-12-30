@@ -32,7 +32,7 @@ lies in front of the first lens, which leaves room for a prism that turns the vi
 
 - Object at infinity.
 - Stop: surface 1.
-- Aperture: 3.2 mm diameter at the stop.
+- Aperture: 0.312 mm diameter at the stop.
 - Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 

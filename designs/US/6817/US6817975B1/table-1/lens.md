@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- half_field_deg: 31
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -130,4 +130,5 @@ Materials are index / Abbe number.
 - The glass names SKS and FKS are misread for SK5 and FK5.
 - The radius of surface 21 is printed as -23.6; the same surface in the other relays has -23.5.
 - The paraxial light leaves with -0.8 dioptres.
+- The half field is the angle of the edge of the printed object (47.38 mm wide) seen from surface 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.
