@@ -57,7 +57,7 @@ There is no glass.
 |---|---|---|---|---|---|---|
 | 1 | -91.388 | 5.4676E-10 | 7.0301E-15 | -1.4409E-19 | 2.1657E-25 | 5.5712E-30 |
 | 3 | -0.6493 | 3.7924E-11 | 3.2952E-18 | -1.1462E-21 | 8.4115E-26 | -4.902E-30 |
-| 5 | -0.23288 | 3.3571E-10 | 1.824E-14 | -1.9218E-19 | -4.2667E-23 | 2.9468E-23 |
+| 5 | -0.23288 | 3.3571E-10 | 1.824E-14 | -1.9218E-19 | -4.2667E-23 | 2.9468E-27 |
 | 6 | -0.006418 | 3.9345E-11 | 1.8257E-16 | -6.9023E-22 | 1.3692E-26 | -6.2042E-32 |
 | 7 | 1.5857 | -1.7764E-09 | 7.797E-14 | -1.2619E-18 | 5.4017E-22 | -3.8012E-26 |
 | 8 | 0.089884 | -4.2455E-12 | 1.4898E-17 | 1.4824E-22 | -7.055E-28 | 6.6775E-32 |
@@ -76,6 +76,10 @@ There is no glass.
 
 ## Notes
 
+- Misprint: the term E (A12) of the third mirror is printed as 2.9468E-23. 2.9468e-27 is used. The
+  light on the axis hardly notices the difference, but in the ring that is used there is no image
+  with the printed number. Light from the edge of the field shows it: as printed the blur in the
+  image is several millimeters there, with this value 0.2 micrometer.
 - Aperture: the numerical aperture 0.2 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives a ring 2 mm wide with the mean radius 30 mm in the image.

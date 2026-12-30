@@ -26,7 +26,7 @@ the beam is lost at the holes. All lenses are of calcium fluoride and many surfa
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- The index at 157.63 nm, the wavelength of the patent: CaF2 1.5584.
+- The index at 157.63 nm, the wavelength of the patent: CaF2 1.55841.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -127,7 +127,7 @@ the beam is lost at the holes. All lenses are of calcium fluoride and many surfa
 | 83 | sphere | 185.707 | 5.644 | air |  |
 | 84 | sphere | infinity |  |  | image |
 
-CaF2 is calcium fluoride with the index 1.5584. A mirror sends the light back into the material in
+CaF2 is calcium fluoride with the index 1.55841. A mirror sends the light back into the material in
 front of it.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
@@ -158,9 +158,8 @@ front of it.
 ## Notes
 
 - EX in the patent works as K = -EX.
-- The index of calcium fluoride is not printed. 1.5584 at 157.63 nm is used, and the table works
-  best with it.
-- The spaces are filled with nitrogen. It is taken as air with the index 1.
+- The index of calcium fluoride, 1.55841, is printed in the text (22). It is measured against the
+  nitrogen between the lenses, which therefore has the index 1 here.
 - The numbers 28 and 32 are missing in the list of surfaces. The distances fit only with two planes
   there, one in front of each mirror pass, at 189.734 mm. They are filled in.
 - Aperture: the numerical aperture 0.8 at the image is printed. The one at the object is this times

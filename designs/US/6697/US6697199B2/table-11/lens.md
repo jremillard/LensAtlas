@@ -17,7 +17,7 @@
 ## Description
 
 A four times reducing lens for wafer steppers and scanners, by Carl Zeiss. It has 65 lenses and
-plates and no mirror. 1 of them near the wafer are of barium fluoride and the others of calcium
+plates and no mirror. One of them near the wafer is of barium fluoride and the others of calcium
 fluoride. The two crystals split the light by its polarization in opposite ways, and that cancels.
 
 ## Conventions

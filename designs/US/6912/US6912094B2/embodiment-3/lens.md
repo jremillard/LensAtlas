@@ -94,7 +94,7 @@ SiO2 is fused silica with the index 1.50839.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | 0 | -1.22769E-07 | 3.91902E-12 | 1.54573E-16 | 5.81458E-21 | 0 | 0 |
+| 2 | 0 | -1.22769E-07 | 3.91902E-12 | -1.54573E-16 | 5.81458E-21 | 0 | 0 |
 | 14 | 0 | 5.48518E-09 | -3.71287E-14 | -6.54689E-19 | 1.54179E-23 | 0 | 0 |
 | 22 | 0 | 2.48721E-08 | -2.70011E-12 | -1.40184E-16 | -2.90417E-21 | 0 | 0 |
 | 45 | 0 | 4.78408E-09 | 2.28738E-14 | -8.67747E-18 | 1.63825E-22 | 0 | 0 |
@@ -113,6 +113,9 @@ SiO2 is fused silica with the index 1.50839.
 
 ## Notes
 
+- Misprint: the term C8 (A8) of the aspheric surface 2 is printed as 1.54573e-16. -1.54573e-16 is
+  used. Light from the edge of the field shows it: as printed the blur in the image is 77
+  micrometers there, with this value 0.1 micrometer.
 - Aperture: the numerical aperture 0.82 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the image circle has a radius of 13.2 mm.

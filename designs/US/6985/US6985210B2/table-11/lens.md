@@ -74,6 +74,8 @@ There is no glass.
 
 ## Notes
 
+- Look again: the image is not as sharp as it must be: in the ring that is used the blur is 3 to 18
+  micrometers. A number must have a misprint; it could not be found from the text.
 - Stop: the aperture stop is on the second mirror.
 - The table gives the distances between the mirrors in parts, with the apertures on the way. They
   are added up here.

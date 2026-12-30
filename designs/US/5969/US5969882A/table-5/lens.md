@@ -95,7 +95,7 @@ material in front of it.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | 1.15668E-07 | 1.2208E-12 | 1.11312E-16 | 8.63596E-21 |
+| 1 | 0 | 1.15668E-07 | -1.2208E-12 | 1.11312E-16 | -8.63596E-21 |
 | 40 | 0 | -5.68027E-08 | -1.20518E-12 | -5.59783E-17 | -8.42298E-22 |
 
 ## Expected results
@@ -110,6 +110,10 @@ material in front of it.
 
 ## Notes
 
+- Misprint: the terms B (A6) and D (A10) of the aspheric surface 1 are printed without their minus
+  signs, 0.122080*10^-11 and 0.863596*10^-20. -1.2208e-12 and -8.63596e-21 are used. Light from the
+  edge of the field shows it: as printed the blur in the image is 60 micrometers there, with this
+  value 0.1 micrometer.
 - Aperture: the patent gives the numerical aperture at the image, 0.6. The one at the object is
   calculated with the magnification.
 - Misprint: the thickness behind surface 2 is printed as 65.542159. 75.542159 is used. Only so do

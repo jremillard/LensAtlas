@@ -99,6 +99,11 @@ material in front of it.
 
 ## Notes
 
+- Do not use this lens away from the axis. The five changes below repair only the image on the axis:
+  at the edge of the field the blur is still 1.3 millimeters, and the magnification there is 9
+  percent too large. So at least one of them is wrong or more numbers are misprinted, most likely in
+  the terms of the surfaces 13, 14 and 16. No set of changes was found that makes the whole field
+  sharp.
 - Aperture: the patent gives the numerical aperture at the image, 0.75. The one at the object is
   calculated with the magnification.
 - Misprint: A (A4) of the aspheric surface 6 (surface 14) is printed with the power 10^-8. 10^-7 is
@@ -111,9 +116,7 @@ material in front of it.
   used.
 - Misprint: C (A8) of the aspheric surface 1 (surface 3) is printed with the power 10^-12. 10^-16 is
   used.
-- Only with these powers do the rays meet in one point. The one of C of surface 3 is the least
-  certain, because the light beam from the middle of the object is narrow there.
+- Only with these powers do the rays from the middle of the object meet in one point.
 - Index of the fluorite: not printed. 1.5593 is the usual value at 157.6 nm.
-- With this correction the path difference on the axis at NA 0.75 is 0.73 of a wavelength, so the
-  rest of the table is right.
+- With these changes the path difference on the axis at NA 0.75 is 0.73 of a wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

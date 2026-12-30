@@ -111,6 +111,9 @@ front of it.
 
 ## Notes
 
+- Misprint: the term A (A4) of surface 20 is printed as 2.891714e-08. 2.691714e-08 is used. Light
+  from the edge of the field shows it: as printed the blur in the image is 9 micrometers there, with
+  this value below 0.1 micrometer.
 - Correction: five numbers of the table are misprinted. The lens at the first mirror is 16.000 thick
   on the way there and 15.000 on the way back, and 15 is taken. Its term C is e-016 and e-018, and
   e-016 is taken. The second term C of the surface with radius -2026.523 differs in the third digit,

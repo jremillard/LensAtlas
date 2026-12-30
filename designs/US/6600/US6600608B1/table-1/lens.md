@@ -132,6 +132,10 @@ front of it.
 
 ## Notes
 
+- Look again: the image is sharp on the axis, but the blur grows from 1 micrometer to 16 at the edge
+  of the field. A number that acts only there must have a misprint; it could not be found from the
+  text. Most likely it is the distance behind surface 8, printed as 102.963: with about 103.72 the
+  blur would be below 1 micrometer.
 - Stop: the text says that a mask for the lost middle of the beam should stand at the pupil in front
   of surface 9.
 - The distance from the last lens in front of the mirror M1 to surface 29 is missing. With 44.1656
@@ -146,5 +150,5 @@ front of it.
   the magnification.
 - Field: the image field diameter of 18.4 mm is printed.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.4 wavelength. A wrong digit would give much more.
+  differences of about 0.4 wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.
