@@ -32,7 +32,7 @@ coma and spherical aberration. So seven lenses are enough.
 ## System
 
 - Object at a distance of 236.744 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. The image side is telecentric.
 - Numerical aperture at the object 0.09.
 - Field: image heights up to 10.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -79,6 +79,9 @@ silica: index 1.560769 at 193 nm. The patent does not name the material.
 
 ## Notes
 
+- Stop: the text says nothing about it. With a stop at surface 1 most light of the picture edge does not
+  get through. If the middle rays leave parallel to the axis (telecentric), the whole picture up to
+  10.6 mm is sharp within 0.3 µm (root mean square), so this is used here.
 - Aperture: calculated from the printed numerical aperture of 0.45 at the image and the
   magnification.
 - Object distance and image distance: the patent prints neither. The object distance used here gives
