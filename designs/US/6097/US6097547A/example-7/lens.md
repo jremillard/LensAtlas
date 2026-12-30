@@ -103,6 +103,6 @@ Materials are index / Abbe number.
   calculated from the difference of the two faces: C = 1000 times the difference of their heights.
 - Traced with the diffractive surfaces, the focal length and the printed back focal distance follow
   within 0.01 %.
-- The zoom lens is master-lens-2 of this patent; its surfaces follow after number 6.
-- Radius 11 of the zoom lens is printed as 97.30900 and taken as -97.309, see there.
+- The zoom lens (Master lens ML 2) is [US5504626A, embodiment 2](../../../../US/5504/US5504626A/embodiment-2/lens.md) alone; its surfaces follow after number 6.
+- Radius 11 of the zoom lens is printed as 97.30900 and taken as -97.309, as US5504626A prints it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

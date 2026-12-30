@@ -18,6 +18,5 @@
 ## Lenses in this file
 
 - [lens-data-1](lens-data-1/lens.md)
-- [lens-data-2](lens-data-2/lens.md)
 - [lens-data-3](lens-data-3/lens.md)
 - [lens-data-4](lens-data-4/lens.md)

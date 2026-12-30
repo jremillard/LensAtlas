@@ -73,10 +73,10 @@ half field of 30.3 to 3.07 degrees. The table gives 3 positions.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 12 | 0.358 | -2.11486E-04 | -1.78509E-06 |
-| 19 | -0.651 | -6.76701E-05 | 0 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 12 | 0.358 | -2.11486E-04 | -1.78509E-06 | -1.45368E-08 |
+| 19 | -0.651 | -6.76701E-05 | 0 | 0 |
 
 ## Expected results
 
@@ -92,4 +92,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The A8 of surface 12 is printed under the name A4 a second time. The related patent US6587281B2 prints
+  it as A8.
 - The table was read by an AI from the text of the patent and traced before it was taken.

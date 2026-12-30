@@ -17,10 +17,4 @@
 
 ## Lenses in this file
 
-- [collimator](collimator/lens.md)
-- [beam-expander-1](beam-expander-1/lens.md)
-- [beam-expander-2](beam-expander-2/lens.md)
-- [beam-expander-3](beam-expander-3/lens.md)
-- [beam-expander-4](beam-expander-4/lens.md)
-- [beam-expander-5](beam-expander-5/lens.md)
 - [table-8](table-8/lens.md)
