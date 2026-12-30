@@ -1,4 +1,4 @@
-# Color-corrected copying lens (apochromat), 6 elements, 100 mm, f/9, magnification 1
+# Color-corrected copying lens (apochromat), 6 elements, 100 mm, f/9, magnification 1, f/9
 
 - lens: US4955701A/embodiment-5
 - source: US4955701A
@@ -31,7 +31,7 @@ has 6 elements with spherical surfaces only. The focal length is 100 mm at f/9, 
 ## System
 
 - Object at a distance of 185.746 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 6.46 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.6 degrees.
 - Image plane: the last thickness is the paraxial image of the object.

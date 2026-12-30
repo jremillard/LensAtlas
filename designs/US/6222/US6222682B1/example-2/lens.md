@@ -64,6 +64,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.822 | mm | 0.0153 | printed | Example 2 in text.md |
 | bf | paraxial focus from the last surface |  | 1.2466 | mm | 0.022932 | printed | Example 2 in text.md |
+| element_1 | focal length of element 1 |  | -3.52 | mm | 0.0141 | printed | Example 2 in text.md |
+| element_2 | focal length of element 2 |  | 2.39 | mm | 0.00956 | printed | Example 2 in text.md |
 
 ## Printed but not compared
 

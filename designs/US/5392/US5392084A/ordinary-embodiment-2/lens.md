@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
+- half_field_deg: 26.4 to 14.8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +33,7 @@ large as the bare eye sees it.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 mm for drawings.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the last surface is the pupil of the eye.
 

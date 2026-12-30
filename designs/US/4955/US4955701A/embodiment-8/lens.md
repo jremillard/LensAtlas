@@ -1,4 +1,4 @@
-# Color-corrected copying lens (apochromat), 6 elements, 100.01 mm, f/7.6, magnification 1
+# Color-corrected copying lens (apochromat), 6 elements, 100.01 mm, f/7.6, magnification 1, f/7.6
 
 - lens: US4955701A/embodiment-8
 - source: US4955701A
@@ -31,7 +31,7 @@ field of 20.6 degrees.
 ## System
 
 - Object at a distance of 185.485 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 3.45 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.6 degrees.
 - Image plane: the last thickness is the paraxial image of the object.

@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 35.01 to 79.96
 - f_number: 16 to 8.54
+- half_field_deg: 31.8 to 14.9
 - wavelength_um: 0.5461
 - reading: AI
 
 ## Description
 
 A zoom lens by Eastman Kodak Company from the patent "Zoom lens". It has 4 elements with spherical
-surfaces only. The focal length is 35.01 to 79.96 mm at f/16 to 8.54. The table gives 3 positions.
+surfaces only. The focal length is 35.01 to 79.96 mm at f/16 to 8.54, with a half field of 31.8 to
+14.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +33,14 @@ surfaces only. The focal length is 35.01 to 79.96 mm at f/16 to 8.54. The table 
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d2 | d8 |
-|---|---|---|---|---|
-| 1 | 79.96 | 16 | 2.779 | 63.32 |
-| 2 | 52.9 | 11.5 | 9.951 | 45.55 |
-| 3 | 35.01 | 8.54 | 20.777 | 33.81 |
+| position | focal length | F-number | d2 | d8 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 79.96 | 16 | 2.779 | 63.32 | 14.9 |
+| 2 | 52.9 | 11.5 | 9.951 | 45.55 | not given |
+| 3 | 35.01 | 8.54 | 20.777 | 33.81 | 31.8 |
 
 ## Prescription
 

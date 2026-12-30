@@ -63,6 +63,8 @@ Materials are the refractive index / Abbe number, where printed.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.879 | mm | 0.0115 | printed | Table 2 in text.md |
+| element_1 | focal length of element 1 |  | -4.63 | mm | 0.0185 | printed | text.md |
+| element_2 | focal length of element 2 |  | 2.38 | mm | 0.00952 | printed | text.md |
 
 ## Printed but not compared
 

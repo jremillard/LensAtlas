@@ -61,6 +61,7 @@ Materials are index / Abbe number.
 | diopters_1 | vergence of the light at the eye for an object on the focusing plate | position 1 | -3 | 1/m | 0.2 | printed | Example 3 in text.md |
 | diopters_2 | vergence of the light at the eye for an object on the focusing plate | position 2 | -1 | 1/m | 0.2 | printed | Example 3 in text.md |
 | diopters_3 | vergence of the light at the eye for an object on the focusing plate | position 3 | 1 | 1/m | 0.2 | printed | Example 3 in text.md |
+| element_2 | focal length of element 2 |  | 48.22 | mm | 0.193 | printed | text.md |
 
 ## Printed but not compared
 
@@ -68,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints 140.07 mm as the focal length of element 3; the table gives 142.98 mm. The printed
+  diopters follow from the table.
 - Calculated for an object on the focusing plate: the light reaches the eye with -3.15, -1.02, 0.99
   diopters. The patent prints -3, -1, +1.
 - The object is the picture on the focusing plate, 5 mm in front of the prism.

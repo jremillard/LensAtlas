@@ -31,7 +31,7 @@ gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.5 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -79,6 +79,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the first two elements without a distance, and the half field at 20
+  degrees or more.
 - The table prints the radius of R3 as -17.82. The claims call this lens biconvex, and its printed
   focal length of 16.78 mm asks for +17.82; with it all focal lengths and image distances follow to
   0.02 %.

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.7125 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -60,6 +60,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 23 | mm | 0.1495 | printed | Table 8 in text.md |
 | bf | paraxial focus from the last surface |  | 18.3 | mm | 0.276 | printed | Table 8 in text.md |
+| element_1 | focal length of element 1 |  | 21.22 | mm | 0.0849 | printed | Table 8 in text.md |
+| element_2 | focal length of element 2 |  | -9.63 | mm | 0.0385 | printed | Table 8 in text.md |
+| element_3 | focal length of element 3 |  | 11.45 | mm | 0.0553 | printed | Table 8 in text.md |
 
 ## Printed but not compared
 
@@ -67,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the two concave surfaces that face each other and prints no
+  distance.
 - This lens is the reverse form: the patent numbers its surfaces from the image side. Here they are
   numbered from the object side, so surface 1 is R6 of the table with the opposite sign.
 - The table was read by an AI from the text of the patent and traced before it was taken.

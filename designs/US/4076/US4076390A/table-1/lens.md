@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 26.6 mm at f/1.4, wit
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 18.69 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -67,6 +67,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 5 as the stop is a choice, not from the patent: with it the picture is sharp up to the
+  edge, with the first surface as the stop it is not.
 - The patent is in inches. All lengths are multiplied by 25.4.
 - The signs of the radii in the table do not follow the usual rule: they are minus for every second
   surface up to 6. The words of the text give the shapes: elements 1, 2 and 3 are menisci, element 4

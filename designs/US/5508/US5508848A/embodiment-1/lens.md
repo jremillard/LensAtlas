@@ -61,6 +61,8 @@ Materials are index / Abbe number.
 | f | focal length |  | 18 | mm | 0.14 | printed | Embodiment 1 in text.md |
 | first_lens | focal length of element 1 |  | -16.67 | mm | 0.03 | printed | Embodiment 1 in text.md |
 | second_lens | focal length of element 2 |  | 11.424 | mm | 0.03 | printed | Embodiment 1 in text.md |
+| element_1 | focal length of element 1 |  | -16.67 | mm | 0.0667 | printed | text.md |
+| element_2 | focal length of element 2 |  | 11.424 | mm | 0.0457 | printed | text.md |
 
 ## Printed but not compared
 

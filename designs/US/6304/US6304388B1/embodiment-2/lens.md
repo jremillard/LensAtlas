@@ -27,7 +27,7 @@ with spherical surfaces only. The focal length is 170.4 to 225.03 mm. The table 
 ## System
 
 - Object at a distance of 31.04 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - F-number 7 (the effective one at the image, in all positions).
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -56,7 +56,7 @@ with spherical surfaces only. The focal length is 170.4 to 225.03 mm. The table 
 | 11 | 36.463 | 8 | 1.691 / 54.75 | element 5 |
 | 12 | 77.721 | 4 | 1.66446 / 35.84 | element 6 |
 | 13 | 26.289 | 45 | air |  |
-| 14 | infinity | d14 | air |  |
+| 14 | infinity | d14 | air | stop |
 | 15 | -266.013 | 1 | 1.67339 / 29.25 | element 7 |
 | 16 | 38.14 | 1.19 | air |  |
 | 17 | 41.241 | 1.4 | 1.8335 / 21 | element 8 |

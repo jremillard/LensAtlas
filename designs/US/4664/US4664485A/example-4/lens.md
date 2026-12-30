@@ -61,6 +61,8 @@ Materials are index / Abbe number.
 | diopters_1 | vergence of the light at the eye for an object on the focusing plate | position 1 | -3 | 1/m | 0.2 | printed | Example 4 in text.md |
 | diopters_2 | vergence of the light at the eye for an object on the focusing plate | position 2 | -1 | 1/m | 0.2 | printed | Example 4 in text.md |
 | diopters_3 | vergence of the light at the eye for an object on the focusing plate | position 3 | 1 | 1/m | 0.2 | printed | Example 4 in text.md |
+| element_2 | focal length of element 2 |  | 46.2 | mm | 0.185 | printed | text.md |
+| element_3 | focal length of element 3 |  | 88.47 | mm | 0.354 | printed | text.md |
 
 ## Printed but not compared
 

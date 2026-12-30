@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 36 to 66.7
 - f_number: 5.5 to 7.4
+- half_field_deg: 30.83
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Industrial Technology Research Institute from the patent "Compact zoom lens system".
-It has 5 elements and 2 aspheric surfaces. The focal length is 36 to 66.7 mm at f/5.5 to 7.4. The
-table gives 3 positions.
+It has 5 elements and 2 aspheric surfaces. The focal length is 36 to 66.7 mm at f/5.5 to 7.4, with a
+half field of 30.83 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d6 | d10 |
-|---|---|---|---|---|
-| 1 | 36 | 5.5 | 13.0654 | 10.20359 |
-| 2 | 51 | not given | 6.9978 | 25.95616 |
-| 3 | 66.7 | 7.4 | 3.8013 | 41.22465 |
+| position | focal length | F-number | d6 | d10 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 36 | 5.5 | 13.0654 | 10.20359 | 30.83 |
+| 2 | 51 | not given | 6.9978 | 25.95616 | not given |
+| 3 | 66.7 | 7.4 | 3.8013 | 41.22465 | not given |
 
 ## Prescription
 
@@ -78,6 +79,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 6 as the stop is a choice, not from the patent: with it the picture is sharp up to the
+  edge, with the first surface as the stop it is not.
+- The text repeats the half field of 30.83 degrees for all three positions. It fits 36 mm and the 35
+  mm film only, so it is entered for the first position.
 - The patent prints no image distance.
 - The table prints the radius of S8 as 23.39927. The table of the aspheric terms gives its curvature
   as -0.04273638, that is -23.39927; without the minus sign no focal length comes out. -23.39927 is

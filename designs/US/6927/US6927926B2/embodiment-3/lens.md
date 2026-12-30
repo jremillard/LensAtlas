@@ -38,7 +38,7 @@ having the same". It has 12 elements with spherical surfaces only. The focal len
 
 | position | focal length | object distance | F-number | half field (deg) | d8 | d13 | d17 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 299.9986 | not given | 2.8 | 2.33 | 52.2724 | 36.8207 | 5.22 | 96.49354 |
+| 1 | 299.9986 | infinity | 2.8 | 2.33 | 52.2724 | 36.8207 | 5.22 | 96.49354 |
 | 2 | 249.06 | 1685.0494 | not given | not given | 69.4098 | 3.1843 | 21.721 | 96.49236 |
 
 ## Prescription

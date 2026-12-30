@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 5
-- object: infinity
+- object: finite
 - focal_length_mm: 76 to 111
 - wavelength_um: 0.5876
 - reading: AI
@@ -29,8 +29,8 @@ positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: numerical aperture 0.087.
-- Field: not given in the text.
+- Aperture: 40 mm diameter at the stop.
+- Field: object heights up to 8.89.
 - Image plane: the last thickness is the paraxial image of the object. The patent prints 230 mm.
 
 | position | focal length | magnification | object distance | d4 | d6 | d10 | d12 | d13 |

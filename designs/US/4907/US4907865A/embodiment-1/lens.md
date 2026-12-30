@@ -1,4 +1,4 @@
-# Symmetrical copying lens, 6 elements, magnification 0.5 to 2
+# Symmetrical copying lens, 6 elements, magnification 0.5 to 2, f/5.6
 
 - lens: US4907865A/embodiment-1
 - source: US4907865A
@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 5.6
 - half_field_deg: 29
+- magnification: -1
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,11 +31,11 @@ with a half field of 29 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Object at a distance of 1.806317 from surface 1.
+- Stop: 0.032 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 29 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +52,7 @@ with a half field of 29 degrees.
 | 9 | -0.136 | 0.019 | 1.76182 / 26.5 | element 5 |
 | 10 | -0.18 | 0.004 | air |  |
 | 11 | -0.292 | 0.04 | 1.6485 / 53 | element 6 |
-| 12 | -0.188 | 0.8114396 | air | to the image |
+| 12 | -0.188 | 1.806317 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +61,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.0059 | printed | Embodiment 1 in text.md |
+| magnification | magnification |  | -1 |  | 0.004 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -67,6 +69,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half field of 29 degrees is printed for a copy of the same size (1:1), the F-number for a far
+  object. The object distance for 1:1 was calculated; by the symmetry of the lens it is the same as
+  the image distance.
 - The table prints indices N2 to N6 in the lines of the next surfaces. The lens is symmetrical: six
   single elements, surfaces 1-2, 3-4 ... 11-12.
 - The spaces are those for magnification -1. For -0.5 and -2 the difference between spaces 2 and 10
