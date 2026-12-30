@@ -2806,7 +2806,6 @@ US/12656/US12656573B2/example-3,ih,source,The printed height is that without dis
 US/12656/US12656573B2/example-4,bf,source,"Rounding in the patent data; the table gives the printed BF to its image plane, the paraxial focus is about 0.01 mm short of it. A separate calculation gives 2.0702 as well."
 US/12656/US12656573B2/example-4,ih,source,The printed height is that without distortion. A separate ray trace gives 7.43 as well.
 US/12656/US12656581B2/embodiment-6,f_element5,source,"The printed row gives -3.064 with the index 1.671 of the d line; with an index of about 1.677 at 555 nm, the reference wavelength named in lens.md, it is -3.036, which fits the printed -3.03."
-US/12663/US12663611B2/example-1,ih,source,The printed height is that without distortion. A separate ray trace gives 20.97 as well.
 US/12663/US12663611B2/example-2,ih,source,Printed Ymax 21.6 is the nominal frame half diagonal; the correctly transcribed table gives a 20.98 mm chief-ray height at 2w/2=12.21 (about -4.9% distortion). A separate ray trace gives 20.98 as well.
 US/12663/US12663614B2/example-1,ih,source,Printed 5.12; the 4-digit coefficients do not carry the chief ray at 50.014 degrees (at 45 degrees it reaches 4.43). A separate ray trace loses the ray as well.
 US/12663/US12663616B2/embodiment-1,ih,source,No ray gets through at this field. A separate ray trace loses the ray as well.
@@ -3224,7 +3223,6 @@ US/7054/US7054072B2/table-5,bf_1,source,Printed 7.253 is d11 + plate/n + last sp
 US/7136/US7136229B2/embodiment-1,f,source,"The table itself gives 78.807, 0.78% from the printed value. A separate paraxial calculation gives the same. The printed distance to the specimen agrees with the table."
 US/7136/US7136229B2/embodiment-3,f,source,"The table itself gives 78.852, 0.83% from the printed value. A separate paraxial calculation gives the same. The printed distance to the specimen agrees with the table."
 US/7154/US7154681B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.021 mm away from it, more than the rounding of the table explains (at most 0.0019 mm). A separate calculation gives 0.40692 as well."
-US/7173/US7173770B2/data-3,ih_1,source,"The printed height may be that of the image sensor, or a rounded field angle. A separate ray trace gives 19.96 as well."
 US/7215/US7215477B2/embodiment-1,bf,source,"Printed is the last distance of the table, to the image plane. The paraxial focus of the printed lens is 0.53 mm away from it, more than the rounding of the table explains (at most 0.00045 mm). A separate calculation gives 8.9053 as well."
 US/7274/US7274518B1/embodiment-1,f_element2,source,Patent rounds indices to three decimals; f2 about 1% off. A separate calculation gives -4.90896 as well.
 US/7274/US7274518B1/embodiment-1,f_element3,source,"Patent rounds indices to three decimals; f3 about 1% off (1.530 printed, 1.535 likely). A separate calculation gives 8.6825 as well."

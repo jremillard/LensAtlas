@@ -47,7 +47,7 @@ ROWS = [  # radius, thickness, (index, Abbe number)
 ]
 
 ASPHERES = {  # surface: K, A4, A6, A8, A10
-    23: (0.0, 1.09713e-06, 2.87783e-09, -1.07908e-11, 1.5591e-14),
+    23: (0.0, -1.09713e-06, 2.87783e-09, -1.07908e-11, 1.5591e-14),
 }  # fmt: skip
 
 
