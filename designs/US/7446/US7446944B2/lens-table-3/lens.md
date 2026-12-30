@@ -67,9 +67,9 @@ surface. The focal length is 74.98 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 15 | 0 | 3.704e-10 | -5.545e-13 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 15 | 0 | -3.750E-06 | 3.704E-10 | -5.545E-13 |
 
 ## Expected results
 
@@ -83,5 +83,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The first aspheric constant of surface 15 is printed as +3.750 x 10^-6. With this sign the light
+  does not come together at f/2.4 (a blur of more than 0.06 mm). With the minus sign the blur falls
+  to 0.01 mm on the axis and 0.02 mm in the field, so the minus sign is used here. An earlier
+  version of this file had lost this constant and gave the other two to the wrong powers.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
