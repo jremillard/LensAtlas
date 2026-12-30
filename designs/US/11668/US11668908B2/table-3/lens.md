@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.41 mm
+# Miniature camera lens, 6 elements, 5.41 mm, f/1.93
 
 - lens: US11668908B2/table-3
 - source: US11668908B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.41
+- f_number: 1.93
+- half_field_deg: 40.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 6 elements and 12 aspheric surfaces. The focal length is 5.41 mm.
+It has 6 elements and 12 aspheric surfaces. The focal length is 5.41 mm at f/1.93, with a half field
+of 40.3 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 5.41 mm.
 
 - Object at infinity.
 - Stop: 0.5077 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.93 (focal length divided by entrance pupil diameter).
+- Half field: 40.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,7 +66,7 @@ Materials are index / Abbe number.
 | 4 | -26.3114 | -5.27E-03 | 2.4306E-02 | -1.122E-02 | -3.928E-02 | 1.3303E-01 | -1.9547E-01 | 1.598E-01 | -6.953E-02 | 1.273E-02 |
 | 5 | 50 | -6.773E-02 | -2.344E-02 | 9.8604E-02 | -3.0153E-01 | 5.2428E-01 | -5.6696E-01 | 3.7423E-01 | -1.3788E-01 | 2.1881E-02 |
 | 6 | 50 | -1.0884E-01 | 7.6607E-02 | -1.1317E-01 | 1.2859E-01 | -1.2505E-01 | 8.559E-02 | -3.619E-02 | 8.427E-03 | -8.3E-04 |
-| 7 | 50 | -1.5001E-01 | 1.4095E-01 | -1.4136E-01 | 1.4907E-01 | -1.5155E-01 | 1.0763E-01 | 4.723E-02 | 1.1626E-02 | -1.23E-03 |
+| 7 | 50 | -1.5001E-01 | 1.4095E-01 | -1.4136E-01 | 1.4907E-01 | -1.5155E-01 | 1.0763E-01 | -4.723E-02 | 1.1626E-02 | -1.23E-03 |
 | 8 | -9.5235 | -1.3385E-01 | 1.0997E-01 | -9.362E-02 | 8.3689E-02 | -6.697E-02 | 3.7231E-02 | -1.286E-02 | 2.501E-03 | -2.1E-04 |
 | 9 | -67.424 | -3.827E-02 | -1.066E-02 | 1.9023E-02 | -1.719E-02 | 9.611E-03 | -3.42E-03 | 7.23E-04 | -8E-05 | 3.53E-06 |
 | 10 | -7.6704 | -1.15E-02 | -1.149E-02 | 1.1349E-02 | -6.93E-03 | 2.801E-03 | -6.7E-04 | 8.96E-05 | -6.3E-06 | 1.76E-07 |
@@ -88,3 +91,9 @@ Materials are index / Abbe number.
   1.545 for 1.55 / 56.1 the focal length is 5.402 mm and the rays meet; with the printed ones it is
   5.245 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The patent does not print the F-number and the field directly. They follow from two conditions of
+  its Table 19: TTL f / (ImgH EPD) = 2.56 and f tan(half field) = 4.58 mm. The image height is 4.70
+  mm.
+- The table prints +4.7230E-02 for A16 of surface 7. All other terms alternate in sign, and with the
+  minus sign the ray at the edge of the aperture misses by 0.08 mm instead of 0.97 mm. The minus
+  sign is used here.

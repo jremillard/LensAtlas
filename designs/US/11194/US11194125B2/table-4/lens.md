@@ -52,8 +52,8 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | -0.1722 | 1.013E-02 | 3.1592E-02 | -5.9786E-02 | 5.8256E-02 | 1.3141E+00 | -6.1681E+00 | 1.2893E+01 | -1.3136E+01 | 5.4189E+00 |
-| 2 | 10.4413 | 1.4527E-02 | -8.1497E-02 | 7.928E-01 | -5.0532E+00 | 1.9699E+01 | 4.8443E+01 | 7.3027E+01 | -6.1545E+01 | 2.2386E+01 |
-| 3 | -94.1421 | -8.232E-01 | 7.6169E+00 | -8.2851E+01 | 7.2191E+02 | 4.7303E+03 | 2.0741E+04 | -5.586E+04 | 8.092E+04 | 4.594E+04 |
+| 2 | 10.4413 | 1.4527E-02 | -8.1497E-02 | 7.928E-01 | -5.0532E+00 | 1.9699E+01 | -4.8443E+01 | 7.3027E+01 | -6.1545E+01 | 2.2386E+01 |
+| 3 | -94.1421 | -8.232E-01 | 7.6169E+00 | -8.2851E+01 | 7.2191E+02 | -4.7303E+03 | 2.0741E+04 | -5.586E+04 | 8.092E+04 | -4.594E+04 |
 | 4 | -99 | 4.6484E-01 | 6.8695E-01 | -1.6727E+01 | 1.9414E+02 | -1.4766E+03 | 7.1504E+03 | -2.121E+04 | 3.5033E+04 | -2.4621E+04 |
 | 5 | -34.0553 | 3.7363E-02 | -1.689E-01 | 1.5377E+00 | -7.3089E+00 | 2.1522E+01 | -3.8487E+01 | 4.0585E+01 | -2.316E+01 | 5.5097E+00 |
 | 6 | -99 | -5.214E-02 | -1.5707E-01 | 7.3896E-01 | -2.5958E+00 | 5.6549E+00 | -7.3791E+00 | 5.5833E+00 | -2.2318E+00 | 3.6138E-01 |
@@ -74,3 +74,6 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (3.936 mm) can differ a little from the printed one.
+- Three terms are printed without their minus sign: A14 of surface 2 (4.8443E+01), A12 of surface 3
+  (4.7303E+03) and A20 of surface 3 (4.5940E+04). As printed the rays do not meet; with these they
+  meet within about 10 micrometers inside 85 percent of the aperture.

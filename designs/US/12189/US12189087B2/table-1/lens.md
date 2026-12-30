@@ -1,4 +1,4 @@
-# Miniature camera lens, 10 elements, 5.57 mm, f/1.31
+# Miniature camera lens, 10 elements, 5.44 mm, f/1.31
 
 - lens: US12189087B2/table-1
 - source: US12189087B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.57
+- focal_length_mm: 5.44
 - f_number: 1.31
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.57 mm at f/1.31.
+assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.44 mm at f/1.31.
 
 ## Conventions
 
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.57 | mm | 0.0413 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 5.44 | mm | 0.11 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,6 +101,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.671 for 1.67 / 19.2
-  the focal length is 5.535 mm and the rays meet; with the printed ones it is 5.535 mm. These finer
-  indices are those of common plastics and glasses with the same Abbe number, our choice.
+- The patent rounds the indices to two decimals. The focal length that follows from the table is
+  5.54 mm instead of the printed 5.44 mm.

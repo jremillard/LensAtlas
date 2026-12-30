@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.36
 - f_number: 2.89
+- half_field_deg: 56.42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system and optical apparatus
 including optical system". It has 16 elements and 1 aspheric surface. The focal length is 14.36 mm
-at f/2.89.
+at f/2.89, with a half field of 56.42 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ at f/2.89.
 - Object at infinity.
 - Stop: surface 17.
 - F-number 2.89 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 21.64.
+- Half field: 56.42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +71,7 @@ at f/2.89.
 
 Materials are index / Abbe number.
 
-| surface | K | A6 | A8 | A10 | A12 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | 8.26783E-06 | -4.81914E-10 | -2.29564E-12 | 6.89174E-15 |
 

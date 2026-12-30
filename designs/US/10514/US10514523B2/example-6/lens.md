@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1 mm
+# Miniature camera lens, 6 elements, 0.861 mm, f/2.4
 
 - lens: US10514523B2/example-6
 - source: US10514523B2
@@ -9,7 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1
+- focal_length_mm: 0.861
+- f_number: 2.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +18,7 @@
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
 image capturing system and electronic device". It has 6 elements and 8 aspheric surfaces. The focal
-length is 1 mm.
+length is 0.861 mm at f/2.4.
 
 ## Conventions
 
@@ -31,8 +32,8 @@ length is 1 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.4 (focal length divided by entrance pupil diameter).
+- Field: image heights up to 1.25.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +71,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.651 | printed | TABLE-US-00024 or the text next to it |
+| f | focal length |  | 0.861 | mm | 0.651 | printed | TABLE-US-00024 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +81,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The focal length is not printed for this example. The ratio of the third thickness to it (TP3/f =
+  0.67775) gives 0.8617 mm and the ratio to the first element (0.76213) gives 0.8611 mm. The patent
+  prints 2.41135 mm for FST and 2.22 for FST/HEP; half of HEP is printed as 0.179 mm, which gives
+  F/2.4, so 2.41135 seems to be the F-number.
+- The patent prints a half field of 36 degrees, but the chief ray at 36 degrees reaches only 0.56 mm
+  of the image height of 1.25 mm. The image height is used here.

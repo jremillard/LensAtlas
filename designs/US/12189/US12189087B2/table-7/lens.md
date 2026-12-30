@@ -1,4 +1,4 @@
-# Miniature camera lens, 10 elements, 5.98 mm, f/1.41
+# Miniature camera lens, 10 elements, 5.91 mm, f/1.41
 
 - lens: US12189087B2/table-7
 - source: US12189087B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.98
+- focal_length_mm: 5.91
 - f_number: 1.41
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.98 mm at f/1.41.
+assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.91 mm at f/1.41.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ assembly". It has 10 elements and 20 aspheric surfaces. The focal length is 5.98
 - Object at infinity.
 - Stop: 0.02 in front of surface 1.
 - F-number 1.41 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 5.34.
+- Field: image heights up to 5.26.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.98 | mm | 0.0427 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 5.91 | mm | 0.122 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -101,7 +101,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.544 for 1.54 / 56.0,
-  1.671 for 1.67 / 19.2 the focal length is 5.981 mm and the rays meet; with the printed ones it is
-  6.016 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
-  our choice.
+- The patent rounds the indices to two decimals. The focal length that follows from the table is
+  6.02 mm instead of the printed 5.91 mm.

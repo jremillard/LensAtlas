@@ -53,8 +53,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | -0.1971 | 1.2319E-02 | 3.7947E-02 | -1.9381E-01 | 1.0504E+00 | -3.2546E+00 | 6.3644E+00 | -7.5661E+00 | 5.0445E+00 | -1.4481E+00 |
 | 2 | 11.1786 | 3.0785E-02 | -2.263E-02 | 1.2698E-01 | -4.5658E-01 | 6.0715E-01 | 3.33E-01 | -2.4165E+00 | 3.132E+00 | -1.4695E+00 |
-| 3 | -98.9559 | -9.9775E-01 | 1.1166E+01 | -1.1312E+02 | 8.7393E+02 | 4.9069E+03 | 1.8679E+04 | -4.51E+04 | 6.1734E+04 | -3.6244E+04 |
-| 4 | -99 | 5.4455E-01 | -4.7677E-01 | 3.5692E+00 | -3.3203E+01 | 1.6372E+02 | 4.3542E+02 | 5.3015E+02 | 4.6745E+01 | -3.2393E+02 |
+| 3 | -98.9559 | -9.9775E-01 | 1.1166E+01 | -1.1312E+02 | 8.7393E+02 | -4.9069E+03 | 1.8679E+04 | -4.51E+04 | 6.1734E+04 | -3.6244E+04 |
+| 4 | -99 | 5.4455E-01 | -4.7677E-01 | 3.5692E+00 | -3.3203E+01 | 1.6372E+02 | -4.3542E+02 | 5.3015E+02 | 4.6745E+01 | -3.2393E+02 |
 | 5 | 19.8781 | 1.5565E-01 | -5.2177E-01 | 2.1161E+00 | -6.7654E+00 | 1.5131E+01 | -2.1955E+01 | 1.9517E+01 | -9.6009E+00 | 1.9932E+00 |
 | 6 | -5.3078 | 4.9992E-02 | -5.6897E-01 | 2.0109E+00 | -4.9764E+00 | 8.137E+00 | -8.3543E+00 | 5.0476E+00 | -1.5656E+00 | 1.7394E-01 |
 
@@ -74,6 +74,6 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (3.906 mm) can differ a little from the printed one.
-- Rays in the inner 85 percent of the aperture meet within 3.4 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- Two terms are printed without their minus sign: A12 of surface 3 (4.9069E+03) and A14 of surface 4
+  (4.3542E+02). As printed the rays do not meet; with these they meet within about 10 micrometers
+  inside 85 percent of the aperture.

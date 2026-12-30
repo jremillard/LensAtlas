@@ -31,16 +31,17 @@ to 6.3. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 9. The text puts it between the first and the second lens group, and it moves with
+  the second.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d8 | d12 | d14 |
-|---|---|---|---|---|---|
-| 1 | 2.95 | 3.2 | 10.88 | 2 | 2.77 |
-| 2 | 5.8 | 4.7 | 5.391 | 8.563 | 1.696 |
-| 3 | 11.39 | 6.3 | 0.199 | 0.989 | 14.463 |
+| position | focal length | F-number | half field (deg) | d8 | d12 | d14 |
+|---|---|---|---|---|---|---|
+| 1 | 2.95 | 3.2 | 43.6 | 10.88 | 2 | 2.77 |
+| 2 | 5.8 | 4.7 | 22.1 | 5.391 | 8.563 | 1.696 |
+| 3 | 11.39 | 6.3 | 11.5 | 0.199 | 0.989 | 14.463 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 | 3 | -99 | -8.0842E-01 | 7.7994E+00 | -8.7707E+01 | 7.848E+02 | -5.2582E+03 | 2.3632E+04 | -6.5712E+04 | 9.9793E+04 | -6.1409E+04 |
 | 4 | 50 | 4.8225E-01 | 6.703E-01 | -1.8222E+01 | 2.1924E+02 | -1.7178E+03 | 8.5381E+03 | -2.5903E+04 | 4.3625E+04 | -3.1188E+04 |
 | 5 | -99 | 5.5793E-02 | -2.4684E-01 | 1.7817E+00 | -7.1271E+00 | 1.7385E+01 | -2.4781E+01 | 1.9027E+01 | -6.2447E+00 | 1.8396E-01 |
-| 6 | 50 | -7.1242E-02 | 1.103E-01 | -1.3744E+00 | 6.7488E+00 | -1.9091E+01 | 3.2878E+01 | -3.3786E+01 | 1.8989E+01 | 4.4811E+00 |
+| 6 | 50 | -7.1242E-02 | 1.103E-01 | -1.3744E+00 | 6.7488E+00 | -1.9091E+01 | 3.2878E+01 | -3.3786E+01 | 1.8989E+01 | -4.4811E+00 |
 
 ## Expected results
 
@@ -74,3 +74,6 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (3.94 mm) can differ a little from the printed one.
+- The patent prints +4.4811E+00 for A20 of surface 6. The signs of the other terms alternate, and
+  with the minus sign the ray at 18 degrees reaches the image at 1.35, close to the printed image
+  height of 1.4. The minus sign is used here.

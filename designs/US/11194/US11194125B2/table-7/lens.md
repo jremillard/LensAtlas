@@ -52,10 +52,10 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | -0.172 | 1.0229E-02 | 3.2835E-02 | -7.8157E-02 | 2.0314E-01 | 6.7879E-01 | -4.5194E+00 | 1.0374E+01 | -1.1039E+01 | 4.6803E+00 |
-| 2 | 10.3044 | 1.4488E-02 | -7.886E-02 | 7.5269E-01 | -4.7719E+00 | 1.8486E+01 | -1.5306E+01 | 6.8136E+01 | -5.7281E+01 | 2.0726E+01 |
-| 3 | -92.7617 | -8.4271E-01 | 7.9031E+00 | -8.5539E+01 | 7.3987E+02 | -1.8072E+03 | 2.0907E+04 | -5.582E+04 | 7.9951E+04 | -4.4546E+04 |
+| 2 | 10.3044 | 1.4488E-02 | -7.886E-02 | 7.5269E-01 | -4.7719E+00 | 1.8486E+01 | -4.5306E+01 | 6.8136E+01 | -5.7281E+01 | 2.0726E+01 |
+| 3 | -92.7617 | -8.4271E-01 | 7.9031E+00 | -8.5539E+01 | 7.3987E+02 | -4.8072E+03 | 2.0907E+04 | -5.582E+04 | 7.9951E+04 | -4.4546E+04 |
 | 4 | -38.65 | 4.7174E-01 | 6.1824E-01 | -1.5468E+01 | 1.8084E+02 | -1.3921E+03 | 6.8242E+03 | -2.0468E+04 | 3.4131E+04 | -2.4183E+04 |
-| 5 | -30.9441 | 4.3473E-02 | -2.0655E-01 | 1.7419E+00 | -8.1405E+00 | 2.3664E+01 | -1.1896E+01 | 4.3834E+01 | -2.4857E+01 | 5.8834E+00 |
+| 5 | -30.9441 | 4.3473E-02 | -2.0655E-01 | 1.7419E+00 | -8.1405E+00 | 2.3664E+01 | -4.1896E+01 | 4.3834E+01 | -2.4857E+01 | 5.8834E+00 |
 | 6 | -99 | -4.4013E-02 | -1.6813E-01 | 7.4294E-01 | -2.5475E+00 | 5.4657E+00 | -7.0315E+00 | 5.2374E+00 | -2.0555E+00 | 3.2601E-01 |
 
 ## Expected results
@@ -74,3 +74,7 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (3.936 mm) can differ a little from the printed one.
+- Three terms are misprinted: A12 of surface 3 (printed -1.8072E+03, used -4.8072E+03), A14 of
+  surface 2 (printed -1.5306E+01, used -4.5306E+01) and A14 of surface 5 (printed -1.1896E+01, used
+  -4.1896E+01). The digit 4 was read as 1. As printed the rays do not meet; with these they meet
+  within about 10 micrometers inside 85 percent of the aperture.

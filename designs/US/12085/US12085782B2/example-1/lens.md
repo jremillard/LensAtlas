@@ -35,7 +35,7 @@ mm at f/1.85, with a half field of 51.45 degrees.
 - Stop: surface 5.
 - F-number 1.85 (focal length divided by entrance pupil diameter).
 - Half field: 51.45 degrees.
-- Image: surface 19, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -58,8 +58,8 @@ mm at f/1.85, with a half field of 51.45 degrees.
 | 15 | -14.5673 | 0.5685 | air | asphere |
 | 16 | 2.1085 | 0.502 | 1.54 / 55.75 | element 8, asphere |
 | 17 | 1.1249 | 0.705 | air | asphere |
-| 18 | infinity | 0.54485 | air |  |
-| 19 | infinity |  |  | image |
+| 18 | infinity | 0.21 | 1.517 / 64.2 | filter or cover glass |
+| 19 | infinity | 0.4113 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -96,9 +96,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.21 for the last distance. There the rays do not meet: they come together 0.5448
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.75, 1.544 for 1.54 /
   56.11, 1.567 for 1.57 / 37.40 the focal length is 4.387 mm and the rays meet; with the printed
   ones it is 4.354 mm. These finer indices are those of common plastics and glasses with the same
@@ -106,3 +103,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17.
+- The infrared cut filter is of glass, without an index in the table. 1.517 / 64.2 of common filter
+  glass is used, our choice; with it the rays meet at the printed distance.

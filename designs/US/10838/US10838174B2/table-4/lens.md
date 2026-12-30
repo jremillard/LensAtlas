@@ -85,10 +85,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.3598 for the last distance. There the rays do not meet: they come together
-  0.5306 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.531 for 1.53 / 55.7,
   1.544 for 1.54 / 56, 1.661 for 1.66 / 20.4 the focal length is 3.525 mm and the rays meet; with
   the printed ones it is 3.591 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
+- The table prints 0.3598 for the last distance, the number of another embodiment. With it the total
+  length would not be the printed 4.1500 mm. The printed total length and the rays both give the
+  distance used here.

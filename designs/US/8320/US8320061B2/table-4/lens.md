@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.1 mm
+# Miniature camera lens, 4 elements, 2.1 mm, f/2.04
 
 - lens: US8320061B2/table-4
 - source: US8320061B2
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.1
+- f_number: 2.04
+- half_field_deg: 37.505
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +19,7 @@
 
 A miniature camera lens by Hon Hai Precision Industry Co., Ltd. from the patent "Lens system having
 wide-angle, high resolution, and large aperture". It has 4 elements and 8 aspheric surfaces. The
-focal length is 2.1 mm.
+focal length is 2.1 mm at f/2.04, with a half field of 37.505 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ focal length is 2.1 mm.
 
 - Object at infinity.
 - Stop: 0.1 in front of surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.04 (focal length divided by entrance pupil diameter).
+- Half field: 37.505 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

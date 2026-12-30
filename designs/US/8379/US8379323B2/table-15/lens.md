@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 4 | -4.23235 | -8.88907E-02 | 1.50429E-01 | -1.47713E-01 | 1.04206E-01 | -1.05664E-01 | 8.44373E-02 | 0 |
 | 5 | -1 | -6.89826E-02 | 1.24953E-01 | -1.15198E-01 | 5.83567E-02 | 3.10189E-02 | -5.02271E-04 | 0 |
 | 6 | 3 | -1.83741E-01 | 9.72169E-02 | -2.43416E-01 | 2.1969E-01 | -2.52002E-02 | 2.49912E-04 | 0 |
-| 7 | -1 | -1.94096E-01 | 1.26503E-01 | -1.07748E-01 | 0 | -3.67866E-03 | -5.6872E-03 | 0 |
+| 7 | -1 | -1.94096E-01 | 1.26503E-01 | -1.07748E-01 | 7.82111E-02 | -3.67866E-03 | -5.6872E-03 | 0 |
 | 8 | -1 | -1.68995E-01 | 8.75257E-02 | 1.14841E-03 | -2.02497E-02 | 8.36953E-03 | -1.89176E-03 | 0 |
 | 9 | -40.469 | -1.00854E-01 | 1.1929E-02 | 2.48297E-03 | -6.16442E-04 | -1.81545E-05 | 0 | 0 |
 | 10 | -42.9019 | -9.34066E-02 | 9.53857E-03 | 2.73992E-03 | 2.81979E-04 | -1.00438E-04 | 0 | 0 |
@@ -88,3 +88,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Terms that a line break had cut in the text of the patent were added.

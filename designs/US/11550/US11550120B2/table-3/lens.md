@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 0.9994 mm
+# Miniature camera lens, 4 elements, 0.9994 mm, f/2.0414
 
 - lens: US11550120B2/table-3
 - source: US11550120B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.9994
+- f_number: 2.0414
+- half_field_deg: 38.8126
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO., LTD. from the patent "Optical
-image capturing system". It has 4 elements and 6 aspheric surfaces. The focal length is 0.9994 mm.
+image capturing system". It has 4 elements and 6 aspheric surfaces. The focal length is 0.9994 mm at
+f/2.0414, with a half field of 38.8126 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ image capturing system". It has 4 elements and 6 aspheric surfaces. The focal le
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.0414 (focal length divided by entrance pupil diameter).
+- Half field: 38.8126 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
