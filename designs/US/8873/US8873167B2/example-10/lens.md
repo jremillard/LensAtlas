@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 3 | 0 | 2.09E-02 | -2.75E-03 | 2.66E-04 | -1.387E-05 | 3.11E-07 |
 | 4 | 0 | 8.85E-03 | -1.2E-03 | -2.93E-04 | 0 | 0 |
-| 11 | 0 | 0 | 1.715E-03 | 0 | 0 | 0 |
+| 11 | -12.906 | 0 | 1.715E-03 | 0 | 0 | 0 |
 | 12 | 0 | 1.185E-02 | 4.205E-04 | 8.997E-04 | 0 | 0 |
 
 ## Expected results
@@ -77,7 +77,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Traced in space with 80 % of the aperture, points at 0, 20 and 40 degrees are blurred over 10.7,
-  12.0, 11.9 thousandths of a unit rms. The height of the picture grows evenly with the angle: 0.929
-  at 40 degrees, 1.01 times focal length times angle.
+- The conic constant of surface 11, -12.906, stands in the text of Table 10a and not in Table 10b.
+  Without it the picture is blurred over 0.01 to 0.05 mm.
+- Traced with 80 % of the aperture, points at 0, 20 and 40 degrees are blurred over 2.6, 3.1 and 2.5
+  thousandths of a millimeter rms, so the table with all aspheric terms is right. The height of the
+  picture is 0.941 at 40 degrees, 1.03 times focal length times angle.
 - The table was read by an AI from the text of the patent and traced before it was taken.
