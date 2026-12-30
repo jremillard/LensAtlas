@@ -12,7 +12,7 @@
 - focal_length_mm: 8.493, 7.00, 6.00, 4.509
 - f_number: not given
 - half_field_deg: 24.9 to 41.2
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -27,7 +27,7 @@ sharp.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is as printed.
 - Conic and asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and
   r is the distance from the axis. K = 0 is a sphere.
 - XY polynomial: the sum of the coefficients times x^i y^j is added to the conic with the radius and
@@ -42,7 +42,7 @@ sharp.
 - Object at infinity.
 - Stop: surface 9, diameter 2.0.
 - Fields, field angle in deg as (x, y): (0, 0), (20.36, 15.55), (20.36, -15.55).
-- Wavelengths: 0.5876 um. The main one is 0.5876 um.
+- Wavelengths: 0.5461 um. The main one is 0.5461 um.
 - Image: surface 22, plane.
 
 | position | focal length (mm) | d9 | d21 | y1 | y5 |
@@ -179,3 +179,4 @@ Materials are index / Abbe number.
 - The stop lies behind the front of the next lens in position 1, so its thickness is negative there.
 - Example 2 has Fringe Zernike surfaces, but the patent does not print their normalization radius.
   About 4.9 mm would fit. It is left out.
+- Index: The text says that the refractive index is at the e line.

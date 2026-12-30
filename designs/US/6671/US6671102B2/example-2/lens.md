@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 21.5
 - f_number: 1.54
-- wavelength_um: 0.5876
+- wavelength_um: 0.55
 - reading: AI
 
 ## Description
@@ -25,7 +25,7 @@ panel.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 550 nm (green), see the notes. The Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.3 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. 9 of the 13 glasses are in the glass
+  catalogs with this index at 550 nm (green), none at the d line: 1.489 is the glass with 1.48749 at
+  the d line.

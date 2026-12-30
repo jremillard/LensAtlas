@@ -12,7 +12,7 @@
 - focal_length_mm: 3.66
 - f_number: 2.41
 - half_field_deg: 41.21
-- wavelength_um: 0.5876
+- wavelength_um: 0.555
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ length is 3.66 mm at f/2.41, with a half field of 41.21 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 555 nm (green), see the notes. The Abbe number is as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: object distance.
+- Index: The text says that focal length, refractive index and Abbe number are values at 555 nm.

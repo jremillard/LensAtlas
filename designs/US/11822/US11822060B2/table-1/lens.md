@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 17
 - f_number: 3.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -23,7 +23,8 @@ terminal". It has 5 elements and 10 aspheric surfaces. The focal length is 17 mm
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
@@ -91,3 +92,6 @@ Materials are index / Abbe number.
 - Equation 1 shows (1+K), but the printed K values only give a corrected lens when read as 1+K, so
   they are kept as converted (K−1).
 - Field: calculated from the printed ratio of the total length to the image height, 6.3023.
+- Index: the patent does not say for which light it is. All 6 materials are known glasses and
+  plastics that have this index at the e line (546.1 nm), none at the d line: 1.519 is the glass
+  with 1.51680 at the d line.

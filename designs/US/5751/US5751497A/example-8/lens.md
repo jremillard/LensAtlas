@@ -12,7 +12,7 @@
 - focal_length_mm: 10 to 170
 - f_number: 1.8
 - half_field_deg: 28.8 to 1.85
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ degrees. The table gives 5 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -117,3 +118,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: D and E are the terms in h^8 and h^10. The printed depth at 10.84 mm (1.08 um) confirms
   this.
+- Index: the patent does not say for which light it is. All 13 glasses are in the glass catalogs
+  with this index at the e line (546.1 nm), none at the d line: 1.43496 is the glass with 1.43385 at
+  the d line.

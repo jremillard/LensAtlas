@@ -12,7 +12,7 @@
 - focal_length_mm: 39.46 to 40.53
 - f_number: 4
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 - magnification: -0.112 to -0.224
 
@@ -26,7 +26,8 @@ at f/4, at a magnification of -0.112 to -0.224. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -87,3 +88,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object: the distances are the printed lA. With them the printed magnifications follow.
 - The glass plate at the end, surfaces 12 and 13, stands on the light receiving surface.
+- Index: The text says that the refractive index of this example is at the e line; for the other
+  examples it names the d line.

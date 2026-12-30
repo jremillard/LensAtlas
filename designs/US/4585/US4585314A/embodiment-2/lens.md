@@ -10,7 +10,7 @@
 - configurations: 2
 - object: finite
 - f_number: 4.0
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,7 +23,8 @@ paper and sensor stay in place.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -79,3 +80,6 @@ Materials are index / Abbe number.
   magnifications, the distance from paper to sensor is 329.4 and 335.2 mm in the two positions.
 - The focal lengths agree with the printed ones to six digits.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. All 4 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.69979 is the glass with 1.69680 at the
+  d line.

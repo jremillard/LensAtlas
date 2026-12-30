@@ -12,7 +12,7 @@
 - focal_length_mm: 10 to 250
 - f_number: 1.8 to 2.5
 - half_field_deg: 28.8 to 1.26
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ aspheric surface. The focal length is 10 to 250 mm at f/1.8 to 2.5, with a half 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -118,3 +119,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: C and D are the terms in h^6 and h^8. The printed depth at 10.30 mm (-9.55 um) confirms
   this.
+- Index: the patent does not say for which light it is. All 14 glasses are in the glass catalogs
+  with this index at the e line (546.1 nm), none at the d line: 1.43496 is the glass with 1.43385 at
+  the d line.

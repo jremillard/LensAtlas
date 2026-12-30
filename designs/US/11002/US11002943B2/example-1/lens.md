@@ -12,7 +12,7 @@
 - focal_length_mm: 3.685
 - f_number: 2.04
 - half_field_deg: 40.8
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ half field of 40.8 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -120,3 +121,6 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, stop.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Index: the patent does not say for which light it is. 4 of the 5 materials are known glasses and
+  plastics that have this index at the e line (546.1 nm), none at the d line: 1.519 is the glass
+  with 1.51680 at the d line.

@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 2
 - object: infinity
-- wavelength_um: 0.5876
+- wavelength_um: 0.55
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ screen to the panel.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 550 nm (green), see the notes. The Abbe number is that of the d line.
 
 ## System
 
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
   the last surface in all three positions.
 - The shift and the tilt of the zoom part are described in the text, but without numbers.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. All 7 glasses are in the glass catalogs with
+  this index at 550 nm (green), none at the d line: 1.51805 is the glass with 1.51633 at the d line.

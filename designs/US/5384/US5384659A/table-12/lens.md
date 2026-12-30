@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 27.25
 - numerical_aperture: 0.908
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -25,7 +25,7 @@ borosilicate kind (n 1.474).
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -69,3 +69,4 @@ Materials are index / Abbe number.
 - The patent also prints WD = 10.7 mm, the free distance to the lamp. It is shorter than the last
   thickness, because the rim of the lens reaches further back than its middle.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: The text says that the refractive index is at the e line.

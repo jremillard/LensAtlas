@@ -13,7 +13,7 @@
 - f_number: 5
 - half_field_deg: 23.5
 - magnification: -0.112
-- wavelength_um: 0.5876
+- wavelength_um: 0.567
 - reading: program
 
 ## Description
@@ -26,7 +26,7 @@ degrees. It is used at a magnification of -0.112.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 567 nm, see the notes. The Abbe number is as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the magnification -0.112 but no object distance. The object distance and the
   last thickness are calculated from it.
+- Index: The text says that the refractive index is at 567 nm.

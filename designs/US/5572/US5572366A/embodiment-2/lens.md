@@ -13,7 +13,7 @@
 - f_number: not given
 - half_field_deg: not given
 - magnification: -1 to -0.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -26,7 +26,8 @@ system for copying machine". It has 8 elements with spherical surfaces only. The
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 - The patent prints the magnification -1, -2, -0.5 but no object distance. The object distance and
   the last thickness are calculated from it.
 - Aperture: the patent prints effective F-numbers of 12.5, 17.2 and 8.6.
+- Index: The text says that the refractive index is at the e line.

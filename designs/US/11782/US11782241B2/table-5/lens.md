@@ -12,7 +12,7 @@
 - focal_length_mm: 5.427
 - f_number: 1.629
 - half_field_deg: 41.26
-- wavelength_um: 0.5876
+- wavelength_um: 0.555
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ including eight lenses of ++−+−−+−, ++−+−+−− or ++−+−++− r
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 555 nm (green), see the notes. The Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -129,3 +129,6 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
 - The focus on the axis is not sharp with the printed numbers and F-number. The aspheric terms are
   printed with few digits, and rounding alone can cause this.
+- Index: the patent does not say for which light it is. All 3 materials are known glasses and
+  plastics that have this index at 555 nm (green), none at the d line: 1.518 is the glass with
+  1.51680 at the d line.
