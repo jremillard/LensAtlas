@@ -47,7 +47,7 @@ with two aspheric faces, made so that small errors in centering do not tilt the 
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -19.617 | 1.66 | 1.844 / 57.4 | element 1, asphere |
+| 1 | -19.617 | 1.66 | 1.844 / 23.8 | element 1, asphere |
 | 2 | -36.42629 | 1.736 | air | asphere |
 | 3 | 66.447 | 5.892 | 1.552 / 63.5 | element 2 |
 | 4 | -10.541 | 1.327 | air |  |
@@ -90,5 +90,5 @@ Materials are index / Abbe number.
 - The table gives no index and no Abbe number for the first lens. Table 3 gives 1.844 and 23.8 for
   the first lens of the third embodiment. With these numbers all focal lengths, image distances and
   the focal lengths of both groups of this embodiment agree with the printed ones to 0.5 %, so they
-  are used here.
+  are used here. Table 1 of US5642231A, the same lens, prints them too.
 - The table was read by an AI from the text of the patent and traced before it was taken.
