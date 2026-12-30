@@ -8,10 +8,10 @@
 - surfaces: sphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.262
 - f_number: 3.51
-- half_field_deg: not given
+- half_field_deg: 58.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Objective optical system, endoscope,
 and endoscope system". It has 2 elements with spherical surfaces only. The focal length is 0.262 mm
-at f/3.51.
+at f/3.51, with a half field of 58.4 degrees.
 
 ## Conventions
 
@@ -31,11 +31,12 @@ at f/3.51.
 
 ## System
 
-- Object at infinity.
-- Stop: surface 3.
+- Object at a distance of 20 from surface 1.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 58.4 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -43,15 +44,15 @@ at f/3.51.
 |---|---|---|---|---|
 | 1 | infinity | 0.2 | 1.7682 / 71.79 | element 1 |
 | 2 | 0.3 | 0.1 | air |  |
-| 3 | infinity | 0.03 | air | stop |
+| 3 | infinity | 0.03 | air | flare stop |
 | 4 | infinity | 0.3 | 1.521 / 65.13 |  |
 | 5 | infinity | 0.01 | air |  |
-| 6 | infinity | 0.02 | air |  |
+| 6 | infinity | 0.02 | air | stop |
 | 7 | 0.7186 | 0.4 | 1.6779 / 54.89 | element 2, conic |
 | 8 | -0.3103 | 0.1558 | air | conic |
 | 9 | infinity | 0.3 | 1.51633 / 64.14 |  |
 | 10 | infinity | 0.3 | 1.51633 / 64.14 |  |
-| 11 | infinity | -0.003403 | air | to the image |
+| 11 | infinity | -0.000019 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,3 +76,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text gives a full field of 116.8 degrees and an image height of 0.242 mm.

@@ -32,7 +32,7 @@ half field of 36.72 to 4.2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.22 behind surface 3, the middle of the space.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus and image capturing apparatus
-including the same". It has 15 elements and 4 aspheric surfaces. The focal length is 5.59 to 7.88 mm
+including the same". It has 15 elements and 5 aspheric surfaces. The focal length is 5.59 to 7.88 mm
 at f/2.77 to 2.8, with a half field of 89.94 to 89.36 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -50,39 +50,40 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 99.932 | 4 | 1.76385 / 48.5 | element 1 |
-| 2 | 40 | 18.84 | air |  |
+| 2 | 40 | 18.84 | air | |
 | 3 | 144.974 | 3.35 | 1.59522 / 67.7 | element 2, asphere |
-| 4 | 35.732 | d4 | air |  |
+| 4 | 35.732 | d4 | air | |
 | 5 | 33.765 | 1.9 | 1.59522 / 67.7 | element 3 |
 | 6 | 11.603 | d6 | air | asphere |
 | 7 | -68.622 | 1 | 1.59522 / 67.7 | element 4, asphere |
 | 8 | 17.187 | 2.63 | air | asphere |
 | 9 | 39.671 | 6.27 | 1.85478 / 24.8 | element 5 |
-| 10 | -47.71 | d10 | air |  |
+| 10 | -47.71 | d10 | air | |
 | 11 | 31.182 | 3.02 | 1.56122 / 44.6 | element 6 |
 | 12 | -15.079 | 2 | 1.80886 / 33 | element 7 |
-| 13 | -53.124 | 3.89 | air |  |
+| 13 | -53.124 | 3.89 | air | |
 | 14 | infinity | 1 | air | stop |
 | 15 | 21.586 | 1.65 | 1.59522 / 67.7 | element 8 |
-| 16 | -259.436 | 1.26 | air |  |
+| 16 | -259.436 | 1.26 | air | |
 | 17 | -1918.264 | 1.23 | 1.497 / 81.5 | element 9 |
 | 18 | -50.078 | 1.1 | 1.6134 / 44.3 | element 10 |
-| 19 | 18.998 | 1.56 | air |  |
+| 19 | 18.998 | 1.56 | air | |
 | 20 | 30.256 | 1 | 1.85478 / 24.8 | element 11 |
 | 21 | 15.648 | 4.95 | 1.43875 / 94.7 | element 12 |
-| 22 | -36.503 | d22 | air |  |
+| 22 | -36.503 | d22 | air | |
 | 23 | 35.182 | 1.5 | 1.85478 / 24.8 | element 13 |
 | 24 | 20.448 | 7.53 | 1.59522 / 67.7 | element 14 |
-| 25 | -40.003 | 0.15 | air |  |
+| 25 | -40.003 | 0.15 | air | |
 | 26 | 20.56 | 5.7 | 1.804 / 46.6 | element 15 |
-| 27 | 26.12 | d27 | air | to the image |
+| 27 | 26.12 | d27 | air | asphere, to the image |
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | 5.16945E-06 | -2.92242E-09 | 1.08638E-12 | -3.77831E-17 |
 | 6 | 0 | 3.94747E-05 | 7.77268E-08 | -4.35018E-09 | 4.38569E-11 |
 | 7 | 0 | -6.44646E-05 | 1.20102E-07 | 5.61532E-10 | -1.25473E-11 |
-| 8 | 0 | -1.35635E-04 | -7.827E-08 | 3.79122E-10 | -2.98096E-12 |
+| 8 | 0 | -1.35635E-04 | -7.82700E-08 | 3.79122E-10 | -2.98096E-12 |
+| 27 | 0 | 4.77288E-06 | -6.05949E-09 | -1.35874E-10 | -2.79501E-13 |
 
 ## Expected results
 
